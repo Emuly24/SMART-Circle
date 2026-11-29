@@ -69,6 +69,7 @@ $user = $ctx->user();
                 <a href="/" <?= ($path ?? '') === '/' ? 'aria-current="page"' : '' ?>>Home</a>
                 <a href="/library" <?= str_starts_with($path ?? '', '/library') ? 'aria-current="page"' : '' ?>>Library</a>
                 <a href="/about" <?= ($path ?? '') === '/about' ? 'aria-current="page"' : '' ?>>About</a>
+                <a href="/team" <?= ($path ?? '') === '/team' ? 'aria-current="page"' : '' ?>>Team</a>
                 <a class="btn btn--small" href="/login">Log in</a>
             <?php else: $role = (string) $user['role']; ?>
                 <a href="/" <?= ($path ?? '') === '/' ? 'aria-current="page"' : '' ?>>Home</a>
@@ -161,7 +162,7 @@ $user = $ctx->user();
     <div class="container site-footer__inner">
         <img src="<?= e($asset('brand/logo-horizontal-dark.svg')) ?>" alt="" width="180" height="46">
         <p><?= e($tagline) ?> Free support for Form 1–4 students in Malawi.</p>
-        <p class="site-footer__links"><a href="/about">About &amp; our story</a> · <a href="/library">Free library</a> · <a href="/results">MANEB results</a> · <a href="/safeguarding">Safeguarding &amp; privacy</a> · <a href="/verify">Verify a document</a></p>
+        <p class="site-footer__links"><a href="/about">About &amp; our story</a> · <a href="/team">Our team</a> · <a href="/library">Free library</a> · <a href="/results">MANEB results</a> · <a href="/safeguarding">Safeguarding &amp; privacy</a> · <a href="/verify">Verify a document</a></p>
         <p class="site-footer__small">&copy; <?= e(date('Y')) ?> <?= e($appName) ?> · Free, always. No favours of any kind.</p>
     </div>
 </footer>

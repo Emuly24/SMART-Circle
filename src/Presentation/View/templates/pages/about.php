@@ -39,40 +39,52 @@ use SmartCircle\Support\Identity;
 <section class="section">
     <div class="container story">
         <?php $photo = isset($siteAssets) ? $siteAssets()['photo'] : null; ?>
-        <?php if ($photo !== null): ?><img class="story__photo story__photo--img" src="/site/photo?v=<?= e($photo) ?>" alt="Blessings Emulyn, founder and tutor of SMART Circle" width="170" height="170"><?php else: ?><div class="story__photo" aria-hidden="true"><span>BE</span></div><?php endif; ?>
+        <figure class="story__figure">
+            <?php if ($photo !== null): ?><img class="story__photo story__photo--img" src="/site/photo?v=<?= e($photo) ?>" alt="Blessings Emulyn, founder of SMART Circle" width="170" height="170"><?php else: ?><div class="story__photo" aria-hidden="true"><span>BE</span></div><?php endif; ?>
+            <figcaption><strong>Blessings Emulyn</strong><span>Founder</span></figcaption>
+        </figure>
         <div class="story__text prose">
-            <p class="eyebrow">Why I started SMART Circle</p>
-            <h2>My story</h2>
+            <p class="eyebrow">How SMART Circle began, and who carries it</p>
+            <h2>Our story</h2>
+            <p class="story__lead">SMART Circle is not one person’s project. It is a circle: students, guardians, teachers, schools and volunteers who believe the same thing about learning, each giving what they can.</p>
             <p>
-                I believe school helps us understand the forces, standards and procedures others use to run the world,
-                and to see what is already near us, or within us, that can help. School can free us from mediocrity,
-                and make us independent or interdependent without being used as anyone’s tool.
+                We believe school helps us understand the forces, standards and procedures by which the world is run,
+                and to see what is already near us, or within us, that can help. Learning done well frees young people from
+                mediocrity and makes them independent and interdependent, never anyone’s tool.
             </p>
             <p>
-                Above all, I believe school is not only there to get someone employed. It is there for personal development,
-                which is useful in many areas of life, not only in working for others. But school is not anyone’s whole destiny.
+                We also believe school is not only a road to employment. It is personal development that serves every part
+                of life. And school is not anyone’s whole destiny: no young person should be measured by marks alone.
             </p>
             <p>
-                I started long before this website. In 2018, while I was writing my MANEB examinations at
-                <strong>Ntcheu District Secondary School</strong>, I was already encouraging my sisters and friends.
-                During my university holidays from 2019 to 2022 I helped Form 4 students at a community day secondary school in Ntcheu,
-                and since May 2026 I have been helping Form 3 and 4 students. Every time it has been free,
-                from my own resources, and without favours of any kind. This is simply what I love doing.
+                The circle started small. In 2018, while writing his MANEB examinations at <strong>Ntcheu District Secondary
+                School</strong>, Blessings Emulyn began helping his sisters and friends with their studies. From 2019 to 2022 he
+                spent his university holidays helping Form 4 students at a community day secondary school in Ntcheu, and since
+                May 2026 he has been supporting Form 3 and 4 students. It has always been free, and without favours of any kind.
+                What began with one person is now open to everyone who shares the same heart.
             </p>
             <p>
-                So I have put my heart into helping young people in my country do well in school, so that they can live a life of
-                their choice, a life they love. Even those who do not reach college should leave with a practical understanding
-                they can use every day.
+                Nobody can carry this alone, and SMART Circle depends on many hands. <strong>Partner teachers</strong> tell us what
+                their classes have covered and check our notes, so we only teach what schools have taught. <strong>Schools</strong>
+                open their doors and share their calendars. <strong>Volunteer tutors</strong> give their time to subjects they love.
+                <strong>Guardians</strong> encourage, confirm and stand behind their children. <strong>Students</strong> ask honest
+                questions and help each other. And there are friends and well-wishers we have not yet met, who will share a link,
+                lend a phone or give an hour. This is their story as much as anyone’s.
             </p>
             <p>
-                I want to see young people who know what they are doing; who can apply every concept they learn; who never
-                entertain mediocrity; who see the big picture; who are developed in their minds and develop others; who believe
-                they can do anything in this world; and who are honest, and brave enough to be themselves.
-                In short: happy young people who are of real benefit to others and to the world.
+                Together we want to see young people who know what they are doing; who can apply every concept they learn; who
+                refuse mediocrity; who see the big picture; who grow in mind and help others grow; who believe they can do great
+                things in this world; and who are honest, and brave enough to be themselves. In short: happy young people who are
+                of real benefit to others and to the world.
             </p>
-            <p class="story__signature"><strong>Blessings Emulyn</strong><br>
-                <span class="muted">Founder and tutor · BSc (Hons) Metallurgy and Materials Engineering,
-                Malawi University of Science and Technology (MUST)</span></p>
+            <p>If that is your hope too, there is a place for you in the circle.</p>
+            <div class="story__join">
+                <a class="btn btn--small" href="/team">Meet the team</a>
+                <a class="btn btn--small btn--ghost" href="/team#join">Teach with us</a>
+                <a class="btn btn--small btn--ghost" href="/apply">Apply as a student</a>
+            </div>
+            <p class="story__signature"><strong>Blessings Emulyn</strong>, on behalf of the SMART Circle team<br>
+                <span class="muted">Founder · BSc (Hons) Metallurgy and Materials Engineering, Malawi University of Science and Technology (MUST)</span></p>
         </div>
     </div>
 </section>
@@ -100,6 +112,6 @@ use SmartCircle\Support\Identity;
 
 <section class="section section--tight">
     <div class="container narrow-wide">
-        <?= $view->partial('share_buttons', ['shareUrl' => $shareLink('/about'), 'shareText' => 'Why SMART Circle exists: free support for Form 1–4 students in Malawi, by Blessings Emulyn.', 'label' => 'Share our story']) ?>
+        <?= $view->partial('share_buttons', ['shareUrl' => $shareLink('/about'), 'shareText' => 'Our story: SMART Circle, free support for Form 1–4 students in Malawi, carried by students, guardians, teachers and volunteers.', 'label' => 'Share our story']) ?>
     </div>
 </section>

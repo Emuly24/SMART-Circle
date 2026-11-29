@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace SmartCircle\Application\Admin;
 
 use SmartCircle\Data\Repositories\ReportRepository;
+use SmartCircle\Data\Repositories\VisitRepository;
 use SmartCircle\Support\Subjects;
 
 /**
@@ -18,8 +19,53 @@ final class ActivityReportService
 
     private const DAYS = ['week' => 7, 'month' => 30, 'quarter' => 90, 'year' => 365];
 
-    public function __construct(private readonly ReportRepository $reports)
+    public function __construct(
+        private readonly ReportRepository $reports,
+        private readonly ?VisitRepository $visits = null,
+    ) {
+    }
+
+    /** "1 h 5 min", "4 min 10 s", "35 s". Pure. */
+    public static function duration(?float $seconds): string
     {
+        if ($seconds === null) {
+            return '—';
+        }
+        $s = (int) round($seconds);
+        if ($s >= 3600) {
+            return intdiv($s, 3600) . ' h ' . intdiv($s % 3600, 60) . ' min';
+        }
+
+        return $s >= 60 ? intdiv($s, 60) . ' min ' . ($s % 60) . ' s' : $s . ' s';
+    }
+
+    /**
+     * Site visits: totals, time spent, who, devices, pages, where people came from, per day. Pure apart from the repository.
+     * @return array<string, mixed>|null
+     */
+    private function visitReport(string $a, string $b): ?array
+    {
+        if ($this->visits === null) {
+            return null;
+        }
+        $t = $this->visits->totals($a, $b);
+
+        return [
+            'totals' => $t,
+            'rows' => [
+                ['Visits', number_format($t['visits']), 'a visit ends after 30 minutes without a new page'],
+                ['Visitors', number_format($t['visitors']), number_format($t['members']) . ' signed-in members'],
+                ['Pages seen', number_format($t['views']), $t['visits'] > 0 ? round($t['views'] / $t['visits'], 1) . ' pages per visit' : ''],
+                ['Time on the site per visit', self::duration($t['visits'] > 0 ? $t['seconds'] / $t['visits'] : null), 'average'],
+                ['Time per page', self::duration($t['timed_views'] > 0 ? $t['seconds'] / $t['timed_views'] : null), 'average, up to 30 minutes a page'],
+                ['Total time on the site', self::duration((float) $t['seconds']), 'everyone together'],
+            ],
+            'roles' => $this->visits->by('role', $a, $b),
+            'devices' => $this->visits->by('device', $a, $b),
+            'pages' => $this->visits->by('path', $a, $b, 15),
+            'referrers' => $this->visits->by('referrer', $a, $b),
+            'daily' => $this->visits->daily($a, $b),
+        ];
     }
 
     /**
@@ -69,6 +115,7 @@ final class ActivityReportService
             'topLessons' => $this->reports->topLessons($a, $b),
             'quiet' => $this->reports->quietStudents(),
             'audit' => $this->reports->auditLog($a, $b),
+            'visits' => $this->visitReport($a, $b),
         ];
     }
 
@@ -197,6 +244,12 @@ final class ActivityReportService
         }
         foreach ($report['byForm'] as $form => $c) {
             $rows[] = ['Students by form', 'Form ' . $form, (string) $c['total'], $c['girls'] . ' girls, ' . $c['boys'] . ' boys'];
+        }
+        foreach (($report['visits']['rows'] ?? []) as [$label, $value, $note]) {
+            $rows[] = ['Site visits', $label, $value, $note];
+        }
+        foreach (($report['visits']['pages'] ?? []) as $pg) {
+            $rows[] = ['Most visited pages', $pg['label'], (string) $pg['views'], $pg['visitors'] . ' visitors, ' . self::duration($pg['seconds']) . ' a view'];
         }
         foreach ($report['topLessons'] as $l) {
             $rows[] = ['Most watched lessons', $l['title'], (string) $l['viewers'], 'Form ' . $l['form'] . ' ' . (Subjects::NAMES[$l['subject']] ?? $l['subject']) . ', ' . $l['completed'] . ' to the end'];

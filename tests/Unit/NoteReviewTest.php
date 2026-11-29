@@ -13,14 +13,16 @@ final class NoteReviewTest extends TestCase
     {
         $img = imagecreatetruecolor(1200, 400);
         imagefill($img, 0, 0, (int) imagecolorallocate($img, 255, 255, 255));
+        imagesetthickness($img, 12);
+        imageline($img, 20, 380, 1180, 20, (int) imagecolorallocate($img, 0, 0, 0));
         ob_start();
         imagejpeg($img);
         $png = NoteReviewService::cleanPng((string) ob_get_clean());
         self::assertNotNull($png);
         $info = getimagesizefromstring($png);
         self::assertSame('image/png', $info['mime']);
-        self::assertSame(600, $info[0]);
-        self::assertSame(200, $info[1]);
+        self::assertLessThanOrEqual(600, $info[0], 'at most 600 wide');
+        self::assertGreaterThan(500, $info[0], 'cropped to the ink, which spans the width');
     }
 
     public function testNonPicturesAreRefused(): void

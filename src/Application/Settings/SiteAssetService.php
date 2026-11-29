@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace SmartCircle\Application\Settings;
 
+use SmartCircle\Support\SignatureInk;
 use SmartCircle\Data\Repositories\SettingsRepository;
 use SmartCircle\Support\UploadedFile;
 
@@ -48,18 +49,26 @@ final class SiteAssetService
     }
 
     /** @return string error ('' when saved) */
-    public function upload(string $kind, ?UploadedFile $file): string
+    /** @param string $drawn a signature drawn on the page (data:image/png;base64,...), used instead of a file */
+    public function upload(string $kind, ?UploadedFile $file, string $drawn = ''): string
     {
         if (!isset(self::KINDS[$kind])) {
             return 'Unknown picture.';
         }
-        if ($file === null || !$file->ok()) {
-            return 'Choose a picture to upload.';
+        if ($kind === 'signature' && preg_match('#^data:image/png;base64,([A-Za-z0-9+/=]+)$#', $drawn, $m)) {
+            $bytes = (string) base64_decode($m[1], true);
+            if ($bytes === '' || strlen($bytes) > self::MAX_BYTES) {
+                return 'Draw your signature again, please.';
+            }
+        } else {
+            if ($file === null || !$file->ok()) {
+                return $kind === 'signature' ? 'Draw your signature in the box, or choose a photo of it.' : 'Choose a picture to upload.';
+            }
+            if ($file->size > self::MAX_BYTES || !in_array($file->mime(), ['image/png', 'image/jpeg', 'image/webp'], true)) {
+                return 'Use a JPG, PNG or WebP picture smaller than 8 MB.';
+            }
+            $bytes = (string) file_get_contents($file->tmpPath);
         }
-        if ($file->size > self::MAX_BYTES || !in_array($file->mime(), ['image/png', 'image/jpeg', 'image/webp'], true)) {
-            return 'Use a JPG, PNG or WebP picture smaller than 8 MB.';
-        }
-        $bytes = (string) file_get_contents($file->tmpPath);
         $data = $kind === 'signature' ? self::signaturePng($bytes) : self::photoJpeg($bytes);
         if ($data === null) {
             return 'That picture could not be read. Please try another.';
@@ -91,57 +100,12 @@ final class SiteAssetService
     }
 
     /**
-     * A signature photographed on white paper becomes dark ink on a transparent background, cropped to the ink.
+     * A signature (photographed on paper, or drawn) becomes smoothed brand-blue ink on a transparent background.
      * Pure apart from GD.
      */
     public static function signaturePng(string $bytes): ?string
     {
-        $info = @getimagesizefromstring($bytes);
-        if ($info === false || $info[0] * $info[1] > 40_000_000) {
-            return null;
-        }
-        $src = @imagecreatefromstring($bytes);
-        if ($src === false) {
-            return null;
-        }
-        // Work on a copy at most 1200 px wide.
-        $scale = min(1, 1200 / imagesx($src));
-        [$w, $h] = [max(1, (int) round(imagesx($src) * $scale)), max(1, (int) round(imagesy($src) * $scale))];
-        $img = imagecreatetruecolor($w, $h);
-        imagefill($img, 0, 0, (int) imagecolorallocate($img, 255, 255, 255));
-        imagecopyresampled($img, $src, 0, 0, 0, 0, $w, $h, imagesx($src), imagesy($src));
-        $lum = static function (int $c): float {
-            return ((($c >> 16) & 255) + (($c >> 8) & 255) + ($c & 255)) / 3;
-        };
-        [$minX, $minY, $maxX, $maxY] = [$w, $h, -1, -1];
-        for ($y = 0; $y < $h; $y++) {
-            for ($x = 0; $x < $w; $x++) {
-                if ($lum(imagecolorat($img, $x, $y)) < 150) {
-                    [$minX, $minY, $maxX, $maxY] = [min($minX, $x), min($minY, $y), max($maxX, $x), max($maxY, $y)];
-                }
-            }
-        }
-        if ($maxX < 0) {
-            return null;
-        }
-        $pad = 12;
-        [$minX, $minY] = [max(0, $minX - $pad), max(0, $minY - $pad)];
-        [$maxX, $maxY] = [min($w - 1, $maxX + $pad), min($h - 1, $maxY + $pad)];
-        [$cw, $ch] = [$maxX - $minX + 1, $maxY - $minY + 1];
-        $out = imagecreatetruecolor($cw, $ch);
-        imagealphablending($out, false);
-        imagesavealpha($out, true);
-        for ($y = 0; $y < $ch; $y++) {
-            for ($x = 0; $x < $cw; $x++) {
-                $l = $lum(imagecolorat($img, $minX + $x, $minY + $y));
-                $alpha = $l >= 215 ? 127 : ($l <= 90 ? 0 : (int) round(127 * ($l - 90) / 125));
-                imagesetpixel($out, $x, $y, (int) imagecolorallocatealpha($out, 20, 33, 61, $alpha));
-            }
-        }
-        ob_start();
-        imagepng($out, null, 9);
-
-        return (string) ob_get_clean();
+        return SignatureInk::brand($bytes, 1200);
     }
 
     /** A photo redrawn as a JPEG at most 900 px wide (drops location and camera details). Pure apart from GD. */

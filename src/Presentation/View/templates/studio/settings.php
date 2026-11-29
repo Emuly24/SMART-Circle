@@ -24,10 +24,17 @@ $err = static fn (string $f): string => isset($errors[$f]) ? '<span class="field
         <?php $assets = $siteAssets(); ?>
         <div class="card section-card" id="signature">
             <h2 class="h3">Your signature</h2>
-            <p>Printed on every letter and certificate (admission letters, pledge certificates, term reports, partner invitations). A photo of your signature on white paper works best: the background is removed for you.</p>
+            <p>Printed on every letter and certificate (admission letters, pledge certificates, term reports, partner invitations) with a “Digitally signed” seal. Sign below with your finger or pencil, or upload a photo of your signature on white paper: either way it is smoothed and shown in SMART Circle blue.</p>
             <?php if ($assets['signature'] !== null): ?><img class="settings-signature" src="/site/signature?v=<?= e($assets['signature']) ?>" alt="Your signature"><?php endif; ?>
-            <form method="post" action="/studio/settings/signature/upload" enctype="multipart/form-data" class="form"><?= $csrf->field() ?>
-                <label class="field"><span class="field__label"><?= $assets['signature'] === null ? 'Upload your signature' : 'Replace it' ?></span><input type="file" name="picture" accept="image/png,image/jpeg,image/webp" required></label>
+            <form method="post" action="/studio/settings/signature/upload" enctype="multipart/form-data" class="form js-signature-form"><?= $csrf->field() ?>
+                <input type="hidden" name="signature_data" class="js-signature-data">
+                <div class="signature-pad js-signature-pad" hidden>
+                    <p class="field__label">Sign with your finger, pencil or mouse</p>
+                    <canvas class="signature-pad__canvas js-signature-canvas" width="600" height="220" aria-label="Signature drawing area"></canvas>
+                    <p><button type="button" class="btn btn--small btn--ghost js-signature-undo">Undo</button> <button type="button" class="btn btn--small btn--ghost js-signature-clear">Clear</button></p>
+                    <p class="muted">Or upload a photo instead:</p>
+                </div>
+                <label class="field"><span class="field__label"><?= $assets['signature'] === null ? 'Photo of your signature' : 'Replace it with a photo' ?></span><input type="file" name="picture" accept="image/png,image/jpeg,image/webp"></label>
                 <div class="form-actions"><button type="submit" class="btn btn--small">Save signature</button></div></form>
             <?php if ($assets['signature'] !== null): ?><form method="post" action="/studio/settings/signature/remove" class="inline-form js-confirm" data-confirm="Remove your signature from letters?"><?= $csrf->field() ?><button type="submit" class="btn btn--small btn--ghost">Remove</button></form><?php endif; ?>
         </div>
@@ -35,7 +42,7 @@ $err = static fn (string $f): string => isset($errors[$f]) ? '<span class="field
             <h2 class="h3">Your photo</h2>
             <p>Shown with your story on the About page.</p>
             <?php if ($assets['photo'] !== null): ?><img class="story__photo story__photo--img" src="/site/photo?v=<?= e($assets['photo']) ?>" alt="Your photo" width="140" height="140"><?php endif; ?>
-            <form method="post" action="/studio/settings/photo/upload" enctype="multipart/form-data" class="form"><?= $csrf->field() ?>
+            <form method="post" action="/studio/settings/photo/upload" enctype="multipart/form-data" class="form js-photo-form"><?= $csrf->field() ?>
                 <label class="field"><span class="field__label"><?= $assets['photo'] === null ? 'Upload your photo' : 'Replace it' ?></span><input type="file" name="picture" accept="image/png,image/jpeg,image/webp" required></label>
                 <div class="form-actions"><button type="submit" class="btn btn--small">Save photo</button></div></form>
             <?php if ($assets['photo'] !== null): ?><form method="post" action="/studio/settings/photo/remove" class="inline-form js-confirm" data-confirm="Remove your photo from the About page?"><?= $csrf->field() ?><button type="submit" class="btn btn--small btn--ghost">Remove</button></form><?php endif; ?>
@@ -48,3 +55,5 @@ $err = static fn (string $f): string => isset($errors[$f]) ? '<span class="field
     </div>
 </section>
 <script src="<?= e($asset('js/confirm.js')) ?>" defer></script>
+<script src="<?= e($asset('js/photo.js')) ?>" defer></script>
+<script src="<?= e($asset('js/signature.js')) ?>" defer></script>

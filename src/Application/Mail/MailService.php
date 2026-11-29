@@ -196,7 +196,7 @@ final class MailService
             $safe = (string) preg_replace('#(https?://[^\s<]+[^\s<.,;:!?)])#', '<a href="$1" style="color:#1D4E89;font-weight:600">$1</a>', $safe);
             // Names put in with the one-click name tags: bold, in brand green.
             $safe = str_replace([NameTags::OPEN, NameTags::CLOSE], ['<strong style="color:' . NameTags::EMAIL_COLOUR . ';font-weight:700">', '</strong>'], $safe);
-            $body .= '<p style="margin:0 0 14px;line-height:1.6">' . nl2br($safe, false) . '</p>';
+            $body .= '<p style="margin:0 0 14px;line-height:1.6;text-align:justify">' . nl2br($safe, false) . '</p>';
         }
         $title = htmlspecialchars(NameTags::unmark($subject), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 

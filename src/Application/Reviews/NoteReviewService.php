@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace SmartCircle\Application\Reviews;
 
+use SmartCircle\Support\SignatureInk;
 use SmartCircle\Application\Learning\Quick5Service;
 use SmartCircle\Application\Notifications\NotificationService;
 use SmartCircle\Data\Repositories\ReviewRepository;
@@ -82,29 +83,10 @@ final class NoteReviewService
         return '';
     }
 
-    /** Redraws any picture as a PNG at most 600 x 240, keeping transparency. Pure apart from GD. */
+    /** Any signature picture becomes smoothed brand-blue ink on a transparent background. Pure apart from GD. */
     public static function cleanPng(string $bytes): ?string
     {
-        $info = @getimagesizefromstring($bytes);
-        if ($info === false || $info[0] < 20 || $info[1] < 10 || $info[0] * $info[1] > 25_000_000) {
-            return null;
-        }
-        $src = @imagecreatefromstring($bytes);
-        if ($src === false) {
-            return null;
-        }
-        [$w, $h] = [imagesx($src), imagesy($src)];
-        $scale = min(1, 600 / $w, 240 / $h);
-        [$nw, $nh] = [max(1, (int) round($w * $scale)), max(1, (int) round($h * $scale))];
-        $dst = imagecreatetruecolor($nw, $nh);
-        imagealphablending($dst, false);
-        imagesavealpha($dst, true);
-        imagefill($dst, 0, 0, (int) imagecolorallocatealpha($dst, 255, 255, 255, 127));
-        imagecopyresampled($dst, $src, 0, 0, 0, 0, $nw, $nh, $w, $h);
-        ob_start();
-        imagepng($dst, null, 9);
-
-        return (string) ob_get_clean();
+        return SignatureInk::brand($bytes, 600);
     }
 
     public function signaturePath(int $userId): ?string

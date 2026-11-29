@@ -22,7 +22,16 @@ final class Request
         private readonly array $server = [],
         private ?string $rawBody = null,
         private readonly array $files = [],
+        private readonly array $cookies = [],
     ) {
+    }
+
+    /** A cookie sent by the browser ('' when absent). */
+    public function cookie(string $name): string
+    {
+        $v = $this->cookies[$name] ?? '';
+
+        return is_string($v) ? $v : '';
     }
 
     /** A file sent with a multipart form, or null if none was chosen. */
@@ -79,6 +88,7 @@ final class Request
             $_SERVER,
             null,
             $_FILES,
+            $_COOKIE,
         );
     }
 

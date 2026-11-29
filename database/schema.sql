@@ -2040,11 +2040,46 @@ ALTER TABLE challenges
 ALTER TABLE users
     ADD COLUMN honorific VARCHAR(10) NULL COMMENT 'Mr | Mrs | Ms | Miss | Dr | Prof (teachers and tutors)' AFTER full_name;
 
+-- ---------------------------------------------------------------------
+-- Migration 0026_page_views
+-- ---------------------------------------------------------------------
+-- SMART Circle v2: site visits for the admin's activity report (pages seen and time spent).
+-- No IP address and no browser fingerprint: a random visitor cookie (stored here only as a hash), the
+-- signed-in member if any, the page address with ids and codes removed, the referring site's name and
+-- the kind of device. Time on a page is the gap to the visitor's next page (up to 30 minutes).
+-- Rows older than 180 days are removed automatically.
+
+CREATE TABLE page_views (
+    id          BIGINT UNSIGNED  NOT NULL AUTO_INCREMENT,
+    visitor     CHAR(16)         NOT NULL COMMENT 'Hash of the random visitor cookie',
+    user_id     INT UNSIGNED     NULL,
+    role        VARCHAR(20)      NOT NULL DEFAULT 'guest',
+    path        VARCHAR(190)     NOT NULL COMMENT 'e.g. /notes/{id}',
+    referrer    VARCHAR(100)     NULL COMMENT 'Another site that sent the visitor (host only)',
+    device      VARCHAR(10)      NOT NULL DEFAULT 'desktop' COMMENT 'mobile | tablet | desktop',
+    seconds     INT UNSIGNED     NULL COMMENT 'Time until the next page of the same visit',
+    created_at  DATETIME         NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (id),
+    KEY idx_page_views_time (created_at),
+    KEY idx_page_views_visitor (visitor, created_at),
+    CONSTRAINT fk_page_views_user FOREIGN KEY (user_id) REFERENCES users (id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- ---------------------------------------------------------------------
+-- Migration 0027_team_bio
+-- ---------------------------------------------------------------------
+-- SMART Circle v2: a short introduction for the public Team page (the admin and team tutors write their own
+-- in My profile), and whether a team tutor appears on that page.
+
+ALTER TABLE users
+    ADD COLUMN bio VARCHAR(600) NULL COMMENT 'Short introduction for the Team page' AFTER honorific,
+    ADD COLUMN on_team_page TINYINT(1) NOT NULL DEFAULT 1 COMMENT 'Shown on the public Team page (admin and active team tutors)' AFTER bio;
+
 -- Record the migrations above as applied.
 CREATE TABLE IF NOT EXISTS schema_migrations (
     version    VARCHAR(100) NOT NULL PRIMARY KEY,
     applied_at DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles');
+INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio');
 
 SET FOREIGN_KEY_CHECKS = 1;

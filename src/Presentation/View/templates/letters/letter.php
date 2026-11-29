@@ -147,8 +147,11 @@ $date = date('j F Y', strtotime((string) $doc['issued_at']));
     <div class="letter__sign">
         <p>Yours sincerely,</p>
         <?php $sig = isset($siteAssets) ? $siteAssets()['signature'] : null; ?>
-        <?php if ($sig !== null): ?><img class="letter__signature-img" src="/site/signature?v=<?= e($sig) ?>" alt="Signature of Blessings Emulyn"><?php else: ?><div class="letter__signature" aria-hidden="true"></div><?php endif; ?>
-        <p><strong>Blessings Emulyn</strong><br>Founder and tutor, SMART Circle</p>
+        <div class="letter__signed">
+            <?php if ($sig !== null): ?><img class="letter__signature-img" src="/site/signature?v=<?= e($sig) ?>" alt="Signature of Blessings Emulyn"><?php else: ?><div class="letter__signature" aria-hidden="true"></div><?php endif; ?>
+            <?php if ($sig !== null && $doc['revoked_at'] === null): ?><?= $view->partial('digital_seal', ['name' => 'Blessings Emulyn', 'role' => 'SMART Circle', 'date' => $date, 'code' => (string) $doc['code']]) ?><?php endif; ?>
+        </div>
+        <p><strong>Blessings Emulyn</strong><br>Founder, on behalf of the SMART Circle team</p>
     </div>
 
     <footer class="letter__foot">

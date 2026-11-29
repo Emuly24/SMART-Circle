@@ -19,9 +19,9 @@
             <input type="hidden" name="back" value="<?= e($back) ?>">
             <input type="hidden" name="drawn" value="" class="js-signature-data">
             <div class="signature-pad js-signature-pad" hidden>
-                <p class="field__label">Sign with your finger or mouse</p>
+                <p class="field__label">Sign with your finger, pencil or mouse</p>
                 <canvas class="signature-pad__canvas js-signature-canvas" width="600" height="220" aria-label="Signature drawing area"></canvas>
-                <p><button type="button" class="btn btn--small btn--ghost js-signature-clear">Clear</button></p>
+                <p><button type="button" class="btn btn--small btn--ghost js-signature-undo">Undo</button> <button type="button" class="btn btn--small btn--ghost js-signature-clear">Clear</button></p>
                 <p class="muted">Or upload a photo instead:</p>
             </div>
             <label class="field"><span class="field__label">Photo of your signature <span class="muted">(dark ink on white paper works best)</span></span>
