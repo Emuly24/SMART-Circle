@@ -352,6 +352,13 @@ final class App
         });
 
         $this->view->share('community', static fn (): ?string => (new SettingsService(new SettingsRepository($db)))->community());
+        // Share buttons go through the Cloudflare Worker set in Settings (or in secrets.php as app.share_url).
+        $shareBase = null;
+        $this->view->share('shareLink', function (string $path, string $title = '') use ($db, &$shareBase): string {
+            $shareBase ??= (new SettingsService(new SettingsRepository($db)))->shareUrl() ?? $this->config->string('app.share_url');
+
+            return ShareLinks::url($shareBase, $this->config->string('app.url'), $path, $title);
+        });
         $this->view->share('siteAssets', fn (): array => (new SiteAssetService(new SettingsRepository($db), $this->storage('')))->versions());
         $this->view->share('messageCount', function () use ($db): int {
             $userId = $this->context->userId();

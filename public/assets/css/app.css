@@ -1337,3 +1337,4 @@ details.card > summary, details.seats-card > summary { min-height: 44px; display
 .digital-seal__text { display: grid; }
 .digital-seal__text strong { font-size: .8rem; letter-spacing: .02em; text-transform: uppercase; }
 .digital-seal__text span { color: var(--slate); }
+.share-test { font-size: .9rem; color: var(--slate); margin: -4px 0 8px; }

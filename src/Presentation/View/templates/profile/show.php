@@ -30,6 +30,18 @@ $roles = ['tutor' => 'Admin', 'team' => 'SMART Circle Team', 'student' => 'Stude
         <?php if (!empty($user['avatar_at'])): ?>
             <form method="post" action="/profile/photo/remove" class="inline-form"><?= $csrf->field() ?><button type="submit" class="btn btn--small btn--ghost">Remove my picture</button></form>
         <?php endif; ?>
+        <?php if ($user['role'] === 'tutor'): $storyPhoto = isset($siteAssets) ? $siteAssets()['photo'] : null; ?>
+            <div class="card section-card" id="story-photo">
+                <h2 class="h3">Photo for “Our story”</h2>
+                <p>Shown with our story on the About page and on your Team page card when you have no profile picture.</p>
+                <?php if ($storyPhoto !== null): ?><img class="story__photo story__photo--img" src="/site/photo?v=<?= e($storyPhoto) ?>" alt="The photo on the About page" width="140" height="140"><?php endif; ?>
+                <form method="post" action="/studio/settings/photo/upload" enctype="multipart/form-data" class="form js-photo-form"><?= $csrf->field() ?>
+                    <input type="hidden" name="back" value="profile">
+                    <label class="field"><span class="field__label"><?= $storyPhoto === null ? 'Choose a photo' : 'Change the photo' ?></span><input type="file" name="picture" accept="image/png,image/jpeg,image/webp" required></label>
+                    <div class="form-actions"><button type="submit" class="btn btn--small">Save the story photo</button></div>
+                </form>
+            </div>
+        <?php endif; ?>
         <?php if ($user['role'] !== 'student'): ?>
             <form method="post" action="/profile/title" class="form card" id="title">
                 <?= $csrf->field() ?>

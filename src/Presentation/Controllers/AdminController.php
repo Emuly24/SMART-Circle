@@ -29,12 +29,13 @@ final class AdminController
 
     public function settings(Request $request): Response
     {
-        return $this->settingsPage([], ['tutor_whatsapp' => $this->settings->tutorWhatsapp() ?? '', 'whatsapp_community' => $this->settings->community() ?? '']);
+        return $this->settingsPage([], ['tutor_whatsapp' => $this->settings->tutorWhatsapp() ?? '', 'whatsapp_community' => $this->settings->community() ?? '', 'share_url' => $this->settings->shareUrl() ?? '']);
     }
 
     public function saveSettings(Request $request): Response
     {
-        $in = ['tutor_whatsapp' => $request->input('tutor_whatsapp'), 'whatsapp_community' => $request->input('whatsapp_community')];
+        $in = ['tutor_whatsapp' => $request->input('tutor_whatsapp'), 'whatsapp_community' => $request->input('whatsapp_community'), 'share_url' => $request->input('share_url'),
+            'site_host' => (string) parse_url($request->header('Host') !== '' ? 'https://' . $request->header('Host') : '', PHP_URL_HOST)];
         $errors = $this->settings->save($in);
         if ($errors !== []) {
             return $this->settingsPage($errors, $in, 422);

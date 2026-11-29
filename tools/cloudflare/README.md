@@ -8,8 +8,8 @@ Facebook, X, Telegram and LinkedIn send to build a link preview cannot run it, s
 preview robots get the title, a description and the SMART Circle share card; people are sent straight on to
 the same page on the real site. The Worker never contacts the site, so it never meets the JavaScript test.
 
-> **Important:** only put `share_url` in `secrets.php` **after** the Worker works (step "Check it" below).
-> While `share_url` is empty, share buttons share the normal site address, which always works.
+> **Important:** only add the Worker's address to the site **after** it works (step "Check it" below).
+> While it is empty, share buttons share the normal site address, which always works.
 
 There are three ways to install it. **If your Worker is already connected to GitHub (Workers Builds), use Way C.**
 Otherwise **Way A is easiest on a phone or iPad.**
@@ -65,11 +65,12 @@ This installs the full Worker (the card inside it). Run it again after changing 
 1. Open the Worker's address in your browser: it should jump straight to the SMART Circle home page.
 2. Open `https://developers.facebook.com/tools/debug/`, paste the Worker's address, press **Debug**:
    you should see the card with "SMART Circle: free lessons that show why it matters".
-3. Only now add it to `secrets.php` on the site:
+3. Only now connect it to the site: sign in as the admin, open **Dashboard → Settings**, paste the Worker's
+   address (for example `https://smart-circle.yourname.workers.dev`, nothing after `.dev`) into
+   **Share link address (Cloudflare Worker)** and press **Save**. Settings then shows links to test it.
 
-   ```php
-   'app' => ['url' => 'https://smartcircle.gt.tc', 'share_url' => 'https://smart-circle.yourname.workers.dev'],
-   ```
+   (Instead, it can go in `secrets.php`: `'app' => ['url' => 'https://smartcircle.gt.tc', 'share_url' => 'https://smart-circle.yourname.workers.dev'],`.
+   The Settings field wins when both are set.)
 
 4. Share the home page on WhatsApp (to yourself). WhatsApp remembers previews, so try a link you have not shared before.
 
