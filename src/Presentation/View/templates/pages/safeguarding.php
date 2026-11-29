@@ -26,6 +26,7 @@
             <li><strong>Why:</strong> only to choose students fairly, teach you, follow your progress and contact you or your guardian about your studies.</li>
             <li><strong>Who sees it:</strong> the tutor. Partner teachers see only numbers about their school, never names. We never sell or share your information for advertising.</li>
             <li><strong>Your rights:</strong> you may ask to see what we keep about you, to correct it, or to have it deleted when you leave, unless we must keep a record (for example a signed pledge or a safety concern).</li>
+            <li><strong>Site visits:</strong> to see which pages help and how long people spend learning, the site counts the pages seen. It uses one small cookie with a random number (no name, no IP address, no outside company), and the counts are deleted after 180 days.</li>
             <li><strong>Security:</strong> passwords are stored scrambled, every page uses a secure connection, and school reports are visible only to the tutor.</li>
         </ul>
     </div>

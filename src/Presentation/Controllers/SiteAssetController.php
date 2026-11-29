@@ -24,7 +24,7 @@ final class SiteAssetController
     public function upload(Request $request): Response
     {
         $kind = $this->kind($request);
-        $error = $this->assets->upload($kind, $request->file('picture'));
+        $error = $this->assets->upload($kind, $request->file('picture'), $request->input('signature_data'));
         $this->session->flash(...($error === '' ? ['success', self::LABELS[$kind] . ' saved.'] : ['error', $error]));
 
         return Response::redirect('/studio/settings#' . $kind);

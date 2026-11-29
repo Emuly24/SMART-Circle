@@ -156,6 +156,10 @@ use SmartCircle\Presentation\Controllers\StudioLibraryController;
 use SmartCircle\Presentation\Controllers\StudioNoteController;
 use SmartCircle\Presentation\Controllers\ReferenceController;
 use SmartCircle\Presentation\Controllers\ReportController;
+use SmartCircle\Presentation\Controllers\TeamPageController;
+use SmartCircle\Application\Team\TeamPageService;
+use SmartCircle\Application\Admin\VisitTracker;
+use SmartCircle\Data\Repositories\VisitRepository;
 use SmartCircle\Presentation\Controllers\PartnerController;
 use SmartCircle\Presentation\Controllers\SchoolController;
 use SmartCircle\Presentation\Controllers\StudioTopicController;
@@ -215,7 +219,31 @@ final class App
             $response = $this->errorPage(500, HttpException::defaultMessage(500), $detail);
         }
 
-        return $this->withSecurityHeaders($response, $request->isHttps());
+        return $this->withSecurityHeaders($this->countVisit($request, $response), $request->isHttps());
+    }
+
+    /** Counts a page seen (pages only: no files, forms or errors) for the activity report. Never breaks a page. */
+    private function countVisit(Request $request, Response $response): Response
+    {
+        if ($this->visitDb === null || $request->method !== 'GET' || $response->status !== 200
+            || !str_starts_with((string) $response->header('Content-Type'), 'text/html')
+            || VisitTracker::isRobot($request->header('User-Agent'))) {
+            return $response;
+        }
+        $id = $request->cookie('sc_v');
+        if (!VisitTracker::validVisitorId($id)) {
+            $id = VisitTracker::newVisitorId();
+            $response = $response->withCookie('sc_v', $id, 365, $request->isHttps());
+        }
+        try {
+            $user = $this->context->user();
+            (new VisitTracker(new VisitRepository($this->visitDb)))->track($id, $this->context->userId(), (string) ($user['role'] ?? 'guest'),
+                $request->path, $request->header('User-Agent'), $request->header('Referer'), (string) parse_url($this->config->string('app.url'), PHP_URL_HOST));
+        } catch (Throwable $e) {
+            $this->logger->exception($e);
+        }
+
+        return $response;
     }
 
     private function process(Request $request): Response
@@ -311,6 +339,7 @@ final class App
                 }
             } else {
                 $this->afterResponse = fn () => $this->engagement($db)['jobs']->runDue();
+                $this->visitDb = $db;
             }
         } elseif ($request->path !== '/install') {
             return Response::redirect('/install');
@@ -441,7 +470,7 @@ final class App
             new BackupService(new BackupRepository($db), $audit), $this->context, $this->session, $this->view);
         $guardianCtl = new GuardianController(new GuardianService(new GuardianRepository($db), new OverviewRepository($db), $this->notifications($db),
             $this->config->string('app.url'), $settingsService->tutorWhatsapp(...), $this->engagement($db)['templates']), $this->context, $this->session, $this->view, $this->mail($db));
-        $profileCtl = new ProfileController(new AvatarService($users, $this->storage('')), $users->avatarAt(...), $this->context, $this->session, $this->view, new EmailSettings($users), new \SmartCircle\Application\Profile\TitleService($users));
+        $profileCtl = new ProfileController(new AvatarService($users, $this->storage('')), $users->avatarAt(...), $this->context, $this->session, $this->view, new EmailSettings($users), new \SmartCircle\Application\Profile\TitleService($users), new TeamPageService(new \SmartCircle\Data\Repositories\TeamPageRepository($db)));
         $contributionService = new ContributionService(new ContributionRepository($db), $calendarService, $topicService, $this->notifications($db),
             $this->storage(''), $settingsService->tutorWhatsapp(...));
         $contribCtl = new ContributionController($contributionService, $partnerService, $this->context, $this->session, $this->view);
@@ -761,6 +790,10 @@ final class App
         $r->post('/studio/team/{id}/code/hide', $teamCtl->hideCode(...), [$csrf, $tutor]);
         $r->post('/studio/team/{id}/subjects', $teamCtl->subjects(...), [$csrf, $tutor]);
         $r->post('/studio/team/{id}/status', $teamCtl->status(...), [$csrf, $tutor]);
+        $teamPage = new TeamPageService(new \SmartCircle\Data\Repositories\TeamPageRepository($db));
+        $teamPageCtl = new TeamPageController($teamPage, new AvatarService($users, $this->storage('')), $settingsService, $this->view);
+        $r->get('/team', $teamPageCtl->show(...));
+        $r->get('/team/photo/{id}', $teamPageCtl->photo(...));
         $r->get('/team/agreement', $teamCtl->agreement(...), [$teamOnly]);
         $r->post('/team/agreement', $teamCtl->agree(...), [$csrf, $teamOnly]);
         $r->get('/studio/settings', $adminCtl->settings(...), [$tutor]);
@@ -776,7 +809,7 @@ final class App
         $r->post('/studio/templates/{key}/reset', $engagementCtl->resetTemplate(...), [$csrf, $tutor]);
         $r->post('/studio/digest/send', $engagementCtl->digestNow(...), [$csrf, $tutor]);
         $r->get('/studio/mail', $mailCtl->index(...), [$tutor]);
-        $reportCtl = new ReportController(new \SmartCircle\Application\Admin\ActivityReportService(new \SmartCircle\Data\Repositories\ReportRepository($db)), $this->view);
+        $reportCtl = new ReportController(new \SmartCircle\Application\Admin\ActivityReportService(new \SmartCircle\Data\Repositories\ReportRepository($db), new VisitRepository($db)), $this->view);
         $r->get('/studio/report', $reportCtl->show(...), [$tutor]);
         $r->get('/studio/report.csv', $reportCtl->csv(...), [$tutor]);
         $r->post('/studio/mail/send', $mailCtl->sendNow(...), [$csrf, $tutor]);
@@ -806,6 +839,7 @@ final class App
         $r->post('/profile/photo', $profileCtl->savePhoto(...), [$csrf, $member, $onboarded]);
         $r->post('/profile/email', $profileCtl->saveEmail(...), [$csrf, $member, $onboarded]);
         $r->post('/profile/title', $profileCtl->saveTitle(...), [$csrf, $member, $onboarded]);
+        $r->post('/profile/bio', $profileCtl->saveBio(...), [$csrf, $member, $onboarded]);
         $r->post('/studio/people/{id}/title', $profileCtl->setTitleFor(...), [$csrf, $tutor]);
         $r->post('/profile/photo/remove', $profileCtl->removePhoto(...), [$csrf, $member, $onboarded]);
         $r->get('/avatars/{id}', $profileCtl->photo(...), [$member]);
@@ -958,6 +992,8 @@ final class App
 
     /** Work that runs after the page has been sent (no cron on InfinityFree): seat checks, the digest, queued emails. */
     private ?\Closure $afterResponse = null;
+    /** Set when the site is installed and up to date: page visits are counted. */
+    private ?Database $visitDb = null;
 
     public function afterResponse(): void
     {

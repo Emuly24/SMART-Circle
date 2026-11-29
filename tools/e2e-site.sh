@@ -27,7 +27,7 @@ printf 'not a picture' > "$WORK/fake.jpg"
 CODE=$(sql "SELECT code FROM issued_documents ORDER BY id DESC LIMIT 1")
 
 echo "Before uploading"
-check "settings offers a signature"        "Upload your signature" "$(curl -s -b "$TJ" "$BASE/studio/settings")"
+check "settings offers a signature"        "Sign with your finger, pencil or mouse" "$(curl -s -b "$TJ" "$BASE/studio/settings")"
 check "no signature yet (404)"             "404" "$(code "$BASE/site/signature")"
 check "About shows initials"               'class="story__photo" aria-hidden="true"><span>BE' "$(curl -s "$BASE/about")"
 if [[ -n "$CODE" ]]; then check "letter has a blank signing line" 'class="letter__signature"' "$(curl -s -b "$TJ" "$BASE/letters/$CODE")"; fi
@@ -78,6 +78,65 @@ CSV=$(curl -s -D - -b "$TJ" "$BASE/studio/report.csv?period=month")
 check "spreadsheet download"                "text/csv" "$CSV"
 check "  with rows"                         'People,"Active students"' "$CSV"
 check "guests kept out"                     "303" "$(curl -s -o /dev/null -w '%{http_code}' "$BASE/studio/report")"
+
+echo "Drawn signatures"
+SIGDATA=$(php -r '$i = imagecreatetruecolor(600, 220); imagesavealpha($i, true); imagefill($i, 0, 0, imagecolorallocatealpha($i, 0, 0, 0, 127)); imagesetthickness($i, 5); imageline($i, 40, 180, 560, 40, imagecolorallocate($i, 29, 78, 137)); ob_start(); imagepng($i); echo "data:image/png;base64," . base64_encode(ob_get_clean());')
+T=$(token "$TJ" "$BASE/studio/settings")
+curl -s -o /dev/null -b "$TJ" -c "$TJ" --data-urlencode "_token=$T" --data-urlencode "signature_data=$SIGDATA" "$BASE/studio/settings/signature/upload"
+check "a drawn signature is saved"          "Your signature" "$(curl -s -b "$TJ" "$BASE/studio/settings" | grep -o 'alt="Your signature"' | head -1 | sed 's/alt="//;s/"//')"
+SIGPNG="$WORK/sig.png"; curl -s -b "$TJ" -o "$SIGPNG" "$BASE/site/signature"
+check "  in brand blue on transparent"      "29 78 137 127" "$(php -r '$i = imagecreatefrompng($argv[1]); $w = imagesx($i); $h = imagesy($i); $mid = imagecolorsforindex($i, imagecolorat($i, intdiv($w, 2), intdiv($h, 2))); $c = imagecolorsforindex($i, imagecolorat($i, 0, 0)); echo $mid["red"], " ", $mid["green"], " ", $mid["blue"], " ", $c["alpha"];' "$SIGPNG")"
+check "letters carry the Digitally signed seal" "Digitally signed" "$(curl -s -b "$TJ" "$BASE/letters/$(sql "SELECT code FROM issued_documents WHERE revoked_at IS NULL ORDER BY id DESC LIMIT 1")")"
+
+echo "Our story and the Team page"
+AB=$(curl -s "$BASE/about")
+check "About shows Our story"               "<h2>Our story</h2>" "$AB"
+refute "  not My story"                      "<h2>My story</h2>" "$AB"
+check "  the wider circle is named"         "Partner teachers</strong>" "$AB"
+check "  links to the team"                 'href="/team"' "$AB"
+TP=$(curl -s "$BASE/team")
+check "Team page for everyone"              "The people behind SMART Circle" "$TP"
+check "  the founder"                       "Founder and lead tutor" "$TP"
+check "  a place for new tutors"            "This place is for you" "$TP"
+check "  the wider circle in numbers"       "The wider circle" "$TP"
+check "  how to join"                       'id="join"' "$TP"
+check "  in the menu"                       'href="/team"' "$(curl -s "$BASE/")"
+TID=$(sql "SELECT id FROM users WHERE phone='+265999123456'")
+SID=$(sql "SELECT id FROM users WHERE role='student' LIMIT 1")
+check "photos only of people on the page"   "404" "$(curl -s -o /dev/null -w '%{http_code}' "$BASE/team/photo/${SID:-999999}")"
+T=$(token "$TJ" "$BASE/profile")
+curl -s -o /dev/null -b "$TJ" -c "$TJ" --data-urlencode "_token=$T" --data-urlencode "bio=E2E I teach because <b>everyone</b> can understand science." --data-urlencode "on_team_page=1" "$BASE/profile/bio"
+TP=$(curl -s "$BASE/team")
+check "  the founder's introduction"        "E2E I teach because &lt;b&gt;everyone&lt;/b&gt;" "$TP"
+T=$(token "$TJ" "$BASE/profile")
+curl -s -o /dev/null -b "$TJ" -c "$TJ" --data-urlencode "_token=$T" --data-urlencode "bio=" "$BASE/profile/bio"
+refute "  can be hidden from the page"      "Founder and lead tutor" "$(curl -s "$BASE/team")"
+T=$(token "$TJ" "$BASE/profile")
+curl -s -o /dev/null -b "$TJ" -c "$TJ" --data-urlencode "_token=$T" --data-urlencode "bio=" --data-urlencode "on_team_page=1" "$BASE/profile/bio"
+
+echo "Site visits"
+UA="Mozilla/5.0 (Linux; Android 13; TECNO) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36"
+sql "DELETE FROM page_views"
+VJ="$WORK/v.txt"
+H=$(curl -s -D - -o /dev/null -A "$UA" -c "$VJ" -e "https://www.facebook.com/somepost" "$BASE/library" | tr -d '\r')
+check "a visitor cookie is set"             "sc_v=" "$H"
+check "  HttpOnly"                          "HttpOnly" "$(grep -i 'sc_v' <<<"$H")"
+curl -s -o /dev/null -A "$UA" -b "$VJ" -c "$VJ" "$BASE/about"
+curl -s -o /dev/null -A "$UA" -b "$VJ" -c "$VJ" "$BASE/letters/ABCD2345XYZ"
+curl -s -o /dev/null -A "WhatsApp/2.23" "$BASE/about"
+curl -s -o /dev/null -A "$UA" -b "$VJ" "$BASE/assets/css/app.css"
+check "pages are counted (robots and files are not)" "2" "$(sql "SELECT COUNT(*) FROM page_views WHERE path IN ('/library', '/about')")"
+check "  one visitor"                       "1" "$(sql "SELECT COUNT(DISTINCT visitor) FROM page_views")"
+check "  where they came from"              "facebook.com" "$(sql "SELECT referrer FROM page_views WHERE path='/library'")"
+check "  phone"                             "mobile" "$(sql "SELECT device FROM page_views WHERE path='/library'")"
+check "  time on the first page measured"   "1" "$(sql "SELECT seconds IS NOT NULL FROM page_views WHERE path='/library'")"
+refute "  no IP address stored"             "127.0.0.1" "$(sql "SELECT * FROM page_views")"
+refute "  secret codes left out of addresses" "ABCD2345XYZ" "$(sql "SELECT GROUP_CONCAT(path) FROM page_views")"
+RV=$(curl -s -b "$TJ" "$BASE/studio/report?period=week")
+check "report shows site visits"            "Site visits" "$RV"
+check "  time on the site"                  "Time on the site per visit" "$RV"
+check "  most visited pages"                "<code>/library</code>" "$RV"
+check "  came from other sites"             "facebook.com" "$RV"
 
 echo; echo "Site: $PASS passed, $FAIL failed"
 [[ $FAIL -eq 0 ]]

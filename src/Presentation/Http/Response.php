@@ -9,6 +9,9 @@ final class Response
     /** @var (\Closure(): void)|null writes the body itself (large files) */
     private ?\Closure $stream = null;
 
+    /** @var array<string, array{value: string, days: int, secure: bool}> */
+    private array $cookies = [];
+
     /** @param array<string, string> $headers */
     public function __construct(
         public readonly string $body = '',
@@ -68,6 +71,15 @@ final class Response
         return $clone;
     }
 
+    /** A first-party cookie (HttpOnly, SameSite=Lax), sent with setcookie so the session cookie is kept. */
+    public function withCookie(string $name, string $value, int $days, bool $secure): self
+    {
+        $clone = clone $this;
+        $clone->cookies[$name] = ['value' => $value, 'days' => $days, 'secure' => $secure];
+
+        return $clone;
+    }
+
     public function header(string $name): ?string
     {
         return $this->headers[$name] ?? null;
@@ -80,6 +92,9 @@ final class Response
             http_response_code($this->status);
             foreach ($this->headers as $name => $value) {
                 header($name . ': ' . $value);
+            }
+            foreach ($this->cookies as $name => $c) {
+                setcookie($name, $c['value'], ['expires' => time() + $c['days'] * 86400, 'path' => '/', 'secure' => $c['secure'], 'httponly' => true, 'samesite' => 'Lax']);
             }
         }
         if ($this->stream !== null) {

@@ -87,6 +87,51 @@ $statusLabel = static fn (string $s): string => ucfirst(str_replace('_', ' ', $s
             </div>
         </div>
 
+        <?php if (!empty($r['visits'])): $v = $r['visits']; $maxDay = max([1, ...array_column($v['daily'], 'views')]); $dur = [\SmartCircle\Application\Admin\ActivityReportService::class, 'duration']; ?>
+        <div class="card section-card report-visits" id="visits">
+            <h2 class="h3">Site visits</h2>
+            <p class="muted">Counted privately on this site: no IP addresses and no outside service. Robots and link previews are left out.</p>
+            <div class="report-grid">
+                <div class="report-section">
+                    <table class="report-table"><tbody><?php foreach ($v['rows'] as [$label, $value, $note]): ?>
+                        <tr><th scope="row"><?= e($label) ?><?php if ($note !== ''): ?><span class="report-note"><?= e($note) ?></span><?php endif; ?></th><td><?= e($value) ?></td></tr>
+                    <?php endforeach; ?></tbody></table>
+                </div>
+                <div class="report-section">
+                    <h3 class="h4">Who visited</h3>
+                    <table class="report-table report-table--cols">
+                        <thead><tr><th scope="col">Visitors</th><th scope="col">People</th><th scope="col">Pages</th><th scope="col">Per page</th></tr></thead>
+                        <tbody><?php foreach ($v['roles'] as $x): ?><tr><th scope="row"><?= e($roles[$x['label']] ?? ($x['label'] === 'guest' ? 'Public (not signed in)' : $x['label'])) ?></th><td><?= e($x['visitors']) ?></td><td><?= e($x['views']) ?></td><td><?= e($dur($x['seconds'])) ?></td></tr><?php endforeach; ?>
+                        <?php if ($v['roles'] === []): ?><tr><td class="muted">No visits yet.</td></tr><?php endif; ?></tbody>
+                    </table>
+                    <h3 class="h4">Devices</h3>
+                    <table class="report-table"><tbody><?php foreach ($v['devices'] as $x): ?><tr><th scope="row"><?= e(['mobile' => 'Phones', 'tablet' => 'Tablets', 'desktop' => 'Computers'][$x['label']] ?? $x['label']) ?></th><td><?= e($x['visitors']) ?> visitors</td></tr><?php endforeach; ?></tbody></table>
+                </div>
+            </div>
+            <?php if ($v['daily'] !== []): ?>
+                <h3 class="h4">Pages seen per day</h3>
+                <ol class="report-bars" aria-label="Pages seen per day">
+                    <?php foreach ($v['daily'] as $d): ?>
+                        <li><span class="report-bars__day"><?= e(date('j M', (int) strtotime($d['day']))) ?></span>
+                            <span class="report-bars__track"><span class="report-bars__bar report-bars__bar--<?= e((int) ceil(20 * $d['views'] / $maxDay)) ?>"></span></span>
+                            <span class="report-bars__n"><?= e($d['views']) ?> <span class="muted">· <?= e($d['visitors']) ?> visitors</span></span></li>
+                    <?php endforeach; ?>
+                </ol>
+            <?php endif; ?>
+            <?php if ($v['pages'] !== []): ?>
+                <h3 class="h4">Most visited pages</h3>
+                <div class="table-wrap"><table class="table">
+                    <thead><tr><th>Page</th><th>Views</th><th>Visitors</th><th>Time per view</th></tr></thead>
+                    <tbody><?php foreach ($v['pages'] as $pg): ?><tr><td><code><?= e($pg['label']) ?></code></td><td><?= e($pg['views']) ?></td><td><?= e($pg['visitors']) ?></td><td><?= e($dur($pg['seconds'])) ?></td></tr><?php endforeach; ?></tbody>
+                </table></div>
+            <?php endif; ?>
+            <?php if ($v['referrers'] !== []): ?>
+                <h3 class="h4">Came from other sites</h3>
+                <table class="report-table"><tbody><?php foreach ($v['referrers'] as $x): ?><tr><th scope="row"><?= e($x['label']) ?></th><td><?= e($x['visitors']) ?> visitors</td></tr><?php endforeach; ?></tbody></table>
+            <?php endif; ?>
+        </div>
+        <?php endif; ?>
+
         <div class="card section-card">
             <h2 class="h3">Most watched lessons</h2>
             <?php if ($r['topLessons'] === []): ?><p class="muted">No lessons were watched in this period.</p><?php else: ?>

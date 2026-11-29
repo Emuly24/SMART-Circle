@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace SmartCircle\Presentation\Controllers;
 
 use SmartCircle\Application\Profile\TitleService;
+use SmartCircle\Application\Team\TeamPageService;
 use SmartCircle\Application\Mail\EmailSettings;
 use SmartCircle\Application\Profile\AvatarService;
 use SmartCircle\Presentation\Http\Context;
@@ -25,6 +26,7 @@ final class ProfileController
         private readonly View $view,
         private readonly ?EmailSettings $emailSettings = null,
         private readonly ?TitleService $titles = null,
+        private readonly ?TeamPageService $teamPage = null,
     ) {
     }
 
@@ -58,6 +60,22 @@ final class ProfileController
         $this->session->flash('success', 'Saved. Messages and emails can now greet you by your title.');
 
         return Response::redirect('/profile#title');
+    }
+
+    /** The admin and team tutors: their introduction on the public Team page. */
+    public function saveBio(Request $request): Response
+    {
+        $role = (string) ($this->context->user()['role'] ?? '');
+        if (!in_array($role, ['tutor', 'team'], true) || $this->teamPage === null) {
+            throw new HttpException(403);
+        }
+        $error = $this->teamPage->saveBio((int) $this->context->userId(), $request->input('bio'), $request->input('on_team_page') === '1');
+        if ($error !== null) {
+            return Response::html($this->view->render('profile/show', ['title' => 'My profile', 'user' => $this->context->user(), 'error' => null, 'bioError' => $error]), 422);
+        }
+        $this->session->flash('success', 'Saved. See it on the Team page.');
+
+        return Response::redirect('/profile#bio');
     }
 
     /** The tutor sets how a partner teacher or team tutor is addressed (they can change it in their profile). */
