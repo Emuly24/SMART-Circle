@@ -36,6 +36,12 @@ $waText = "Hello $first, congratulations on your admission to SMART Circle! To s
                 <p>Give this to the student (it works for 14 days). They open <strong>Set up my account</strong>, enter their phone number and this code, then choose a password.</p>
                 <div class="setup-code__actions">
                     <a class="btn btn--green" href="https://wa.me/<?= e($waPhone) ?>?text=<?= e(rawurlencode($waText)) ?>" target="_blank" rel="noopener">Send on WhatsApp</a>
+                    <?php if (!empty($app['email'])): ?>
+                        <form method="post" action="/studio/admissions/<?= e($app['id']) ?>/code/email"><?= $csrf->field() ?><input type="hidden" name="to" value="student"><button class="btn btn--small" type="submit">Email it to <?= e($first) ?> (<?= e($app['email']) ?>)</button></form>
+                    <?php endif; ?>
+                    <?php if (!empty($app['guardian_email'])): ?>
+                        <form method="post" action="/studio/admissions/<?= e($app['id']) ?>/code/email"><?= $csrf->field() ?><input type="hidden" name="to" value="guardian"><button class="btn btn--small btn--ghost" type="submit">Email it to <?= e($app['guardian_name'] ?: 'the guardian') ?> (<?= e($app['guardian_email']) ?>)</button></form>
+                    <?php endif; ?>
                     <form method="post" action="/studio/admissions/<?= e($app['id']) ?>/code/hide"><?= $csrf->field() ?><button class="btn btn--ghost btn--small" type="submit">I have sent it, hide the code</button></form>
                 </div>
             </div>

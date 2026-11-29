@@ -155,6 +155,7 @@ use SmartCircle\Presentation\Controllers\NotificationController;
 use SmartCircle\Presentation\Controllers\StudioLibraryController;
 use SmartCircle\Presentation\Controllers\StudioNoteController;
 use SmartCircle\Presentation\Controllers\ReferenceController;
+use SmartCircle\Presentation\Controllers\ReportController;
 use SmartCircle\Presentation\Controllers\PartnerController;
 use SmartCircle\Presentation\Controllers\SchoolController;
 use SmartCircle\Presentation\Controllers\StudioTopicController;
@@ -214,13 +215,18 @@ final class App
             $response = $this->errorPage(500, HttpException::defaultMessage(500), $detail);
         }
 
-        return $this->withSecurityHeaders($response);
+        return $this->withSecurityHeaders($response, $request->isHttps());
     }
 
     private function process(Request $request): Response
     {
         if ($this->config->bool('app.force_https') && !$request->isHttps()) {
-            return Response::redirect('https://' . $request->header('Host') . $request->path, 301);
+            // The site's own address, never the visitor's Host header (which anyone can fake).
+            $host = (string) parse_url($this->config->string('app.url'), PHP_URL_HOST);
+            if ($host === '') {
+                throw new HttpException(400);
+            }
+            return Response::redirect('https://' . $host . $request->path, 301);
         }
 
         $this->shareViewHelpers();
@@ -770,6 +776,9 @@ final class App
         $r->post('/studio/templates/{key}/reset', $engagementCtl->resetTemplate(...), [$csrf, $tutor]);
         $r->post('/studio/digest/send', $engagementCtl->digestNow(...), [$csrf, $tutor]);
         $r->get('/studio/mail', $mailCtl->index(...), [$tutor]);
+        $reportCtl = new ReportController(new \SmartCircle\Application\Admin\ActivityReportService(new \SmartCircle\Data\Repositories\ReportRepository($db)), $this->view);
+        $r->get('/studio/report', $reportCtl->show(...), [$tutor]);
+        $r->get('/studio/report.csv', $reportCtl->csv(...), [$tutor]);
         $r->post('/studio/mail/send', $mailCtl->sendNow(...), [$csrf, $tutor]);
         $r->post('/studio/mail/compose', $mailCtl->compose(...), [$csrf, $tutor]);
         $r->post('/studio/mail/test', $mailCtl->test(...), [$csrf, $tutor]);
@@ -884,6 +893,7 @@ final class App
         $r->post('/studio/admissions/{id}/decision', $admissions->decide(...), [$csrf, $tutor]);
         $r->post('/studio/admissions/{id}/code', $admissions->newCode(...), [$csrf, $tutor]);
         $r->post('/studio/admissions/{id}/code/hide', $admissions->forgetCode(...), [$csrf, $tutor]);
+        $r->post('/studio/admissions/{id}/code/email', $admissions->emailCode(...), [$csrf, $tutor]);
         $r->get('/studio/admissions/{id}/report', $admissions->report(...), [$tutor]);
 
         // Tutor: resumable lesson upload API (JSON; CSRF token in X-CSRF-Token header)
@@ -1100,10 +1110,22 @@ final class App
         ], 'layouts/minimal'), 503);
     }
 
-    private function withSecurityHeaders(Response $response): Response
+    private function withSecurityHeaders(Response $response, bool $https = false): Response
     {
+        if ($https) {
+            // Browsers then always use https for this site (no downgrade on public Wi-Fi).
+            $response = $response->withHeader('Strict-Transport-Security', 'max-age=31536000');
+        }
+        if ($response->header('Cache-Control') === null && str_starts_with((string) $response->header('Content-Type'), 'text/html')) {
+            // Pages can hold a student's private work: never keep them in shared or back-button caches.
+            $response = $response->withHeader('Cache-Control', 'private, no-store');
+        }
+
         return $response
             ->withHeader('X-Content-Type-Options', 'nosniff')
+            ->withHeader('Cross-Origin-Opener-Policy', 'same-origin')
+            ->withHeader('Cross-Origin-Resource-Policy', 'same-origin')
+            ->withHeader('X-Permitted-Cross-Domain-Policies', 'none')
             ->withHeader('X-Frame-Options', 'DENY')
             ->withHeader('Referrer-Policy', 'same-origin')
             ->withHeader('Permissions-Policy', 'camera=(self), microphone=(self), geolocation=()')

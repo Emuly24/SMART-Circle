@@ -103,6 +103,25 @@ CODE=$(grep -oE 'class="reference">[A-Z0-9 ]+<' <<<"$PAGE" | sed -E 's/.*>([A-Z0
 check "admit shows an 8-char setup code"   "8" "${#CODE}"
 check "WhatsApp link to the student"       "wa.me/265991000002" "$PAGE"
 check "student account created"            "student" "$(sql "SELECT role FROM users WHERE phone='+265991000002'")"
+sql "UPDATE applications SET email='e2e.student.code@example.com', guardian_email='e2e.guardian.code@example.com', guardian_name='Mrs Phiri' WHERE id=$ID"
+PAGE=$(curl -s -b "$TJ" "$BASE/studio/admissions/$ID")
+check "offers to email the code to the student"  "Email it to Chikondi" "$PAGE"
+check "  and to the guardian"                    "Email it to Mrs Phiri" "$PAGE"
+T=$(token "$TJ" "$BASE/studio/admissions/$ID")
+curl -s -o /dev/null -b "$TJ" -c "$TJ" --data-urlencode "_token=$T" --data-urlencode "to=guardian" "$BASE/studio/admissions/$ID/code/email"
+GB=$(sql "SELECT text_body FROM mail_queue WHERE to_email='e2e.guardian.code@example.com' AND template_key='setup_code'")
+check "  guardian email queued with the code"    "$(sed -E 's/(.{4})(.{4})/\1 \2/' <<<"$CODE")" "$GB"
+check "  and the steps"                          "/welcome" "$GB"
+T=$(token "$TJ" "$BASE/studio/admissions/$ID")
+curl -s -o /dev/null -b "$TJ" -c "$TJ" --data-urlencode "_token=$T" --data-urlencode "to=student" "$BASE/studio/admissions/$ID/code/email"
+check "  student email queued"                   "Your SMART Circle setup code" "$(sql "SELECT subject FROM mail_queue WHERE to_email='e2e.student.code@example.com'")"
+T=$(token "$TJ" "$BASE/studio/admissions/$ID")
+curl -s -o /dev/null -b "$TJ" -c "$TJ" --data-urlencode "_token=$T" "$BASE/studio/admissions/$ID/code/hide"
+T=$(token "$TJ" "$BASE/studio/admissions/$ID")
+curl -s -o /dev/null -b "$TJ" -c "$TJ" --data-urlencode "_token=$T" --data-urlencode "to=student" "$BASE/studio/admissions/$ID/code/email"
+check "  no email once the code is hidden"       "1" "$(sql "SELECT COUNT(*) FROM mail_queue WHERE to_email='e2e.student.code@example.com'")"
+sql "DELETE FROM mail_queue WHERE template_key='setup_code'"
+sql "UPDATE applications SET email=NULL, guardian_email=NULL WHERE id=$ID"
 check "profile has the track"              "science" "$(sql "SELECT track FROM student_profiles sp JOIN users u ON u.id=sp.user_id WHERE u.phone='+265991000002'" | tr '\t' ' ')"
 LETTER=$(sql "SELECT code FROM issued_documents WHERE subject_type='application' AND subject_id=$ID AND type='admission_letter'")
 check "admission letter issued"            "L" "$LETTER"
