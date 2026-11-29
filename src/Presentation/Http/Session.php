@@ -75,6 +75,13 @@ final class Session
         $_SESSION[self::USER_KEY] = $userId;
     }
 
+    /** Signs the member out but keeps the session (used for the admin's "first-time visitor" preview). */
+    public function signOutKeepSession(): void
+    {
+        session_regenerate_id(true);
+        unset($_SESSION[self::USER_KEY]);
+    }
+
     public function logout(): void
     {
         $_SESSION = [];

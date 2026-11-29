@@ -225,7 +225,7 @@ final class App
     /** Counts a page seen (pages only: no files, forms or errors) for the activity report. Never breaks a page. */
     private function countVisit(Request $request, Response $response): Response
     {
-        if ($this->visitDb === null || $request->method !== 'GET' || $response->status !== 200
+        if ($this->visitDb === null || $this->context->visitorPreview() !== null || $request->method !== 'GET' || $response->status !== 200
             || !str_starts_with((string) $response->header('Content-Type'), 'text/html')
             || VisitTracker::isRobot($request->header('User-Agent'))) {
             return $response;
@@ -322,6 +322,7 @@ final class App
                     $this->context->setNeedsOnboarding($team->needsAgreement((int) $user['id']));
                     $this->context->setSubjects($team->scope((int) $user['id']));
                 }
+                $this->session->forget('visitor_preview'); // signed in again: the visitor preview is over
                 // "Try as": remember the admin behind a practice account, and only for practice accounts.
                 $practiceAdmin = $this->session->get('practice_admin');
                 if ($user !== null && is_int($practiceAdmin) && (int) ($user['is_practice'] ?? 0) === 1) {
@@ -329,6 +330,11 @@ final class App
                 } elseif ($practiceAdmin !== null) {
                     $this->session->forget('practice_admin');
                 }
+            }
+            // "Try as a first-time visitor": the admin is signed out but can return with one button.
+            $preview = $this->session->get('visitor_preview');
+            if ($userId === null && is_int($preview)) {
+                $this->context->setVisitorPreview($preview);
             }
             // New code waiting for "Update database": keep the site safe until the admin applies it.
             $pending = $installer->pendingUpdates();
@@ -832,6 +838,8 @@ final class App
         $r->post('/studio/practice/enter', $adminCtl->enter(...), [$csrf, $tutor]);
         $r->post('/studio/practice/reset', $adminCtl->reset(...), [$csrf, $tutor]);
         $r->post('/practice/leave', $adminCtl->leave(...), [$csrf, $member]);
+        $r->post('/studio/practice/visitor', $adminCtl->enterVisitor(...), [$csrf, $tutor]);
+        $r->post('/practice/visitor/leave', $adminCtl->leaveVisitor(...), [$csrf]);
         $r->post('/studio/backup', $adminCtl->backup(...), [$csrf, $tutor]);
 
         // Guardians, profiles and photos

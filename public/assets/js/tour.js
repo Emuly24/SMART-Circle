@@ -58,7 +58,12 @@
     button.hidden = false;
 
     var seenKey = 'sc-tour-' + key;
-    var store = {
+    // The admin's "first-time visitor" preview: nothing has been seen yet (and nothing is remembered).
+    var fresh = body.hasAttribute('data-first-visit'), seenNow = false;
+    var store = fresh ? {
+        get: function () { return seenNow ? '1' : null; },
+        set: function () { seenNow = true; },
+    } : {
         get: function () { try { return localStorage.getItem(seenKey); } catch (e) { return '1'; } },
         set: function () { try { localStorage.setItem(seenKey, '1'); } catch (e) { /* private mode */ } },
     };

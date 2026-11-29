@@ -77,6 +77,31 @@ final class AdminController
         return Response::redirect('/dashboard');
     }
 
+    /** See the site as someone who has never been here: signed out, with first-visit tours. */
+    public function enterVisitor(Request $request): Response
+    {
+        $adminId = (int) $this->context->userId();
+        $this->session->signOutKeepSession();
+        $this->session->set('visitor_preview', $adminId);
+        $this->session->flash('info', 'You are now seeing SMART Circle as a first-time visitor. Use “Back to admin” in the bar at the top to return.');
+
+        return Response::redirect('/');
+    }
+
+    /** Back from the first-time visitor preview to the admin's account. */
+    public function leaveVisitor(Request $request): Response
+    {
+        $adminId = $this->context->visitorPreview() ?? throw new HttpException(403);
+        $this->session->forget('visitor_preview');
+        if (!$this->practice->isActiveAdmin($adminId)) {
+            throw new HttpException(403);
+        }
+        $this->session->login($adminId);
+        $this->session->flash('success', 'Back to your admin account.');
+
+        return Response::redirect('/studio/practice');
+    }
+
     /** Back to the admin's own account (any practice account can call this). */
     public function leave(Request $request): Response
     {
