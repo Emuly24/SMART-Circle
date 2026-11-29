@@ -29,6 +29,10 @@ The repository has a `wrangler.toml` at the top that names the Worker `smart-cir
 3. If **Workers & Pages** still lists another Worker or Git connection called `smartcircle-share`, delete it
    (or **Settings → Build → Disconnect**): it is an old, unused one and only makes red checks on pull requests.
 
+Pull-request builds run `npx wrangler preview` (Cloudflare's default for branches other than `main`); the
+`[previews.vars]` section in `wrangler.toml` is what they need. If a build says *"missing a `previews` block"*,
+that section has been removed.
+
 If the build says *"Could not detect a directory containing static files"*, Cloudflare did not find the
 `wrangler.toml`: the Root directory is pointing somewhere else; empty it.
 If it says the name does not match, the Worker in the dashboard is not called `smart-circle`: change `name`
