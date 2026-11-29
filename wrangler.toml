@@ -1,0 +1,10 @@
+# Cloudflare Worker for link previews (WhatsApp, Facebook, X ...). See tools/cloudflare/README.md.
+# Cloudflare Workers Builds runs "npx wrangler deploy" from the top of the repository, so this file lives here.
+# The name must match the Worker's name in the Cloudflare dashboard.
+name = "smart-circle"
+main = "tools/cloudflare/share-worker.js"
+compatibility_date = "2024-09-01"
+workers_dev = true
+
+[vars]
+ORIGIN = "https://smartcircle.gt.tc"

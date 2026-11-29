@@ -11,18 +11,39 @@ the same page on the real site. The Worker never contacts the site, so it never 
 > **Important:** only put `share_url` in `secrets.php` **after** the Worker works (step "Check it" below).
 > While `share_url` is empty, share buttons share the normal site address, which always works.
 
-There are two ways to install it. **Way A is easiest on a phone or iPad.**
+There are three ways to install it. **If your Worker is already connected to GitHub (Workers Builds), use Way C.**
+Otherwise **Way A is easiest on a phone or iPad.**
+
+## Way C: the Worker connected to this GitHub repository (Workers Builds)
+
+The repository has a `wrangler.toml` at the top that names the Worker `smart-circle` and points at
+`tools/cloudflare/share-worker.js`, so Cloudflare can build it with the standard settings.
+
+1. Cloudflare **Workers & Pages → smart-circle → Settings → Build**. Set:
+   - **Root directory:** leave empty (or `/`): the top of the repository
+   - **Build command:** leave empty
+   - **Deploy command:** `npx wrangler deploy`
+   - **Production branch:** `main`
+2. Press **Retry build** (or merge a change to `main`). The log should end with
+   `Deployed smart-circle` and the address `https://smart-circle.<you>.workers.dev`.
+3. If **Workers & Pages** still lists another Worker or Git connection called `smartcircle-share`, delete it
+   (or **Settings → Build → Disconnect**): it is an old, unused one and only makes red checks on pull requests.
+
+If the build says *"Could not detect a directory containing static files"*, Cloudflare did not find the
+`wrangler.toml`: the Root directory is pointing somewhere else; empty it.
+If it says the name does not match, the Worker in the dashboard is not called `smart-circle`: change `name`
+in both `wrangler.toml` files to the dashboard's name.
 
 ## Way A: paste the small Worker (5 KB)
 
 1. Open **dash.cloudflare.com** and sign in (a free account is enough).
 2. **Workers & Pages → Create → Create Worker** (choose "Start with Hello World" if asked).
-   Name it `smartcircle-share` and press **Deploy**.
+   Name it `smart-circle` and press **Deploy**.
 3. Press **Edit code**. In the editor, select everything in `worker.js` and delete it.
 4. On GitHub, open [`share-worker-lite.js`](share-worker-lite.js), press the **Copy raw file** button
    (two overlapping squares, top right of the file), and paste it into the empty editor.
 5. Press **Deploy** (top right). Cloudflare shows the Worker's address, for example
-   `https://smartcircle-share.yourname.workers.dev`.
+   `https://smart-circle.yourname.workers.dev`.
 
 The small Worker uses the copy of the share card stored on GitHub, so nothing else is needed.
 
@@ -35,7 +56,7 @@ The small Worker uses the copy of the share card stored on GitHub, so nothing el
    - `CLOUDFLARE_API_TOKEN` = the token
    - `CLOUDFLARE_ACCOUNT_ID` = the account ID
 4. GitHub **Actions** tab → **Install the share Worker on Cloudflare** → **Run workflow**.
-   When it turns green, the log shows the Worker's address (`https://smartcircle-share.<you>.workers.dev`).
+   When it turns green, the log shows the Worker's address (`https://smart-circle.<you>.workers.dev`).
 
 This installs the full Worker (the card inside it). Run it again after changing the card or the wording.
 
@@ -47,7 +68,7 @@ This installs the full Worker (the card inside it). Run it again after changing 
 3. Only now add it to `secrets.php` on the site:
 
    ```php
-   'app' => ['url' => 'https://smartcircle.gt.tc', 'share_url' => 'https://smartcircle-share.yourname.workers.dev'],
+   'app' => ['url' => 'https://smartcircle.gt.tc', 'share_url' => 'https://smart-circle.yourname.workers.dev'],
    ```
 
 4. Share the home page on WhatsApp (to yourself). WhatsApp remembers previews, so try a link you have not shared before.
