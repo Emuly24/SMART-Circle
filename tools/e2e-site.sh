@@ -66,5 +66,18 @@ check "photo removed (404)"                "404" "$(code "$BASE/site/photo")"
 if [[ -n "${STORAGE_DIR:-}" ]]; then check "  file deleted" "gone" "$([[ -f "$STORAGE_DIR/$OLD" ]] && echo there || echo gone)"; fi
 check "About back to initials"             '<span>BE</span>' "$(curl -s "$BASE/about")"
 
+echo "Activity report"
+R=$(curl -s -b "$TJ" "$BASE/studio/report?period=week")
+check "report opens"                        "Activity report" "$R"
+check "  with sections"                     "Exercises and marking" "$R"
+check "  students by form"                  "Students by form" "$R"
+check "  dashboard links to it"             'href="/studio/report"' "$(curl -s -b "$TJ" "$BASE/dashboard")"
+check "custom dates"                        "1 Jan 2026 – 31 Jan 2026" "$(curl -s -b "$TJ" "$BASE/studio/report?period=custom&from=2026-01-01&to=2026-01-31")"
+check "  bad dates fall back to 30 days"    "Last 30 days" "$(curl -s -b "$TJ" "$BASE/studio/report?period=custom&from=2026-13-01&to=x")"
+CSV=$(curl -s -D - -b "$TJ" "$BASE/studio/report.csv?period=month")
+check "spreadsheet download"                "text/csv" "$CSV"
+check "  with rows"                         'People,"Active students"' "$CSV"
+check "guests kept out"                     "303" "$(curl -s -o /dev/null -w '%{http_code}' "$BASE/studio/report")"
+
 echo; echo "Site: $PASS passed, $FAIL failed"
 [[ $FAIL -eq 0 ]]

@@ -27,6 +27,7 @@ $user = $ctx->user() ?? [];
         <?php if (!empty($attention)): ?><?= $view->partial('summary_tiles', ['m' => $attention]) ?><?php endif; ?>
         <?= $view->partial('room_card', ['rooms' => $rooms ?? [], 'role' => 'tutor']) ?>
         <div class="tile-grid">
+            <a class="tile tile--link" href="/studio/report"><h2>Activity report</h2><p>Everything that happened in a week, month or term: students, lessons, marking, messages, partners. Print it or download it.</p><span class="tag tag--ready">Open</span></a>
             <a class="tile tile--link" href="/studio/practice"><h2>Try as</h2><p>See every page as a student, teacher, alumnus or team tutor, with practice accounts.</p><span class="tag tag--ready">Open</span></a>
             <a class="tile tile--link" href="/studio/impact"><h2>Impact</h2><p>Entry quiz against this term’s average, lessons watched and Quick 5.</p><span class="tag tag--ready">Open</span></a>
             <a class="tile tile--link" href="/studio/feedback"><h2>Student feedback</h2><p>Anonymous termly answers about clarity and pace.</p><span class="tag tag--ready">Open</span></a>

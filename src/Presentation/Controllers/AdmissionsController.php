@@ -8,6 +8,7 @@ use SmartCircle\Application\Admissions\AdmissionException;
 use SmartCircle\Application\Admissions\ApplicationForm;
 use SmartCircle\Application\Admissions\ApplicationService;
 use SmartCircle\Application\Admissions\DecisionEmail;
+use SmartCircle\Application\Admissions\SetupCodeEmail;
 use SmartCircle\Application\Admissions\DocumentService;
 use SmartCircle\Application\Admissions\ReviewService;
 use SmartCircle\Application\Mail\MailService;
@@ -111,6 +112,31 @@ final class AdmissionsController
         $code = $this->review->issueCode((int) $app['user_id'], 'setup', (int) $this->context->userId());
         $this->session->set('setup_code_' . $app['id'], $code);
         $this->session->flash('success', 'A new setup code was made. Any older code no longer works.');
+
+        return Response::redirect('/studio/admissions/' . $app['id']);
+    }
+
+    /** Emails the setup code shown on the page to the student or their guardian (as given on the application). */
+    public function emailCode(Request $request): Response
+    {
+        $app = $this->application($request);
+        $code = $this->session->get('setup_code_' . $app['id']);
+        $toGuardian = $request->input('to') === 'guardian';
+        $address = trim((string) ($toGuardian ? ($app['guardian_email'] ?? '') : ($app['email'] ?? '')));
+        if (!is_string($code) || $code === '' || $app['user_id'] === null) {
+            $this->session->flash('error', 'Make a new setup code first; the email carries the code shown on this page.');
+            return Response::redirect('/studio/admissions/' . $app['id']);
+        }
+        if ($this->mail === null || $address === '') {
+            $this->session->flash('error', $toGuardian ? 'There is no guardian email address on this application.' : 'There is no email address for this student.');
+            return Response::redirect('/studio/admissions/' . $app['id']);
+        }
+        $m = SetupCodeEmail::build($app, $code, $this->siteUrl, $toGuardian);
+        $name = $toGuardian ? (string) ($app['guardian_name'] ?? '') : (string) $app['full_name'];
+        $ok = $this->mail->queue($address, $name, $m['subject'], $m['text'], 'setup_code', 'application', (int) $app['id'], (int) $this->context->userId());
+        $this->session->flash($ok ? 'success' : 'error', $ok
+            ? 'The setup code is in the email queue for ' . $address . ($this->mail->enabled() ? '. It goes out in a moment.' : ', but email is switched off: add the Zoho password to secrets.php.')
+            : 'That email address does not look right.');
 
         return Response::redirect('/studio/admissions/' . $app['id']);
     }
