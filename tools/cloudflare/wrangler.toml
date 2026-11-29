@@ -1,5 +1,5 @@
 # Deploy with: npx wrangler deploy --config tools/cloudflare/wrangler.toml   (after: php tools/cloudflare/build.php)
-name = "smartcircle-share"
+name = "smart-circle"
 main = "share-worker.js"
 compatibility_date = "2024-09-01"
 
