@@ -5,3 +5,7 @@ compatibility_date = "2024-09-01"
 
 [vars]
 ORIGIN = "https://smartcircle.gt.tc"
+
+# Pull-request builds run "npx wrangler preview", which needs its own variables (safe: it only redirects to the site).
+[previews.vars]
+ORIGIN = "https://smartcircle.gt.tc"
