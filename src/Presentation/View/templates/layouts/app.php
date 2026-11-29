@@ -52,7 +52,7 @@ $user = $ctx->user();
     <script src="<?= e($asset('js/theme.js')) ?>"></script>
     <link rel="stylesheet" href="<?= e($asset('css/app.css')) ?>">
 </head>
-<body data-role="<?= e($user['role'] ?? 'guest') ?>" data-path="<?= e($path ?? '/') ?>">
+<body data-role="<?= e($user['role'] ?? 'guest') ?>" data-path="<?= e($path ?? '/') ?>"<?= $ctx->visitorPreview() !== null ? ' data-first-visit="1"' : '' ?>>
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__bar"></span></div>
 <header class="site-header">
@@ -129,6 +129,14 @@ $user = $ctx->user();
     </div>
 </header>
 
+<?php if ($ctx->visitorPreview() !== null): ?>
+    <div class="practice-bar" role="status">
+        <div class="container practice-bar__inner">
+            <span><strong>Visitor preview:</strong> you are seeing SMART Circle as a first-time visitor (signed out). Tours start as they would for someone new.</span>
+            <form method="post" action="/practice/visitor/leave" class="inline-form"><?= $csrf->field() ?><button type="submit" class="btn btn--small">Back to admin</button></form>
+        </div>
+    </div>
+<?php endif; ?>
 <?php if ($ctx->practiceAdmin() !== null): ?>
     <div class="practice-bar" role="status">
         <div class="container practice-bar__inner">

@@ -181,6 +181,18 @@ post "$TJ" /dashboard /practice/leave >/dev/null
 post "$TJ" /studio/practice /studio/practice/enter --data-urlencode as=team >/dev/null
 check "as a team tutor"                    "Mathematics, Physics" "$(curl -s -b "$TJ" "$BASE/dashboard")"
 post "$TJ" /dashboard /practice/leave >/dev/null
+check "Try as offers a first-time visitor"  "A first-time visitor" "$(curl -s -b "$TJ" "$BASE/studio/practice")"
+check "as a first-time visitor"            "303" "$(post "$TJ" /studio/practice /studio/practice/visitor | cut -c1-3)"
+VH=$(curl -s -b "$TJ" "$BASE/")
+check "  visitor bar shown"                "Visitor preview" "$VH"
+check "  signed out (public menu)"         'href="/login"' "$VH"
+check "  tours start fresh"                'data-first-visit="1"' "$VH"
+check "  admin pages closed"               "303" "$(code -b "$TJ" "$BASE/studio/students")"
+check "  not counted in site visits"       "0" "$(curl -s -o /dev/null -A 'Mozilla/5.0 (Linux; Android 13) Mobile' -b "$TJ" "$BASE/library"; sql "SELECT COUNT(*) FROM page_views WHERE path='/library' AND created_at > NOW() - INTERVAL 1 MINUTE")"
+check "  back to admin"                    "303" "$(post "$TJ" / /practice/visitor/leave | cut -c1-3)"
+check "  admin again"                      "dashboard-summary" "$(curl -s -b "$TJ" "$BASE/dashboard")"
+refute "  no visitor bar"                  "Visitor preview" "$(curl -s -b "$TJ" "$BASE/dashboard")"
+check "a stranger cannot use the way back" "403" "$(post "$WORK/stranger.txt" / /practice/visitor/leave | cut -c1-3)"
 check "  practice users exist"             "7" "$(sql "SELECT COUNT(*) FROM users WHERE is_practice=1")"
 check "practice accounts cannot log in"    "422" "$(login "$WORK/p.txt" 0100000001 anything123)"
 check "reset practice data"                "303" "$(post "$TJ" /studio/practice /studio/practice/reset | cut -c1-3)"

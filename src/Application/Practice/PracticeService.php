@@ -71,6 +71,12 @@ final class PracticeService
         $this->practice->coverage($school, $partnerId ?? $adminId);
     }
 
+    /** Only an active admin may return from the first-time visitor preview. */
+    public function isActiveAdmin(int $userId): bool
+    {
+        return $this->practice->isActiveAdmin($userId);
+    }
+
     public function exists(): bool
     {
         return $this->practice->count() > 0;

@@ -16,6 +16,11 @@ final class PracticeRepository
     {
     }
 
+    public function isActiveAdmin(int $userId): bool
+    {
+        return (int) $this->db->scalar("SELECT COUNT(*) FROM users WHERE id = ? AND role = 'tutor' AND status = 'active' AND is_practice = 0", [$userId]) === 1;
+    }
+
     public function userByPhone(string $phone): ?int
     {
         $id = $this->db->scalar('SELECT id FROM users WHERE phone = ? AND is_practice = 1', [$phone]);

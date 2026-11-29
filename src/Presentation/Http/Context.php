@@ -47,6 +47,9 @@ final class Context
 
     private ?int $practiceAdmin = null;
 
+    /** The admin previewing the site as a first-time visitor (signed out), or null. */
+    private ?int $visitorPreview = null;
+
     private bool $guestTeacher = false;
 
     /** A partner teacher the tutor has made a guest teacher (records lessons in their subjects). */
@@ -79,6 +82,16 @@ final class Context
     }
 
     /** The admin's own id while they are trying the site as a practice account. */
+    public function setVisitorPreview(?int $adminId): void
+    {
+        $this->visitorPreview = $adminId;
+    }
+
+    public function visitorPreview(): ?int
+    {
+        return $this->visitorPreview;
+    }
+
     public function setPracticeAdmin(?int $adminId): void
     {
         $this->practiceAdmin = $adminId;
