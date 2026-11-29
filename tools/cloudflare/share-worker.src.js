@@ -29,6 +29,10 @@ const PAGES = {
     title: 'SMART Circle free library',
     description: 'Free printable handouts for Form 1–4 students in Malawi. No account needed.',
   },
+  '/team': {
+    title: 'Meet the SMART Circle team',
+    description: 'Volunteer tutors, partner teachers, schools and guardians giving free support to Form 1–4 students in Malawi. There is room for you too.',
+  },
   '/apply': {
     title: 'Apply to SMART Circle (free)',
     description: 'Free support for committed Form 1–4 students in Malawi: recorded lessons, notes, exercises with encouraging feedback.',
@@ -55,6 +59,9 @@ function describe(path, title) {
   }
   if (path.startsWith('/letters/')) {
     return { title: 'A letter from SMART Circle', description: 'Open the letter on the SMART Circle website.' };
+  }
+  if (title) {
+    return { title: title + ' · SMART Circle', description: PAGES['/'].description };
   }
   return PAGES['/'];
 }
@@ -88,6 +95,9 @@ export default {
 
     const page = describe(path, title);
     const image = CARD_BASE64 ? url.origin + '/share-card.png' : CARD_URL;
+    // The shared address itself, never the site's: Facebook re-reads og:url, and the site's address would
+    // meet InfinityFree's JavaScript test (no preview). People reach the site through the 302 above.
+    const shared = url.origin + path + (title ? '?t=' + encodeURIComponent(title) : '');
     const html = `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <title>${escapeHtml(page.title)}</title>
 <meta name="description" content="${escapeHtml(page.description)}">
@@ -95,15 +105,17 @@ export default {
 <meta property="og:site_name" content="SMART Circle">
 <meta property="og:title" content="${escapeHtml(page.title)}">
 <meta property="og:description" content="${escapeHtml(page.description)}">
-<meta property="og:url" content="${escapeHtml(target)}">
+<meta property="og:url" content="${escapeHtml(shared)}">
+<link rel="canonical" href="${escapeHtml(shared)}">
 <meta property="og:image" content="${escapeHtml(image)}">
+<meta property="og:image:secure_url" content="${escapeHtml(image)}">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="SMART Circle: free lessons that show why it matters">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${escapeHtml(page.title)}">
 <meta name="twitter:description" content="${escapeHtml(page.description)}">
 <meta name="twitter:image" content="${escapeHtml(image)}">
-<meta http-equiv="refresh" content="0; url=${escapeHtml(target)}">
 </head><body><p><a href="${escapeHtml(target)}">${escapeHtml(page.title)}</a></p></body></html>`;
 
     return new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'public, max-age=3600' } });

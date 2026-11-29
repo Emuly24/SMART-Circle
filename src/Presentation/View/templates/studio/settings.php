@@ -17,6 +17,15 @@ $err = static fn (string $f): string => isset($errors[$f]) ? '<span class="field
             <label class="field"><span class="field__label">WhatsApp community invite link</span>
                 <input type="url" name="whatsapp_community" value="<?= e($old['whatsapp_community'] ?? '') ?>" placeholder="https://chat.whatsapp.com/..."><?= $err('whatsapp_community') ?>
                 <span class="field__hint">Leave empty until the community exists. Once added, students, teachers, alumni and the team see a “Join” card.</span></label>
+            <label class="field" id="share"><span class="field__label">Share link address (Cloudflare Worker)</span>
+                <input type="url" name="share_url" value="<?= e($old['share_url'] ?? '') ?>" placeholder="https://smart-circle.yourname.workers.dev"><?= $err('share_url') ?>
+                <span class="field__hint">With it, every share button sends links through the Worker, so WhatsApp, Facebook, X, Telegram and LinkedIn show the SMART Circle card and title. Leave empty until the Worker’s address opens your home page.</span></label>
+            <?php if (!empty($old['share_url'])): $testUrl = rtrim($old['share_url'], '/') . '/about'; ?>
+                <p class="share-test">Check it:
+                    <a href="<?= e($testUrl) ?>" target="_blank" rel="noopener">open the share link</a> (it should show the About page) ·
+                    <a href="https://developers.facebook.com/tools/debug/?q=<?= e(rawurlencode($testUrl)) ?>" target="_blank" rel="noopener">Facebook preview test</a> ·
+                    <a href="https://www.opengraph.xyz/url/<?= e(rawurlencode($testUrl)) ?>" target="_blank" rel="noopener">preview checker</a></p>
+            <?php endif; ?>
             <div class="form-actions"><button type="submit" class="btn btn--small">Save</button></div>
         </form>
         <a class="card section-card community-card" href="/studio/templates"><span><strong>Message templates</strong><br><span class="muted">Change the wording of guardian messages, decision emails and the nudge to quiet students.</span></span></a>

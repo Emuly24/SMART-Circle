@@ -28,6 +28,14 @@ final class SettingsService
         return $v !== null && $v !== '' ? $v : null;
     }
 
+    /** The Cloudflare share Worker's address (link previews on WhatsApp, Facebook ...), or null. */
+    public function shareUrl(): ?string
+    {
+        $v = $this->settings->get('share_url');
+
+        return $v !== null && $v !== '' ? $v : null;
+    }
+
     /** A wa.me link to the tutor, optionally with a message. */
     public function tutorWhatsappLink(string $text = ''): ?string
     {
@@ -45,7 +53,7 @@ final class SettingsService
     {
         $errors = [];
         $phone = trim($in['tutor_whatsapp'] ?? '');
-        $clean = ['tutor_whatsapp' => '', 'whatsapp_community' => ''];
+        $clean = ['tutor_whatsapp' => '', 'whatsapp_community' => '', 'share_url' => ''];
         if ($phone !== '') {
             $n = PhoneNumber::normalize($phone);
             if ($n === null) {
@@ -60,6 +68,18 @@ final class SettingsService
                 $errors['whatsapp_community'] = 'Paste the invite link WhatsApp gives you (it starts with https://chat.whatsapp.com/).';
             } else {
                 $clean['whatsapp_community'] = $url;
+            }
+        }
+
+        $share = rtrim(trim($in['share_url'] ?? ''), '/');
+        if ($share !== '') {
+            $host = strtolower((string) parse_url($share, PHP_URL_HOST));
+            if (!preg_match('#^https://[a-z0-9.-]+$#i', $share) || $host === '' || !str_contains($host, '.')) {
+                $errors['share_url'] = 'Paste only the Worker’s address, for example https://smart-circle.yourname.workers.dev';
+            } elseif (isset($in['site_host']) && $host === strtolower((string) $in['site_host'])) {
+                $errors['share_url'] = 'This must be the Worker’s address, not the site’s own address.';
+            } else {
+                $clean['share_url'] = $share;
             }
         }
 

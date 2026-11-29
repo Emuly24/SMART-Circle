@@ -27,7 +27,7 @@ final class SiteAssetController
         $error = $this->assets->upload($kind, $request->file('picture'), $request->input('signature_data'));
         $this->session->flash(...($error === '' ? ['success', self::LABELS[$kind] . ' saved.'] : ['error', $error]));
 
-        return Response::redirect('/studio/settings#' . $kind);
+        return Response::redirect($request->input('back') === 'profile' ? '/profile#story-photo' : '/studio/settings#' . $kind);
     }
 
     public function remove(Request $request): Response

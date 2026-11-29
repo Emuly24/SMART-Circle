@@ -17,6 +17,8 @@ return [
     'app' => [
         'url'   => 'https://your-site.example',
         'debug' => false,
+        // Optional: the Cloudflare share Worker (tools/cloudflare). Easier: Dashboard > Settings > "Share link address".
+        // 'share_url' => 'https://smart-circle.yourname.workers.dev',
     ],
 
     // InfinityFree control panel -> MySQL Databases

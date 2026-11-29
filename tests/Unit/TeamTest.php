@@ -65,7 +65,7 @@ final class TeamTest extends TestCase
         self::assertSame('+265881193707', $ok['clean']['tutor_whatsapp']);
         $bad = SettingsService::validate(['tutor_whatsapp' => '555', 'whatsapp_community' => 'https://chat.whatsapp.com.evil.example/x']);
         self::assertSame(['tutor_whatsapp', 'whatsapp_community'], array_keys($bad['errors']));
-        self::assertSame(['tutor_whatsapp' => '', 'whatsapp_community' => ''], SettingsService::validate([])['clean']);
+        self::assertSame(['tutor_whatsapp' => '', 'whatsapp_community' => '', 'share_url' => ''], SettingsService::validate([])['clean']);
     }
 
     public function testSeatPlan(): void
@@ -79,5 +79,17 @@ final class TeamTest extends TestCase
         self::assertSame(5 + 30 + 0 + 3 + 12, $chart->totalSeats());
         self::assertSame(28, $chart->cell(1, 'male')['open']);
         self::assertFalse($chart->hasSeat(2, 'female'));
+    }
+
+    public function testShareLinkSetting(): void
+    {
+        $ok = \SmartCircle\Application\Settings\SettingsService::validate(['share_url' => ' https://smart-circle.name.workers.dev/ ']);
+        self::assertSame([], $ok['errors']);
+        self::assertSame('https://smart-circle.name.workers.dev', $ok['clean']['share_url']);
+        foreach (['http://smart-circle.name.workers.dev', 'https://smart-circle.name.workers.dev/about', 'javascript:alert(1)', 'https://localhost'] as $bad) {
+            self::assertArrayHasKey('share_url', \SmartCircle\Application\Settings\SettingsService::validate(['share_url' => $bad])['errors'], $bad);
+        }
+        self::assertArrayHasKey('share_url', \SmartCircle\Application\Settings\SettingsService::validate(['share_url' => 'https://smartcircle.gt.tc', 'site_host' => 'smartcircle.gt.tc'])['errors'], 'not the site itself');
+        self::assertSame('', \SmartCircle\Application\Settings\SettingsService::validate([])['clean']['share_url'], 'empty is allowed');
     }
 }

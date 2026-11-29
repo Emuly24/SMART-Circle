@@ -138,5 +138,22 @@ check "  time on the site"                  "Time on the site per visit" "$RV"
 check "  most visited pages"                "<code>/library</code>" "$RV"
 check "  came from other sites"             "facebook.com" "$RV"
 
+echo "Share link (Cloudflare Worker) and the story photo"
+check "settings has the share link field"  'name="share_url"' "$(curl -s -b "$TJ" "$BASE/studio/settings")"
+T=$(token "$TJ" "$BASE/studio/settings")
+curl -s -o "$WORK/set.html" -b "$TJ" -c "$TJ" --data-urlencode "_token=$T" --data-urlencode "share_url=http://not-https.example" "$BASE/studio/settings"
+check "  only an https Worker address"     "Paste only the Worker" "$(cat "$WORK/set.html")"
+T=$(token "$TJ" "$BASE/studio/settings")
+curl -s -o /dev/null -b "$TJ" -c "$TJ" --data-urlencode "_token=$T" --data-urlencode "share_url=https://smart-circle.e2e.workers.dev/" "$BASE/studio/settings"
+check "  saved without the slash"          "https://smart-circle.e2e.workers.dev" "$(sql "SELECT value FROM settings WHERE name='share_url'")"
+check "  test links shown"                 "Facebook preview test" "$(curl -s -b "$TJ" "$BASE/studio/settings")"
+check "share buttons go through the Worker" "https%3A%2F%2Fsmart-circle.e2e.workers.dev%2Fabout" "$(curl -s "$BASE/about")"
+check "  and the Team page"                 "smart-circle.e2e.workers.dev%2Fteam" "$(curl -s "$BASE/team")"
+T=$(token "$TJ" "$BASE/studio/settings")
+curl -s -o /dev/null -b "$TJ" -c "$TJ" --data-urlencode "_token=$T" --data-urlencode "share_url=" "$BASE/studio/settings"
+check "  back to the site's own address"    "%2Fabout" "$(curl -s "$BASE/about" | grep -o 'wa.me/?text=[^"]*' | head -1)"
+refute "  no Worker once cleared"           "workers.dev" "$(curl -s "$BASE/about")"
+check "the admin can change the story photo in My profile" 'action="/studio/settings/photo/upload"' "$(curl -s -b "$TJ" "$BASE/profile")"
+
 echo; echo "Site: $PASS passed, $FAIL failed"
 [[ $FAIL -eq 0 ]]
