@@ -35,6 +35,8 @@
                 <button type="button" class="menu__item" data-tool="rect" title="Box: drag (nearly square becomes a square)">▭ Box</button>
                 <button type="button" class="menu__item" data-tool="ellipse" title="Circle or oval: drag">◯ Circle</button>
                 <button type="button" class="menu__item" id="shapes-open" title="Ready-made illustrations for every subject">🔌 Ready-made shapes…</button>
+                <button type="button" class="menu__item" id="objects-open">🧮 Maths and science objects… <small>long division, angles, graphs, equations, circuits; change the values any time</small></button>
+                <button type="button" class="menu__item" id="practical-open">🧪 Practical… <small>steps to tick off, with the diagram</small></button>
             </div>
         </details>
         <div class="tool-group" role="group" aria-label="Colour">
@@ -97,6 +99,8 @@
         <canvas id="board" class="board" data-gl="<?= $inkGl ? 'on' : 'off' ?>" aria-label="Drawing board"></canvas>
 
         <div class="select-bar" id="select-bar" role="toolbar" aria-label="What you chose" hidden>
+            <button type="button" class="btn btn--small" id="select-step" hidden title="Show the next line of the working">Next step</button>
+            <button type="button" class="btn btn--small" id="select-edit" hidden title="Change the values; the drawing follows">Change</button>
             <button type="button" class="btn btn--small" id="select-tidy" hidden title="Turn your drawing into a tidy shape or symbol">Tidy</button>
             <button type="button" class="btn btn--small" id="select-raw" hidden title="Bring back what you drew">My drawing</button>
             <button type="button" class="btn btn--small" id="select-copy">Copy</button>
@@ -148,6 +152,40 @@
                 <span class="muted-light">Lines use the colour and pen size you have chosen. For wires, use the Line tool: it snaps straight.</span>
             </div>
             <div id="shapes-list" class="shapes-list"></div>
+        </div>
+
+        <div class="board-panel" id="objects-panel" role="dialog" aria-label="Maths and science objects" hidden>
+            <div class="board-panel__head"><strong>Maths and science objects</strong>
+                <button type="button" class="btn btn--small btn--ghost" data-close>Close</button></div>
+            <p class="board-panel__paused" data-paused hidden>The recording is paused. It goes on when you close this.</p>
+            <div id="objects-choose">
+                <div class="board-panel__row">
+                    <input type="search" id="objects-search" class="board-field" placeholder="Find one, e.g. long division" aria-label="Find an object" autocomplete="off">
+                    <label>Subject <select id="objects-subject"><option value="">All subjects</option></select></label>
+                </div>
+                <p class="muted-light" id="objects-none" hidden>Nothing matches. Try fewer words.</p>
+                <div id="objects-list" class="shapes-list"></div>
+            </div>
+            <div id="objects-form" hidden>
+                <button type="button" class="btn btn--small btn--ghost" id="objects-back">All objects</button>
+                <h3 class="objects__name" id="objects-name"></h3>
+                <div id="objects-preview"></div>
+                <p class="objects__note" id="objects-note" role="status"></p>
+                <div id="objects-fields"></div>
+                <label class="object-check" id="objects-steps"><input type="checkbox"> Show the working step by step <small>“Next step” on the board adds a line</small></label>
+                <button type="button" class="btn" id="objects-put">Put on the board</button>
+            </div>
+        </div>
+
+        <div class="board-panel" id="practical-panel" role="dialog" aria-label="Practical" hidden>
+            <div class="board-panel__head"><strong>Practical</strong>
+                <button type="button" class="btn btn--small btn--ghost" data-close>Close</button></div>
+            <p class="board-panel__paused" data-paused hidden>The recording is paused. It goes on when you close this.</p>
+            <div class="board-panel__row">
+                <input type="search" id="practical-search" class="board-field" placeholder="Find by name or topic, e.g. soil" aria-label="Find a practical" autocomplete="off">
+                <label>Subject <select id="practical-subject"><option value="">All subjects</option></select></label>
+            </div>
+            <div id="practical-list" class="notes-list"></div>
         </div>
 
         <div class="board-panel" id="tables-panel" role="dialog" aria-label="Tables" hidden>

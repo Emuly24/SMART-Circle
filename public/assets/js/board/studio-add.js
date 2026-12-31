@@ -10,9 +10,10 @@ import { emptyTable } from './board-notes.js';
 import { carryPictures, shrinkPicture } from './board-paper.js';
 import { buildShape, GROUPS, STAMPS, SUBJECTS } from './board-stamps.js';
 import { cached } from './lesson-file.js';
+import { setUpObjects } from './studio-objects.js';
 import { $, $$, el, getJson, say } from './studio-ui.js';
 
-/** @param {{input: import('./board-input.js').BoardInput, paper: import('./board-paper.js').Paper, hold: () => void, goOn: () => void, isHeld: () => boolean}} studio */
+/** @param {{input: import('./board-input.js').BoardInput, paper: import('./board-paper.js').Paper, hold: () => void, goOn: () => void, isHeld: () => boolean, choose: () => void}} studio */
 export function setUpAdding(studio) {
     const { input, paper } = studio;
     let panel = null;
@@ -52,7 +53,9 @@ export function setUpAdding(studio) {
     setUpPictures(open, put);
     setUpShapes(open, close, input);
 
-    return { close, get isOpen() { return panel !== null; } };
+    const objects = setUpObjects({ input, open, close, put, choose: studio.choose });
+
+    return { close, onSelect: objects.onSelect, get isOpen() { return panel !== null; } };
 }
 
 /* ---------- Notes and slides ---------- */

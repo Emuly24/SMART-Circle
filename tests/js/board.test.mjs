@@ -350,3 +350,101 @@ test('a tidied drawing is saved with the lesson and replays; undo in the lesson 
     state.apply({ type: 'redo', ids: ['a'] });
     assert.deepEqual(shown(state), ['a']);
 });
+
+/* ---------- Objects: maths, science and practicals ---------- */
+
+const chem = await import(`${dir}chemistry.js`);
+const { clean, defaults, drawObject, makeObject, OBJECTS, stepsOf } = await import(`${dir}objects.js`);
+const maths = await import(`${dir}objects-maths.js`);
+const { solveRight } = await import(`${dir}objects-geometry.js`);
+const { circuit, forces, image, motion, resultant } = await import(`${dir}objects-physics.js`);
+const { PRACTICALS } = await import(`${dir}practicals.js`);
+
+test('equations are balanced, ions and brackets too', () => {
+    const solve = (text) => {
+        const [l, r] = chem.sides(text).map(chem.side);
+        return chem.balance(l, r);
+    };
+    assert.deepEqual(solve('H2 + O2 -> H2O'), [2, 1, 2]);
+    assert.deepEqual(solve('Ca(OH)2 + HCl = CaCl2 + H2O'), [1, 2, 1, 2]);
+    assert.deepEqual(solve('MnO4^- + Fe^2+ + H+ -> Mn^2+ + Fe^3+ + H2O'), [1, 5, 8, 1, 5, 4]);
+    assert.deepEqual(solve('Cu + HNO3 -> Cu(NO3)2 + NO + H2O'), [3, 8, 3, 2, 4]);
+    assert.equal(solve('H2 -> O2'), null);
+    const [l, r] = chem.sides('2H2(g) + O2(g) -> 2H2O(l)').map(chem.side);
+    assert.ok(chem.isBalanced(l, r));
+    assert.equal(chem.write(l), '2H2(g) + O2(g)');
+    assert.throws(() => chem.side('NACL'), /not an element/);
+    assert.throws(() => chem.side('Ca(OH2'), /not closed/);
+    // Charge counts: the atoms alone would agree here.
+    assert.ok(!chem.isBalanced(chem.side('Cu^2+ + e-'), chem.side('Cu')));
+});
+
+test('the working is right: long division, roots, polynomials, triangles', () => {
+    for (const [a, b] of [[7384, 26], [1005, 5], [9999, 24], [5, 8], [80640, 8]]) {
+        const r = maths.longDivision(String(a), String(b));
+        assert.equal(Number(r.quotient), Math.floor(a / b));
+        assert.equal(r.rest, a % b);
+    }
+    assert.equal(maths.longDivision('75.3', '8', 3).quotient, ' 9412');
+    assert.throws(() => maths.longDivision('12', '0'));
+    assert.deepEqual(maths.squareRoot('1156').steps.map((s) => s.q), [3, 4]);
+    assert.deepEqual(maths.squareRoot('2', 3).steps.map((s) => s.q), [1, 4, 1, 4]);
+    const d = maths.dividePolynomials(maths.polynomial('2x^3 - 3x^2 + 4x - 5'), maths.polynomial('x - 2'));
+    assert.deepEqual([d.quotient, d.rest], [[2, 1, 6], [7]]);
+    assert.deepEqual([...maths.polynomial('−x^2 + 3')], [-1, 0, 3]);
+    assert.equal(Math.round(solveRight({ b: 10, A: 60 }).c), 20);
+    assert.throws(() => solveRight({ a: 5, c: 4 }), /longest/);
+    assert.deepEqual(maths.relation('lim_{x->0} f = 1'), ['lim_{x->0} f', '=', '1']);
+    assert.equal(maths.logic('p -> q').run({ p: true, q: false }), false);
+    assert.equal(maths.logic('not (p and q)').run({ p: true, q: true }), false);
+    assert.deepEqual(maths.inequalities('-1 < x <= 4'), [{ low: { at: -1, op: '>' }, high: { at: 4, op: '≤' } }]);
+});
+
+test('the physics is right: circuits, images, forces and motion', () => {
+    assert.ok(Math.abs(circuit({ kind: 'parallel', resistors: '2, 3, 6', cells: 4, volts: 1.5 }).current - 6) < 1e-9);
+    assert.equal(circuit({ kind: 'series', resistors: '2, 4', cells: 2, volts: 1.5 }).current, 0.5);
+    assert.ok(Math.abs(image('convexlens', 10, 25).at - 50 / 3) < 1e-9);
+    assert.equal(image('convexlens', 10, 6).real, false);
+    assert.equal(image('concavemirror', 10, 10), null);
+    assert.equal(image('convexmirror', 10, 10).size, 0.5);
+    assert.equal(resultant(forces('weight, down, 20\nreaction, up, 20')).size, 0);
+    assert.equal(resultant(forces('a, right, 3\nb, up, 4')).size, 5);
+    assert.equal(motion({ points: '0, 0\n4, 12\n10, 12\n16, 0' }).area, 132);
+});
+
+test('every object draws with its first values and at every step, without a stray number', () => {
+    for (const key of Object.keys(OBJECTS)) {
+        const { all } = stepsOf(key, defaults(key));
+        for (let step = 0; step <= all; step++) {
+            const d = drawObject(key, { ...defaults(key), step });
+            assert.ok(d.paths.length + d.labels.length > 0 || step === 0, key);
+            const n = [...d.paths.flat(2), ...d.fills.flatMap((f) => f.pts.flat()), ...d.labels.flatMap((l) => [l.x, l.y, l.size])];
+            assert.ok(n.every(Number.isFinite), key);
+        }
+        OBJECTS[key].note?.(clean(key, {}));
+    }
+});
+
+test('a changed object stays where it was moved to', () => {
+    const at = { color: '#14213D', width: 4, id: 'a', t: 0 };
+    const first = makeObject('angle', { size: 40 }, { ...at, at: [500, 400] });
+    const moved = transformed(first, translate(200, 50), 'b', 1);
+    const next = makeObject('angle', { ...moved.object.v, size: 60 }, { ...at, m: moved.object.m });
+    // The corner of the angle is the first point of its first line.
+    assert.deepEqual(next.paths[0][0], moved.paths[0][0]);
+    assert.equal(next.object.v.size, 60);
+    assert.equal(clean('angle', { size: 900 }).size, 360);
+});
+
+test('practicals: the diagram exists and every part is filled in', () => {
+    for (const p of PRACTICALS) {
+        assert.ok(p.needs.length && p.steps.length >= 4 && p.safe && p.see && p.words, p.name);
+        if (p.object) drawObject(p.object[0], { ...defaults(p.object[0]), ...p.object[1] });
+    }
+    assert.ok(new Set(PRACTICALS.map((p) => p.subject)).has('Agriculture'));
+});
+
+test('words in an object are escaped in the SVG', () => {
+    const item = makeObject('workings', { lines: '<img src=x> = "1"' }, { color: '#14213D', width: 4, id: 'a', t: 0 });
+    assert.ok(!boardSvg([item]).includes('<img'));
+});

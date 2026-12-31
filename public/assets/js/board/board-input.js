@@ -685,6 +685,12 @@ export class BoardInput {
         if (shape) this.add(shape);
     }
 
+    /** The part of the page on the screen: [left, top, right, bottom]. */
+    visible() {
+        const { x, y, z } = this.state.page.view;
+        return [x, y, x + PAGE_W / z, y + PAGE_H / z];
+    }
+
     /** Lowest thing on the page, so that new content goes under it. */
     contentBottom() {
         const notes = this.state.notes.map((n) => n.y + n.h);

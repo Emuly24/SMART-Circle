@@ -712,6 +712,15 @@ export function drawShape(ctx, shape, untilT = Infinity) {
     ctx.lineWidth = shape.width;
     ctx.lineCap = 'round';
     ctx.lineJoin = 'round';
+    for (const f of shape.fills || []) {
+        ctx.globalAlpha = f.alpha;
+        ctx.fillStyle = f.color || shape.color;
+        ctx.beginPath();
+        f.pts.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
+        ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = shape.color;
     for (const path of shape.paths) {
         if (path.length === 0) continue;
         ctx.beginPath();
@@ -721,9 +730,10 @@ export function drawShape(ctx, shape, untilT = Infinity) {
         ctx.stroke();
     }
     for (const label of shape.labels || []) {
-        ctx.font = font(label.size, 'bold');
-        ctx.textAlign = 'center';
-        ctx.textBaseline = 'middle';
+        const flow = label.align === 'left';
+        ctx.font = font(label.size, flow ? 'normal' : 'bold');
+        ctx.textAlign = flow ? 'left' : 'center';
+        ctx.textBaseline = flow ? 'alphabetic' : 'middle';
         ctx.fillText(label.text, label.x, label.y);
     }
     ctx.restore();

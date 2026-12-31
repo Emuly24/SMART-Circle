@@ -73,3 +73,19 @@ Nothing changes until you tap the offer. Undo, or **My drawing** on the chosen s
 
 For developers: `shapes.js` (geometry) and `symbols.js` ($P point clouds) are pure and run in a worker (`recogniser.js`); `suggest.js` is the
 screen part. A sign is added with one line in `DRAWN`. Nothing is downloaded and no drawing leaves the device.
+
+## Maths and science objects, and practicals
+
+**Shapes > Maths and science objects** has drawings that know what they show. Fill in the values, watch the preview and put it on the board.
+Choose it later and press **Change** to give it other values; it stays where you moved it. Undo brings the old one back.
+
+- **Working step by step:** long division, polynomial division, square roots, quadratics and lines of working can start empty. **Next step** adds
+  one line each time, so you can explain it while you record.
+- **Equations:** type `Fe2O3 + CO` and `Fe + CO2`. The note says which atoms do not match; − and + change the numbers, or let the board balance it.
+  Write ions with `^`: `SO4^2-`, `Fe^3+`.
+- **Formula:** `frac{a}{b}`, `sqrt{x}`, `x^2`, `a_1`, `lim_{x->0}`, `sum_{i=1}^{n}`, `int_{0}^{1}`, `matrix{1,2;3,4}`, `cases{x, x > 0; -x, x <= 0}`.
+- **Practical:** what to prepare, steps to tick off, safety and what to look for, with the diagram. Search by the name of the topic. Check the
+  steps against what your school has before a lesson.
+
+For developers: `objects.js` explains how to add one. `kit.js` draws, `formula.js` lays out mathematics, `chemistry.js` balances,
+`practicals.js` holds the checklists. All are pure and tested; the lesson file keeps the finished lines, so the player needs none of them.

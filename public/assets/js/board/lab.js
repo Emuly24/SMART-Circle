@@ -54,6 +54,7 @@ const suggestions = setUpSuggestions({ input, renderer, canvas });
 input.onSelect = (selection) => {
     $('#select-bar').hidden = !selection || selection.m !== null;
     suggestions.onSelect(selection);
+    adding.onSelect();
 };
 input.redraw();
 
@@ -204,6 +205,7 @@ const adding = setUpAdding({
     input,
     paper,
     isHeld: () => held,
+    choose: () => pickTool('select'),
     hold() {
         if (mode !== 'recording') return;
         held = true;

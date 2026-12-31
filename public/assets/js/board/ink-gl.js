@@ -38,7 +38,7 @@ void main() {
 const STRIDE = 24;      // four floats, one float, four bytes
 
 /** Which items this can draw: plain pen lines and shapes without words. */
-export const isPlain = (item) => !item.rubs && !item.live && ((item.type === 'stroke' && item.tool !== 'highlighter') || (item.type === 'shape' && !item.labels?.length));
+export const isPlain = (item) => !item.rubs && !item.live && ((item.type === 'stroke' && item.tool !== 'highlighter') || (item.type === 'shape' && !item.labels?.length && !item.fills?.length));
 
 /** The pieces of an item: [x0, y0, x1, y1, width] each. The same curves as drawStroke makes. Pure. */
 export function pieces(item) {

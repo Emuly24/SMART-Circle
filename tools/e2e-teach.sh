@@ -24,6 +24,8 @@ check "Type tool on the board"             'data-tool="text"' "$L"
 check "  text box with the notation help"  'id="text-input"' "$L"
 check "  typed lines centred by default"   'id="text-centred" checked' "$L"
 check "  save a page as a picture"         'id="snapshot"' "$L"
+check "  maths and science objects"        'id="objects-panel"' "$L"
+check "  practicals"                       'id="practical-panel"' "$L"
 check "  offers to tidy a drawing"         'id="suggest"' "$L"
 if [ "${FEATURES:-default}" = off ]; then GL=off; else GL=on; fi
 check "  ink engine follows its flag"      "data-gl=\"$GL\"" "$L"

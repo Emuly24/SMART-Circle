@@ -77,6 +77,8 @@ export function outline(item) {
     }
     if (item.type === 'shape') {
         const labels = (item.labels || []).flatMap((l) => {
+            // Labels of objects start at x and stand on y; those of ready-made shapes have their middle there.
+            if (l.align === 'left') return [[l.x, l.y - l.size * 0.76], [l.x + String(l.text).length * l.size * 0.56, l.y + l.size * 0.22]];
             const w = Math.max(l.size, String(l.text).length * l.size * 0.6) / 2;
             return [[l.x - w, l.y - l.size / 2], [l.x + w, l.y + l.size / 2]];
         });
@@ -130,6 +132,7 @@ export function transformed(item, m, id, t) {
             const [x, y] = at(l.x, l.y);
             return { ...l, x, y, size: Math.max(8, round1(l.size * k)) };
         });
+        if (item.fills) copy.fills = item.fills.map((f) => ({ ...f, pts: f.pts.map(([x, y]) => at(x, y)) }));
         copy.width = Math.max(1, round1(item.width * Math.sqrt(k)));
         if (item.object) copy.object = { ...item.object, m: multiply(m, item.object.m || [1, 0, 0, 1, 0, 0]).map((v) => Math.round(v * 1000) / 1000) };
     } else {

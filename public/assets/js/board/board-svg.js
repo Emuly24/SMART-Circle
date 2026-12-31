@@ -44,8 +44,8 @@ function draw(item) {
         return `<text x="${n(item.x)}" y="${n(item.y)}" font-size="${item.size}" fill="${esc(item.color)}"${item.align === 'center' ? ' text-anchor="middle"' : ''}${item.weight === 'bold' ? ' font-weight="700"' : ''}${turn}>${spans}</text>`;
     }
     if (item.type === 'shape') {
-        const labels = (item.labels || []).map((l) => `<text x="${n(l.x)}" y="${n(l.y)}" font-size="${l.size}" font-weight="700" fill="${esc(item.color)}" text-anchor="middle" dominant-baseline="central">${esc(l.text)}</text>`).join('');
-        const fills = (item.fills || []).map((f) => `<path d="${line(f)}Z" fill="${esc(item.color)}" fill-opacity="0.16"/>`).join('');
+        const labels = (item.labels || []).map((l) => `<text x="${n(l.x)}" y="${n(l.y)}" font-size="${l.size}" fill="${esc(item.color)}"${l.align === 'left' ? ' xml:space="preserve"' : ' font-weight="700" text-anchor="middle" dominant-baseline="central"'}>${esc(l.text)}</text>`).join('');
+        const fills = (item.fills || []).map((f) => `<path d="${line(f.pts)}Z" fill="${esc(f.color || item.color)}" fill-opacity="${f.alpha}"/>`).join('');
         return `${fills}<path d="${item.paths.filter((p) => p.length).map((p) => line(p.length === 1 ? [p[0], [p[0][0] + 0.1, p[0][1]]] : p)).join('')}" fill="none" stroke="${esc(item.color)}" stroke-width="${item.width}"/>${labels}`;
     }
     if (item.type === 'laser') return `<path d="${curve(item.points)}" fill="none" stroke="#E53935" stroke-width="${TOOLS.laser.width}"/>`;
