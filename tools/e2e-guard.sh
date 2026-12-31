@@ -25,8 +25,14 @@ for P in /apply /apply/status /welcome /login; do open "$P"; check "$P has the h
 refute "nothing is loaded from Cloudflare while it is off" "cloudflare" "$(curl -s -D - "$BASE/login")"
 
 echo "Setup code form"
-open /welcome
-check "sent in the same second: asked again" "take a moment" "$(send /welcome --data-urlencode "_at=$AT" -d phone=0999000000 -d code=ABCD2345 >/dev/null; last)"
+# Only a try that starts and ends within one second of the clock can show this rule, so repeat until one does.
+for _ in 1 2 3 4 5 6 7 8 9 10; do
+    began=$(date +%s)
+    open /welcome
+    send /welcome --data-urlencode "_at=$AT" -d phone=0999000000 -d code=ABCD2345 >/dev/null
+    [ "$(date +%s)" = "$began" ] && break
+done
+check "sent in the same second: asked again" "take a moment" "$(last)"
 sleep 1.2
 check "a person's speed goes on"            "do not match" "$(send /welcome --data-urlencode "_at=$AT" -d phone=0999000000 -d code=ABCD2345 >/dev/null; last)"
 check "the hidden field stops robots"       "take a moment" "$(send /welcome --data-urlencode "_at=$AT" -d website=x -d phone=0999000000 -d code=ABCD2345 >/dev/null; last)"
