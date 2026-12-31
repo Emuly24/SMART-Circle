@@ -6,7 +6,7 @@ namespace SmartCircle\Data\Repositories;
 
 use SmartCircle\Data\Database;
 
-/** The alumni community board. Posts and replies can be hidden by the tutor, never deleted. */
+/** The alumni community board. The tutor can hide posts and replies, or remove them (ModerationRepository). */
 final class CommunityRepository
 {
     public function __construct(private readonly Database $db)
@@ -47,7 +47,7 @@ final class CommunityRepository
     {
         return $this->db->all(
             'SELECT r.*, u.full_name, u.role, a.left_year FROM community_replies r LEFT JOIN users u ON u.id = r.user_id
-             LEFT JOIN alumni_profiles a ON a.user_id = r.user_id WHERE r.post_id = ?' . ($includeHidden ? '' : " AND r.status = 'visible'")
+             LEFT JOIN alumni_profiles a ON a.user_id = r.user_id WHERE r.post_id = ?' . ($includeHidden ? '' : " AND r.status <> 'hidden'")
             . ' ORDER BY r.created_at, r.id',
             [$postId]
         );
@@ -68,13 +68,13 @@ final class CommunityRepository
 
     public function setPostStatus(int $id, string $status): void
     {
-        $this->db->run('UPDATE community_posts SET status = ? WHERE id = ?', [$status, $id]);
+        $this->db->run("UPDATE community_posts SET status = ? WHERE id = ? AND status <> 'removed'", [$status, $id]);
     }
 
     public function setReplyStatus(int $id, string $status): ?int
     {
         $postId = $this->db->scalar('SELECT post_id FROM community_replies WHERE id = ?', [$id]);
-        $this->db->run('UPDATE community_replies SET status = ? WHERE id = ?', [$status, $id]);
+        $this->db->run("UPDATE community_replies SET status = ? WHERE id = ? AND status <> 'removed'", [$status, $id]);
 
         return $postId === null ? null : (int) $postId;
     }

@@ -11,7 +11,7 @@ use SmartCircle\Data\Repositories\CommunityRepository;
 /**
  * The alumni community: what each former student is doing now, what help they need (selection,
  * applications, loans, choosing a course, careers), who can mentor, and a moderated board.
- * Posts and replies are never deleted; the tutor can hide them.
+ * The tutor can hide a post or reply, or remove it with a line left in its place.
  */
 final class AlumniService
 {
@@ -107,7 +107,7 @@ final class AlumniService
     public function post(int $id, string $role): ?array
     {
         $p = $this->community->post($id);
-        if ($p === null || ($p['status'] !== 'visible' && $role !== 'tutor') || ($role === 'student' && !(bool) $p['for_students'])) {
+        if ($p === null || ($p['status'] === 'hidden' && $role !== 'tutor') || ($role === 'student' && !(bool) $p['for_students'])) {
             return null;
         }
 

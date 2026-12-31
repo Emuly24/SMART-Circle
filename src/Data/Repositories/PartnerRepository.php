@@ -29,7 +29,7 @@ final class PartnerRepository
                     pp.school_id, pp.subjects, pp.verified_at, pp.guest_teacher, s.name AS school_name, s.district
              FROM users u JOIN partner_profiles pp ON pp.user_id = u.id
              LEFT JOIN schools s ON s.id = pp.school_id
-             WHERE u.id = ? AND u.role = 'partner'",
+             WHERE u.id = ? AND u.role = 'partner' AND u.status <> 'removed'",
             [$userId]
         );
     }
@@ -43,7 +43,7 @@ final class PartnerRepository
                     (SELECT MAX(c.reported_at) FROM topic_coverage c WHERE c.reported_by = u.id) AS last_report
              FROM users u JOIN partner_profiles pp ON pp.user_id = u.id
              LEFT JOIN schools s ON s.id = pp.school_id
-             WHERE u.role = 'partner' ORDER BY s.name, u.full_name"
+             WHERE u.role = 'partner' AND u.status <> 'removed' ORDER BY s.name, u.full_name"
         );
     }
 

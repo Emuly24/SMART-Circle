@@ -1349,3 +1349,12 @@ details.card > summary, details.seats-card > summary { min-height: 44px; display
 .philosophy-beliefs { display: grid; gap: 16px; }
 .philosophy-belief h2 { font-size: 1.25rem; margin-top: 0; }
 .philosophy-belief p { margin-bottom: 0; }
+
+/* ----- Removing messages and members ----- */
+.tombstone { color: var(--slate); font-style: italic; }
+.remove-message { margin-top: 6px; }
+.remove-message > summary { cursor: pointer; color: var(--slate); font-size: .86rem; min-height: 32px; display: inline-flex; align-items: center; }
+.remove-message[open] > summary { color: var(--red); }
+.remove-message .form { max-width: 420px; padding: 8px 0; }
+.moderation-entry { margin-bottom: 14px; }
+.moderation-entry__text { overflow-wrap: anywhere; border-left: 3px solid var(--line); padding-left: 12px; }

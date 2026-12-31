@@ -20,8 +20,8 @@ final class DiscussionRepository
             "SELECT c.*, u.full_name, u.role, u.avatar_at, sp.form AS author_form,
                     (SELECT COUNT(*) FROM reactions r WHERE r.comment_id = c.id AND r.kind = 'same_question') AS same_count,
                     (SELECT COUNT(*) FROM reactions r WHERE r.comment_id = c.id AND r.kind = 'thanks') AS thanks_count
-             FROM comments c JOIN users u ON u.id = c.user_id LEFT JOIN student_profiles sp ON sp.user_id = u.id
-             WHERE c.target_type = ? AND c.target_id = ?" . ($includeHidden ? '' : " AND c.status = 'visible'") . ' ORDER BY c.created_at, c.id',
+             FROM comments c LEFT JOIN users u ON u.id = c.user_id LEFT JOIN student_profiles sp ON sp.user_id = u.id
+             WHERE c.target_type = ? AND c.target_id = ?" . ($includeHidden ? '' : " AND c.status IN ('visible', 'removed')") . ' ORDER BY c.created_at, c.id',
             [$type, $id]
         );
     }
@@ -29,7 +29,7 @@ final class DiscussionRepository
     /** @return array<string, mixed>|null */
     public function comment(int $id): ?array
     {
-        return $this->db->one('SELECT c.*, u.full_name FROM comments c JOIN users u ON u.id = c.user_id WHERE c.id = ?', [$id]);
+        return $this->db->one('SELECT c.*, u.full_name FROM comments c LEFT JOIN users u ON u.id = c.user_id WHERE c.id = ?', [$id]);
     }
 
     public function add(string $type, int $targetId, ?int $parentId, int $userId, string $body, ?int $timeMs): int
@@ -59,7 +59,7 @@ final class DiscussionRepository
     public function participants(string $type, int $id): array
     {
         return $this->db->all(
-            'SELECT DISTINCT u.id, u.full_name FROM comments c JOIN users u ON u.id = c.user_id WHERE c.target_type = ? AND c.target_id = ?',
+            'SELECT DISTINCT u.id, u.full_name FROM comments c LEFT JOIN users u ON u.id = c.user_id WHERE c.target_type = ? AND c.target_id = ?',
             [$type, $id]
         );
     }

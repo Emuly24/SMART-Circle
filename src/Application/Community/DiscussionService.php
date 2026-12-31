@@ -9,6 +9,7 @@ use SmartCircle\Application\Notifications\NotificationService;
 use SmartCircle\Application\Topics\AccessService;
 use SmartCircle\Application\Topics\TopicService;
 use SmartCircle\Data\Repositories\DiscussionRepository;
+use SmartCircle\Data\Repositories\MemberRepository;
 
 /**
  * Questions and comments under a lesson. Only people who may watch the lesson take part (the honesty
@@ -85,7 +86,7 @@ final class DiscussionService
         }
         if ($parentId !== null) {
             $parent = $this->repo->comment($parentId);
-            if ($parent === null || $parent['target_type'] !== 'lesson' || (int) $parent['target_id'] !== $lessonId || $parent['parent_id'] !== null) {
+            if ($parent === null || $parent['target_type'] !== 'lesson' || (int) $parent['target_id'] !== $lessonId || $parent['parent_id'] !== null || $parent['status'] !== 'visible') {
                 return 'That comment is not in this discussion.';
             }
         }
@@ -155,7 +156,7 @@ final class DiscussionService
     public function setHidden(int $commentId, bool $hidden, int $tutorId): ?int
     {
         $c = $this->repo->comment($commentId);
-        if ($c === null) {
+        if ($c === null || $c['status'] === 'removed') {
             return null;
         }
         $this->repo->setStatus($commentId, $hidden ? 'hidden' : 'visible');
@@ -167,7 +168,7 @@ final class DiscussionService
     public function approve(int $commentId, bool $on): ?int
     {
         $c = $this->repo->comment($commentId);
-        if ($c === null || $c['parent_id'] === null) {
+        if ($c === null || $c['parent_id'] === null || $c['status'] === 'removed') {
             return null;
         }
         $this->repo->setApproved($commentId, $on);
@@ -212,6 +213,9 @@ final class DiscussionService
     /** "Chikondi (Form 2)", "Tutor", "Teacher Grace". Pure. @param array<string, mixed> $r */
     public static function displayName(array $r): string
     {
+        if (($r['full_name'] ?? null) === null || $r['full_name'] === MemberRepository::FORMER) {
+            return MemberRepository::FORMER;
+        }
         $first = explode(' ', trim((string) $r['full_name']))[0];
 
         return match ($r['role'] ?? '') {

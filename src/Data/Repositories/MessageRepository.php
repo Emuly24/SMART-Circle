@@ -6,7 +6,7 @@ namespace SmartCircle\Data\Repositories;
 
 use SmartCircle\Data\Database;
 
-/** Conversations, their members and messages. There is deliberately no way to delete a message. */
+/** Conversations, their members and messages. A message is never deleted; one the admin removed has an empty body (ModerationRepository). */
 final class MessageRepository
 {
     public function __construct(private readonly Database $db)

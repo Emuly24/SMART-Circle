@@ -236,7 +236,7 @@ final class ChallengeService
     public function photo(int $postId, int $userId, string $role): ?string
     {
         $p = $this->repo->post($postId);
-        if ($p === null || $p['photo_path'] === null || ($p['status'] !== 'visible' && $role !== 'tutor' && (int) $p['user_id'] !== $userId)) {
+        if ($p === null || $p['photo_path'] === null || ($p['status'] !== 'visible' && $role !== 'tutor' && ((int) $p['user_id'] !== $userId || $p['status'] === 'removed'))) {
             return null;
         }
         $path = rtrim($this->storageRoot, '/') . '/' . $p['photo_path'];

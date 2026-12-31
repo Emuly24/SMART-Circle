@@ -61,6 +61,7 @@ $id = (int) $partner['id'];
                 <button type="submit" class="btn btn--small <?= $partner['status'] === 'active' ? 'btn--danger' : '' ?>"><?= $partner['status'] === 'active' ? 'Disable account' : 'Enable account' ?></button>
             </form>
         </div>
+        <?= $view->partial('member_removal', ['id' => $id, 'name' => (string) $partner['full_name']]) ?>
         <div class="card section-card" id="roles">
             <h2 class="h3">Teacher roles</h2>
             <p><strong>Guest teacher:</strong> <?= !empty($partner['guest_teacher']) ? 'yes. They can record lessons in their subjects; you publish each one.' : 'no.' ?></p>

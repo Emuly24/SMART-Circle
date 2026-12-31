@@ -7,7 +7,7 @@
  * @var \SmartCircle\Presentation\Http\Csrf $csrf
  * @var \SmartCircle\Presentation\Http\Context $ctx
  */
-$status = ['pending' => 'Waiting for the tutor', 'visible' => 'On the wall', 'hidden' => 'Not shown'];
+$status = ['pending' => 'Waiting for the tutor', 'visible' => 'On the wall', 'hidden' => 'Not shown', 'removed' => 'Removed by the admin'];
 ?>
 <section class="section section--tight">
     <div class="container">
@@ -32,6 +32,7 @@ $status = ['pending' => 'Waiting for the tutor', 'visible' => 'On the wall', 'hi
                     <figcaption><?= $p['featured'] ? '⭐ ' : '' ?><?= e($p['caption']) ?><br><span class="muted"><?= e($p['author']) ?><?= $p['topic_title'] ? ' · ' . e($p['topic_title']) : '' ?></span>
                         <?php if ($ctx->role() === 'student'): ?><details class="comment__report"><summary>Report</summary><form method="post" action="/community/wall/<?= e($p['id']) ?>/report" class="form"><?= $csrf->field() ?>
                             <label class="field"><span class="field__label">What is wrong?</span><input type="text" name="reason" maxlength="255" required></label><button type="submit" class="btn btn--small btn--ghost">Send to the tutor</button></form></details><?php endif; ?>
+                        <?php if ($ctx->role() === 'tutor'): ?><?= $view->partial('remove_message', ['type' => 'wall_post', 'id' => (int) $p['id']]) ?><?php endif; ?>
                     </figcaption></figure></li>
             <?php endforeach; ?></ul>
         <?php endif; ?>

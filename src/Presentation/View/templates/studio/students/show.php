@@ -76,6 +76,8 @@ $types = ['lesson' => 'Watched', 'work' => 'Handed in', 'request' => 'Asked for'
             <?php endif; ?>
         </div>
 
+        <?= $view->partial('member_removal', ['id' => (int) $s['id'], 'name' => (string) $s['full_name']]) ?>
+
         <div class="card section-card" id="private-room">
             <h2 class="h3">Private room</h2>
             <p class="muted">Invite <?= e(explode(' ', (string) $s['full_name'])[0]) ?> to talk privately about something affecting their studies. They are notified; you will be asked to tell the guardian that you invited them (not what it is about).</p>

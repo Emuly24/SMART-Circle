@@ -5,6 +5,7 @@
  * @var int $me
  * @var bool|null $canQuote show a "Quote" button on each message (when the viewer can reply)
  */
+use SmartCircle\Application\Moderation\ModerationService;
 use SmartCircle\Support\NameTags;
 
 $canQuote ??= false;
@@ -17,13 +18,14 @@ $reader = static fn (int $senderId): ?array => NameTags::readerFor($senderId, $m
         <li class="msg<?= $mine ? ' msg--mine' : '' ?>"<?= $i === $last ? ' id="latest"' : '' ?>>
             <p class="msg__meta"><?= $view->partial('avatar', ['id' => (int) $m['user_id'], 'name' => (string) ($m['full_name'] ?? '?'), 'at' => $m['avatar_at'] ?? null, 'size' => 'xs']) ?> <strong><?= e($mine ? 'You' : ($m['full_name'] ?? 'Former member')) ?></strong><?php if (!$mine && ($m['role'] ?? '') === 'tutor'): ?> <span class="muted">· tutor</span><?php endif; ?>
                 <span class="muted">· <time datetime="<?= e(date('c', (int) strtotime((string) $m['created_at']))) ?>"><?= e(date('j M Y, H:i', (int) strtotime((string) $m['created_at']))) ?></time></span></p>
-            <?php if (!empty($m['quote_body'])): ?>
-                <blockquote class="msg__quote"><span class="msg__quote-who"><?= e((int) $m['quote_user_id'] === $me ? 'You' : ($m['quote_name'] ?? 'Former member')) ?> wrote:</span> <?= e(mb_strimwidth(NameTags::preview((string) $m['quote_body'], $reader((int) $m['quote_user_id'])), 0, 220, '…')) ?></blockquote>
+            <?php $gone = (string) $m['body'] === ''; if (!$gone && $m['quote_body'] !== null): ?>
+                <blockquote class="msg__quote"><span class="msg__quote-who"><?= e((int) $m['quote_user_id'] === $me ? 'You' : ($m['quote_name'] ?? 'Former member')) ?> wrote:</span> <?= (string) $m['quote_body'] === '' ? '<em>' . e(ModerationService::TOMBSTONE) . '</em>' : e(mb_strimwidth(NameTags::preview((string) $m['quote_body'], $reader((int) $m['quote_user_id'])), 0, 220, '…')) ?></blockquote>
             <?php endif; ?>
-            <div class="msg__body"><?= NameTags::html(nl2br(e($m['body'])), $reader((int) $m['user_id'])) ?></div>
-            <?php if ($canQuote): ?>
+            <?php if ($gone): ?><p class="tombstone"><?= e(ModerationService::TOMBSTONE) ?></p><?php else: ?><div class="msg__body"><?= NameTags::html(nl2br(e($m['body'])), $reader((int) $m['user_id'])) ?></div><?php endif; ?>
+            <?php if ($canQuote && !$gone): ?>
                 <a class="msg__quote-btn" href="?quote=<?= e($m['id']) ?>#reply" data-quote-id="<?= e($m['id']) ?>" data-quote-name="<?= e($mine ? 'You' : ($m['full_name'] ?? 'Former member')) ?>" data-quote-text="<?= e(mb_strimwidth(NameTags::preview((string) $m['body'], $reader((int) $m['user_id'])), 0, 220, '…')) ?>">Quote</a>
             <?php endif; ?>
+            <?php if (!$gone && $ctx->role() === 'tutor'): ?><?= $view->partial('remove_message', ['type' => 'message', 'id' => (int) $m['id']]) ?><?php endif; ?>
         </li>
     <?php endforeach; ?>
 </ol>
