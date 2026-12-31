@@ -28,8 +28,7 @@ $cp = 0;
             <?php if ($b['type'] === 'text'): ?>
                 <div class="note-prose"><?= NoteMarkup::render((string) $b['body']) ?></div>
             <?php elseif ($b['type'] === 'image'): ?>
-                <figure class="note-figure note-figure--<?= e($b['align'] ?? 'center') ?>"><img src="/partner/reviews/<?= e($id) ?>/images/<?= e($bid) ?>" alt="<?= e($b['body'] ?? 'Picture') ?>" loading="lazy">
-                    <?php if ($b['body']): ?><figcaption><?= e($b['body']) ?></figcaption><?php endif; ?></figure>
+                <?= $view->partial('note_figure', ['b' => $b, 'src' => '/partner/reviews/' . $id . '/images/' . $bid]) ?>
             <?php else: $cp++; ?>
                 <div class="card checkpoint review-exercise">
                     <p class="checkpoint__title"><?= $b['is_final'] ? '🏁 End of unit exercise' : '✏️ Checkpoint ' . $cp ?></p>

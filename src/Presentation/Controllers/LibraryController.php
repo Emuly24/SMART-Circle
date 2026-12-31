@@ -6,10 +6,12 @@ namespace SmartCircle\Presentation\Controllers;
 
 use SmartCircle\Application\Library\LibraryService;
 use SmartCircle\Application\Reviews\NoteReviewService;
+use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\HttpException;
 use SmartCircle\Presentation\Http\Request;
 use SmartCircle\Presentation\Http\Response;
 use SmartCircle\Presentation\View\View;
+use SmartCircle\Support\NoteLink;
 use SmartCircle\Support\Subjects;
 
 /** The free public library: no account needed. */
@@ -20,6 +22,7 @@ final class LibraryController
         private readonly View $view,
         private readonly string $appUrl,
         private readonly ?NoteReviewService $reviews = null,
+        private readonly ?Context $context = null,
     ) {
     }
 
@@ -37,6 +40,28 @@ final class LibraryController
     public function note(Request $request): Response
     {
         return Response::html($this->view->render('library/note', $this->noteData($request) + ['print' => false]));
+    }
+
+    /**
+     * A link inside notes (/go/note/12): each reader is taken to the page that is theirs. This only chooses the
+     * page; whether it opens is decided there (honesty rule, roles, sign-in), as always.
+     */
+    public function go(Request $request): Response
+    {
+        [$type, $id] = [$request->param('type'), (int) $request->param('id')];
+        if (!NoteLink::isType($type) || $id < 1) {
+            throw new HttpException(404);
+        }
+        $role = $this->context?->role();
+
+        return Response::redirect(match (true) {
+            $type === 'note' && in_array($role, ['tutor', 'team'], true) => '/studio/notes/' . $id,
+            $type === 'lesson' && in_array($role, ['tutor', 'team'], true) => '/studio/lessons/' . $id,
+            $type === 'topic' && $role === 'tutor' => '/studio/topics/' . $id,
+            // Visitors, partners and alumni read the free handout.
+            $type === 'note' && $role !== 'student' && $this->library->note($id) !== null => '/library/notes/' . $id,
+            default => '/' . $type . 's/' . $id,
+        });
     }
 
     public function printNote(Request $request): Response

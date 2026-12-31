@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace SmartCircle\Presentation\Controllers;
 
+use SmartCircle\Application\Notes\NoteImport;
 use SmartCircle\Application\Notes\NoteService;
 use SmartCircle\Application\Reviews\NoteReviewService;
 use SmartCircle\Application\Topics\TopicService;
@@ -12,6 +13,7 @@ use SmartCircle\Presentation\Http\HttpException;
 use SmartCircle\Presentation\Http\Request;
 use SmartCircle\Presentation\Http\Response;
 use SmartCircle\Presentation\Http\Session;
+use SmartCircle\Presentation\View\NoteMarkup;
 use SmartCircle\Presentation\View\View;
 use SmartCircle\Support\ReferenceTables;
 use SmartCircle\Support\Subjects;
@@ -28,6 +30,7 @@ final class StudioNoteController
         private readonly Session $session,
         private readonly View $view,
         private readonly ?NoteReviewService $reviews = null,
+        private readonly ?NoteImport $import = null,
     ) {
     }
 
@@ -54,6 +57,37 @@ final class StudioNoteController
         $this->session->flash('success', 'Created. Now add your notes, slides and checkpoints.');
 
         return Response::redirect('/studio/notes/' . $r['id']);
+    }
+
+    /** "Send me your notes": a document becomes a draft. */
+    public function import(Request $request): Response
+    {
+        $input = $request->isPost() ? $this->input($request) : ['kind' => 'notes', 'form' => 1, 'subject' => array_key_first($this->subjectNames())];
+        $errors = [];
+        if ($request->isPost() && $this->import !== null) {
+            $r = $this->import->create($input, $request->file('document'), $request->input('pasted'), (int) $this->context->userId());
+            if ($r['errors'] === []) {
+                foreach ($r['report'] as $i => $line) {
+                    $this->session->flash($i === 0 ? 'success' : 'info', $line);
+                }
+
+                return Response::redirect('/studio/notes/' . $r['id']);
+            }
+            $errors = $r['errors'];
+        }
+
+        return $this->detailsPage($input, $errors, $errors === [] ? 200 : 422, 'studio/notes/import', ['title' => 'Send me your notes', 'pasted' => $request->input('pasted')]);
+    }
+
+    public function guide(Request $request): Response
+    {
+        return Response::html($this->view->render('studio/notes/guide', ['title' => 'Formatting guide']));
+    }
+
+    /** How a text will look, before it is saved (JSON). */
+    public function preview(Request $request): Response
+    {
+        return Response::json(['html' => NoteMarkup::render(mb_substr($request->input('body'), 0, 60000))]);
     }
 
     /** Board: the notes this person may teach, to put on the board (JSON). */
@@ -87,7 +121,7 @@ final class StudioNoteController
 
     public function edit(Request $request): Response
     {
-        return $this->editor($this->noteOr404($request), []);
+        return $this->editor($this->noteOr404($request), [], 200, ctype_digit($request->query('after')) ? (int) $request->query('after') : null);
     }
 
     public function update(Request $request): Response
@@ -106,23 +140,23 @@ final class StudioNoteController
     public function addText(Request $request): Response
     {
         $note = $this->noteOr404($request);
-        $this->flash($this->notes->addText((int) $note['id'], $request->input('body')), 'Section added.');
+        $this->flash($this->notes->addText((int) $note['id'], $request->input('body'), $this->after($request)), 'Section added.');
 
-        return Response::redirect('/studio/notes/' . $note['id'] . '#add');
+        return $this->added($request, (int) $note['id']);
     }
 
     public function addImage(Request $request): Response
     {
         $note = $this->noteOr404($request);
-        $this->flash($this->notes->addImage((int) $note['id'], $request->file('image'), $request->input('caption'), $request->input('align', 'center')), 'Picture added.');
+        $this->flash($this->notes->addImage((int) $note['id'], $request->file('image'), $request->input('caption'), $request->input('align', 'center'), $request->input('alt'), $this->after($request)), 'Picture added.');
 
-        return Response::redirect('/studio/notes/' . $note['id'] . '#add');
+        return $this->added($request, (int) $note['id']);
     }
 
     public function addCheckpoint(Request $request): Response
     {
         $note = $this->noteOr404($request);
-        $assessmentId = $this->notes->addCheckpoint((int) $note['id'], $request->input('final') === '1', (int) $this->context->userId());
+        $assessmentId = $this->notes->addCheckpoint((int) $note['id'], $request->input('final') === '1', (int) $this->context->userId(), $this->after($request));
         $this->session->flash('success', 'Checkpoint added. Now choose its questions from the bank.');
 
         return Response::redirect('/studio/assessments/' . $assessmentId);
@@ -131,7 +165,7 @@ final class StudioNoteController
     public function updateBlock(Request $request): Response
     {
         $note = $this->noteOr404($request);
-        $this->flash($this->notes->updateBlock((int) $note['id'], (int) $request->param('block'), $request->input('body')), 'Saved.');
+        $this->flash($this->notes->updateBlock((int) $note['id'], (int) $request->param('block'), $request->input('body'), array_key_exists('alt', $request->allInput()) ? $request->input('alt') : null), 'Saved.');
 
         return Response::redirect('/studio/notes/' . $note['id'] . '#block-' . (int) $request->param('block'));
     }
@@ -158,6 +192,33 @@ final class StudioNoteController
         $this->notes->moveBlock((int) $note['id'], (int) $request->param('block'), $request->input('direction') === 'up' ? -1 : 1);
 
         return Response::redirect('/studio/notes/' . $note['id'] . '#block-' . (int) $request->param('block'));
+    }
+
+    /** The whole new order in one request (dragging). */
+    public function reorder(Request $request): Response
+    {
+        $note = $this->noteOr404($request);
+        $error = $this->notes->reorder((int) $note['id'], array_map('intval', $request->inputList('ids')));
+        if (str_contains($request->header('Accept'), 'application/json')) {
+            return Response::json(['error' => $error], $error === '' ? 200 : 409);
+        }
+        $this->flash($error, 'New order saved.');
+
+        return Response::redirect('/studio/notes/' . $note['id']);
+    }
+
+    /** Where to put a new part: after this one, 0 = first, null = at the end. */
+    private function after(Request $request): ?int
+    {
+        return ctype_digit($request->input('after')) ? (int) $request->input('after') : null;
+    }
+
+    /** Stay where the writer is: after a part put in the middle, the next one goes under it. */
+    private function added(Request $request, int $noteId): Response
+    {
+        $newest = $this->after($request) !== null ? $this->notes->newestBlock($noteId) : null;
+
+        return Response::redirect('/studio/notes/' . $noteId . ($newest !== null ? '?after=' . $newest : '') . '#add');
     }
 
     public function action(Request $request): Response
@@ -201,12 +262,13 @@ final class StudioNoteController
     }
 
     /** @param array<string, mixed> $note @param array<string, string> $errors */
-    private function editor(array $note, array $errors, int $status = 200): Response
+    private function editor(array $note, array $errors, int $status = 200, ?int $after = null): Response
     {
         return Response::html($this->view->render('studio/notes/edit', [
             'title' => (string) $note['title'],
             'note' => $note,
             'blocks' => $this->notes->blocksForEditor((int) $note['id']),
+            'after' => $after,
             'errors' => $errors,
             'names' => $this->subjectNames(),
             'kinds' => NoteService::KINDS,
@@ -216,10 +278,10 @@ final class StudioNoteController
         ]), $status);
     }
 
-    /** @param array<string, mixed> $note @param array<string, string> $errors */
-    private function detailsPage(array $note, array $errors, int $status = 200): Response
+    /** @param array<string, mixed> $note @param array<string, string> $errors @param array<string, mixed> $more */
+    private function detailsPage(array $note, array $errors, int $status = 200, string $template = 'studio/notes/new', array $more = []): Response
     {
-        return Response::html($this->view->render('studio/notes/new', [
+        return Response::html($this->view->render($template, $more + [
             'title' => 'New notes or slides',
             'note' => $note,
             'errors' => $errors,

@@ -51,6 +51,7 @@ use SmartCircle\Application\Library\LibraryService;
 use SmartCircle\Application\Mail\EmailSettings;
 use SmartCircle\Application\Mail\MailService;
 use SmartCircle\Application\Moderation\ModerationService;
+use SmartCircle\Application\Notes\NoteImport;
 use SmartCircle\Application\Notes\NoteService;
 use SmartCircle\Application\Reviews\NoteReviewService;
 use SmartCircle\Application\Auth\AuthService;
@@ -554,9 +555,9 @@ final class App
         $noteReviews = new NoteReviewService(new ReviewRepository($db), $this->notifications($db), $this->storage(''));
         $reviewCtl = new ReviewController($noteReviews, $this->context, $this->session, $this->view, $lessonReviews);
         $libraryService = new LibraryService(new LibraryRepository($db), $this->storage(''));
-        $libraryCtl = new LibraryController($libraryService, $this->view, $this->config->string('app.url'), $noteReviews);
+        $libraryCtl = new LibraryController($libraryService, $this->view, $this->config->string('app.url'), $noteReviews, $this->context);
         $studioLibrary = new StudioLibraryController($libraryService, $this->session);
-        $studioNotes = new StudioNoteController($noteService, $topicService, $this->context, $this->session, $this->view, $noteReviews);
+        $studioNotes = new StudioNoteController($noteService, $topicService, $this->context, $this->session, $this->view, $noteReviews, new NoteImport($noteService));
         $notesCtl = new NoteController($noteService, $this->context, $this->session, $this->view, $noteReviews);
         $honesty = new HonestyController($accessService, $schoolService, $this->context, $this->session, $this->view);
         $partnersCtl = new PartnerController($partnerService, $schoolService, $this->context, $this->session, $this->view,
@@ -707,10 +708,15 @@ final class App
         $r->get('/studio/notes', $studioNotes->index(...), [$teacher, $onboarded, $guard()]);
         $r->get('/studio/notes/new', $studioNotes->create(...), [$teacher, $onboarded, $guard()]);
         $r->post('/studio/notes', $studioNotes->create(...), [$csrf, $teacher, $onboarded, $guard()]);
+        $r->get('/studio/notes/import', $studioNotes->import(...), [$teacher, $onboarded, $guard()]);
+        $r->post('/studio/notes/import', $studioNotes->import(...), [$csrf, $teacher, $onboarded, $guard()]);
+        $r->get('/studio/notes/guide', $studioNotes->guide(...), [new RequireRole($this->context, $this->returnTo, ['tutor', 'team', 'partner'])]);
+        $r->post('/studio/notes/preview', $studioNotes->preview(...), [$csrf, new RequireRole($this->context, $this->returnTo, ['tutor', 'team', 'partner'])]);
         $r->get('/studio/notes/board-list', $studioNotes->boardList(...), [$teacher, $onboarded, $guard()]);
         $r->get('/studio/notes/{id}', $studioNotes->edit(...), [$teacher, $onboarded, $guard('note')]);
         $r->get('/studio/notes/{id}/board', $studioNotes->boardNote(...), [$teacher, $onboarded, $guard('note')]);
         $r->post('/studio/notes/{id}', $studioNotes->update(...), [$csrf, $teacher, $onboarded, $guard('note')]);
+        $r->post('/studio/notes/{id}/order', $studioNotes->reorder(...), [$csrf, $teacher, $onboarded, $guard('note')]);
         $r->post('/studio/notes/{id}/text', $studioNotes->addText(...), [$csrf, $teacher, $onboarded, $guard('note')]);
         $r->post('/studio/notes/{id}/image', $studioNotes->addImage(...), [$csrf, $teacher, $onboarded, $guard('note')]);
         $r->post('/studio/notes/{id}/checkpoint', $studioNotes->addCheckpoint(...), [$csrf, $teacher, $onboarded, $guard('note')]);
@@ -786,6 +792,7 @@ final class App
 
         // The free public library: no account needed
         $r->get('/library', $libraryCtl->index(...));
+        $r->get('/go/{type}/{id}', $libraryCtl->go(...));
         $r->get('/library/notes/{id}', $libraryCtl->note(...));
         $r->get('/library/notes/{id}/print', $libraryCtl->printNote(...));
         $r->get('/library/notes/{id}/images/{block}', $libraryCtl->image(...));

@@ -1,0 +1,39 @@
+# Writing notes
+
+For the tutor, volunteer tutors and partner teachers, and for developers who touch how notes look.
+
+## For writers
+
+- **Notes & slides → New notes or slides** starts from nothing. **Send me your notes** turns a Word document
+  (`.docx`; Google Docs and Pages can save as Word) or a text file into a draft. Nothing is published by itself.
+- The **Formatting guide** (its own page, and at the bottom of every editor) shows each thing you can type, what it
+  looks like, and a Copy button. **👁 Preview** shows your text before you save it.
+- Notes are made of parts. One text part is **one page on the lesson board**, so start each part with `# A heading`.
+- **＋ Add here** puts a new part between two others. Drag a part by its ⠿ handle, or use ↑ and ↓.
+- `#` and `##` headings make the list **In these notes** that students tap to jump.
+- A box (`> Real life: …`) goes on until an **empty line**. Numbering goes on after a paragraph; a heading or `---`
+  lets it start at 1 again.
+- Say **what each picture shows** in a few words. Students who cannot see it, or whose connection is slow, read that.
+- Links: `[words](note:12)`, `(lesson:3)`, `(topic:7)`, `(table:gasTests)` or a full `https://` address. The **🔗 Link**
+  button types them. A link never opens anything early: the honesty rule decides when the reader arrives.
+
+### What comes over from Word
+
+Headings, bold, italics, small letters above and below, lists (1. a) i) and bullets), tables, web links, JPG and PNG
+pictures, simple equations (fractions, powers, roots). "Figure 1: …" under a picture becomes its caption, and a short
+line all in bold becomes a heading. Left out: colours, fonts, text boxes, drawings made in Word. PDF is not accepted.
+
+## For developers
+
+| File | Job |
+|---|---|
+| `Application/Notes/NoteParser` | The only reader of the markup: text → blocks |
+| `Application/Notes/NoteWriter` | Blocks → text; `parse(write(parse(x))) == parse(x)` is tested |
+| `Presentation/View/NoteMarkup` | Blocks → safe HTML: notes, slides, handouts, reviews, questions |
+| `Support/NoteLink` | Which link targets are allowed; `/go/{type}/{id}` sends each role to its own page |
+| `Application/Notes/DocxReader`, `NoteImport` | "Send me your notes" |
+
+- Notes are stored as the text the writer typed, never as HTML. Never add a second parser or renderer.
+- `note_blocks.sort_order` is the position. A new order is one POST to `/studio/notes/{id}/order` with every part's id;
+  it is refused when the parts changed meanwhile.
+- Heading anchors are `s{block id}-h{n}`, so they stay the same when parts move.

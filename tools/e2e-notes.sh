@@ -196,6 +196,55 @@ check "back button goes up a level"        'href="/studio/notes" data-back' "$SP
 check "reading progress bar"               'class="scroll-progress"' "$SP"
 refute "no back button on the home page"   'data-back' "$(curl -s "$BASE/")"
 
+echo "Editing in the middle, order, links and contents"
+newnote() { post "$TJ" /studio/notes/new /studio/notes --data-urlencode kind=notes --data-urlencode "title=$1" --data-urlencode form=1 --data-urlencode subject=biology --data-urlencode "topic_id=$TOPIC" >/dev/null; sql "SELECT MAX(id) FROM notes"; }
+N2=$(newnote "E2E Order"); E2="/studio/notes/$N2"
+order() { sql "SELECT GROUP_CONCAT(SUBSTRING_INDEX(REPLACE(COALESCE(body,'pic'),'# ',''), '\n', 1) ORDER BY sort_order SEPARATOR ' ') FROM note_blocks WHERE note_id=$N2"; }
+bid() { sql "SELECT id FROM note_blocks WHERE note_id=$N2 AND body LIKE '# $1%'"; }
+post "$TJ" "$E2" "$E2/text" --data-urlencode "body=# A
+See [other notes](note:$NOTE), [the tests](table:gasTests), [Moon](https://example.org/m) and [bad](javascript:alert(1))." >/dev/null
+post "$TJ" "$E2" "$E2/text" --data-urlencode "body=# C" >/dev/null
+check "Add here stays at the new part"     "?after=" "$(post "$TJ" "$E2" "$E2/text" --data-urlencode "body=# B" --data-urlencode "after=$(bid A)")"
+check "  and it went in the middle"        "A B C" "$(order)"
+post "$TJ" "$E2" "$E2/text" --data-urlencode "body=# Z" --data-urlencode after=0 >/dev/null
+check "a part before the first"            "Z A B C" "$(order)"
+check "works without JavaScript"           "Adding here, between two parts" "$(curl -s -b "$TJ" "$BASE$E2?after=$(bid A)")"
+post "$TJ" "$E2" "$E2/order" --data-urlencode "ids[]=$(bid A)" --data-urlencode "ids[]=$(bid B)" --data-urlencode "ids[]=$(bid C)" --data-urlencode "ids[]=$(bid Z)" >/dev/null
+check "dragging: the whole order at once"  "A B C Z" "$(order)"
+post "$TJ" "$E2" "$E2/order" --data-urlencode "ids[]=$(bid Z)" --data-urlencode "ids[]=$B1" >/dev/null
+check "  a list with other parts refused"  "A B C Z" "$(order)"
+check "  never on GET"                     "405" "$(code -b "$TJ" "$BASE$E2/order")"
+check "  and only with the form's token"   "403" "$(code -b "$TJ" -X POST "$BASE$E2/order" -d "ids[]=1")"
+check "  students cannot"                  "403" "$(post "$R1" /dashboard "$E2/order" --data-urlencode "ids[]=1")"
+T=$(token "$TJ" "$BASE$E2"); curl -s -o /dev/null -b "$TJ" -c "$TJ" --form-string "_token=$T" -F "image=@$WORK/slide.png;type=image/png" --form-string "caption=E2E canoe" --form-string "alt=A canoe on the lake" "$BASE$E2/image"
+post "$TJ" "$E2" "$E2/publish" >/dev/null
+P=$(curl -s -b "$R1" "$BASE/notes/$N2")
+check "contents list made from headings"   "href=\"#s$(bid B)-h1\"" "$P"
+check "  goes to the heading"              "id=\"s$(bid B)-h1\"" "$P"
+check "picture says what it shows"         'alt="A canoe on the lake"' "$P"
+check "link to other notes"                "href=\"/go/note/$NOTE\"" "$P"
+check "linked table is at the end"         'id="table-gasTests"' "$P"
+check "outside link is safe"               'rel="noopener noreferrer"' "$P"
+refute "javascript: is never a link"       'href="javascript' "$P"
+check "/go takes a student to the notes"   "$BASE/notes/$NOTE" "$(curl -s -o /dev/null -w '%{redirect_url}' -b "$R1" "$BASE/go/note/$NOTE")"
+check "/go takes the tutor to the editor"  "$BASE/studio/notes/$NOTE" "$(curl -s -o /dev/null -w '%{redirect_url}' -b "$TJ" "$BASE/go/note/$NOTE")"
+check "  and only knows real types"        "404" "$(code -b "$R1" "$BASE/go/users/1")"
+check "  honesty rule still decides"       "403" "$(code -L -b "$R2" "$BASE/go/note/$NOTE")"
+check "preview is the real thing"          'note-callout' "$(T=$(token "$TJ" "$BASE$E2"); curl -s -b "$TJ" --data-urlencode "_token=$T" --data-urlencode "body=> Remember: x" "$BASE/studio/notes/preview")"
+check "formatting guide"                   "Formatting guide" "$(curl -s -b "$TJ" "$BASE/studio/notes/guide")"
+
+echo "Send me your notes"
+printf '# Soil\nSoil is alive.\n\n1. Sand\na) coarse\n\n# Water\nPlants need it.\n' > "$WORK/my.md"
+imp() { T=$(token "$TJ" "$BASE/studio/notes/import"); curl -s -o "$WORK/imp.html" -w '%{http_code} %{redirect_url}' -b "$TJ" -c "$TJ" --form-string "_token=$T" --form-string kind=notes --form-string "title=E2E Sent" --form-string form=1 --form-string subject=biology --form-string "topic_id=$TOPIC" "$@" "$BASE/studio/notes/import"; }
+check "document becomes a draft"           "303 $BASE/studio/notes/" "$(imp -F "document=@$WORK/my.md")"
+N3=$(sql "SELECT MAX(id) FROM notes")
+check "  not published, split in two"      "draft 2" "$(sql "SELECT status, (SELECT COUNT(*) FROM note_blocks WHERE note_id=n.id) FROM notes n WHERE id=$N3" | tr '\t' ' ')"
+check "  says what to look at"             "2 sections" "$(curl -s -b "$TJ" "$BASE/studio/notes/$N3")"
+check "other files refused, nothing made"  "422" "$(imp -F "document=@$WORK/slide.png")"
+check "  with a way forward"               "Use a Word document" "$(cat "$WORK/imp.html")"
+check "  no empty notes left behind"       "$N3" "$(sql "SELECT MAX(id) FROM notes")"
+check "students cannot"                    "403" "$(code -b "$R1" "$BASE/studio/notes/import")"
+
 echo "Looking after the notes"
 check "checkpoint with answers kept"       "cannot be deleted" "$(post "$TJ" "$E" "$E/blocks/$B1/delete" >/dev/null; curl -s -b "$TJ" "$BASE$E")"
 post "$TJ" "$E" "$E/unpublish" >/dev/null

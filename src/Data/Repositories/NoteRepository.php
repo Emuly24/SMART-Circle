@@ -102,6 +102,18 @@ final class NoteRepository
         $this->db->run('UPDATE note_blocks SET align = ? WHERE id = ?', [$align, $blockId]);
     }
 
+    /** What a picture shows, in words (nothing happens until the database has the column). */
+    public function setAlt(int $blockId, ?string $alt): void
+    {
+        try {
+            $this->db->run('UPDATE note_blocks SET alt = ? WHERE id = ?', [$alt, $blockId]);
+        } catch (\PDOException $e) {
+            if ($alt !== null && $e->getCode() !== '42S22') {
+                throw $e;
+            }
+        }
+    }
+
     public function updateBody(int $id, ?string $body): void
     {
         $this->db->run('UPDATE note_blocks SET body = ? WHERE id = ?', [$body, $id]);
@@ -121,6 +133,12 @@ final class NoteRepository
             return;
         }
         [$ids[$i], $ids[$j]] = [$ids[$j], $ids[$i]];
+        $this->setOrder($ids);
+    }
+
+    /** @param list<int> $ids every block of one note, in order */
+    public function setOrder(array $ids): void
+    {
         $this->db->transaction(function (Database $db) use ($ids): void {
             foreach ($ids as $k => $id) {
                 $db->run('UPDATE note_blocks SET sort_order = ? WHERE id = ?', [($k + 1) * 10, $id]);

@@ -38,6 +38,7 @@
     --btn-blue-hover: var(--blue-dark);
     color-scheme: light;
 
+    --paper: #FFFFFF; /* behind pictures and drawings, the same in every theme */
     --subject-mathematics: #C2410C;
     --subject-physics: #1D4E89;
     --subject-chemistry: #7B3FA0;
@@ -782,22 +783,89 @@ details.card > summary, details.seats-card > summary { min-height: 44px; display
 .note-block--checkpoint { border-left: 6px solid var(--amber); }
 .note-block__edit summary { cursor: pointer; color: var(--link); font-weight: 600; min-height: 40px; display: flex; align-items: center; }
 .note-editor { width: 100%; font: .95rem/1.5 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; padding: 10px 12px; border: 1.5px solid var(--field-border); border-radius: var(--radius-small); background: var(--surface); color: var(--ink); }
-.markup-help { font-size: .9rem; margin: 8px 0; }
-.markup-help summary { cursor: pointer; color: var(--link); font-weight: 600; min-height: 40px; display: flex; align-items: center; }
-.markup-help code { background: var(--mist); padding: 1px 5px; border-radius: 4px; }
 .reader { max-width: 760px; }
+.reader--toc { position: relative; }
+.note-toc { margin: 0 0 16px; }
+.note-toc__box { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-small); padding: 4px 14px; }
+.note-toc__box summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; gap: 6px; }
+.note-toc__box summary::after { content: "▾"; margin-left: auto; color: var(--slate); }
+.note-toc__box[open] summary::after { content: "▴"; }
+.note-toc__box ol { list-style: none; margin: 0 0 8px; padding: 0; }
+.note-toc__item a { display: block; padding: 8px 10px; border-left: 3px solid var(--line); color: var(--ink); text-decoration: none; line-height: 1.35; overflow-wrap: anywhere; }
+.note-toc__item--2 a { padding-left: 24px; font-size: .94rem; }
+.note-toc__item a:hover { color: var(--link); text-decoration: underline; }
+.note-toc__item a[aria-current] { border-left-color: var(--green); color: var(--link); font-weight: 600; }
+@media (min-width: 1100px) {
+    /* Beside the text, and it stays in view while you read. */
+    .reader--toc { max-width: 1080px; display: grid; grid-template-columns: 250px minmax(0, 1fr); column-gap: 40px; }
+    .reader--toc > * { grid-column: 2; min-width: 0; }
+    .reader--toc > .note-toc { grid-column: 1; grid-row: 1 / span 400; position: relative; margin: 0; }
+    .reader--toc > .note-toc .note-toc__box { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow-y: auto; }
+    .reader--toc .btn { justify-self: start; }
+}
+@media (prefers-reduced-motion: no-preference) { html:has(.note-toc) { scroll-behavior: smooth; } }
+@media print { .note-toc { display: none; } }
+/* The notes editor */
+.note-blocks__gap { list-style: none; }
+.note-insert { margin: 0; text-align: center; }
+.note-insert .btn { border-style: dashed; }
+.note-block__name { display: inline-flex; align-items: center; gap: 6px; }
+.note-block__grip { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; border-radius: var(--radius-small); color: var(--slate); font-size: 1.3rem; cursor: grab; touch-action: none; user-select: none; }
+.note-block__grip[hidden] { display: none; }
+.note-block__grip:hover { background: var(--mist); }
+.is-sorting .note-blocks__gap { visibility: hidden; }
+.is-sorting .note-block > :not(.note-block__bar) { display: none; }
+.note-block.is-dragged { outline: 3px solid var(--link); opacity: .85; cursor: grabbing; }
+.note-order__status { min-height: 1.4em; color: var(--slate); }
+.note-add { display: grid; gap: 12px; }
+.note-add__where { margin: 0; padding: 10px 14px; border-left: 4px solid var(--green); background: var(--green-tint); border-radius: var(--radius-small); }
+.note-add__where[hidden] { display: none; }
+.note-preview { border: 1.5px dashed var(--field-border); border-radius: var(--radius-small); padding: 10px 16px; margin: 0 0 10px; }
+.note-preview[hidden] { display: none; }
+.insert-bar select, .insert-pop__row :is(select, input) { min-height: 42px; padding: 6px 10px; border: 1px solid var(--field-border); border-radius: var(--radius-small); background: var(--surface); color: var(--ink); font: inherit; font-size: .95rem; max-width: 100%; }
+.insert-bar select { width: auto; flex: 0 1 200px; }
+.insert-pop__row label { flex: 1 1 170px; min-width: 0; }
+.insert-pop__row :is(select, input) { display: block; width: 100%; }
+.insert-pop__row label[hidden] { display: none; }
+.format-guide h3 { margin-top: 1.4em; }
+.format-guide__row { display: grid; gap: 6px 16px; padding: 12px 0; border-top: 1px solid var(--line); }
+.format-guide__what { margin: 0; font-weight: 600; }
+.format-guide__code pre { margin: 0 0 6px; padding: 10px 12px; background: var(--mist); border-radius: var(--radius-small); white-space: pre-wrap; overflow-wrap: anywhere; font-size: .9rem; }
+.format-guide__code pre code { padding: 0; background: none; font-size: inherit; }
+.format-guide__look { margin: 0; min-width: 0; }
+.format-guide__look > :first-child { margin-top: 0; }
+@media (min-width: 760px) { .format-guide__row { grid-template-columns: 1fr 1fr; } .format-guide__what { grid-column: 1 / -1; } }
 .reader__progress { font-weight: 700; color: var(--green-text); }
 /* Notes, slides and library handouts: the text always wears the brand (brand/README.md), in every theme. */
 .note-prose { font-size: 1.08rem; line-height: 1.75; margin: 0 0 18px; color: var(--ink); }
 .note-prose h2 { font-size: 1.45rem; margin-top: 1.2em; color: var(--link); padding-bottom: 6px; position: relative; }
 .note-prose h2::after { content: ""; position: absolute; left: 0; bottom: 0; width: 56px; height: 4px; border-radius: 2px; background: var(--green); }
 .note-prose h3 { font-size: 1.15rem; margin-top: 1em; color: var(--green-text); }
-.note-prose strong { color: var(--link); font-weight: 700; }
+.note-prose strong { color: var(--ink); font-weight: 600; }
 .note-prose em { color: var(--green-text); }
-.note-prose ul, .note-prose ol { padding-left: 1.3em; }
+.note-prose h4 { font-size: 1.05rem; margin: 1em 0 .3em; color: var(--ink); }
+.note-prose :is(h2, h3, h4, [id^="table-"]) { scroll-margin-top: 84px; }
+.note-prose :is(h2, h3, h4, [id^="table-"]):focus { outline: none; }
+.note-prose ul, .note-prose ol { padding-left: 1.6em; }
+.note-prose li > :is(ul, ol) { margin: 4px 0; }
+.note-prose li > p { margin: 6px 0; }
+/* a) b) c) and i) ii) iii), as teachers write them */
+@counter-style sc-letters { system: extends lower-alpha; suffix: ") "; }
+@counter-style sc-roman { system: extends lower-roman; suffix: ") "; }
+@counter-style sc-letters-upper { system: extends upper-alpha; suffix: ") "; }
+@counter-style sc-roman-upper { system: extends upper-roman; suffix: ") "; }
+.note-ol-a { list-style-type: sc-letters; }
+.note-ol-i { list-style-type: sc-roman; }
+.note-ol-a-upper { list-style-type: sc-letters-upper; }
+.note-ol-i-upper { list-style-type: sc-roman-upper; }
+.note-rule { border: 0; border-top: 2px solid var(--line); margin: 22px 0; }
+.note-prose a { overflow-wrap: anywhere; }
+.note-link--out::after { content: " ↗"; font-size: .85em; }
 .note-prose li::marker { color: var(--green); font-weight: 700; }
 .note-prose sub, .note-prose sup { font-size: .75em; line-height: 0; }
 .note-callout { background: var(--amber-tint); border-left: 5px solid var(--amber); border-radius: var(--radius-small); padding: 12px 14px; margin: 14px 0; color: var(--ink); }
+.note-callout > :first-child { margin-top: 0; }
+.note-callout > :last-child { margin-bottom: 0; }
 .note-callout__label { font-weight: 800; color: var(--amber-text); }
 .note-callout--key { background: var(--blue-tint); border-left-color: var(--blue); }
 .note-callout--key .note-callout__label { color: var(--link); }
@@ -806,7 +874,8 @@ details.card > summary, details.seats-card > summary { min-height: 44px; display
 .note-callout--warn { background: var(--red-tint); border-left-color: var(--red); }
 .note-callout--warn .note-callout__label { color: var(--red); }
 .note-figure { margin: 0 0 18px; }
-.note-figure img { display: block; width: 100%; height: auto; border-radius: var(--radius-small); border: 1px solid var(--line); background: #fff; }
+.note-figure__frame { display: block; padding: 8px; border: 1px solid var(--line); border-radius: var(--radius-small); background: var(--paper); box-shadow: 0 1px 3px rgba(12, 18, 26, .08); }
+.note-figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
 .note-figure figcaption { font-size: .9rem; color: var(--slate); font-style: italic; margin-top: 6px; }
 .checkpoint { margin: 18px 0; }
 .checkpoint--active { border: 2px solid var(--amber); background: var(--amber-tint); }

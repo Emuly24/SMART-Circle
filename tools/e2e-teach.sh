@@ -43,7 +43,7 @@ E=$(curl -s -b "$TJ" "$BASE/studio/notes/$NID")
 check "steps grouped and centred"          '<div class="note-calc"><p class="note-eq">v = u + at</p>' "$E"
 check "  * is a times sign in equations"   "9.8 × 2" "$E"
 check "  symbols"                          "v ≥ 0" "$E"
-check "  help explains the notation"       "= v = u + at</code> an equation" "$E"
+check "  help explains the notation"       "<pre><code>= v = u + at" "$E"
 
 echo "Pictures: position and the drawing pad"
 check "drawing pad offered"                "js-drawpad-open" "$E"

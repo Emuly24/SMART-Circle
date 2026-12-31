@@ -195,6 +195,7 @@
                 data.append('image', blob, 'drawing.png');
                 data.append('caption', caption.value);
                 data.append('align', where.value);
+                data.append('after', open.getAttribute('data-after') || '');
                 fetch(open.getAttribute('data-action'), { method: 'POST', body: data, credentials: 'same-origin' })
                     .then(function (r) {
                         if (!r.ok) { throw new Error(String(r.status)); }

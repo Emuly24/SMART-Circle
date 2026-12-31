@@ -18,6 +18,9 @@ $subjectNames = \SmartCircle\Support\Subjects::NAMES;
     <button type="button" class="btn btn--small btn--ghost" data-wrap="_{|}" title="Subscript">H₂ Sub</button>
     <button type="button" class="btn btn--small btn--ghost" data-pop="symbols">Ω Symbols</button>
     <button type="button" class="btn btn--small btn--ghost" data-pop="table">▦ Table</button>
+    <button type="button" class="btn btn--small btn--ghost" data-insert="1. " data-line title="A numbered list; a) and i) go inside it">1. List</button>
+    <button type="button" class="btn btn--small btn--ghost" data-pop="link">🔗 Link</button>
+    <button type="button" class="btn btn--small btn--ghost js-preview" data-preview="/studio/notes/preview">👁 Preview</button>
     <select class="js-insert-box" aria-label="Insert a box">
         <option value="">Box…</option>
         <option value="> Real life: ">Real life (amber)</option>
@@ -53,3 +56,17 @@ $subjectNames = \SmartCircle\Support\Subjects::NAMES;
     </div>
     <p class="muted">Each row is a line like <code>| cell | cell |</code>; the first row is the heading. Replace the words with your own.</p>
 </div>
+<div class="insert-pop js-pop-link" hidden>
+    <div class="insert-pop__row">
+        <label>Words to tap <input type="text" class="js-link-words" maxlength="150" placeholder="e.g. notes about the mole"></label>
+        <label>Goes to <select class="js-link-type">
+            <option value="note">Other notes</option><option value="table">A standard table</option><option value="web">A website</option></select></label>
+        <label data-link="note">Notes <select class="js-link-note" data-list="/studio/notes/board-list"><option value="">Choose…</option></select></label>
+        <label data-link="table" hidden>Table <select class="js-link-table"><option value="">Choose…</option>
+            <?php foreach (ReferenceTables::menu() as $subject => $tables): ?><optgroup label="<?= e($subjectNames[$subject] ?? $subject) ?>"><?php foreach ($tables as $key => $title): ?><option value="<?= e($key) ?>"><?= e($title) ?></option><?php endforeach; ?></optgroup><?php endforeach; ?></select></label>
+        <label data-link="web" hidden>Address <input type="url" class="js-link-web" placeholder="https://" maxlength="500"></label>
+        <button type="button" class="btn btn--small js-link-insert">Put the link in</button>
+    </div>
+    <p class="muted" role="status" data-link-msg>Students can open linked notes only when their school has taught that topic.</p>
+</div>
+<div class="note-preview note-prose js-preview-box" hidden tabindex="-1"></div>

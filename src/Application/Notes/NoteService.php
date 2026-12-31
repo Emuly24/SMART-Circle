@@ -133,18 +133,19 @@ final class NoteService
         return $out;
     }
 
-    public function addText(int $noteId, string $body): string
+    /** @param int|null $after put it after this part; 0 = first; null = last */
+    public function addText(int $noteId, string $body, ?int $after = null): string
     {
-        $body = trim(str_replace("\r\n", "\n", $body));
-        if ($body === '') {
+        $body = trim(str_replace("\r\n", "\n", $body), "\n\r");
+        if (trim($body) === '') {
             return 'Write something first.';
         }
-        $this->notes->addBlock($noteId, 'text', mb_substr($body, 0, 60000));
+        $this->place($noteId, $this->notes->addBlock($noteId, 'text', mb_substr($body, 0, 60000)), $after);
 
         return '';
     }
 
-    public function addImage(int $noteId, ?UploadedFile $file, string $caption, string $align = 'center'): string
+    public function addImage(int $noteId, ?UploadedFile $file, string $caption, string $align = 'center', string $alt = '', ?int $after = null): string
     {
         if ($file === null || !$file->ok()) {
             return 'The picture did not upload. Try again, or use a smaller picture.';
@@ -160,9 +161,72 @@ final class NoteService
         if (!$file->moveTo($this->storageRoot . '/' . $relative)) {
             return 'The picture could not be saved. Please try again.';
         }
-        $this->notes->addBlock($noteId, 'image', mb_substr(trim($caption), 0, 500) ?: null, $relative, null, false, isset(self::ALIGN[$align]) ? $align : 'center');
+        $block = $this->notes->addBlock($noteId, 'image', mb_substr(trim($caption), 0, 500) ?: null, $relative, null, false, isset(self::ALIGN[$align]) ? $align : 'center');
+        $this->notes->setAlt($block, mb_substr(trim($alt), 0, 300) ?: null);
+        $this->place($noteId, $block, $after);
 
         return '';
+    }
+
+    /** A picture taken out of a document. @return bool false when it is not a picture we can show */
+    public function addImageData(int $noteId, string $data, string $ext, string $caption): bool
+    {
+        $mime = (string) (new \finfo(FILEINFO_MIME_TYPE))->buffer($data);
+        $relative = 'uploads/notes/' . $noteId . '/' . bin2hex(random_bytes(8)) . '.' . (self::IMAGE_TYPES[$mime] ?? $ext);
+        $path = $this->storageRoot . '/' . $relative;
+        if (!isset(self::IMAGE_TYPES[$mime]) || strlen($data) > self::MAX_IMAGE_BYTES
+            || (!is_dir(dirname($path)) && !mkdir(dirname($path), 0755, true) && !is_dir(dirname($path)))
+            || file_put_contents($path, $data) === false) {
+            return false;
+        }
+        $this->notes->addBlock($noteId, 'image', mb_substr(trim($caption), 0, 500) ?: null, $relative);
+
+        return true;
+    }
+
+    /** Moves a new part to where it was asked for. */
+    private function place(int $noteId, int $blockId, ?int $after): void
+    {
+        if ($after === null) {
+            return;
+        }
+        $ids = array_values(array_diff($this->ids($noteId), [$blockId]));
+        $at = $after === 0 ? 0 : array_search($after, $ids, true);
+        if ($at !== false) {
+            array_splice($ids, $after === 0 ? 0 : $at + 1, 0, [$blockId]);
+            $this->notes->setOrder($ids);
+        }
+    }
+
+    /**
+     * Saves a new order for all parts at once.
+     * @param list<int> $ids every part of these notes, in the new order
+     * @return string error
+     */
+    public function reorder(int $noteId, array $ids): string
+    {
+        $now = $this->ids($noteId);
+        $sorted = $ids;
+        sort($now);
+        sort($sorted);
+        if ($now !== $sorted) {
+            return 'These notes were changed somewhere else, so the new order was not saved. Reload the page and try again.';
+        }
+        $this->notes->setOrder($ids);
+
+        return '';
+    }
+
+    /** @return list<int> */
+    private function ids(int $noteId): array
+    {
+        return array_map(static fn (array $b): int => (int) $b['id'], $this->notes->blocks($noteId));
+    }
+
+    /** The newest part (after adding one). */
+    public function newestBlock(int $noteId): ?int
+    {
+        return ($ids = $this->ids($noteId)) === [] ? null : max($ids);
     }
 
     /** @return string error ('' when saved) */
@@ -178,7 +242,7 @@ final class NoteService
     }
 
     /** A checkpoint exercise; questions are then added from the bank in the exercise builder. */
-    public function addCheckpoint(int $noteId, bool $final, int $tutorId): int
+    public function addCheckpoint(int $noteId, bool $final, int $tutorId, ?int $after = null): int
     {
         $note = $this->notes->find($noteId) ?? throw new \RuntimeException('Note not found');
         $count = count(array_filter($this->notes->blocks($noteId), static fn (array $b): bool => $b['type'] === 'checkpoint'));
@@ -187,22 +251,25 @@ final class NoteService
         if ($note['status'] === 'published') {
             $this->assessments->setStatus($assessmentId, 'published');
         }
-        $this->notes->addBlock($noteId, 'checkpoint', null, null, $assessmentId, $final);
+        $this->place($noteId, $this->notes->addBlock($noteId, 'checkpoint', null, null, $assessmentId, $final), $after);
 
         return $assessmentId;
     }
 
-    public function updateBlock(int $noteId, int $blockId, string $body): string
+    public function updateBlock(int $noteId, int $blockId, string $body, ?string $alt = null): string
     {
         $b = $this->notes->block($blockId);
         if ($b === null || (int) $b['note_id'] !== $noteId || $b['type'] === 'checkpoint') {
             return 'That part cannot be edited here.';
         }
-        $body = trim(str_replace("\r\n", "\n", $body));
-        if ($b['type'] === 'text' && $body === '') {
+        $body = trim(str_replace("\r\n", "\n", $body), "\n\r");
+        if ($b['type'] === 'text' && trim($body) === '') {
             return 'Write something, or delete this part.';
         }
-        $this->notes->updateBody($blockId, $body === '' ? null : mb_substr($body, 0, 60000));
+        $this->notes->updateBody($blockId, $body === '' ? null : mb_substr($body, 0, $b['type'] === 'image' ? 500 : 60000));
+        if ($b['type'] === 'image' && $alt !== null) {
+            $this->notes->setAlt($blockId, mb_substr(trim($alt), 0, 300) ?: null);
+        }
 
         return '';
     }

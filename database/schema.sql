@@ -2236,11 +2236,20 @@ INSERT INTO topics (form, subject, unit, title, sort_order) VALUES (4, 'agricult
 SET @parent = LAST_INSERT_ID();
 INSERT INTO topics (form, subject, parent_id, title, sort_order) VALUES (4, 'agriculture', @parent, 'Land tenure', 10), (4, 'agriculture', @parent, 'Cooperatives', 20), (4, 'agriculture', @parent, 'Extension services', 30);
 
+-- ---------------------------------------------------------------------
+-- Migration 0031_note_pictures
+-- ---------------------------------------------------------------------
+-- SMART Circle v2: what a picture in notes shows, in words, for students who cannot see it (screen readers, or
+-- pictures that did not load on a slow connection). The caption (body) stays the text under the picture.
+
+ALTER TABLE note_blocks
+    ADD COLUMN alt VARCHAR(300) NULL COMMENT 'image: what it shows, in words' AFTER body;
+
 -- Record the migrations above as applied.
 CREATE TABLE IF NOT EXISTS schema_migrations (
     version    VARCHAR(100) NOT NULL PRIMARY KEY,
     applied_at DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture');
+INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures');
 
 SET FOREIGN_KEY_CHECKS = 1;

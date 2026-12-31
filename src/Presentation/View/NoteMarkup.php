@@ -4,235 +4,137 @@ declare(strict_types=1);
 
 namespace SmartCircle\Presentation\View;
 
-use SmartCircle\Support\ReferenceTables;
+use SmartCircle\Application\Notes\NoteParser;
+use SmartCircle\Support\NoteLink;
 use SmartCircle\Support\Symbols;
 
 /**
- * The simple markup the tutor writes notes in, turned into safe HTML.
- * Everything is escaped FIRST; only the patterns below become tags.
+ * Turns notes into safe HTML: NoteParser decides what each line is, and this gives it the brand's HTML.
+ * Everything is escaped FIRST; only the patterns below become tags. Used by every page that shows notes, by the
+ * printed handout and by the lesson board, so they always look the same.
  *
- *   # Heading            ## Smaller heading
- *   - item  /  * item    1. numbered item
- *   > Real life: ...     a highlighted box; consecutive "> " lines join into one box.
- *                        A leading label sets its colour: "Real life:", "Where it is used:",
- *                        "Why it matters:", "Did you know?" (amber); "Remember:", "Key idea:"
- *                        (blue); "Tip:", "Example:" (green); "Careful:" (warning)
- *   **bold**   *italic*
- *   H_2O  CO_{2}  x^2  10^{-3}  (subscript / superscript)
- *   ->  →     <-  ←     <=>  ⇌  (reaction arrows)
- *   <=  ≤   >=  ≥   !=  ≠   +-  ±   sqrt  √
- *   = v = u + at        a line starting with "= " is an equation or calculation step:
- *                       it is centred, and consecutive steps line up together
- *   frac{a}{b}          a stacked fraction
- *   \alpha \Delta \deg \therefore ...   symbols (see Support\Symbols)
- *   | a | b | c |       a table: one row per line; the first row is the heading row
- *                       (a row like |---|---| under it is optional)
- *   [table: bondEnthalpy]   a standard reference table (see Support\ReferenceTables)
- * A blank line starts a new paragraph. Paragraphs stay left-aligned (easier to read).
+ *   # Heading   ## Smaller heading   ### Small heading       - item   1. item   a) item   i) item
+ *   > Real life: ...  a box       = v = u + at  a centred equation step       | a | b |  a table row
+ *   [table: bondEnthalpy]  a standard table        ---  a dividing line (numbering starts again)
+ *   **bold**   *italic*   H_2O  CO_{2}  x^2  10^{-3}   frac{a}{b}   \alpha \Delta \deg ...
+ *   ->  →     <-  ←     <=>  ⇌     <=  ≤   >=  ≥   !=  ≠   +-  ±   sqrt  √
+ *   [words](note:12)  [words](table:indicators)  [words](https://...)   links (Support\NoteLink)
+ * A blank line starts a new paragraph. The formatting guide (partials/formatting_guide.php) shows all of it.
  */
 final class NoteMarkup
 {
-    public static function render(string $text): string
+    /** @param string $anchor when given, headings get ids (for the table of contents) that start with it */
+    public static function render(string $text, string $anchor = ''): string
     {
-        $lines = explode("\n", str_replace("\r\n", "\n", $text));
+        $n = 0;
         $html = [];
-        $para = [];
-        $list = null;   // 'ul' | 'ol'
-        $items = [];
-        $calc = [];     // consecutive "= " lines
-        $box = [];      // consecutive "> " lines
-        $rows = [];     // consecutive "| ... |" lines
-
-        $flushTable = static function () use (&$rows, &$html): void {
-            if ($rows !== []) {
-                $html[] = self::table($rows);
-                $rows = [];
-            }
-        };
-
-        $flushBox = static function () use (&$box, &$html): void {
-            if ($box !== []) {
-                $html[] = self::callout($box);
-                $box = [];
-            }
-        };
-
-        $flushCalc = static function () use (&$calc, &$html): void {
-            if ($calc !== []) {
-                $html[] = '<div class="note-calc">' . implode('', array_map(
-                    static fn (string $l): string => '<p class="note-eq">' . self::math($l) . '</p>',
-                    $calc
-                )) . '</div>';
-                $calc = [];
-            }
-        };
-
-        $flushPara = static function () use (&$para, &$html): void {
-            if ($para !== []) {
-                $html[] = '<p>' . implode('<br>', array_map([self::class, 'inline'], $para)) . '</p>';
-                $para = [];
-            }
-        };
-        $flushList = static function () use (&$list, &$items, &$html): void {
-            if ($list !== null) {
-                $html[] = "<$list>" . implode('', array_map(static fn (string $i): string => '<li>' . self::inline($i) . '</li>', $items)) . "</$list>";
-                [$list, $items] = [null, []];
-            }
-        };
-
-        foreach ($lines as $line) {
-            $t = rtrim($line);
-            if (preg_match('/^\s*\|(.*)\|?\s*$/', $t, $m) && str_contains(trim($t), '|')) {
-                $flushBox();
-                $flushCalc();
-                $flushPara();
-                $flushList();
-                $rows[] = $t;
-                continue;
-            }
-            $flushTable();
-            if (preg_match('/^\s*\[table:\s*([A-Za-z0-9]+)\s*\]\s*$/', $t, $m)) {
-                $flushBox();
-                $flushCalc();
-                $flushPara();
-                $flushList();
-                $ref = ReferenceTables::get($m[1]);
-                $html[] = $ref === null ? '<p class="muted">' . self::inline($t) . ' (no such table)</p>' : self::referenceTable($ref);
-                continue;
-            }
-            if (preg_match('/^>\s?(.*)$/', $t, $m)) {
-                $flushCalc();
-                $flushPara();
-                $flushList();
-                $box[] = $m[1];
-                continue;
-            }
-            $flushBox();
-            if (preg_match('/^=\s+(.+)$/', $t, $m)) {
-                $flushPara();
-                $flushList();
-                $calc[] = $m[1];
-                continue;
-            }
-            $flushCalc();
-            if (trim($t) === '') {
-                $flushPara();
-                $flushList();
-                continue;
-            }
-            if (preg_match('/^(#{1,2})\s+(.+)$/', $t, $m)) {
-                $flushPara();
-                $flushList();
-                $tag = strlen($m[1]) === 1 ? 'h2' : 'h3';
-                $html[] = "<$tag>" . self::inline($m[2]) . "</$tag>";
-            } elseif (preg_match('/^\s*[-*]\s+(.+)$/', $t, $m)) {
-                $flushPara();
-                if ($list !== 'ul') {
-                    $flushList();
-                    $list = 'ul';
-                }
-                $items[] = $m[1];
-            } elseif (preg_match('/^\s*\d+[.)]\s+(.+)$/', $t, $m)) {
-                $flushPara();
-                if ($list !== 'ol') {
-                    $flushList();
-                    $list = 'ol';
-                }
-                $items[] = $m[1];
-            } else {
-                $flushList();
-                $para[] = $t;
-            }
+        foreach (NoteParser::parse($text) as $b) {
+            $html[] = $b['t'] === 'heading' && $anchor !== ''
+                ? self::heading($b, ' id="' . e(NoteParser::anchor($anchor, ++$n)) . '" tabindex="-1"')
+                : self::block($b);
         }
-        $flushTable();
-        $flushBox();
-        $flushCalc();
-        $flushPara();
-        $flushList();
 
         return implode("\n", $html);
     }
 
-    /** Splits "| a | b |" into its cells. @return list<string> */
-    public static function cells(string $row): array
+    /**
+     * The table of contents of a page of notes.
+     * @param array<string, string> $sections anchor prefix => the section's text
+     * @return list<array{level: int, html: string, id: string}>
+     */
+    public static function contents(array $sections): array
     {
-        $row = trim($row);
-        $row = (string) preg_replace('/^\||\|$/', '', $row);
-
-        return array_map('trim', explode('|', $row));
-    }
-
-    /** True for a "|---|:---:|" separator row. */
-    public static function isSeparator(string $row): bool
-    {
-        return (bool) preg_match('/^\s*\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?\s*$/', $row);
-    }
-
-    /** @param list<string> $rows the table's lines */
-    private static function table(array $rows): string
-    {
-        $data = [];
-        foreach ($rows as $r) {
-            if (!self::isSeparator($r)) {
-                $data[] = self::cells($r);
+        $out = [];
+        foreach ($sections as $anchor => $text) {
+            foreach (NoteParser::headings($text, (string) $anchor) as $h) {
+                $out[] = ['level' => $h['level'], 'html' => (string) preg_replace('#<span class="sr-only">[^<]*</span>|</?a\b[^>]*>#', '', self::inline($h['text'])), 'id' => $h['id']];
             }
         }
-        if ($data === []) {
-            return '';
-        }
-        $head = array_shift($data);
 
-        return self::tableHtml($head, $data, '', '');
+        return $out;
     }
 
-    /** @param array{title: string, cols: list<string>, rows: list<list<string>>, note?: string} $t */
-    private static function referenceTable(array $t): string
+    /** A standard table on its own, for links to it. */
+    public static function standardTable(string $key): string
     {
-        return self::tableHtml($t['cols'], $t['rows'], $t['title'], $t['note'] ?? '');
+        return self::render('[table: ' . $key . ']');
     }
 
-    /** @param list<string> $head @param list<list<string>> $rows */
-    private static function tableHtml(array $head, array $rows, string $title, string $note): string
+    /** @param array<string, mixed> $b */
+    private static function block(array $b): string
     {
-        $width = max(count($head), ...array_map('count', $rows ?: [[]]));
-        $cell = static fn (string $tag, string $v): string => "<$tag>" . self::inline($v) . "</$tag>";
-        $line = static function (array $r, string $tag) use ($width, $cell): string {
-            $r = array_pad($r, $width, '');
-            return '<tr>' . implode('', array_map(static fn (string $v): string => $cell($tag, $v), $r)) . '</tr>';
+        return match ($b['t']) {
+            'heading' => self::heading($b, ''),
+            'para' => '<p>' . self::lines($b['lines']) . '</p>',
+            'calc' => '<div class="note-calc">' . implode('', array_map(static fn (string $l): string => '<p class="note-eq">' . self::math($l) . '</p>', $b['lines'])) . '</div>',
+            'rule' => '<hr class="note-rule">',
+            'missing' => '<p class="muted">' . self::inline($b['text']) . ' (no such table)</p>',
+            'table' => self::table($b),
+            'box' => self::box($b),
+            default => self::list($b),
         };
-        $out = '<div class="note-table-wrap"><table class="note-table">';
-        if ($title !== '') {
-            $out .= '<caption>' . self::inline($title) . '</caption>';
-        }
-        $out .= '<thead>' . $line($head, 'th') . '</thead><tbody>' . implode('', array_map(static fn (array $r): string => $line($r, 'td'), $rows)) . '</tbody></table>';
-        if ($note !== '') {
-            $out .= '<p class="note-table__note">' . self::inline($note) . '</p>';
-        }
-
-        return $out . '</div>';
     }
 
-    /** Labels that start a box, and the colour each gives it. */
-    private const LABELS = [
-        'real life' => 'life', 'in real life' => 'life', 'where it is used' => 'life', "where it's used" => 'life',
-        'why it matters' => 'life', 'did you know' => 'life', 'remember' => 'key', 'key idea' => 'key',
-        'key point' => 'key', 'note' => 'key', 'tip' => 'tip', 'example' => 'tip', 'careful' => 'warn', 'warning' => 'warn',
-    ];
-
-    /** @param list<string> $lines the box's lines (without "> ") */
-    private static function callout(array $lines): string
+    /** @param array<string, mixed> $b */
+    private static function heading(array $b, string $id): string
     {
-        $variant = 'life';
-        $label = '';
-        if (preg_match('/^\s*([A-Za-z\' ]{2,20}?)\s*([:?])\s*(.*)$/u', $lines[0], $m) && isset(self::LABELS[strtolower(trim($m[1]))])) {
-            $variant = self::LABELS[strtolower(trim($m[1]))];
-            $label = '<span class="note-callout__label">' . self::inline(trim($m[1]) . $m[2]) . '</span> ';
-            $lines[0] = $m[3];
-        }
-        $body = implode('<br>', array_map([self::class, 'inline'], $lines));
-        $body = (string) preg_replace('/^(<br>)+/', '', $body);
+        $tag = 'h' . ($b['level'] + 1);
 
-        return '<aside class="note-callout note-callout--' . $variant . '">' . $label . $body . '</aside>';
+        return "<$tag$id>" . self::inline($b['text']) . "</$tag>";
+    }
+
+    /** @param list<string> $lines */
+    private static function lines(array $lines): string
+    {
+        return implode('<br>', array_map([self::class, 'inline'], $lines));
+    }
+
+    /** @param array<string, mixed> $b */
+    private static function list(array $b): string
+    {
+        $next = $b['start'];
+        $items = '';
+        foreach ($b['items'] as $item) {
+            $items .= $b['kind'] !== 'ul' && $item['value'] !== $next ? '<li value="' . (int) $item['value'] . '">' : '<li>';
+            $next = $item['value'] + 1;
+            foreach ($item['blocks'] as $i => $inner) {
+                $items .= $i === 0 && $inner['t'] === 'para' ? self::lines($inner['lines']) : self::block($inner);
+            }
+            $items .= '</li>';
+        }
+        if ($b['kind'] === 'ul') {
+            return "<ul>$items</ul>";
+        }
+        $type = $b['kind'] === '1' ? '' : ' type="' . $b['kind'] . '" class="note-ol-' . strtolower($b['kind']) . (ctype_upper($b['kind']) ? '-upper' : '') . '"';
+
+        return "<ol$type" . ($b['start'] !== 1 ? ' start="' . (int) $b['start'] . '"' : '') . ">$items</ol>";
+    }
+
+    /** @param array<string, mixed> $b */
+    private static function box(array $b): string
+    {
+        $label = $b['label'] === '' ? '' : '<span class="note-callout__label">' . self::inline($b['label']) . '</span> ';
+        $blocks = $b['blocks'];
+        $first = ($blocks[0]['t'] ?? '') === 'para' ? self::lines(array_shift($blocks)['lines']) : '';
+        $body = $blocks === [] ? $label . $first
+            : ($label . $first === '' ? '' : '<p>' . trim($label . $first) . '</p>') . implode('', array_map([self::class, 'block'], $blocks));
+
+        return '<aside class="note-callout note-callout--' . $b['variant'] . '">' . $body . '</aside>';
+    }
+
+    /** @param array<string, mixed> $t */
+    private static function table(array $t): string
+    {
+        $width = max(count($t['head']), ...array_map('count', $t['rows'] ?: [[]]));
+        $line = static fn (array $r, string $tag): string => '<tr>' . implode('', array_map(
+            static fn (string $v): string => "<$tag>" . self::inline($v) . "</$tag>",
+            array_pad($r, $width, '')
+        )) . '</tr>';
+
+        return '<div class="note-table-wrap"><table class="note-table">'
+            . ($t['title'] !== '' ? '<caption>' . self::inline($t['title']) . '</caption>' : '')
+            . '<thead>' . $line($t['head'], 'th') . '</thead><tbody>' . implode('', array_map(static fn (array $r): string => $line($r, 'td'), $t['rows'])) . '</tbody></table>'
+            . ($t['note'] !== '' ? '<p class="note-table__note">' . self::inline($t['note']) . '</p>' : '') . '</div>';
     }
 
     /** An equation line: inline patterns, plus * as a times sign (no bold/italic there). */
@@ -241,8 +143,29 @@ final class NoteMarkup
         return self::inline(str_replace('*', '×', $text));
     }
 
-    /** Inline patterns on ESCAPED text. */
+    /** Links, then the other inline patterns on ESCAPED text. */
     public static function inline(string $text): string
+    {
+        $links = [];
+        $text = (string) preg_replace_callback(
+            '/\[([^\[\]\n]{1,200})\]\(((?:[^()\s]|\([^()\s]*\)){1,600})\)/u',
+            static function (array $m) use (&$links): string {
+                $to = NoteLink::resolve($m[2]);
+                if ($to === null) {
+                    return $m[0]; // not a link: [Cu(NH_3)_4](aq), or an address that is not allowed
+                }
+                $links[] = '<a href="' . e($to['href']) . '"' . ($to['external'] ? ' target="_blank" rel="noopener noreferrer" class="note-link--out"' : '') . '>'
+                    . self::patterns($m[1]) . ($to['external'] ? '<span class="sr-only"> (another website)</span>' : '') . '</a>';
+
+                return "\x02" . (count($links) - 1) . "\x03";
+            },
+            str_replace(["\x02", "\x03"], '', $text)
+        );
+
+        return (string) preg_replace_callback('/\x02(\d+)\x03/', static fn (array $m): string => $links[(int) $m[1]], self::patterns($text));
+    }
+
+    private static function patterns(string $text): string
     {
         $s = htmlspecialchars(Symbols::replace($text), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
         $s = str_replace(['&lt;=&gt;', '-&gt;', '&lt;-', '&lt;=', '&gt;=', '!=', '+-', 'sqrt'], ['⇌', '→', '←', '≤', '≥', '≠', '±', '√'], $s);

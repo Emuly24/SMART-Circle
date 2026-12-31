@@ -11,6 +11,8 @@
 use SmartCircle\Presentation\View\NoteMarkup;
 
 $id = (int) $note['id'];
+$texts = array_column(array_filter($note['blocks'], static fn (array $b): bool => $b['type'] === 'text'), 'body', 'id');
+$contents = $print ? [] : NoteMarkup::contents(array_combine(array_map(static fn (int $i): string => 's' . $i, array_keys($texts)), array_map('strval', $texts)));
 $subject = $names[$note['subject']] ?? '';
 ?>
 <?php if ($print): ?>
@@ -22,21 +24,22 @@ $subject = $names[$note['subject']] ?? '';
     <h1 class="handout__title"><?= e($note['title']) ?></h1>
 <?php else: ?>
 <section class="section section--tight">
-    <div class="container reader">
+    <div class="container reader<?= count($contents) > 1 ? ' reader--toc' : '' ?>">
         <p class="crumbs"><a href="/library">Free library</a></p>
         <p><span class="badge badge--<?= e($note['subject']) ?>"><?= e($subject) ?></span> <span class="muted">Form <?= e($note['form']) ?> · <?= e($note['topic_title']) ?></span></p>
         <h1><?= e($note['title']) ?></h1>
         <p><a class="btn btn--small btn--ghost" href="/library/notes/<?= e($id) ?>/print">Print or save as PDF</a></p>
 <?php endif; ?>
         <?php if (($note['summary'] ?? '') !== ''): ?><p class="lead handout__summary"><?= e($note['summary']) ?></p><?php endif; ?>
+        <?php if (count($contents) > 1): ?><?= $view->partial('note_contents', ['contents' => $contents]) ?><?php endif; ?>
         <?php foreach ($note['blocks'] as $b): $bid = (int) $b['id']; ?>
             <?php if ($b['type'] === 'text'): ?>
-                <div class="note-prose"><?= NoteMarkup::render((string) $b['body']) ?></div>
+                <div class="note-prose"><?= NoteMarkup::render((string) $b['body'], 's' . $bid) ?></div>
             <?php else: ?>
-                <figure class="note-figure note-figure--<?= e($b['align'] ?? 'center') ?>"><img src="/library/notes/<?= e($id) ?>/images/<?= e($bid) ?>" alt="<?= e($b['body'] ?? 'Picture') ?>"<?= $print ? '' : ' loading="lazy"' ?>>
-                    <?php if ($b['body']): ?><figcaption><?= e($b['body']) ?></figcaption><?php endif; ?></figure>
+                <?= $view->partial('note_figure', ['b' => $b, 'src' => '/library/notes/' . $id . '/images/' . $bid, 'eager' => $print]) ?>
             <?php endif; ?>
         <?php endforeach; ?>
+        <?= $view->partial('note_tables', ['texts' => $texts]) ?>
         <?= $view->partial('review_badge', ['approval' => $approval]) ?>
 <?php if ($print): ?>
     <footer class="letter__foot handout__foot">
@@ -48,4 +51,5 @@ $subject = $names[$note['subject']] ?? '';
         <?= $view->partial('library_invite') ?>
     </div>
 </section>
+<script src="<?= e($asset('js/note-contents.js')) ?>" defer></script>
 <?php endif; ?>

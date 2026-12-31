@@ -8,10 +8,12 @@
 use SmartCircle\Presentation\View\NoteMarkup;
 
 $n = $r['note'];
+$texts = $r['locked'] ? [] : array_column(array_filter($r['blocks'], static fn (array $b): bool => $b['type'] === 'text'), 'body', 'id');
+$contents = NoteMarkup::contents(array_combine(array_map(static fn (int $id): string => 's' . $id, array_keys($texts)), array_map('strval', $texts)));
 $fmt = static fn ($x): string => \SmartCircle\Application\Assessments\AssessmentService::fmt((float) $x);
 ?>
 <section class="section section--tight">
-    <div class="container reader">
+    <div class="container reader<?= count($contents) > 1 ? ' reader--toc' : '' ?>">
         <p class="crumbs"><a href="/notes">Notes &amp; slides</a></p>
         <p><span class="badge badge--<?= e($n['subject']) ?>"><?= e($names[$n['subject']] ?? '') ?></span> <span class="muted"><?= e($n['topic_title']) ?></span></p>
         <h1><?= e($n['title']) ?></h1>
@@ -24,12 +26,12 @@ $fmt = static fn ($x): string => \SmartCircle\Application\Assessments\Assessment
             <?php if ($r['total_checkpoints'] > 0): ?>
                 <p class="reader__progress"><?= e($r['done']) ?> of <?= e($r['total_checkpoints']) ?> exercises done</p>
             <?php endif; ?>
+            <?php if (count($contents) > 1): ?><?= $view->partial('note_contents', ['contents' => $contents]) ?><?php endif; ?>
             <?php foreach ($r['blocks'] as $b): $bid = (int) $b['id']; ?>
                 <?php if ($b['type'] === 'text'): ?>
-                    <div class="note-prose" id="block-<?= e($bid) ?>"><?= NoteMarkup::render((string) $b['body']) ?></div>
+                    <div class="note-prose" id="block-<?= e($bid) ?>"><?= NoteMarkup::render((string) $b['body'], 's' . $bid) ?></div>
                 <?php elseif ($b['type'] === 'image'): ?>
-                    <figure class="note-figure note-figure--<?= e($b['align'] ?? 'center') ?>" id="block-<?= e($bid) ?>"><img src="/notes/<?= e($n['id']) ?>/images/<?= e($bid) ?>" alt="<?= e($b['body'] ?? 'Slide') ?>" loading="lazy">
-                        <?php if ($b['body']): ?><figcaption><?= e($b['body']) ?></figcaption><?php endif; ?></figure>
+                    <?= $view->partial('note_figure', ['b' => $b, 'src' => '/notes/' . $n['id'] . '/images/' . $bid, 'id' => 'block-' . $bid]) ?>
                 <?php elseif ($b['state'] === 'submitted'):
                     $cp = $b['view']; $sub = $cp['submission']; ?>
                     <div class="card checkpoint checkpoint--done" id="block-<?= e($bid) ?>">
@@ -57,6 +59,7 @@ $fmt = static fn ($x): string => \SmartCircle\Application\Assessments\Assessment
                     <?php endif; ?>
                 <?php endif; ?>
             <?php endforeach; ?>
+            <?= $view->partial('note_tables', ['texts' => $texts]) ?>
             <?php if ($r['hidden'] === 0): ?><?= $view->partial('review_badge', ['approval' => $approval ?? null]) ?><?php endif; ?>
             <?php if ($r['hidden'] === 0 && $r['total_checkpoints'] === $r['done']): ?>
                 <div class="card reader__end"><p>🎉 You have finished these notes. Well done!</p></div>
@@ -65,4 +68,5 @@ $fmt = static fn ($x): string => \SmartCircle\Application\Assessments\Assessment
     </div>
 </section>
 <script src="<?= e($asset('js/confirm.js')) ?>" defer></script>
+<script src="<?= e($asset('js/note-contents.js')) ?>" defer></script>
 <script src="<?= e($asset('js/offline.js')) ?>" defer></script>

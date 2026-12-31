@@ -265,7 +265,7 @@ final class NoteReviewService
         $note = $this->reviews->note($noteId);
         $parts = [(string) ($note['title'] ?? ''), (string) ($note['summary'] ?? '')];
         foreach ($this->reviews->blocks($noteId) as $b) {
-            $parts[] = implode("\x1F", [$b['type'], (string) $b['body'], (string) $b['image_path'], (string) $b['align'], (string) $b['is_final']]);
+            $parts[] = implode("\x1F", [$b['type'], (string) $b['body'], (string) $b['image_path'], (string) $b['align'], (string) $b['is_final']]) . (($b['alt'] ?? '') !== '' ? "\x1F" . $b['alt'] : ''); // (alt only when set: older approvals stay valid)
             if ($b['type'] === 'checkpoint' && $b['assessment_id'] !== null) {
                 foreach ($this->reviews->questions((int) $b['assessment_id']) as $q) {
                     $parts[] = 'q' . $q['id'] . '@' . $q['updated_at'];

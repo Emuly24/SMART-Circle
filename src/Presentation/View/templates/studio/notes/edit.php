@@ -2,6 +2,7 @@
 /**
  * @var array<string, mixed> $note
  * @var list<array<string, mixed>> $blocks
+ * @var int|null $after add the next part after this one (0 = first, null = at the end)
  * @var array<string, string> $errors
  * @var array<string, string> $names
  * @var array<string, string> $kinds
@@ -14,10 +15,13 @@ use SmartCircle\Presentation\View\NoteMarkup;
 
 $id = (int) $note['id'];
 $base = '/studio/notes/' . $id;
-$tool = static fn (string $action, string $label, string $class = 'btn btn--small btn--ghost', array $fields = [], string $confirm = '') =>
+$tool = static fn (string $action, string $label, string $class = 'btn btn--small btn--ghost', array $fields = [], string $confirm = '', string $aria = '') =>
     '<form method="post" action="' . e($action) . '"' . ($confirm !== '' ? ' class="js-confirm" data-confirm="' . e($confirm) . '"' : '') . '>' . $csrf->field()
     . implode('', array_map(static fn (string $k, string $v): string => '<input type="hidden" name="' . e($k) . '" value="' . e($v) . '">', array_keys($fields), $fields))
-    . '<button type="submit" class="' . e($class) . '">' . e($label) . '</button></form>';
+    . '<button type="submit" class="' . e($class) . '"' . ($aria !== '' ? ' aria-label="' . e($aria) . '"' : '') . '>' . e($label) . '</button></form>';
+$placed = false;
+$addPanel = $view->partial('note_add', ['base' => $base, 'after' => $after, 'tool' => $tool]);
+$here = static fn (int $at): string => '<p class="note-insert"><a class="btn btn--small btn--ghost" href="' . e($base) . '?after=' . $at . '#add" data-add-after="' . $at . '">＋ Add here</a></p>';
 ?>
 <section class="section section--tight">
     <div class="container narrow-wide">
@@ -67,13 +71,14 @@ $tool = static fn (string $action, string $label, string $class = 'btn btn--smal
         </div>
 
         <ol class="note-blocks">
+            <?php if ($blocks !== []): ?><li class="note-blocks__gap" data-gap="0"><?php if ($after === 0): $placed = true; ?><?= $addPanel ?><?php else: ?><?= $here(0) ?><?php endif; ?></li><?php endif; ?>
             <?php foreach ($blocks as $i => $b): $bid = (int) $b['id']; ?>
-                <li class="card note-block note-block--<?= e($b['type']) ?>" id="block-<?= e($bid) ?>">
+                <li data-block="<?= e($bid) ?>" class="card note-block note-block--<?= e($b['type']) ?>" id="block-<?= e($bid) ?>">
                     <div class="note-block__bar">
-                        <span class="chip"><?= e(['text' => 'Text', 'image' => 'Picture', 'checkpoint' => $b['is_final'] ? 'End of unit exercise' : 'Checkpoint ' . ($b['number'] ?? '')][$b['type']]) ?></span>
+                        <span class="note-block__name"><span class="note-block__grip js-grip" hidden title="Drag to move" aria-hidden="true">⠿</span><span class="chip"><?= e($i + 1) ?> · <?= e(['text' => 'Text', 'image' => 'Picture', 'checkpoint' => $b['is_final'] ? 'End of unit exercise' : 'Checkpoint ' . ($b['number'] ?? '')][$b['type']]) ?></span></span>
                         <span class="note-block__tools">
-                            <?= $tool($base . '/blocks/' . $bid . '/move', '↑', 'btn btn--small btn--ghost', ['direction' => 'up']) ?>
-                            <?= $tool($base . '/blocks/' . $bid . '/move', '↓', 'btn btn--small btn--ghost', ['direction' => 'down']) ?>
+                            <?= $tool($base . '/blocks/' . $bid . '/move', '↑', 'btn btn--small btn--ghost', ['direction' => 'up'], '', 'Move part ' . ($i + 1) . ' up') ?>
+                            <?= $tool($base . '/blocks/' . $bid . '/move', '↓', 'btn btn--small btn--ghost', ['direction' => 'down'], '', 'Move part ' . ($i + 1) . ' down') ?>
                             <?= $tool($base . '/blocks/' . $bid . '/delete', 'Remove', 'btn btn--small btn--ghost', [], 'Remove this part?') ?>
                         </span>
                     </div>
@@ -82,20 +87,20 @@ $tool = static fn (string $action, string $label, string $class = 'btn btn--smal
                         <details class="note-block__edit"><summary>Edit text</summary>
                             <form method="post" action="<?= e($base) ?>/blocks/<?= e($bid) ?>" class="form"><?= $csrf->field() ?>
                                 <?= $view->partial('insert_bar') ?>
-                                <textarea name="body" rows="10" class="note-editor"><?= e($b['body']) ?></textarea>
+                                <textarea name="body" rows="10" class="note-editor" aria-label="Text of part <?= e($i + 1) ?>"><?= e($b['body']) ?></textarea>
                                 <div class="form-actions"><button type="submit" class="btn btn--small">Save</button></div>
                             </form>
                         </details>
                     <?php elseif ($b['type'] === 'image'): ?>
-                        <figure class="note-figure note-figure--<?= e($b['align'] ?? 'center') ?>"><img src="<?= e($base) ?>/images/<?= e($bid) ?>" alt="<?= e($b['body'] ?? 'Slide') ?>" loading="lazy">
-                            <?php if ($b['body']): ?><figcaption><?= e($b['body']) ?></figcaption><?php endif; ?></figure>
+                        <?= $view->partial('note_figure', ['b' => $b, 'src' => $base . '/images/' . $bid]) ?>
                         <form method="post" action="<?= e($base) ?>/blocks/<?= e($bid) ?>/align" class="inline-form align-form"><?= $csrf->field() ?>
                             <span class="muted">Position:</span>
                             <?php foreach (\SmartCircle\Application\Notes\NoteService::ALIGN as $ak => $al): ?><button type="submit" name="align" value="<?= e($ak) ?>" class="btn btn--small <?= ($b['align'] ?? 'center') === $ak ? '' : 'btn--ghost' ?>" aria-pressed="<?= ($b['align'] ?? 'center') === $ak ? 'true' : 'false' ?>"><?= e(explode(' ', $al)[0]) ?></button><?php endforeach; ?>
                         </form>
-                        <details class="note-block__edit"><summary>Edit caption</summary>
+                        <details class="note-block__edit"><summary>Edit caption and description<?= trim((string) ($b['alt'] ?? '')) === '' ? ' <span class="tag">Say what it shows</span>' : '' ?></summary>
                             <form method="post" action="<?= e($base) ?>/blocks/<?= e($bid) ?>" class="form"><?= $csrf->field() ?>
-                                <input type="text" name="body" value="<?= e($b['body'] ?? '') ?>" maxlength="500" class="other-input">
+                                <label class="field"><span class="field__label">Caption <span class="muted">(shown under the picture)</span></span><input type="text" name="body" value="<?= e($b['body'] ?? '') ?>" maxlength="500"></label>
+                                <label class="field"><span class="field__label">What does it show? <span class="muted">(for students who cannot see it)</span></span><input type="text" name="alt" value="<?= e($b['alt'] ?? '') ?>" maxlength="300" placeholder="e.g. A canoe on the lake with half of its side under water"></label>
                                 <div class="form-actions"><button type="submit" class="btn btn--small">Save</button></div>
                             </form>
                         </details>
@@ -106,60 +111,19 @@ $tool = static fn (string $action, string $label, string $class = 'btn btn--smal
                         <p><a class="btn btn--small" href="/studio/assessments/<?= e($b['assessment_id']) ?>">Choose questions / see answers</a></p>
                     <?php endif; ?>
                 </li>
+                <?php if ($i < count($blocks) - 1): ?><li class="note-blocks__gap" data-gap="<?= e($bid) ?>"><?php if ($after === $bid): $placed = true; ?><?= $addPanel ?><?php else: ?><?= $here($bid) ?><?php endif; ?></li><?php endif; ?>
             <?php endforeach; ?>
         </ol>
+        <form method="post" action="<?= e($base) ?>/order" id="note-order" hidden><?= $csrf->field() ?></form>
+        <p class="note-order__status" role="status" data-order-status></p>
         <?php if ($blocks === []): ?><div class="card"><p>Empty so far. Add your first section below.</p></div><?php endif; ?>
 
-        <div class="card section-card" id="add">
-            <h2 class="h3">Add a text section</h2>
-            <form method="post" action="<?= e($base) ?>/text" class="form"><?= $csrf->field() ?>
-                <?= $view->partial('insert_bar') ?>
-                <textarea name="body" rows="8" class="note-editor" placeholder="# Density&#10;Density is mass per unit volume: ρ = m / V.&#10;&#10;- Water: 1000 kg/m^3&#10;&#10;> Real life: a dugout canoe floats on Lake Malawi because it is less dense than water."></textarea>
-                <details class="markup-help"><summary>How to format</summary>
-                    <ul>
-                        <li><code># Heading</code>, <code>## Smaller heading</code></li>
-                        <li><code>- item</code> for a list, <code>1. step</code> for numbered steps</li>
-                        <li><code>**bold**</code>, <code>*italic*</code></li>
-                        <li><code>= v = u + at</code> an equation or calculation step, centred (one per line; steps line up)</li>
-                        <li><code>&lt;=</code> ≤, <code>&gt;=</code> ≥, <code>!=</code> ≠, <code>+-</code> ±, <code>sqrt</code> √; in an equation line <code>*</code> is ×</li>
-                        <li><code>H_2O</code>, <code>CO_{2}</code> for subscripts; <code>x^2</code>, <code>10^{-3}</code> for powers</li>
-                        <li><code>-&gt;</code> becomes →, <code>&lt;=&gt;</code> becomes ⇌</li>
-                        <li><code>&gt; Real life: …</code> makes an amber real-life box (also <code>Where it is used:</code>, <code>Why it matters:</code>, <code>Did you know?</code>). <code>&gt; Remember: …</code> or <code>Key idea:</code> makes a blue box, <code>Tip:</code> or <code>Example:</code> a green one, <code>Careful:</code> a warning. Lines that all start with <code>&gt;</code> stay in one box.</li>
-                        <li><code>frac{a}{b}</code> a stacked fraction; <code>\alpha</code>, <code>\Delta</code>, <code>\deg</code>, <code>\therefore</code>, <code>\pi</code> and more give symbols (or use <strong>Ω Symbols</strong>)</li>
-                        <li>A table: one row per line, <code>| Metal | Reacts with water |</code>; the first row is the heading (use <strong>▦ Table</strong> to start one)</li>
-                        <li><code>[table: bondEnthalpy]</code> puts in a standard table (bond enthalpies, enthalpies of formation, the periodic table, physics formulas, food tests, trig values, tenses …): choose one from <strong>Standard table…</strong></li>
-                        <li>A blank line starts a new paragraph.</li>
-                    </ul>
-                </details>
-                <div class="form-actions"><button type="submit" class="btn btn--small">Add section</button></div>
-            </form>
-        </div>
-        <div class="detail-grid">
-            <div class="card">
-                <h2 class="h3">Add a picture or slide</h2>
-                <form method="post" action="<?= e($base) ?>/image" enctype="multipart/form-data" class="form"><?= $csrf->field() ?>
-                    <label class="field"><span class="field__label">Picture (JPG, PNG or WebP, up to 5 MB)</span><input type="file" name="image" accept="image/jpeg,image/png,image/webp" required></label>
-                    <label class="field"><span class="field__label">Caption <span class="muted">(optional)</span></span><input type="text" name="caption" maxlength="500"></label>
-                    <label class="field"><span class="field__label">Position</span><select name="align"><?php foreach (\SmartCircle\Application\Notes\NoteService::ALIGN as $ak => $al): ?><option value="<?= e($ak) ?>"><?= e($al) ?></option><?php endforeach; ?></select></label>
-                    <p class="note">For slides, export each slide as a picture and add them in order. A board page saved with “Picture” can be added here too.</p>
-                    <div class="form-actions"><button type="submit" class="btn btn--small">Upload</button></div>
-                </form>
-            </div>
-            <div class="card drawpad-card">
-                <h2 class="h3">Draw a picture</h2>
-                <p class="muted">Sketch a diagram, graph or circuit with your finger or Apple Pencil; it is added like a picture.</p>
-                <button type="button" class="btn btn--small js-drawpad-open" data-action="<?= e($base) ?>/image" hidden>Open the drawing pad</button>
-                <noscript><p class="note">The drawing pad needs JavaScript.</p></noscript>
-            </div>
-            <div class="card">
-                <h2 class="h3">Add an exercise</h2>
-                <p class="muted">Students must submit it before the next part opens.</p>
-                <div class="decision__buttons">
-                    <?= $tool($base . '/checkpoint', 'Add a checkpoint', 'btn btn--small') ?>
-                    <?= $tool($base . '/checkpoint', 'Add the end-of-unit exercise', 'btn btn--small btn--ghost', ['final' => '1']) ?>
-                </div>
-            </div>
-        </div>
+        <?php if (!$placed): ?><?= $addPanel ?><?php endif; ?>
+
+        <details class="card section-card" id="format-guide">
+            <summary><strong>Formatting guide</strong></summary>
+            <?= $view->partial('formatting_guide') ?>
+        </details>
 
         <details class="card section-card"<?= $errors !== [] ? ' open' : '' ?>>
             <summary><strong>Edit details</strong></summary>
@@ -174,3 +138,4 @@ $tool = static fn (string $action, string $label, string $class = 'btn btn--smal
 <script src="<?= e($asset('js/drawpad.js')) ?>" defer></script>
 <script src="<?= e($asset('js/notes-insert.js')) ?>" defer></script>
 <script src="<?= e($asset('js/topic-select.js')) ?>" defer></script>
+<script src="<?= e($asset('js/note-order.js')) ?>" defer></script>
