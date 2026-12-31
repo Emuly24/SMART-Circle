@@ -74,6 +74,20 @@ Nothing changes until you tap the offer. Undo, or **My drawing** on the chosen s
 For developers: `shapes.js` (geometry) and `symbols.js` ($P point clouds) are pure and run in a worker (`recogniser.js`); `suggest.js` is the
 screen part. A sign is added with one line in `DRAWN`. Nothing is downloaded and no drawing leaves the device.
 
+## Notes and slides are one text
+
+Every set of notes can be read as **notes** or shown as **slides**. There is no copy: the slides are worked out from the notes each time.
+
+- **See and edit the slides** (on the page of the notes) shows them with the words behind each one. Saving a slide saves the notes.
+- A heading (`#` or `##`) starts a slide, and so does a line with `---`. What does not fit goes on to the next slide; nothing is left out.
+- A long paragraph is shown sentence by sentence. A picture placed left or right stands beside the words before it; other pictures get a slide of their own.
+- **Open as slides first** only changes what students see first. They can always switch.
+- While presenting: arrows or space for the next point, F for full screen, tap a picture to see it large.
+- On the lesson board choose **Slides, one point at a time**. **Next point** (or Enter) writes the next point under the last, also under what you drew.
+- After "Send me your notes" the page opens **How to use these on the board**: a few tips that fit those notes.
+
+Students get slides only as far as they may read: nothing after an unfinished exercise is sent. The rules are in `Application/Notes/NoteSlides.php`.
+
 ## Maths and science objects, and practicals
 
 **Shapes > Maths and science objects** has drawings that know what they show. Fill in the values, watch the preview and put it on the board.

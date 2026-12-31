@@ -7,6 +7,7 @@ namespace SmartCircle\Presentation\Controllers;
 use SmartCircle\Application\Community\DiscussionService;
 use SmartCircle\Application\Lessons\WatchService;
 use SmartCircle\Application\Notes\NoteService;
+use SmartCircle\Application\Notes\NoteSlides;
 use SmartCircle\Application\Reviews\NoteReviewService;
 use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\HttpException;
@@ -60,6 +61,25 @@ final class NoteController
             'names' => Subjects::NAMES,
             'approval' => $r['locked'] ? null : $this->reviews?->approval((int) $r['note']['id']),
         ]), $r['locked'] ? 403 : 200);
+    }
+
+    /** The same notes as slides. The reader decides what is open, so nothing after an unfinished exercise is sent. */
+    public function slides(Request $request): Response
+    {
+        $r = $this->notes->read((int) $request->param('id'), (int) $this->context->userId()) ?? throw new HttpException(404);
+        if ($r['locked']) {
+            return Response::redirect('/notes/' . $r['note']['id']);
+        }
+        $open = array_values(array_filter($r['blocks'], static fn (array $b): bool => $b['type'] !== 'checkpoint' || $b['state'] !== 'submitted'));
+
+        return Response::html($this->view->render('notes/slides', [
+            'title' => $r['note']['title'] . ' (slides)',
+            'note' => $r['note'],
+            'slides' => NoteSlides::of($open, (string) $r['note']['title']),
+            'base' => '/notes/' . $r['note']['id'],
+            'crumb' => ['/notes', 'Notes & slides'],
+            'canAsk' => $this->discussion !== null,
+        ]));
     }
 
     public function submit(Request $request): Response

@@ -722,6 +722,7 @@ final class App
         // Notes and slides: students read up to each checkpoint
         $r->get('/notes', $notesCtl->index(...), [$student, $onboarded]);
         $r->get('/notes/{id}', $notesCtl->show(...), [$student, $onboarded]);
+        $r->get('/notes/{id}/slides', $notesCtl->slides(...), [$student, $onboarded]);
         $r->post('/notes/{id}/checkpoint/{block}', $notesCtl->submit(...), [$csrf, $student, $onboarded]);
         $r->get('/notes/{id}/images/{block}', $notesCtl->image(...), [$student, $onboarded]);
 
@@ -738,6 +739,8 @@ final class App
         $r->get('/studio/notes/{id}/board', $board->note(...), [$teacher, $onboarded, $guard('note')]);
         $r->post('/studio/board/picture', $board->picture(...), [$csrf, ...$recorder, $onboarded]);
         $r->post('/studio/notes/{id}', $studioNotes->update(...), [$csrf, $teacher, $onboarded, $guard('note')]);
+        $r->get('/studio/notes/{id}/slides', $studioNotes->slides(...), [$teacher, $onboarded, $guard('note')]);
+        $r->post('/studio/notes/{id}/slides', $studioNotes->updateSlide(...), [$csrf, $teacher, $onboarded, $guard('note')]);
         $r->post('/studio/notes/{id}/order', $studioNotes->reorder(...), [$csrf, $teacher, $onboarded, $guard('note')]);
         $r->post('/studio/notes/{id}/text', $studioNotes->addText(...), [$csrf, $teacher, $onboarded, $guard('note')]);
         $r->post('/studio/notes/{id}/image', $studioNotes->addImage(...), [$csrf, $teacher, $onboarded, $guard('note')]);
@@ -823,6 +826,7 @@ final class App
         $r->get('/library', $libraryCtl->index(...));
         $r->get('/go/{type}/{id}', $libraryCtl->go(...));
         $r->get('/library/notes/{id}', $libraryCtl->note(...));
+        $r->get('/library/notes/{id}/slides', $libraryCtl->slides(...));
         $r->get('/library/notes/{id}/print', $libraryCtl->printNote(...));
         $r->get('/library/notes/{id}/images/{block}', $libraryCtl->image(...));
         $r->get('/library/lessons/{id}/handout', $libraryCtl->handout(...));

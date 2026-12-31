@@ -31,6 +31,11 @@ final class NoteRepository
         );
     }
 
+    public function setKind(int $id, string $kind): void
+    {
+        $this->db->run('UPDATE notes SET kind = ? WHERE id = ?', [$kind, $id]);
+    }
+
     /** @return array<string, mixed>|null */
     public function find(int $id): ?array
     {

@@ -8,6 +8,8 @@
  * @var array<string, string> $kinds
  * @var list<array{id: int, form: int, subject: string, label: string}> $topicOptions
  * @var \SmartCircle\Presentation\Http\Csrf $csrf
+ * @var list<string> $advice how to use these notes on the board
+ * @var bool $made these notes were just made from a document
  * @var array{state: string, review: ?array<string, mixed>}|null $review
  * @var list<array<string, mixed>> $reviewHistory
  */
@@ -67,6 +69,19 @@ $here = static fn (int $at): string => '<p class="note-insert"><a class="btn btn
                     <?php endif; ?>
                     <?php if ($reviewHistory !== []): ?><?= $view->partial('review_history', ['history' => $reviewHistory]) ?><?php endif; ?>
                 </div>
+            <?php endif; ?>
+        </div>
+
+        <div class="card assess-actions">
+            <p><strong><?= $note['kind'] === 'slides' ? 'These open as slides.' : 'These open as written notes.' ?></strong> Both come from the same text: change one and the other follows.</p>
+            <div class="decision__buttons">
+                <a class="btn btn--small" href="<?= e($base) ?>/slides">See and edit the slides</a>
+                <?= $note['kind'] === 'slides' ? $tool($base . '/as-notes', 'Open as notes first') : $tool($base . '/as-slides', 'Open as slides first') ?>
+            </div>
+            <?php if ($advice !== []): ?>
+                <details class="board-tips" id="board-tips"<?= $made ? ' open' : '' ?>><summary><strong>How to use these on the board</strong></summary>
+                    <ul><?php foreach ($advice as $tip): ?><li><?= e($tip) ?></li><?php endforeach; ?></ul>
+                    <p><a class="btn btn--small btn--ghost" href="/studio/lab">Open the lesson board</a></p></details>
             <?php endif; ?>
         </div>
 

@@ -7,6 +7,7 @@ namespace SmartCircle\Presentation\Controllers;
 use SmartCircle\Application\Board\RemotePicture;
 use SmartCircle\Application\Notes\NoteSections;
 use SmartCircle\Application\Notes\NoteService;
+use SmartCircle\Application\Notes\NoteSlides;
 use SmartCircle\Application\Security\RateLimiter;
 use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\HttpException;
@@ -60,7 +61,10 @@ final class BoardController
     {
         $note = $this->notes->find((int) $request->param('id')) ?? throw new HttpException(404);
         $parts = [];
-        foreach (NoteSections::of($this->notes->blocksForEditor((int) $note['id'])) as $s) {
+        $blocks = $this->notes->blocksForEditor((int) $note['id']);
+        $section = [];      // block id => which section it belongs to
+        foreach (NoteSections::of($blocks) as $i => $s) {
+            $section += array_fill_keys(array_map('intval', array_column($s['blocks'], 'id')), $i);
             $html = '';
             foreach ($s['blocks'] as $b) {
                 $html .= $b['type'] === 'text'
@@ -70,7 +74,15 @@ final class BoardController
             $parts[] = ['title' => $s['title'], 'html' => $html, 'block' => (int) $s['blocks'][array_search('text', array_column($s['blocks'], 'type'), true) ?: 0]['id']];
         }
 
-        return Response::json(['title' => (string) $note['title'], 'parts' => $parts]);
+        $slides = [];
+        foreach (NoteSlides::of($blocks, (string) $note['title']) as $s) {
+            if (isset($section[$s['block']])) {
+                $slides[] = ['part' => $section[$s['block']], 'title' => NoteSections::plain((string) $s['title']), 'block' => $s['block'],
+                    'html' => $this->view->partial('slide', ['s' => $s, 'src' => '/studio/notes/' . $note['id'] . '/images/'])];
+            }
+        }
+
+        return Response::json(['title' => (string) $note['title'], 'parts' => $parts, 'slides' => $slides]);
     }
 
     /** A picture from an address the teacher typed. */

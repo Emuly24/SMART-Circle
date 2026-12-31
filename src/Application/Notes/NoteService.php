@@ -288,6 +288,36 @@ final class NoteService
         return '';
     }
 
+    /**
+     * Saves the words of one slide into the notes it comes from.
+     * @param string $seen what the section was when the writer opened the slide (textVersion)
+     */
+    public function updateSlide(int $noteId, int $blockId, int $from, int $to, string $seen, string $words): string
+    {
+        $b = $this->notes->block($blockId);
+        if ($b === null || (int) $b['note_id'] !== $noteId || $b['type'] !== 'text' || $from < 0 || $to < $from) {
+            return 'That slide was not found.';
+        }
+        if (!hash_equals(self::textVersion((string) $b['body']), $seen)) {
+            return 'These notes were changed somewhere else, so your slide was not saved. Copy your words, reload the page and try again.';
+        }
+
+        return $this->updateBlock($noteId, $blockId, NoteSlides::replace((string) $b['body'], $from, $to, $words));
+    }
+
+    public static function textVersion(string $body): string
+    {
+        return substr(hash('sha256', $body), 0, 16);
+    }
+
+    /** Notes become slides, or slides become notes: the text and pictures stay the same, only the first view changes. */
+    public function setKind(int $noteId, string $kind): void
+    {
+        if (isset(self::KINDS[$kind])) {
+            $this->notes->setKind($noteId, $kind);
+        }
+    }
+
     public function deleteBlock(int $noteId, int $blockId): string
     {
         $b = $this->notes->block($blockId);

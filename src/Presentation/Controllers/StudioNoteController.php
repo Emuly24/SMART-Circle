@@ -6,6 +6,7 @@ namespace SmartCircle\Presentation\Controllers;
 
 use SmartCircle\Application\Notes\NoteImport;
 use SmartCircle\Application\Notes\NoteService;
+use SmartCircle\Application\Notes\NoteSlides;
 use SmartCircle\Application\Reviews\NoteReviewService;
 use SmartCircle\Application\Topics\TopicService;
 use SmartCircle\Presentation\Http\Context;
@@ -71,7 +72,7 @@ final class StudioNoteController
                     $this->session->flash($i === 0 ? 'success' : 'info', $line);
                 }
 
-                return Response::redirect('/studio/notes/' . $r['id']);
+                return Response::redirect('/studio/notes/' . $r['id'] . '?made=1');
             }
             $errors = $r['errors'];
         }
@@ -92,7 +93,7 @@ final class StudioNoteController
 
     public function edit(Request $request): Response
     {
-        return $this->editor($this->noteOr404($request), [], 200, ctype_digit($request->query('after')) ? (int) $request->query('after') : null);
+        return $this->editor($this->noteOr404($request), [], 200, ctype_digit($request->query('after')) ? (int) $request->query('after') : null, $request->query('made') === '1');
     }
 
     public function update(Request $request): Response
@@ -192,6 +193,30 @@ final class StudioNoteController
         return Response::redirect('/studio/notes/' . $noteId . ($newest !== null ? '?after=' . $newest : '') . '#add');
     }
 
+    /** The same notes as slides, each with its own words to edit. */
+    public function slides(Request $request): Response
+    {
+        $note = $this->noteOr404($request);
+        $blocks = $this->notes->blocksForEditor((int) $note['id']);
+
+        return Response::html($this->view->render('studio/notes/slides', [
+            'title' => $note['title'] . ' (slides)',
+            'note' => $note,
+            'slides' => NoteSlides::of($blocks, (string) $note['title']),
+            'bodies' => array_map('strval', array_column($blocks, 'body', 'id')),
+        ]));
+    }
+
+    public function updateSlide(Request $request): Response
+    {
+        $note = $this->noteOr404($request);
+        $error = $this->notes->updateSlide((int) $note['id'], (int) $request->input('block'), (int) $request->input('from'), (int) $request->input('to'), $request->input('seen'), $request->input('body'));
+        $this->flash($error, 'Saved, in the notes too.');
+        $at = max(1, (int) $request->input('slide'));
+
+        return Response::redirect('/studio/notes/' . $note['id'] . '/slides#edit-' . $at);
+    }
+
     public function action(Request $request): Response
     {
         $note = $this->noteOr404($request);
@@ -203,6 +228,12 @@ final class StudioNoteController
             case 'unpublish':
                 $this->notes->unpublish($id);
                 $this->session->flash('info', 'Unpublished. Students can no longer open it.');
+                break;
+            case 'as-slides':
+            case 'as-notes':
+                $slides = $request->param('action') === 'as-slides';
+                $this->notes->setKind($id, $slides ? 'slides' : 'notes');
+                $this->session->flash('success', $slides ? 'These open as slides now. The text is the same, and students can still read it as notes.' : 'These open as written notes now. Students can still see them as slides.');
                 break;
             case 'delete':
                 $error = $this->notes->delete($id);
@@ -233,12 +264,14 @@ final class StudioNoteController
     }
 
     /** @param array<string, mixed> $note @param array<string, string> $errors */
-    private function editor(array $note, array $errors, int $status = 200, ?int $after = null): Response
+    private function editor(array $note, array $errors, int $status = 200, ?int $after = null, bool $made = false): Response
     {
         return Response::html($this->view->render('studio/notes/edit', [
             'title' => (string) $note['title'],
             'note' => $note,
-            'blocks' => $this->notes->blocksForEditor((int) $note['id']),
+            'blocks' => $blocks = $this->notes->blocksForEditor((int) $note['id']),
+            'advice' => NoteSlides::advice($blocks, (string) $note['title']),
+            'made' => $made,
             'after' => $after,
             'errors' => $errors,
             'names' => $this->subjectNames(),

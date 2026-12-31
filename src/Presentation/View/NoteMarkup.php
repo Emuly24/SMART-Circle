@@ -37,6 +37,12 @@ final class NoteMarkup
         return implode("\n", $html);
     }
 
+    /** Blocks that were read already (slides). @param list<array<string, mixed>> $blocks */
+    public static function blocks(array $blocks): string
+    {
+        return implode("\n", array_map([self::class, 'block'], $blocks));
+    }
+
     /**
      * The table of contents of a page of notes.
      * @param array<string, string> $sections anchor prefix => the section's text

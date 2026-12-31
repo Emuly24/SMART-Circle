@@ -28,7 +28,7 @@ $subject = $names[$note['subject']] ?? '';
         <p class="crumbs"><a href="/library">Free library</a></p>
         <p><span class="badge badge--<?= e($note['subject']) ?>"><?= e($subject) ?></span> <span class="muted">Form <?= e($note['form']) ?> · <?= e($note['topic_title']) ?></span></p>
         <h1><?= e($note['title']) ?></h1>
-        <p><a class="btn btn--small btn--ghost" href="/library/notes/<?= e($id) ?>/print">Print or save as PDF</a></p>
+        <p><a class="btn btn--small btn--ghost" href="/library/notes/<?= e($id) ?>/print">Print or save as PDF</a> <a class="btn btn--small btn--ghost" href="/library/notes/<?= e($id) ?>/slides">Show as slides</a></p>
 <?php endif; ?>
         <?php if (($note['summary'] ?? '') !== ''): ?><p class="lead handout__summary"><?= e($note['summary']) ?></p><?php endif; ?>
         <?php if (count($contents) > 1): ?><?= $view->partial('note_contents', ['contents' => $contents]) ?><?php endif; ?>

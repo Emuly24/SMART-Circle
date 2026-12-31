@@ -91,6 +91,10 @@ check "  but they know more is coming"     "will open after this exercise" "$P"
 refute "  answers never sent"              'name="correct"' "$P"
 check "first slide opens"                  "200" "$(code -b "$R1" "$BASE/notes/$NOTE/images/$IMG1")"
 check "slide after the checkpoint locked"  "404" "$(code -b "$R1" "$BASE/notes/$NOTE/images/$IMG2")"
+D=$(curl -s -b "$R1" "$BASE/notes/$NOTE/slides")
+check "the same notes as slides"           'class="slide slide--text"' "$D"
+check "  the exercise is the last slide"   "Go to the exercise" "$D"
+refute "  part two NOT sent as slides"     "E2E-SECRET-PART-TWO" "$D"
 check "skipping to the final is refused"   "Finish the exercise you are on first" "$(post "$R1" "/notes/$NOTE" "/notes/$NOTE/checkpoint/$B2" --data-urlencode "answer[$QW]=0" >/dev/null; curl -s -b "$R1" "$BASE/notes/$NOTE")"
 R=$(post "$R1" "/notes/$NOTE" "/notes/$NOTE/checkpoint/$B1" --data-urlencode "answer[$QM]=1" --data-urlencode "answer[$QS]=They count the cells to see if malaria is there.")
 check "submit checkpoint"                  "303 $BASE/notes/$NOTE#block-$B1" "$R"
@@ -108,7 +112,27 @@ check "  notes finished"                   "You have finished these notes" "$P"
 echo "Honesty rule"
 check "untaught school: locked (403)"      "403" "$(code -b "$R2" "$BASE/notes/$NOTE")"
 check "  explains why"                     "These notes open when your school has taught" "$(curl -s -b "$R2" "$BASE/notes/$NOTE")"
+check "  the slide view is locked"         "303 $BASE/notes/$NOTE" "$(curl -s -o /dev/null -w '303 %{redirect_url}' -b "$R2" "$BASE/notes/$NOTE/slides")"
 check "  slides locked too"                "404" "$(code -b "$R2" "$BASE/notes/$NOTE/images/$IMG1")"
+
+echo "Slides and notes are one text"
+S=$(curl -s -b "$TJ" "$BASE$E/slides")
+check "slides with their words"            "Words of slide 1" "$S"
+TB=$(sql "SELECT id FROM note_blocks WHERE note_id=$NOTE AND type='text' ORDER BY sort_order LIMIT 1")
+SEEN=$(echo "$S" | grep -oE 'name="seen" value="[0-9a-f]+"' | head -1 | grep -oE '[0-9a-f]{16}')
+slide() { post "$TJ" "$E/slides" "$E/slides" --data-urlencode slide=1 --data-urlencode "block=$TB" --data-urlencode "from=$1" --data-urlencode "to=$2" --data-urlencode "seen=$SEEN" --data-urlencode "body=$3"; }
+check "saving a slide"                     "303 $BASE$E/slides#edit-1" "$(slide 0 2 "$(printf '# Cells\nAll living things are made of cells. E2E changed on the slide. Water is H_2O.')")"
+check "  changes the notes"                "E2E changed on the slide" "$(curl -s -b "$R1" "$BASE/notes/$NOTE")"
+check "  and keeps the rest"               "doctors look at blood cells" "$(sql "SELECT body FROM note_blocks WHERE id=$TB")"
+slide 0 2 "E2E an old copy" >/dev/null
+check "an old copy does not overwrite"     "changed somewhere else" "$(curl -s -b "$TJ" "$BASE$E/slides")"
+refute "  nothing was lost"                "E2E an old copy" "$(sql "SELECT body FROM note_blocks WHERE id=$TB")"
+check "students cannot edit slides"        "403" "$(code -b "$R1" "$BASE$E/slides")"
+post "$TJ" "$E" "$E/as-slides" >/dev/null
+check "opens as slides first"              "Start the slides" "$(curl -s -b "$R1" "$BASE/notes/$NOTE")"
+post "$TJ" "$E" "$E/as-notes" >/dev/null
+check "tips for the board"                 "How to use these on the board" "$(curl -s -b "$TJ" "$BASE$E")"
+check "slides for the lesson board"        '"slides":[{"part":0' "$(curl -s -b "$TJ" "$BASE$E/board")"
 
 echo "Encouraging marking"
 SUB=$(sql "SELECT id FROM submissions WHERE assessment_id=$CP1 AND user_id=$R1ID")

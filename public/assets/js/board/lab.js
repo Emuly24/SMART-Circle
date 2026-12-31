@@ -470,6 +470,11 @@ document.addEventListener('keydown', (e) => {
         }
         return;
     }
+    // Enter: the next point of the slides; a button that has the focus keeps its own Enter.
+    if (e.key === 'Enter') {
+        if (!e.repeat && !e.target.closest('button, summary, a')) adding.nextPoint();
+        return;
+    }
     const act = KEYS[e.key] || KEYS[e.key.toLowerCase()];
     if (!act || (e.repeat && !e.key.startsWith('Arrow'))) return;
     e.preventDefault();

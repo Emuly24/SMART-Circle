@@ -108,6 +108,12 @@
             <span>Tap a colour or size to change it</span>
         </div>
 
+        <div class="points-bar" id="points-bar" role="group" aria-label="Slides" hidden>
+            <button type="button" class="btn btn--small" id="points-next" title="Show the next point (Enter)">Next point</button>
+            <span id="points-left"></span>
+            <button type="button" class="points-bar__end" id="points-end" aria-label="Stop these slides">✕</button>
+        </div>
+
         <div class="suggest" id="suggest" role="group" aria-label="Offer to tidy your drawing" hidden></div>
 
         <div class="board-panel" id="tidy-panel" role="dialog" aria-label="Tidy" hidden>
@@ -235,6 +241,9 @@
                 <label>Subject <select id="notes-subject"><option value="">All</option></select></label>
                 <label>Form <select id="notes-form"><option value="">All</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
             </div>
+            <fieldset class="board-panel__where"><legend>Show it as</legend>
+                <label><input type="radio" name="layout" value="pages" checked> Pages of notes</label>
+                <label><input type="radio" name="layout" value="slides"> Slides, one point at a time</label></fieldset>
             <fieldset class="board-panel__where"><legend>Where</legend>
                 <label><input type="radio" name="where" value="new" checked> On a new page</label>
                 <label><input type="radio" name="where" value="here"> On this page, under what is there</label></fieldset>
@@ -287,7 +296,7 @@
             'R' => 'Record, pause, go on', 'S' => 'Stop and save', 'D' => 'Discard the recording', 'Space (hold)' => 'Speaking pointer: point at a line',
             'P · H · E' => 'Pen · Highlighter · Eraser', 'L · T · V' => 'Laser line · Type · Choose', '1 – 6' => 'Colours', '[ · ]' => 'Thinner · thicker',
             'Ctrl + Z' => 'Undo', 'Ctrl + Shift + Z' => 'Redo', 'C' => 'Clear annotations', 'Shift + C' => 'Erase page',
-            '← · →' => 'Page before · page after', '↑ · ↓' => 'Along this page', '+ · − · 0' => 'Zoom in · out · whole width', 'N' => 'Put notes on the board', 'F' => 'Full screen', 'Delete' => 'Delete what you chose', '?' => 'This list',
+            '← · →' => 'Page before · page after', '↑ · ↓' => 'Along this page', '+ · − · 0' => 'Zoom in · out · whole width', 'N' => 'Put notes on the board', 'Enter' => 'Next point of the slides', 'F' => 'Full screen', 'Delete' => 'Delete what you chose', '?' => 'This list',
         ] as $key => $does): ?><dt><kbd><?= e($key) ?></kbd></dt><dd><?= e($does) ?></dd><?php endforeach; ?>
     </dl>
     <div class="studio-dialog__actions"><button type="button" class="btn" data-dialog-close>Close</button></div>

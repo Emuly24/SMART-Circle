@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace SmartCircle\Presentation\Controllers;
 
 use SmartCircle\Application\Library\LibraryService;
+use SmartCircle\Application\Notes\NoteSlides;
 use SmartCircle\Application\Reviews\NoteReviewService;
 use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\HttpException;
@@ -40,6 +41,20 @@ final class LibraryController
     public function note(Request $request): Response
     {
         return Response::html($this->view->render('library/note', $this->noteData($request) + ['print' => false]));
+    }
+
+    /** The handout as slides, for a teacher with a projector or a phone. */
+    public function slides(Request $request): Response
+    {
+        $data = $this->noteData($request);
+
+        return Response::html($this->view->render('notes/slides', [
+            'title' => $data['title'] . ' (slides)',
+            'slides' => NoteSlides::of($data['note']['blocks'], (string) $data['title']),
+            'base' => '/library/notes/' . $data['note']['id'],
+            'crumb' => ['/library', 'Free library'],
+            'canAsk' => false,
+        ] + $data));
     }
 
     /**

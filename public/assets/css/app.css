@@ -1477,6 +1477,9 @@ details.card > summary, details.seats-card > summary { min-height: 44px; display
 .board-paper__part.note-prose { font: 400 16px/1.6 var(--font-body); margin: 0; max-width: none; letter-spacing: 0; }
 .board-paper__probe { visibility: hidden; }
 .board-paper__part > :first-child { margin-top: 0; }
+/* The next point of a slide stands close under the last one. */
+.board-paper__part > .board-point { margin: -20px 0 -16px; }
+.board-point > :first-child { margin-top: 0; }
 .board-paper__part :is(h2, h3, h4) { font-family: var(--font-display); line-height: 1.25; margin: 18px 0 8px; text-align: left; }
 .board-paper__part h2 { font-size: 25px; padding-bottom: 6px; }
 .board-paper__part h3 { font-size: 20px; }
@@ -1649,3 +1652,65 @@ details.card > summary, details.seats-card > summary { min-height: 44px; display
 @media (prefers-reduced-motion: reduce) { .passage__sky i, .passage__by svg { animation: none; opacity: .7; } }
 @media (forced-colors: active) { .verse__refrain { color: CanvasText; background: none; } }
 @media print { .passage.is-walking .verse { opacity: 1; transform: none; } .passage { color: #000000; background: none; padding: 0; } .passage::before, .passage::after, .passage__sky { display: none; } .verse { font-size: 12pt; padding: 3pt 0; } .verse strong, .verse__refrain { color: #000000; } .verse--pause { box-shadow: none; } }
+
+/* ---------- Slides ---------- */
+.slide { position: relative; margin: 0 0 18px; padding: 24px; border: 1px solid var(--line); border-top: 6px solid var(--green); border-radius: var(--radius); background: var(--surface); scroll-margin-top: 130px; }
+.slide:focus { outline: none; }
+.slide[hidden] { display: none; }
+.slide__no { position: absolute; right: 12px; bottom: 8px; color: var(--slate); font-size: .85rem; }
+.slide__in.note-prose { margin: 0; }
+.slide__in > h2:first-child { margin-top: 0; }
+.deck__bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 10px 0; }
+.deck__bar[hidden] { display: none; }
+.deck__btn { min-width: 48px; min-height: 48px; padding: 6px 14px; border: 2px solid var(--link); border-radius: 999px; background: var(--surface); color: var(--link); font: 600 1rem var(--font-body); cursor: pointer; }
+.deck__btn--next { min-width: 8.5em; background: var(--btn-blue); border-color: var(--btn-blue); color: var(--on-brand); }
+.deck__btn:disabled { opacity: .45; cursor: default; }
+.deck__at { flex: 1 1 11em; color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.deck__all { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: var(--ink); }
+.deck__all input { width: 20px; height: 20px; }
+.deck.is-live .deck__stage { container-type: inline-size; }
+.deck.is-live .slide { display: flex; margin: 0; padding: clamp(18px, 4cqw, 60px); min-height: 62vh; overflow: auto; --fit: 1; }
+.deck.is-live .slide[hidden] { display: none; }
+.deck.is-live .slide__in { width: 100%; margin: auto 0; font-size: calc(var(--fit) * clamp(1.05rem, 2.5cqw, 2.6rem)); line-height: 1.5; }
+.deck.is-live .slide__in h2 { font-size: 1.5em; margin: 0 0 .6em; }
+.deck.is-live .slide__in h3 { font-size: 1.15em; }
+.deck.is-live .slide__in h4 { font-size: 1.05em; }
+.deck.is-live .slide__in :is(p, li, .note-eq, .note-table, .note-callout) { font-size: inherit; max-width: none; }
+.deck.is-live .slide__in li { margin-bottom: .4em; }
+.deck.is-live .slide__in :is(.note-table, .note-figure figcaption) { font-size: .85em; }
+.deck.is-live .slide__in .note-figure { float: none; width: auto; max-width: none; margin: 0 auto; }
+.deck.is-live .slide__in .note-figure__frame { width: fit-content; margin: 0 auto; }
+.deck.is-live .slide__in .note-figure img { width: auto; max-width: 100%; max-height: 52vh; cursor: zoom-in; }
+.deck.is-live .is-waiting { visibility: hidden; }
+@media (min-width: 760px) {
+    .deck.is-live .slide { aspect-ratio: 16 / 9; min-height: 0; max-height: 78vh; width: 100%; }
+    .deck.is-live .slide--beside .slide__in { display: grid; grid-template-columns: 3fr 2fr; gap: 0 1.5em; align-items: start; }
+    .deck.is-live .slide--beside .slide__in > * { grid-column: 1; }
+    .deck.is-live .slide--beside .slide__in > h2 { grid-column: 1 / -1; }
+    .deck.is-live .slide--beside .slide__in > .note-figure { grid-column: 2; grid-row: 2 / span 40; }
+    .deck.is-live .slide--beside .slide__in > .note-figure:nth-child(2) { grid-column: 1 / -1; }
+}
+.deck.is-full { position: fixed; inset: 0; z-index: 90; display: flex; flex-direction: column; background: var(--surface); }
+.deck.is-full .deck__stage { flex: 1; min-height: 0; }
+.deck.is-full .slide { height: 100%; max-height: none; min-height: 0; aspect-ratio: auto; border-width: 6px 0 0; border-radius: 0; }
+.deck.is-full .deck__bar { padding: 8px 16px; border-top: 1px solid var(--line); }
+body.has-full-deck { overflow: hidden; }
+.deck-title { font-size: 1.4rem; margin: 0 0 10px; }
+.deck-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.slide-picture { max-width: 100vw; max-height: 100vh; width: 100vw; height: 100vh; margin: 0; padding: 12px; border: 0; background: var(--paper); }
+.slide-picture[open] { display: grid; place-items: center; grid-template-rows: 1fr auto; gap: 8px; }
+.slide-picture img { max-width: 100%; max-height: calc(100vh - 84px); min-width: min(100%, 60vw); object-fit: contain; }
+.slide-edits { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.slide-edits > li { scroll-margin-top: 130px; padding: 10px 16px; }
+.slide-edits summary { min-height: 44px; display: flex; align-items: center; gap: 6px; cursor: pointer; }
+.board-tips { margin-top: 10px; }
+.board-tips summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; }
+@media (prefers-reduced-motion: no-preference) {
+    :root:not([data-motion="reduce"]) .deck.is-live .slide:not([hidden]) .slide__in { animation: slide-in 260ms ease-out; }
+    @keyframes slide-in { from { opacity: 0; transform: translateX(18px); } }
+}
+@media print {
+    .deck__bar, .deck-links { display: none; }
+    .slide, .deck.is-live .slide, .deck.is-live .slide[hidden] { display: block; aspect-ratio: auto; max-height: none; min-height: 0; break-inside: avoid; margin-bottom: 12px; }
+    .deck.is-live .is-waiting { visibility: visible; }
+}

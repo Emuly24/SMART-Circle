@@ -11,6 +11,7 @@ import { carryPictures, shrinkPicture } from './board-paper.js';
 import { buildShape, GROUPS, STAMPS, SUBJECTS } from './board-stamps.js';
 import { cached } from './lesson-file.js';
 import { setUpObjects } from './studio-objects.js';
+import { pointsHtml } from '/assets/js/slide-points.js';
 import { $, $$, el, getJson, say } from './studio-ui.js';
 
 /** @param {{input: import('./board-input.js').BoardInput, paper: import('./board-paper.js').Paper, hold: () => void, goOn: () => void, isHeld: () => boolean, choose: () => void}} studio */
@@ -48,19 +49,84 @@ export function setUpAdding(studio) {
         say(`“${title}” is on page ${input.state.pageIndex + 1}.${recorded}`);
     }
 
-    setUpNotes(open, put);
+    const flip = setUpPoints(input, paper, put, close);
+    setUpNotes(open, put, flip.start);
     setUpTables(open, put, close, input);
     setUpPictures(open, put);
     setUpShapes(open, close, input);
 
     const objects = setUpObjects({ input, open, close, put, choose: studio.choose });
 
-    return { close, onSelect: objects.onSelect, get isOpen() { return panel !== null; } };
+    return { close, onSelect: objects.onSelect, nextPoint: flip.next, get isOpen() { return panel !== null; } };
+}
+
+/* ---------- Slides, one point at a time ---------- */
+
+/** Like a flip chart: "Next point" writes the next point under the last, and after the last one turns to a new page. */
+function setUpPoints(input, paper, put, close) {
+    const bar = $('#points-bar');
+    let slides = [];        // [{title, points, src, page}]; the first is on the board
+    let busy = false;
+
+    const show = () => {
+        const [now] = slides;
+        bar.hidden = !now;
+        if (!now) return;
+        $('#points-next').textContent = now.points.length ? 'Next point' : 'Next slide';
+        const later = slides.length - 1;
+        $('#points-left').textContent = [now.points.length ? `${now.points.length} to come here` : '', later ? `${later} slide${later === 1 ? '' : 's'} after this` : ''].filter(Boolean).join(' · ');
+    };
+    const tidy = () => {
+        if (slides.length === 1 && slides[0].points.length === 0) slides = [];
+        show();
+    };
+    async function open(where) {
+        const [now] = slides;
+        await put(now.title, now.points.shift(), where, now.src);
+        now.page = input.state.pageIndex;
+        tidy();
+    }
+    async function next() {
+        const [now] = slides;
+        if (!now || busy) return;
+        busy = true;
+        try {
+            if (now.points.length === 0) {
+                slides.shift();
+                await open('new');
+                return;
+            }
+            // The points belong to their own slide, also when another page was opened in between.
+            if (input.state.pageIndex !== now.page) input.goToPage(now.page);
+            const html = now.points.shift();
+            input.addNotes({ html, h: await paper.measure(html), title: now.title, src: now.src });
+            tidy();
+        } finally {
+            busy = false;
+        }
+    }
+    $('#points-next').addEventListener('click', next);
+    $('#points-end').addEventListener('click', () => {
+        slides = [];
+        show();
+    });
+
+    return {
+        next,
+        /** @param {Array<{title: string, html: string, block: number}>} list */
+        async start(list, note, where) {
+            slides = list.map((s) => ({ title: s.title, points: pointsHtml(s.html), src: { note, block: s.block } }));
+            await open(where);
+            // Straight on with the lesson: no more to choose here.
+            close();
+            if (!bar.hidden) $('#points-next').focus({ preventScroll: true });
+        },
+    };
 }
 
 /* ---------- Notes and slides ---------- */
 
-function setUpNotes(open, put) {
+function setUpNotes(open, put, startSlides) {
     let notes = null;
     const list = $('#notes-list');
     const search = $('#notes-search');
@@ -111,10 +177,16 @@ function setUpNotes(open, put) {
             const note = await cached(`note-${n.id}`, async () => {
                 const got = await getJson(`/studio/notes/${n.id}/board`);
                 // Pictures are kept with the words, so the same section opens without internet.
-                await Promise.all(got.parts.map(async (p) => { p.html = await carryPictures(p.html); }));
+                await Promise.all([...got.parts, ...got.slides].map(async (p) => { p.html = await carryPictures(p.html); }));
                 return got;
             });
             const where = document.querySelector('[name=where]:checked').value;
+            const slides = document.querySelector('[name=layout]:checked').value === 'slides' ? (note.slides || []).filter((s) => which.includes(s.part)) : [];
+            if (slides.length) {
+                await startSlides(slides, n.id, where);
+                button.classList.add('is-done');
+                return;
+            }
             for (const i of which) if (note.parts[i]) await put(note.parts[i].title, note.parts[i].html, which.length > 1 ? 'new' : where, { note: n.id, block: note.parts[i].block });
             button.classList.add('is-done');
         } catch (err) {
