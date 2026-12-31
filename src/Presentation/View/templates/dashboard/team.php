@@ -16,6 +16,7 @@ $names = \SmartCircle\Support\Subjects::NAMES;
             <a class="tile tile--link" href="/studio/questions"><h2>Question bank</h2><p>Questions for tests, assignments and checkpoints.</p><span class="tag tag--ready">Open</span></a>
             <a class="tile tile--link" href="/studio/assessments"><h2>Exams &amp; assignments</h2><p>Build and publish them in your subjects.</p><span class="tag tag--ready">Open</span></a>
             <a class="tile tile--link" href="/studio/marking"><h2>Marking</h2><p>Encouraging marks and feedback, and re-check requests.</p><span class="tag tag--ready">Mark</span></a>
+            <a class="tile tile--link" href="/studio/asked"><h2>Students’ questions</h2><p>What students asked about an exact moment of a lesson or part of the notes.</p><span class="tag tag--ready">Answer</span></a>
             <a class="tile tile--link" href="/studio/requests"><h2>Topic requests</h2><p>What students in your subjects are asking for.</p><span class="tag tag--ready">See</span></a>
             <a class="tile tile--link" href="/studio/office-hours"><h2>Office hours</h2><p>Offer times when students can book a call.</p><span class="tag tag--ready">Open</span></a>
             <a class="tile tile--link" href="/messages"><h2>Messages</h2><p>Write to students and the team; announce to students of your subjects.</p><span class="tag tag--ready">Open</span></a>

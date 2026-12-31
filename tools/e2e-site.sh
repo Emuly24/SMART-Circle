@@ -95,13 +95,18 @@ check "letters carry the Digitally signed seal" "Digitally signed" "$(curl -s -b
 echo "Our philosophy"
 PH=$(curl -s "$BASE/philosophy")
 check "page opens"                          "Understanding first" "$PH"
-refute "  no quotation until the tutor adds it" "Najwa Zebian" "$PH"
+check "  the passage as verses"             '<span class="verse__refrain">Educate me</span>' "$PH"
+check "  key words underlined"              "<strong>read between the lines</strong>" "$PH"
 check "  in the footer"                     'href="/philosophy"' "$(curl -s "$BASE/")"
 T=$(token "$TJ" "$BASE/studio/settings")
 curl -s -o /dev/null -b "$TJ" -c "$TJ" --data-urlencode "_token=$T" --data-urlencode "philosophy_quote=E2E <b>words</b>" "$BASE/studio/settings"
 PH=$(curl -s "$BASE/philosophy")
 check "  the tutor's words, escaped"        "E2E &lt;b&gt;words" "$PH"
+refute "  in place of the passage"          "Educate me" "$PH"
 check "  credited to author and book"       "<cite>Mind Platter</cite>" "$PH"
+T=$(token "$TJ" "$BASE/studio/settings")
+curl -s -o /dev/null -b "$TJ" -c "$TJ" --data-urlencode "_token=$T" --data-urlencode "philosophy_quote=" "$BASE/studio/settings"
+refute "  taken away when left empty"       "Najwa Zebian" "$(curl -s "$BASE/philosophy")"
 
 echo "Our story and the Team page"
 AB=$(curl -s "$BASE/about")

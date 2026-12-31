@@ -27,8 +27,8 @@ $err = static fn (string $f): string => isset($errors[$f]) ? '<span class="field
                     <a href="https://www.opengraph.xyz/url/<?= e(rawurlencode($testUrl)) ?>" target="_blank" rel="noopener">preview checker</a></p>
             <?php endif; ?>
             <label class="field"><span class="field__label">Quotation on the philosophy page</span>
-                <textarea name="philosophy_quote" rows="3" maxlength="400"><?= e($old['philosophy_quote'] ?? '') ?></textarea><?= $err('philosophy_quote') ?>
-                <span class="field__hint">A short excerpt by Najwa Zebian (Mind Platter), copied word for word from the book, without quotation marks. It is shown with the author and book named. Leave empty to show none.</span></label>
+                <textarea name="philosophy_quote" rows="8" maxlength="3000"><?= e($old['philosophy_quote'] ?? '') ?></textarea><?= $err('philosophy_quote') ?>
+                <span class="field__hint">A passage by Najwa Zebian (Mind Platter), copied word for word from the book, without quotation marks. Put * around words to underline them, *like this*. It is shown with the author and book named. Leave empty to show none.</span></label>
             <div class="form-actions"><button type="submit" class="btn btn--small">Save</button></div>
         </form>
         <a class="card section-card community-card" href="/studio/templates"><span><strong>Message templates</strong><br><span class="muted">Change the wording of guardian messages, decision emails and the nudge to quiet students.</span></span></a>

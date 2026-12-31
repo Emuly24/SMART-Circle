@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace SmartCircle\Presentation\Controllers;
 
 use SmartCircle\Application\Lessons\LessonService;
+use SmartCircle\Application\Lessons\WatchService;
 use SmartCircle\Application\Reviews\LessonReviewService;
 use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\HttpException;
@@ -23,6 +24,7 @@ final class LessonReviewController
         private readonly Context $context,
         private readonly Session $session,
         private readonly View $view,
+        private readonly ?WatchService $watch = null,
     ) {
     }
 
@@ -89,6 +91,7 @@ final class LessonReviewController
         return Response::html($this->view->render('partner/review_lesson', [
             'title' => 'Check: ' . $r['lesson']['title'],
             'r' => $r,
+            'extras' => $this->watch?->forPlayer($id, null, 0) ?? ['chapters' => [], 'captions' => [], 'speaker' => null, 'resume' => 0],
             'errors' => $errors,
             'old' => $old,
             'names' => Subjects::NAMES,

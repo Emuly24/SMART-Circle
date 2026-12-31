@@ -690,9 +690,9 @@ export class BoardInput {
     }
 
     /** Notes, a slide or a picture on the paper of this page. */
-    addNotes({ html, h, title }) {
+    addNotes({ html, h, title, src }) {
         const y = this.state.isBlank ? 0 : Math.ceil(this.contentBottom() + 20);
-        const item = this.add({ type: 'notes', id: newId(), t: this.now, html, y, h, title });
+        const item = this.add({ type: 'notes', id: newId(), t: this.now, html, y, h, title, ...(src ? { src } : {}) });
         if (y > 0) {
             const { view, h: height } = this.state.page;
             this.state.apply({ type: 'view', ...clampView({ ...view, y: y - 60 }, height) });

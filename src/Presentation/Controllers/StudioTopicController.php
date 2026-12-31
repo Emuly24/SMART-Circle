@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace SmartCircle\Presentation\Controllers;
 
+use SmartCircle\Application\Community\DiscussionService;
 use SmartCircle\Application\Topics\RequestService;
 use SmartCircle\Application\Topics\TopicService;
 use SmartCircle\Presentation\Http\Context;
@@ -23,6 +24,7 @@ final class StudioTopicController
         private readonly Session $session,
         private readonly View $view,
         private readonly Context $context = new Context(),
+        private readonly ?DiscussionService $discussion = null,
     ) {
     }
 
@@ -56,6 +58,7 @@ final class StudioTopicController
         return Response::html($this->view->render('studio/requests/show', [
             'title' => 'Request: ' . $detail['topic_title'],
             'r' => $detail,
+            'questions' => $this->discussion?->questions($this->context->canTeach(...), true, (int) $detail['topic_id']) ?? [],
             'names' => Subjects::NAMES,
             'struggles' => RequestService::STRUGGLES,
             'short' => RequestService::STRUGGLES_SHORT,

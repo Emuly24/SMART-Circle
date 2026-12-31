@@ -77,6 +77,32 @@ export class VoiceRecorder {
         }));
     }
 
+    /**
+     * How loud the voice is now, from 0 to 9. The replay shows who is speaking with it, and the studio that the
+     * microphone hears something. Where the browser cannot measure, it stays 0 and nothing else changes.
+     */
+    level() {
+        if (!this.ear) {
+            try {
+                const context = new (window.AudioContext || window.webkitAudioContext)();
+                const analyser = context.createAnalyser();
+                analyser.fftSize = 8192;      // the last sixth of a second
+                context.createMediaStreamSource(this.stream).connect(analyser);
+                this.ear = { context, analyser, data: new Float32Array(analyser.fftSize) };
+            } catch {
+                this.ear = { context: null };
+            }
+        }
+        const { context, analyser, data } = this.ear;
+        if (!context) return 0;
+        if (context.state === 'suspended') context.resume().catch(() => {});
+        analyser.getFloatTimeDomainData(data);
+        const mean = data.reduce((sum, v) => sum + v, 0) / data.length;
+        const rms = Math.sqrt(data.reduce((sum, v) => sum + (v - mean) ** 2, 0) / data.length);
+
+        return rms < 0.004 ? 0 : Math.min(9, Math.max(1, Math.round((20 * Math.log10(rms) + 48) / 4.5)));
+    }
+
     get alive() {
         return this.recorder !== null && this.recorder.state !== 'inactive' && !!this.stream?.getAudioTracks().some((t) => t.readyState === 'live');
     }
@@ -144,6 +170,8 @@ export class VoiceRecorder {
 
     close() {
         const { stream } = this;
+        this.ear?.context?.close().catch(() => {});
+        this.ear = null;
         this.stream = null;
         stream?.getTracks().forEach((t) => t.stop());
         this.recorder = null;

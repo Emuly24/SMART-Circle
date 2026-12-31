@@ -251,20 +251,7 @@
             </label>
         </aside>
         <div class="player">
-            <div class="board-wrap">
-                <canvas id="replay" class="board" aria-label="Lesson replay"></canvas>
-            </div>
-            <div class="player-bar">
-                <button type="button" class="play-btn" id="play" disabled aria-label="Play">▶</button>
-                <span class="rec-time" id="play-time">0:00 / 0:00</span>
-                <input type="range" id="seek" min="0" max="1000" value="0" step="1" disabled aria-label="Position">
-                <div class="seg seg--small" role="group" aria-label="Speed">
-                    <button type="button" class="seg__btn is-active" data-rate="1">1×</button>
-                    <button type="button" class="seg__btn" data-rate="1.25">1.25×</button>
-                    <button type="button" class="seg__btn" data-rate="1.5">1.5×</button>
-                </div>
-                <a class="btn btn--small btn--ghost" id="export" hidden download>Download file</a>
-            </div>
+            <?= $view->partial('board_player', ['overlay' => '', 'speaker' => null, 'canAsk' => false, 'extra' => '<a class="btn btn--small btn--ghost" id="export" hidden download>Download file</a>']) ?>
             <p class="player-info" id="player-info"></p>
         </div>
     </div>

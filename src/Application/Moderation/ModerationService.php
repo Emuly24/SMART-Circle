@@ -86,7 +86,11 @@ final class ModerationService
     {
         return match ($type) {
             'message' => '/messages/' . (int) $row['conversation_id'],
-            'comment' => $row['target_type'] === 'lesson' ? '/lessons/' . (int) $row['target_id'] . '#comment-' . (int) $row['id'] : '/community/challenges/' . (int) $row['target_id'],
+            'comment' => match ($row['target_type']) {
+                'lesson' => '/lessons/' . (int) $row['target_id'] . '#comment-' . (int) $row['id'],
+                'note' => '/notes/' . (int) $row['target_id'] . '#comment-' . (int) $row['id'],
+                default => '/community/challenges/' . (int) $row['target_id'],
+            },
             'community_post' => '/alumni/community/' . (int) $row['id'],
             'community_reply' => '/alumni/community/' . (int) $row['post_id'],
             default => '/community/wall',

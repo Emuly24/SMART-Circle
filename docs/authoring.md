@@ -45,3 +45,15 @@ line all in bold becomes a heading. Left out: colours, fonts, text boxes, drawin
 - A **section** has a number, a title and instructions. It belongs to the bank and goes along into every exam.
 - `QuestionBatch` reads the text, `QuestionForm` checks each question, `QuestionSectionService::commit` saves in one
   transaction. A text that changed after the preview is shown again before it can be saved.
+
+## Lessons: chapters, captions and questions
+
+- **Chapters** make themselves: one begins whenever another part of the notes comes onto the board (`chaptersOf` in `chapters.js`). They travel
+  in the header of the lesson file and are stored in `lesson_chapters`. Rename or add them on the lesson's page in the studio.
+- **Captions** are typed there too (a time and a line), or come from an `.srt` or `.vtt` file.
+- **Voice levels** (one digit for each quarter of a second) are measured while recording. They light the speaker's bubble in the replay, and
+  the ring on the record button shows that the microphone hears you.
+- **"Ask about this"** (`ask.js`, `note-ask.js`, `AskService`): a question keeps the words, the moment and the section it is about. It appears in
+  the discussion there, on the tutor's page *Students' questions* and beside the topic's requests. The honesty rule is checked when it arrives.
+- **Outbox** (`outbox.js`): questions and the place where a student stopped wait on the device when there is no internet. Each has a key, so
+  sending twice stores once. Another person on the same phone can not send them, and logging out removes them.

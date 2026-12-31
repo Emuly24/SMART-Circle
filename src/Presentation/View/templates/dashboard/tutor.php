@@ -42,6 +42,7 @@ $user = $ctx->user() ?? [];
             <a class="tile tile--link" href="/studio/alumni"><h2>Alumni</h2><p>What former students are doing, the help they need, and mentors.</p><span class="tag tag--ready">Open</span></a>
             <a class="tile tile--link" href="/studio/year-end"><h2>End of the year</h2><p>Move students up a form, or into the alumni after Form 4.</p><span class="tag tag--ready">Open</span></a>
             <a class="tile tile--link" href="/studio/support"><h2>Private rooms</h2><p>Kept, private conversations about things affecting a student’s studies.</p><span class="tag tag--ready">Open</span></a>
+            <a class="tile tile--link" href="/studio/asked"><h2>Students’ questions</h2><p>What students asked about an exact moment of a lesson or part of the notes.</p><span class="tag tag--ready">Answer</span></a>
             <a class="tile tile--link" href="/studio/requests"><h2>Topic requests</h2><p>Ranked by form and subject, with where students struggle.</p><span class="tag tag--ready">See the ranking</span></a>
             <a class="tile tile--link" href="/studio/checks"><h2>Checks</h2><p>Early-access requests and students’ “my class has covered it” reports.</p><span class="tag tag--ready">Review</span></a>
             <a class="tile tile--link" href="/studio/honesty"><h2>Honesty report</h2><p>Proof that lessons follow what each school has taught.</p><span class="tag tag--ready">Open the report</span></a>

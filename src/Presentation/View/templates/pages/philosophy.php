@@ -4,6 +4,9 @@
  * @var string|null $quote the exact quotation, as the tutor entered it in Settings
  */
 use SmartCircle\Support\Identity;
+use SmartCircle\Support\Verses;
+
+$verses = Verses::of((string) $quote);
 ?>
 <section class="hero philosophy-hero">
     <div class="container narrow-wide">
@@ -13,14 +16,18 @@ use SmartCircle\Support\Identity;
     </div>
 </section>
 
-<?php if ($quote !== null): ?>
-<section class="section philosophy-quote">
-    <div class="container narrow-wide">
-        <figure class="card philosophy-quote__figure">
-            <blockquote><p><?= nl2br(e($quote)) ?></p></blockquote>
-            <figcaption><strong>Najwa Zebian</strong>, <cite>Mind Platter</cite></figcaption>
-        </figure>
-    </div>
+<?php if ($verses !== []): ?>
+<section class="passage js-passage" aria-label="A passage by Najwa Zebian">
+    <div class="passage__sky" aria-hidden="true"><i></i><i></i><i></i></div>
+    <figure class="container passage__figure">
+        <blockquote class="passage__verses">
+            <?php foreach ($verses as $v): ?>
+                <p class="verse<?= $v['refrain'] === '' ? ' verse--pause' : '' ?>"><?php if ($v['refrain'] !== ''): ?><span class="verse__refrain"><?= e($v['refrain']) ?></span><?php endif; ?><?php foreach ($v['parts'] as $part): ?><?= $part['strong'] ? '<strong>' . e($part['text']) . '</strong>' : e($part['text']) ?><?php endforeach; ?></p>
+            <?php endforeach; ?>
+        </blockquote>
+        <figcaption class="passage__by"><svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="24" rx="21" ry="8"/><ellipse cx="24" cy="24" rx="21" ry="8" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="21" ry="8" transform="rotate(120 24 24)"/><circle cx="24" cy="24" r="3.5"/></svg>
+            <span><strong>Najwa Zebian</strong><cite>Mind Platter</cite></span></figcaption>
+    </figure>
 </section>
 <?php endif; ?>
 
@@ -60,3 +67,4 @@ use SmartCircle\Support\Identity;
         </div>
     </div>
 </section>
+<?php if ($verses !== []): ?><script src="<?= e($asset('js/passage.js')) ?>" defer></script><?php endif; ?>

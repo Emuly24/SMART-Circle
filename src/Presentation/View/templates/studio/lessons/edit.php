@@ -120,6 +120,19 @@ $hints = [
                 <?php if ($tickets['uses'] !== []): ?><details><summary>Real-life uses students gave (<?= e(count($tickets['uses'])) ?>)</summary><ul><?php foreach ($tickets['uses'] as $t): ?><li><?= e($t['real_life_use']) ?></li><?php endforeach; ?></ul></details><?php endif; ?>
             </div>
         <?php endif; ?>
+        <div class="card section-card" id="timeline">
+            <h2 class="h3">Chapters and captions <span class="muted">(optional)</span></h2>
+            <p class="muted">Each part of your notes put on the board starts a chapter by itself. You can rename them, or add your own.</p>
+            <form method="post" action="/studio/lessons/<?= e($id) ?>/timeline" enctype="multipart/form-data" class="form"><?= $csrf->field() ?>
+                <label class="field"><span class="field__label">Chapters: a time and a title on each line</span>
+                    <textarea name="chapters" rows="5" placeholder="0:00 What speed means&#10;3:20 A worked example"><?= e($timeline['chapters']) ?></textarea><?= $err('chapters') ?></label>
+                <label class="field"><span class="field__label">Captions: what you say, as text</span>
+                    <textarea name="captions" rows="5" placeholder="0:00 Welcome to this lesson.&#10;0:06 Today we look at speed."><?= e($timeline['captions']) ?></textarea><?= $err('captions') ?></label>
+                <label class="field"><span class="field__label">Or a captions file (.srt or .vtt), which replaces the text above</span>
+                    <input type="file" name="captions_file" accept=".srt,.vtt,text/vtt,text/plain"></label>
+                <div class="form-actions"><button type="submit" class="btn btn--small">Save chapters and captions</button></div>
+            </form>
+        </div>
         <div class="card library-box" id="handout">
             <h2>PDF handout <span class="muted">(optional)</span></h2>
             <p>Attach a handout you made elsewhere (for example in Word, saved as PDF). Up to 9 MB.</p>

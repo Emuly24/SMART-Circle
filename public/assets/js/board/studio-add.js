@@ -38,11 +38,11 @@ export function setUpAdding(studio) {
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && panel) close(); });
 
     /** Puts HTML on the paper: on a new page (or this one while it is empty), or under what is on this page. */
-    async function put(title, html, where = 'new') {
+    async function put(title, html, where = 'new', src = null) {
         const ready = await carryPictures(html);
         const h = await paper.measure(ready);
         if (where === 'new' && !input.state.isBlank) input.goToPage(input.state.pages.length);
-        input.addNotes({ html: ready, h, title });
+        input.addNotes({ html: ready, h, title, src });
         const recorded = studio.isHeld() ? ' The recording goes on when you close this.' : '';
         say(`“${title}” is on page ${input.state.pageIndex + 1}.${recorded}`);
     }
@@ -112,7 +112,7 @@ function setUpNotes(open, put) {
                 return got;
             });
             const where = document.querySelector('[name=where]:checked').value;
-            for (const i of which) if (note.parts[i]) await put(note.parts[i].title, note.parts[i].html, which.length > 1 ? 'new' : where);
+            for (const i of which) if (note.parts[i]) await put(note.parts[i].title, note.parts[i].html, which.length > 1 ? 'new' : where, { note: n.id, block: note.parts[i].block });
             button.classList.add('is-done');
         } catch (err) {
             console.error(err);

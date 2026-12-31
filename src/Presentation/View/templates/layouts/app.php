@@ -51,6 +51,7 @@ $user = $ctx->user();
     <link rel="manifest" href="/manifest.webmanifest">
     <script src="<?= e($asset('js/theme.js')) ?>"></script>
     <link rel="stylesheet" href="<?= e($asset('css/app.css')) ?>">
+    <?php if ($user !== null): ?><meta name="user-ref" content="<?= e($user['id']) ?>"><meta name="csrf-token" content="<?= e($csrf->token()) ?>"><?php endif; ?>
 </head>
 <body data-role="<?= e($user['role'] ?? 'guest') ?>" data-path="<?= e($path ?? '/') ?>"<?= $ctx->visitorPreview() !== null ? ' data-first-visit="1"' : '' ?>>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -77,12 +78,14 @@ $user = $ctx->user();
                 <?php if ($role === 'tutor'): ?>
                     <a href="/studio/students" <?= str_starts_with($path ?? '', '/studio/students') ? 'aria-current="page"' : '' ?>>Students</a>
                     <a href="/studio/marking" <?= str_starts_with($path ?? '', '/studio/marking') ? 'aria-current="page"' : '' ?>>Marking</a>
+                    <a href="/studio/asked" <?= str_starts_with($path ?? '', '/studio/asked') ? 'aria-current="page"' : '' ?>>Questions</a>
                     <a href="/studio/community" <?= str_starts_with($path ?? '', '/studio/community') ? 'aria-current="page"' : '' ?>>Community</a>
                     <a href="/studio/practice" <?= str_starts_with($path ?? '', '/studio/practice') ? 'aria-current="page"' : '' ?>>Try as</a>
                 <?php elseif ($role === 'team'): ?>
                     <a href="/studio/lessons" <?= str_starts_with($path ?? '', '/studio/lessons') ? 'aria-current="page"' : '' ?>>My lessons</a>
                     <a href="/studio/notes" <?= str_starts_with($path ?? '', '/studio/notes') ? 'aria-current="page"' : '' ?>>Notes</a>
                     <a href="/studio/marking" <?= str_starts_with($path ?? '', '/studio/marking') ? 'aria-current="page"' : '' ?>>Marking</a>
+                    <a href="/studio/asked" <?= str_starts_with($path ?? '', '/studio/asked') ? 'aria-current="page"' : '' ?>>Questions</a>
                 <?php elseif ($role === 'partner'): ?>
                     <a href="/partner/coverage" <?= str_starts_with($path ?? '', '/partner/coverage') ? 'aria-current="page"' : '' ?>>Topics taught</a>
                     <a href="/partner/textbooks" <?= str_starts_with($path ?? '', '/partner/textbooks') ? 'aria-current="page"' : '' ?>>Textbooks</a>
@@ -175,7 +178,8 @@ $user = $ctx->user();
     </div>
 </footer>
 <script src="<?= e($asset('js/site.js')) ?>" defer></script>
-<script src="<?= e($asset('js/tour.js')) ?>" defer></script>
+<?php if (($user['role'] ?? '') === 'student'): ?><script type="module" src="/assets/js/outbox.js"></script>
+<?php endif; ?><script src="<?= e($asset('js/tour.js')) ?>" defer></script>
 <script src="<?= e($asset('js/share.js')) ?>" defer></script>
 </body>
 </html>

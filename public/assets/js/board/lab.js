@@ -8,6 +8,7 @@ import { BoardInput } from './board-input.js';
 import { bounds } from './board-geom.js';
 import { Paper } from './board-paper.js';
 import { boardSvg } from './board-svg.js';
+import { chaptersOf } from './chapters.js';
 import { deleteLocal, encodeLesson, saveLocal } from './lesson-file.js';
 import { formatTime } from './player.js';
 import { LessonClock, VoiceRecorder } from './recorder.js';
@@ -27,6 +28,7 @@ let events = [];
 let mode = 'idle';          // idle | starting | recording | paused | saving
 let lessonId = null;
 let autosaveTimer = null;
+let levels = [];            // loudness of the voice, one digit for every quarter of a second
 let held = false;           // paused by the studio itself while something is being added
 
 const input = new BoardInput(canvas, renderer, () => clock.now(), (event) => {
@@ -269,6 +271,7 @@ async function startRecording() {
     }
     lessonId = `lesson-${Date.now()}`;
     events = start.slice();
+    levels = [];
     clock.start();
     setMode('recording');
     say(withVoice ? 'Recording your voice and the board' : 'Recording the board only');
@@ -310,8 +313,9 @@ voice.onInterrupted = () => {
 
 function makeFile(title) {
     const sound = voice.collect();
+    const durationMs = Math.round(clock.now());
     return encodeLesson({
-        title, durationMs: Math.round(clock.now()), events, audioMime: sound ? voice.mime : '', ...(sound && sound.parts.length > 1 ? { audioParts: sound.parts } : {}),
+        title, durationMs, events, chapters: chaptersOf(events, durationMs), ...(sound && levels.some((v) => v > 0) ? { levels: Array.from(levels, (v) => v || 0).join('') } : {}), audioMime: sound ? voice.mime : '', ...(sound && sound.parts.length > 1 ? { audioParts: sound.parts } : {}),
     }, sound?.blob || null);
 }
 
@@ -396,9 +400,14 @@ function autosave() {
 function tick() {
     if (mode !== 'recording') return;
     const ms = clock.now();
+    if (voice.stream) {
+        const level = voice.level();
+        levels[Math.floor(ms / 250)] = level;
+        $('#rec').style.setProperty('--level', String(level / 9));
+    }
     $('#rec-time').textContent = formatTime(ms);
     $('#rec-size').textContent = voice.bytes ? formatBytes(voice.bytes) : '';
-    setTimeout(tick, 500);
+    setTimeout(tick, 250);
 }
 
 window.addEventListener('beforeunload', (e) => {

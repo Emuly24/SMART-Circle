@@ -17,7 +17,7 @@ $fmt = static fn ($x): string => \SmartCircle\Application\Assessments\Assessment
         <p class="crumbs"><a href="/notes">Notes &amp; slides</a></p>
         <p><span class="badge badge--<?= e($n['subject']) ?>"><?= e($names[$n['subject']] ?? '') ?></span> <span class="muted"><?= e($n['topic_title']) ?></span></p>
         <h1><?= e($n['title']) ?></h1>
-        <?php if (!$r['locked']): ?><button type="button" class="btn btn--small btn--ghost offline-save js-offline-save" hidden data-offline-title="<?= e($n['title']) ?>"><span class="js-offline-label">Save for offline</span></button><?php endif; ?>
+        <?php if (!$r['locked']): ?><button type="button" class="btn btn--small btn--ghost offline-save js-offline-save" hidden data-offline-title="<?= e($n['title']) ?>" data-offline-extra="/assets/js/ask.js /assets/js/outbox.js"><span class="js-offline-label">Save for offline</span></button><?php endif; ?>
         <?php if ($r['locked']): ?>
             <div class="card locked-card"><p class="locked-card__icon" aria-hidden="true">🔒</p>
                 <p class="lead">These notes open when your school has taught <strong><?= e($n['topic_title']) ?></strong>.</p>
@@ -29,7 +29,7 @@ $fmt = static fn ($x): string => \SmartCircle\Application\Assessments\Assessment
             <?php if (count($contents) > 1): ?><?= $view->partial('note_contents', ['contents' => $contents]) ?><?php endif; ?>
             <?php foreach ($r['blocks'] as $b): $bid = (int) $b['id']; ?>
                 <?php if ($b['type'] === 'text'): ?>
-                    <div class="note-prose" id="block-<?= e($bid) ?>"><?= NoteMarkup::render((string) $b['body'], 's' . $bid) ?></div>
+                    <div class="note-prose" id="block-<?= e($bid) ?>" data-ask-block="<?= e($bid) ?>"><?= NoteMarkup::render((string) $b['body'], 's' . $bid) ?><?php if (isset($moments[$bid])): ?><p class="watch-this"><a class="btn btn--small btn--ghost" href="<?= e($moments[$bid]['url']) ?>">▶ Watch this part explained (<?= e($moments[$bid]['clock']) ?>)</a></p><?php endif; ?></div>
                 <?php elseif ($b['type'] === 'image'): ?>
                     <?= $view->partial('note_figure', ['b' => $b, 'src' => '/notes/' . $n['id'] . '/images/' . $bid, 'id' => 'block-' . $bid]) ?>
                 <?php elseif ($b['state'] === 'submitted'):
@@ -64,9 +64,14 @@ $fmt = static fn ($x): string => \SmartCircle\Application\Assessments\Assessment
             <?php if ($r['hidden'] === 0 && $r['total_checkpoints'] === $r['done']): ?>
                 <div class="card reader__end"><p>🎉 You have finished these notes. Well done!</p></div>
             <?php endif; ?>
+            <?php if (!empty($thread)): ?>
+                <?= $view->partial('discussion', ['place' => 'note', 'placeId' => (int) $n['id'], 'thread' => $thread, 'isTutor' => false]) ?>
+                <?= $view->partial('ask_dialog', ['place' => 'note', 'placeId' => (int) $n['id'], 'canRequest' => true]) ?>
+            <?php endif; ?>
         <?php endif; ?>
     </div>
 </section>
+<script type="module" src="<?= e($asset('js/note-ask.js')) ?>"></script>
 <script src="<?= e($asset('js/confirm.js')) ?>" defer></script>
 <script src="<?= e($asset('js/note-contents.js')) ?>" defer></script>
 <script src="<?= e($asset('js/offline.js')) ?>" defer></script>

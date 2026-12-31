@@ -20,7 +20,7 @@ $err = static fn (string $f): string => isset($errors[$f]) ? '<span class="field
         <h1><?= e($l['title']) ?></h1>
         <?php if ($state === 'approved'): ?><div class="alert alert--success">✓ Approved as it is now by <?= e($r['state']['review']['reviewer_name']) ?>.</div>
         <?php elseif ($state === 'stale'): ?><div class="alert alert--info">This lesson was approved, then changed. Please check it again.</div><?php endif; ?>
-        <?= $view->partial('lesson_player', ['src' => '/partner/reviews/lessons/' . $id . '/file', 'size' => (int) $l['size_bytes']]) ?>
+        <?= $view->partial('lesson_player', ['src' => '/partner/reviews/lessons/' . $id . '/file', 'size' => (int) $l['size_bytes'], 'lessonId' => $id, 'extras' => $extras]) ?>
         <?php if (!empty($l['summary'])): ?><p class="lead"><?= nl2br(e($l['summary'])) ?></p><?php endif; ?>
         <div class="real-life">
             <?php foreach ($sections as $field => $label): ?><?php if (!empty($l[$field])): ?>

@@ -144,7 +144,7 @@ final class ChallengeService
         if (mb_strlen($body) < 5 || mb_strlen($body) > 2000) {
             return 'Write your answer (up to 2000 characters).';
         }
-        $this->discussion->add('challenge', $id, null, $userId, $body, null);
+        $this->discussion->add('challenge', $id, null, $userId, $body);
 
         return '';
     }

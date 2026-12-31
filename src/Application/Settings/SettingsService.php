@@ -92,8 +92,8 @@ final class SettingsService
         }
 
         $quote = trim(str_replace("\r\n", "\n", $in['philosophy_quote'] ?? ''));
-        if (mb_strlen($quote) > 400) {
-            $errors['philosophy_quote'] = 'Keep it to a short excerpt (up to 400 characters): the book belongs to its author.';
+        if (mb_strlen($quote) > 3000) {
+            $errors['philosophy_quote'] = 'Keep it to one passage (up to 3000 characters): the book belongs to its author.';
         } else {
             $clean['philosophy_quote'] = $quote;
         }

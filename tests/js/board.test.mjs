@@ -241,3 +241,27 @@ test('a drawing becomes an SVG with nothing unsafe in it', () => {
     assert.ok(svg.startsWith('<svg') && svg.includes('mask="url(#r0)"') && svg.includes('&lt;script&gt;'));
     assert.ok(!svg.includes('<script') && !svg.includes('NaN'));
 });
+
+const { captionAt, chapterAt, chaptersOf, marksOf } = await import(`${dir}chapters.js`);
+
+test('chapters follow the notes on the board', () => {
+    const note = (t, id, title, src) => ({ type: 'notes', t, id, title, html: '', y: 0, h: 10, ...(src ? { src } : {}) });
+    const page = (t, index) => ({ type: 'page', t, index });
+    // The board began with two pages of notes; page 1 was showing.
+    const began = [page(0, 0), note(0, 'a', 'Speed', { note: 4, block: 9 }), page(0, 1), note(0, 'b', 'Velocity'), page(0, 0)];
+    assert.deepEqual(chaptersOf([...began, page(60000, 1), page(62000, 0), page(90000, 1), note(120000, 'c', 'Examples')]), [
+        { t: 0, title: 'Speed', note: 4, block: 9 }, { t: 90000, title: 'Velocity' }, { t: 120000, title: 'Examples' },
+    ], 'a page shown for two seconds is not a chapter');
+    assert.deepEqual(chaptersOf([note(30000, 'a', 'Speed')]).map((c) => c.title), ['Beginning', 'Speed']);
+    assert.deepEqual(chaptersOf([note(0, 'a', 'Speed')]), [], 'one chapter is no chapter list');
+    const list = [{ t: 0 }, { t: 10 }];
+    assert.deepEqual([-1, 0, 9, 10, 99].map((t) => chapterAt(list, t)), [-1, 0, 0, 1, 1]);
+});
+
+test('the timeline joins near marks and captions show only while spoken', () => {
+    const marks = marksOf([stroke('a', [[0, 0, 1, 1000], [9, 9, 1, 2000]]), stroke('b', [[0, 0, 1, 2010]]), { type: 'focus', t: 50000, rect: [1, 1, 1, 1] }, { type: 'focus', t: 60000 }], 100000);
+    assert.deepEqual(marks.map((m) => [m.kind, m.from]), [['ink', 10], ['point', 500]]);
+    const cues = [{ t: 0, end: 500, text: 'a' }, { t: 1000, end: 2000, text: 'b' }];
+    assert.deepEqual([0, 700, 1000, 2000].map((t) => captionAt(cues, t)?.text), ['a', undefined, 'b', undefined]);
+    assert.equal(captionAt([], 5), null);
+});

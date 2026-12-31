@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace SmartCircle\Presentation\Controllers;
 
+use SmartCircle\Application\Community\DiscussionService;
+use SmartCircle\Application\Lessons\WatchService;
 use SmartCircle\Application\Notes\NoteService;
 use SmartCircle\Application\Reviews\NoteReviewService;
 use SmartCircle\Presentation\Http\Context;
@@ -23,6 +25,8 @@ final class NoteController
         private readonly Session $session,
         private readonly View $view,
         private readonly ?NoteReviewService $reviews = null,
+        private readonly ?DiscussionService $discussion = null,
+        private readonly ?WatchService $watch = null,
     ) {
     }
 
@@ -39,9 +43,20 @@ final class NoteController
     {
         $r = $this->notes->read((int) $request->param('id'), (int) $this->context->userId()) ?? throw new HttpException(404);
 
+        $id = (int) $r['note']['id'];
+        $uid = (int) $this->context->userId();
+        $thread = $r['locked'] ? null : $this->discussion?->thread($id, $uid, 'student', 'note');
+        if ($thread !== null) {
+            // A question can quote a part this student has not reached: it appears once that part is open.
+            $open = array_map('intval', array_column($r['blocks'], 'id'));
+            $thread['comments'] = array_values(array_filter($thread['comments'], static fn (array $c): bool => $r['hidden'] === 0 || $c['note_block_id'] === null || in_array((int) $c['note_block_id'], $open, true)));
+        }
+
         return Response::html($this->view->render('notes/show', [
             'title' => (string) $r['note']['title'],
             'r' => $r,
+            'thread' => $thread,
+            'moments' => $r['locked'] ? [] : $this->watch?->momentsForNote($id, fn (?int $topic): bool => $topic === null || $topic === (int) $r['note']['topic_id'] || ($this->discussion?->topicOpen($topic, $uid) ?? false)) ?? [],
             'names' => Subjects::NAMES,
             'approval' => $r['locked'] ? null : $this->reviews?->approval((int) $r['note']['id']),
         ]), $r['locked'] ? 403 : 200);

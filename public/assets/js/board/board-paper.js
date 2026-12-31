@@ -119,6 +119,11 @@ export class Paper {
 
     /** The line or block of the notes at a point, as [x, y, w, h] in page units. */
     blockAt(x, y) {
+        return this.lineAt(x, y)?.rect ?? null;
+    }
+
+    /** The same, with its words. */
+    lineAt(x, y) {
         const base = this.sheet.getBoundingClientRect();
         const k = base.width / SHEET_W;
         if (!k) return null;
@@ -128,12 +133,15 @@ export class Paper {
         for (const el of this.sheet.querySelectorAll('h2, h3, h4, p, li, tr, figure, .note-callout, pre')) {
             const r = el.getBoundingClientRect();
             if (px < r.left - 30 * k || px > r.right + 30 * k || py < r.top - 4 * k || py > r.bottom + 4 * k) continue;
-            if (!best || r.height <= best.height) best = r;
+            if (!best || r.height <= best.r.height) best = { r, el };
         }
 
-        return best && best.height > 0
-            ? [(best.left - base.left) / k, (best.top - base.top) / k, best.width / k, best.height / k].map((v) => Math.round(v * UNITS))
-            : null;
+        if (!best || best.r.height <= 0) return null;
+        const { r, el } = best;
+        const words = el.matches('figure') ? el.querySelector('figcaption')?.textContent || el.querySelector('img')?.alt || 'Picture'
+            : el.matches('tr') ? [...el.cells].map((c) => c.textContent.trim()).join(' · ') : el.textContent;
+
+        return { rect: [(r.left - base.left) / k, (r.top - base.top) / k, r.width / k, r.height / k].map((v) => Math.round(v * UNITS)), text: words.replace(/\s+/g, ' ').trim() };
     }
 
     /** Forget everything (a new recording or another lesson). */

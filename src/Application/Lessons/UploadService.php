@@ -7,6 +7,7 @@ namespace SmartCircle\Application\Lessons;
 use SmartCircle\Data\LessonStorage;
 use SmartCircle\Data\Repositories\LessonRepository;
 use SmartCircle\Data\Repositories\LessonUploadRepository;
+use SmartCircle\Data\Repositories\WatchRepository;
 
 /**
  * Resumable lesson uploads over a weak connection:
@@ -23,6 +24,7 @@ final class UploadService
         private readonly LessonRepository $lessons,
         private readonly LessonStorage $storage,
         private readonly int $maxLessonBytes,
+        private readonly ?WatchRepository $watch = null,
     ) {
     }
 
@@ -133,6 +135,7 @@ final class UploadService
         $parts = $this->storage->promote($uploadId, $lessonId);
         $this->lessons->updateParts($lessonId, $parts);
         $this->uploads->complete($uploadId, $lessonId);
+        $this->watch?->setChapters($lessonId, LessonTimeline::chapters($header['chapters'] ?? null, (int) ($header['durationMs'] ?? 0)));
 
         return ['lesson_id' => $lessonId];
     }

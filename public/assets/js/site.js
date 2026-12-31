@@ -69,6 +69,7 @@
         form.addEventListener('submit', () => {
             try { localStorage.removeItem('sc-offline-index'); } catch (e) { /* private mode */ }
             if ('caches' in window) { caches.delete('sc-offline-v1'); }
+            if ('indexedDB' in window) { indexedDB.deleteDatabase('sc-outbox'); }
         });
     });
 

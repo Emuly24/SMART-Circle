@@ -69,6 +69,10 @@ use SmartCircle\Application\Students\StudentOverviewService;
 use SmartCircle\Application\Install\InstallService;
 use SmartCircle\Application\Lessons\LessonService;
 use SmartCircle\Application\Lessons\UploadService;
+use SmartCircle\Application\Lessons\WatchService;
+use SmartCircle\Application\Community\AskService;
+use SmartCircle\Presentation\Controllers\QuestionController;
+use SmartCircle\Data\Repositories\WatchRepository;
 use SmartCircle\Application\Learning\FeedbackService;
 use SmartCircle\Application\Learning\ImpactService;
 use SmartCircle\Application\Learning\Quick5Service;
@@ -447,17 +451,20 @@ final class App
             $lessonRepo,
             $lessonStorage,
             $this->config->int('lessons.max_bytes', 150 * 1024 * 1024),
+            new WatchRepository($db),
         );
         $guestTeachers = new GuestTeacherService(new GuestRepository($db), $this->notifications($db));
         $lessonReviews = new LessonReviewService(new LessonReviewRepository($db), new ReviewRepository($db), $this->notifications($db), $this->storage(''));
-        $discussionService = new DiscussionService(new DiscussionRepository($db), $lessonService, $accessService, $topicService, $this->notifications($db));
+        $discussionService = new DiscussionService(new DiscussionRepository($db), $lessonService, $accessService, $topicService, $this->notifications($db), new NoteRepository($db));
+        $watchService = new WatchService(new WatchRepository($db));
+        $questionsCtl = new QuestionController(new AskService($discussionService, $requestService, $topicService), $discussionService, $watchService, $this->context, $this->session, $this->csrf, $this->view);
         $progressService = new ProgressService(new ProgressRepository($db), $this->notifications($db));
-        $lessons = new LessonController($lessonService, $this->context, $this->session, $this->view, $topicService, $accessService, $guestTeachers, $lessonReviews, $discussionService, $progressService);
+        $lessons = new LessonController($lessonService, $this->context, $this->session, $this->view, $topicService, $accessService, $guestTeachers, $lessonReviews, $discussionService, $progressService, $watchService);
         $communityCtl = new CommunityController($discussionService, new ChallengeService(new ChallengeRepository($db), new DiscussionRepository($db), new StudentRepository($db), $accessService,
             new TopicRepository($db), $this->notifications($db), $this->storage('')), $progressService, $topicService, $this->context, $this->session, $this->view);
-        $lessonReviewCtl = new LessonReviewController($lessonReviews, $lessonService, $this->context, $this->session, $this->view);
+        $lessonReviewCtl = new LessonReviewController($lessonReviews, $lessonService, $this->context, $this->session, $this->view, $watchService);
         $topicsCtl = new TopicController($topicService, $requestService, $this->context, $this->session, $this->view, $accessService);
-        $studioTopics = new StudioTopicController($topicService, $requestService, $this->session, $this->view, $this->context);
+        $studioTopics = new StudioTopicController($topicService, $requestService, $this->session, $this->view, $this->context, $discussionService);
         $notificationsCtl = new NotificationController($this->notifications($db), $this->context, $this->session, $this->view);
         $uploads = new UploadController($uploadService, $this->context);
 
@@ -570,7 +577,7 @@ final class App
         $studioLibrary = new StudioLibraryController($libraryService, $this->session);
         $board = new BoardController($noteService, $this->context, $this->view, new RateLimiter(new RateLimitRepository($db)));
         $studioNotes = new StudioNoteController($noteService, $topicService, $this->context, $this->session, $this->view, $noteReviews, new NoteImport($noteService));
-        $notesCtl = new NoteController($noteService, $this->context, $this->session, $this->view, $noteReviews);
+        $notesCtl = new NoteController($noteService, $this->context, $this->session, $this->view, $noteReviews, $discussionService, $watchService);
         $honesty = new HonestyController($accessService, $schoolService, $this->context, $this->session, $this->view);
         $partnersCtl = new PartnerController($partnerService, $schoolService, $this->context, $this->session, $this->view,
             new ContributionCertificateService(new ContributionStatsRepository($db), new PartnerRepository($db), $documentService, $this->notifications($db)));
@@ -747,6 +754,13 @@ final class App
         $talker = new RequireRole($this->context, $this->returnTo, ['tutor', 'student']);
         $r->post('/lessons/{id}/comments', $communityCtl->comment(...), [$csrf, $talker, $onboarded]);
         $r->post('/lessons/{id}/follow', $communityCtl->follow(...), [$csrf, $talker, $onboarded]);
+        $r->post('/notes/{id}/comments', $communityCtl->comment(...), [$csrf, $student, $onboarded]);
+        $r->post('/notes/{id}/follow', $communityCtl->follow(...), [$csrf, $student, $onboarded]);
+        $r->post('/ask', $questionsCtl->ask(...), [$csrf, $talker, $onboarded]);
+        $r->post('/lessons/{id}/progress', $questionsCtl->progress(...), [$csrf, $student, $onboarded]);
+        $r->get('/session/token', $questionsCtl->token(...), [$member]);
+        $r->get('/studio/asked', $questionsCtl->index(...), [$teacher, $onboarded]);
+        $r->post('/studio/asked/{id}', $questionsCtl->reply(...), [$csrf, $teacher, $onboarded]);
         $r->post('/lessons/{id}/exit-ticket', $communityCtl->exitTicket(...), [$csrf, $student, $onboarded]);
         $r->post('/comments/{id}/react', $communityCtl->react(...), [$csrf, $talker, $onboarded]);
         $r->post('/comments/{id}/report', $communityCtl->report(...), [$csrf, $student, $onboarded]);
@@ -997,6 +1011,7 @@ final class App
         $r->get('/studio/lessons', $lessons->manage(...), [...$recorder, $onboarded, $guard()]);
         $r->get('/studio/lessons/{id}', $lessons->edit(...), [...$recorder, $onboarded, $guard('lesson')]);
         $r->post('/studio/lessons/{id}', $lessons->update(...), [$csrf, ...$recorder, $onboarded, $guard('lesson')]);
+        $r->post('/studio/lessons/{id}/timeline', $lessons->timeline(...), [$csrf, ...$recorder, $onboarded, $guard('lesson')]);
         $r->get('/studio/lessons/{id}/handout', $studioLibrary->download(...), [...$recorder, $onboarded, $guard('lesson')]);
         $r->post('/studio/lessons/{id}/handout', $studioLibrary->upload(...), [$csrf, ...$recorder, $onboarded, $guard('lesson')]);
         $r->post('/studio/lessons/{id}/handout/{action}', $studioLibrary->handout(...), [$csrf, ...$recorder, $onboarded, $guard('lesson')]);

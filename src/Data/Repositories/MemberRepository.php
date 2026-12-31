@@ -153,7 +153,7 @@ final class MemberRepository
             }
             // Their words go. Where others replied, an empty place stays so the replies still make sense.
             $db->run('DELETE c FROM comments c LEFT JOIN comments k ON k.parent_id = c.id AND (k.user_id IS NULL OR k.user_id <> ?) WHERE c.user_id = ? AND k.id IS NULL', [$id, $id]);
-            $db->run("UPDATE comments SET body = '', status = 'removed' WHERE user_id = ?", [$id]);
+            $db->run("UPDATE comments SET body = '', quote = NULL, section = NULL, status = 'removed' WHERE user_id = ?", [$id]);
             $db->run('DELETE p FROM community_posts p LEFT JOIN community_replies k ON k.post_id = p.id AND (k.user_id IS NULL OR k.user_id <> ?) WHERE p.user_id = ? AND k.id IS NULL', [$id, $id]);
             $db->run("UPDATE community_posts SET title = '', body = '', status = 'removed' WHERE user_id = ?", [$id]);
             $db->run('DELETE FROM community_replies WHERE user_id = ?', [$id]);

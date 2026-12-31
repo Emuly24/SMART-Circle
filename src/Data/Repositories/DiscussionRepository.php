@@ -32,11 +32,47 @@ final class DiscussionRepository
         return $this->db->one('SELECT c.*, u.full_name FROM comments c LEFT JOIN users u ON u.id = c.user_id WHERE c.id = ?', [$id]);
     }
 
-    public function add(string $type, int $targetId, ?int $parentId, int $userId, string $body, ?int $timeMs): int
+    /** @param array{time_ms?: int, quote?: string, section?: string, block?: int} $about */
+    public function add(string $type, int $targetId, ?int $parentId, int $userId, string $body, array $about = [], ?string $key = null): int
     {
         return $this->db->insert(
-            'INSERT INTO comments (target_type, target_id, parent_id, user_id, body, lesson_time_ms) VALUES (?, ?, ?, ?, ?, ?)',
-            [$type, $targetId, $parentId, $userId, $body, $timeMs]
+            'INSERT INTO comments (target_type, target_id, parent_id, user_id, body, lesson_time_ms, quote, section, note_block_id, client_key) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+            [$type, $targetId, $parentId, $userId, $body, $about['time_ms'] ?? null, $about['quote'] ?? null, $about['section'] ?? null, $about['block'] ?? null, $key]
+        );
+    }
+
+    public function byKey(int $userId, string $key): ?int
+    {
+        $id = $this->db->scalar('SELECT id FROM comments WHERE user_id = ? AND client_key = ?', [$userId, $key]);
+
+        return is_numeric($id) ? (int) $id : null;
+    }
+
+    /** @return list<array<string, mixed>> students' questions about lessons and notes, newest first */
+    public function questions(bool $includeAnswered, ?int $topicId): array
+    {
+        return $this->db->all(
+            "SELECT * FROM (
+                SELECT c.*, u.full_name, u.role, u.avatar_at, sp.form AS author_form, COALESCE(l.title, n.title) AS place_title,
+                       COALESCE(l.subject, n.subject) AS subject, COALESCE(l.topic_id, n.topic_id) AS topic_id,
+                       EXISTS (SELECT 1 FROM comments r JOIN users ru ON ru.id = r.user_id
+                               WHERE r.parent_id = c.id AND r.status = 'visible' AND (ru.role IN ('tutor', 'team') OR r.is_approved_answer = 1)) AS answered
+                FROM comments c JOIN users u ON u.id = c.user_id AND u.role = 'student' LEFT JOIN student_profiles sp ON sp.user_id = u.id
+                LEFT JOIN lessons l ON c.target_type = 'lesson' AND l.id = c.target_id
+                LEFT JOIN notes n ON c.target_type = 'note' AND n.id = c.target_id
+                WHERE c.parent_id IS NULL AND c.status = 'visible' AND (l.id IS NOT NULL OR n.id IS NOT NULL)
+             ) q WHERE (? = 1 OR q.answered = 0) AND (? IS NULL OR q.topic_id = ?) ORDER BY q.created_at DESC, q.id DESC LIMIT 200",
+            [$includeAnswered ? 1 : 0, $topicId, $topicId]
+        );
+    }
+
+    /** @param list<int> $ids @return list<array<string, mixed>> visible replies to these comments, oldest first */
+    public function replies(array $ids): array
+    {
+        return $ids === [] ? [] : $this->db->all(
+            'SELECT c.*, u.full_name, u.role, sp.form AS author_form FROM comments c LEFT JOIN users u ON u.id = c.user_id LEFT JOIN student_profiles sp ON sp.user_id = u.id
+             WHERE c.status = \'visible\' AND c.parent_id IN (' . implode(',', array_fill(0, count($ids), '?')) . ') ORDER BY c.created_at, c.id',
+            $ids
         );
     }
 

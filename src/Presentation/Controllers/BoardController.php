@@ -67,7 +67,7 @@ final class BoardController
                     ? NoteMarkup::render((string) $b['body'])
                     : $this->view->partial('note_figure', ['b' => $b, 'src' => '/studio/notes/' . $note['id'] . '/images/' . $b['id'], 'eager' => true]);
             }
-            $parts[] = ['title' => $s['title'], 'html' => $html];
+            $parts[] = ['title' => $s['title'], 'html' => $html, 'block' => (int) $s['blocks'][array_search('text', array_column($s['blocks'], 'type'), true) ?: 0]['id']];
         }
 
         return Response::json(['title' => (string) $note['title'], 'parts' => $parts]);

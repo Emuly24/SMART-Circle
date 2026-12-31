@@ -2937,11 +2937,56 @@ SET @topic = (SELECT id FROM topics WHERE form = 4 AND subject = 'english' AND t
 INSERT INTO entry_quiz_questions (form, subject, topic_id, question, option_a, option_b, option_c, option_d, correct, explanation, is_active, is_draft, sort_order) VALUES
 (4, 'english', @topic, 'Choose the correct preposition: "She is married ___ a teacher."', 'for', 'with', 'to', 'by', 'c', 'We say "married to" someone.', 0, 1, 308);
 
+-- ---------------------------------------------------------------------
+-- Migration 0035_lesson_moments
+-- ---------------------------------------------------------------------
+-- SMART Circle v2: chapters and captions of lessons, where each student stopped, and questions about an exact moment or section.
+
+ALTER TABLE lesson_views
+    ADD COLUMN position_ms INT UNSIGNED NOT NULL DEFAULT 0 COMMENT 'Where the student stopped, to continue there' AFTER watched_ms;
+
+ALTER TABLE lessons
+    ADD COLUMN captions MEDIUMTEXT NULL COMMENT 'JSON list of {t, end, text}; times in ms' AFTER has_voice;
+
+CREATE TABLE lesson_chapters (
+    lesson_id     INT UNSIGNED NOT NULL,
+    at_ms         INT UNSIGNED NOT NULL,
+    title         VARCHAR(120) NOT NULL,
+    note_id       INT UNSIGNED NULL COMMENT 'The written notes shown in this chapter',
+    note_block_id INT UNSIGNED NULL COMMENT 'The section of those notes',
+    PRIMARY KEY (lesson_id, at_ms),
+    KEY idx_lesson_chapters_note (note_id),
+    KEY idx_lesson_chapters_block (note_block_id),
+    CONSTRAINT fk_lesson_chapters_lesson FOREIGN KEY (lesson_id) REFERENCES lessons (id) ON DELETE CASCADE,
+    CONSTRAINT fk_lesson_chapters_note FOREIGN KEY (note_id) REFERENCES notes (id) ON DELETE SET NULL,
+    CONSTRAINT fk_lesson_chapters_block FOREIGN KEY (note_block_id) REFERENCES note_blocks (id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+ALTER TABLE comments
+    ADD COLUMN quote VARCHAR(500) NULL COMMENT 'The words the question is about' AFTER lesson_time_ms,
+    ADD COLUMN section VARCHAR(120) NULL COMMENT 'Chapter or section title' AFTER quote,
+    ADD COLUMN note_block_id INT UNSIGNED NULL COMMENT 'The part of the notes, when target_type is note' AFTER section,
+    ADD COLUMN client_key CHAR(36) NULL COMMENT 'Set by the device, so a question sent twice is kept once' AFTER note_block_id,
+    MODIFY COLUMN target_type VARCHAR(20) NOT NULL COMMENT 'lesson | note | topic | challenge | wall_post | resource',
+    ADD UNIQUE KEY uq_comments_client (user_id, client_key);
+
+-- ---------------------------------------------------------------------
+-- Migration 0036_philosophy_passage
+-- ---------------------------------------------------------------------
+-- SMART Circle v2: the passage on the philosophy page, as the tutor supplied it (words between * are underlined there).
+-- It can be changed or taken away in Settings. A quotation that was already entered is kept.
+
+INSERT INTO settings (name, value) VALUES ('philosophy_quote', '')
+    ON DUPLICATE KEY UPDATE name = name;
+
+UPDATE settings SET value = 'Educate me, not by making me memorize facts, but by teaching me how to *read between the lines*, how to *critically think*, how to *deeply understand*. Educate me by *respecting me*. Educate me by treating me *as a human*. Educate me by showing me that *you make mistakes* just like I do. Educate me by showing me that I am not perfect, and *neither are you*. As long as I can teach myself to *get back up*, it''s okay if I fall down. Educate me by telling me *where to look*, but not what to see. Educate me by *respecting yourself* so that I may respect you, so that I may respect myself. Educate me by seeing *the best in me* because, while you might not know it, you may be my only hope. Educate me by *believing in me*. Make me believe that *no question is ever stupid* and no dream is ever too big. Educate me by making me *love to learn*. Educate me by *taking away the fear* of tests, marks, and standardization. Where I start and where I end are not as important as *the journey* I had to take from one to the other. Educate me by making me more dependent *on myself* and less dependent on you. Educate me by making me *want to learn* on my own. Educate me by making education about me, about making me *a lifelong learner*, by making me able to teach myself. Educate me by making me *think of the world*, not just words and pictures in a textbook. Educate me by empowering me, by making me truly believe that *I can make a difference* in the world, because while I am unique, I am not living alone. Educate me by telling me *the sky is my limit*. Put me at the intersection and equip me with the skills, not only the knowledge, to *choose which path to take*.'
+WHERE name = 'philosophy_quote' AND value = '';
+
 -- Record the migrations above as applied.
 CREATE TABLE IF NOT EXISTS schema_migrations (
     version    VARCHAR(100) NOT NULL PRIMARY KEY,
     applied_at DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures'), ('0032_question_sections'), ('0033_entry_quiz'), ('0034_quiz_drafts');
+INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures'), ('0032_question_sections'), ('0033_entry_quiz'), ('0034_quiz_drafts'), ('0035_lesson_moments'), ('0036_philosophy_passage');
 
 SET FOREIGN_KEY_CHECKS = 1;

@@ -3,12 +3,17 @@
  */
 import { decodeLesson, deleteLocal, listLocal, loadLocal, saveLocal } from './lesson-file.js';
 import { uploadLesson } from './lesson-upload.js';
+import { PlayerUi } from './player-ui.js';
 import { formatTime, LessonPlayer } from './player.js';
-import { $, $$, ask, el, formatBytes, say } from './studio-ui.js';
+import { $, ask, el, formatBytes, say } from './studio-ui.js';
 
 let player = null;
 let exportUrl = null;
 const AUTOSAVE = '-autosave';
+const ui = new PlayerUi({
+    onError: (err) => say(`This device cannot play this recording's audio (${err.message || err.name})`),
+    inView: () => !$('#mode-replay').hidden,
+});
 
 export const replay = {
     refit() {
@@ -148,15 +153,7 @@ export async function openLesson(blob, filename) {
         const { lesson, audio } = await decodeLesson(blob);
         player?.destroy();
         player = new LessonPlayer($('#replay'), lesson, audio);
-        player.onTick = (t, playing) => {
-            $('#play-time').textContent = `${formatTime(t)} / ${formatTime(player.duration)}`;
-            $('#seek').value = player.duration ? String(Math.round((t / player.duration) * 1000)) : '0';
-            $('#play').textContent = playing ? '❚❚' : '▶';
-            $('#play').setAttribute('aria-label', playing ? 'Pause' : 'Play');
-        };
-        player.onTick(0, false);
-        $('#play').disabled = false;
-        $('#seek').disabled = false;
+        ui.attach(player);
 
         if (exportUrl) URL.revokeObjectURL(exportUrl);
         exportUrl = URL.createObjectURL(blob);
@@ -173,24 +170,3 @@ export async function openLesson(blob, filename) {
         say(err.message || 'Could not open that lesson');
     }
 }
-
-$('#play').addEventListener('click', async () => {
-    if (!player) return;
-    if (player.playing) {
-        player.pause();
-    } else {
-        try {
-            await player.play();
-        } catch (err) {
-            console.error(err);
-            say(`This device cannot play this recording's audio (${err.message || err.name})`);
-        }
-    }
-});
-$('#seek').addEventListener('input', (e) => {
-    if (player) player.seek((Number(e.target.value) / 1000) * player.duration);
-});
-$$('[data-rate]').forEach((btn) => btn.addEventListener('click', () => {
-    player?.setRate(Number(btn.dataset.rate));
-    $$('[data-rate]').forEach((b) => b.classList.toggle('is-active', b === btn));
-}));

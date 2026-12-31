@@ -65,6 +65,17 @@ export class LessonPlayer {
         });
     }
 
+    /** Whether the voice is heard at a time: from its measured loudness, else whenever there is a voice. */
+    speaking(t) {
+        if (!this.voices.length) return 0;
+        const { levels } = this.lesson;
+        if (typeof levels !== 'string' || !levels) return this.playing ? 5 : 0;
+        const i = Math.floor(t / 250);
+
+        // A breath between two words is still speaking.
+        return Math.max(...[-2, -1, 0, 1].map((d) => Number(levels[i + d]) || 0));
+    }
+
     /** Lesson time in ms. */
     time() {
         if (this.voice && this.startedAt === null) {

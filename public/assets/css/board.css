@@ -105,9 +105,11 @@ summary.tool::-webkit-details-marker { display: none; }
 }
 .rec-btn:disabled { opacity: .6; cursor: default; }
 .rec-dot { width: 16px; height: 16px; border-radius: 50%; background: #D32F2F; }
+/* The ring grows with the voice, so the tutor sees that the microphone hears them. */
+.rec-btn.is-recording .rec-dot { box-shadow: 0 0 0 calc(7px * var(--level, 0)) rgba(255, 255, 255, .55); transition: box-shadow .2s; }
 .rec-btn.is-recording .rec-dot { animation: pulse 1.2s infinite; }
 .rec-btn.is-paused .rec-dot { background: var(--amber); }
-.rec-bar .btn--ghost, .player-bar .btn--ghost, .library .btn--ghost { color: var(--white); border-color: rgba(255, 255, 255, .6); }
+.rec-bar .btn--ghost, .bp .btn--ghost, .library .btn--ghost { color: var(--white); border-color: rgba(255, 255, 255, .6); }
 .rec-bar .btn--ghost:disabled { opacity: .4; cursor: default; }
 .rec-time { font: 700 1.05rem var(--font-body); font-variant-numeric: tabular-nums; }
 .rec-size { font-size: .85rem; color: #B8C4D6; }
@@ -127,10 +129,7 @@ summary.tool::-webkit-details-marker { display: none; }
 .file-btn { cursor: pointer; }
 
 .player { display: flex; flex-direction: column; min-height: 0; }
-.player-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 8px 12px; background: #1B2A4A; }
-.play-btn { width: 52px; height: 52px; border-radius: 50%; border: 0; background: var(--amber); color: var(--ink); font-size: 1.2rem; font-weight: 700; cursor: pointer; }
-.play-btn:disabled { opacity: .4; cursor: default; }
-#seek { flex: 1 1 160px; accent-color: var(--amber); height: 32px; }
+.player .bp { flex: 1 1 auto; min-height: 0; }
 .player-info { margin: 0; padding: 4px 12px 10px; font-size: .85rem; color: #B8C4D6; background: #1B2A4A; }
 
 @media (min-width: 900px) {

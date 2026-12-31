@@ -29,7 +29,7 @@ $btn = static fn (string $action, string $label, string $class = 'btn btn--small
                     <div class="decision__buttons">
                         <?= $btn('/comments/' . $r['target_id'] . '/hide', 'Hide the comment', 'btn btn--small btn--danger', '<input type="hidden" name="back" value="community">') ?>
                         <?= $btn('/studio/community/reports/' . $r['id'] . '/keep', 'It is fine: keep it') ?>
-                        <?php if ($r['on_type'] === 'lesson'): ?><a class="btn btn--small btn--ghost" href="/lessons/<?= e($r['on_id']) ?>#comment-<?= e($r['target_id']) ?>">See it in the lesson</a><?php endif; ?>
+                        <?php if ($r['on_type'] === 'note'): ?><a class="btn btn--small btn--ghost" href="/studio/asked?all=1#question-<?= e($r['target_id']) ?>">See the question</a><?php elseif ($r['on_type'] === 'lesson'): ?><a class="btn btn--small btn--ghost" href="/lessons/<?= e($r['on_id']) ?>#comment-<?= e($r['target_id']) ?>">See it in the lesson</a><?php endif; ?>
                     </div><?= $removeForm ?>
                 <?php else: ?>
                     <p><img class="moderation-photo" src="/community/wall/<?= e($r['target_id']) ?>/photo" alt=""> <strong><?= e($r['wall_author'] ?? '') ?>:</strong> <?= e($r['wall_caption'] ?? '') ?></p>
