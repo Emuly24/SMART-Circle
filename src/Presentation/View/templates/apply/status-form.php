@@ -21,6 +21,7 @@
                     <span class="field__label">Phone number on the application</span>
                     <input type="tel" name="phone" value="<?= e($phone) ?>" inputmode="tel" placeholder="0999 123 456" required>
                 </label>
+                <?= $view->partial('guard_fields', ['form' => 'status']) ?>
                 <button type="submit" class="btn btn--block">Check</button>
             </form>
         </div>

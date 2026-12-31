@@ -110,6 +110,7 @@ final class GuardianMessages
                 'no' => 'Sindikumudziwa mwana uyu',
                 'thanks_yes' => 'Zikomo kwambiri! Mphunzitsi wadziwitsidwa.',
                 'thanks_no' => 'Zikomo potidziwitsa. Mphunzitsi adzaonetsetsa.',
+                'again' => 'Chonde dinaninso yankho lanu.',
                 'switch' => 'Read in English',
             ];
         }
@@ -122,6 +123,7 @@ final class GuardianMessages
             'no' => 'I do not know this child',
             'thanks_yes' => 'Thank you! The tutor has been told.',
             'thanks_no' => 'Thank you for letting us know. The tutor will check.',
+            'again' => 'Please tap your answer once more.',
             'switch' => 'Werengani mu Chichewa',
         ];
     }

@@ -16,7 +16,8 @@ Turn a flag on or off in `/secrets.php` on the server (never in the repository):
 **What:** Cloudflare Turnstile checks that a person, not a program, is filling in a public form. **Default:** off.
 
 **Fallback (always running, also when the flag is on):** a hidden field only robots fill in, a time trap for forms sent
-impossibly fast, and limits per address kept in the database (`rate_limits`).
+impossibly fast, and limits per connection kept in the database (`rate_limits`). The limits are generous because students share
+phone networks and school connections; raise them all with `'guard' => ['per_ip' => 2],` in `/secrets.php` if a whole school applies at once.
 
 **Turning it on**
 

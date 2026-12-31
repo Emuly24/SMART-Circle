@@ -30,6 +30,9 @@ use SmartCircle\Data\Repositories\TemplateRepository;
 use SmartCircle\Data\Repositories\EngagementRepository;
 use SmartCircle\Application\Templates\TemplateService;
 use SmartCircle\Application\Students\SeatCheckService;
+use SmartCircle\Application\Security\FormGuard;
+use SmartCircle\Application\Security\RateLimiter;
+use SmartCircle\Application\Security\Turnstile;
 use SmartCircle\Application\Students\DigestService;
 use SmartCircle\Application\Jobs\JobRunner;
 use PDOException;
@@ -112,6 +115,7 @@ use SmartCircle\Data\Repositories\MailRepository;
 use SmartCircle\Data\Repositories\NoteRepository;
 use SmartCircle\Data\Repositories\ReviewRepository;
 use SmartCircle\Data\Repositories\PartnerRepository;
+use SmartCircle\Data\Repositories\RateLimitRepository;
 use SmartCircle\Data\Repositories\RecheckRepository;
 use SmartCircle\Data\Repositories\PledgeRepository;
 use SmartCircle\Data\Repositories\SchoolRepository;
@@ -200,6 +204,7 @@ use Throwable;
 final class App
 {
     private readonly Logger $logger;
+    private ?FormGuard $formGuard = null;
     private readonly View $view;
     private readonly Session $session;
     private readonly Context $context;
@@ -408,8 +413,17 @@ final class App
         $alumnus = new RequireRole($this->context, $this->returnTo, ['alumni']);
         $booker = new RequireRole($this->context, $this->returnTo, ['student', 'alumni']);
 
+        $formGuard = new FormGuard(
+            new RateLimiter(new RateLimitRepository($db)),
+            new Turnstile($this->features->on('turnstile'), $this->config->string('turnstile.site_key'), $this->config->string('turnstile.secret_key'), $this->logger->error(...)),
+            $this->signer,
+            $this->config->int('guard.per_ip', 1),
+        );
+        $this->formGuard = $formGuard;
+        $this->view->share('guardFields', $formGuard->fields(...));
+
         $pages = new PageController($this->view);
-        $authCtl = new AuthController($auth, $this->session, $this->context, $this->view, $this->returnTo);
+        $authCtl = new AuthController($auth, $this->session, $this->context, $this->view, $this->returnTo, $formGuard);
         $installCtl = new InstallController($installer, $this->session, $this->view, $this->storage('installed.lock'));
         $studio = new StudioController($this->view);
 
@@ -452,10 +466,10 @@ final class App
             $this->config->int('admissions.max_per_ip_per_day', 5),
         );
         $reviewService = new ReviewService($db, $applicationRepo, $intakeRepo, $users, new StudentRepository($db), $documentService, $audit);
-        $apply = new ApplyController($applicationService, $documentService, $this->session, $this->context, $this->view, $this->mail($db)->enabled());
+        $apply = new ApplyController($applicationService, $documentService, $this->session, $this->context, $this->view, $formGuard, $this->mail($db)->enabled());
         $letterLinks = new LetterLinks($this->signer, $this->config->string('app.url'));
         $admissions = new AdmissionsController($reviewService, $applicationService, $documentService, $this->context, $this->session, $this->view, $letterLinks, $this->mail($db), $this->config->string('app.url'), $this->engagement($db)['templates']);
-        $welcome = new WelcomeController($this->accountSetup($db, $users, $audit), $this->session, $this->context, $this->view, $this->returnTo);
+        $welcome = new WelcomeController($this->accountSetup($db, $users, $audit), $this->session, $this->context, $this->view, $this->returnTo, $formGuard);
         $docs = new DocumentController($documentService, $this->context, $this->session, $this->view, $this->config->string('app.url'), $letterLinks, (new SettingsService(new SettingsRepository($db)))->tutorWhatsapp(...));
         $onboarded = new RequireOnboarded($this->context);
         $student = new RequireRole($this->context, $this->returnTo, ['student']);
@@ -498,7 +512,7 @@ final class App
         $adminCtl = new AdminController($settingsService, new PracticeService(new PracticeRepository($db), $audit),
             new BackupService(new BackupRepository($db), $audit), $this->context, $this->session, $this->view);
         $guardianCtl = new GuardianController(new GuardianService(new GuardianRepository($db), new OverviewRepository($db), $this->notifications($db),
-            $this->config->string('app.url'), $settingsService->tutorWhatsapp(...), $this->engagement($db)['templates']), $this->context, $this->session, $this->view, $this->mail($db));
+            $this->config->string('app.url'), $settingsService->tutorWhatsapp(...), $this->engagement($db)['templates']), $this->context, $this->session, $this->view, $this->mail($db), $formGuard);
         $profileCtl = new ProfileController(new AvatarService($users, $this->storage('')), $users->avatarAt(...), $this->context, $this->session, $this->view, new EmailSettings($users), new \SmartCircle\Application\Profile\TitleService($users), new TeamPageService(new \SmartCircle\Data\Repositories\TeamPageRepository($db)));
         $contributionService = new ContributionService(new ContributionRepository($db), $calendarService, $topicService, $this->notifications($db),
             $this->storage(''), $settingsService->tutorWhatsapp(...));
@@ -1190,6 +1204,8 @@ final class App
 
     private function withSecurityHeaders(Response $response, bool $https = false): Response
     {
+        // Cloudflare's check may load only on the pages that show it, and only while it is switched on.
+        $challenge = $this->formGuard?->challengeShown() === true ? ' https://challenges.cloudflare.com' : '';
         if ($https) {
             // Browsers then always use https for this site (no downgrade on public Wi-Fi).
             $response = $response->withHeader('Strict-Transport-Security', 'max-age=31536000');
@@ -1210,7 +1226,7 @@ final class App
             ->withHeader(
                 'Content-Security-Policy',
                 "default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; "
-                . "style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; "
+                . "style-src 'self'; script-src 'self'$challenge; frame-src 'self'$challenge; font-src 'self'; connect-src 'self'; "
                 . "object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
             );
     }

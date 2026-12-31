@@ -40,6 +40,22 @@ final class Context
         return $this->user === null;
     }
 
+    private bool $formExpired = false;
+
+    /**
+     * A public form was sent from this site after its session ended. The controller must save nothing and
+     * show the form again with what was typed.
+     */
+    public function setFormExpired(): void
+    {
+        $this->formExpired = true;
+    }
+
+    public function isFormExpired(): bool
+    {
+        return $this->formExpired;
+    }
+
     private bool $needsOnboarding = false;
 
     /** @var list<string>|null subjects a team tutor may work in; null = no limit */

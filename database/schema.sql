@@ -2119,11 +2119,25 @@ ALTER TABLE comments DROP FOREIGN KEY fk_comments_user;
 ALTER TABLE comments MODIFY user_id INT UNSIGNED NULL;
 ALTER TABLE comments ADD CONSTRAINT fk_comments_user FOREIGN KEY (user_id) REFERENCES users (id) ON DELETE SET NULL;
 
+-- ---------------------------------------------------------------------
+-- Migration 0029_rate_limits
+-- ---------------------------------------------------------------------
+-- SMART Circle v2: how often one connection may use a form (a "token bucket": it empties with use and
+-- refills with time). The address itself is not stored, only a hash of it.
+
+CREATE TABLE rate_limits (
+    bucket     CHAR(64)     NOT NULL COMMENT 'SHA-256 of the form and the address',
+    tokens     DOUBLE       NOT NULL,
+    updated_at DOUBLE       NOT NULL COMMENT 'Unix time',
+    PRIMARY KEY (bucket),
+    KEY idx_rate_limits_updated (updated_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- Record the migrations above as applied.
 CREATE TABLE IF NOT EXISTS schema_migrations (
     version    VARCHAR(100) NOT NULL PRIMARY KEY,
     applied_at DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation');
+INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits');
 
 SET FOREIGN_KEY_CHECKS = 1;

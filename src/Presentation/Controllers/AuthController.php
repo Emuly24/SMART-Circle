@@ -5,6 +5,8 @@ declare(strict_types=1);
 namespace SmartCircle\Presentation\Controllers;
 
 use SmartCircle\Application\Auth\AuthService;
+use SmartCircle\Application\Auth\LoginResult;
+use SmartCircle\Application\Security\FormGuard;
 use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\Request;
 use SmartCircle\Presentation\Http\Response;
@@ -20,6 +22,7 @@ final class AuthController
         private readonly Context $context,
         private readonly View $view,
         private readonly ReturnTo $returnTo,
+        private readonly FormGuard $guard,
     ) {
     }
 
@@ -36,7 +39,8 @@ final class AuthController
     public function login(Request $request): Response
     {
         $phone = trim($request->input('phone'));
-        $result = $this->auth->attempt($phone, $request->input('password'), $request->ip());
+        $blocked = $this->guard->check('login', $request->allInput(), $request->ip());
+        $result = $blocked !== '' ? LoginResult::failed($blocked) : $this->auth->attempt($phone, $request->input('password'), $request->ip());
 
         if (!$result->ok || $result->userId === null) {
             return Response::html(

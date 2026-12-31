@@ -33,9 +33,6 @@ $err = static fn (string $k): string => isset($errors[$k]) ? '<span class="field
 
         <form method="post" action="/apply" enctype="multipart/form-data" class="form apply-form" id="apply-form" novalidate>
             <?= $csrf->field() ?>
-            <!-- Leave empty: helps stop automated spam -->
-            <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-
             <fieldset class="card">
                 <legend>About you</legend>
                 <label class="field">
@@ -245,6 +242,7 @@ $err = static fn (string $k): string => isset($errors[$k]) ? '<span class="field
                 <?= $err('truthful') ?>
             </fieldset>
 
+            <?= $view->partial('guard_fields', ['form' => 'apply', 'keep' => is_string($old['_at'] ?? null) ? $old['_at'] : '']) ?>
             <button type="submit" class="btn btn--block btn--green">Submit and go to the entry quiz</button>
             <p class="note center">Already applied? <a href="/apply/status">Check my application</a></p>
         </form>

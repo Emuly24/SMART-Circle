@@ -8,6 +8,7 @@ use SmartCircle\Application\Admissions\AccountSetupService;
 use SmartCircle\Application\Admissions\AdmissionException;
 use SmartCircle\Application\Admissions\Pledge;
 use SmartCircle\Application\Admissions\SignupForm;
+use SmartCircle\Application\Security\FormGuard;
 use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\Request;
 use SmartCircle\Presentation\Http\Response;
@@ -29,6 +30,7 @@ final class WelcomeController
         private readonly Context $context,
         private readonly View $view,
         private readonly ReturnTo $returnTo,
+        private readonly FormGuard $guard,
     ) {
     }
 
@@ -40,6 +42,9 @@ final class WelcomeController
     public function checkCode(Request $request): Response
     {
         try {
+            if (($blocked = $this->context->isFormExpired() ? 'This page had been open for a long time. Please enter the code again.' : $this->guard->check('code', $request->allInput(), $request->ip())) !== '') {
+                throw new AdmissionException($blocked);
+            }
             $ok = $this->setup->checkCode($request->input('phone'), $request->input('code'));
         } catch (AdmissionException $e) {
             return Response::html($this->view->render('welcome/code', ['title' => 'Set up your account', 'error' => $e->getMessage(), 'phone' => $request->input('phone')]), 422);

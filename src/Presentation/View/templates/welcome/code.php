@@ -22,6 +22,7 @@
                     <span class="field__label">Setup code (8 letters and numbers)</span>
                     <input type="text" name="code" autocomplete="one-time-code" autocapitalize="characters" spellcheck="false" placeholder="ABCD 2345" required>
                 </label>
+                <?= $view->partial('guard_fields', ['form' => 'code']) ?>
                 <button type="submit" class="btn btn--block">Continue</button>
             </form>
         </div>

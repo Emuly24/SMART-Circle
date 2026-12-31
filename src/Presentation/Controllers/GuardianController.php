@@ -7,6 +7,7 @@ namespace SmartCircle\Presentation\Controllers;
 use SmartCircle\Application\Guardians\GuardianMessages;
 use SmartCircle\Application\Guardians\GuardianService;
 use SmartCircle\Application\Mail\MailService;
+use SmartCircle\Application\Security\FormGuard;
 use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\HttpException;
 use SmartCircle\Presentation\Http\Request;
@@ -22,7 +23,8 @@ final class GuardianController
         private readonly Context $context,
         private readonly Session $session,
         private readonly View $view,
-        private readonly ?MailService $mail = null,
+        private readonly ?MailService $mail,
+        private readonly FormGuard $guard,
     ) {
     }
 
@@ -36,6 +38,9 @@ final class GuardianController
     public function answer(Request $request): Response
     {
         $token = $request->param('token');
+        if ($this->context->isFormExpired() || $this->guard->check('guardian', $request->allInput(), $request->ip()) !== '') {
+            return $this->linkPage($token, $request->input('lang'), null, true);
+        }
         $knows = $request->input('answer') === 'yes';
         if (!$this->guardians->answer($token, $knows)) {
             throw new HttpException(404);
@@ -44,7 +49,7 @@ final class GuardianController
         return $this->linkPage($token, $request->input('lang'), $knows ? 'yes' : 'no');
     }
 
-    private function linkPage(string $token, string $lang, ?string $answered): Response
+    private function linkPage(string $token, string $lang, ?string $answered, bool $again = false): Response
     {
         $g = $this->guardians->byToken($token) ?? throw new HttpException(404);
         $lang = isset(GuardianMessages::LANGUAGES[$lang]) ? $lang : (isset(GuardianMessages::LANGUAGES[$g['lang']]) ? $g['lang'] : 'en');
@@ -56,7 +61,8 @@ final class GuardianController
             'w' => GuardianMessages::confirmPage($lang, $g['first']),
             'token' => $token,
             'answered' => $answered,
-        ], 'layouts/minimal'));
+            'again' => $again,
+        ], 'layouts/minimal'), $again ? 422 : 200);
     }
 
     /* ---------- The admin ---------- */

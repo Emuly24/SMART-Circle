@@ -25,7 +25,7 @@ return [
   'db' => ['host' => '$HOST', 'port' => $DBPORT, 'name' => '$2', 'user' => '$DBU', 'password' => '$DBP'],
   'security' => ['install_token' => '$TOKEN', 'login_max_attempts' => 3],
   'admissions' => ['min_seconds_to_fill' => 0, 'max_per_ip_per_day' => 100],
-  'guard' => ['per_ip' => 1000],
+  'guard' => ['per_ip' => ${PER_IP:-1000}],
   'mail' => ['host' => '127.0.0.1', 'port' => $4, 'encryption' => 'none', 'username' => '$( [[ "$4" == 0 ]] || echo test )', 'password' => '$( [[ "$4" == 0 ]] || echo test-only )', 'from_email' => 'smartcircle@zohomail.com'],
   'paths' => ['storage' => '$1/storage'],
   'features' => '$FEATURES' === 'default' ? [] : array_fill_keys(\$flags, '$FEATURES' === 'on'),
@@ -39,13 +39,15 @@ serve() { # dir port
 }
 
 run_suite() { # name number
-    local name=$1 dir="$OUT/$1" port=$((FIRST_PORT + $2)) db="sce2e_${1//-/_}" smtp=0 rc=0 smtp_pid=""
+    local PER_IP name=$1 dir="$OUT/$1" port=$((FIRST_PORT + $2)) db="sce2e_${1//-/_}" smtp=0 rc=0 smtp_pid=""
     rm -rf "$dir/storage"; mkdir -p "$dir"; cp -r "$OUT/base/storage" "$dir/storage"
     "$CLIENT" "${CONN[@]}" -e "DROP DATABASE IF EXISTS $db; CREATE DATABASE $db"
     "$CLIENT" "${CONN[@]}" "$db" < "$OUT/base/dump.sql"
     if [[ "$name" == e2e-email ]]; then
         smtp=$((port + 500)); python3 "$ROOT/tools/fake-smtp.py" "$smtp" "$dir/mailbox" >/dev/null 2>&1 & smtp_pid=$!
     fi
+    # Every suite uses one address, so only the suite about limits gets the real ones.
+    PER_IP=1000; [[ "$name" != e2e-guard ]] || PER_IP=1
     secrets "$dir" "$db" "$port" "$smtp"; serve "$dir" "$port"
     BASE_URL="http://127.0.0.1:$port" STORAGE_DIR="$dir/storage" INSTALL_TOKEN="$TOKEN" MAILBOX="$dir/mailbox" FEATURES="$FEATURES" \
         MYSQL="$CLIENT ${CONN[*]} $db" timeout 180 bash "$ROOT/tools/$name.sh" >"$dir/out.log" 2>&1 || rc=$?
