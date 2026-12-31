@@ -12,9 +12,9 @@ $in = $subjects !== '' ? $subjects : 'the subjects you know best';
 <?php if (!empty($data['note'])): ?><p class="letter__note"><?= nl2br(e($data['note'])) ?></p><?php endif; ?>
 <h2>Why we need you</h2>
 <ul>
-    <li><strong>More students than one tutor can serve.</strong> More committed students apply than I can support well on my own; every seat we add needs more teaching hands.</li>
+    <li><strong>More students than one tutor can serve.</strong> More committed students apply than I can support well on my own; every place we add needs more teaching hands.</li>
     <li><strong>Five subjects, four forms.</strong> No one person teaches them all at their best. Your strength in <?= e($in) ?> would reach students who need exactly that.</li>
-    <li><strong>Quality.</strong> Students deserve quick, careful, encouraging feedback, and lessons that always show where a topic is used in real life in Malawi.</li>
+    <li><strong>Quality.</strong> Students deserve quick, careful, encouraging feedback, and lessons that always show a topic’s real applications in everyday life.</li>
 </ul>
 <h2>What you would do</h2>
 <ul>

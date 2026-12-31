@@ -5,11 +5,13 @@ declare(strict_types=1);
 namespace SmartCircle\Presentation\Controllers;
 
 use SmartCircle\Application\Admissions\AdmissionException;
+use SmartCircle\Application\Admissions\AdmissionMessages;
 use SmartCircle\Application\Admissions\ApplicationForm;
 use SmartCircle\Application\Admissions\ApplicationService;
 use SmartCircle\Application\Admissions\DecisionEmail;
 use SmartCircle\Application\Admissions\SetupCodeEmail;
 use SmartCircle\Application\Admissions\DocumentService;
+use SmartCircle\Application\Admissions\LetterLinks;
 use SmartCircle\Application\Admissions\ReviewService;
 use SmartCircle\Application\Mail\MailService;
 use SmartCircle\Application\Templates\TemplateService;
@@ -31,6 +33,7 @@ final class AdmissionsController
         private readonly Context $context,
         private readonly Session $session,
         private readonly View $view,
+        private readonly LetterLinks $letterLinks,
         private readonly ?MailService $mail = null,
         private readonly string $siteUrl = '',
         private readonly ?TemplateService $templates = null,
@@ -73,7 +76,9 @@ final class AdmissionsController
             'tracks' => Subjects::TRACKS,
             'devices' => ApplicationForm::DEVICES,
             'dataAccess' => ApplicationForm::DATA_ACCESS,
-            'setupCode' => $this->session->get('setup_code_' . $app['id']),
+            'setupCode' => $setupCode = $this->session->get('setup_code_' . $app['id']),
+            'whatsappText' => AdmissionMessages::whatsapp($app, ($letter = $this->currentLetter((int) $app['id'])) !== null ? $this->letterLinks->url($letter) : null, is_string($setupCode) ? $setupCode : null, $this->siteUrl),
+            'byEmail' => AdmissionMessages::channel($app, $this->mail?->enabled() ?? false) === AdmissionMessages::EMAIL,
         ]));
     }
 
@@ -81,13 +86,13 @@ final class AdmissionsController
     {
         $app = $this->application($request);
         try {
-            $result = $this->review->decide((int) $app['id'], $request->input('decision'), $request->input('note'), (int) $this->context->userId(), $request->ip());
+            $result = $this->review->decide((int) $app['id'], $request->input('decision'), $request->input('note'), (int) $this->context->userId(), $request->ip(), $this->mail?->enabled() ?? false);
         } catch (AdmissionException $e) {
             $this->session->flash('error', $e->getMessage());
             return Response::redirect('/studio/admissions/' . $app['id']);
         }
 
-        $email = DecisionEmail::build($app, $result['status'], $this->siteUrl, $result['letter_code'], $this->templates);
+        $email = DecisionEmail::build($app, $result['status'], $this->siteUrl, $result['letter_code'] !== null ? $this->letterLinks->url($result['letter_code']) : null, $this->templates);
         if ($email !== null && $this->mail !== null && (string) ($app['email'] ?? '') !== '') {
             $this->mail->queue((string) $app['email'], (string) $app['full_name'], $email['subject'], $email['text'], 'decision_' . $result['status'], 'application', (int) $app['id'], (int) $this->context->userId());
         }
@@ -95,7 +100,14 @@ final class AdmissionsController
         if ($result['setup_code'] !== null) {
             // Shown once on the next page so the tutor can give it to the student.
             $this->session->set('setup_code_' . $app['id'], $result['setup_code']);
-            $this->session->flash('success', 'Admitted. A student account was created. Give the student the setup code below.');
+            $byEmail = AdmissionMessages::channel($app, $this->mail?->enabled() ?? false) === AdmissionMessages::EMAIL;
+            if ($byEmail && $this->mail !== null) {
+                $m = SetupCodeEmail::build($app, $result['setup_code'], $this->siteUrl, false);
+                $this->mail->queue((string) $app['email'], (string) $app['full_name'], $m['subject'], $m['text'], 'setup_code', 'application', (int) $app['id'], (int) $this->context->userId());
+            }
+            $this->session->flash('success', $byEmail
+                ? 'Admitted. A student account was created. The letter and the setup code are on their way by email.'
+                : 'Admitted. A student account was created. Send the letter and the setup code on WhatsApp below.');
         } else {
             $this->session->flash('success', 'Decision saved: ' . $result['status'] . '.');
         }
@@ -188,6 +200,18 @@ final class AdmissionsController
         $this->session->flash('success', $active ? 'Intake saved. Applications are open.' : 'Intake saved. Applications are now closed.');
 
         return Response::redirect('/studio/admissions');
+    }
+
+    /** The code of the letter that counts now (older ones are replaced when a decision changes). */
+    private function currentLetter(int $applicationId): ?string
+    {
+        foreach ($this->documents->forApplication($applicationId) as $d) {
+            if ($d['revoked_at'] === null) {
+                return (string) $d['code'];
+            }
+        }
+
+        return null;
     }
 
     /** @return array<string, mixed> */

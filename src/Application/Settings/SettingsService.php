@@ -36,6 +36,14 @@ final class SettingsService
         return $v !== null && $v !== '' ? $v : null;
     }
 
+    /** The Najwa Zebian quotation for the philosophy page, exactly as the tutor typed it, or null (the page then shows none). */
+    public function philosophyQuote(): ?string
+    {
+        $v = $this->settings->get('philosophy_quote');
+
+        return $v !== null && $v !== '' ? $v : null;
+    }
+
     /** A wa.me link to the tutor, optionally with a message. */
     public function tutorWhatsappLink(string $text = ''): ?string
     {
@@ -53,7 +61,7 @@ final class SettingsService
     {
         $errors = [];
         $phone = trim($in['tutor_whatsapp'] ?? '');
-        $clean = ['tutor_whatsapp' => '', 'whatsapp_community' => '', 'share_url' => ''];
+        $clean = ['tutor_whatsapp' => '', 'whatsapp_community' => '', 'share_url' => '', 'philosophy_quote' => ''];
         if ($phone !== '') {
             $n = PhoneNumber::normalize($phone);
             if ($n === null) {
@@ -81,6 +89,13 @@ final class SettingsService
             } else {
                 $clean['share_url'] = $share;
             }
+        }
+
+        $quote = trim(str_replace("\r\n", "\n", $in['philosophy_quote'] ?? ''));
+        if (mb_strlen($quote) > 400) {
+            $errors['philosophy_quote'] = 'Keep it to a short excerpt (up to 400 characters): the book belongs to its author.';
+        } else {
+            $clean['philosophy_quote'] = $quote;
         }
 
         return ['errors' => $errors, 'clean' => $clean];

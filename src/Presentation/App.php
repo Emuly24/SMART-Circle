@@ -36,6 +36,7 @@ use PDOException;
 use SmartCircle\Application\Admissions\AccountSetupService;
 use SmartCircle\Application\Admissions\ApplicationService;
 use SmartCircle\Application\Admissions\DocumentService;
+use SmartCircle\Application\Admissions\LetterLinks;
 use SmartCircle\Application\Admissions\ReviewService;
 use SmartCircle\Application\Admin\BackupService;
 use SmartCircle\Application\Alumni\AlumniService;
@@ -173,6 +174,7 @@ use SmartCircle\Presentation\Http\Csrf;
 use SmartCircle\Presentation\Http\HttpException;
 use SmartCircle\Presentation\Http\Request;
 use SmartCircle\Presentation\Http\Response;
+use SmartCircle\Presentation\Http\ReturnTo;
 use SmartCircle\Presentation\Http\Router;
 use SmartCircle\Presentation\Http\Session;
 use SmartCircle\Presentation\Middleware\RequireGuest;
@@ -182,7 +184,9 @@ use SmartCircle\Presentation\Middleware\SubjectGuard;
 use SmartCircle\Presentation\Middleware\VerifyCsrf;
 use SmartCircle\Presentation\View\View;
 use SmartCircle\Support\Config;
+use SmartCircle\Support\Features;
 use SmartCircle\Support\Logger;
+use SmartCircle\Support\Signer;
 use Throwable;
 
 /**
@@ -195,6 +199,9 @@ final class App
     private readonly Session $session;
     private readonly Context $context;
     private readonly Csrf $csrf;
+    private readonly ReturnTo $returnTo;
+    private readonly Signer $signer;
+    private readonly Features $features;
     private readonly string $root;
 
     public function __construct(private readonly Config $config)
@@ -205,6 +212,9 @@ final class App
         $this->session = new Session();
         $this->context = new Context();
         $this->csrf = new Csrf($this->session);
+        $this->signer = Signer::fromConfig($config);
+        $this->returnTo = new ReturnTo($this->signer, $this->session);
+        $this->features = Features::load($this->root . '/config/features.php', $config);
     }
 
     public function handle(Request $request): Response
@@ -233,7 +243,7 @@ final class App
         $id = $request->cookie('sc_v');
         if (!VisitTracker::validVisitorId($id)) {
             $id = VisitTracker::newVisitorId();
-            $response = $response->withCookie('sc_v', $id, 365, $request->isHttps());
+            $response = $response->withCookie('sc_v', $id, 365 * 1440, $request->isHttps());
         }
         try {
             $user = $this->context->user();
@@ -380,21 +390,21 @@ final class App
     private function routes(AuthService $auth, InstallService $installer, Database $db): Router
     {
         $r = new Router();
-        $csrf = new VerifyCsrf($this->csrf);
+        $csrf = new VerifyCsrf($this->csrf, $this->context, $this->returnTo);
         $guest = new RequireGuest($this->context);
-        $member = new RequireRole($this->context, $this->session);
-        $tutor = new RequireRole($this->context, $this->session, ['tutor']);
-        $teacher = new RequireRole($this->context, $this->session, ['tutor', 'team']);
+        $member = new RequireRole($this->context, $this->returnTo);
+        $tutor = new RequireRole($this->context, $this->returnTo, ['tutor']);
+        $teacher = new RequireRole($this->context, $this->returnTo, ['tutor', 'team']);
         // Lesson recording also opens to guest teachers (partner teachers the tutor has chosen).
-        $recorder = [new RequireRole($this->context, $this->session, ['tutor', 'team', 'partner']), new RequireGuestTeacher($this->context)];
+        $recorder = [new RequireRole($this->context, $this->returnTo, ['tutor', 'team', 'partner']), new RequireGuestTeacher($this->context)];
         $teamTutor = $this->team($db, new UserRepository($db), new AuditLogRepository($db));
         $guard = fn (?string $type = null): SubjectGuard => new SubjectGuard($this->context, $teamTutor, $type);
-        $learner = new RequireRole($this->context, $this->session, ['tutor', 'student', 'partner']);
-        $alumnus = new RequireRole($this->context, $this->session, ['alumni']);
-        $booker = new RequireRole($this->context, $this->session, ['student', 'alumni']);
+        $learner = new RequireRole($this->context, $this->returnTo, ['tutor', 'student', 'partner']);
+        $alumnus = new RequireRole($this->context, $this->returnTo, ['alumni']);
+        $booker = new RequireRole($this->context, $this->returnTo, ['student', 'alumni']);
 
         $pages = new PageController($this->view);
-        $authCtl = new AuthController($auth, $this->session, $this->context, $this->view);
+        $authCtl = new AuthController($auth, $this->session, $this->context, $this->view, $this->returnTo);
         $installCtl = new InstallController($installer, $this->session, $this->view, $this->storage('installed.lock'));
         $studio = new StudioController($this->view);
 
@@ -437,12 +447,13 @@ final class App
             $this->config->int('admissions.max_per_ip_per_day', 5),
         );
         $reviewService = new ReviewService($db, $applicationRepo, $intakeRepo, $users, new StudentRepository($db), $documentService, $audit);
-        $apply = new ApplyController($applicationService, $documentService, $this->session, $this->context, $this->view);
-        $admissions = new AdmissionsController($reviewService, $applicationService, $documentService, $this->context, $this->session, $this->view, $this->mail($db), $this->config->string('app.url'), $this->engagement($db)['templates']);
-        $welcome = new WelcomeController($this->accountSetup($db, $users, $audit), $this->session, $this->context, $this->view);
-        $docs = new DocumentController($documentService, $this->context, $this->session, $this->view, $this->config->string('app.url'));
+        $apply = new ApplyController($applicationService, $documentService, $this->session, $this->context, $this->view, $this->mail($db)->enabled());
+        $letterLinks = new LetterLinks($this->signer, $this->config->string('app.url'));
+        $admissions = new AdmissionsController($reviewService, $applicationService, $documentService, $this->context, $this->session, $this->view, $letterLinks, $this->mail($db), $this->config->string('app.url'), $this->engagement($db)['templates']);
+        $welcome = new WelcomeController($this->accountSetup($db, $users, $audit), $this->session, $this->context, $this->view, $this->returnTo);
+        $docs = new DocumentController($documentService, $this->context, $this->session, $this->view, $this->config->string('app.url'), $letterLinks, (new SettingsService(new SettingsRepository($db)))->tutorWhatsapp(...));
         $onboarded = new RequireOnboarded($this->context);
-        $student = new RequireRole($this->context, $this->session, ['student']);
+        $student = new RequireRole($this->context, $this->returnTo, ['student']);
         $partnerService = new PartnerService($db, $users, new PartnerRepository($db), new SchoolRepository($db), new StudentRepository($db), $documentService, $audit);
         $calendarService = new CalendarService(new CalendarRepository($db));
         $schoolService = new SchoolService(new SchoolRepository($db), new CoverageRepository($db), new TextbookRepository($db), $topicService, $accessService, $calendarService);
@@ -532,7 +543,7 @@ final class App
         $partnersCtl = new PartnerController($partnerService, $schoolService, $this->context, $this->session, $this->view,
             new ContributionCertificateService(new ContributionStatsRepository($db), new PartnerRepository($db), $documentService, $this->notifications($db)));
         $schoolsCtl = new SchoolController($schoolService, $partnerService, $this->context, $this->session, $this->view);
-        $partner = new RequireRole($this->context, $this->session, ['partner']);
+        $partner = new RequireRole($this->context, $this->returnTo, ['partner']);
         $dashboard = new DashboardController($this->context, $this->view, $installer, $this->session, static function (int $userId) use ($partnerService, $schoolService): ?array {
             $p = $partnerService->find($userId);
             if ($p === null || empty($p['school_id'])) {
@@ -561,11 +572,13 @@ final class App
         $dashboard->setLearning(static fn (int $userId): array => ['ask_feedback' => $feedbackService->shouldAsk($userId)]);
         $dashboard->setSummary($memberSummary);
         $dashboard->setRooms(static fn (int $userId): array => (new MessageRepository($db))->inbox($userId, 'support'));
-        $pages->setSeatChart($applicationService->seatChart(...), $applicationService->openIntake(...));
+        $pages->setQuote($settingsService->philosophyQuote(...));
+        $pages->setOpenIntake($applicationService->openIntake(...));
 
         // Public
         $r->get('/', $pages->home(...));
         $r->get('/about', $pages->about(...));
+        $r->get('/philosophy', $pages->philosophy(...));
         $r->get('/safeguarding', $pages->safeguarding(...));
 
         // Accounts
@@ -691,7 +704,7 @@ final class App
         $r->post('/studio/notes/{id}/{action}', $studioNotes->action(...), [$csrf, $teacher, $onboarded, $guard('note')]);
 
         // Community: lesson discussions, exit tickets, challenges, the wall, tags, badges
-        $talker = new RequireRole($this->context, $this->session, ['tutor', 'student']);
+        $talker = new RequireRole($this->context, $this->returnTo, ['tutor', 'student']);
         $r->post('/lessons/{id}/comments', $communityCtl->comment(...), [$csrf, $talker, $onboarded]);
         $r->post('/lessons/{id}/follow', $communityCtl->follow(...), [$csrf, $talker, $onboarded]);
         $r->post('/lessons/{id}/exit-ticket', $communityCtl->exitTicket(...), [$csrf, $student, $onboarded]);
@@ -795,7 +808,7 @@ final class App
         $r->post('/studio/office-hours/bookings/{id}', $officeCtl->markBooking(...), [$csrf, $teacher, $onboarded, $guard()]);
 
         // The SMART Circle Team, "Try as", settings and backup (admin)
-        $teamOnly = new RequireRole($this->context, $this->session, ['team']);
+        $teamOnly = new RequireRole($this->context, $this->returnTo, ['team']);
         $r->get('/studio/team', $teamCtl->index(...), [$tutor]);
         $r->post('/studio/team', $teamCtl->invite(...), [$csrf, $tutor]);
         $r->get('/studio/team/{id}', $teamCtl->show(...), [$tutor]);

@@ -2,7 +2,7 @@
 # End-to-end test of invitation letters (school teacher, volunteer tutor) and brand-styled written text.
 #
 # Needs an INSTALLED server (tutor 0999123456 / correct-horse-1) and a mysql client:
-#   CONTACT_EMAIL=tutor@smartcircle.gt.tc BASE_URL=http://127.0.0.1:8098 MYSQL="mariadb -h127.0.0.1 -P3307 -usc -pscpw sc_e2e" tools/e2e-letters.sh
+#   BASE_URL=http://127.0.0.1:8098 MYSQL="mariadb -h127.0.0.1 -P3307 -usc -pscpw sc_e2e" tools/e2e-letters.sh
 set -euo pipefail
 
 BASE="${BASE_URL:?}"; MYSQL="${MYSQL:?}"

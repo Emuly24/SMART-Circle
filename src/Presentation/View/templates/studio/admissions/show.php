@@ -9,6 +9,8 @@
  * @var array<string, string> $devices
  * @var array<string, string> $dataAccess
  * @var string|null $setupCode
+ * @var string $whatsappText the message for this decision, ready to send
+ * @var bool $byEmail the letter and code go by email
  * @var \SmartCircle\Presentation\Http\Csrf $csrf
  */
 use SmartCircle\Support\PhoneNumber;
@@ -18,7 +20,7 @@ $names = static fn (string $csv): string => Subjects::names(array_values(array_f
 $statusLabels = ['submitted' => 'To review', 'shortlisted' => 'Shortlisted', 'admitted' => 'Admitted', 'waitlisted' => 'Waiting list', 'declined' => 'Declined', 'withdrawn' => 'Withdrawn'];
 $first = explode(' ', (string) $app['full_name'])[0];
 $waPhone = ltrim((string) $app['phone'], '+');
-$waText = "Hello $first, congratulations on your admission to SMART Circle! To set up your account, open the SMART Circle website, choose \"Set up my account\" and enter your phone number and this code: " . ($setupCode ?? '') . '. The code works for 14 days.';
+$waLink = 'https://wa.me/' . $waPhone . '?text=' . rawurlencode($whatsappText);
 ?>
 <section class="section">
     <div class="container narrow-wide">
@@ -33,11 +35,11 @@ $waText = "Hello $first, congratulations on your admission to SMART Circle! To s
             <div class="card setup-code">
                 <h2>Setup code for <?= e($first) ?></h2>
                 <p class="reference"><?= e(implode(' ', str_split($setupCode, 4))) ?></p>
-                <p>Give this to the student (it works for 14 days). They open <strong>Set up my account</strong>, enter their phone number and this code, then choose a password.</p>
+                <p><?= $byEmail ? 'It is on its way by email with the letter. You can also send it on WhatsApp.' : 'Send it with the letter on WhatsApp.' ?> It works for 14 days. They open <strong>Set up my account</strong>, enter their phone number and this code, then choose a password.</p>
                 <div class="setup-code__actions">
-                    <a class="btn btn--green" href="https://wa.me/<?= e($waPhone) ?>?text=<?= e(rawurlencode($waText)) ?>" target="_blank" rel="noopener">Send on WhatsApp</a>
+                    <a class="btn btn--green" href="<?= e($waLink) ?>" target="_blank" rel="noopener">Send on WhatsApp</a>
                     <?php if (!empty($app['email'])): ?>
-                        <form method="post" action="/studio/admissions/<?= e($app['id']) ?>/code/email"><?= $csrf->field() ?><input type="hidden" name="to" value="student"><button class="btn btn--small" type="submit">Email it to <?= e($first) ?> (<?= e($app['email']) ?>)</button></form>
+                        <form method="post" action="/studio/admissions/<?= e($app['id']) ?>/code/email"><?= $csrf->field() ?><input type="hidden" name="to" value="student"><button class="btn btn--small" type="submit">Email it<?= $byEmail ? ' again' : '' ?> to <?= e($first) ?> (<?= e($app['email']) ?>)</button></form>
                     <?php endif; ?>
                     <?php if (!empty($app['guardian_email'])): ?>
                         <form method="post" action="/studio/admissions/<?= e($app['id']) ?>/code/email"><?= $csrf->field() ?><input type="hidden" name="to" value="guardian"><button class="btn btn--small btn--ghost" type="submit">Email it to <?= e($app['guardian_name'] ?: 'the guardian') ?> (<?= e($app['guardian_email']) ?>)</button></form>
@@ -47,6 +49,10 @@ $waText = "Hello $first, congratulations on your admission to SMART Circle! To s
             </div>
         <?php endif; ?>
 
+        <?php if (in_array($app['status'], ['waitlisted', 'declined'], true)): ?>
+            <p class="note"><?= $byEmail ? 'The letter is on its way by email.' : 'The letter goes on WhatsApp.' ?>
+                <a class="btn btn--small<?= $byEmail ? ' btn--ghost' : ' btn--green' ?>" href="<?= e($waLink) ?>" target="_blank" rel="noopener noreferrer">Send the letter on WhatsApp</a></p>
+        <?php endif; ?>
         <?php if ($app['status'] === 'admitted' && !empty($app['user_id'])): ?>
             <p class="note">Next: <a href="/studio/guardians/<?= e($app['user_id']) ?>">send the welcome message to <?= e($app['guardian_name']) ?></a> in <?= e(\SmartCircle\Application\Guardians\GuardianMessages::LANGUAGES[$app['guardian_language'] ?? 'en'] ?? 'English') ?>, so they can confirm and support <?= e($first) ?>.</p>
         <?php endif; ?>

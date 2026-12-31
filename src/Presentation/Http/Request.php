@@ -99,6 +99,12 @@ final class Request
         return is_string($value) ? $value : $default;
     }
 
+    /** The whole query string as sent ('' when there is none). */
+    public function queryString(): string
+    {
+        return (string) parse_url((string) ($this->server['REQUEST_URI'] ?? ''), PHP_URL_QUERY);
+    }
+
     public function input(string $key, string $default = ''): string
     {
         $value = $this->post[$key] ?? $default;

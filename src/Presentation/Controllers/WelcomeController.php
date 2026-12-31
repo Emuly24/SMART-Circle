@@ -11,6 +11,7 @@ use SmartCircle\Application\Admissions\SignupForm;
 use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\Request;
 use SmartCircle\Presentation\Http\Response;
+use SmartCircle\Presentation\Http\ReturnTo;
 use SmartCircle\Presentation\Http\Session;
 use SmartCircle\Presentation\View\View;
 
@@ -27,6 +28,7 @@ final class WelcomeController
         private readonly Session $session,
         private readonly Context $context,
         private readonly View $view,
+        private readonly ReturnTo $returnTo,
     ) {
     }
 
@@ -69,7 +71,7 @@ final class WelcomeController
         $this->session->forget(self::KEY);
         $this->session->login($pending['user_id']);
 
-        return Response::redirect($this->setup->needsOnboarding($pending['user_id']) ? '/welcome/onboarding' : '/dashboard');
+        return $this->setup->needsOnboarding($pending['user_id']) ? Response::redirect('/welcome/onboarding') : $this->returnTo->back($request);
     }
 
     public function onboardingForm(Request $request): Response

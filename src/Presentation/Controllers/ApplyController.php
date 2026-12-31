@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace SmartCircle\Presentation\Controllers;
 
 use SmartCircle\Application\Admissions\AdmissionException;
+use SmartCircle\Application\Admissions\AdmissionMessages;
 use SmartCircle\Application\Admissions\ApplicationForm;
 use SmartCircle\Application\Admissions\ApplicationService;
 use SmartCircle\Application\Admissions\DocumentService;
@@ -31,6 +32,7 @@ final class ApplyController
         private readonly Session $session,
         private readonly Context $context,
         private readonly View $view,
+        private readonly bool $emailOn = false,
     ) {
     }
 
@@ -38,7 +40,7 @@ final class ApplyController
     {
         $intake = $this->applications->openIntake();
         if ($intake === null) {
-            return Response::html($this->view->render('apply/closed', ['title' => 'Applications closed', 'chart' => $this->applications->seatChart()]));
+            return Response::html($this->view->render('apply/closed', ['title' => 'Applications closed']));
         }
         $this->session->set(self::STARTED_KEY, time());
 
@@ -107,7 +109,7 @@ final class ApplyController
     {
         $app = $this->sessionApplication();
 
-        return Response::html($this->view->render('apply/done', ['title' => 'Application received', 'app' => $app]));
+        return Response::html($this->view->render('apply/done', ['title' => 'Application received', 'app' => $app, 'next' => AdmissionMessages::afterApplying($app, $this->emailOn)]));
     }
 
     public function statusForm(Request $request): Response
@@ -136,6 +138,7 @@ final class ApplyController
         return Response::html($this->view->render('apply/status', [
             'title' => 'My application',
             'app' => $app,
+            'status' => AdmissionMessages::status($app, $this->emailOn),
             'canTakeQuiz' => $this->applications->canTakeQuiz($app),
             'letters' => array_values(array_filter($this->documents->forApplication((int) $app['id']), static fn (array $d): bool => $d['revoked_at'] === null)),
         ]));
@@ -148,7 +151,6 @@ final class ApplyController
             'title' => 'Apply to SMART Circle',
             'errors' => $errors,
             'old' => $old,
-            'chart' => $this->applications->seatChart(),
             'subjects' => Subjects::NAMES,
             'districts' => Malawi::DISTRICTS,
             'devices' => ApplicationForm::DEVICES,

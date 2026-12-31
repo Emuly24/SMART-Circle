@@ -35,6 +35,7 @@ Never start a stage on a failing suite (`tools/e2e-all.sh`).
    shape and handwriting suggestions; maths, geometry, chemistry and practical templates; presentation mode; player with chapters and
    questions tied to a moment; drawing answers with tutor feedback on a separate layer.
 5. **Practice:** PDF booklets with details page and QR code; practice library and playground; English pages and writing studio.
+   Includes the writing templates (casual and business letter, speech, short story, composition) with models and exercises.
    *The English playground needs the tutor's approval of a design first.*
 6. **People:** class coverage and note review for partners; guest presenters; head teacher view; Alumni Bridge; action emails.
 7. **Everywhere:** `/api/v1`, offline reading and outbox, full PWA, livelier dashboards, greetings, Explore.

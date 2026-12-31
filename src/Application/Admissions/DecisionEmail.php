@@ -14,7 +14,7 @@ final class DecisionEmail
      * @param array<string, mixed> $app
      * @return array{subject: string, text: string}|null
      */
-    public static function build(array $app, string $status, string $siteUrl, ?string $letterCode, ?TemplateService $templates = null): ?array
+    public static function build(array $app, string $status, string $siteUrl, ?string $letterUrl, ?TemplateService $templates = null): ?array
     {
         if (!in_array($status, ['admitted', 'waitlisted', 'declined'], true)) {
             return null;
@@ -23,7 +23,7 @@ final class DecisionEmail
         $vars = [
             'first' => explode(' ', trim((string) $app['full_name']))[0],
             'form' => (string) $app['form'],
-            'letter_part' => $letterCode !== null && $site !== '' ? "\n\nYour letter: " . $site . '/letters/' . $letterCode : '',
+            'letter_part' => $letterUrl !== null && $site !== '' ? "\n\nYour letter: " . $letterUrl : '',
             'status_part' => $site !== '' ? "\n\nCheck your application at any time: " . $site . '/apply/status (reference ' . $app['reference'] . ').' : '',
             'library_part' => $site !== '' ? "\n\n" . ($status === 'declined' ? 'The free library is open to everyone: ' : 'Meanwhile, the free library is open to everyone: ') . $site . '/library' : '',
         ];

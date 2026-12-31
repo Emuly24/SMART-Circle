@@ -9,7 +9,7 @@ final class Response
     /** @var (\Closure(): void)|null writes the body itself (large files) */
     private ?\Closure $stream = null;
 
-    /** @var array<string, array{value: string, days: int, secure: bool}> */
+    /** @var array<string, array{value: string, minutes: int, secure: bool}> */
     private array $cookies = [];
 
     /** @param array<string, string> $headers */
@@ -71,11 +71,11 @@ final class Response
         return $clone;
     }
 
-    /** A first-party cookie (HttpOnly, SameSite=Lax), sent with setcookie so the session cookie is kept. */
-    public function withCookie(string $name, string $value, int $days, bool $secure): self
+    /** A first-party cookie (HttpOnly, SameSite=Lax; negative minutes remove it), sent with setcookie so the session cookie is kept. */
+    public function withCookie(string $name, string $value, int $minutes, bool $secure): self
     {
         $clone = clone $this;
-        $clone->cookies[$name] = ['value' => $value, 'days' => $days, 'secure' => $secure];
+        $clone->cookies[$name] = ['value' => $value, 'minutes' => $minutes, 'secure' => $secure];
 
         return $clone;
     }
@@ -94,7 +94,7 @@ final class Response
                 header($name . ': ' . $value);
             }
             foreach ($this->cookies as $name => $c) {
-                setcookie($name, $c['value'], ['expires' => time() + $c['days'] * 86400, 'path' => '/', 'secure' => $c['secure'], 'httponly' => true, 'samesite' => 'Lax']);
+                setcookie($name, $c['value'], ['expires' => time() + $c['minutes'] * 60, 'path' => '/', 'secure' => $c['secure'], 'httponly' => true, 'samesite' => 'Lax']);
             }
         }
         if ($this->stream !== null) {

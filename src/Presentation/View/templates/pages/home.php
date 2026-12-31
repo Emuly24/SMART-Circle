@@ -1,7 +1,6 @@
 <?php
 /**
  * @var list<array{key: string, name: string, blurb: string}> $subjects
- * @var \SmartCircle\Application\Admissions\SeatChart|null $chart
  * @var bool $isOpen
  * @var array<string, mixed>|null $member the signed-in person (role, user), or null for visitors
  * @var callable $asset
@@ -15,7 +14,7 @@
             <p class="lead">
                 Free extra help in Mathematics, Physics, Chemistry, Biology and English grammar
                 for serious Form 1–4 students. You tell us exactly which topic is giving you trouble,
-                and the lesson is made for you, with real-life examples from Malawi.
+                and the lesson is made for you, with real applications in everyday life.
             </p>
             <div class="hero__actions">
                 <?php if ($member !== null): ?>
@@ -104,11 +103,10 @@
         <div>
             <h2>A small, serious class</h2>
             <p>
-                <?= e(isset($chart) && $chart !== null ? $chart->totalSeats() : 24) ?> places across Forms 1–4, with seats kept for both girls and boys in every form, from different schools. Day scholars,
+                Girls and boys from different schools learn together in every form. Day scholars,
                 boarders, self-boarders and evening-class students are all welcome.
                 It costs no money: students pay with discipline.
             </p>
-            <?= $view->partial('seat_chart', ['chart' => $chart]) ?>
             <p>
                 Every lesson answers two questions: <strong>why does this matter?</strong> and
                 <strong>where will I use it in real life?</strong>

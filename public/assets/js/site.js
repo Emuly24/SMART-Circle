@@ -14,6 +14,10 @@
         document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
     }
 
+    // ----- Logging in: come back to the same part of the page (#section), which only the browser knows -----
+    const anchor = document.querySelector('[data-page-anchor]');
+    if (anchor) anchor.value = window.location.hash;
+
     // ----- Theme switch -----
     const meta = document.querySelector('meta[name="theme-color"]');
     const colours = { light: '#1D4E89', comfort: '#3B4A5C', dark: '#0C121A' };

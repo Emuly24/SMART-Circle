@@ -67,7 +67,7 @@ final class ReviewService
      * Record a decision. Admitting creates the student account and returns its one-time setup code.
      * @return array{status: string, setup_code: ?string, letter_code: ?string}
      */
-    public function decide(int $applicationId, string $decision, ?string $note, int $tutorId, string $ip): array
+    public function decide(int $applicationId, string $decision, ?string $note, int $tutorId, string $ip, bool $emailOn = false): array
     {
         $status = self::DECISIONS[$decision] ?? throw new AdmissionException('Unknown decision.');
         $app = $this->applications->find($applicationId) ?? throw new AdmissionException('Application not found.');
@@ -77,7 +77,7 @@ final class ReviewService
             throw new AdmissionException('This applicant is already admitted.');
         }
 
-        $result = $this->db->transaction(function () use ($app, $status, $note, $tutorId): array {
+        $result = $this->db->transaction(function () use ($app, $status, $note, $tutorId, $emailOn): array {
             $setupCode = null;
             $userId = null;
 
@@ -124,6 +124,7 @@ final class ReviewService
                     'track' => $app['track'],
                     'help_subjects' => $app['help_subjects'],
                     'guardian_name' => $app['guardian_name'],
+                    'channel' => AdmissionMessages::channel($app, $emailOn),
                 ], $tutorId);
             }
 

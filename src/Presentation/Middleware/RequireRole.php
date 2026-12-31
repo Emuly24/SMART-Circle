@@ -8,7 +8,7 @@ use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\HttpException;
 use SmartCircle\Presentation\Http\Request;
 use SmartCircle\Presentation\Http\Response;
-use SmartCircle\Presentation\Http\Session;
+use SmartCircle\Presentation\Http\ReturnTo;
 
 /**
  * Login required; optionally only for some roles.
@@ -19,7 +19,7 @@ final class RequireRole implements Middleware
     /** @param list<string> $roles empty = any logged-in user */
     public function __construct(
         private readonly Context $context,
-        private readonly Session $session,
+        private readonly ReturnTo $returnTo,
         private readonly array $roles = [],
     ) {
     }
@@ -27,12 +27,7 @@ final class RequireRole implements Middleware
     public function handle(Request $request, callable $next): Response
     {
         if ($this->context->isGuest()) {
-            if ($request->method === 'GET') {
-                $this->session->set('intended', $request->path);
-            }
-            $this->session->flash('info', 'Please log in to continue.');
-
-            return Response::redirect('/login');
+            return $this->returnTo->login($request);
         }
 
         if ($this->roles !== [] && !in_array($this->context->role(), $this->roles, true)) {

@@ -44,7 +44,7 @@ sql "DELETE FROM login_attempts"
 
 echo "Public pages"
 check "home shows Apply button"           "Apply now" "$(curl -s "$BASE/")"
-check "home shows the seat chart"         "24 of 24 seats open" "$(curl -s "$BASE/")"
+for P in / /apply /about; do check "no seat numbers on $P" "none" "$(curl -s "$BASE$P" | grep -qiE 'seats (open|available)|places across|class="seat' && echo shown || echo none)"; done
 check "apply form loads"                  "Apply to SMART Circle" "$(curl -s "$BASE/apply")"
 
 echo "Spam protection and validation"
@@ -100,6 +100,7 @@ T=$(token "$TJ" "$BASE/studio/admissions/$ID")
 curl -s -o /dev/null -b "$TJ" -c "$TJ" --data-urlencode "_token=$T" --data-urlencode "decision=admit" --data-urlencode "note=Strong motivation" "$BASE/studio/admissions/$ID/decision"
 PAGE=$(curl -s -b "$TJ" "$BASE/studio/admissions/$ID")
 CODE=$(grep -oE 'class="reference">[A-Z0-9 ]+<' <<<"$PAGE" | sed -E 's/.*>([A-Z0-9 ]+)</\1/' | tr -d ' ')
+PAGE_ADMIT=$PAGE
 check "admit shows an 8-char setup code"   "8" "${#CODE}"
 check "WhatsApp link to the student"       "wa.me/265991000002" "$PAGE"
 check "student account created"            "student" "$(sql "SELECT role FROM users WHERE phone='+265991000002'")"
@@ -130,12 +131,17 @@ check "letter renders for tutor"           "Congratulations" "$LTXT"
 check "  letter names the student"         "Dear Chikondi," "$LTXT"
 check "  letter shows reference + school"  "Ref: $REF" "$LTXT"
 check "  letter names the guardian"        "Parent/guardian: Mary Phiri" "$LTXT"
+KEY=$(grep -oE "letters%2F$LETTER%3Fk%3D[A-Za-z0-9_-]+" <<<"$PAGE_ADMIT" | head -1 | sed 's/.*%3D//')
+check "WhatsApp message carries the letter" "1" "$([[ -n "$KEY" ]] && echo 1)"
+check "  the private link opens it"        "Congratulations" "$(curl -s "$BASE/letters/$LETTER?k=$KEY")"
+check "  another key does not"             "404" "$(curl -s -o /dev/null -w '%{http_code}' "$BASE/letters/$LETTER?k=${KEY%?}")"
+check "letter: the code comes on WhatsApp" "sends it to you on WhatsApp" "$LTXT"
 check "letter hidden from strangers"       "404" "$(curl -s -o /dev/null -w '%{http_code}' "$BASE/letters/$LETTER")"
 check "verify page: genuine"               "Genuine" "$(curl -s "$BASE/verify/$(tr 'A-Z' 'a-z' <<<"$LETTER")")"
 check "verify unknown code: not found"     "404" "$(curl -s -o /dev/null -w '%{http_code}' "$BASE/verify/LZZZZZZZ")"
 check "applicant sees letter link"         "/letters/$LETTER" "$(T=$(token "$S" "$BASE/apply/status"); curl -s -b "$S" -c "$S" --data-urlencode "_token=$T" --data-urlencode "reference=$REF" --data-urlencode "phone=0991000002" "$BASE/apply/status")"
 check "applicant can open own letter"      "200" "$(curl -s -o /dev/null -w '%{http_code}' -b "$S" "$BASE/letters/$LETTER")"
-check "home seat chart updated"            "23 of 24 seats open" "$(curl -s "$BASE/")"
+check "the tutor sees the seats"           "23 of 24 seats open" "$(curl -s -b "$TJ" "$BASE/studio/admissions")"
 
 echo "Student account setup"
 W="$WORK/w.txt"

@@ -21,6 +21,7 @@
             <?php endif; ?>
             <form method="post" action="/login" class="form" novalidate>
                 <?= $csrf->field() ?>
+                <input type="hidden" name="at" value="" data-page-anchor>
                 <label class="field">
                     <span class="field__label">Phone number</span>
                     <input type="tel" name="phone" value="<?= e($phone) ?>" autocomplete="tel" inputmode="tel"

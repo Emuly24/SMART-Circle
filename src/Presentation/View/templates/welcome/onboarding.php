@@ -19,7 +19,7 @@ $ticked = is_array($old['vows'] ?? null) ? $old['vows'] : [];
     <div class="container narrow-wide">
         <p class="eyebrow">One last step</p>
         <h1>Welcome to SMART Circle</h1>
-        <p class="lead">SMART Circle is free of money. You pay for your place with something more valuable: your discipline.</p>
+        <p class="lead">SMART Circle is free of money. You pay for your place with something more valuable: your discipline. <a href="/philosophy" target="_blank" rel="noopener">Read our philosophy</a>.</p>
         <?php if ($errors !== []): ?><div class="alert alert--error" role="alert">Please complete the highlighted parts below.</div><?php endif; ?>
 
         <form method="post" action="/welcome/onboarding" class="form onboarding">

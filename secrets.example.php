@@ -35,9 +35,9 @@ return [
         'install_token' => 'replace-with-a-long-random-string',
     ],
 
-    // Zoho Mail SMTP: the address the site sends from (and that letters show for replies)
+    // Zoho Mail SMTP: the address the site sends from (and that letters show for replies). See docs/email.md.
     'mail' => [
-        'username' => 'tutor@smartcircle.gt.tc',
+        'username' => 'smartcircle@zohomail.com',
         'password' => 'your-zoho-password-or-app-password',
     ],
 ];

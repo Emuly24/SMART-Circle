@@ -25,7 +25,7 @@ final class LessonService
     /** Every lesson must answer these before students can see it. */
     public const REAL_LIFE_SECTIONS = [
         'why_it_matters' => 'Why it matters',
-        'where_in_malawi' => 'Where you see it in Malawi',
+        'where_in_malawi' => 'Real applications in everyday life',
         'careers' => 'Careers that use it',
         'try_at_home' => 'Try it safely at home',
     ];

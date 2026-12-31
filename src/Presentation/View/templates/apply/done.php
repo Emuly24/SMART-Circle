@@ -1,4 +1,9 @@
-<?php /** @var array<string, mixed> $app */ ?>
+<?php
+/**
+ * @var array<string, mixed> $app
+ * @var string $next how the decision reaches them (AdmissionMessages)
+ */
+?>
 <section class="section">
     <div class="container narrow-wide">
         <div class="card center done-card">
@@ -11,6 +16,7 @@
             <?php else: ?>
                 <p><a class="btn" href="/apply/quiz">Take the entry quiz now</a></p>
             <?php endif; ?>
+            <p class="done-card__next"><?= e($next) ?></p>
             <p>
                 The tutor reviews every application. Check your result any time on
                 <a href="/apply/status">Check my application</a> with your reference and phone number.

@@ -128,6 +128,18 @@ check "applicant gets it"                  "apply again in the next intake" "$B"
 check "  with the library"                 "/library" "$B"
 check "  and their letter"                 "/letters/" "$B"
 
+echo "Admission by email: the letter and the setup code"
+sql "INSERT INTO applications (intake_id, reference, full_name, gender, form, track, phone, email, motivation, guardian_name, guardian_phone)
+     VALUES ($INTAKE, 'SC-E2E-MAIL3', 'E2E Mail Admitted', 'male', 2, 'general', '+265998100007', 'admitted@example.com', 'I want to learn.', 'Bambo', '+265888000224')"
+A3=$(sql "SELECT id FROM applications WHERE reference='SC-E2E-MAIL3'")
+post "$TJ" "/studio/admissions/$A3" "/studio/admissions/$A3/decision" --data-urlencode decision=admit >/dev/null
+check "both emails queued"                "decision_admitted setup_code" "$(sql "SELECT GROUP_CONCAT(template_key ORDER BY id SEPARATOR ' ') FROM mail_queue WHERE to_email='admitted@example.com'")"
+LINK=$(sql "SELECT text_body FROM mail_queue WHERE to_email='admitted@example.com' AND template_key='decision_admitted'" | grep -oE 'https?://[^ \\]*/letters/[A-Z0-9]+\?k=[A-Za-z0-9_-]+' | head -1)
+L3=$(curl -s "$BASE/letters/${LINK##*/letters/}")
+check "the emailed link opens the letter" "Congratulations" "$L3"
+check "  which says where the code is"    "in the separate email we sent you" "$L3"
+check "  but not without its key"         "404" "$(curl -s -o /dev/null -w '%{http_code}' "$BASE/letters/$(sed -E 's#.*/letters/([A-Z0-9]+).*#\1#' <<<"$LINK")")"
+
 echo "Writing to a group"
 sql "UPDATE users SET email_notifications = 1 WHERE phone='+265998100001'; UPDATE users SET email_notifications = 0 WHERE phone='+265998100002'"
 P=$(curl -s -b "$TJ" "$BASE/studio/mail")

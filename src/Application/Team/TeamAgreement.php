@@ -21,7 +21,7 @@ final class TeamAgreement
         ['Free, always, and no favours of any kind', 'I never ask for or accept money, gifts or favours, including sexual favours, from any student or family. Help is never traded.'],
         ['Honesty', 'Lessons follow what each student’s own school has taught. I do not open topics early myself; that is the admin’s decision.'],
         ['Encouragement, not punishment', 'I mark with “Got it”, “Partly there” or “Not yet”, always saying what went well, where it went off track and the next step. No red crosses, no shaming.'],
-        ['Real life', 'Every lesson answers “why does this matter, and where is it used in Malawi?”'],
+        ['Real life', 'Every lesson answers “why does this matter, and where is it used in everyday life?”'],
         ['Safeguarding', 'I talk to students only inside SMART Circle, never meet a student alone, and report any worry about a child’s safety to the admin at once.'],
         ['Privacy', 'I keep students’ names, numbers, marks and stories private, and never share them outside SMART Circle.'],
         ['Everything is kept', 'Messages, marks and decisions are kept and cannot be deleted. This protects students and tutors alike.'],

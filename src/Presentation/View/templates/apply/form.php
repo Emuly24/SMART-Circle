@@ -2,7 +2,6 @@
 /**
  * @var array<string, string> $errors
  * @var array<string, mixed> $old
- * @var \SmartCircle\Application\Admissions\SeatChart|null $chart
  * @var array<string, string> $subjects
  * @var list<string> $districts
  * @var array<string, string> $devices
@@ -25,11 +24,6 @@ $err = static fn (string $k): string => isset($errors[$k]) ? '<span class="field
         <?php if ($isTutor): ?>
             <div class="alert alert--info">You are logged in as the tutor: this application will be saved as a <strong>paper application</strong>.</div>
         <?php endif; ?>
-
-        <details class="card seats-card">
-            <summary>Seats available (6 per form: 3 girls and 3 boys)</summary>
-            <?= $view->partial('seat_chart', ['chart' => $chart]) ?>
-        </details>
 
         <?php if ($errors !== []): ?>
             <div class="alert alert--error" role="alert">

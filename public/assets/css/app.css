@@ -1338,3 +1338,14 @@ details.card > summary, details.seats-card > summary { min-height: 44px; display
 .digital-seal__text strong { font-size: .8rem; letter-spacing: .02em; text-transform: uppercase; }
 .digital-seal__text span { color: var(--slate); }
 .share-test { font-size: .9rem; color: var(--slate); margin: -4px 0 8px; }
+
+/* ----- Our philosophy ----- */
+.philosophy-hero { background: linear-gradient(160deg, var(--blue-tint), var(--green-tint)); }
+.philosophy-quote { background: linear-gradient(180deg, var(--green-tint), var(--surface)); }
+.philosophy-quote__figure { margin: 0; padding: clamp(20px, 5vw, 44px); border-left: 6px solid var(--green); }
+.philosophy-quote__figure blockquote { margin: 0; }
+.philosophy-quote__figure blockquote p { font: 600 clamp(1.25rem, 3.4vw, 1.8rem)/1.45 var(--font-display); color: var(--ink); margin: 0 0 16px; overflow-wrap: anywhere; }
+.philosophy-quote__figure figcaption { color: var(--slate); }
+.philosophy-beliefs { display: grid; gap: 16px; }
+.philosophy-belief h2 { font-size: 1.25rem; margin-top: 0; }
+.philosophy-belief p { margin-bottom: 0; }

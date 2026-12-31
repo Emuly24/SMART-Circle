@@ -221,7 +221,7 @@ if [[ -n "$INTAKE" ]]; then
         --data-urlencode "plan[1][female]=5" --data-urlencode "plan[1][male]=5" --data-urlencode "plan[2][female]=3" --data-urlencode "plan[2][male]=3" \
         --data-urlencode "plan[3][female]=3" --data-urlencode "plan[3][male]=3" --data-urlencode "plan[4][female]=3" --data-urlencode "plan[4][male]=3" >/dev/null
     check "  Form 1 raised to 5 + 5"       '"1":{"female":5,"male":5}' "$(sql "SELECT seat_plan FROM intakes WHERE id=$INTAKE")"
-    check "  home page shows 28 places"    "28 places" "$(curl -s "$BASE/")"
+    check "  the tutor sees 28 seats"      "28 seats open" "$(curl -s -b "$TJ" "$BASE/studio/admissions" | sed 's/of 28 seats/28 seats/')"
     sql "UPDATE intakes SET seat_plan = NULL WHERE id=$INTAKE"
 fi
 

@@ -92,6 +92,17 @@ SIGPNG="$WORK/sig.png"; curl -s -b "$TJ" -o "$SIGPNG" "$BASE/site/signature"
 check "  in brand blue on transparent"      "29 78 137 127" "$(php -r '$i = imagecreatefrompng($argv[1]); $w = imagesx($i); $h = imagesy($i); $mid = imagecolorsforindex($i, imagecolorat($i, intdiv($w, 2), intdiv($h, 2))); $c = imagecolorsforindex($i, imagecolorat($i, 0, 0)); echo $mid["red"], " ", $mid["green"], " ", $mid["blue"], " ", $c["alpha"];' "$SIGPNG")"
 check "letters carry the Digitally signed seal" "Digitally signed" "$(curl -s -b "$TJ" "$BASE/letters/$CODE")"
 
+echo "Our philosophy"
+PH=$(curl -s "$BASE/philosophy")
+check "page opens"                          "Understanding first" "$PH"
+refute "  no quotation until the tutor adds it" "Najwa Zebian" "$PH"
+check "  in the footer"                     'href="/philosophy"' "$(curl -s "$BASE/")"
+T=$(token "$TJ" "$BASE/studio/settings")
+curl -s -o /dev/null -b "$TJ" -c "$TJ" --data-urlencode "_token=$T" --data-urlencode "philosophy_quote=E2E <b>words</b>" "$BASE/studio/settings"
+PH=$(curl -s "$BASE/philosophy")
+check "  the tutor's words, escaped"        "E2E &lt;b&gt;words" "$PH"
+check "  credited to author and book"       "<cite>Mind Platter</cite>" "$PH"
+
 echo "Our story and the Team page"
 AB=$(curl -s "$BASE/about")
 check "About shows Our story"               "<h2>Our story</h2>" "$AB"
