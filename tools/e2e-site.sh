@@ -24,7 +24,11 @@ post "$TJ" /studio/settings/signature/remove >/dev/null; post "$TJ" /studio/sett
 php -r '$i = imagecreatetruecolor(1200, 500); imagefill($i, 0, 0, imagecolorallocate($i, 248, 248, 245)); imagesetthickness($i, 6); imageline($i, 200, 300, 1000, 200, imagecolorallocate($i, 15, 15, 30)); imagejpeg($i, $argv[1], 90);' "$WORK/sig.jpg"
 php -r '$i = imagecreatetruecolor(1500, 2000); imagefill($i, 0, 0, imagecolorallocate($i, 30, 80, 140)); imagejpeg($i, $argv[1], 90);' "$WORK/me.jpg"
 printf 'not a picture' > "$WORK/fake.jpg"
-CODE=$(sql "SELECT code FROM issued_documents ORDER BY id DESC LIMIT 1")
+# A letter of this suite's own, so it never depends on what other suites left behind.
+T=$(token "$TJ" "$BASE/studio/invitations")
+curl -s -o /dev/null -b "$TJ" -c "$TJ" --data-urlencode "_token=$T" -d type=tutor_invitation --data-urlencode "full_name=E2E Site Letter" -d 'subjects[]=physics' "$BASE/studio/invitations"
+CODE=$(sql "SELECT code FROM issued_documents WHERE data LIKE '%E2E Site Letter%' ORDER BY id DESC LIMIT 1")
+check "a letter to test with"              "L" "$CODE"
 
 echo "Before uploading"
 check "settings offers a signature"        "Sign with your finger, pencil or mouse" "$(curl -s -b "$TJ" "$BASE/studio/settings")"
@@ -86,7 +90,7 @@ curl -s -o /dev/null -b "$TJ" -c "$TJ" --data-urlencode "_token=$T" --data-urlen
 check "a drawn signature is saved"          "Your signature" "$(curl -s -b "$TJ" "$BASE/studio/settings" | grep -o 'alt="Your signature"' | head -1 | sed 's/alt="//;s/"//')"
 SIGPNG="$WORK/sig.png"; curl -s -b "$TJ" -o "$SIGPNG" "$BASE/site/signature"
 check "  in brand blue on transparent"      "29 78 137 127" "$(php -r '$i = imagecreatefrompng($argv[1]); $w = imagesx($i); $h = imagesy($i); $mid = imagecolorsforindex($i, imagecolorat($i, intdiv($w, 2), intdiv($h, 2))); $c = imagecolorsforindex($i, imagecolorat($i, 0, 0)); echo $mid["red"], " ", $mid["green"], " ", $mid["blue"], " ", $c["alpha"];' "$SIGPNG")"
-check "letters carry the Digitally signed seal" "Digitally signed" "$(curl -s -b "$TJ" "$BASE/letters/$(sql "SELECT code FROM issued_documents WHERE revoked_at IS NULL ORDER BY id DESC LIMIT 1")")"
+check "letters carry the Digitally signed seal" "Digitally signed" "$(curl -s -b "$TJ" "$BASE/letters/$CODE")"
 
 echo "Our story and the Team page"
 AB=$(curl -s "$BASE/about")

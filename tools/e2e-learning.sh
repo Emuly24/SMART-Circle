@@ -38,8 +38,8 @@ for n in 1 2 3 4; do
     sql "INSERT INTO student_profiles (user_id, application_id, form, track, school_id, agreement_accepted_at, guardian_confirmed_at) SELECT u.id, a.id, 2, 'general', $SCH, NOW(), NOW() FROM users u, applications a WHERE u.phone='+26598400000$n' AND a.reference='E2E-L$n'"
 done
 S1=$(sql "SELECT id FROM users WHERE phone='+265984000001'")
-# Six maths topics taught at the school; one more topic NOT taught.
-TAUGHT=$(sql "SELECT GROUP_CONCAT(id) FROM (SELECT id FROM topics WHERE form=2 AND subject='mathematics' AND is_active=1 AND parent_id IS NULL ORDER BY sort_order LIMIT 6) t")
+# Six maths topics taught at the school (without questions left by other suites); one more topic NOT taught.
+TAUGHT=$(sql "SELECT GROUP_CONCAT(id) FROM (SELECT id FROM topics WHERE form=2 AND subject='mathematics' AND is_active=1 AND parent_id IS NULL AND id NOT IN (SELECT topic_id FROM questions WHERE topic_id IS NOT NULL) ORDER BY sort_order LIMIT 6) t")
 UNTAUGHT=$(sql "SELECT id FROM topics WHERE form=2 AND subject='mathematics' AND is_active=1 AND parent_id IS NULL ORDER BY sort_order DESC LIMIT 1")
 for t in ${TAUGHT//,/ }; do
     sql "INSERT IGNORE INTO topic_coverage (school_id, topic_id, status) VALUES ($SCH, $t, 'covered')"

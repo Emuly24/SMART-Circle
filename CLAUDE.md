@@ -74,7 +74,7 @@ Only `Request::fromGlobals()` reads superglobals; only `Session` touches `$_SESS
 
 | Constraint | Rule |
 |---|---|
-| No `mail()` | Email goes out through Zoho SMTP (tutor@smartcircle.gt.tc, set in secrets.php) from a queue. Replies arrive in Zoho, not the site. |
+| No `mail()` | Email goes out through Zoho SMTP (smartcircle@zohomail.com, set in secrets.php) from a queue. Replies arrive in Zoho, not the site. |
 | No cron | Scheduled work runs lazily on normal requests or from an admin button. |
 | No shell / long scripts | No `exec`/`shell_exec`/`proc_open`, no `sleep()`, keep requests short. |
 | ~50,000 hits/day | Avoid polling; replays and static files only. |
@@ -85,10 +85,12 @@ Only `Request::fromGlobals()` reads superglobals; only `Session` touches `$_SESS
 ## 5. Workflow
 
 - Work on a branch (`v2/...`); never commit to `main` directly.
-- Before committing: `composer lint` and `composer test` (PHPUnit), plus `tools/e2e.sh`,
-  `tools/e2e-lessons.sh`, `tools/e2e-admissions.sh`,
-  `tools/e2e-topics.sh`, `tools/e2e-partners.sh`, `tools/e2e-honesty.sh`, `tools/e2e-assessments.sh`, `tools/e2e-notes.sh`, `tools/e2e-grades.sh`, `tools/e2e-support.sh`, `tools/e2e-maneb.sh`, `tools/e2e-team.sh`, `tools/e2e-guardians.sh`, `tools/e2e-contrib.sh`, `tools/e2e-feel.sh`, `tools/e2e-teach.sh`, `tools/e2e-learning.sh`, `tools/e2e-library.sh`, `tools/e2e-reviews.sh`, `tools/e2e-site.sh`, `tools/e2e-email.sh` (with `tools/fake-smtp.py`), `tools/e2e-engagement.sh`, `tools/e2e-roles.sh`, `tools/e2e-community.sh`, `tools/e2e-letters.sh` (letters and sharing), `tools/e2e-security.sh` (attacks that must fail: CSRF, XSS, SQL injection, access, uploads, headers) and `tools/e2e-update.sh` (destructive: test databases only) when a database is available (ideally also against
-  Apache, which honours the .htaccess files).
+- Before committing: `composer lint`, `composer test` (PHPUnit) and, when a database is available, `tools/e2e-all.sh` (test databases
+  only). It installs once and runs every `tools/e2e-*.sh` suite in parallel, each on its own copy; name suites to run only those
+  (`tools/e2e-all.sh e2e-notes`), and use `FEATURES=on` or `off` to switch every feature flag. A new area gets its own `tools/e2e-<area>.sh`,
+  which must create its own data. CI runs all of them. Ideally also try Apache, which honours the .htaccess files.
+- Anything InfinityFree cannot run goes behind a flag in `config/features.php`, with a working fallback and an entry in `docs/upgrades.md`.
+  The plan and decisions are in `docs/roadmap.md`.
 - After adding a migration, run `php tools/build-schema.php` to refresh `database/schema.sql`
   (a unit test fails if it is out of date). See `docs/database.md`.
 - New tables arrive as migrations; on the live site the tutor applies them with the dashboard's "Update database" button.

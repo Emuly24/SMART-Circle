@@ -143,10 +143,13 @@ check "taught request ranked first"        "$T1SUB" "$(sql "SELECT topic_id FROM
 check "voice shows its basis"              "Taught at school" "$(curl -s -b "$TJ" "$BASE/studio/requests/$FIRST")"
 
 echo "Out-of-date reports"
+# In the holidays there is deliberately no reminder, so pin today inside a term.
+source "$(dirname "$0")/e2e-term.inc.sh"; term_on
 refute "fresh report: no reminder"         "weeks since the last update" "$(curl -s -b "$PJ" "$BASE/dashboard")"
 sql "UPDATE topic_coverage SET reported_at = NOW() - INTERVAL 30 DAY WHERE school_id=$SOUTH; UPDATE schools SET coverage_checked_at = NULL WHERE id=$SOUTH"
 check "after 4 weeks: reminder"            "4 weeks since the last update" "$(curl -s -b "$PJ" "$BASE/dashboard")"
 check "  tutor sees it out of date"        "Out of date" "$(curl -s -b "$TJ" "$BASE/studio/honesty" | tr -d '\n' | grep -oE 'E2E Honesty South.{0,200}' || true)"
+term_off
 post "$PJ" /dashboard /partner/coverage/checked >/dev/null
 refute "nothing changed clears it"         "weeks since the last update" "$(curl -s -b "$PJ" "$BASE/dashboard")"
 check "  topics stay open"                 "200" "$(code -b "$S1" "$BASE/lessons/$LID")"

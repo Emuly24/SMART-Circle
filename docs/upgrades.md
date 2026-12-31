@@ -1,0 +1,33 @@
+# Feature flags and upgrades
+
+SMART Circle runs on InfinityFree. A feature that needs more than InfinityFree gives is built in full, put behind a flag in
+`config/features.php`, and has a fallback that works today. Nothing here is required.
+
+Turn a flag on or off in `/secrets.php` on the server (never in the repository):
+
+```php
+'features' => ['turnstile' => true],
+```
+
+`tools/e2e-all.sh` runs every suite with `FEATURES=default`, `on` and `off`; CI runs all three on every push.
+
+## `turnstile`
+
+**What:** Cloudflare Turnstile checks that a person, not a program, is filling in a public form. **Default:** off.
+
+**Fallback (always running, also when the flag is on):** a hidden field only robots fill in, a time trap for forms sent
+impossibly fast, and limits per address kept in the database (`rate_limits`).
+
+**Turning it on**
+
+1. In a free Cloudflare account choose *Turnstile > Add site*, enter the site's domain, and copy the two keys.
+2. Add to `/secrets.php`:
+   ```php
+   'features'  => ['turnstile' => true],
+   'turnstile' => ['site_key' => '...', 'secret_key' => '...'],
+   ```
+3. Nothing else changes. While the flag is on **and** both keys are set, the pages that show the check (and only those) send
+   this Content-Security-Policy difference: `script-src` and `frame-src` also allow `https://challenges.cloudflare.com`.
+
+If Cloudflare cannot be reached from the server, the form is accepted on the built-in checks and the problem is written to
+`storage/logs`: a student is never locked out by someone else's outage.
