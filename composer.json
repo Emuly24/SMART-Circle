@@ -17,7 +17,7 @@
         "psr-4": { "SmartCircle\\Tests\\": "tests/" }
     },
     "scripts": {
-        "test": "phpunit",
+        "test": [ "phpunit", "node --test tests/js/*.test.mjs" ],
         "lint": "find index.php src config public tests -name '*.php' -print0 | xargs -0 -n1 -P8 php -l"
     },
     "config": { "sort-packages": true }

@@ -7,6 +7,7 @@ namespace SmartCircle\Presentation\Controllers;
 use SmartCircle\Presentation\Http\HttpException;
 use SmartCircle\Presentation\Http\Request;
 use SmartCircle\Presentation\Http\Response;
+use SmartCircle\Presentation\View\NoteMarkup;
 use SmartCircle\Support\ReferenceTables;
 
 /** Standard reference tables as JSON, for the board's Tables panel. */
@@ -21,6 +22,6 @@ final class ReferenceController
     {
         $t = ReferenceTables::get($request->param('key')) ?? throw new HttpException(404);
 
-        return Response::json($t);
+        return Response::json($t + ['html' => NoteMarkup::standardTable($request->param('key'))]);
     }
 }

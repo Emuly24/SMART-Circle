@@ -81,6 +81,12 @@ final class NoteRepository
         return $this->db->all('SELECT * FROM note_blocks WHERE note_id = ? ORDER BY sort_order, id', [$noteId]);
     }
 
+    /** Texts and pictures of all notes, in reading order. @return list<array<string, mixed>> */
+    public function readableBlocks(): array
+    {
+        return $this->db->all("SELECT id, note_id, type, body FROM note_blocks WHERE type IN ('text', 'image') ORDER BY note_id, sort_order, id");
+    }
+
     /** @return array<string, mixed>|null */
     public function block(int $id): ?array
     {

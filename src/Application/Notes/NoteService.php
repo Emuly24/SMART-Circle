@@ -107,6 +107,20 @@ final class NoteService
         return $this->notes->all();
     }
 
+    /**
+     * Every note with its sections, for the lesson board's picker.
+     * @return list<array{note: array<string, mixed>, sections: list<array{title: string, search: string, blocks: list<array<string, mixed>>}>}>
+     */
+    public function allSections(): array
+    {
+        $blocks = [];
+        foreach ($this->notes->readableBlocks() as $b) {
+            $blocks[(int) $b['note_id']][] = $b;
+        }
+
+        return array_map(static fn (array $n): array => ['note' => $n, 'sections' => NoteSections::of($blocks[(int) $n['id']] ?? [])], $this->notes->all());
+    }
+
     /** @return array<string, mixed>|null */
     public function find(int $id): ?array
     {

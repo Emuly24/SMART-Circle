@@ -27,6 +27,9 @@ jobs:
           composer install --no-interaction --no-progress
           vendor/bin/phpunit
 
+      - name: The lesson board's own tests
+        run: node --test tests/js/*.test.mjs
+
   e2e:
     runs-on: ubuntu-latest
     strategy:

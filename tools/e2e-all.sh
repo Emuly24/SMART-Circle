@@ -51,8 +51,9 @@ run_suite() { # name number
     # Every suite uses one address, so only the suite about limits gets the real ones.
     PER_IP=1000; [[ "$name" != e2e-guard ]] || PER_IP=1
     secrets "$dir" "$db" "$port" "$smtp"; serve "$dir" "$port"
+    # The site's own time zone, or "today" differs from the site's between midnight and 2 am in Malawi.
     BASE_URL="http://127.0.0.1:$port" STORAGE_DIR="$dir/storage" INSTALL_TOKEN="$TOKEN" MAILBOX="$dir/mailbox" FEATURES="$FEATURES" \
-        MYSQL="$CLIENT ${CONN[*]} $db" timeout 180 bash "$ROOT/tools/$name.sh" >"$dir/out.log" 2>&1 || rc=$?
+        TZ=Africa/Blantyre MYSQL="$CLIENT --init-command=SET/**/time_zone='+02:00' ${CONN[*]} $db" timeout 180 bash "$ROOT/tools/$name.sh" >"$dir/out.log" 2>&1 || rc=$?
     stop "$SERVER"; [[ -z "$smtp_pid" ]] || kill "$smtp_pid" 2>/dev/null || true
     if grep -qE "PHP (Fatal|Warning|Deprecated|Parse)" "$dir/server.log"; then echo "PHP problems:" >>"$dir/out.log"; grep -E "PHP (Fatal|Warning|Deprecated|Parse)" "$dir/server.log" | head -5 >>"$dir/out.log"; rc=1; fi
     if [[ $rc == 0 ]]; then echo "ok    $name"; else

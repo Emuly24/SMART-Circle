@@ -6,8 +6,9 @@
 @font-face { font-family: "Inter Display"; src: url("../fonts/inter-display-semibold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
 @font-face { font-family: "Inter Display"; src: url("../fonts/inter-display-bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 
-/* ---------- Design tokens ---------- */
-:root {
+/* ---------- Design tokens ----------
+ * Board paper keeps the light values inside a dark page: ink colours are chosen for white. */
+:root, .board-paper {
     --blue: #1D4E89;
     --blue-dark: #163C6A;
     --blue-tint: #E8EEF6;
@@ -1471,3 +1472,37 @@ details.card > summary, details.seats-card > summary { min-height: 44px; display
 .remove-message .form { max-width: 420px; padding: 8px 0; }
 .moderation-entry { margin-bottom: 14px; }
 .moderation-entry__text { overflow-wrap: anywhere; border-left: 3px solid var(--line); padding-left: 12px; }
+
+/* ---------- The board's paper: notes under the ink (studio and player) ----------
+ * The sheet is 800 px wide on every screen and scaled as a whole. Sizes are in px, not rem, so that lines break in
+ * the same place on a phone, an iPad and a computer, whatever text size the device uses: ink must stay on its words. */
+.board-paper { position: absolute; overflow: hidden; background: var(--paper); color: var(--ink); pointer-events: none; contain: strict; }
+.board-ink { position: relative; z-index: 1; }
+.board-paper__sheet { position: absolute; left: 0; top: 0; width: 800px; height: 0; transform-origin: 0 0; text-rendering: geometricPrecision; -webkit-text-size-adjust: none; text-size-adjust: none; }
+.board-paper__part { position: absolute; left: 0; width: 800px; box-sizing: border-box; padding: 26px 40px 20px; margin: 0; }
+.board-paper__part.note-prose { font: 400 16px/1.6 var(--font-body); margin: 0; max-width: none; letter-spacing: 0; }
+.board-paper__probe { visibility: hidden; }
+.board-paper__part > :first-child { margin-top: 0; }
+.board-paper__part :is(h2, h3, h4) { font-family: var(--font-display); line-height: 1.25; margin: 18px 0 8px; text-align: left; }
+.board-paper__part h2 { font-size: 25px; padding-bottom: 6px; }
+.board-paper__part h3 { font-size: 20px; }
+.board-paper__part h4 { font-size: 17px; }
+.board-paper__part p { font-size: 16px; margin: 0 0 10px; max-width: none; }
+.board-paper__part :is(ul, ol) { margin: 0 0 10px; padding-left: 26px; }
+.board-paper__part li { margin: 0 0 4px; }
+.board-paper__part .note-callout { font-size: 16px; padding: 12px 14px; margin: 12px 0; }
+.board-paper__part .note-calc { max-width: none; margin: 12px 0; padding: 10px 14px; }
+.board-paper__part .note-eq { font-size: 18px; margin: 4px 0; }
+.board-paper__part .note-table-wrap { overflow: visible; margin: 12px 0 14px; }
+.board-paper__part .note-table { font-size: 14px; line-height: 1.4; }
+.board-paper__part .note-table caption { font-size: 16px; }
+.board-paper__part .note-table :is(th, td) { padding: 5px 9px; }
+.board-paper__part .note-table__note { font-size: 13px; }
+.board-paper__part .note-figure { float: none; width: auto; margin: 0 0 14px; text-align: center; }
+.board-paper__part .note-figure__frame { display: inline-block; padding: 8px; }
+.board-paper__part .note-figure img { width: auto; max-width: 100%; max-height: 380px; margin: 0 auto; }
+.board-paper__part .note-figure figcaption { font-size: 14px; margin-top: 6px; }
+@media (prefers-reduced-motion: no-preference) {
+    :root:not([data-motion="reduce"]) .board-paper__part.is-entering { animation: board-enter 300ms cubic-bezier(.2, 1.25, .4, 1) both; }
+}
+@keyframes board-enter { from { opacity: 0; transform: translateX(56px) scale(.97); } to { opacity: 1; transform: none; } }

@@ -147,6 +147,7 @@ use SmartCircle\Presentation\Controllers\ApplyController;
 use SmartCircle\Presentation\Controllers\AssessmentController;
 use SmartCircle\Presentation\Controllers\StudioAssessmentController;
 use SmartCircle\Presentation\Controllers\AuthController;
+use SmartCircle\Presentation\Controllers\BoardController;
 use SmartCircle\Presentation\Controllers\CalendarController;
 use SmartCircle\Presentation\Controllers\ContributionController;
 use SmartCircle\Presentation\Controllers\GradesController;
@@ -567,6 +568,7 @@ final class App
         $libraryService = new LibraryService(new LibraryRepository($db), $this->storage(''));
         $libraryCtl = new LibraryController($libraryService, $this->view, $this->config->string('app.url'), $noteReviews, $this->context);
         $studioLibrary = new StudioLibraryController($libraryService, $this->session);
+        $board = new BoardController($noteService, $this->context, $this->view, new RateLimiter(new RateLimitRepository($db)));
         $studioNotes = new StudioNoteController($noteService, $topicService, $this->context, $this->session, $this->view, $noteReviews, new NoteImport($noteService));
         $notesCtl = new NoteController($noteService, $this->context, $this->session, $this->view, $noteReviews);
         $honesty = new HonestyController($accessService, $schoolService, $this->context, $this->session, $this->view);
@@ -723,9 +725,10 @@ final class App
         $r->post('/studio/notes/import', $studioNotes->import(...), [$csrf, $teacher, $onboarded, $guard()]);
         $r->get('/studio/notes/guide', $studioNotes->guide(...), [new RequireRole($this->context, $this->returnTo, ['tutor', 'team', 'partner'])]);
         $r->post('/studio/notes/preview', $studioNotes->preview(...), [$csrf, new RequireRole($this->context, $this->returnTo, ['tutor', 'team', 'partner'])]);
-        $r->get('/studio/notes/board-list', $studioNotes->boardList(...), [$teacher, $onboarded, $guard()]);
+        $r->get('/studio/notes/board-list', $board->notes(...), [$teacher, $onboarded, $guard()]);
         $r->get('/studio/notes/{id}', $studioNotes->edit(...), [$teacher, $onboarded, $guard('note')]);
-        $r->get('/studio/notes/{id}/board', $studioNotes->boardNote(...), [$teacher, $onboarded, $guard('note')]);
+        $r->get('/studio/notes/{id}/board', $board->note(...), [$teacher, $onboarded, $guard('note')]);
+        $r->post('/studio/board/picture', $board->picture(...), [$csrf, ...$recorder, $onboarded]);
         $r->post('/studio/notes/{id}', $studioNotes->update(...), [$csrf, $teacher, $onboarded, $guard('note')]);
         $r->post('/studio/notes/{id}/order', $studioNotes->reorder(...), [$csrf, $teacher, $onboarded, $guard('note')]);
         $r->post('/studio/notes/{id}/text', $studioNotes->addText(...), [$csrf, $teacher, $onboarded, $guard('note')]);

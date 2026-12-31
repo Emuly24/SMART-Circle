@@ -28,7 +28,16 @@ CORE=$(curl -s "$BASE/assets/js/board/board-core.js")
 check "  text events replay"               "case 'text':" "$CORE"
 check "  equation notation"                "export function textRuns" "$CORE"
 check "  eraser handles text"              "stroke.type === 'text'" "$CORE"
-check "  undo covers text"                 "this.history.push(item.id)" "$(curl -s "$BASE/assets/js/board/board-input.js")"
+check "discard and one part per recording" 'id="discard"' "$L"
+check "  noise reduction is off"           '<input type="checkbox" id="noise-reduction"> Noise reduction' "$L"
+check "  clear annotations"                'data-clear="marks">Clear annotations' "$L"
+check "  erase page"                       'data-clear="page">Erase page' "$L"
+TT=$(grep -oE 'name="csrf-token" content="[^"]+"' <<<"$L" | sed -E 's/.*content="//;s/"//')
+pic() { curl -s -b "$TJ" -H "X-CSRF-Token: $TT" --data-urlencode "url=$1" "$BASE/studio/board/picture"; }
+check "a picture's address: never our own network" "could not be opened from here" "$(pic http://127.0.0.1/x.png)"
+check "  nor by a name for it"             "could not be opened from here" "$(pic http://localhost/x.png)"
+check "  only web addresses"               "full address of a picture" "$(pic file:///etc/passwd)"
+check "  not without the form token"       "403" "$(curl -s -o /dev/null -w '%{http_code}' -b "$TJ" -d url=x "$BASE/studio/board/picture")"
 
 echo "Equations and calculation steps in notes"
 TOPIC=$(sql "SELECT id FROM topics WHERE form=3 AND subject='physics' AND is_active=1 LIMIT 1")
