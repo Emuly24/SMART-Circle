@@ -190,15 +190,27 @@ final class AssessmentService
         if ($a === null || $q === null) {
             return 'Question not found.';
         }
-        if ((int) $q['form'] !== (int) $a['form'] || $q['subject'] !== $a['subject']) {
-            return 'Only questions from the same form and subject can be added.';
-        }
-        if ($a['status'] !== 'draft' && $this->submissions->forAssessment($assessmentId) !== []) {
-            return 'Students have already started. Questions can no longer change.';
+        if (($error = $this->cannotAdd($assessmentId, (int) $q['form'], (string) $q['subject'])) !== '') {
+            return $error;
         }
         $this->assessments->addQuestion($assessmentId, $questionId);
 
         return '';
+    }
+
+    /** Why questions of this form and subject cannot be added, or ''. */
+    public function cannotAdd(int $assessmentId, int $form, string $subject): string
+    {
+        $a = $this->assessments->find($assessmentId);
+        if ($a === null) {
+            return 'Not found.';
+        }
+        if ($form !== (int) $a['form'] || $subject !== $a['subject']) {
+            return 'Only questions from the same form and subject can be added.';
+        }
+
+        return $a['status'] !== 'draft' && $this->submissions->forAssessment($assessmentId) !== []
+            ? 'Students have already started. Questions can no longer change.' : '';
     }
 
     public function removeQuestion(int $assessmentId, int $questionId): string

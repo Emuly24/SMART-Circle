@@ -17,7 +17,7 @@ $current = $r['manual_score'] ?? $r['auto_score'];
         <h1><?= e($r['full_name']) ?></h1>
         <p class="lead"><?= e($r['assessment_title']) ?></p>
         <div class="card">
-            <p><?= nl2br(e($r['prompt'])) ?></p>
+            <div class="note-prose"><?= \SmartCircle\Presentation\View\NoteMarkup::render((string) $r['prompt']) ?></div>
             <div class="mark-q__answer"><span class="muted">Their answer:</span> <?= $shown === '' ? '<em class="muted">No answer</em>' : nl2br(e($shown)) ?></div>
             <?php if ($r['type'] === 'mcq'): ?><p class="mark-q__model"><span class="muted">Correct:</span> <?= e($r['data']['options'][(int) ($r['data']['correct'] ?? 0)] ?? '') ?></p><?php endif; ?>
             <?php if ($r['type'] === 'numeric'): ?><p class="mark-q__model"><span class="muted">Correct:</span> <?= e($r['data']['answer'] ?? '') ?> <?= e($r['data']['unit'] ?? '') ?></p><?php endif; ?>

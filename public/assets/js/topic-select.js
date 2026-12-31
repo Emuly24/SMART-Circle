@@ -12,7 +12,8 @@
             select.replaceChildren(none, ...options);
             select.value = none.value;
             select.disabled = false;
-            if (note) note.textContent = options.length ? '' : 'No topics are listed for this form and subject yet.';
+            select.dispatchEvent(new Event('change'));
+            if (note) note.textContent = options.length ? '' : 'Nothing is listed for this form and subject yet.';
         };
         const update = async () => {
             const key = wanted = `${form.value} ${subject.value}`;
@@ -24,7 +25,7 @@
             if (known.has(key)) return show(known.get(key));
             show([]);
             select.disabled = true;
-            if (note) note.textContent = 'Finding the topics…';
+            if (note) note.textContent = 'Loading the list…';
             try {
                 const url = new URL(select.dataset.topics, location.href);
                 url.searchParams.set('form', form.value);
@@ -37,7 +38,7 @@
             } catch {
                 if (wanted !== key) return;
                 show([]);
-                if (note) note.textContent = 'The topics could not be loaded. Check your connection and choose the subject again.';
+                if (note) note.textContent = 'The list could not be loaded. Check your connection and choose the subject again.';
             }
         };
         form.addEventListener('change', update);

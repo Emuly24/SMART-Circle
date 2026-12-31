@@ -4,15 +4,18 @@
  * @var list<array<string, mixed>> $questions
  * @var array<int, string> $answers saved answers by question id
  */
+use SmartCircle\Presentation\View\NoteMarkup;
+
 $fmt = static fn ($n): string => \SmartCircle\Application\Assessments\AssessmentService::fmt((float) $n);
 ?>
-<?php foreach ($questions as $i => $q): $qid = (int) $q['id']; $mine = (string) ($answers[$qid] ?? ''); ?>
+<?php $now = null; foreach ($questions as $i => $q): $qid = (int) $q['id']; $sec = $q['section'] ?? null; $mine = (string) ($answers[$qid] ?? ''); ?>
+    <?php if ($sec !== null && (int) $sec['id'] !== $now): ?><?= $view->partial('section_head', ['section' => $sec]) ?><?php endif; $now = $sec !== null ? (int) $sec['id'] : null; ?>
     <fieldset class="card quiz-q">
         <legend>Question <?= $i + 1 ?> <span class="chip"><?= e($fmt($q['max_marks'])) ?> mark<?= (float) $q['max_marks'] === 1.0 ? '' : 's' ?></span></legend>
-        <p class="quiz-q__text"><?= nl2br(e($q['prompt'])) ?></p>
+        <div class="quiz-q__text note-prose"><?= NoteMarkup::render((string) $q['prompt']) ?></div>
         <?php if ($q['type'] === 'mcq'): ?>
             <?php foreach ((array) $q['data']['options'] as $k => $opt): ?>
-                <label class="choice choice--block"><input type="radio" name="answer[<?= $qid ?>]" value="<?= $k ?>" <?= $mine === (string) $k ? 'checked' : '' ?>> <?= e($opt) ?></label>
+                <label class="choice choice--block"><input type="radio" name="answer[<?= $qid ?>]" value="<?= $k ?>" <?= $mine === (string) $k ? 'checked' : '' ?>> <span><?= NoteMarkup::inline((string) $opt) ?></span></label>
             <?php endforeach; ?>
         <?php elseif ($q['type'] === 'numeric'): ?>
             <label class="field"><span class="field__label">Your answer<?= ($q['data']['unit'] ?? '') !== '' ? ' (include the unit)' : '' ?></span>

@@ -6,6 +6,8 @@
  * @var array<string, string> $types
  * @var \SmartCircle\Presentation\Http\Csrf $csrf
  */
+use SmartCircle\Presentation\View\NoteMarkup;
+
 $s = $v['submission'];
 $fmt = static fn ($n): string => \SmartCircle\Application\Assessments\AssessmentService::fmt((float) $n);
 $shown = static function (array $q, string $answer): string {
@@ -34,10 +36,10 @@ $shown = static function (array $q, string $answer): string {
                 <div class="card mark-q<?= $auto === null ? ' mark-q--manual' : '' ?>">
                     <p class="question-row__meta"><strong>Q<?= $i + 1 ?></strong> <span class="chip"><?= e($types[$q['type']] ?? '') ?></span>
                         <span class="chip"><?= e($fmt($q['max_marks'])) ?> marks</span></p>
-                    <p class="mark-q__prompt"><?= nl2br(e($q['prompt'])) ?></p>
+                    <div class="mark-q__prompt note-prose"><?= NoteMarkup::render((string) $q['prompt']) ?></div>
                     <div class="mark-q__answer"><span class="muted">Answer:</span> <?= $answer === '' ? '<em class="muted">No answer</em>' : nl2br(e($shown($q, $answer))) ?></div>
                     <?php if ($q['type'] === 'short_text' && !empty($q['data']['model_answer'])): ?>
-                        <p class="mark-q__model"><span class="muted">Model answer:</span> <?= nl2br(e($q['data']['model_answer'])) ?></p>
+                        <div class="mark-q__model note-prose"><span class="muted">Model answer:</span> <?= NoteMarkup::render((string) $q['data']['model_answer']) ?></div>
                     <?php elseif ($q['type'] === 'mcq'): ?>
                         <p class="mark-q__model"><span class="muted">Correct:</span> <?= e($q['data']['options'][(int) ($q['data']['correct'] ?? 0)] ?? '') ?></p>
                     <?php elseif ($q['type'] === 'numeric'): ?>

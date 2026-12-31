@@ -34,7 +34,8 @@ $cp = 0;
                     <p class="checkpoint__title"><?= $b['is_final'] ? '🏁 End of unit exercise' : '✏️ Checkpoint ' . $cp ?></p>
                     <?php if ($b['questions'] === []): ?><p class="muted">No questions yet.</p><?php endif; ?>
                     <ol class="review-questions">
-                        <?php foreach ($b['questions'] as $q): ?>
+                        <?php $now = null; foreach ($b['questions'] as $q): $sec = $q['section'] ?? null; ?>
+                            <?php if ($sec !== null && (int) $sec['id'] !== $now): ?><li class="question-list__section"><?= $view->partial('section_head', ['section' => $sec]) ?></li><?php endif; $now = $sec !== null ? (int) $sec['id'] : null; ?>
                             <li><div class="note-prose"><?= NoteMarkup::render((string) $q['prompt']) ?></div>
                                 <?php if ($q['options'] !== []): ?><ul class="review-options"><?php foreach ($q['options'] as $o): ?><li><?= NoteMarkup::inline((string) $o) ?></li><?php endforeach; ?></ul><?php endif; ?>
                                 <p class="review-answer"><?= $q['answer'] !== '' ? 'Answer: <strong>' . NoteMarkup::inline($q['answer']) . '</strong>' : '<span class="muted">Written answer, marked by the tutor</span>' ?> · <?= e($q['marks']) ?> mark<?= (int) $q['marks'] === 1 ? '' : 's' ?></p></li>

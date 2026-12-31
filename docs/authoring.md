@@ -37,3 +37,11 @@ line all in bold becomes a heading. Left out: colours, fonts, text boxes, drawin
 - `note_blocks.sort_order` is the position. A new order is one POST to `/studio/notes/{id}/order` with every part's id;
   it is refused when the parts changed meanwhile.
 - Heading anchors are `s{block id}-h{n}`, so they stay the same when parts move.
+
+## Questions
+
+- **Question bank → Add many at once** (also on every exam page): choose the topic and section, type `Q:` and `A:`
+  blocks, look at the preview, set the marks, save. All are saved together, or none.
+- A **section** has a number, a title and instructions. It belongs to the bank and goes along into every exam.
+- `QuestionBatch` reads the text, `QuestionForm` checks each question, `QuestionSectionService::commit` saves in one
+  transaction. A text that changed after the preview is shown again before it can be saved.

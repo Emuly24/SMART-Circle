@@ -70,6 +70,7 @@ final class TeamRepository
             'lesson' => 'SELECT subject, created_by AS owner FROM lessons WHERE id = ?',
             'note' => 'SELECT subject, created_by AS owner FROM notes WHERE id = ?',
             'question' => 'SELECT subject, created_by AS owner FROM questions WHERE id = ?',
+            'section' => 'SELECT subject, created_by AS owner FROM question_sections WHERE id = ?',
             'assessment' => 'SELECT subject, created_by AS owner FROM assessments WHERE id = ?',
             'submission' => 'SELECT a.subject, a.created_by AS owner FROM submissions s JOIN assessments a ON a.id = s.assessment_id WHERE s.id = ?',
             'recheck' => 'SELECT a.subject, a.created_by AS owner FROM recheck_requests r JOIN submissions s ON s.id = r.submission_id

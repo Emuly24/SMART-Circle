@@ -46,6 +46,7 @@ use SmartCircle\Application\Alumni\AlumniService;
 use SmartCircle\Application\Alumni\YearEndService;
 use SmartCircle\Application\Assessments\AssessmentService;
 use SmartCircle\Application\Assessments\ExamService;
+use SmartCircle\Application\Assessments\QuestionSectionService;
 use SmartCircle\Application\Assessments\RecheckService;
 use SmartCircle\Application\Library\LibraryService;
 use SmartCircle\Application\Mail\EmailSettings;
@@ -90,6 +91,7 @@ use SmartCircle\Data\Migrator;
 use SmartCircle\Data\Repositories\ApplicationRepository;
 use SmartCircle\Data\Repositories\AssessmentRepository;
 use SmartCircle\Data\Repositories\QuestionRepository;
+use SmartCircle\Data\Repositories\QuestionSectionRepository;
 use SmartCircle\Data\Repositories\SubmissionRepository;
 use SmartCircle\Data\Repositories\AccessRepository;
 use SmartCircle\Data\Repositories\AuditLogRepository;
@@ -550,7 +552,7 @@ final class App
         $pages->setMemberHome($memberSummary);
         $noteService = new NoteService(new NoteRepository($db), new AssessmentRepository($db), new SubmissionRepository($db), new TopicRepository($db),
             new StudentRepository($db), $accessService, $examService, $this->notifications($db), $this->storage(''));
-        $studioAssess = new StudioAssessmentController($assessmentService, $topicService, $this->context, $this->session, $this->view, $recheckService);
+        $studioAssess = new StudioAssessmentController($assessmentService, new QuestionSectionService(new QuestionSectionRepository($db), $assessmentService, $topicService), $topicService, $this->context, $this->session, $this->view, $recheckService);
         $assessCtl = new AssessmentController($examService, $this->context, $this->session, $this->view, $recheckService);
         $noteReviews = new NoteReviewService(new ReviewRepository($db), $this->notifications($db), $this->storage(''));
         $reviewCtl = new ReviewController($noteReviews, $this->context, $this->session, $this->view, $lessonReviews);
@@ -953,6 +955,12 @@ final class App
         $r->get('/studio/questions', $studioAssess->bank(...), [$teacher, $onboarded, $guard()]);
         $r->get('/studio/questions/new', $studioAssess->newQuestion(...), [$teacher, $onboarded, $guard()]);
         $r->post('/studio/questions', $studioAssess->saveQuestion(...), [$csrf, $teacher, $onboarded, $guard()]);
+        $r->get('/studio/section-options', $studioAssess->sectionOptions(...), [$teacher, $onboarded, $guard()]);
+        $r->get('/studio/questions/section', $studioAssess->batch(...), [$teacher, $onboarded, $guard()]);
+        $r->post('/studio/questions/section', $studioAssess->saveBatch(...), [$csrf, $teacher, $onboarded, $guard()]);
+        $r->get('/studio/questions/sections/{id}', $studioAssess->section(...), [$teacher, $onboarded, $guard('section')]);
+        $r->post('/studio/questions/sections/{id}', $studioAssess->saveSection(...), [$csrf, $teacher, $onboarded, $guard('section')]);
+        $r->post('/studio/questions/sections/{id}/delete', $studioAssess->deleteSection(...), [$csrf, $teacher, $onboarded, $guard('section')]);
         $r->get('/studio/questions/{id}', $studioAssess->editQuestion(...), [$teacher, $onboarded, $guard('question')]);
         $r->post('/studio/questions/{id}', $studioAssess->saveQuestion(...), [$csrf, $teacher, $onboarded, $guard('question')]);
         $r->post('/studio/questions/{id}/delete', $studioAssess->deleteQuestion(...), [$csrf, $teacher, $onboarded, $guard('question')]);

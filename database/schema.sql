@@ -2245,11 +2245,35 @@ INSERT INTO topics (form, subject, parent_id, title, sort_order) VALUES (4, 'agr
 ALTER TABLE note_blocks
     ADD COLUMN alt VARCHAR(300) NULL COMMENT 'image: what it shows, in words' AFTER body;
 
+-- ---------------------------------------------------------------------
+-- Migration 0032_question_sections
+-- ---------------------------------------------------------------------
+-- SMART Circle v2: sections of a paper ("Section A: Mechanics. Answer all questions."). A section belongs to the
+-- question bank, so it goes along when its questions are used in an exam, an assignment or notes.
+
+CREATE TABLE question_sections (
+    id           INT UNSIGNED     NOT NULL AUTO_INCREMENT,
+    form         TINYINT UNSIGNED NOT NULL,
+    subject      VARCHAR(20)      NOT NULL,
+    number       VARCHAR(20)      NULL COMMENT 'As the tutor writes it: A, 1, II',
+    title        VARCHAR(200)     NOT NULL,
+    instructions TEXT             NULL COMMENT 'Notes markup, shown before the first question',
+    created_by   INT UNSIGNED     NULL,
+    created_at   DATETIME         NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (id),
+    KEY idx_question_sections (form, subject),
+    CONSTRAINT fk_question_sections_created_by FOREIGN KEY (created_by) REFERENCES users (id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+ALTER TABLE questions
+    ADD COLUMN section_id INT UNSIGNED NULL AFTER topic_id,
+    ADD CONSTRAINT fk_questions_section FOREIGN KEY (section_id) REFERENCES question_sections (id) ON DELETE SET NULL;
+
 -- Record the migrations above as applied.
 CREATE TABLE IF NOT EXISTS schema_migrations (
     version    VARCHAR(100) NOT NULL PRIMARY KEY,
     applied_at DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures');
+INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures'), ('0032_question_sections');
 
 SET FOREIGN_KEY_CHECKS = 1;

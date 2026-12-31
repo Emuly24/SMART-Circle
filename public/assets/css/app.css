@@ -655,6 +655,25 @@ meter::-moz-meter-bar { background: var(--green); border-radius: 999px; }
 .mcq-option input[type="text"] { flex: 1; min-height: 42px; padding: 8px 12px; border: 1.5px solid var(--field-border); border-radius: var(--radius-small); font: inherit; }
 .question-form { display: grid; gap: 14px; }
 .assess-actions .decision__buttons form { margin: 0; }
+/* Sections of a paper, and adding many questions at once */
+.paper-section { margin: 18px 0 6px; padding-bottom: 8px; border-bottom: 2px solid var(--green); }
+.paper-section__title { margin: 0; }
+.paper-section__text > :last-child { margin-bottom: 0; }
+.question-list__section { list-style: none; }
+.bank-section { margin-top: 20px; }
+.bank-whole { margin-bottom: 10px; }
+.section-fields { border: 1px solid var(--line); border-radius: var(--radius-small); padding: 10px 14px 14px; margin: 0; min-width: 0; }
+.section-fields .js-new-section { margin-top: 12px; }
+.js-new-section[hidden] { display: none; }
+.batch-help summary { cursor: pointer; color: var(--link); font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.batch-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.batch-item--wrong { border-left: 6px solid var(--amber); }
+.batch-item__options { margin: 0 0 10px; }
+.batch-item__settings { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 20px; border-top: 1px solid var(--line); padding-top: 8px; }
+.batch-item__settings input[type="number"] { width: 5.5em; min-height: 44px; padding: 6px 10px; border: 1px solid var(--field-border); border-radius: var(--radius-small); background: var(--surface); color: var(--ink); font: inherit; }
+.add-bar { display: flex; flex-wrap: wrap; gap: 8px; z-index: 2; }
+.quiz-q__text > :first-child { margin-top: 0; }
+.quiz-q__text > :last-child { margin-bottom: 0; }
 .bank-pick { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
 .bank-pick li { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 8px; border-top: 1px solid var(--line); }
 .bank-pick form { margin: 0; flex: 0 0 auto; }

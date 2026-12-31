@@ -11,6 +11,7 @@
  */
 use SmartCircle\Application\Assessments\Feedback;
 use SmartCircle\Presentation\View\Icons;
+use SmartCircle\Presentation\View\NoteMarkup;
 
 $a = $r['assessment'];
 $s = $r['submission'];
@@ -51,10 +52,10 @@ foreach ($r['questions'] as $q) {
                 <p class="question-row__meta"><strong>Question <?= $i + 1 ?></strong>
                     <span class="fb fb--<?= e($status) ?>"><?= Icons::feedback($status) ?> <?= e($label) ?></span>
                     <span class="chip"><?= e($fmt($got)) ?> / <?= e($fmt($q['max_marks'])) ?></span></p>
-                <p><?= nl2br(e($q['prompt'])) ?></p>
+                <div class="note-prose"><?= NoteMarkup::render((string) $q['prompt']) ?></div>
                 <p><span class="muted">Your answer:</span> <?= $shown === '' ? '<em class="muted">No answer</em>' : nl2br(e($shown)) ?></p>
                 <?php if ($status !== 'got_it'): ?>
-                    <?php if ($q['type'] === 'mcq'): ?><p><span class="muted">The answer:</span> <?= e($q['data']['options'][(int) ($q['data']['correct'] ?? 0)] ?? '') ?></p><?php endif; ?>
+                    <?php if ($q['type'] === 'mcq'): ?><p><span class="muted">The answer:</span> <?= NoteMarkup::inline((string) ($q['data']['options'][(int) ($q['data']['correct'] ?? 0)] ?? '')) ?></p><?php endif; ?>
                     <?php if ($q['type'] === 'numeric'): ?><p><span class="muted">The answer:</span> <?= e($q['data']['answer'] ?? '') ?> <?= e($q['data']['unit'] ?? '') ?></p><?php endif; ?>
                     <?php if ($q['type'] === 'grammar_fill'): ?><p><span class="muted">Accepted:</span> <?= e(implode(' / ', (array) ($q['data']['accepted'] ?? []))) ?></p><?php endif; ?>
                 <?php endif; ?>
