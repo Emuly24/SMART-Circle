@@ -224,3 +224,18 @@ body.board-focus .board-wrap { padding: 2px; }
     .size { width: 36px; height: 36px; }
     .board-panel { inset: 6px; width: auto; }
 }
+
+/* ---------- "Make a circle?" ---------- */
+.suggest { position: absolute; z-index: 4; display: flex; align-items: center; gap: 4px; max-width: calc(100% - 16px); padding: 4px; border-radius: 999px; background: rgba(27, 42, 74, .92); box-shadow: 0 4px 16px rgba(20, 33, 61, .3); animation: suggest-in .16s ease-out; }
+.suggest[hidden] { display: none; }
+.suggest__btn, .suggest__close { min-height: 40px; border: 0; border-radius: 999px; font: 600 .92rem var(--font-body); cursor: pointer; }
+.suggest__btn { padding: 4px 14px; background: var(--white); color: var(--ink); }
+.suggest__btn + .suggest__btn { background: rgba(255, 255, 255, .16); color: var(--white); }
+.suggest__close { width: 40px; background: transparent; color: var(--white); font-size: 1.2rem; }
+@keyframes suggest-in { from { opacity: 0; transform: translateY(4px); } }
+@media (max-width: 560px) { .suggest { flex-wrap: wrap; border-radius: 22px; } .suggest__btn { font-size: .85rem; padding: 4px 10px; } }
+@media (prefers-reduced-motion: reduce) { .suggest { animation: none; } }
+.tidy__grid { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 12px; }
+.tidy__symbol { min-width: 48px; min-height: 48px; padding: 4px 8px; border: 0; border-radius: 10px; background: rgba(255, 255, 255, .14); color: var(--white); font: 600 1.35rem var(--font-body); cursor: pointer; }
+.tidy__symbol:hover, #tidy-symbols .tidy__symbol:first-child { background: rgba(255, 255, 255, .3); }
+#tidy-panel summary { min-height: 44px; cursor: pointer; }

@@ -34,6 +34,8 @@ Never start a stage on a failing suite (`tools/e2e-all.sh`).
    reduction; page erase as an event; persistent highlights; speaking pointer; adding content while recording; ink engine;
    shape and handwriting suggestions; maths, geometry, chemistry and practical templates; presentation mode; player with chapters and
    questions tied to a moment; drawing answers with tutor feedback on a separate layer.
+   Handwriting is read by comparing point clouds on the device; a trained model (`ink_ml`) was considered and left out: megabytes to
+   download for little gain.
 5. **Practice:** PDF booklets with details page and QR code; practice library and playground; English pages and writing studio.
    Includes the writing templates (casual and business letter, speech, short story, composition) with models and exercises.
    *The English playground needs the tutor's approval of a design first.*

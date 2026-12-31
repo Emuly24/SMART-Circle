@@ -265,3 +265,88 @@ test('the timeline joins near marks and captions show only while spoken', () => 
     assert.deepEqual([0, 700, 1000, 2000].map((t) => captionAt(cues, t)?.text), ['a', undefined, 'b', undefined]);
     assert.equal(captionAt([], 5), null);
 });
+
+/* ---------- Tidy shapes and symbols ---------- */
+
+const { recogniseShapes, resample } = await import(`${dir}shapes.js`);
+const { ALL, cloud, drawn, recogniseSymbol } = await import(`${dir}symbols.js`);
+const { isPlain, pieces } = await import(`${dir}ink-gl.js`);
+/** The same shake of the hand every time. */
+const shaky = (path, size = 4) => resample(path, 70).map(([x, y], i) => [x + size * Math.sin(i * 0.31 + 1), y + size * Math.cos(i * 0.23)]);
+const round = (cx, cy, a, b, from = 0, to = 360) => Array.from({ length: 50 }, (_, i) => {
+    const t = ((from + ((to - from) * i) / 49) * Math.PI) / 180;
+    return [cx + a * Math.cos(t), cy + b * Math.sin(t)];
+});
+const best = (...strokes) => recogniseShapes(strokes)[0];
+
+test('drawings become the shape that was meant', () => {
+    const cases = {
+        circle: [round(400, 400, 130, 130)], ellipse: [round(400, 400, 220, 110)], line: [[[100, 100], [500, 140]]], arc: [round(400, 400, 160, 160, 200, 340)],
+        rectangle: [[[100, 100], [420, 100], [420, 260], [100, 260], [100, 100]]], square: [[[100, 100], [320, 100], [320, 320], [100, 320], [100, 100]]],
+        'right-triangle': [[[100, 100], [100, 320], [420, 320], [100, 100]]], triangle: [[[100, 300], [440, 300], [340, 100], [100, 300]]],
+        parallelogram: [[[100, 250], [350, 250], [450, 90], [200, 90], [100, 250]]], angle: [[[420, 90], [150, 300], [470, 300]]],
+    };
+    for (const [name, strokes] of Object.entries(cases)) assert.equal(best(...strokes.map((s) => shaky(s)))?.name, name);
+    const small = (s) => shaky(s, 1.5);
+    assert.equal(best(small([[100, 100], [420, 100]]), small([[375, 65], [420, 100], [375, 135]])).name, 'arrow');
+    assert.equal(best(small([[100, 300], [500, 300]]), small([[300, 100], [300, 500]])).name, 'axes');
+    assert.equal(best(small([[100, 200], [112, 150], [100, 100]]), small([[100, 100], [400, 100]])).name, 'division');
+    assert.equal(best(small([[100, 300], [600, 300]]), ...[150, 250, 350, 450].map((x) => [[x, 285], [x, 315]])).name, 'number-line');
+});
+
+test('a tidy circle is round, a tidy right angle is square, and letters are left alone', () => {
+    const [ring] = best(shaky(round(400, 400, 130, 130))).paths;
+    const [cx, cy] = [0, 1].map((k) => (Math.max(...ring.map((p) => p[k])) + Math.min(...ring.map((p) => p[k]))) / 2);
+    ring.forEach(([x, y]) => assert.ok(Math.abs(Math.hypot(x - cx, y - cy) - 130) < 8));
+    const [[a, b, c]] = best(shaky([[100, 100], [100, 320], [420, 320], [100, 100]])).paths;
+    assert.ok(Math.abs((a[0] - b[0]) * (c[0] - b[0]) + (a[1] - b[1]) * (c[1] - b[1])) < 60);
+    assert.deepEqual(recogniseShapes([round(30, 30, 20, 25)]), []);
+    assert.deepEqual(recogniseShapes([]), []);
+});
+
+test('symbols are read whatever the order and direction of the strokes', () => {
+    const shapes = { '∫': '~55,8 42,0 32,15 25,100 15,190 5,198 -8,185', π: '~0,8 15,0 75,0/20,0 15,80/~52,0 50,65 65,78', Σ: '60,0 0,0 35,50 0,100 60,100', '≠': '0,20 100,20/0,55 100,55/75,-15 25,90' };
+    for (const [text, ink] of Object.entries(shapes)) {
+        const strokes = drawn(ink).map((s) => shaky(s, 1.5).reverse()).reverse();
+        const [first] = recogniseSymbol(strokes);
+        assert.equal(first.text, text);
+        assert.ok(first.sure && first.special);
+    }
+    const [seven] = recogniseSymbol([shaky([[0, 0], [55, 0], [20, 100]], 1.5)]);
+    assert.equal(seven.text, '7');
+    assert.equal(seven.special, false);
+    assert.equal(new Set(ALL).size, ALL.length);
+});
+
+test('the author\'s own way of writing a symbol counts', () => {
+    const odd = [shaky([[0, 0], [90, 0], [90, 90], [30, 90], [30, 30], [60, 30]], 1)];
+    assert.notEqual(recogniseSymbol(odd)[0].text, 'Q');
+    const own = [{ text: 'Q', points: cloud(odd), strokes: 1 }];
+    assert.equal(recogniseSymbol([shaky([[0, 0], [90, 0], [90, 90], [30, 90], [30, 30], [60, 30]], 2)], own)[0].text, 'Q');
+});
+
+test('ink for the graphics chip runs from the first to the last point without gaps', () => {
+    const s = stroke('s', [[0, 0], [50, 20], [100, 10], [160, 80]]);
+    const list = pieces(s);
+    assert.deepEqual(list[0].slice(0, 2), [0, 0]);
+    assert.deepEqual(list[list.length - 1].slice(2, 4), [160, 80]);
+    for (let i = 1; i < list.length; i++) assert.deepEqual(list[i].slice(0, 2), list[i - 1].slice(2, 4));
+    assert.equal(pieces(stroke('dot', [[5, 5]])).length, 1);
+    assert.ok(isPlain(s));
+    assert.ok(!isPlain({ ...s, tool: 'highlighter' }));
+    assert.ok(!isPlain({ ...s, rubs: [{}] }));
+});
+
+test('a tidied drawing is saved with the lesson and replays; undo in the lesson brings the ink back', async () => {
+    const ink = stroke('a', [[1, 1], [50, 60, 0.5, 30]]);
+    const circle = { type: 'shape', id: 'b', t: 500, key: 'circle', color: '#14213D', width: 5, paths: [[[1, 1], [9, 9]]], labels: [], raw: ['a'] };
+    const events = [ink, { type: 'swap', t: 500, hide: ['a'], items: [circle], settle: true }];
+    const { lesson } = await decodeLesson(encodeLesson({ durationMs: 900, events, audioMime: '' }, null));
+    const state = new BoardState();
+    lesson.events.forEach((e) => state.apply(e));
+    assert.deepEqual(shown(state), ['b']);
+    assert.deepEqual(state.strokes[1].raw, ['a']);
+    state.apply({ type: 'undo', ids: ['b'] });
+    state.apply({ type: 'redo', ids: ['a'] });
+    assert.deepEqual(shown(state), ['a']);
+});

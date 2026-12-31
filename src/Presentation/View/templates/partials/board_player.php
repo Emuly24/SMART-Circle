@@ -10,7 +10,7 @@
 ?>
 <div class="bp" id="player">
     <div class="bp__stage" id="player-stage">
-        <canvas id="replay" class="bp__canvas" aria-label="Lesson board" tabindex="-1"></canvas>
+        <canvas id="replay" class="bp__canvas" data-gl="<?= $inkGl ? 'on' : 'off' ?>" aria-label="Lesson board" tabindex="-1"></canvas>
         <div class="bp__pick" id="pick" hidden></div>
         <?php if (!empty($canAsk)): ?><button type="button" class="btn btn--small bp__ask-here" id="ask-here" hidden>Ask about this</button><?php endif; ?>
         <button type="button" class="bp__big" id="play-big" hidden aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>

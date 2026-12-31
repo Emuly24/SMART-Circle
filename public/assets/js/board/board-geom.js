@@ -65,7 +65,7 @@ export function distToSegment(px, py, ax, ay, bx, by) {
 }
 
 /** Width of typed text in page units; about right without a canvas to measure on. */
-export const textWidthOf = (item) => item.w || String(item.text).replace(/[\^_]\{?|\}|\\[A-Za-z]+/g, (m) => (m[0] === '\\' ? 'W' : '')).length * item.size * 0.55;
+export const textWidthOf = (item) => (item.em ? item.em * item.size : 0) || item.w || String(item.text).replace(/[\^_]\{?|\}|\\[A-Za-z]+/g, (m) => (m[0] === '\\' ? 'W' : '')).length * item.size * 0.55;
 
 /** The corners and points that make up an item. */
 export function outline(item) {

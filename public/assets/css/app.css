@@ -234,6 +234,7 @@ html:not(.js) .theme-menu { display: none; }
 .site-footer__small { font-size: .85rem; opacity: .85; }
 
 /* ---------- Buttons & forms ---------- */
+.btn[hidden] { display: none; }
 .btn {
     display: inline-flex; align-items: center; justify-content: center; gap: 8px;
     min-height: 44px; padding: 10px 20px;

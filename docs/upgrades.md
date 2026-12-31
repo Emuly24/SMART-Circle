@@ -11,6 +11,14 @@ Turn a flag on or off in `/secrets.php` on the server (never in the repository):
 
 `tools/e2e-all.sh` runs every suite with `FEATURES=default`, `on` and `off`; CI runs all three on every push.
 
+## `ink_webgl`
+
+**What:** the board draws pen ink with the device's graphics chip (`ink-gl.js`), so a page with hundreds of strokes scrolls and zooms
+smoothly. **Default:** on. **Needs:** nothing on the server.
+
+**Fallback:** the plain canvas, with the same result. It takes over by itself on devices without WebGL2 or with only slow, simulated
+graphics, and when the chip lets go of the page. Turn the flag off only if a device shows wrong ink: `'features' => ['ink_webgl' => false],`.
+
 ## `turnstile`
 
 **What:** Cloudflare Turnstile checks that a person, not a program, is filling in a public form. **Default:** off.

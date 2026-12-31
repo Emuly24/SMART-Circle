@@ -24,6 +24,9 @@ check "Type tool on the board"             'data-tool="text"' "$L"
 check "  text box with the notation help"  'id="text-input"' "$L"
 check "  typed lines centred by default"   'id="text-centred" checked' "$L"
 check "  save a page as a picture"         'id="snapshot"' "$L"
+check "  offers to tidy a drawing"         'id="suggest"' "$L"
+if [ "${FEATURES:-default}" = off ]; then GL=off; else GL=on; fi
+check "  ink engine follows its flag"      "data-gl=\"$GL\"" "$L"
 CORE=$(curl -s "$BASE/assets/js/board/board-core.js")
 check "  text events replay"               "case 'text':" "$CORE"
 check "  equation notation"                "export function textRuns" "$CORE"

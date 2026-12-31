@@ -432,6 +432,7 @@ final class App
             $this->config->int('guard.per_ip', 1),
         );
         $this->formGuard = $formGuard;
+        $this->view->share('inkGl', $this->features->on('ink_webgl'));
         $this->view->share('guardFields', $formGuard->fields(...));
 
         $pages = new PageController($this->view);

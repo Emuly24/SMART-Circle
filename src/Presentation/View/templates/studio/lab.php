@@ -84,6 +84,8 @@
                 <hr>
                 <label class="menu__item"><input type="checkbox" id="text-centred" checked> Centre typed lines</label>
                 <label class="menu__item"><input type="checkbox" id="fingers-draw" checked> Fingers draw <small>off: only the Apple Pencil draws</small></label>
+                <label class="menu__item"><input type="checkbox" id="suggest-on" checked> Offer tidy shapes and symbols <small>“Make a circle?”; nothing changes until you tap it</small></label>
+                <label class="menu__item"><input type="checkbox" id="suggest-auto"> Tidy simple shapes by itself <small>undo brings your drawing back</small></label>
                 <label class="menu__item"><input type="checkbox" id="noise-reduction"> Noise reduction <small>for a noisy room; starts with the next recording</small></label>
                 <label class="menu__item"><input type="checkbox" id="reduce-motion"> Reduce motion <small>on this device</small></label>
                 <button type="button" class="menu__item" id="keys-open">⌨ Keyboard shortcuts</button>
@@ -92,12 +94,30 @@
     </div>
 
     <div class="board-wrap" id="board-wrap">
-        <canvas id="board" class="board" aria-label="Drawing board"></canvas>
+        <canvas id="board" class="board" data-gl="<?= $inkGl ? 'on' : 'off' ?>" aria-label="Drawing board"></canvas>
 
         <div class="select-bar" id="select-bar" role="toolbar" aria-label="What you chose" hidden>
+            <button type="button" class="btn btn--small" id="select-tidy" hidden title="Turn your drawing into a tidy shape or symbol">Tidy</button>
+            <button type="button" class="btn btn--small" id="select-raw" hidden title="Bring back what you drew">My drawing</button>
             <button type="button" class="btn btn--small" id="select-copy">Copy</button>
             <button type="button" class="btn btn--small" id="select-delete">Delete</button>
             <span>Tap a colour or size to change it</span>
+        </div>
+
+        <div class="suggest" id="suggest" role="group" aria-label="Offer to tidy your drawing" hidden></div>
+
+        <div class="board-panel" id="tidy-panel" role="dialog" aria-label="Tidy" hidden>
+            <div class="board-panel__head"><strong>Tidy what you chose</strong>
+                <button type="button" class="btn btn--small btn--ghost" data-close>Close</button></div>
+            <div class="board-panel__row" id="tidy-shapes"></div>
+            <p class="muted-light" id="tidy-none">This does not look like a shape the studio knows.</p>
+            <div id="tidy-write">
+                <p class="board-panel__label">Or is it one of these?</p>
+                <div class="tidy__grid" id="tidy-symbols"></div>
+                <details><summary>Another symbol <small>choose it once and the studio learns your handwriting, on this device only</small></summary>
+                    <div class="tidy__grid" id="tidy-all"></div></details>
+            </div>
+            <button type="button" class="btn btn--small btn--ghost" id="tidy-forget" hidden>Forget my handwriting</button>
         </div>
 
         <form class="text-entry" id="text-entry" hidden>

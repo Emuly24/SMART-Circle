@@ -14,6 +14,7 @@ import { formatTime } from './player.js';
 import { LessonClock, VoiceRecorder } from './recorder.js';
 import { setUpAdding } from './studio-add.js';
 import { openLesson, refreshLibrary, replay } from './studio-replay.js';
+import { setUpSuggestions } from './suggest.js';
 import { $, $$, ask, closeDialog, el, formatBytes, openDialog, say, setting, setUpMenus } from './studio-ui.js';
 
 /* ---------------- The board ---------------- */
@@ -49,7 +50,11 @@ input.onChange = () => {
     $('#scroll-down').disabled = page.view.y >= page.h - seen - 1;
 };
 input.onHint = say;
-input.onSelect = (selection) => { $('#select-bar').hidden = !selection || selection.m !== null; };
+const suggestions = setUpSuggestions({ input, renderer, canvas });
+input.onSelect = (selection) => {
+    $('#select-bar').hidden = !selection || selection.m !== null;
+    suggestions.onSelect(selection);
+};
 input.redraw();
 
 const refit = () => {

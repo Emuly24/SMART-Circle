@@ -11,7 +11,7 @@
  *   { t, type: 'stroke', id, tool, color, width, points: [[x, y, pressure, t], ...] }
  *   { t, type: 'rub', id, width, points }   eraser: takes away only the ink it touches
  *   { t, type: 'erase', ids: [...] }        whole items erased
- *   { t, type: 'swap', hide: [...], items: [...] }   items moved, restyled or copied
+ *   { t, type: 'swap', hide: [...], items: [...], settle? }   items moved, restyled, copied or made tidy
  *   { t, type: 'laser', id?, keep?, points } pointer line; keep: stays until cleared (older lessons: fades)
  *   { t, type: 'focus', id?, rect: [x, y, w, h] | null, at: [x, y] }   ring round the line being spoken about
  *   { t, type: 'undo', id | ids } / { t, type: 'redo', id | ids }      hide / show again
@@ -31,6 +31,7 @@
  */
 
 import { bounds, distToSegment } from './board-geom.js';
+import { InkGl, isPlain } from './ink-gl.js';
 
 export const PAGE_W = 1600;
 export const PAGE_H = 1000;
@@ -52,6 +53,8 @@ export const COLORS = {
 
 const LASER_FADE_MS = 1400;
 const WIPE_MS = 240;
+const SETTLE_MS = 120;
+const GL_FROM = 60;        // fewer strokes than this are as quick on the plain canvas
 const TURN_MS = 260;
 const RING_MS = 420;
 const VIEW_MS = 160;
@@ -129,6 +132,10 @@ export class BoardState {
                 this.hide(event.ids);
                 break;
             case 'swap':
+                if (event.settle && this.motion && !reduceMotion()) {
+                    const gone = new Set(event.hide);
+                    this.wipes.push({ at: clock(), page: this.pageIndex, settle: true, items: this.strokes.filter((s) => gone.has(s.id)) });
+                }
                 this.hide(event.hide);
                 this.strokes.push(...event.items);
                 break;
@@ -224,6 +231,9 @@ export class Renderer {
         this.baseKey = '';
         this.baseCount = 0;
         this.view = { x: 0, y: 0, z: 1 };
+        // The page says whether the graphics chip may draw the ink (features.ink_webgl); "always" is for tests.
+        const { gl } = canvas.dataset;
+        this.gl = gl === 'on' || gl === 'always' ? InkGl.make({ evenSlow: gl === 'always' }) : null;
         this.resize();
     }
 
@@ -310,10 +320,10 @@ export class Renderer {
         ctx.drawImage(ink, slide, 0);
 
         // "Erase page": the ink dissolves inwards before the page is clean.
-        state.wipes = state.wipes.filter((w) => real - w.at < WIPE_MS && w.page === state.pageIndex);
+        state.wipes = state.wipes.filter((w) => real - w.at < (w.settle ? SETTLE_MS : WIPE_MS) && w.page === state.pageIndex);
         for (const wipe of state.wipes) {
-            const k = (real - wipe.at) / WIPE_MS;
-            const inset = easeOut(k) * 0.42;
+            const k = (real - wipe.at) / (wipe.settle ? SETTLE_MS : WIPE_MS);
+            const inset = wipe.settle ? 0 : easeOut(k) * 0.42;
             ctx.save();
             ctx.globalAlpha = 1 - k;
             ctx.beginPath();
@@ -364,6 +374,7 @@ export class Renderer {
         this.baseUntil = untilT;
         this.place(bc);
         while (this.baseCount < items.length && isFinished(items[this.baseCount], untilT)) {
+            if (this.gl && this.withGl(bc, state, items, untilT)) continue;
             const item = items[this.baseCount++];
             if (!state.removed.has(item.id)) drawItem(bc, item, Infinity);
         }
@@ -379,6 +390,28 @@ export class Renderer {
         }
 
         return this.work;
+    }
+
+    /** A long run of plain ink goes to the graphics chip in one piece. */
+    withGl(bc, state, items, untilT) {
+        const from = this.baseCount;
+        let to = from;
+        while (to < items.length && isFinished(items[to], untilT) && (state.removed.has(items[to].id) || isPlain(items[to]))) to++;
+        if (to - from < GL_FROM) return false;
+        const k = this.scale * this.view.z;
+        const { width, height } = this.base;
+        const done = this.gl.draw(items.slice(from, to).filter((i) => !state.removed.has(i.id)), `${state.pageIndex}|${state.version}|${from}|${to}|${items[from].id}`,
+            { width, height, k, x: this.offsetX - this.view.x * k, y: this.offsetY - this.view.y * k });
+        if (!done) {
+            this.gl = null;         // from now on the plain canvas
+            return false;
+        }
+        bc.setTransform(1, 0, 0, 1, 0, 0);
+        bc.drawImage(this.gl.canvas, 0, 0);
+        this.place(bc);
+        this.baseCount = to;
+
+        return true;
     }
 
     drawGrid(height) {

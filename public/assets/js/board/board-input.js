@@ -56,6 +56,8 @@ export class BoardInput {
         this.onTextRequest = () => {};
         /** Called with each finished pen stroke (shape suggestions). */
         this.onStroke = () => {};
+        /** Called when a pointer comes down on the board. */
+        this.onDown = () => {};
         /** Called when a selection starts, moves or ends. */
         this.onSelect = () => {};
         /** Called when a tap needs a tool to be explained (nothing to undo, and so on). */
@@ -129,6 +131,7 @@ export class BoardInput {
     down(e) {
         if (this.isPalm(e)) return;
         e.preventDefault();
+        this.onDown();
         if (e.pointerType === 'touch') {
             this.touches.set(e.pointerId, { x: e.clientX, y: e.clientY });
             if (this.touches.size >= 2) {
@@ -566,10 +569,10 @@ export class BoardInput {
         this.select(items);
     }
 
-    /** Items leave and others take their place, as one step. */
-    swap(hide, items) {
+    /** Items leave and others take their place, as one step. `settle`: ink melting into its tidy shape. */
+    swap(hide, items, { settle = false } = {}) {
         const ids = items.map((i) => i.id);
-        this.commit({ type: 'swap', t: this.now, hide, items });
+        this.commit({ type: 'swap', t: this.now, hide, items, ...(settle ? { settle } : {}) });
         this.remember({ undo: [{ type: 'undo', ids }, { type: 'redo', ids: hide }], redo: [{ type: 'undo', ids: hide }, { type: 'redo', ids }] });
     }
 

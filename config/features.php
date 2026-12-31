@@ -15,6 +15,12 @@ declare(strict_types=1);
 
 return [
     'flags' => [
+        'ink_webgl' => [
+            'default'  => true,
+            'what'     => 'The lesson board draws ink with the graphics chip of the device, so that full pages scroll and zoom smoothly.',
+            'needs'    => 'Nothing on the server: a phone, tablet or computer with WebGL2. Slow or old devices are noticed and use the fallback.',
+            'fallback' => 'The same ink on a plain canvas.',
+        ],
         'turnstile' => [
             'default'  => false,
             'what'     => 'Cloudflare Turnstile check on public forms, on top of the built-in spam protection.',

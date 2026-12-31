@@ -57,3 +57,19 @@ line all in bold becomes a heading. Left out: colours, fonts, text boxes, drawin
   the discussion there, on the tutor's page *Students' questions* and beside the topic's requests. The honesty rule is checked when it arrives.
 - **Outbox** (`outbox.js`): questions and the place where a student stopped wait on the device when there is no internet. Each has a key, so
   sending twice stores once. Another person on the same phone can not send them, and logging out removes them.
+
+## The board tidies what you draw
+
+Rest the pen for a moment after drawing a shape or a maths sign and the board offers a tidy one: "Make a circle?", "Write ∫ ?".
+Nothing changes until you tap the offer. Undo, or **My drawing** on the chosen shape, brings your own ink back.
+
+- **Shapes:** straight line, circle, oval, triangles (right-angled and equilateral too), square, rectangle, box with round corners, parallelogram,
+  rhombus, trapezium, regular polygons, arc, angle with its size, arrows, axes, number line, grid and the long-division bracket.
+  Shapes of several strokes work when the strokes follow each other within a second or so.
+- **Signs:** Greek letters, comparison signs, sets, logic and calculus. Ordinary letters and digits are not offered while you write;
+  choose them with **Choose** and press **Tidy**.
+- **Your handwriting:** when you correct a sign in Tidy, the board remembers how you write it, on this device only. "Forget my handwriting" clears it.
+- **Settings** (page menu): turn the offers off, or let simple shapes tidy themselves.
+
+For developers: `shapes.js` (geometry) and `symbols.js` ($P point clouds) are pure and run in a worker (`recogniser.js`); `suggest.js` is the
+screen part. A sign is added with one line in `DRAWN`. Nothing is downloaded and no drawing leaves the device.
