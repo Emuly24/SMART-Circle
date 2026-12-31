@@ -44,7 +44,7 @@ final class TopicRepository
     }
 
     /** @return list<array{id: int, form: int, subject: string, label: string}> for choosing a lesson's topic */
-    public function options(): array
+    public function options(?int $form = null, ?string $subject = null, bool $mainOnly = false): array
     {
         return array_map(static fn (array $r): array => [
             'id' => (int) $r['id'],
@@ -54,7 +54,9 @@ final class TopicRepository
         ], $this->db->all(
             'SELECT t.id, t.form, t.subject, t.title, p.title AS parent_title FROM topics t
              LEFT JOIN topics p ON p.id = t.parent_id
-             WHERE t.is_active = 1 ORDER BY t.form, t.subject, COALESCE(t.parent_id, t.id), t.parent_id IS NOT NULL, t.sort_order'
+             WHERE t.is_active = 1 AND (? IS NULL OR t.form = ?) AND (? IS NULL OR t.subject = ?)' . ($mainOnly ? ' AND t.parent_id IS NULL' : '') . '
+             ORDER BY t.form, t.subject, COALESCE(p.sort_order, t.sort_order), COALESCE(t.parent_id, t.id), t.parent_id IS NOT NULL, t.sort_order',
+            [$form, $form, $subject, $subject]
         ));
     }
 

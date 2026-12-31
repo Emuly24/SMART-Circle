@@ -17,7 +17,7 @@ final class TemplateService
     public const DEFAULTS = [
         'guardian_admission_en' => [
             'name' => 'Guardian welcome message (English)', 'channel' => 'whatsapp', 'subject' => 'SMART Circle: {{child_first}} has been admitted',
-            'body' => 'Hello {{guardian}}, this is {{tutor}} from SMART Circle, a free programme that helps Form 1 to 4 students with Mathematics, Physics, Chemistry, Biology and English grammar. {{child}} (Form {{form}}{{school_part}}) has been admitted. It is completely free. To do well, {{child_first}} will need your support: a phone or tablet to use on some days each week, a little data or airtime for the internet, and quiet time at home to study. Please confirm that you know {{child_first}} and will support them here: {{link}} {{call_part}}Thank you!',
+            'body' => 'Hello {{guardian}}, this is {{tutor}} from SMART Circle, a free programme that helps Form 1 to 4 students with Mathematics, Physics, Chemistry, Biology, Agriculture and English grammar. {{child}} (Form {{form}}{{school_part}}) has been admitted. It is completely free. To do well, {{child_first}} will need your support: a phone or tablet to use on some days each week, a little data or airtime for the internet, and quiet time at home to study. Please confirm that you know {{child_first}} and will support them here: {{link}} {{call_part}}Thank you!',
             'placeholders' => ['guardian' => 'Guardian\'s name', 'tutor' => 'Your name', 'child' => 'Student\'s full name', 'child_first' => 'Student\'s first name', 'form' => 'Form', 'school_part' => '", School name" (or nothing)', 'link' => 'Confirmation link', 'call_part' => '"You can also reply ... call me on ..." (or nothing)'],
             'required' => ['link'],
         ],

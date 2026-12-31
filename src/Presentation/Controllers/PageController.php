@@ -81,6 +81,7 @@ final class PageController
             ['key' => 'physics', 'name' => 'Physics', 'blurb' => 'Forces, electricity, waves and energy — and where you meet them every day.'],
             ['key' => 'chemistry', 'name' => 'Chemistry', 'blurb' => 'Reactions, equations and materials, from the kitchen to the farm.'],
             ['key' => 'biology', 'name' => 'Biology', 'blurb' => 'Living things, health and the environment around Malawi.'],
+            ['key' => 'agriculture', 'name' => 'Agriculture', 'blurb' => 'Soil, crops, livestock and running a farm that pays.'],
             ['key' => 'english', 'name' => 'English grammar', 'blurb' => 'Tenses, concord, punctuation and sentences that say what you mean.'],
         ];
     }

@@ -309,8 +309,7 @@ final class StudioAssessmentController
             'errors' => $errors,
             'names' => $this->subjectNames(),
             'types' => Marker::TYPES,
-            'topicOptions' => array_values(array_filter($this->topics->options(),
-                static fn (array $o): bool => $o['form'] === $form && $o['subject'] === $subject)),
+            'topicOptions' => $this->topics->optionsFor($form, $subject),
         ]), $status);
     }
 

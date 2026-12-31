@@ -6,7 +6,7 @@
 (function () {
     var T = {
         'guest:/': [
-            ['.hero', 'Welcome to SMART Circle', 'Free help for Form 1–4 students in Mathematics, Physics, Chemistry, Biology and English grammar, with lessons you can replay any time.'],
+            ['.hero', 'Welcome to SMART Circle', 'Free help for Form 1–4 students in Mathematics, Physics, Chemistry, Biology, Agriculture and English grammar, with lessons you can replay any time.'],
             ['.hero__actions', 'Apply in 15 minutes', 'Applying is free. Your parent or guardian does not need to be with you; we contact them after admission.'],
             ['.seats', 'Seats', 'Places are kept for girls and boys in every form. This shows how many are still open.'],
             ['.hero__links', 'Already applied?', 'Check your application, or set up your account if you have been admitted.'],

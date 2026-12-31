@@ -158,6 +158,18 @@ final class StudioTopicController
         ]), $status);
     }
 
+    /** The topics of one form and subject, for topic lists on other pages. */
+    public function options(Request $request): Response
+    {
+        $form = (int) $request->query('form');
+        $subject = $request->query('subject');
+
+        return Response::json(['topics' => array_map(
+            static fn (array $o): array => ['id' => $o['id'], 'label' => $o['label']],
+            $this->context->role() === 'partner' || $this->context->canTeach($subject) ? $this->topics->optionsFor($form, $subject, $request->query('main') === '1') : []
+        )]);
+    }
+
     /** @return array{0: int, 1: string} */
     private function formSubject(string $form, string $subject): array
     {

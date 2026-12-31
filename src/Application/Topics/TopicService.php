@@ -127,10 +127,38 @@ final class TopicService
         return $this->topics->lessons($id);
     }
 
-    /** @return list<array{id: int, form: int, subject: string, label: string}> */
-    public function options(): array
+    /**
+     * The topics a student may choose from: their own forms and subjects, under headings.
+     * @return array<string, list<array{id: int, form: int, subject: string, label: string}>>
+     */
+    public function groupsFor(int $userId): array
     {
-        return $this->topics->options();
+        $profile = $this->studentProfile($userId);
+        $groups = [];
+        foreach ($profile !== null ? $this->topics->options() : [] as $o) {
+            if (self::mayBrowse($profile, $o['form'], $o['subject'])) {
+                $groups['Form ' . $o['form'] . ' · ' . Subjects::NAMES[$o['subject']]][] = $o;
+            }
+        }
+
+        return $groups;
+    }
+
+    /**
+     * The topics of one form and subject only: what every topic list offers after those two are chosen.
+     * @return list<array{id: int, form: int, subject: string, label: string}>
+     */
+    public function optionsFor(int $form, string $subject, bool $mainOnly = false): array
+    {
+        return $this->topics->options($form, $subject, $mainOnly);
+    }
+
+    /** Does the topic belong to this form and subject? */
+    public function matches(int $topicId, int $form, string $subject): bool
+    {
+        $t = $this->topics->find($topicId);
+
+        return $t !== null && (int) $t['form'] === $form && $t['subject'] === $subject;
     }
 
     /**

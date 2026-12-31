@@ -173,3 +173,4 @@ $tool = static fn (string $action, string $label, string $class = 'btn btn--smal
 <script src="<?= e($asset('js/confirm.js')) ?>" defer></script>
 <script src="<?= e($asset('js/drawpad.js')) ?>" defer></script>
 <script src="<?= e($asset('js/notes-insert.js')) ?>" defer></script>
+<script src="<?= e($asset('js/topic-select.js')) ?>" defer></script>

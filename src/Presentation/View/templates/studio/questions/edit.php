@@ -27,3 +27,4 @@ $action = $q['id'] === null ? '/studio/questions' : '/studio/questions/' . $q['i
 </section>
 <script src="<?= e($asset('js/question-form.js')) ?>" defer></script>
 <script src="<?= e($asset('js/confirm.js')) ?>" defer></script>
+<script src="<?= e($asset('js/topic-select.js')) ?>" defer></script>

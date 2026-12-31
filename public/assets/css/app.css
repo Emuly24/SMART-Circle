@@ -42,6 +42,7 @@
     --subject-physics: #1D4E89;
     --subject-chemistry: #7B3FA0;
     --subject-biology: #157A52;
+    --subject-agriculture: #6B5B0B;
     --subject-english: #BE185D;
 
     --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -267,6 +268,7 @@ html:not(.js) .theme-menu { display: none; }
 .badge--physics { background: var(--subject-physics); }
 .badge--chemistry { background: var(--subject-chemistry); }
 .badge--biology { background: var(--subject-biology); }
+.badge--agriculture { background: var(--subject-agriculture); }
 .badge--english { background: var(--subject-english); }
 
 /* ---------- Home page ---------- */
@@ -415,7 +417,7 @@ html:not(.js) .theme-menu { display: none; }
 .choice input { width: 20px; height: 20px; accent-color: var(--blue); flex: 0 0 auto; }
 .choice--block { display: flex; align-items: flex-start; }
 .choice--block input { margin-top: 2px; }
-.choice.is-disabled { opacity: .45; cursor: not-allowed; }
+.choice[hidden] { display: none; }
 .choice:has(input:checked) { border-color: var(--blue); background: var(--blue-tint); }
 .field input[type="file"] { padding: 8px; }
 
@@ -483,6 +485,7 @@ html:not(.js) .theme-menu { display: none; }
 .tabs__subject--physics[aria-current="page"] { background: var(--subject-physics); border-color: var(--subject-physics); }
 .tabs__subject--chemistry[aria-current="page"] { background: var(--subject-chemistry); border-color: var(--subject-chemistry); }
 .tabs__subject--biology[aria-current="page"] { background: var(--subject-biology); border-color: var(--subject-biology); }
+.tabs__subject--agriculture[aria-current="page"] { background: var(--subject-agriculture); border-color: var(--subject-agriculture); }
 .tabs__subject--english[aria-current="page"] { background: var(--subject-english); border-color: var(--subject-english); }
 
 .topic-list { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 10px; }
@@ -490,6 +493,7 @@ html:not(.js) .theme-menu { display: none; }
 .topic-item--mathematics { border-left-color: var(--subject-mathematics); }
 .topic-item--chemistry { border-left-color: var(--subject-chemistry); }
 .topic-item--biology { border-left-color: var(--subject-biology); }
+.topic-item--agriculture { border-left-color: var(--subject-agriculture); }
 .topic-item--english { border-left-color: var(--subject-english); }
 .topic-item__main { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; padding: 14px 16px; color: var(--ink); text-decoration: none; }
 .topic-item__main:hover { background: var(--mist); color: var(--ink); }

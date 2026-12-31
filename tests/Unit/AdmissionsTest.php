@@ -118,8 +118,8 @@ final class AdmissionsTest extends TestCase
         self::assertSame('general', Subjects::track(2, ['physics']));
         self::assertSame('science', Subjects::track(4, ['physics', 'chemistry']));
         self::assertSame('humanities', Subjects::track(3, ['chemistry', 'biology']));
-        self::assertSame(['mathematics', 'biology', 'english'], Subjects::forTrack('humanities'));
-        self::assertCount(5, Subjects::forTrack('science'));
+        self::assertSame(['mathematics', 'biology', 'agriculture', 'english'], Subjects::forTrack('humanities'));
+        self::assertCount(6, Subjects::forTrack('science'));
     }
 
     public function testSeatChartKeepsGirlsAndBoysSeatsSeparate(): void

@@ -210,7 +210,7 @@ final class StudioNoteController
             'errors' => $errors,
             'names' => $this->subjectNames(),
             'kinds' => NoteService::KINDS,
-            'topicOptions' => $this->topicOptions((int) $note['form'], (string) $note['subject']),
+            'topicOptions' => $this->topics->optionsFor((int) $note['form'], (string) $note['subject']),
             'review' => $this->reviews?->state((int) $note['id']),
             'reviewHistory' => $this->reviews?->history((int) $note['id']) ?? [],
         ]), $status);
@@ -225,14 +225,8 @@ final class StudioNoteController
             'errors' => $errors,
             'names' => $this->subjectNames(),
             'kinds' => NoteService::KINDS,
-            'allTopics' => $this->topics->options(),
+            'topicOptions' => $this->topics->optionsFor((int) ($note['form'] ?? 0), (string) ($note['subject'] ?? '')),
         ]), $status);
-    }
-
-    /** @return list<array{id: int, form: int, subject: string, label: string}> */
-    private function topicOptions(int $form, string $subject): array
-    {
-        return array_values(array_filter($this->topics->options(), static fn (array $o): bool => $o['form'] === $form && $o['subject'] === $subject));
     }
 
     /** @return array<string, string> */

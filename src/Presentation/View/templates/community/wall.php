@@ -3,7 +3,7 @@
  * @var list<array<string, mixed>> $posts
  * @var list<array<string, mixed>> $mine
  * @var string $error
- * @var list<array<string, mixed>> $topicOptions
+ * @var array<string, list<array{id: int, label: string}>> $topicGroups the student's own forms and subjects
  * @var \SmartCircle\Presentation\Http\Csrf $csrf
  * @var \SmartCircle\Presentation\Http\Context $ctx
  */
@@ -21,7 +21,7 @@ $status = ['pending' => 'Waiting for the tutor', 'visible' => 'On the wall', 'hi
                     <span class="field__hint">No faces of other people, please, and nothing private. The tutor looks at every photo first.</span></label>
                 <label class="field"><span class="field__label">What did you spot, and where?</span><input type="text" name="caption" maxlength="500" required placeholder="e.g. The wheelbarrow at Lizulu market is a second-class lever"></label>
                 <label class="field"><span class="field__label">Topic <span class="muted">(optional)</span></span><select name="topic_id"><option value="0">—</option>
-                    <?php foreach ($topicOptions as $o): ?><option value="<?= e($o['id']) ?>">Form <?= e($o['form']) ?> · <?= e(\SmartCircle\Support\Subjects::NAMES[$o['subject']] ?? '') ?> · <?= e($o['label']) ?></option><?php endforeach; ?></select></label>
+                    <?php foreach ($topicGroups as $group => $topics): ?><optgroup label="<?= e($group) ?>"><?php foreach ($topics as $o): ?><option value="<?= e($o['id']) ?>"><?= e($o['label']) ?></option><?php endforeach; ?></optgroup><?php endforeach; ?></select></label>
                 <div class="form-actions"><button type="submit" class="btn btn--green">Send to the wall</button></div>
             </form>
             <?php if ($mine !== []): ?><p class="muted">Your photos: <?php foreach ($mine as $m): ?><span class="chip"><?= e($status[$m['status']] ?? '') ?></span> <?php endforeach; ?></p><?php endif; ?>

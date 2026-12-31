@@ -5,13 +5,13 @@ These rules apply to every change, by humans or AI assistants.
 ## 1. What SMART Circle is
 
 A free, **replay-based** support programme for Form 1–4 students in Malawi (by default **24**: 3 girls and
-3 boys per form; the admin can raise the seats per form and gender) in **Mathematics, Physics, Chemistry, Biology and English grammar**.
+3 boys per form; the admin can raise the seats per form and gender) in **Mathematics, Physics, Chemistry, Biology, Agriculture and English grammar**.
 Students request topics their school has covered; the tutor records lessons on an iPad board;
 every lesson answers "why does this matter / where is it used in real life?".
 Admitted students get everything; the public gets free PDF handouts from each lesson.
 
-- Forms 1–2: all five subjects. Forms 3–4 science track (Physics **and** Chemistry): all five.
-  Forms 3–4 humanities track: Mathematics, Biology, English grammar.
+- Forms 1–2: all six subjects. Forms 3–4 science track (Physics **and** Chemistry): all six.
+  Forms 3–4 humanities track: Mathematics, Biology, Agriculture, English grammar. The list lives in `Support/Subjects.php`.
 - Day scholars, boarders, self-boarders and evening-class students are all welcome.
 - **Guardians** need not be present when a student applies. After admission the tutor sends a ready-made message in
   the guardian's language (`GuardianMessages`: Chichewa or English); the guardian confirms with their `/g/{token}` link

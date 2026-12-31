@@ -84,7 +84,7 @@ check "  exercises averaged (70%, 2)"      "70% <span class=\"muted\">(2)" "$M"
 check "physics: one exercise, 90% = 1"     '<strong class="grade grade--msce">1</strong> <span class="muted">Distinction' "$M"
 check "chemistry: nothing yet"             "No marked work yet" "$M"
 check "explains how it is made"            "Exams 40%" "$M"
-check "overall says how many subjects"    "from 2 of 5 subjects" "$M"
+check "overall says how many subjects"    "from 2 of 6 subjects" "$M"
 B=$(curl -s -b "$TJ" "$BASE/studio/grades?form=4")
 check "gradebook lists the student"        "Grace Grades" "$B"
 check "  with grades"                      "<strong>4</strong> <span class=\"muted\">60.5%" "$B"

@@ -101,8 +101,7 @@ final class TeacherRolesController
             'errors' => $errors,
             'names' => array_intersect_key(Subjects::NAMES, array_flip($subjects)),
             'types' => Marker::TYPES,
-            'topicOptions' => array_values(array_map(static fn (array $o): array => ['label' => 'Form ' . $o['form'] . ' · ' . (Subjects::NAMES[$o['subject']] ?? '') . ' · ' . $o['label']] + $o,
-                array_filter($this->topics->options(), static fn (array $o): bool => in_array($o['subject'], $subjects, true)))),
+            'topicOptions' => $this->topics->optionsFor((int) ($q['form'] ?? 1), (string) ($q['subject'] ?? '')),
             'mine' => $this->suggestions->mine($uid),
         ]), $status);
     }

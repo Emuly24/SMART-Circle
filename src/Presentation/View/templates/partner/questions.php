@@ -15,8 +15,7 @@ $status = ['pending' => 'Waiting for the tutor', 'accepted' => '✓ In the quest
         <h1>Suggest questions</h1>
         <p class="lead">You know what your students find hard. Suggest exercise or exam questions in your subjects; the tutor adds the good ones to the question bank with your name.</p>
         <form method="post" action="/partner/questions" class="form card question-form"><?= $csrf->field() ?>
-            <?= $view->partial('question_editor', ['q' => $q, 'errors' => $errors, 'names' => $names, 'types' => $types, 'topicOptions' => $topicOptions,
-                'topicHint' => 'Choose the topic from the same form and subject, so students only get it once their school has taught it.']) ?>
+            <?= $view->partial('question_editor', ['q' => $q, 'errors' => $errors, 'names' => $names, 'types' => $types, 'topicOptions' => $topicOptions]) ?>
             <div class="form-actions"><button type="submit" class="btn btn--green">Send to the tutor</button></div>
         </form>
         <?php if ($mine !== []): ?>
@@ -34,3 +33,4 @@ $status = ['pending' => 'Waiting for the tutor', 'accepted' => '✓ In the quest
     </div>
 </section>
 <script src="<?= e($asset('js/question-form.js')) ?>" defer></script>
+<script src="<?= e($asset('js/topic-select.js')) ?>" defer></script>

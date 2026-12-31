@@ -14,7 +14,7 @@ final class ReferenceController
 {
     public function index(Request $request): Response
     {
-        return Response::json(['tables' => ReferenceTables::menu()]);
+        return Response::json(['tables' => ReferenceTables::menu(), 'names' => \SmartCircle\Support\Subjects::NAMES]);
     }
 
     public function show(Request $request): Response

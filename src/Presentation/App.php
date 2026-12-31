@@ -523,7 +523,7 @@ final class App
         $learningCtl = new LearningController($quick5Service, $feedbackService, new ImpactService($learningRepo, $gradeService, $calendarService),
             $studentForm, $this->context, $this->session, $this->view);
         $gradesCtl = new GradesController($gradeService, $calendarService, $this->context, $this->session, $this->view);
-        $assessmentService = new AssessmentService(new QuestionRepository($db), new AssessmentRepository($db), new SubmissionRepository($db), $this->notifications($db), $accessService);
+        $assessmentService = new AssessmentService(new QuestionRepository($db), new AssessmentRepository($db), new SubmissionRepository($db), $this->notifications($db), $accessService, $topicService);
         $examService = new ExamService(new AssessmentRepository($db), new SubmissionRepository($db), new StudentRepository($db), $accessService, $this->notifications($db));
         $recheckService = new RecheckService(new RecheckRepository($db), new SubmissionRepository($db), new AssessmentRepository($db), $this->notifications($db));
         $memberSummary = function () use ($assessmentService, $recheckService, $messageService, $accessService, $gradeService): ?array {
@@ -653,6 +653,7 @@ final class App
         $r->post('/studio/checks/exception', $honesty->decideException(...), [$csrf, $tutor]);
         $r->post('/studio/checks/report', $honesty->reviewReport(...), [$csrf, $tutor]);
         $r->get('/studio/honesty', $honesty->report(...), [$tutor]);
+        $r->get('/topic-options', $studioTopics->options(...), [new RequireRole($this->context, $this->returnTo, ['tutor', 'team', 'partner'])]);
         $r->get('/studio/topics', $studioTopics->topics(...), [$tutor]);
         $r->post('/studio/topics', $studioTopics->addTopic(...), [$csrf, $tutor]);
         $r->post('/studio/topics/import', $studioTopics->importTopics(...), [$csrf, $tutor]);

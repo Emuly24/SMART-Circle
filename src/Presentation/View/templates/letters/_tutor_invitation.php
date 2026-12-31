@@ -8,12 +8,12 @@ $in = $subjects !== '' ? $subjects : 'the subjects you know best';
 ?>
 <p>I would like to invite you to join the <strong>SMART Circle Team</strong> as a volunteer tutor in <strong><?= e($in) ?></strong>.
     SMART Circle is a free programme that helps committed Form 1–4 students in Malawi to <em>understand</em> Mathematics, Physics, Chemistry,
-    Biology and English grammar, and to <em>apply</em> what they learn in real life.</p>
+    Biology, Agriculture and English grammar, and to <em>apply</em> what they learn in real life.</p>
 <?php if (!empty($data['note'])): ?><p class="letter__note"><?= nl2br(e($data['note'])) ?></p><?php endif; ?>
 <h2>Why we need you</h2>
 <ul>
     <li><strong>More students than one tutor can serve.</strong> More committed students apply than I can support well on my own; every place we add needs more teaching hands.</li>
-    <li><strong>Five subjects, four forms.</strong> No one person teaches them all at their best. Your strength in <?= e($in) ?> would reach students who need exactly that.</li>
+    <li><strong>Six subjects, four forms.</strong> No one person teaches them all at their best. Your strength in <?= e($in) ?> would reach students who need exactly that.</li>
     <li><strong>Quality.</strong> Students deserve quick, careful, encouraging feedback, and lessons that always show a topic’s real applications in everyday life.</li>
 </ul>
 <h2>What you would do</h2>

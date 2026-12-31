@@ -1,0 +1,43 @@
+# SMART Circle — Agriculture topics (DRAFT written for SMART Circle, to be checked against the official
+# syllabus of the Malawi Institute of Education and with partner teachers; edit in Studio > Topics).
+# Same format as topics.txt. php tools/generate-topic-seed.php database/migrations/0030_agriculture.sql database/seeds/topics_agriculture.txt
+
+## 1 agriculture
+Agriculture and its importance in Malawi (Food security, Income and employment, Raw materials)
+Farm tools and equipment (Hand tools, Animal-drawn implements, Care and storage)
+Soil (Formation, Components, Texture and structure)
+Growing crops (Land preparation, Planting, Weeding, Harvesting)
+Vegetable production (Nursery, Transplanting, Care and harvesting)
+Livestock and their uses (Types of livestock, Products, Basic care)
+Poultry production (Breeds, Housing, Feeding, Diseases)
+Weather and farming (Rainfall, Temperature, Weather records)
+
+## 2 agriculture
+Soil fertility (Plant nutrients, Organic manure, Inorganic fertilisers)
+Soil erosion and conservation (Causes, Contour ridging, Agroforestry)
+Maize production (Varieties, Planting, Fertiliser application, Storage)
+Legume production (Groundnuts, Beans, Soya beans)
+Crop pests and diseases (Pests, Diseases, Safe control)
+Rabbit and goat production (Housing, Feeding, Breeding)
+Farm records (Types of records, Uses of records)
+Farm business (Marketing, Costs and profit)
+
+## 3 agriculture
+Soil chemistry (Soil pH, Liming, Cation exchange)
+Crop improvement (Selection, Cross-breeding, Hybrid seed)
+Crop rotation and farming systems (Rotation, Mixed cropping, Mixed farming)
+Irrigation and drainage (Methods of irrigation, Water sources, Drainage)
+Cash crop production (Tobacco, Cotton, Tea and coffee)
+Livestock nutrition (Digestive systems, Feeds, Rations)
+Farm structures (Animal housing, Storage structures, Fences)
+Agricultural economics (Factors of production, Demand and supply)
+
+## 4 agriculture
+Climate change and agriculture (Effects, Climate-smart farming)
+Livestock health (Signs of disease, Parasites, Vaccination)
+Livestock breeding (Reproduction, Breeding systems, Artificial insemination)
+Dairy and beef production (Breeds, Milking, Fattening)
+Forestry and pasture (Tree nurseries, Woodlots, Pasture management)
+Farm mechanisation (Tractors, Implements, Maintenance)
+Farm planning and budgeting (Partial budget, Complete budget, Gross margin)
+Agricultural development (Land tenure, Cooperatives, Extension services)

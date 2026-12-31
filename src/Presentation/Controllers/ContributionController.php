@@ -101,7 +101,7 @@ final class ContributionController
             'suggestions' => $this->contributions->suggestions($schoolId),
             'kinds' => ContributionService::KINDS,
             'names' => array_intersect_key(Subjects::NAMES, array_flip($p['subject_list'] ?: array_keys(Subjects::NAMES))),
-            'mainTopics' => array_values(array_filter($this->contributions->mainTopics(), static fn (array $o): bool => in_array($o['subject'], $p['subject_list'] ?: array_keys(Subjects::NAMES), true))),
+            'mainTopics' => $this->contributions->mainTopics((int) ($old['s']['form'] ?? 0), (string) ($old['s']['subject'] ?? '')),
             'canWhatsapp' => $this->contributions->whatsappLink('x', 'y', ['kind' => 'other', 'title' => 'x', 'subject' => null, 'form' => null]) !== null,
             'errors' => $errors,
             'old' => $old,

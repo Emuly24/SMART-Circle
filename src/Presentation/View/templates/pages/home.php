@@ -12,7 +12,7 @@
             <p class="eyebrow">Free · Forms 1–4 · Malawi</p>
             <h1>Understand it. <span class="text-accent">Apply it.</span></h1>
             <p class="lead">
-                Free extra help in Mathematics, Physics, Chemistry, Biology and English grammar
+                Free extra help in Mathematics, Physics, Chemistry, Biology, Agriculture and English grammar
                 for serious Form 1–4 students. You tell us exactly which topic is giving you trouble,
                 and the lesson is made for you, with real applications in everyday life.
             </p>
@@ -79,8 +79,8 @@
             <?php endforeach; ?>
         </div>
         <p class="note">
-            Forms 1–2 take all five. In Forms 3–4, science students (Physics and Chemistry) take all five;
-            humanities students take Mathematics, Biology and English grammar.
+            Forms 1–2 take all six. In Forms 3–4, science students (Physics and Chemistry) take all six;
+            humanities students take Mathematics, Biology, Agriculture and English grammar.
         </p>
     </div>
 </section>

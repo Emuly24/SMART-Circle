@@ -304,8 +304,8 @@ final class ContributionService
     }
 
     /** Main topics for a form and subject, to suggest a subtopic under. @return list<array<string, mixed>> */
-    public function mainTopics(): array
+    public function mainTopics(int $form, string $subject): array
     {
-        return array_values(array_filter($this->topics->options(), static fn (array $o): bool => !str_contains((string) $o['label'], ' › ')));
+        return $this->topics->optionsFor($form, $subject, true);
     }
 }

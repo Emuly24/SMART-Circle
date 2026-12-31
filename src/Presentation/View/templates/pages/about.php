@@ -7,7 +7,7 @@ use SmartCircle\Support\Identity;
         <h1>School that helps you understand the world, and your place in it</h1>
         <p class="lead">
             SMART stands for <strong>Student Mentorship, Academic Readiness and Technology</strong>: free support for
-            Form 1–4 students in Mathematics, Physics, Chemistry, Biology and English grammar.
+            Form 1–4 students in Mathematics, Physics, Chemistry, Biology, Agriculture and English grammar.
         </p>
     </div>
 </section>

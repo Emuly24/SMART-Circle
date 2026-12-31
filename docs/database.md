@@ -45,7 +45,7 @@ Notes:
 - Phone numbers are stored as `+265XXXXXXXXX`; sets of subjects as comma-separated keys
   (`mathematics,physics,chemistry,biology,english`); forms as 1–4.
 - Seats: `intakes.seats_per_group` (default 3) per form per gender, so 3 girls + 3 boys per form = 24 seats.
-- Tracks: Forms 1–2 `general` (all five subjects); Forms 3–4 `science` (takes Physics **and**
-  Chemistry: all five) or `humanities` (Mathematics, Biology, English grammar).
+- Tracks: Forms 1–2 `general` (all subjects); Forms 3–4 `science` (takes Physics **and**
+  Chemistry: all subjects) or `humanities` (all but those two).
 - The entry quiz in `0004_seed.sql` is a **draft**: review the 40 questions before advertising.
 - Uploaded files (lessons, school reports, photos) live in `storage/`, never in the database.

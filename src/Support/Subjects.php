@@ -5,10 +5,10 @@ declare(strict_types=1);
 namespace SmartCircle\Support;
 
 /**
- * The five subjects and the track rules.
- *   Forms 1-2: "general" track, all five subjects.
- *   Forms 3-4: "science" track if the student takes Physics AND Chemistry (all five),
- *              otherwise "humanities" (Mathematics, Biology, English grammar).
+ * The subjects and the track rules.
+ *   Forms 1-2: "general" track, all subjects.
+ *   Forms 3-4: "science" track if the student takes Physics AND Chemistry (all subjects),
+ *              otherwise "humanities" (all but those two).
  */
 final class Subjects
 {
@@ -17,10 +17,11 @@ final class Subjects
         'physics' => 'Physics',
         'chemistry' => 'Chemistry',
         'biology' => 'Biology',
+        'agriculture' => 'Agriculture',
         'english' => 'English grammar',
     ];
 
-    public const HUMANITIES = ['mathematics', 'biology', 'english'];
+    public const HUMANITIES = ['mathematics', 'biology', 'agriculture', 'english'];
 
     public const TRACKS = [
         'general' => 'Forms 1–2 (all subjects)',
@@ -55,6 +56,15 @@ final class Subjects
         $values = is_array($input) ? array_map('strval', $input) : [];
 
         return array_values(array_filter(array_keys(self::NAMES), static fn (string $s): bool => in_array($s, $values, true)));
+    }
+
+    /** "Mathematics, Physics and English grammar", for sentences. @param list<string>|null $keys null: every subject */
+    public static function sentence(?array $keys = null, string $last = 'and'): string
+    {
+        $names = array_map(static fn (string $k): string => self::NAMES[$k] ?? $k, $keys ?? array_keys(self::NAMES));
+        $end = (string) array_pop($names);
+
+        return $names === [] ? $end : implode(', ', $names) . ' ' . $last . ' ' . $end;
     }
 
     /** @param list<string> $keys */

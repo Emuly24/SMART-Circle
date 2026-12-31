@@ -20,7 +20,7 @@ const PREVIEW_ROBOTS = /facebookexternalhit|facebot|whatsapp|twitterbot|telegram
 const PAGES = {
   '/': {
     title: 'SMART Circle: free lessons that show why it matters',
-    description: 'Free recorded lessons, notes and handouts in Mathematics, Physics, Chemistry, Biology and English grammar for Form 1–4 students in Malawi. Every lesson shows where the topic is used in real life.',
+    description: 'Free recorded lessons, notes and handouts in Mathematics, Physics, Chemistry, Biology, Agriculture and English grammar for Form 1–4 students in Malawi. Every lesson shows where the topic is used in real life.',
   },
   '/about': {
     title: 'About SMART Circle: our story',

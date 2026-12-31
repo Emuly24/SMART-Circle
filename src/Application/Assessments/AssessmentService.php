@@ -6,6 +6,7 @@ namespace SmartCircle\Application\Assessments;
 
 use SmartCircle\Application\Notifications\NotificationService;
 use SmartCircle\Application\Topics\AccessService;
+use SmartCircle\Application\Topics\TopicService;
 use SmartCircle\Data\Repositories\AssessmentRepository;
 use SmartCircle\Data\Repositories\QuestionRepository;
 use SmartCircle\Data\Repositories\SubmissionRepository;
@@ -30,6 +31,7 @@ final class AssessmentService
         private readonly SubmissionRepository $submissions,
         private readonly NotificationService $notifications,
         private readonly AccessService $access,
+        private readonly TopicService $topics,
     ) {
     }
 
@@ -54,6 +56,10 @@ final class AssessmentService
     public function saveQuestion(?int $id, array $input, int $tutorId): array
     {
         $v = QuestionForm::validate($input);
+        $c = $v['clean'];
+        if ($v['errors'] === [] && $c['topic_id'] !== null && !$this->topics->matches((int) $c['topic_id'], (int) $c['form'], (string) $c['subject'])) {
+            $v['errors']['topic_id'] = 'Choose a topic from the same form and subject (or none).';
+        }
         if ($v['errors'] !== []) {
             return ['errors' => $v['errors'], 'id' => null];
         }

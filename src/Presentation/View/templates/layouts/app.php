@@ -23,7 +23,7 @@ $user = $ctx->user();
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= e($title ?? $appName) ?> · <?= e($appName) ?></title>
     <?php
-    $metaDescription = $description ?? 'Free recorded lessons, notes and handouts in Mathematics, Physics, Chemistry, Biology and English grammar for Form 1–4 students in Malawi. Every lesson shows why it matters in real life.';
+    $metaDescription = $description ?? 'Free recorded lessons, notes and handouts in Mathematics, Physics, Chemistry, Biology, Agriculture and English grammar for Form 1–4 students in Malawi. Every lesson shows why it matters in real life.';
     $metaTitle = isset($title) && $title !== $appName ? $title . ' · ' . $appName : $appName . ': ' . ($tagline ?? '');
     $base = $siteUrl ?? '';
     ?>

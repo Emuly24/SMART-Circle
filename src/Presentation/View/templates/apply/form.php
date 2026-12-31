@@ -100,7 +100,7 @@ $err = static fn (string $k): string => isset($errors[$k]) ? '<span class="field
                             <label class="choice"><input type="checkbox" name="subjects_taken[]" value="<?= e($key) ?>" <?= in_array($key, $list('subjects_taken'), true) ? 'checked' : '' ?>> <?= e($name) ?></label>
                         <?php endforeach; ?>
                     </div>
-                    <p class="note" id="track-note">Forms 3–4: students who take Physics and Chemistry can get help in all five subjects; others in Mathematics, Biology and English grammar.</p>
+                    <p class="note" id="track-note" data-humanities="<?= e(implode(' ', \SmartCircle\Support\Subjects::HUMANITIES)) ?>" data-humanities-names="<?= e(\SmartCircle\Support\Subjects::sentence(\SmartCircle\Support\Subjects::HUMANITIES)) ?>">Forms 3–4: students who take Physics and Chemistry can get help in every subject; others in <?= e(\SmartCircle\Support\Subjects::sentence(\SmartCircle\Support\Subjects::HUMANITIES)) ?>.</p>
                     <?= $err('subjects_taken') ?>
                 </div>
                 <div class="field">
@@ -110,6 +110,7 @@ $err = static fn (string $k): string => isset($errors[$k]) ? '<span class="field
                             <label class="choice" data-help="<?= e($key) ?>"><input type="checkbox" name="help_subjects[]" value="<?= e($key) ?>" <?= in_array($key, $list('help_subjects'), true) ? 'checked' : '' ?>> <?= e($name) ?></label>
                         <?php endforeach; ?>
                     </div>
+                    <p class="note" id="help-none" hidden>Tick the subjects you take first.</p>
                     <?= $err('help_subjects') ?>
                 </div>
                 <label class="field">

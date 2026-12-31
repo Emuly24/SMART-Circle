@@ -72,7 +72,8 @@ $sitePhoto = isset($siteAssets) ? $siteAssets()['photo'] : null;
             <p class="eyebrow">Join us</p>
             <h2>Teach with us</h2>
             <p>We are looking for people with the same heart: school teachers who want their students to succeed, and
-                volunteer tutors who love Mathematics, Physics, Chemistry, Biology or English grammar.</p>
+                volunteer tutors who love Mathematics, Physics, Chemistry, Biology,
+                Agriculture or English grammar.</p>
             <ul class="team-join__list">
                 <li><strong>Partner teachers</strong> share what their classes have covered, check notes and suggest questions. It takes minutes a week.</li>
                 <li><strong>Volunteer tutors</strong> record short lessons on a tablet or phone, write notes and mark work in the subjects they choose.</li>

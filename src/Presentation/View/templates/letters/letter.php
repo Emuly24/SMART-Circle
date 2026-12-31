@@ -56,7 +56,7 @@ $date = date('j F Y', strtotime((string) $doc['issued_at']));
         <?php require __DIR__ . '/_first_ask.php'; ?>
         <p>
             I would like to invite you to become a <strong>school partner</strong> of <strong>SMART Circle</strong>, a free
-            programme of recorded lessons in Mathematics, Physics, Chemistry, Biology and English grammar for
+            programme of recorded lessons in Mathematics, Physics, Chemistry, Biology, Agriculture and English grammar for
             committed Form 1–4 students.
         </p>
         <p>
@@ -70,7 +70,7 @@ $date = date('j F Y', strtotime((string) $doc['issued_at']));
     <?php elseif ($doc['type'] === 'teacher_invitation'): ?>
         <?php require __DIR__ . '/_first_ask.php'; ?>
         <p>I am writing to invite you to become a <strong>partner teacher</strong> of <strong>SMART Circle</strong>, a free programme that supports
-            committed Form 1–4 students in Malawi in Mathematics, Physics, Chemistry, Biology and English grammar through recorded lessons,
+            committed Form 1–4 students in Malawi in Mathematics, Physics, Chemistry, Biology, Agriculture and English grammar through recorded lessons,
             notes and exercises. It is free for students, always.</p>
         <p>SMART Circle does not replace or compete with your teaching: it reinforces it, and always shows students why each topic matters
             and its real applications in everyday life.</p>

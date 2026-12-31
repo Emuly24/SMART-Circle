@@ -225,7 +225,7 @@ final class LessonController
             'subjects' => $this->context->subjects() === null ? LessonService::SUBJECTS
                 : array_intersect_key(LessonService::SUBJECTS, array_flip($this->context->subjects())),
             'sections' => LessonService::REAL_LIFE_SECTIONS,
-            'topicOptions' => array_values(array_filter($this->topics?->options() ?? [], fn (array $o): bool => $this->context->canTeach((string) $o['subject']))),
+            'topicOptions' => $this->topics?->optionsFor((int) ($lesson['form'] ?? 0), (string) ($lesson['subject'] ?? '')) ?? [],
         ]), $status);
     }
 

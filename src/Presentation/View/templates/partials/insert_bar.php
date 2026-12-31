@@ -7,7 +7,7 @@
 use SmartCircle\Support\ReferenceTables;
 use SmartCircle\Support\Symbols;
 
-$subjectNames = ['mathematics' => 'Mathematics', 'physics' => 'Physics', 'chemistry' => 'Chemistry', 'biology' => 'Biology', 'english' => 'English grammar'];
+$subjectNames = \SmartCircle\Support\Subjects::NAMES;
 ?>
 <div class="insert-bar js-insert-bar" hidden>
     <button type="button" class="btn btn--small btn--ghost" data-wrap="**|**" title="Bold">B</button>

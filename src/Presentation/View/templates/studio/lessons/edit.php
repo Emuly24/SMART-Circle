@@ -66,12 +66,7 @@ $hints = [
             </div>
             <label class="field">
                 <span class="field__label">Topic <span class="muted">(links the lesson to students’ requests)</span></span>
-                <select name="topic_id" class="js-topic-select">
-                    <option value="0">No topic</option>
-                    <?php foreach ($topicOptions as $opt): ?>
-                        <option value="<?= e($opt['id']) ?>" data-form="<?= e($opt['form']) ?>" data-subject="<?= e($opt['subject']) ?>" <?= (int) ($lesson['topic_id'] ?? 0) === $opt['id'] ? 'selected' : '' ?>>Form <?= e($opt['form']) ?> · <?= e($opt['label']) ?></option>
-                    <?php endforeach; ?>
-                </select>
+                <?= $view->partial('topic_select', ['topicOptions' => $topicOptions, 'selected' => (int) ($lesson['topic_id'] ?? 0), 'empty' => 'No topic']) ?>
                 <?= $err('topic_id') ?>
             </label>
             <label class="field">
@@ -163,4 +158,4 @@ $hints = [
     </div>
 </section>
 <script src="<?= e($asset('js/confirm.js')) ?>" defer></script>
-<script src="<?= e($asset('js/lesson-topic.js')) ?>" defer></script>
+<script src="<?= e($asset('js/topic-select.js')) ?>" defer></script>

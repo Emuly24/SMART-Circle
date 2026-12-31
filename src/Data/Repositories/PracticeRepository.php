@@ -65,7 +65,7 @@ final class PracticeRepository
     public function partnerProfile(int $userId, int $schoolId, int $adminId): void
     {
         $this->db->run(
-            "INSERT INTO partner_profiles (user_id, school_id, subjects, verified_at, verified_by) VALUES (?, ?, 'mathematics,physics,chemistry,biology,english', NOW(), ?)",
+            "INSERT INTO partner_profiles (user_id, school_id, subjects, verified_at, verified_by) VALUES (?, ?, 'mathematics,physics,chemistry,biology,agriculture,english', NOW(), ?)",
             [$userId, $schoolId, $adminId]
         );
     }

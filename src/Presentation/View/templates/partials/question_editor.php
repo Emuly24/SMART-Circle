@@ -6,7 +6,6 @@
  * @var array<string, string> $names
  * @var array<string, string> $types
  * @var list<array{id: int, form: int, subject: string, label: string}> $topicOptions
- * @var string|null $topicHint
  */
 $err = static fn (string $f): string => isset($errors[$f]) ? '<span class="field__error">' . e($errors[$f]) . '</span>' : '';
 $d = is_array($q['data'] ?? null) ? $q['data'] : [];
@@ -19,11 +18,7 @@ $options = array_values(array_pad((array) ($d['options'] ?? []), 4, ''));
                     <select name="subject"><?php foreach ($names as $k => $n): ?><option value="<?= e($k) ?>" <?= $q['subject'] === $k ? 'selected' : '' ?>><?= e($n) ?></option><?php endforeach; ?></select><?= $err('subject') ?></label>
             </div>
             <label class="field"><span class="field__label">Topic <span class="muted">(students only get it once their school has taught this topic)</span></span>
-                <select name="topic_id">
-                    <option value="0">No topic (open to everyone in this form)</option>
-                    <?php foreach ($topicOptions as $o): ?><option value="<?= e($o['id']) ?>" <?= (int) ($q['topic_id'] ?? 0) === $o['id'] ? 'selected' : '' ?>><?= e($o['label']) ?></option><?php endforeach; ?>
-                </select>
-                <span class="muted field__hint"><?= e($topicHint ?? 'Topics listed are for the form and subject this question was opened with. Save once after changing form or subject to see theirs.') ?></span>
+                <?= $view->partial('topic_select', ['topicOptions' => $topicOptions, 'selected' => (int) ($q['topic_id'] ?? 0), 'empty' => 'No topic (open to everyone in this form)']) ?><?= $err('topic_id') ?>
             </label>
             <label class="field"><span class="field__label">Question type</span>
                 <select name="type" class="js-question-type"><?php foreach ($types as $k => $n): ?><option value="<?= e($k) ?>" <?= $q['type'] === $k ? 'selected' : '' ?>><?= e($n) ?></option><?php endforeach; ?></select><?= $err('type') ?></label>

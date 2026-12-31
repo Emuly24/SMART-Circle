@@ -223,7 +223,6 @@ function putPages(pages, title) {
 
 // Tables: standard reference tables (enthalpies, periodic table, formulas, ...) or an empty table to fill in.
 let tablesLoaded = false;
-const SUBJECT_NAMES = { mathematics: 'Mathematics', physics: 'Physics', chemistry: 'Chemistry', biology: 'Biology', english: 'English grammar' };
 $('#tables-open').addEventListener('click', async () => {
     openPanel('tables-panel');
     if (tablesLoaded) return;
@@ -233,7 +232,7 @@ $('#tables-open').addEventListener('click', async () => {
         select.innerHTML = '';
         for (const [subject, list] of Object.entries(data.tables)) {
             const group = document.createElement('optgroup');
-            group.label = SUBJECT_NAMES[subject] || subject;
+            group.label = data.names[subject] || subject;
             for (const [key, title] of Object.entries(list)) group.append(new Option(title, key));
             select.append(group);
         }

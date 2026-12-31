@@ -244,7 +244,7 @@ final class CommunityController
             'posts' => $this->challenges->wall(),
             'mine' => $this->role() === 'student' ? $this->challenges->myPosts($this->uid()) : [],
             'error' => $error,
-            'topicOptions' => $this->topics->options(),
+            'topicGroups' => $this->role() === 'student' ? $this->topics->groupsFor($this->uid()) : [],
         ]), $status);
     }
 
@@ -259,7 +259,7 @@ final class CommunityController
             'errors' => $errors,
             'old' => $old,
             'names' => Subjects::NAMES,
-            'topicOptions' => $this->topics->options(),
+            'topicOptions' => $this->topics->optionsFor((int) ($old['form'] ?? 1), (string) ($old['subject'] ?? array_key_first(Subjects::NAMES))),
         ]), $status);
     }
 }
