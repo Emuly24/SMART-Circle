@@ -57,12 +57,6 @@ final class ReviewService
         return $this->applications->find($id);
     }
 
-    /** @return list<array<string, mixed>> */
-    public function quizAnswers(int $id): array
-    {
-        return $this->applications->quizAnswers($id);
-    }
-
     /**
      * Record a decision. Admitting creates the student account and returns its one-time setup code.
      * @return array{status: string, setup_code: ?string, letter_code: ?string}

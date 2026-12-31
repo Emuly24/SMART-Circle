@@ -63,6 +63,17 @@ REF=$(ref_of +265991000002)
 check "reference format"                   "SC-" "$REF"
 check "report stored"                      "image/jpeg" "$(sql "SELECT report_mime FROM applications WHERE reference='$REF'")"
 check "science track saved"                "science" "$(sql "SELECT track FROM applications WHERE reference='$REF'")"
+# start_quiz JAR: keep the ticks the page offers (last year's work), and press Start.
+start_quiz() {
+    local page T ids=() id
+    page=$(curl -s -b "$1" -c "$1" "$BASE/apply/quiz")
+    T=$(grep -oE 'name="_token" value="[^"]+"' <<<"$page" | head -1 | sed -E 's/.*value="//;s/"//')
+    for id in $(grep -oE 'name="covered\[\]" value="[0-9]+" checked' <<<"$page" | grep -oE '[0-9]+'); do ids+=(--data-urlencode "covered[]=$id"); done
+    curl -s -o /dev/null -w '%{http_code} %{redirect_url}' -b "$1" -c "$1" --data-urlencode "_token=$T" "${ids[@]}" "$BASE/apply/quiz/start"
+}
+check "first: what has your class covered?" "What has your class covered?" "$(curl -s -b "$A" -c "$A" "$BASE/apply/quiz")"
+check "  the clock is not running yet"     "NULL" "$(sql "SELECT quiz_started_at FROM applications WHERE reference='$REF'")"
+check "  start -> questions"               "303 $BASE/apply/quiz" "$(start_quiz "$A")"
 Q=$(curl -s -b "$A" -c "$A" "$BASE/apply/quiz")
 check "quiz has 10 questions"              "10" "$(grep -c 'class="card quiz-q"' <<<"$Q")"
 check "quiz never reveals answers"         "0" "$(grep -ciE 'explanation|data-correct|name="correct"|Moving them back' <<<"$Q" || true)"
@@ -79,7 +90,8 @@ H="$WORK/h.txt"
 apply "$H" "Thoko Mwale" male 4 0991000003 mathematics,english,biology,physics physics,biology >/dev/null
 check "humanities track saved"             "humanities" "$(sql "SELECT track FROM applications WHERE phone='+265991000003'")"
 check "physics help dropped"               "biology" "$(sql "SELECT help_subjects FROM applications WHERE phone='+265991000003'")"
-check "humanities quiz has 6 questions"    "6" "$(curl -s -b "$H" "$BASE/apply/quiz" | grep -c 'class="card quiz-q"')"
+start_quiz "$H" >/dev/null
+check "humanities quiz: no physics"        "biology,english,mathematics" "$(curl -s -b "$H" "$BASE/apply/quiz" | grep -oE 'badge--[a-z]+' | sort -u | sed 's/badge--//' | paste -sd,)"
 
 echo "Status check"
 S="$WORK/s.txt"

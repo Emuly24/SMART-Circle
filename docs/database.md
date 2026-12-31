@@ -47,5 +47,8 @@ Notes:
 - Seats: `intakes.seats_per_group` (default 3) per form per gender, so 3 girls + 3 boys per form = 24 seats.
 - Tracks: Forms 1–2 `general` (all subjects); Forms 3–4 `science` (takes Physics **and**
   Chemistry: all subjects) or `humanities` (all but those two).
-- The entry quiz in `0004_seed.sql` is a **draft**: review the 40 questions before advertising.
+- **Entry quiz.** `0004_seed.sql` holds 40 questions and `0034_quiz_drafts.sql` 208 **drafts** (from `database/seeds/quiz.txt`). A draft is
+  never asked before the tutor approves it in Studio > Admissions > Entry quiz questions. `form` is the level that teaches the work
+  (0 = Standard 8). A question is drawn only when the applicant ticked its topic: `AccessService::quizPool` decides, `EntryQuiz` draws.
+  The drawn questions are the applicant's rows in `entry_quiz_answers`; `applications.quiz_covered` keeps the ticks.
 - Uploaded files (lessons, school reports, photos) live in `storage/`, never in the database.

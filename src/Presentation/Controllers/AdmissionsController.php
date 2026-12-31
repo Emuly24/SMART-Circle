@@ -11,7 +11,9 @@ use SmartCircle\Application\Admissions\ApplicationService;
 use SmartCircle\Application\Admissions\DecisionEmail;
 use SmartCircle\Application\Admissions\SetupCodeEmail;
 use SmartCircle\Application\Admissions\DocumentService;
+use SmartCircle\Application\Admissions\EntryQuiz;
 use SmartCircle\Application\Admissions\LetterLinks;
+use SmartCircle\Application\Admissions\QuizBank;
 use SmartCircle\Application\Admissions\ReviewService;
 use SmartCircle\Application\Mail\MailService;
 use SmartCircle\Application\Templates\TemplateService;
@@ -30,6 +32,8 @@ final class AdmissionsController
         private readonly ReviewService $review,
         private readonly ApplicationService $applications,
         private readonly DocumentService $documents,
+        private readonly EntryQuiz $entryQuiz,
+        private readonly QuizBank $quizBank,
         private readonly Context $context,
         private readonly Session $session,
         private readonly View $view,
@@ -57,6 +61,7 @@ final class AdmissionsController
             'chart' => $this->review->seatChart($intake),
             'applications' => $this->review->applications($intake, $filter),
             'filter' => $filter,
+            'quizDrafts' => $this->quizBank->drafts(),
             'isOpen' => $this->applications->openIntake() !== null,
         ]));
     }
@@ -69,7 +74,9 @@ final class AdmissionsController
         return Response::html($this->view->render('studio/admissions/show', [
             'title' => $app['full_name'],
             'app' => $app,
-            'answers' => $this->review->quizAnswers((int) $app['id']),
+            'answers' => $answers = $this->entryQuiz->answers((int) $app['id']),
+            'went' => EntryQuiz::summary($answers),
+            'covered' => $this->entryQuiz->coveredTopics($app),
             'letters' => $this->documents->forApplication((int) $app['id']),
             'hasSeat' => $intake !== null && $this->review->seatChart($intake)->hasSeat((int) $app['form'], (string) $app['gender']),
             'subjects' => Subjects::NAMES,

@@ -1,6 +1,7 @@
 <?php
 /**
  * @var array<string, mixed> $app
+ * @var array<string, string> $went subject => got_it | partly | not_yet
  * @var string $next how the decision reaches them (AdmissionMessages)
  */
 ?>
@@ -13,6 +14,10 @@
             <p class="reference"><?= e($app['reference']) ?></p>
             <?php if ($app['quiz_finished_at'] !== null): ?>
                 <p>Entry quiz completed.</p>
+                <?php if ($went !== []): ?>
+                    <?= $view->partial('quiz_words', ['went' => $went]) ?>
+                    <p class="muted">This is a starting point, not a pass or fail. It shows us where to begin with you.</p>
+                <?php endif; ?>
             <?php else: ?>
                 <p><a class="btn" href="/apply/quiz">Take the entry quiz now</a></p>
             <?php endif; ?>

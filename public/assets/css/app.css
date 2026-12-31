@@ -429,8 +429,29 @@ html:not(.js) .theme-menu { display: none; }
 .quiz-q legend { display: flex; align-items: center; gap: 8px; font-weight: 700; padding: 0 6px; }
 .quiz-q__text { font-size: 1.05rem; margin: 0 0 4px; }
 .quiz-review { padding-left: 1.2em; display: grid; gap: 6px; }
-.quiz-review .is-right strong { color: var(--green-text); }
-.quiz-review .is-wrong strong { color: var(--red); }
+.quiz-review li > p { margin: 4px 0; }
+.quiz-words { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px 18px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
+.quiz-words li { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 0; }
+.covered { border: 1px solid var(--line); margin: 0; min-width: 0; }
+.covered legend { padding: 0 6px; }
+.covered .h3 { margin: 10px 0 2px; }
+.covered__list { display: grid; gap: 8px; margin-top: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); }
+.covered__list .choice { min-width: 0; align-items: center; }
+.covered-report { margin-top: 14px; }
+.covered-report summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 600; }
+.covered-report h3 { margin: 10px 0 2px; font-size: 1rem; }
+.covered-report p { margin: 2px 0; }
+.quiz-item { padding: 12px 14px; }
+.quiz-item p { margin: 6px 0; }
+.quiz-item__question { font-weight: 600; }
+.quiz-item__tick { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 600; cursor: pointer; }
+.quiz-item__tick input, .quiz-option input[type="radio"] { width: 20px; height: 20px; accent-color: var(--blue); flex: 0 0 auto; }
+.quiz-item__edit { margin-left: auto; padding: 10px; }
+.quiz-item__options { margin: 0; padding-left: 1.2em; display: grid; gap: 2px 18px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); }
+.quiz-item__options .is-answer { color: var(--green-text); }
+.quiz-options { border: 0; margin: 0; padding: 0; min-width: 0; }
+.quiz-option { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.quiz-option input[type="text"] { flex: 1 1 auto; min-width: 0; }
 
 /* ---------- Confirmation / status ---------- */
 .done-card__icon { width: 64px; height: 64px; margin: 0 auto 8px; border-radius: 50%; background: var(--green); color: var(--on-brand); font-size: 2rem; line-height: 64px; }

@@ -39,7 +39,9 @@ use PDOException;
 use SmartCircle\Application\Admissions\AccountSetupService;
 use SmartCircle\Application\Admissions\ApplicationService;
 use SmartCircle\Application\Admissions\DocumentService;
+use SmartCircle\Application\Admissions\EntryQuiz;
 use SmartCircle\Application\Admissions\LetterLinks;
+use SmartCircle\Application\Admissions\QuizBank;
 use SmartCircle\Application\Admissions\ReviewService;
 use SmartCircle\Application\Admin\BackupService;
 use SmartCircle\Application\Alumni\AlumniService;
@@ -124,6 +126,7 @@ use SmartCircle\Data\Repositories\PledgeRepository;
 use SmartCircle\Data\Repositories\SchoolRepository;
 use SmartCircle\Data\Repositories\TextbookRepository;
 use SmartCircle\Data\Repositories\DocumentRepository;
+use SmartCircle\Data\Repositories\EntryQuizRepository;
 use SmartCircle\Data\Repositories\IntakeRepository;
 use SmartCircle\Data\Repositories\StudentRepository;
 use SmartCircle\Data\Repositories\LearningRepository;
@@ -175,6 +178,7 @@ use SmartCircle\Application\Admin\VisitTracker;
 use SmartCircle\Data\Repositories\VisitRepository;
 use SmartCircle\Presentation\Controllers\PartnerController;
 use SmartCircle\Presentation\Controllers\SchoolController;
+use SmartCircle\Presentation\Controllers\QuizBankController;
 use SmartCircle\Presentation\Controllers\StudioTopicController;
 use SmartCircle\Presentation\Controllers\TopicController;
 use SmartCircle\Presentation\Controllers\PageController;
@@ -468,10 +472,14 @@ final class App
             $this->config->int('admissions.min_seconds_to_fill', 20),
             $this->config->int('admissions.max_per_ip_per_day', 5),
         );
+        $entryQuizRepo = new EntryQuizRepository($db);
+        $entryQuiz = new EntryQuiz($entryQuizRepo, $accessService);
+        $quizBank = new QuizBank($entryQuizRepo, $topicService);
+        $quizBankCtl = new QuizBankController($quizBank, $this->session, $this->view);
         $reviewService = new ReviewService($db, $applicationRepo, $intakeRepo, $users, new StudentRepository($db), $documentService, $audit);
-        $apply = new ApplyController($applicationService, $documentService, $this->session, $this->context, $this->view, $formGuard, $this->mail($db)->enabled());
+        $apply = new ApplyController($applicationService, $documentService, $entryQuiz, $this->session, $this->context, $this->view, $formGuard, $this->mail($db)->enabled());
         $letterLinks = new LetterLinks($this->signer, $this->config->string('app.url'));
-        $admissions = new AdmissionsController($reviewService, $applicationService, $documentService, $this->context, $this->session, $this->view, $letterLinks, $this->mail($db), $this->config->string('app.url'), $this->engagement($db)['templates']);
+        $admissions = new AdmissionsController($reviewService, $applicationService, $documentService, $entryQuiz, $quizBank, $this->context, $this->session, $this->view, $letterLinks, $this->mail($db), $this->config->string('app.url'), $this->engagement($db)['templates']);
         $welcome = new WelcomeController($this->accountSetup($db, $users, $audit), $this->session, $this->context, $this->view, $this->returnTo, $formGuard);
         $docs = new DocumentController($documentService, $this->context, $this->session, $this->view, $this->config->string('app.url'), $letterLinks, (new SettingsService(new SettingsRepository($db)))->tutorWhatsapp(...));
         $onboarded = new RequireOnboarded($this->context);
@@ -612,6 +620,7 @@ final class App
         $r->get('/apply', $apply->show(...));
         $r->post('/apply', $apply->submit(...), [$csrf]);
         $r->get('/apply/quiz', $apply->quiz(...));
+        $r->post('/apply/quiz/start', $apply->startQuiz(...), [$csrf]);
         $r->post('/apply/quiz', $apply->submitQuiz(...), [$csrf]);
         $r->get('/apply/done', $apply->done(...));
         $r->get('/apply/status', $apply->statusForm(...));
@@ -992,6 +1001,13 @@ final class App
         $r->post('/studio/lessons/{id}/delete', $lessons->delete(...), [$csrf, ...$recorder, $onboarded, $guard('lesson')]);
 
         // Tutor: admissions
+        $r->get('/studio/quiz', $quizBankCtl->index(...), [$tutor]);
+        $r->get('/studio/quiz/new', $quizBankCtl->create(...), [$tutor]);
+        $r->post('/studio/quiz', $quizBankCtl->save(...), [$csrf, $tutor]);
+        $r->post('/studio/quiz/approve', $quizBankCtl->approve(...), [$csrf, $tutor]);
+        $r->get('/studio/quiz/{id}', $quizBankCtl->edit(...), [$tutor]);
+        $r->post('/studio/quiz/{id}', $quizBankCtl->save(...), [$csrf, $tutor]);
+        $r->post('/studio/quiz/{id}/delete', $quizBankCtl->delete(...), [$csrf, $tutor]);
         $r->get('/studio/admissions', $admissions->index(...), [$tutor]);
         $r->get('/studio/admissions/intake', $admissions->intakeForm(...), [$tutor]);
         $r->post('/studio/admissions/intake', $admissions->intakeSave(...), [$csrf, $tutor]);

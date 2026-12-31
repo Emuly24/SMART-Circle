@@ -39,6 +39,9 @@ final class AccessService
         'unknown' => 'Not taught at your school yet',
     ];
 
+    /** How many topics of their own form an applicant is offered, per subject: the first weeks of the year. */
+    public const QUIZ_FIRST_TOPICS = 4;
+
     /** Short labels for the tutor's screens. */
     public const TUTOR_STATES = [
         'school' => 'Taught at school',
@@ -273,6 +276,63 @@ final class AccessService
         }
 
         return $sent;
+    }
+
+    /* ---------- Entry quiz ---------- */
+
+    /**
+     * The honesty rule for applicants: only what their class has covered may be asked. They are offered every main
+     * topic of the form before theirs and the first few of their own form, and tick what they have covered.
+     * @param list<string> $subjects
+     * @return list<array{id: int, form: int, subject: string, title: string}> in catalogue order
+     */
+    public function quizTopics(int $form, array $subjects): array
+    {
+        $out = [];
+        $firsts = [];
+        foreach ([$form - 1, $form] as $f) {
+            foreach ($f < 1 ? [] : $this->topics->options($f, null, true) as $t) {
+                if (!in_array($t['subject'], $subjects, true)) {
+                    continue;
+                }
+                if ($f === $form && ($firsts[$t['subject']] = ($firsts[$t['subject']] ?? 0) + 1) > self::QUIZ_FIRST_TOPICS) {
+                    continue;
+                }
+                $out[] = ['id' => $t['id'], 'form' => $t['form'], 'subject' => $t['subject'], 'title' => $t['label']];
+            }
+        }
+
+        return $out;
+    }
+
+    /**
+     * Topics (with their subtopics) that this applicant may be asked about: the same decision as for students,
+     * from their own report. What they did not tick counts as "my class has not reached it".
+     * @param list<string> $subjects @param list<int> $covered main topics they ticked
+     * @return list<int>
+     */
+    public function quizPool(int $form, array $subjects, array $covered): array
+    {
+        $reports = [];
+        foreach ($this->quizTopics($form, $subjects) as $t) {
+            $reports[$t['id']] = ['status' => in_array($t['id'], $covered, true) ? 'covered' : 'not_yet', 'review' => null];
+        }
+        $this->parents ??= $this->access->parents();
+        $out = [];
+        foreach ($this->topics->allActive() as $t) {
+            $id = (int) $t['id'];
+            if (self::decide($id, $this->parents[$id] ?? null, [], $reports, [], false)['open']) {
+                $out[] = $id;
+            }
+        }
+
+        return $out;
+    }
+
+    /** Form 1 applicants have just finished primary school, so Standard 8 work is fair for them, and only for them. */
+    public static function quizAsksStandardEight(int $form): bool
+    {
+        return $form === 1;
     }
 
     /* ---------- Students' own reports ---------- */

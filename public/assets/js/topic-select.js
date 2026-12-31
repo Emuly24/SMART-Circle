@@ -19,7 +19,7 @@
             const key = wanted = `${form.value} ${subject.value}`;
             if (!Number(form.value) || !subject.value) {
                 show([]);
-                if (note) note.textContent = 'Choose the form and subject first.';
+                if (note) note.textContent = form.value === '0' ? '' : 'Choose the form and subject first.'; // 0: Standard 8, no topics
                 return;
             }
             if (known.has(key)) return show(known.get(key));

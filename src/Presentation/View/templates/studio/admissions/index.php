@@ -5,6 +5,7 @@
  * @var list<array<string, mixed>> $applications
  * @var array{status: string, form: int} $filter
  * @var bool $isOpen
+ * @var int $quizDrafts entry quiz questions waiting for approval
  */
 $statusLabels = ['submitted' => 'To review', 'shortlisted' => 'Shortlisted', 'admitted' => 'Admitted', 'waitlisted' => 'Waiting list', 'declined' => 'Declined', 'withdrawn' => 'Withdrawn'];
 ?>
@@ -14,6 +15,7 @@ $statusLabels = ['submitted' => 'To review', 'shortlisted' => 'Shortlisted', 'ad
         <div class="title-row">
             <h1>Admissions</h1>
             <div class="title-row__actions">
+                <a class="btn btn--small btn--ghost" href="/studio/quiz">Entry quiz questions<?php if ($quizDrafts > 0): ?> <span class="nav-count"><?= e($quizDrafts) ?></span><?php endif; ?></a>
                 <a class="btn btn--small btn--ghost" href="/studio/admissions/intake">Intake settings</a>
                 <a class="btn btn--small btn--ghost" href="/apply">Type in a paper application</a>
             </div>
@@ -55,7 +57,7 @@ $statusLabels = ['submitted' => 'To review', 'shortlisted' => 'Shortlisted', 'ad
                             <td><a href="/studio/admissions/<?= e($a['id']) ?>"><?= e($a['full_name']) ?></a> <span class="muted"><?= $a['gender'] === 'female' ? '♀' : '♂' ?></span></td>
                             <td><?= e($a['form']) ?><?= $a['track'] === 'humanities' ? ' <span class="muted">hum.</span>' : '' ?></td>
                             <td><?= e($a['school_name'] ?? '') ?> <span class="muted"><?= e($a['district'] ?? '') ?></span></td>
-                            <td><?= $a['quiz_total'] !== null ? e($a['quiz_score']) . '/' . e($a['quiz_total']) : '<span class="muted">not taken</span>' ?></td>
+                            <td><?= (int) $a['quiz_total'] > 0 ? e($a['quiz_score']) . '/' . e($a['quiz_total']) : '<span class="muted">not taken</span>' ?></td>
                             <td><span class="status status--<?= e($a['status']) ?>"><?= e($statusLabels[$a['status']] ?? $a['status']) ?></span></td>
                         </tr>
                     <?php endforeach; ?>

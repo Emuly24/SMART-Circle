@@ -2,6 +2,8 @@
 /**
  * @var array<string, mixed> $app
  * @var list<array<string, mixed>> $answers
+ * @var array<string, string> $went subject => got_it | partly | not_yet
+ * @var array<string, array{covered: list<string>, not: list<string>}> $covered
  * @var list<array<string, mixed>> $letters
  * @var bool $hasSeat
  * @var array<string, string> $subjects
@@ -13,6 +15,7 @@
  * @var bool $byEmail the letter and code go by email
  * @var \SmartCircle\Presentation\Http\Csrf $csrf
  */
+use SmartCircle\Presentation\View\Icons;
 use SmartCircle\Support\PhoneNumber;
 use SmartCircle\Support\Subjects;
 
@@ -119,18 +122,34 @@ $waLink = 'https://wa.me/' . $waPhone . '?text=' . rawurlencode($whatsappText);
         </div>
 
         <div class="card">
-            <h2>Entry quiz <?= $app['quiz_total'] !== null ? '· ' . e($app['quiz_score']) . ' / ' . e($app['quiz_total']) : '' ?></h2>
-            <?php if ($answers === []): ?>
-                <p class="muted">Not taken yet.</p>
+            <h2>Entry quiz <?= (int) $app['quiz_total'] > 0 ? '· ' . e($app['quiz_score']) . ' / ' . e($app['quiz_total']) : '' ?></h2>
+            <?php if ($app['quiz_finished_at'] === null): ?>
+                <p class="muted"><?= $answers === [] ? 'Not taken yet.' : 'Started, not finished.' ?></p>
+            <?php elseif ($answers === []): ?>
+                <p class="muted">There were no questions yet on what their class has covered. <a href="/studio/quiz">Add or approve more questions</a>.</p>
             <?php else: ?>
+                <?= $view->partial('quiz_words', ['went' => $went]) ?>
                 <ol class="quiz-review">
-                    <?php foreach ($answers as $a): ?>
-                        <li class="<?= $a['is_correct'] ? 'is-right' : 'is-wrong' ?>">
+                    <?php foreach ($answers as $a): $ok = (bool) $a['is_correct']; ?>
+                        <li>
                             <span class="badge badge--<?= e($a['subject']) ?>"><?= e($subjects[$a['subject']] ?? '') ?></span>
-                            <?= e($a['question']) ?> <strong><?= $a['is_correct'] ? '✓' : '✗ (answered ' . e(strtoupper((string) ($a['chosen'] ?? '–'))) . ', correct ' . e(strtoupper((string) $a['correct'])) . ')' ?></strong>
+                            <span class="fb fb--<?= $ok ? 'got_it' : 'not_yet' ?>"><?= Icons::feedback($ok ? 'got_it' : 'not_yet') ?> <?= $ok ? 'Got it' : 'Not yet' ?></span>
+                            <?php if ($a['topic_title'] !== null): ?><span class="muted"><?= e($a['topic_title']) ?></span><?php endif; ?>
+                            <p><?= e($a['question']) ?></p>
+                            <p class="muted">Answer: <strong><?= e($a['option_' . $a['correct']]) ?></strong><?php if (!$ok): ?> · They chose: <?= $a['chosen'] !== null ? e($a['option_' . $a['chosen']]) : 'nothing' ?><?php endif; ?></p>
                         </li>
                     <?php endforeach; ?>
                 </ol>
+            <?php endif; ?>
+            <?php if ($covered !== []): ?>
+                <details class="covered-report">
+                    <summary>What they say their class has covered</summary>
+                    <?php foreach ($covered as $subject => $c): ?>
+                        <h3><?= e($subjects[$subject] ?? $subject) ?></h3>
+                        <p><strong>Covered:</strong> <?= $c['covered'] !== [] ? e(implode(', ', $c['covered'])) : 'nothing ticked' ?></p>
+                        <?php if ($c['not'] !== []): ?><p class="muted"><strong>Not yet:</strong> <?= e(implode(', ', $c['not'])) ?></p><?php endif; ?>
+                    <?php endforeach; ?>
+                </details>
             <?php endif; ?>
         </div>
 

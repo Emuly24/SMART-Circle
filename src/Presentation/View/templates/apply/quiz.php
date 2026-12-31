@@ -1,9 +1,8 @@
 <?php
 /**
  * @var array<string, mixed> $app
- * @var list<array<string, mixed>> $questions
+ * @var list<array{id: int, subject: string, question: string, options: array<string, string>}> $questions
  * @var int $minutes
- * @var array<string, string> $subjects (unused)
  * @var \SmartCircle\Presentation\Http\Csrf $csrf
  * @var callable $asset
  */
@@ -13,7 +12,7 @@ $names = \SmartCircle\Support\Subjects::NAMES;
     <div class="container narrow-wide">
         <p class="eyebrow">Step 2 of 2 · Reference <?= e($app['reference']) ?></p>
         <h1>Entry quiz</h1>
-        <p class="lead"><?= e(count($questions)) ?> questions for Form <?= e($app['form']) ?>. You have <?= e($minutes) ?> minutes. Do your best: it's fine not to know everything.</p>
+        <p class="lead"><?= e(count($questions)) ?> question<?= count($questions) === 1 ? '' : 's' ?> on work your class has covered. You have <?= e($minutes) ?> minutes. Do your best: it's fine not to know everything.</p>
         <p class="quiz-timer" id="quiz-timer" data-minutes="<?= e($minutes) ?>" data-started="<?= e(strtotime((string) ($app['quiz_started_at'] ?? 'now')) ?: time()) ?>" data-now="<?= e(time()) ?>" aria-live="polite"></p>
 
         <form method="post" action="/apply/quiz" class="form" id="quiz-form">
@@ -22,10 +21,10 @@ $names = \SmartCircle\Support\Subjects::NAMES;
                 <fieldset class="card quiz-q">
                     <legend><span class="badge badge--<?= e($q['subject']) ?>"><?= e($names[$q['subject']] ?? $q['subject']) ?></span> Question <?= e($i + 1) ?></legend>
                     <p class="quiz-q__text"><?= nl2br(e($q['question'])) ?></p>
-                    <?php foreach (['a', 'b', 'c', 'd'] as $letter): ?>
+                    <?php foreach (array_keys($q['options']) as $n => $letter): ?>
                         <label class="choice choice--block">
                             <input type="radio" name="q<?= e($q['id']) ?>" value="<?= $letter ?>">
-                            <strong><?= strtoupper($letter) ?>.</strong> <?= e($q['option_' . $letter]) ?>
+                            <strong><?= 'ABCD'[$n] ?>.</strong> <?= e($q['options'][$letter]) ?>
                         </label>
                     <?php endforeach; ?>
                 </fieldset>

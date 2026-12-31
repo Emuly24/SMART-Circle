@@ -9,6 +9,7 @@ use SmartCircle\Application\Admissions\AdmissionMessages;
 use SmartCircle\Application\Admissions\ApplicationForm;
 use SmartCircle\Application\Admissions\ApplicationService;
 use SmartCircle\Application\Admissions\DocumentService;
+use SmartCircle\Application\Admissions\EntryQuiz;
 use SmartCircle\Application\Security\FormGuard;
 use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\HttpException;
@@ -29,6 +30,7 @@ final class ApplyController
     public function __construct(
         private readonly ApplicationService $applications,
         private readonly DocumentService $documents,
+        private readonly EntryQuiz $entryQuiz,
         private readonly Session $session,
         private readonly Context $context,
         private readonly View $view,
@@ -77,19 +79,46 @@ final class ApplyController
         return Response::redirect('/apply/quiz');
     }
 
+    /** First "what has your class covered?", then the questions. Reading this page changes nothing. */
     public function quiz(Request $request): Response
     {
         $app = $this->sessionApplication();
-        if (!$this->applications->canTakeQuiz($app)) {
+        if (!EntryQuiz::canTake($app)) {
             return Response::redirect('/apply/done');
+        }
+        if (!$this->entryQuiz->ready()) {
+            return Response::html($this->view->render('apply/quiz-later', ['title' => 'Entry quiz', 'app' => $app]), 503);
+        }
+        if (!EntryQuiz::started($app)) {
+            return $this->covered($app, null, []);
         }
 
         return Response::html($this->view->render('apply/quiz', [
             'title' => 'Entry quiz',
             'app' => $app,
-            'questions' => $this->applications->startQuiz($app),
-            'minutes' => ApplicationService::QUIZ_MINUTES,
+            'questions' => $this->entryQuiz->questions($app),
+            'minutes' => EntryQuiz::MINUTES,
         ]));
+    }
+
+    /** They ticked what their class has covered: draw their questions and start the clock. */
+    public function startQuiz(Request $request): Response
+    {
+        $app = $this->sessionApplication();
+        if (!$this->entryQuiz->ready()) {
+            return Response::redirect('/apply/quiz');
+        }
+        $ticked = array_values(array_map('intval', $request->inputList('covered')));
+        if ($ticked === [] && $request->input('none') !== '1' && EntryQuiz::canTake($app) && !EntryQuiz::started($app)) {
+            return $this->covered($app, [], ['covered' => 'Tick what your class has covered. If it really is nothing on this list, tick the last box.']);
+        }
+        try {
+            $this->entryQuiz->begin($app, $ticked);
+        } catch (AdmissionException) {
+            // Already finished: /apply/quiz leads to the confirmation.
+        }
+
+        return Response::redirect('/apply/quiz');
     }
 
     public function submitQuiz(Request $request): Response
@@ -102,7 +131,7 @@ final class ApplyController
             }
         }
         try {
-            $this->applications->submitQuiz($app, $answers);
+            $this->entryQuiz->submit($app, $answers);
         } catch (AdmissionException) {
             // Already submitted (e.g. double tap): just show the confirmation.
         }
@@ -114,7 +143,7 @@ final class ApplyController
     {
         $app = $this->sessionApplication();
 
-        return Response::html($this->view->render('apply/done', ['title' => 'Application received', 'app' => $app, 'next' => AdmissionMessages::afterApplying($app, $this->emailOn)]));
+        return Response::html($this->view->render('apply/done', ['title' => 'Application received', 'app' => $app, 'next' => AdmissionMessages::afterApplying($app, $this->emailOn), 'went' => $this->entryQuiz->bySubject($app)]));
     }
 
     public function statusForm(Request $request): Response
@@ -145,9 +174,22 @@ final class ApplyController
             'title' => 'My application',
             'app' => $app,
             'status' => AdmissionMessages::status($app, $this->emailOn),
-            'canTakeQuiz' => $this->applications->canTakeQuiz($app),
+            'canTakeQuiz' => EntryQuiz::canTake($app),
             'letters' => array_values(array_filter($this->documents->forApplication((int) $app['id']), static fn (array $d): bool => $d['revoked_at'] === null)),
         ]));
+    }
+
+    /** @param array<string, mixed> $app @param list<int>|null $ticked null: first visit @param array<string, string> $errors */
+    private function covered(array $app, ?array $ticked, array $errors): Response
+    {
+        return Response::html($this->view->render('apply/covered', [
+            'title' => 'What has your class covered?',
+            'app' => $app,
+            'topics' => $this->entryQuiz->topics($app),
+            'ticked' => $ticked,
+            'errors' => $errors,
+            'minutes' => EntryQuiz::MINUTES,
+        ]), $errors === [] ? 200 : 422);
     }
 
     /** @param array<string, string> $errors @param array<string, mixed> $old */

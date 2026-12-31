@@ -24,10 +24,10 @@ Never start a stage on a failing suite (`tools/e2e-all.sh`).
 
 1. **Foundations** (done): green suites that do not depend on each other, a parallel runner, end-to-end tests in CI with flags at
    default, on and off, feature flags with `docs/upgrades.md`.
-2. **Site fixes** (in progress): return to the same page after signing in again; admission messages that say email or WhatsApp correctly;
+2. **Site fixes** (done): return to the same page after signing in again; admission messages that say email or WhatsApp correctly;
    email identity `smartcircle@zohomail.com`; "real applications in everyday life"; seats hidden; teacher letters and letter
    templates; philosophy page; removing members; removing messages; spam protection.
-3. **Subjects, notes and quiz:** Agriculture; topic choice filtered by form and subject on the server; notes editor (boxes, lists, bold,
+3. **Subjects, notes and quiz** (done; the notes-to-slides step comes with presentation mode in stage 4): Agriculture; topic choice filtered by form and subject on the server; notes editor (boxes, lists, bold,
    images, links, contents, insert and move sections, batch questions with instructions, formatting guide, "send me your notes");
    honest, random entry quiz.
 4. **Board, player and student canvas:** one block renderer for notes and board; pause that never splits a part; discard; optional noise
@@ -43,5 +43,5 @@ Never start a stage on a failing suite (`tools/e2e-all.sh`).
 
 ## Needed from the tutor
 
-Agriculture topic list · English entry files and the six guide-part names · the exact Najwa Zebian quotation · verified NCHE and loans
+A check of the 32 draft Agriculture topics and the 208 draft entry quiz questions · English entry files and the six guide-part names · the exact Najwa Zebian quotation · verified NCHE and loans
 board guidance · the display name and mail settings in Zoho and the live `secrets.php` · the alumni coordinator.
