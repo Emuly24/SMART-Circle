@@ -158,6 +158,7 @@ $user = $ctx->user();
         </div>
     </div>
 <?php endif; ?>
+<div class="aurora" aria-hidden="true"><i></i></div>
 <main id="main" class="site-main">
     <?php
     // ← Back: to the previous page when it was on this site, else up one level.
@@ -190,6 +191,7 @@ $user = $ctx->user();
     </div>
 </footer>
 <script src="<?= e($asset('js/site.js')) ?>" defer></script>
+<script src="<?= e($asset('js/alive.js')) ?>" defer></script>
 <?php if (!empty($appOn)): ?><script type="module" src="<?= e($asset('js/pwa.js')) ?>"></script><?php endif; ?>
 <?php if (($user['role'] ?? '') === 'student'): ?><script type="module" src="/assets/js/outbox.js"></script>
 <?php endif; ?><script src="<?= e($asset('js/tour.js')) ?>" defer></script>

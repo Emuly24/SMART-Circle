@@ -2271,3 +2271,135 @@ html[data-motion="reduce"]::view-transition-group(*), html[data-motion="reduce"]
     :root:not([data-motion="reduce"]) .btn.is-sending::before { animation: sending-turn .8s linear infinite; }
     @keyframes sending-turn { to { transform: rotate(360deg); } }
 }
+
+/* ---------- The living site ----------
+ * The night that turns into morning, from the passage on the philosophy page, runs through every page: behind the first words,
+ * the vision, the greeting and the footer. Inside a sky the colour roles change, so everything in it stays readable. */
+.hero, .section--vision, .greet, .site-footer {
+    --ink: var(--dawn-text); --slate: #D3DDEC; --link: #9BE9C8; --green-text: var(--dawn-mint); --amber-text: var(--dawn-gold);
+    --surface: rgba(255, 255, 255, .09); --line: rgba(255, 255, 255, .22); --blue-tint: rgba(255, 255, 255, .14); --blue-dark: #FFFFFF; --field-border: rgba(255, 255, 255, .4);
+    position: relative; isolation: isolate; overflow: hidden; color: var(--ink);
+}
+.hero { padding: clamp(44px, 7vw, 84px) 0 clamp(40px, 6vw, 72px); background: linear-gradient(180deg, var(--dawn-night) 0%, #14305A 55%, var(--dawn-blue) 100%); }
+.philosophy-hero { background: linear-gradient(180deg, #14305A, var(--dawn-night)); }
+.philosophy-hero::after { display: none; }
+.section--vision { padding: clamp(48px, 8vw, 88px) 0; background: linear-gradient(180deg, var(--dawn-blue) 0%, #14305A 40%, var(--dawn-night) 100%); }
+.section--vision + .site-footer, .site-main:has(> .section--vision:last-child) + .site-footer { margin-top: 0; }
+.site-footer { background: linear-gradient(180deg, #14305A, var(--dawn-night)); color: #C9D3E3; }
+/* Stars (two layers that take turns) and the first light of morning. */
+.hero::before, .section--vision::before, .site-footer::before, .greet--night::before, .greet--dawn::before {
+    content: ""; position: absolute; inset: 0; z-index: -1; opacity: .75;
+    background: radial-gradient(1.5px 1.5px at 20% 30%, #FFFFFF, transparent) 0 0 / 260px 300px, radial-gradient(1px 1px at 70% 65%, #FFFFFF, transparent) 0 0 / 190px 210px, radial-gradient(2px 2px at 35% 20%, var(--dawn-gold), transparent) 0 0 / 430px 380px, radial-gradient(1.5px 1.5px at 85% 75%, var(--dawn-mint), transparent) 0 0 / 370px 420px;
+}
+.hero::after, .section--vision::after, .site-footer::after { content: ""; position: absolute; z-index: -1; right: -180px; bottom: -330px; width: 760px; height: 560px; background: radial-gradient(closest-side, rgba(255, 198, 61, .42), rgba(127, 227, 185, .12) 60%, transparent); }
+.site-footer::after { right: auto; left: 50%; bottom: -380px; width: 1100px; margin-left: -550px; }
+.hero .text-accent, .greet .greeting { background: linear-gradient(90deg, var(--dawn-mint), var(--dawn-gold)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero .btn:not(.btn--ghost), .section--vision .btn:not(.btn--ghost) { background: var(--dawn-gold); border-color: var(--dawn-gold); color: #14213D; }
+.hero .btn--ghost, .section--vision .btn--ghost { border-color: rgba(255, 255, 255, .55); color: #FFFFFF; }
+.hero .btn--ghost:hover, .section--vision .btn--ghost:hover { background: rgba(255, 255, 255, .14); }
+.hero .brand__logo--light { display: none !important; }
+.hero .brand__logo--dark { display: block !important; }
+.hero__mark { border-radius: 50%; background: radial-gradient(closest-side, rgba(127, 227, 185, .2), transparent); }
+.section--vision .value { border-left-width: 1px; border-top: 3px solid var(--dawn-gold); }
+.section--vision .value--understand, .section--vision .value--honesty, .section--vision .value--courage { border-top-color: #7FB3EE; }
+.section--vision .value--apply, .section--vision .value--respect, .section--vision .value--big_picture { border-top-color: var(--dawn-mint); }
+.section--vision .vision-quote { font-size: clamp(1.4rem, 4vw, 2.1rem); line-height: 1.35; margin-bottom: 1em; }
+/* One long line of light: it runs through the words from the first to the last, over every line break. */
+.vision-quote [data-read] { --walked: 1; background: linear-gradient(90deg, #FFFFFF calc(100% - 3em), rgba(255, 255, 255, 0)) 0 0 / calc(var(--walked) * (100% + 3em)) 100% no-repeat, linear-gradient(#9DB0CC, #9DB0CC); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* The greeting stands under the sky outside: night, dawn, day or dusk. */
+.greet { margin-bottom: 16px; padding: clamp(20px, 4vw, 34px) clamp(18px, 4vw, 36px); padding-right: clamp(84px, 16vw, 190px); border-radius: 22px; box-shadow: 0 14px 40px rgba(6, 12, 28, .2); background: linear-gradient(160deg, var(--dawn-night), #14305A 60%, var(--dawn-blue)); }
+.greet > :first-child { margin-top: 0; }
+.greet > :last-child { margin-bottom: 0; }
+.greet--dawn { background: linear-gradient(165deg, #1B2B5A, #31508A 55%, #7A4B52); }
+.greet--day { background: linear-gradient(165deg, #1A4A84, #225E97 70%, #1B665C); }
+.greet--dusk { background: linear-gradient(165deg, #241F4C, #5A2F5C 60%, #96452F); }
+/* Sun or moon. */
+.greet::after { content: ""; position: absolute; z-index: -1; right: clamp(18px, 5vw, 60px); top: 50%; width: clamp(46px, 9vw, 84px); aspect-ratio: 1; margin-top: calc(clamp(46px, 9vw, 84px) / -2); border-radius: 50%; }
+.greet--night::after { background: radial-gradient(circle at 34% 40%, transparent 0 54%, #F6EFD4 56%); box-shadow: 0 0 60px 12px rgba(246, 239, 212, .12); transform: rotate(-20deg); }
+.greet--day::after, .greet--dawn::after, .greet--dusk::after { background: radial-gradient(circle, #FFE9A8, var(--dawn-gold) 70%); box-shadow: 0 0 0 10px rgba(255, 198, 61, .18), 0 0 0 24px rgba(255, 198, 61, .09), 0 0 70px 20px rgba(255, 198, 61, .3); }
+.greet--dawn::after { top: 92%; }
+.greet--dusk::after { top: 86%; background: radial-gradient(circle, #FFD08A, #F0803C 75%); }
+.greet--dawn::before { opacity: .35; }
+.greet--day::before { content: ""; position: absolute; inset: 0 -30% 0 0; z-index: -1; background: radial-gradient(closest-side, rgba(255, 255, 255, .2), transparent) 8% 120% / 340px 120px no-repeat, radial-gradient(closest-side, rgba(255, 255, 255, .16), transparent) 62% -10% / 420px 130px no-repeat; }
+
+/* Pages without a hero: a breath of the same morning behind the first lines. */
+.aurora { position: absolute; z-index: -1; left: 0; right: 0; height: 520px; overflow: hidden; pointer-events: none; -webkit-mask-image: linear-gradient(#000 30%, transparent); mask-image: linear-gradient(#000 30%, transparent); }
+.aurora i { position: absolute; inset: -20% -10%; opacity: .5; background: radial-gradient(closest-side, var(--green-tint), transparent) 0 0 / 60% 90% no-repeat, radial-gradient(closest-side, var(--amber-tint), transparent) 100% 10% / 55% 80% no-repeat, radial-gradient(closest-side, var(--blue-tint), transparent) 45% 100% / 70% 90% no-repeat; }
+:root:not([data-theme="dark"]) .aurora i { opacity: 1; }
+body:has(.hero) .aurora, body[data-path^="/assessments/"] .aurora, body[data-path^="/apply/quiz"] .aurora { display: none; }
+
+/* Headings: a short line in the colours of the path. */
+.section > .container > h2:not(.h3):not(.sr-only) { padding-bottom: 10px; background: linear-gradient(90deg, var(--green), var(--amber)) 0 100% / 72px 4px no-repeat; }
+.alive .site-main .section > .container > h2:not(.h3):not(.is-drawn) { background-size: 0 4px; }
+.alive .section > .container > h2 { transition: background-size .8s cubic-bezier(.2, .8, .2, 1); }
+.alive .prose h2::after { transform-origin: left; transition: transform .8s cubic-bezier(.2, .8, .2, 1); }
+.alive .site-main .prose h2:not(.is-drawn)::after { transform: scaleX(0); }
+.scroll-progress__bar { background: linear-gradient(90deg, var(--green), var(--amber)); }
+.site-nav > a:not(.btn):not(.bell):not(.nav-avatar) { background: linear-gradient(90deg, var(--green), var(--amber)) 0 100% / 0 3px no-repeat; transition: background-size .3s ease; }
+.site-nav > a:not(.btn):not(.bell):not(.nav-avatar):hover { background-size: 100% 3px; }
+.site-nav > a[aria-current="page"]:not(.btn):not(.bell):not(.nav-avatar) { background-size: 100% 3px; box-shadow: none; }
+
+/* The path, on ordinary pages. */
+.walk { --walked: 1; position: relative; padding-left: clamp(24px, 5vw, 44px); }
+.walk::before, .walk::after { content: ""; position: absolute; left: 5px; top: 8px; bottom: 8px; width: 3px; border-radius: 3px; background: var(--line); }
+.walk::after { background: linear-gradient(180deg, var(--green), var(--amber)); transform: scaleY(var(--walked)); transform-origin: top; }
+.walk .philosophy-belief { position: relative; }
+.walk .philosophy-belief::before { content: ""; position: absolute; z-index: 1; left: calc(-1 * clamp(24px, 5vw, 44px) - 2px); top: 28px; width: 17px; height: 17px; border-radius: 50%; border: 3px solid var(--green); background: var(--paper); }
+.walk.is-walking .philosophy-belief::before { transition: background .4s, box-shadow .4s, border-color .4s; }
+.walk.is-walking .philosophy-belief.is-reached::before { background: var(--amber); border-color: var(--amber); }
+.walk.is-walking .philosophy-belief.is-here::before { box-shadow: 0 0 0 6px rgba(242, 169, 0, .25); }
+.walk.is-walking > p { opacity: .55; transition: opacity .6s ease; }
+.walk.is-walking > p.is-reached { opacity: 1; }
+.steps .step { position: relative; }
+.step::after { content: ""; position: absolute; top: 37px; left: 68px; right: 18px; height: 3px; border-radius: 3px; background: linear-gradient(90deg, var(--green), var(--amber)); transform-origin: left; }
+.steps.is-walking .step::after { transform: scaleX(0); }
+.steps.is-walking .step.is-reached::after { transform: none; transition: transform .7s ease; }
+.steps.is-walking .step__num { background: var(--mist); color: var(--slate); }
+.steps.is-walking .is-reached .step__num { background: var(--amber); color: #14213D; box-shadow: 0 0 0 6px rgba(242, 169, 0, .2); transition: background .4s, color .4s, box-shadow .8s; }
+.steps.is-walking .is-reached:nth-child(2) .step__num, .steps.is-walking .is-reached:nth-child(2)::after { transition-delay: .35s; }
+.steps.is-walking .is-reached:nth-child(3) .step__num, .steps.is-walking .is-reached:nth-child(3)::after { transition-delay: .7s; }
+.steps.is-walking .is-reached:nth-child(4) .step__num, .steps.is-walking .is-reached:nth-child(4)::after { transition-delay: 1.05s; }
+
+/* Cards answer. */
+.has-light { background-image: radial-gradient(220px circle at var(--mx, 50%) var(--my, 50%), rgba(127, 227, 185, .24), rgba(255, 198, 61, .1) 55%, transparent); }
+.tile.has-light, .card.has-light, .step.has-light, .subject-card.has-light, .stat-tile.has-light { box-shadow: 0 8px 26px rgba(20, 33, 61, .13); }
+.is-awake { box-shadow: 0 0 0 2px var(--amber), 0 10px 28px rgba(242, 169, 0, .2); }
+.tap-light, .spark { position: fixed; z-index: 1200; pointer-events: none; border-radius: 50%; }
+.tap-light { width: 76px; height: 76px; margin: -38px 0 0 -38px; border: 3px solid var(--amber); background: radial-gradient(closest-side, rgba(127, 227, 185, .5), transparent); animation: tap-light .55s ease-out both; }
+.spark { width: 10px; height: 10px; margin: -5px; background: var(--amber); animation: spark .85s cubic-bezier(.1, .7, .3, 1) both; }
+.spark:nth-of-type(even) { background: var(--green); }
+@keyframes tap-light { from { transform: scale(.25); opacity: .9; } to { transform: scale(1.15); opacity: 0; } }
+@keyframes spark { from { transform: none; opacity: 1; } 60% { opacity: 1; } to { transform: translate(var(--sx, 0), var(--sy, 0)) scale(.3); opacity: 0; } }
+
+@media (prefers-reduced-motion: no-preference) {
+    .hero::before, .section--vision::before, .site-footer::before, .greet--night::before { animation: twinkle 6s ease-in-out infinite alternate; }
+    .hero::after, .section--vision::after, .site-footer::after { animation: first-light 9s ease-in-out infinite alternate; }
+    .greet--day::before { animation: clouds 26s ease-in-out infinite alternate; }
+    .greet--day::after, .greet--dawn::after, .greet--dusk::after { animation: sun-breathes 5s ease-in-out infinite alternate; }
+    .aurora i { animation: aurora 16s ease-in-out infinite alternate; }
+    .hero__mark { animation: float 7s ease-in-out infinite alternate; }
+    .hero :is(.eyebrow, h1, .lead, .hero__actions, .hero__links), .greet > * { animation: words-rise .7s cubic-bezier(.2, .8, .2, 1) both; }
+    .hero h1, .greet > :nth-child(2) { animation-delay: .08s; }
+    .hero .lead, .greet > :nth-child(3) { animation-delay: .18s; }
+    .hero .hero__actions { animation-delay: .28s; }
+    .hero .hero__links { animation-delay: .36s; }
+    .hero .hero__actions .btn:first-child { animation: call 3.6s 2s ease-in-out infinite; }
+    .alert--success { animation: good-news 1.6s ease-out both; }
+}
+@keyframes first-light { from { opacity: .55; transform: scale(.92); } to { opacity: 1; transform: scale(1.08); } }
+@keyframes clouds { from { transform: none; } to { transform: translateX(-14%); } }
+@keyframes sun-breathes { from { transform: scale(.96); } to { transform: scale(1.05); } }
+@keyframes aurora { from { transform: translate(-3%, -2%); } to { transform: translate(4%, 5%) scale(1.06); } }
+@keyframes float { from { transform: translateY(-6px); } to { transform: translateY(8px); } }
+@keyframes words-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes call { 0%, 100% { box-shadow: 0 0 0 0 rgba(255, 198, 61, 0); } 50% { box-shadow: 0 0 0 7px rgba(255, 198, 61, .25), 0 6px 26px rgba(255, 198, 61, .35); } }
+@keyframes good-news { from { box-shadow: 0 0 0 0 rgba(31, 157, 107, .5); } to { box-shadow: 0 0 0 16px rgba(31, 157, 107, 0); } }
+.is-away, .is-away::before, .is-away::after, .is-away *, .is-resting :is(.hero, .section--vision, .site-footer, .greet, .aurora i)::before, .is-resting :is(.hero, .section--vision, .site-footer, .greet)::after, .is-resting .aurora i { animation-play-state: paused; }
+@media (forced-colors: active) { .vision-quote [data-read], .hero .text-accent, .greet .greeting { color: CanvasText; background: none; } }
+@media print {
+    .aurora, .tap-light, .spark, .hero::before, .hero::after, .section--vision::before, .section--vision::after, .greet::before, .greet::after { display: none; }
+    .hero, .section--vision, .greet { --ink: #000000; --slate: #333333; --link: #1D4E89; --green-text: #157A52; background: none; box-shadow: none; padding: 0; }
+    .vision-quote [data-read], .hero .text-accent, .greet .greeting { color: #000000; background: none; }
+    .walk.is-walking > p { opacity: 1; }
+}

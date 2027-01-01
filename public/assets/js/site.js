@@ -56,10 +56,12 @@
     // ----- Gentle entrance: cards ease in as they scroll into view -----
     const calm = root.dataset.motion === 'reduce' || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
     if (!calm && 'IntersectionObserver' in window && !root.hasAttribute('data-theme-fixed')) {
-        const items = document.querySelectorAll('.site-main .tile, .site-main .section-card, .site-main .student-row, .site-main .inbox-row, .site-main .card');
+        const items = document.querySelectorAll('.site-main .tile, .site-main .section-card, .site-main .student-row, .site-main .inbox-row, .site-main .card, .site-main .subject-card, .site-main .step, .site-main .value, .site-main .stat-tile');
         if (items.length > 0) {
             root.classList.add('js-reveal');
+            let works = false;
             const io = new IntersectionObserver((entries) => {
+                works = true;
                 entries.forEach((entry) => {
                     if (entry.isIntersecting) {
                         entry.target.classList.add('is-visible');
@@ -68,8 +70,8 @@
                 });
             }, { rootMargin: '0px 0px -5% 0px' });
             items.forEach((item, i) => { item.classList.add('reveal-item', `reveal-item--${i % 5}`); io.observe(item); });
-            // Never leave anything hidden (e.g. printing, or an observer that does not fire).
-            window.setTimeout(() => items.forEach((item) => item.classList.add('is-visible')), 2500);
+            // Never leave anything hidden when the observer does not fire; printing has its own rule in the stylesheet.
+            window.setTimeout(() => { if (!works) items.forEach((item) => item.classList.add('is-visible')); }, 2500);
         }
     }
 

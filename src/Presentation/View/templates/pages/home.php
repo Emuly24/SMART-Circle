@@ -42,7 +42,7 @@
 <section class="section">
     <div class="container">
         <h2>How SMART Circle works</h2>
-        <ol class="steps">
+        <ol class="steps" data-walk=".step">
             <li class="step">
                 <span class="step__num">1</span>
                 <h3>Apply</h3>
@@ -88,7 +88,7 @@
 <section class="section section--vision">
     <div class="container narrow-wide">
         <p class="eyebrow">Our vision</p>
-        <p class="vision-quote"><?= e(\SmartCircle\Support\Identity::VISION) ?></p>
+        <p class="vision-quote"><span data-read><?= e(\SmartCircle\Support\Identity::VISION) ?></span></p>
         <ul class="values values--compact">
             <?php foreach (array_slice(\SmartCircle\Support\Identity::VALUES, 0, 6, true) as $key => [$value, $meaning]): ?>
                 <li class="value value--<?= e($key) ?>"><strong><?= e($value) ?></strong><span><?= e($meaning) ?></span></li>

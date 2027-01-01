@@ -85,6 +85,7 @@ export function enhance(node, how = {}) {
             b.innerHTML = li.innerHTML;
             on(b, () => {
                 if (!how.sprint) { b.classList.add(i === Number(q.data.correct) ? 'is-right' : 'is-other'); b.disabled = true; }
+                if (i === Number(q.data.correct)) b.dispatchEvent(new CustomEvent('sc:right', { bubbles: true })); // sparks: alive.js
                 judge(String(i), b.textContent);
                 if (i === Number(q.data.correct) || how.sprint) buttons.forEach((x) => { x.disabled = true; });
             });
