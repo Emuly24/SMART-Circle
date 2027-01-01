@@ -44,7 +44,7 @@ final class TopicRepository
     }
 
     /** @return list<array{id: int, form: int, subject: string, label: string}> for choosing a lesson's topic */
-    public function options(): array
+    public function options(?int $form = null, ?string $subject = null, bool $mainOnly = false): array
     {
         return array_map(static fn (array $r): array => [
             'id' => (int) $r['id'],
@@ -54,7 +54,9 @@ final class TopicRepository
         ], $this->db->all(
             'SELECT t.id, t.form, t.subject, t.title, p.title AS parent_title FROM topics t
              LEFT JOIN topics p ON p.id = t.parent_id
-             WHERE t.is_active = 1 ORDER BY t.form, t.subject, COALESCE(t.parent_id, t.id), t.parent_id IS NOT NULL, t.sort_order'
+             WHERE t.is_active = 1 AND (? IS NULL OR t.form = ?) AND (? IS NULL OR t.subject = ?)' . ($mainOnly ? ' AND t.parent_id IS NULL' : '') . '
+             ORDER BY t.form, t.subject, COALESCE(p.sort_order, t.sort_order), COALESCE(t.parent_id, t.id), t.parent_id IS NOT NULL, t.sort_order',
+            [$form, $form, $subject, $subject]
         ));
     }
 
@@ -75,11 +77,32 @@ final class TopicRepository
         );
     }
 
-    public function update(int $id, ?string $unit, string $title, ?string $objectives, int $sortOrder, bool $active): void
+    private const COLUMNS = ['unit', 'code', 'term', 'title', 'description', 'objectives', 'syllabus_ref', 'sort_order', 'is_active'];
+
+    /**
+     * Changes a topic and keeps what it was before.
+     * @param array<string, array{from: mixed, to: mixed}> $changes column => values
+     */
+    public function change(int $id, array $changes, string $action, ?int $userId, ?int $suggestionId = null): void
     {
-        $this->db->run(
-            'UPDATE topics SET unit = ?, title = ?, objectives = ?, sort_order = ?, is_active = ? WHERE id = ?',
-            [$unit, $title, $objectives, $sortOrder, $active ? 1 : 0, $id]
+        $changes = array_intersect_key($changes, array_flip(self::COLUMNS));
+        $this->db->transaction(static function (Database $db) use ($id, $changes, $action, $userId, $suggestionId): void {
+            if ($changes !== []) {
+                $db->run('UPDATE topics SET ' . implode(', ', array_map(static fn (string $c): string => $c . ' = ?', array_keys($changes))) . ' WHERE id = ?',
+                    [...array_map(static fn (array $c): mixed => $c['to'], array_values($changes)), $id]);
+            }
+            $db->run('INSERT INTO topic_versions (topic_id, action, changes, suggestion_id, user_id) VALUES (?, ?, ?, ?, ?)',
+                [$id, $action, json_encode($changes, JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR), $suggestionId, $userId]);
+        });
+    }
+
+    /** @return list<array<string, mixed>> newest first, with who made the change and who suggested it */
+    public function versions(int $id): array
+    {
+        return $this->db->all(
+            'SELECT v.*, u.full_name, p.full_name AS suggested_by FROM topic_versions v LEFT JOIN users u ON u.id = v.user_id
+             LEFT JOIN topic_suggestions g ON g.id = v.suggestion_id LEFT JOIN users p ON p.id = g.user_id WHERE v.topic_id = ? ORDER BY v.id DESC LIMIT 50',
+            [$id]
         );
     }
 
@@ -114,7 +137,6 @@ final class TopicRepository
         return $this->db->all('SELECT id, form, subject FROM topics WHERE is_active = 1');
     }
 
-    /** @return array<int, string> topic id => subject */
     /** @return array<int, int> topic id => form */
     public function formMap(): array
     {
@@ -126,6 +148,7 @@ final class TopicRepository
         return $out;
     }
 
+    /** @return array<int, string> topic id => subject */
     public function subjectMap(): array
     {
         $out = [];

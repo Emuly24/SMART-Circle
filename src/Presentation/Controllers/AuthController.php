@@ -5,9 +5,12 @@ declare(strict_types=1);
 namespace SmartCircle\Presentation\Controllers;
 
 use SmartCircle\Application\Auth\AuthService;
+use SmartCircle\Application\Auth\LoginResult;
+use SmartCircle\Application\Security\FormGuard;
 use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\Request;
 use SmartCircle\Presentation\Http\Response;
+use SmartCircle\Presentation\Http\ReturnTo;
 use SmartCircle\Presentation\Http\Session;
 use SmartCircle\Presentation\View\View;
 
@@ -18,6 +21,8 @@ final class AuthController
         private readonly Session $session,
         private readonly Context $context,
         private readonly View $view,
+        private readonly ReturnTo $returnTo,
+        private readonly FormGuard $guard,
     ) {
     }
 
@@ -34,7 +39,8 @@ final class AuthController
     public function login(Request $request): Response
     {
         $phone = trim($request->input('phone'));
-        $result = $this->auth->attempt($phone, $request->input('password'), $request->ip());
+        $blocked = $this->guard->check('login', $request->allInput(), $request->ip());
+        $result = $blocked !== '' ? LoginResult::failed($blocked) : $this->auth->attempt($phone, $request->input('password'), $request->ip());
 
         if (!$result->ok || $result->userId === null) {
             return Response::html(
@@ -44,15 +50,8 @@ final class AuthController
         }
 
         $this->session->login($result->userId);
-        $intended = $this->session->get('intended');
-        $this->session->forget('intended');
 
-        // Only same-site paths, never a full URL (prevents open redirects).
-        $target = is_string($intended) && str_starts_with($intended, '/') && !str_starts_with($intended, '//')
-            ? $intended
-            : '/dashboard';
-
-        return Response::redirect($target);
+        return $this->returnTo->back($request, $request->input('at'));
     }
 
     public function logout(Request $request): Response

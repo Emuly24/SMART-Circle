@@ -1,0 +1,182 @@
+<?php
+
+declare(strict_types=1);
+
+namespace SmartCircle\Application\Notes;
+
+use SmartCircle\Application\Assessments\QuestionForm;
+use SmartCircle\Application\Booklets\BookletService;
+use SmartCircle\Application\Library\LibraryService;
+use SmartCircle\Data\Repositories\AssessmentRepository;
+use SmartCircle\Data\Repositories\NoteRepository;
+use SmartCircle\Data\Repositories\QuestionRepository;
+use SmartCircle\Data\Repositories\TopicRepository;
+
+/**
+ * Ready-made notes that come with the site (database/notes). A tutor looks at them and adds them with one button; from
+ * then on they are ordinary notes: everyone reads the text and pictures in the free library, admitted students also
+ * get the exercises, and the tutor changes what they like.
+ */
+final class ReadyNotes
+{
+    public const AUTHORS = 'The SMART Circle team';
+    /** File name: form-subject-words.txt */
+    private const KEY = '/^([1-4])-([a-z]+)-[a-z0-9-]+$/';
+
+    public function __construct(
+        private readonly string $dir,
+        private readonly NoteRepository $notes,
+        private readonly NoteService $service,
+        private readonly TopicRepository $topics,
+        private readonly AssessmentRepository $assessments,
+        private readonly QuestionRepository $questions,
+        private readonly BookletService $booklets,
+        private readonly LibraryService $library,
+    ) {
+    }
+
+    /**
+     * Every set, with the notes made from it (if any) and its topic in this site's list.
+     * @return list<array<string, mixed>> key, form, subject, title, topic, topic_id, summary, sections, pictures, exercises, questions, note_id
+     */
+    public function all(): array
+    {
+        $made = $this->notes->readyKeys();
+        $topics = [];
+        $out = [];
+        foreach (glob($this->dir . '/*.txt') ?: [] as $file) {
+            $key = basename($file, '.txt');
+            if (preg_match(self::KEY, $key, $m) !== 1) {
+                continue;
+            }
+            $n = ReadyNotesText::parse((string) file_get_contents($file));
+            $topics[$m[1] . $m[2]] ??= $this->topics->forFormSubject((int) $m[1], $m[2], true);
+            $count = static fn (string $type): int => count(array_filter($n['parts'], static fn (array $p): bool => $p['type'] === $type));
+            $out[] = ['key' => $key, 'form' => (int) $m[1], 'subject' => $m[2], 'title' => $n['title'], 'topic' => $n['topic'], 'summary' => $n['summary'],
+                'topic_id' => self::topicId($topics[$m[1] . $m[2]], $n['topic']), 'sections' => $count('text'), 'pictures' => $count('picture'), 'exercises' => $count('exercise'),
+                'questions' => array_sum(array_map(static fn (array $p): int => count($p['questions'] ?? []), $n['parts'])), 'note_id' => $made[$key] ?? null];
+        }
+
+        return $out;
+    }
+
+    /** @return array<string, mixed>|null the whole set, to look at before adding it */
+    public function find(string $key): ?array
+    {
+        $file = $this->dir . '/' . $key . '.txt';
+        if (preg_match(self::KEY, $key, $m) !== 1 || !is_file($file)) {
+            return null;
+        }
+
+        return ['key' => $key, 'form' => (int) $m[1], 'subject' => $m[2], 'note_id' => $this->notes->readyKeys()[$key] ?? null] + ReadyNotesText::parse((string) file_get_contents($file));
+    }
+
+    public function picture(string $name): ?string
+    {
+        $file = $this->dir . '/pictures/' . $name . '.png';
+
+        return preg_match('/^[a-z0-9-]+$/', $name) === 1 && is_file($file) ? $file : null;
+    }
+
+    /** @param list<array<string, mixed>> $topics */
+    private static function topicId(array $topics, string $title): ?int
+    {
+        foreach ($topics as $t) {
+            if ($t['parent_id'] === null && mb_strtolower(trim((string) $t['title'])) === mb_strtolower($title)) {
+                return (int) $t['id'];
+            }
+        }
+
+        return null;
+    }
+
+    /**
+     * Makes notes from one set: text, pictures, exercises with their questions, and the booklet's cover.
+     * @return array{error: string, id: ?int}
+     */
+    public function add(string $key, int $userId): array
+    {
+        $set = $this->find($key);
+        if ($set === null) {
+            return ['error' => 'These notes were not found.', 'id' => null];
+        }
+        if ($set['note_id'] !== null) {
+            return ['error' => '', 'id' => (int) $set['note_id']];
+        }
+        $topic = self::topicId($this->topics->forFormSubject($set['form'], $set['subject'], true), $set['topic']);
+        if ($topic === null) {
+            return ['error' => '“' . $set['title'] . '” needs the topic “' . $set['topic'] . '” in Form ' . $set['form'] . '. Add it under Topics, then try again.', 'id' => null];
+        }
+        $saved = $this->service->save(null, ['kind' => 'notes', 'title' => $set['title'], 'form' => $set['form'], 'subject' => $set['subject'], 'topic_id' => $topic, 'summary' => $set['summary']], $userId);
+        $id = $saved['id'];
+        if ($id === null) {
+            return ['error' => (string) reset($saved['errors']), 'id' => null];
+        }
+        foreach ($set['parts'] as $p) {
+            if ($p['type'] === 'text') {
+                $this->service->addText($id, $p['body']);
+            } elseif ($p['type'] === 'picture') {
+                $file = $this->picture((string) $p['name']);
+                if ($file === null || !$this->service->addImageData($id, (string) file_get_contents($file), 'png', $p['body'], (string) $p['alt'])) {
+                    return $this->undo($id, 'A picture of “' . $set['title'] . '” could not be stored. Is there space left on the server?');
+                }
+            } else {
+                $exercise = $this->service->addCheckpoint($id, (bool) $p['final'], $userId);
+                foreach ($p['questions'] as $q) {
+                    $v = QuestionForm::validate($q + ['form' => $set['form'], 'subject' => $set['subject'], 'topic_id' => $topic]);
+                    if ($v['errors'] !== []) {
+                        return $this->undo($id, 'A question of “' . $set['title'] . '” could not be read.');
+                    }
+                    $this->assessments->addQuestion($exercise, $this->questions->create($v['clean'], $userId));
+                }
+            }
+        }
+        $this->booklets->save($id, ['summary' => $set['summary'], 'objectives' => implode("\n", $set['objectives']), 'authors' => self::AUTHORS], $userId);
+        $this->notes->setReadyKey($id, $key); // last: half-made notes are not taken for finished ones
+
+        return ['error' => '', 'id' => $id];
+    }
+
+    /** @return array{error: string, id: null} */
+    private function undo(int $noteId, string $error): array
+    {
+        foreach ($this->notes->blocks($noteId) as $b) {
+            foreach ($b['assessment_id'] !== null ? $this->assessments->questions((int) $b['assessment_id']) : [] as $q) {
+                $this->questions->delete((int) $q['id']);
+            }
+        }
+        $this->service->delete($noteId);
+
+        return ['error' => $error, 'id' => null];
+    }
+
+    /**
+     * Adds sets, opens them to everyone and tells students once. Stops when the time is used up (shared hosts cut
+     * long requests), so the page can be asked for the rest.
+     * @param list<string> $keys
+     * @return array{added: int, left: int, errors: list<string>}
+     */
+    public function publish(array $keys, int $userId, float $seconds = 12.0): array
+    {
+        $until = microtime(true) + $seconds;
+        $done = [];
+        $errors = [];
+        $left = 0;
+        foreach ($keys as $key) {
+            if (microtime(true) > $until) {
+                $left++;
+                continue;
+            }
+            $r = $this->add($key, $userId);
+            if ($r['id'] === null) {
+                $errors[] = $r['error'];
+                continue;
+            }
+            $error = $this->service->publish($r['id'], false) ?: $this->library->setNoteInLibrary($r['id'], true);
+            $error === '' ? $done[] = $r['id'] : $errors[] = $error;
+        }
+        $this->service->tellReaders($done);
+
+        return ['added' => count($done), 'left' => $left, 'errors' => $errors];
+    }
+}

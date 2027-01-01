@@ -26,10 +26,10 @@ final class PartnerRepository
     {
         return $this->db->one(
             "SELECT u.id, u.full_name, u.honorific AS title, u.phone, u.email, u.status, u.last_login_at, u.created_at,
-                    pp.school_id, pp.subjects, pp.verified_at, pp.guest_teacher, s.name AS school_name, s.district
+                    pp.school_id, pp.subjects, pp.verified_at, pp.guest_teacher, pp.guest_until, s.name AS school_name, s.district
              FROM users u JOIN partner_profiles pp ON pp.user_id = u.id
              LEFT JOIN schools s ON s.id = pp.school_id
-             WHERE u.id = ? AND u.role = 'partner'",
+             WHERE u.id = ? AND u.role = 'partner' AND u.status <> 'removed'",
             [$userId]
         );
     }
@@ -43,8 +43,15 @@ final class PartnerRepository
                     (SELECT MAX(c.reported_at) FROM topic_coverage c WHERE c.reported_by = u.id) AS last_report
              FROM users u JOIN partner_profiles pp ON pp.user_id = u.id
              LEFT JOIN schools s ON s.id = pp.school_id
-             WHERE u.role = 'partner' ORDER BY s.name, u.full_name"
+             WHERE u.role = 'partner' AND u.status <> 'removed' ORDER BY s.name, u.full_name"
         );
+    }
+
+    public function schoolOf(int $userId): ?int
+    {
+        $v = $this->db->scalar('SELECT school_id FROM partner_profiles WHERE user_id = ?', [$userId]);
+
+        return $v === null ? null : (int) $v;
     }
 
     public function setStatus(int $userId, string $status): void

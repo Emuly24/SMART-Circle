@@ -8,15 +8,13 @@ use SmartCircle\Data\Repositories\ApplicationRepository;
 use SmartCircle\Data\Repositories\IntakeRepository;
 use SmartCircle\Support\Codes;
 use SmartCircle\Support\PhoneNumber;
-use SmartCircle\Support\Subjects;
 use SmartCircle\Support\UploadedFile;
 
 /**
- * The public side of admissions: apply, take the entry quiz, check status.
+ * The public side of admissions: apply and check status. The entry quiz is in EntryQuiz.
  */
 final class ApplicationService
 {
-    public const QUIZ_MINUTES = 20;
     public const MAX_REPORT_BYTES = 3 * 1024 * 1024;
     private const REPORT_TYPES = ['image/jpeg' => 'jpg', 'image/png' => 'png', 'application/pdf' => 'pdf'];
 
@@ -140,51 +138,6 @@ final class ApplicationService
         $phone = PhoneNumber::normalize($phone);
 
         return $app !== null && $phone !== null && hash_equals((string) $app['phone'], $phone) ? $app : null;
-    }
-
-    public function canTakeQuiz(array $app): bool
-    {
-        return $app['quiz_finished_at'] === null && in_array($app['status'], ['submitted', 'shortlisted'], true);
-    }
-
-    /** @return list<array<string, mixed>> questions for this applicant's form and track (answers not included) */
-    public function startQuiz(array $app): array
-    {
-        $this->applications->startQuiz((int) $app['id']);
-
-        return array_map(
-            static fn (array $q): array => array_diff_key($q, ['correct' => 1, 'explanation' => 1]),
-            $this->applications->quizQuestions((int) $app['form'], Subjects::forTrack((string) $app['track']))
-        );
-    }
-
-    /**
-     * @param array<string, string> $answers question id => a|b|c|d
-     * @return array{score: int, total: int}
-     */
-    public function submitQuiz(array $app, array $answers): array
-    {
-        if (!$this->canTakeQuiz($app)) {
-            throw new AdmissionException('The entry quiz has already been completed.');
-        }
-        $questions = $this->applications->quizQuestions((int) $app['form'], Subjects::forTrack((string) $app['track']));
-
-        // Answers after the time limit (plus 2 minutes' grace for slow connections) do not count.
-        $started = $app['quiz_started_at'] !== null ? strtotime((string) $app['quiz_started_at']) : time();
-        $late = time() - $started > (self::QUIZ_MINUTES + 2) * 60;
-
-        $rows = [];
-        $score = 0;
-        foreach ($questions as $q) {
-            $chosen = $answers[(string) $q['id']] ?? null;
-            $chosen = in_array($chosen, ['a', 'b', 'c', 'd'], true) && !$late ? $chosen : null;
-            $correct = $chosen !== null && $chosen === $q['correct'];
-            $score += $correct ? 1 : 0;
-            $rows[] = ['question_id' => (int) $q['id'], 'chosen' => $chosen, 'is_correct' => $correct];
-        }
-        $this->applications->saveQuiz((int) $app['id'], $rows, $score, count($questions));
-
-        return ['score' => $score, 'total' => count($questions)];
     }
 
     public function reportPath(array $app): ?string

@@ -48,20 +48,23 @@
                     <p><strong>Form <?= e($g['form']) ?> <?= e($names[$g['subject']] ?? $g['subject']) ?>:</strong> <?= e($g['title']) ?><?= $g['parent_title'] ? ' <span class="muted">(under “' . e($g['parent_title']) . '”)</span>' : '' ?>
                         <span class="muted">· <?= e($g['school_name'] ?? '') ?>, <?= e($g['full_name'] ?? '') ?></span></p>
                     <?php if ($g['note']): ?><p class="muted"><?= e($g['note']) ?></p><?php endif; ?>
+                    <?php if ($g['kind'] === 'edit'): ?><p>Suggested change:</p><?= $view->partial('topic_changes', ['changes' => $g['details']]) ?>
+                    <?php elseif ($g['kind'] === 'archive'): ?><p><strong>Archive this topic.</strong> It is hidden from students; lessons, notes and work on it are kept.</p>
+                    <?php elseif ($g['details'] !== []): ?><p class="muted"><?= e(implode(' · ', array_map(static fn (string $f, mixed $v): string => (\SmartCircle\Application\Topics\TopicService::DETAILS[$f] ?? $f) . ': ' . $v, array_keys($g['details']), $g['details']))) ?></p><?php endif; ?>
                     <?php if ($g['status'] === 'pending'): ?>
                         <form method="post" action="/studio/contributions/suggestions/<?= e($g['id']) ?>" class="form">
                             <?= $csrf->field() ?>
                             <div class="field-row">
-                                <label class="field"><span class="field__label">Topic title <span class="muted">(you can reword it)</span></span><input type="text" name="title" maxlength="200" value="<?= e($g['title']) ?>"></label>
+                                <?php if ($g['kind'] === 'add'): ?><label class="field"><span class="field__label">Topic title <span class="muted">(you can reword it)</span></span><input type="text" name="title" maxlength="200" value="<?= e($g['title']) ?>"></label><?php endif; ?>
                                 <label class="field"><span class="field__label">Note to the teacher <span class="muted">(optional)</span></span><input type="text" name="note" maxlength="500"></label>
                             </div>
                             <div class="form-actions decision__buttons">
-                                <button type="submit" name="decision" value="add" class="btn btn--small btn--green">Add to the catalogue</button>
+                                <button type="submit" name="decision" value="add" class="btn btn--small btn--green"><?= ['add' => 'Add to the catalogue', 'edit' => 'Accept the change', 'archive' => 'Archive the topic'][$g['kind']] ?></button>
                                 <button type="submit" name="decision" value="decline" class="btn btn--small btn--ghost">Decline</button>
                             </div>
                         </form>
                     <?php else: ?>
-                        <p><span class="chip <?= $g['status'] === 'added' ? 'chip--recorded' : 'chip--closed' ?>"><?= $g['status'] === 'added' ? 'Added' : 'Declined' ?></span>
+                        <p><span class="chip <?= $g['status'] === 'added' ? 'chip--recorded' : 'chip--closed' ?>"><?= $g['status'] === 'added' ? ($g['kind'] === 'add' ? 'Added' : 'Accepted') : 'Declined' ?></span>
                             <?php if ($g['topic_id']): ?><a href="/studio/topics/<?= e($g['topic_id']) ?>">Open the topic</a><?php endif; ?></p>
                     <?php endif; ?>
                 </div>

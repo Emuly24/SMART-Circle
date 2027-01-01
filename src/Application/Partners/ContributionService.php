@@ -7,6 +7,7 @@ namespace SmartCircle\Application\Partners;
 use SmartCircle\Application\Calendar\CalendarService;
 use SmartCircle\Application\Notifications\NotificationService;
 use SmartCircle\Application\Topics\TopicService;
+use SmartCircle\Data\Repositories\AuditLogRepository;
 use SmartCircle\Data\Repositories\ContributionRepository;
 use SmartCircle\Support\Subjects;
 use SmartCircle\Support\UploadedFile;
@@ -42,6 +43,7 @@ final class ContributionService
         private readonly string $storageRoot,
         /** @var \Closure(): ?string the tutor's WhatsApp number */
         private readonly \Closure $tutorWhatsapp,
+        private readonly ?AuditLogRepository $audit = null,
     ) {
     }
 
@@ -226,7 +228,8 @@ final class ContributionService
     /* ---------- Topic suggestions ---------- */
 
     /**
-     * @param array<string, string> $in form, subject, parent_id, title, note
+     * @param list<string> $allowedSubjects
+     * @param array<string, string> $in form, subject, parent_id, title, note; also code, term, description, syllabus_ref
      * @return array<string, string> errors
      */
     public function suggest(int $userId, int $schoolId, string $school, array $allowedSubjects, array $in): array
@@ -251,21 +254,71 @@ final class ContributionService
                 $errors['parent_id'] = 'Choose a main topic from the same form and subject, or leave it empty.';
             }
         }
+        $d = TopicService::cleanDetails(['title' => 'x y'] + array_intersect_key($in, TopicService::DETAILS));
+        $errors += $d['errors'];
         if ($errors !== []) {
             return $errors;
         }
+        unset($d['clean']['title']);
         $note = trim($in['note'] ?? '');
         $this->repo->addSuggestion(['user_id' => $userId, 'school_id' => $schoolId, 'form' => $form, 'subject' => $subject,
-            'parent_id' => $parentId, 'title' => $title, 'note' => $note === '' ? null : mb_substr($note, 0, 1000)]);
+            'parent_id' => $parentId, 'title' => $title, 'note' => $note === '' ? null : mb_substr($note, 0, 1000),
+            'details' => array_filter($d['clean'], static fn (mixed $v): bool => $v !== null)]);
         $this->notifications->notifyTutors('suggestion', 'Topic suggested by ' . $school . ': ' . $title, 'Form ' . $form . ' ' . (Subjects::NAMES[$subject] ?? ''), '/studio/contributions');
 
         return [];
     }
 
-    /** @return list<array<string, mixed>> */
+    /**
+     * A change to a topic that is in the catalogue already, or a wish to archive it. Nothing changes until the tutor accepts.
+     * @param list<string> $allowedSubjects
+     * @param array<string, string> $in the fields of TopicService::DETAILS, and note
+     * @return array<string, string> errors
+     */
+    public function suggestChange(int $userId, int $schoolId, string $school, array $allowedSubjects, int $topicId, string $kind, array $in): array
+    {
+        $topic = $this->topics->find($topicId);
+        if ($topic === null || !(bool) $topic['is_active'] || !in_array($topic['subject'], $allowedSubjects, true)) {
+            return ['title' => 'Choose a topic in one of your subjects.'];
+        }
+        if (isset($this->repo->pendingFor($schoolId)[$topicId])) {
+            return ['title' => 'Your school has already suggested a change to this topic. Wait for the tutor’s answer first.'];
+        }
+        $note = mb_substr(trim($in['note'] ?? ''), 0, 1000);
+        $changes = [];
+        if ($kind === 'archive') {
+            if (mb_strlen($note) < 5) {
+                return ['archive' => 'Say why this topic should go, for example “no longer in the syllabus”.'];
+            }
+        } else {
+            $d = TopicService::cleanDetails(array_intersect_key($in, TopicService::DETAILS));
+            if ($d['errors'] !== []) {
+                return $d['errors'];
+            }
+            $order = trim($in['sort_order'] ?? '');
+            $changes = TopicService::differences($topic, $d['clean'] + ($order !== '' ? ['sort_order' => max(-32000, min(32000, (int) $order))] : []));
+            if ($changes === []) {
+                return ['title' => 'Nothing is different yet. Change something first.'];
+            }
+        }
+        $this->repo->addSuggestion(['kind' => $kind === 'archive' ? 'archive' : 'edit', 'target_id' => $topicId, 'user_id' => $userId, 'school_id' => $schoolId,
+            'form' => $topic['form'], 'subject' => $topic['subject'], 'parent_id' => $topic['parent_id'], 'title' => $topic['title'], 'note' => $note === '' ? null : $note, 'details' => $changes]);
+        $this->notifications->notifyTutors('suggestion', ($kind === 'archive' ? 'Archive a topic? ' : 'Change to a topic suggested: ') . $topic['title'],
+            $school . ' · Form ' . $topic['form'] . ' ' . (Subjects::NAMES[$topic['subject']] ?? ''), '/studio/contributions#suggestions');
+
+        return [];
+    }
+
+    /** @return array<int, string> topic id => edit | archive */
+    public function pendingFor(int $schoolId): array
+    {
+        return $this->repo->pendingFor($schoolId);
+    }
+
+    /** @return list<array<string, mixed>> with details as a list */
     public function suggestions(?int $schoolId): array
     {
-        return $this->repo->suggestions($schoolId);
+        return array_map(static fn (array $g): array => ['details' => (array) json_decode((string) $g['details'], true)] + $g, $this->repo->suggestions($schoolId));
     }
 
     /**
@@ -280,17 +333,24 @@ final class ContributionService
         }
         $note = trim($note) === '' ? null : mb_substr(trim($note), 0, 500);
         $topicId = null;
-        if ($add) {
+        $details = (array) json_decode((string) $g['details'], true);
+        if ($add && $g['kind'] !== 'add') {
+            $topicId = (int) $g['target_id'];
+            $this->topics->accept($topicId, $g['kind'] === 'archive' ? ['is_active' => 0] : array_map(static fn (array $c): mixed => $c['to'], $details),
+                $g['kind'] === 'archive' ? 'archived' : 'changed', $adminId, $id);
+        } elseif ($add) {
             $r = $this->topics->create((int) $g['form'], (string) $g['subject'], $g['parent_id'] !== null ? (int) $g['parent_id'] : null, trim($title) !== '' ? $title : (string) $g['title']);
             if ($r['errors'] !== []) {
                 return implode(' ', $r['errors']);
             }
-            $topicId = $r['id'];
+            $topicId = (int) $r['id'];
+            $this->topics->accept($topicId, $details, 'added', $adminId, $id);
         }
         $this->repo->decide($id, $add ? 'added' : 'declined', $topicId, $note, $adminId);
+        $this->audit?->record($adminId, 'topic_suggestion', ($add ? 'Accepted ' : 'Declined ') . $g['kind'] . ' #' . $id . ': ' . $g['title']);
         if ($g['user_id'] !== null) {
             $this->notifications->notify([(int) $g['user_id']], 'suggestion',
-                $add ? 'Your topic was added: ' . $g['title'] : 'About your topic suggestion: ' . $g['title'],
+                $add ? ['add' => 'Your topic was added: ', 'edit' => 'Your change was accepted: ', 'archive' => 'The topic was archived: '][$g['kind']] . $g['title'] : 'About your topic suggestion: ' . $g['title'],
                 $note ?? ($add ? 'Thank you for helping keep the syllabus complete.' : null), '/partner/contribute');
         }
 
@@ -304,8 +364,8 @@ final class ContributionService
     }
 
     /** Main topics for a form and subject, to suggest a subtopic under. @return list<array<string, mixed>> */
-    public function mainTopics(): array
+    public function mainTopics(int $form, string $subject): array
     {
-        return array_values(array_filter($this->topics->options(), static fn (array $o): bool => !str_contains((string) $o['label'], ' › ')));
+        return $this->topics->optionsFor($form, $subject, true);
     }
 }

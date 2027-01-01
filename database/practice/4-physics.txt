@@ -1,0 +1,1133 @@
+# Thermal expansion
+Q: Why are small gaps left between the rails of a railway? [2]
+A: The rails become longer when it is hot. Without gaps they would push against each other and bend.
+Simple: Hot particles shake more and need more room, so the whole rail grows a little.
+Hint: What does metal do on a hot day?
+
+Q: A steel bar of 2 m is warmed by 50 °C. By how many millimetres does it grow? (linear expansivity 0.000012 per °C) [3]
+A: 1.2
+Hint: growth = length × expansivity × rise in temperature
+Hint: Change metres to millimetres at the end.
+Steps: 1. 2 × 0.000012 × 50 = 0.0012 m
+2. = 1.2 mm
+Level: 2
+
+Words: Expansion
+expansion = growing when heated
+contraction = shrinking when cooled
+bimetallic strip = two metals joined; it bends when heated
+linear expansivity = how much one metre grows for each degree
+anomalous expansion of water = water grows when it cools from 4 °C to 0 °C
+
+## The whole topic
+Q: What happens to most things when they get warmer?
+a) They expand.
+b) They contract.
+c) They get heavier.
+A: a
+Steps: The particles move more and need more room.
+Level: 1
+
+Q: Which expands most for the same rise in temperature?
+a) a gas
+b) a solid
+c) a liquid
+A: a
+Steps: Its particles are free.
+Level: 1
+
+Q: A bimetallic strip bends when heated. Why?
+a) One metal melts.
+b) The two metals expand by different amounts.
+c) It becomes magnetic.
+A: b
+Steps: The metal that expands more is on the outside of the bend.
+Level: 1
+
+Q: Where is a bimetallic strip used?
+a) in a battery
+b) in a mirror
+c) in the thermostat of an iron
+A: c
+Steps: It switches the current off when it is hot enough.
+Level: 1
+
+Q: Water is heated from 0 °C to 4 °C. What does its volume do?
+a) It stays the same.
+b) It shrinks.
+c) It grows.
+A: b
+Steps: Water is densest at 4 °C. That is why ice floats and fish live under it.
+Level: 2
+
+Q: A wire of 50 m is heated by 40 °C. Its expansivity is 0.00002 per °C. By how many cm does it grow?
+A: 4
+Steps: 1. ΔL = α × L × ΔT = 0.00002 × 50 × 40 = 0.04 m
+2. = 4 cm
+Level: 2
+
+Q: Why do power lines hang lower on a hot day?
+a) The poles shrink.
+b) The wires are longer.
+c) The wind pushes them.
+A: b
+Steps: In the cold they become tight, so they are hung a little loose.
+Level: 3
+
+Q: A metal lid is stuck on a glass jar. How can hot water help, and why? [2]
+A: Hold the lid in hot water. Metal expands more than glass, so the lid becomes a little wider and turns.
+Level: 3
+
+# Newton's laws of motion
+Q: A resultant force of 30 N acts on a mass of 6 kg. What is its acceleration? Write the unit. [2]
+A: 5 m/s²
+Simple: The same push moves an empty wheelbarrow faster than a full one.
+Hint: F = ma
+Steps: 1. a = 30 ÷ 6
+2. = 5 m/s²
+Drill: force
+
+Q: A passenger falls forward when the minibus brakes. Explain it with one of Newton’s laws. [2]
+A: By the first law, a body keeps moving until a force acts on it. The brakes stop the bus, but the passenger goes on moving forward. A seat belt gives the force that is needed.
+Mistake: Saying that a force pushes the passenger forward.
+
+Words: Newton's laws
+first law = nothing changes its motion without a force
+second law = F = ma
+third law = every action has an equal and opposite reaction
+inertia = the tendency to keep moving, or to stay at rest
+momentum = mass × velocity
+
+## The whole topic
+Q: No resultant force acts on a moving ball. What does it do?
+a) It goes on at the same speed in a straight line.
+b) It stops at once.
+c) It speeds up.
+A: a
+Steps: This is the first law.
+Level: 1
+
+Q: What force gives a mass of 4 kg an acceleration of 2.5 m/s², in N?
+A: 10
+Steps: F = m × a = 4 × 2.5 = 10 N
+Level: 1
+
+Q: You push a wall with 50 N. With what force does the wall push you?
+a) 0 N
+b) 25 N
+c) 50 N
+A: c
+Steps: Action and reaction are equal and opposite.
+Level: 1
+
+Q: The unit newton is the same as …
+a) kg m/s²
+b) kg m/s
+c) kg/m³
+A: a
+Steps: From F = m × a.
+Level: 1
+
+Q: What is the momentum of a 60 kg runner at 5 m/s, in kg m/s?
+A: 300
+Steps: p = m × v = 60 × 5
+Level: 2
+
+Q: A ball of 0.5 kg goes from 0 to 20 m/s in 0.1 s. What is the average force, in N?
+A: 100
+Steps: 1. Change of momentum: 0.5 × 20 = 10
+2. F = 10 ÷ 0.1 = 100 N
+Level: 2
+
+Q: A trolley of 2 kg at 3 m/s hits a resting one of 1 kg, and they stay together. How fast do they move, in m/s?
+A: 2
+Steps: 1. Momentum before: 2 × 3 = 6
+2. After: (2 + 1) × v = 6, so v = 2
+Level: 2
+
+Q: Why does a seat belt help?
+a) It stops you over a longer time, so the force is smaller.
+b) It makes the car stop faster.
+c) It makes you lighter.
+A: a
+Steps: The same change of momentum in more time needs less force.
+Level: 3
+
+Q: Explain with Newton's third law how a rocket moves. [2]
+A: The rocket pushes hot gas backwards. The gas pushes the rocket forwards with an equal force.
+Level: 3
+
+# Frictional force
+Q: A box of 200 N needs a push of 60 N to keep moving steadily. What is the coefficient of friction? [2]
+A: 0.3
+Hint: At a steady speed, friction is as large as the push.
+Hint: μ = frac{friction}{normal force}
+Steps: 1. 60 ÷ 200 = 0.3
+Mistake: Giving it a unit. Newtons cancel.
+
+Q: Give one case where friction helps and one where it is a problem. [2]
+A: Helps: tyres grip the road, shoes do not slip. Problem: parts of an engine wear out and get hot.
+
+Words: Friction
+static friction = acts before something moves
+kinetic friction = acts while it slides
+lubricant = oil or grease that lowers friction
+coefficient of friction = friction ÷ normal force
+normal force = the push of a surface at a right angle to it
+
+## The whole topic
+Q: In which direction does friction act?
+a) always down
+b) against the motion
+c) with the motion
+A: b
+Steps: It tries to stop the sliding.
+Level: 1
+
+Q: Which friction is larger for the same box?
+a) the largest static friction
+b) sliding friction
+c) They are always equal.
+A: a
+Steps: It is harder to start a box than to keep it moving.
+Level: 1
+
+Q: A block of 50 N lies on a table. The coefficient of friction is 0.4. What force keeps it moving steadily, in N?
+A: 20
+Steps: F = μ × R = 0.4 × 50
+Level: 1
+
+Q: What does oil do in an engine?
+a) It keeps the metal surfaces apart.
+b) It makes the metal rough.
+c) It adds weight.
+A: a
+Steps: So there is less friction and less wear.
+Level: 1
+
+Q: Two equal boxes stand on top of each other. How does the friction at the floor change?
+a) It halves.
+b) It stays the same.
+c) It doubles.
+A: c
+Steps: The weight that presses down is twice as large.
+Level: 2
+
+Q: A box of 10 kg is pulled with 50 N. Friction is 20 N. What is its acceleration, in m/s²?
+A: 3
+Steps: 1. Resultant force: 50 − 20 = 30 N
+2. a = 30 ÷ 10 = 3
+Level: 2
+
+Q: Why do tyres have grooves?
+a) to look good
+b) to be lighter
+c) to let the water out, so that the rubber touches the road
+A: c
+Steps: Without grooves the car slides on wet roads.
+Level: 3
+
+Q: Give three ways to make friction smaller. [3]
+A: Use oil or grease, use wheels or ball bearings, make the surfaces smooth, or use a shape that lets the air flow past.
+Level: 3
+
+# Hooke's law
+Q: A spring stretches 3 cm with a load of 6 N. How far does it stretch with 10 N, in cm? [2]
+A: 5
+Simple: Each newton stretches it by the same amount.
+Hint: How far does 1 N stretch it?
+Steps: 1. 3 ÷ 6 = 0.5 cm for each newton
+2. 10 × 0.5 = 5 cm
+Mistake: Using the whole length of the spring instead of how much it grew.
+Drill: hooke
+
+Q: Draw the graph of load against extension for a spring that is loaded beyond its elastic limit. [3]
+Paper: grid
+A: A straight line from the origin that bends at the elastic limit. The limit is marked where the line stops being straight.
+
+Words: Springs
+extension = how much longer something becomes
+elastic limit = beyond it, the spring does not go back to its first length
+spring constant = force for each unit of extension
+plastic deformation = a change of shape that stays
+proportional = growing in the same steps
+
+Practical: Stretching a spring or rubber band
+Aim: To see how the extension changes with the load.
+Safety: Keep your feet away from under the load.
+Apparatus: a spring or strong rubber band, a small bag, equal stones or coins, a ruler, a nail
+Method: 1. Hang the spring beside the ruler and read its length.
+2. Hang the bag on it and add one stone at a time.
+3. Read the length each time and work out the extension.
+4. Take the stones off again and see whether it goes back.
+5. Draw a graph of load against extension.
+Observations: number of stones | length (cm) | extension (cm)
+Conclusion: Is the graph straight? Up to which load does the spring obey Hooke’s law?
+
+## The whole topic
+Q: Hooke's law says: the extension is …
+a) the square of the force
+b) proportional to the force, up to a limit
+c) always the same
+A: b
+Steps: Twice the load, twice the extension.
+Level: 1
+
+Q: A spring has k = 25 N/m. What force stretches it by 0.2 m, in N?
+A: 5
+Steps: F = k × e = 25 × 0.2
+Level: 1
+
+Q: A spring is 12 cm long. With 4 N it is 17 cm long. What is its spring constant, in N/cm?
+A: 0.8
+Steps: 1. Extension: 17 − 12 = 5 cm
+2. k = 4 ÷ 5 = 0.8 N/cm
+Level: 1
+
+Q: What happens beyond the elastic limit?
+a) The load disappears.
+b) The spring stays longer after the load is gone.
+c) The spring gets shorter.
+A: b
+Steps: It is stretched for good.
+Level: 1
+
+Q: Two equal springs hang side by side and share a load. How far does each stretch, compared with one spring alone?
+a) twice as far
+b) half as far
+c) the same
+A: b
+Steps: Each carries half of the load.
+Level: 2
+
+Q: Two equal springs hang one under the other. How far do they stretch together?
+a) half as far
+b) as far as one
+c) twice as far as one
+A: c
+Steps: Each of them carries the full load.
+Level: 2
+
+Q: How much energy is stored in a spring with k = 200 N/m that is stretched by 0.1 m, in J?
+A: 1
+Steps: E = ½ × k × e^2 = ½ × 200 × 0.01
+Level: 3
+
+Q: Describe how you measure the spring constant in the laboratory. [4]
+A: Hang the spring and measure its length. Add equal loads one by one and measure the length each time. Work out each extension. Draw load against extension. The gradient of the straight part is the spring constant.
+Level: 3
+
+# Uniform circular motion
+Q: A stone on a string goes round a circle of radius 2 m at 4 m/s. What is its centripetal acceleration, in m/s²? [2]
+A: 8
+Hint: a = frac{v^2}{r}
+Steps: 1. 4^2 = 16
+2. 16 ÷ 2 = 8 m/s²
+Level: 2
+
+Q: The string breaks. Which way does the stone fly?
+a) straight on, along the tangent
+b) straight away from the centre
+c) to the centre
+A: a
+Simple: Only the string made it turn. Without the string it goes straight on, in the direction it had at that moment.
+Hint: Newton’s first law.
+Steps: 1. No force, so no change of direction.
+Mistake: Choosing “away from the centre”.
+
+Words: Going round
+centripetal force = pulls towards the centre
+period = the time of one turn
+frequency = turns in each second
+angular velocity = the angle turned in each second
+tangent = the line that touches the circle at one point
+
+## The whole topic
+Q: In which direction does the centripetal force act?
+a) towards the centre
+b) away from the centre
+c) along the path
+A: a
+Steps: It bends the path all the time.
+Level: 1
+
+Q: The speed stays the same on a circle. Does the velocity change?
+a) yes, its direction changes
+b) no
+c) only at the top
+A: a
+Steps: Velocity has a direction. So there is an acceleration.
+Level: 1
+
+Q: A mass of 2 kg goes round a circle of radius 4 m at 6 m/s. What is the centripetal force, in N?
+A: 18
+Steps: F = frac{mv^2}{r} = 2 × 36 ÷ 4
+Level: 1
+
+Q: What gives the centripetal force when a car goes round a bend?
+a) the friction between the tyres and the road
+b) the engine
+c) the wind
+A: a
+Steps: On a wet road it is smaller, so drive slowly.
+Level: 1
+
+Q: What keeps the moon on its path around the Earth?
+a) the light of the sun
+b) the air
+c) the gravity of the Earth
+A: c
+Steps: Gravity is the centripetal force here.
+Level: 2
+
+Q: A wheel turns 5 times in 2 seconds. What is its period, in s?
+A: 0.4
+Steps: T = 2 ÷ 5
+Level: 2
+
+Q: The speed on the same bend is doubled. The force needed is …
+a) twice as large
+b) the same
+c) four times as large
+A: c
+Steps: The speed is squared in the formula.
+Level: 3
+
+Q: Why are bends on fast roads built higher on the outside? [2]
+A: The road then pushes the car partly towards the centre. So less friction is needed and the car does not slide out.
+Level: 3
+
+# Moments of forces
+Q: A child of 300 N sits 2 m from the pivot of a seesaw. How far from the pivot must a child of 400 N sit to balance it, in m? [3]
+A: 1.5
+Simple: The heavier child must sit closer, as with a long and a short handle.
+Hint: clockwise moment = anticlockwise moment
+Steps: 1. 300 × 2 = 600 N m
+2. 600 ÷ 400 = 1.5 m
+Drill: moment
+
+Q: Why does a racing car have a low and wide body? [2]
+A: A low centre of gravity and a wide base make it stable, so it does not turn over easily in bends.
+
+Words: Turning
+moment = force × perpendicular distance from the pivot
+centre of gravity = the point where the weight seems to act
+stable equilibrium = comes back after a small push
+couple = two equal forces that turn in the same sense
+principle of moments = in balance, both turning effects are equal
+
+## The whole topic
+Q: A force of 20 N acts 0.3 m from the hinge of a door. What is its moment, in N m?
+A: 6
+Steps: moment = force × distance = 20 × 0.3
+Level: 1
+
+Q: Why is the handle of a door far from the hinge?
+a) The wood is stronger there.
+b) It looks better.
+c) A longer distance gives a larger moment with the same force.
+A: c
+Steps: So you need less force.
+Level: 1
+
+Q: When does a beam balance?
+a) when the forces are equal
+b) when the clockwise and anticlockwise moments are equal
+c) when it is straight
+A: b
+Steps: This is the principle of moments.
+Level: 1
+
+Q: On a ruler 3 N hang 20 cm left of the pivot. How far right must 4 N hang, in cm?
+A: 15
+Steps: 1. 3 × 20 = 60
+2. 60 ÷ 4 = 15 cm
+Level: 1
+
+Q: Where is the centre of gravity of a uniform metre rule?
+a) at 0 cm
+b) at 100 cm
+c) at 50 cm
+A: c
+Steps: In the middle.
+Level: 2
+
+Q: A uniform plank of 100 N and 4 m lies on a pivot 1 m from one end. What force at that end balances it, in N?
+A: 100
+Steps: 1. The weight acts 2 m from the end: 1 m from the pivot
+2. 100 × 1 = F × 1
+Level: 2
+
+Q: What makes a lamp stand stable?
+a) a light foot
+b) a low centre of gravity and a wide base
+c) a high and narrow foot
+A: b
+Steps: It tips only when its centre of gravity passes the edge of the base.
+Level: 3
+
+Q: Describe how you find the centre of gravity of a flat piece of cardboard. [3]
+A: Make a hole near the edge and hang it on a pin with a plumb line. Draw the line. Do the same from another hole. The centre of gravity is where the lines cross.
+Level: 3
+
+# Magnetism
+Q: How can you make a steel needle into a magnet with another magnet? [2]
+A: Stroke it many times from one end to the other with the same pole, always in the same direction, lifting the magnet high on the way back.
+Simple: Inside steel are many tiny magnets that point everywhere. Stroking combs them into one direction.
+
+Q: Draw the magnetic field lines around a bar magnet. [3]
+Paper: blank
+A: Curved lines that leave the north pole and enter the south pole, with arrows, never crossing, and closest together at the poles.
+Mistake: Lines that cross, or no arrows.
+
+Words: Magnets
+domain = a small region whose tiny magnets point the same way
+demagnetise = take away the magnetism by heating or hammering
+soft iron = is magnetised and loses it easily
+steel = keeps its magnetism
+keeper = a piece of soft iron that protects stored magnets
+
+## The whole topic
+Q: What do two north poles do?
+a) attract
+b) nothing
+c) repel
+A: c
+Steps: Like poles repel, unlike poles attract.
+Level: 1
+
+Q: Where is a magnet strongest?
+a) in the middle
+b) everywhere the same
+c) at the poles
+A: c
+Steps: Iron filings gather at the ends.
+Level: 1
+
+Q: Which one is a magnetic material?
+a) nickel
+b) copper
+c) aluminium
+A: a
+Steps: Iron, cobalt, nickel and steel are.
+Level: 1
+
+Q: Which material is best for a permanent magnet?
+a) steel
+b) copper
+c) soft iron
+A: a
+Steps: Steel is harder to magnetise, but it keeps its magnetism.
+Level: 1
+
+Q: What can destroy magnetism?
+a) painting
+b) cold water
+c) heating or hammering
+A: c
+Steps: The small magnets inside fall into disorder.
+Level: 2
+
+Q: Which way do field lines go outside a magnet?
+a) from south to north
+b) in circles
+c) from north to south
+A: c
+Steps: And they never cross.
+Level: 2
+
+Q: A compass needle points north because …
+a) the needle is light
+b) the North Star pulls it
+c) the Earth is like a large magnet
+A: c
+Steps: Near the geographic north lies a magnetic south pole.
+Level: 3
+
+Q: How can you show that a bar is a magnet, and not only a piece of iron? [2]
+A: Bring both ends near the north pole of a known magnet. If one end is repelled, it is a magnet. Attraction alone proves nothing.
+Level: 3
+
+# Electromagnetism
+Q: Which change makes an electromagnet stronger?
+a) fewer turns of wire
+b) more current
+c) a wooden core
+A: b
+Hint: Three things help: current, turns, and a core of soft iron.
+Steps: 1. More current makes a stronger field.
+
+Q: Describe what happens in an electric bell after the switch is pressed. [4]
+A: Current flows and the electromagnet pulls the iron arm. The hammer hits the gong. This opens the contact, the current stops, and the spring pulls the arm back. The contact closes and it starts again.
+
+Order: How an electric bell rings
+The switch is pressed and current flows
+The electromagnet pulls the iron arm
+The hammer hits the gong
+The contact opens and the current stops
+The spring pulls the arm back and the contact closes again
+
+Words: Electricity and magnets
+solenoid = a long coil of wire
+electromagnet = a coil with an iron core; a magnet only while current flows
+relay = a small current switches a large one
+motor effect = a wire with current is pushed in a magnetic field
+commutator = turns the current round in a motor at each half turn
+
+## The whole topic
+Q: What is around every wire with a current?
+a) light
+b) a magnetic field
+c) water
+A: b
+Steps: Oersted saw it with a compass.
+Level: 1
+
+Q: What shape are the field lines around a straight wire?
+a) triangles
+b) straight lines
+c) circles
+A: c
+Steps: The right-hand grip rule gives their direction.
+Level: 1
+
+Q: Why is the core of an electromagnet made of soft iron?
+a) It loses its magnetism when the current is off.
+b) It does not rust.
+c) It is cheap.
+A: a
+Steps: So the magnet can be switched.
+Level: 1
+
+Q: Which one uses an electromagnet?
+a) a crane for scrap iron
+b) a mirror
+c) a candle
+A: a
+Steps: Switch off, and the load falls.
+Level: 1
+
+Q: A wire with a current lies between the poles of a magnet. What does it feel?
+a) only heat
+b) nothing
+c) a force
+A: c
+Steps: This is the motor effect.
+Level: 2
+
+Q: In Fleming's left-hand rule the thumb shows …
+a) the motion
+b) the current
+c) the field
+A: a
+Steps: First finger: field. Second finger: current.
+Level: 2
+
+Q: How can a motor be made to turn the other way?
+a) Turn the current round.
+b) Use a longer wire.
+c) Use a weaker magnet.
+A: a
+Steps: Turning the field round also works. Doing both changes nothing.
+Level: 3
+
+Q: What does the commutator in a d.c. motor do? [2]
+A: It turns the current in the coil round every half turn. So the forces always push the coil in the same direction.
+Level: 3
+
+# Electromagnetic induction
+Q: A transformer has 200 turns on the primary coil and 50 on the secondary. The primary voltage is 240 V. What is the secondary voltage, in V? [2]
+A: 60
+Simple: The voltage follows the turns: a quarter of the turns, a quarter of the voltage.
+Hint: frac{V_s}{V_p} = frac{N_s}{N_p}
+Steps: 1. 50 ÷ 200 = frac{1}{4}
+2. 240 ÷ 4 = 60 V
+
+Q: Why does a transformer not work with a battery? [2]
+A: A battery gives a steady current. Its magnetic field does not change, so no voltage is induced in the second coil.
+Mistake: Saying that a battery is too weak.
+
+Words: Induction
+induced voltage = made by a changing magnetic field
+Lenz's law = the induced current works against what causes it
+step-up transformer = makes the voltage higher
+step-down transformer = makes the voltage lower
+alternator = a generator that makes alternating current
+eddy currents = unwanted currents in an iron core
+
+## The whole topic
+Q: When is a voltage made in a coil?
+a) when it is painted
+b) when the magnetic field through it changes
+c) when a magnet rests in it
+A: b
+Steps: Only movement or change counts.
+Level: 1
+
+Q: What gives a larger voltage?
+a) fewer turns
+b) moving the magnet faster
+c) moving the magnet slowly
+A: b
+Steps: More turns and a stronger magnet help too.
+Level: 1
+
+Q: What does a generator do?
+a) It turns movement into electrical energy.
+b) It turns electrical energy into movement.
+c) It stores energy.
+A: a
+Steps: A motor does the opposite.
+Level: 1
+
+Q: Which direction does an induced current have?
+a) always clockwise
+b) the direction that helps the change
+c) the direction that works against the change
+A: c
+Steps: This is Lenz's law.
+Level: 1
+
+Q: A transformer has 100 turns on the primary and 2,000 on the secondary. The input is 12 V. What is the output, in V?
+A: 240
+Steps: 12 × 2,000 ÷ 100
+Level: 2
+
+Q: An ideal transformer takes 2 A at 240 V and gives 12 V. What current can it give, in A?
+A: 40
+Steps: 1. Power in: 2 × 240 = 480 W
+2. 480 ÷ 12 = 40 A
+Level: 2
+
+Q: Why is electricity sent over long distances at a high voltage?
+a) It is safer.
+b) It goes faster.
+c) The current is smaller, so less energy is lost as heat.
+A: c
+Steps: The loss is I^2R.
+Level: 3
+
+Q: Name two reasons why a real transformer loses energy, and how the loss is made smaller. [4]
+A: The wires have resistance and get warm: use thick copper wire. Currents flow in the iron core: build the core from thin sheets that are insulated from each other.
+Level: 3
+
+# Introduction to digital electronics
+Q: The inputs of an AND gate are 1 and 0. What is the output? [1]
+A: 0
+Simple: An AND gate is like a door with two locks: both must be open.
+Hint: AND needs both.
+Steps: 1. 1 AND 0 = 0
+
+Q: Which gate has the output 1 when at least one input is 1?
+a) AND
+b) OR
+c) NOT
+A: b
+Steps: 1. OR: one or the other, or both.
+
+Words: Electronics
+diode = lets current pass in one direction only
+transistor = works as a switch or makes signals stronger
+semiconductor = conducts better than an insulator and less well than a metal
+logic gate = a circuit that decides from its inputs
+truth table = lists the output for all inputs
+rectifier = changes alternating current into direct current
+
+## The whole topic
+Q: An AND gate has the inputs 1 and 1. What is the output?
+A: 1
+Steps: Both inputs are 1.
+Level: 1
+
+Q: An OR gate has the inputs 0 and 0. What is the output?
+A: 0
+Steps: At least one input must be 1.
+Level: 1
+
+Q: The input of a NOT gate is 1. What is the output?
+A: 0
+Steps: It turns the signal round.
+Level: 1
+
+Q: A NAND gate gives 0 only when …
+a) the inputs are different
+b) both inputs are 1
+c) both inputs are 0
+A: b
+Steps: It is an AND gate followed by a NOT gate.
+Level: 1
+
+Q: What does a diode do?
+a) It makes a signal louder.
+b) It lets the current pass in one direction only.
+c) It stores charge.
+A: b
+Steps: So it can turn a.c. into d.c.
+Level: 2
+
+Q: What can a transistor be used as?
+a) a battery
+b) a wire
+c) a switch or an amplifier
+A: c
+Steps: A small current controls a large one.
+Level: 2
+
+Q: What does a light-dependent resistor do in the dark?
+a) Its resistance falls.
+b) Its resistance rises.
+c) It shines.
+A: b
+Steps: That is how a street lamp knows when it is night.
+Level: 2
+
+Q: Which numbers does a digital signal use?
+a) only 0 and 1
+b) 0 to 9
+c) all numbers
+A: a
+Steps: High and low voltage.
+Level: 3
+
+Q: A bell must ring when the door is open AND the alarm is switched on. Which gate is it? Write its truth table. [3]
+A: An AND gate. 0, 0 gives 0. 0, 1 gives 0. 1, 0 gives 0. 1, 1 gives 1.
+Level: 3
+
+# Electromagnetic Spectrum
+Q: Which has the longest wavelength?
+a) gamma rays
+b) visible light
+c) radio waves
+A: c
+Hint: The order from long to short: radio, microwave, infrared, light, ultraviolet, X-rays, gamma.
+Steps: 1. Radio waves are at the long end.
+
+Q: A radio station sends at 100 MHz. What is the wavelength, in m? (speed of light 300,000,000 m/s; 1 MHz = 1,000,000 Hz) [3]
+A: 3
+Hint: λ = frac{v}{f}
+Steps: 1. f = 100,000,000 Hz
+2. 300,000,000 ÷ 100,000,000 = 3 m
+Level: 2
+
+Order: From the longest to the shortest wavelength
+radio waves
+microwaves
+infrared
+visible light
+ultraviolet
+X-rays
+gamma rays
+
+Words: What the waves do
+infrared = heat from a fire; remote controls
+ultraviolet = burns the skin; kills germs
+X-rays = pictures of bones
+microwaves = mobile phones and cooking
+gamma rays = treat cancer; come from nuclei
+
+## The whole topic
+Q: What do all electromagnetic waves have in common?
+a) the same colour
+b) the same speed in a vacuum
+c) the same wavelength
+A: b
+Steps: 300,000,000 m/s.
+Level: 1
+
+Q: Which waves are used to see broken bones?
+a) radio waves
+b) infrared
+c) X-rays
+A: c
+Steps: They pass through flesh but not through bone.
+Level: 1
+
+Q: Which waves does a TV remote control use?
+a) gamma rays
+b) ultraviolet
+c) infrared
+A: c
+Steps: You feel the same kind of rays as warmth from a fire.
+Level: 1
+
+Q: Which colour of light has the longest wavelength?
+a) red
+b) green
+c) violet
+A: a
+Steps: Red, orange, yellow, green, blue, indigo, violet.
+Level: 1
+
+Q: Which waves kill cancer cells and germs on instruments?
+a) microwaves
+b) gamma rays
+c) radio waves
+A: b
+Steps: They carry the most energy.
+Level: 2
+
+Q: Light has a speed of 300,000,000 m/s. How many seconds does it need from the sun, 150,000,000,000 m away?
+A: 500
+Steps: t = 150,000,000,000 ÷ 300,000,000
+Level: 2
+
+Q: Microwaves have a wavelength of 0.12 m. What is their frequency, in GHz? (speed 300,000,000 m/s, 1 GHz = 1,000,000,000 Hz)
+A: 2.5
+Steps: 1. f = 300,000,000 ÷ 0.12
+2. = 2,500,000,000 Hz = 2.5 GHz
+Level: 3
+
+Q: Give one use and one danger of ultraviolet light. [2]
+A: Use: it shows forged banknotes, kills germs in water, and helps the skin to make vitamin D. Danger: it burns the skin and can cause skin cancer and harm the eyes.
+Level: 3
+
+# Light and lenses
+Q: An object stands 30 cm in front of a converging lens with a focal length of 10 cm. How far behind the lens is the image, in cm? [3]
+A: 15
+Hint: frac{1}{f} = frac{1}{u} + frac{1}{v}
+Hint: frac{1}{v} = frac{1}{10} − frac{1}{30}
+Steps: 1. frac{1}{v} = frac{3}{30} − frac{1}{30} = frac{2}{30}
+2. v = 15 cm
+Mistake: Forgetting to turn the fraction over at the end.
+Level: 2
+Drill: refraction
+
+Q: Draw a ray diagram for an object further from a converging lens than twice the focal length. [4]
+Paper: grid
+A: One ray goes in parallel to the axis and out through the focus. Another passes straight through the centre. They meet between F and 2F on the other side: the image is real, upside down and smaller.
+
+Words: Lenses and eyes
+focal length = the distance from the lens to the focus
+real image = can be caught on a screen
+virtual image = can only be seen through the lens
+short sight = far things are blurred; a diverging lens helps
+long sight = near things are blurred; a converging lens helps
+magnification = size of the image ÷ size of the object
+
+## The whole topic
+Q: What does a converging lens do with parallel rays?
+a) It brings them together at the focus.
+b) It spreads them.
+c) It stops them.
+A: a
+Steps: It is thicker in the middle.
+Level: 1
+
+Q: An object is closer to a converging lens than the focal length. What is the image like?
+a) large and the right way up
+b) There is none.
+c) small and upside down
+A: a
+Steps: The lens works as a magnifying glass.
+Level: 1
+
+Q: An object is 20 cm from a converging lens with f = 10 cm. How far behind the lens is the image, in cm?
+A: 20
+Steps: 1. frac{1}{v} = frac{1}{10} − frac{1}{20} = frac{1}{20}
+2. v = 20 cm
+Level: 1
+
+Q: An object of 2 cm gives an image of 6 cm. What is the magnification?
+A: 3
+Steps: image height ÷ object height
+Level: 1
+
+Q: What is the power of a lens with a focal length of 0.5 m, in dioptres?
+A: 2
+Steps: P = 1 ÷ f (in metres)
+Level: 2
+
+Q: Which lens helps a person with long sight?
+a) a converging lens
+b) a flat glass
+c) a diverging lens
+A: a
+Steps: The eye focuses near things behind the retina.
+Level: 2
+
+Q: What kind of image does a camera make on the film or sensor?
+a) virtual and upright
+b) real and upside down
+c) no image
+A: b
+Steps: A real image can be caught on a screen.
+Level: 2
+
+Q: In the eye, where is the image made?
+a) on the iris
+b) on the lens
+c) on the retina
+A: c
+Steps: The brain turns it the right way up.
+Level: 3
+
+Q: Name two ways in which a camera and an eye are alike and one in which they differ. [3]
+A: Both have a converging lens and both control the light with an opening. The eye focuses by changing the shape of the lens, the camera by moving the lens.
+Level: 3
+
+# Isotopes
+Q: Carbon-12 and carbon-14 are isotopes. What is different?
+a) the number of protons
+b) the number of neutrons
+c) the number of electrons
+A: b
+Simple: Isotopes are like twins with different weights. They have the same protons, but not the same number of neutrons.
+Hint: The same element always has the same number of protons.
+Steps: 1. Both have 6 protons.
+2. 12 − 6 = 6 and 14 − 6 = 8 neutrons
+
+Q: How many neutrons does an atom with the mass number 37 and the proton number 17 have? [1]
+A: 20
+Hint: mass number = protons + neutrons
+Steps: 1. 37 − 17 = 20
+Drill: atom
+
+Words: The nucleus
+isotopes = atoms with the same protons but different neutrons
+proton number = the number of protons
+mass number = protons and neutrons together
+nucleon = a proton or a neutron
+unstable nucleus = breaks up and sends out radiation
+
+## The whole topic
+Q: What is the same in all isotopes of an element?
+a) the number of neutrons
+b) the mass
+c) the number of protons
+A: c
+Steps: It decides which element it is.
+Level: 1
+
+Q: Why do isotopes of an element react in the same way?
+a) They have the same electrons.
+b) They have the same neutrons.
+c) They have the same mass.
+A: a
+Steps: Chemistry is done by electrons.
+Level: 1
+
+Q: How many neutrons does carbon-14 have? (6 protons)
+A: 8
+Steps: 14 − 6
+Level: 1
+
+Q: Which isotope of hydrogen has one proton and two neutrons?
+a) tritium
+b) helium
+c) deuterium
+A: a
+Steps: Its mass number is 3.
+Level: 1
+
+Q: Chlorine is 75% chlorine-35 and 25% chlorine-37. What is its relative atomic mass?
+A: 35.5
+Steps: 0.75 × 35 + 0.25 × 37 = 26.25 + 9.25
+Level: 2
+
+Q: What is a radioisotope?
+a) an isotope whose nucleus breaks up
+b) the lightest isotope
+c) an isotope in a radio
+A: a
+Steps: It sends out radiation.
+Level: 2
+
+Q: What is cobalt-60 used for?
+a) treating cancer
+b) lighting houses
+c) finding the age of bones
+A: a
+Steps: It gives off gamma rays.
+Level: 3
+
+Q: Explain how carbon-14 tells the age of old wood. [3]
+A: A living tree takes in carbon-14 all the time. After its death the carbon-14 decays and is not replaced. Half is gone after about 5,700 years. What is left tells the age.
+Level: 3
+
+# Radioactivity
+Q: A sample of 80 g has a half-life of 5 days. How much is left after 15 days, in g? [2]
+A: 10
+Simple: After each half-life, half of what was left is still there. It is never all gone at once.
+Hint: How many half-lives are 15 days?
+Steps: 1. 15 ÷ 5 = 3 half-lives
+2. 80 → 40 → 20 → 10 g
+Mistake: Dividing 80 by 3.
+Drill: half-life
+
+Q: Uranium-238 (92 protons) sends out an alpha particle. What is the mass number of what is left? [1]
+A: 234
+Within: 0
+Hint: An alpha particle has 2 protons and 2 neutrons.
+Steps: 1. 238 − 4 = 234 (and 92 − 2 = 90 protons: thorium)
+Drill: nucleus
+
+Words: Radiation
+alpha particle = a helium nucleus; stopped by paper
+beta particle = a fast electron; stopped by aluminium
+gamma ray = a wave with much energy; weakened by thick lead
+half-life = the time in which half of the nuclei break up
+background radiation = the little radiation that is always around us
+Geiger counter = counts radiation
+fission = a large nucleus splits
+fusion = small nuclei join
+
+## The whole topic
+Q: Which radiation is stopped by a sheet of paper?
+a) alpha
+b) beta
+c) gamma
+A: a
+Steps: Alpha particles are large and slow.
+Level: 1
+
+Q: What is a beta particle?
+a) a helium nucleus
+b) a fast electron
+c) a wave
+A: b
+Steps: It comes from the nucleus.
+Level: 1
+
+Q: Which radiation is not bent by an electric field?
+a) alpha
+b) beta
+c) gamma
+A: c
+Steps: It has no charge.
+Level: 1
+
+Q: Radium has 88 protons. How many has the new nucleus after one alpha particle has left?
+A: 86
+Steps: An alpha particle takes 2 protons away.
+Level: 1
+
+Q: Carbon-14 (6 protons) sends out a beta particle. How many protons has the new nucleus?
+A: 7
+Steps: A neutron becomes a proton.
+Level: 2
+
+Q: The count falls from 640 to 80 in 12 hours. What is the half-life, in hours?
+A: 4
+Steps: 1. 640 → 320 → 160 → 80: three half-lives
+2. 12 ÷ 3 = 4
+Level: 2
+
+Q: Which instrument counts radiation?
+a) a thermometer
+b) a voltmeter
+c) a Geiger-Müller tube
+A: c
+Steps: It clicks for each particle.
+Level: 2
+
+Q: What happens in nuclear fission?
+a) Electrons are lost.
+b) A heavy nucleus splits.
+c) Two small nuclei join.
+A: b
+Steps: Power stations use it. The sun works by fusion.
+Level: 3
+
+Q: Give three rules for working safely with a radioactive source. [3]
+A: Use tongs and never touch it, keep it far from the body and point it away, use it for a short time, and put it back into its lead box.
+Level: 3

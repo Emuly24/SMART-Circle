@@ -6,7 +6,10 @@ namespace SmartCircle\Application\Students;
 
 use SmartCircle\Application\Calendar\CalendarService;
 use SmartCircle\Application\Grades\GradeService;
+use SmartCircle\Data\Repositories\EnglishRepository;
 use SmartCircle\Data\Repositories\OverviewRepository;
+use SmartCircle\Data\Repositories\PlaygroundRepository;
+use SmartCircle\Support\EnglishTopics;
 use SmartCircle\Support\PhoneNumber;
 
 /** The tutor's view of every student: activity, gentle early-warning flags and ways to reach them. */
@@ -18,6 +21,8 @@ final class StudentOverviewService
         private readonly OverviewRepository $repo,
         private readonly GradeService $grades,
         private readonly CalendarService $calendar,
+        private readonly EnglishRepository $english,
+        private readonly PlaygroundRepository $practice,
     ) {
     }
 
@@ -48,6 +53,8 @@ final class StudentOverviewService
                 $s['timeline'] = $this->repo->timeline($userId);
                 $s['contacts'] = $this->repo->contacts($userId);
                 $s['links'] = self::links($s);
+                $s['english'] = array_intersect_key($this->english->progress($userId), EnglishTopics::ALL);
+                $s['practice'] = $this->practice->ready() ? $this->practice->progress($userId) : [];
                 $termId = $this->termId();
                 $s['grades'] = $termId !== null ? $this->grades->forStudent($userId, $termId) : null;
 

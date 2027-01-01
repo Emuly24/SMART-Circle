@@ -20,11 +20,6 @@ $err = static fn (string $f): string => isset($errors[$f]) ? '<span class="field
         <select name="subject"><?php foreach ($names as $k => $n): ?><option value="<?= e($k) ?>" <?= ($note['subject'] ?? '') === $k ? 'selected' : '' ?>><?= e($n) ?></option><?php endforeach; ?></select><?= $err('subject') ?></label>
 </div>
 <label class="field"><span class="field__label">Topic <span class="muted">(students get these notes once their school has taught it)</span></span>
-    <select name="topic_id" class="js-topic-select">
-        <option value="0">Choose…</option>
-        <?php foreach ($topicOptions as $o): ?>
-            <option value="<?= e($o['id']) ?>" data-form="<?= e($o['form']) ?>" data-subject="<?= e($o['subject']) ?>" <?= (int) ($note['topic_id'] ?? 0) === $o['id'] ? 'selected' : '' ?>>Form <?= e($o['form']) ?> · <?= e($o['label']) ?></option>
-        <?php endforeach; ?>
-    </select><?= $err('topic_id') ?></label>
+    <?= $view->partial('topic_select', ['topicOptions' => $topicOptions, 'selected' => (int) ($note['topic_id'] ?? 0), 'empty' => 'Choose…']) ?><?= $err('topic_id') ?></label>
 <label class="field"><span class="field__label">Short summary <span class="muted">(optional, shown in the list)</span></span>
-    <textarea name="summary" rows="2"><?= e($note['summary'] ?? '') ?></textarea></label>
+    <textarea name="summary" rows="2"><?= e($note['summary'] ?? '') ?></textarea><?= $err('summary') ?></label>

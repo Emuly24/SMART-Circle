@@ -1,0 +1,245 @@
+Title: Conditional sentences: mixed types, unless, wish and more
+Topic: Tenses and conditionals
+Summary: A quick look back at the four types, then mixed conditionals, unless and provided that, wish and if only, and sentences without if.
+Objectives:
+- Choose between the four types without help
+- Use mixed conditionals
+- Use unless, provided that, as long as and in case
+- Use wish and if only
+- Begin with had, were and should in place of if
+===
+# 1. The four types again
+| Type | Form | Example |
+| Zero | present, present | If you **heat** iron, it **expands**. |
+| First | present, will | If he **comes**, I **will tell** him. |
+| Second | past, would | If he **came**, I **would tell** him. |
+| Third | had + pp, would have + pp | If he **had come**, I **would have told** him. |
+
+(pp = past participle: told, gone, written)
+
+**How to choose: two questions**
+1. Is it about the **past**? Yes: third.
+2. If not, is it **always true** (zero), **possible** (first) or **not real** (second)?
+
+> Example: In the same story:
+- Monday: "If our team **wins** on Saturday, we **will dance**." (possible)
+- Sunday, after they lost: "If our team **had won**, we **would have danced**." (too late)
+
+> Careful: Never *will* or *would* in the if-clause.
+[picture: conditional-choose | Two questions lead to the right type. | A chart: is it about the past, yes third; no, always true zero, possible first, not real second]
+[exercise]
+Q: Complete. If I had seen you, I ___ hello.
+a) would say
+b) will say
+c) would have said
+A: c
+Why: Had seen is about the past: would have + past participle.
+
+Q: Complete. If she ___ here now, she would know what to do.
+A: were / was
+Why: It is not real now: if + past. "Were" is best in formal English.
+
+Q: Complete. If you leave meat in the sun, it ___ bad.
+a) goes
+b) would go
+c) had gone
+A: a
+Why: It is always true: zero conditional.
+[/exercise]
+# 2. Mixed conditionals
+Sometimes the condition and the result are at **different times**. Then we mix the second and the third type.
+
+## Past condition, result now
+= If + had + past participle, would + verb (now)
+- If I **had slept** last night, I **would not be** tired now.
+- If she **had finished** school, she **would have** a better job today.
+
+## Condition that is always so, result in the past
+= If + past, would have + past participle
+- If he **were** more careful, he **would not have broken** the phone yesterday.
+- If I **spoke** French, I **would have understood** the visitor.
+
+> Tip: Look for time words: *now, today* in the main clause show a result now. *Yesterday, last year* show a result in the past.
+
+> Key idea: Ask for each part alone: **when?** Then choose the form for that part.
+[picture: conditional-mixed | The cause was in the past. The result is now. | A time line: last night, I did not sleep; an arrow to now, I am tired; below it the sentence, If I had slept, I would not be tired now]
+[exercise]
+Q: Complete. If we had saved money last year, we ___ a bicycle now.
+a) would have
+b) would have had
+c) will have
+A: a
+Why: The result is now, so we use would + verb. Here the verb is "have".
+
+Q: Complete. If I were not afraid of water, I ___ swum with you yesterday.
+a) would
+b) will have
+c) would have
+A: c
+Why: The fear is always there. The result was yesterday: would have + past participle.
+
+Q: "If she had taken the job, she would be in Mzuzu now." Where is she now?
+a) in Mzuzu
+b) not in Mzuzu
+c) on her way to the job
+A: b
+Why: She did not take the job, so the result is not real.
+[/exercise]
+# 3. Unless, provided that, as long as, in case
+| Word | Meaning | Example |
+| unless | if ... not | You will fail **unless** you study. |
+| provided (that) | only if | You can go **provided that** you come back by six. |
+| as long as | only if | You may use my phone **as long as** you are careful. |
+| in case | because it might happen | Take an umbrella **in case** it rains. |
+| even if | it makes no difference | I will come **even if** it rains. |
+
+> Example: Change *if ... not* into *unless*:
+- If you do **not** hurry, we will miss the bus.
+- **Unless** you hurry, we will miss the bus.
+
+> Careful: *Unless* is already negative. Do not add *not*.
+- Wrong: Unless you **don't** hurry ...
+- Right: Unless you hurry ...
+
+> Careful: *If* and *in case* are different.
+- I will buy bread **if** he comes. (no visitor, no bread)
+- I will buy bread **in case** he comes. (I buy it now, to be ready)
+
+> Real life: Read the rules of a loan: "You pay no extra money **provided that** you pay before the 5th." Know such words before you sign.
+[exercise]
+Q: Complete. You cannot enter ___ you have a ticket.
+a) if
+b) unless
+c) in case
+A: b
+Why: You cannot enter if you do not have a ticket.
+
+Q: Which sentence means the same as "If you don't water the plants, they will die"?
+a) Unless you water the plants, they will die.
+b) Unless you don't water the plants, they will die.
+c) As long as you water the plants, they will die.
+A: a
+Why: Unless = if not. So "don't" goes away.
+
+Q: Complete. Take some food with you ___ you get hungry.
+a) unless
+b) provided that
+c) in case
+A: c
+Why: You take it now because you might get hungry later.
+[/exercise]
+# 4. Wish and if only
+We use **wish** when we want something to be different from what it is. **If only** is the same, but stronger.
+
+| About | Form | Example | The truth |
+| now | wish + past | I wish I **had** a brother. | I have no brother. |
+| now, with be | wish + were | I wish I **were** taller. | I am not tall. |
+| the past | wish + had + pp | I wish I **had listened**. | I did not listen. |
+| what others do | wish + would | I wish you **would stop** shouting. | You are shouting. |
+
+> Key idea: The tense goes **one step back**, just as in the second and third conditionals.
+
+> Example: *If only I **had** money!* (now) *If only we **had left** earlier!* (past)
+
+> Careful: For things that can really happen, use **hope**, not wish: I **hope** you pass the exam.
+[exercise]
+Q: Complete. I do not know the answer. I wish I ___ it.
+a) know
+b) knew
+c) had known
+A: b
+Why: It is about now, so wish + past.
+
+Q: Complete. We lost the match. If only we had ___ harder! (train)
+A: trained
+Why: It is about the past: had + past participle.
+
+Q: Your friend writes an exam tomorrow. What do you say?
+a) I wish you pass.
+b) I wish you passed.
+c) I hope you pass.
+A: c
+Why: It can really happen, so use hope.
+[/exercise]
+# 5. Without "if"
+In formal English we can leave out *if* and begin with **had, were** or **should**. The verb comes before the subject.
+
+| With if | Without if |
+| If I **had known**, I would have come. | **Had I known**, I would have come. |
+| If I **were** you, I would accept. | **Were I** you, I would accept. |
+| If you **should** need help, call us. | **Should you need** help, call us. |
+
+Two more ways:
+- **Without** your help, we would have failed. (= if you had not helped us)
+- Work hard, **or else** you will fail. (= if you do not work hard)
+
+> Careful: For the negative say *Had I **not** known*, never *Hadn't I known*.
+
+> Real life: At the end of a formal letter you often read: "**Should you need** more information, please write to me."
+
+> Tip: In an exam you are often told: "Rewrite the sentence. Begin with *Had* ..." Keep the meaning and change only the beginning.
+[exercise]
+Q: "If they had asked, we would have helped." Begin with "Had". Which one is right?
+a) Had they asked, we would have helped.
+b) Had asked they, we would have helped.
+c) Had they ask, we would help.
+A: a
+Why: Had + subject + past participle. The main clause stays the same.
+
+Q: Complete the formal sentence. ___ you have any questions, please ask the office.
+A: Should / If
+Why: "Should you have" means "if you have". It is formal and polite.
+
+Q: "Without the map, we would have got lost." What does it mean?
+a) We had no map and got lost
+b) We had a map and did not get lost
+c) We will buy a map
+A: b
+Why: = If we had not had the map, we would have got lost. But we had it.
+[/exercise]
+# In short
+- First ask **when**, then ask **how real**.
+- Mixed: each part takes the form of its own time.
+- unless = if not. provided that, as long as = only if. in case = to be ready.
+- wish + past (now), wish + had + pp (past), hope for real chances.
+- Had I known, Were I you, Should you need: formal, without *if*.
+[end exercise]
+Q: Complete. If you had warned me, I would not ___ fallen.
+A: have
+Why: Third conditional: would not have + past participle.
+
+Q: Complete. She will not come ___ you invite her.
+a) in case
+b) as long as
+c) unless
+A: c
+Why: She will not come if you do not invite her.
+
+Q: Complete. If he had eaten breakfast, he ___ hungry now.
+a) would not be
+b) would not have been
+c) will not be
+A: a
+Why: Mixed: the condition was in the past, and the result is now.
+
+Q: Complete. I have a headache. I wish I ___ stayed up so late.
+a) did not
+b) had not
+c) have not
+A: b
+Why: It is about last night: wish + had + past participle.
+
+Q: Which sentence is right?
+a) Had she studied, she would have passed.
+b) Had she studied, she will pass.
+c) Hadn't she studied, she passed.
+A: a
+Why: Had + subject + past participle, then would have + past participle.
+
+Q: "You can borrow the book provided that you return it." What does it mean?
+a) You can keep the book
+b) Nobody can borrow the book
+c) You can borrow it only if you return it
+A: c
+Why: Provided that means only if.
+[/exercise]

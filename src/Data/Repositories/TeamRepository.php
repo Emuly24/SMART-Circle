@@ -23,7 +23,7 @@ final class TeamRepository
     {
         return $this->db->one(
             'SELECT t.*, u.full_name, u.honorific AS title, u.phone, u.email, u.status AS user_status, u.last_login_at, u.is_practice
-             FROM team_profiles t JOIN users u ON u.id = t.user_id WHERE t.user_id = ?',
+             FROM team_profiles t JOIN users u ON u.id = t.user_id WHERE t.user_id = ? AND u.status <> \'removed\'',
             [$userId]
         );
     }
@@ -33,7 +33,7 @@ final class TeamRepository
     {
         return $this->db->all(
             'SELECT t.*, u.full_name, u.phone, u.email, u.status AS user_status, u.last_login_at
-             FROM team_profiles t JOIN users u ON u.id = t.user_id WHERE u.is_practice = 0 ORDER BY t.status, u.full_name'
+             FROM team_profiles t JOIN users u ON u.id = t.user_id WHERE u.is_practice = 0 AND u.status <> \'removed\' ORDER BY t.status, u.full_name'
         );
     }
 
@@ -70,6 +70,7 @@ final class TeamRepository
             'lesson' => 'SELECT subject, created_by AS owner FROM lessons WHERE id = ?',
             'note' => 'SELECT subject, created_by AS owner FROM notes WHERE id = ?',
             'question' => 'SELECT subject, created_by AS owner FROM questions WHERE id = ?',
+            'section' => 'SELECT subject, created_by AS owner FROM question_sections WHERE id = ?',
             'assessment' => 'SELECT subject, created_by AS owner FROM assessments WHERE id = ?',
             'submission' => 'SELECT a.subject, a.created_by AS owner FROM submissions s JOIN assessments a ON a.id = s.assessment_id WHERE s.id = ?',
             'recheck' => 'SELECT a.subject, a.created_by AS owner FROM recheck_requests r JOIN submissions s ON s.id = r.submission_id

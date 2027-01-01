@@ -21,6 +21,7 @@
             <?php endif; ?>
             <form method="post" action="/login" class="form" novalidate>
                 <?= $csrf->field() ?>
+                <input type="hidden" name="at" value="" data-page-anchor>
                 <label class="field">
                     <span class="field__label">Phone number</span>
                     <input type="tel" name="phone" value="<?= e($phone) ?>" autocomplete="tel" inputmode="tel"
@@ -30,6 +31,7 @@
                     <span class="field__label">Password</span>
                     <input type="password" name="password" autocomplete="current-password" required>
                 </label>
+                <?= $view->partial('guard_fields', ['form' => 'login']) ?>
                 <button type="submit" class="btn btn--block">Log in</button>
             </form>
             <p class="note">New student or school partner, or forgot your password? Get a code from the tutor, then <a href="/welcome">set up your account</a>.</p>

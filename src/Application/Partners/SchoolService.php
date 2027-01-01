@@ -71,9 +71,10 @@ final class SchoolService
     /**
      * Save a coverage form. Only topics of this form/subject are touched.
      * @param array<string, mixed> $posted topic id => status
-     * @return int topics marked taught / teaching / next
+     * Taking back a topic that was marked as taught needs a reason (from teachers), which is kept with the change.
+     * @return int|null topics marked taught / teaching / next; null when the reason is missing
      */
-    public function saveCoverage(int $schoolId, int $form, string $subject, array $posted, int $reportedBy, string $source = 'partner'): int
+    public function saveCoverage(int $schoolId, int $form, string $subject, array $posted, int $reportedBy, string $source = 'partner', string $reason = ''): ?int
     {
         $allowed = [];
         foreach ($this->topics->tree($form, $subject) as $t) {
@@ -83,8 +84,14 @@ final class SchoolService
             }
         }
         $clean = self::cleanCoverage($posted, $allowed);
+        $now = $this->coverage->statuses($schoolId, array_keys($clean));
+        $closing = array_filter($clean, static fn (string $s, int $id): bool => in_array($now[$id] ?? '', ['covered', 'covering'], true) && !in_array($s, ['covered', 'covering'], true), ARRAY_FILTER_USE_BOTH);
+        $reason = trim($reason);
+        if ($closing !== [] && $source === 'partner' && mb_strlen($reason) < 5) {
+            return null;
+        }
         $before = $this->access?->openSet($schoolId, array_keys($clean)) ?? [];
-        $this->coverage->save($schoolId, $clean, $reportedBy, $source);
+        $this->coverage->save($schoolId, $clean, $reportedBy, $source, $reason === '' ? null : mb_substr($reason, 0, 300));
         if ($this->access !== null) {
             $this->access->notifyUnlocked($before, $this->access->openSet($schoolId, array_keys($clean)), 'Your school has covered');
         }

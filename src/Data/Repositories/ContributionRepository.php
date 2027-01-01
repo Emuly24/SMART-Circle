@@ -103,8 +103,9 @@ final class ContributionRepository
     public function addSuggestion(array $d): int
     {
         return $this->db->insert(
-            'INSERT INTO topic_suggestions (user_id, school_id, form, subject, parent_id, title, note) VALUES (?, ?, ?, ?, ?, ?, ?)',
-            [$d['user_id'], $d['school_id'], $d['form'], $d['subject'], $d['parent_id'], $d['title'], $d['note']]
+            'INSERT INTO topic_suggestions (kind, target_id, user_id, school_id, form, subject, parent_id, title, note, details) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+            [$d['kind'] ?? 'add', $d['target_id'] ?? null, $d['user_id'], $d['school_id'], $d['form'], $d['subject'], $d['parent_id'], $d['title'], $d['note'],
+                ($d['details'] ?? []) === [] ? null : json_encode($d['details'], JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR)]
         );
     }
 
@@ -116,6 +117,17 @@ final class ContributionRepository
              LEFT JOIN users u ON u.id = g.user_id LEFT JOIN schools s ON s.id = g.school_id LEFT JOIN topics p ON p.id = g.parent_id WHERE g.id = ?',
             [$id]
         );
+    }
+
+    /** @return array<int, string> topic id => edit | archive, for suggestions this school still waits for */
+    public function pendingFor(int $schoolId): array
+    {
+        $out = [];
+        foreach ($this->db->all("SELECT target_id, kind FROM topic_suggestions WHERE school_id = ? AND status = 'pending' AND target_id IS NOT NULL", [$schoolId]) as $r) {
+            $out[(int) $r['target_id']] = (string) $r['kind'];
+        }
+
+        return $out;
     }
 
     /** @return list<array<string, mixed>> */

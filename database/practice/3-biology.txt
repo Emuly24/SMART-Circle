@@ -1,0 +1,936 @@
+# Problem solving
+Q: Maize plants near a wall are yellow and short, those in the open field are green. What is the best next step?
+a) Write down a hypothesis that you can test
+b) Cut down the yellow plants
+c) Decide at once that there is a pest
+A: a
+Simple: A problem is solved like a case by a detective: first a good guess, then the proof.
+Hint: What comes between a question and an experiment?
+Steps: 1. For example: “The plants near the wall get less light.”
+2. Then plan a fair test.
+
+Q: Write a hypothesis for this question: does watering in the evening help beans more than watering at noon? [2]
+A: Beans watered in the evening grow taller in four weeks than beans given the same water at noon, because less water evaporates.
+Mistake: Writing a question or a wish. A hypothesis says what you expect and can be shown to be wrong.
+
+Order: Solve a problem like a scientist
+Notice and describe the problem
+Ask a question
+Write a hypothesis
+Test it with a fair experiment
+Look at the results
+Draw a conclusion and share it
+
+Words: Thinking like a scientist
+hypothesis = an explanation that can be tested
+prediction = what you expect to see if the hypothesis is right
+evidence = facts that support or contradict an idea
+inference = what you work out from what you see
+conclusion = the answer that the results give
+
+## The whole topic
+Q: Which sentence can be tested by an experiment?
+a) Goats are nicer than sheep.
+b) Everybody should keep goats.
+c) Goats that get salt drink more water.
+A: c
+Steps: You can measure how much they drink.
+Level: 1
+
+Q: You study how light changes the growth of beans. Which one must stay the same?
+a) the water
+b) the light
+c) the height of the beans
+A: a
+Steps: Only one thing may change on purpose.
+Level: 1
+
+Q: What is a fair test?
+a) Only one thing is changed.
+b) It is done quickly.
+c) Everybody gets a prize.
+A: a
+Steps: Otherwise you do not know what caused the result.
+Level: 1
+
+Q: Ten plants grow 12 cm each with manure and 8 cm without. By what percentage is the growth larger with manure?
+A: 50
+Steps: 1. 12 − 8 = 4
+2. 4 ÷ 8 = 50%
+Level: 2
+
+Q: What is a conclusion?
+a) a list of the apparatus
+b) the first idea
+c) what the results tell you about your question
+A: c
+Steps: It must fit the numbers.
+Level: 2
+
+Q: Your results are the opposite of what the book says. What is a good first step?
+a) Copy the book.
+b) Throw the book away.
+c) Repeat the test and look for mistakes.
+A: c
+Steps: Perhaps something was not kept the same.
+Level: 2
+
+Q: Nsima left in a warm place goes bad sooner than in a cool one. Plan a fair test of this. [4]
+A: Take equal pieces of the same nsima. Put some in a warm and some in a cool place, covered in the same way. Look at them every day at the same time and write down when mould or smell appears. Use several pieces in each place.
+Level: 3
+
+# Investigative skills and techniques
+Q: You test the effect of fertiliser on beans. What is the control?
+a) beans with double fertiliser
+b) beans with the same care but no fertiliser
+c) maize with fertiliser
+A: b
+Simple: The control is the one you leave alone, so that you have something to compare with.
+Hint: Everything is the same, except the one thing you test.
+Steps: 1. Same soil, water and light, but no fertiliser.
+
+Q: Why do you use ten plants in each group and not only one? [1]
+A: One plant may be weak or strong by chance. The mean of many is more reliable.
+
+Words: Good investigations
+control = the group for comparison
+sample = a part that stands for the whole
+quadrat = a square frame for counting plants
+bias = something that pushes results to one side
+reliable = comes out the same when it is repeated
+reagent = a chemical used in a test
+
+## The whole topic
+Q: Which instrument measures 10 cm³ of water best?
+a) a beaker
+b) a test tube
+c) a measuring cylinder
+A: c
+Steps: It has fine marks.
+Level: 1
+
+Q: Which one is the best table heading?
+a) Height
+b) Height of plant (cm)
+c) cm
+A: b
+Steps: It names what was measured and its unit.
+Level: 1
+
+Q: You compare the harvest of four kinds of maize. Which graph fits?
+a) a scatter of dots
+b) a bar chart
+c) a line graph
+A: b
+Steps: The kinds are separate things, not a scale.
+Level: 1
+
+Q: Which substance shows starch?
+a) limewater
+b) Benedict's solution
+c) iodine
+A: c
+Steps: It turns blue-black.
+Level: 1
+
+Q: Which substance shows carbon dioxide?
+a) iodine
+b) biuret solution
+c) limewater
+A: c
+Steps: It goes milky.
+Level: 2
+
+Q: Why do you boil a leaf in alcohol before the starch test?
+a) to cook it
+b) to take out the green colour
+c) to make starch
+A: b
+Steps: Then you can see the blue-black. Heat the alcohol in a water bath, never over a flame.
+Level: 2
+
+Q: A drawing of an insect is 6 cm long. The insect is 1.5 cm long. What is the magnification?
+A: 4
+Steps: size of the drawing ÷ real size
+Level: 3
+
+Q: Name three rules for a good biological drawing. [3]
+A: Use a sharp pencil and clear single lines, make it large, do not shade, label with straight lines that do not cross, and write the magnification.
+Level: 3
+
+# Photosynthesis
+Q: What limits photosynthesis on a bright, warm day when there is plenty of water?
+a) light
+b) carbon dioxide
+c) temperature
+A: b
+Simple: A queue moves only as fast as its slowest worker. The thing that is shortest sets the speed.
+Hint: There is only about 0.04% of it in the air.
+Steps: 1. Light, warmth and water are there. Carbon dioxide is scarce.
+
+Q: Explain how a leaf is built for photosynthesis. Give three features. [6]
+A: It is broad, so that it catches much light. It is thin, so that gases reach the cells quickly. It has many chloroplasts near the top side. Stomata let carbon dioxide in. Veins bring water and take sugar away.
+Hint: For each feature, say how it helps.
+Mistake: Listing features without saying how they help.
+
+Words: Inside a leaf
+palisade layer = long cells full of chloroplasts
+spongy layer = loose cells with air spaces
+stomata = holes for gases
+guard cells = open and close the stomata
+cuticle = a layer of wax that keeps water in
+light stage = light splits water and oxygen is given off
+dark stage = carbon dioxide is built into sugar
+
+## The whole topic
+Q: Which gas does a leaf take in for photosynthesis?
+a) oxygen
+b) nitrogen
+c) carbon dioxide
+A: c
+Steps: It enters through the stomata.
+Level: 1
+
+Q: Which substance catches the light?
+a) glucose
+b) chlorophyll
+c) starch
+A: b
+Steps: It is the green colour in the chloroplasts.
+Level: 1
+
+Q: Which cells make the most sugar?
+a) the guard cells
+b) the palisade cells
+c) the cells of the upper skin
+A: b
+Steps: They stand near the light and are full of chloroplasts.
+Level: 1
+
+Q: A plant stands in the dark for two days. Why?
+a) to let it rest
+b) to use up the starch in its leaves
+c) to make it taller
+A: b
+Steps: Then any starch found later was made in the test.
+Level: 1
+
+Q: What closes and opens the stomata?
+a) the guard cells
+b) the veins
+c) the palisade cells
+A: a
+Steps: They swell with water and open the pore.
+Level: 2
+
+Q: What becomes of sugar that is not needed at once?
+a) It leaves as gas.
+b) It turns into water.
+c) It is stored as starch.
+A: c
+Steps: Starch does not dissolve, so it stays in the cell.
+Level: 2
+
+Q: Farmers in glasshouses add carbon dioxide. Why?
+a) It keeps insects away.
+b) It makes photosynthesis faster.
+c) It makes the air cooler.
+A: b
+Steps: It is often the limiting factor.
+Level: 2
+
+Q: A water plant gives 24 bubbles in 2 minutes near a lamp and 12 in 3 minutes far away. How many more bubbles a minute near the lamp?
+A: 8
+Steps: 1. 24 ÷ 2 = 12
+2. 12 ÷ 3 = 4
+3. 12 − 4 = 8
+Level: 3
+
+Q: How do you show that light is needed for photosynthesis? [4]
+A: Keep a plant in the dark for two days. Cover part of a leaf with black paper and put the plant in the sun for some hours. Test the leaf with iodine. Only the uncovered part turns blue-black.
+Level: 3
+
+# Transport in plants
+Q: Which tissue carries water up from the roots?
+a) xylem
+b) phloem
+c) epidermis
+A: a
+Hint: Phloem carries sugar.
+Steps: 1. Xylem: water and minerals, upwards only
+2. Phloem: sugar, up and down
+
+Q: On which day does a plant lose most water? [1]
+a) cool, still and damp
+b) hot, windy and dry
+c) hot, still and damp
+A: b
+Simple: It is the same with washing on a line.
+Hint: When does washing dry fastest?
+Steps: 1. Heat, wind and dry air all speed up evaporation.
+
+Words: Water in plants
+transpiration = water leaves through the leaves as vapour
+osmosis = water moves through a membrane to where there is less water
+active transport = moving against the gradient, using energy
+translocation = sugar is carried in the phloem
+root hair = makes the surface of a root larger
+wilting = leaves hang because the cells have lost water
+
+Practical: Osmosis in a potato
+Aim: To see how water moves in and out of potato cells.
+Safety: Cut away from your fingers. Do not eat the pieces.
+Apparatus: a potato, a knife, a ruler, three cups, water, salt
+Method: 1. Cut three strips of the same length and measure them.
+2. Cup 1: clean water. Cup 2: water with a little salt. Cup 3: water with three spoons of salt.
+3. Leave one strip in each for an hour.
+4. Dry and measure them again. Bend them: are they stiff or soft?
+Observations: cup | first length (mm) | last length (mm) | stiff or soft
+Conclusion: In which cup did water go into the cells and in which did it leave? Use the word osmosis.
+
+## The whole topic
+Q: Which tissue carries sugar?
+a) phloem
+b) xylem
+c) skin
+A: a
+Steps: It carries it up and down.
+Level: 1
+
+Q: Loss of water vapour from leaves is called …
+a) germination
+b) respiration
+c) transpiration
+A: c
+Steps: Most of it leaves through the stomata.
+Level: 1
+
+Q: How do root hairs take up water?
+a) by eating soil
+b) by pumping air
+c) by osmosis
+A: c
+Steps: Water goes from the wet soil into the cells, which hold more dissolved stuff.
+Level: 1
+
+Q: How do roots take up minerals when the soil has little of them?
+a) by active transport, which needs energy
+b) by osmosis
+c) by gravity
+A: a
+Steps: So roots need oxygen to respire.
+Level: 1
+
+Q: Which weather makes a plant lose water fastest?
+a) hot, dry and windy
+b) cool, damp and still
+c) dark and wet
+A: a
+Steps: The wind carries the damp air away.
+Level: 2
+
+Q: Why is a seedling put out in the evening?
+a) It likes the dark.
+b) Insects sleep.
+c) It loses less water until the roots work well.
+A: c
+Steps: It is cool, and the stomata close.
+Level: 2
+
+Q: A potted plant weighs 1,250 g in the morning and 1,190 g six hours later. How many grams of water does it lose in one hour?
+A: 10
+Steps: 1. 60 g in six hours
+2. 60 ÷ 6 = 10
+Level: 3
+
+Q: A ring of bark is cut off around a tree. Explain what happens above and below the ring, and why the tree dies. [4]
+A: The phloem lies in the bark. Sugar cannot pass down and gathers above the ring, where the stem swells. The roots get no food and die. Then no water comes up, and the whole tree dies.
+Level: 3
+
+# Human Digestive System
+Q: Where is most digested food taken into the blood?
+a) stomach
+b) small intestine
+c) large intestine
+A: b
+Hint: Where are the villi?
+Steps: 1. The villi of the ileum make a very large surface.
+
+Q: What does bile do, and where is it made? [2]
+A: The liver makes it. It breaks fat into tiny drops, so that lipase can reach it, and it makes the food less acidic.
+Mistake: Calling bile an enzyme. It breaks up drops; it does not digest.
+
+Order: The way of food
+mouth
+gullet
+stomach
+duodenum
+ileum
+large intestine
+rectum
+anus
+
+Words: Digestion
+amylase = breaks down starch
+protease = breaks down protein
+lipase = breaks down fat
+pepsin = works in the acid of the stomach
+absorption = digested food goes into the blood
+assimilation = cells use the food
+
+## The whole topic
+Q: What is in the stomach besides juice with enzymes?
+a) hydrochloric acid
+b) bile
+c) urine
+A: a
+Steps: It kills germs and helps the enzyme pepsin.
+Level: 1
+
+Q: Which enzyme breaks down starch?
+a) lipase
+b) amylase
+c) protease
+A: b
+Steps: It is in saliva and in the juice of the pancreas.
+Level: 1
+
+Q: What does protein become when it is digested?
+a) fatty acids
+b) amino acids
+c) glucose
+A: b
+Steps: The body builds its own proteins from them.
+Level: 1
+
+Q: What does fat become when it is digested?
+a) glucose
+b) fatty acids and glycerol
+c) amino acids
+A: b
+Steps: Lipase does it.
+Level: 1
+
+Q: What moves food down the gullet?
+a) gravity only
+b) saliva
+c) waves of muscles (peristalsis)
+A: c
+Steps: That is why you can swallow lying down.
+Level: 2
+
+Q: What is the main work of the large intestine?
+a) digesting starch
+b) taking water back into the body
+c) making bile
+A: b
+Steps: If it fails, we have diarrhoea.
+Level: 2
+
+Q: Which feature helps the small intestine to take in food?
+a) a thick wall
+b) strong acid
+c) millions of villi
+A: c
+Steps: They make the surface very large.
+Level: 3
+
+Q: Describe what happens to a piece of nsima with beans from the mouth to the blood. [5]
+A: Teeth break it up and amylase begins with the starch. In the stomach acid and pepsin work on the protein of the beans. In the small intestine juices of the pancreas finish starch, protein and fat. Glucose and amino acids pass through the villi into the blood.
+Level: 3
+
+# Human circulatory system
+Q: Why does the left ventricle have a thicker wall than the right one? [2]
+A: The left ventricle pumps blood round the whole body, the right one only to the lungs nearby. So the left one needs more strength.
+Simple: To throw a stone further, you need a stronger arm.
+Hint: Where does each of them send its blood?
+
+Q: Which blood group can be given to everyone in an emergency?
+a) AB
+b) O
+c) A
+A: b
+Hint: Which one has neither antigen A nor B?
+Steps: 1. Red cells of group O (Rh negative) carry none of these antigens.
+
+Words: The heart
+atrium = receives blood
+ventricle = pumps blood out
+valve = lets blood flow one way only
+double circulation = blood passes the heart twice in one round
+coronary arteries = feed the heart muscle itself
+haemoglobin = the red substance that holds oxygen
+antibody = made by white cells against one kind of germ
+
+## The whole topic
+Q: Which vessels carry blood away from the heart?
+a) capillaries
+b) arteries
+c) veins
+A: b
+Steps: A for away.
+Level: 1
+
+Q: Why do veins have valves?
+a) to stop blood flowing back
+b) to pump blood
+c) to clean it
+A: a
+Steps: The pressure in veins is low.
+Level: 1
+
+Q: Which vessel takes blood to the lungs?
+a) the pulmonary artery
+b) the pulmonary vein
+c) the aorta
+A: a
+Steps: It is the only artery with blood poor in oxygen.
+Level: 1
+
+Q: What carries oxygen in the blood?
+a) haemoglobin in the red cells
+b) platelets
+c) plasma
+A: a
+Steps: Iron in food is needed to make it.
+Level: 1
+
+Q: What do platelets do?
+a) carry sugar
+b) fight germs
+c) help the blood to clot
+A: c
+Steps: They close a wound.
+Level: 2
+
+Q: The heart beats 70 times a minute and pumps 80 cm³ each time. How many litres does it pump in a minute?
+A: 5.6
+Steps: 70 × 80 = 5,600 cm³
+Level: 2
+
+Q: Which habit keeps the heart healthy?
+a) much salt
+b) moving every day
+c) smoking
+A: b
+Steps: Smoking and salt raise the blood pressure.
+Level: 2
+
+Q: Which two rooms of the heart hold blood rich in oxygen?
+a) both atria
+b) the right atrium and the right ventricle
+c) the left atrium and the left ventricle
+A: c
+Steps: It comes from the lungs to the left side.
+Level: 3
+
+Q: What is a double circulation? What is its advantage? [3]
+A: Blood passes through the heart twice in each round: once to the lungs and once to the body. So it gets a new push after the lungs and reaches the body with high pressure.
+Level: 3
+
+# Human respiratory system
+Q: What happens when you breathe in?
+a) The diaphragm moves down and the chest becomes larger
+b) The diaphragm moves up
+c) The ribs move down
+A: a
+Simple: Pull out the handle of a pump and air flows in by itself.
+Hint: The chest must become larger so that air flows in.
+Steps: 1. The diaphragm flattens and the ribs move up and out.
+2. The pressure falls, and air flows in.
+
+Q: Give three features of the alveoli that make them good at exchanging gases. [3]
+A: There are very many, so the surface is large. Their walls are only one cell thick. They are moist and have many capillaries around them.
+
+Words: Breathing
+trachea = the windpipe
+bronchi = its two branches
+alveoli = where gases are exchanged
+pleura = smooth skin round the lungs
+cilia = tiny hairs that sweep dust out
+tidal volume = the air of one normal breath
+
+## The whole topic
+Q: Put the path of air in order.
+a) trachea, nose, alveoli, bronchi
+b) nose, bronchi, trachea, alveoli
+c) nose, trachea, bronchi, alveoli
+A: c
+Steps: The windpipe divides into two bronchi.
+Level: 1
+
+Q: What keeps the windpipe open?
+a) muscles
+b) rings of cartilage
+c) water
+A: b
+Steps: They are C-shaped.
+Level: 1
+
+Q: What do the small hairs (cilia) in the windpipe do?
+a) move dust and slime up and out
+b) take in oxygen
+c) warm the blood
+A: a
+Steps: Smoke stops them.
+Level: 1
+
+Q: Compared with the air you breathe in, the air you breathe out has …
+a) more oxygen
+b) less water
+c) more carbon dioxide
+A: c
+Steps: Cells make carbon dioxide all the time.
+Level: 1
+
+Q: By which process does oxygen pass into the blood?
+a) osmosis
+b) diffusion
+c) pumping
+A: b
+Steps: From much oxygen to little.
+Level: 2
+
+Q: A person breathes 15 times a minute, 0.5 litres each time. How many litres is that in an hour?
+A: 450
+Steps: 1. 15 × 0.5 = 7.5
+2. 7.5 × 60 = 450
+Level: 2
+
+Q: What happens in asthma?
+a) The small air tubes become narrow.
+b) The ribs break.
+c) The lungs fill with blood.
+A: a
+Steps: An inhaler opens them again.
+Level: 3
+
+Q: Name three ways in which smoking harms the lungs. [3]
+A: Tar covers the lungs and can cause cancer, smoke stops the cilia so that slime stays, and the walls of the alveoli break so that less oxygen is taken in.
+Level: 3
+
+# Locomotion
+Q: What kind of joint is the elbow?
+a) hinge joint
+b) ball-and-socket joint
+c) fixed joint
+A: a
+Simple: It opens and closes like a door.
+Hint: In how many directions can it bend?
+Steps: 1. One direction only: a hinge
+
+Q: Explain how the biceps and triceps bend and straighten the arm. [3]
+A: Muscles can only pull. The biceps shortens and the arm bends, while the triceps relaxes. Then the triceps shortens and the arm straightens. They are an antagonistic pair.
+Mistake: Saying that a muscle pushes the bone.
+
+Words: Bones and muscles
+tendon = joins muscle to bone
+ligament = joins bone to bone
+cartilage = smooth cover on the ends of bones
+synovial fluid = oils the joint
+vertebra = one bone of the backbone
+antagonistic muscles = one bends, the other straightens
+
+## The whole topic
+Q: What joins a muscle to a bone?
+a) a ligament
+b) a tendon
+c) cartilage
+A: b
+Steps: Ligaments join bone to bone.
+Level: 1
+
+Q: What covers the ends of bones in a joint?
+a) muscle
+b) smooth cartilage
+c) skin
+A: b
+Steps: With a little fluid it lets them glide.
+Level: 1
+
+Q: Which one is a ball-and-socket joint?
+a) the knee
+b) the hip
+c) the skull
+A: b
+Steps: It moves in all directions.
+Level: 1
+
+Q: Muscles can only …
+a) push and pull
+b) pull
+c) push
+A: b
+Steps: So they work in pairs.
+Level: 1
+
+Q: Which mineral makes bones hard?
+a) calcium
+b) iodine
+c) iron
+A: a
+Steps: Milk, small fish with bones and green leaves have it.
+Level: 2
+
+Q: Which part of the skeleton protects the lungs and the heart?
+a) the pelvis
+b) the ribs
+c) the skull
+A: b
+Steps: The skull protects the brain.
+Level: 2
+
+Q: What moves a fish forwards?
+a) its tail and strong side muscles
+b) its gills
+c) its scales
+A: a
+Steps: The other fins steer and keep it upright.
+Level: 3
+
+Q: Name three features of a bird that help it to fly. [3]
+A: Hollow light bones, strong breast muscles fixed to a keel, wings with long feathers, and a smooth shape.
+Level: 3
+
+# Reproduction
+Q: Where does fertilisation normally take place in a woman?
+a) in the ovary
+b) in the oviduct
+c) in the uterus
+A: b
+Hint: The egg meets the sperm on its way to the uterus.
+Steps: 1. They meet in the oviduct (fallopian tube).
+2. The embryo then settles in the uterus.
+
+Q: In a cycle of 28 days, on about which day is the egg released? [1]
+A: 14
+Within: 8%
+Hint: About the middle.
+
+Words: Human reproduction
+ovulation = an egg leaves the ovary
+menstruation = the lining of the uterus is shed
+placenta = passes oxygen and food to the baby
+umbilical cord = joins the baby to the placenta
+testes = make sperm and testosterone
+oestrogen = builds up the lining of the uterus
+progesterone = keeps the lining ready
+
+## The whole topic
+Q: Where are sperm made?
+a) in the testes
+b) in the bladder
+c) in the prostate
+A: a
+Steps: They lie outside the body because sperm need it a little cooler.
+Level: 1
+
+Q: Where does the baby grow?
+a) in the uterus
+b) in the ovary
+c) in the stomach
+A: a
+Steps: Its lining feeds the embryo at first.
+Level: 1
+
+Q: What does the placenta do?
+a) It lets food and oxygen pass from mother to baby.
+b) It mixes their blood.
+c) It holds urine.
+A: a
+Steps: The two bloods come close but do not mix.
+Level: 1
+
+Q: Which hormone makes the changes of a girl at puberty?
+a) oestrogen
+b) insulin
+c) testosterone
+A: a
+Steps: Testosterone does it in boys.
+Level: 1
+
+Q: About how long is a human pregnancy?
+a) 20 weeks
+b) 40 weeks
+c) 60 weeks
+A: b
+Steps: About nine months.
+Level: 2
+
+Q: Which method protects against both pregnancy and infections?
+a) a condom
+b) counting days
+c) the pill
+A: a
+Steps: It keeps the fluids apart.
+Level: 2
+
+Q: Why is the first breast milk so good for a baby?
+a) It has much water.
+b) It brings antibodies from the mother.
+c) It is sweet.
+A: b
+Steps: They protect against diseases.
+Level: 3
+
+Q: Describe what happens from fertilisation until the embryo is fixed in the uterus. [3]
+A: The sperm and the egg join in the oviduct and make a zygote. It divides again and again while it moves down. After about a week the ball of cells settles in the thick lining of the uterus.
+Level: 3
+
+# Human diseases
+Q: What does HIV attack?
+a) red blood cells
+b) white blood cells
+c) bones
+A: b
+Simple: HIV attacks the soldiers of the body. Without them, other diseases win easily.
+Hint: Which cells protect us from germs?
+Steps: 1. HIV destroys certain white blood cells (helper T cells).
+2. Medicine (ARVs) keeps the virus down, so that people stay well.
+
+Q: Give the difference between a communicable and a non-communicable disease, with one example of each. [4]
+A: A communicable disease passes from one person to another, for example tuberculosis. A non-communicable one does not, for example diabetes.
+
+Words: Diseases
+pathogen = a living thing that causes disease
+antibiotic = kills bacteria, not viruses
+immunity = the body can fight a disease
+incubation period = the time from infection to the first signs
+epidemic = many people become ill at the same time
+drug resistance = germs are no longer killed by a medicine
+
+## The whole topic
+Q: Which one is caused by a bacterium?
+a) malaria
+b) tuberculosis
+c) influenza
+A: b
+Steps: Malaria: a parasite. Influenza: a virus.
+Level: 1
+
+Q: What carries the malaria parasite?
+a) the tsetse fly
+b) the female Anopheles mosquito
+c) the housefly
+A: b
+Steps: She needs blood for her eggs.
+Level: 1
+
+Q: Which one is a deficiency disease?
+a) measles
+b) cholera
+c) kwashiorkor
+A: c
+Steps: It comes from too little protein.
+Level: 1
+
+Q: What should you give first to a child with diarrhoea?
+a) cold milk tea
+b) nothing to drink
+c) water with the right salt and sugar (ORS)
+A: c
+Steps: The danger is the loss of water.
+Level: 1
+
+Q: Which disease can be avoided with iodine in salt?
+a) anaemia
+b) goitre
+c) rickets
+A: b
+Steps: The thyroid needs iodine.
+Level: 2
+
+Q: High sugar in the blood over years is a sign of …
+a) asthma
+b) diabetes
+c) malaria
+A: b
+Steps: Insulin is missing or does not work well.
+Level: 2
+
+Q: What do medicines against HIV (ART) do?
+a) They cure it.
+b) They stop the virus from multiplying.
+c) They prevent malaria.
+A: b
+Steps: Taken every day, they give a long and healthy life.
+Level: 3
+
+Q: Your neighbours have cholera. Name four things your family should do. [4]
+A: Drink only boiled or treated water, wash hands with soap after the toilet and before eating, eat hot and well-cooked food, use a toilet and keep flies away, and bring sick people to the clinic at once.
+Level: 3
+
+# Human Population
+Q: A village of 2,000 people has 80 births and 20 deaths in a year. Nobody moves. By what percentage does it grow? [3]
+A: 3
+Hint: How many people more are there?
+Steps: 1. 80 − 20 = 60
+2. frac{60}{2,000} × 100 = 3%
+Level: 2
+Drill: population
+
+Q: Give two problems of a fast-growing population, and one thing a country can do. [3]
+A: For example: too few schools and hospitals, and too little land. The country can offer family planning and keep girls in school longer.
+
+Words: Population
+birth rate = births for each 1,000 people in a year
+death rate = deaths for each 1,000 people in a year
+migration = moving from one place to another
+population density = people on each square kilometre
+age pyramid = a graph of how many people there are of each age
+family planning = choosing how many children to have and when
+
+## The whole topic
+Q: What is the birth rate?
+a) births for each 1,000 people in a year
+b) the number of mothers
+c) births in a hospital
+A: a
+Steps: The death rate is counted in the same way.
+Level: 1
+
+Q: A district has 50,000 people and 1,750 births in a year. What is the birth rate per 1,000?
+A: 35
+Steps: 1,750 ÷ 50 = 35
+Level: 1
+
+Q: A town has 20,000 people. 600 are born, 200 die, 300 move in and 100 move away. How many people live there after the year?
+A: 20600
+Steps: 20,000 + 600 − 200 + 300 − 100
+Level: 1
+
+Q: A population pyramid with a wide base shows …
+a) few births
+b) many children
+c) many old people
+A: b
+Steps: The base stands for the youngest.
+Level: 1
+
+Q: Which one makes a population grow more slowly?
+a) More girls finish school.
+b) Fewer clinics
+c) Better harvests
+A: a
+Steps: They marry later and plan their families.
+Level: 2
+
+Q: What is migration?
+a) the loss of farmland
+b) people moving from one place to another
+c) the birth of twins
+A: b
+Steps: For example from the village to town.
+Level: 2
+
+Q: What is carrying capacity?
+a) how many living things an area can feed
+b) the weight a lorry takes
+c) the number of houses
+A: a
+Steps: Beyond it food, water and space run short.
+Level: 3
+
+Q: Give two reasons why families in some places have many children, and one good effect of family planning. [3]
+A: Children help on the farm and care for their parents in old age, and some couples have no access to family planning. With planning, mothers recover between births and each child gets more food, care and schooling.
+Level: 3

@@ -9,7 +9,7 @@ use SmartCircle\Data\Repositories\MessageRepository;
 
 /**
  * In-app messages. Students and partners write only to the tutor (never to each other);
- * the tutor writes to anyone and sends announcements. Nothing can be deleted.
+ * the tutor writes to anyone and sends announcements. Members cannot delete messages; the admin can remove one (ModerationService).
  */
 final class MessageService
 {
@@ -61,7 +61,7 @@ final class MessageService
     {
         if ($role === 'tutor' || $role === 'team') {
             $out = [];
-            foreach ($role === 'tutor' ? ['student', 'alumni', 'partner', 'tutor', 'team'] : ['student', 'tutor', 'team'] as $r) {
+            foreach ($role === 'tutor' ? ['student', 'alumni', 'partner', 'head_teacher', 'tutor', 'team'] : ['student', 'tutor', 'team'] as $r) {
                 foreach ($this->messages->people($r) as $p) {
                     if ((int) $p['id'] !== $userId) {
                         $out[] = $p + ['role' => $r];

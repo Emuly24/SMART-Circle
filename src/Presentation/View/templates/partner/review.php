@@ -4,6 +4,7 @@
  * @var array<string, string> $errors
  * @var array<string, string> $old
  * @var array<string, string> $names
+ * @var list<array<string, mixed>>|null $threads null when comments are off
  * @var \SmartCircle\Presentation\Http\Csrf $csrf
  */
 use SmartCircle\Presentation\View\NoteMarkup;
@@ -28,14 +29,14 @@ $cp = 0;
             <?php if ($b['type'] === 'text'): ?>
                 <div class="note-prose"><?= NoteMarkup::render((string) $b['body']) ?></div>
             <?php elseif ($b['type'] === 'image'): ?>
-                <figure class="note-figure note-figure--<?= e($b['align'] ?? 'center') ?>"><img src="/partner/reviews/<?= e($id) ?>/images/<?= e($bid) ?>" alt="<?= e($b['body'] ?? 'Picture') ?>" loading="lazy">
-                    <?php if ($b['body']): ?><figcaption><?= e($b['body']) ?></figcaption><?php endif; ?></figure>
+                <?= $view->partial('note_figure', ['b' => $b, 'src' => '/partner/reviews/' . $id . '/images/' . $bid]) ?>
             <?php else: $cp++; ?>
                 <div class="card checkpoint review-exercise">
                     <p class="checkpoint__title"><?= $b['is_final'] ? '🏁 End of unit exercise' : '✏️ Checkpoint ' . $cp ?></p>
                     <?php if ($b['questions'] === []): ?><p class="muted">No questions yet.</p><?php endif; ?>
                     <ol class="review-questions">
-                        <?php foreach ($b['questions'] as $q): ?>
+                        <?php $now = null; foreach ($b['questions'] as $q): $sec = $q['section'] ?? null; ?>
+                            <?php if ($sec !== null && (int) $sec['id'] !== $now): ?><li class="question-list__section"><?= $view->partial('section_head', ['section' => $sec]) ?></li><?php endif; $now = $sec !== null ? (int) $sec['id'] : null; ?>
                             <li><div class="note-prose"><?= NoteMarkup::render((string) $q['prompt']) ?></div>
                                 <?php if ($q['options'] !== []): ?><ul class="review-options"><?php foreach ($q['options'] as $o): ?><li><?= NoteMarkup::inline((string) $o) ?></li><?php endforeach; ?></ul><?php endif; ?>
                                 <p class="review-answer"><?= $q['answer'] !== '' ? 'Answer: <strong>' . NoteMarkup::inline($q['answer']) . '</strong>' : '<span class="muted">Written answer, marked by the tutor</span>' ?> · <?= e($q['marks']) ?> mark<?= (int) $q['marks'] === 1 ? '' : 's' ?></p></li>
@@ -63,6 +64,8 @@ $cp = 0;
                 <div class="form-actions"><button type="submit" class="btn btn--green">Send my decision</button></div>
             </form>
         </div>
+
+        <?php if (($threads ?? null) !== null): ?><?= $view->partial('note_comments', ['threads' => $threads, 'action' => '/partner/reviews/' . $id . '/comments', 'meId' => (int) $me['id'], 'isStaff' => false]) ?><?php endif; ?>
 
         <?php if ($r['history'] !== []): ?>
             <h2>Earlier checks</h2>

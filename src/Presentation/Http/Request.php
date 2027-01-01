@@ -99,6 +99,12 @@ final class Request
         return is_string($value) ? $value : $default;
     }
 
+    /** The whole query string as sent ('' when there is none). */
+    public function queryString(): string
+    {
+        return (string) parse_url((string) ($this->server['REQUEST_URI'] ?? ''), PHP_URL_QUERY);
+    }
+
     public function input(string $key, string $default = ''): string
     {
         $value = $this->post[$key] ?? $default;
@@ -121,6 +127,21 @@ final class Request
         $key = 'HTTP_' . strtoupper(str_replace('-', '_', $name));
 
         return (string) ($this->server[$key] ?? '');
+    }
+
+    /**
+     * The access token of an app. Some servers keep "Authorization" from PHP or rename it, so the same value is also
+     * taken from X-Access-Token.
+     */
+    public function bearer(): string
+    {
+        foreach (['HTTP_AUTHORIZATION', 'REDIRECT_HTTP_AUTHORIZATION', 'REDIRECT_REDIRECT_HTTP_AUTHORIZATION'] as $k) {
+            if (preg_match('/^Bearer\s+(\S+)$/i', (string) ($this->server[$k] ?? ''), $m) === 1) {
+                return $m[1];
+            }
+        }
+
+        return trim($this->header('X-Access-Token'));
     }
 
     public function isHttps(): bool

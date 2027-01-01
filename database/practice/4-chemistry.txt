@@ -1,0 +1,779 @@
+# Rates of Chemical Reactions
+Q: A reaction gives 60 cm³ of gas in 30 s. What is the average rate, in cm³/s? [1]
+A: 2
+Simple: Ask how much gas comes out in one second.
+Hint: rate = frac{volume}{time}
+Steps: 1. 60 ÷ 30 = 2 cm³/s
+Drill: rate
+
+Q: Why does powdered chalk react faster with acid than a lump of the same mass? [2]
+A: The powder has a larger surface, so more acid particles hit chalk particles in the same time.
+Simple: Twenty people can eat faster from twenty plates than from one.
+Hint: Where do the particles meet?
+
+Words: Faster and slower
+collision theory = particles must hit each other, hard enough and the right way round
+activation energy = the least energy a collision needs
+catalyst = gives the reaction an easier way
+surface area = where a solid can be reached
+enzyme = a catalyst in living things
+equilibrium = forward and backward reactions are equally fast
+
+Practical: Hot and cold tablets
+Aim: To see how temperature changes the rate of a reaction.
+Safety: Do not use boiling water. Do not drink the water afterwards.
+Apparatus: three effervescent tablets (or equal spoons of baking soda with vinegar), three glasses, cold, room-warm and hand-hot water, a watch
+Method: 1. Pour the same amount of water into each glass.
+2. Measure or estimate its temperature.
+3. Drop one tablet in and start the watch.
+4. Stop when the last bubbles are gone.
+Observations: temperature (°C) | time (s)
+Conclusion: What happened to the time when the water was warmer? Explain it with collisions.
+
+## The whole topic
+Q: What must happen before two particles can react?
+a) They must be the same size.
+b) They must collide with enough energy.
+c) They must be cold.
+A: b
+Steps: This is the collision theory.
+Level: 1
+
+Q: What does a higher temperature do?
+a) The particles get bigger.
+b) The particles move faster and hit harder and more often.
+c) It makes more particles.
+A: b
+Steps: So the reaction is faster.
+Level: 1
+
+Q: Why does concentrated acid react faster than dilute acid?
+a) It is always hotter.
+b) It is heavier.
+c) There are more acid particles in the same volume.
+A: c
+Steps: More particles, more collisions.
+Level: 1
+
+Q: What is true of a catalyst?
+a) It is used up.
+b) It gives more product.
+c) It is left over unchanged at the end.
+A: c
+Steps: It only makes the way easier.
+Level: 1
+
+Q: On a graph of gas against time the line becomes flat. What does this mean?
+a) The reaction is fastest.
+b) The reaction has finished.
+c) The gas escapes.
+A: b
+Steps: No more gas is made.
+Level: 2
+
+Q: A reaction takes 50 s at 20 °C. The rate doubles for every 10 °C. How long does it take at 40 °C, in s?
+A: 12.5
+Steps: 1. 20 °C more means two doublings: 4 times as fast
+2. 50 ÷ 4 = 12.5 s
+Level: 2
+
+Q: N_2 + 3H_2 <=> 2NH_3 gives out heat. What helps to make more ammonia?
+a) high pressure
+b) low pressure
+c) taking out the nitrogen
+A: a
+Steps: There are 4 gas molecules on the left and only 2 on the right.
+Level: 2
+
+Q: At equilibrium …
+a) both reactions have stopped.
+b) both reactions go at the same rate.
+c) there is only product.
+A: b
+Steps: That is why the amounts stay the same.
+Level: 3
+
+Q: Describe an experiment that shows how the concentration of acid changes the rate. [4]
+A: Put equal pieces of magnesium into equal volumes of acid of different concentrations at the same temperature. Measure the time until the metal is gone, or the gas each minute. Keep everything else the same. The strongest acid needs the least time.
+Level: 3
+
+# Acids and Bases
+Q: 25 cm³ of NaOH is neutralised by 20 cm³ of HCl with 0.5 mol/dm³. What is the concentration of the NaOH, in mol/dm³? [3]
+A: 0.4
+Hint: How many moles of HCl were used?
+Hint: NaOH + HCl → NaCl + H_2O: one to one
+Steps: 1. n(HCl) = 0.5 × 0.020 = 0.010 mol
+2. n(NaOH) = 0.010 mol
+3. c = 0.010 ÷ 0.025 = 0.4 mol/dm³
+Mistake: Forgetting to change cm³ to dm³.
+Level: 2
+Drill: concentration
+
+Q: What is the difference between a strong acid and a concentrated acid? [2]
+A: A strong acid splits completely into ions. A concentrated acid has many moles in each dm³. So a strong acid can be dilute, and a weak acid can be concentrated.
+Simple: Strong says how the acid behaves. Concentrated says how much of it is in the water.
+
+Words: Acids and bases
+strong acid = splits completely into ions
+weak acid = only partly splits into ions
+titration = finding a concentration with a burette
+end point = the indicator just changes colour
+Brønsted acid = gives away a proton
+Brønsted base = takes up a proton
+pH = tells how acidic a solution is, from 0 to 14
+
+## The whole topic
+Q: What does an acid give in water?
+a) Na^{+} ions
+b) H^{+} ions
+c) OH^{-} ions
+A: b
+Steps: Bases that dissolve give OH^{-}.
+Level: 1
+
+Q: What is the pH of pure water?
+a) 0
+b) 7
+c) 14
+A: b
+Steps: It is neutral.
+Level: 1
+
+Q: Acid + metal carbonate gives …
+a) salt + hydrogen
+b) salt + water
+c) salt + water + carbon dioxide
+A: c
+Steps: That is the fizzing of baking soda and vinegar.
+Level: 1
+
+Q: Which salt is made from sulphuric acid and copper oxide?
+a) copper nitrate
+b) copper chloride
+c) copper sulphate
+A: c
+Steps: Sulphuric acid makes sulphates.
+Level: 1
+
+Q: Which acid is weak?
+a) ethanoic acid
+b) nitric acid
+c) hydrochloric acid
+A: a
+Steps: Only a few of its molecules split into ions.
+Level: 2
+
+Q: How many moles of HCl are in 250 cm³ of a solution with 0.2 mol/dm³?
+A: 0.05
+Steps: 1. 250 cm³ = 0.25 dm³
+2. n = 0.2 × 0.25 = 0.05 mol
+Level: 2
+
+Q: 20 cm³ of H_2SO_4 neutralises 40 cm³ of NaOH with 0.1 mol/dm³. What is the concentration of the acid, in mol/dm³?
+A: 0.1
+Steps: 1. n(NaOH) = 0.040 × 0.1 = 0.004 mol
+2. One H_2SO_4 needs two NaOH: n(acid) = 0.002 mol
+3. c = 0.002 ÷ 0.020 = 0.1 mol/dm³
+Level: 2
+
+Q: Which indicator is pink in a base and colourless in an acid?
+a) litmus
+b) methyl orange
+c) phenolphthalein
+A: c
+Steps: Litmus is blue in a base and red in an acid.
+Level: 3
+
+Q: How do you make dry crystals of copper sulphate from copper oxide and an acid? [4]
+A: Warm dilute sulphuric acid, add copper oxide until some is left over, filter, heat the blue solution until crystals begin to form, let it cool slowly and dry the crystals between filter papers.
+Level: 3
+
+# Oxidation-Reduction Reactions
+Q: What is the oxidation number of sulphur in H_2SO_4? [2]
+A: 6
+Simple: Share out the charges: hydrogen is +1, oxygen −2, and all together they must make zero.
+Hint: 2 × (+1) + S + 4 × (−2) = 0
+Steps: 1. 2 + S − 8 = 0
+2. S = +6
+
+Q: Zn + Cu^{2+} → Zn^{2+} + Cu. Which one is oxidised?
+a) Zn
+b) Cu^{2+}
+c) neither
+A: a
+Hint: OIL RIG: oxidation is loss of electrons.
+Steps: 1. Zn loses two electrons and becomes Zn^{2+}.
+Mistake: Mixing up “oxidised” and “oxidising agent”. Zinc is oxidised, so it is the reducing agent.
+
+Words: Electrons on the move
+oxidation = loss of electrons
+reduction = gain of electrons
+oxidising agent = takes electrons and is reduced
+reducing agent = gives electrons and is oxidised
+oxidation number of an element = 0
+half equation = shows only the loss or the gain
+
+## The whole topic
+Q: Oxidation is …
+a) loss of electrons
+b) gain of electrons
+c) loss of oxygen
+A: a
+Steps: OIL RIG.
+Level: 1
+
+Q: What is the oxidation number of manganese in MnO_4^{-}?
+A: 7
+Steps: 1. Mn + 4 × (−2) = −1
+2. Mn = +7
+Level: 1
+
+Q: What is the oxidation number of nitrogen in NH_3?
+A: -3
+Steps: 1. N + 3 × (+1) = 0
+Level: 1
+
+Q: CuO + H_2 → Cu + H_2O. What is reduced?
+a) hydrogen
+b) copper oxide
+c) water
+A: b
+Steps: It loses oxygen, and copper goes from +2 to 0.
+Level: 1
+
+Q: In the same reaction, what is the reducing agent?
+a) copper oxide
+b) copper
+c) hydrogen
+A: c
+Steps: It takes the oxygen away and is oxidised.
+Level: 2
+
+Q: What is needed for iron to rust?
+a) only air
+b) oxygen and water
+c) only water
+A: b
+Steps: Salt makes it faster.
+Level: 2
+
+Q: Why does a zinc coat protect iron, even when it is scratched?
+a) Zinc is harder.
+b) Zinc reacts more easily and gives its electrons first.
+c) Zinc keeps out the light.
+A: b
+Steps: This is called sacrificial protection.
+Level: 2
+
+Q: Which change is a redox reaction?
+a) Fe + CuSO_4 → FeSO_4 + Cu
+b) AgNO_3 + NaCl → AgCl + NaNO_3
+c) NaOH + HCl → NaCl + H_2O
+A: a
+Steps: Iron goes from 0 to +2 and copper from +2 to 0.
+Level: 3
+
+Q: Write the half equations for Mg + Cu^{2+} → Mg^{2+} + Cu. Say which is oxidation. [3]
+A: Mg → Mg^{2+} + 2e^{-} is oxidation. Cu^{2+} + 2e^{-} → Cu is reduction.
+Level: 3
+
+# Electrolysis
+Q: Melted sodium chloride is electrolysed. What is made at the cathode?
+a) chlorine
+b) sodium
+c) hydrogen
+A: b
+Simple: Positive ions go to the negative side, as opposite charges attract.
+Hint: The cathode is negative. Which ions go there?
+Steps: 1. Na^+ goes to the cathode and takes an electron.
+2. Sodium metal is made.
+Mistake: Choosing hydrogen. That happens in a solution in water, not in the melt.
+
+Q: Describe how a spoon is covered with silver. [3]
+A: The spoon is the cathode and a piece of silver is the anode. Both stand in a solution of a silver salt. When current flows, silver ions go to the spoon and become silver on it.
+
+Words: Electrolysis
+electrolyte = a liquid that conducts and is split by current
+anode = the positive electrode
+cathode = the negative electrode
+anion = a negative ion; goes to the anode
+cation = a positive ion; goes to the cathode
+electroplating = covering a metal with another by electrolysis
+
+## The whole topic
+Q: What carries the current through an electrolyte?
+a) electrons
+b) molecules
+c) ions
+A: c
+Steps: In the wires it is electrons.
+Level: 1
+
+Q: Why must the electrolyte be melted or dissolved?
+a) to make it warm
+b) so that the ions can move
+c) to make it lighter
+A: b
+Steps: In a solid the ions are held in place.
+Level: 1
+
+Q: Dilute sulphuric acid is electrolysed. Which gas comes at the cathode?
+a) oxygen
+b) hydrogen
+c) chlorine
+A: b
+Steps: H^{+} ions go to the negative electrode.
+Level: 1
+
+Q: Strong salt water is electrolysed. Which gas comes at the anode?
+a) hydrogen
+b) chlorine
+c) nitrogen
+A: b
+Steps: Chloride ions lose their electrons there.
+Level: 1
+
+Q: Copper is purified by electrolysis. Where is the impure copper?
+a) at the anode
+b) at the cathode
+c) in the solution
+A: a
+Steps: It dissolves there, and pure copper grows on the cathode.
+Level: 2
+
+Q: How many coulombs pass when 2 A flow for 10 minutes?
+A: 1200
+Steps: 1. Q = I × t
+2. 2 × 600 = 1,200 C
+Level: 2
+
+Q: How many grams of copper (Cu = 64) are made by 9,650 C? Cu^{2+} + 2e^{-} → Cu, 1 mole of electrons = 96,500 C
+A: 3.2
+Steps: 1. Electrons: 9,650 ÷ 96,500 = 0.1 mol
+2. Copper: 0.05 mol
+3. 0.05 × 64 = 3.2 g
+Level: 2
+
+Q: How is aluminium taken out of its ore?
+a) by filtering
+b) by heating it with carbon
+c) by electrolysis of the melted oxide
+A: c
+Steps: Aluminium holds its oxygen too tightly for carbon.
+Level: 3
+
+Q: Why is aluminium expensive although there is much of it in the ground? [2]
+A: Electrolysis needs very much electricity, and the ore must be purified and melted first. So recycling cans saves much energy.
+Level: 3
+
+# Isomerism
+Q: How many isomers does butane, C_4H_{10}, have altogether? [1]
+A: 2
+Simple: Four beads can lie in one line, or three in a line with the fourth in the middle as a branch.
+Hint: Draw a straight chain, then try a branch.
+Steps: 1. Butane: a chain of four
+2. 2-methylpropane: three and a branch
+
+Q: Draw the structures of the two isomers of C_4H_{10} and name them. [4]
+Paper: blank
+A: Butane: CH_3–CH_2–CH_2–CH_3. 2-Methylpropane: CH_3–CH(CH_3)–CH_3. Each carbon has four bonds.
+Mistake: Bending the chain and counting it as a new isomer. Only what is joined to what counts.
+
+Words: Same atoms, other shape
+isomers = the same molecular formula but another structure
+structural formula = shows how the atoms are joined
+straight chain = no branches
+branched chain = carbon atoms leave the main chain
+position isomers = the functional group is at another place
+
+## The whole topic
+Q: What do isomers have in common?
+a) the structure
+b) the boiling point
+c) the molecular formula
+A: c
+Steps: The same atoms, joined in another way.
+Level: 1
+
+Q: How many isomers does pentane, C_5H_{12}, have?
+A: 3
+Steps: pentane, 2-methylbutane and 2,2-dimethylpropane
+Level: 1
+
+Q: Which pair are isomers?
+a) methane and methanol
+b) butane and 2-methylpropane
+c) ethane and propane
+A: b
+Steps: Both are C_4H_{10}.
+Level: 1
+
+Q: Ethanol and dimethyl ether are both C_2H_6O. What kind of isomers are they?
+a) position isomers
+b) chain isomers
+c) functional group isomers
+A: c
+Steps: One is an alkanol, the other an ether.
+Level: 1
+
+Q: Propan-1-ol and propan-2-ol differ in …
+a) the number of hydrogens
+b) the position of the OH group
+c) the number of carbons
+A: b
+Steps: They are position isomers.
+Level: 2
+
+Q: Which isomer of C_5H_{12} has the lowest boiling point?
+a) They are all the same.
+b) the straight chain
+c) the one with the most branches
+A: c
+Steps: Round molecules touch less, so they hold each other less.
+Level: 2
+
+Q: Which one has cis and trans forms?
+a) but-1-ene
+b) butane
+c) but-2-ene
+A: c
+Steps: Each carbon of the double bond must carry two different groups.
+Level: 3
+
+Q: Draw all the isomers of C_3H_8O that are alkanols, and name them. [4]
+A: CH_3–CH_2–CH_2–OH is propan-1-ol. CH_3–CH(OH)–CH_3 is propan-2-ol.
+Level: 3
+
+# Polymerisation
+Q: What is the monomer of poly(ethene)?
+a) ethane
+b) ethene
+c) ethanol
+A: b
+Hint: Take away “poly”.
+Steps: 1. Many ethene molecules open their double bond and join.
+
+Q: Why is it a problem that plastic bags do not rot, and what can your school do about it? [2]
+A: They stay for many years, block drains and harm animals that eat them. The school can reuse bags, collect plastic, and carry baskets or cloth bags.
+
+Words: Long molecules
+monomer = the small molecule
+polymer = a long chain of many small ones
+addition polymerisation = double bonds open and join; nothing else is made
+condensation polymerisation = a small molecule such as water is given off
+thermoplastic = softens when heated
+thermosetting plastic = stays hard when heated
+
+## The whole topic
+Q: What is a polymer?
+a) a very small molecule
+b) a metal
+c) a long chain of many small molecules
+A: c
+Steps: The small ones are called monomers.
+Level: 1
+
+Q: What kind of molecule can take part in addition polymerisation?
+a) a salt
+b) one with a double bond between carbons
+c) an alkane
+A: b
+Steps: The double bond opens and joins the next one.
+Level: 1
+
+Q: In condensation polymerisation …
+a) nothing is lost.
+b) a small molecule such as water is given off.
+c) the chain gets shorter.
+A: b
+Steps: That happens in nylon and polyester.
+Level: 1
+
+Q: Which one is a natural polymer?
+a) nylon
+b) starch
+c) PVC
+A: b
+Steps: Its monomer is glucose.
+Level: 1
+
+Q: What are the monomers of proteins?
+a) amino acids
+b) sugars
+c) fatty acids
+A: a
+Steps: They are joined by peptide links.
+Level: 2
+
+Q: Which polymer is used for water pipes?
+a) rubber
+b) starch
+c) PVC
+A: c
+Steps: Poly(vinyl chloride) is strong and does not rust.
+Level: 2
+
+Q: A chain of poly(ethene) has a mass of 28,000. One ethene, C_2H_4, has 28. How many are in the chain?
+A: 1000
+Steps: 28,000 ÷ 28 = 1,000
+Level: 2
+
+Q: What does vulcanising do to rubber?
+a) It takes the colour out.
+b) It melts it.
+c) Sulphur joins the chains, so it becomes stronger.
+A: c
+Steps: Tyres are made of such rubber.
+Level: 3
+
+Q: What is the difference between a thermoplastic and a thermosetting plastic? Give an example of each. [4]
+A: A thermoplastic becomes soft when heated and can be shaped again, such as poly(ethene). A thermosetting plastic stays hard and burns rather than melts, such as bakelite in pot handles, because its chains are joined to each other.
+Level: 3
+
+# Water
+Q: Which ions make water hard?
+a) sodium and potassium
+b) calcium and magnesium
+c) chloride and nitrate
+A: b
+Hint: Which ions make scum with soap?
+Steps: 1. Ca^{2+} and Mg^{2+} make an insoluble scum with soap.
+
+Q: How can temporary hardness be removed at home, and why does this not work for permanent hardness? [3]
+A: By boiling: the hydrogencarbonates break up and calcium carbonate settles. Permanent hardness comes from sulphates or chlorides, which boiling does not change.
+
+Words: Hard and soft
+temporary hardness = comes from hydrogencarbonates; boiling removes it
+permanent hardness = comes from sulphates and chlorides
+ion exchange = swaps calcium ions for sodium ions
+scum = the grey solid from soap and hard water
+limescale = the hard white layer in a kettle
+
+## The whole topic
+Q: What does hard water do with soap?
+a) It turns red.
+b) It makes scum and little foam.
+c) It makes much foam.
+A: b
+Steps: The calcium ions join with the soap.
+Level: 1
+
+Q: Which salt causes temporary hardness?
+a) calcium sulphate
+b) calcium hydrogencarbonate
+c) sodium chloride
+A: b
+Steps: Boiling breaks it down.
+Level: 1
+
+Q: Which method removes both kinds of hardness?
+a) boiling
+b) filtering through cloth
+c) adding washing soda
+A: c
+Steps: The carbonate takes the calcium out as chalk.
+Level: 1
+
+Q: Put the steps of a waterworks in order.
+a) adding chlorine, settling, filtering
+b) settling, filtering, adding chlorine
+c) filtering, adding chlorine, settling
+A: b
+Steps: First the big things, then the small, then the germs.
+Level: 1
+
+Q: What does the chlorine do?
+a) It kills germs.
+b) It makes the water soft.
+c) It gives taste.
+A: a
+Steps: Filters cannot hold back all germs.
+Level: 2
+
+Q: Which ion exchange happens in a water softener?
+a) Calcium ions are taken and sodium ions are given.
+b) Chlorine is taken.
+c) Sodium ions are taken and calcium ions are given.
+A: a
+Steps: Sodium salts do not make scum.
+Level: 2
+
+Q: Name one good thing about hard water.
+a) It keeps kettles clean.
+b) It gives calcium for bones and teeth.
+c) It saves soap.
+A: b
+Steps: It wastes soap and leaves scale in kettles.
+Level: 3
+
+Q: Write the equation for boiling water with calcium hydrogencarbonate, Ca(HCO_3)_2. What is the white solid? [3]
+A: Ca(HCO_3)_2 → CaCO_3 + H_2O + CO_2. The white solid is calcium carbonate, called scale.
+Level: 3
+
+# Greenhouse Gases and the Ozone Layer
+Q: Which gas damages the ozone layer?
+a) chlorofluorocarbons (CFCs)
+b) nitrogen
+c) water vapour
+A: a
+Hint: They were used in old fridges and spray cans.
+Steps: 1. Ultraviolet light frees chlorine atoms from CFCs.
+2. They break up ozone.
+
+Q: What is the difference between global warming and damage to the ozone layer? [3]
+A: Global warming: greenhouse gases such as carbon dioxide and methane keep heat near the Earth. Ozone damage: CFCs break up ozone, so more ultraviolet light reaches us and causes skin cancer.
+Mistake: Saying that the hole in the ozone layer makes the Earth warmer. These are two different problems.
+
+Words: The air above us
+greenhouse effect = gases keep heat near the Earth
+ozone = O_3; holds back ultraviolet light
+methane = a greenhouse gas from cattle and rotting waste
+deforestation = cutting trees; less carbon dioxide is taken up
+ultraviolet rays = can burn the skin and cause cancer
+
+## The whole topic
+Q: Which one is a greenhouse gas?
+a) nitrogen
+b) methane
+c) oxygen
+A: b
+Steps: Cattle, rice fields and waste dumps give it off.
+Level: 1
+
+Q: What do greenhouse gases do?
+a) They hold back heat that leaves the Earth.
+b) They cool the Earth.
+c) They stop the light of the sun.
+A: a
+Steps: Without any of them the Earth would be frozen. Too many make it too hot.
+Level: 1
+
+Q: Where does most extra carbon dioxide come from?
+a) breathing of animals
+b) burning coal, oil, gas and forests
+c) volcanoes
+A: b
+Steps: The carbon was locked away for millions of years.
+Level: 1
+
+Q: What does the ozone layer do for us?
+a) It takes in most of the ultraviolet light.
+b) It makes rain.
+c) It gives us oxygen.
+A: a
+Steps: Too much ultraviolet light harms the skin and the eyes.
+Level: 1
+
+Q: What is the formula of ozone?
+a) O_2
+b) CO_2
+c) O_3
+A: c
+Steps: Three oxygen atoms.
+Level: 2
+
+Q: Which products used to hold CFCs?
+a) old fridges and spray cans
+b) bread
+c) paper
+A: a
+Steps: Most countries have stopped using them.
+Level: 2
+
+Q: Where is ozone harmful?
+a) nowhere
+b) near the ground
+c) high in the atmosphere
+A: b
+Steps: In city air it hurts the lungs.
+Level: 3
+
+Q: Name three things your family or school can do to give off less greenhouse gas. [3]
+A: Use a stove that needs less wood, plant trees, walk or share transport, use solar lamps, make compost in place of burning waste.
+Level: 3
+
+# Waste Management
+Q: Which is the best first step?
+a) burning plastic
+b) making less waste
+c) throwing it into the river
+A: b
+Simple: Waste that is never made needs no pit, no fire and no money.
+Hint: Reduce, reuse, recycle: in this order.
+Steps: 1. Reduce comes first.
+
+Q: Why should batteries not be thrown into an open pit? [2]
+A: They contain poisonous metals such as lead, cadmium or mercury. Rain washes these into the soil and the ground water.
+
+Order: The best way to deal with waste, best first
+Make less waste
+Use things again
+Recycle the material
+Get energy from it
+Bury it safely
+
+Words: Waste
+biodegradable = rots away
+recycling = making new things from old material
+compost = rotted plant waste that feeds the soil
+landfill = a place where waste is buried
+effluent = liquid waste from factories or houses
+
+## The whole topic
+Q: Put in the best order.
+a) reduce, reuse, recycle
+b) reuse, recycle, reduce
+c) recycle, reuse, reduce
+A: a
+Steps: The best waste is the one that is never made.
+Level: 1
+
+Q: Which waste rots by itself?
+a) tins
+b) banana peels
+c) plastic bottles
+A: b
+Steps: It is biodegradable.
+Level: 1
+
+Q: What can banana peels and leaves become?
+a) glass
+b) plastic
+c) compost
+A: c
+Steps: Compost feeds the soil.
+Level: 1
+
+Q: Why is burning plastic in the yard bad?
+a) It gives poisonous smoke.
+b) It makes the soil wet.
+c) It makes noise.
+A: a
+Steps: PVC gives off hydrogen chloride and worse things.
+Level: 1
+
+Q: Where should a rubbish pit be?
+a) in the kitchen garden
+b) next to the well
+c) far from wells and rivers, and covered
+A: c
+Steps: Dirty water from the pit sinks into the ground.
+Level: 2
+
+Q: A school throws away 12 kg of waste each day. 60% of it can become compost. How many kg of compost material is that in 5 days?
+A: 36
+Steps: 1. 60% of 12 = 7.2 kg
+2. 7.2 × 5 = 36 kg
+Level: 2
+
+Q: What can be made from cow dung in a closed tank?
+a) petrol
+b) biogas for cooking
+c) plastic
+A: b
+Steps: It is mostly methane. What is left is a good manure.
+Level: 3
+
+Q: Plan how your school can sort its waste. Name three bins and what happens to each. [4]
+A: Bin 1: food and leaves, for compost. Bin 2: paper, plastic and metal, to reuse or to sell for recycling. Bin 3: dangerous things such as batteries and broken glass, kept safe and taken to the right place.
+Level: 3

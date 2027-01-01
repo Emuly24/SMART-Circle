@@ -33,11 +33,19 @@ return [
         // A long random string. Needed once to run /install, then you can remove it.
         // Generate: php -r "echo bin2hex(random_bytes(24));"
         'install_token' => 'replace-with-a-long-random-string',
+        // Only with the feature tutor_action_email_edge (docs/upgrades.md): the key our own timer signs with.
+        // 'timer_key' => 'another-long-random-string',
     ],
 
-    // Zoho Mail SMTP: the address the site sends from (and that letters show for replies)
+    // Where emails about waiting work go (new applications, re-checks, reports ...). Empty: the address under 'mail'.
+    // 'tutor_action_email' => 'smartcircle@zohomail.com',
+
+    // Only with the feature realtime_push (docs/upgrades.md): what `php bin/push-keys.php` prints.
+    // 'push' => ['public_key' => '', 'private_key' => ''],
+
+    // Zoho Mail SMTP: the address the site sends from (and that letters show for replies). See docs/email.md.
     'mail' => [
-        'username' => 'tutor@smartcircle.gt.tc',
+        'username' => 'smartcircle@zohomail.com',
         'password' => 'your-zoho-password-or-app-password',
     ],
 ];

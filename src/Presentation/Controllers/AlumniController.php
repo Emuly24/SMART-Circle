@@ -23,6 +23,8 @@ final class AlumniController
         private readonly Context $context,
         private readonly Session $session,
         private readonly View $view,
+        /** @var (\Closure(int): array<string, mixed>)|null the alumnus's journey, with the Alumni Bridge on */
+        private readonly ?\Closure $journey = null,
     ) {
     }
 
@@ -54,6 +56,7 @@ final class AlumniController
             'p' => $p,
             'doing' => AlumniService::NOW_DOING,
             'needs' => AlumniService::NEEDS,
+            'journey' => $this->journey === null ? null : ($this->journey)($this->uid()),
             'errors' => $errors,
             'old' => $old,
         ]), $status);
@@ -67,6 +70,7 @@ final class AlumniController
             'title' => 'Alumni community',
             'posts' => $this->alumni->posts($this->role()),
             'kinds' => AlumniService::KINDS,
+            'mine' => $this->alumni->kindsFor($this->role(), $this->uid()),
             'canWrite' => AlumniService::mayWrite($this->role()),
             'isTutor' => $this->role() === 'tutor',
             'errors' => [],
@@ -83,6 +87,7 @@ final class AlumniController
                 'title' => 'Alumni community',
                 'posts' => $this->alumni->posts($this->role()),
                 'kinds' => AlumniService::KINDS,
+                'mine' => $this->alumni->kindsFor($this->role(), $this->uid()),
                 'canWrite' => AlumniService::mayWrite($this->role()),
                 'isTutor' => $this->role() === 'tutor',
                 'errors' => $r['errors'],
@@ -154,7 +159,7 @@ final class AlumniController
     public function applyYearEnd(Request $request): Response
     {
         $choices = (array) ($request->allInput()['s'] ?? []);
-        $r = $this->yearEnd->apply($choices, $this->uid(), $request->ip());
+        $r = $this->yearEnd->apply($choices, $this->uid(), $request->ip(), $request->input('close_classes') === '1');
         if ($r['errors'] !== []) {
             return $this->yearEndPage($r['errors'], $choices, 422);
         }
@@ -170,6 +175,7 @@ final class AlumniController
             'title' => 'End of the school year',
             'students' => $this->yearEnd->students(),
             'schools' => $this->yearEnd->schools(),
+            'oldClasses' => $this->yearEnd->oldClasses(),
             'actions' => YearEndService::ACTIONS,
             'errors' => $errors,
             'old' => $old,

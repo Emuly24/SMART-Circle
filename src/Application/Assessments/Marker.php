@@ -15,13 +15,14 @@ final class Marker
         'numeric' => 'Number (with units)',
         'grammar_fill' => 'Fill in the gap (grammar)',
         'short_text' => 'Short written answer (you mark it)',
+        'drawing' => 'Drawing (you mark it)',
     ];
 
     /** @param array<string, mixed> $data */
     public static function score(string $type, array $data, string $answer, float $max): ?float
     {
         $answer = trim($answer);
-        if ($type === 'short_text') {
+        if ($type === 'short_text' || $type === 'drawing') {
             return null;
         }
         if ($answer === '') {

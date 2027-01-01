@@ -1,0 +1,246 @@
+Title: Climate change and farming
+Topic: Climate change and agriculture
+Summary: What climate change is, why it happens, what it does to crops and animals, and how farmers can adapt and help.
+Objectives:
+- Tell weather from climate
+- Explain the greenhouse effect
+- Describe effects on farming
+- Describe ways to adapt
+- Describe how farming can help to slow climate change
+===
+# 1. Weather, climate and change
+- **Weather** is what happens today: rain, sun, wind.
+- **Climate** is the usual weather of a place over at least **30 years**.
+
+One hot week is weather. If most years are hotter than 30 years ago, this is **climate change**.
+
+> Example: "It rained yesterday" is weather. "The rains here begin in November" is climate.
+
+| What farmers see | What it means for them |
+| the rains begin late or stop early | the season is too short for some crops |
+| long dry spells | maize dies at flowering |
+| heavy rain in a few days | floods and erosion |
+| hotter days | more water is lost, animals suffer |
+
+> Key idea: Climate change does not mean that every day is hot. It means that the usual pattern is changing, with more **extremes**: more droughts **and** more floods.
+
+> Real life: In March 2023, Cyclone Freddy brought months of rain in only a few days. Fields, animals, homes and many lives were lost. Warmer seas make such storms stronger.
+[exercise]
+Q: Which sentence is about climate?
+a) Today is windy.
+b) It rained at noon.
+c) Here the dry season is from May to October.
+A: c
+Why: It describes the usual pattern over many years.
+
+Q: Over how many years, at least, do we measure climate?
+A: 30
+Why: One or two years can be special. Thirty years show the pattern.
+
+Q: What does climate change bring?
+a) more extremes: droughts and floods
+b) only more rain
+c) no change in farming
+A: a
+Why: The pattern becomes less sure, and both extremes happen more often.
+[/exercise]
+# 2. Why is it happening?
+The sun warms the earth. The earth sends heat back. Some gases in the air hold part of this heat, like a blanket. This is the **greenhouse effect**. Without it the earth would be frozen.
+
+The problem: people add **too much** of these gases, so the blanket gets thicker and the earth gets warmer.
+
+| Gas | Where it comes from |
+| Carbon dioxide (CO_2) | burning petrol, coal, charcoal and forests |
+| Methane (CH_4) | cattle and goats, flooded rice fields, rubbish |
+| Nitrous oxide (N_2O) | too much nitrogen fertiliser, manure |
+
+**Cutting down trees** does double harm: burning them gives out CO_2, and there are fewer trees to take it in.
+
+> Example: Sit in a closed car in the sun. The light comes in through the glass, but the heat cannot get out well. So it gets very hot inside.
+
+> Real life: Countries with much industry have made most of these gases. But farmers in poor countries feel the effects first. This is why many people speak of **climate justice**.
+[picture: climate-greenhouse | The gases hold heat, like a blanket. | The sun sends light to the earth; the earth sends heat back; a layer of gases holds part of the heat; cars, fires and cattle add more gases]
+[exercise]
+Q: Which gas do cattle give out when they digest grass?
+a) oxygen
+b) methane
+c) nitrogen
+A: b
+Why: Bacteria in the stomach of cattle make methane, CH_4.
+
+Q: What does the greenhouse effect do?
+a) It holds heat near the earth
+b) It makes holes in the ground
+c) It stops the wind
+A: a
+Why: The gases let light in and hold back part of the heat.
+
+Q: Why does cutting down trees make things worse?
+a) Trees make heat
+b) Trees give out methane
+c) Fewer trees take in carbon dioxide
+A: c
+Why: Trees use CO_2 for photosynthesis and store the carbon in wood.
+[/exercise]
+# 3. What does it do to farming?
+## Crops
+- Maize needs water most at **flowering**. A dry spell of two weeks at this time can cut the harvest by half.
+- New pests arrive, and old ones have more young ones in a warm year.
+- Floods wash away seed, fertiliser and topsoil.
+
+## Animals
+- Less grass and water, so less milk and meat.
+- In the heat, animals eat less. Chickens lay fewer eggs.
+- Ticks and tsetse flies live in new places.
+
+## People
+- Food is scarce, and prices go up.
+- Children leave school to look for work or water.
+
+> Example: A farmer usually harvests 40 bags. In a dry year the harvest is 40% smaller.
+= lost = 40 × frac{40}{100} = 16 bags
+= left = 40 − 16 = 24 bags
+[picture: climate-effects | Too little rain and too much rain both hurt. | Left: drought with cracked soil, a dry maize plant and a hot sun. Right: flood with heavy rain, water over the field and washed-out soil]
+[exercise]
+Q: When does maize need water most?
+a) at flowering
+b) after harvest
+c) when it is dry in the store
+A: a
+Why: At flowering the grains are formed. Without water, the cob stays empty.
+
+Q: A farm usually gives 50 bags. This year the harvest is 30% smaller. How many bags are harvested?
+A: 35
+Why: 30% of 50 is 15. 50 − 15 = 35 bags.
+
+Q: What happens to hens when it is very hot?
+a) They lay more eggs
+b) They grow faster
+c) They eat less and lay fewer eggs
+A: c
+Why: Eating makes heat in the body, so they eat less.
+[/exercise]
+# 4. How farmers can adapt
+To **adapt** means to change the way we farm so that we can live with the new climate.
+
+| Problem | What to do |
+| Late or short rains | early varieties; plant with the first good rains |
+| Dry spells | mulch, box ridges, pit planting, drought-tolerant crops (sorghum, millet, cassava, pigeon peas) |
+| Heavy rain | contour ridges, terraces, vetiver grass |
+| Not enough water | small dams, roof tanks, drip irrigation |
+| One crop fails | grow several crops and keep some animals |
+| Not knowing | listen to the forecast, ask the extension officer |
+
+## Conservation agriculture: three rules
+1. **Disturb the soil as little as possible.** Open only the holes for the seed.
+2. **Keep the soil covered** with crop remains.
+3. **Change or mix the crops**, with a legume.
+
+Covered soil stays cooler and keeps water. In a dry year this can save the harvest.
+
+> Example: A roof is 50 m^2. 20 mm of rain falls (0.02 m).
+= volume = 50 × 0.02 = 1 m^3 = 1000 litres
+One good rain can fill a tank for the vegetables.
+
+> Real life: Many farmers dig pits (planting basins) in the dry season and put in manure. The first rain collects in the pits, so the maize starts well.
+[picture: climate-adapt | Ways to keep water in the field. | A farm with mulch between the plants, box ridges holding water, a roof with a tank, a small dam and trees]
+[exercise]
+Q: Which crop stands drought better than maize?
+a) rice
+b) sorghum
+c) tomatoes
+A: b
+Why: Sorghum has deep roots and can rest in a dry spell.
+
+Q: Which is a rule of conservation agriculture?
+a) burn the field each year
+b) plough as deep as you can
+c) keep the soil covered
+A: c
+Why: Covered soil keeps water and does not wash away.
+
+Q: A roof of 40 m^2 gets 0.01 m of rain. How many litres is that? (1 m^3 = 1000 litres)
+A: 400 litres
+Why: 40 × 0.01 = 0.4 m^3, and 0.4 × 1000 = 400 litres.
+[/exercise]
+# 5. How farming can help
+To **mitigate** means to make climate change smaller.
+
+- **Plant and protect trees.** They take in CO_2.
+- **Use less firewood:** a small clay stove needs about half as much.
+- **Make biogas** from dung. It gives gas for cooking and good manure.
+- **Use fertiliser well:** the right amount, in the soil and not on top.
+- **Do not burn** crop remains or bush.
+- **Feed animals better**, so that fewer animals give the same milk.
+
+> Remember: **Adapt** = live with the change. **Mitigate** = make the change smaller. We need both.
+
+> Example: A tree takes in about 20 kg of CO_2 in a year when it is grown. A school plants 300 trees.
+= 300 × 20 = 6000 kg of CO_2 each year
+
+> Real life: Young people can do much: start a tree nursery at school, measure the rain with a tin and a ruler, and tell the village what the forecast says.
+[exercise]
+Q: What does "mitigate" mean?
+a) live with the change
+b) make the change smaller
+c) forget about it
+A: b
+Why: We mitigate when we send less gas into the air or take some out.
+
+Q: Which one is an example of adapting?
+a) using a clay stove
+b) making biogas
+c) planting an early maize variety
+A: c
+Why: It helps the farmer to live with a shorter season. The other two make less gas.
+
+Q: A tree takes in 20 kg of CO_2 a year. How many kg do 50 trees take in?
+A: 1000 kg
+Why: 50 × 20 = 1000 kg.
+[/exercise]
+# In short
+- Weather: today. Climate: 30 years.
+- Gases like CO_2, methane and nitrous oxide hold heat.
+- Farming suffers from dry spells, floods, heat and new pests.
+- Adapt: early and strong varieties, mulch, box ridges, water tanks, many crops.
+- Mitigate: trees, better stoves, biogas, careful fertiliser.
+[end exercise]
+Q: Which one is weather?
+a) The rains here usually begin in November.
+b) Tomorrow it will be cloudy.
+c) The last 30 years were warmer than before.
+A: b
+Why: It is about one day.
+
+Q: Which gas comes from burning charcoal?
+a) carbon dioxide
+b) oxygen
+c) methane only
+A: a
+Why: Charcoal is carbon. Carbon and oxygen make CO_2.
+
+Q: Why does mulch help in a dry spell?
+a) It brings rain
+b) It feeds the sun
+c) It keeps the water in the soil
+A: c
+Why: The sun does not reach the ground, so less water evaporates.
+
+Q: A farmer with 60 bags loses 25% in a flood. How many bags are left?
+A: 45
+Why: 25% of 60 is 15. 60 − 15 = 45 bags.
+
+Q: Which one is an example of mitigation?
+a) building a small dam
+b) planting trees
+c) growing sorghum
+A: b
+Why: Trees take CO_2 out of the air.
+
+Q: Why should a farmer grow several crops?
+a) If one fails, others can still give food and money
+b) It brings more rain
+c) One crop is against the law
+A: a
+Why: This shares the risk.
+[/exercise]

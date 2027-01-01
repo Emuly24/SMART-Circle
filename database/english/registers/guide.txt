@@ -1,0 +1,138 @@
+## 1. Topic explanation
+
+Think about your clothes. You wear a uniform to school, a clean shirt to a wedding, and old clothes to work in the garden. You are the same person each time. Only the clothes change, because the place changes.
+
+**Language works in the same way.** You change your words to fit the place, the people and the job you are doing. The kind of language that fits a situation is called a **register**.
+
+Look at one event told in four registers. The event is that a man named Phiri broke his leg.
+
+| Who is speaking? | What they say | Register |
+|---|---|---|
+| A friend | "Phiri has broken his leg!" | Everyday talk |
+| A doctor | "The patient has a closed fracture of the left tibia." | Medical |
+| A lawyer | "The claimant sustained a personal injury." | Legal |
+| A sports reporter | "Phiri is out for the season." | Sports news |
+
+The event is the same. The words are different.
+
+**Three questions help you choose the right register.**
+
+1. **Context: Where am I, and what is happening?** A courtroom needs different words from a football ground.
+2. **Audience: Who will hear or read this?** You speak to a head teacher differently from a small child.
+3. **Purpose: Why am I speaking or writing?** To teach, to warn, to sell, to ask or to apologise?
+
+**Remember it as C-A-P: Context, Audience, Purpose.** Put on your CAP before you speak or write.
+
+Let us use CAP. You were absent from school yesterday.
+
+- **To your friend:** "I was sick yesterday, so I stayed home."
+- **To your head teacher, in a letter:** "I am writing to apologise for my absence yesterday, which was due to illness."
+
+The reason is the same. The audience changed, so the words changed.
+
+## 2. Key definitions
+
+| Word | Simple meaning | Example |
+|---|---|---|
+| Register | The kind of language that fits a situation, a group or a job | "Offside" and "penalty" belong to the football register. |
+| Field | An area of work or study | Law, farming, medicine |
+| Terminology | All the special words of one field | "Verdict", "bail" and "plaintiff" are legal terminology. |
+| Technical term | One word with an exact meaning in a field | In physics, "work" means force multiplied by distance. |
+| Jargon | Special words that outsiders find hard to understand | "The patient is NPO" means the patient must not eat or drink. |
+| Formal language | Careful, polite and complete language | "I would be grateful for your assistance." |
+| Informal language | Relaxed language for people you know well | "Can you help me out?" |
+| Context | The place, time and situation | A job interview |
+| Audience | The people who listen or read | Voters, patients, children |
+| Purpose | The reason for speaking or writing | To warn people about cholera |
+| Code-switching | Moving from one language or variety to another | Speaking English in class and Chichewa at break |
+| Collocation | Words that usually go together | We say "commit a crime", not "do a crime". |
+
+## 3. Key differentiation
+
+Learners often mix up register with four other ideas. This table shows the difference.
+
+| Idea | What decides the words? | Example |
+|---|---|---|
+| Register | The **situation** or the **job** | A nurse writes "hypertension" in a report but says "high blood pressure" to a patient. |
+| Dialect | The **place** or **community** a speaker comes from | People in Britain say "lorry". People in America say "truck". |
+| Slang | A **group**, often young people, being very informal | "I'm broke" means "I have no money". |
+| Style | The **personal choice** of the speaker or writer | One writer likes short sentences. Another likes long ones. |
+| General vocabulary | **Nothing special**: everyone uses these words everywhere | House, water, eat, walk |
+
+**A quick test.** Ask these questions about a word:
+
+1. Does it belong to a job or situation? It is **register**.
+2. Does it show where the speaker comes from? It is **dialect**.
+3. Is it very informal and used by one group? It is **slang**.
+4. Is it one person's own way of writing? It is **style**.
+5. Does everyone use it everywhere? It is **general vocabulary**.
+
+**Be careful: one word can have different meanings in different registers.**
+
+| Word | Everyday meaning | Special meaning |
+|---|---|---|
+| Interest | Wanting to know more | Banking: money paid for borrowing money |
+| Culture | The way a people live | Biology: tiny living things grown in a laboratory |
+| Sentence | A group of words with full meaning | Law: the punishment given by a court |
+| Bug | A small insect | Computing: a mistake in a program |
+
+## 4. Why it matters
+
+- **You do better in examinations.** You can choose the right words for a letter, a report, a speech or a story.
+- **You understand more.** You can follow the news, a contract, a medicine label or a science textbook.
+- **You stay safe.** If you know what "contraindicated" means, you know that a medicine must not be used in that case.
+- **You find work more easily.** Employers notice an applicant who writes and speaks in the right way.
+- **People respect and trust you.** The right words show that you understand the place and the people.
+- **You avoid giving offence.** "Give me the form" may sound rude in an office. "May I have the form, please?" does not.
+
+**Using big words is not the goal.** The best register is the one that your audience understands. A doctor who uses hard words with a worried mother has chosen the wrong register.
+
+## 5. Real-life application
+
+Good workers change register many times each day.
+
+| Worker | To another expert | To a member of the public |
+|---|---|---|
+| Doctor | "She presents with acute dyspnoea and pyrexia." | "You have a fever, and you are finding it hard to breathe." |
+| Lawyer | "We shall seek an interlocutory injunction." | "We will ask the court to stop them until the case is finished." |
+| Agricultural adviser | "The plot shows severe nitrogen deficiency and leaching." | "Rain has washed the plant food out of your soil. Your maize needs fertiliser." |
+| Bank officer | "The applicant lacks adequate collateral." | "You need to offer something of value, such as land, to support this loan." |
+| Software engineer | "The latency spike came from an unindexed query." | "The system was slow because one search took too long. We have fixed it." |
+| Teacher | "The formative assessment revealed misconceptions." | "The class test showed me what your child has not yet understood." |
+
+**One worker, one morning.** Nurse Banda works at a district hospital.
+
+- **7:30, to the next nurse:** "Bed four is post-operative, afebrile, with stable vitals."
+- **9:00, to the patient in bed four:** "Good morning! Your operation went well, and you have no fever."
+- **11:00, in a report:** "Two cases of suspected cholera were isolated and notified."
+- **13:00, to a friend at lunch:** "I'm so tired. What a morning!"
+
+Nurse Banda did not become four people. She used four registers.
+
+## 6. How to learn and practise
+
+1. Choose **one field** that you like or need.
+2. Learn **five words a day**, not fifty.
+3. Read the meaning, then read the example.
+4. Cover the example and write **your own sentence**.
+5. Test yourself again after one day, one week and one month.
+
+### Practice
+
+**A. Name the field that each sentence comes from.**
+
+1. "The jury returned a unanimous verdict."
+2. "Knead the dough and leave it to prove."
+3. "The striker was caught offside."
+4. "Reboot the server and check the log."
+
+**B. Is each one register, dialect, slang or general vocabulary?**
+
+5. "Lorry" in Britain and "truck" in America
+6. "Water"
+7. "Hypertension" in a medical report
+8. "I'm broke."
+
+**C. Change this for a letter to your head teacher:** "Hey, I need some days off."
+
+**Answers.** 1. Law. 2. Cooking. 3. Football. 4. Computing. 5. Dialect. 6. General vocabulary. 7. Register. 8. Slang. C. One good answer is: "I am writing to request permission to be absent from school for three days."

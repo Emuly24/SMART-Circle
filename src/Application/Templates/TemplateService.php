@@ -17,7 +17,7 @@ final class TemplateService
     public const DEFAULTS = [
         'guardian_admission_en' => [
             'name' => 'Guardian welcome message (English)', 'channel' => 'whatsapp', 'subject' => 'SMART Circle: {{child_first}} has been admitted',
-            'body' => 'Hello {{guardian}}, this is {{tutor}} from SMART Circle, a free programme that helps Form 1 to 4 students with Mathematics, Physics, Chemistry, Biology and English grammar. {{child}} (Form {{form}}{{school_part}}) has been admitted. It is completely free. To do well, {{child_first}} will need your support: a phone or tablet to use on some days each week, a little data or airtime for the internet, and quiet time at home to study. Please confirm that you know {{child_first}} and will support them here: {{link}} {{call_part}}Thank you!',
+            'body' => 'Hello {{guardian}}, this is {{tutor}} from SMART Circle, a free programme that helps Form 1 to 4 students with Mathematics, Physics, Chemistry, Biology, Agriculture and English grammar. {{child}} (Form {{form}}{{school_part}}) has been admitted. It is completely free. To do well, {{child_first}} will need your support: a phone or tablet to use on some days each week, a little data or airtime for the internet, and quiet time at home to study. Please confirm that you know {{child_first}} and will support them here: {{link}} {{call_part}}Thank you!',
             'placeholders' => ['guardian' => 'Guardian\'s name', 'tutor' => 'Your name', 'child' => 'Student\'s full name', 'child_first' => 'Student\'s first name', 'form' => 'Form', 'school_part' => '", School name" (or nothing)', 'link' => 'Confirmation link', 'call_part' => '"You can also reply ... call me on ..." (or nothing)'],
             'required' => ['link'],
         ],
@@ -41,19 +41,19 @@ final class TemplateService
         ],
         'decision_admitted' => [
             'name' => 'Email to an admitted applicant', 'channel' => 'email', 'subject' => 'Welcome to SMART Circle, {{first}}!',
-            'body' => "Dear {{first}},\n\nCongratulations! You have been offered a place in SMART Circle, Form {{form}}.\n\nNext: the tutor will give you your setup code (by WhatsApp or in person). Then open the website, choose \"Set up my account\", and enter your phone number and the code.{{letter_part}}{{status_part}}",
+            'body' => "Dear {{first}},\n\nCongratulations! You have been offered a place in SMART Circle, Form {{form}}.\n\nNext: your account setup code arrives in a separate email. Then open the website, choose \"Set up my account\", and enter your phone number and the code.{{letter_part}}{{status_part}}",
             'placeholders' => ['first' => 'First name', 'form' => 'Form', 'letter_part' => 'Link to their letter', 'status_part' => 'Link to check their application'],
             'required' => [],
         ],
         'decision_waitlisted' => [
             'name' => 'Email to an applicant on the waiting list', 'channel' => 'email', 'subject' => 'Your SMART Circle application: waiting list',
-            'body' => "Dear {{first}},\n\nThank you for applying. The seats for your form are full for now, so you are on the waiting list. If a seat opens, you will be contacted on the phone number in your application.{{library_part}}{{letter_part}}{{status_part}}",
+            'body' => "Dear {{first}},\n\nThank you for applying. We have no place for you right now, so you are on the waiting list. If a place opens, we will write to you at this email address.{{library_part}}{{letter_part}}{{status_part}}",
             'placeholders' => ['first' => 'First name', 'library_part' => 'Link to the free library', 'letter_part' => 'Link to their letter', 'status_part' => 'Link to check their application'],
             'required' => [],
         ],
         'decision_declined' => [
             'name' => 'Email to an applicant not admitted', 'channel' => 'email', 'subject' => 'Your SMART Circle application',
-            'body' => "Dear {{first}},\n\nThank you for applying. This time we are not able to offer you a seat. Please don't be discouraged: you are welcome to apply again in the next intake.{{library_part}}{{letter_part}}{{status_part}}",
+            'body' => "Dear {{first}},\n\nThank you for applying. This time we are not able to offer you a place. Please don't be discouraged: you are welcome to apply again in the next intake.{{library_part}}{{letter_part}}{{status_part}}",
             'placeholders' => ['first' => 'First name', 'library_part' => 'Link to the free library', 'letter_part' => 'Link to their letter', 'status_part' => 'Link to check their application'],
             'required' => [],
         ],

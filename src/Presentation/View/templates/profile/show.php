@@ -6,7 +6,7 @@
  * @var string|null $titleError
  * @var string|null $bioError
  */
-$roles = ['tutor' => 'Admin', 'team' => 'SMART Circle Team', 'student' => 'Student', 'partner' => 'Partner teacher', 'alumni' => 'Alumni'];
+$roles = ['tutor' => 'Admin', 'team' => 'SMART Circle Team', 'student' => 'Student', 'partner' => 'Partner teacher', 'head_teacher' => 'Head teacher', 'alumni' => 'Alumni'];
 ?>
 <section class="section section--tight">
     <div class="container narrow">
@@ -67,6 +67,12 @@ $roles = ['tutor' => 'Admin', 'team' => 'SMART Circle Team', 'student' => 'Stude
                 <div class="form-actions"><button type="submit" class="btn btn--small">Save</button></div>
             </form>
         <?php endif; ?>
+        <?php if (!empty($greetingLanguages)): ?>
+            <form method="post" action="/profile/greeting" class="form card" id="greeting"><?= $csrf->field() ?>
+                <label class="field"><span class="field__label">Greetings on my dashboard</span>
+                    <select name="language"><?php foreach ($greetingLanguages as $k => $label): ?><option value="<?= e($k) ?>" <?= $k === ($greetingLanguage ?? 'mixed') ? 'selected' : '' ?>><?= e($label) ?></option><?php endforeach; ?></select></label>
+                <div class="form-actions"><button type="submit" class="btn btn--small">Save</button></div></form>
+        <?php endif; ?>
         <form method="post" action="/profile/email" class="form card" id="email">
             <?= $csrf->field() ?>
             <h2 class="h3">Email</h2>
@@ -76,6 +82,27 @@ $roles = ['tutor' => 'Admin', 'team' => 'SMART Circle Team', 'student' => 'Stude
             <label class="choice choice--block"><input type="checkbox" name="email_notifications" value="1" <?= (int) ($user['email_notifications'] ?? 1) === 1 ? 'checked' : '' ?>> Also send my notifications to this email</label>
             <div class="form-actions"><button type="submit" class="btn btn--small">Save</button></div>
         </form>
+        <?php if (($pushKey ?? '') !== ''): ?>
+            <div class="card" id="push" data-key="<?= e($pushKey) ?>">
+                <h2 class="h3">Messages on this device</h2>
+                <p class="muted">Hear about a new lesson, an answer or a mark also when the site is closed. Only the title is shown, because phones are shared. Logging out switches it off.</p>
+                <p role="status"></p>
+                <div class="form-actions"><button type="button" class="btn btn--small" hidden>Switch on for this device</button></div>
+            </div>
+        <?php endif; ?>
+        <?php if (!empty($devices)): ?>
+            <div class="card" id="devices">
+                <h2 class="h3">Devices with the app</h2>
+                <ul class="plain-list">
+                    <?php foreach ($devices as $d): ?>
+                        <li><form method="post" action="/profile/devices/<?= e($d['id']) ?>/sign-out" class="inline-form"><?= $csrf->field() ?>
+                            <strong><?= e($d['name']) ?></strong> <span class="muted">last used <?= e(date('j M Y, H:i', (int) strtotime((string) $d['last_seen_at']))) ?></span>
+                            <button type="submit" class="btn btn--small btn--ghost">Sign out</button></form></li>
+                    <?php endforeach; ?>
+                </ul>
+            </div>
+        <?php endif; ?>
     </div>
 </section>
 <script src="<?= e($asset('js/photo.js')) ?>" defer></script>
+<?php if (($pushKey ?? '') !== ''): ?><script type="module" src="<?= e($asset('js/push.js')) ?>"></script><?php endif; ?>

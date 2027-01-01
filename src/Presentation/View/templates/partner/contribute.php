@@ -82,6 +82,7 @@ $states = ['pending' => ['Waiting for the tutor', 'chip--open'], 'added' => ['Ad
         <div class="card section-card" id="suggest">
             <h2 class="h3">3. Is a topic missing?</h2>
             <p class="muted">The topic list was drafted from the national syllabus. If your syllabus has something we missed, suggest it; the tutor adds it.</p>
+            <?php if (!empty($partnerSyllabus)): ?><p><a href="/partner/topics">Open the whole topic list</a> to correct a topic, add its code and term, or ask for a lesson.</p><?php endif; ?>
             <form method="post" action="/partner/contribute/suggest" class="form">
                 <?= $csrf->field() ?>
                 <div class="field-row">
@@ -92,9 +93,7 @@ $states = ['pending' => ['Waiting for the tutor', 'chip--open'], 'added' => ['Ad
                 </div>
                 <label class="field"><span class="field__label">Missing topic</span><input type="text" name="title" maxlength="200" required value="<?= e($s['title'] ?? '') ?>"><?= $err('s_title') ?></label>
                 <label class="field"><span class="field__label">Part of an existing topic? <span class="muted">(optional)</span></span>
-                    <select name="parent_id"><option value="">No, it is a main topic</option>
-                        <?php foreach ($mainTopics as $t): ?><option value="<?= e($t['id']) ?>" <?= (string) ($s['parent_id'] ?? '') === (string) $t['id'] ? 'selected' : '' ?>>Form <?= e($t['form']) ?> <?= e($names[$t['subject']] ?? $t['subject']) ?>: <?= e($t['label']) ?></option><?php endforeach; ?>
-                    </select><?= $err('s_parent_id') ?></label>
+                    <?= $view->partial('topic_select', ['topicOptions' => $mainTopics, 'selected' => (int) ($s['parent_id'] ?? 0), 'empty' => 'No, it is a main topic', 'field' => 'parent_id', 'mainOnly' => true]) ?><?= $err('s_parent_id') ?></label>
                 <label class="field"><span class="field__label">Where it appears <span class="muted">(optional)</span></span><input type="text" name="note" maxlength="1000" value="<?= e($s['note'] ?? '') ?>" placeholder="e.g. Syllabus page 23, taught in Term 2"></label>
                 <div class="form-actions"><button type="submit" class="btn btn--small">Suggest it</button></div>
             </form>
@@ -106,3 +105,4 @@ $states = ['pending' => ['Waiting for the tutor', 'chip--open'], 'added' => ['Ad
         </div>
     </div>
 </section>
+<script src="<?= e($asset('js/topic-select.js')) ?>" defer></script>

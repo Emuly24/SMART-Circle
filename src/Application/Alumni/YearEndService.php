@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace SmartCircle\Application\Alumni;
 
+use SmartCircle\Application\Partners\ClassService;
 use SmartCircle\Application\Notifications\NotificationService;
 use SmartCircle\Data\Repositories\AlumniRepository;
 use SmartCircle\Data\Repositories\AuditLogRepository;
@@ -17,6 +18,7 @@ final class YearEndService
         private readonly AlumniRepository $alumni,
         private readonly NotificationService $notifications,
         private readonly AuditLogRepository $audit,
+        private readonly ?ClassService $classes = null,
     ) {
     }
 
@@ -30,6 +32,12 @@ final class YearEndService
     public function schools(): array
     {
         return $this->alumni->schools();
+    }
+
+    /** Classes of the year that is ending. */
+    public function oldClasses(): int
+    {
+        return $this->classes?->countOld() ?? 0;
     }
 
     /** The suggested action for a form. Pure. */
@@ -74,7 +82,7 @@ final class YearEndService
      * @param array<string, array<string, mixed>> $choices user id => action, track, school_id
      * @return array{errors: array<int, string>, promoted: int, graduated: int}
      */
-    public function apply(array $choices, int $tutorId, string $ip): array
+    public function apply(array $choices, int $tutorId, string $ip, bool $closeClasses = false): array
     {
         $errors = [];
         $plan = [];
@@ -102,7 +110,8 @@ final class YearEndService
                 $graduated++;
             }
         }
-        $this->audit->record($tutorId, 'year_end', 'Promoted ' . $promoted . ', moved to alumni ' . $graduated, $ip);
+        $closed = $closeClasses ? ($this->classes?->endOld() ?? 0) : 0;
+        $this->audit->record($tutorId, 'year_end', 'Promoted ' . $promoted . ', moved to alumni ' . $graduated . ($closed > 0 ? ', closed classes ' . $closed : ''), $ip);
 
         return ['errors' => [], 'promoted' => $promoted, 'graduated' => $graduated];
     }

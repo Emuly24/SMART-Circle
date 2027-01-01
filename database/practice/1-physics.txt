@@ -1,0 +1,736 @@
+# Introduction to physics and laboratory safety
+Q: Water from a broken beaker lies on the floor of the laboratory. What should you do first?
+a) Tell the teacher and keep others away
+b) Pick up the glass with your hands
+c) Go on with your experiment
+A: a
+Simple: Broken glass cuts and a wet floor makes people slip. So first make sure that nobody gets hurt.
+Hint: Who could be hurt in the next minute?
+Steps: 1. Keep others away and tell the teacher.
+2. The pieces are swept up with a brush and dustpan, never with bare hands.
+Mistake: Cleaning up quietly so that nobody is angry. Accidents must always be reported.
+
+Q: Give one example of how physics is used in your home, and say which idea of physics it uses. [2]
+A: For example: a cooking pot is made of metal because metal conducts heat well, and its handle is made of wood or plastic because these conduct heat badly.
+
+Words: In the laboratory
+hypothesis = a clever guess that you can test
+observation = what you see, hear or measure
+apparatus = the things used in an experiment
+flammable = catches fire easily
+conclusion = what the results tell you
+variable = something that can change in an experiment
+
+## The whole topic
+Q: What does physics study?
+a) matter, energy and forces
+b) plants
+c) words
+A: a
+Level: 1
+
+Q: Which one is a part of physics?
+a) poetry
+b) cooking recipes
+c) electricity
+A: c
+Steps: Light, sound, heat and motion too
+Level: 1
+
+Q: You do an experiment with electricity. Your hands should be …
+a) oily
+b) dry
+c) wet
+A: b
+Steps: Water lets the current through.
+Level: 1
+
+Q: What do you do before you use an instrument you do not know?
+a) try every button
+b) read how it works or ask
+c) shake it
+A: b
+Level: 1
+
+Q: A classmate gets an electric shock and holds the wire. What do you do first?
+a) switch off the current
+b) pull them by the hand
+c) pour water
+A: a
+Steps: Otherwise you get the shock too.
+Level: 2
+
+Q: A scientist has an idea. What makes it a strong idea?
+a) It is long.
+b) It is old.
+c) Experiments agree with it again and again.
+A: c
+Level: 2
+
+Q: Which machine came from physics?
+a) the radio
+b) a wooden spoon
+c) a clay pot
+A: a
+Level: 3
+
+Q: Name three jobs in which physics is used, and say how. [3]
+A: An electrician works out currents and fuses. A builder uses levers, forces and levels. A nurse uses a thermometer, X-rays and a blood pressure meter.
+Level: 3
+
+# Measurements I
+Q: A table is 1.25 m long. How long is that in centimetres? [1]
+A: 125
+Simple: One metre is a hundred centimetres, so you need many more of the small ones.
+Hint: 1 m = 100 cm
+Steps: 1. 1.25 × 100 = 125 cm
+Mistake: Dividing by 100.
+Drill: units
+
+Q: Which instrument measures the thickness of a coin best?
+a) a tape measure
+b) a metre rule
+c) a vernier calliper
+A: c
+Hint: Which one shows the smallest parts of a millimetre?
+Steps: 1. A metre rule shows 1 mm; a vernier calliper shows 0.1 mm.
+
+Words: Quantities and units
+length = measured in metres (m)
+mass = measured in kilograms (kg)
+time = measured in seconds (s)
+temperature = measured in kelvin (K)
+electric current = measured in amperes (A)
+
+Practical: How long does one swing take?
+Aim: To find the time of one swing of a pendulum.
+Safety: Keep the swinging stone away from faces.
+Apparatus: a stone or nut, 1 m of string, a watch with seconds, a nail or branch to hang it from
+Method: 1. Hang the stone on the string so that it swings freely.
+2. Pull it a little to the side and let it go.
+3. Time 20 full swings (there and back).
+4. Divide the time by 20.
+5. Shorten the string and repeat.
+Observations: length of string (cm) | time for 20 swings (s) | time for one swing (s)
+Conclusion: Say what happened to the time when the string became shorter. Then say why you timed 20 swings and not one.
+
+## The whole topic
+Q: What is the SI unit of length?
+a) metre
+b) foot
+c) litre
+A: a
+Level: 1
+
+Q: What is the SI unit of mass?
+a) pound
+b) newton
+c) kilogram
+A: c
+Level: 1
+
+Q: How many grams are 2.4 kg?
+A: 2400
+Steps: 2.4 × 1,000
+Level: 1
+
+Q: How many seconds are 5 minutes?
+A: 300
+Steps: 5 × 60
+Level: 1
+
+Q: Which instrument measures the time of a race best?
+a) a calendar
+b) a wall clock
+c) a stopwatch
+A: c
+Level: 2
+
+Q: What is the volume of a box of 4 cm by 3 cm by 5 cm, in cm³?
+A: 60
+Steps: 4 × 3 × 5
+Level: 2
+
+Q: A stone is put into a measuring cylinder. The water rises from 40 cm³ to 58 cm³. What is the volume of the stone, in cm³?
+A: 18
+Steps: 58 − 40
+Level: 2
+
+Q: You measure a desk three times and get 120.1, 120.3 and 120.2 cm. What is the best answer?
+a) 120.1 cm
+b) 120.2 cm
+c) 360.6 cm
+A: b
+Steps: The mean
+Level: 3
+
+Q: How can you find the thickness of one page of a book with a ruler? [2]
+A: Measure the thickness of 100 sheets together and divide by 100.
+Level: 3
+
+# Density
+Q: A stone has a mass of 60 g and a volume of 24 cm³. Find its density. Write the unit. [2]
+A: 2.5 g/cm³
+Simple: Density tells you how heavy one little cube of the stone is.
+Hint: density = frac{mass}{volume}
+Hint: 60 ÷ 24
+Steps: 1. ρ = frac{m}{V}
+2. = frac{60 g}{24 cm³}
+3. = 2.5 g/cm³
+Sample: ρ = frac{m}{V} // write the formula first
+= frac{60 g}{24 cm^3} // put in the numbers with their units
+= 2.5 g/cm³ // the unit comes from g divided by cm³
+Mistake: Dividing volume by mass.
+Drill: density
+
+Q: Cooking oil floats on water. What does this tell you about their densities? [1]
+A: Cooking oil has a lower density than water (about 0.9 g/cm³ against 1.0 g/cm³).
+Mistake: Saying that oil is “lighter”. A full drum of oil is heavier than a cup of water. Compare equal volumes.
+
+Words: Density
+density = the mass of one unit of volume
+displacement = the liquid that is pushed away by an object in it
+measuring cylinder = shows the volume of a liquid
+balance = measures mass
+float = stay on top, because the density is lower
+
+Practical: The density of a stone
+Aim: To find the density of a stone of any shape.
+Safety: Lower the stone gently: a falling stone breaks the glass.
+Apparatus: a stone, a balance, a measuring cylinder or a clear bottle with marks, water, thread
+Method: 1. Weigh the dry stone.
+2. Pour water into the cylinder and read the volume at the bottom of the curve.
+3. Lower the stone on a thread until it is covered. Read the volume again.
+4. The difference is the volume of the stone.
+5. Divide the mass by the volume.
+Observations: mass (g) | first volume (cm³) | second volume (cm³) | volume of stone (cm³) | density (g/cm³)
+Conclusion: Give the density with its unit. Say what could make your result too high or too low, for example water splashing out.
+
+## The whole topic
+Q: Which formula gives density?
+a) mass × volume
+b) mass ÷ volume
+c) volume ÷ mass
+A: b
+Level: 1
+
+Q: A block has a density of 2 g/cm³ and a volume of 30 cm³. What is its mass, in g?
+A: 60
+Steps: mass = density × volume
+Level: 1
+
+Q: Iron has a density of 8 g/cm³ (rounded). What is the volume of 400 g, in cm³?
+A: 50
+Steps: volume = mass ÷ density
+Level: 1
+
+Q: Water has 1 g/cm³. Which one floats on it?
+a) iron with 7.9 g/cm³
+b) wood with 0.6 g/cm³
+c) a stone with 2.5 g/cm³
+A: b
+Steps: Less dense things float.
+Level: 1
+
+Q: What is 1 g/cm³ in kg/m³?
+A: 1000
+Steps: A cubic metre of water has a mass of 1,000 kg.
+Level: 2
+
+Q: A stone is broken into two halves. The density of each half is …
+a) the same
+b) half as large
+c) twice as large
+A: a
+Steps: Mass and volume are both halved.
+Level: 2
+
+Q: Why does a steel ship float?
+a) Steel is light.
+b) The engine lifts it.
+c) It is hollow, so with the air inside it is less dense than water.
+A: c
+Level: 3
+
+Q: Describe how you find the density of a small stone. [4]
+A: Weigh it on a balance. Measure its volume by the rise of water in a measuring cylinder. Divide the mass by the volume, and write the unit g/cm³.
+Level: 3
+
+# Forces
+Q: What is the weight of a bag of maize with a mass of 50 kg? (g = 10 N/kg) Write the unit. [2]
+A: 500 N
+Simple: The Earth pulls each kilogram with about 10 newtons.
+Hint: W = mg
+Steps: 1. W = 50 × 10
+2. = 500 N
+Mistake: Writing kg. Weight is a force, so it is measured in newtons.
+Drill: weight
+
+Q: You push a heavy box and it does not move. Which force balances your push? [1]
+A: Friction between the box and the floor. It is as large as your push and acts in the opposite direction.
+
+Words: Forces
+force = a push or a pull
+friction = a force between surfaces that rub
+weight = the pull of the Earth on an object
+mass = how much matter there is; it stays the same everywhere
+newton = the unit of force
+resultant force = one force that does the work of all of them
+
+## The whole topic
+Q: What is the unit of force?
+a) newton
+b) kilogram
+c) metre
+A: a
+Level: 1
+
+Q: What can a force not do?
+a) change its shape
+b) change the speed of a thing
+c) change its mass
+A: c
+Level: 1
+
+Q: Which force pulls a falling mango down?
+a) gravity
+b) friction
+c) magnetism
+A: a
+Level: 1
+
+Q: Which instrument measures force?
+a) a stopwatch
+b) a ruler
+c) a spring balance
+A: c
+Level: 1
+
+Q: Two people pull a rope to the right with 80 N and 60 N, and one to the left with 100 N. What is the resultant, in N?
+A: 40
+Steps: 140 − 100
+Level: 2
+
+Q: An astronaut has a mass of 70 kg. What is the mass on the moon, in kg?
+A: 70
+Steps: Mass stays the same. The weight is smaller there.
+Level: 2
+
+Q: Which one has useful friction?
+a) oil in a hinge
+b) a machine part
+c) shoes on the ground
+A: c
+Steps: Without it you slip.
+Level: 3
+
+Q: Draw the forces on a book that lies on a table. Say how large they are. [3]
+A: The weight pulls the book down. The table pushes it up. The two arrows are equally long, so the book stays at rest.
+Level: 3
+
+# States of matter
+Q: Why can you press the air in a bicycle pump together, but not water?
+a) Air particles are far apart
+b) Air particles are smaller
+c) Water particles do not move
+A: a
+Simple: Think of people on a football field and people in a full minibus. Only on the field is there room to move closer.
+Hint: How much empty space lies between the particles?
+Steps: 1. In a gas the particles are far apart, so they can be pushed closer.
+2. In a liquid they already touch.
+
+Q: Describe how the particles move in a solid, a liquid and a gas. [3]
+A: Solid: they shake in fixed places. Liquid: they touch, but slide past each other. Gas: they are far apart and move fast in all directions.
+Mistake: Saying that the particles of a solid do not move at all.
+
+Words: Changes of state
+melting = solid to liquid
+freezing = liquid to solid
+evaporation = liquid to gas at the surface, at any temperature
+boiling = liquid to gas all through, at one temperature
+condensation = gas to liquid
+sublimation = solid straight to gas
+
+## The whole topic
+Q: Which state has a fixed shape?
+a) solid
+b) gas
+c) liquid
+A: a
+Level: 1
+
+Q: Which state fills any room completely?
+a) gas
+b) solid
+c) liquid
+A: a
+Level: 1
+
+Q: What happens to the particles when a solid is heated?
+a) They vanish.
+b) They shake faster.
+c) They stop.
+A: b
+Level: 1
+
+Q: Water becomes steam. The particles …
+a) become lighter
+b) move far apart
+c) get bigger
+A: b
+Steps: The particles stay the same.
+Level: 1
+
+Q: You smell a flower across the room. What is this an example of?
+a) diffusion
+b) freezing
+c) melting
+A: a
+Level: 2
+
+Q: At which temperature do liquids evaporate?
+a) never
+b) only when they boil
+c) at every temperature, from the surface
+A: c
+Level: 2
+
+Q: Dust in a beam of light dances about. Why?
+a) Air particles hit it from all sides.
+b) It is alive.
+c) It is magnetic.
+A: a
+Steps: Brownian motion
+Level: 3
+
+Q: Explain with particles why a puddle dries up on a sunny day. [2]
+A: The fast particles at the surface leave the water and fly into the air. The sun makes more of them fast, and the wind carries them away.
+Level: 3
+
+# Heat transfer
+Q: Why does the metal spoon in hot nsima feel hotter than a wooden one? [2]
+A: Metal is a good conductor, so heat travels quickly through the spoon to your hand. Wood is a poor conductor.
+Simple: Metal passes heat on like people passing buckets at a fire. Wood hardly passes any on.
+Hint: Both spoons are in the same hot food. Which one brings the heat to your hand?
+Mistake: Saying that wood is cold.
+
+Q: How does heat reach the Earth from the sun?
+a) conduction
+b) convection
+c) radiation
+A: c
+Hint: There is nothing between the sun and the Earth.
+Steps: 1. Conduction and convection need particles.
+2. Only radiation crosses empty space.
+
+Words: Heat on the move
+conduction = heat passes from particle to particle
+convection = warm liquid or gas rises and carries heat along
+radiation = heat travels as rays, even through empty space
+insulator = lets little heat through
+conductor = lets heat through easily
+
+Order: Warm air in a room
+Air near the fire is heated
+It expands and becomes less dense
+The warm air rises
+Cooler air flows in to take its place
+
+Practical: Which cup keeps tea hot?
+Aim: To compare materials that keep heat in.
+Safety: Hot water burns. Ask an adult to pour it, and keep small children away.
+Apparatus: three equal cups, hot water, cloth, paper, a thermometer (or a clean finger on the outside of the cup), a watch
+Method: 1. Wrap one cup in cloth and one in paper. Leave one without anything.
+2. Pour the same amount of hot water into each and cover them.
+3. Measure the temperature every 5 minutes.
+Observations: time (min) | no cover (°C) | paper (°C) | cloth (°C)
+Conclusion: Which cup cooled most slowly? Explain it with the air that is caught in the material.
+
+## The whole topic
+Q: How does heat travel through a metal spoon?
+a) radiation
+b) conduction
+c) convection
+A: b
+Steps: From particle to particle
+Level: 1
+
+Q: How does heat spread in a pot of water?
+a) radiation
+b) conduction only
+c) convection
+A: c
+Steps: Warm water rises, cool water sinks.
+Level: 1
+
+Q: Which colour takes in most heat from the sun?
+a) white
+b) silver
+c) black
+A: c
+Level: 1
+
+Q: Which one is a bad conductor of heat?
+a) copper
+b) iron
+c) wool
+A: c
+Steps: It holds still air.
+Level: 1
+
+Q: Why is a pot handle made of wood or plastic?
+a) It does not lead the heat to your hand.
+b) It is lighter.
+c) It is cheaper.
+A: a
+Level: 2
+
+Q: Where does the cool breeze at the lake come from during the day?
+a) from above
+b) from the lake to the land
+c) from the land to the lake
+A: b
+Steps: Warm air rises over the land, and cool air follows from the lake.
+Level: 2
+
+Q: Why does a thermos flask have shiny walls?
+a) to throw the heat radiation back
+b) to look new
+c) to hold water better
+A: a
+Steps: The empty space between the walls stops conduction and convection.
+Level: 3
+
+Q: A house with an iron sheet roof is very hot. Give three ideas to make it cooler, with reasons. [3]
+A: Paint the roof white, because it throws back the sunlight. Put a ceiling under it, because still air is a bad conductor. Make openings high up, so that hot air can leave. Plant shade trees.
+Level: 3
+
+# Light
+Q: A ray hits a mirror at 35° to the normal. At what angle does it leave, in degrees from the normal? [1]
+A: 35
+Simple: Light bounces off a mirror as a ball bounces off a smooth wall.
+Hint: The two angles are equal.
+Steps: 1. Angle of incidence = angle of reflection = 35°
+Mistake: Measuring from the mirror. Angles are measured from the normal.
+
+Q: Draw a ray diagram that shows how a stick makes a shadow on the ground when the sun is low. [3]
+Paper: blank
+A: Straight parallel rays come from the side with the sun. One passes the top of the stick and meets the ground. The ground between the stick and that point is the shadow. Rays are drawn with a ruler and have arrows.
+Mistake: Rays without arrows, or bent rays.
+
+Words: Light
+normal = a line at a right angle to the surface
+opaque = lets no light through
+transparent = lets light through clearly
+translucent = lets some light through, but you cannot see clearly
+eclipse of the sun = the moon stands between the sun and the Earth
+
+## The whole topic
+Q: Which one makes its own light?
+a) a mirror
+b) the sun
+c) the moon
+A: b
+Steps: The moon only throws light back.
+Level: 1
+
+Q: How does light travel?
+a) in curves
+b) in straight lines
+c) in circles
+A: b
+Level: 1
+
+Q: Which material lets no light through?
+a) wood
+b) glass
+c) clean water
+A: a
+Steps: It is opaque.
+Level: 1
+
+Q: Your image in a flat mirror is …
+a) upside down
+b) as far behind the mirror as you are in front
+c) smaller
+A: b
+Steps: And left and right seem changed.
+Level: 1
+
+Q: When does an eclipse of the sun happen?
+a) The Earth stands between sun and moon.
+b) The sun goes out.
+c) The moon stands between sun and Earth.
+A: c
+Steps: Never look into the sun.
+Level: 2
+
+Q: Why do we see a red shirt as red?
+a) It throws back red light and takes in the others.
+b) Our eyes are red.
+c) It makes red light.
+A: a
+Level: 2
+
+Q: You stand 2 m in front of a flat mirror. How far is it from you to your image, in m?
+A: 4
+Steps: 2 m + 2 m
+Level: 3
+
+Q: Draw a pinhole camera and the picture of a candle in it. Why is the picture upside down? [3]
+A: Light goes in straight lines through the hole. Light from the top of the candle falls on the bottom of the screen, and light from the foot falls on the top.
+Level: 3
+
+# Simple electric circuits
+Q: A torch does not light. The bulb and the cells are good. Give two other things to check. [2]
+A: Whether the switch closes the circuit, and whether the cells lie the right way round with clean contacts.
+Simple: Current needs a whole round road. One gap anywhere and nothing flows.
+Hint: The circuit must be closed all the way round.
+
+Q: Draw a circuit with a cell, a switch, a lamp, and an ammeter that measures the current through the lamp. [4]
+Paper: blank
+A: All four are in one loop (in series), drawn with their symbols. The ammeter stands in the line, not beside the lamp.
+Mistake: Putting the ammeter across the lamp like a voltmeter.
+
+Words: Circuits
+cell = pushes the current round
+ammeter = measures current; joined in series
+voltmeter = measures voltage; joined in parallel
+conductor = lets current flow
+insulator = does not let current flow
+short circuit = a path with almost no resistance; it gets hot
+
+## The whole topic
+Q: What does a cell do?
+a) It stops the current.
+b) It stores light.
+c) It pushes the current round the circuit.
+A: c
+Level: 1
+
+Q: When does a lamp in a circuit light up?
+a) when the switch is open
+b) when the circuit is closed
+c) when one wire is joined
+A: b
+Level: 1
+
+Q: Which one is an insulator?
+a) copper
+b) salt water
+c) plastic
+A: c
+Steps: That is why wires have a plastic coat.
+Level: 1
+
+Q: What is the symbol for a lamp?
+a) two lines, one long and one short
+b) a box
+c) a circle with a cross
+A: c
+Steps: The two lines are a cell.
+Level: 1
+
+Q: You add a second cell in the same direction. The lamp …
+a) gets brighter
+b) goes out
+c) gets darker
+A: a
+Steps: More voltage, more current
+Level: 2
+
+Q: What does a short circuit mean?
+a) a slow current
+b) The current finds a way round the lamp with almost no resistance.
+c) a small lamp
+A: b
+Steps: The wire gets hot. Dangerous!
+Level: 2
+
+Q: One cell gives 1.5 V. How many cells in a row give 6 V?
+A: 4
+Steps: 6 ÷ 1.5
+Level: 3
+
+Q: You want to know if a nail, a pencil lead, a shoe and a coin conduct. Draw the circuit you need and say what you expect. [4]
+A: A cell, a lamp and two free ends of wire. Put each thing between the ends. The lamp lights with the nail, the coin and, more weakly, the pencil lead, but not with the shoe.
+Level: 3
+
+# Magnets
+Q: Which of these does a magnet attract?
+a) copper
+b) iron
+c) aluminium
+d) plastic
+A: b
+Hint: Only iron, steel, nickel and cobalt are magnetic.
+Steps: 1. Iron is magnetic. Copper and aluminium are metals, but not magnetic.
+Mistake: Thinking that every metal is attracted.
+
+Q: How can you find out whether an iron bar is a magnet, if you have a magnet to test it with? [2]
+A: Bring each end near one pole of the magnet. If one end is pushed away, the bar is a magnet. Attraction alone proves nothing, because plain iron is attracted too.
+Simple: Pulling can happen to any piece of iron. Only a real magnet can push.
+Hint: What can two magnets do that iron and a magnet cannot?
+
+Words: Magnets
+pole = the end of a magnet, where it is strongest
+repel = push away
+attract = pull closer
+magnetic field = the space where a magnet pulls or pushes
+compass = a small magnet that points north
+
+## The whole topic
+Q: Which poles attract each other?
+a) south and south
+b) north and north
+c) north and south
+A: c
+Level: 1
+
+Q: What does a compass needle show?
+a) north and south
+b) the height
+c) the time
+A: a
+Level: 1
+
+Q: Which one is not attracted by a magnet?
+a) an iron key
+b) a copper wire
+c) a steel nail
+A: b
+Level: 1
+
+Q: A magnet is cut in half. What do you get?
+a) no magnet
+b) two magnets, each with two poles
+c) one north and one south piece
+A: b
+Level: 1
+
+Q: How can you make a magnet from a needle?
+a) heat it
+b) wash it
+c) stroke it many times in one direction with a magnet
+A: c
+Level: 2
+
+Q: Where is a magnet used at home?
+a) in a spoon
+b) in a loudspeaker
+c) in a mirror
+A: b
+Steps: In fridge doors and motors too
+Level: 2
+
+Q: How should two bar magnets be stored?
+a) side by side with opposite poles together and iron keepers
+b) in the fire
+c) in water
+A: a
+Steps: So they stay strong.
+Level: 3
+
+Q: Describe how you make the field of a bar magnet visible. [3]
+A: Lay paper over the magnet, sprinkle iron filings on it, and tap it gently. The filings line up in curves from pole to pole and lie thickest at the poles.
+Level: 3

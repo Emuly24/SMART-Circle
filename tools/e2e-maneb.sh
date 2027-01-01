@@ -109,7 +109,7 @@ check "  student told"                     "Welcome to Form 3" "$(curl -s -b "$J
 check "  others unchanged"                 "1" "$(sql "SELECT form FROM student_profiles WHERE user_id=$R4")"
 
 echo "Alumni"
-check "alumni dashboard"                   "Welcome back, Rhoda" "$(curl -s -b "$J1" "$BASE/dashboard")"
+check "alumni dashboard"                   "SMART Circle alumni" "$(curl -s -b "$J1" "$BASE/dashboard")"
 check "  no lessons for alumni"            "403" "$(code -b "$J1" "$BASE/lessons")"
 check "  no topics for alumni"             "403" "$(code -b "$J1" "$BASE/topics")"
 check "  no revision page"                 "403" "$(code -b "$J1" "$BASE/revision")"
@@ -124,6 +124,7 @@ check "alumni write to the tutor"          "303" "$(post "$J1" /messages/new /me
 sql "DELETE FROM conversations WHERE subject='E2E alumni hello'"
 
 echo "Alumni community"
+sql "UPDATE alumni_profiles SET stage='settled', settled_in_at=CURDATE() WHERE user_id=$R1" # stories come after settling in (Alumni Bridge)
 check "alumni post a story"                "303" "$(post "$J1" /alumni/community /alumni/community --data-urlencode kind=story --data-urlencode "title=E2E How I revised" --data-urlencode "body=Little and often.")"
 PID=$(sql "SELECT id FROM community_posts WHERE title='E2E How I revised'")
 check "Form 3 sees the board"              "From our alumni" "$(curl -s -b "$J3" "$BASE/alumni/community")"

@@ -91,12 +91,22 @@ check "  but they know more is coming"     "will open after this exercise" "$P"
 refute "  answers never sent"              'name="correct"' "$P"
 check "first slide opens"                  "200" "$(code -b "$R1" "$BASE/notes/$NOTE/images/$IMG1")"
 check "slide after the checkpoint locked"  "404" "$(code -b "$R1" "$BASE/notes/$NOTE/images/$IMG2")"
+D=$(curl -s -b "$R1" "$BASE/notes/$NOTE/slides")
+check "the same notes as slides"           'class="slide slide--text"' "$D"
+check "  the exercise is the last slide"   "Go to the exercise" "$D"
+refute "  part two NOT sent as slides"     "E2E-SECRET-PART-TWO" "$D"
 check "skipping to the final is refused"   "Finish the exercise you are on first" "$(post "$R1" "/notes/$NOTE" "/notes/$NOTE/checkpoint/$B2" --data-urlencode "answer[$QW]=0" >/dev/null; curl -s -b "$R1" "$BASE/notes/$NOTE")"
+R=$(post "$R1" "/notes/$NOTE" "/notes/$NOTE/checkpoint/$B1" --data-urlencode "answer[$QM]=1" --data-urlencode "answer[$QS]=I don't know")
+check "a question without a try: stay"     "303 $BASE/notes/$NOTE#q$QS" "$R"
+P=$(curl -s -b "$R1" "$BASE/notes/$NOTE")
+check "  says which one"                   "Question 2 still needs an answer" "$P"
+refute "  the next part stays closed"      "E2E-SECRET-PART-TWO" "$P"
+check "  the other answer was kept"        "1" "$(sql "SELECT a.answer FROM submission_answers a JOIN submissions s ON s.id=a.submission_id WHERE s.assessment_id=$CP1 AND s.user_id=$R1ID AND a.question_id=$QM")"
 R=$(post "$R1" "/notes/$NOTE" "/notes/$NOTE/checkpoint/$B1" --data-urlencode "answer[$QM]=1" --data-urlencode "answer[$QS]=They count the cells to see if malaria is there.")
 check "submit checkpoint"                  "303 $BASE/notes/$NOTE#block-$B1" "$R"
 P=$(curl -s -b "$R1" "$BASE/notes/$NOTE")
 check "part two now open"                  "E2E-SECRET-PART-TWO" "$P"
-check "  checkpoint marked done"           "Checkpoint done" "$P"
+check "  checkpoint marked done"           "Exercise done" "$P"
 check "  waiting for the tutor's marks"    "The tutor will mark your written answers" "$P"
 check "second slide now opens"             "200" "$(code -b "$R1" "$BASE/notes/$NOTE/images/$IMG2")"
 check "tutor told there is marking"        "To mark: Checkpoint 1" "$(curl -s -b "$TJ" "$BASE/notifications")"
@@ -108,7 +118,27 @@ check "  notes finished"                   "You have finished these notes" "$P"
 echo "Honesty rule"
 check "untaught school: locked (403)"      "403" "$(code -b "$R2" "$BASE/notes/$NOTE")"
 check "  explains why"                     "These notes open when your school has taught" "$(curl -s -b "$R2" "$BASE/notes/$NOTE")"
+check "  the slide view is locked"         "303 $BASE/notes/$NOTE" "$(curl -s -o /dev/null -w '303 %{redirect_url}' -b "$R2" "$BASE/notes/$NOTE/slides")"
 check "  slides locked too"                "404" "$(code -b "$R2" "$BASE/notes/$NOTE/images/$IMG1")"
+
+echo "Slides and notes are one text"
+S=$(curl -s -b "$TJ" "$BASE$E/slides")
+check "slides with their words"            "Words of slide 1" "$S"
+TB=$(sql "SELECT id FROM note_blocks WHERE note_id=$NOTE AND type='text' ORDER BY sort_order LIMIT 1")
+SEEN=$(echo "$S" | grep -oE 'name="seen" value="[0-9a-f]+"' | head -1 | grep -oE '[0-9a-f]{16}')
+slide() { post "$TJ" "$E/slides" "$E/slides" --data-urlencode slide=1 --data-urlencode "block=$TB" --data-urlencode "from=$1" --data-urlencode "to=$2" --data-urlencode "seen=$SEEN" --data-urlencode "body=$3"; }
+check "saving a slide"                     "303 $BASE$E/slides#edit-1" "$(slide 0 2 "$(printf '# Cells\nAll living things are made of cells. E2E changed on the slide. Water is H_2O.')")"
+check "  changes the notes"                "E2E changed on the slide" "$(curl -s -b "$R1" "$BASE/notes/$NOTE")"
+check "  and keeps the rest"               "doctors look at blood cells" "$(sql "SELECT body FROM note_blocks WHERE id=$TB")"
+slide 0 2 "E2E an old copy" >/dev/null
+check "an old copy does not overwrite"     "changed somewhere else" "$(curl -s -b "$TJ" "$BASE$E/slides")"
+refute "  nothing was lost"                "E2E an old copy" "$(sql "SELECT body FROM note_blocks WHERE id=$TB")"
+check "students cannot edit slides"        "403" "$(code -b "$R1" "$BASE$E/slides")"
+post "$TJ" "$E" "$E/as-slides" >/dev/null
+check "opens as slides first"              "Start the slides" "$(curl -s -b "$R1" "$BASE/notes/$NOTE")"
+post "$TJ" "$E" "$E/as-notes" >/dev/null
+check "tips for the board"                 "How to use these on the board" "$(curl -s -b "$TJ" "$BASE$E")"
+check "slides for the lesson board"        '"slides":[{"part":0' "$(curl -s -b "$TJ" "$BASE$E/board")"
 
 echo "Encouraging marking"
 SUB=$(sql "SELECT id FROM submissions WHERE assessment_id=$CP1 AND user_id=$R1ID")
@@ -162,7 +192,9 @@ check "  as JSON"                          "application/json" "$(curl -s -o /dev
 check "students kept out of the list"      "403" "$(code -b "$R1" "$BASE/studio/notes/board-list")"
 BN=$(curl -s -b "$TJ" "$BASE/studio/notes/$NOTE/board")
 check "note text for the board"            "All living things are made of cells" "$BN"
-check "  pictures by caption"              "\"type\":\"image\"" "$BN"
+check "  as the same HTML students read"   "<h2>" "$BN"
+check "  pictures with it"                 "note-figure__frame" "$BN"
+check "  every part can be chosen"         '"parts":[{"title":' "$BL"
 refute "  checkpoints left out"            "checkpoint" "$BN"
 check "students kept out of the note text" "403" "$(code -b "$R1" "$BASE/studio/notes/$NOTE/board")"
 check "unknown note"                       "404" "$(code -b "$TJ" "$BASE/studio/notes/999999/board")"
@@ -179,7 +211,7 @@ check "  with standard tables to choose"  'value="bondEnthalpy"' "$ED"
 check "a typed table is drawn"            '<th>Metal</th><th>With water</th>' "$ED"
 check "a standard table is put in"        '<caption>Indicator colours</caption>' "$ED"
 check "symbols and fractions"             'Δ H = <span class="frac">' "$ED"
-check "board text has the table written out" '| Litmus | red | purple | blue |' "$(curl -s -b "$TJ" "$BASE/studio/notes/$NOTE/board")"
+check "the board gets the standard table"  '<caption>Indicator colours<' "$(curl -s -b "$TJ" "$BASE/studio/notes/$NOTE/board")"
 check "reference tables list (JSON)"      '"bondEnthalpy":"Average bond enthalpies"' "$(curl -s -b "$TJ" "$BASE/studio/reference")"
 check "one reference table (JSON)"        '"title":"Standard enthalpies of combustion' "$(curl -s -b "$TJ" "$BASE/studio/reference/enthalpyCombustion")"
 check "  unknown table"                   "404" "$(code -b "$TJ" "$BASE/studio/reference/nothing")"
@@ -195,6 +227,55 @@ SP=$(curl -s -b "$TJ" "$BASE/studio/notes/$NOTE")
 check "back button goes up a level"        'href="/studio/notes" data-back' "$SP"
 check "reading progress bar"               'class="scroll-progress"' "$SP"
 refute "no back button on the home page"   'data-back' "$(curl -s "$BASE/")"
+
+echo "Editing in the middle, order, links and contents"
+newnote() { post "$TJ" /studio/notes/new /studio/notes --data-urlencode kind=notes --data-urlencode "title=$1" --data-urlencode form=1 --data-urlencode subject=biology --data-urlencode "topic_id=$TOPIC" >/dev/null; sql "SELECT MAX(id) FROM notes"; }
+N2=$(newnote "E2E Order"); E2="/studio/notes/$N2"
+order() { sql "SELECT GROUP_CONCAT(SUBSTRING_INDEX(REPLACE(COALESCE(body,'pic'),'# ',''), '\n', 1) ORDER BY sort_order SEPARATOR ' ') FROM note_blocks WHERE note_id=$N2"; }
+bid() { sql "SELECT id FROM note_blocks WHERE note_id=$N2 AND body LIKE '# $1%'"; }
+post "$TJ" "$E2" "$E2/text" --data-urlencode "body=# A
+See [other notes](note:$NOTE), [the tests](table:gasTests), [Moon](https://example.org/m) and [bad](javascript:alert(1))." >/dev/null
+post "$TJ" "$E2" "$E2/text" --data-urlencode "body=# C" >/dev/null
+check "Add here stays at the new part"     "?after=" "$(post "$TJ" "$E2" "$E2/text" --data-urlencode "body=# B" --data-urlencode "after=$(bid A)")"
+check "  and it went in the middle"        "A B C" "$(order)"
+post "$TJ" "$E2" "$E2/text" --data-urlencode "body=# Z" --data-urlencode after=0 >/dev/null
+check "a part before the first"            "Z A B C" "$(order)"
+check "works without JavaScript"           "Adding here, between two parts" "$(curl -s -b "$TJ" "$BASE$E2?after=$(bid A)")"
+post "$TJ" "$E2" "$E2/order" --data-urlencode "ids[]=$(bid A)" --data-urlencode "ids[]=$(bid B)" --data-urlencode "ids[]=$(bid C)" --data-urlencode "ids[]=$(bid Z)" >/dev/null
+check "dragging: the whole order at once"  "A B C Z" "$(order)"
+post "$TJ" "$E2" "$E2/order" --data-urlencode "ids[]=$(bid Z)" --data-urlencode "ids[]=$B1" >/dev/null
+check "  a list with other parts refused"  "A B C Z" "$(order)"
+check "  never on GET"                     "405" "$(code -b "$TJ" "$BASE$E2/order")"
+check "  and only with the form's token"   "403" "$(code -b "$TJ" -X POST "$BASE$E2/order" -d "ids[]=1")"
+check "  students cannot"                  "403" "$(post "$R1" /dashboard "$E2/order" --data-urlencode "ids[]=1")"
+T=$(token "$TJ" "$BASE$E2"); curl -s -o /dev/null -b "$TJ" -c "$TJ" --form-string "_token=$T" -F "image=@$WORK/slide.png;type=image/png" --form-string "caption=E2E canoe" --form-string "alt=A canoe on the lake" "$BASE$E2/image"
+post "$TJ" "$E2" "$E2/publish" >/dev/null
+P=$(curl -s -b "$R1" "$BASE/notes/$N2")
+check "contents list made from headings"   "href=\"#s$(bid B)-h1\"" "$P"
+check "  goes to the heading"              "id=\"s$(bid B)-h1\"" "$P"
+check "picture says what it shows"         'alt="A canoe on the lake"' "$P"
+check "link to other notes"                "href=\"/go/note/$NOTE\"" "$P"
+check "linked table is at the end"         'id="table-gasTests"' "$P"
+check "outside link is safe"               'rel="noopener noreferrer"' "$P"
+refute "javascript: is never a link"       'href="javascript' "$P"
+check "/go takes a student to the notes"   "$BASE/notes/$NOTE" "$(curl -s -o /dev/null -w '%{redirect_url}' -b "$R1" "$BASE/go/note/$NOTE")"
+check "/go takes the tutor to the editor"  "$BASE/studio/notes/$NOTE" "$(curl -s -o /dev/null -w '%{redirect_url}' -b "$TJ" "$BASE/go/note/$NOTE")"
+check "  and only knows real types"        "404" "$(code -b "$R1" "$BASE/go/users/1")"
+check "  honesty rule still decides"       "403" "$(code -L -b "$R2" "$BASE/go/note/$NOTE")"
+check "preview is the real thing"          'note-callout' "$(T=$(token "$TJ" "$BASE$E2"); curl -s -b "$TJ" --data-urlencode "_token=$T" --data-urlencode "body=> Remember: x" "$BASE/studio/notes/preview")"
+check "formatting guide"                   "Formatting guide" "$(curl -s -b "$TJ" "$BASE/studio/notes/guide")"
+
+echo "Send me your notes"
+printf '# Soil\nSoil is alive.\n\n1. Sand\na) coarse\n\n# Water\nPlants need it.\n' > "$WORK/my.md"
+imp() { T=$(token "$TJ" "$BASE/studio/notes/import"); curl -s -o "$WORK/imp.html" -w '%{http_code} %{redirect_url}' -b "$TJ" -c "$TJ" --form-string "_token=$T" --form-string kind=notes --form-string "title=E2E Sent" --form-string form=1 --form-string subject=biology --form-string "topic_id=$TOPIC" "$@" "$BASE/studio/notes/import"; }
+check "document becomes a draft"           "303 $BASE/studio/notes/" "$(imp -F "document=@$WORK/my.md")"
+N3=$(sql "SELECT MAX(id) FROM notes")
+check "  not published, split in two"      "draft 2" "$(sql "SELECT status, (SELECT COUNT(*) FROM note_blocks WHERE note_id=n.id) FROM notes n WHERE id=$N3" | tr '\t' ' ')"
+check "  says what to look at"             "2 sections" "$(curl -s -b "$TJ" "$BASE/studio/notes/$N3")"
+check "other files refused, nothing made"  "422" "$(imp -F "document=@$WORK/slide.png")"
+check "  with a way forward"               "Use a Word document" "$(cat "$WORK/imp.html")"
+check "  no empty notes left behind"       "$N3" "$(sql "SELECT MAX(id) FROM notes")"
+check "students cannot"                    "403" "$(code -b "$R1" "$BASE/studio/notes/import")"
 
 echo "Looking after the notes"
 check "checkpoint with answers kept"       "cannot be deleted" "$(post "$TJ" "$E" "$E/blocks/$B1/delete" >/dev/null; curl -s -b "$TJ" "$BASE$E")"

@@ -2,7 +2,6 @@
 /**
  * @var array<string, string> $errors
  * @var array<string, mixed> $old
- * @var \SmartCircle\Application\Admissions\SeatChart|null $chart
  * @var array<string, string> $subjects
  * @var list<string> $districts
  * @var array<string, string> $devices
@@ -26,11 +25,6 @@ $err = static fn (string $k): string => isset($errors[$k]) ? '<span class="field
             <div class="alert alert--info">You are logged in as the tutor: this application will be saved as a <strong>paper application</strong>.</div>
         <?php endif; ?>
 
-        <details class="card seats-card">
-            <summary>Seats available (6 per form: 3 girls and 3 boys)</summary>
-            <?= $view->partial('seat_chart', ['chart' => $chart]) ?>
-        </details>
-
         <?php if ($errors !== []): ?>
             <div class="alert alert--error" role="alert">
                 <?= isset($errors['form']) ? e($errors['form']) : 'Please fix the highlighted answers below.' ?>
@@ -39,9 +33,6 @@ $err = static fn (string $k): string => isset($errors[$k]) ? '<span class="field
 
         <form method="post" action="/apply" enctype="multipart/form-data" class="form apply-form" id="apply-form" novalidate>
             <?= $csrf->field() ?>
-            <!-- Leave empty: helps stop automated spam -->
-            <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-
             <fieldset class="card">
                 <legend>About you</legend>
                 <label class="field">
@@ -109,7 +100,7 @@ $err = static fn (string $k): string => isset($errors[$k]) ? '<span class="field
                             <label class="choice"><input type="checkbox" name="subjects_taken[]" value="<?= e($key) ?>" <?= in_array($key, $list('subjects_taken'), true) ? 'checked' : '' ?>> <?= e($name) ?></label>
                         <?php endforeach; ?>
                     </div>
-                    <p class="note" id="track-note">Forms 3–4: students who take Physics and Chemistry can get help in all five subjects; others in Mathematics, Biology and English grammar.</p>
+                    <p class="note" id="track-note" data-humanities="<?= e(implode(' ', \SmartCircle\Support\Subjects::HUMANITIES)) ?>" data-humanities-names="<?= e(\SmartCircle\Support\Subjects::sentence(\SmartCircle\Support\Subjects::HUMANITIES)) ?>">Forms 3–4: students who take Physics and Chemistry can get help in every subject; others in <?= e(\SmartCircle\Support\Subjects::sentence(\SmartCircle\Support\Subjects::HUMANITIES)) ?>.</p>
                     <?= $err('subjects_taken') ?>
                 </div>
                 <div class="field">
@@ -119,6 +110,7 @@ $err = static fn (string $k): string => isset($errors[$k]) ? '<span class="field
                             <label class="choice" data-help="<?= e($key) ?>"><input type="checkbox" name="help_subjects[]" value="<?= e($key) ?>" <?= in_array($key, $list('help_subjects'), true) ? 'checked' : '' ?>> <?= e($name) ?></label>
                         <?php endforeach; ?>
                     </div>
+                    <p class="note" id="help-none" hidden>Tick the subjects you take first.</p>
                     <?= $err('help_subjects') ?>
                 </div>
                 <label class="field">
@@ -251,6 +243,7 @@ $err = static fn (string $k): string => isset($errors[$k]) ? '<span class="field
                 <?= $err('truthful') ?>
             </fieldset>
 
+            <?= $view->partial('guard_fields', ['form' => 'apply', 'keep' => is_string($old['_at'] ?? null) ? $old['_at'] : '']) ?>
             <button type="submit" class="btn btn--block btn--green">Submit and go to the entry quiz</button>
             <p class="note center">Already applied? <a href="/apply/status">Check my application</a></p>
         </form>

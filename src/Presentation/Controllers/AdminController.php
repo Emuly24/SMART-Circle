@@ -29,12 +29,13 @@ final class AdminController
 
     public function settings(Request $request): Response
     {
-        return $this->settingsPage([], ['tutor_whatsapp' => $this->settings->tutorWhatsapp() ?? '', 'whatsapp_community' => $this->settings->community() ?? '', 'share_url' => $this->settings->shareUrl() ?? '']);
+        return $this->settingsPage([], ['tutor_whatsapp' => $this->settings->tutorWhatsapp() ?? '', 'whatsapp_community' => $this->settings->community() ?? '', 'share_url' => $this->settings->shareUrl() ?? '', 'philosophy_quote' => $this->settings->philosophyQuote() ?? ''] + $this->settings->home());
     }
 
     public function saveSettings(Request $request): Response
     {
-        $in = ['tutor_whatsapp' => $request->input('tutor_whatsapp'), 'whatsapp_community' => $request->input('whatsapp_community'), 'share_url' => $request->input('share_url'),
+        $in = ['tutor_whatsapp' => $request->input('tutor_whatsapp'), 'whatsapp_community' => $request->input('whatsapp_community'), 'share_url' => $request->input('share_url'), 'philosophy_quote' => $request->input('philosophy_quote'),
+            'student_nudge' => $request->input('student_nudge'), 'student_nudge_until' => $request->input('student_nudge_until'), 'explore_links' => $request->input('explore_links'),
             'site_host' => (string) parse_url($request->header('Host') !== '' ? 'https://' . $request->header('Host') : '', PHP_URL_HOST)];
         $errors = $this->settings->save($in);
         if ($errors !== []) {
@@ -61,7 +62,7 @@ final class AdminController
     {
         return Response::html($this->view->render('studio/practice', [
             'title' => 'Try as',
-            'labels' => PracticeService::LABELS,
+            'labels' => $this->practice->labels(),
             'exists' => $this->practice->exists(),
         ]));
     }
@@ -72,7 +73,7 @@ final class AdminController
         $userId = $this->practice->account($request->input('as'), $adminId) ?? throw new HttpException(404);
         $this->session->login($userId);
         $this->session->set('practice_admin', $adminId);
-        $this->session->flash('info', 'You are now trying SMART Circle as ' . (PracticeService::LABELS[$request->input('as')] ?? 'a practice account') . '.');
+        $this->session->flash('info', 'You are now trying SMART Circle as ' . ($this->practice->labels()[$request->input('as')] ?? 'a practice account') . '.');
 
         return Response::redirect('/dashboard');
     }

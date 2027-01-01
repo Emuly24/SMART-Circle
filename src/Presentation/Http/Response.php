@@ -9,7 +9,7 @@ final class Response
     /** @var (\Closure(): void)|null writes the body itself (large files) */
     private ?\Closure $stream = null;
 
-    /** @var array<string, array{value: string, days: int, secure: bool}> */
+    /** @var array<string, array{value: string, minutes: int, secure: bool}> */
     private array $cookies = [];
 
     /** @param array<string, string> $headers */
@@ -43,6 +43,53 @@ final class Response
         return $response;
     }
 
+    /**
+     * A stretch of bytes out of files that follow one another (answers "Range" requests).
+     * @param list<string> $paths
+     */
+    public static function range(array $paths, string $contentType, int $total, int $from, int $to): self
+    {
+        $response = new self('', 206, [
+            'Content-Type' => $contentType,
+            'Content-Length' => (string) ($to - $from + 1),
+            'Content-Range' => "bytes $from-$to/$total",
+            'Accept-Ranges' => 'bytes',
+        ]);
+        $response->stream = static function () use ($paths, $from, $to): void {
+            $at = 0;
+            foreach ($paths as $path) {
+                $size = (int) filesize($path);
+                $start = max(0, $from - $at);
+                $left = min($size, $to - $at + 1) - $start;
+                $at += $size;
+                if ($left <= 0) {
+                    continue;
+                }
+                $f = fopen($path, 'rb');
+                if ($f === false) {
+                    return;
+                }
+                fseek($f, $start);
+                while ($left > 0 && ($piece = fread($f, max(1, min(65536, $left)))) !== false && $piece !== '') {
+                    echo $piece;
+                    $left -= strlen($piece);
+                }
+                fclose($f);
+            }
+        };
+
+        return $response;
+    }
+
+    /** @param \Closure(): void $write writes the body itself, piece by piece */
+    public static function stream(\Closure $write, string $contentType): self
+    {
+        $response = new self('', 200, ['Content-Type' => $contentType, 'Cache-Control' => 'no-cache']);
+        $response->stream = $write;
+
+        return $response;
+    }
+
     public static function html(string $body, int $status = 200): self
     {
         return new self($body, $status, ['Content-Type' => 'text/html; charset=utf-8']);
@@ -63,6 +110,15 @@ final class Response
         return new self('', $status, ['Location' => $location]);
     }
 
+    /** The same headers without the page: the browser has it already. */
+    public function notModified(): self
+    {
+        $clone = new self('', 304, $this->headers);
+        $clone->cookies = $this->cookies;
+
+        return $clone;
+    }
+
     public function withHeader(string $name, string $value): self
     {
         $clone = clone $this;
@@ -71,11 +127,11 @@ final class Response
         return $clone;
     }
 
-    /** A first-party cookie (HttpOnly, SameSite=Lax), sent with setcookie so the session cookie is kept. */
-    public function withCookie(string $name, string $value, int $days, bool $secure): self
+    /** A first-party cookie (HttpOnly, SameSite=Lax; negative minutes remove it), sent with setcookie so the session cookie is kept. */
+    public function withCookie(string $name, string $value, int $minutes, bool $secure): self
     {
         $clone = clone $this;
-        $clone->cookies[$name] = ['value' => $value, 'days' => $days, 'secure' => $secure];
+        $clone->cookies[$name] = ['value' => $value, 'minutes' => $minutes, 'secure' => $secure];
 
         return $clone;
     }
@@ -90,11 +146,17 @@ final class Response
         if (!headers_sent()) {
             header_remove('X-Powered-By'); // never advertise the PHP version
             http_response_code($this->status);
+            if (str_starts_with($this->headers['Cache-Control'] ?? '', 'public') && $this->cookies === []) {
+                // Shared caches may keep this: it carries nobody's session, and PHP's own "do not cache" headers go.
+                header_remove('Set-Cookie');
+                header_remove('Pragma');
+                header_remove('Expires');
+            }
             foreach ($this->headers as $name => $value) {
                 header($name . ': ' . $value);
             }
             foreach ($this->cookies as $name => $c) {
-                setcookie($name, $c['value'], ['expires' => time() + $c['days'] * 86400, 'path' => '/', 'secure' => $c['secure'], 'httponly' => true, 'samesite' => 'Lax']);
+                setcookie($name, $c['value'], ['expires' => time() + $c['minutes'] * 60, 'path' => '/', 'secure' => $c['secure'], 'httponly' => true, 'samesite' => 'Lax']);
             }
         }
         if ($this->stream !== null) {

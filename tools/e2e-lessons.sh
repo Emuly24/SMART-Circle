@@ -90,7 +90,7 @@ curl -s -o /dev/null -b "$TJ" -c "$TJ" --data-urlencode "_token=$T" --data-urlen
   --data-urlencode "topic_id=$TOPIC" --data-urlencode "why_it_matters=Choosing safe fuses" --data-urlencode "where_in_malawi=ESCOM lines <script>alert(1)</script>" --data-urlencode "careers=Electrician" --data-urlencode "try_at_home=Torch circuit" --data-urlencode "action=publish" "$BASE/studio/lessons/$LESSON"
 check "publish with all sections works"  "published" "$($MYSQL -N -e "SELECT status FROM lessons WHERE id=$LESSON")"
 PAGE=$(curl -s -b "$TJ" "$BASE/lessons/$LESSON")
-check "watch page shows real-life cards" "Where you see it in Malawi" "$PAGE"
+check "watch page shows real-life cards" "Real applications in everyday life" "$PAGE"
 check "user text is escaped"             "&lt;script&gt;alert(1)&lt;/script&gt;" "$PAGE"
 check "tutor downloads identical bytes"  "$SHA" "$(curl -s -b "$TJ" "$BASE/lessons/$LESSON/file" | sha256sum | cut -d' ' -f1)"
 

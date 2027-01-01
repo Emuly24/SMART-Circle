@@ -17,23 +17,23 @@ $btn = static fn (string $action, string $label, string $class = 'btn btn--small
     <div class="container narrow-wide">
         <p class="crumbs"><a href="/dashboard">Dashboard</a></p>
         <h1>Community</h1>
-        <p class="lead">Keep the community kind and safe: reported comments, wall photos waiting for you, and weekly challenges. <a href="/community/wall">See the wall</a>.</p>
+        <p class="lead">Keep the community kind and safe: reported comments, wall photos waiting for you, and weekly challenges. <a href="/community/wall">See the wall</a> · <a href="/studio/moderation">Removed messages and members</a></p>
 
         <h2>Reported (<?= e(count($reports)) ?>)</h2>
         <?php if ($reports === []): ?><div class="card"><p>Nothing reported. 🎉</p></div><?php endif; ?>
         <?php foreach ($reports as $r): ?>
             <div class="card suggestion">
                 <p class="muted">Reported by <?= e($r['reporter']) ?> · <?= e(date('j M, H:i', (int) strtotime((string) $r['created_at']))) ?>: “<?= e($r['reason']) ?>”</p>
-                <?php if ($r['target_type'] === 'comment'): ?>
+                <?php $removeForm = $view->partial('remove_message', ['type' => $r['target_type'], 'id' => (int) $r['target_id']]); if ($r['target_type'] === 'comment'): ?>
                     <p><strong><?= e($r['author'] ?? '') ?>:</strong> <?= e($r['comment_body'] ?? '') ?></p>
                     <div class="decision__buttons">
                         <?= $btn('/comments/' . $r['target_id'] . '/hide', 'Hide the comment', 'btn btn--small btn--danger', '<input type="hidden" name="back" value="community">') ?>
                         <?= $btn('/studio/community/reports/' . $r['id'] . '/keep', 'It is fine: keep it') ?>
-                        <?php if ($r['on_type'] === 'lesson'): ?><a class="btn btn--small btn--ghost" href="/lessons/<?= e($r['on_id']) ?>#comment-<?= e($r['target_id']) ?>">See it in the lesson</a><?php endif; ?>
-                    </div>
+                        <?php if ($r['on_type'] === 'note'): ?><a class="btn btn--small btn--ghost" href="/studio/asked?all=1#question-<?= e($r['target_id']) ?>">See the question</a><?php elseif ($r['on_type'] === 'lesson'): ?><a class="btn btn--small btn--ghost" href="/lessons/<?= e($r['on_id']) ?>#comment-<?= e($r['target_id']) ?>">See it in the lesson</a><?php endif; ?>
+                    </div><?= $removeForm ?>
                 <?php else: ?>
                     <p><img class="moderation-photo" src="/community/wall/<?= e($r['target_id']) ?>/photo" alt=""> <strong><?= e($r['wall_author'] ?? '') ?>:</strong> <?= e($r['wall_caption'] ?? '') ?></p>
-                    <div class="decision__buttons"><?= $btn('/studio/community/wall/' . $r['target_id'] . '/hide', 'Hide the photo', 'btn btn--small btn--danger') ?><?= $btn('/studio/community/reports/' . $r['id'] . '/keep', 'It is fine: keep it') ?></div>
+                    <div class="decision__buttons"><?= $btn('/studio/community/wall/' . $r['target_id'] . '/hide', 'Hide the photo', 'btn btn--small btn--danger') ?><?= $btn('/studio/community/reports/' . $r['id'] . '/keep', 'It is fine: keep it') ?></div><?= $removeForm ?>
                 <?php endif; ?>
             </div>
         <?php endforeach; ?>
@@ -55,8 +55,7 @@ $btn = static fn (string $action, string $label, string $class = 'btn btn--small
                 <label class="field"><span class="field__label">Subject</span><select name="subject"><?php foreach ($names as $k => $n): ?><option value="<?= e($k) ?>" <?= ($old['subject'] ?? '') === $k ? 'selected' : '' ?>><?= e($n) ?></option><?php endforeach; ?></select><?= $err('subject') ?></label>
                 <label class="field"><span class="field__label">Open for (days)</span><input type="number" name="days" min="1" max="21" value="<?= e($old['days'] ?? 7) ?>"><?= $err('days') ?></label>
             </div>
-            <label class="field"><span class="field__label">Topic <span class="muted">(only students whose school has taught it see the challenge)</span></span><select name="topic_id"><option value="0">No topic: everyone in the form</option>
-                <?php foreach ($topicOptions as $o): ?><option value="<?= e($o['id']) ?>" <?= (int) ($old['topic_id'] ?? 0) === $o['id'] ? 'selected' : '' ?>>Form <?= e($o['form']) ?> · <?= e($names[$o['subject']] ?? '') ?> · <?= e($o['label']) ?></option><?php endforeach; ?></select><?= $err('topic_id') ?></label>
+            <label class="field"><span class="field__label">Topic <span class="muted">(only students whose school has taught it see the challenge)</span></span><?= $view->partial('topic_select', ['topicOptions' => $topicOptions, 'selected' => (int) ($old['topic_id'] ?? 0), 'empty' => 'No topic: everyone in the form']) ?><?= $err('topic_id') ?></label>
             <label class="field"><span class="field__label">Title</span><input type="text" name="title" maxlength="200" value="<?= e($old['title'] ?? '') ?>" required><?= $err('title') ?></label>
             <label class="field"><span class="field__label">The real-life problem</span><textarea name="body" rows="5" required placeholder="e.g. A farmer in Kasungu has 2 bags of fertiliser..."><?= e($old['body'] ?? '') ?></textarea><?= $err('body') ?></label>
             <div class="form-actions"><button type="submit" class="btn btn--small btn--green">Post the challenge</button></div>
@@ -73,3 +72,4 @@ $btn = static fn (string $action, string $label, string $class = 'btn btn--small
     </div>
 </section>
 <script src="<?= e($asset('js/confirm.js')) ?>" defer></script>
+<script src="<?= e($asset('js/topic-select.js')) ?>" defer></script>

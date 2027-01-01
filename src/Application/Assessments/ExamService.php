@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace SmartCircle\Application\Assessments;
 
+use SmartCircle\Application\Drawings\DrawingRules;
 use SmartCircle\Application\Notifications\NotificationService;
 use SmartCircle\Application\Topics\AccessService;
 use SmartCircle\Data\Repositories\AssessmentRepository;
@@ -106,13 +107,16 @@ final class ExamService
      */
     public function forStudent(int $id, int $userId): ?array
     {
+        if (($this->assessments->find($id)['kind'] ?? '') === 'note_check') {
+            return $this->noteCheckpoint($id, $userId);
+        }
         foreach ($this->listFor($userId) as $a) {
             if ((int) $a['id'] === $id) {
                 return ['assessment' => $a, 'state' => $a['state'], 'submission' => $a['submission']];
             }
         }
 
-        return $this->noteCheckpoint($id, $userId);
+        return null;
     }
 
     /**
@@ -166,6 +170,7 @@ final class ExamService
         }
         $sub = (array) $v['submission'];
         $questions = array_map(static function (array $q): array {
+            $q['drawing'] = DrawingRules::forQuestion($q);
             // Never send correct answers to the browser.
             $q['data'] = $q['type'] === 'mcq' ? ['options' => $q['data']['options'] ?? []]
                 : ($q['type'] === 'numeric' ? ['unit' => $q['data']['unit'] ?? ''] : []);
@@ -180,6 +185,32 @@ final class ExamService
             'answers' => array_map(static fn (array $r): string => (string) $r['answer'], $this->submissions->answers((int) $sub['id'])),
             'seconds_left' => $this->submissions->secondsLeft((int) $sub['id']),
         ];
+    }
+
+    /** Questions of the attempt in progress that have no try yet. @return array<int, int> question id => number */
+    public function withoutTry(int $id, int $userId): array
+    {
+        $sub = $this->submissions->forStudent($id, $userId);
+        if ($sub === null) {
+            return [];
+        }
+
+        return Attempt::missing($this->assessments->questions($id),
+            array_map(static fn (array $r): string => (string) $r['answer'], $this->submissions->answers((int) $sub['id'])), $this->submissions->drawnQuestions((int) $sub['id']));
+    }
+
+    /** @return list<array<string, mixed>> the questions of an assessment that take a drawing, numbered as the student sees them */
+    public function drawnQuestions(int $id): array
+    {
+        $out = [];
+        foreach ($this->assessments->questions($id) as $i => $q) {
+            $drawing = DrawingRules::forQuestion($q);
+            if ($drawing !== null) {
+                $out[] = ['id' => (int) $q['id'], 'number' => $i + 1, 'prompt' => (string) $q['prompt'], 'drawing' => $drawing];
+            }
+        }
+
+        return $out;
     }
 
     /**

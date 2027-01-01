@@ -6,6 +6,7 @@ namespace SmartCircle\Presentation\Controllers;
 
 use SmartCircle\Application\Learning\FeedbackService;
 use SmartCircle\Application\Learning\ImpactService;
+use SmartCircle\Application\Learning\JourneyService;
 use SmartCircle\Application\Learning\Quick5Service;
 use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\HttpException;
@@ -26,6 +27,7 @@ final class LearningController
         private readonly Context $context,
         private readonly Session $session,
         private readonly View $view,
+        private readonly JourneyService $journey,
     ) {
     }
 
@@ -34,6 +36,14 @@ final class LearningController
         $q = $this->quick5->forStudent((int) $this->context->userId()) ?? throw new HttpException(403);
 
         return Response::html($this->view->render('learning/quick5', ['title' => 'Quick 5', 'q' => $q, 'results' => null, 'names' => Subjects::NAMES]));
+    }
+
+    /** Where the student started, how far they have come, the next step: for the student alone. */
+    public function journey(Request $request): Response
+    {
+        $j = $this->journey->forStudent((int) $this->context->userId()) ?? throw new HttpException(404);
+
+        return Response::html($this->view->render('learning/journey', ['title' => 'My journey', 'j' => $j, 'names' => Subjects::NAMES]));
     }
 
     public function check(Request $request): Response

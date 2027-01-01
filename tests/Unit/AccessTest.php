@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace SmartCircle\Tests\Unit;
 
 use PHPUnit\Framework\TestCase;
+use SmartCircle\Application\Partners\ClassService;
 use SmartCircle\Application\Partners\SchoolService;
 use SmartCircle\Application\Topics\AccessService;
 
@@ -61,5 +62,41 @@ final class AccessTest extends TestCase
         self::assertSame(28, SchoolService::freshnessOf('2026-10-24 12:00:00', $now)['days']);
         self::assertTrue(SchoolService::freshnessOf(null, $now)['stale'], 'never reported');
         self::assertNull(SchoolService::freshnessOf('1000-01-01 00:00:00', $now)['last'], 'SQL placeholder means never');
+    }
+
+    public function testAClassTickGoesBeforeTheSchoolTick(): void
+    {
+        $d = static fn (array $school, array $class, array $reports = [], array $exc = []): array => AccessService::decide(self::T, self::P, $school, $reports, $exc, true, $class);
+        self::assertSame('class', $d([], [self::T => 'covered'])['state'], 'opens for the class though the school says nothing');
+        self::assertTrue($d([], [self::P => 'covering'])['open'], 'a main topic counts for its subtopics');
+        self::assertSame('class_closed', $d([self::T => 'covered'], [self::T => 'not_yet'])['state'], 'taken back for the class, whatever the school says');
+        self::assertFalse($d([self::P => 'covered'], [self::T => 'next'])['open']);
+        self::assertSame('school', $d([self::T => 'covered'], [])['state'], 'where the class says nothing the school counts');
+        self::assertFalse($d([], [self::T => 'not_yet', self::P => 'covered'])['open'], 'the nearer tick wins');
+        self::assertSame('exception', $d([], [self::T => 'not_yet'], [], [self::T => 'approved'])['state'], 'the tutor can open it early');
+        self::assertSame('class_not_yet', $d([], [self::T => 'covered'], [self::T => ['status' => 'not_yet', 'review' => null]])['state']);
+        self::assertSame('awaiting_check', $d([], [self::T => 'not_yet'], [self::T => ['status' => 'covered', 'review' => null]])['state']);
+        self::assertTrue(AccessService::taught($d([], [self::T => 'covered'])));
+    }
+
+    public function testClassChanges(): void
+    {
+        $now = [1 => ['status' => 'covered', 'taught_on' => '2026-11-02'], 2 => ['status' => 'next', 'taught_on' => null], 3 => ['status' => 'covering', 'taught_on' => '2026-11-20']];
+        $r = ClassService::changes($now, [1 => '', 2 => 'covered', 3 => 'covered', 4 => '', 5 => 'next'], '2026-12-01');
+        self::assertSame([1], $r['closing']);
+        self::assertSame(['from' => 'covered', 'to' => 'not_yet', 'taught_on' => null], $r['changes'][1]);
+        self::assertSame('2026-12-01', $r['changes'][2]['taught_on']);
+        self::assertSame('2026-11-20', $r['changes'][3]['taught_on'], 'teaching, then taught: the first day stays');
+        self::assertArrayNotHasKey(4, $r['changes'], 'never ticked and still not ticked is no change');
+        self::assertNull($r['changes'][5]['taught_on']);
+        self::assertSame('2026-12-10', ClassService::day('', '2026-12-10'));
+        self::assertSame('2026-12-01', ClassService::day('2026-12-01', '2026-12-10'));
+        foreach (['2026-12-11', '2025-01-01', '2026-02-30', 'x'] as $bad) {
+            self::assertNull(ClassService::day($bad, '2026-12-10'), $bad);
+        }
+        foreach (['East', 'Form 2 East', '2 East', '2East', ' east'] as $name) {
+            self::assertSame('east', strtolower(ClassService::cleanName(2, $name)), $name);
+        }
+        self::assertSame('2000', ClassService::cleanName(2, '2000'));
     }
 }

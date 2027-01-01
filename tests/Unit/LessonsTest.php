@@ -62,7 +62,7 @@ final class LessonsTest extends TestCase
         $service = $this->service();
         $lesson = ['form' => null, 'subject' => null, 'why_it_matters' => 'x', 'where_in_malawi' => ' ', 'careers' => null, 'try_at_home' => 'y'];
 
-        self::assertSame(['Form', 'Subject', 'Where you see it in Malawi', 'Careers that use it'], $service->missingForPublish($lesson));
+        self::assertSame(['Form', 'Subject', 'Real applications in everyday life', 'Careers that use it'], $service->missingForPublish($lesson));
 
         $complete = ['form' => 3, 'subject' => 'physics', 'why_it_matters' => 'a', 'where_in_malawi' => 'b', 'careers' => 'c', 'try_at_home' => 'd'];
         self::assertSame([], $service->missingForPublish($complete));

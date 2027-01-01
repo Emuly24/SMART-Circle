@@ -4,7 +4,9 @@ declare(strict_types=1);
 
 namespace SmartCircle\Presentation\Controllers;
 
+use SmartCircle\Application\Partners\ClassService;
 use SmartCircle\Application\Students\StudentOverviewService;
+use SmartCircle\Application\Topics\TopicService;
 use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\HttpException;
 use SmartCircle\Presentation\Http\Request;
@@ -21,6 +23,8 @@ final class StudentsController
         private readonly Context $context,
         private readonly Session $session,
         private readonly View $view,
+        private readonly TopicService $topics,
+        private readonly ?ClassService $classes = null,
     ) {
     }
 
@@ -68,6 +72,8 @@ final class StudentsController
         return Response::html($this->view->render('studio/students/show', [
             'title' => (string) $s['full_name'],
             's' => $s,
+            'classInfo' => $this->classes?->forStudent($this->topics->studentProfile($id)),
+            'topicGroups' => $this->topics->groupsFor($id),
             'channels' => StudentOverviewService::CHANNELS,
             'names' => Subjects::NAMES,
             'errors' => $errors,

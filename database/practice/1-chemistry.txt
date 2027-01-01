@@ -1,0 +1,665 @@
+# Introduction to chemistry and laboratory safety
+Q: Some acid splashes on your hand. What do you do first?
+a) Wash it with plenty of running water
+b) Rub it dry with a cloth
+c) Put a strong base on it
+A: a
+Simple: Water carries the acid away before it can burn. Every second counts.
+Hint: What takes the acid away at once and harms nobody?
+Steps: 1. Rinse under running water for several minutes.
+2. Tell the teacher.
+Mistake: Putting a base on it: that burns as well and makes heat.
+
+Q: Why must you never taste a chemical in the laboratory, even if it looks like salt? [1]
+A: Many dangerous substances look like harmless ones, and even a little can poison you.
+
+Words: Danger signs
+flammable = catches fire easily
+corrosive = eats away skin and metal
+toxic = poisonous
+irritant = makes skin or eyes sore
+oxidising = makes other things burn more strongly
+goggles = protect your eyes
+
+## The whole topic
+Q: What is chemistry about?
+a) animals
+b) substances and how they change
+c) stars
+A: b
+Level: 1
+
+Q: Which one uses chemistry?
+a) making soap
+b) drawing a map
+c) running a race
+A: a
+Steps: Cooking, medicine and fertiliser too
+Level: 1
+
+Q: What does a flame on a label mean?
+a) It burns easily.
+b) keep warm
+c) It is good to eat.
+A: a
+Steps: Keep it away from fire.
+Level: 1
+
+Q: What does a skull on a label mean?
+a) poisonous
+b) for doctors only
+c) old
+A: a
+Level: 1
+
+Q: How do you smell a chemical?
+a) put your nose into it
+b) You drink it.
+c) wave a little of the gas towards you
+A: c
+Level: 2
+
+Q: What do you do with long hair in the laboratory?
+a) tie it back
+b) leave it open
+c) wet it
+A: a
+Steps: It can catch fire.
+Level: 2
+
+Q: A glass breaks. What do you do first?
+a) tell the teacher and keep others away
+b) hide it
+c) pick it up with your fingers
+A: a
+Level: 3
+
+Q: Write four safety rules for your laboratory. [4]
+A: Never run or play. Wear goggles when you heat something. Read the label twice. Never eat or drink there. Point a test tube away from people. Wash your hands afterwards.
+Level: 3
+
+# Laboratory apparatus
+Q: Which one measures 25 cm³ of a liquid most exactly?
+a) a beaker
+b) a pipette
+c) a test tube
+A: b
+Hint: Which one is made to deliver one exact volume?
+Steps: 1. A pipette has one mark for exactly 25 cm³.
+2. The marks of a beaker are only rough.
+
+Q: Draw a beaker on a tripod with a gauze, heated by a Bunsen burner. Name the parts. [4]
+Paper: blank
+A: A simple outline, as if cut in half: burner below, tripod, gauze on top, beaker with liquid on the gauze. Straight lines with names, and no shading.
+Mistake: Drawing it like a photo. Scientific drawings are simple outlines.
+
+Words: What is it for?
+Bunsen burner = heats things with a flame
+tripod stand = holds what is heated
+filter funnel = holds the filter paper
+measuring cylinder = measures the volume of liquids
+evaporating dish = dries a solution
+tongs = hold hot things
+burette = lets out measured drops of liquid
+
+## The whole topic
+Q: What is a funnel used for?
+a) heating
+b) weighing
+c) pouring and filtering
+A: c
+Level: 1
+
+Q: Which one holds a small amount of liquid for a test?
+a) a gauze
+b) a test tube
+c) a tripod
+A: b
+Level: 1
+
+Q: Which flame of the Bunsen burner is hottest?
+a) the yellow one
+b) the one that is out
+c) the blue one, with the air hole open
+A: c
+Steps: The yellow one gives soot.
+Level: 1
+
+Q: Which instrument measures mass?
+a) a thermometer
+b) a burette
+c) a balance
+A: c
+Level: 1
+
+Q: What do you use to grind a solid?
+a) a mortar and pestle
+b) a beaker
+c) a pipette
+A: a
+Level: 2
+
+Q: How do you read the level of water in a measuring cylinder?
+a) from below
+b) from above
+c) at eye level, at the bottom of the curve
+A: c
+Steps: The curve is the meniscus.
+Level: 2
+
+Q: What is a crucible for?
+a) heating a solid very strongly
+b) storing water
+c) measuring
+A: a
+Level: 3
+
+Q: Say how you light a Bunsen burner, in the right order. [3]
+A: Close the air hole. Hold a burning match at the top. Turn on the gas slowly. Then open the air hole for a hot blue flame.
+Level: 3
+
+# Matter and its states
+Q: Water boils in a pot. What are the bubbles made of?
+a) air
+b) water vapour
+c) hydrogen and oxygen
+A: b
+Simple: Boiling only pushes the water particles apart. They are still water.
+Hint: Boiling is a change of state, not a new substance.
+Steps: 1. Liquid water becomes gas inside the liquid.
+Mistake: Thinking that water splits into hydrogen and oxygen.
+
+Q: Why does the smell of cooking reach the next house? [2]
+A: Particles from the food spread through the air by diffusion, from where there are many to where there are few.
+
+Words: States and changes
+solid = keeps its shape and volume
+liquid = keeps its volume but takes the shape of its container
+gas = fills all the space it has
+melting point = the temperature at which a solid becomes liquid
+boiling point = the temperature at which a liquid boils
+sublimation = solid straight to gas
+
+## The whole topic
+Q: What is matter?
+a) only solids
+b) light
+c) anything that has mass and takes up space
+A: c
+Level: 1
+
+Q: Ice becomes water. This is …
+a) boiling
+b) melting
+c) freezing
+A: b
+Level: 1
+
+Q: Water vapour becomes water on a cold glass. This is …
+a) melting
+b) condensation
+c) evaporation
+A: b
+Level: 1
+
+Q: In which state do particles have most space between them?
+a) solid
+b) liquid
+c) gas
+A: c
+Level: 1
+
+Q: Which one changes directly from a solid to a gas?
+a) iodine
+b) ice cream
+c) butter
+A: a
+Steps: This is sublimation.
+Level: 2
+
+Q: At what temperature does pure water freeze, in °C?
+A: 0
+Steps: And it boils at 100 °C at sea level.
+Level: 2
+
+Q: Why can you pour a liquid?
+a) It has no mass.
+b) Its particles slide past each other.
+c) Its particles are far apart.
+A: b
+Level: 3
+
+Q: Draw the particles in a solid, a liquid and a gas. [3]
+A: Solid: close together in rows. Liquid: close together but in no order. Gas: far apart, anywhere in the box.
+Level: 3
+
+# Elements, compounds and mixtures
+Q: Which of these is a compound?
+a) air
+b) iron
+c) water
+d) soil
+A: c
+Simple: In a compound different atoms are tightly joined, always in the same numbers. In a mixture they only lie beside each other.
+Hint: Which one has a formula with two kinds of atoms?
+Steps: 1. Water is H_2O: hydrogen and oxygen joined together.
+2. Iron is an element; air and soil are mixtures.
+
+Q: Give two differences between a mixture and a compound. [2]
+A: A mixture can be separated by simple means such as filtering; a compound only by a chemical reaction. In a mixture the parts keep their properties; a compound has new ones.
+
+Words: Pure or not
+element = only one kind of atom
+compound = two or more elements joined chemically
+mixture = substances together that are not joined
+atom = the smallest part of an element
+molecule = two or more atoms joined together
+alloy = a mixture of metals, such as brass
+
+## The whole topic
+Q: Which one is an element?
+a) water
+b) air
+c) gold
+A: c
+Steps: Only one kind of atom
+Level: 1
+
+Q: What is the symbol of sodium?
+a) Na
+b) S
+c) So
+A: a
+Steps: From its Latin name natrium
+Level: 1
+
+Q: Which element has the symbol K?
+a) krypton
+b) potassium
+c) calcium
+A: b
+Steps: Calcium is Ca.
+Level: 1
+
+Q: Air is …
+a) an element
+b) a compound
+c) a mixture
+A: c
+Steps: Nitrogen, oxygen and a little of others
+Level: 1
+
+Q: What is the smallest part of an element?
+a) an atom
+b) a grain
+c) a molecule of water
+A: a
+Level: 2
+
+Q: Salt (sodium chloride) is made of a dangerous metal and a poisonous gas. Why can we eat it?
+a) We eat only little.
+b) A compound has other properties than its elements.
+c) It is washed.
+A: b
+Level: 2
+
+Q: How many different elements are in CaCO_3?
+A: 3
+Steps: Calcium, carbon and oxygen
+Level: 3
+
+Q: Iron and sulphur are mixed, and then heated. Say how you can show that something new was made. [3]
+A: Before heating a magnet pulls out the iron. After heating there is a black solid, iron sulphide, which the magnet does not attract. So a compound was made.
+Level: 3
+
+# Separation of mixtures
+Q: How do you get salt back from salt water?
+a) filtration
+b) evaporation
+c) with a magnet
+A: b
+Simple: The salt particles are far too small for a filter. But salt does not fly away when the water does.
+Hint: The salt is dissolved. Would it stay in the filter paper?
+Steps: 1. Heat the solution. The water leaves as vapour and the salt stays.
+Mistake: Choosing filtration. Dissolved things pass through the paper.
+
+Q: Sand, salt and iron filings are mixed. Describe how you would separate all three. [4]
+A: Take out the iron filings with a magnet. Add water and stir, so that the salt dissolves. Filter: the sand stays in the paper. Evaporate the water from the filtrate, and the salt is left.
+Level: 2
+
+Order: Separate sand and salt
+Add water and stir
+Pour the mixture through filter paper
+Wash the sand with a little clean water
+Heat the filtrate until crystals appear
+Let the rest of the water dry off slowly
+
+Words: Ways to separate
+filtration = a solid that does not dissolve from a liquid
+evaporation = a dissolved solid from a liquid
+distillation = a pure liquid from a solution
+chromatography = colours from an ink
+decanting = pouring off a liquid from what has settled
+separating funnel = two liquids that do not mix
+
+Practical: The colours in ink
+Aim: To find out how many colours are in a black pen.
+Apparatus: a strip of filter paper or white tissue, a felt pen that runs in water, a glass, a little water, a pencil, a stick
+Safety: Nothing here is dangerous. Protect your clothes from the ink.
+Method: 1. Draw a pencil line 2 cm from the end of the strip.
+2. Put a small dot of ink on the line and let it dry.
+3. Hang the strip in the glass so that the end touches the water but the dot does not.
+4. Wait until the water has nearly reached the top.
+5. Measure how far each colour moved.
+Observations: colour | distance moved (cm)
+Conclusion: Is black ink a pure substance or a mixture? How do you know? Why was the line drawn with a pencil?
+
+## The whole topic
+Q: How do you take stones out of beans?
+a) by picking or sieving
+b) by filtering
+c) by boiling
+A: a
+Level: 1
+
+Q: How can you separate oil and water?
+a) with a sieve
+b) with a magnet
+c) with a separating funnel
+A: c
+Steps: The oil floats on top.
+Level: 1
+
+Q: Which property is used to separate alcohol and water?
+a) taste
+b) boiling point
+c) colour
+A: b
+Steps: Alcohol boils at 78 °C.
+Level: 1
+
+Q: What is left on the filter paper called?
+a) the filtrate
+b) the residue
+c) the solvent
+A: b
+Steps: The filtrate runs through.
+Level: 1
+
+Q: In salt water, what is the water?
+a) the residue
+b) the solvent
+c) the solute
+A: b
+Steps: The salt is the solute.
+Level: 2
+
+Q: How do farmers separate grain from husks with the wind?
+a) sieving
+b) decanting
+c) winnowing
+A: c
+Steps: The light husks fly away.
+Level: 2
+
+Q: How do you make more sugar dissolve?
+a) Warm the water and stir.
+b) Use bigger pieces.
+c) Cool the water.
+A: a
+Level: 3
+
+Q: Describe how you show with chromatography that a green ink has more than one colour. [3]
+A: Put a dot of ink near the edge of a strip of filter paper. Let the edge hang in a little water, with the dot above it. The water rises and carries the colours to different heights.
+Level: 3
+
+# Physical and chemical changes
+Q: Which one is a chemical change?
+a) ice melts
+b) a nail rusts
+c) sugar dissolves in tea
+A: b
+Simple: After a chemical change there is something new that was not there before.
+Hint: In which case is there a new substance?
+Steps: 1. Rust is a new substance, made from iron, oxygen and water.
+
+Q: Name three signs of a chemical change. [3]
+A: For example: a gas is given off, the colour changes, heat or light is given out, a solid appears in a liquid, or it is hard to get the first substances back.
+
+Words: Changes
+physical change = no new substance is made
+chemical change = a new substance is made
+reactant = what you start with
+product = what is made
+precipitate = a solid that appears when two solutions are mixed
+reversible = can go back easily
+
+## The whole topic
+Q: Which one is a physical change?
+a) melting butter
+b) burning wood
+c) rusting iron
+A: a
+Steps: It is still butter.
+Level: 1
+
+Q: Which change can easily be turned back?
+a) baking bread
+b) frying an egg
+c) freezing water
+A: c
+Level: 1
+
+Q: Milk becomes sour. This is …
+a) physical
+b) chemical
+c) no change
+A: b
+Steps: A new substance, an acid, is made.
+Level: 1
+
+Q: What is always made in a chemical change?
+a) a new substance
+b) heat
+c) a gas
+A: a
+Level: 1
+
+Q: You cut paper, and you burn paper. Which is chemical?
+a) the cutting
+b) both
+c) the burning
+A: c
+Steps: Ash and smoke are new.
+Level: 2
+
+Q: Sugar dissolves in tea. Which is right?
+a) It is burnt.
+b) The sugar is gone.
+c) It is a physical change, because the sugar is still there.
+A: c
+Steps: Taste it.
+Level: 2
+
+Q: 5 g of salt are stirred into 100 g of water. How many grams is the mixture?
+A: 105
+Steps: No mass is lost.
+Level: 3
+
+Q: A candle burns. Which part is a physical and which a chemical change? [2]
+A: The wax melts: that is physical. The wax vapour burns and becomes carbon dioxide and water: that is chemical.
+Level: 3
+
+# Air and burning
+Q: About what percentage of the air is oxygen? [1]
+A: 21
+Within: 5%
+Hint: It is about one fifth.
+Steps: 1. Nitrogen 78%, oxygen 21%, other gases 1%
+Mistake: Thinking that air is mostly oxygen.
+
+Q: Why does sand put out a small fire? [2]
+A: It covers the fire and keeps the air away. Without oxygen nothing burns.
+Simple: A fire needs three friends: fuel, heat and oxygen. Take one away and it dies.
+Hint: Which of the three does sand take away?
+
+Words: Burning and rusting
+combustion = burning with oxygen
+fire triangle = fuel, heat and oxygen
+rusting = iron reacts with water and oxygen
+galvanising = covering iron with zinc
+soot = carbon from fuel that does not burn completely
+carbon monoxide = a poisonous gas from a fire with too little air
+
+Practical: What makes nails rust?
+Aim: To find out what iron needs in order to rust.
+Safety: Nails are sharp. Wash your hands afterwards.
+Apparatus: three clean nails, three glasses or jars with lids, water, boiled water, cooking oil
+Method: 1. Jar 1: a nail in ordinary water.
+2. Jar 2: a nail in water that was boiled and cooled, with oil on top.
+3. Jar 3: a nail in a dry closed jar.
+4. Look at them every day for a week.
+Observations: day | water and air | water only | air only
+Conclusion: In which jar did the nail rust? What two things does rusting need? How does paint protect iron?
+
+## The whole topic
+Q: Which gas makes up most of the air?
+a) carbon dioxide
+b) nitrogen
+c) oxygen
+A: b
+Steps: About 78%
+Level: 1
+
+Q: What does a fire need?
+a) water, air, soil
+b) only wood
+c) fuel, oxygen and heat
+A: c
+Steps: Take one away and it goes out.
+Level: 1
+
+Q: Which gas turns limewater milky?
+a) carbon dioxide
+b) oxygen
+c) nitrogen
+A: a
+Level: 1
+
+Q: A fire starts in a pan with oil. What do you do?
+a) pour water on it
+b) turn off the heat and put a lid on it
+c) carry it out
+A: b
+Steps: Water makes the burning oil splash.
+Level: 1
+
+Q: Which gas relights a glowing splint?
+a) carbon dioxide
+b) oxygen
+c) nitrogen
+A: b
+Level: 2
+
+Q: Why does a candle under a glass go out?
+a) The wax melts.
+b) It gets cold.
+c) The oxygen is used up.
+A: c
+Steps: Before all oxygen is gone, it is too little for the flame.
+Level: 2
+
+Q: What makes air dirty?
+a) rain
+b) trees
+c) smoke from cars, fires and factories
+A: c
+Level: 3
+
+Q: A family sleeps in a closed room with a charcoal burner. Explain the danger. [2]
+A: In little air charcoal gives carbon monoxide. It has no smell. It takes the place of oxygen in the blood, and people can die in their sleep.
+Level: 3
+
+# Water
+Q: How do you test whether a clear liquid contains water?
+a) White anhydrous copper sulphate turns blue
+b) It puts out a flame
+c) Limewater turns milky
+A: a
+Hint: Which substance changes its colour with water?
+Steps: 1. Anhydrous copper sulphate is white and turns blue with water.
+2. This shows that there is water, not that it is pure. Pure water boils at 100 °C.
+
+Q: Describe two ways to make river water safer to drink at home. [2]
+A: Let it settle and pour it through a clean cloth, then boil it for some minutes, or add the right amount of chlorine (such as WaterGuard) and wait as the label says.
+
+Order: How a town cleans its water
+Large things are held back by screens
+The mud settles in tanks
+The water passes through sand and gravel
+Chlorine is added to kill germs
+It is pumped to tanks and taps
+
+Words: Water
+solvent = a liquid that dissolves other things
+solute = what is dissolved
+hard water = makes little foam with soap
+soft water = makes much foam with soap
+water cycle = evaporation, clouds, rain, rivers
+chlorination = adding chlorine to kill germs
+
+## The whole topic
+Q: What is water made of?
+a) salt and air
+b) only oxygen
+c) hydrogen and oxygen
+A: c
+Steps: H_2O
+Level: 1
+
+Q: At which temperature does pure water boil at sea level?
+a) 50 °C
+b) 100 °C
+c) 200 °C
+A: b
+Steps: On high mountains a little lower
+Level: 1
+
+Q: Rain comes from …
+a) the moon
+b) water that evaporated and cooled in clouds
+c) the ground only
+A: b
+Steps: This is the water cycle.
+Level: 1
+
+Q: Which water is purest?
+a) tap water
+b) distilled water
+c) river water
+A: b
+Steps: Only water, nothing dissolved
+Level: 1
+
+Q: Why does ice float?
+a) It is less dense than water.
+b) It is a metal.
+c) It is cold.
+A: a
+Level: 2
+
+Q: Which one dissolves in water?
+a) sand
+b) sugar
+c) oil
+A: b
+Level: 2
+
+Q: A person needs 20 litres of water a day. How many litres does a family of 6 need in a week?
+A: 840
+Steps: 20 × 6 × 7
+Level: 3
+
+Q: Draw the water cycle and use the words evaporation, clouds, rain and river. [4]
+A: The sun warms the lake and water evaporates. High up it cools and makes clouds. Rain falls on the hills. Rivers carry the water back to the lake.
+Level: 3

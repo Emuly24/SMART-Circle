@@ -1,0 +1,54 @@
+{
+ "lang": "en",
+ "parts": [
+  {
+   "file": "smartcircle-tour-16x9-1",
+   "seconds": 136,
+   "chapters": [
+    "who"
+   ]
+  },
+  {
+   "file": "smartcircle-tour-16x9-2",
+   "seconds": 137,
+   "chapters": [
+    "stuck",
+    "apply"
+   ]
+  },
+  {
+   "file": "smartcircle-tour-16x9-3",
+   "seconds": 171,
+   "chapters": [
+    "again",
+    "first"
+   ]
+  },
+  {
+   "file": "smartcircle-tour-16x9-4",
+   "seconds": 126,
+   "chapters": [
+    "help",
+    "write"
+   ]
+  },
+  {
+   "file": "smartcircle-tour-16x9-5",
+   "seconds": 151,
+   "chapters": [
+    "board",
+    "partners",
+    "practical"
+   ]
+  },
+  {
+   "file": "smartcircle-tour-16x9-6",
+   "seconds": 154,
+   "chapters": [
+    "head",
+    "helped",
+    "helping"
+   ]
+  }
+ ]
+}

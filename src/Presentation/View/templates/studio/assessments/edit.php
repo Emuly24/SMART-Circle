@@ -58,15 +58,16 @@ $toMark = count(array_filter($submissions, static fn (array $s): bool => $s['sta
 
         <h2 class="h3" id="questions">Questions</h2>
         <?php if ($questions === []): ?>
-            <div class="card"><p>No questions yet. Add some from the bank below.</p></div>
+            <div class="card"><p>No questions yet. Write them here, or add some from the bank below.</p></div>
         <?php else: ?>
             <ol class="question-list">
-                <?php foreach ($questions as $i => $q): ?>
+                <?php $now = null; foreach ($questions as $i => $q): $sec = $q['section'] ?? null; ?>
+                    <?php if ($sec !== null && (int) $sec['id'] !== $now): ?><li class="question-list__section"><?= $view->partial('section_head', ['section' => $sec]) ?></li><?php endif; $now = $sec !== null ? (int) $sec['id'] : null; ?>
                     <li class="question-row question-row--static">
                         <div>
                             <span class="question-row__meta"><strong>Q<?= $i + 1 ?></strong>
                                 <span class="chip"><?= e($types[$q['type']] ?? '') ?></span>
-                                <span class="chip"><?= e(\SmartCircle\Application\Assessments\AssessmentService::fmt((float) $q['max_marks'])) ?> marks</span>
+                                <span class="chip"><?= e(\SmartCircle\Application\Assessments\AssessmentService::fmt((float) $q['max_marks'])) ?> mark<?= (float) $q['max_marks'] === 1.0 ? '' : 's' ?></span>
                                 <?= $q['topic_title'] ? '<span class="muted">' . e($q['topic_title']) . '</span>' : '' ?></span>
                             <span class="question-row__prompt"><?= e(mb_strimwidth((string) $q['prompt'], 0, 200, '…')) ?></span>
                         </div>
@@ -81,10 +82,16 @@ $toMark = count(array_filter($submissions, static fn (array $s): bool => $s['sta
             </ol>
         <?php endif; ?>
 
+        <?= $view->partial('question_add_bar', ['to' => 'form=' . $a['form'] . '&subject=' . $a['subject'] . '&assessment=' . $id]) ?>
+
         <div class="card section-card">
             <h2 class="h3">Add from the bank</h2>
+            <?php $whole = []; foreach ($bank as $q) { if (($q['section'] ?? null) !== null) { $whole[(int) $q['section']['id']] = [$q['section'], ($whole[(int) $q['section']['id']][1] ?? 0) + 1]; } } ?>
+            <?php if ($whole !== []): ?><div class="decision__buttons bank-whole">
+                <?php foreach ($whole as $sid => [$sec, $n]): ?><form method="post" action="/studio/assessments/<?= e($id) ?>/questions"><?= $csrf->field() ?><input type="hidden" name="section_id" value="<?= e($sid) ?>"><button type="submit" class="btn btn--small btn--ghost">Add all of <?= e(\SmartCircle\Application\Assessments\QuestionSectionService::label($sec)) ?> (<?= e($n) ?>)</button></form><?php endforeach; ?>
+            </div><?php endif; ?>
             <?php if ($bank === []): ?>
-                <p class="muted">No more questions for Form <?= e($a['form']) ?> <?= e($names[$a['subject']] ?? '') ?>. <a href="/studio/questions/new?form=<?= e($a['form']) ?>&amp;subject=<?= e($a['subject']) ?>">Write one</a>.</p>
+                <p class="muted">No more questions for Form <?= e($a['form']) ?> <?= e($names[$a['subject']] ?? '') ?>. <a href="/studio/questions/new?form=<?= e($a['form']) ?>&amp;subject=<?= e($a['subject']) ?>&amp;assessment=<?= e($id) ?>">Write one</a>.</p>
             <?php else: ?>
                 <ul class="bank-pick">
                     <?php foreach ($bank as $q): ?>

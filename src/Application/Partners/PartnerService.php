@@ -135,6 +135,12 @@ final class PartnerService
         return $p;
     }
 
+    /** The school this teacher works in. */
+    public function schoolOf(int $userId): ?int
+    {
+        return $this->partners->schoolOf($userId);
+    }
+
     /** @return list<array<string, mixed>> */
     public function all(): array
     {

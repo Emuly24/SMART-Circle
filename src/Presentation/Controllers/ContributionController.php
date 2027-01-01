@@ -101,7 +101,7 @@ final class ContributionController
             'suggestions' => $this->contributions->suggestions($schoolId),
             'kinds' => ContributionService::KINDS,
             'names' => array_intersect_key(Subjects::NAMES, array_flip($p['subject_list'] ?: array_keys(Subjects::NAMES))),
-            'mainTopics' => array_values(array_filter($this->contributions->mainTopics(), static fn (array $o): bool => in_array($o['subject'], $p['subject_list'] ?: array_keys(Subjects::NAMES), true))),
+            'mainTopics' => $this->contributions->mainTopics((int) ($old['s']['form'] ?? 0), (string) ($old['s']['subject'] ?? '')),
             'canWhatsapp' => $this->contributions->whatsappLink('x', 'y', ['kind' => 'other', 'title' => 'x', 'subject' => null, 'form' => null]) !== null,
             'errors' => $errors,
             'old' => $old,
@@ -151,7 +151,7 @@ final class ContributionController
     {
         $error = $this->contributions->decide((int) $request->param('id'), $request->input('decision') === 'add', $request->input('title'),
             $request->input('note'), (int) $this->context->userId());
-        $this->session->flash(...($error === null ? ['success', $request->input('decision') === 'add' ? 'Added to the topic catalogue.' : 'Declined; the teacher has been told.'] : ['error', $error]));
+        $this->session->flash(...($error === null ? ['success', $request->input('decision') === 'add' ? 'Accepted. The topic catalogue is up to date.' : 'Declined; the teacher has been told.'] : ['error', $error]));
 
         return Response::redirect('/studio/contributions#suggestions');
     }

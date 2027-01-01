@@ -40,6 +40,22 @@ final class Context
         return $this->user === null;
     }
 
+    private bool $formExpired = false;
+
+    /**
+     * A public form was sent from this site after its session ended. The controller must save nothing and
+     * show the form again with what was typed.
+     */
+    public function setFormExpired(): void
+    {
+        $this->formExpired = true;
+    }
+
+    public function isFormExpired(): bool
+    {
+        return $this->formExpired;
+    }
+
     private bool $needsOnboarding = false;
 
     /** @var list<string>|null subjects a team tutor may work in; null = no limit */
@@ -50,12 +66,38 @@ final class Context
     /** The admin previewing the site as a first-time visitor (signed out), or null. */
     private ?int $visitorPreview = null;
 
+    private ?int $schoolId = null;
+
+    /** The school a partner teacher or head teacher works in. */
+    public function setSchoolId(?int $id): void
+    {
+        $this->schoolId = $id;
+    }
+
+    public function schoolId(): ?int
+    {
+        return $this->schoolId;
+    }
+
     private bool $guestTeacher = false;
 
     /** A partner teacher the tutor has made a guest teacher (records lessons in their subjects). */
     public function setGuestTeacher(bool $guest): void
     {
         $this->guestTeacher = $guest;
+    }
+
+    private bool $needsGuestAgreement = false;
+
+    /** A guest teacher who must still agree to the guest presenter agreement before recording. */
+    public function setNeedsGuestAgreement(bool $needs): void
+    {
+        $this->needsGuestAgreement = $needs;
+    }
+
+    public function needsGuestAgreement(): bool
+    {
+        return $this->needsGuestAgreement;
     }
 
     public function isGuestTeacher(): bool

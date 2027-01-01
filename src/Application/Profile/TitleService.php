@@ -30,7 +30,7 @@ final class TitleService
     public function saveFor(int $userId, string $title): ?string
     {
         $u = $this->users->findById($userId);
-        if ($u === null || !in_array($u['role'], ['partner', 'team', 'tutor', 'alumni'], true)) {
+        if ($u === null || !in_array($u['role'], ['partner', 'head_teacher', 'team', 'tutor', 'alumni'], true)) {
             return 'Titles are for teachers and tutors.';
         }
 

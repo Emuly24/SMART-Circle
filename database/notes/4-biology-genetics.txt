@@ -1,0 +1,252 @@
+Title: Genetics: why we look like our parents
+Topic: Genetics
+Summary: Genes, chromosomes and alleles, how to draw a genetic cross, sickle cell and sex, and how variation helps life.
+Objectives:
+- Explain gene, chromosome, allele, dominant and recessive
+- Draw a cross with one pair of alleles
+- Work out the chance of each kind of child
+- Explain how sex and sickle cell are inherited
+- Describe variation and mutation
+===
+# 1. Genes and chromosomes
+Children look a little like their parents. The instructions for a body pass from parents to children. This is **heredity**. **Genetics** is the study of it.
+
+- The instructions are in the **nucleus** of each cell.
+- They are on long threads called **chromosomes**.
+- A **gene** is a short piece of a chromosome. It is the instruction for one thing, for example blood group.
+- Chromosomes are made of **DNA**.
+
+People have **46** chromosomes in each body cell: **23 pairs**. One of each pair comes from the mother and one from the father. Egg and sperm cells have only **23**.
+= 23 (egg) + 23 (sperm) = 46 (child)
+
+> Key idea: Think of a cookbook. The book is the nucleus, the chapters are the chromosomes, and each recipe is a gene.
+
+> Real life: Farmers use genetics when they keep the seed of the best plants or choose the best bull. The good qualities can pass to the next generation.
+[picture: genes-chromosome | From the cell to the gene. | A cell with a nucleus, a pair of chromosomes taken out of it, and a piece of one chromosome marked as a gene made of DNA]
+[exercise]
+Q: How many chromosomes are in a human egg cell?
+A: 23
+Why: An egg has half of 46. The other half comes from the sperm.
+
+Q: What is a gene?
+a) a whole cell
+b) a piece of a chromosome that carries one instruction
+c) a kind of food
+A: b
+Why: One chromosome has very many genes.
+
+Q: Where are the chromosomes?
+a) in the nucleus
+b) in the cell wall
+c) in the plasma of blood
+A: a
+Why: The nucleus controls the cell with its genes.
+[/exercise]
+# 2. The words you need
+Genes come in different forms called **alleles**. For each gene you have two alleles, one from each parent.
+
+| Word | Meaning | Example |
+| Dominant | shows even if there is only one; capital letter | T (tall) |
+| Recessive | shows only if there are two; small letter | t (short) |
+| Genotype | the alleles that you have | TT, Tt or tt |
+| Phenotype | what you can see | tall or short |
+| Homozygous | two equal alleles | TT or tt |
+| Heterozygous | two different alleles | Tt |
+
+> Example: In pea plants, tall (T) is dominant over short (t).
+| Genotype | Phenotype |
+| TT | tall |
+| Tt | **tall** (one T is enough) |
+| tt | short |
+
+> Remember: **Ge**notype = **ge**nes. **Ph**enotype = what you see, like a **ph**oto.
+
+> Careful: Dominant does not mean better or more common. It only means that it shows.
+[exercise]
+Q: T is tall and t is short. What does a plant with Tt look like?
+a) tall
+b) short
+c) in the middle
+A: a
+Why: One dominant allele is enough.
+
+Q: Which genotype is homozygous recessive?
+a) TT
+b) Tt
+c) tt
+A: c
+Why: Homozygous means two equal alleles. Small letters are recessive.
+
+Q: What is a phenotype?
+a) the alleles of a living thing
+b) what you can see or measure
+c) a pair of chromosomes
+A: b
+Why: The genotype is the letters. The phenotype is how it looks.
+[/exercise]
+# 3. Drawing a cross
+A **cross** shows which children two parents can have. Use a square with four boxes (a **Punnett square**).
+
+> Example: Two tall pea plants, both **Tt**, are crossed.
+
+**Step 1.** Write the parents: Tt and Tt.
+**Step 2.** Each parent gives **one** allele: T or t.
+**Step 3.** Put one parent on top and the other at the side. Fill the boxes.
+
+| | T | t |
+| T | TT | Tt |
+| t | Tt | tt |
+
+**Step 4.** Count.
+- Genotypes: 1 TT, 2 Tt, 1 tt
+- Phenotypes: **3 tall, 1 short**
+= ratio = 3 : 1
+= chance of short = frac{1}{4} = 25%
+
+> Careful: 3 : 1 is a **chance**. It does not promise that one of every four is short. If you throw a coin twice, you do not always get one head.
+
+## Another cross: Tt with tt
+| | t | t |
+| T | Tt | Tt |
+| t | tt | tt |
+Half are tall and half are short: 1 : 1.
+[picture: punnett-square | Fill each box with one letter from the top and one from the side. | A square with T and t of one parent on top and T and t of the other at the side; the boxes show TT, Tt, Tt and tt, three tall plants and one short plant]
+[exercise]
+Q: Two Tt plants are crossed. What percentage of the young plants is expected to be short?
+A: 25%
+Why: One box of four is tt.
+
+Q: TT is crossed with tt. What do all the young plants look like?
+a) short
+b) tall
+c) half tall and half short
+A: b
+Why: All of them are Tt, and one T is enough.
+
+Q: Tt is crossed with tt and gives 80 young plants. About how many are expected to be short?
+A: 40
+Why: Half of them are tt. Half of 80 is 40.
+[/exercise]
+# 4. Boy or girl? Sickle cell
+## Sex
+One pair of chromosomes decides the sex: **XX** is a girl, **XY** is a boy.
+
+| | X | Y |
+| X | XX girl | XY boy |
+| X | XX girl | XY boy |
+
+The mother always gives X. The father gives X or Y. So **the sperm decides**, and the chance is **one half** each time.
+
+> Real life: In some families the mother is blamed when there are only girls. This is wrong. It depends on the sperm, and it is only chance. Nobody is to blame.
+
+## Sickle cell disease
+Here the red blood cells are bent like a sickle. They block small vessels, cause pain and carry less oxygen. The allele is recessive: a person is ill only with **two** of them.
+
+| Genotype | The person |
+| HbA HbA | healthy |
+| HbA HbS | a **carrier**: usually healthy, and less likely to get bad malaria |
+| HbS HbS | has sickle cell disease |
+
+If both parents are carriers, each child has a chance of frac{1}{4} of having the disease.
+
+> Tip: A blood test at a hospital can tell people if they are carriers.
+[picture: sickle-cells | Normal red cells pass easily. Sickle cells get stuck. | Left: round red cells flow through a vessel. Right: bent sickle cells block a narrow vessel]
+[exercise]
+Q: Which parent's cell decides the sex of the child?
+a) the mother's egg
+b) both in the same way
+c) the father's sperm
+A: c
+Why: Every egg has X. A sperm has X or Y.
+
+Q: A couple has three girls. What is the chance that the next child is a boy?
+a) one half
+b) nearly certain
+c) one quarter
+A: a
+Why: Each time is new. The chance does not remember the earlier children.
+
+Q: Both parents are carriers of sickle cell. What is the chance, in per cent, that a child has the disease?
+A: 25%
+Why: One box of four is HbS HbS.
+[/exercise]
+# 5. Variation and mutation
+**Variation** means the differences between living things of the same kind.
+
+| Continuous | Discontinuous |
+| all values between two ends | only a few clear groups |
+| height, mass | blood group, sickle cell |
+| genes **and** surroundings | genes only |
+| drawn as a smooth curve | drawn as separate bars |
+
+> Example: Two maize plants have the same genes. One gets fertiliser and grows taller. This difference comes from the **surroundings**.
+
+A **mutation** is a sudden change in a gene or a chromosome. Radiation and some chemicals make it more likely. Some are harmful, many do nothing, and a few help.
+
+**Why variation matters:** when there is a new disease or a drought, some individuals can survive and have young ones. This is **natural selection**.
+
+> Real life: Some mosquitoes are not killed by common sprays. They survive and have young ones that also survive. So people must change the spray from time to time.
+[picture: variation-graphs | Height makes a smooth curve. Blood group makes separate bars. | Left: a bell-shaped curve of height. Right: four separate bars for blood groups A, B, AB and O]
+[exercise]
+Q: Which one is continuous variation?
+a) blood group
+b) height
+c) being a boy or a girl
+A: b
+Why: People can have any height between the shortest and the tallest.
+
+Q: What is a mutation?
+a) a sudden change in a gene or chromosome
+b) a kind of cross
+c) a pair of alleles
+A: a
+Why: It is a change in the instructions of the cell.
+
+Q: Why is variation useful for a species?
+a) It makes all plants equal
+b) It stops all diseases
+c) Some can survive when conditions change
+A: c
+Why: If all were the same, one disease could kill all of them.
+[/exercise]
+# In short
+- Genes are on chromosomes, in the nucleus. People have 23 pairs.
+- Dominant shows with one allele. Recessive needs two.
+- Genotype: letters. Phenotype: what you see.
+- Tt × Tt gives 3 : 1. Tt × tt gives 1 : 1.
+- XX girl, XY boy. The sperm decides.
+- Variation helps life to go on.
+[end exercise]
+Q: How many chromosomes are in a human body cell?
+A: 46
+Why: There are 23 pairs: 23 × 2 = 46.
+
+Q: Black hair (B) in goats is dominant over brown (b). Which genotype gives brown hair?
+a) BB
+b) Bb
+c) bb
+A: c
+Why: A recessive colour shows only when there are two small letters.
+
+Q: Two Bb goats are mated. What is the expected ratio of black to brown?
+a) 3 : 1
+b) 1 : 1
+c) 1 : 3
+A: a
+Why: BB, Bb and Bb are black. Only bb is brown.
+
+Q: Two carriers of sickle cell have a child. What is the chance, in per cent, that the child is also a carrier?
+A: 50%
+Why: Two boxes of four are HbA HbS.
+
+Q: Fill in the gap. A living thing with two different alleles, like Tt, is called ___.
+A: heterozygous
+Why: Hetero means different. Homo means the same.
+
+Q: Two short plants (tt) are crossed. What can their young plants look like?
+a) some tall
+b) only short
+c) only tall
+A: b
+Why: There is no T to give, so all of them are tt.
+[/exercise]

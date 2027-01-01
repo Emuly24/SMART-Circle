@@ -88,7 +88,7 @@ final class ApplicationForm
         $data['help_subjects'] = array_values(array_intersect($help, $allowed, $data['subjects_taken']));
         if ($data['help_subjects'] === []) {
             $errors['help_subjects'] = $data['track'] === 'humanities'
-                ? 'Choose at least one: Mathematics, Biology or English grammar (subjects you take).'
+                ? 'Choose at least one: ' . Subjects::sentence(Subjects::HUMANITIES, 'or') . ' (subjects you take).'
                 : 'Choose at least one subject you take and want help with.';
         }
 

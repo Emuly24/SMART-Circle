@@ -1,0 +1,254 @@
+Title: Human nutrition: food and digestion
+Topic: Human nutrition
+Summary: The food groups and why we need them, tests for food, and the journey of food through the body.
+Objectives:
+- Name the food groups and what each one does
+- Plan a balanced meal with local food
+- Test food for starch, sugar, protein and fat
+- Name the parts of the digestive system and their work
+- Explain digestion and absorption
+===
+# 1. What is in our food?
+Food gives us energy, builds our body and keeps us well.
+
+| Food group | What it does | Found in |
+| Carbohydrates | give energy | maize, rice, cassava, sugar |
+| Proteins | growth and repair | beans, groundnuts, fish, eggs, meat |
+| Fats and oils | store energy, keep us warm | cooking oil, groundnuts, avocado |
+| Vitamins | keep us healthy | fruit and vegetables |
+| Mineral salts | strong bones and blood | milk, small fish, green leaves |
+| Water | carries things, cools us | clean water, fruit |
+| Fibre | keeps food moving | whole maize, beans, vegetables |
+
+## Three to remember
+| If you lack | You can get | Eat |
+| Vitamin A | bad sight at night | carrots, pumpkin, mango, liver |
+| Vitamin C | bleeding gums (scurvy) | oranges, guava, tomatoes |
+| Iron | tiredness (anaemia) | green leaves, beans, meat |
+
+Too little protein in small children can cause **kwashiorkor**: a swollen belly, thin arms and pale hair.
+
+> Real life: The porridge that mothers mix from maize, soya and groundnuts is better than plain maize porridge, because it adds protein and fat.
+[exercise]
+Q: Which food gives much protein?
+a) cassava
+b) beans
+c) sugar
+A: b
+Why: Beans build the body. Cassava and sugar mostly give energy.
+
+Q: A person cannot see well at night. What may be missing in the food?
+a) vitamin C
+b) iron
+c) vitamin A
+A: c
+Why: The eyes need vitamin A. Pumpkin, carrots and mangoes have it.
+
+Q: What does fibre do?
+a) It keeps food moving through the gut
+b) It gives much energy
+c) It builds muscle
+A: a
+Why: We cannot digest fibre, but it helps to prevent constipation.
+[/exercise]
+# 2. A balanced diet
+A **balanced diet** has all the food groups in the right amounts.
+
+Look at your plate:
+- about **half**: vegetables and fruit
+- about **a quarter**: an energy food, like nsima or rice
+- about **a quarter**: a protein food, like beans, fish or eggs
+- and drink clean water
+
+Not everyone needs the same amount.
+- A growing child needs more protein for each kilogram of body.
+- A farmer needs more energy than somebody who sits at a desk.
+- A pregnant woman needs more iron, calcium and protein.
+
+> Example: Nsima with only salt gives energy and nothing else. Nsima with beans and green leaves is a balanced meal, and it is not expensive.
+
+> Careful: Too much food is also bad. Too much sugar, salt and oil can cause heart disease, bad teeth and diabetes.
+[picture: nutrition-plate | A balanced plate with local food. | A plate divided into half vegetables and fruit, a quarter energy food and a quarter protein food, with a glass of water beside it]
+[exercise]
+Q: What should fill about half of the plate?
+a) vegetables and fruit
+b) nsima
+c) meat
+A: a
+Why: They give vitamins, minerals and fibre.
+
+Q: Which meal is balanced?
+a) rice with sugar
+b) nsima with salt
+c) nsima, beans and green leaves
+A: c
+Why: It has energy food, protein and vitamins.
+
+Q: Why does a pregnant woman need more iron?
+a) to sleep better
+b) to make more blood
+c) to grow taller
+A: b
+Why: Iron is needed for haemoglobin, for her blood and the baby's.
+[/exercise]
+# 3. Testing food
+| Test for | Add | If it is there |
+| Starch | iodine solution | brown turns **blue-black** |
+| Glucose | Benedict's solution, then warm it | blue turns green, then **orange-red** |
+| Protein | biuret solution | blue turns **purple** |
+| Fat | rub it on paper | a clear, greasy mark stays |
+
+> Example: Iodine is dropped on a slice of potato. It turns blue-black. So potato has starch.
+
+> Careful: Warm the Benedict's test in a beaker of hot water. Never heat the tube straight over the flame. Wear eye protection.
+[picture: nutrition-tests | What you see if the food is there. | Three test tubes: iodine with starch is blue-black, Benedict's with glucose is orange-red, biuret with protein is purple]
+[exercise]
+Q: Iodine on bread turns blue-black. What does the bread have?
+a) protein
+b) starch
+c) glucose
+A: b
+Why: Blue-black with iodine is the test for starch.
+
+Q: Which test must be warmed?
+a) Benedict's test
+b) iodine test
+c) biuret test
+A: a
+Why: Benedict's solution changes colour only when it is hot.
+
+Q: What colour shows protein in the biuret test?
+a) orange-red
+b) green
+c) purple
+A: c
+Why: Blue biuret solution turns purple with protein.
+[/exercise]
+# 4. The journey of food
+Food is too big to go into the blood. **Digestion** breaks it into small molecules.
+
+1. **Mouth:** teeth cut the food. Saliva starts to digest starch.
+2. **Oesophagus:** muscles push the food down. This push is called **peristalsis**.
+3. **Stomach:** it mixes the food with acid. The acid kills germs. Protein digestion starts.
+4. **Small intestine:** digestion is finished here and the food goes into the blood.
+5. **Large intestine:** water is taken back.
+6. **Rectum and anus:** waste is stored and then leaves the body.
+
+Two helpers:
+- The **liver** makes **bile**. Bile breaks fat into tiny drops.
+- The **pancreas** makes juice with enzymes.
+
+## Enzymes
+An **enzyme** is a helper that speeds up digestion and is not used up.
+
+| Enzyme | Works on | Makes |
+| Amylase | starch | sugar |
+| Protease | protein | amino acids |
+| Lipase | fat | fatty acids and glycerol |
+
+> Example: Chew a piece of plain bread for two minutes. It starts to taste sweet. The amylase in your saliva is making sugar from starch.
+[picture: digestive-system | Follow the food from the mouth to the anus. | A simple body outline with mouth, oesophagus, liver, stomach, pancreas, small intestine, large intestine and anus, each named]
+[exercise]
+Q: Where does the digestion of starch begin?
+a) in the stomach
+b) in the mouth
+c) in the liver
+A: b
+Why: Saliva has amylase, which starts to break down starch.
+
+Q: What does the acid in the stomach do?
+a) It makes bile
+b) It takes in water
+c) It kills germs
+A: c
+Why: The acid kills most germs and helps protease to work.
+
+Q: What does protease make from protein?
+a) amino acids
+b) sugar
+c) fat
+A: a
+Why: Proteins are long chains of amino acids.
+[/exercise]
+# 5. Into the blood
+**Absorption** means that the digested food goes through the wall of the small intestine into the blood.
+
+The wall is covered with millions of tiny fingers called **villi** (one is a **villus**). They do this job very well:
+- They give a very **large surface**.
+- Their wall is only **one cell thick**.
+- They have many **blood capillaries** that carry the food away.
+
+Afterwards the blood takes the food to the liver and then to every cell. There it is used for energy, growth and repair.
+
+> Key idea: Digestion makes food small. Absorption moves it into the blood.
+
+> Real life: Worms and diarrhoea damage the villi or rush the food past them. So a child can eat enough and still not grow. Washing hands with soap protects the villi.
+[picture: nutrition-villus | One villus: thin wall, much blood. | A finger-shaped villus with a wall one cell thick, a net of capillaries inside and food particles going from the gut into the blood]
+[exercise]
+Q: Where is most food absorbed?
+a) in the small intestine
+b) in the mouth
+c) in the large intestine
+A: a
+Why: The villi are in the small intestine.
+
+Q: Why is the wall of a villus very thin?
+a) to save space
+b) so that germs can enter
+c) so that food passes quickly into the blood
+A: c
+Why: A short way means quick diffusion.
+
+Q: What does the large intestine take back?
+a) starch
+b) water
+c) bile
+A: b
+Why: Most food is already absorbed. Here the body takes back water.
+[/exercise]
+# In short
+- Carbohydrates: energy. Proteins: growth. Vitamins and minerals: health.
+- A balanced plate: half vegetables and fruit, a quarter energy food, a quarter protein.
+- Iodine: starch. Benedict's: glucose. Biuret: protein.
+- Mouth, oesophagus, stomach, small intestine, large intestine, anus.
+- Villi absorb food into the blood.
+[end exercise]
+Q: Which food group is mainly for growth and repair?
+a) carbohydrates
+b) proteins
+c) fats
+A: b
+Why: Muscles, skin and blood are built from protein.
+
+Q: What does bile do?
+a) breaks fat into tiny drops
+b) kills germs in the mouth
+c) turns starch into sugar
+A: a
+Why: Small drops give lipase a bigger surface to work on.
+
+Q: A learner has bleeding gums. Which food helps most?
+a) white bread
+b) fried fish
+c) guava
+A: c
+Why: Bleeding gums are a sign of too little vitamin C. Guava has very much of it.
+
+Q: Fill in the gap. The push that moves food down the oesophagus is called ___.
+A: peristalsis
+Why: Muscles squeeze behind the food and move it along.
+
+Q: A food turns Benedict's solution orange-red. What does it contain?
+a) glucose
+b) starch
+c) protein
+A: a
+Why: Orange-red after warming shows glucose.
+
+Q: Which three things make villi good at absorption?
+a) a thick wall, no blood, a small surface
+b) acid, bile and teeth
+c) a large surface, a thin wall, much blood
+A: c
+Why: All three make the food pass quickly into the blood.
+[/exercise]

@@ -13,6 +13,7 @@
  * @var callable|null $unreadCount
  * @var callable|null $messageCount
  * @var callable|null $community
+ * @var bool $formToken a page of a visitor who sends things without a form
  */
 $user = $ctx->user();
 ?>
@@ -23,7 +24,7 @@ $user = $ctx->user();
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= e($title ?? $appName) ?> · <?= e($appName) ?></title>
     <?php
-    $metaDescription = $description ?? 'Free recorded lessons, notes and handouts in Mathematics, Physics, Chemistry, Biology and English grammar for Form 1–4 students in Malawi. Every lesson shows why it matters in real life.';
+    $metaDescription = $description ?? 'Free recorded lessons, notes and handouts in Mathematics, Physics, Chemistry, Biology, Agriculture and English grammar for Form 1–4 students in Malawi. Every lesson shows why it matters in real life.';
     $metaTitle = isset($title) && $title !== $appName ? $title . ' · ' . $appName : $appName . ': ' . ($tagline ?? '');
     $base = $siteUrl ?? '';
     ?>
@@ -49,8 +50,10 @@ $user = $ctx->user();
     <link rel="icon" href="<?= e($asset('brand/favicon-32.png')) ?>" sizes="32x32" type="image/png">
     <link rel="apple-touch-icon" href="<?= e($asset('brand/apple-touch-icon-180.png')) ?>">
     <link rel="manifest" href="/manifest.webmanifest">
+    <?php if (!empty($offlineCopy)): ?><meta name="offline-copy" content="1"><?php endif; ?>
     <script src="<?= e($asset('js/theme.js')) ?>"></script>
     <link rel="stylesheet" href="<?= e($asset('css/app.css')) ?>">
+    <?php if ($user !== null): ?><meta name="user-ref" content="<?= e($user['id']) ?>"><meta name="csrf-token" content="<?= e($csrf->token()) ?>"><?php elseif (!empty($formToken)): ?><meta name="csrf-token" content="<?= e($csrf->token()) ?>"><?php endif; ?>
 </head>
 <body data-role="<?= e($user['role'] ?? 'guest') ?>" data-path="<?= e($path ?? '/') ?>"<?= $ctx->visitorPreview() !== null ? ' data-first-visit="1"' : '' ?>>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -68,6 +71,8 @@ $user = $ctx->user();
             <?php if ($user === null): ?>
                 <a href="/" <?= ($path ?? '') === '/' ? 'aria-current="page"' : '' ?>>Home</a>
                 <a href="/library" <?= str_starts_with($path ?? '', '/library') ? 'aria-current="page"' : '' ?>>Library</a>
+                <a href="/playground" <?= str_starts_with($path ?? '', '/playground') ? 'aria-current="page"' : '' ?>>Playground</a>
+                <a href="/english" <?= str_starts_with($path ?? '', '/english') ? 'aria-current="page"' : '' ?>>English</a>
                 <a href="/about" <?= ($path ?? '') === '/about' ? 'aria-current="page"' : '' ?>>About</a>
                 <a href="/team" <?= ($path ?? '') === '/team' ? 'aria-current="page"' : '' ?>>Team</a>
                 <a class="btn btn--small" href="/login">Log in</a>
@@ -77,13 +82,16 @@ $user = $ctx->user();
                 <?php if ($role === 'tutor'): ?>
                     <a href="/studio/students" <?= str_starts_with($path ?? '', '/studio/students') ? 'aria-current="page"' : '' ?>>Students</a>
                     <a href="/studio/marking" <?= str_starts_with($path ?? '', '/studio/marking') ? 'aria-current="page"' : '' ?>>Marking</a>
+                    <a href="/studio/asked" <?= str_starts_with($path ?? '', '/studio/asked') ? 'aria-current="page"' : '' ?>>Questions</a>
                     <a href="/studio/community" <?= str_starts_with($path ?? '', '/studio/community') ? 'aria-current="page"' : '' ?>>Community</a>
                     <a href="/studio/practice" <?= str_starts_with($path ?? '', '/studio/practice') ? 'aria-current="page"' : '' ?>>Try as</a>
                 <?php elseif ($role === 'team'): ?>
                     <a href="/studio/lessons" <?= str_starts_with($path ?? '', '/studio/lessons') ? 'aria-current="page"' : '' ?>>My lessons</a>
                     <a href="/studio/notes" <?= str_starts_with($path ?? '', '/studio/notes') ? 'aria-current="page"' : '' ?>>Notes</a>
                     <a href="/studio/marking" <?= str_starts_with($path ?? '', '/studio/marking') ? 'aria-current="page"' : '' ?>>Marking</a>
+                    <a href="/studio/asked" <?= str_starts_with($path ?? '', '/studio/asked') ? 'aria-current="page"' : '' ?>>Questions</a>
                 <?php elseif ($role === 'partner'): ?>
+                    <?php if (!empty($classTicks)): ?><a href="/partner/classes" <?= str_starts_with($path ?? '', '/partner/classes') ? 'aria-current="page"' : '' ?>>My classes</a><?php endif; ?>
                     <a href="/partner/coverage" <?= str_starts_with($path ?? '', '/partner/coverage') ? 'aria-current="page"' : '' ?>>Topics taught</a>
                     <a href="/partner/textbooks" <?= str_starts_with($path ?? '', '/partner/textbooks') ? 'aria-current="page"' : '' ?>>Textbooks</a>
                     <a href="/partner/calendar" <?= str_starts_with($path ?? '', '/partner/calendar') ? 'aria-current="page"' : '' ?>>Calendar</a>
@@ -91,6 +99,9 @@ $user = $ctx->user();
                     <a href="/partner/questions" <?= str_starts_with($path ?? '', '/partner/questions') ? 'aria-current="page"' : '' ?>>Suggest questions</a>
                     <?php if ($ctx->isGuestTeacher()): ?><a href="/studio/lessons" <?= str_starts_with($path ?? '', '/studio/lessons') ? 'aria-current="page"' : '' ?>>My lessons</a><?php endif; ?>
                     <a href="/partner/contribute" <?= str_starts_with($path ?? '', '/partner/contribute') ? 'aria-current="page"' : '' ?>>Contribute</a>
+                <?php elseif ($role === 'head_teacher'): ?>
+                    <?php if (!empty($headTeachers)): ?><a href="/school/summary">School summary</a><?php endif; ?>
+                    <a href="/library" <?= str_starts_with($path ?? '', '/library') ? 'aria-current="page"' : '' ?>>Library</a>
                 <?php elseif ($role === 'alumni'): ?>
                     <a href="/alumni/community" <?= str_starts_with($path ?? '', '/alumni/community') ? 'aria-current="page"' : '' ?>>Community</a>
                     <a href="/results/mine" <?= str_starts_with($path ?? '', '/results') ? 'aria-current="page"' : '' ?>>Results</a>
@@ -98,6 +109,7 @@ $user = $ctx->user();
                 <?php else: ?>
                     <a href="/topics" <?= str_starts_with($path ?? '', '/topics') ? 'aria-current="page"' : '' ?>>Topics</a>
                     <a href="/notes" <?= str_starts_with($path ?? '', '/notes') ? 'aria-current="page"' : '' ?>>Notes</a>
+                    <a href="/playground" <?= str_starts_with($path ?? '', '/playground') ? 'aria-current="page"' : '' ?>>Practise</a>
                     <a href="/assessments" <?= str_starts_with($path ?? '', '/assessments') ? 'aria-current="page"' : '' ?>>Exams</a>
                     <a href="/community" <?= str_starts_with($path ?? '', '/community') ? 'aria-current="page"' : '' ?>>Community</a>
                 <?php endif; ?>
@@ -123,6 +135,7 @@ $user = $ctx->user();
                     <button type="button" data-theme-choice="dark" aria-pressed="false"><span aria-hidden="true">🌙</span> Dark</button>
                     <button type="button" data-theme-choice="auto" aria-pressed="false"><span aria-hidden="true">⚙</span> Same as my device</button>
                     <p class="theme-menu__hint">Eye comfort uses warm, softer colours for long reading.</p>
+                    <label class="theme-menu__still"><input type="checkbox" data-less-motion> Less movement <small>no sliding or fading, on this device</small></label>
                 </div>
             </details>
         </nav>
@@ -166,16 +179,22 @@ $user = $ctx->user();
     <?= $content ?>
 </main>
 
+<?php if (isset($explore) && ($ex = $explore($path ?? '/')) !== null): ?><?= $view->partial('explore', ['ex' => $ex]) ?><?php endif; ?>
 <footer class="site-footer">
     <div class="container site-footer__inner">
         <img src="<?= e($asset('brand/logo-horizontal-dark.svg')) ?>" alt="" width="180" height="46">
         <p><?= e($tagline) ?> Free support for Form 1–4 students in Malawi.</p>
-        <p class="site-footer__links"><a href="/about">About &amp; our story</a> · <a href="/team">Our team</a> · <a href="/library">Free library</a> · <a href="/results">MANEB results</a> · <a href="/safeguarding">Safeguarding &amp; privacy</a> · <a href="/verify">Verify a document</a></p>
+        <p class="site-footer__links"><a href="/about">About &amp; our story</a> · <?php if (!empty($tourOn)): ?><a href="/tour">See how it works</a> · <?php endif; ?><a href="/philosophy">Our philosophy</a> · <a href="/team">Our team</a> · <?php if ($alumniBridge ?? false): ?><a href="/alumni-bridge">Alumni Bridge</a> · <?php endif; ?><a href="/library">Free library</a> · <a href="/english">English words</a> · <a href="/playground">Playground</a> · <a href="/results">MANEB results</a> · <a href="/safeguarding">Safeguarding &amp; privacy</a> · <a href="/verify">Verify a document</a></p>
+        <?php if (!empty($appOn)): ?><p class="install-app" hidden><button type="button" class="btn btn--small">Put SMART Circle on my phone</button> <span hidden>Tap your browser’s Share button, then “Add to Home Screen”.</span></p><?php endif; ?>
         <p class="site-footer__small">&copy; <?= e(date('Y')) ?> <?= e($appName) ?> · Free, always. No favours of any kind.</p>
     </div>
 </footer>
 <script src="<?= e($asset('js/site.js')) ?>" defer></script>
-<script src="<?= e($asset('js/tour.js')) ?>" defer></script>
+<?php if (!empty($appOn)): ?><script type="module" src="<?= e($asset('js/pwa.js')) ?>"></script><?php endif; ?>
+<?php if (($user['role'] ?? '') === 'student'): ?><script type="module" src="/assets/js/outbox.js"></script>
+<?php endif; ?><script src="<?= e($asset('js/tour.js')) ?>" defer></script>
 <script src="<?= e($asset('js/share.js')) ?>" defer></script>
-</body>
+<?php if (!empty($liveOn) && $user !== null): ?><script type="module" src="<?= e($asset('js/live.js')) ?>"></script>
+<?php endif; ?><?php if (!empty($cardsOn) && $user !== null && ($path ?? '') !== '/dashboard'): ?><script type="module" src="<?= e($asset('js/home/track.js')) ?>"></script>
+<?php endif; ?></body>
 </html>

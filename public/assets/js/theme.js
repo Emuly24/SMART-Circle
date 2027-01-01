@@ -3,6 +3,10 @@
 (function () {
     var root = document.documentElement;
     root.classList.add('js');
+    try {
+        // "Less movement" in the theme menu, and the board's own setting: one choice for this device.
+        if (window.localStorage.getItem('sc-board-still') === '1') root.setAttribute('data-motion', 'reduce');
+    } catch (e) { /* private mode: the device's own setting still counts */ }
     if (root.hasAttribute('data-theme-fixed')) return;   // letters and the board stay light
     try {
         var t = window.localStorage.getItem('sc-theme');

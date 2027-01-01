@@ -1,0 +1,188 @@
+## 1. Topic explanation
+
+Look at these sentences.
+
+- Every day, I **eat** nsima.
+- My brother **eats** rice.
+- Yesterday, we **ate** fish.
+- I have **eaten** already.
+- She is **eating** now.
+
+The action is the same: putting food in the mouth. But the word changes: eat, eats, ate, eaten, eating. These changes are called **verb forms**.
+
+**A verb is a doing or being word.** Every full sentence needs one.
+
+- Doing: run, write, cook, think
+- Being: am, is, are, was, were
+
+**Most English verbs have five forms.** Think of them as five shirts for one person. The person is the same. You choose the shirt that fits the day.
+
+| Form | Example | When do we use it? |
+|---|---|---|
+| 1. Base form | go | After **I, you, we, they**; after **to**; after **can, will, must, did** |
+| 2. The -s form | goes | After **he, she, it** or one person, for now or always |
+| 3. Past form | went | For finished time: yesterday, last week, in 2010 |
+| 4. Past participle | gone | After **has, have, had**; after **is, was, been** in the passive |
+| 5. The -ing form | going | After **am, is, are, was, were**; after a preposition |
+
+**See one verb in all five forms**
+
+- I **write** letters. (base)
+- She **writes** letters. (-s form)
+- He **wrote** a letter yesterday. (past)
+- The letter was **written** by Mary. They have **written** two letters. (past participle)
+- We are **writing** now. (-ing form)
+
+**There are two families of verbs.**
+
+- **Regular verbs** follow a rule. Add -ed for the past: walk, walk**ed**, walk**ed**.
+- **Irregular verbs** do not follow the rule. You must learn them: go, **went**, **gone**.
+
+## 2. Key definitions
+
+| Word | Simple meaning | Example |
+|---|---|---|
+| Verb | A doing or being word | run, is |
+| Base form | The simple form with nothing added | take |
+| Past form | The form for finished time | took |
+| Past participle | The form used after has, have or had | taken |
+| Tense | The form that shows time | present, past |
+| Subject | The person or thing that does the action | **Mary** sings. |
+| Object | The person or thing that receives the action | Mary sings **a song**. |
+| Agreement | The verb matches its subject | He **walks**. They **walk**. |
+| Helping verb | A small verb that helps the main verb | **is** eating, **has** gone, **did** go |
+| Regular verb | A verb that takes -ed in the past | play, played, played |
+| Irregular verb | A verb with a different past | see, saw, seen |
+| Active | The subject does the action | The dog **bit** the boy. |
+| Passive | The subject receives the action | The boy **was bitten** by the dog. |
+
+## 3. Key differentiation
+
+### Past form or past participle?
+
+This is the most common mistake.
+
+| Past form | Past participle |
+|---|---|
+| Stands **alone** | Needs a **helper**: has, have, had, is, was, been |
+| I **saw** him. | I have **seen** him. |
+| She **went** home. | She has **gone** home. |
+| Wrong: "I seen him." | Wrong: "I have saw him." |
+
+### Regular or irregular?
+
+| Kind | Base | Past | Past participle |
+|---|---|---|---|
+| Regular | clean | cleaned | cleaned |
+| Irregular: all the same | cut | cut | cut |
+| Irregular: two the same | teach | taught | taught |
+| Irregular: all different | drink | drank | drunk |
+
+### After "did", use the base form
+
+"Did" already shows the past. Do not show it twice.
+
+- Correct: Did you **go**? He did not **go**.
+- Wrong: Did you went? He did not went.
+
+### Verbs that are easy to mix up
+
+| Verb | Meaning | Forms |
+|---|---|---|
+| lie | rest flat | lie, lay, lain |
+| lay | put something down | lay, laid, laid |
+| lie | say something untrue | lie, lied, lied |
+| rise | go up by itself | rise, rose, risen |
+| raise | lift something up | raise, raised, raised |
+| find | discover | find, found, found |
+| found | start an organisation | found, founded, founded |
+| borrow | take and give back later | borrow, borrowed, borrowed |
+| lend | give for a time | lend, lent, lent |
+
+### Everyday, academic, business and advanced verbs
+
+Many verbs have nearly the same meaning but fit different places.
+
+| Everyday | More formal |
+|---|---|
+| ask | request, enquire |
+| help | assist, facilitate |
+| show | demonstrate, illustrate |
+| buy | purchase, acquire |
+| end | conclude, terminate |
+
+### Spelling rules for regular verbs
+
+| Rule | Example |
+|---|---|
+| Most verbs: add -s, -ed, -ing | walk, walks, walked, walking |
+| Ends in -e: drop the e before -ing | hope, hopes, hoped, hoping |
+| Ends in consonant + y: change y to i | carry, carries, carried, carrying |
+| Ends in vowel + y: keep the y | play, plays, played, playing |
+| Ends in -s, -sh, -ch, -x or -z: add -es | wash, washes, washed, washing |
+| Short verb ending in one vowel + one consonant: double the last letter | stop, stops, stopped, stopping |
+| Ends in -ie: change to -y before -ing | die, dies, died, dying |
+
+This book uses **British spelling**: travelled, organise, analyse. American spelling is different: traveled, organize, analyze.
+
+## 4. Why it matters
+
+- **Verbs show time.** "I pay" and "I paid" do not mean the same thing. One small change can cause a quarrel about money.
+- **You make fewer mistakes in examinations.** Many marks are lost in compositions because of wrong verb forms.
+- **You can say exactly what you mean.** Compare "He went into the room" with "He crept into the room" and "He stormed into the room".
+- **You understand harder books.** Science, history and law use verbs such as "analyse", "erode" and "prohibit".
+- **People trust your English.** "I have gone" sounds right at an interview. "I have went" does not.
+
+**You do not need all the verbs in this book.** Most people speak well with a few thousand. Learn the common ones first.
+
+## 5. Real-life application
+
+| Place | What people say or write | The verbs |
+|---|---|---|
+| Clinic | "The child **has vomited** twice and **is sweating**." | vomit, sweat |
+| Job letter | "I **managed** a shop and **trained** two workers." | manage, train |
+| Police station | "The man **broke** the window and **stole** my radio." | break, steal |
+| Market | "I **bought** ten and **sold** eight." | buy, sell |
+| Farm | "We **have planted** the maize. Now we **are weeding**." | plant, weed |
+| Science report | "The water **was heated** until it **evaporated**." | heat, evaporate |
+| Business meeting | "We must **allocate** funds and **recruit** staff." | allocate, recruit |
+
+**Why the right form matters at a police station**
+
+- "He **hits** me" means he does it again and again.
+- "He **hit** me" means it happened once in the past.
+- "He **was hitting** me when you came" means it was still going on.
+
+The verb form changes the story.
+
+## 6. How to learn and practise
+
+1. Learn five verbs a day. Start with verbs that you hear and use often.
+2. Say the forms aloud like a song: go, goes, went, gone, going.
+3. Cover the past form and the past participle. Try to remember them.
+4. Write one sentence in the past with each verb.
+
+### Practice
+
+**A. Write the correct form of the verb.**
+
+1. She (go) to the market yesterday.
+2. My father (work) at the hospital every day.
+3. They have (eat) all the food.
+4. We are (write) a test now.
+5. Did you (see) the match?
+
+**B. Correct the mistakes.**
+
+6. I have saw that film.
+7. He did not came to school.
+8. The letter was wrote by my uncle.
+
+**C. Give the past form and the past participle.**
+
+9. teach
+10. drink
+11. stop
+12. carry
+
+**Answers.** 1. went. 2. works. 3. eaten. 4. writing. 5. see. 6. I have seen that film. 7. He did not come to school. 8. The letter was written by my uncle. 9. taught, taught. 10. drank, drunk. 11. stopped, stopped. 12. carried, carried.

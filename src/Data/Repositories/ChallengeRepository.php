@@ -95,7 +95,7 @@ final class ChallengeRepository
 
     public function setPost(int $id, string $status, bool $featured): void
     {
-        $this->db->run('UPDATE wall_posts SET status = ?, featured = ? WHERE id = ?', [$status, $featured ? 1 : 0, $id]);
+        $this->db->run("UPDATE wall_posts SET status = ?, featured = ? WHERE id = ? AND status <> 'removed'", [$status, $featured ? 1 : 0, $id]);
     }
 
     public function postsToday(int $userId): int

@@ -1,0 +1,65 @@
+name: Article
+intro: A text for a newspaper, a magazine or a school noticeboard. It informs readers who may stop reading at any moment.
+words: 160-350
+register: neutral
+checks: title, byline
+
+## part: title | Headline
+help: Short and strong, with a verb if you can. No full stop.
+starts: Why We Should / Students Build / Is Our
+
+## part: byline | By
+help: "By" and your name.
+starts: By
+
+## part: opening | First paragraph | body
+help: The most important thing first. In a news article answer who, what, where and when. In an opinion article, give your opinion and why it matters today.
+starts: Students of / For the first time, / Every day,
+
+## part: middle | Details | body, long
+help: Explain how and why. Use facts, and the exact words of people you asked. Short paragraphs.
+starts: According to / "We wanted to / The problem began when / Experts say
+
+## part: ending | Ending | body
+help: What happens next, or what the reader can do.
+starts: The group now plans to / If you would like to / The question is
+
+## tone
+- Write for someone who knows nothing about it.
+- Keep facts and opinions apart. Say who thinks what.
+- Ask people, and write down their exact words in speech marks.
+- Check every name and every number.
+
+## mistakes
+- Keeping the news for the end. Readers leave before they get there.
+- "Dear readers, hope you are fine". An article is not a letter.
+- "Many people say". Who? Ask one of them.
+- Making up words that nobody said. Never do this.
+
+## model: Write an article for your school magazine about something that students did.
+@title
+Form 2 Turns Waste into Light
+>> Who and what, with a strong verb, in six words.
+@byline
+By Mercy Gondwe
+>> Articles are signed.
+@opening
+Since Monday, the girls' hostel at our school has had light until nine o'clock. It does not come from ESCOM. It comes from eleven old phone batteries, which Form 2 students collected and repaired during the last holiday.
+>> Who, what, where and when are in the first lines, with a surprise. Readers who stop here know the news.
+@middle
+The idea began during a physics lesson in March. "Mr Zulu said that a dead battery is often not dead, but badly treated," says Wongani Kumwenda, who leads the group. "We wanted to find out whether that was true."
+
+It was. Of the forty batteries that they collected, eleven could be used again. The students joined them to a small solar panel, a gift from a former student, and to six lamps.
+
+Not everything went well. The first set became too hot and had to be taken apart. Mr Zulu now checks the system each evening, and nobody may open it without him.
+>> Numbers and exact words make it believable. It also says what went wrong, so we trust the writer. Each paragraph has one job.
+@ending
+The group plans to light the boys' hostel next term. They need twenty more batteries. If there is an old phone in a drawer at home, please bring it to the physics laboratory. Do not open it yourself.
+>> What comes next, and exactly what the reader can do. The warning is useful and kind.
+
+## prompts
+- Write an article for the noticeboard about a sports day, a visitor or a competition.
+- Interview an older person about what school was like for them. Write it as an article.
+- "Should students be allowed to bring phones to school?" Write an opinion article.
+- Write an article that explains to younger students how malaria spreads and how to prevent it.
+- Something in your area is being built or repaired. Ask three people about it and report.

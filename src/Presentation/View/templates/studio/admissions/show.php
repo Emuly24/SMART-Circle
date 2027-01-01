@@ -2,6 +2,8 @@
 /**
  * @var array<string, mixed> $app
  * @var list<array<string, mixed>> $answers
+ * @var array<string, string> $went subject => got_it | partly | not_yet
+ * @var array<string, array{covered: list<string>, not: list<string>}> $covered
  * @var list<array<string, mixed>> $letters
  * @var bool $hasSeat
  * @var array<string, string> $subjects
@@ -9,8 +11,11 @@
  * @var array<string, string> $devices
  * @var array<string, string> $dataAccess
  * @var string|null $setupCode
+ * @var string $whatsappText the message for this decision, ready to send
+ * @var bool $byEmail the letter and code go by email
  * @var \SmartCircle\Presentation\Http\Csrf $csrf
  */
+use SmartCircle\Presentation\View\Icons;
 use SmartCircle\Support\PhoneNumber;
 use SmartCircle\Support\Subjects;
 
@@ -18,7 +23,7 @@ $names = static fn (string $csv): string => Subjects::names(array_values(array_f
 $statusLabels = ['submitted' => 'To review', 'shortlisted' => 'Shortlisted', 'admitted' => 'Admitted', 'waitlisted' => 'Waiting list', 'declined' => 'Declined', 'withdrawn' => 'Withdrawn'];
 $first = explode(' ', (string) $app['full_name'])[0];
 $waPhone = ltrim((string) $app['phone'], '+');
-$waText = "Hello $first, congratulations on your admission to SMART Circle! To set up your account, open the SMART Circle website, choose \"Set up my account\" and enter your phone number and this code: " . ($setupCode ?? '') . '. The code works for 14 days.';
+$waLink = 'https://wa.me/' . $waPhone . '?text=' . rawurlencode($whatsappText);
 ?>
 <section class="section">
     <div class="container narrow-wide">
@@ -33,11 +38,11 @@ $waText = "Hello $first, congratulations on your admission to SMART Circle! To s
             <div class="card setup-code">
                 <h2>Setup code for <?= e($first) ?></h2>
                 <p class="reference"><?= e(implode(' ', str_split($setupCode, 4))) ?></p>
-                <p>Give this to the student (it works for 14 days). They open <strong>Set up my account</strong>, enter their phone number and this code, then choose a password.</p>
+                <p><?= $byEmail ? 'It is on its way by email with the letter. You can also send it on WhatsApp.' : 'Send it with the letter on WhatsApp.' ?> It works for 14 days. They open <strong>Set up my account</strong>, enter their phone number and this code, then choose a password.</p>
                 <div class="setup-code__actions">
-                    <a class="btn btn--green" href="https://wa.me/<?= e($waPhone) ?>?text=<?= e(rawurlencode($waText)) ?>" target="_blank" rel="noopener">Send on WhatsApp</a>
+                    <a class="btn btn--green" href="<?= e($waLink) ?>" target="_blank" rel="noopener">Send on WhatsApp</a>
                     <?php if (!empty($app['email'])): ?>
-                        <form method="post" action="/studio/admissions/<?= e($app['id']) ?>/code/email"><?= $csrf->field() ?><input type="hidden" name="to" value="student"><button class="btn btn--small" type="submit">Email it to <?= e($first) ?> (<?= e($app['email']) ?>)</button></form>
+                        <form method="post" action="/studio/admissions/<?= e($app['id']) ?>/code/email"><?= $csrf->field() ?><input type="hidden" name="to" value="student"><button class="btn btn--small" type="submit">Email it<?= $byEmail ? ' again' : '' ?> to <?= e($first) ?> (<?= e($app['email']) ?>)</button></form>
                     <?php endif; ?>
                     <?php if (!empty($app['guardian_email'])): ?>
                         <form method="post" action="/studio/admissions/<?= e($app['id']) ?>/code/email"><?= $csrf->field() ?><input type="hidden" name="to" value="guardian"><button class="btn btn--small btn--ghost" type="submit">Email it to <?= e($app['guardian_name'] ?: 'the guardian') ?> (<?= e($app['guardian_email']) ?>)</button></form>
@@ -47,6 +52,10 @@ $waText = "Hello $first, congratulations on your admission to SMART Circle! To s
             </div>
         <?php endif; ?>
 
+        <?php if (in_array($app['status'], ['waitlisted', 'declined'], true)): ?>
+            <p class="note"><?= $byEmail ? 'The letter is on its way by email.' : 'The letter goes on WhatsApp.' ?>
+                <a class="btn btn--small<?= $byEmail ? ' btn--ghost' : ' btn--green' ?>" href="<?= e($waLink) ?>" target="_blank" rel="noopener noreferrer">Send the letter on WhatsApp</a></p>
+        <?php endif; ?>
         <?php if ($app['status'] === 'admitted' && !empty($app['user_id'])): ?>
             <p class="note">Next: <a href="/studio/guardians/<?= e($app['user_id']) ?>">send the welcome message to <?= e($app['guardian_name']) ?></a> in <?= e(\SmartCircle\Application\Guardians\GuardianMessages::LANGUAGES[$app['guardian_language'] ?? 'en'] ?? 'English') ?>, so they can confirm and support <?= e($first) ?>.</p>
         <?php endif; ?>
@@ -113,18 +122,36 @@ $waText = "Hello $first, congratulations on your admission to SMART Circle! To s
         </div>
 
         <div class="card">
-            <h2>Entry quiz <?= $app['quiz_total'] !== null ? '· ' . e($app['quiz_score']) . ' / ' . e($app['quiz_total']) : '' ?></h2>
-            <?php if ($answers === []): ?>
-                <p class="muted">Not taken yet.</p>
+            <h2>Entry quiz <?= (int) $app['quiz_total'] > 0 ? '· ' . e($app['quiz_score']) . ' / ' . e($app['quiz_total']) : '' ?></h2>
+            <?php if ($app['quiz_finished_at'] === null): ?>
+                <p class="muted"><?= $answers === [] ? 'Not taken yet.' : 'Started, not finished.' ?></p>
+            <?php elseif ($answers === []): ?>
+                <p class="muted">There were no questions yet on what their class has covered. <a href="/studio/quiz">Add or approve more questions</a>.</p>
             <?php else: ?>
+                <?= $view->partial('quiz_words', ['went' => $went]) ?>
                 <ol class="quiz-review">
-                    <?php foreach ($answers as $a): ?>
-                        <li class="<?= $a['is_correct'] ? 'is-right' : 'is-wrong' ?>">
+                    <?php foreach ($answers as $a): $ok = (bool) $a['is_correct']; ?>
+                        <li>
                             <span class="badge badge--<?= e($a['subject']) ?>"><?= e($subjects[$a['subject']] ?? '') ?></span>
-                            <?= e($a['question']) ?> <strong><?= $a['is_correct'] ? '✓' : '✗ (answered ' . e(strtoupper((string) ($a['chosen'] ?? '–'))) . ', correct ' . e(strtoupper((string) $a['correct'])) . ')' ?></strong>
+                            <span class="fb fb--<?= $ok ? 'got_it' : 'not_yet' ?>"><?= Icons::feedback($ok ? 'got_it' : 'not_yet') ?> <?= $ok ? 'Got it' : 'Not yet' ?></span>
+                            <?php if ($a['topic_title'] !== null): ?><span class="muted"><?= e($a['topic_title']) ?></span><?php endif; ?>
+                            <p><?= e($a['question']) ?></p>
+                            <p class="muted">Answer: <strong><?= e($a['option_' . $a['correct']]) ?></strong><?php if (!$ok): ?> · They chose: <?= $a['chosen'] !== null ? e($a['option_' . $a['chosen']]) : 'nothing' ?><?php endif; ?></p>
+                            <?php if (isset($drawings[(int) $a['id']])): ?><?= $view->partial('drawing', ['d' => $drawings[(int) $a['id']], 'alt' => 'Their working', 'base' => '/studio/admissions/' . $app['id'] . '/drawings/']) ?><?php endif; ?>
                         </li>
                     <?php endforeach; ?>
                 </ol>
+                <?php if ($drawings !== []): ?><script type="module" src="<?= e($asset('js/drawings.js')) ?>"></script><?php endif; ?>
+            <?php endif; ?>
+            <?php if ($covered !== []): ?>
+                <details class="covered-report">
+                    <summary>What they say their class has covered</summary>
+                    <?php foreach ($covered as $subject => $c): ?>
+                        <h3><?= e($subjects[$subject] ?? $subject) ?></h3>
+                        <p><strong>Covered:</strong> <?= $c['covered'] !== [] ? e(implode(', ', $c['covered'])) : 'nothing ticked' ?></p>
+                        <?php if ($c['not'] !== []): ?><p class="muted"><strong>Not yet:</strong> <?= e(implode(', ', $c['not'])) ?></p><?php endif; ?>
+                    <?php endforeach; ?>
+                </details>
             <?php endif; ?>
         </div>
 

@@ -4,6 +4,9 @@ declare(strict_types=1);
 
 namespace SmartCircle\Presentation\Controllers;
 
+use SmartCircle\Application\Home\Greetings;
+use SmartCircle\Application\Api\TokenService;
+use SmartCircle\Application\Home\HomeService;
 use SmartCircle\Application\Profile\TitleService;
 use SmartCircle\Application\Team\TeamPageService;
 use SmartCircle\Application\Mail\EmailSettings;
@@ -36,7 +39,43 @@ final class ProfileController
             'title' => 'My profile',
             'user' => $this->context->user(),
             'error' => null,
-        ]));
+        ] + ($this->home === null ? [] : ['greetingLanguages' => Greetings::LANGUAGES, 'greetingLanguage' => $this->home->language((int) $this->context->userId())])
+            + ['devices' => $this->devices?->devices((int) $this->context->userId()) ?? []]));
+    }
+
+    private ?TokenService $devices = null;
+
+    public function setDevices(TokenService $devices): void
+    {
+        $this->devices = $devices;
+    }
+
+    /** Signs an app on one of the member's phones or computers out. */
+    public function closeDevice(Request $request): Response
+    {
+        if ($this->devices === null || !$this->devices->close((int) $this->context->userId(), (int) $request->param('id'))) {
+            throw new HttpException(404);
+        }
+        $this->session->flash('success', 'That device is signed out.');
+
+        return Response::redirect('/profile#devices');
+    }
+
+    private ?HomeService $home = null;
+
+    public function setHome(HomeService $home): void
+    {
+        $this->home = $home;
+    }
+
+    public function saveGreeting(Request $request): Response
+    {
+        if ($this->home === null || !$this->home->setLanguage((int) $this->context->userId(), $request->input('language'))) {
+            throw new HttpException(404);
+        }
+        $this->session->flash('success', 'Saved.');
+
+        return Response::redirect('/profile#greeting');
     }
 
     public function saveEmail(Request $request): Response

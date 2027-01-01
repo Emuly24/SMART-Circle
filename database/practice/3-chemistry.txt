@@ -1,0 +1,841 @@
+# Experimental techniques
+Q: Ethanol boils at 78 °C and water at 100 °C. Which method separates them?
+a) filtration
+b) fractional distillation
+c) evaporation to dryness
+A: b
+Simple: Warm the mixture slowly. The one that boils first leaves first, and you catch it.
+Hint: Both are liquids that mix. What is different?
+Steps: 1. Their boiling points differ.
+2. Ethanol vapour comes over first and is cooled back to liquid.
+
+Q: In chromatography a dye moves 4 cm while the solvent moves 10 cm. What is its R_{f} value? [2]
+A: 0.4
+Hint: R_{f} = frac{distance of the dye}{distance of the solvent}
+Steps: 1. 4 ÷ 10 = 0.4
+Mistake: Turning it over. The value is never more than 1.
+
+Words: Techniques
+distillate = the liquid collected in distillation
+filtrate = the liquid that passes the filter paper
+residue = what stays in the filter paper
+condenser = cools vapour back to liquid
+crystallisation = solid crystals form from a solution
+saturated solution = no more solid dissolves at this temperature
+
+## The whole topic
+Q: Which method separates sand from water?
+a) distillation
+b) filtration
+c) chromatography
+A: b
+Steps: The sand stays on the paper.
+Level: 1
+
+Q: Which method gives pure water from salt water?
+a) decanting
+b) filtration
+c) distillation
+A: c
+Steps: Water boils off and is cooled. The salt stays.
+Level: 1
+
+Q: Which method separates the colours in ink?
+a) evaporation
+b) chromatography
+c) filtration
+A: b
+Steps: Each colour moves a different way up the paper.
+Level: 1
+
+Q: How do you know that a solid is pure?
+a) It is white.
+b) It melts at one sharp temperature.
+c) It is heavy.
+A: b
+Steps: Dirt lowers the melting point and spreads it.
+Level: 1
+
+Q: Which gas can be collected over water?
+a) hydrogen chloride
+b) ammonia
+c) hydrogen
+A: c
+Steps: It hardly dissolves. The other two dissolve very well.
+Level: 2
+
+Q: How is ammonia collected?
+a) upwards, in an upside-down tube
+b) downwards, as a heavy gas
+c) over water
+A: a
+Steps: It is lighter than air.
+Level: 2
+
+Q: A dye has R_{f} = 0.6. The solvent moves 15 cm. How far does the dye move, in cm?
+A: 9
+Steps: 0.6 × 15
+Level: 3
+
+Q: How do you get pure, dry copper sulphate crystals from a dirty solution? [4]
+A: Filter off the dirt. Heat the clear solution until crystals form on a cold glass rod. Let it cool slowly. Filter off the crystals, wash them with a little cold water and dry them between filter papers.
+Level: 3
+
+# Nitrogen, Sulphur and Phosphorus
+Q: What is the percentage by mass of nitrogen in ammonium nitrate, NH_4NO_3? (N = 14, H = 1, O = 16) [3]
+A: 35
+Simple: Ask how much of the whole mass comes from nitrogen. Farmers want to know this when they compare fertilisers.
+Hint: M_{r} = 80
+Hint: There are two nitrogen atoms.
+Steps: 1. M_{r} = 14 + 4 + 14 + 48 = 80
+2. frac{28}{80} × 100 = 35%
+Mistake: Counting only one nitrogen atom.
+Level: 2
+Drill: percent-mass
+
+Q: Balance: N_2 + H_2 → NH_3. Write the whole equation. [2]
+A: N_2 + 3H_2 → 2NH_3
+Hint: Two N on the left need 2NH_3.
+Steps: 1. 2NH_3 has 6 H, so 3H_2 are needed.
+Drill: balance
+
+Order: The contact process for sulphuric acid
+Sulphur is burnt to sulphur dioxide
+Sulphur dioxide reacts with oxygen over a catalyst to sulphur trioxide
+Sulphur trioxide is dissolved in concentrated sulphuric acid to make oleum
+Oleum is mixed with water to give sulphuric acid
+
+Words: Three non-metals
+Haber process = makes ammonia from nitrogen and hydrogen
+contact process = makes sulphuric acid
+ammonia = a sharp-smelling gas that turns damp red litmus blue
+acid rain = rain with sulphur dioxide and nitrogen oxides in it
+vulcanisation = making rubber harder with sulphur
+fertiliser = gives plants nitrogen, phosphorus and potassium
+
+## The whole topic
+Q: How much of the air is nitrogen?
+a) 21%
+b) 78%
+c) 1%
+A: b
+Steps: Oxygen is 21%.
+Level: 1
+
+Q: Ammonia turns damp red litmus paper …
+a) white
+b) blue
+c) green
+A: b
+Steps: Ammonia is the only common gas that is a base.
+Level: 1
+
+Q: Which process makes ammonia from nitrogen and hydrogen?
+a) electrolysis
+b) the Haber process
+c) the Contact process
+A: b
+Steps: With iron as a catalyst and high pressure.
+Level: 1
+
+Q: Which process makes sulphuric acid?
+a) the Contact process
+b) the Haber process
+c) fermentation
+A: a
+Steps: The catalyst is vanadium(V) oxide.
+Level: 1
+
+Q: Which gas causes acid rain?
+a) oxygen
+b) sulphur dioxide
+c) argon
+A: b
+Steps: It comes from burning coal.
+Level: 2
+
+Q: What does concentrated sulphuric acid do to sugar?
+a) It dissolves it.
+b) It takes the water out and leaves black carbon.
+c) nothing
+A: b
+Steps: It is a strong drying agent.
+Level: 2
+
+Q: What mass of ammonia has 28 g of nitrogen in it, in g? (N = 14, H = 1)
+A: 34
+Steps: 1. 28 g N = 2 mol
+2. 2 mol NH_3 = 2 × 17 = 34 g
+Level: 2
+
+Q: Which part of a plant needs phosphorus most at the beginning?
+a) the fruit
+b) the flowers
+c) the roots
+A: c
+Steps: So it is given at planting.
+Level: 3
+
+Q: How do you dilute concentrated sulphuric acid safely? [2]
+A: Pour the acid slowly into much water and stir. Never pour water into the acid, because the heat makes it boil and splash.
+Level: 3
+
+# Chemical bonding and properties of matter
+Q: Why does solid salt not conduct electricity, although melted salt does? [2]
+A: In the solid the ions are held in fixed places. When it is melted they can move and carry the charge.
+Simple: To carry something, you must be able to walk.
+Hint: What must be free to move?
+Mistake: Saying that electrons move in melted salt. It is the ions.
+
+Q: Draw a dot-and-cross diagram of water, H_2O. Show only the outer electrons. [3]
+Paper: blank
+A: Oxygen in the middle shares one pair of electrons with each hydrogen. Oxygen also has two pairs that are not shared, so there are eight electrons round it.
+
+Words: Bonds
+ionic bond = electrons pass from a metal to a non-metal
+covalent bond = a pair of electrons is shared
+metallic bond = positive ions in a sea of free electrons
+ion = an atom that has lost or gained electrons
+giant structure = bonds go on through the whole solid
+van der Waals forces = weak pulls between molecules
+
+## The whole topic
+Q: What happens in ionic bonding?
+a) Electrons are shared.
+b) Protons are shared.
+c) Electrons go from a metal to a non-metal.
+A: c
+Steps: Then ions with opposite charges attract each other.
+Level: 1
+
+Q: Which substance has covalent bonds?
+a) sodium chloride
+b) magnesium oxide
+c) methane
+A: c
+Steps: Only non-metals: carbon and hydrogen.
+Level: 1
+
+Q: Why do metals conduct electricity?
+a) They are heavy.
+b) They shine.
+c) Some of their electrons move freely.
+A: c
+Steps: A sea of electrons between metal ions.
+Level: 1
+
+Q: Which one has a very high melting point?
+a) ice
+b) wax
+c) magnesium oxide
+A: c
+Steps: Its ions hold each other strongly.
+Level: 1
+
+Q: Why is candle wax soft and easy to melt?
+a) It is an ionic solid.
+b) It has no bonds.
+c) The forces between its molecules are weak.
+A: c
+Steps: The bonds inside the molecules stay whole.
+Level: 2
+
+Q: How many electrons does a magnesium atom (2.8.2) lose when it reacts?
+A: 2
+Steps: Then it has a full outer shell.
+Level: 2
+
+Q: How many pairs of electrons are shared in a molecule of nitrogen, N_2?
+A: 3
+Steps: Each nitrogen needs three more electrons.
+Level: 2
+
+Q: Graphite conducts electricity, diamond does not. Why?
+a) Diamond is too hard.
+b) Graphite is a metal.
+c) Each carbon in graphite has one free electron.
+A: c
+Steps: Each carbon in diamond uses all four.
+Level: 3
+
+Q: Compare sodium chloride and sugar: melting point, and electricity in water. Explain. [4]
+A: Sodium chloride melts at a high temperature, because strong forces hold the ions. Its solution conducts, because ions move. Sugar has small molecules with weak forces, so it melts easily. Its solution does not conduct, because it has no ions.
+Level: 3
+
+# Stoichiometry
+Q: How many moles are 20 g of sodium hydroxide, NaOH? (M_{r} = 40) [2]
+A: 0.5
+Simple: A mole is a packet, like a dozen. One packet of NaOH weighs 40 g.
+Hint: n = frac{m}{M}
+Steps: 1. 20 ÷ 40 = 0.5 mol
+Drill: moles
+
+Q: 2Mg + O_2 → 2MgO. What mass of MgO is made from 12 g of magnesium, in g? (Mg = 24, O = 16) [3]
+A: 20
+Hint: How many moles of magnesium are 12 g?
+Hint: The equation says that 2 mol Mg give 2 mol MgO.
+Steps: 1. 12 ÷ 24 = 0.5 mol Mg
+2. 0.5 mol MgO
+3. 0.5 × 40 = 20 g
+Sample: n(Mg) = frac{12}{24} = 0.5 mol // grams to moles first
+Mg : MgO = 2 : 2 = 1 : 1 // read the ratio from the equation
+n(MgO) = 0.5 mol // use the ratio
+m = 0.5 × 40 = 20 g // moles back to grams
+Mistake: Comparing grams with the numbers of the equation. They count moles.
+Level: 2
+Drill: mr
+
+Words: Counting atoms
+mole = 6.02 × 10^{23} particles
+molar mass = the mass of one mole, in g/mol
+empirical formula = the simplest ratio of atoms
+molecular formula = the real number of atoms in a molecule
+concentration = moles in each dm³
+limiting reactant = the one that is used up first
+
+## The whole topic
+Q: What is the relative formula mass of CaCO_3? (Ca = 40, C = 12, O = 16)
+A: 100
+Steps: 40 + 12 + 3 × 16
+Level: 1
+
+Q: How many moles are 11 g of carbon dioxide, CO_2? (M_{r} = 44)
+A: 0.25
+Steps: n = m ÷ M
+Level: 1
+
+Q: How many grams are 0.5 mol of water? (M_{r} = 18)
+A: 9
+Steps: m = n × M
+Level: 1
+
+Q: What volume do 2 mol of a gas have at room temperature, in dm³? (1 mol = 24 dm³)
+A: 48
+Steps: 2 × 24
+Level: 1
+
+Q: What percentage of water, H_2O, is oxygen by mass? Write one decimal place.
+A: 88.9
+Within: 3
+Steps: 16 ÷ 18 × 100
+Level: 2
+
+Q: A compound has 40% sulphur and 60% oxygen by mass. What is its formula? (S = 32, O = 16)
+a) SO_3
+b) SO_2
+c) SO
+A: a
+Steps: 40 ÷ 32 = 1.25 and 60 ÷ 16 = 3.75. That is 1 : 3.
+Level: 2
+
+Q: CaCO_3 → CaO + CO_2. How many grams of CaO are made from 25 g of CaCO_3? (CaO = 56, CaCO_3 = 100)
+A: 14
+Steps: 1. 25 ÷ 100 = 0.25 mol
+2. 0.25 × 56 = 14 g
+Level: 2
+
+Q: A reaction should give 20 g but gives 15 g. What is the percentage yield?
+A: 75
+Steps: 15 ÷ 20 × 100
+Level: 3
+
+Q: 6 g of magnesium react with 2 g of oxygen. Which one is left over, and how much? (2Mg + O_2 → 2MgO, Mg = 24, O = 16) [4]
+A: 2 g of oxygen = 0.0625 mol O_2. It needs 0.125 mol of magnesium = 3 g. So 3 g of magnesium are left over.
+Level: 3
+
+# Chemical Reactions
+Q: Zinc is put into blue copper sulphate solution. What happens?
+a) Nothing
+b) Copper appears and the blue colour fades
+c) The solution turns green
+A: b
+Simple: The stronger metal takes the place of the weaker one.
+Hint: Zinc is more reactive than copper.
+Steps: 1. Zn + CuSO_4 → ZnSO_4 + Cu
+
+Q: A reaction takes in heat and its beaker becomes cold. What is it called, and what is the sign of its energy change? [2]
+A: Endothermic; the energy change is positive.
+
+Words: Types of reaction
+combination = two substances become one
+decomposition = one substance becomes several
+displacement = one element takes the place of another
+double decomposition = two compounds change partners
+exothermic = gives out heat
+endothermic = takes in heat
+
+## The whole topic
+Q: 2Mg + O_2 → 2MgO is …
+a) combination
+b) displacement
+c) decomposition
+A: a
+Steps: Two substances become one.
+Level: 1
+
+Q: CaCO_3 → CaO + CO_2 is …
+a) combination
+b) neutralisation
+c) decomposition
+A: c
+Steps: One substance breaks into two.
+Level: 1
+
+Q: Which metal can push copper out of its solution?
+a) silver
+b) gold
+c) iron
+A: c
+Steps: Iron stands above copper in the reactivity series.
+Level: 1
+
+Q: A reaction gives out heat. It is …
+a) exothermic
+b) endothermic
+c) a mixture
+A: a
+Steps: Burning is an example.
+Level: 1
+
+Q: Silver nitrate + sodium chloride gives a white solid. What is it?
+a) silver chloride
+b) silver
+c) sodium nitrate
+A: a
+Steps: It does not dissolve. Such a reaction is a precipitation.
+Level: 2
+
+Q: In an equation, what must be equal on both sides?
+a) the number of molecules
+b) the number of atoms of each element
+c) the volumes
+A: b
+Steps: Atoms are not made and not lost.
+Level: 2
+
+Q: Balance: ? Al + 3O_2 → 2Al_2O_3. Which number stands before Al?
+A: 4
+Steps: There are 2 × 2 = 4 aluminium atoms on the right.
+Level: 2
+
+Q: Breaking bonds …
+a) gives out energy
+b) needs no energy
+c) needs energy
+A: c
+Steps: Making bonds gives energy out.
+Level: 3
+
+Q: Draw or describe an energy diagram for an exothermic reaction. Name the activation energy. [3]
+A: The products lie lower than the reactants. Between them is a hill. The height from the reactants to the top is the activation energy. The step down from reactants to products is the heat given out.
+Level: 3
+
+# Alkanols
+Q: What is the formula of ethanol?
+a) CH_3OH
+b) C_2H_5OH
+c) C_3H_7OH
+A: b
+Hint: “Eth-” means two carbon atoms.
+Steps: 1. Two carbon atoms and the group –OH
+Drill: homologous
+
+Q: Sugar solution with yeast is kept warm without air. Name the alkanol and the gas that are made. [2]
+A: Ethanol and carbon dioxide. The process is called fermentation.
+
+Words: Alkanols
+functional group = the part of a molecule that decides how it reacts
+hydroxyl group = –OH
+fermentation = yeast turns sugar into ethanol and carbon dioxide
+dehydration = taking water out
+primary alkanol = its –OH is on a carbon at the end of the chain
+methanol = a poisonous alkanol with one carbon atom
+
+## The whole topic
+Q: Which group do all alkanols have?
+a) –COOH
+b) –OH
+c) –CHO
+A: b
+Steps: The hydroxyl group.
+Level: 1
+
+Q: What is the name of CH_3OH?
+a) propanol
+b) ethanol
+c) methanol
+A: c
+Steps: One carbon: meth-.
+Level: 1
+
+Q: What is made when ethanol burns in much air?
+a) ethanoic acid
+b) carbon and hydrogen
+c) carbon dioxide and water
+A: c
+Steps: It burns with a clean blue flame.
+Level: 1
+
+Q: What does ethanol become when it is oxidised with acidified potassium dichromate?
+a) ethanoic acid
+b) ethane
+c) ethene
+A: a
+Steps: The orange solution turns green.
+Level: 1
+
+Q: Ethanol is heated with concentrated sulphuric acid at 170 °C. What is made?
+a) ethane
+b) ethene
+c) methane
+A: b
+Steps: Water is taken out.
+Level: 2
+
+Q: Sodium is put into ethanol. Which gas comes?
+a) carbon dioxide
+b) hydrogen
+c) oxygen
+A: b
+Steps: Gentler than with water.
+Level: 2
+
+Q: C_6H_{12}O_6 → 2C_2H_5OH + 2CO_2. How many grams of ethanol come from 90 g of glucose? (glucose 180, ethanol 46)
+A: 46
+Steps: 1. 90 ÷ 180 = 0.5 mol
+2. It gives 1 mol of ethanol = 46 g
+Level: 3
+
+Q: Name two uses of ethanol and two harms of drinking too much. [4]
+A: Uses: fuel, cleaning wounds and hands, making perfumes and medicines. Harms: damage to the liver, accidents, violence at home, loss of money, and addiction.
+Level: 3
+
+# Alkanals and Alkanones
+Q: Which reagent gives a silver mirror with an alkanal, but not with an alkanone?
+a) Tollens' reagent
+b) limewater
+c) litmus
+A: a
+Hint: The name of the test is “silver mirror test”.
+Steps: 1. Alkanals are oxidised easily and turn silver ions into silver.
+2. Alkanones are not.
+
+Q: What is the difference between the structures of an alkanal and an alkanone? [2]
+A: Both have a carbonyl group, C=O. In an alkanal it is at the end of the chain and carries a hydrogen atom. In an alkanone it is between two other carbon atoms.
+
+Words: The carbonyl group
+carbonyl group = C=O
+alkanal = name ends in -al
+alkanone = name ends in -one
+propanone = the simplest alkanone; removes nail varnish
+Fehling's solution = turns from blue to red-brown with alkanals
+
+## The whole topic
+Q: What is the group –CHO called?
+a) hydroxyl
+b) the aldehyde group of an alkanal
+c) carboxyl
+A: b
+Steps: It is always at the end of the chain.
+Level: 1
+
+Q: What is the name of CH_3CHO?
+a) ethanal
+b) propanone
+c) ethanol
+A: a
+Steps: Two carbons and -al.
+Level: 1
+
+Q: Propanone has its C=O …
+a) at the end
+b) in the middle
+c) nowhere
+A: b
+Steps: So it is an alkanone.
+Level: 1
+
+Q: Which one is easily oxidised to an acid?
+a) propane
+b) propanal
+c) propanone
+A: b
+Steps: Alkanones have no H on the C=O.
+Level: 1
+
+Q: Fehling's solution is heated with ethanal. What do you see?
+a) A red-brown solid comes.
+b) A gas comes.
+c) It turns purple.
+A: a
+Steps: Copper(I) oxide. Propanone leaves it blue.
+Level: 2
+
+Q: What is propanone used for?
+a) as fertiliser
+b) as food
+c) to take off nail polish and paint
+A: c
+Steps: It is a good solvent.
+Level: 2
+
+Q: Which substance is made when propan-2-ol is oxidised?
+a) propanal
+b) propanoic acid
+c) propanone
+A: c
+Steps: The OH stands in the middle, so the C=O does too.
+Level: 3
+
+Q: Draw the structures of propanal and propanone and say what is the same and what is different. [4]
+A: Propanal: CH_3–CH_2–CHO. Propanone: CH_3–CO–CH_3. Both are C_3H_6O, so they are isomers. In propanal the C=O is at the end, in propanone in the middle.
+Level: 3
+
+# Alkanoic Acids
+Q: Vinegar contains ethanoic acid. What do you see when it meets baking soda?
+a) bubbles of carbon dioxide
+b) a silver mirror
+c) nothing
+A: a
+Hint: What does every acid do with a carbonate?
+Steps: 1. Acid + hydrogencarbonate → salt + water + carbon dioxide
+
+Q: How many carbon atoms does butanoic acid have? [1]
+A: 4
+Hint: “But-” as in butane.
+Drill: homologous
+
+Words: Alkanoic acids
+carboxyl group = –COOH
+methanoic acid = the acid in the sting of ants
+ethanoic acid = the acid in vinegar
+weak acid = only few of its molecules split into ions
+oxidation of ethanol = gives ethanoic acid
+
+## The whole topic
+Q: Which group do alkanoic acids have?
+a) –OH
+b) –CHO
+c) –COOH
+A: c
+Steps: The carboxyl group.
+Level: 1
+
+Q: What is the name of HCOOH?
+a) methanoic acid
+b) ethanoic acid
+c) propanoic acid
+A: a
+Steps: It is in the sting of ants.
+Level: 1
+
+Q: Ethanoic acid is a weak acid. What does this mean?
+a) Only a few of its molecules give H^{+} ions.
+b) It is dilute.
+c) It does not react.
+A: a
+Steps: Strong acids split completely.
+Level: 1
+
+Q: Ethanoic acid + magnesium gives …
+a) magnesium oxide + water
+b) magnesium ethanoate + hydrogen
+c) an ester
+A: b
+Steps: Like other acids with a metal.
+Level: 1
+
+Q: Ethanoic acid + sodium hydroxide gives …
+a) ethanol + sodium
+b) sodium ethanoate + water
+c) sodium carbonate
+A: b
+Steps: Neutralisation.
+Level: 2
+
+Q: Why does opened wine become sour?
+a) The water dries up.
+b) Sugar is made.
+c) Bacteria oxidise the ethanol to ethanoic acid.
+A: c
+Steps: That is how vinegar is made.
+Level: 2
+
+Q: What is the relative molecular mass of ethanoic acid, CH_3COOH? (C = 12, H = 1, O = 16)
+A: 60
+Steps: 2 × 12 + 4 × 1 + 2 × 16
+Level: 3
+
+Q: How can you show that lemon juice is an acid, with things from home? [2]
+A: Put baking soda in it: it fizzes because carbon dioxide is set free. Or use red cabbage or hibiscus juice as an indicator: it turns red.
+Level: 3
+
+# Alkanoates (Esters)
+Q: Ethanol reacts with ethanoic acid. What is the name of the ester?
+a) ethyl ethanoate
+b) methyl ethanoate
+c) ethyl methanoate
+A: a
+Simple: The first name comes from the alkanol, the second from the acid.
+Hint: Both parts have two carbon atoms.
+Steps: 1. Ethanol gives “ethyl”, ethanoic acid gives “ethanoate”.
+Mistake: Putting the acid first.
+
+Q: What is made when cooking oil is boiled with sodium hydroxide, and what is this reaction called? [2]
+A: Soap and glycerol. The reaction is saponification.
+
+Words: Esters
+esterification = acid + alkanol ⇌ ester + water
+hydrolysis = an ester is split by water
+saponification = making soap from fat and an alkali
+concentrated sulphuric acid = the catalyst that also takes up water
+fruity smell = how you notice many esters
+
+## The whole topic
+Q: An ester is made from …
+a) an acid and a metal
+b) an alkanol and an alkanoic acid
+c) two alkanes
+A: b
+Steps: And water is given off.
+Level: 1
+
+Q: What do many esters smell like?
+a) smoke
+b) rotten eggs
+c) fruit
+A: c
+Steps: They are used in sweets and perfumes.
+Level: 1
+
+Q: Which catalyst is used to make an ester?
+a) iron
+b) concentrated sulphuric acid
+c) yeast
+A: b
+Steps: It also takes the water away.
+Level: 1
+
+Q: Fats and oils are esters of …
+a) glucose
+b) ethanol
+c) glycerol and fatty acids
+A: c
+Steps: One glycerol holds three fatty acids.
+Level: 1
+
+Q: What is the name of CH_3COOCH_3?
+a) methyl ethanoate
+b) ethyl methanoate
+c) methyl methanoate
+A: a
+Steps: The first part comes from methanol, the second from ethanoic acid.
+Level: 2
+
+Q: What is the reaction of an ester with water called?
+a) polymerisation
+b) hydrolysis
+c) combustion
+A: b
+Steps: It gives back the acid and the alkanol.
+Level: 2
+
+Q: Soap has a long tail and a charged head. Why does it clean?
+a) It burns the dirt.
+b) The tail goes into the grease and the head into the water.
+c) It makes water harder.
+A: b
+Steps: So the grease floats away in small drops.
+Level: 3
+
+Q: Write the equation for making ethyl propanoate and name all the substances. [3]
+A: C_2H_5COOH + C_2H_5OH <=> C_2H_5COOC_2H_5 + H_2O: propanoic acid + ethanol gives ethyl propanoate + water.
+Level: 3
+
+# Identification of unknown organic compounds (Flow diagrams)
+Q: An unknown liquid turns bromine water from brown to colourless. What is it likely to be?
+a) an alkane
+b) an alkene
+c) an alkanol
+A: b
+Hint: Which family has a double bond that can open?
+Steps: 1. The double bond of an alkene adds bromine at once.
+2. Alkanes do not, in the dark.
+
+Q: You have three unlabelled bottles: hexene, ethanol and ethanoic acid. Write a plan to tell them apart. [4]
+A: Test a little of each with sodium hydrogencarbonate: the one that fizzes is ethanoic acid. Shake the others with bromine water: the one that makes it colourless is hexene. The one left is ethanol; it gives bubbles of hydrogen with a small piece of sodium.
+Level: 2
+
+Order: A flow diagram for an unknown liquid
+Add sodium hydrogencarbonate: bubbles mean an alkanoic acid
+If there are none, add bromine water: no colour means an alkene
+If it stays brown, warm with Tollens' reagent: a silver mirror means an alkanal
+If nothing happens, test for an ester, an alkanone or an alkane
+
+Words: Tests
+bromine water = becomes colourless with a double bond
+sodium hydrogencarbonate = fizzes with an acid
+Tollens' reagent = a silver mirror with an alkanal
+sodium metal = gives hydrogen with an alkanol
+fruity smell = a sign of an ester
+
+## The whole topic
+Q: What does bromine water test for?
+a) an acid
+b) a double bond between carbons
+c) an alkanol
+A: b
+Steps: It turns from brown to colourless.
+Level: 1
+
+Q: Which reagent fizzes with an alkanoic acid but not with an alkanol?
+a) sodium hydrogencarbonate
+b) sodium
+c) water
+A: a
+Steps: Carbon dioxide comes off. Sodium reacts with both.
+Level: 1
+
+Q: An unknown neutral liquid gives hydrogen with sodium. What can it be?
+a) an alkanol
+b) an ester
+c) an alkane
+A: a
+Steps: –OH reacts with sodium.
+Level: 1
+
+Q: An unknown liquid gives a silver mirror. What is it?
+a) an alkanal
+b) an alkane
+c) an alkanone
+A: a
+Steps: Tollens' reagent.
+Level: 1
+
+Q: A compound smells of fruit and does not react with sodium. What is it probably?
+a) an acid
+b) an alkanol
+c) an ester
+A: c
+Steps: Esters have no –OH.
+Level: 2
+
+Q: Propene → X with water → Y with an oxidising agent. Propan-2-ol is X. What is Y?
+a) propane
+b) propanoic acid
+c) propanone
+A: c
+Steps: An OH in the middle becomes a C=O.
+Level: 2
+
+Q: Ethanol → A with conc. H_2SO_4 and heat → B with hydrogen. What is B?
+a) ethane
+b) ethanoic acid
+c) ethene
+A: a
+Steps: A is ethene. Hydrogen is added to the double bond.
+Level: 3
+
+Q: Draw a flow diagram that leads from ethene to ethyl ethanoate. Write the reagents on the arrows. [4]
+A: Ethene → (steam, acid catalyst) → ethanol → (acidified potassium dichromate) → ethanoic acid → (ethanol, concentrated sulphuric acid, heat) → ethyl ethanoate.
+Level: 3

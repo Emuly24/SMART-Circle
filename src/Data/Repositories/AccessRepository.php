@@ -21,7 +21,7 @@ final class AccessRepository
     public function students(?int $userId = null): array
     {
         return $this->db->all(
-            "SELECT sp.user_id, sp.form, sp.track, sp.school_id, u.full_name
+            "SELECT sp.user_id, sp.form, sp.track, sp.school_id, sp.class_id, u.full_name
              FROM student_profiles sp JOIN users u ON u.id = sp.user_id
              WHERE sp.status = 'active' AND u.status = 'active'" . ($userId !== null ? ' AND sp.user_id = ?' : ''),
             $userId !== null ? [$userId] : []
@@ -89,6 +89,44 @@ final class AccessRepository
         }
 
         return array_map(static fn (array $s): array => array_keys($s), $out);
+    }
+
+    /**
+     * What classes of this school year have covered, as their teachers ticked it.
+     * @param list<int> $classIds
+     * @return array<int, array<int, string>> class => topic => covered | covering | next | not_yet
+     */
+    public function classCoverage(array $classIds): array
+    {
+        $out = [];
+        foreach ($classIds === [] ? [] : $this->db->all(
+            'SELECT cc.class_id, cc.topic_id, cc.status FROM class_coverage cc JOIN school_classes c ON c.id = cc.class_id
+             WHERE c.ended_at IS NULL AND cc.class_id IN (' . implode(',', array_fill(0, count($classIds), '?')) . ')',
+            $classIds
+        ) as $r) {
+            $out[(int) $r['class_id']][(int) $r['topic_id']] = (string) $r['status'];
+        }
+
+        return $out;
+    }
+
+    /**
+     * Subjects that an active teacher ticks for each class.
+     * @param list<int> $classIds
+     * @return array<int, list<string>>
+     */
+    public function classSubjects(array $classIds): array
+    {
+        $out = [];
+        foreach ($classIds === [] ? [] : $this->db->all(
+            "SELECT DISTINCT ct.class_id, ct.subject FROM class_teachers ct JOIN users u ON u.id = ct.user_id
+             WHERE u.status = 'active' AND ct.class_id IN (" . implode(',', array_fill(0, count($classIds), '?')) . ')',
+            $classIds
+        ) as $r) {
+            $out[(int) $r['class_id']][] = (string) $r['subject'];
+        }
+
+        return $out;
     }
 
     /**
@@ -168,12 +206,34 @@ final class AccessRepository
         );
     }
 
-    public function decideException(int $userId, int $topicId, string $status, int $tutorId): void
+    public function decideException(int $userId, int $topicId, string $status, int $tutorId, ?string $note = null): void
     {
         $this->db->run(
-            'UPDATE topic_exceptions SET status = ?, decided_by = ?, decided_at = NOW() WHERE user_id = ? AND topic_id = ?',
-            [$status, $tutorId, $userId, $topicId]
+            'UPDATE topic_exceptions SET status = ?, note = ?, decided_by = ?, decided_at = NOW() WHERE user_id = ? AND topic_id = ?',
+            [$status, $note, $tutorId, $userId, $topicId]
         );
+    }
+
+    /** The tutor opens a topic early without being asked. */
+    public function grantException(int $userId, int $topicId, string $note, int $tutorId): void
+    {
+        $this->db->run(
+            "INSERT INTO topic_exceptions (user_id, topic_id, reason, note, status, decided_by, decided_at) VALUES (?, ?, 'Opened by the tutor', ?, 'approved', ?, NOW())
+             ON DUPLICATE KEY UPDATE note = VALUES(note), status = 'approved', decided_by = VALUES(decided_by), decided_at = NOW()",
+            [$userId, $topicId, $note, $tutorId]
+        );
+    }
+
+    /** The tutor's note on a topic they opened early (for the topic or its main topic). */
+    public function exceptionNote(int $userId, int $topicId): ?string
+    {
+        $v = $this->db->scalar(
+            "SELECT x.note FROM topic_exceptions x JOIN topics t ON t.id = ? WHERE x.user_id = ? AND x.status = 'approved' AND x.topic_id IN (t.id, COALESCE(t.parent_id, t.id))
+             ORDER BY x.topic_id = t.id DESC LIMIT 1",
+            [$topicId, $userId]
+        );
+
+        return $v === null ? null : (string) $v;
     }
 
     /* ---------- Lists for the tutor ---------- */

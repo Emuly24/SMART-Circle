@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace SmartCircle\Presentation\Controllers;
 
 use SmartCircle\Application\Admissions\DocumentService;
+use SmartCircle\Application\Admissions\LetterLinks;
 use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\HttpException;
 use SmartCircle\Presentation\Http\Request;
@@ -22,6 +23,9 @@ final class DocumentController
         private readonly Session $session,
         private readonly View $view,
         private readonly string $siteUrl,
+        private readonly LetterLinks $links,
+        /** @var \Closure(): ?string the tutor's WhatsApp number */
+        private readonly \Closure $tutorPhone,
     ) {
     }
 
@@ -36,7 +40,9 @@ final class DocumentController
         $isOwner = $doc['subject_type'] === 'user' && (int) $doc['subject_id'] === $this->context->userId();
         // Invitation letters are meant to be passed on: anyone with the link may read them.
         $isInvitation = $doc['subject_type'] === 'invitation';
-        if (!$isTutor && !$isApplicant && !$isOwner && !$isInvitation) {
+        // The email or WhatsApp message that delivered the letter carries its private key.
+        $hasLink = $doc['subject_type'] === 'application' && $this->links->opens((string) $doc['code'], $request->query('k'));
+        if (!$hasLink && !$isTutor && !$isApplicant && !$isOwner && !$isInvitation) {
             throw new HttpException(404);
         }
 
@@ -47,6 +53,8 @@ final class DocumentController
             // Admission letters list subjects as "a,b,c"; term reports carry a table of grades instead.
             'subjects' => Subjects::names(array_filter(explode(',', is_string($data['help_subjects'] ?? $data['subjects'] ?? null) ? (string) ($data['help_subjects'] ?? $data['subjects']) : ''))),
             'verifyUrl' => rtrim($this->siteUrl, '/') . '/verify/' . $doc['code'],
+            'siteAddress' => rtrim($this->siteUrl, '/'),
+            'tutorPhone' => ($this->tutorPhone)(),
             'libraryUrl' => rtrim($this->siteUrl, '/') . '/library',
         ], 'layouts/print'));
     }

@@ -65,7 +65,7 @@ final class TeamTest extends TestCase
         self::assertSame('+265881193707', $ok['clean']['tutor_whatsapp']);
         $bad = SettingsService::validate(['tutor_whatsapp' => '555', 'whatsapp_community' => 'https://chat.whatsapp.com.evil.example/x']);
         self::assertSame(['tutor_whatsapp', 'whatsapp_community'], array_keys($bad['errors']));
-        self::assertSame(['tutor_whatsapp' => '', 'whatsapp_community' => '', 'share_url' => ''], SettingsService::validate([])['clean']);
+        self::assertSame(['tutor_whatsapp' => '', 'whatsapp_community' => '', 'share_url' => '', 'philosophy_quote' => '', 'student_nudge' => '', 'student_nudge_until' => '', 'explore_links' => ''], SettingsService::validate([])['clean']);
     }
 
     public function testSeatPlan(): void

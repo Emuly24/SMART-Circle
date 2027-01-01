@@ -24,11 +24,25 @@ check "Type tool on the board"             'data-tool="text"' "$L"
 check "  text box with the notation help"  'id="text-input"' "$L"
 check "  typed lines centred by default"   'id="text-centred" checked' "$L"
 check "  save a page as a picture"         'id="snapshot"' "$L"
+check "  maths and science objects"        'id="objects-panel"' "$L"
+check "  practicals"                       'id="practical-panel"' "$L"
+check "  offers to tidy a drawing"         'id="suggest"' "$L"
+if [ "${FEATURES:-default}" = off ]; then GL=off; else GL=on; fi
+check "  ink engine follows its flag"      "data-gl=\"$GL\"" "$L"
 CORE=$(curl -s "$BASE/assets/js/board/board-core.js")
 check "  text events replay"               "case 'text':" "$CORE"
 check "  equation notation"                "export function textRuns" "$CORE"
 check "  eraser handles text"              "stroke.type === 'text'" "$CORE"
-check "  undo covers text"                 "this.history.push(item.id)" "$(curl -s "$BASE/assets/js/board/board-input.js")"
+check "discard and one part per recording" 'id="discard"' "$L"
+check "  noise reduction is off"           '<input type="checkbox" id="noise-reduction"> Noise reduction' "$L"
+check "  clear annotations"                'data-clear="marks">Clear annotations' "$L"
+check "  erase page"                       'data-clear="page">Erase page' "$L"
+TT=$(grep -oE 'name="csrf-token" content="[^"]+"' <<<"$L" | sed -E 's/.*content="//;s/"//')
+pic() { curl -s -b "$TJ" -H "X-CSRF-Token: $TT" --data-urlencode "url=$1" "$BASE/studio/board/picture"; }
+check "a picture's address: never our own network" "could not be opened from here" "$(pic http://127.0.0.1/x.png)"
+check "  nor by a name for it"             "could not be opened from here" "$(pic http://localhost/x.png)"
+check "  only web addresses"               "full address of a picture" "$(pic file:///etc/passwd)"
+check "  not without the form token"       "403" "$(curl -s -o /dev/null -w '%{http_code}' -b "$TJ" -d url=x "$BASE/studio/board/picture")"
 
 echo "Equations and calculation steps in notes"
 TOPIC=$(sql "SELECT id FROM topics WHERE form=3 AND subject='physics' AND is_active=1 LIMIT 1")
@@ -43,7 +57,7 @@ E=$(curl -s -b "$TJ" "$BASE/studio/notes/$NID")
 check "steps grouped and centred"          '<div class="note-calc"><p class="note-eq">v = u + at</p>' "$E"
 check "  * is a times sign in equations"   "9.8 × 2" "$E"
 check "  symbols"                          "v ≥ 0" "$E"
-check "  help explains the notation"       "= v = u + at</code> an equation" "$E"
+check "  help explains the notation"       "<pre><code>= v = u + at" "$E"
 
 echo "Pictures: position and the drawing pad"
 check "drawing pad offered"                "js-drawpad-open" "$E"

@@ -44,7 +44,7 @@ $date = date('j F Y', strtotime((string) $doc['issued_at']));
         <p>You will receive support in: <strong><?= e($subjects) ?></strong>.</p>
         <p><strong>Your next steps:</strong></p>
         <ol>
-            <li>Get your <strong>setup code</strong> from the tutor (by WhatsApp or in person).</li>
+            <li><?= e(\SmartCircle\Application\Admissions\AdmissionMessages::codeStep(isset($data['channel']) ? (string) $data['channel'] : null)) ?></li>
             <li>Open the SMART Circle website, choose <strong>Set up my account</strong>, and enter your phone number and the code.</li>
             <li>Choose a password, read the class agreement, and start requesting topics your class has covered.</li>
         </ol>
@@ -53,36 +53,38 @@ $date = date('j F Y', strtotime((string) $doc['issued_at']));
             I look forward to learning with you.
         </p>
     <?php elseif ($doc['type'] === 'partner_invite'): ?>
+        <?php require __DIR__ . '/_first_ask.php'; ?>
         <p>
             I would like to invite you to become a <strong>school partner</strong> of <strong>SMART Circle</strong>, a free
-            programme of recorded lessons in Mathematics, Physics, Chemistry, Biology and English grammar for up to
-            24 committed Form 1–4 students.
+            programme of recorded lessons in Mathematics, Physics, Chemistry, Biology, Agriculture and English grammar for
+            committed Form 1–4 students.
         </p>
         <p>
             SMART Circle does not replace or compete with your teaching. We only explain again the topics your school has
-            <em>already taught</em>, and we always show students why each topic matters and where it is used in real life in Malawi.
+            <em>already taught</em>, and we always show students why each topic matters and its real applications in everyday life.
         </p>
         <?php require __DIR__ . '/_teacher_benefits.php'; ?>
-        <p><strong>To start:</strong> open the SMART Circle website, choose <strong>Log in</strong> and then <strong>set up your account</strong>,
-            and enter your phone number with the setup code the tutor gives you.</p>
+        <?php require __DIR__ . '/_how_it_works.php'; ?>
+        <?php $joinNote = 'Tick the topics your classes have covered. That is all it takes to begin.'; require __DIR__ . '/_how_to_join.php'; ?>
         <p>Thank you for supporting your students.</p>
     <?php elseif ($doc['type'] === 'teacher_invitation'): ?>
+        <?php require __DIR__ . '/_first_ask.php'; ?>
         <p>I am writing to invite you to become a <strong>partner teacher</strong> of <strong>SMART Circle</strong>, a free programme that supports
-            committed Form 1–4 students in Malawi in Mathematics, Physics, Chemistry, Biology and English grammar through recorded lessons,
+            committed Form 1–4 students in Malawi in Mathematics, Physics, Chemistry, Biology, Agriculture and English grammar through recorded lessons,
             notes and exercises. It is free for students, always.</p>
         <p>SMART Circle does not replace or compete with your teaching: it reinforces it, and always shows students why each topic matters
-            and where it is used in real life in Malawi.</p>
+            and its real applications in everyday life.</p>
         <?php if (!empty($data['note'])): ?><p class="letter__note"><?= nl2br(e($data['note'])) ?></p><?php endif; ?>
         <?php require __DIR__ . '/_teacher_benefits.php'; ?>
-        <h2>How to join</h2>
-        <p>Simply reply<?= !empty($data['contact_phone']) ? ' on WhatsApp or by phone at <strong>' . e($data['contact_phone']) . '</strong>, or' : '' ?> by email to
-            <strong><?= e($contactEmail ?? 'smartcircle@zohomail.com') ?></strong>. I will set up your account and send you a setup code. I would be honoured to work with you.</p>
+        <?php require __DIR__ . '/_how_it_works.php'; ?>
+        <?php $joinNote = 'Tick the topics your classes have covered. That is all it takes to begin.'; require __DIR__ . '/_how_to_join.php'; ?>
+        <p>I would be honoured to work with you.</p>
     <?php elseif ($doc['type'] === 'tutor_invitation'): ?>
+        <?php require __DIR__ . '/_first_ask.php'; ?>
         <?php require __DIR__ . '/_tutor_invitation.php'; ?>
-        <h2>How to join</h2>
-        <p>Simply reply<?= !empty($data['contact_phone']) ? ' on WhatsApp or by phone at <strong>' . e($data['contact_phone']) . '</strong>, or' : '' ?> by email to
-            <strong><?= e($contactEmail ?? 'smartcircle@zohomail.com') ?></strong>. I will create your team account; at your first sign-in you read and agree to our principles.
-            I would be glad to have you with us.</p>
+        <?php require __DIR__ . '/_how_it_works.php'; ?>
+        <?php $joinNote = 'Read our principles and agree to them. Then choose your first topic.'; require __DIR__ . '/_how_to_join.php'; ?>
+        <p>I would be glad to have you with us.</p>
     <?php elseif ($doc['type'] === 'contribution_certificate'): ?>
         <p>This certifies that <strong><?= e($data['full_name'] ?? '') ?></strong><?= !empty($data['school']) ? ', a teacher at <strong>' . e($data['school']) . '</strong>,' : '' ?>
             has generously supported <strong>SMART Circle</strong>, a free programme for Form 1–4 students in Malawi<?= $subjects !== '' ? ', in ' . e($subjects) : '' ?>.</p>
@@ -126,15 +128,15 @@ $date = date('j F Y', strtotime((string) $doc['issued_at']));
         <p class="letter__motto"><strong>Understand it. Apply it.</strong></p>
     <?php elseif ($doc['type'] === 'waitlist_letter'): ?>
         <p>
-            Thank you for applying to <strong>SMART Circle</strong>. Your application was strong, but all the seats for
-            your form are currently filled. You have been placed on the <strong>waiting list</strong>.
+            Thank you for applying to <strong>SMART Circle</strong>. Your application was strong, but we have no place
+            for you right now. You have been placed on the <strong>waiting list</strong>.
         </p>
-        <p>If a seat becomes available, you will be contacted using the phone number on your application.</p>
+        <p>If a place opens, we will write to you <?= ($data['channel'] ?? '') === 'email' ? 'by email' : 'on WhatsApp, on the phone number in your application' ?>.</p>
         <p>Meanwhile, the free lesson handouts in the SMART Circle library are open to everyone: <strong><?= e($libraryUrl) ?></strong></p>
     <?php else: ?>
         <p>
             Thank you for applying to <strong>SMART Circle</strong>. We had more applications than places, and this time
-            we are not able to offer you a seat.
+            we are not able to offer you a place.
         </p>
         <p>
             Please don't be discouraged. The free lesson handouts in the SMART Circle library are open to everyone

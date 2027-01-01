@@ -1,0 +1,436 @@
+// Entry quiz drafts. tools/generate-quiz-seed.php turns this file into database/migrations/0034_quiz_drafts.sql.
+// ## <level 0-4> <subject>      0 = Standard 8 (no topic needed)
+// # <main topic title, exactly as in the catalogue>
+// question | right answer | wrong | wrong | wrong | explanation
+// The right answer is always first here; the generator mixes the order. All arrive as drafts for the tutor to approve.
+
+## 0 mathematics
+What is 25% of 80? | 20 | 25 | 32 | 40 | 25% is one quarter, and 80 ÷ 4 = 20.
+What is 1/2 + 1/4? | 3/4 | 2/6 | 1/6 | 2/4 | 1/2 is the same as 2/4, and 2/4 + 1/4 = 3/4.
+A bag of maize costs K900 per kilogram for 5 kg. How much is that altogether? | K4,500 | K1,800 | K4,050 | K9,005 | 5 × 900 = 4,500.
+Which of these numbers is a prime number? | 13 | 9 | 15 | 21 | 13 can only be divided exactly by 1 and 13.
+What is 0.6 written as a fraction in its simplest form? | 3/5 | 6/100 | 1/6 | 2/3 | 0.6 = 6/10, and dividing both by 2 gives 3/5.
+A lesson starts at 7:45 and ends at 8:25. How long is it? | 40 minutes | 80 minutes | 20 minutes | 35 minutes | From 7:45 to 8:00 is 15 minutes, then 25 more makes 40.
+What is the lowest common multiple of 4 and 6? | 12 | 2 | 10 | 24 | 12 is the smallest number that both 4 and 6 divide exactly.
+Three pens cost K600. How much do five pens cost at the same price? | K1,000 | K800 | K3,000 | K1,200 | One pen costs 600 ÷ 3 = K200, so five cost K1,000.
+
+## 0 english
+Choose the plural of "child". | children | childs | childrens | childes | "Child" has an irregular plural: children.
+Choose the word that means the opposite of "ancient". | modern | old | early | broken | "Ancient" means very old; "modern" means of today.
+Complete the sentence: "Last week we ___ our grandmother." | visited | visit | visits | visiting | "Last week" is finished time, so use the past tense.
+Which word is spelt correctly? | necessary | neccessary | necesary | nessecary | One c and two s: necessary.
+Complete the sentence: "The book is ___ the table." | on | at | of | with | Something resting on a surface is "on" it.
+Which sentence is a question? | Where do you live? | I live in Zomba. | Come to my house. | What a big house! | A question asks for information and ends with a question mark.
+
+## 0 biology
+Which part of a plant takes in water from the soil? | Roots | Flowers | Leaves | Fruits | Roots absorb water and mineral salts from the soil.
+Which food group mainly helps the body to grow and repair itself? | Proteins | Carbohydrates | Fats | Water | Beans, fish, eggs and meat are rich in proteins, which build the body.
+Which organ pumps blood around the body? | Heart | Lungs | Liver | Kidney | The heart is a pump made of muscle.
+Cholera is mainly spread through | dirty water and food | mosquito bites | cold weather | sharing clothes | Cholera germs enter the body in contaminated water or food.
+Which of these animals is a mammal? | Bat | Hen | Frog | Snake | Bats have hair and feed their young on milk.
+
+## 0 physics
+Which instrument measures temperature? | Thermometer | Ruler | Beam balance | Stopwatch | A thermometer shows how hot or cold something is.
+Which of these objects is attracted by a magnet? | An iron nail | A plastic cup | A wooden spoon | A glass bottle | Magnets attract iron and steel.
+Which of these is a source of light? | The sun | The moon | A mirror | A window | The sun makes its own light. The moon and mirrors only reflect it.
+A pair of scissors is an example of a | lever | pulley | wheel and axle | screw | Scissors are two levers turning about one pivot.
+Sound is produced when an object | vibrates | melts | shines | cools | Sound is made by vibrations, like a drum skin moving.
+
+## 0 chemistry
+What do we call water when it is a gas? | Water vapour | Ice | Dew | Frost | Water is ice as a solid and water vapour as a gas.
+Which gas do people need to breathe in to stay alive? | Oxygen | Carbon dioxide | Nitrogen | Smoke | The body uses oxygen to release energy from food.
+What is the best way to separate sand from water? | Filtration | Using a magnet | Burning | Mixing | The filter lets water through and holds back the sand.
+Sugar disappears when it is stirred into hot tea because it | dissolves | evaporates | burns | freezes | The sugar spreads through the tea as a solution.
+Which of these is a sign that iron is rusting? | It turns reddish-brown | It becomes shiny | It turns into water | It becomes a magnet | Rust is a reddish-brown substance made when iron meets air and water.
+
+## 0 agriculture
+Which tool is commonly used for making ridges? | Hoe | Panga | Sickle | Watering can | A hoe is used for digging and making ridges.
+Why do farmers weed their crops? | Weeds take water and food from the crops | Weeds make the soil hotter | Weeds turn into crops | Weeds bring rain | Weeds compete with crops for water, light and nutrients.
+Which of these is a cash crop grown in Malawi? | Tobacco | Wild grass | Bamboo shoots | Water lilies | Tobacco is grown mainly to be sold.
+What can be made from animal droppings to improve the soil? | Manure | Fertile seed | Cement | Pesticide | Manure adds plant food to the soil and improves its structure.
+Which farm animal gives us wool? | Sheep | Pig | Duck | Donkey | Wool is the hair of sheep.
+
+## 1 mathematics
+# Numbers and place value
+What is the value of the digit 7 in 47,325? | 7,000 | 700 | 70,000 | 70 | The 7 stands in the thousands place.
+# Fractions, decimals and percentages
+Work out 2/3 × 3/4. | 1/2 | 5/7 | 5/12 | 6/7 | 2/3 × 3/4 = 6/12 = 1/2.
+A shirt costing K8,000 is reduced by 10%. What is the new price? | K7,200 | K7,990 | K800 | K8,800 | 10% of 8,000 is 800, and 8,000 - 800 = 7,200.
+# Ratio, rate and proportion
+Share K1,000 between two people in the ratio 2 : 3. How much is the larger share? | K600 | K400 | K500 | K300 | There are 5 parts of K200 each; the larger share is 3 × 200.
+# Directed numbers
+Work out -3 + 8. | 5 | -5 | 11 | -11 | Start at -3 on the number line and move 8 to the right.
+# Algebraic expressions
+Expand 3(x + 4). | 3x + 12 | 3x + 4 | x + 12 | 7x | Multiply both terms in the bracket by 3.
+# Linear equations
+Solve x - 7 = 12. | x = 19 | x = 5 | x = -19 | x = 84 | Add 7 to both sides.
+# Angles and lines
+Two angles on a straight line are 110° and y. What is y? | 70° | 250° | 90° | 110° | Angles on a straight line add up to 180°.
+# Triangles and polygons
+Two angles of a triangle are 50° and 60°. What is the third angle? | 70° | 110° | 90° | 250° | The angles of a triangle add up to 180°.
+
+## 1 physics
+# Introduction to physics and laboratory safety
+What should you do first if a chemical splashes into your eye? | Rinse it with plenty of clean water | Rub it with a cloth | Close it and wait | Go home | Water washes the chemical out quickly; then tell the teacher.
+# Measurements I
+How many centimetres are in 2.5 metres? | 250 | 25 | 2,500 | 0.025 | 1 m = 100 cm, so 2.5 m = 250 cm.
+Which instrument is best for measuring the volume of a liquid? | Measuring cylinder | Metre rule | Beam balance | Thermometer | A measuring cylinder is marked in cm³ or ml.
+# Density
+A stone has a mass of 60 g and a volume of 20 cm³. What is its density? | 3 g/cm³ | 1,200 g/cm³ | 40 g/cm³ | 80 g/cm³ | Density = mass ÷ volume = 60 ÷ 20.
+# Forces
+What is the SI unit of force? | Newton | Kilogram | Metre | Joule | Force is measured in newtons (N).
+# States of matter
+In which state are the particles far apart and moving freely? | Gas | Solid | Liquid | Ice | Gas particles are widely spaced and move in all directions.
+# Heat transfer
+How does heat travel along a metal spoon in hot porridge? | Conduction | Convection | Radiation | Evaporation | Conduction passes heat through a solid from particle to particle.
+# Light
+A shadow forms because light | travels in straight lines | bends around objects | is very slow | is a kind of heat | Light cannot bend round the object, so the area behind it is dark.
+# Simple electric circuits
+What does a switch do in a circuit? | Opens or closes the circuit | Stores charge | Makes light | Measures current | Current flows only when the switch closes the circuit.
+
+## 1 chemistry
+# Introduction to chemistry and laboratory safety
+Why should you never taste chemicals in the laboratory? | They may be poisonous | They are always sweet | They will evaporate | They are expensive | Many chemicals can harm you even in small amounts.
+# Laboratory apparatus
+Which apparatus is used for heating substances with a gas flame? | Bunsen burner | Filter funnel | Measuring cylinder | Beam balance | The Bunsen burner gives a controlled flame.
+# Matter and its states
+The change from a liquid to a solid is called | freezing | melting | evaporation | condensation | A liquid freezes when it is cooled enough.
+# Elements, compounds and mixtures
+Which of these is an element? | Copper | Water | Salt | Air | Copper is made of only one kind of atom.
+# Separation of mixtures
+Which method separates salt from salt water? | Evaporation | Filtration | Using a magnet | Hand picking | The water evaporates and leaves the salt behind.
+# Physical and chemical changes
+Which of these is a chemical change? | Burning wood | Melting ice | Breaking glass | Dissolving sugar | Burning makes new substances such as ash and carbon dioxide.
+# Air and burning
+Which gas makes up most of the air? | Nitrogen | Oxygen | Carbon dioxide | Hydrogen | About 78% of the air is nitrogen.
+# Water
+At normal sea-level pressure, pure water boils at | 100 °C | 0 °C | 50 °C | 37 °C | Water boils at 100 °C and freezes at 0 °C.
+
+## 1 biology
+# Introduction to biology
+Biology is the study of | living things | rocks | chemicals | stars | "Bio" means life.
+# Characteristics of living things
+A plant bends towards the light. Which characteristic of life does this show? | Response to a stimulus | Excretion | Reproduction | Feeding | The plant senses the light and responds to it.
+# Cells
+Which part of the cell controls its activities? | Nucleus | Cell membrane | Cytoplasm | Vacuole | The nucleus holds the genetic instructions.
+Which structure is found in plant cells but not in animal cells? | Cell wall | Nucleus | Cytoplasm | Cell membrane | A cellulose cell wall supports the plant cell.
+# Using a microscope
+A microscope has an eyepiece of ×10 and an objective of ×40. What is the total magnification? | ×400 | ×50 | ×30 | ×4 | Multiply the two: 10 × 40 = 400.
+# Classification of living things
+Which group does an insect belong to? | Arthropods | Mammals | Reptiles | Fish | Insects have jointed legs and a hard outer skeleton.
+# Nutrition in plants
+Which gas do green plants take in for photosynthesis? | Carbon dioxide | Oxygen | Nitrogen | Hydrogen | Plants use carbon dioxide and water to make glucose.
+# Health and hygiene
+What is the best reason for washing hands with soap after using the toilet? | It removes germs | It makes hands soft | It warms the hands | It saves water | Germs on the hands can cause diarrhoeal diseases.
+
+## 1 agriculture
+# Agriculture and its importance in Malawi
+How does agriculture help the country earn foreign currency? | By selling crops to other countries | By growing food for the home | By cutting down trees | By keeping land bare | Exports such as tobacco, tea and sugar bring in foreign currency.
+# Farm tools and equipment
+Why should a hoe be cleaned and oiled before it is stored? | To prevent rust | To make it heavier | To make it longer | To change its colour | Wet soil left on metal makes it rust.
+# Soil
+Which type of soil holds water the longest? | Clay | Sand | Gravel | Coarse sand | Clay has very small spaces that hold water.
+Decayed plant and animal matter in the soil is called | humus | gravel | subsoil | bedrock | Humus gives the topsoil its dark colour and fertility.
+# Growing crops
+Why is maize planted with the first good rains? | The seed needs moisture to germinate | Rain kills all pests | Rain adds seed to the soil | The soil is hottest then | Early planting also gives the crop the full rainy season.
+# Vegetable production
+What is a nursery used for? | Raising seedlings before transplanting | Storing harvested crops | Keeping chickens | Drying seeds | Seedlings get close care in a nursery bed.
+# Livestock and their uses
+Which of these animals is a ruminant? | Goat | Pig | Chicken | Rabbit | Ruminants chew the cud and have a stomach with four parts.
+# Poultry production
+Chickens kept mainly for eggs are called | layers | broilers | drakes | heifers | Broilers are kept for meat and layers for eggs.
+
+## 1 english
+# Parts of speech
+Which word is a verb in "The girl quickly opened the door"? | opened | quickly | girl | door | A verb tells us the action.
+# Nouns: countable and uncountable
+Which noun is uncountable? | information | chair | mango | teacher | We say "some information", never "an information".
+# Pronouns
+Choose the correct word: "Give the book to ___." | me | I | my | mine | After a preposition such as "to", use the object pronoun.
+# Simple tenses
+Choose the correct form: "We ___ our exams next month." | will write | wrote | writes | written | "Next month" is future time.
+# Concord: subject-verb agreement
+Choose the correct verb: "My brothers ___ football every Saturday." | play | plays | playing | is playing | A plural subject takes the verb without -s.
+# Adjectives and adverbs
+Choose the correct word: "She sings ___." | beautifully | beautiful | beauty | more beautiful | An adverb describes how she sings.
+# Prepositions
+Choose the correct preposition: "I was born ___ 2012." | in | on | at | by | Use "in" with years.
+# Capital letters and punctuation
+Which sentence is written correctly? | We visited Lake Malawi in July. | we visited Lake Malawi in July. | We visited lake malawi in July. | We visited Lake Malawi in july. | Sentences, names of places and months begin with capital letters.
+
+## 2 mathematics
+# Indices
+Simplify a³ × a⁴. | a⁷ | a¹² | 2a⁷ | a | Add the powers when multiplying the same base.
+What is the value of 5⁰? | 1 | 0 | 5 | 50 | Any number except 0 to the power 0 is 1.
+# Factorisation
+Factorise 6x + 9. | 3(2x + 3) | 6(x + 9) | 3(2x + 9) | 9(x + 1) | 3 is the highest common factor of 6x and 9.
+# Simultaneous linear equations
+If x + y = 7 and x - y = 3, what is x? | 5 | 2 | 4 | 10 | Adding the equations gives 2x = 10.
+# Pythagoras' theorem
+The two shorter sides of a right-angled triangle are 6 cm and 8 cm. How long is the hypotenuse? | 10 cm | 14 cm | 7 cm | 100 cm | √(36 + 64) = √100 = 10.
+# Circles: circumference and area
+What is the circumference of a circle of radius 7 cm? (Take π = 22/7) | 44 cm | 22 cm | 154 cm | 49 cm | C = 2πr = 2 × 22/7 × 7 = 44.
+# Volume and surface area of solids
+What is the volume of a box 5 cm by 4 cm by 3 cm? | 60 cm³ | 12 cm³ | 94 cm³ | 23 cm³ | Volume = length × width × height.
+# Basic trigonometry
+In a right-angled triangle, sin θ is equal to | opposite ÷ hypotenuse | adjacent ÷ hypotenuse | opposite ÷ adjacent | hypotenuse ÷ opposite | Remember SOH: sine = opposite over hypotenuse.
+# Statistics
+What is the mean of 4, 7, 9 and 12? | 8 | 7 | 9 | 32 | The total is 32, and 32 ÷ 4 = 8.
+# Linear inequalities
+Solve 3x < 12. | x < 4 | x > 4 | x < 36 | x < 9 | Divide both sides by 3.
+
+## 2 physics
+# Motion
+A minibus travels 150 km in 3 hours. What is its average speed? | 50 km/h | 450 km/h | 153 km/h | 147 km/h | Speed = distance ÷ time = 150 ÷ 3.
+# Energy
+Which form of energy is stored in food and charcoal? | Chemical energy | Sound energy | Light energy | Kinetic energy | It is released when food is respired or charcoal is burnt.
+What is the SI unit of energy? | Joule | Watt | Newton | Volt | Energy and work are both measured in joules (J).
+# Refraction of light
+A stick half in water looks bent because of | refraction | reflection | radiation | friction | Light changes direction as it passes from water into air.
+# Static electricity
+Two objects with the same kind of charge will | repel each other | attract each other | have no effect | become magnets | Like charges repel and unlike charges attract.
+# Current electricity
+Which instrument measures electric current? | Ammeter | Voltmeter | Thermometer | Barometer | The ammeter is connected in series.
+# Pressure in liquids and gases
+Pressure in a liquid increases with | depth | the shape of the container | the colour of the liquid | the width of the container | The deeper you go, the greater the weight of liquid above.
+# Simple machines
+A machine lifts a load of 200 N with an effort of 50 N. What is its mechanical advantage? | 4 | 150 | 250 | 0.25 | Mechanical advantage = load ÷ effort = 200 ÷ 50.
+
+## 2 chemistry
+# Atomic structure
+Which particle in an atom has a negative charge? | Electron | Proton | Neutron | Nucleus | Protons are positive and neutrons have no charge.
+An atom has 11 protons and 12 neutrons. What is its mass number? | 23 | 11 | 12 | 1 | Mass number = protons + neutrons.
+# The periodic table
+Elements in the same group of the periodic table have the same number of | outer electrons | neutrons | shells | protons | This is why they react in similar ways.
+# Chemical formulae and equations
+What is the formula of carbon dioxide? | CO₂ | CO | C₂O | CaO | "Di" means two oxygen atoms.
+Which numbers balance the equation H₂ + O₂ → H₂O? | 2H₂ + O₂ → 2H₂O | H₂ + O₂ → 2H₂O | H₂ + 2O₂ → H₂O | 2H₂ + 2O₂ → H₂O | There are then 4 H and 2 O on each side.
+# Acids, bases and indicators
+What colour does blue litmus paper turn in an acid? | Red | Green | Yellow | It stays blue | Acids turn blue litmus red.
+# Hydrogen and oxygen
+How do you test for oxygen gas? | It relights a glowing splint | It puts out a burning splint | It turns limewater milky | It burns with a pop sound | Oxygen supports burning. Hydrogen gives the pop.
+# Metals and non-metals
+Which of these is a property of most metals? | They conduct electricity | They are brittle | They are gases | They have low melting points | Metals are usually good conductors, shiny and strong.
+
+## 2 biology
+# Human nutrition
+A lack of vitamin C causes | scurvy | night blindness | goitre | rickets | Fresh fruits and vegetables provide vitamin C.
+Which chemical is used to test for starch? | Iodine solution | Limewater | Litmus | Ethanol | Iodine turns blue-black with starch.
+# Respiration
+What is the main purpose of respiration? | To release energy from food | To take in oxygen only | To make glucose | To remove urine | Every living cell respires to release energy.
+# Transport in humans
+Which blood cells carry oxygen? | Red blood cells | White blood cells | Platelets | Plasma | Red blood cells contain haemoglobin.
+# Reproduction in plants
+The transfer of pollen from the anther to the stigma is called | pollination | fertilisation | germination | dispersal | Insects and wind can carry the pollen.
+# Ecology
+In the food chain grass → goat → leopard, the goat is | a primary consumer | a producer | a decomposer | a secondary consumer | It feeds directly on the producer, the grass.
+# Common diseases in Malawi
+Which of these helps to prevent bilharzia? | Not bathing in infected water | Sleeping under a net | Eating more meat | Wearing warm clothes | The parasite enters through the skin in water where infected snails live.
+# Excretion
+Which organ filters waste from the blood to make urine? | Kidney | Heart | Stomach | Lung | The kidneys remove urea and extra water and salts.
+
+## 2 agriculture
+# Soil fertility
+Which nutrient mainly helps leaves to grow green? | Nitrogen | Calcium | Iron | Sodium | Plants short of nitrogen have pale yellow leaves.
+What is an advantage of organic manure? | It improves soil structure | It has no nutrients | It works only on sand | It washes away the topsoil | It also feeds the living things in the soil.
+# Soil erosion and conservation
+Which practice helps to prevent soil erosion on a slope? | Making ridges across the slope | Making ridges down the slope | Burning the grass | Overgrazing | Contour ridges slow running water.
+# Maize production
+Why is maize dried well before storage? | To prevent moulds and rotting | To make it heavier | To help it germinate | To make it sweeter | Damp grain grows moulds that spoil food and can poison people.
+# Legume production
+How do legumes such as groundnuts improve the soil? | Bacteria in their roots fix nitrogen | They remove all the water | They kill earthworms | They turn clay into sand | The nodules on the roots hold nitrogen-fixing bacteria.
+# Crop pests and diseases
+Fall armyworm mainly attacks | maize | chickens | goats | banana stems | The caterpillars feed on the leaves and cobs of maize.
+# Rabbit and goat production
+How long is the pregnancy of a goat, about? | 5 months | 1 month | 9 months | 12 months | Goats carry their young for about 150 days.
+# Farm records
+Why does a farmer keep records of costs and sales? | To know whether there is a profit or a loss | To increase rainfall | To prevent weeds | To feed the animals | Records help the farmer to plan.
+
+## 2 english
+# Continuous and perfect tenses
+Choose the correct form: "She ___ here since 2020." | has lived | lives | is living | live | Use the present perfect with "since" for something still true.
+# Concord: subject-verb agreement
+Choose the correct verb: "Each of the boys ___ a book." | has | have | are having | were having | "Each" is singular.
+# Articles
+Choose the correct article: "He is ___ honest man." | an | a | the | no article | "Honest" begins with a vowel sound because the h is silent.
+# Conjunctions
+Choose the best word: "He was ill, ___ he went to school." | but | because | or | if | "But" joins two ideas that contrast.
+# Question tags
+Complete the sentence: "You are coming, ___?" | aren't you | are you | don't you | isn't it | A positive statement takes a negative tag.
+# Simple, compound and complex sentences
+Which of these is a complex sentence? | We stayed inside because it was raining. | It was raining. | It rained and we stayed inside. | The heavy rain fell. | "Because it was raining" is a dependent clause.
+# Direct and reported speech
+Report this: He said, "I live here." | He said that he lived there. | He said that I live here. | He said that he lives here now. | He says that he lived there. | The tense moves back, "I" becomes "he" and "here" becomes "there".
+# Active and passive voice
+Change to the passive: "Mary cooked the nsima." | The nsima was cooked by Mary. | The nsima is cooked by Mary. | Mary was cooked by the nsima. | The nsima cooked Mary. | The object comes first and the verb becomes "was cooked".
+
+## 3 mathematics
+# Quadratic Equations
+Solve x² = 49. | x = 7 or x = -7 | x = 7 only | x = 24.5 | x = -7 only | Both 7 × 7 and -7 × -7 give 49.
+# Irrational Numbers
+Simplify √50. | 5√2 | 25√2 | 2√5 | 10√5 | √50 = √25 × √2 = 5√2.
+# Circle Geometry (Chord Properties)
+A line from the centre of a circle perpendicular to a chord | bisects the chord | is equal to the chord | is parallel to the chord | is a tangent | It cuts the chord into two equal parts.
+# Algebraic Fractions
+Simplify (x² - 4) / (x - 2), where x is not 2. | x + 2 | x - 2 | x² - 2 | x + 4 | x² - 4 = (x + 2)(x - 2), and x - 2 cancels.
+# Sets
+If A = {1, 2, 3} and B = {2, 3, 4}, what is A ∩ B? | {2, 3} | {1, 2, 3, 4} | {1, 4} | { } | The intersection holds the members in both sets.
+# Mapping and Functions
+If f(x) = 2x - 3, what is f(5)? | 7 | 10 | 4 | 13 | 2 × 5 - 3 = 7.
+# Circle Geometry (Angle Properties)
+The angle in a semicircle is | 90° | 180° | 60° | 45° | An angle standing on a diameter is a right angle.
+# Change of Subject of a Formula
+Make t the subject of v = u + at. | t = (v - u) / a | t = v - u - a | t = (v + u) / a | t = a / (v - u) | Subtract u, then divide by a.
+# Exponential and Logarithmic Equations
+Solve 2ˣ = 16. | x = 4 | x = 8 | x = 3 | x = 14 | 16 = 2 × 2 × 2 × 2 = 2⁴.
+# Coordinate Geometry (Midpoint Formula)
+What is the midpoint of (2, 3) and (6, 7)? | (4, 5) | (8, 10) | (2, 2) | (3, 4) | Add the coordinates and halve them.
+
+## 3 physics
+# Measurements II
+Which instrument is best for measuring the thickness of a wire? | Micrometer screw gauge | Metre rule | Tape measure | Beam balance | It can read to 0.01 mm.
+# The kinetic theory of matter
+Smoke particles seen under a microscope move in a random zigzag. This is called | Brownian motion | osmosis | gravity | convection | Air molecules keep hitting the smoke particles.
+# Thermometry
+Convert 27 °C to kelvin. | 300 K | 246 K | 27 K | 327 K | Add 273 to the Celsius temperature.
+# Pressure
+A force of 100 N acts on an area of 2 m². What is the pressure? | 50 Pa | 200 Pa | 102 Pa | 98 Pa | Pressure = force ÷ area.
+# Gas Laws
+At constant temperature, when the pressure on a fixed mass of gas doubles, its volume | halves | doubles | stays the same | becomes zero | This is Boyle's law: pressure × volume is constant.
+# Scalars and Vectors
+Which of these is a vector quantity? | Velocity | Speed | Mass | Time | A vector has both size and direction.
+# Linear Motion
+A car speeds up from 10 m/s to 30 m/s in 5 s. What is its acceleration? | 4 m/s² | 8 m/s² | 20 m/s² | 100 m/s² | a = (30 - 10) ÷ 5 = 4.
+# Work and Energy
+How much work is done when a force of 20 N moves a box 3 m in the direction of the force? | 60 J | 23 J | 17 J | 6.7 J | Work = force × distance.
+# Oscillations and Waves (Characteristics of waves)
+A wave has a frequency of 5 Hz and a wavelength of 2 m. What is its speed? | 10 m/s | 2.5 m/s | 7 m/s | 0.4 m/s | Speed = frequency × wavelength.
+# Sound
+Sound cannot travel through | a vacuum | water | steel | air | Sound needs particles to pass on the vibration.
+
+## 3 chemistry
+# Experimental techniques
+Which method separates the colours in ink? | Chromatography | Filtration | Decanting | Sieving | The dyes move different distances up the paper.
+# Nitrogen, Sulphur and Phosphorus
+Ammonia gas turns damp red litmus paper | blue | white | black | green | Ammonia is an alkaline gas.
+# Chemical bonding and properties of matter
+Which type of bond is found in sodium chloride? | Ionic | Covalent | Metallic | Hydrogen | Sodium gives an electron to chlorine and the ions attract.
+# Stoichiometry
+What is the relative formula mass of CaCO₃? (Ca = 40, C = 12, O = 16) | 100 | 68 | 84 | 116 | 40 + 12 + 3 × 16 = 100.
+# Chemical Reactions
+A reaction that gives out heat is called | exothermic | endothermic | reversible | neutral | Burning is an exothermic reaction.
+# Alkanols
+Which functional group do all alkanols contain? | -OH | -COOH | -CHO | -NH₂ | The hydroxyl group is what makes a compound an alkanol.
+# Alkanoic Acids
+Which alkanoic acid is found in vinegar? | Ethanoic acid | Methanoic acid | Sulphuric acid | Propanoic acid | Vinegar is a dilute solution of ethanoic acid.
+# Alkanoates (Esters)
+Esters are made by reacting an alkanoic acid with | an alkanol | an alkane | a metal | oxygen | Many esters have a sweet, fruity smell.
+
+## 3 biology
+# Investigative skills and techniques
+In an experiment, the factor that the scientist changes on purpose is the | independent variable | dependent variable | control | conclusion | The dependent variable is what is measured.
+# Photosynthesis
+Which gas is given off during photosynthesis? | Oxygen | Carbon dioxide | Nitrogen | Hydrogen | The oxygen comes from splitting water.
+# Transport in plants
+Which tissue carries water from the roots to the leaves? | Xylem | Phloem | Epidermis | Cortex | Phloem carries sugars; xylem carries water and mineral salts.
+# Human Digestive System
+Where is most digested food absorbed into the blood? | Small intestine | Stomach | Large intestine | Mouth | The villi give the small intestine a very large surface.
+# Human circulatory system
+Which chamber of the heart pumps blood to the whole body? | Left ventricle | Right ventricle | Left atrium | Right atrium | Its wall is the thickest because it pumps the farthest.
+# Human respiratory system
+Where does gas exchange take place in the lungs? | Alveoli | Trachea | Bronchi | Diaphragm | Alveoli have thin, moist walls and many capillaries.
+# Locomotion
+What joins a muscle to a bone? | Tendon | Ligament | Cartilage | Nerve | Ligaments join bone to bone.
+# Human diseases
+Which of these diseases is caused by a virus? | Measles | Cholera | Malaria | Tuberculosis | Cholera and tuberculosis are bacterial, and malaria is caused by a protozoan.
+
+## 3 agriculture
+# Soil chemistry
+What can a farmer add to soil that is too acidic? | Agricultural lime | Table salt | Sand | Vinegar | Lime raises the pH of the soil.
+# Crop improvement
+Crossing two different varieties to get a better one is called | hybridisation | germination | mulching | irrigation | Hybrid maize seed is produced in this way.
+# Crop rotation and farming systems
+Why do farmers rotate crops? | To break pest and disease cycles | To avoid harvesting | To use more seed | To make the soil acidic | Rotation also uses soil nutrients more evenly.
+# Irrigation and drainage
+Which irrigation method wastes the least water? | Drip irrigation | Flood irrigation | Furrow irrigation | Basin irrigation | Drip lines give water slowly at the roots.
+# Cash crop production
+Which of these crops is grown for its fibre? | Cotton | Tea | Coffee | Sugarcane | Cotton lint is spun into thread.
+# Livestock nutrition
+What is the first milk given by a mother after birth called? | Colostrum | Silage | Curd | Roughage | It is rich in antibodies that protect the young animal.
+# Farm structures
+Why should a livestock house have good ventilation? | To let in fresh air and remove bad gases | To keep it dark | To let rain in | To make it heavier | Fresh air helps to prevent breathing diseases.
+# Agricultural economics
+When the supply of maize falls and demand stays the same, its price usually | rises | falls | becomes zero | stays the same | Buyers compete for less maize.
+
+## 3 english
+# Tenses and conditionals
+Complete the sentence: "If it rains, we ___ at home." | will stay | stayed | would stay | had stayed | The first conditional uses the present in the if-clause and "will" in the other.
+# Concord: subject-verb agreement
+Choose the correct verb: "The news ___ good today." | is | are | were | have been | "News" looks plural but takes a singular verb.
+# Question tags
+Complete the sentence: "She doesn't eat meat, ___?" | does she | doesn't she | is she | isn't she | A negative statement takes a positive tag.
+# Prepositions
+Choose the correct preposition: "He is good ___ mathematics." | at | in | on | with | We say "good at" a subject or a skill.
+# Phrasal verbs
+In "They put off the meeting", "put off" means | postponed | started | attended | cancelled for ever | To put off is to move to a later time.
+# Comparative structures
+Choose the correct form: "This road is ___ than that one." | longer | more longer | longest | long | Short adjectives take -er; do not add "more" as well.
+# Order of adjectives
+Choose the correct order. | a beautiful old wooden chair | a wooden old beautiful chair | an old wooden beautiful chair | a wooden beautiful old chair | Opinion comes first, then age, then material.
+# Active and passive voice
+Change to the passive: "They are building a school." | A school is being built. | A school was built. | A school is built. | A school has been built. | The present continuous passive is "is being" + past participle.
+
+## 4 mathematics
+# Matrices
+A matrix has 2 rows and 3 columns. What is its order? | 2 × 3 | 3 × 2 | 6 | 5 | Rows come first, then columns.
+What is the determinant of the matrix with rows (3, 1) and (2, 4)? | 10 | 14 | 12 | 5 | 3 × 4 - 1 × 2 = 10.
+# Tangents to the circle
+The angle between a tangent and the radius at the point of contact is | 90° | 45° | 180° | 60° | A tangent is always perpendicular to the radius there.
+# Progressions
+What is the 10th term of 3, 7, 11, 15, …? | 39 | 43 | 40 | 36 | 3 + 9 × 4 = 39.
+
+## 4 physics
+# Thermal expansion
+Why are gaps left between railway lines? | The metal expands when it is hot | To save metal | To let water through | To make less noise | Without gaps the rails would bend in the heat.
+# Newton's laws of motion
+A passenger is thrown forward when a minibus stops suddenly because of | inertia | friction | gravity | pressure | The body tends to keep moving at the same speed.
+# Frictional force
+Which of these reduces friction between moving parts? | Oil | Sand | Rough paper | Glue | A lubricant keeps the surfaces apart.
+# Hooke's law
+A spring stretches 2 cm with a load of 10 N. How far does it stretch with 25 N, within its elastic limit? | 5 cm | 2.5 cm | 12.5 cm | 17 cm | 10 N gives 2 cm, so 25 N gives 2.5 times as much.
+
+## 4 chemistry
+# Rates of Chemical Reactions
+Which change makes a reaction faster? | Raising the temperature | Using larger lumps | Diluting the acid | Removing the catalyst | Hotter particles collide more often and with more energy.
+# Acids and Bases
+An acid and a base react to form | a salt and water | hydrogen only | a metal and water | oxygen and a salt | This is a neutralisation reaction.
+# Oxidation-Reduction Reactions
+Oxidation is the | loss of electrons | gain of electrons | loss of protons | gain of neutrons | OIL RIG: oxidation is loss, reduction is gain.
+# Electrolysis
+In electrolysis, the negative electrode is called the | cathode | anode | electrolyte | salt bridge | Positive ions gain electrons at the cathode.
+
+## 4 biology
+# Investigative Techniques and Skills
+Why is a control used in an experiment? | To compare the results with | To make it faster | To save materials | To change the results | The control shows what happens without the factor being tested.
+# Tropisms (Plant hormones and tropisms)
+The growth of a shoot towards light is called | phototropism | geotropism | hydrotropism | transpiration | Auxin gathers on the shaded side and makes it grow faster.
+# Excretion
+Which substance is made in the liver from extra amino acids? | Urea | Glucose | Bile salts | Insulin | The kidneys then remove urea in the urine.
+
+## 4 agriculture
+# Climate change and agriculture
+Which gas from burning fuel and forests is a main cause of climate change? | Carbon dioxide | Oxygen | Nitrogen | Hydrogen | It traps heat in the atmosphere.
+# Livestock health
+Which of these is a sign of ill health in a cow? | Loss of appetite | Bright eyes | A smooth, shiny coat | Chewing the cud | A healthy cow eats and chews the cud normally.
+# Livestock breeding
+Mating closely related animals is called | inbreeding | crossbreeding | upgrading | culling | Too much inbreeding makes animals weaker.
+
+## 4 english
+# Tenses and conditionals
+Complete the sentence: "If she had studied, she ___ the exam." | would have passed | will pass | would pass | passed | The third conditional is about a past that did not happen.
+# Concord: subject-verb agreement
+Choose the correct verb: "Either the boys or their father ___ coming." | is | are | were | have been | The verb agrees with the nearer subject, "father".
+# Question tags
+Complete the sentence: "Let's go home, ___?" | shall we | will we | don't we | aren't we | "Let's" takes the tag "shall we".
+# Prepositions
+Choose the correct preposition: "She is married ___ a teacher." | to | with | by | for | We say "married to" someone.

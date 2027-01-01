@@ -5,6 +5,7 @@
  * @var array<string, string> $needs
  * @var array<string, string> $errors
  * @var array<string, mixed> $old
+ * @var array{j: array<string, mixed>, coordinator: string}|null $journey
  */
 $v = static fn (string $k) => array_key_exists($k, $old) ? $old[$k] : ($p[$k] ?? null);
 $myNeeds = array_key_exists('needs', $old) ? (array) $old['needs'] : array_filter(explode(',', (string) ($p['needs'] ?? '')));
@@ -12,7 +13,8 @@ $myNeeds = array_key_exists('needs', $old) ? (array) $old['needs'] : array_filte
 <section class="section section--tight">
     <div class="container narrow-wide">
         <p class="eyebrow">Finished Form 4 in <?= e($p['left_year']) ?></p>
-        <h1>What I am doing now</h1>
+        <h1><?= $journey !== null ? 'My page' : 'What I am doing now' ?></h1>
+        <?php if ($journey !== null): ?><?= $view->partial('alumni_journey', $journey) ?><h2>What I am doing now</h2><?php endif; ?>
         <form method="post" action="/alumni" class="form card">
             <?= $csrf->field() ?>
             <label class="field"><span class="field__label">Right now I am</span>

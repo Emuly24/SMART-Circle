@@ -66,12 +66,7 @@ $hints = [
             </div>
             <label class="field">
                 <span class="field__label">Topic <span class="muted">(links the lesson to students’ requests)</span></span>
-                <select name="topic_id" class="js-topic-select">
-                    <option value="0">No topic</option>
-                    <?php foreach ($topicOptions as $opt): ?>
-                        <option value="<?= e($opt['id']) ?>" data-form="<?= e($opt['form']) ?>" data-subject="<?= e($opt['subject']) ?>" <?= (int) ($lesson['topic_id'] ?? 0) === $opt['id'] ? 'selected' : '' ?>>Form <?= e($opt['form']) ?> · <?= e($opt['label']) ?></option>
-                    <?php endforeach; ?>
-                </select>
+                <?= $view->partial('topic_select', ['topicOptions' => $topicOptions, 'selected' => (int) ($lesson['topic_id'] ?? 0), 'empty' => 'No topic']) ?>
                 <?= $err('topic_id') ?>
             </label>
             <label class="field">
@@ -125,6 +120,19 @@ $hints = [
                 <?php if ($tickets['uses'] !== []): ?><details><summary>Real-life uses students gave (<?= e(count($tickets['uses'])) ?>)</summary><ul><?php foreach ($tickets['uses'] as $t): ?><li><?= e($t['real_life_use']) ?></li><?php endforeach; ?></ul></details><?php endif; ?>
             </div>
         <?php endif; ?>
+        <div class="card section-card" id="timeline">
+            <h2 class="h3">Chapters and captions <span class="muted">(optional)</span></h2>
+            <p class="muted">Each part of your notes put on the board starts a chapter by itself. You can rename them, or add your own.</p>
+            <form method="post" action="/studio/lessons/<?= e($id) ?>/timeline" enctype="multipart/form-data" class="form"><?= $csrf->field() ?>
+                <label class="field"><span class="field__label">Chapters: a time and a title on each line</span>
+                    <textarea name="chapters" rows="5" placeholder="0:00 What speed means&#10;3:20 A worked example"><?= e($timeline['chapters']) ?></textarea><?= $err('chapters') ?></label>
+                <label class="field"><span class="field__label">Captions: what you say, as text</span>
+                    <textarea name="captions" rows="5" placeholder="0:00 Welcome to this lesson.&#10;0:06 Today we look at speed."><?= e($timeline['captions']) ?></textarea><?= $err('captions') ?></label>
+                <label class="field"><span class="field__label">Or a captions file (.srt or .vtt), which replaces the text above</span>
+                    <input type="file" name="captions_file" accept=".srt,.vtt,text/vtt,text/plain"></label>
+                <div class="form-actions"><button type="submit" class="btn btn--small">Save chapters and captions</button></div>
+            </form>
+        </div>
         <div class="card library-box" id="handout">
             <h2>PDF handout <span class="muted">(optional)</span></h2>
             <p>Attach a handout you made elsewhere (for example in Word, saved as PDF). Up to 9 MB.</p>
@@ -163,4 +171,4 @@ $hints = [
     </div>
 </section>
 <script src="<?= e($asset('js/confirm.js')) ?>" defer></script>
-<script src="<?= e($asset('js/lesson-topic.js')) ?>" defer></script>
+<script src="<?= e($asset('js/topic-select.js')) ?>" defer></script>

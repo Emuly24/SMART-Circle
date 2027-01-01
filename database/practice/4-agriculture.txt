@@ -1,0 +1,636 @@
+# Climate change and agriculture
+Q: Which practice helps most when rains become less certain?
+a) planting one late-ripening variety everywhere
+b) planting drought-tolerant varieties and covering the soil
+c) burning crop remains
+A: b
+Hint: Which one saves water in the soil?
+
+Q: Explain how trees on a farm help against climate change and its effects. [3]
+A: They take up carbon dioxide and store carbon. Their roots and leaves protect the soil from heavy rain. They give shade, and their leaves feed the soil.
+
+Words: A changing climate
+greenhouse gas = keeps heat near the Earth
+adaptation = changing how we farm to live with the new climate
+mitigation = doing something against the cause
+drought = a long time with too little rain
+carbon sequestration = storing carbon in trees and soil
+climate-smart agriculture = more food, less risk and fewer gases
+
+## The whole topic
+Q: Which gas do cattle give off that warms the Earth?
+a) methane
+b) nitrogen
+c) oxygen
+A: a
+Steps: It comes from digestion in the rumen.
+Level: 1
+
+Q: What is the difference between weather and climate?
+a) Weather is today; climate is the pattern over many years.
+b) There is none.
+c) Climate is today; weather is for many years.
+A: a
+Steps: One dry year is not yet climate change.
+Level: 1
+
+Q: What does a cover of crop remains on the soil do?
+a) It keeps the soil moist and stops washing away.
+b) It feeds the weeds.
+c) It warms the soil.
+A: a
+Steps: This is called mulching.
+Level: 1
+
+Q: Which seed is best when the rains are short?
+a) a late variety
+b) an early-maturing variety
+c) any old seed
+A: b
+Steps: It is ripe before the rains end.
+Level: 1
+
+Q: Which one is mitigation (making the change smaller)?
+a) planting trees that take in carbon dioxide
+b) building a higher bridge
+c) planting earlier
+A: a
+Steps: The other two are adaptation: living with the change.
+Level: 2
+
+Q: A hectare of trees takes in 8 tonnes of carbon dioxide a year. How many tonnes do 2.5 hectares take in over 4 years?
+A: 80
+Steps: 8 × 2.5 × 4
+Level: 2
+
+Q: Why is growing several different crops safer?
+a) All crops need the same rain.
+b) It needs less work.
+c) If one crop fails, another may still give food.
+A: c
+Steps: It spreads the risk.
+Level: 3
+
+Q: Name three effects of climate change on farming in Malawi. [3]
+A: Rains start later and are less regular, there are more droughts and floods, new pests arrive, harvests fall, and animals have less grass and water.
+Level: 3
+
+# Livestock health
+Q: Which disease is spread by ticks?
+a) East Coast fever
+b) Newcastle disease
+c) foot rot
+A: a
+Hint: Newcastle disease is a virus of chickens, and foot rot comes from wet ground.
+
+Q: Give four signs that a cow is ill. [4]
+A: For example: it does not eat or chew the cud, stands away from the others, has a dull rough coat, a dry nose, a fever, diarrhoea or a cough, or its milk drops suddenly.
+Simple: Know your animals when they are well, and you notice at once when something is wrong.
+
+Words: Healthy animals
+tick = a small animal that sucks blood and carries diseases
+dipping = treating cattle against ticks
+deworming = giving medicine against worms
+quarantine = keeping new or sick animals apart
+mastitis = an infected udder
+zoonosis = a disease that passes from animals to people
+
+## The whole topic
+Q: What is a normal sign of a healthy cow?
+a) a dry, hot nose
+b) standing alone
+c) bright eyes and a good appetite
+A: c
+Steps: A sick animal often stands apart.
+Level: 1
+
+Q: What does deworming do?
+a) It heals wounds.
+b) It kills worms inside the body.
+c) It kills ticks.
+A: b
+Steps: Worms steal food and blood.
+Level: 1
+
+Q: How does a vaccine protect a flock?
+a) It cures every disease.
+b) It feeds the birds.
+c) It trains the body to fight one disease.
+A: c
+Steps: It must be given before the disease comes.
+Level: 1
+
+Q: Newcastle disease attacks …
+a) goats
+b) chickens
+c) cattle
+A: b
+Steps: Vaccinate the whole village flock at the same time.
+Level: 1
+
+Q: A new goat arrives on the farm. What do you do first?
+a) Keep it apart for two to four weeks.
+b) Sell another goat.
+c) Put it with the others.
+A: a
+Steps: This is quarantine.
+Level: 2
+
+Q: Which disease is notifiable: you must report it at once?
+a) a small cut
+b) a broken horn
+c) foot and mouth disease
+A: c
+Steps: It spreads very fast over whole districts.
+Level: 2
+
+Q: A cow of 300 kg needs 1 ml of medicine for each 50 kg. How many ml does it get?
+A: 6
+Steps: 300 ÷ 50
+Level: 3
+
+Q: Why must you not sell milk in the days after an antibiotic? [2]
+A: The medicine is still in the milk. People who drink it take in small amounts, and germs can become resistant. Wait as many days as the label says.
+Level: 3
+
+# Livestock breeding
+Q: A local cow is crossed with a Friesian bull. What part of the calf’s genes is Friesian, in percent? [1]
+A: 50
+Hint: Half comes from each parent.
+
+Q: The calf from this cross grows up and is mated with a Friesian bull again. What part of the next calf is Friesian, in percent? [2]
+A: 75
+Simple: Half from the father, who is all Friesian, and half of what the mother has.
+Hint: 50 from the father, and half of the mother’s 50.
+Steps: 1. Father: 50%
+2. Mother: half of 50% = 25%
+3. 75%
+Level: 2
+Drill: punnett
+
+Q: Give two advantages of artificial insemination. [2]
+A: One good bull can have very many calves, the farmer need not keep a bull, and diseases of mating are not spread.
+
+Words: Breeding
+cross-breeding = mating animals of different breeds
+inbreeding = mating close relatives; the young are often weak
+upgrading = mating with a better breed again and again
+heat = the time when a female accepts the male
+gestation = the time of pregnancy; about 283 days in cattle
+culling = taking poor animals out of the herd
+
+## The whole topic
+Q: What is inbreeding?
+a) mating two breeds
+b) mating close relatives
+c) buying a new bull
+A: b
+Steps: Weak points of both come together.
+Level: 1
+
+Q: What does cross-breeding often give?
+a) weaker young
+b) the same as the mother
+c) young that grow better than both parents
+A: c
+Steps: This is called hybrid vigour.
+Level: 1
+
+Q: Which animal should be kept for breeding?
+a) healthy ones that grow well and have many young
+b) the oldest
+c) the weakest
+A: a
+Steps: Good features are passed on.
+Level: 1
+
+Q: How long is a cow pregnant, in months?
+A: 9
+Steps: About 283 days
+Level: 1
+
+Q: What is a sign that a cow is on heat?
+a) She stands still when others mount her.
+b) She stops walking.
+c) She sleeps all day.
+A: a
+Steps: Bring her to the bull within 12 to 18 hours.
+Level: 2
+
+Q: A herd has 40 cows and gets 32 calves in a year. What is the calving rate, in percent?
+A: 80
+Steps: 32 ÷ 40
+Level: 2
+
+Q: Why should the bull be changed every few years?
+a) So that he does not mate with his own daughters.
+b) Cows forget him.
+c) He becomes too heavy to feed.
+A: a
+Steps: This avoids inbreeding.
+Level: 3
+
+Q: Name four things you look at when you choose a sow or a doe for breeding. [4]
+A: Health, good growth, many young at each birth, enough teats and milk, strong legs, and good records of her mother.
+Level: 3
+
+# Dairy and beef production
+Q: A cow gives 12 litres of milk a day, sold at K600 a litre. Feed and work cost K4,500 a day. What is left each day, in kwacha? [3]
+A: 2700
+Hint: How much does the milk bring?
+Steps: 1. 12 × 600 = 7,200
+2. 7,200 − 4,500 = 2,700
+Drill: farm-profit
+
+Q: Why must milk be cooled soon after milking? [2]
+A: Warm milk is good food for bacteria. They multiply quickly and make it sour. Cold slows them down.
+
+Order: Clean milking by hand
+Wash your hands and the udder
+Dry the udder with a clean cloth
+Milk the first drops into a cup and look at them
+Milk quickly and gently into a clean bucket
+Dip the teats
+Strain the milk and cool it
+
+Words: Milk and meat
+colostrum = the first milk, rich in antibodies
+lactation = the time in which a cow gives milk
+dry period = the weeks without milking before the next calf
+pasteurisation = heating milk to kill germs
+feedlot = where cattle are fattened
+dehorning = taking off horns while the animal is young
+
+## The whole topic
+Q: Which breed gives the most milk?
+a) Brahman
+b) Malawi Zebu
+c) Friesian
+A: c
+Steps: The Zebu stands heat and ticks better.
+Level: 1
+
+Q: What is the first milk after birth called?
+a) colostrum
+b) butter
+c) whey
+A: a
+Steps: It protects the calf from diseases, so it must drink it in the first hours.
+Level: 1
+
+Q: What is mastitis?
+a) a kind of worm
+b) an infection of the udder
+c) a disease of the hoof
+A: b
+Steps: Clean hands and a clean udder prevent it.
+Level: 1
+
+Q: What is done when milk is pasteurised?
+a) It is heated for a short time and cooled quickly.
+b) It is frozen.
+c) Sugar is added.
+A: a
+Steps: Most germs die and the taste stays.
+Level: 1
+
+Q: A cow gives 15 litres a day for 300 days. How many litres is that in all?
+A: 4500
+Steps: 15 × 300
+Level: 2
+
+Q: An ox weighs 420 kg alive, and its carcass weighs 231 kg. What is the dressing percentage?
+A: 55
+Steps: 231 ÷ 420 × 100
+Level: 2
+
+Q: Why are beef cattle fed well in their last months?
+a) to gain weight fast and give good meat
+b) to make them run
+c) to give milk
+A: a
+Steps: This is called finishing.
+Level: 3
+
+Q: Describe clean milking in four steps. [4]
+A: 1. Wash your hands and the udder with clean warm water and dry it. 2. Milk a little from each teat into a dark cup and look for lumps. 3. Milk quickly and fully into a clean metal pail. 4. Filter the milk through a clean cloth, cover it and cool it.
+Level: 3
+
+# Forestry and pasture
+Q: A pasture can feed 20 cattle, but 35 graze on it. What will happen?
+a) overgrazing and erosion
+b) better grass
+c) nothing
+A: a
+Hint: Is the number of animals above the carrying capacity?
+
+Q: How does rotational grazing help the grass? [2]
+A: The animals move from one paddock to the next, so that the grass can rest and grow again. The roots stay strong, and the dung is spread.
+
+Words: Trees and grass
+carrying capacity = how many animals a pasture can feed
+paddock = a fenced part of a pasture
+hay = dried grass
+browse = leaves and twigs that goats eat
+woodlot = a small forest planted for wood
+coppicing = new shoots grow from a cut tree
+afforestation = planting trees where there were none
+
+## The whole topic
+Q: What is agroforestry?
+a) growing trees together with crops or animals
+b) cutting trees
+c) only trees
+A: a
+Steps: Trees give shade, wood, fodder and nitrogen.
+Level: 1
+
+Q: Which tree feeds the soil with its leaves and drops them in the rains?
+a) eucalyptus
+b) Msangu (Faidherbia albida)
+c) pine
+A: b
+Steps: So maize under it gets light and manure.
+Level: 1
+
+Q: What is overgrazing?
+a) too much rain
+b) too many animals on too little grass
+c) grass that is too long
+A: b
+Steps: The soil becomes bare and is washed away.
+Level: 1
+
+Q: A pasture of 30 hectares can feed one cow for every 2 hectares. How many cows is that?
+A: 15
+Steps: 30 ÷ 2
+Level: 1
+
+Q: What is hay?
+a) grass that was cut and dried
+b) grain
+c) grass that was kept wet without air
+A: a
+Steps: Silage is the wet one.
+Level: 2
+
+Q: When should grass be cut for good hay?
+a) when it has just come up
+b) when it is old and yellow
+c) when it begins to flower
+A: c
+Steps: Later it has more fibre and less food.
+Level: 2
+
+Q: Why are seedlings in a tree nursery hardened off?
+a) to get them used to sun and less water
+b) to change their colour
+c) to make them grow faster
+A: a
+Steps: Then they survive better in the field.
+Level: 3
+
+Q: Give four uses of a forest besides wood. [4]
+A: It protects the soil and the rivers, gives honey, fruit, mushrooms and medicine, is a home for animals, brings rain and clean air, and attracts visitors.
+Level: 3
+
+# Farm mechanisation
+Q: A tractor ploughs 0.5 hectares in one hour. How many hours does it need for 6 hectares? [2]
+A: 12
+Hint: How long for one hectare?
+Steps: 1. 1 ÷ 0.5 = 2 hours for each hectare
+2. 6 × 2 = 12 hours
+
+Q: Give two advantages and two disadvantages of using a tractor on small fields. [4]
+A: Advantages: the work is done quickly and on time, and hard ground can be broken. Disadvantages: it costs much money for fuel and repairs, it needs large fields to pay, it presses the soil together, and it takes work from people.
+
+Words: Machines on the farm
+plough = turns the soil over
+harrow = breaks up lumps and levels the soil
+planter = puts seed in rows
+ridger = makes ridges
+power take-off = a turning shaft of the tractor that drives other machines
+four-stroke engine = intake, compression, power, exhaust
+soil compaction = soil pressed hard by heavy wheels
+
+## The whole topic
+Q: Which tool turns the soil over?
+a) a sprayer
+b) a mould-board plough
+c) a harrow
+A: b
+Steps: The harrow breaks the clods afterwards.
+Level: 1
+
+Q: What draws an ox plough?
+a) two trained oxen
+b) a tractor
+c) the farmer
+A: a
+Steps: A pair can plough about half a hectare a day.
+Level: 1
+
+Q: What is the work of a harrow?
+a) pumping water
+b) harvesting
+c) breaking clods and making the soil level
+A: c
+Steps: Then seeds touch the soil well.
+Level: 1
+
+Q: What should be checked on a tractor every morning?
+a) the radio
+b) oil, water, fuel and tyres
+c) the paint
+A: b
+Steps: It takes five minutes and saves the engine.
+Level: 1
+
+Q: A tractor uses 12 litres of diesel for a hectare. Diesel costs K2,500 a litre. What does the diesel for 3 hectares cost, in kwacha?
+A: 90000
+Steps: 1. 12 × 3 = 36 litres
+2. 36 × 2,500 = 90,000
+Level: 2
+
+Q: Why do small farmers often share or hire a tractor?
+a) Tractors need company.
+b) The price is too high for one small farm.
+c) It is the law.
+A: b
+Steps: A group can keep it busy and pay for it.
+Level: 2
+
+Q: Which machine takes the grains off the cob?
+a) a planter
+b) a ridger
+c) a sheller
+A: c
+Steps: It saves days of work.
+Level: 3
+
+Q: How do you store a plough after the season? [3]
+A: Clean off the soil, put grease or old oil on the metal parts, tighten or change worn parts, and keep it under a roof.
+Level: 3
+
+# Farm planning and budgeting
+Q: Maize on one hectare brings K900,000. Its variable costs are K380,000. What is its gross margin, in kwacha? [2]
+A: 520000
+Simple: The gross margin lets you compare crops: which one leaves the most for each hectare?
+Hint: gross margin = income − variable costs
+Steps: 1. 900,000 − 380,000 = 520,000
+Drill: farm-profit
+
+Q: What is a partial budget used for?
+a) to plan the whole farm
+b) to see whether one change is worth it
+c) to pay workers
+A: b
+Hint: “Partial” means only a part.
+
+Order: Make a farm plan
+Write down what you want to reach
+List your land, money, tools and people
+List crops and animals that suit the place
+Work out the gross margin of each
+Choose the best mixture
+Write a budget and a calendar
+Compare the results with the plan at the end
+
+Words: Planning
+gross margin = income minus variable costs
+fixed costs = rent and other costs that do not change
+cash flow = when money comes in and goes out
+break-even point = income just covers the costs
+depreciation = a tool loses value each year
+risk = the chance that something goes wrong
+
+## The whole topic
+Q: What is a fixed cost?
+a) fertiliser
+b) seed
+c) the yearly cost of a shed
+A: c
+Steps: It must be paid even if nothing is planted.
+Level: 1
+
+Q: What is a variable cost?
+a) fertiliser
+b) land rent for the year
+c) a loan for a house
+A: a
+Steps: It grows with the area you plant.
+Level: 1
+
+Q: Income is K750,000 and variable costs are K320,000. What is the gross margin, in kwacha?
+A: 430000
+Steps: Income − variable costs
+Level: 1
+
+Q: From that, fixed costs of K130,000 must be paid. What is the profit, in kwacha?
+A: 300000
+Steps: Gross margin − fixed costs
+Level: 1
+
+Q: What is a cash flow plan for?
+a) to count animals
+b) to see in which months money comes in and goes out
+c) to choose seeds
+A: b
+Steps: Money is often short just when seed must be bought.
+Level: 2
+
+Q: Which choice should a farmer make first?
+a) the colour of the store
+b) the name of the farm
+c) what the land, the water and the market allow
+A: c
+Steps: A good crop without a buyer is a loss.
+Level: 2
+
+Q: A loan of K200,000 costs 24% interest a year. How much must be paid back after one year, in kwacha?
+A: 248000
+Steps: 1. 24% of 200,000 = 48,000
+2. 200,000 + 48,000
+Level: 3
+
+Q: Name four things that a good farm plan says. [4]
+A: What is grown and where, when each work is done, what is needed and what it costs, who does the work, what harvest and income are expected, and what to do if the rains fail.
+Level: 3
+
+# Agricultural development
+Q: What does an agricultural extension worker do?
+a) collects taxes
+b) brings new knowledge to farmers and their problems to researchers
+c) buys all the maize
+A: b
+Simple: The extension worker is a bridge between the research station and the field.
+
+Q: Name three things that hold back farming in Malawi, and suggest one way to improve each. [6]
+A: For example: small fields – use better seed and two crops in one field. Few loans – farmers form savings groups and cooperatives. Bad roads – sell together and ask for repairs. Uncertain rain – irrigate and plant drought-tolerant crops.
+Level: 2
+
+Words: Development
+extension = advice and training for farmers
+subsidy = the state pays part of a price
+land tenure = who may use land and how
+food security = everybody has enough good food at all times
+field day = farmers visit a field to learn
+demonstration plot = a field that shows a better way
+
+## The whole topic
+Q: What is a cooperative?
+a) a government office
+b) a large private farm
+c) farmers who buy and sell together
+A: c
+Steps: Together they get better prices.
+Level: 1
+
+Q: What is value addition?
+a) adding water
+b) turning a harvest into something worth more
+c) raising the price only
+A: b
+Steps: Groundnuts become peanut butter.
+Level: 1
+
+Q: Which one is subsistence farming?
+a) growing food mainly for the family
+b) buying and selling land
+c) growing only for export
+A: a
+Steps: Commercial farming is for the market.
+Level: 1
+
+Q: Why are good roads important for farmers?
+a) They bring rain.
+b) Harvests reach the market fresh and cheaply.
+c) They keep pests away.
+A: b
+Steps: Without a road tomatoes rot at home.
+Level: 1
+
+Q: 1 kg of groundnuts costs K1,500. It makes 0.8 kg of peanut butter, sold at K4,000 a kg. What is the income from 1 kg of nuts, in kwacha?
+A: 3200
+Steps: 0.8 × 4,000
+Level: 2
+
+Q: What does a land title give a farmer?
+a) the right to use the land safely for a long time
+b) free seed
+c) more rain
+A: a
+Steps: People plant trees and build only where they feel safe.
+Level: 2
+
+Q: Where are new maize varieties tested in Malawi?
+a) at agricultural research stations such as Chitedze
+b) in hospitals
+c) in supermarkets
+A: a
+Steps: Then extension workers bring them to farmers.
+Level: 3
+
+Q: Say how education, credit and markets each help farming to develop. [3]
+A: Education: farmers learn better methods and keep records. Credit: they can buy seed and tools before the harvest. Markets: a good and sure price makes it worth growing more.
+Level: 3

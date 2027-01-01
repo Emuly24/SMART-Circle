@@ -37,7 +37,7 @@ final class HonestyController
     public function decideException(Request $request): Response
     {
         $approve = $request->input('decision') === 'approve';
-        $this->access->decideException((int) $request->input('user_id'), (int) $request->input('topic_id'), $approve, (int) $this->context->userId());
+        $this->access->decideException((int) $request->input('user_id'), (int) $request->input('topic_id'), $approve, (int) $this->context->userId(), $request->input('note'));
         $this->session->flash('success', $approve ? 'Opened early for this student. They have been told.' : 'Declined. The student has been told it opens when their school teaches it.');
 
         return Response::redirect('/studio/checks');

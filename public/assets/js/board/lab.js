@@ -1,272 +1,81 @@
 /**
- * Board lab page: record a lesson (strokes + voice), keep it on this device,
- * replay it, export it as a .scl file and open files recorded elsewhere.
+ * The board studio: write on the board, record it with your voice, keep the part on this device, replay it.
+ * One recording is one part. Pausing never ends it; only "Stop & save" makes a part, and "Discard" makes none.
  */
 
-import { BoardState, COLORS, PAGE_H, PAGE_W, Renderer, drawShape } from './board-core.js';
-import { buildShape, GROUPS, STAMPS, SUBJECTS } from './board-stamps.js';
-import { canvasMeasure, emptyTablePages, layout, noteLines, tablePages } from './board-notes.js';
+import { Renderer } from './board-core.js';
+import { setUpDesk, showBoardState } from './board-desk.js';
 import { BoardInput } from './board-input.js';
+import { bounds } from './board-geom.js';
+import { Paper } from './board-paper.js';
+import { printPage } from './board-print.js';
+import { boardSvg } from './board-svg.js';
+import { chaptersOf } from './chapters.js';
+import { deleteLocal, encodeLesson, saveLocal } from './lesson-file.js';
+import { formatTime } from './player.js';
 import { LessonClock, VoiceRecorder } from './recorder.js';
-import { decodeLesson, encodeLesson, listLocal, loadLocal, saveLocal, deleteLocal } from './lesson-file.js';
-import { formatTime, LessonPlayer } from './player.js';
-import { uploadLesson } from './lesson-upload.js';
+import { setUpAdding } from './studio-add.js';
+import { openLesson, refreshLibrary, replay } from './studio-replay.js';
+import { setUpSuggestions } from './suggest.js';
+import { $, $$, ask, closeDialog, el, formatBytes, openDialog, say, setting } from './studio-ui.js';
 
-const $ = (sel) => document.querySelector(sel);
-const $$ = (sel) => Array.from(document.querySelectorAll(sel));
-const status = (text) => { $('#status').textContent = text; };
-
-/* ---------------- Recording ---------------- */
+/* ---------------- The board ---------------- */
 
 const clock = new LessonClock();
 const voice = new VoiceRecorder();
+const canvas = $('#board');
+const paper = new Paper(canvas);
+const renderer = new Renderer(canvas, { paper });
+
 let events = [];
-let recording = false;      // a recording session exists (running or paused)
+let mode = 'idle';          // idle | starting | recording | paused | saving
 let lessonId = null;
 let autosaveTimer = null;
-let pageCount = 1;
+let levels = [];            // loudness of the voice, one digit for every quarter of a second
+let held = false;           // paused by the studio itself while something is being added
 
-const boardCanvas = $('#board');
-const renderer = new Renderer(boardCanvas);
-const input = new BoardInput(boardCanvas, renderer, () => clock.now(), (event) => {
-    if (recording) events.push(event);
+const input = new BoardInput(canvas, renderer, () => clock.now(), (event) => {
+    if (mode !== 'idle') events.push(event);
 });
 
 input.onChange = () => {
-    $('#fingers-draw').checked = input.fingersDraw;
-    $('#page-label').textContent = `Page ${input.state.pageIndex + 1}`;
+    const { page, pageIndex, pages } = input.state;
+    $('#page-label').textContent = `Page ${pageIndex + 1}${pages.length > 1 ? ` of ${pages.length}` : ''}`;
+    $('#page-prev').disabled = pageIndex === 0;
+    $('#hide-notes').checked = !page.paper;
+    showBoardState(input);
 };
-renderer.render(input.state);
-
-// Laser trails fade over time, so keep repainting while any are visible.
-(function animate() {
-    if (input.state.lasers.length) renderer.render(input.state, Infinity, clock.now());
-    requestAnimationFrame(animate);
-})();
-
-window.addEventListener('resize', () => {
-    renderer.resize();
-    renderer.render(input.state, Infinity, clock.now());
-});
-
-// Tools, colours, sizes
-$$('[data-tool]').forEach((btn) => btn.addEventListener('click', () => {
-    input.tool = btn.dataset.tool;
-    $$('[data-tool]').forEach((b) => b.classList.toggle('is-active', b === btn));
-    $('#shapes-open').classList.remove('is-active');
-    status(btn.title.split(':')[0]);
-}));
-$$('[data-color]').forEach((btn) => btn.addEventListener('click', () => {
-    input.color = COLORS[btn.dataset.color];
-    if (input.tool === 'eraser' || input.tool === 'laser') $('[data-tool="pen"]').click();
-    $$('[data-color]').forEach((b) => b.classList.toggle('is-active', b === btn));
-}));
-$$('[data-size]').forEach((btn) => btn.addEventListener('click', () => {
-    input.penWidth = Number(btn.dataset.size);
-    $$('[data-size]').forEach((b) => b.classList.toggle('is-active', b === btn));
-}));
-$('#undo').addEventListener('click', () => input.undo());
-$('#redo').addEventListener('click', () => input.redo());
-$('#clear').addEventListener('click', () => input.clearPage());
-$('#page-prev').addEventListener('click', () => {
-    if (input.state.pageIndex > 0) input.goToPage(input.state.pageIndex - 1);
-});
-$('#page-next').addEventListener('click', () => {
-    const next = input.state.pageIndex + 1;
-    pageCount = Math.max(pageCount, next + 1);
-    input.goToPage(next);
-});
-$('#fingers-draw').addEventListener('change', (e) => { input.fingersDraw = e.target.checked; });
-
-// Type tool: tap the board, type a line (text or an equation), press Enter.
-const entry = $('#text-entry');
-const entryInput = $('#text-input');
-let entryPoint = null;
-input.onTextRequest = (p) => {
-    entryPoint = p;
-    entry.hidden = false;
-    entryInput.value = '';
-    entryInput.focus();
+input.onHint = say;
+const suggestions = setUpSuggestions({ input, renderer, canvas });
+input.onSelect = (selection) => {
+    $('#select-bar').hidden = !selection || selection.m !== null;
+    suggestions.onSelect(selection);
+    adding.onSelect();
 };
-const closeEntry = () => { entry.hidden = true; entryPoint = null; };
-entry.addEventListener('submit', (e) => {
-    e.preventDefault();
-    if (entryPoint) input.addText(entryInput.value, [entryPoint[0], entryPoint[1], 0.5, Math.round(clock.now())]);
-    closeEntry();
-});
-$('#text-cancel').addEventListener('click', closeEntry);
-entryInput.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeEntry();
-    // Enter starts a new line; Ctrl/Cmd + Enter adds the text.
-    if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); entry.requestSubmit(); }
-});
-$('#text-size').addEventListener('change', (e) => { input.textSize = Number(e.target.value); });
+input.redraw();
 
-/* ---------------- Panels: Shapes and Notes ---------------- */
-
-const openPanel = (id) => {
-    $$('.board-panel').forEach((panel) => { panel.hidden = panel.id !== id; });
-};
-$$('[data-close]').forEach((b) => b.addEventListener('click', () => { $('#' + b.dataset.close).hidden = true; }));
-
-// Shapes: ready-made illustrations (circuit symbols, apparatus, ...). Pick one, then tap the board.
-input.buildShape = buildShape;
-(function buildShapesList() {
-    const list = $('#shapes-list');
-    for (const group of GROUPS) {
-        const section = document.createElement('section');
-        section.className = 'shapes-group';
-        section.dataset.subject = group.split(' · ')[0];
-        const h = document.createElement('h3');
-        h.textContent = group;
-        const grid = document.createElement('div');
-        grid.className = 'shapes-grid';
-        for (const [key, def] of Object.entries(STAMPS).filter(([, d]) => d.group === group)) {
-            const btn = document.createElement('button');
-            btn.type = 'button';
-            btn.className = 'shape-btn';
-            btn.dataset.stamp = key;
-            btn.dataset.find = `${def.name} ${group}`.toLowerCase();
-            const cv = document.createElement('canvas');
-            cv.width = 128;
-            cv.height = 128;
-            const ctx = cv.getContext('2d');
-            ctx.fillStyle = '#FFFFFF';
-            ctx.fillRect(0, 0, 128, 128);
-            drawShape(ctx, buildShape(key, 64, 64, 112, COLORS.ink, 3, key, 0), Infinity);
-            const label = document.createElement('span');
-            label.textContent = def.name;
-            btn.append(cv, label);
-            btn.addEventListener('click', () => {
-                input.stampKey = key;
-                input.tool = 'stamp';
-                $$('[data-tool]').forEach((b) => b.classList.remove('is-active'));
-                $('#shapes-open').classList.add('is-active');
-                $$('.shape-btn').forEach((b) => b.classList.toggle('is-active', b === btn));
-                $('#shapes-panel').hidden = true;
-                status(`${def.name}: tap the board where it should go. Choose Pen to draw again.`);
-            });
-            grid.append(btn);
-        }
-        section.append(h, grid);
-        list.append(section);
-    }
-    const subject = $('#shapes-subject');
-    for (const name of SUBJECTS) subject.append(new Option(name, name));
-    const search = $('#shapes-search');
-    const filter = () => {
-        const want = subject.value;
-        const words = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-        $$('.shapes-group').forEach((sec) => {
-            let shown = 0;
-            sec.querySelectorAll('.shape-btn').forEach((b) => {
-                const ok = (!want || sec.dataset.subject === want) && words.every((w) => b.dataset.find.includes(w));
-                b.hidden = !ok;
-                if (ok) shown++;
-            });
-            sec.hidden = shown === 0;
-        });
-    };
-    subject.addEventListener('change', filter);
-    search.addEventListener('input', filter);
-})();
-$('#shapes-open').addEventListener('click', () => openPanel('shapes-panel'));
-$('#stamp-size').addEventListener('change', (e) => { input.stampBox = Number(e.target.value); });
-
-// Notes: lay the text of written notes out on board pages, to record over them.
-let notesPrelude = [];          // notes put on the board before recording: they can start the lesson
-let notesLoaded = false;
-const getJson = async (url) => {
-    const res = await fetch(url, { credentials: 'same-origin', headers: { Accept: 'application/json' } });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    return res.json();
-};
-$('#notes-open').addEventListener('click', async () => {
-    openPanel('notes-panel');
-    if (notesLoaded) return;
-    const select = $('#notes-select');
-    try {
-        const data = await getJson('/studio/notes/board-list');
-        select.innerHTML = '';
-        if (data.notes.length === 0) select.append(new Option('No notes yet: write some in Notes & slides', ''));
-        for (const n of data.notes) select.append(new Option(`Form ${n.form} · ${n.subject} · ${n.title}`, String(n.id)));
-        notesLoaded = true;
-    } catch {
-        select.innerHTML = '';
-        select.append(new Option('Your notes could not be loaded', ''));
-    }
-});
-$('#notes-put').addEventListener('click', async () => {
-    const id = $('#notes-select').value;
-    if (!id) return;
-    try {
-        const note = await getJson(`/studio/notes/${encodeURIComponent(id)}/board`);
-        putPages(layout(noteLines(note.title, note.blocks), canvasMeasure()), note.title);
-        $('#notes-panel').hidden = true;
-    } catch {
-        status('Those notes could not be put on the board. Please try again.');
-    }
-});
-
-/** Puts laid-out pages on the board: on this page if it is empty, else after the last page. */
-function putPages(pages, title) {
-    const used = input.state.strokes.some((st) => !input.state.removed.has(st.id));
-    const start = used ? input.state.pages.length : input.state.pageIndex;
-    const made = input.addPages(pages, start);
-    input.goToPage(start);
-    pageCount = Math.max(pageCount, start + pages.length);
-    if (!recording) notesPrelude.push(...made);
-    const n = pages.length;
-    const shownTitle = title.replace(/[\^_]\{([^}]*)\}/g, '$1').replace(/[\^_]/g, '');
-    status(`“${shownTitle}” is on ${n} board page${n === 1 ? '' : 's'}${n > 1 ? ' (▶ for the next)' : ''}.${recording ? '' : ' Press Record when ready.'}`);
-}
-
-// Tables: standard reference tables (enthalpies, periodic table, formulas, ...) or an empty table to fill in.
-let tablesLoaded = false;
-const SUBJECT_NAMES = { mathematics: 'Mathematics', physics: 'Physics', chemistry: 'Chemistry', biology: 'Biology', english: 'English grammar' };
-$('#tables-open').addEventListener('click', async () => {
-    openPanel('tables-panel');
-    if (tablesLoaded) return;
-    const select = $('#tables-select');
-    try {
-        const data = await getJson('/studio/reference');
-        select.innerHTML = '';
-        for (const [subject, list] of Object.entries(data.tables)) {
-            const group = document.createElement('optgroup');
-            group.label = SUBJECT_NAMES[subject] || subject;
-            for (const [key, title] of Object.entries(list)) group.append(new Option(title, key));
-            select.append(group);
-        }
-        tablesLoaded = true;
-    } catch {
-        select.innerHTML = '';
-        select.append(new Option('The tables could not be loaded', ''));
-    }
-});
-$('#tables-put').addEventListener('click', async () => {
-    const key = $('#tables-select').value;
-    if (!key) return;
-    try {
-        const table = await getJson(`/studio/reference/${encodeURIComponent(key)}`);
-        putPages(tablePages(table, canvasMeasure()), table.title);
-        $('#tables-panel').hidden = true;
-    } catch {
-        status('That table could not be put on the board. Please try again.');
-    }
-});
-$('#tables-empty').addEventListener('click', () => {
-    const cols = Math.max(1, Math.min(8, Number($('#tables-cols').value) || 3));
-    const rows = Math.max(1, Math.min(12, Number($('#tables-rows').value) || 4));
-    putPages(emptyTablePages(cols, rows), `Empty ${cols} × ${rows} table`);
-    $('#tables-panel').hidden = true;
-});
-
-// Full screen: the board fills the screen (the top bar hides; the tools stay).
 const refit = () => {
     renderer.resize();
-    renderer.render(input.state, Infinity, clock.now());
+    input.redraw();
 };
-$('#fullscreen').addEventListener('click', async () => {
+if (typeof ResizeObserver === 'function') new ResizeObserver(refit).observe(canvas);
+else window.addEventListener('resize', refit);
+document.fonts?.ready.then(() => {
+    renderer.baseKey = '';      // text drawn before the font arrived
+    input.redraw();
+});
+
+const desk = setUpDesk({ input, canvas });
+const { pickTool, clearBoard } = desk;
+const nextPage = () => input.goToPage(input.state.pageIndex + 1);
+
+$('#page-prev').addEventListener('click', () => input.goToPage(input.state.pageIndex - 1));
+$('#page-next').addEventListener('click', nextPage);
+$('#hide-notes').addEventListener('change', (e) => input.showNotes(!e.target.checked));
+setting('noise', $('#noise-reduction'), (on) => { voice.noiseReduction = on; });
+
+// Full screen: the board fills the screen (the top bar hides; the tools stay).
+async function toggleFullScreen() {
     const on = !document.body.classList.contains('board-focus');
     document.body.classList.toggle('board-focus', on);
     const root = document.documentElement;
@@ -277,346 +86,338 @@ $('#fullscreen').addEventListener('click', async () => {
     } catch {
         // Some tablets do not allow full screen for pages; hiding the top bar still gives more room.
     }
-    refit();
-});
+}
+$('#fullscreen').addEventListener('click', toggleFullScreen);
 document.addEventListener('fullscreenchange', () => {
     if (!document.fullscreenElement) document.body.classList.remove('board-focus');
-    refit();
 });
-$('#text-centred').addEventListener('change', (e) => { input.textCentred = e.target.checked; });
 
-// Save the current page as a picture (to add to notes or share).
+// Save the drawing on this page as a picture (to add to notes or share).
+const download = (blob, name) => {
+    const a = el('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+    say('Your drawing is saved. Add it to notes with “Add a picture”.');
+};
+const drawn = () => input.state.strokes.filter((s) => !input.state.removed.has(s.id));
 $('#snapshot').addEventListener('click', () => {
-    const canvas = document.createElement('canvas');
-    canvas.width = PAGE_W;
-    canvas.height = PAGE_H;
-    const pic = new Renderer(canvas);
-    pic.canvas.width = PAGE_W;
-    pic.canvas.height = PAGE_H;
-    pic.scale = 1;
-    pic.offsetX = 0;
-    pic.offsetY = 0;
-    const state = new BoardState();
-    state.pages = input.state.pages;
-    state.pageIndex = input.state.pageIndex;
-    state.removed = input.state.removed;
-    pic.render(state);
-    canvas.toBlob((blob) => {
-        if (!blob) return;
-        const a = document.createElement('a');
-        a.href = URL.createObjectURL(blob);
-        a.download = `board-page-${input.state.pageIndex + 1}.png`;
-        document.body.appendChild(a);
-        a.click();
-        a.remove();
-        setTimeout(() => URL.revokeObjectURL(a.href), 2000);
-        status('Page saved as a picture. Add it to notes with “Add a picture”.');
-    }, 'image/png');
+    if (drawn().length === 0) {
+        say('There is no drawing on this page yet.');
+        return;
+    }
+    const height = Math.min(input.state.page.h, Math.max(1000, Math.ceil((bounds(drawn())?.[3] || 0) + 40)));
+    const pic = printPage(drawn(), { height });
+    pic.toBlob((blob) => { if (blob) download(blob, `board-page-${input.state.pageIndex + 1}.png`); }, 'image/png');
+});
+$('#snapshot-svg').addEventListener('click', () => {
+    if (drawn().length === 0) say('There is no drawing on this page yet.');
+    else download(new Blob([boardSvg(drawn())], { type: 'image/svg+xml' }), `board-page-${input.state.pageIndex + 1}.svg`);
 });
 
-$('#rec').addEventListener('click', async () => {
-    if (!recording) {
-        await startRecording();
-    } else if (clock.running) {
-        clock.pause();
-        voice.pause();
-        setRecUi('paused');
-    } else {
-        voice.resume();
-        clock.start();
-        setRecUi('recording');
-    }
+/* ---------------- Recording ---------------- */
+
+const adding = setUpAdding({
+    input,
+    paper,
+    isHeld: () => held,
+    choose: () => pickTool('select'),
+    hold() {
+        if (mode !== 'recording') return;
+        held = true;
+        pauseRecording();
+    },
+    goOn() {
+        if (!held) return;
+        held = false;
+        if (mode === 'paused') resumeRecording();
+    },
 });
+
+$('#rec').addEventListener('click', recordKey);
 $('#stop').addEventListener('click', stopRecording);
+$('#discard').addEventListener('click', discardRecording);
+
+function recordKey() {
+    if (mode === 'idle') startRecording();
+    else if (mode === 'recording') pauseRecording();
+    else if (mode === 'paused') {
+        held = false;
+        adding.close();
+        resumeRecording();
+    }
+}
+
+function setMode(next) {
+    mode = next;
+    const rec = $('#rec');
+    rec.classList.toggle('is-recording', next === 'recording');
+    rec.classList.toggle('is-paused', next === 'paused');
+    rec.disabled = next === 'starting' || next === 'saving';
+    $('#rec-label').textContent = { idle: 'Record', starting: 'Starting…', recording: 'Pause', paused: 'Go on', saving: 'Saving…' }[next];
+    rec.setAttribute('aria-label', { idle: 'Start recording', recording: 'Pause the recording', paused: 'Go on with the same part' }[next] || $('#rec-label').textContent);
+    $('#stop').disabled = $('#discard').disabled = !['recording', 'paused'].includes(next);
+    $('#noise-reduction').disabled = next !== 'idle';
+}
 
 async function startRecording() {
-    events = [];
+    let start = [];
+    if (!input.state.isBlank || input.state.pages.length > 1) {
+        const keep = await ask('Start with this board?', 'The new part can begin with what is on the board now, or with a blank board.', [
+            { label: 'Start with this board', value: true }, { label: 'Blank board', value: false, look: 'btn--ghost' },
+        ]);
+        if (keep === null) return;
+        if (keep) start = input.asEvents();
+        else input.load();
+    }
+    setMode('starting');
+    voice.reset();
     clock.reset();
-    lessonId = `lesson-${Date.now()}`;
     let withVoice = false;
-
     if (voice.supported) {
         try {
-            status('Allow the microphone to record your voice…');
+            say('Allow the microphone to record your voice…');
             await voice.open();
-            await voice.start();
+            await voice.start(0);
             withVoice = true;
         } catch (err) {
             console.warn(err);
-            if (!confirm('The microphone is not available. Record the board only, without voice?')) {
-                status('Recording cancelled');
-                return;
-            }
+            voice.reset();
         }
-    } else if (!confirm('This browser cannot record audio. Record the board only?')) {
+    }
+    if (!withVoice && !await ask('Record without your voice?', voice.supported ? 'The microphone is not available. Check that this site may use it, or record the board only.' : 'This browser cannot record sound. You can record the board only.', [
+        { label: 'Record the board only', value: true }, { label: 'Cancel', value: false, look: 'btn--ghost' },
+    ])) {
+        setMode('idle');
+        say('Recording cancelled');
         return;
     }
-
-    // Start from a clean board so the lesson is self-contained, keeping notes put on the board for it.
-    const keepNotes = notesPrelude.length > 0 && confirm('Start the recording with the notes you put on the board?');
-    input.state.reset();
-    input.history = [];
-    input.redoStack = [];
-    pageCount = 1;
-    if (keepNotes) {
-        // Renumber so the notes start on page 1 of the lesson.
-        const first = Math.min(...notesPrelude.filter((ev) => ev.type === 'page').map((ev) => ev.index));
-        for (const ev of notesPrelude) {
-            const copy = ev.type === 'page' ? { ...ev, t: 0, index: ev.index - first } : { ...ev, t: 0 };
-            input.state.apply(copy);
-            events.push(copy);
-            if (copy.type === 'page') pageCount = Math.max(pageCount, copy.index + 1);
-        }
-        const back = { type: 'page', t: 0, index: 0 };
-        input.state.apply(back);
-        events.push(back);
-    }
-    notesPrelude = [];
-    renderer.render(input.state);
-    input.onChange();
-
+    lessonId = `lesson-${Date.now()}`;
+    events = start.slice();
+    levels = [];
     clock.start();
-    recording = true;
-    setRecUi('recording');
-    status(withVoice ? `Recording voice (${voice.mime.split(';')[0]}) and board` : 'Recording board only');
+    setMode('recording');
+    say(withVoice ? 'Recording your voice and the board' : 'Recording the board only');
     autosaveTimer = setInterval(autosave, 15000);
     tick();
 }
 
-async function stopRecording() {
-    if (!recording) return;
+function pauseRecording() {
+    if (mode !== 'recording') return;
     clock.pause();
-    clearInterval(autosaveTimer);
-    const audio = voice.recorder ? await voice.stop() : null;
-    voice.close();
-    recording = false;
-    setRecUi('idle');
+    voice.pause();
+    setMode('paused');
+    say(held ? 'Paused while you add to the board' : 'Paused. “Go on” continues the same part.');
+    autosave();
+}
 
-    const title = `Lesson ${new Date().toLocaleString()}`;
-    const blob = encodeLesson({ title, durationMs: Math.round(clock.now()), events, audioMime: audio ? audio.type : '' }, audio);
-    await saveLocal(lessonId, title, blob);
-    status(`Saved on this device (${formatBytes(blob.size)})`);
-    await refreshLibrary();
+async function resumeRecording() {
+    if (mode !== 'paused') return;
+    setMode('starting');
+    try {
+        if (voice.parts.length) await voice.resume(clock.now());
+    } catch (err) {
+        console.warn(err);
+        setMode('paused');
+        say('The microphone could not be opened again. Nothing is lost: try “Go on” once more, or stop and save.');
+        return;
+    }
+    clock.start();
+    setMode('recording');
+    say('Recording: the same part goes on');
+    tick();
+}
+
+voice.onInterrupted = () => {
+    if (mode !== 'recording') return;
+    pauseRecording();
+    say('The microphone was taken by something else, so the recording is paused. “Go on” continues the same part.');
+};
+
+function makeFile(title) {
+    const sound = voice.collect();
+    const durationMs = Math.round(clock.now());
+    return encodeLesson({
+        title, durationMs, events, chapters: chaptersOf(events, durationMs), ...(sound && levels.some((v) => v > 0) ? { levels: Array.from(levels, (v) => v || 0).join('') } : {}), audioMime: sound ? voice.mime : '', ...(sound && sound.parts.length > 1 ? { audioParts: sound.parts } : {}),
+    }, sound?.blob || null);
+}
+
+const saveDialog = $('#save-dialog');
+async function stopRecording() {
+    if (!['recording', 'paused'].includes(mode)) return;
+    held = false;
+    adding.close();
+    pauseRecording();
+    $('#save-info').textContent = `${formatTime(clock.now())} on ${input.state.pages.length} page${input.state.pages.length === 1 ? '' : 's'}. It is saved on this device first; then you can upload it.`;
+    $('#save-name').value ||= input.state.meta.flatMap((m) => m.notes)[0]?.title || `Lesson ${new Date().toLocaleString()}`;
+    openDialog(saveDialog);
+    $('#save-name').select();
+}
+$('#save-back').addEventListener('click', () => {
+    closeDialog(saveDialog);
+    say('Still paused. “Go on” continues the same part.');
+});
+$('#save-delete').addEventListener('click', () => {
+    closeDialog(saveDialog);
+    discardRecording();
+});
+$('#save-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    closeDialog(saveDialog);
+    setMode('saving');
+    const id = lessonId;
+    await voice.finish();
+    const title = $('#save-name').value.trim() || 'Lesson';
+    const blob = makeFile(title);
+    try {
+        await saveLocal(id, title, blob);
+    } catch (err) {
+        console.error(err);
+        setMode('paused');
+        say('This device has no room left for the part. Delete an old one under Replay, then press Stop & save again.');
+        return;
+    }
+    await endSession();
+    say(`Saved on this device (${formatBytes(blob.size)})`);
     switchMode('replay');
-    await openLesson(blob, `${lessonId}.scl`);
+    await openLesson(blob, `${id}.scl`);
+});
+
+async function discardRecording() {
+    if (!['recording', 'paused'].includes(mode)) return;
+    held = false;
+    adding.close();
+    pauseRecording();
+    if (!await ask('Delete this recording?', `${formatTime(clock.now())} of voice and writing will be deleted. What is on the board stays there.`, [
+        { label: 'Keep it', value: false }, { label: 'Delete it', value: true, look: 'btn--ghost btn--danger-text' },
+    ])) return;
+    await voice.finish();
+    await endSession();
+    say('The recording is deleted. Record again when you are ready.');
 }
 
-async function autosave() {
-    if (!recording) return;
-    // Board strokes are always safe; audio so far is included as captured.
-    const audio = new Blob(voice.chunks, { type: voice.mime });
-    const blob = encodeLesson({ title: 'Unsaved recording (auto-saved)', durationMs: Math.round(clock.now()), events, audioMime: voice.mime }, audio.size ? audio : null);
-    await saveLocal(`${lessonId}-autosave`, 'Unsaved recording (auto-saved)', blob);
+/** Closes the microphone and removes the safety copy: a part never appears twice. */
+async function endSession() {
+    clearInterval(autosaveTimer);
+    voice.reset();
+    events = [];
+    const id = lessonId;
+    lessonId = null;
+    clock.reset();
+    $('#rec-time').textContent = '0:00';
+    $('#rec-size').textContent = '';
+    $('#save-name').value = '';
+    setMode('idle');
+    await saving;
+    await deleteLocal(`${id}-autosave`).catch(() => {});
 }
 
-function setRecUi(state) {
-    const rec = $('#rec');
-    rec.classList.toggle('is-recording', state === 'recording');
-    rec.classList.toggle('is-paused', state === 'paused');
-    $('#rec-label').textContent = state === 'recording' ? 'Pause' : state === 'paused' ? 'Resume' : 'Record';
-    rec.setAttribute('aria-label', $('#rec-label').textContent);
-    $('#stop').disabled = state === 'idle';
+let saving = Promise.resolve();
+function autosave() {
+    if (!lessonId) return;
+    const id = `${lessonId}-autosave`;
+    const blob = makeFile('Unfinished recording');
+    saving = saving.then(() => saveLocal(id, 'Unfinished recording', blob)).catch((err) => console.warn(err));
 }
 
 function tick() {
-    if (!recording) return;
+    if (mode !== 'recording') return;
     const ms = clock.now();
+    if (voice.stream) {
+        const level = voice.level();
+        levels[Math.floor(ms / 250)] = level;
+        $('#rec').style.setProperty('--level', String(level / 9));
+    }
     $('#rec-time').textContent = formatTime(ms);
-    const audioBytes = voice.chunks.reduce((sum, c) => sum + c.size, 0);
-    const strokeBytes = JSON.stringify(events).length;
-    const perHour = ms > 10000 ? ((audioBytes + strokeBytes) / ms) * 3600000 : 0;
-    $('#rec-size').textContent = `${formatBytes(audioBytes + strokeBytes)}${perHour ? ` · ≈${formatBytes(perHour)}/hour` : ''}`;
-    setTimeout(tick, 500);
+    $('#rec-size').textContent = voice.bytes ? formatBytes(voice.bytes) : '';
+    setTimeout(tick, 250);
 }
 
 window.addEventListener('beforeunload', (e) => {
-    if (recording) {
+    if (mode !== 'idle') {
         e.preventDefault();
         e.returnValue = '';
     }
 });
+document.addEventListener('visibilitychange', () => { if (document.hidden) autosave(); });
 
-/* ---------------- Replay ---------------- */
+/* ---------------- Keyboard ---------------- */
 
-let player = null;
-let exportUrl = null;
+let mouse = null;
+canvas.addEventListener('pointermove', (e) => { mouse = e.pointerType === 'mouse' ? e : null; });
+canvas.addEventListener('pointerleave', () => { mouse = null; });
+
+const KEYS = {
+    r: recordKey, s: stopRecording, d: discardRecording, c: () => clearBoard('marks'), C: () => clearBoard('page'),
+    l: () => pickTool('laser'), ...desk.keys,
+    n: () => $('#notes-open').click(), f: toggleFullScreen, '?': () => openDialog($('#keys-dialog')),
+    ArrowLeft: () => input.goToPage(input.state.pageIndex - 1), ArrowRight: nextPage, PageUp: () => input.goToPage(input.state.pageIndex - 1), PageDown: nextPage,
+};
+
+document.addEventListener('keydown', (e) => {
+    const typing = e.target.closest('input:not([type=checkbox]):not([type=radio]), textarea, select, dialog, .board-panel, .menu__list');
+    if (typing || $('#mode-record').hidden || e.altKey) return;
+    if (e.ctrlKey || e.metaKey) {
+        desk.controlKey(e);
+        return;
+    }
+    if (e.key === ' ') {
+        // A button that has the focus keeps its own space bar.
+        if (e.target.closest('button, summary, a') && !mouse) return;
+        e.preventDefault();
+        if (!e.repeat) {
+            input.pointing = true;
+            input.lastFocus = null;
+            if (mouse) input.pointAt(input.point(mouse, null));
+        }
+        return;
+    }
+    // Enter: the next point of the slides; a button that has the focus keeps its own Enter.
+    if (e.key === 'Enter') {
+        if (!e.repeat && !e.target.closest('button, summary, a')) adding.nextPoint();
+        return;
+    }
+    const act = KEYS[e.key] || KEYS[e.key.toLowerCase()];
+    if (!act || (e.repeat && !e.key.startsWith('Arrow'))) return;
+    e.preventDefault();
+    act();
+});
+document.addEventListener('keyup', (e) => {
+    if (e.key === ' ' && input.pointing) {
+        e.preventDefault();
+        input.pointing = false;
+    }
+});
+$('#keys-open').addEventListener('click', () => openDialog($('#keys-dialog')));
+$$('[data-dialog-close]').forEach((b) => b.addEventListener('click', () => closeDialog(b.closest('dialog'))));
+
+/* ---------------- Board and Replay ---------------- */
 
 $$('[data-mode]').forEach((btn) => btn.addEventListener('click', () => switchMode(btn.dataset.mode)));
 
-function switchMode(mode) {
-    if (mode === 'replay' && recording) {
-        status('Stop the recording first');
+function switchMode(next) {
+    if (next === 'replay' && mode !== 'idle') {
+        say('Stop the recording first');
         return;
     }
     $$('[data-mode]').forEach((b) => {
-        const on = b.dataset.mode === mode;
+        const on = b.dataset.mode === next;
         b.classList.toggle('is-active', on);
         b.setAttribute('aria-selected', String(on));
     });
-    $('#mode-record').hidden = mode !== 'record';
-    $('#mode-replay').hidden = mode !== 'replay';
-    if (mode === 'record') {
-        player?.pause();
-        renderer.resize();
-        renderer.render(input.state);
+    $('#mode-record').hidden = next !== 'record';
+    $('#mode-replay').hidden = next !== 'replay';
+    if (next === 'record') {
+        replay.pause();
+        refit();
     } else {
         refreshLibrary();
-        player?.renderer.resize();
-        player?.draw(player.time(), true);
+        replay.refit();
     }
 }
 
-async function refreshLibrary() {
-    const items = await listLocal();
-    const list = $('#library');
-    list.replaceChildren(...items.map((item) => {
-        const li = document.createElement('li');
-        const open = document.createElement('button');
-        open.type = 'button';
-        open.className = 'library__item';
-        open.textContent = `${item.title} · ${formatBytes(item.size)}`;
-        open.addEventListener('click', async () => openLesson(await loadLocal(item.id), `${item.id}.scl`));
-        const del = document.createElement('button');
-        del.type = 'button';
-        del.className = 'library__delete';
-        del.setAttribute('aria-label', `Delete ${item.title}`);
-        del.textContent = '✕';
-        del.addEventListener('click', async () => {
-            if (confirm(`Delete "${item.title}" from this device?`)) {
-                await deleteLocal(item.id);
-                refreshLibrary();
-            }
-        });
-        const up = document.createElement('button');
-        up.type = 'button';
-        up.className = 'library__upload-btn';
-        const uploadedId = uploadedLessonId(item.id);
-        up.textContent = uploadedId ? '✓ On site' : '⬆ Upload';
-        up.setAttribute('aria-label', `Upload ${item.title} to the site`);
-        up.disabled = item.id.endsWith('-autosave');
-        up.addEventListener('click', () => uploadItem(item, up));
-        li.append(open, up, del);
-        return li;
-    }));
-    $('#library-empty').hidden = items.length > 0;
-}
-
-function uploadedLessonId(localId) {
-    try {
-        return localStorage.getItem(`sc-uploaded-${localId}`);
-    } catch {
-        return null;
-    }
-}
-
-let uploading = false;
-async function uploadItem(item, button) {
-    if (uploading) return;
-    const note = $('#upload-status');
-    const existing = uploadedLessonId(item.id);
-    if (existing) {
-        window.location.href = `/studio/lessons/${existing}`;
-        return;
-    }
-    uploading = true;
-    button.disabled = true;
-    note.hidden = false;
-    try {
-        const blob = await loadLocal(item.id);
-        const lessonId = await uploadLesson(blob, {
-            clientKey: item.id,
-            title: item.title,
-            onProgress: (sent, total, msg) => {
-                const pct = total ? Math.round((sent / total) * 100) : 0;
-                note.textContent = `Uploading "${item.title}": ${pct}% ${msg || ''}`;
-                button.textContent = `${pct}%`;
-            },
-        });
-        try {
-            localStorage.setItem(`sc-uploaded-${item.id}`, String(lessonId));
-        } catch {
-            // Private mode: the site still has the lesson.
-        }
-        note.textContent = 'Uploaded. Add the real-life sections and publish it on the lesson page.';
-        button.textContent = '✓ On site';
-        status('Lesson uploaded to the site');
-        const link = document.createElement('a');
-        link.href = `/studio/lessons/${lessonId}`;
-        link.className = 'library__link';
-        link.textContent = 'Open lesson details →';
-        note.append(' ', link);
-    } catch (err) {
-        console.error(err);
-        note.textContent = err.message || 'Upload failed. Your lesson is still saved on this device.';
-        button.textContent = '⬆ Retry';
-    } finally {
-        uploading = false;
-        button.disabled = false;
-    }
-}
-
-$('#import').addEventListener('change', async (e) => {
-    const file = e.target.files?.[0];
-    if (file) await openLesson(file, file.name);
-    e.target.value = '';
-});
-
-async function openLesson(blob, filename) {
-    try {
-        const { lesson, audio } = await decodeLesson(blob);
-        player?.destroy();
-        player = new LessonPlayer($('#replay'), lesson, audio);
-        player.onTick = (t, playing) => {
-            $('#play-time').textContent = `${formatTime(t)} / ${formatTime(player.duration)}`;
-            $('#seek').value = player.duration ? String(Math.round((t / player.duration) * 1000)) : '0';
-            $('#play').textContent = playing ? '❚❚' : '▶';
-            $('#play').setAttribute('aria-label', playing ? 'Pause' : 'Play');
-        };
-        player.onTick(0, false);
-        $('#play').disabled = false;
-        $('#seek').disabled = false;
-
-        if (exportUrl) URL.revokeObjectURL(exportUrl);
-        exportUrl = URL.createObjectURL(blob);
-        const link = $('#export');
-        link.href = exportUrl;
-        link.download = filename.endsWith('.scl') ? filename : `${filename}.scl`;
-        link.hidden = false;
-
-        const strokes = lesson.events.filter((ev) => ev.type === 'stroke').length;
-        $('#player-info').textContent = `${lesson.title || 'Lesson'} · ${formatTime(lesson.durationMs)} · ${strokes} strokes · ${audio ? `voice ${audio.type.split(';')[0] || 'audio'}` : 'no voice'} · ${formatBytes(blob.size)}`;
-        status('Lesson loaded');
-    } catch (err) {
-        console.error(err);
-        status(err.message || 'Could not open that lesson');
-    }
-}
-
-$('#play').addEventListener('click', async () => {
-    if (!player) return;
-    if (player.playing) {
-        player.pause();
-    } else {
-        try {
-            await player.play();
-        } catch (err) {
-            console.error(err);
-            status(`This device cannot play this recording's audio (${err.message || err.name})`);
-        }
-    }
-});
-$('#seek').addEventListener('input', (e) => {
-    if (player) player.seek((Number(e.target.value) / 1000) * player.duration);
-});
-$$('[data-rate]').forEach((btn) => btn.addEventListener('click', () => {
-    player?.setRate(Number(btn.dataset.rate));
-    $$('[data-rate]').forEach((b) => b.classList.toggle('is-active', b === btn));
-}));
-
-function formatBytes(bytes) {
-    if (bytes < 1024) return `${Math.round(bytes)} B`;
-    if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(0)} KB`;
-    return `${(bytes / 1024 / 1024).toFixed(1)} MB`;
-}
-
+setMode('idle');
 refreshLibrary();

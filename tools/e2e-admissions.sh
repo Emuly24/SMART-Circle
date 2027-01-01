@@ -44,7 +44,7 @@ sql "DELETE FROM login_attempts"
 
 echo "Public pages"
 check "home shows Apply button"           "Apply now" "$(curl -s "$BASE/")"
-check "home shows the seat chart"         "24 of 24 seats open" "$(curl -s "$BASE/")"
+for P in / /apply /about; do check "no seat numbers on $P" "none" "$(curl -s "$BASE$P" | grep -qiE 'seats (open|available)|places across|class="seat' && echo shown || echo none)"; done
 check "apply form loads"                  "Apply to SMART Circle" "$(curl -s "$BASE/apply")"
 
 echo "Spam protection and validation"
@@ -63,6 +63,17 @@ REF=$(ref_of +265991000002)
 check "reference format"                   "SC-" "$REF"
 check "report stored"                      "image/jpeg" "$(sql "SELECT report_mime FROM applications WHERE reference='$REF'")"
 check "science track saved"                "science" "$(sql "SELECT track FROM applications WHERE reference='$REF'")"
+# start_quiz JAR: keep the ticks the page offers (last year's work), and press Start.
+start_quiz() {
+    local page T ids=() id
+    page=$(curl -s -b "$1" -c "$1" "$BASE/apply/quiz")
+    T=$(grep -oE 'name="_token" value="[^"]+"' <<<"$page" | head -1 | sed -E 's/.*value="//;s/"//')
+    for id in $(grep -oE 'name="covered\[\]" value="[0-9]+" checked' <<<"$page" | grep -oE '[0-9]+'); do ids+=(--data-urlencode "covered[]=$id"); done
+    curl -s -o /dev/null -w '%{http_code} %{redirect_url}' -b "$1" -c "$1" --data-urlencode "_token=$T" "${ids[@]}" "$BASE/apply/quiz/start"
+}
+check "first: what has your class covered?" "What has your class covered?" "$(curl -s -b "$A" -c "$A" "$BASE/apply/quiz")"
+check "  the clock is not running yet"     "NULL" "$(sql "SELECT quiz_started_at FROM applications WHERE reference='$REF'")"
+check "  start -> questions"               "303 $BASE/apply/quiz" "$(start_quiz "$A")"
 Q=$(curl -s -b "$A" -c "$A" "$BASE/apply/quiz")
 check "quiz has 10 questions"              "10" "$(grep -c 'class="card quiz-q"' <<<"$Q")"
 check "quiz never reveals answers"         "0" "$(grep -ciE 'explanation|data-correct|name="correct"|Moving them back' <<<"$Q" || true)"
@@ -79,7 +90,8 @@ H="$WORK/h.txt"
 apply "$H" "Thoko Mwale" male 4 0991000003 mathematics,english,biology,physics physics,biology >/dev/null
 check "humanities track saved"             "humanities" "$(sql "SELECT track FROM applications WHERE phone='+265991000003'")"
 check "physics help dropped"               "biology" "$(sql "SELECT help_subjects FROM applications WHERE phone='+265991000003'")"
-check "humanities quiz has 6 questions"    "6" "$(curl -s -b "$H" "$BASE/apply/quiz" | grep -c 'class="card quiz-q"')"
+start_quiz "$H" >/dev/null
+check "humanities quiz: no physics"        "biology,english,mathematics" "$(curl -s -b "$H" "$BASE/apply/quiz" | grep -oE 'badge--[a-z]+' | sort -u | sed 's/badge--//' | paste -sd,)"
 
 echo "Status check"
 S="$WORK/s.txt"
@@ -100,6 +112,7 @@ T=$(token "$TJ" "$BASE/studio/admissions/$ID")
 curl -s -o /dev/null -b "$TJ" -c "$TJ" --data-urlencode "_token=$T" --data-urlencode "decision=admit" --data-urlencode "note=Strong motivation" "$BASE/studio/admissions/$ID/decision"
 PAGE=$(curl -s -b "$TJ" "$BASE/studio/admissions/$ID")
 CODE=$(grep -oE 'class="reference">[A-Z0-9 ]+<' <<<"$PAGE" | sed -E 's/.*>([A-Z0-9 ]+)</\1/' | tr -d ' ')
+PAGE_ADMIT=$PAGE
 check "admit shows an 8-char setup code"   "8" "${#CODE}"
 check "WhatsApp link to the student"       "wa.me/265991000002" "$PAGE"
 check "student account created"            "student" "$(sql "SELECT role FROM users WHERE phone='+265991000002'")"
@@ -130,12 +143,17 @@ check "letter renders for tutor"           "Congratulations" "$LTXT"
 check "  letter names the student"         "Dear Chikondi," "$LTXT"
 check "  letter shows reference + school"  "Ref: $REF" "$LTXT"
 check "  letter names the guardian"        "Parent/guardian: Mary Phiri" "$LTXT"
+KEY=$(grep -oE "letters%2F$LETTER%3Fk%3D[A-Za-z0-9_-]+" <<<"$PAGE_ADMIT" | head -1 | sed 's/.*%3D//')
+check "WhatsApp message carries the letter" "1" "$([[ -n "$KEY" ]] && echo 1)"
+check "  the private link opens it"        "Congratulations" "$(curl -s "$BASE/letters/$LETTER?k=$KEY")"
+check "  another key does not"             "404" "$(curl -s -o /dev/null -w '%{http_code}' "$BASE/letters/$LETTER?k=${KEY%?}")"
+check "letter: the code comes on WhatsApp" "sends it to you on WhatsApp" "$LTXT"
 check "letter hidden from strangers"       "404" "$(curl -s -o /dev/null -w '%{http_code}' "$BASE/letters/$LETTER")"
 check "verify page: genuine"               "Genuine" "$(curl -s "$BASE/verify/$(tr 'A-Z' 'a-z' <<<"$LETTER")")"
 check "verify unknown code: not found"     "404" "$(curl -s -o /dev/null -w '%{http_code}' "$BASE/verify/LZZZZZZZ")"
 check "applicant sees letter link"         "/letters/$LETTER" "$(T=$(token "$S" "$BASE/apply/status"); curl -s -b "$S" -c "$S" --data-urlencode "_token=$T" --data-urlencode "reference=$REF" --data-urlencode "phone=0991000002" "$BASE/apply/status")"
 check "applicant can open own letter"      "200" "$(curl -s -o /dev/null -w '%{http_code}' -b "$S" "$BASE/letters/$LETTER")"
-check "home seat chart updated"            "23 of 24 seats open" "$(curl -s "$BASE/")"
+check "the tutor sees the seats"           "23 of 24 seats open" "$(curl -s -b "$TJ" "$BASE/studio/admissions")"
 
 echo "Student account setup"
 W="$WORK/w.txt"
@@ -169,7 +187,7 @@ check "dashboard links the certificate"    "/letters/$PCODE" "$(curl -s -b "$W" 
 check "certificate lists the vows"         "I will challenge the tutor constructively." "$(curl -s -b "$W" "$BASE/letters/$PCODE")"
 check "certificate is verifiable"          "Genuine" "$(curl -s "$BASE/verify/$PCODE")"
 check "tutor sees goals and habits"        "growth-minded" "$(curl -s -b "$TJ" "$BASE/studio/admissions/$ID")"
-check "student dashboard after onboarding" "Hello, Chikondi" "$(curl -s -b "$W" "$BASE/dashboard")"
+check "student dashboard after onboarding" "Chikondi" "$(curl -s -b "$W" "$BASE/dashboard" | grep '<h1')"
 check "code cannot be reused"              "do not match" "$(W2="$WORK/w2.txt"; T=$(token "$W2" "$BASE/welcome"); curl -s -b "$W2" -c "$W2" --data-urlencode "_token=$T" --data-urlencode "phone=0991000002" --data-urlencode "code=$CODE" "$BASE/welcome")"
 L2="$WORK/l2.txt"; T=$(token "$L2" "$BASE/login")
 check "normal login with new password"     "303 $BASE/dashboard" "$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' -b "$L2" -c "$L2" --data-urlencode "_token=$T" --data-urlencode "phone=0991000002" --data-urlencode "password=my-new-pass-1" "$BASE/login")"

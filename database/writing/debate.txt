@@ -1,0 +1,63 @@
+name: Debate
+intro: You speak for or against one sentence, the motion, and try to win the listeners with reasons. You may have to defend what you do not believe.
+words: 200-350
+register: formal
+checks: address_listeners, side, other_side
+
+## part: greeting | Greeting and motion
+help: Greet the chairperson, the judges, the other side and the audience. Say the motion and your side.
+starts: Mr Chairman, / Madam Chairperson, honourable judges, worthy opponents and members of the audience,
+
+## part: opening | Opening | body
+help: Explain the important words of the motion, and give your main idea in one sentence.
+starts: What do we mean by / I stand here to support / I strongly oppose
+
+## part: middle | Your points | body, long
+help: Two or three points. For each one: say it, explain it, and prove it with an example or a fact.
+starts: My first point is / The evidence is clear: / Consider / In addition,
+
+## part: answer | Answer the other side | body
+help: Say what your opponents think, politely, and then show why it is not enough.
+starts: My opponents will tell you that / It is true that ... However, / They have forgotten
+
+## part: ending | Ending | body
+help: Your side again, in one strong sentence. Ask the audience to support it. Then thank them.
+starts: For these reasons, I beg you to / Ladies and gentlemen, / Thank you.
+
+## tone
+- Attack the idea, never the person. Say "My worthy opponent is mistaken", not "You are lying".
+- Use strong but honest words: clearly, in fact, the evidence shows.
+- Questions that need no answer work well: "Who pays for this?"
+- Prepare both sides. You will know what comes.
+
+## mistakes
+- Only opinions: "It is bad because it is not good".
+- "According to research" without saying which. Use what you can show.
+- Forgetting to answer the other side.
+- Shouting. A quiet, clear point wins.
+
+## model: Motion: "Homework should be stopped in all secondary schools." You oppose.
+@greeting
+Madam Chairperson, honourable judges, worthy opponents and members of the audience, the motion says that homework should be stopped in all secondary schools. I stand here to oppose it.
+>> Everyone is greeted once. The motion and the side are clear in the first breath.
+@opening
+By homework we mean short tasks that a student does alone, after the lesson. My opponents may be thinking of punishment: fifty sums until midnight. That is not homework. That is bad homework. My main point is simple: what you have not done alone, you cannot yet do.
+>> Explaining the word takes away the other side's best example. The main idea is one sentence, easy to remember.
+@middle
+My first point is that homework shows the truth. In class we all nod when the teacher explains. At home, with an empty page, we discover what we did not understand. Last term I could follow every chemistry lesson, and I could not balance one equation on my own. Homework told me that in March, and not in the examination room.
+
+In addition, homework teaches us to organise our time. Nobody will ring a bell for us when we are farmers, nurses or engineers. A student who can plan one hour alone has learned something that no lesson can teach.
+>> Two points, each with a reason and an example. An honest example from the speaker's own life is strong proof.
+@answer
+My opponents will tell you that many students have work to do at home, and no light. That is true, and it is serious. However, the answer is less homework, better chosen, and time to do it at school. If a path is stony, we clear it. We do not close the school.
+>> It takes the strongest point of the other side seriously and agrees with part of it. Then it offers a better answer. The picture of the path is easy to remember.
+@ending
+Madam Chairperson, homework is the place where we make our mistakes cheaply. Take it away, and we shall make them in the examination, where they are expensive. I beg you to oppose the motion. Thank you.
+>> A new and strong way to say the main idea, a clear request and thanks.
+
+## prompts
+- "Boarding schools are better than day schools." Support or oppose.
+- "Farming should be a compulsory subject for every student." Support or oppose.
+- "Mobile phones do more harm than good to students." Support or oppose.
+- "Examinations are the best way to measure a student." Support or oppose.
+- "Money cannot buy happiness." Support or oppose.

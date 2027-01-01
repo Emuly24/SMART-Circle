@@ -1,0 +1,1292 @@
+# Quadratic Equations
+Q: Solve x^2 − 5x + 6 = 0. What is the larger value of x? [3]
+A: 3
+Simple: If two numbers multiply to zero, one of them must be zero. So write the equation as two brackets multiplied together.
+Hint: Which two numbers multiply to 6 and add up to −5?
+Hint: (x − 2)(x − 3) = 0
+Steps: 1. (x − 2)(x − 3) = 0
+2. x − 2 = 0 or x − 3 = 0
+3. x = 2 or x = 3, so the larger one is 3
+Sample: x^2 − 5x + 6 = 0 // one side must be zero
+(x − 2)(x − 3) = 0 // −2 × −3 = 6 and −2 − 3 = −5
+x = 2 or x = 3 // each bracket gives one answer
+Mistake: Writing x = −2 or x = −3. The sign changes when the bracket is zero.
+Drill: quadratic
+
+Q: A garden is 3 m longer than it is wide. Its area is 40 m². How wide is it, in metres? [4]
+A: 5
+Hint: Call the width x. How long is it?
+Hint: x(x + 3) = 40
+Steps: 1. x^2 + 3x − 40 = 0
+2. (x + 8)(x − 5) = 0
+3. x = −8 or x = 5. A width cannot be negative, so it is 5 m.
+Level: 3
+
+Order: Solve by completing the square
+Divide so that x^2 has the coefficient 1
+Move the constant to the other side
+Add the square of half the coefficient of x to both sides
+Write the left side as a square
+Take the square root of both sides, with ±
+Solve for x
+
+Words: Quadratics
+quadratic equation = an equation whose highest power is x^2
+roots = the solutions of the equation
+discriminant = b^2 − 4ac
+completing the square = making one side a perfect square
+quadratic formula = gives x from a, b and c for every quadratic
+
+## The whole topic
+Q: Solve x^2 = 49. What is the positive value of x?
+A: 7
+Steps: 7 × 7 = 49. The other answer is −7.
+Level: 1
+
+Q: Solve x(x − 9) = 0. What is the larger value of x?
+A: 9
+Steps: One of the factors must be 0.
+Level: 1
+
+Q: Solve x^2 + 2x − 15 = 0. What is the positive value of x?
+A: 3
+Steps: (x + 5)(x − 3) = 0
+Level: 1
+
+Q: Solve 2x^2 − 7x + 3 = 0. What is the larger value of x?
+A: 3
+Steps: (2x − 1)(x − 3) = 0
+Level: 1
+
+Q: What must be added to x^2 + 10x to make a perfect square?
+A: 25
+Steps: Half of 10 is 5, and 5^2 = 25.
+Level: 2
+
+Q: Use the formula on x^2 − 4x + 1 = 0. What is the larger value of x, to two decimal places?
+A: 3.73
+Within: 3
+Steps: x = frac{4 + √12}{2}
+Level: 2
+
+Q: How many real solutions has x^2 + x + 5 = 0?
+a) 0
+b) 1
+c) 2
+A: a
+Steps: b^2 − 4ac = 1 − 20 is negative.
+Level: 2
+
+Q: Which equation has the roots 2 and −3?
+a) x^2 + x − 6 = 0
+b) x^2 + 5x + 6 = 0
+c) x^2 − x − 6 = 0
+A: a
+Steps: (x − 2)(x + 3) = x^2 + x − 6
+Level: 3
+
+Q: The product of two consecutive even numbers is 168. Find them. Show your work. [4]
+A: n(n + 2) = 168, so n^2 + 2n − 168 = 0 and (n + 14)(n − 12) = 0. The numbers are 12 and 14, or −14 and −12.
+Level: 3
+
+# Irrational Numbers
+Q: Simplify √72 as a√2. What is a? [2]
+A: 6
+Simple: Look for a square number hiding inside. It can leave the root.
+Hint: Which square number goes into 72?
+Hint: 72 = 36 × 2
+Steps: 1. √72 = √36 × √2
+2. = 6√2
+Mistake: Stopping at 3√8. 8 still has the square number 4 inside.
+Drill: surds
+
+Q: Rationalise the denominator of frac{6}{√3}. [2]
+A: 2√3
+Hint: Multiply top and bottom by √3.
+Steps: 1. frac{6 × √3}{√3 × √3} = frac{6√3}{3}
+2. = 2√3
+Level: 2
+
+Words: Numbers and roots
+rational number = can be written as a fraction of whole numbers
+irrational number = cannot be written as a fraction, such as √2 and π
+surd = a root that does not come out exactly
+rationalise = remove the root from the bottom of a fraction
+conjugate = the same two terms with the other sign between them
+
+## The whole topic
+Q: Which number is irrational?
+a) √16
+b) 0.25
+c) √5
+A: c
+Steps: It cannot be written as a fraction.
+Level: 1
+
+Q: Simplify √50 as a√2. What is a?
+A: 5
+Steps: 50 = 25 × 2
+Level: 1
+
+Q: Work out √3 × √12.
+A: 6
+Steps: √36
+Level: 1
+
+Q: 3√5 + 4√5 − 2√5 = a√5. What is a?
+A: 5
+Steps: Count the roots like apples.
+Level: 1
+
+Q: Work out (√7 + 2)(√7 − 2).
+A: 3
+Steps: (a + b)(a − b) = a^2 − b^2
+Level: 2
+
+Q: frac{10}{√5} = a√5. What is a?
+A: 2
+Steps: Multiply above and below by √5.
+Level: 2
+
+Q: √18 + √8 is …
+a) 6√2
+b) 5√2
+c) √26
+A: b
+Steps: 3√2 + 2√2
+Level: 3
+
+Q: Rationalise the denominator of frac{1}{3 − √2}. [3]
+A: Multiply above and below by 3 + √2: frac{3 + √2}{9 − 2} = frac{3 + √2}{7}.
+Level: 3
+
+# Circle Geometry (Chord Properties)
+Q: A chord is 16 cm long and the radius is 10 cm. How far is the chord from the centre, in cm? [3]
+A: 6
+Simple: The line from the centre to the middle of the chord makes a right angle. So there is a right-angled triangle waiting for Pythagoras.
+Hint: The perpendicular from the centre halves the chord.
+Hint: The sides are 8, d and 10.
+Steps: 1. Half the chord: 8 cm
+2. d^2 = 10^2 − 8^2 = 36
+3. d = 6 cm
+Mistake: Using 16 instead of its half.
+Level: 2
+Drill: pythagoras
+
+Q: Two chords of a circle are equal. What can you say about their distances from the centre, and why? [2]
+A: They are the same distance from the centre. Each half chord, the radius and the distance make a right-angled triangle. Two sides are equal in both triangles, so the third sides are equal too.
+
+Words: Chords
+chord = a line joining two points of a circle
+perpendicular bisector = cuts a line in half at a right angle
+equidistant = at the same distance
+segment = the part of a circle cut off by a chord
+arc = a part of the circumference
+
+## The whole topic
+Q: A line from the centre at right angles to a chord …
+a) touches the circle
+b) cuts the chord into two equal parts
+c) is as long as the chord
+A: b
+Steps: This is used with Pythagoras.
+Level: 1
+
+Q: A circle has a radius of 13 cm. A chord is 5 cm from the centre. How long is the chord, in cm?
+A: 24
+Steps: 1. Half: √(169 − 25) = 12
+2. 2 × 12 = 24
+Level: 1
+
+Q: A chord of 12 cm is 8 cm from the centre. What is the radius, in cm?
+A: 10
+Steps: √(6^2 + 8^2)
+Level: 1
+
+Q: What is the longest chord of a circle?
+a) a tangent
+b) the radius
+c) the diameter
+A: c
+Steps: It goes through the centre.
+Level: 1
+
+Q: Two parallel chords of 6 cm and 8 cm lie on opposite sides of the centre. The radius is 5 cm. How far apart are they, in cm?
+A: 7
+Steps: √(25 − 9) + √(25 − 16) = 4 + 3
+Level: 2
+
+Q: Two chords are at the same distance from the centre. They are …
+a) equal
+b) diameters
+c) parallel
+A: a
+Steps: And equal chords have equal distances.
+Level: 2
+
+Q: Chords AB and CD cut at X. AX = 4, XB = 6 and CX = 3. How long is XD?
+A: 8
+Steps: AX × XB = CX × XD
+Level: 3
+
+Q: A broken plate has a straight edge of 24 cm, and its deepest point is 8 cm from that edge. Find the radius of the plate. [4]
+A: (r − 8)^2 + 12^2 = r^2. So 208 = 16r and r = 13 cm.
+Level: 3
+
+# Algebraic Fractions
+Q: Simplify frac{x^2 − 9}{x + 3}. [2]
+A: x − 3
+Simple: You may cancel only what is multiplied. So first turn the top into brackets.
+Hint: The top is a difference of two squares.
+Steps: 1. x^2 − 9 = (x + 3)(x − 3)
+2. Cancel (x + 3)
+3. x − 3
+Mistake: Cancelling the x’s or the 3’s one by one. They are added, not multiplied.
+
+Q: Solve frac{x}{2} + frac{x}{3} = 10. What is x? [3]
+A: 12
+Hint: Multiply every term by 6.
+Steps: 1. 3x + 2x = 60
+2. 5x = 60
+3. x = 12
+Mistake: Forgetting to multiply the 10 as well.
+Level: 2
+
+Order: Add two algebraic fractions
+Factorise the denominators
+Find the lowest common denominator
+Write each fraction with that denominator
+Add or subtract the numerators
+Simplify the answer
+
+Words: Fractions with letters
+lowest common denominator = the smallest expression that all bottoms go into
+cancel = divide top and bottom by the same factor
+undefined = when the bottom would be zero
+numerator = the top of a fraction
+
+## The whole topic
+Q: frac{6x^2}{2x} is …
+a) 3x
+b) 3x^2
+c) 4x
+A: a
+Steps: Divide the numbers and take one x away.
+Level: 1
+
+Q: frac{x}{4} + frac{x}{4} is …
+a) frac{x}{2}
+b) frac{x}{8}
+c) frac{x^2}{4}
+A: a
+Steps: frac{2x}{4}
+Level: 1
+
+Q: frac{x^2 + 5x + 6}{x + 2} is …
+a) x + 6
+b) x + 3
+c) x + 5
+A: b
+Steps: (x + 2)(x + 3) ÷ (x + 2)
+Level: 1
+
+Q: frac{2}{x} × frac{x^2}{6} is …
+a) frac{x}{3}
+b) frac{3}{x}
+c) 3x
+A: a
+Steps: frac{2x^2}{6x}
+Level: 1
+
+Q: frac{1}{x} + frac{1}{2x} is …
+a) frac{1}{3x}
+b) frac{2}{3x}
+c) frac{3}{2x}
+A: c
+Steps: frac{2}{2x} + frac{1}{2x}
+Level: 2
+
+Q: For which x has frac{5}{x − 4} no value?
+a) 0
+b) 4
+c) 5
+A: b
+Steps: The denominator would be 0.
+Level: 2
+
+Q: Solve frac{12}{x} = 3.
+A: 4
+Steps: 12 = 3x
+Level: 2
+
+Q: Solve frac{x + 1}{2} = frac{x + 4}{3}.
+A: 5
+Steps: 1. 3(x + 1) = 2(x + 4)
+2. x = 5
+Level: 3
+
+Q: Write frac{3}{x − 1} − frac{2}{x + 2} as one fraction. [3]
+A: frac{3(x + 2) − 2(x − 1)}{(x − 1)(x + 2)} = frac{x + 8}{(x − 1)(x + 2)}.
+Level: 3
+
+# Sets
+Q: In a class of 35, 20 students like football, 18 like netball and 8 like both. How many like neither? [3]
+A: 5
+Simple: Those who like both are counted twice when you add 20 and 18. Take them away once.
+Hint: Draw two circles that overlap and start in the middle.
+Hint: Only football: 20 − 8
+Steps: 1. Only football 12, both 8, only netball 10
+2. 12 + 8 + 10 = 30
+3. 35 − 30 = 5
+Mistake: 20 + 18 = 38 is more than the class has: the 8 were counted twice.
+Level: 2
+
+Q: A = {1, 2, 3, 4} and B = {3, 4, 5}. Which set is A ∩ B?
+a) {1, 2, 3, 4, 5}
+b) {3, 4}
+c) {1, 2}
+d) {5}
+A: b
+Hint: ∩ means “in both”.
+Steps: 1. 3 and 4 are in A and also in B.
+
+Words: Sets
+union = everything in one set or the other, or in both
+intersection = what is in both sets
+complement = what is not in the set
+subset = a set that lies completely inside another
+empty set = a set with nothing in it
+universal set = everything we are talking about
+
+## The whole topic
+Q: What does A ∪ B mean?
+a) what is not in A
+b) what is in A or in B or in both
+c) what is in both
+A: b
+Steps: ∩ stands for both.
+Level: 1
+
+Q: A = {2, 4, 6, 8}. What is n(A)?
+A: 4
+Steps: Count the members.
+Level: 1
+
+Q: How many subsets has a set with 3 members?
+A: 8
+Steps: 2 × 2 × 2. The empty set counts too.
+Level: 1
+
+Q: n(A) = 12, n(B) = 15 and n(A ∩ B) = 5. What is n(A ∪ B)?
+A: 22
+Steps: Those in both would be counted twice.
+Level: 1
+
+Q: U = {1, 2, 3, 4, 5} and A = {1, 3}. What is A′?
+a) {2, 4, 5}
+b) {1, 3}
+c) {}
+A: a
+Steps: What is in U but not in A.
+Level: 2
+
+Q: The set of boys in a girls' school is …
+a) the empty set
+b) a subset of 1
+c) infinite
+A: a
+Steps: It has no member.
+Level: 2
+
+Q: Of 50 families 30 grow maize, 25 grow beans and 10 grow both. How many grow neither?
+A: 5
+Steps: 1. 30 + 25 − 10 = 45
+2. 50 − 45 = 5
+Level: 3
+
+Q: 40 students: 22 take Biology, 18 Physics and 16 Agriculture. 8 take Biology and Physics, 7 Physics and Agriculture, 6 Biology and Agriculture, and 3 all three. How many take none? [4]
+A: 22 + 18 + 16 − 8 − 7 − 6 + 3 = 38. So 2 students take none.
+Level: 3
+
+# Mapping and Functions
+Q: f(x) = 3x − 4. Find f(5). [1]
+A: 11
+Simple: A function is a machine. Put 5 in, it does its work, and a number comes out.
+Hint: Put 5 in the place of x.
+Steps: 1. f(5) = 3 × 5 − 4
+2. = 11
+
+Q: f(x) = 2x + 6. Find the inverse of f. [3]
+A: f^{−1}(x) = frac{x − 6}{2}
+Hint: Write y = 2x + 6 and make x the subject.
+Steps: 1. y − 6 = 2x
+2. x = frac{y − 6}{2}
+3. Write x in the place of y.
+Sample: y = 2x + 6 // call the result y
+x = frac{y − 6}{2} // undo the last step first
+f^{−1}(x) = frac{x − 6}{2} // change the letter
+Mistake: Writing frac{1}{2x + 6}. The inverse undoes the function; it is not “one over” it.
+Level: 2
+
+Words: Functions
+domain = the values you may put in
+range = the values that come out
+function = gives exactly one result for each value
+inverse function = goes back from the result to the start
+composite function = one function after another
+many-to-one = several values give the same result
+
+## The whole topic
+Q: Which mapping is a function?
+a) one x goes to two y
+b) some x go nowhere
+c) every x goes to exactly one y
+A: c
+Steps: Two x may share one y.
+Level: 1
+
+Q: f(x) = x^2 + 1. What is f(−3)?
+A: 10
+Steps: (−3) × (−3) + 1
+Level: 1
+
+Q: f(x) = 5x − 2 and f(a) = 18. What is a?
+A: 4
+Steps: 5a = 20
+Level: 1
+
+Q: f(x) = 2x and g(x) = x + 3. What is fg(4)?
+A: 14
+Steps: First g: 7. Then f: 14.
+Level: 1
+
+Q: With the same functions, what is gf(4)?
+A: 11
+Steps: First f: 8. Then g: 11.
+Level: 2
+
+Q: What is the domain of a function?
+a) the graph
+b) the set of x values that go in
+c) the set of results
+A: b
+Steps: The results are the range.
+Level: 2
+
+Q: The inverse of f(x) = x − 7 is …
+a) 7x
+b) x + 7
+c) 7 − x
+A: b
+Steps: Do the opposite.
+Level: 2
+
+Q: f(x) = frac{x + 1}{2}. What is the inverse of f at 5?
+A: 9
+Steps: frac{x + 1}{2} = 5, so x = 9
+Level: 3
+
+Q: Find the inverse of f(x) = frac{3x − 1}{4}. [3]
+A: y = frac{3x − 1}{4}, so 4y = 3x − 1 and x = frac{4y + 1}{3}. The inverse is frac{4x + 1}{3}.
+Level: 3
+
+# Circle Geometry (Angle Properties)
+Q: An arc makes an angle of 110° at the centre of a circle. What angle does it make at the circumference, in degrees? [1]
+A: 55
+Simple: The centre is nearer to the arc, so the arc looks twice as wide from there.
+Hint: The angle at the centre is twice the angle at the circumference.
+Steps: 1. 110° ÷ 2 = 55°
+Mistake: Doubling instead of halving.
+
+Q: ABCD is a cyclic quadrilateral and angle A is 78°. What is angle C, in degrees? [2]
+A: 102
+Hint: A and C are opposite each other.
+Steps: 1. Opposite angles of a cyclic quadrilateral add up to 180°.
+2. 180° − 78° = 102°
+
+Words: Angles in circles
+angle in a semicircle = always 90°
+cyclic quadrilateral = all four corners lie on one circle
+angles in the same segment = they are equal
+subtend = to make an angle at a point
+exterior angle of a cyclic quadrilateral = equals the opposite inside angle
+
+## The whole topic
+Q: What is an angle in a semicircle, in degrees?
+A: 90
+Steps: Half of 180°.
+Level: 1
+
+Q: Two angles stand on the same arc, with their points on the circle. They are …
+a) different
+b) equal
+c) 90° together
+A: b
+Steps: Angles in the same segment.
+Level: 1
+
+Q: The angle at the circumference is 35°. What is the angle at the centre on the same arc, in degrees?
+A: 70
+Steps: Twice as large
+Level: 1
+
+Q: In a cyclic quadrilateral the opposite angles are 2x and 3x. What is x, in degrees?
+A: 36
+Steps: 5x = 180°
+Level: 1
+
+Q: AB is a diameter and C is on the circle. Angle A is 28°. What is angle B, in degrees?
+A: 62
+Steps: Angle C is 90°.
+Level: 2
+
+Q: O is the centre, and angle OAB is 25° for a chord AB. What is angle AOB, in degrees?
+A: 130
+Steps: OA = OB, so the triangle has two angles of 25°.
+Level: 2
+
+Q: An outside angle of a cyclic quadrilateral is equal to …
+a) the angle next to it
+b) 90°
+c) the inside angle opposite
+A: c
+Steps: Both make 180° with the same angle.
+Level: 3
+
+Q: Prove that the angle at the centre is twice the angle at the circumference. [4]
+A: Draw the line from the point C on the circle through the centre O. OA = OC, so the triangle OAC has two equal angles a, and the outside angle at O is 2a. In the same way the other part is 2b. Together 2a + 2b = 2(a + b).
+Level: 3
+
+# Transformation
+Q: The point (3, 5) is reflected in the x-axis. What is the y coordinate of its image? [1]
+A: -5
+Simple: The x-axis is the mirror. The image is as far below as the point is above.
+Hint: x stays the same.
+Steps: 1. (3, 5) → (3, −5)
+Mistake: Changing the sign of x. That is a reflection in the y-axis.
+
+Q: A triangle with an area of 6 cm² is enlarged with scale factor 3. What is the area of its image, in cm²? [2]
+A: 54
+Hint: Both the base and the height become 3 times as long.
+Steps: 1. Area factor: 3^2 = 9
+2. 6 × 9 = 54 cm²
+Mistake: Multiplying the area by 3 only.
+Level: 2
+
+Words: Moving shapes
+translation = a slide without turning
+reflection = a mirror image
+rotation = a turn about a point
+enlargement = the same shape in another size
+scale factor = how many times longer the sides become
+invariant point = a point that does not move
+
+## The whole topic
+Q: Which transformation changes the size?
+a) reflection
+b) rotation
+c) enlargement
+A: c
+Steps: The others keep size and shape.
+Level: 1
+
+Q: The point (2, 3) is moved by the vector (4, −1). What is its new x coordinate?
+A: 6
+Steps: 2 + 4
+Level: 1
+
+Q: The point (5, 2) is reflected in the line y = x. What is its new x coordinate?
+A: 2
+Steps: The coordinates change places.
+Level: 1
+
+Q: The point (3, 1) is turned by 180° about the origin. What is its new y coordinate?
+A: -1
+Steps: Both signs change.
+Level: 1
+
+Q: The point (1, 0) is turned by 90° against the clock about the origin. Where is it now?
+a) (0, 1)
+b) (−1, 0)
+c) (0, −1)
+A: a
+Steps: A quarter turn to the left.
+Level: 2
+
+Q: (2, 5) is enlarged from the origin with scale factor 3. What is its new y coordinate?
+A: 15
+Steps: 3 × 5
+Level: 2
+
+Q: What do you need to describe a rotation fully?
+a) the centre, the angle and the direction
+b) only the angle
+c) the mirror line
+A: a
+Steps: Three things.
+Level: 3
+
+Q: A triangle has the corners (1, 1), (3, 1) and (1, 4). Reflect it in the y-axis, then move it by (4, 0). Give the corners and describe one transformation that does the same. [4]
+A: After the reflection: (−1, 1), (−3, 1), (−1, 4). After the move: (3, 1), (1, 1), (3, 4). It is the same as a reflection in the line x = 2.
+Level: 3
+
+# Change of Subject of a Formula
+Q: Make r the subject of A = πr^2. [2]
+A: r = √(frac{A}{π})
+Simple: Undress the letter: take off the last thing that was put on it first.
+Hint: First divide by π.
+Hint: Then take the square root.
+Steps: 1. r^2 = frac{A}{π}
+2. r = √(frac{A}{π})
+
+Q: Make t the subject of v = u + at. [2]
+A: t = frac{v − u}{a}
+Hint: Take u away first.
+Steps: 1. v − u = at
+2. t = frac{v − u}{a}
+Mistake: Dividing only v by a: frac{v}{a} − u.
+
+Words: Formulas
+subject = the letter that stands alone on one side
+formula = a rule written with letters
+transpose = move a term to the other side with the opposite work
+factor out = take the wanted letter out of two terms
+
+## The whole topic
+Q: Make x the subject of y = x + c.
+a) x = c − y
+b) x = y − c
+c) x = y + c
+A: b
+Steps: Take c away on both sides.
+Level: 1
+
+Q: Make m the subject of E = mc^2.
+a) m = frac{E}{c^2}
+b) m = E − c^2
+c) m = Ec^2
+A: a
+Steps: Divide by c^2.
+Level: 1
+
+Q: Make h the subject of A = ½bh.
+a) h = 2Ab
+b) h = frac{A}{2b}
+c) h = frac{2A}{b}
+A: c
+Steps: Multiply by 2, then divide by b.
+Level: 1
+
+Q: Make v the subject of E = ½mv^2.
+a) v = √(2E ÷ m)
+b) v = frac{2E}{m}
+c) v = 2E − m
+A: a
+Steps: Take the root at the end.
+Level: 1
+
+Q: C = frac{5(F − 32)}{9}. What is F when C = 25?
+A: 77
+Steps: 1. F − 32 = 45
+2. F = 77
+Level: 2
+
+Q: Make x the subject of ax + b = cx.
+a) x = frac{b}{c − a}
+b) x = b(c − a)
+c) x = frac{b}{a − c}
+A: a
+Steps: Bring the x together: b = x(c − a).
+Level: 2
+
+Q: Make l the subject of T = 2π√(l ÷ g). [3]
+A: frac{T}{2π} = √(l ÷ g). Square: frac{T^2}{4π^2} = frac{l}{g}. So l = frac{gT^2}{4π^2}.
+Level: 3
+
+Q: Make b the subject of frac{1}{a} + frac{1}{b} = frac{1}{f}. [3]
+A: frac{1}{b} = frac{1}{f} − frac{1}{a} = frac{a − f}{af}. So b = frac{af}{a − f}.
+Level: 3
+
+# Exponential and Logarithmic Equations
+Q: Solve 2^{x + 1} = 16. What is x? [2]
+A: 3
+Simple: Write both sides as powers of the same number. Then the small numbers must be equal.
+Hint: Write 16 as a power of 2.
+Steps: 1. 16 = 2^4
+2. x + 1 = 4
+3. x = 3
+Mistake: Dividing 16 by 2.
+
+Q: Work out log_{10} 4 + log_{10} 25. [2]
+A: 2
+Hint: Adding logarithms means multiplying the numbers.
+Steps: 1. log_{10} (4 × 25) = log_{10} 100
+2. = 2, because 10^2 = 100
+Mistake: Adding the numbers: log 29.
+Level: 2
+Drill: logs
+
+Words: Logarithms
+logarithm = the power to which the base must be raised
+exponent = another word for power or index
+log of a product = the sum of the logs
+log of a quotient = the difference of the logs
+log of 1 = 0 in every base
+
+## The whole topic
+Q: Solve 3^x = 81.
+A: 4
+Steps: 3 × 3 × 3 × 3
+Level: 1
+
+Q: What is log_2 32? Here 2 is the base.
+A: 5
+Steps: 2^5 = 32
+Level: 1
+
+Q: Solve 5^{x − 1} = 25.
+A: 3
+Steps: x − 1 = 2
+Level: 1
+
+Q: Solve 4^x = 8.
+A: 1.5
+Steps: 2^{2x} = 2^3
+Level: 1
+
+Q: What is log 1,000 to the base 10?
+A: 3
+Steps: 10^3 = 1,000
+Level: 2
+
+Q: log a + log b is …
+a) log a × log b
+b) log(a + b)
+c) log(ab)
+A: c
+Steps: Adding logs means multiplying numbers.
+Level: 2
+
+Q: To the base 6: log 4 + log 9 = ?
+A: 2
+Steps: log 36, and 6^2 = 36
+Level: 2
+
+Q: log x = 2 to the base 7. What is x?
+A: 49
+Steps: 7^2
+Level: 3
+
+Q: Solve 2^{2x} − 5 × 2^x + 4 = 0. [4]
+A: Let y = 2^x: y^2 − 5y + 4 = 0, so y = 1 or y = 4. 2^x = 1 gives x = 0, and 2^x = 4 gives x = 2.
+Level: 3
+
+# Trigonometry (Sine and Cosine graphs)
+Q: What is the largest value of y = 3 sin x? [1]
+A: 3
+Simple: The sine wave swings between −1 and 1. The 3 in front stretches it three times as high.
+Hint: What is the largest value of sin x?
+Steps: 1. sin x is at most 1
+2. 3 × 1 = 3
+
+Q: Sketch y = sin x from 0° to 360°. Mark where it cuts the x-axis and its highest and lowest points. [4]
+Paper: grid
+A: A smooth wave that starts at (0°, 0), rises to (90°, 1), comes back to (180°, 0), falls to (270°, −1) and ends at (360°, 0).
+Mistake: Joining the points with straight lines.
+
+Words: Waves on a graph
+amplitude = the height of the wave from its middle line
+period = how many degrees until the wave repeats
+maximum = the highest value
+sine graph = starts at 0
+cosine graph = starts at 1
+
+## The whole topic
+Q: What is the smallest value of y = cos x?
+A: -1
+Steps: It goes from −1 to 1.
+Level: 1
+
+Q: After how many degrees does y = sin x repeat?
+A: 360
+Steps: This is its period.
+Level: 1
+
+Q: What is cos 0°?
+A: 1
+Steps: The cosine graph starts at the top.
+Level: 1
+
+Q: What is sin 270°?
+A: -1
+Steps: The lowest point of the sine graph.
+Level: 1
+
+Q: y = 2 cos x has the amplitude …
+a) 1
+b) 2
+c) 360
+A: b
+Steps: The number in front stretches it upwards.
+Level: 2
+
+Q: What is the period of y = sin 2x, in degrees?
+A: 180
+Steps: Two waves fit into 360°.
+Level: 2
+
+Q: sin x = 1 between 0° and 360°. What is x, in degrees?
+A: 90
+Steps: The highest point
+Level: 2
+
+Q: How many solutions has cos x = 0.5 between 0° and 360°?
+a) 1
+b) 2
+c) 4
+A: b
+Steps: 60° and 300°.
+Level: 3
+
+Q: Sketch y = cos x and y = sin x from 0° to 360° and say where they cross. [4]
+A: Cosine starts at 1 and sine at 0. They cross at 45° and at 225°.
+Level: 3
+
+# Similarity
+Q: Two triangles are similar. Sides of 4 cm and 6 cm belong together. Another side of the smaller one is 10 cm. How long is its partner, in cm? [2]
+A: 15
+Simple: Similar shapes are like a photo and its enlargement: everything grows by the same factor.
+Hint: By which factor does the triangle grow?
+Steps: 1. 6 ÷ 4 = 1.5
+2. 10 × 1.5 = 15 cm
+Mistake: Adding 2 because 6 − 4 = 2. Similar shapes are multiplied, not added to.
+Drill: similar
+
+Q: Two similar tins have heights in the ratio 1 : 2. The smaller one holds 300 cm³. How much does the larger one hold, in cm³? [2]
+A: 2400
+Hint: Length, width and height all double.
+Steps: 1. Volume factor: 2^3 = 8
+2. 300 × 8 = 2,400 cm³
+Level: 3
+
+Words: Same shape
+similar = the same shape, perhaps another size
+congruent = the same shape and the same size
+corresponding sides = sides that belong together
+area factor = the scale factor squared
+volume factor = the scale factor cubed
+
+## The whole topic
+Q: When are two triangles similar?
+a) when they have the same area
+b) when one side is equal
+c) when their angles are equal
+A: c
+Steps: Then the sides are in the same ratio.
+Level: 1
+
+Q: Two similar triangles have bases of 5 cm and 15 cm. The height of the small one is 4 cm. What is the other height, in cm?
+A: 12
+Steps: Scale factor 3
+Level: 1
+
+Q: The scale factor of two similar shapes is 4. The small area is 5 cm². What is the large one, in cm²?
+A: 80
+Steps: 5 × 4^2
+Level: 1
+
+Q: Two similar boxes have volumes of 8 cm³ and 125 cm³. An edge of the small one is 2 cm. How long is the same edge of the other, in cm?
+A: 5
+Steps: The scale factor is the cube root: 5 ÷ 2
+Level: 1
+
+Q: A boy 1.5 m tall has a shadow of 2 m. At the same time a tree has a shadow of 12 m. How tall is the tree, in m?
+A: 9
+Steps: 12 ÷ 2 = 6, and 6 × 1.5 = 9
+Level: 2
+
+Q: All … are similar.
+a) circles
+b) triangles
+c) rectangles
+A: a
+Steps: They differ only in size.
+Level: 2
+
+Q: On a plan of 1 : 200 a room is 3 cm long. How long is it really, in m?
+A: 6
+Steps: 600 cm
+Level: 3
+
+Q: In triangle ABC the line DE is parallel to BC, with D on AB and E on AC. AD = 4, DB = 2 and DE = 6. Find BC and give reasons. [4]
+A: The angles at D and B, and at E and C, are equal (parallel lines), so ADE and ABC are similar. AB = 6, so the factor is 6 ÷ 4 = 1.5. BC = 6 × 1.5 = 9.
+Level: 3
+
+# Coordinate Geometry (Midpoint Formula)
+Q: A is (2, 3) and B is (8, 11). What is the x coordinate of the midpoint of AB? [1]
+A: 5
+Simple: The midpoint is the average of the two ends.
+Hint: Add the two x values and halve them.
+Steps: 1. (2 + 8) ÷ 2 = 5 (and y = (3 + 11) ÷ 2 = 7)
+Mistake: Subtracting: (8 − 2) ÷ 2 = 3 is half the distance, not the place.
+Drill: gradient
+
+Q: How long is the line from (1, 2) to (4, 6)? [2]
+A: 5
+Hint: Draw a right-angled triangle under the line.
+Steps: 1. Across: 3, up: 4
+2. √(3^2 + 4^2) = √25 = 5
+Level: 2
+
+Words: Points and lines
+midpoint = the point halfway between two others
+gradient = change in y ÷ change in x
+distance formula = Pythagoras’ theorem with coordinates
+perpendicular gradients = they multiply to −1
+collinear = lying on one straight line
+
+## The whole topic
+Q: What is the gradient of the line through (2, 1) and (6, 9)?
+A: 2
+Steps: frac{9 − 1}{6 − 2}
+Level: 1
+
+Q: M (4, 5) is the midpoint of AB. A is (1, 2). What is the x coordinate of B?
+A: 7
+Steps: 2 × 4 − 1
+Level: 1
+
+Q: What is the gradient of a line at right angles to y = 2x + 1?
+A: -0.5
+Steps: The product of the gradients is −1.
+Level: 1
+
+Q: Which line is parallel to y = 3x − 4?
+a) y = −3x
+b) y = 3x + 7
+c) y = 4x − 3
+A: b
+Steps: The same gradient
+Level: 1
+
+Q: A line has the gradient 2 and goes through (3, 10). Where does it cut the y-axis? Give y.
+A: 4
+Steps: 10 = 2 × 3 + c
+Level: 2
+
+Q: How long is the line from (−2, 1) to (4, 9)?
+A: 10
+Steps: √(6^2 + 8^2)
+Level: 2
+
+Q: Which point lies on 2x + y = 8?
+a) (1, 4)
+b) (3, 2)
+c) (4, 1)
+A: b
+Steps: 2 × 3 + 2 = 8
+Level: 3
+
+Q: Show that the points (0, 0), (3, 4) and (−4, 3) make a right-angled triangle. [3]
+A: The gradients from the origin are frac{4}{3} and −frac{3}{4}. Their product is −1, so the angle at the origin is 90°.
+Level: 3
+
+# Variations
+Q: y varies directly as x^2, and y = 12 when x = 2. What is y when x = 5? [3]
+A: 75
+Simple: Find the hidden number k once, and then you can answer every question about y.
+Hint: y = kx^2. Find k first.
+Hint: 12 = k × 4
+Steps: 1. k = 12 ÷ 4 = 3
+2. y = 3 × 25 = 75
+Mistake: Forgetting the square and using y = kx.
+Drill: variation
+
+Q: Six people dig a field in 10 days. How many days do 15 people need, at the same speed? [2]
+A: 4
+Hint: More people, fewer days.
+Steps: 1. 6 × 10 = 60 days of work
+2. 60 ÷ 15 = 4 days
+Drill: variation
+
+Words: Kinds of variation
+direct variation = y = kx
+inverse variation = y = k ÷ x
+joint variation = one amount varies with the product of two others
+partial variation = a fixed part and a part that varies
+constant of variation = the number k that stays the same
+
+## The whole topic
+Q: y varies directly as x. y = 15 when x = 3. What is y when x = 7?
+A: 35
+Steps: k = 5
+Level: 1
+
+Q: y varies inversely as x. y = 6 when x = 4. What is y when x = 8?
+A: 3
+Steps: k = 24
+Level: 1
+
+Q: “P varies inversely as V” is written …
+a) P = frac{k}{V}
+b) P = kV
+c) P = k + V
+A: a
+Steps: One grows while the other shrinks.
+Level: 1
+
+Q: y varies inversely as the square of x. y = 9 when x = 2. What is y when x = 3?
+A: 4
+Steps: k = 9 × 4 = 36
+Level: 1
+
+Q: A varies jointly as b and h. A = 20 when b = 5 and h = 8. What is A when b = 6 and h = 10?
+A: 30
+Steps: k = 0.5
+Level: 2
+
+Q: The cost of a party is partly fixed and partly varies with the guests. 20 guests cost K50,000 and 50 guests K95,000. What is the fixed part, in kwacha?
+A: 20000
+Steps: 1. 30 guests more cost K45,000: K1,500 each
+2. 50,000 − 30,000 = 20,000
+Level: 2
+
+Q: y varies as √x. When x becomes 4 times as large, y becomes …
+a) 2 times as large
+b) 4 times as large
+c) 16 times as large
+A: a
+Steps: √4 = 2
+Level: 3
+
+Q: The time for a journey varies directly as the distance and inversely as the speed. A trip of 120 km at 60 km/h takes 2 hours. Find the constant and the time for 200 km at 80 km/h. [3]
+A: t = frac{kd}{s}: 2 = k × 120 ÷ 60, so k = 1. t = 200 ÷ 80 = 2.5 hours.
+Level: 3
+
+# Graphs of Quadratic Functions
+Q: What is the x coordinate of the lowest point of y = x^2 − 6x + 5? [2]
+A: 3
+Simple: The curve is a mirror image of itself. The lowest point lies exactly halfway between the places where it cuts the x-axis.
+Hint: x = −frac{b}{2a}
+Steps: 1. a = 1, b = −6
+2. x = frac{6}{2} = 3
+Mistake: Losing the minus sign in the formula.
+
+Q: Draw the graph of y = x^2 − 4x + 3 for x from 0 to 4. [4]
+Paper: grid
+A: A smooth U through (0, 3), (1, 0), (2, −1), (3, 0) and (4, 3). Its lowest point is (2, −1) and it cuts the x-axis at 1 and 3.
+Hint: Make a table of values.
+Mistake: A flat or pointed bottom. The curve is round there.
+
+Words: The parabola
+parabola = the curve of a quadratic function
+turning point = where the curve stops falling and starts rising
+axis of symmetry = the line that cuts the curve into two mirror halves
+roots on the graph = where the curve cuts the x-axis
+minimum = the lowest point of a U
+
+## The whole topic
+Q: y = −x^2 + 4 has …
+a) a lowest point
+b) no turning point
+c) a highest point
+A: c
+Steps: The minus opens it downwards.
+Level: 1
+
+Q: Where does y = x^2 + 3x − 10 cut the y-axis? Give y.
+A: -10
+Steps: Put x = 0.
+Level: 1
+
+Q: y = (x − 2)^2 + 5. What is its smallest value?
+A: 5
+Steps: The square cannot be less than 0.
+Level: 1
+
+Q: y = x^2 − 2x − 8 cuts the x-axis at −2 and …
+A: 4
+Steps: (x + 2)(x − 4) = 0
+Level: 1
+
+Q: What is the axis of symmetry of y = 2x^2 − 12x + 1? Give x.
+A: 3
+Steps: x = frac{−b}{2a}
+Level: 2
+
+Q: The graph touches the x-axis at one point. How many different roots are there?
+a) 0
+b) 1
+c) 2
+A: b
+Steps: b^2 − 4ac = 0
+Level: 2
+
+Q: To solve x^2 − 3x = 4 with the graph of y = x^2 − 3x you draw the line …
+a) x = 4
+b) y = 3x
+c) y = 4
+A: c
+Steps: Read x where they cross.
+Level: 3
+
+Q: A ball's height is h = 20t − 5t^2 metres. Find the greatest height and when the ball lands. [4]
+A: It lands when 5t(4 − t) = 0, so after 4 s. The highest point is half-way, at t = 2 s: h = 40 − 20 = 20 m.
+Level: 3
+
+# Inequalities
+Q: Which values of x satisfy x^2 − x − 6 < 0?
+a) x < −2
+b) −2 < x < 3
+c) x > 3
+d) x < −2 or x > 3
+A: b
+Simple: The curve is a U. It is below zero only between the two places where it cuts the axis.
+Hint: Factorise: (x − 3)(x + 2)
+Hint: Sketch the curve. Where is it under the x-axis?
+Steps: 1. It cuts the axis at x = −2 and x = 3.
+2. Between them the curve lies below zero.
+Mistake: Writing two separate answers, x < 3 and x < −2.
+Level: 2
+
+Q: Shade the region where x ≥ 1, y ≥ 0 and x + y ≤ 5. [4]
+Paper: grid
+A: A triangle with corners (1, 0), (5, 0) and (1, 4). All three borders are solid lines, because the signs include “equal”.
+
+Words: Regions
+solid line = the border belongs to the region
+dotted line = the border does not belong to it
+region = all points that fit the inequalities
+test point = a point you try to see which side is right
+
+## The whole topic
+Q: Solve 3x − 4 < 11.
+a) x > 5
+b) x < 7
+c) x < 5
+A: c
+Steps: 3x < 15
+Level: 1
+
+Q: Solve −2x ≥ 6.
+a) x ≤ 3
+b) x ≤ −3
+c) x ≥ −3
+A: b
+Steps: Dividing by a negative number turns the sign round.
+Level: 1
+
+Q: How many whole numbers satisfy 2 < x ≤ 7?
+A: 5
+Steps: 3, 4, 5, 6 and 7
+Level: 1
+
+Q: Which values satisfy x^2 > 9?
+a) −3 < x < 3
+b) x < −3 or x > 3
+c) x > 3 only
+A: b
+Steps: For example −4: 16 is more than 9.
+Level: 1
+
+Q: Which values satisfy (x − 1)(x − 5) ≤ 0?
+a) 1 ≤ x ≤ 5
+b) x ≤ 1 or x ≥ 5
+c) x ≤ 5
+A: a
+Steps: Between the roots the product is negative.
+Level: 2
+
+Q: How is x > 2 drawn in a graph?
+a) a solid line at x = 2
+b) a broken line at x = 2 with the right side chosen
+c) a line at y = 2
+A: b
+Steps: The line itself does not belong to it.
+Level: 2
+
+Q: What is the largest whole number with 4x + 1 < 30?
+A: 7
+Steps: x < 7.25
+Level: 3
+
+Q: You have K5,000. Pens cost K300 and books K800. Write an inequality for p pens and b books, and give two choices that fit with at least 3 books. [3]
+A: 300p + 800b ≤ 5,000. For example 3 books and 8 pens (K4,800), or 4 books and 6 pens (K5,000).
+Level: 3
+
+# Statistics
+Q: The ages 10, 12, 14, 16 and 18 have a mean of 14. What is the variance? [3]
+A: 8
+Simple: Variance measures how far the values are spread around the mean.
+Hint: How far is each age from 14?
+Hint: Square the distances and find their mean.
+Steps: 1. Distances: −4, −2, 0, 2, 4
+2. Squares: 16, 4, 0, 4, 16, together 40
+3. 40 ÷ 5 = 8 (the standard deviation is √8 = 2.83)
+Mistake: Forgetting to square: the distances always add up to 0.
+Level: 2
+
+Q: In a group “10 to 20 years”, which age do you use to estimate the mean? [1]
+A: 15
+Hint: Take the middle of the group.
+Steps: 1. (10 + 20) ÷ 2 = 15
+
+Words: Spread
+standard deviation = the square root of the variance
+variance = the mean of the squared distances from the mean
+cumulative frequency = the running total
+quartile = one of three values that cut the data into four equal parts
+interquartile range = upper quartile minus lower quartile
+class mark = the middle of a group
+
+## The whole topic
+Q: Find the range of 12, 5, 20, 9.
+A: 15
+Steps: Largest minus smallest
+Level: 1
+
+Q: Find the median of 3, 9, 4, 7, 10, 5.
+A: 6
+Steps: In order: 3, 4, 5, 7, 9, 10. Half-way between 5 and 7
+Level: 1
+
+Q: The numbers 2, 4, 6 have the mean 4. What is their variance? Write two decimal places.
+A: 2.67
+Within: 3
+Steps: (4 + 0 + 4) ÷ 3
+Level: 1
+
+Q: The variance is 25. What is the standard deviation?
+A: 5
+Steps: The root of the variance
+Level: 1
+
+Q: Two classes have the same mean. Class A has the smaller standard deviation. What does this mean?
+a) A is better.
+b) A has fewer students.
+c) The marks in A lie closer together.
+A: c
+Steps: It tells how spread out the marks are.
+Level: 2
+
+Q: What is read from a cumulative frequency curve at half of the total?
+a) the median
+b) the mean
+c) the mode
+A: a
+Steps: At a quarter and three quarters: the quartiles.
+Level: 2
+
+Q: Classes 0–10, 10–20 and 20–30 have the frequencies 2, 5 and 3. What is the estimated mean?
+A: 16
+Steps: (5 × 2 + 15 × 5 + 25 × 3) ÷ 10
+Level: 2
+
+Q: The mean of 4 numbers is 9. Three are 7, 8 and 10. What is the fourth?
+A: 11
+Steps: 36 − 25
+Level: 3
+
+Q: Name one advantage and one disadvantage of the mean compared with the median. [2]
+A: The mean uses every number. But one very large or very small number moves it a lot, while the median hardly changes.
+Level: 3

@@ -144,7 +144,7 @@ final class ChallengeService
         if (mb_strlen($body) < 5 || mb_strlen($body) > 2000) {
             return 'Write your answer (up to 2000 characters).';
         }
-        $this->discussion->add('challenge', $id, null, $userId, $body, null);
+        $this->discussion->add('challenge', $id, null, $userId, $body);
 
         return '';
     }
@@ -236,7 +236,7 @@ final class ChallengeService
     public function photo(int $postId, int $userId, string $role): ?string
     {
         $p = $this->repo->post($postId);
-        if ($p === null || $p['photo_path'] === null || ($p['status'] !== 'visible' && $role !== 'tutor' && (int) $p['user_id'] !== $userId)) {
+        if ($p === null || $p['photo_path'] === null || ($p['status'] !== 'visible' && $role !== 'tutor' && ((int) $p['user_id'] !== $userId || $p['status'] === 'removed'))) {
             return null;
         }
         $path = rtrim($this->storageRoot, '/') . '/' . $p['photo_path'];

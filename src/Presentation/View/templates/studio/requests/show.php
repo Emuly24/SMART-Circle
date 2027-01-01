@@ -45,6 +45,14 @@ $statusButton = static function (string $status, string $label, string $class = 
             </ul>
         </div>
 
+        <?php if ($questions !== []): ?>
+            <div class="card" id="questions">
+                <h2 class="h3">Questions about this topic</h2>
+                <ul class="comments"><?php foreach ($questions as $q): ?><li class="comment"><?= $view->partial('question_card', ['q' => $q, 'names' => $names]) ?></li><?php endforeach; ?></ul>
+                <p><a href="/studio/asked">Answer questions</a></p>
+            </div>
+        <?php endif; ?>
+
         <div class="card">
             <h2 class="h3">What schools have taught</h2>
             <?php if ($r['schools'] === []): ?>

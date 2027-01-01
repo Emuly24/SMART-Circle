@@ -43,41 +43,90 @@ export function pickAudioMime() {
     return candidates.find((m) => MediaRecorder.isTypeSupported(m)) || '';
 }
 
+/**
+ * The voice of one part. It pauses and goes on without a cut. When the device takes the microphone away (a phone
+ * call, the iPad locking), going on starts a second recording inside the same part: "parts" says where each begins.
+ */
 export class VoiceRecorder {
     constructor() {
         this.stream = null;
         this.recorder = null;
-        this.chunks = [];
+        this.parts = [];            // [{ t, chunks }]
         this.mime = '';
+        this.noiseReduction = false;
+        /** Called when the microphone stops by itself. */
+        this.onInterrupted = () => {};
     }
 
     get supported() {
         return typeof navigator !== 'undefined' && !!navigator.mediaDevices?.getUserMedia && typeof MediaRecorder !== 'undefined';
     }
 
+    get bytes() {
+        return this.parts.reduce((sum, p) => sum + p.chunks.reduce((n, c) => n + c.size, 0), 0);
+    }
+
     /** Ask for the microphone. Must be called from a button tap (browser rule). */
     async open() {
         this.stream = await navigator.mediaDevices.getUserMedia({
-            audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true, channelCount: 1 },
+            // Noise reduction is the device's own, and off unless chosen: it can make a good microphone sound thin.
+            audio: { echoCancellation: this.noiseReduction, noiseSuppression: this.noiseReduction, autoGainControl: true, channelCount: 1 },
         });
-        this.mime = pickAudioMime() ?? '';
-        // About 32 kbps: clear speech, roughly 14 MB per hour.
-        const options = { audioBitsPerSecond: 32000 };
-        if (this.mime) options.mimeType = this.mime;
-        this.recorder = new MediaRecorder(this.stream, options);
-        this.mime = this.recorder.mimeType || this.mime || 'audio/webm';
-        this.recorder.ondataavailable = (e) => {
-            if (e.data && e.data.size > 0) this.chunks.push(e.data);
-        };
+        this.stream.getAudioTracks().forEach((track) => track.addEventListener('ended', () => {
+            if (this.stream?.getTracks().includes(track)) this.onInterrupted();
+        }));
     }
 
-    /** Resolves once audio is actually being captured (keeps the clock in sync). */
-    start() {
-        return new Promise((resolve) => {
-            this.chunks = [];
-            this.recorder.onstart = () => resolve();
+    /**
+     * How loud the voice is now, from 0 to 9. The replay shows who is speaking with it, and the studio that the
+     * microphone hears something. Where the browser cannot measure, it stays 0 and nothing else changes.
+     */
+    level() {
+        if (!this.ear) {
+            try {
+                const context = new (window.AudioContext || window.webkitAudioContext)();
+                const analyser = context.createAnalyser();
+                analyser.fftSize = 8192;      // the last sixth of a second
+                context.createMediaStreamSource(this.stream).connect(analyser);
+                this.ear = { context, analyser, data: new Float32Array(analyser.fftSize) };
+            } catch {
+                this.ear = { context: null };
+            }
+        }
+        const { context, analyser, data } = this.ear;
+        if (!context) return 0;
+        if (context.state === 'suspended') context.resume().catch(() => {});
+        analyser.getFloatTimeDomainData(data);
+        const mean = data.reduce((sum, v) => sum + v, 0) / data.length;
+        const rms = Math.sqrt(data.reduce((sum, v) => sum + (v - mean) ** 2, 0) / data.length);
+
+        return rms < 0.004 ? 0 : Math.min(9, Math.max(1, Math.round((20 * Math.log10(rms) + 48) / 4.5)));
+    }
+
+    get alive() {
+        return this.recorder !== null && this.recorder.state !== 'inactive' && !!this.stream?.getAudioTracks().some((t) => t.readyState === 'live');
+    }
+
+    /** Begins a recording at lesson time t. Resolves once audio is really being captured (keeps the clock in sync). */
+    start(t = 0) {
+        const part = { t: Math.round(t), chunks: [] };
+        this.parts.push(part);
+        const mime = pickAudioMime();
+        // About 32 kbps: clear speech, roughly 14 MB per hour.
+        this.recorder = new MediaRecorder(this.stream, { audioBitsPerSecond: 32000, ...(mime ? { mimeType: mime } : {}) });
+        this.mime = this.recorder.mimeType || mime || 'audio/webm';
+        const { recorder } = this;
+        recorder.ondataavailable = (e) => {
+            if (e.data && e.data.size > 0) part.chunks.push(e.data);
+        };
+        return new Promise((resolve, reject) => {
+            recorder.onstart = () => resolve();
+            recorder.onerror = (e) => {
+                reject(e.error || new Error('The microphone stopped'));
+                this.onInterrupted();
+            };
             // Ask for data every 5 s so a crash loses at most a few seconds.
-            this.recorder.start(5000);
+            recorder.start(5000);
         });
     }
 
@@ -85,24 +134,51 @@ export class VoiceRecorder {
         if (this.recorder?.state === 'recording') this.recorder.pause();
     }
 
-    resume() {
-        if (this.recorder?.state === 'paused') this.recorder.resume();
+    /** Goes on in the same recording; with a new one if the device had closed the microphone. */
+    async resume(t) {
+        if (this.alive) {
+            if (this.recorder.state !== 'paused') return;
+            await new Promise((resolve) => {
+                this.recorder.onresume = resolve;
+                this.recorder.resume();
+                setTimeout(resolve, 400);
+            });
+            return;
+        }
+        await this.finish();
+        this.close();
+        await this.open();
+        await this.start(t);
     }
 
-    /** Stops and returns the whole recording as one Blob. */
-    stop() {
+    finish() {
         return new Promise((resolve) => {
             if (!this.recorder || this.recorder.state === 'inactive') {
-                resolve(new Blob(this.chunks, { type: this.mime }));
+                resolve();
                 return;
             }
-            this.recorder.onstop = () => resolve(new Blob(this.chunks, { type: this.mime }));
+            this.recorder.onstop = () => resolve();
             this.recorder.stop();
         });
     }
 
+    /** Everything recorded so far: { blob, parts: [{ t, size }] }, or null when there is no voice. */
+    collect() {
+        const parts = this.parts.map((p) => ({ t: p.t, blob: new Blob(p.chunks) })).filter((p) => p.blob.size > 0);
+        return parts.length === 0 ? null : { blob: new Blob(parts.map((p) => p.blob), { type: this.mime }), parts: parts.map((p) => ({ t: p.t, size: p.blob.size })) };
+    }
+
     close() {
-        this.stream?.getTracks().forEach((t) => t.stop());
+        const { stream } = this;
+        this.ear?.context?.close().catch(() => {});
+        this.ear = null;
         this.stream = null;
+        stream?.getTracks().forEach((t) => t.stop());
+        this.recorder = null;
+    }
+
+    reset() {
+        this.close();
+        this.parts = [];
     }
 }

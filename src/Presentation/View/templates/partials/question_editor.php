@@ -6,8 +6,9 @@
  * @var array<string, string> $names
  * @var array<string, string> $types
  * @var list<array{id: int, form: int, subject: string, label: string}> $topicOptions
- * @var string|null $topicHint
  */
+use SmartCircle\Application\Drawings\DrawingRules;
+
 $err = static fn (string $f): string => isset($errors[$f]) ? '<span class="field__error">' . e($errors[$f]) . '</span>' : '';
 $d = is_array($q['data'] ?? null) ? $q['data'] : [];
 $options = array_values(array_pad((array) ($d['options'] ?? []), 4, ''));
@@ -19,11 +20,7 @@ $options = array_values(array_pad((array) ($d['options'] ?? []), 4, ''));
                     <select name="subject"><?php foreach ($names as $k => $n): ?><option value="<?= e($k) ?>" <?= $q['subject'] === $k ? 'selected' : '' ?>><?= e($n) ?></option><?php endforeach; ?></select><?= $err('subject') ?></label>
             </div>
             <label class="field"><span class="field__label">Topic <span class="muted">(students only get it once their school has taught this topic)</span></span>
-                <select name="topic_id">
-                    <option value="0">No topic (open to everyone in this form)</option>
-                    <?php foreach ($topicOptions as $o): ?><option value="<?= e($o['id']) ?>" <?= (int) ($q['topic_id'] ?? 0) === $o['id'] ? 'selected' : '' ?>><?= e($o['label']) ?></option><?php endforeach; ?>
-                </select>
-                <span class="muted field__hint"><?= e($topicHint ?? 'Topics listed are for the form and subject this question was opened with. Save once after changing form or subject to see theirs.') ?></span>
+                <?= $view->partial('topic_select', ['topicOptions' => $topicOptions, 'selected' => (int) ($q['topic_id'] ?? 0), 'empty' => 'No topic (open to everyone in this form)']) ?><?= $err('topic_id') ?>
             </label>
             <label class="field"><span class="field__label">Question type</span>
                 <select name="type" class="js-question-type"><?php foreach ($types as $k => $n): ?><option value="<?= e($k) ?>" <?= $q['type'] === $k ? 'selected' : '' ?>><?= e($n) ?></option><?php endforeach; ?></select><?= $err('type') ?></label>
@@ -59,10 +56,26 @@ $options = array_values(array_pad((array) ($d['options'] ?? []), 4, ''));
                     <textarea name="accepted" rows="3" placeholder="has been&#10;has lived"><?= e(implode("\n", (array) ($d['accepted'] ?? []))) ?></textarea><?= $err('accepted') ?></label>
             </fieldset>
 
-            <fieldset class="type-fields" data-type="short_text">
+            <fieldset class="type-fields" data-type="short_text drawing">
                 <legend>Model answer <span class="muted">(only you see it, when marking)</span></legend>
                 <textarea name="model_answer" rows="3"><?= e($d['model_answer'] ?? '') ?></textarea>
             </fieldset>
+
+            <label class="field"><span class="field__label">Why is this the answer? <span class="muted">(optional; students read it when their work is marked)</span></span>
+                <textarea name="explain" rows="2" maxlength="1000"><?= e($d['explain'] ?? '') ?></textarea></label>
+
+            <div class="field" id="draw-option">
+                <label class="choice js-draw-choice"><input type="checkbox" name="draw" value="1" class="js-draw-on" <?= !empty($d['draw']) ? 'checked' : '' ?>> Students may add a drawing or a photo of their paper</label>
+                <?php $tools = is_array($d['tools'] ?? null) ? $d['tools'] : array_keys(DrawingRules::TOOLS); ?>
+                <fieldset class="type-fields js-draw-fields">
+                    <legend>The drawing</legend>
+                    <label class="field"><span class="field__label">Paper</span>
+                        <select name="paper"><?php foreach (DrawingRules::PAPERS as $k => $n): ?><option value="<?= e($k) ?>" <?= ($d['paper'] ?? 'blank') === $k ? 'selected' : '' ?>><?= e($n) ?></option><?php endforeach; ?></select></label>
+                    <input type="hidden" name="tools_shown" value="1">
+                    <p class="field__label">Tools they may use <span class="muted">(the pen, eraser and undo are always there)</span></p>
+                    <?php foreach (DrawingRules::TOOLS as $k => $n): ?><label class="choice"><input type="checkbox" name="tools[]" value="<?= e($k) ?>" <?= in_array($k, $tools, true) ? 'checked' : '' ?>> <?= e($n) ?></label><?php endforeach; ?>
+                </fieldset>
+            </div>
 
             <div class="field-row">
                 <label class="field"><span class="field__label">Marks</span><input type="number" name="marks" value="<?= e($q['marks'] ?? 1) ?>" min="1" max="50"><?= $err('marks') ?></label>

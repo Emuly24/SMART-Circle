@@ -1,0 +1,3 @@
+/* Only for the two pages in this folder. */
+main { padding-block: 32px; } .sheet { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; } .sheet--small { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); } .sheet figure { margin: 0; text-align: center; }
+.sheet .card .figure { display: inline-block; width: 46%; } .sheet .card .grey { display: inline; } .grey .figure { filter: grayscale(1); } .chain { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 24px; } .covers { display: flex; flex-wrap: wrap; gap: 6px; }

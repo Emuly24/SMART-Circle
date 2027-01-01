@@ -1,0 +1,249 @@
+Title: Conditional sentences: what happens if ...
+Topic: Tenses and conditionals
+Summary: The zero, first, second and third conditionals, one at a time, with a simple rule, a time line and many examples.
+Objectives:
+- Find the if-clause and the main clause
+- Use the zero and first conditionals
+- Use the second conditional for things that are not real
+- Use the third conditional for the past
+- Choose the right type
+===
+# 1. What is a conditional sentence?
+A conditional sentence says: **one thing depends on another**.
+- *If it rains, we will stay at home.*
+
+It has two parts:
+| Part | Example |
+| the **if-clause** (the condition) | If it rains |
+| the **main clause** (the result) | we will stay at home |
+
+You can turn them round:
+- **If it rains,** we will stay at home. (comma)
+- We will stay at home **if it rains**. (no comma)
+
+There are four types. The question is always: **how real is it?**
+
+| Type | How real? |
+| Zero | always true |
+| First | it can really happen |
+| Second | not real now, a dream |
+| Third | the past, too late to change |
+
+> Key idea: Two questions help you: Is it about **now or the future**, or about the **past**? Is it **possible** or **not real**?
+[picture: conditional-four | Four types, from always true to too late. | Four steps: zero always true, first can happen, second only a dream, third too late, each with a short example]
+[exercise]
+Q: "We will be late if we miss the bus." Which is the if-clause?
+a) we will be late
+b) if we miss the bus
+c) we miss
+A: b
+Why: The if-clause begins with if. It is the condition.
+
+Q: Which sentence has the right punctuation?
+a) If you are ill, go to the clinic.
+b) If you are ill go, to the clinic.
+c) Go to the clinic, if you are ill.
+A: a
+Why: When the if-clause comes first, a comma follows it.
+
+Q: What does the main clause tell us?
+a) the condition
+b) the time
+c) the result
+A: c
+Why: If something happens (condition), then something follows (result).
+[/exercise]
+# 2. Zero conditional: always true
+Use it for facts, nature, science and rules.
+= If + present, present
+
+- If you **heat** ice, it **melts**.
+- If plants **get** no water, they **die**.
+- If you **mix** blue and yellow, you **get** green.
+
+You can use **when** in place of *if*. The meaning is the same:
+- **When** you heat ice, it melts.
+
+It is also good for instructions:
+- If the light **is** red, **stop**.
+
+> Tip: Ask: is it true every time? Then use the zero conditional.
+
+> Real life: Science is full of them: "If you add acid to litmus, it turns red."
+[exercise]
+Q: Complete. If you boil water, it ___ into steam.
+a) turned
+b) turns
+c) would turn
+A: b
+Why: It is always true, so both parts are in the present.
+
+Q: Complete with the verb "be". If a number ends in 0, it ___ even.
+A: is
+Why: This is a fact, so we use the present.
+
+Q: Which sentence is a zero conditional?
+a) If I had wings, I would fly.
+b) If he comes, I will tell him.
+c) If you touch fire, it burns you.
+A: c
+Why: It is true every time.
+[/exercise]
+# 3. First conditional: it can happen
+Use it for the **future**, when something is really possible.
+= If + present, will + verb
+
+- If you **study**, you **will pass**.
+- If it **rains** tomorrow, we **will not play**.
+- She **will be** angry if you **are** late.
+
+You can also use *can, may, must* or an order:
+- If you finish early, you **can** go home.
+- If you see Peter, **tell** him.
+
+> Careful: **No *will* in the if-clause.**
+- Wrong: If it **will** rain, we will stay.
+- Right: If it **rains**, we will stay.
+
+> Example: The sky is dark. You say: "If it rains, we will get wet." It is possible, so this is the first conditional.
+
+> Real life: Promises and warnings use it: "If you lend me K500, I will pay it back on Friday."
+[exercise]
+Q: Complete. If you run, you ___ the bus.
+a) caught
+b) would catch
+c) will catch
+A: c
+Why: It is possible in the future: if + present, will + verb.
+
+Q: Complete with the verb "work". If she ___ hard, she will get a good job.
+A: works
+Why: The present follows if. With she, the verb takes -s.
+
+Q: Which sentence is right?
+a) If he comes, we will start.
+b) If he will come, we will start.
+c) If he comes, we would started.
+A: a
+Why: There is no will in the if-clause.
+[/exercise]
+# 4. Second conditional: not real now
+Use it for dreams, and for things that are **not true now** or very unlikely.
+= If + past, would + verb
+
+- If I **had** a car, I **would drive** to school. (I have no car.)
+- If she **knew** the answer, she **would tell** us. (She does not know it.)
+- What **would** you **do** if you **won** a million kwacha?
+
+> Careful: The verb is in the past, but the meaning is **now**. The past only shows that it is not real.
+
+## Were
+With *be* we use **were** for all persons in good English:
+- If I **were** you, I **would see** a doctor. (good for advice)
+- If he **were** taller, he **would play** basketball.
+
+> Example: First or second?
+- A learner who works hard says: "If I **pass**, I **will** go to college." (possible)
+- A man without a boat says: "If I **had** a boat, I **would** go fishing." (not real now)
+[picture: conditional-dream | First: possible. Second: only a dream. | Left: a learner with a book thinks, If I pass, I will go to college. Right: a man walking thinks of a car, If I had a car, I would drive]
+[exercise]
+Q: Complete. If I ___ rich, I would build a school.
+a) am
+b) will be
+c) were
+A: c
+Why: I am not rich now, so it is not real. Use were.
+
+Q: Complete. If we had a map, we ___ find the way.
+A: would / could / 'd
+Why: Second conditional: would + verb.
+
+Q: "If I knew his number, I would call him." What is true?
+a) I know his number
+b) I do not know his number
+c) I called him yesterday
+A: b
+Why: The second conditional shows that it is not real now.
+[/exercise]
+# 5. Third conditional: too late
+Use it for the **past**. It did **not** happen, and we cannot change it.
+= If + had + past participle, would have + past participle
+
+- If she **had studied**, she **would have passed**. (She did not study. She did not pass.)
+- If we **had left** earlier, we **would have caught** the bus. (We left late. We missed it.)
+
+Turn it into the real story: change *yes* to *no*.
+| The sentence | What really happened |
+| If it had rained, the maize would have grown. | It did not rain. The maize did not grow. |
+| If he had not slept, he would not have missed the lesson. | He slept. He missed the lesson. |
+
+> Careful: No *would* in the if-clause.
+- Wrong: If I **would have** known, I would have come.
+- Right: If I **had known**, I would have come.
+
+> Real life: We use it when we are sorry or when we learn from a mistake: "If I had worn a helmet, I would not have hurt my head."
+[picture: conditional-timeline | When is it, and is it real? | A time line from past to future: the third conditional points to the past, the second to now but not real, the first to the future, and the zero to all the time]
+[exercise]
+Q: Complete. If they ___ the map, they would not have got lost.
+a) had used
+b) used
+c) would use
+A: a
+Why: The past cannot be changed: if + had + past participle.
+
+Q: Complete. If you had asked me, I would ___ helped you.
+A: have
+Why: would + have + past participle.
+
+Q: "If he had run, he would have won." What really happened?
+a) He ran and won
+b) He may still win
+c) He did not run and did not win
+A: c
+Why: The third conditional tells the opposite of what happened.
+[/exercise]
+# In short
+| Type | If-clause | Main clause | Meaning |
+| Zero | present | present | always true |
+| First | present | will + verb | can happen |
+| Second | past | would + verb | not real now |
+| Third | had + past participle | would have + past participle | too late |
+- Never *will* or *would* in the if-clause.
+- Comma only when the if-clause comes first.
+[end exercise]
+Q: "If you drop glass, it breaks." Which type is it?
+a) first
+b) zero
+c) second
+A: b
+Why: It is always true, and both parts are in the present.
+
+Q: Complete. If it ___ tomorrow, we will plant the maize.
+a) rains
+b) will rain
+c) rained
+A: a
+Why: First conditional: the present follows if.
+
+Q: Complete. If I ___ you, I would say sorry.
+A: were
+Why: For advice we say: If I were you.
+
+Q: Complete. If Joseph had taken the medicine, he ___ better.
+a) will get
+b) would get
+c) would have got
+A: c
+Why: Had taken shows the third conditional, so would have + past participle.
+
+Q: Which sentence is right?
+a) If I would have money, I would buy a phone.
+b) If I had money, I would buy a phone.
+c) If I have money, I would bought a phone.
+A: b
+Why: Second conditional: if + past, would + verb.
+
+Q: Complete with one word. If you need help tomorrow, I ___ come. Just call me.
+A: will / 'll / can
+Why: It is possible, so the first conditional: will + verb.
+[/exercise]

@@ -56,6 +56,19 @@ final class TopicRequestRepository
         ) !== null;
     }
 
+    /** What a student asked for, or joined. @return list<array<string, mixed>> */
+    public function ofStudent(int $userId): array
+    {
+        return $this->db->all(
+            'SELECT r.id, r.topic_id, t.title AS topic_title, t.form, t.subject, r.status, r.lesson_id, r.created_at,
+                    IF(r.user_id = ?, r.struggle_type, v.struggle_type) AS struggle_type, IF(r.user_id = ?, r.details, v.details) AS details,
+                    1 + (SELECT COUNT(*) FROM topic_request_votes x WHERE x.request_id = r.id) AS voices
+             FROM topic_requests r JOIN topics t ON t.id = r.topic_id LEFT JOIN topic_request_votes v ON v.request_id = r.id AND v.user_id = ?
+             WHERE r.user_id = ? OR v.user_id IS NOT NULL ORDER BY r.id',
+            [$userId, $userId, $userId, $userId]
+        );
+    }
+
     /** A covered-at-my-school vote turns an exception request into a normal one. */
     public function clearException(int $requestId): void
     {

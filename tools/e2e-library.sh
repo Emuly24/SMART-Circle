@@ -56,6 +56,7 @@ check "  editor says once published"       "once published" "$(curl -s -b "$TJ" 
 check "draft not public yet (404)"         "404" "$(code "$BASE/library/notes/$NOTE")"
 refute "draft not listed"                  "E2E Library Atoms" "$(curl -s "$BASE/library")"
 sql "DELETE FROM login_attempts"
+post "$TJ" "$E" "$E/booklet" --data-urlencode "summary=What everything is made of" --data-urlencode "objectives=Say what an atom is" >/dev/null
 post "$TJ" "$E" "$E/publish" >/dev/null
 check "published"                          "published" "$(sql "SELECT status FROM notes WHERE id=$NOTE")"
 
@@ -86,6 +87,7 @@ check "  print link"                       "/library/notes/$NOTE/print" "$P"
 check "  invites to apply"                 "Want the full lessons?" "$P"
 PR=$(curl -s "$BASE/library/notes/$NOTE/print")
 check "print version (light A4)"           'data-theme-fixed' "$PR"
+check "  cover with subject and form"    "Chemistry · Form 2" "$PR"
 check "  print button"                     'id="print-btn"' "$PR"
 check "  brand logo"                       "logo-horizontal" "$PR"
 check "  text"                             "E2E-LIFE" "$PR"

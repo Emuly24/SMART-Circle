@@ -1,0 +1,74 @@
+name: Dialogue
+intro: A conversation in writing. The words of each speaker show who they are and what they want.
+words: 150-300
+register: neutral
+checks: title, speaker_lines
+
+## part: title | Title
+help: What the conversation is about, in a few words.
+starts: At the Clinic / A Misunderstanding
+
+## part: scene | Who and where
+help: One or two sentences in brackets: who is speaking, where, and what has just happened.
+starts: (At the bus depot. / (Two friends meet
+
+## part: opening | They begin | body
+help: Write the name, a colon, then the words. A new line for each speaker. No speech marks. Let them come to the point quickly.
+starts: TAMANDA: / NURSE:
+
+## part: middle | They talk | body, long
+help: Each one wants something. Let them ask, answer, refuse or change their mind. Keep each turn short.
+starts: PATIENT: / (laughing)
+
+## part: ending | They finish | body
+help: Something is decided, or the reader sees what will happen.
+starts: FATHER: Very well, / (He picks up
+
+## tone
+- People speak in short forms: I'm, don't, let's. An official or a doctor may speak more carefully.
+- People do not always answer in whole sentences. "Where to?" "Mzimba."
+- Put what they do in brackets: (sits down).
+- Read it aloud with a friend, one part each.
+
+## mistakes
+- Mixing two ways: names with a colon, and also speech marks. Choose one.
+- Everyone sounds the same. A grandmother and a footballer use different words.
+- Long speeches. Cut them in two with a question.
+- "Hello. Hello. How are you? I'm fine" for half a page.
+
+## model: Write a dialogue between a student and a parent about a school trip.
+@title
+The Trip to the Lake
+>> We know the subject at once.
+@scene
+(Evening, outside the house. Father is repairing a bicycle. Chifundo comes with a letter in her hand.)
+>> The place, the time and the letter. We already guess that she wants something.
+@opening
+CHIFUNDO: Dad, do you need help with that?
+FATHER: (without looking up) That depends. What does the letter say?
+CHIFUNDO: How did you know?
+FATHER: You never offer to hold a spanner.
+>> No long greetings. In four lines we know both people: she is careful, and he is clever and kind. The brackets show what he does.
+@middle
+CHIFUNDO: It's from school. Our class is going to the lake to study fish. For two days.
+FATHER: There are fish in the market. They cost less.
+CHIFUNDO: Dad! We'll measure the water and meet the scientists at Senga Bay. It counts for our project.
+FATHER: And how much does it cost to meet a scientist?
+CHIFUNDO: Eight thousand. But I've saved three, from the tomatoes.
+FATHER: (puts down the spanner) You saved three thousand? Since when?
+CHIFUNDO: Since January. I didn't want to ask you for all of it.
+>> She wants something, and he makes it difficult, so we read on. Every turn is short. He learns something new, and that changes the conversation.
+@ending
+FATHER: (after a while) Who goes with you?
+CHIFUNDO: Mrs Kalua and two parents. It's all in the letter.
+FATHER: Then give me the letter, and the spanner. I can't sign with a fish.
+CHIFUNDO: Is that a yes?
+FATHER: It's a yes if this wheel turns before dark. Hold here.
+>> He asks the question of a good parent before he agrees. The last lines bring back the bicycle, so the dialogue feels finished.
+
+## prompts
+- A student explains to a teacher why the homework is not there. The reason is true, but hard to believe.
+- A customer and a trader agree on a price.
+- A doctor tells a patient how to take a medicine. The patient has understood it wrongly.
+- Two friends plan a surprise for a third, who walks in.
+- A grandparent and a grandchild talk about what school was like long ago.

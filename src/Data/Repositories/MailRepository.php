@@ -96,6 +96,11 @@ final class MailRepository
         )->rowCount() === 1;
     }
 
+    public function ranWithin(string $name, int $minutes): bool
+    {
+        return (int) $this->db->scalar('SELECT COUNT(*) FROM scheduled_jobs WHERE name = ? AND last_run_at > NOW() - INTERVAL ? MINUTE', [$name, $minutes]) === 1;
+    }
+
     public function touchJob(string $name): void
     {
         $this->db->run('UPDATE scheduled_jobs SET last_run_at = NOW() WHERE name = ?', [$name]);

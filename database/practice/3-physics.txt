@@ -1,0 +1,1223 @@
+# Measurements II
+Q: The main scale of a vernier calliper shows 2.3 cm and the 6th mark of the vernier lines up. What is the reading, in cm? [2]
+A: 2.36
+Within: 0
+Simple: The main scale gives the big part, and the small sliding scale adds the next figure.
+Hint: Each vernier mark is worth 0.01 cm.
+Steps: 1. 2.3 cm + 6 × 0.01 cm
+2. = 2.36 cm
+Mistake: Adding 0.6 instead of 0.06.
+
+Q: Write 0.000045 m in standard form. Which power of ten is it? (4.5 × 10 to the power …) [1]
+A: -5
+Hint: How many places does the point move to stand after the 4?
+Steps: 1. Five places to the right
+2. 4.5 × 10^{−5} m
+
+Words: Measuring well
+accuracy = how close a result is to the true value
+precision = how close repeated results are to each other
+parallax error = reading a scale from the side
+zero error = the instrument does not show 0 when it should
+significant figures = the figures that carry meaning
+micrometer screw gauge = measures to 0.01 mm
+
+## The whole topic
+Q: Which instrument measures the thickness of a hair?
+a) a vernier calliper
+b) a micrometer screw gauge
+c) a ruler
+A: b
+Steps: It reads to 0.01 mm.
+Level: 1
+
+Q: The sleeve of a micrometer shows 4.5 mm and the thimble 28. What is the reading, in mm?
+A: 4.78
+Steps: 4.5 + 28 × 0.01
+Level: 1
+
+Q: How many significant figures has 0.0520?
+A: 3
+Steps: 5, 2 and the last 0. Zeros at the front do not count.
+Level: 1
+
+Q: 3.0 × 10^8 m/s is the same as …
+a) 30,000,000 m/s
+b) 300,000,000 m/s
+c) 3,000,000,000 m/s
+A: b
+Steps: Move the point eight places.
+Level: 1
+
+Q: How many millimetres are 2.5 × 10^{−3} m?
+A: 2.5
+Steps: 0.0025 m × 1,000
+Level: 2
+
+Q: A scale shows 0.2 g when nothing is on it. What kind of error is this?
+a) no error
+b) a random error
+c) a zero error
+A: c
+Steps: Take 0.2 g away from each reading.
+Level: 2
+
+Q: How do you avoid parallax?
+a) Look straight at the mark.
+b) Read quickly.
+c) Close both eyes.
+A: a
+Steps: From the side the pointer seems to stand elsewhere.
+Level: 2
+
+Q: 50 sheets of paper are 5.5 mm thick. How thick is one, in mm?
+A: 0.11
+Steps: 5.5 ÷ 50
+Level: 3
+
+Q: Describe how you measure the volume of a small stone. [3]
+A: Pour water into a measuring cylinder and read the level. Let the stone slide in on a thread and read again. The difference is the volume.
+Level: 3
+
+# Scientific Investigations
+Q: You test whether a longer wire has more resistance. Which variable do you change on purpose?
+a) the length of the wire
+b) the thickness of the wire
+c) the resistance
+A: a
+Simple: Change one thing, measure one thing, and keep all the others the same. Otherwise you cannot know what made the difference.
+Hint: The independent variable is the one you choose.
+Steps: 1. Length is changed (independent).
+2. Resistance is measured (dependent).
+3. Thickness, material and temperature stay the same (controlled).
+
+Q: The results 12.1, 12.3, 15.9 and 12.2 were measured. What should you do about 15.9? [2]
+A: It does not fit the others. Repeat the measurement. If it was a mistake, leave it out of the mean and say so in the report.
+Mistake: Quietly deleting a value, or changing it so that it fits.
+
+Order: An investigation
+Ask a question
+Write a hypothesis that can be tested
+Plan: which variable to change, to measure and to keep the same
+Carry out the experiment and write the results in a table
+Draw a graph and look for a pattern
+Write a conclusion and say what could be done better
+
+Words: Variables
+independent variable = the one you change on purpose
+dependent variable = the one you measure
+controlled variable = the one you keep the same
+fair test = only one thing is changed at a time
+line of best fit = a line that passes close to all points
+
+## The whole topic
+Q: You want to know if a longer pendulum swings slower. What do you measure?
+a) the time for 20 swings
+b) the mass of the clock
+c) the colour of the string
+A: a
+Steps: Then divide by 20.
+Level: 1
+
+Q: Why do you time 20 swings and not one?
+a) to have more work
+b) The error from your finger on the watch becomes smaller.
+c) One swing is too loud.
+A: b
+Steps: It is shared by 20 swings.
+Level: 1
+
+Q: What goes on the x-axis of a graph?
+a) the variable you change
+b) the variable you measure
+c) the unit
+A: a
+Steps: The result goes on the y-axis.
+Level: 1
+
+Q: The points lie almost on a line. What do you draw?
+a) no line
+b) a zigzag from point to point
+c) one straight line of best fit
+A: c
+Steps: Small errors make the points scatter.
+Level: 1
+
+Q: Three times were measured: 2.1 s, 2.3 s and 2.2 s. What is the mean, in s?
+A: 2.2
+Steps: 6.6 ÷ 3
+Level: 2
+
+Q: A graph of voltage against current goes through (0, 0) and (0.5 A, 6 V). What is its gradient, in Ω?
+A: 12
+Steps: 6 ÷ 0.5
+Level: 2
+
+Q: A graph is a straight line through the origin. What does this mean?
+a) The two are directly proportional.
+b) One is constant.
+c) The two do not belong together.
+A: a
+Steps: Twice as much of one gives twice as much of the other.
+Level: 3
+
+Q: Plan an investigation: does the height from which a ball falls change how high it bounces? [5]
+A: Change the drop height (for example 20, 40, 60, 80 cm). Measure the bounce height against a ruler, three times each, and take the mean. Keep the ball and the floor the same. Make a table and draw bounce height against drop height.
+Level: 3
+
+# The kinetic theory of matter
+Q: Smoke specks in air move about in a zigzag under a microscope. Why? [2]
+A: Invisible fast-moving particles of air hit the specks from all sides, and never equally on each side. This is Brownian motion.
+Simple: Think of a big light ball in a crowd where everybody bumps into it by chance.
+Hint: The specks do not move by themselves. What hits them?
+Mistake: Saying that the smoke specks are alive, or that wind moves them.
+
+Q: What happens to the particles of a gas when it is heated in a closed tin?
+a) They become larger
+b) They move faster and hit the walls harder
+c) There are more of them
+A: b
+Hint: What does temperature tell you about particles?
+Steps: 1. More heat means more kinetic energy.
+2. Harder and more frequent hits: the pressure rises.
+
+Words: Particles
+Brownian motion = the zigzag movement of small specks
+diffusion = particles spread from where there are many to where there are few
+kinetic theory = matter is made of particles that always move
+intermolecular forces = the pull between particles
+latent heat = heat that changes the state, not the temperature
+
+## The whole topic
+Q: In which state do particles stay in fixed places and shake?
+a) solid
+b) gas
+c) liquid
+A: a
+Steps: They cannot change places.
+Level: 1
+
+Q: What is diffusion?
+a) heating a gas
+b) freezing
+c) particles spreading by themselves from many to few
+A: c
+Steps: Like the smell of perfume in a room.
+Level: 1
+
+Q: Why does a gas press on its container?
+a) The particles are heavy.
+b) The particles hit the walls all the time.
+c) The particles stick to the walls.
+A: b
+Steps: Each hit is a tiny push.
+Level: 1
+
+Q: Why does evaporation cool a liquid?
+a) The fastest particles leave.
+b) Cold air comes in.
+c) The particles get smaller.
+A: a
+Steps: The slower ones stay, and that means colder.
+Level: 1
+
+Q: What makes washing dry faster?
+a) no wind and shade
+b) putting it in a bag
+c) sun, wind and spreading it out
+A: c
+Steps: Heat, moving air and a large surface.
+Level: 2
+
+Q: While ice melts, its temperature …
+a) stays the same
+b) falls
+c) rises
+A: a
+Steps: The heat goes into freeing the particles.
+Level: 2
+
+Q: Which diffuses faster?
+a) both the same
+b) a light gas such as hydrogen
+c) a heavy gas such as carbon dioxide
+A: b
+Steps: Light particles move faster at the same temperature.
+Level: 3
+
+Q: Use the particle model to explain why solids keep their shape, but liquids take the shape of a cup. [2]
+A: In a solid strong forces hold the particles in fixed places. In a liquid the particles are still close together but can slide past each other.
+Level: 3
+
+# Thermometry
+Q: Change 27 °C to kelvin. [1]
+A: 300
+Simple: The kelvin scale starts at the coldest possible point, 273 degrees below the freezing point of water.
+Hint: Add 273.
+Steps: 1. 27 + 273 = 300 K
+Mistake: Writing °K. The unit is only K.
+
+Q: An unmarked thermometer stands at 4 cm in melting ice and at 24 cm in steam. What temperature is it when it stands at 14 cm? Answer in °C. [3]
+A: 50
+Hint: How many centimetres are there for 100 °C?
+Hint: How far is 14 cm above the ice point?
+Steps: 1. 24 − 4 = 20 cm for 100 °C
+2. 14 − 4 = 10 cm
+3. frac{10}{20} × 100 = 50 °C
+Mistake: Working out frac{14}{24} × 100.
+Level: 2
+
+Words: Temperature
+lower fixed point = melting ice, 0 °C
+upper fixed point = steam above boiling water, 100 °C
+absolute zero = 0 K, or −273 °C
+clinical thermometer = measures the temperature of the body
+thermocouple = two metals that give a voltage when heated
+
+## The whole topic
+Q: Which liquid is in many thermometers?
+a) oil
+b) water
+c) mercury or coloured alcohol
+A: c
+Steps: They expand evenly.
+Level: 1
+
+Q: What is the lower fixed point of the Celsius scale?
+a) body temperature
+b) melting ice
+c) boiling water
+A: b
+Steps: The upper one is steam above boiling water.
+Level: 1
+
+Q: What is −23 °C in kelvin?
+A: 250
+Steps: 273 − 23
+Level: 1
+
+Q: What is 373 K in °C?
+A: 100
+Steps: 373 − 273
+Level: 1
+
+Q: Why does a clinical thermometer have a narrow bend?
+a) to look better
+b) to hold more mercury
+c) so that the mercury does not run back before you read it
+A: c
+Steps: You shake it down afterwards.
+Level: 2
+
+Q: Which thermometer measures 1,000 °C in a furnace?
+a) a clinical thermometer
+b) an alcohol thermometer
+c) a thermocouple
+A: c
+Steps: It is made of two metals and gives a small voltage.
+Level: 2
+
+Q: What makes a thermometer more sensitive?
+a) a wide tube
+b) a large bulb and a narrow tube
+c) a thick glass bulb
+A: b
+Steps: A small warming gives a long movement.
+Level: 3
+
+Q: Describe how you put a scale on an unmarked thermometer. [4]
+A: Put it in pure melting ice and mark 0. Put it in the steam above boiling water and mark 100. Divide the distance between the marks into 100 equal parts.
+Level: 3
+
+# Pressure
+Q: A woman of 600 N stands on heels with an area of 0.0002 m². What pressure do they make, in Pa? [2]
+A: 3000000
+Simple: The same weight on a smaller area presses harder. That is why a sharp knife cuts.
+Hint: P = frac{F}{A}
+Steps: 1. 600 ÷ 0.0002
+2. = 3,000,000 Pa
+Drill: pressure
+
+Q: In a hydraulic press, 50 N act on an area of 0.01 m². What force does the other piston of 0.2 m² give, in N? [3]
+A: 1000
+Hint: The pressure is the same on both sides.
+Steps: 1. P = 50 ÷ 0.01 = 5,000 Pa
+2. F = 5,000 × 0.2 = 1,000 N
+Level: 2
+Drill: liquid-pressure
+
+Words: Pressure at work
+hydraulic press = uses a liquid to make a force larger
+Pascal's principle = pressure on a closed liquid is passed on equally everywhere
+piston = a disc that moves in a cylinder
+siphon = a tube that carries liquid over an edge to a lower place
+altitude = height above sea level; the air pressure falls with it
+
+## The whole topic
+Q: What is the unit of pressure?
+a) joule
+b) pascal
+c) newton
+A: b
+Steps: 1 Pa = 1 N/m².
+Level: 1
+
+Q: A box of 400 N stands on 2 m². What is the pressure, in Pa?
+A: 200
+Steps: p = F ÷ A
+Level: 1
+
+Q: Why is a sharp knife better than a blunt one?
+a) It is heavier.
+b) The same force acts on a smaller area.
+c) It is colder.
+A: b
+Steps: So the pressure is larger.
+Level: 1
+
+Q: What is the pressure of 2 m of water, in Pa? (density 1,000 kg/m³, g = 10 N/kg)
+A: 20000
+Steps: p = h × ρ × g
+Level: 1
+
+Q: Which instrument measures the pressure of the air?
+a) an ammeter
+b) a hydrometer
+c) a barometer
+A: c
+Steps: A manometer measures the pressure of other gases.
+Level: 2
+
+Q: What happens to air pressure on the way up Mount Mulanje?
+a) It falls.
+b) It rises.
+c) It stays the same.
+A: a
+Steps: There is less air above you.
+Level: 2
+
+Q: How does a drinking straw work?
+a) The air outside presses the water up.
+b) Your mouth pulls the water.
+c) Water is light.
+A: a
+Steps: You only make the pressure in the straw lower.
+Level: 2
+
+Q: A piston of 0.02 m² pushes with 100 N. The other one has 0.5 m². What force does it give, in N?
+A: 2500
+Steps: 1. p = 100 ÷ 0.02 = 5,000 Pa
+2. F = 5,000 × 0.5 = 2,500 N
+Level: 3
+
+Q: Explain why the tyres of a tractor are so wide. [2]
+A: The weight is spread over a large area, so the pressure on the soil is small. The tractor does not sink in and does not press the soil hard.
+Level: 3
+
+# Gas Laws
+Q: A gas has a volume of 600 cm³ at 100 kPa. It is pressed into 200 cm³ at the same temperature. What is the pressure now, in kPa? [2]
+A: 300
+Simple: A third of the space: the particles hit the walls three times as often.
+Hint: P_1V_1 = P_2V_2
+Steps: 1. 100 × 600 = P_2 × 200
+2. P_2 = 300 kPa
+Drill: gas-law
+
+Q: A gas fills 300 cm³ at 27 °C. What is its volume at 127 °C and the same pressure, in cm³? [3]
+A: 400
+Hint: Change to kelvin first.
+Hint: 300 K and 400 K
+Steps: 1. frac{300}{300} = frac{V_2}{400}
+2. V_2 = 400 cm³
+Mistake: Using 27 and 127. The gas laws work only with kelvin.
+Level: 2
+Drill: gas-law
+
+Words: Gas laws
+Boyle's law = at the same temperature, P × V stays the same
+Charles' law = at the same pressure, V ÷ T stays the same
+pressure law = at the same volume, P ÷ T stays the same
+ideal gas = a gas whose particles do not pull on each other
+kelvin = the unit of temperature in the gas laws
+
+## The whole topic
+Q: Boyle's law: at the same temperature, half the volume means …
+a) twice the pressure
+b) half the pressure
+c) the same pressure
+A: a
+Steps: p × V stays the same.
+Level: 1
+
+Q: Charles' law: at the same pressure, the volume grows with …
+a) the temperature in °C
+b) the time
+c) the temperature in kelvin
+A: c
+Steps: Always change °C into K first.
+Level: 1
+
+Q: A gas has 2 litres at 300 K. What is its volume at 450 K and the same pressure, in litres?
+A: 3
+Steps: 2 × 450 ÷ 300
+Level: 1
+
+Q: A tyre has 200 kPa at 27 °C. What is the pressure at 57 °C if the volume stays the same, in kPa?
+A: 220
+Steps: 1. 300 K and 330 K
+2. 200 × 330 ÷ 300 = 220
+Level: 1
+
+Q: A gas has 4 litres at 100 kPa and 300 K. What volume has it at 200 kPa and 600 K, in litres?
+A: 4
+Steps: frac{100 × 4}{300} = frac{200 × V}{600}
+Level: 2
+
+Q: At which temperature would a gas have no volume, by the line on the graph?
+a) 0 °C
+b) −100 °C
+c) −273 °C
+A: c
+Steps: This is absolute zero, 0 K.
+Level: 2
+
+Q: Why must a spray can not be thrown into the fire?
+a) The gas gets hot, the pressure rises and the can bursts.
+b) It smells.
+c) It melts slowly.
+A: a
+Steps: The volume cannot grow.
+Level: 3
+
+Q: Explain Boyle's law with particles. [2]
+A: In half the space the same particles hit the walls twice as often. So the pressure is twice as large.
+Level: 3
+
+# Scalars and Vectors
+Q: Forces of 6 N to the east and 8 N to the north act on a stone. How large is the resultant, in N? [3]
+A: 10
+Simple: Walk 6 steps east, then 8 steps north. How far are you from the start?
+Hint: The two forces make a right angle.
+Steps: 1. R^2 = 6^2 + 8^2 = 100
+2. R = 10 N
+Mistake: Adding 6 + 8 = 14. That works only when both act in the same direction.
+Drill: pythagoras
+
+Q: Which of these is a vector?
+a) mass
+b) temperature
+c) velocity
+d) time
+A: c
+Hint: Which one needs a direction?
+Steps: 1. Velocity is speed in a direction.
+
+Words: Size and direction
+scalar = has size only, such as mass
+vector = has size and direction, such as force
+resultant = one vector that replaces several
+component = one part of a vector, along a chosen direction
+equilibrium = the resultant force is zero
+
+## The whole topic
+Q: Which one is a scalar?
+a) force
+b) velocity
+c) mass
+A: c
+Steps: It has only a size.
+Level: 1
+
+Q: What is the difference between distance and displacement?
+a) none
+b) Displacement is the straight line from start to end, with its direction.
+c) Distance has a direction.
+A: b
+Steps: Once round the field: a long distance, no displacement.
+Level: 1
+
+Q: Two forces of 7 N and 4 N act in the same direction. What is the resultant, in N?
+A: 11
+Steps: Add them.
+Level: 1
+
+Q: The same two forces act in opposite directions. What is the resultant, in N?
+A: 3
+Steps: Take the smaller from the larger.
+Level: 1
+
+Q: Forces of 5 N and 12 N act at right angles. What is the resultant, in N?
+A: 13
+Steps: Pythagoras: 25 + 144 = 169
+Level: 2
+
+Q: A force of 20 N pulls at 60° to the ground. What is its horizontal part, in N? (cos 60° = 0.5)
+A: 10
+Steps: 20 × cos 60°
+Level: 2
+
+Q: What does the length of an arrow show when forces are drawn to scale?
+a) the size of the force
+b) the colour
+c) the time
+A: a
+Steps: Its head shows the direction.
+Level: 3
+
+Q: A boat heads straight across a river at 4 m/s. The water flows at 3 m/s. Find the real speed and describe the path. [3]
+A: The speed is √(16 + 9) = 5 m/s. The boat moves slantwise downstream, about 37° away from straight across.
+Level: 3
+
+# Linear Motion
+Q: A car starts from rest and accelerates at 3 m/s² for 4 s. How far does it travel, in metres? [2]
+A: 24
+Simple: It starts slowly and becomes faster, so use the formula that adds up all those changing speeds.
+Hint: s = ut + ½at²
+Hint: “From rest” means u = 0.
+Steps: 1. s = 0 + ½ × 3 × 4^2
+2. = 24 m
+Mistake: Forgetting to square the time.
+Level: 2
+Drill: acceleration
+
+Q: A stone falls from rest for 2 s. How fast is it then, in m/s? (g = 10 m/s²) [2]
+A: 20
+Hint: v = u + gt
+Steps: 1. v = 0 + 10 × 2 = 20 m/s
+
+Words: Linear motion
+uniform velocity = the same speed in a straight line
+free fall = only gravity acts
+retardation = negative acceleration
+terminal velocity = the steady speed when air resistance equals the weight
+initial velocity = the velocity at the start, u
+
+## The whole topic
+Q: A car goes from 10 m/s to 25 m/s in 5 s. What is its acceleration, in m/s²?
+A: 3
+Steps: a = frac{v − u}{t}
+Level: 1
+
+Q: A bus at 20 m/s brakes with 4 m/s². After how many seconds does it stand still?
+A: 5
+Steps: t = 20 ÷ 4
+Level: 1
+
+Q: How far does that bus go while it brakes, in m?
+A: 50
+Steps: v^2 = u^2 − 2as: s = 400 ÷ 8
+Level: 1
+
+Q: A stone falls from rest for 3 s. How deep is the well, in m? (g = 10 m/s²)
+A: 45
+Steps: s = ½gt^2
+Level: 1
+
+Q: What does the slope of a velocity-time graph show?
+a) the distance
+b) the force
+c) the acceleration
+A: c
+Steps: A flat line means a steady velocity.
+Level: 2
+
+Q: A ball is thrown straight up. What is its velocity at the highest point?
+a) 0
+b) the largest
+c) 10 m/s
+A: a
+Steps: For a moment it stands still. The acceleration is still 10 m/s² downwards.
+Level: 2
+
+Q: A ball is thrown up at 30 m/s. How high does it go, in m? (g = 10 m/s²)
+A: 45
+Steps: h = frac{u^2}{2g}
+Level: 2
+
+Q: A feather falls more slowly than a stone. Why?
+a) The air holds it back more for its weight.
+b) It has less weight, and that is all.
+c) Gravity does not act on it.
+A: a
+Steps: On the moon, with no air, both fall together.
+Level: 3
+
+Q: A ticker tape has dots that get further apart. What does this show, and what would equal spaces show? [2]
+A: The trolley gets faster, because it goes further in each equal time. Equal spaces show a steady speed.
+Level: 3
+
+# Work and Energy
+Q: A girl carries a pail of 150 N up a slope to a tap tank 4 m higher. How much work does she do against gravity, in J? [2]
+A: 600
+Simple: Only the height counts for the work against gravity, not how long the path is.
+Hint: W = force × distance in the direction of the force.
+Steps: 1. W = 150 × 4 = 600 J
+Drill: work
+
+Q: She needs 20 s for it. What is her power, in W? [1]
+A: 30
+Hint: P = frac{W}{t}
+Steps: 1. 600 ÷ 20 = 30 W
+Drill: work
+
+Words: Work, energy, power
+work = force × distance moved in its direction
+joule = the unit of work and energy
+power = work done in each second
+watt = one joule in one second
+mechanical energy = kinetic and potential energy together
+
+## The whole topic
+Q: When is work done in physics?
+a) when you hold a bag still
+b) when you think
+c) when a force moves something in its direction
+A: c
+Steps: No movement, no work.
+Level: 1
+
+Q: A force of 50 N pushes a cart 12 m. How much work is done, in J?
+A: 600
+Steps: W = F × s
+Level: 1
+
+Q: What is the potential energy of a 2 kg stone 5 m above the ground, in J? (g = 10 N/kg)
+A: 100
+Steps: E = mgh
+Level: 1
+
+Q: What is the kinetic energy of a 1,000 kg car at 10 m/s, in kJ?
+A: 50
+Steps: ½mv^2 = ½ × 1,000 × 100 = 50,000 J
+Level: 1
+
+Q: A stone falls from 20 m. How fast is it at the ground, in m/s? (g = 10 m/s², no air resistance)
+A: 20
+Steps: mgh = ½mv^2, so v^2 = 2 × 10 × 20 = 400
+Level: 2
+
+Q: Energy cannot be made or lost. What happens to the energy of a ball that stops rolling?
+a) It goes back to your hand.
+b) It has become heat in the ball and the ground.
+c) It is gone.
+A: b
+Steps: Friction warms both a little.
+Level: 2
+
+Q: A motor lifts 300 N by 10 m in 6 s. What is its power, in W?
+A: 500
+Steps: 3,000 J ÷ 6 s
+Level: 2
+
+Q: Which source of energy is renewable?
+a) wind
+b) petrol
+c) coal
+A: a
+Steps: It comes again every day.
+Level: 3
+
+Q: Describe the energy changes at the Nkula hydroelectric power station. [3]
+A: The water above has potential energy. When it falls, this becomes kinetic energy. The water turns the turbines, and the generators change the movement into electrical energy.
+Level: 3
+
+# Machines
+Q: A pulley system has a velocity ratio of 4 and lifts a load of 300 N with an effort of 100 N. What is its efficiency, in percent? [3]
+A: 75
+Simple: A perfect machine gives back all the work you put in. Real ones lose some to friction.
+Hint: First find the mechanical advantage.
+Hint: efficiency = frac{MA}{VR} × 100%
+Steps: 1. MA = 300 ÷ 100 = 3
+2. frac{3}{4} × 100 = 75%
+Level: 2
+Drill: machine
+
+Q: Name two ways to make a machine more efficient. [2]
+A: Oil the moving parts to reduce friction, and use lighter moving parts.
+
+Words: Machines
+mechanical advantage = load ÷ effort
+velocity ratio = distance moved by effort ÷ distance moved by load
+inclined plane = a slope that makes lifting easier
+gear = a wheel with teeth that turns another
+screw = an inclined plane wound round a rod
+
+## The whole topic
+Q: What is the mechanical advantage?
+a) load ÷ effort
+b) effort ÷ load
+c) distance ÷ time
+A: a
+Steps: More than 1 means that the effort is smaller than the load.
+Level: 1
+
+Q: A machine lifts 600 N with an effort of 150 N. What is its mechanical advantage?
+A: 4
+Steps: 600 ÷ 150
+Level: 1
+
+Q: The effort moves 5 m while the load moves 1 m. What is the velocity ratio?
+A: 5
+Steps: distance of the effort ÷ distance of the load
+Level: 1
+
+Q: A machine has a mechanical advantage of 4 and a velocity ratio of 5. What is its efficiency, in percent?
+A: 80
+Steps: MA ÷ VR × 100
+Level: 1
+
+Q: Why is the efficiency of a real machine below 100%?
+a) Machines make energy.
+b) The load is too small.
+c) Work is lost against friction and for moving parts of the machine.
+A: c
+Steps: That part becomes heat.
+Level: 2
+
+Q: A plank 6 m long leads up to a lorry 1.5 m high. What is its velocity ratio?
+A: 4
+Steps: length ÷ height
+Level: 2
+
+Q: A screw is a kind of …
+a) pulley
+b) lever
+c) inclined plane
+A: c
+Steps: It is a slope wound round a rod.
+Level: 2
+
+Q: A wheel with 60 teeth is turned by one with 20 teeth. What is the velocity ratio?
+A: 3
+Steps: teeth of the driven wheel ÷ teeth of the driving wheel
+Level: 3
+
+Q: Name the three classes of levers by what lies in the middle, with an example of each. [3]
+A: First: the pivot in the middle, as in a seesaw or scissors. Second: the load in the middle, as in a wheelbarrow. Third: the effort in the middle, as in tongs or the forearm.
+Level: 3
+
+# Electric Current and Potential Difference (Basic circuit symbols)
+Q: A charge of 30 C passes through a lamp in 60 s. What is the current, in A? [2]
+A: 0.5
+Simple: Count how much charge passes in one second.
+Hint: I = frac{Q}{t}
+Steps: 1. 30 ÷ 60 = 0.5 A
+
+Q: Draw the circuit symbols of a cell, a switch, a lamp, a fixed resistor, an ammeter and a voltmeter. [6]
+Paper: blank
+A: Cell: a long thin line and a short thick one. Switch: a gap with a tilted line. Lamp: a circle with a cross. Resistor: a rectangle. Ammeter: a circle with A. Voltmeter: a circle with V.
+Mistake: Drawing pictures of the real things.
+
+Words: Current and voltage
+coulomb = the unit of charge
+ampere = one coulomb in one second
+potential difference = energy given to each coulomb
+electromotive force = the whole voltage of a cell when no current flows
+conventional current = flows from + to −
+
+## The whole topic
+Q: What flows in a metal wire?
+a) electrons
+b) protons
+c) atoms
+A: a
+Steps: They move from − to +. The current is drawn from + to −.
+Level: 1
+
+Q: How is an ammeter connected?
+a) not at all
+b) in parallel
+c) in series
+A: c
+Steps: The whole current must pass through it.
+Level: 1
+
+Q: How is a voltmeter connected?
+a) in parallel
+b) with one wire only
+c) in series
+A: a
+Steps: It compares two points.
+Level: 1
+
+Q: How many coulombs pass in 2 minutes at 0.5 A?
+A: 60
+Steps: Q = I × t
+Level: 1
+
+Q: Moving 4 C through a lamp needs 48 J. What is the voltage, in V?
+A: 12
+Steps: V = W ÷ Q
+Level: 2
+
+Q: Two lamps are in parallel and one breaks. What does the other do?
+a) It goes on shining.
+b) It goes out.
+c) It breaks too.
+A: a
+Steps: It has its own way to the cell. That is how houses are wired.
+Level: 2
+
+Q: Three cells of 1.5 V are joined in series. What is the total voltage, in V?
+A: 4.5
+Steps: 3 × 1.5
+Level: 2
+
+Q: In a parallel circuit 0.3 A and 0.5 A flow through two lamps. What is the current from the cell, in A?
+A: 0.8
+Steps: The currents add up.
+Level: 3
+
+Q: Draw a circuit with two cells, a switch, two lamps in parallel and an ammeter for the total current. [4]
+A: The cells and the switch and the ammeter are in the main line. The line then divides into two branches, each with one lamp, and joins again.
+Level: 3
+
+# Electrical Resistance (Ohm's Law)
+Q: A resistor has 12 V across it and 0.4 A through it. What is its resistance, in Ω? [2]
+A: 30
+Hint: R = frac{V}{I}
+Steps: 1. 12 ÷ 0.4 = 30 Ω
+Drill: ohm
+
+Q: Resistors of 6 Ω and 3 Ω are joined in parallel. What is the total resistance, in Ω? [2]
+A: 2
+Simple: Two doors let people out faster than one. So the total resistance is less than the smaller one.
+Hint: frac{1}{R} = frac{1}{6} + frac{1}{3}
+Steps: 1. frac{1}{6} + frac{2}{6} = frac{3}{6} = frac{1}{2}
+2. R = 2 Ω
+Mistake: Stopping at frac{1}{2}. That is 1 ÷ R; turn it over.
+Level: 2
+Drill: resistors
+
+Words: Resistance
+Ohm's law = current grows in step with voltage when the temperature stays the same
+ohmic conductor = its graph of V against I is a straight line through 0
+rheostat = a resistor that you can change
+resistivity = how strongly a material resists current
+filament lamp = its resistance grows as it gets hotter
+
+Practical: Current and voltage of a resistor
+Aim: To find the resistance of a resistor and check Ohm's law.
+Safety: Use cells, never the mains. Switch off between readings so that the resistor stays cool.
+Apparatus: two or three cells, a resistor, an ammeter, a voltmeter, a rheostat, a switch, wires
+Method: 1. Join the cells, switch, rheostat, resistor and ammeter in series.
+2. Join the voltmeter across the resistor.
+3. Close the switch and read both meters.
+4. Move the rheostat and take five pairs of readings.
+5. Draw a graph of V against I.
+Observations: V (V) | I (A) | V ÷ I (Ω)
+Conclusion: Is the graph a straight line through the origin? Its gradient is the resistance. Give it with its unit.
+
+## The whole topic
+Q: What is the unit of resistance?
+a) ohm
+b) volt
+c) ampere
+A: a
+Steps: Its sign is Ω.
+Level: 1
+
+Q: What voltage drives 2 A through 15 Ω, in V?
+A: 30
+Steps: V = I × R
+Level: 1
+
+Q: Resistors of 5 Ω, 10 Ω and 15 Ω are in series. What is the total, in Ω?
+A: 30
+Steps: Add them.
+Level: 1
+
+Q: Two resistors of 10 Ω are in parallel. What is the total, in Ω?
+A: 5
+Steps: Two equal ones: half of one
+Level: 1
+
+Q: Which wire has the largest resistance?
+a) long and thick
+b) short and thick
+c) long and thin
+A: c
+Steps: Long way, narrow path.
+Level: 2
+
+Q: The resistance of a metal wire rises when it …
+a) gets thicker
+b) gets shorter
+c) gets hotter
+A: c
+Steps: The atoms shake more and are in the way.
+Level: 2
+
+Q: 6 Ω and 12 Ω are in parallel and joined in series with 2 Ω. What is the total, in Ω?
+A: 6
+Steps: 1. 6 and 12 in parallel: 4 Ω
+2. 4 + 2 = 6 Ω
+Level: 2
+
+Q: That circuit is joined to 12 V. What current leaves the battery, in A?
+A: 2
+Steps: 12 ÷ 6
+Level: 2
+
+Q: The V-I graph of a lamp bends. What does this tell you?
+a) Its resistance changes as it gets hot.
+b) It is broken.
+c) It follows Ohm's law.
+A: a
+Steps: Only a straight line through zero follows the law.
+Level: 3
+
+Q: Describe how you find the resistance of a wire with an ammeter and a voltmeter. [4]
+A: Join the wire in series with a cell, a switch, a variable resistor and the ammeter. Join the voltmeter across the wire. Read both for several currents. Draw V against I. The gradient is the resistance. Switch off between readings so that the wire stays cool.
+Level: 3
+
+# Electric Circuit, Energy and Power
+Q: An iron of 1,000 W is used for 3 hours. One unit costs K150. What does it cost, in kwacha? [3]
+A: 450
+Simple: One unit is one kilowatt for one hour.
+Hint: Change watts to kilowatts.
+Hint: units = kW × hours
+Steps: 1. 1,000 W = 1 kW
+2. 1 × 3 = 3 units
+3. 3 × 150 = K450
+Drill: power
+
+Q: What current does a lamp of 60 W take from 240 V, in A? [2]
+A: 0.25
+Hint: P = VI
+Steps: 1. I = 60 ÷ 240 = 0.25 A
+
+Words: Electricity at home
+kilowatt-hour = one unit on the electricity bill
+live wire = carries the voltage; brown
+neutral wire = completes the circuit; blue
+earth wire = carries current away when something is wrong; green and yellow
+circuit breaker = switches off when the current is too large
+
+## The whole topic
+Q: A heater takes 5 A at 240 V. What is its power, in W?
+A: 1200
+Steps: P = V × I
+Level: 1
+
+Q: A lamp of 10 W shines for 5 minutes. How much energy does it use, in J?
+A: 3000
+Steps: E = P × t, with 300 s
+Level: 1
+
+Q: How many units (kWh) does a 2 kW cooker use in 1.5 hours?
+A: 3
+Steps: 2 × 1.5
+Level: 1
+
+Q: What does a fuse do?
+a) It melts when the current is too large.
+b) It saves energy.
+c) It raises the voltage.
+A: a
+Steps: So the wires do not catch fire.
+Level: 1
+
+Q: Which fuse is right for an iron that takes 4.2 A?
+a) 3 A
+b) 5 A
+c) 30 A
+A: b
+Steps: A little more than the normal current.
+Level: 2
+
+Q: Which wire protects you if the metal case of a kettle becomes live?
+a) the neutral wire
+b) the earth wire
+c) the live wire
+A: b
+Steps: It leads the current into the ground and the fuse melts.
+Level: 2
+
+Q: What power is turned into heat by 3 A in a wire of 2 Ω, in W?
+A: 18
+Steps: P = I^2R
+Level: 2
+
+Q: Five lamps of 60 W are changed for five LED lamps of 10 W. How many units are saved in 100 hours?
+A: 25
+Steps: 1. 5 × 50 W = 250 W
+2. 0.25 kW × 100 h = 25
+Level: 3
+
+Q: Name four rules for the safe use of electricity at home. [4]
+A: Never touch plugs with wet hands, mend broken wires before use, do not join too many things to one socket, switch off before you change a lamp, use the right fuse, and never climb a power pole.
+Level: 3
+
+# Oscillations and Waves (Characteristics of waves)
+Q: A wave has a frequency of 50 Hz and a wavelength of 6 m. How fast does it travel, in m/s? [2]
+A: 300
+Simple: 50 waves pass every second and each is 6 m long.
+Hint: v = fλ
+Steps: 1. 50 × 6 = 300 m/s
+Drill: wave
+
+Q: Draw a transverse wave and mark one wavelength and the amplitude. [3]
+Paper: grid
+A: The wavelength goes from crest to crest. The amplitude goes from the middle line to a crest, not from the bottom to the top.
+Mistake: Marking the amplitude from trough to crest. That is twice as much.
+
+Words: Waves
+wavelength = the distance from crest to crest
+frequency = waves in each second
+amplitude = the greatest distance from the middle line
+period = the time of one wave
+transverse wave = shakes across the direction of travel
+longitudinal wave = shakes along the direction of travel
+
+## The whole topic
+Q: What does a wave carry from place to place?
+a) water
+b) matter
+c) energy
+A: c
+Steps: A floating leaf only goes up and down.
+Level: 1
+
+Q: In a transverse wave the particles move …
+a) at right angles to the wave
+b) not at all
+c) along the wave
+A: a
+Steps: Light and water waves are transverse.
+Level: 1
+
+Q: Which one is a longitudinal wave?
+a) light
+b) sound
+c) a wave on a rope
+A: b
+Steps: Its particles move to and fro along the wave.
+Level: 1
+
+Q: A pendulum makes 30 swings in a minute. What is its period, in s?
+A: 2
+Steps: 60 ÷ 30
+Level: 1
+
+Q: The period of a wave is 0.02 s. What is its frequency, in Hz?
+A: 50
+Steps: f = 1 ÷ T
+Level: 2
+
+Q: Waves move at 12 m/s with a frequency of 3 Hz. What is the wavelength, in m?
+A: 4
+Steps: λ = v ÷ f
+Level: 2
+
+Q: Waves pass through a narrow gap and spread out. What is this called?
+a) diffraction
+b) refraction
+c) reflection
+A: a
+Steps: The gap should be about as wide as one wavelength.
+Level: 2
+
+Q: Water waves come into shallow water. What changes?
+a) the speed and the wavelength
+b) nothing
+c) the frequency
+A: a
+Steps: They become slower and closer together.
+Level: 2
+
+Q: Two waves meet crest on crest. What happens?
+a) They go back.
+b) They make a higher crest.
+c) They disappear.
+A: b
+Steps: This is constructive interference.
+Level: 3
+
+Q: A wave has a speed of 340 m/s and a frequency of 170 Hz. Find the wavelength, and say how the wavelength changes when the frequency is doubled. [2]
+A: 340 ÷ 170 = 2 m. With twice the frequency it is half as long: 1 m.
+Level: 3
+
+# Sound
+Q: A boy claps 170 m from a cliff and hears the echo after 1 s. How fast does sound travel, in m/s? [2]
+A: 340
+Simple: The sound goes to the cliff and also comes back.
+Hint: How far does the sound travel altogether?
+Steps: 1. 2 × 170 = 340 m
+2. 340 ÷ 1 = 340 m/s
+Mistake: Using only 170 m.
+Drill: speed
+
+Q: Why can you not hear a bell ring in an empty jar from which the air was pumped? [1]
+A: Sound needs a material to travel through. Without air nothing carries it to the glass.
+
+Words: Sound
+pitch = how high or low a sound is; it depends on the frequency
+loudness = depends on the amplitude
+echo = sound that comes back from a surface
+ultrasound = too high for people to hear
+vibration = a quick movement to and fro
+resonance = a thing swings strongly because it is pushed at its own frequency
+
+## The whole topic
+Q: How is sound made?
+a) by something that shakes
+b) by heat
+c) by light
+A: a
+Steps: Touch your throat while you speak.
+Level: 1
+
+Q: In which does sound travel fastest?
+a) air
+b) steel
+c) water
+A: b
+Steps: The particles are close and strongly joined.
+Level: 1
+
+Q: What makes a note higher?
+a) more loudness
+b) a longer time
+c) a higher frequency
+A: c
+Steps: A short string shakes faster.
+Level: 1
+
+Q: What makes a sound louder?
+a) a higher frequency
+b) a larger amplitude
+c) a longer wavelength
+A: b
+Steps: Hit the drum harder.
+Level: 1
+
+Q: You see lightning and hear the thunder 6 s later. How far away is the storm, in m? (sound: 340 m/s)
+A: 2040
+Steps: 340 × 6
+Level: 2
+
+Q: A ship sends sound to the bottom of the lake. It comes back after 0.4 s. How deep is the water, in m? (sound in water: 1,500 m/s)
+A: 300
+Steps: The sound goes down and up: 1,500 × 0.2
+Level: 2
+
+Q: About which sounds can people hear?
+a) 0 to 20 Hz
+b) 20 to 20,000 Hz
+c) above 20,000 Hz only
+A: b
+Steps: Bats use sounds that are higher.
+Level: 2
+
+Q: Why do curtains make a hall sound better?
+a) They are pretty.
+b) They make sound louder.
+c) They take in sound, so there is less echo.
+A: c
+Steps: Hard walls throw it back.
+Level: 3
+
+Q: Describe an experiment that measures the speed of sound with an echo. [3]
+A: Stand a measured distance from a large wall. Clap in time with the echo and measure the time for 20 claps. In the time between two claps the sound goes to the wall and back. Speed = 2 × distance ÷ that time.
+Level: 3

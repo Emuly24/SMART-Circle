@@ -45,13 +45,13 @@ final class QuestionRepository
     /** @return list<array<string, mixed>> */
     public function forFormSubject(int $form, string $subject): array
     {
-        return array_map([self::class, 'decode'], $this->db->all(
+        return QuestionSectionRepository::attach($this->db, array_map([self::class, 'decode'], $this->db->all(
             'SELECT q.*, t.title AS topic_title,
                     (SELECT COUNT(*) FROM assessment_questions aq WHERE aq.question_id = q.id) AS used
              FROM questions q LEFT JOIN topics t ON t.id = q.topic_id
              WHERE q.form = ? AND q.subject = ? ORDER BY t.sort_order IS NULL, t.sort_order, q.id',
             [$form, $subject]
-        ));
+        )));
     }
 
     public function delete(int $id): void

@@ -8,6 +8,7 @@ use PHPUnit\Framework\TestCase;
 use SmartCircle\Application\Topics\RequestService;
 use SmartCircle\Application\Topics\TopicLineParser;
 use SmartCircle\Application\Topics\TopicService;
+use SmartCircle\Support\Subjects;
 
 final class TopicsTest extends TestCase
 {
@@ -52,6 +53,19 @@ final class TopicsTest extends TestCase
         self::assertTrue(TopicService::mayBrowse(['form' => 1, 'track' => 'general'], 1, 'chemistry'));
         self::assertTrue(TopicService::mayBrowse(null, 4, 'physics'), 'tutor sees everything');
         self::assertFalse(TopicService::mayBrowse(null, 5, 'physics'));
+    }
+
+    public function testAgricultureIsForEveryFormAndTrack(): void
+    {
+        self::assertContains('agriculture', Subjects::forTrack('general'));
+        self::assertContains('agriculture', Subjects::forTrack('science'));
+        self::assertContains('agriculture', Subjects::forTrack('humanities'));
+        self::assertSame('humanities', Subjects::track(3, ['agriculture', 'biology', 'physics']));
+        self::assertSame('Mathematics, Biology, Agriculture or English grammar', Subjects::sentence(Subjects::HUMANITIES, 'or'));
+        self::assertSame('Biology', Subjects::sentence(['biology']));
+        foreach (array_keys(Subjects::NAMES) as $key) {
+            self::assertStringContainsString("--subject-$key:", (string) file_get_contents(__DIR__ . '/../../public/assets/css/app.css'));
+        }
     }
 
     public function testFirstRequestNeedsDetails(): void

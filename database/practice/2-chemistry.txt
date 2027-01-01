@@ -1,0 +1,607 @@
+# Atomic structure
+Q: An atom of sodium has the atomic number 11 and the mass number 23. How many neutrons does it have? [1]
+A: 12
+Simple: The mass number counts all the heavy particles in the middle. Take away the protons and the neutrons are left.
+Hint: neutrons = mass number − atomic number
+Steps: 1. 23 − 11 = 12
+Drill: atom
+
+Q: Write the electron arrangement of chlorine (atomic number 17). [1]
+A: 2.8.7
+Hint: The first shell holds 2 and the second 8.
+Steps: 1. 2 + 8 = 10
+2. 17 − 10 = 7 are left for the third shell
+Mistake: Filling the shells equally.
+Drill: atom
+
+Words: Inside the atom
+proton = positive, in the nucleus
+neutron = no charge, in the nucleus
+electron = negative, in the shells
+nucleus = the small heavy centre of an atom
+isotopes = atoms with the same protons but different neutrons
+valence electrons = the electrons in the outer shell
+
+## The whole topic
+Q: Which particles are in the nucleus?
+a) only electrons
+b) electrons and protons
+c) protons and neutrons
+A: c
+Steps: The electrons move around it.
+Level: 1
+
+Q: Which particle has a negative charge?
+a) the electron
+b) the neutron
+c) the proton
+A: a
+Steps: The proton is positive. The neutron has no charge.
+Level: 1
+
+Q: What does the atomic number tell?
+a) the number of neutrons
+b) the number of protons
+c) the mass in grams
+A: b
+Steps: It is different for each element.
+Level: 1
+
+Q: How many electrons fit into the second shell?
+A: 8
+Steps: 2, 8, 8
+Level: 1
+
+Q: An atom has 15 protons and 16 neutrons. What is its mass number?
+A: 31
+Steps: protons + neutrons
+Level: 2
+
+Q: An atom loses one electron. What is it now?
+a) a negative ion
+b) a positive ion
+c) a neutral atom
+A: b
+Steps: It has one more proton than electrons.
+Level: 2
+
+Q: How many electrons does the ion O^{2−} have? (oxygen has 8 protons)
+A: 10
+Steps: 8 + 2
+Level: 3
+
+Q: Draw the electron shells of magnesium (12 electrons). [2]
+A: Two electrons in the first shell, eight in the second and two in the third: 2.8.2.
+Level: 3
+
+# The periodic table
+Q: An element has the electron arrangement 2.8.2. In which group is it? [1]
+A: 2
+Simple: The number of electrons on the outside tells the group, and the number of shells tells the period.
+Hint: Look at the last number.
+Steps: 1. Two outer electrons: Group 2
+2. Three shells: Period 3 (it is magnesium)
+Mistake: Counting the shells for the group.
+
+Q: Why do sodium and potassium react in the same way? [1]
+A: Both have one electron in their outer shell, and reactions depend on the outer electrons.
+
+Words: The table
+group = a column; the same number of outer electrons
+period = a row; the same number of shells
+alkali metals = Group 1: soft and very reactive
+halogens = Group 7: coloured, reactive non-metals
+noble gases = Group 8 (or 0): they hardly react
+transition metals = the block in the middle, such as iron and copper
+
+## The whole topic
+Q: In what order do the elements stand?
+a) by their atomic number
+b) by the alphabet
+c) by their colour
+A: a
+Steps: From left to right
+Level: 1
+
+Q: What is a column in the periodic table called?
+a) a shell
+b) a period
+c) a group
+A: c
+Steps: A row is a period.
+Level: 1
+
+Q: What do elements in the same group have in common?
+a) the same number of outer electrons
+b) the same colour
+c) the same mass
+A: a
+Steps: So they react alike.
+Level: 1
+
+Q: Which group are the noble gases in?
+a) 1
+b) 7
+c) 8 (or 0)
+A: c
+Steps: They have full shells and hardly react.
+Level: 1
+
+Q: Which one is a halogen?
+a) neon
+b) sodium
+c) chlorine
+A: c
+Steps: Fluorine, chlorine, bromine and iodine: group 7.
+Level: 2
+
+Q: An element has the arrangement 2.8.5. In which period is it?
+a) 2
+b) 3
+c) 5
+A: b
+Steps: It has three shells.
+Level: 2
+
+Q: What happens to the reactivity of group 1 metals from top to bottom?
+a) It falls.
+b) It rises.
+c) It stays the same.
+A: b
+Steps: The outer electron is further from the nucleus.
+Level: 3
+
+Q: Where do you find metals and non-metals in the periodic table? Name two of each. [3]
+A: Metals stand on the left and in the middle, such as sodium and iron. Non-metals stand on the right, such as oxygen and chlorine.
+Level: 3
+
+# Chemical formulae and equations
+Q: Magnesium ions are Mg^{2+} and chloride ions are Cl^−. What is the formula of magnesium chloride?
+a) MgCl
+b) MgCl_2
+c) Mg_2Cl
+A: b
+Simple: The charges must cancel, as a debt of 2 needs two notes of 1.
+Hint: How many Cl^− balance one Mg^{2+}?
+Steps: 1. +2 needs −1 and −1
+2. MgCl_2
+Drill: formula
+
+Q: Balance: Mg + O_2 → MgO. Write the whole equation. [2]
+A: 2Mg + O_2 → 2MgO
+Hint: There are two oxygen atoms on the left.
+Hint: Change only the numbers in front.
+Steps: 1. Two O on the left need 2MgO on the right.
+2. 2MgO needs 2Mg on the left.
+Sample: Mg + O_2 → MgO // write the right formulae
+Mg + O_2 → 2MgO // now there are two O on both sides
+2Mg + O_2 → 2MgO // now there are two Mg on both sides
+Mistake: Writing MgO_2. That is another substance.
+Drill: balance
+
+Words: Writing chemistry
+chemical formula = shows which atoms are joined, and how many
+valency = how many bonds an atom can make
+coefficient = the large number in front of a formula
+subscript = the small number in a formula
+state symbols = (s), (l), (g) and (aq)
+aqueous = dissolved in water
+
+## The whole topic
+Q: What does the small 2 in H_2O mean?
+a) two oxygen atoms
+b) two molecules
+c) two hydrogen atoms in each molecule
+A: c
+Steps: A number in front counts molecules.
+Level: 1
+
+Q: How many atoms are in one molecule of H_2SO_4?
+A: 7
+Steps: 2 + 1 + 4
+Level: 1
+
+Q: What is the formula of aluminium oxide? (Al^{3+}, O^{2−})
+a) AlO
+b) Al_3O_2
+c) Al_2O_3
+A: c
+Steps: 2 × 3 = 3 × 2
+Level: 1
+
+Q: What is the formula of calcium hydroxide?
+a) Ca(OH)_2
+b) Ca_2OH
+c) CaOH
+A: a
+Steps: Ca^{2+} needs two OH^{−}.
+Level: 1
+
+Q: Which equation is balanced?
+a) Na + Cl_2 → 2NaCl
+b) Na + Cl_2 → NaCl
+c) 2Na + Cl_2 → 2NaCl
+A: c
+Steps: Count each kind of atom on both sides.
+Level: 2
+
+Q: Balance: N_2 + ? H_2 → 2NH_3. Which number stands before H_2?
+A: 3
+Steps: There are 6 hydrogen atoms on the right.
+Level: 2
+
+Q: What does (aq) mean behind a formula?
+a) dissolved in water
+b) gas
+c) solid
+A: a
+Steps: (s) solid, (l) liquid, (g) gas
+Level: 3
+
+Q: Write a balanced equation with state signs: zinc and hydrochloric acid give zinc chloride and hydrogen. [3]
+A: Zn(s) + 2HCl(aq) → ZnCl_2(aq) + H_2(g)
+Level: 3
+
+# Acids, bases and indicators
+Q: Ash in water turns red litmus blue. What is it?
+a) an acid
+b) a base
+c) neutral
+A: b
+Hint: Acids turn blue litmus red. What do bases do?
+Steps: 1. Red to blue: a base
+Mistake: Mixing up the two. **B**ase turns litmus **b**lue.
+
+Q: Complete in words: hydrochloric acid + sodium hydroxide → ___ + water
+A: sodium chloride
+Simple: An acid and a base make a salt and water. The salt takes its first name from the base and its last name from the acid.
+Hint: Hydrochloric acid makes chlorides.
+Steps: 1. Sodium from the base, chloride from the acid
+
+Words: Sour and soapy
+acid = pH below 7; tastes sour
+base = pH above 7; feels soapy
+alkali = a base that dissolves in water
+neutral = pH 7, such as pure water
+indicator = changes colour with acids and bases
+neutralisation = acid + base → salt + water
+
+Practical: An indicator from flowers
+Aim: To make an indicator and test things from the kitchen.
+Safety: Use only things from the kitchen. Do not taste the mixtures, and keep battery acid and drain cleaner away.
+Apparatus: red hibiscus petals or red cabbage, warm water, small cups, lemon juice, vinegar, ash water, soap water, clean water, sugar water
+Method: 1. Crush the petals in warm water until it is coloured, and pour off the liquid.
+2. Put a little of each thing in its own cup.
+3. Add the same number of drops of your indicator to each.
+4. Write down the colours.
+Observations: substance | colour | acid, neutral or base
+Conclusion: Which things are acids and which are bases? Which colour shows each? What do you notice about clean water?
+
+## The whole topic
+Q: What colour does blue litmus turn in an acid?
+a) red
+b) green
+c) It stays blue.
+A: a
+Steps: Acid: red. Base: blue.
+Level: 1
+
+Q: Which one is an acid?
+a) vinegar
+b) ash in water
+c) soap
+A: a
+Steps: Lemon juice and battery acid too
+Level: 1
+
+Q: A solution has pH 2. It is …
+a) weakly basic
+b) neutral
+c) strongly acidic
+A: c
+Steps: Far below 7
+Level: 1
+
+Q: Which number on the pH scale is neutral?
+a) 0
+b) 7
+c) 14
+A: b
+Steps: Pure water
+Level: 1
+
+Q: What is made when an acid and a base neutralise each other?
+a) a salt and water
+b) a gas
+c) a metal
+A: a
+Steps: This is neutralisation.
+Level: 2
+
+Q: Acid in the stomach burns. What helps?
+a) vinegar
+b) a weak base such as magnesium hydroxide
+c) more acid
+A: b
+Steps: An antacid
+Level: 2
+
+Q: An acid reacts with zinc. Which gas comes off?
+a) chlorine
+b) hydrogen
+c) oxygen
+A: b
+Steps: It burns with a small pop.
+Level: 3
+
+Q: How can you make your own indicator from flowers or red cabbage? [3]
+A: Crush the red petals or the cabbage, pour on hot water, wait and filter. Put some into vinegar and some into soapy water. The two colours show acid and base.
+Level: 3
+
+# Hydrogen and oxygen
+Q: A glowing splint is put into a test tube of gas and bursts into flame. Which gas is it?
+a) hydrogen
+b) oxygen
+c) carbon dioxide
+A: b
+Hint: Which gas makes things burn better?
+Steps: 1. Oxygen relights a glowing splint.
+2. Hydrogen burns with a “pop”.
+Mistake: Mixing up the glowing splint (oxygen) and the burning splint (hydrogen).
+
+Q: Balance: H_2O_2 → H_2O + O_2. Write the whole equation. [2]
+A: 2H_2O_2 → 2H_2O + O_2
+Hint: Count the oxygen atoms first.
+Steps: 1. Left: 2 × 2 = 4 O
+2. Right: 2 + 2 = 4 O
+Drill: balance
+
+Words: Two gases
+catalyst = speeds up a reaction and is not used up
+manganese dioxide = the catalyst for making oxygen from hydrogen peroxide
+oxide = a compound with oxygen
+downward displacement of water = collecting a gas over water
+reduction = taking oxygen away
+oxidation = joining with oxygen
+
+## The whole topic
+Q: How do you test for hydrogen?
+a) with a burning splint: it pops
+b) with a glowing splint
+c) with limewater
+A: a
+Steps: The glowing splint is for oxygen.
+Level: 1
+
+Q: What does hydrogen make when it burns?
+a) water
+b) salt
+c) carbon dioxide
+A: a
+Steps: Hydrogen + oxygen → water
+Level: 1
+
+Q: Which is the lightest gas?
+a) hydrogen
+b) carbon dioxide
+c) oxygen
+A: a
+Steps: It was once used in balloons.
+Level: 1
+
+Q: Which substance speeds up the breakdown of hydrogen peroxide?
+a) salt
+b) manganese(IV) oxide
+c) sand
+A: b
+Steps: It is a catalyst.
+Level: 1
+
+Q: How is oxygen collected in the laboratory?
+a) in an open dish
+b) in a paper bag
+c) over water
+A: c
+Steps: It dissolves only a little.
+Level: 2
+
+Q: Which one needs oxygen?
+a) a battery
+b) a patient with weak lungs
+c) a magnet
+A: b
+Steps: Divers and welders use it too.
+Level: 2
+
+Q: Why is hydrogen a clean fuel?
+a) It does not burn.
+b) It is cheap everywhere.
+c) Only water is made when it burns.
+A: c
+Steps: No smoke and no carbon dioxide
+Level: 3
+
+Q: Write the word equation and the balanced equation for zinc with dilute sulphuric acid. [3]
+A: Zinc + sulphuric acid → zinc sulphate + hydrogen. Zn + H_2SO_4 → ZnSO_4 + H_2
+Level: 3
+
+# Metals and non-metals
+Q: Which metal reacts with cold water and must be kept under oil?
+a) copper
+b) iron
+c) sodium
+A: c
+Hint: Which one stands highest in the reactivity series?
+Steps: 1. Sodium reacts quickly with water and air.
+
+Q: Give three properties that most metals share. [3]
+A: They conduct heat and electricity, they shine, and they can be hammered into sheets or drawn into wires.
+
+Order: From the most to the least reactive
+potassium
+sodium
+calcium
+magnesium
+zinc
+iron
+copper
+
+Words: Metals
+malleable = can be hammered into sheets
+ductile = can be drawn into wires
+reactivity series = metals in the order of how strongly they react
+ore = rock from which a metal is taken
+displacement = a more reactive metal pushes out a less reactive one
+corrosion = a metal is eaten away by air and water
+
+## The whole topic
+Q: Which metal is liquid at room temperature?
+a) iron
+b) lead
+c) mercury
+A: c
+Steps: Its vapour is poisonous.
+Level: 1
+
+Q: Which non-metal conducts electricity?
+a) graphite
+b) sulphur
+c) oxygen
+A: a
+Steps: It is a form of carbon.
+Level: 1
+
+Q: What is rust?
+a) dirt on iron
+b) a paint
+c) iron oxide with water
+A: c
+Steps: Air and water are needed.
+Level: 1
+
+Q: Which one stops iron from rusting?
+a) paint or oil
+b) salt water
+c) sunshine
+A: a
+Steps: It keeps out water and air.
+Level: 1
+
+Q: Which order is right, from very reactive to hardly reactive?
+a) copper, zinc, sodium
+b) zinc, copper, sodium
+c) sodium, zinc, copper
+A: c
+Steps: Sodium stands near the top of the series.
+Level: 2
+
+Q: What is an alloy?
+a) a mixture of a metal with other elements
+b) a pure metal
+c) a rusty metal
+A: a
+Steps: Steel is iron with a little carbon.
+Level: 2
+
+Q: Why are cooking pots made of aluminium?
+a) It is heavy.
+b) It is light, lets heat through and does not rust.
+c) It melts easily.
+A: b
+Steps: A thin layer of oxide protects it.
+Level: 3
+
+Q: A piece of iron is put into blue copper sulphate solution. Say what you see, and why. [3]
+A: The iron gets a red-brown coat of copper and the blue colour fades. Iron is more reactive than copper and takes its place: Fe + CuSO_4 → FeSO_4 + Cu.
+Level: 3
+
+# Carbon and its compounds
+Q: Carbon dioxide is passed through limewater. What do you see?
+a) It turns milky
+b) It turns blue
+c) It burns
+A: a
+Hint: A white solid is made.
+Steps: 1. Calcium carbonate, a white solid, is made: the limewater turns milky.
+
+Q: Diamond and graphite are both carbon. Why is one hard and the other soft? [2]
+A: In diamond every atom is joined strongly to four others in all directions. In graphite the atoms lie in layers that slide over each other easily.
+Simple: Bricks with cement make a strong wall. Sheets of paper in a pile slide.
+
+Q: How many carbon atoms does one molecule of propane, C_3H_8, have? [1]
+A: 3
+Drill: homologous
+
+Words: Carbon
+allotropes = different forms of the same element
+hydrocarbon = made of carbon and hydrogen only
+fossil fuel = coal, oil and gas from things that lived long ago
+carbonate = gives off carbon dioxide with acid
+photosynthesis = takes carbon dioxide out of the air
+incomplete combustion = burning with too little air; gives carbon monoxide
+
+## The whole topic
+Q: What is made when charcoal burns in too little air?
+a) oxygen
+b) carbon monoxide
+c) carbon dioxide only
+A: b
+Steps: It is poisonous and has no smell. Never burn charcoal in a closed room.
+Level: 1
+
+Q: Which one is a hydrocarbon?
+a) NaCl
+b) CO_2
+c) CH_4
+A: c
+Steps: Only carbon and hydrogen
+Level: 1
+
+Q: What is the formula of ethane?
+a) C_2H_2
+b) C_2H_6
+c) C_2H_4
+A: b
+Steps: An alkane has 2 × 2 + 2 = 6 hydrogen atoms.
+Level: 1
+
+Q: What do all alkanes have?
+a) oxygen
+b) only single bonds between carbons
+c) a double bond
+A: b
+Steps: They are saturated.
+Level: 1
+
+Q: Which substance turns bromine water colourless?
+a) methane
+b) ethene
+c) ethane
+A: b
+Steps: The double bond takes up the bromine.
+Level: 2
+
+Q: Where does crude oil come from?
+a) the remains of sea life from millions of years ago
+b) melted iron
+c) fresh leaves
+A: a
+Steps: Under pressure and heat
+Level: 2
+
+Q: How is crude oil separated into petrol, paraffin and others?
+a) by filtering
+b) with a magnet
+c) by fractional distillation
+A: c
+Steps: They have different boiling points.
+Level: 2
+
+Q: What is the relative molecular mass of methane, CH_4? (C = 12, H = 1)
+A: 16
+Steps: 12 + 4 × 1
+Level: 3
+
+Q: Describe the carbon cycle in four short sentences. [4]
+A: Plants take carbon dioxide from the air. They build sugar and other food from it. Animals eat the plants. Breathing, rotting and burning bring carbon dioxide back into the air.
+Level: 3

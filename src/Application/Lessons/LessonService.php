@@ -8,24 +8,19 @@ use SmartCircle\Application\Topics\RequestService;
 use SmartCircle\Application\Topics\TopicService;
 use SmartCircle\Data\LessonStorage;
 use SmartCircle\Data\Repositories\LessonRepository;
+use SmartCircle\Support\Subjects;
 
 /**
  * Lesson rules: editing details, publishing, deleting, and who may watch.
  */
 final class LessonService
 {
-    public const SUBJECTS = [
-        'mathematics' => 'Mathematics',
-        'physics' => 'Physics',
-        'chemistry' => 'Chemistry',
-        'biology' => 'Biology',
-        'english' => 'English grammar',
-    ];
+    public const SUBJECTS = Subjects::NAMES;
 
     /** Every lesson must answer these before students can see it. */
     public const REAL_LIFE_SECTIONS = [
         'why_it_matters' => 'Why it matters',
-        'where_in_malawi' => 'Where you see it in Malawi',
+        'where_in_malawi' => 'Real applications in everyday life',
         'careers' => 'Careers that use it',
         'try_at_home' => 'Try it safely at home',
     ];

@@ -1,9 +1,11 @@
 name: Deploy SMART Circle to InfinityFree
 
-# Runs only when code reaches main. Feature branches (v2/...) are never deployed.
+# Every push is checked; only code that reaches main is deployed.
+# Pull requests and claude/ and v2/ branches get the same checks, without the deployment.
 on:
   push:
-    branches: [ main ]
+    branches: [ main, 'v2/**', 'claude/**' ]
+  pull_request:
 
 jobs:
   checks:
@@ -18,15 +20,62 @@ jobs:
           tools: composer
 
       - name: Lint every PHP file
-        run: find src config public tests tools -name '*.php' -print0 | xargs -0 -n1 php -l
+        run: find src config public tests tools -name '*.php' -print0 | xargs -0 -n1 -P4 php -l
 
       - name: Unit tests
         run: |
           composer install --no-interaction --no-progress
           vendor/bin/phpunit
 
+      - name: The story is complete
+        run: tools/build_videos.sh --dry-run
+
+      - name: The lesson board's own tests
+        run: node --test tests/js/*.test.mjs
+
+  e2e:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        features: [ default, 'on', 'off' ]
+    services:
+      mariadb:
+        image: mariadb:10.11
+        env:
+          MARIADB_ROOT_PASSWORD: ci-only
+        ports: [ '3306:3306' ]
+        options: --health-cmd="healthcheck.sh --connect --innodb_initialized" --health-interval=5s --health-timeout=5s --health-retries=20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: pdo_mysql, gd, mbstring
+          coverage: none # no Xdebug: it prints a warning at start, and warnings fail the run
+
+      - name: Every end-to-end suite (feature flags ${{ matrix.features }})
+        env:
+          DB_HOST: 127.0.0.1
+          DB_PORT: '3306'
+          DB_USER: root
+          DB_PASS: ci-only
+          FEATURES: ${{ matrix.features }}
+          OUT: ${{ runner.temp }}/e2e
+        run: bash tools/e2e-all.sh
+
+      - name: Keep the logs of a failed run
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-logs-${{ matrix.features }}
+          path: ${{ runner.temp }}/e2e/*/out.log
+
   deploy:
-    needs: checks
+    needs: [ checks, e2e ]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -49,6 +98,7 @@ jobs:
             node_modules/**
             tests/**
             tools/**
+            database/seeds/english/**
             brand/**
             docs/**
             .phpunit.cache/**

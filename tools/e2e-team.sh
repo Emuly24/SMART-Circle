@@ -193,9 +193,21 @@ check "  back to admin"                    "303" "$(post "$TJ" / /practice/visit
 check "  admin again"                      "dashboard-summary" "$(curl -s -b "$TJ" "$BASE/dashboard")"
 refute "  no visitor bar"                  "Visitor preview" "$(curl -s -b "$TJ" "$BASE/dashboard")"
 check "a stranger cannot use the way back" "403" "$(post "$WORK/stranger.txt" / /practice/visitor/leave | cut -c1-3)"
-check "  practice users exist"             "7" "$(sql "SELECT COUNT(*) FROM users WHERE is_practice=1")"
+check "  practice users exist"             "$([[ "${FEATURES:-}" == off ]] && echo 8 || echo 13)" "$(sql "SELECT COUNT(*) FROM users WHERE is_practice=1")"
 check "practice accounts cannot log in"    "422" "$(login "$WORK/p.txt" 0100000001 anything123)"
 check "reset practice data"                "303" "$(post "$TJ" /studio/practice /studio/practice/reset | cut -c1-3)"
+if [[ "${FEATURES:-}" != off ]]; then
+    post "$TJ" /studio/practice /studio/practice/enter --data-urlencode as=partner >/dev/null
+    check "Mrs. Sokoloku has notes to check"  "The cell (practice)" "$(curl -s -b "$TJ" "$BASE/partner/reviews")"
+    check "  an invitation"                   "1" "$(sql "SELECT COUNT(*) FROM guest_invitations g JOIN users u ON u.id=g.user_id WHERE u.is_practice=1")"
+    check "  and nothing is published"        "0 0" "$(sql "SELECT (SELECT COUNT(*) FROM notes n JOIN users u ON u.id=n.created_by WHERE u.is_practice=1 AND n.status<>'draft'), (SELECT COUNT(*) FROM alumni_story_cards s JOIN users u ON u.id=s.user_id WHERE u.is_practice=1 AND s.status<>'pending')")"
+    post "$TJ" /dashboard /practice/leave >/dev/null
+    for who in maria partner2 team2 alumni alumni2 alumni3 head; do
+        post "$TJ" /studio/practice /studio/practice/enter --data-urlencode as=$who >/dev/null
+        check "  $who has a home page"        "(practice)" "$(curl -s -b "$TJ" "$BASE/dashboard")"; post "$TJ" /dashboard /practice/leave >/dev/null
+    done
+    post "$TJ" /studio/practice /studio/practice/reset >/dev/null
+fi
 check "  all gone"                         "0 0" "$(sql "SELECT (SELECT COUNT(*) FROM users WHERE is_practice=1), (SELECT COUNT(*) FROM schools WHERE is_practice=1)")"
 
 echo "Settings and backup"
@@ -221,7 +233,7 @@ if [[ -n "$INTAKE" ]]; then
         --data-urlencode "plan[1][female]=5" --data-urlencode "plan[1][male]=5" --data-urlencode "plan[2][female]=3" --data-urlencode "plan[2][male]=3" \
         --data-urlencode "plan[3][female]=3" --data-urlencode "plan[3][male]=3" --data-urlencode "plan[4][female]=3" --data-urlencode "plan[4][male]=3" >/dev/null
     check "  Form 1 raised to 5 + 5"       '"1":{"female":5,"male":5}' "$(sql "SELECT seat_plan FROM intakes WHERE id=$INTAKE")"
-    check "  home page shows 28 places"    "28 places" "$(curl -s "$BASE/")"
+    check "  the tutor sees 28 seats"      "28 seats open" "$(curl -s -b "$TJ" "$BASE/studio/admissions" | sed 's/of 28 seats/28 seats/')"
     sql "UPDATE intakes SET seat_plan = NULL WHERE id=$INTAKE"
 fi
 

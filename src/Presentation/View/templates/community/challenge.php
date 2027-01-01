@@ -37,7 +37,7 @@ $isTutor = $ctx->role() === 'tutor';
         <?php if ($v['answers'] !== []): ?>
             <h2><?= $v['closed'] ? 'Everyone\'s answers' : 'Answers so far (only you see them)' ?></h2>
             <ul class="comments"><?php foreach ($v['answers'] as $a): ?>
-                <li class="comment"><p class="comment__head"><strong><?= e($a['author']) ?></strong></p><p class="comment__body"><?= $a['html'] ?></p></li>
+                <li class="comment"><p class="comment__head"><strong><?= e($a['author']) ?></strong></p><?php if ($a['status'] === 'removed'): ?><p class="tombstone"><?= e(\SmartCircle\Application\Moderation\ModerationService::TOMBSTONE) ?></p><?php else: ?><p class="comment__body"><?= $a['html'] ?></p><?php if ($isTutor): ?><?= $view->partial('remove_message', ['type' => 'comment', 'id' => (int) $a['id']]) ?><?php endif; ?><?php endif; ?></li>
             <?php endforeach; ?></ul>
         <?php endif; ?>
     </div>

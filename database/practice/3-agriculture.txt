@@ -1,0 +1,649 @@
+# Soil chemistry
+Q: A soil has a pH of 4.8. What should the farmer add for maize?
+a) sulphur
+b) lime
+c) more ammonium fertiliser
+A: b
+Simple: Lime works on a sour soil as ash or soda works on a sour stomach.
+Hint: Maize likes a pH of about 5.5 to 7. Is this soil too acidic or too alkaline?
+Steps: 1. pH 4.8 is too acidic.
+2. Lime makes it less acidic.
+
+Q: Name two ways in which soil becomes acidic. [2]
+A: Heavy rain washes out calcium and magnesium (leaching), and many years of ammonium fertiliser make the soil acidic.
+
+Words: Soil chemistry
+soil pH = how acidic or alkaline a soil is
+cation exchange = soil grains hold and swap nutrients
+leaching = water washes nutrients down out of reach
+macronutrients = needed in large amounts: N, P, K, Ca, Mg, S
+micronutrients = needed in tiny amounts, such as zinc and boron
+saline soil = a soil with too much salt
+
+Practical: Is your soil acidic?
+Aim: To compare the pH of two soils.
+Safety: Wash your hands after touching soil and chemicals.
+Apparatus: two soil samples, clean (distilled or rain) water, two jars, litmus or universal indicator paper, or a home-made indicator
+Method: 1. Mix one part of soil with two parts of water.
+2. Stir for two minutes and let it settle.
+3. Dip the indicator into the clear water on top.
+4. Compare the colour with the chart.
+Observations: soil from | colour | pH or acidic, neutral, alkaline
+Conclusion: Which soil needs lime? Which crops in your area grow well on it?
+
+## The whole topic
+Q: What does the pH of a soil tell?
+a) how wet it is
+b) how acidic or alkaline it is
+c) how deep it is
+A: b
+Steps: 7 is neutral. Lower is acidic.
+Level: 1
+
+Q: Between which pH values do most crops grow best?
+a) 3 and 4
+b) 5.5 and 7
+c) 8 and 10
+A: b
+Steps: Most nutrients can be taken up there.
+Level: 1
+
+Q: Why does lime help an acidic soil?
+a) It adds nitrogen.
+b) It takes away the acid and adds calcium.
+c) It kills worms.
+A: b
+Steps: Lime is a base.
+Level: 1
+
+Q: Which are the three main nutrients in fertiliser?
+a) nitrogen, phosphorus, potassium
+b) carbon, oxygen, hydrogen
+c) iron, zinc, copper
+A: a
+Steps: N, P and K
+Level: 1
+
+Q: Why does clay soil hold more nutrients than sand?
+a) It has more air.
+b) It is darker.
+c) Its tiny particles carry charges that hold them.
+A: c
+Steps: This is called cation exchange.
+Level: 2
+
+Q: What is leaching?
+a) nutrients washed down below the roots
+b) adding manure
+c) turning the soil
+A: a
+Steps: It is worst in sandy soil with much rain.
+Level: 2
+
+Q: Young leaves are yellow while the veins stay green. Which nutrient may be missing?
+a) potassium
+b) iron
+c) phosphorus
+A: b
+Steps: Too much lime can cause it.
+Level: 3
+
+Q: Describe how you take a soil sample for testing. [3]
+A: Walk in a zigzag over the field and take soil from 10 to 20 places at the same depth of about 15 cm. Mix it well in a clean pail. Take about half a kilogram, dry it in the shade, and label it with the field and the date.
+Level: 3
+
+# Crop improvement
+Q: Why should a farmer not keep the grain of hybrid maize as seed?
+a) It does not grow at all
+b) The next plants are uneven and yield less
+c) It is poisonous
+A: b
+Simple: The strength of a hybrid lasts one generation, as the parents’ features get mixed again in the next.
+Hint: What happens to hybrid vigour in the second generation?
+
+Q: Describe the steps of mass selection. [3]
+A: Choose many of the best plants in the field, mix their seed and plant it. Choose the best plants again, and repeat this for several seasons.
+
+Words: Better plants
+selection = keeping seed from the best plants
+hybrid vigour = the offspring does better than both parents
+emasculation = taking off the anthers before crossing
+pure line = all plants are the same and stay the same
+tissue culture = growing plants from small pieces in a laboratory
+variety = a kind of crop with its own features
+
+## The whole topic
+Q: What is a hybrid?
+a) a wild plant
+b) a sick plant
+c) the young of two chosen pure lines
+A: c
+Steps: The first generation grows very strongly.
+Level: 1
+
+Q: Which one does a plant breeder look for?
+a) late ripening only
+b) weak stems
+c) high yield and resistance to diseases
+A: c
+Steps: Good taste and short growing time too.
+Level: 1
+
+Q: Why are the tassels cut from some rows of maize on a seed farm?
+a) to feed goats
+b) so that only the chosen father gives pollen
+c) to give more light
+A: b
+Steps: Those rows then bear the hybrid seed.
+Level: 1
+
+Q: What is a land race?
+a) a running match
+b) a local variety that farmers have kept for a long time
+c) a new hybrid
+A: b
+Steps: It fits the place and gives genes for breeding.
+Level: 1
+
+Q: What is genetic modification?
+a) watering more
+b) choosing big cobs
+c) putting a gene into a plant in a laboratory
+A: c
+Steps: Bt cotton makes its own protection against bollworms.
+Level: 2
+
+Q: A local maize gives 1.2 tonnes a hectare and a hybrid 3 tonnes. How many times as much is that?
+A: 2.5
+Steps: 3 ÷ 1.2
+Level: 2
+
+Q: Why must improved seed be certified?
+a) So that you know it is pure, healthy and will germinate.
+b) It looks nicer.
+c) It makes it cheaper.
+A: a
+Steps: Look for the label on the bag.
+Level: 3
+
+Q: Explain why gene banks keep the seeds of old varieties. [2]
+A: Old varieties may have genes that we need later, for example against a new disease or drought. Once a variety is lost, it cannot be made again.
+Level: 3
+
+# Crop rotation and farming systems
+Q: Which rotation is best?
+a) maize → maize → maize
+b) maize → groundnuts → cotton
+c) tobacco → tomatoes → potatoes
+A: b
+Hint: Look for a legume. Avoid crops of one family after each other.
+Steps: 1. Tobacco, tomatoes and potatoes belong to one family and share diseases.
+2. Groundnuts add nitrogen.
+
+Q: Name three things to think about when you plan a rotation. [3]
+A: For example: shallow and deep roots take turns, a legume is included, plants of one family do not follow each other, and heavy feeders come after a legume.
+
+Words: Farming systems
+monocropping = the same crop year after year
+crop rotation = crops take turns on a field
+fallow = land is left to rest
+agroforestry = trees and crops together
+conservation agriculture = little digging, covered soil, and rotation
+shifting cultivation = moving to new land when the old is tired
+
+## The whole topic
+Q: What is monocropping?
+a) growing the same crop on the same land every year
+b) growing trees
+c) growing many crops
+A: a
+Steps: Pests and diseases build up.
+Level: 1
+
+Q: Which crop should follow maize?
+a) sorghum
+b) maize
+c) groundnuts
+A: c
+Steps: A legume gives nitrogen back.
+Level: 1
+
+Q: What is intercropping?
+a) resting the land
+b) growing one after the other
+c) growing two crops in the same field at the same time
+A: c
+Steps: For example maize with pigeon peas.
+Level: 1
+
+Q: How does rotation fight pests?
+a) The pest finds no food when its crop is gone.
+b) It feeds them.
+c) It makes the soil cold.
+A: a
+Steps: So the circle is broken.
+Level: 1
+
+Q: What is mixed farming?
+a) farming with friends
+b) crops and animals on one farm
+c) two kinds of maize
+A: b
+Steps: Manure feeds the crops, and crop remains feed the animals.
+Level: 2
+
+Q: What is the land doing in a fallow year?
+a) being sold
+b) growing tobacco
+c) resting
+A: c
+Steps: It gets back organic matter.
+Level: 2
+
+Q: A farm of 4 plots rotates 4 crops. After how many years does a crop come back to the same plot?
+A: 4
+Steps: One plot each year
+Level: 3
+
+Q: Plan a three-year rotation for one plot with maize, groundnuts and cassava or sweet potatoes. Give a reason for the order. [4]
+A: Year 1 groundnuts: they leave nitrogen. Year 2 maize: it uses the nitrogen. Year 3 sweet potatoes: they manage with less, have other pests, and their digging loosens the soil. Then groundnuts again.
+Level: 3
+
+# Irrigation and drainage
+Q: A pump gives 2 litres each second. How many cubic metres does it give in one hour? (1 m³ = 1,000 litres) [3]
+A: 7.2
+Hint: How many seconds has an hour?
+Steps: 1. 2 × 3,600 = 7,200 litres
+2. 7,200 ÷ 1,000 = 7.2 m³
+Level: 2
+Drill: units
+
+Q: Which irrigation method wastes the least water?
+a) flooding
+b) drip irrigation
+c) furrow irrigation
+A: b
+Hint: Which one brings water only to the roots?
+
+Words: Water on the farm
+drip irrigation = water drops slowly at each plant
+sprinkler = spreads water like rain
+furrow irrigation = water runs between the ridges
+waterlogging = the soil is full of water and roots get no air
+drain = a channel that takes extra water away
+treadle pump = a pump worked with the feet
+
+## The whole topic
+Q: What is irrigation?
+a) taking water away
+b) giving water to crops
+c) measuring rain
+A: b
+Steps: Drainage takes too much water away.
+Level: 1
+
+Q: Which pump needs no fuel?
+a) a diesel pump
+b) a petrol pump
+c) a treadle pump
+A: c
+Steps: You drive it with your feet.
+Level: 1
+
+Q: When is the best time to water with a can?
+a) at noon
+b) early morning or evening
+c) in the rain
+A: b
+Steps: Less water evaporates.
+Level: 1
+
+Q: What may happen when a field is watered too much for years?
+a) It gets cooler.
+b) It becomes sand.
+c) Salt gathers and the soil becomes waterlogged.
+A: c
+Steps: Roots need air too.
+Level: 1
+
+Q: Which crop likes standing water?
+a) groundnuts
+b) rice
+c) maize
+A: b
+Steps: Its stems bring air to the roots.
+Level: 2
+
+Q: A plot of 20 m by 10 m needs 5 mm of water. How many litres is that?
+A: 1000
+Steps: 1 mm on 1 m² is 1 litre: 200 × 5
+Level: 2
+
+Q: Water runs in small channels between ridges. This is …
+a) furrow irrigation
+b) drip irrigation
+c) sprinkler irrigation
+A: a
+Steps: The land must slope very gently.
+Level: 3
+
+Q: Name two advantages and two disadvantages of drip irrigation. [4]
+A: Advantages: it wastes little water, keeps the leaves dry so there are fewer diseases, and weeds get no water. Disadvantages: the pipes are expensive, and the small holes get blocked if the water is not clean.
+Level: 3
+
+# Cash crop production
+Q: Why are the tops of tobacco plants broken off?
+a) so that the leaves grow larger and heavier
+b) so that they flower earlier
+c) so that they need no fertiliser
+A: a
+Simple: The plant would spend its food on flowers and seeds. Without them, it goes into the leaves.
+Hint: What does the farmer sell?
+
+Q: Give two reasons why Malawi should grow more cash crops than tobacco alone. [2]
+A: For example: when the price of one crop falls, another still brings money; fewer people smoke; and growing one crop all the time tires the soil and spreads diseases.
+
+Words: Cash crops
+topping = breaking off the flower of tobacco
+suckering = taking off side shoots
+curing = drying tobacco leaves with care
+ginning = separating cotton from its seed
+ratoon crop = sugar cane that grows again from the old roots
+plucking = picking tea: two leaves and a bud
+
+## The whole topic
+Q: Which crop grows on the hills of Thyolo and Mulanje?
+a) tea
+b) cotton
+c) rice
+A: a
+Steps: It likes much rain, cool air and acid soil.
+Level: 1
+
+Q: Which part of the tea plant is picked?
+a) the old leaves
+b) the roots
+c) the bud and the two youngest leaves
+A: c
+Steps: They make the best tea.
+Level: 1
+
+Q: Where does sugar cane grow in Malawi?
+a) on Nyika
+b) at Nchalo and Dwangwa
+c) on Zomba mountain
+A: b
+Steps: Hot, flat land with water from the river or the lake.
+Level: 1
+
+Q: Which pest harms cotton most?
+a) the locust only
+b) the bollworm
+c) the weevil in stores
+A: b
+Steps: It eats the bolls.
+Level: 1
+
+Q: What is flue-cured tobacco dried with?
+a) smoke from open fires
+b) hot air through pipes
+c) sun only
+A: b
+Steps: Burley is dried in air under a roof.
+Level: 2
+
+Q: A farmer gets 1,500 kg of cotton and sells it at K600 a kg. What is the income, in kwacha?
+A: 900000
+Steps: 1,500 × 600
+Level: 2
+
+Q: Why should cotton plants be pulled out and burnt after the harvest?
+a) to make charcoal
+b) to kill pests and diseases that would stay
+c) to warm the field
+A: b
+Steps: In Malawi there is a last date for it.
+Level: 3
+
+Q: Describe how burley tobacco is cured. [3]
+A: The ripe leaves are hung on strings or sticks in an open shed with a roof. Air moves through and dries them slowly for some weeks until they are brown. They are kept from rain and sun and not hung too close.
+Level: 3
+
+# Livestock nutrition
+Q: A cow of 400 kg eats dry matter of 2.5% of its weight each day. How many kilograms is that? [2]
+A: 10
+Hint: Find 1% first.
+Steps: 1. 1% of 400 kg = 4 kg
+2. 2.5 × 4 = 10 kg
+Drill: percentage
+
+Q: What is the difference between a maintenance ration and a production ration? [2]
+A: A maintenance ration only keeps the animal alive and at the same weight. A production ration is given on top of it, for milk, growth, eggs or work.
+
+Words: Feeding animals
+roughage = feed with much fibre, such as grass and hay
+concentrate = feed with much energy or protein
+ration = the feed for one animal for one day
+silage = green feed kept without air
+rumen = the largest part of a cow’s stomach
+mineral lick = a block that gives salt and minerals
+digestibility = how much of a feed the animal can use
+
+## The whole topic
+Q: Which feed gives mostly energy?
+a) bone meal
+b) maize bran
+c) soya cake
+A: b
+Steps: Soya cake gives protein, bone meal minerals.
+Level: 1
+
+Q: How many parts has the stomach of a cow?
+a) 1
+b) 2
+c) 4
+A: c
+Steps: The largest is the rumen, where microbes break down grass.
+Level: 1
+
+Q: Which animal is a ruminant?
+a) a pig
+b) a goat
+c) a chicken
+A: b
+Steps: It chews the cud.
+Level: 1
+
+Q: Which mineral do hens need for strong eggshells?
+a) iodine
+b) iron
+c) calcium
+A: c
+Steps: Crushed shells or limestone give it.
+Level: 1
+
+Q: What is silage?
+a) green fodder kept without air
+b) a kind of grain
+c) dried grass
+A: a
+Steps: It is food for the dry season.
+Level: 2
+
+Q: Why must feed for layers be changed slowly?
+a) It saves money.
+b) They cannot read.
+c) A sudden change lowers the laying.
+A: c
+Steps: Mix old and new for some days.
+Level: 2
+
+Q: A hen eats 120 g of feed a day. How many kg do 50 hens eat in 30 days?
+A: 180
+Steps: 0.12 × 50 × 30
+Level: 2
+
+Q: Feed is mixed from 70 kg of maize with 9% protein and 30 kg of soya with 44%. What is the protein in the mix, in percent?
+A: 19.5
+Steps: 1. 6.3 kg + 13.2 kg = 19.5 kg
+2. in 100 kg
+Level: 3
+
+Q: Name the five classes of nutrients that animals need besides water, and one source of each. [5]
+A: Carbohydrates: maize. Proteins: soya or fish meal. Fats: sunflower cake. Minerals: bone meal or salt lick. Vitamins: green leaves.
+Level: 3
+
+# Farm structures
+Q: In which direction should the long sides of a poultry house face in Malawi?
+a) north and south
+b) east and west
+c) it does not matter
+A: a
+Simple: The sun rises in the east and sets in the west. So only the short ends should look there.
+Hint: Where does the hot morning and afternoon sun come from?
+Steps: 1. The house runs from east to west.
+2. Its long sides face north and south, so less sun shines in.
+
+Q: Name four features of a good grain store. [4]
+A: It is dry, it lets air through, rats cannot climb in (metal guards on the legs), it is raised from the ground, it is easy to clean, and its roof does not leak.
+
+Words: Buildings and fences
+foundation = carries the whole building
+dip tank = where cattle are treated against ticks
+crush = a narrow passage that holds an animal still
+farrowing pen = where a sow has her piglets
+rat guard = metal round a pole that rats cannot pass
+damp-proof course = keeps water from rising in walls
+
+## The whole topic
+Q: What does a crush help with?
+a) milling grain
+b) holding cattle still for treatment
+c) storing water
+A: b
+Steps: So nobody gets hurt.
+Level: 1
+
+Q: What does a dip tank fight?
+a) ticks
+b) hunger
+c) worms
+A: a
+Steps: The cattle swim through water with medicine.
+Level: 1
+
+Q: Why does a good grain store stand on legs with metal rings?
+a) to keep out damp and rats
+b) to catch wind
+c) to look taller
+A: a
+Steps: Rats cannot climb over the smooth metal.
+Level: 1
+
+Q: Which fence is a live fence?
+a) barbed wire
+b) a brick wall
+c) a hedge of thorny bushes
+A: c
+Steps: It is cheap and grows by itself.
+Level: 1
+
+Q: Why does a pig house have a sloping concrete floor?
+a) so that water and urine run off
+b) for sliding
+c) to keep it warm
+A: a
+Steps: A dry floor means fewer diseases.
+Level: 2
+
+Q: A layer needs 0.25 m² of floor. How many hens fit in a house of 6 m by 5 m?
+A: 120
+Steps: 30 ÷ 0.25
+Level: 2
+
+Q: Which mix is usual for a strong concrete floor: cement, sand, stones?
+a) 1 : 10 : 10
+b) 1 : 2 : 4
+c) 4 : 2 : 1
+A: b
+Steps: More cement makes it stronger but costs more.
+Level: 3
+
+Q: A farmer wants to build a house for 20 goats. Name four things to plan. [4]
+A: Enough room for each goat (about 1.5 m²), a raised floor with gaps, a roof without leaks, air without strong wind, a place for water and feed, and a separate corner for sick animals and mothers.
+Level: 3
+
+# Agricultural economics
+Q: Many tomatoes reach the market on the same day. What happens to the price?
+a) It rises
+b) It falls
+c) It stays the same
+A: b
+Simple: When everybody has tomatoes, each seller must offer a better price to find a buyer.
+Hint: More supply, the same demand.
+
+Q: A farmer adds bags of fertiliser one by one. The harvest grows by 8, then 5, then 2, then 0 bags of maize. What is this law called, and what does it tell the farmer? [3]
+A: The law of diminishing returns. Each extra bag brings less, so the farmer should stop when an extra bag costs more than the maize it brings.
+
+Words: Economics
+demand = how much people want to buy at a price
+supply = how much sellers offer at a price
+opportunity cost = what you give up when you choose
+fixed costs = stay the same however much you produce
+variable costs = grow when you produce more
+capital = money, tools and buildings used to produce
+
+## The whole topic
+Q: What is demand?
+a) what buyers want and can pay for at a price
+b) the price
+c) what farmers want to sell
+A: a
+Steps: Supply is what sellers offer.
+Level: 1
+
+Q: The price of beans rises. What do farmers usually do next season?
+a) plant fewer beans
+b) stop farming
+c) plant more beans
+A: c
+Steps: A higher price makes supply grow.
+Level: 1
+
+Q: What is opportunity cost?
+a) a tax
+b) the price of a tool
+c) what you give up when you choose something else
+A: c
+Steps: Land under tobacco cannot bear maize.
+Level: 1
+
+Q: Which one is a factor of production?
+a) the weather report
+b) labour
+c) a price
+A: b
+Steps: Land, labour, capital and management.
+Level: 1
+
+Q: Bags of fertiliser: with 2 bags the harvest is 30 bags of maize, with 3 bags it is 36. What does the third bag add, in bags of maize?
+A: 6
+Steps: This is the marginal product.
+Level: 2
+
+Q: The third bag costs K90,000 and adds 6 bags of maize at K20,000 each. What is the extra profit, in kwacha?
+A: 30000
+Steps: 120,000 − 90,000
+Level: 2
+
+Q: When should a farmer stop adding fertiliser?
+a) never
+b) when the extra harvest is worth less than the extra cost
+c) when the bag is empty
+A: b
+Steps: The law of diminishing returns.
+Level: 3
+
+Q: How can the government or a cooperative help farmers to get a fair price? [3]
+A: By giving news about prices, buying and storing when prices are low, setting minimum prices, building roads and markets, and letting farmers sell together in large amounts.
+Level: 3

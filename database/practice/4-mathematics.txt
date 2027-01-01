@@ -1,0 +1,887 @@
+# Matrices
+Q: A matrix has the rows (3  2) and (4  5). What is its determinant? [1]
+A: 7
+Simple: Multiply along the two diagonals and take the second from the first.
+Hint: ad − bc
+Steps: 1. 3 × 5 = 15 and 2 × 4 = 8
+2. 15 − 8 = 7
+Mistake: Multiplying along the rows.
+Drill: matrix
+
+Q: A is a 2 × 3 matrix. Which of these can be multiplied on its right side?
+a) a 2 × 3 matrix
+b) a 3 × 1 matrix
+c) a 2 × 2 matrix
+A: b
+Hint: The inner numbers must be equal.
+Steps: 1. (2 × 3)(3 × 1): the inner numbers are both 3.
+2. The answer is a 2 × 1 matrix.
+
+Words: Matrices
+matrix = numbers in rows and columns
+order = the number of rows × the number of columns
+determinant = ad − bc for a 2 × 2 matrix
+identity matrix = the matrix that changes nothing when you multiply by it
+inverse matrix = gives the identity matrix when multiplied with the first one
+singular matrix = has a determinant of zero and no inverse
+
+## The whole topic
+Q: What is the order of a matrix with 2 rows and 3 columns?
+a) 3 × 2
+b) 2 × 3
+c) 6
+A: b
+Steps: Rows first, then columns.
+Level: 1
+
+Q: A has the rows (1  2) and (3  4), B the rows (5  0) and (1  2). What is the number in row 1, column 1 of A + B?
+A: 6
+Steps: Add the numbers in the same place: 1 + 5
+Level: 1
+
+Q: With the same A and B, what is the number in row 1, column 1 of AB?
+A: 7
+Steps: Row 1 of A times column 1 of B: 1 × 5 + 2 × 1
+Level: 1
+
+Q: What is the identity matrix of order 2?
+a) rows (0  1) and (1  0)
+b) rows (1  1) and (1  1)
+c) rows (1  0) and (0  1)
+A: c
+Steps: Multiplying by it changes nothing.
+Level: 1
+
+Q: When does a matrix have no inverse?
+a) when it is square
+b) when it has a zero in it
+c) when its determinant is 0
+A: c
+Steps: It is then called singular.
+Level: 2
+
+Q: The matrix with rows (x  3) and (4  6) is singular. What is x?
+A: 2
+Steps: 1. 6x − 12 = 0
+2. x = 2
+Level: 2
+
+Q: A has the rows (2  1) and (5  3). Its inverse has the rows (3  −1) and (−5  2). Multiply the inverse by the column (4, 11). What is the first number?
+A: 1
+Steps: 3 × 4 + (−1) × 11
+Level: 3
+
+Q: Use matrices to solve 2x + y = 7 and 5x + 3y = 18. [4]
+A: The matrix has the rows (2  1) and (5  3), determinant 1. Its inverse has the rows (3  −1) and (−5  2). x = 3 × 7 − 18 = 3 and y = −5 × 7 + 2 × 18 = 1.
+Level: 3
+
+# Tangents to the circle
+Q: PT is a tangent of 12 cm from P to a circle with centre O and radius 5 cm. How far is P from O, in cm? [3]
+A: 13
+Simple: A tangent and the radius to the point where it touches always make a right angle.
+Hint: Where is the right angle?
+Hint: Use Pythagoras with 5 and 12.
+Steps: 1. Angle OTP = 90°
+2. OP^2 = 5^2 + 12^2 = 169
+3. OP = 13 cm
+Mistake: Putting the right angle at O.
+Drill: pythagoras
+
+Q: The angle between a tangent and a chord is 64°. What is the angle in the alternate segment, in degrees? [1]
+A: 64
+Hint: The two angles are equal.
+Steps: 1. Alternate segment theorem: the angle between tangent and chord equals the angle in the alternate segment.
+
+Words: Tangents
+tangent = a line that touches a circle at one point
+point of contact = where the tangent touches
+secant = a line that cuts the circle twice
+alternate segment = the part of the circle on the other side of the chord
+tangents from one point = they are equal in length
+
+## The whole topic
+Q: What is the angle between a tangent and the radius at the point where it touches, in degrees?
+a) 45
+b) 90
+c) 180
+A: b
+Steps: This is always so.
+Level: 1
+
+Q: Two tangents from T touch a circle at A and B. TA = 9 cm. How long is TB, in cm?
+A: 9
+Steps: Tangents from one point are equal.
+Level: 1
+
+Q: Two tangents from T touch a circle with centre O. Angle AOB is 130°. What is angle ATB, in degrees?
+A: 50
+Steps: The four angles of OATB add up to 360°. Two are 90°.
+Level: 1
+
+Q: A point P is 17 cm from the centre of a circle with radius 8 cm. How long is the tangent from P, in cm?
+A: 15
+Steps: 17^2 − 8^2 = 289 − 64 = 225
+Level: 1
+
+Q: From P a tangent of 6 cm is drawn, and a line that cuts the circle first 4 cm from P. How far from P does it cut again, in cm?
+A: 9
+Steps: PT^2 = PA × PB: 36 = 4 × PB
+Level: 2
+
+Q: The angle between a tangent and a chord is equal to …
+a) the angle at the centre
+b) the angle in the alternate segment
+c) 90°
+A: b
+Steps: This is the alternate segment theorem.
+Level: 2
+
+Q: How many tangents can be drawn from a point inside a circle?
+a) 0
+b) 1
+c) 2
+A: a
+Steps: Every line through it cuts the circle twice.
+Level: 3
+
+Q: Two tangents TA and TB touch a circle with centre O. Prove that the triangles OAT and OBT are congruent. [4]
+A: OA = OB (radii), OT is common, and the angles at A and B are 90° because a tangent is perpendicular to the radius. So the triangles are congruent (RHS), and TA = TB.
+Level: 3
+
+# Simultaneous Linear and Quadratic Equations
+Q: Solve y = x + 1 and y = x^2 − 1. What is the larger value of x? [4]
+A: 2
+Simple: Both right sides are y, so they are equal to each other.
+Hint: x + 1 = x^2 − 1
+Hint: x^2 − x − 2 = 0
+Steps: 1. x^2 − x − 2 = 0
+2. (x − 2)(x + 1) = 0
+3. x = 2 (y = 3) or x = −1 (y = 0)
+Sample: y = x + 1 (1), y = x^2 − 1 (2) // number the equations
+x + 1 = x^2 − 1 // put (1) into (2)
+x^2 − x − 2 = 0 // everything to one side
+x = 2 or x = −1 // factorise and solve
+(2, 3) and (−1, 0) // give y for each x
+Mistake: Stopping at x. Each x has its own y.
+Level: 2
+Drill: quadratic
+
+Order: A line and a curve
+Make x or y the subject of the linear equation
+Put it into the quadratic equation
+Bring all terms to one side
+Solve the quadratic equation
+Put each answer back into the linear equation
+Write the answers as pairs
+
+Words: Line and curve
+substitution = putting one equation into the other
+points of intersection = where the line and the curve meet
+tangent line = the two answers are the same point
+linear equation = has no powers above 1
+
+## The whole topic
+Q: Which step comes first?
+a) Add the equations.
+b) Make x or y the subject of the linear equation.
+c) Square both equations.
+A: b
+Steps: Then put it into the quadratic one.
+Level: 1
+
+Q: Solve y = x^2 and y = 2x + 3. What is the negative value of x?
+A: -1
+Steps: 1. x^2 − 2x − 3 = 0
+2. (x − 3)(x + 1) = 0
+Level: 1
+
+Q: Solve x + y = 7 and xy = 12. What is the larger value of x?
+A: 4
+Steps: 1. x(7 − x) = 12
+2. x^2 − 7x + 12 = 0, so x = 3 or 4
+Level: 1
+
+Q: Solve x^2 + y^2 = 25 and y = x + 1. What is the positive value of x?
+A: 3
+Steps: 1. x^2 + (x + 1)^2 = 25
+2. 2x^2 + 2x − 24 = 0
+3. (x + 4)(x − 3) = 0
+Level: 1
+
+Q: The line touches the curve at one point only. How many solutions are there?
+a) 0
+b) 1
+c) 2
+A: b
+Steps: The line is then a tangent.
+Level: 2
+
+Q: For which value of c does y = 2x + c touch y = x^2?
+A: -1
+Steps: 1. x^2 − 2x − c = 0
+2. One solution: 4 + 4c = 0
+Level: 2
+
+Q: The difference of two positive numbers is 3, and the sum of their squares is 65. What is the larger number?
+A: 7
+Steps: 1. x^2 + (x − 3)^2 = 65
+2. x^2 − 3x − 28 = 0, so x = 7
+Level: 3
+
+Q: A rectangle has a perimeter of 26 cm and an area of 40 cm². Find its sides. Show your work. [4]
+A: l + w = 13 and lw = 40. l(13 − l) = 40, so l^2 − 13l + 40 = 0 and (l − 5)(l − 8) = 0. The sides are 8 cm and 5 cm.
+Level: 3
+
+# Progressions
+Q: What is the 10th term of 4, 7, 10, …? [2]
+A: 31
+Simple: To reach the 10th term you take only 9 steps, as the first term is already there.
+Hint: How much is added each time?
+Hint: T_{10} = a + 9d
+Steps: 1. a = 4, d = 3
+2. 4 + 9 × 3 = 31
+Mistake: Adding 10 steps instead of 9.
+Drill: sequence
+
+Q: Find the sum of the first 6 terms of 2, 6, 18, …  [3]
+A: 728
+Hint: Each term is 3 times the one before.
+Hint: S = frac{a(r^n − 1)}{r − 1}
+Steps: 1. a = 2, r = 3
+2. frac{2(3^6 − 1)}{3 − 1} = 729 − 1 = 728
+Level: 2
+
+Words: Progressions
+arithmetic progression = the same number is added each time
+geometric progression = each term is multiplied by the same number
+common difference = what is added each time
+common ratio = what each term is multiplied by
+sum to infinity = a ÷ (1 − r), when r is between −1 and 1
+
+## The whole topic
+Q: Which is a geometric progression?
+a) 3, 6, 9, 12
+b) 3, 6, 12, 24
+c) 1, 4, 9, 16
+A: b
+Steps: Each term is 2 times the one before.
+Level: 1
+
+Q: What is the common difference of 20, 17, 14, …?
+A: -3
+Steps: 17 − 20
+Level: 1
+
+Q: Which term of 5, 9, 13, … is 61?
+A: 15
+Steps: 1. 5 + (n − 1) × 4 = 61
+2. n − 1 = 14
+Level: 1
+
+Q: What is the sum of the numbers from 1 to 50?
+A: 1275
+Steps: frac{50 × 51}{2}
+Level: 1
+
+Q: What is the 6th term of 3, 6, 12, …?
+A: 96
+Steps: 3 × 2^5
+Level: 2
+
+Q: The 3rd term of an AP is 11 and the 7th is 27. What is the first term?
+A: 3
+Steps: 1. 4d = 16, so d = 4
+2. a = 11 − 8 = 3
+Level: 2
+
+Q: What is the sum to infinity of 8, 4, 2, …?
+A: 16
+Steps: frac{a}{1 − r} = 8 ÷ 0.5
+Level: 3
+
+Q: You save K500 in the first month and K100 more in each month than in the month before. How much have you saved after 12 months? [3]
+A: It is an AP with a = 500, d = 100 and n = 12. S = 6 × (2 × 500 + 11 × 100) = 6 × 2,100 = K12,600.
+Level: 3
+
+# Travel Graphs
+Q: On a speed-time graph a bus speeds up from 0 to 20 m/s in 10 s, keeps this speed for 30 s, and stops in 5 s. How far does it travel, in metres? [4]
+A: 750
+Simple: The space under a speed-time graph is the distance, because speed × time = distance.
+Hint: The area is a trapezium.
+Hint: The parallel sides are 45 s and 30 s.
+Steps: 1. ½ × (45 + 30) × 20
+2. = 750 m
+Mistake: Multiplying 20 by 45, as if the bus drove at full speed all the time.
+Level: 2
+
+Q: What does a flat line on a distance-time graph tell you?
+a) The speed is constant.
+b) The object does not move.
+c) The object comes back.
+A: b
+Hint: Time goes on. What happens to the distance?
+Steps: 1. The distance stays the same while time passes, so nothing moves.
+
+Words: Travel graphs
+gradient of a distance-time graph = the speed
+gradient of a speed-time graph = the acceleration
+area under a speed-time graph = the distance
+deceleration = slowing down
+average speed = whole distance ÷ whole time
+
+## The whole topic
+Q: What does the slope of a distance-time graph show?
+a) the distance
+b) the time
+c) the speed
+A: c
+Steps: Steeper means faster.
+Level: 1
+
+Q: What does the area under a speed-time graph show?
+a) the distance
+b) the force
+c) the acceleration
+A: a
+Steps: Speed × time.
+Level: 1
+
+Q: A bus covers 90 km in 1.5 hours. What is the gradient of its distance-time graph, in km/h?
+A: 60
+Steps: 90 ÷ 1.5
+Level: 1
+
+Q: A car goes from 5 m/s to 25 m/s in 8 s. What is its acceleration, in m/s²?
+A: 2.5
+Steps: 20 ÷ 8
+Level: 1
+
+Q: A cyclist rides at 6 m/s for 20 s and then slows down evenly to rest in 10 s. How far does he ride, in m?
+A: 150
+Steps: 1. 6 × 20 = 120
+2. Triangle: ½ × 10 × 6 = 30
+Level: 2
+
+Q: A line on a distance-time graph goes down. What is the traveller doing?
+a) slowing down
+b) coming back
+c) going downhill
+A: b
+Steps: The distance from the start gets smaller.
+Level: 2
+
+Q: Two towns are 120 km apart. Two cars start at the same time towards each other at 70 km/h and 50 km/h. After how many hours do they meet?
+A: 1
+Steps: Together they cover 120 km in one hour.
+Level: 3
+
+Q: A minibus drives 40 km in half an hour, waits half an hour, and drives back in one hour. Describe its distance-time graph and give the average speed of the whole trip. [4]
+A: A steep line up to 40 km at 0.5 h, a flat line until 1 h, and a less steep line down to 0 at 2 h. 80 km in 2 hours is 40 km/h.
+Level: 3
+
+# Advanced Trigonometry
+Q: In triangle ABC, a = 8 cm, angle A = 30° and angle B = 45°. Find b, in cm. (sin 30° = 0.5, sin 45° = 0.7071) [3]
+A: 11.31
+Simple: In every triangle the longer side lies opposite the larger angle. The sine rule says exactly how.
+Hint: frac{a}{sin A} = frac{b}{sin B}
+Steps: 1. b = frac{8 × 0.7071}{0.5}
+2. = 11.3 cm
+Mistake: Using the sine rule when you know two sides and the angle between them. That needs the cosine rule.
+Level: 2
+
+Q: Two sides of a triangle are 5 cm and 8 cm with 60° between them. How long is the third side, in cm? (cos 60° = 0.5) [3]
+A: 7
+Hint: a^2 = b^2 + c^2 − 2bc cos A
+Steps: 1. a^2 = 25 + 64 − 2 × 5 × 8 × 0.5
+2. = 89 − 40 = 49
+3. a = 7 cm
+Mistake: Working out (89 − 80) × 0.5. Multiply before you subtract.
+Level: 2
+Drill: elevation
+
+Words: Any triangle
+sine rule = for two angles and a side, or two sides and an angle opposite one of them
+cosine rule = for three sides, or two sides and the angle between them
+area of a triangle = ½ab sin C
+angle of depression = how far you look down from the level
+included angle = the angle between two sides
+
+## The whole topic
+Q: Which rule fits when you know two sides and the angle between them?
+a) the cosine rule
+b) Pythagoras
+c) the sine rule
+A: a
+Steps: a^2 = b^2 + c^2 − 2bc cos A.
+Level: 1
+
+Q: A triangle has sides of 6 cm and 10 cm with 30° between them. What is its area, in cm²?
+A: 15
+Steps: ½ab sin C = ½ × 6 × 10 × 0.5
+Level: 1
+
+Q: The sides of a triangle are 5, 7 and 8 cm. What is the angle opposite the side of 7 cm, in degrees?
+A: 60
+Steps: cos A = frac{25 + 64 − 49}{80} = 0.5
+Level: 1
+
+Q: sin x = 0.5 and x is between 90° and 180°. What is x, in degrees?
+A: 150
+Steps: sin(180° − x) = sin x
+Level: 1
+
+Q: What is the value of cos 120°?
+A: -0.5
+Steps: It is −cos 60°.
+Level: 2
+
+Q: What is sin^2 x + cos^2 x?
+A: 1
+Steps: This is true for every angle.
+Level: 2
+
+Q: tan x = 1 and x is between 180° and 270°. What is x, in degrees?
+A: 225
+Steps: The tangent repeats every 180°.
+Level: 3
+
+Q: From a boat the top of a hill stands at 20°. After sailing 500 m towards the hill, it stands at 35°. How high is the hill? Show your plan. [5]
+A: In the lower triangle the angle at the second point is 145° and the angle at the top is 15°. By the sine rule the line from the second point to the top is 500 × sin 20° ÷ sin 15° ≈ 661 m. The height is 661 × sin 35° ≈ 379 m.
+Level: 3
+
+# Polynomials
+Q: f(x) = x^3 − 2x^2 + 3x − 5 is divided by (x − 2). What is the remainder? [2]
+A: 1
+Simple: You need not divide. Put in the number that makes the divisor zero, and the remainder comes out.
+Hint: Find f(2).
+Steps: 1. f(2) = 8 − 8 + 6 − 5
+2. = 1
+Mistake: Putting in −2. x − 2 is zero when x = +2.
+
+Q: (x − 1) is a factor of x^3 + kx − 5. What is k? [2]
+A: 4
+Hint: A factor leaves no remainder: f(1) = 0.
+Steps: 1. 1 + k − 5 = 0
+2. k = 4
+Level: 2
+
+Words: Polynomials
+degree = the highest power
+remainder theorem = dividing by (x − a) leaves f(a)
+factor theorem = (x − a) is a factor when f(a) = 0
+quotient = the result of a division
+cubic = a polynomial of degree 3
+
+## The whole topic
+Q: What is the degree of 4x^3 − 2x^5 + 7?
+A: 5
+Steps: The highest power is x^5.
+Level: 1
+
+Q: f(x) = x^2 − 3x + 2. What is f(4)?
+A: 6
+Steps: 16 − 12 + 2
+Level: 1
+
+Q: (x − 3) is a factor of f(x) when …
+a) f(−3) = 0
+b) f(3) = 0
+c) f(0) = 3
+A: b
+Steps: This is the factor theorem.
+Level: 1
+
+Q: What is the remainder when x^3 + 1 is divided by (x + 2)?
+A: -7
+Steps: f(−2) = −8 + 1
+Level: 1
+
+Q: (x + 2) is a factor of x^3 + 3x^2 + kx − 12. What is k?
+A: -4
+Steps: 1. f(−2) = −8 + 12 − 2k − 12 = 0
+2. k = −4
+Level: 2
+
+Q: x^3 − 6x^2 + 11x − 6 has the roots 1, 2 and …
+A: 3
+Steps: The product of the roots is 6.
+Level: 2
+
+Q: Which one is (x − 1)(x^2 + x + 1)?
+a) x^3 + 1
+b) x^3 − 1
+c) x^3 − x
+A: b
+Steps: Multiply out: the middle terms disappear.
+Level: 3
+
+Q: Divide 2x^3 + 3x^2 − 8x + 3 by (x − 1) and factorise it completely. [4]
+A: The quotient is 2x^2 + 5x − 3 and the remainder 0. 2x^2 + 5x − 3 = (2x − 1)(x + 3). So it is (x − 1)(2x − 1)(x + 3).
+Level: 3
+
+# Probability
+Q: A box holds 5 red and 3 blue pens. Two are taken without putting the first back. What is the probability that both are red? Write it like 3/8. [3]
+A: 5/14
+Simple: After the first red pen there are only 4 red ones left, and only 7 pens altogether.
+Hint: The first: frac{5}{8}
+Hint: The second: frac{4}{7}
+Steps: 1. frac{5}{8} × frac{4}{7} = frac{20}{56}
+2. = frac{5}{14}
+Mistake: Using frac{5}{8} twice. Nothing was put back.
+Level: 2
+Drill: probability
+
+Q: The probability of rain tomorrow is 0.35. What is the probability that it does not rain? [1]
+A: 0.65
+Hint: One of the two must happen.
+Steps: 1. 1 − 0.35 = 0.65
+
+Words: Chance
+event = something that may happen
+outcome = one possible result
+mutually exclusive = they cannot both happen
+independent events = one does not change the chance of the other
+sample space = all possible outcomes
+tree diagram = branches that show one event after another
+
+## The whole topic
+Q: Which number cannot be a probability?
+a) 0
+b) 0.99
+c) 1.2
+A: c
+Steps: It lies between 0 and 1.
+Level: 1
+
+Q: A die is thrown. What is the probability of a number greater than 4? Write a decimal with two places.
+A: 0.33
+Within: 3
+Steps: 5 and 6: 2 out of 6 = frac{1}{3}
+Level: 1
+
+Q: A coin is thrown twice. What is the probability of two heads?
+A: 0.25
+Steps: 0.5 × 0.5
+Level: 1
+
+Q: P(A) = 0.3 and P(B) = 0.5, and they cannot happen together. What is P(A or B)?
+A: 0.8
+Steps: Add the probabilities.
+Level: 1
+
+Q: The probability that a seed grows is 0.8. What is the probability that two seeds both grow?
+A: 0.64
+Steps: 0.8 × 0.8
+Level: 2
+
+Q: With the same seeds, what is the probability that at least one grows?
+A: 0.96
+Steps: 1 − (0.2 × 0.2)
+Level: 2
+
+Q: A bag holds 4 red and 6 green balls. Two are taken and not put back. What is the probability that both are red? Write a decimal with two places.
+A: 0.13
+Within: 3
+Steps: frac{4}{10} × frac{3}{9} = frac{12}{90}
+Level: 3
+
+Q: Two dice are thrown. List the ways to get a total of 9 and give the probability. [3]
+A: 3 + 6, 4 + 5, 5 + 4 and 6 + 3: 4 ways out of 36. The probability is frac{1}{9}.
+Level: 3
+
+# Vectors
+Q: a = (3, −1) and b = (2, 5). What is the y component of 2a + b? [2]
+A: 3
+Simple: A vector is a walk: so many steps across and so many up. Do the walks one after the other.
+Hint: Double both numbers of a first.
+Steps: 1. 2a = (6, −2)
+2. (6 + 2, −2 + 5) = (8, 3)
+
+Q: How long is the vector (6, −8)? [2]
+A: 10
+Hint: Use Pythagoras.
+Steps: 1. √(36 + 64) = √100
+2. = 10
+Mistake: Writing 36 − 64. A square is never negative.
+Drill: vector
+
+Words: Vectors
+vector = has size and direction
+scalar = has only size
+magnitude = the length of a vector
+position vector = goes from the origin to a point
+parallel vectors = one is a multiple of the other
+resultant = one vector that does the work of several
+
+## The whole topic
+Q: What does a vector have that a scalar has not?
+a) direction
+b) a unit
+c) size
+A: a
+Steps: Velocity is a vector, speed a scalar.
+Level: 1
+
+Q: a = (4, 1) and b = (1, 3). What is the x component of a − b?
+A: 3
+Steps: 4 − 1
+Level: 1
+
+Q: A is (2, 1) and B is (5, 7). What is the y component of AB?
+A: 6
+Steps: End minus start: 7 − 1
+Level: 1
+
+Q: Which vector is parallel to (2, −3)?
+a) (−4, 6)
+b) (3, 2)
+c) (2, 3)
+A: a
+Steps: It is −2 times (2, −3).
+Level: 1
+
+Q: How long is the vector (5, 12)?
+A: 13
+Steps: 25 + 144 = 169
+Level: 2
+
+Q: M is the midpoint of AB. a = (2, 8) and b = (6, 4) are the position vectors. What is the x coordinate of M?
+A: 4
+Steps: ½(a + b)
+Level: 2
+
+Q: (6, k) is parallel to (2, 5). What is k?
+A: 15
+Steps: 6 = 3 × 2, so k = 3 × 5
+Level: 3
+
+Q: In triangle OAB, P and Q are the midpoints of OA and OB. Show with vectors that PQ is parallel to AB and half as long. [4]
+A: OP = ½a and OQ = ½b. PQ = ½b − ½a = ½(b − a) = ½AB. So PQ is parallel to AB and half as long.
+Level: 3
+
+# Linear Programming
+Q: A tailor makes x shirts and y skirts. A shirt takes 2 hours and a skirt 3 hours. There are 24 hours. Which inequality fits?
+a) 2x + 3y ≤ 24
+b) 2x + 3y ≥ 24
+c) 3x + 2y ≤ 24
+A: a
+Simple: The time that is used may be less than what there is, or the same, but never more.
+Hint: x shirts take 2x hours.
+Steps: 1. Time used: 2x + 3y
+2. At most 24 hours: 2x + 3y ≤ 24
+Mistake: Reading “at most” as ≥.
+
+Q: The corners of a region are (0, 0), (6, 0), (4, 3) and (0, 5). The profit is P = 200x + 300y. What is the largest profit? [3]
+A: 1700
+Hint: The best point is always a corner.
+Steps: 1. (6, 0): 1,200; (4, 3): 800 + 900 = 1,700; (0, 5): 1,500
+2. The largest is 1,700, at (4, 3).
+Level: 2
+
+Order: Solve a linear programming problem
+Choose letters for the unknown numbers
+Write the limits as inequalities
+Draw the lines and shade what is not wanted
+Find the corners of the region that is left
+Put each corner into the profit or cost
+Choose the best corner and answer in words
+
+Words: Planning with inequalities
+constraint = a limit that must be kept
+objective function = what should be as large or as small as possible
+feasible region = all points that keep every limit
+optimal solution = the best point
+non-negative = zero or more
+
+## The whole topic
+Q: “At least 10 bags” is written as …
+a) x < 10
+b) x ≥ 10
+c) x ≤ 10
+A: b
+Steps: At least means 10 or more.
+Level: 1
+
+Q: “y is at most twice x” is written as …
+a) y ≤ 2x
+b) y ≥ 2x
+c) 2y ≤ x
+A: a
+Steps: At most means not more than.
+Level: 1
+
+Q: Where is the largest profit found?
+a) in the middle of the region
+b) at (0, 0)
+c) at a corner of the region
+A: c
+Steps: The line of equal profit leaves the region at a corner.
+Level: 1
+
+Q: The profit is P = 300x + 200y. What is it at (4, 5)?
+A: 2200
+Steps: 1,200 + 1,000
+Level: 1
+
+Q: The lines x + y = 10 and x = 2y cross. What is y there?
+A: 3.33
+Within: 3
+Steps: 1. 2y + y = 10
+2. y = 3.33 (two places)
+Level: 2
+
+Q: A line in the graph is broken, not solid. What does it mean?
+a) Points on the line do not belong to the region.
+b) The line is not straight.
+c) The line is a mistake.
+A: a
+Steps: It stands for < or >.
+Level: 2
+
+Q: The corners are (0, 8), (5, 5) and (7, 0). P = 2x + 3y. What is the largest P?
+A: 25
+Steps: (0, 8): 24. (5, 5): 25. (7, 0): 14.
+Level: 3
+
+Q: A minibus carries passengers (x) and bags of maize (y). There are at most 14 places, a bag needs one place, and there must be at least twice as many passengers as bags. Write the inequalities. [4]
+A: x + y ≤ 14, x ≥ 2y, x ≥ 0, y ≥ 0.
+Level: 3
+
+# Mensuration
+Q: A cone has a radius of 3 cm and a height of 4 cm. What is its curved surface area, in cm²? Use π = 3.142. [3]
+A: 47.13
+Simple: Cut a cone open and it becomes a slice of a circle. The edge of the slice is the slant height, not the height.
+Hint: First find the slant height.
+Hint: l = √(3^2 + 4^2) = 5
+Steps: 1. l = 5 cm
+2. πrl = 3.142 × 3 × 5 = 47.13 cm²
+Mistake: Using the height 4 in the place of the slant height.
+Level: 2
+Drill: volume
+
+Q: A sphere has a radius of 3 cm. What is its surface area, in cm²? Use π = 3.142. [2]
+A: 113.112
+Hint: 4πr²
+Steps: 1. 4 × 3.142 × 9 = 113.1 cm²
+
+Words: Solids and slices
+slant height = along the sloping side of a cone
+frustum = a cone with its top cut off
+sector = a slice of a circle
+hemisphere = half of a sphere
+curved surface area = the surface without the flat ends
+
+## The whole topic
+Q: A cylinder has a radius of 7 cm and a height of 10 cm. What is its volume, in cm³? Use π = frac{22}{7}.
+A: 1540
+Steps: πr^2h = frac{22}{7} × 49 × 10
+Level: 1
+
+Q: A cone has the same radius and height as a cylinder of 300 cm³. What is its volume, in cm³?
+A: 100
+Steps: A cone is a third of the cylinder.
+Level: 1
+
+Q: A pyramid has a square base with sides of 6 cm and a height of 5 cm. What is its volume, in cm³?
+A: 60
+Steps: frac{1}{3} × 36 × 5
+Level: 1
+
+Q: What is the volume of a sphere with a radius of 3 cm, in cm³? Use π = 3.14.
+A: 113.04
+Steps: frac{4}{3} × 3.14 × 27
+Level: 1
+
+Q: An arc of a circle with radius 14 cm has an angle of 90°. How long is it, in cm? Use π = frac{22}{7}.
+A: 22
+Steps: A quarter of 2πr = a quarter of 88
+Level: 2
+
+Q: A sector with an angle of 60° is cut from a circle of radius 6 cm. What is its area, in cm²? Use π = 3.14.
+A: 18.84
+Steps: A sixth of 3.14 × 36
+Level: 2
+
+Q: The sides of a cube are doubled. Its volume becomes …
+a) 2 times as large
+b) 8 times as large
+c) 4 times as large
+A: b
+Steps: 2 × 2 × 2
+Level: 3
+
+Q: A grain bin is a cylinder with a radius of 1 m and a height of 2 m, with a cone of height 0.6 m on top. How many cubic metres does it hold in all? Use π = 3.14. [4]
+A: Cylinder: 3.14 × 1 × 2 = 6.28 m³. Cone: frac{1}{3} × 3.14 × 1 × 0.6 = 0.628 m³. Together 6.9 m³.
+Level: 3
+
+# Graphs of Cubic Functions
+Q: How many times does y = (x − 1)(x + 2)(x − 4) cut the x-axis? [1]
+A: 3
+Simple: The curve meets the x-axis wherever y is zero, and that is where one of the brackets is zero.
+Hint: When is each bracket zero?
+Steps: 1. x = 1, x = −2 and x = 4
+2. Three places
+
+Q: Draw the graph of y = x^3 − 4x for x from −3 to 3. [4]
+Paper: grid
+A: A smooth curve through (−3, −15), (−2, 0), (−1, 3), (0, 0), (1, −3), (2, 0) and (3, 15), with one hill on the left and one valley on the right.
+Hint: Make a table of values.
+Mistake: Calculating (−3)^3 as +27. Three negative numbers multiply to a negative one.
+
+Words: Cubic curves
+cubic function = its highest power is x^3
+turning points = a cubic curve has two of them or none
+y-intercept = the value when x is 0
+roots = where the curve cuts the x-axis
+
+## The whole topic
+Q: What does the graph of y = x^3 look like for large x?
+a) It goes up steeply.
+b) It is flat.
+c) It goes down.
+A: a
+Steps: For large negative x it goes down steeply.
+Level: 1
+
+Q: y = x^3 − 2x + 1. What is y when x = −2?
+A: -3
+Steps: −8 + 4 + 1
+Level: 1
+
+Q: Where does y = x^3 + 4x − 7 cut the y-axis? Give y.
+A: -7
+Steps: Put x = 0.
+Level: 1
+
+Q: y = x^3 − 9x cuts the x-axis at −3, 0 and …
+A: 3
+Steps: x(x − 3)(x + 3) = 0
+Level: 1
+
+Q: How many turning points can a cubic graph have at most?
+a) 1
+b) 2
+c) 3
+A: b
+Steps: One hill and one valley.
+Level: 2
+
+Q: You want to solve x^3 − 4x = 2 with the graph of y = x^3 − 4x. Which line do you draw?
+a) y = 2
+b) x = 2
+c) y = 2x
+A: a
+Steps: Read x where the line cuts the curve.
+Level: 2
+
+Q: You want to solve x^3 − 5x + 1 = 0 with the graph of y = x^3. Which line do you draw?
+a) y = 5x − 1
+b) y = −5x
+c) y = 5x + 1
+A: a
+Steps: x^3 = 5x − 1
+Level: 3
+
+Q: Make a table for y = x^3 − 3x for x from −2 to 2 and say where the turning points are. [4]
+A: x: −2, −1, 0, 1, 2. y: −2, 2, 0, −2, 2. There is a highest point at (−1, 2) and a lowest point at (1, −2).
+Level: 3

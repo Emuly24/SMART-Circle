@@ -36,7 +36,9 @@ check "  Term 2, 12 weeks"                 "12 weeks" "$C"
 check "  MANEB JCE"                        "Junior Certificate of Education" "$C"
 check "  MANEB MSCE"                       "Malawi School Certificate of Education" "$C"
 check "  holidays between terms"           "Holiday" "$C"
+source "$(dirname "$0")/e2e-term.inc.sh"; term_on
 check "dashboard shows the term"           "2026/27" "$(curl -s -b "$TJ" "$BASE/dashboard")"
+term_off
 check "students kept out of studio"        "403" "$(code -b "$G" "$BASE/studio/calendar")"
 check "add a national date"                "303" "$(post "$TJ" /studio/calendar /studio/calendar/events --data-urlencode kind=mock --data-urlencode "title=E2E Form 4 mocks" --data-urlencode starts_on=2027-03-01 --data-urlencode ends_on=2027-03-05 --data-urlencode "forms[]=4")"
 check "  end before start refused"         "on or after the start" "$(post "$TJ" /studio/calendar /studio/calendar/events --data-urlencode kind=other --data-urlencode "title=E2E bad" --data-urlencode starts_on=2027-03-05 --data-urlencode ends_on=2027-03-01 >/dev/null; cat "$WORK/last.html")"
@@ -82,7 +84,7 @@ check "  exercises averaged (70%, 2)"      "70% <span class=\"muted\">(2)" "$M"
 check "physics: one exercise, 90% = 1"     '<strong class="grade grade--msce">1</strong> <span class="muted">Distinction' "$M"
 check "chemistry: nothing yet"             "No marked work yet" "$M"
 check "explains how it is made"            "Exams 40%" "$M"
-check "overall says how many subjects"    "from 2 of 5 subjects" "$M"
+check "overall says how many subjects"    "from 2 of 6 subjects" "$M"
 B=$(curl -s -b "$TJ" "$BASE/studio/grades?form=4")
 check "gradebook lists the student"        "Grace Grades" "$B"
 check "  with grades"                      "<strong>4</strong> <span class=\"muted\">60.5%" "$B"

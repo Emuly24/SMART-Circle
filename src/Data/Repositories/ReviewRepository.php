@@ -69,11 +69,11 @@ final class ReviewRepository
     /** @return list<array<string, mixed>> questions of a checkpoint, with when each was last changed */
     public function questions(int $assessmentId): array
     {
-        return $this->db->all(
-            'SELECT q.id, q.type, q.prompt, q.data, q.marks, q.updated_at FROM assessment_questions aq JOIN questions q ON q.id = aq.question_id
+        return QuestionSectionRepository::attach($this->db, $this->db->all(
+            'SELECT q.*, COALESCE(aq.marks_override, q.marks) AS max_marks FROM assessment_questions aq JOIN questions q ON q.id = aq.question_id
              WHERE aq.assessment_id = ? ORDER BY aq.sort_order, q.id',
             [$assessmentId]
-        );
+        ));
     }
 
     /** @param array<string, mixed> $r */

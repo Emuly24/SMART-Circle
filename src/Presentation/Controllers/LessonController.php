@@ -4,9 +4,11 @@ declare(strict_types=1);
 
 namespace SmartCircle\Presentation\Controllers;
 
+use SmartCircle\Application\Community\CorrectionService;
 use SmartCircle\Application\Community\DiscussionService;
 use SmartCircle\Application\Community\ProgressService;
 use SmartCircle\Application\Lessons\LessonService;
+use SmartCircle\Application\Lessons\WatchService;
 use SmartCircle\Application\Partners\GuestTeacherService;
 use SmartCircle\Application\Reviews\LessonReviewService;
 use SmartCircle\Application\Topics\AccessService;
@@ -36,6 +38,8 @@ final class LessonController
         private readonly ?LessonReviewService $reviews = null,
         private readonly ?DiscussionService $discussion = null,
         private readonly ?ProgressService $progress = null,
+        private readonly ?WatchService $watch = null,
+        private readonly ?CorrectionService $corrections = null,
     ) {
     }
 
@@ -90,6 +94,9 @@ final class LessonController
             $this->access?->recordView((int) $this->context->userId(), (int) $lesson['id'], (string) $access['basis']);
         }
 
+        $student = $this->context->role() === 'student';
+        $thread = in_array($this->context->role(), ['tutor', 'student'], true) ? $this->discussion?->thread((int) $lesson['id'], (int) $this->context->userId(), (string) $this->context->role()) : null;
+
         return Response::html($this->view->render('lessons/show', [
             'title' => (string) $lesson['title'],
             'lesson' => $lesson,
@@ -99,9 +106,45 @@ final class LessonController
             'topic' => !empty($lesson['topic_id']) ? $this->topics?->find((int) $lesson['topic_id']) : null,
             'guestCredit' => $this->guests?->credit((int) $lesson['id']),
             'approval' => $this->reviews?->approval((int) $lesson['id']),
-            'thread' => in_array($this->context->role(), ['tutor', 'student'], true) ? $this->discussion?->thread((int) $lesson['id'], (int) $this->context->userId(), (string) $this->context->role()) : null,
+            'thread' => $thread,
+            'corrections' => $thread !== null ? $this->corrections?->forPage('lesson', (int) $lesson['id'], (int) $this->context->userId()) : null,
+            'unsent' => $student ? CorrectionController::takeUnsent($this->session, 'lesson', (int) $lesson['id']) : null,
+            'extras' => $this->watch?->forPlayer((int) $lesson['id'], $student ? (int) $this->context->userId() : null, (int) $lesson['duration_ms']) ?? ['chapters' => [], 'captions' => [], 'speaker' => null, 'resume' => 0],
+            'asked' => self::askedMoments($thread['comments'] ?? []),
+            'keepsPlace' => $student,
             'ticket' => $this->context->role() === 'student' ? ['saved' => $this->progress?->ticket((int) $lesson['id'], (int) $this->context->userId())] : null,
         ]));
+    }
+
+    /** @param list<array<string, mixed>> $comments @return list<array{t: int, id: int, text: string}> questions about a moment, for the timeline */
+    private static function askedMoments(array $comments): array
+    {
+        $out = [];
+        foreach ($comments as $c) {
+            if ($c['lesson_time_ms'] !== null && $c['status'] === 'visible') {
+                $out[] = ['t' => (int) $c['lesson_time_ms'], 'id' => (int) $c['id'], 'text' => mb_substr((string) $c['body'], 0, 80)];
+            }
+        }
+
+        return $out;
+    }
+
+    /** Chapters and captions, typed or from a captions file. */
+    public function timeline(Request $request): Response
+    {
+        $lesson = $this->lessonOr404($request);
+        if ($this->isGuest() && $lesson['status'] === 'published') {
+            throw new HttpException(403, 'This lesson is published. Ask the tutor if it needs a change.');
+        }
+        $file = $request->file('captions_file');
+        $captions = $file !== null && $file->error === UPLOAD_ERR_OK && $file->size > 0 ? (string) file_get_contents($file->tmpPath, false, null, 0, 1024 * 1024) : $request->input('captions');
+        $errors = $this->watch?->save((int) $lesson['id'], (int) $lesson['duration_ms'], $request->input('chapters'), $captions) ?? [];
+        if ($errors !== []) {
+            return $this->editForm($lesson, $errors, [], 422, ['chapters' => $request->input('chapters'), 'captions' => $captions]);
+        }
+        $this->session->flash('success', 'Chapters and captions saved.');
+
+        return Response::redirect('/studio/lessons/' . $lesson['id'] . '#timeline');
     }
 
     public function file(Request $request): Response
@@ -209,12 +252,13 @@ final class LessonController
 
     /* ---------- Helpers ---------- */
 
-    /** @param array<string, mixed> $lesson @param array<string, string> $errors @param list<string> $missing */
-    private function editForm(array $lesson, array $errors, array $missing, int $status = 200): Response
+    /** @param array<string, mixed> $lesson @param array<string, string> $errors @param list<string> $missing @param array{chapters: string, captions: string}|null $typed */
+    private function editForm(array $lesson, array $errors, array $missing, int $status = 200, ?array $typed = null): Response
     {
         return Response::html($this->view->render('studio/lessons/edit', [
             'title' => 'Edit lesson',
             'lesson' => $lesson,
+            'timeline' => $typed ?? $this->watch?->editable((int) $lesson['id']) ?? ['chapters' => '', 'captions' => ''],
             'isGuest' => $this->isGuest(),
             'guestCredit' => $this->isGuest() ? null : $this->guests?->credit((int) $lesson['id']),
             'review' => $this->isGuest() ? null : $this->reviews?->state((int) $lesson['id']),
@@ -225,7 +269,7 @@ final class LessonController
             'subjects' => $this->context->subjects() === null ? LessonService::SUBJECTS
                 : array_intersect_key(LessonService::SUBJECTS, array_flip($this->context->subjects())),
             'sections' => LessonService::REAL_LIFE_SECTIONS,
-            'topicOptions' => array_values(array_filter($this->topics?->options() ?? [], fn (array $o): bool => $this->context->canTeach((string) $o['subject']))),
+            'topicOptions' => $this->topics?->optionsFor((int) ($lesson['form'] ?? 0), (string) ($lesson['subject'] ?? '')) ?? [],
         ]), $status);
     }
 

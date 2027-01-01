@@ -7,6 +7,9 @@
  * @var array<string, mixed>|null $request
  * @var list<array<string, mixed>> $books
  * @var array{open: bool, basis: ?string, state: string} $access
+ * @var bool $practice
+ * @var string|null $taughtOn the day the student's class covered it
+ * @var string|null $tutorNote why the tutor opened it early
  * @var array<string, string> $states
  * @var bool $isStudent
  * @var array<string, string> $names
@@ -28,8 +31,9 @@ $mine = $request !== null && !empty($request['joined']);
             <?php if ($parent !== null): ?> › <a href="/topics/<?= e($parent['id']) ?>"><?= e($parent['title']) ?></a><?php endif; ?>
         </p>
         <p><span class="badge badge--<?= e($subject) ?>"><?= e($names[$subject]) ?></span>
-            <?php if ($topic['unit']): ?><span class="muted"> · <?= e($topic['unit']) ?></span><?php endif; ?></p>
+            <?php if ($topic['unit']): ?><span class="muted"> · <?= e($topic['unit']) ?></span><?php endif; ?><?php if ($topic['code'] ?? null): ?><span class="muted"> · <?= e($topic['code']) ?></span><?php endif; ?><?php if ($topic['term'] ?? null): ?><span class="muted"> · Term <?= e($topic['term']) ?></span><?php endif; ?></p>
         <h1><?= e($topic['title']) ?></h1>
+        <?php if ($topic['description'] ?? null): ?><p class="lead"><?= nl2br(e($topic['description'])) ?></p><?php endif; ?>
         <?php if ($topic['objectives']): ?><p class="lead"><?= nl2br(e($topic['objectives'])) ?></p><?php endif; ?>
 
         <?php if ($children !== []): ?>
@@ -68,6 +72,10 @@ $mine = $request !== null && !empty($request['joined']);
             </div>
         <?php endif; ?>
 
+        <?php if ($practice): ?>
+            <div class="card"><h2 class="h3">Learn by doing</h2><p>Questions with hints and worked samples, words and practicals. Your answers stay on your device.</p><p><a class="btn" href="/playground/<?= e($topic['id']) ?>">Practise this topic</a></p></div>
+        <?php endif; ?>
+
         <?php if ($request !== null): ?>
             <div class="card request-state request-state--<?= e($request['status']) ?>">
                 <p class="request-state__label">
@@ -86,6 +94,9 @@ $mine = $request !== null && !empty($request['joined']);
                 <?php if ($state === 'school'): ?>
                     <p>Your school has reported this topic as taught, so its lessons are open to you.</p>
                     <p class="access-card__actions"><?= $reportForm('not_yet', 'My class hasn’t reached it yet', 'btn btn--small btn--ghost') ?></p>
+                <?php elseif ($state === 'class'): ?>
+                    <p><?= $taughtOn !== null ? 'Covered in class on <strong>' . e(date('j F Y', (int) strtotime($taughtOn))) . '</strong>.' : 'Your teacher has marked it as covered in your class.' ?> Its lessons are open to you.</p>
+                    <p class="access-card__actions"><?= $reportForm('not_yet', 'My class hasn’t reached it yet', 'btn btn--small btn--ghost') ?></p>
                 <?php elseif ($state === 'self_unverified' || $state === 'self_confirmed'): ?>
                     <p>You told us your class has covered this topic.<?= $state === 'self_unverified' ? ' The tutor will check with your school.' : '' ?></p>
                     <?php if ($state === 'self_unverified'): ?><p class="access-card__actions"><?= $reportForm('clear', 'Undo: we haven’t covered it', 'btn btn--small btn--ghost') ?></p><?php endif; ?>
@@ -93,6 +104,7 @@ $mine = $request !== null && !empty($request['joined']);
                     <p>Open for your MANEB revision: the whole exam syllabus opens three weeks before the exam. <a href="/revision">Your revision plan</a></p>
                 <?php elseif ($state === 'exception'): ?>
                     <p>The tutor opened this topic early for you.</p>
+                    <?php if ($tutorNote !== null): ?><blockquote><?= nl2br(e($tutorNote)) ?></blockquote><?php endif; ?>
                 <?php elseif ($state === 'class_not_yet'): ?>
                     <p>You told us your class hasn’t reached this topic. It stays closed for you until it does.</p>
                     <p class="access-card__actions"><?= $reportForm('clear', 'My class has now covered it', 'btn btn--small') ?></p>
@@ -107,7 +119,7 @@ $mine = $request !== null && !empty($request['joined']);
                 <?php endif; ?>
             </div>
 
-            <?php if ($access['open'] || in_array($state, ['not_taught', 'unknown', 'class_not_yet'], true)): ?>
+            <?php if ($access['open'] || in_array($state, ['not_taught', 'unknown', 'class_not_yet', 'class_closed'], true)): ?>
             <form method="post" action="/topics/<?= e($topic['id']) ?>/request" class="form card ask-form" id="ask">
                 <?= $csrf->field() ?>
                 <?php if ($access['open']): ?>

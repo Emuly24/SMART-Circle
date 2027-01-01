@@ -1,0 +1,73 @@
+name: Casual letter
+intro: A letter to a friend or someone in your family. You write almost as you speak.
+words: 120-220
+register: friendly
+checks: friendly_close
+
+## part: address | Your address and the date
+help: At the top right. Only your own address. Then the date.
+starts: P.O. Box 12, Zomba / Area 25, Lilongwe
+
+## part: greeting | Greeting
+help: Dear, and the name you normally use. Put a comma after it.
+starts: Dear Thoko, / Dear Uncle James, / My dear Grandmother,
+
+## part: opening | Opening | body
+help: Ask how they are, give your own news in a line, and say why you are writing.
+starts: How are you? I hope / Thank you for your last letter. / I am writing to tell you about
+
+## part: middle | Your news | body, long
+help: Two or three paragraphs, one idea in each. Tell one thing in detail instead of five things quickly. Say what you saw, heard and felt.
+starts: You will not believe what happened / Do you remember / The best part was / After that,
+
+## part: ending | Ending | body
+help: Say what you hope, ask a question that needs an answer, and send greetings.
+starts: Please write soon and tell me / I cannot wait to / Greet everyone at home.
+
+## part: close | Close and name
+help: A friendly close, a comma, and your first name on the next line. No surname and no signature are needed.
+starts: Your friend, / With love, / Yours,
+
+## tone
+- Short forms are fine: I'm, don't, can't.
+- You may ask questions and use exclamation marks, but one at a time.
+- Use idioms you know well, such as "over the moon".
+- Do not write as in a text message: write "you", not "u".
+
+## mistakes
+- Writing the other person's address. That belongs in a business letter.
+- "Yours faithfully" at the end. Your friend will laugh.
+- "I am fine, if you are also fine then thank God" in every letter. Say something that is only true this week.
+- One long paragraph. Begin a new one for each idea.
+
+## model: Write to a friend who moved away. Tell them about something that happened at school.
+@address
+Mlungusi Village
+P.O. Box 41, Zomba
+12 May 2026
+>> Only the writer's address, and the date. The reader knows where they live.
+@greeting
+Dear Thoko,
+>> "Dear" and the first name, with a comma. This is how friends begin.
+@opening
+How are you, and how is Mzuzu? Is it as cold as people say? I'm writing because something happened last Friday, and you're the only person who will understand why I laughed for an hour.
+>> Two questions show interest. Then the reason for writing makes the reader curious. Short forms (I'm, you're) sound friendly.
+@middle
+Do you remember the science garden behind our classroom? We planted tomatoes there in March, and everyone said nothing would grow. On Friday Mr Phiri took us out to measure the plants. He was explaining how roots drink water when the head teacher's goat walked in, looked at us politely, and ate the tallest plant.
+
+Nobody moved. Then Chisomo whispered, "Well, sir, now we know that they are not poisonous." Even Mr Phiri laughed. We have built a fence since then, and we have planted again. This time I'm in charge of the water, so I go to school early each day.
+>> One story, told in order, with details you can see: the polite goat, the whisper. Each paragraph has one idea: what happened, and what came after.
+@ending
+What is your new school like? Have you found anyone to play bawo with? Please write soon and tell me everything. My mother sends her greetings to your family.
+>> Questions ask for an answer, so the letters go on. The greeting shows good manners.
+@close
+Your friend,
+Tamanda
+>> A warm close and only the first name.
+
+## prompts
+- Write to a cousin who will visit you in the holidays. Tell them what you will do together and what to bring.
+- Your friend did badly in an examination. Write to encourage them, and share how you study.
+- Write to your grandmother to thank her for something and to tell her how you used it.
+- You have joined a new club. Write to a friend and persuade them to join a club too.
+- Write to a friend about a day when everything went wrong, in a way that makes them smile.

@@ -4,15 +4,19 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Offline · SMART Circle</title>
+    <script src="/assets/js/theme.js"></script>
     <link rel="stylesheet" href="/assets/css/app.css">
 </head>
 <body class="minimal">
 <main class="minimal__main">
     <div class="card card--narrow">
         <h1>You are offline</h1>
-        <p>No internet right now. Lessons and notes you saved for offline still open:</p>
-        <ul id="saved" class="timeline"><li class="muted">Nothing saved on this device yet. Next time you are online, open a lesson and tap “Save for offline”.</li></ul>
-        <p class="muted">When you are back online, everything else works again.</p>
+        <p>No internet right now. This still opens on your device:</p>
+        <section><h2 class="h3">Saved for offline</h2>
+            <ul id="saved" class="timeline"><li class="muted">Nothing saved on this device yet. Next time you are online, open a lesson and tap “Save for offline”.</li></ul></section>
+        <section hidden><h2 class="h3">Opened lately</h2><ul id="lately" class="timeline"></ul></section>
+        <p class="muted">What you wrote or sent waits safely on this device and goes when the internet is back.</p>
+        <p><button type="button" class="btn btn--small" id="again">Try again</button></p>
     </div>
 </main>
 <script src="/assets/js/offline-page.js" defer></script>

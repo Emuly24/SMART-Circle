@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace SmartCircle\Presentation\Controllers;
 
+use SmartCircle\Application\Partners\ClassService;
 use SmartCircle\Application\Partners\PartnerService;
 use SmartCircle\Application\Partners\SchoolService;
 use SmartCircle\Presentation\Http\Context;
@@ -26,6 +27,7 @@ final class SchoolController
         private readonly Context $context,
         private readonly Session $session,
         private readonly View $view,
+        private readonly ?ClassService $classes = null,
     ) {
     }
 
@@ -43,6 +45,7 @@ final class SchoolController
             'books' => $this->schools->textbooks($s['id']),
             'fresh' => $this->schools->freshness($s['id']),
             'names' => Subjects::NAMES,
+            'classes' => $this->classes?->forSchool($s['id']),
         ]));
     }
 
@@ -51,6 +54,12 @@ final class SchoolController
         $s = $this->scope($request);
         [$form, $subject] = $this->formSubject($request->query('form', '1'), $request->query('subject'), $s['subjects']);
 
+        return $this->coveragePage($s, $form, $subject);
+    }
+
+    /** @param array<string, mixed> $s @param array<string, mixed>|null $posted choices to show again after an error */
+    private function coveragePage(array $s, int $form, string $subject, ?array $posted = null, int $status = 200): Response
+    {
         return Response::html($this->view->render('schools/coverage', [
             'title' => 'Topics taught',
             'scope' => $s,
@@ -59,7 +68,9 @@ final class SchoolController
             'tree' => $this->schools->coverageTree($s['id'], $form, $subject),
             'statuses' => SchoolService::COVERAGE,
             'names' => Subjects::NAMES,
-        ]));
+            'posted' => $posted,
+            'classes' => $this->classes !== null && !$s['isTutor'] ? count($this->classes->mine((int) $this->context->userId())) : null,
+        ]), $status);
     }
 
     public function saveCoverage(Request $request): Response
@@ -67,7 +78,10 @@ final class SchoolController
         $s = $this->scope($request);
         [$form, $subject] = $this->formSubject($request->input('form'), $request->input('subject'), $s['subjects']);
         $posted = $request->allInput()['status'] ?? [];
-        $n = $this->schools->saveCoverage($s['id'], $form, $subject, is_array($posted) ? $posted : [], (int) $this->context->userId(), $s['isTutor'] ? 'tutor' : 'partner');
+        $n = $this->schools->saveCoverage($s['id'], $form, $subject, is_array($posted) ? $posted : [], (int) $this->context->userId(), $s['isTutor'] ? 'tutor' : 'partner', $request->input('reason'));
+        if ($n === null) {
+            return $this->coveragePage($s, $form, $subject, $posted, 422);
+        }
         $this->session->flash('success', "Saved. Thank you: $n topics marked for Form $form " . Subjects::NAMES[$subject] . '.');
 
         return Response::redirect($s['base'] . '/coverage?form=' . $form . '&subject=' . $subject);

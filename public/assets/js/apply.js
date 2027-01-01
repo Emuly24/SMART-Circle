@@ -14,28 +14,28 @@
     const formSelect = document.getElementById('form-select');
     const taken = () => Array.from(form.querySelectorAll('input[name="subjects_taken[]"]:checked')).map((i) => i.value);
     const note = document.getElementById('track-note');
+    const none = document.getElementById('help-none');
 
     // Mirrors Subjects::track() on the server (the server always re-checks).
     function updateHelpSubjects() {
         const f = Number(formSelect.value || 0);
         const t = taken();
         const science = t.includes('physics') && t.includes('chemistry');
-        const allowed = f >= 3 && !science ? ['mathematics', 'biology', 'english'] : ['mathematics', 'physics', 'chemistry', 'biology', 'english'];
+        const humanities = note.dataset.humanities.split(' ');
         form.querySelectorAll('[data-help]').forEach((label) => {
             const key = label.dataset.help;
             const input = label.querySelector('input');
-            const ok = allowed.includes(key) && t.includes(key);
+            const ok = (f < 3 || science || humanities.includes(key)) && t.includes(key);
             input.disabled = !ok;
             if (!ok) input.checked = false;
-            label.classList.toggle('is-disabled', !ok);
+            label.hidden = !ok; // only subjects they take are offered
         });
-        if (note) {
-            note.textContent = f >= 3
-                ? (science
-                    ? 'Science track: you can get help in all five subjects you take.'
-                    : 'Humanities track: you can get help in Mathematics, Biology and English grammar.')
-                : 'Forms 1–2: you can get help in any of the five subjects you take.';
-        }
+        none.hidden = t.length > 0;
+        note.textContent = f >= 3
+            ? (science
+                ? 'Science track: you can get help in every subject you take.'
+                : `Humanities track: you can get help in ${note.dataset.humanitiesNames}.`)
+            : 'Forms 1–2: you can get help in any subject you take.';
     }
     formSelect.addEventListener('change', updateHelpSubjects);
     form.querySelectorAll('input[name="subjects_taken[]"]').forEach((i) => i.addEventListener('change', updateHelpSubjects));

@@ -1,0 +1,618 @@
+# Parts of speech
+Q: Which part of speech is “quickly” in “She ran quickly”?
+a) adjective
+b) adverb
+c) verb
+A: b
+Simple: Every word has a job in the sentence. Ask what “quickly” tells you: how she ran.
+Hint: It tells us more about the verb “ran”.
+Steps: 1. “Ran” is the verb.
+2. “Quickly” tells how she ran, so it is an adverb.
+Mistake: Looking only at the word. Look at its job in the sentence.
+
+Q: Complete with the noun of “happy”: Her ___ made everybody smile.
+A: happiness
+Hint: Many nouns end in -ness.
+
+Words: The jobs of words
+noun = names a person, place, thing or idea
+pronoun = stands in the place of a noun
+verb = tells what someone does or is
+adjective = describes a noun
+adverb = tells how, when or where
+conjunction = joins words or sentences
+preposition = shows where something is or how it is connected
+
+## The whole topic
+Q: “The small boy laughed.” Which word is the verb?
+a) small
+b) laughed
+c) boy
+A: b
+Steps: It tells what he did.
+Level: 1
+
+Q: “Mercy gave him a pen.” What is “him”?
+a) an adjective
+b) a noun
+c) a pronoun
+A: c
+Steps: It stands for a name.
+Level: 1
+
+Q: Which word is an adjective?
+a) beautiful
+b) slowly
+c) sing
+A: a
+Steps: A beautiful song
+Level: 1
+
+Q: “The cat sleeps under the bed.” What is “under”?
+a) a preposition
+b) a noun
+c) a verb
+A: a
+Steps: It tells where.
+Level: 1
+
+Q: Make an adverb from “careful”: She drives ___.
+A: carefully
+Steps: careful + -ly
+Level: 2
+
+Q: Make a noun from “teach”: Our ___ is kind.
+A: teacher
+Steps: The person who does it: -er
+Level: 2
+
+Q: “Water the plants!” What is “water” here?
+a) a noun
+b) a verb
+c) an adjective
+A: b
+Steps: It tells what to do.
+Level: 3
+
+Q: Write one sentence that has a noun, a verb and an adjective. Underline or name them. [3]
+A: For example: The old dog barked. Noun: dog. Verb: barked. Adjective: old.
+Level: 3
+
+# Nouns: countable and uncountable
+Q: Complete with “much” or “many”: How ___ water do you need?
+A: much
+Simple: You can count cups of water, but not water itself. What you cannot count takes “much”.
+Hint: Can you say “two waters, three waters”?
+Steps: 1. “Water” is uncountable.
+2. Uncountable nouns take “much”.
+
+Q: Which sentence is correct?
+a) She gave me some good advices.
+b) She gave me some good advice.
+c) She gave me a good advice.
+A: b
+Hint: “Advice” has no plural.
+Mistake: Adding -s to advice, information, furniture, luggage or equipment.
+
+Words: Say how many
+a piece of = advice, news, furniture
+a loaf of = bread
+a bar of = soap, chocolate
+a bag of = maize, cement
+a few = some, with things you can count
+a little = some, with things you cannot count
+
+## The whole topic
+Q: Write the plural of “child”.
+A: children
+Level: 1
+
+Q: Write the plural of “knife”.
+A: knives
+Steps: f becomes v
+Level: 1
+
+Q: Which word has no plural?
+a) cup
+b) chair
+c) luggage
+A: c
+Steps: Two pieces of luggage
+Level: 1
+
+Q: Complete with “few” or “little”: There is ___ milk left.
+A: little
+Steps: Milk cannot be counted.
+Level: 1
+
+Q: Complete with one word: a ___ of bread (several slices in one piece)
+A: loaf
+Level: 2
+
+Q: A group of cows is called …
+a) a herd
+b) a school
+c) a team
+A: a
+Steps: A school of fish
+Level: 2
+
+Q: Complete with “much” or “many”: We have not got ___ chairs.
+A: many
+Steps: Chairs can be counted.
+Level: 3
+
+Q: Correct the mistakes: I need some informations about two sheeps. [2]
+A: I need some information about two sheep.
+Level: 3
+
+# Pronouns
+Q: Complete with “I” or “me”: The teacher praised Tamanda and ___.
+A: me
+Simple: Leave out the other person and listen: “The teacher praised me.”
+Hint: Take “Tamanda and” away. What sounds right?
+Steps: 1. The teacher praised me.
+2. So: The teacher praised Tamanda and me.
+Mistake: Thinking that “I” is always more polite.
+
+Q: Complete with one word: This book belongs to Limbani. It is ___.
+A: his
+Hint: A possessive pronoun stands alone, without a noun.
+
+Words: Kinds of pronouns
+subject pronouns = I, you, he, she, it, we, they
+object pronouns = me, you, him, her, it, us, them
+possessive pronouns = mine, yours, his, hers, ours, theirs
+reflexive pronouns = myself, yourself, themselves
+relative pronouns = who, which, that, whose
+
+## The whole topic
+Q: Complete with “he” or “him”: I saw ___ at church.
+A: him
+Steps: After the verb
+Level: 1
+
+Q: Complete with “they” or “them”: ___ are my cousins.
+A: They
+Steps: Before the verb
+Level: 1
+
+Q: Complete with one word: We did the work ___, without help.
+A: ourselves
+Steps: we, ourselves
+Level: 1
+
+Q: This is my bag, and that one is ___.
+a) yours
+b) you
+c) your
+A: a
+Steps: No noun follows.
+Level: 1
+
+Q: Complete with “its” or “it's”: The dog hurt ___ leg.
+A: its
+Steps: It's = it is
+Level: 2
+
+Q: Everybody should bring ___ own plate.
+a) their
+b) its
+c) theirs
+A: a
+Steps: “Their” is right for one person too, when we do not know who.
+Level: 2
+
+Q: Which sentence is right?
+a) John and me went.
+b) John and I went.
+c) Me and John went.
+A: b
+Level: 3
+
+Q: Write again without repeating the names: Ruth took Ruth's book and gave Ruth's book to Peter. [2]
+A: Ruth took her book and gave it to Peter.
+Level: 3
+
+# Simple tenses
+Q: Complete with the right form of “go”: Yesterday we ___ to the lake.
+A: went
+Simple: The word “yesterday” is a signpost. It points to the past.
+Hint: Which word tells you the time?
+Steps: 1. “Yesterday” asks for the simple past.
+2. The past of “go” is “went”.
+Mistake: Writing “goed”. Some verbs have a past form that you must learn.
+
+Q: Complete with the right form of “wash”: My sister ___ the plates every evening.
+A: washes
+Hint: A habit takes the simple present.
+Hint: She …es
+Mistake: Forgetting the ending with he, she and it.
+
+Words: Past forms to know
+bring = brought
+teach = taught
+buy = bought
+catch = caught
+write = wrote
+take = took
+begin = began
+
+## The whole topic
+Q: Complete with the right form of “buy”: Last week father ___ a radio.
+A: bought
+Steps: buy, bought
+Level: 1
+
+Q: Complete with the right form of “go”: She ___ to church every Sunday.
+A: goes
+Steps: she goes
+Level: 1
+
+Q: Which sentence is about the future?
+a) I walk home.
+b) I will walk home.
+c) I walked home.
+A: b
+Level: 1
+
+Q: Complete with one word: He ___ not like fish.
+A: does
+Steps: he does not
+Level: 1
+
+Q: Complete with the right form of “eat”: Did you ___ lunch?
+A: eat
+Steps: After “did” the verb stays plain.
+Level: 2
+
+Q: Which one is right?
+a) She don't came.
+b) She didn't came.
+c) She didn't come.
+A: c
+Level: 2
+
+Q: Complete with the right form of “teach”: Mr Banda ___ us last year.
+A: taught
+Steps: teach, taught
+Level: 3
+
+Q: Write three sentences about your day yesterday. Use the past. [3]
+A: For example: I got up at five. I walked to school with my sister. In the evening I read a story.
+Level: 3
+
+# Concord: subject-verb agreement
+Q: Complete with “is” or “are”: The boys in the front row ___ noisy.
+A: are
+Simple: Find out who is noisy: the boys, not the row.
+Hint: Cover “in the front row”.
+Steps: 1. Subject: the boys (many)
+2. Many take “are”.
+Mistake: Letting the nearest word (“row”) decide.
+
+Q: Complete with “has” or “have”: Everybody ___ finished the exercise.
+A: has
+Hint: “Everybody” looks like many, but it is one in grammar.
+
+Words: One or many?
+everyone = takes a singular verb: everyone is
+news = takes a singular verb: the news is
+trousers = takes a plural verb: the trousers are
+both = takes a plural verb: both are
+people = takes a plural verb: people are
+
+## The whole topic
+Q: Complete with “is” or “are”: My friend ___ from Salima.
+A: is
+Level: 1
+
+Q: Complete with “has” or “have”: I ___ two sisters.
+A: have
+Level: 1
+
+Q: Complete with the right form of “run”: The dog ___ fast.
+A: runs
+Steps: One dog: -s
+Level: 1
+
+Q: Which sentence is right?
+a) The girls sing well.
+b) The girl sing well.
+c) The girls sings well.
+A: a
+Level: 1
+
+Q: Complete with “was” or “were”: You ___ late yesterday.
+A: were
+Steps: “You” always takes were.
+Level: 2
+
+Q: Complete with “do” or “does”: They ___ not know.
+A: do
+Level: 2
+
+Q: Every boy and every girl ___ a book.
+a) need
+b) needs
+c) needing
+A: b
+Steps: “Every” is singular.
+Level: 3
+
+Q: Write in the singular: The women carry their babies. [2]
+A: The woman carries her baby.
+Level: 3
+
+# Adjectives and adverbs
+Q: Complete with “good” or “well”: She sings very ___.
+A: well
+Simple: “Good” describes a person or thing. “Well” describes how something is done.
+Hint: The word tells how she sings.
+Steps: 1. It belongs to the verb “sings”.
+2. So we need the adverb: well.
+
+Q: Complete with the right form of “tall”: Chisomo is the ___ girl in our class.
+A: tallest
+Hint: How many girls are compared?
+Mistake: Writing “most tallest”. One sign of the superlative is enough.
+
+Words: Describing words
+slow / slowly = a slow walker walks slowly
+fast = the same as adjective and adverb
+hard = with much effort
+hardly = almost not
+late = after the right time
+lately = in the last few weeks
+
+## The whole topic
+Q: Complete with the right form of “big”: An elephant is ___ than a cow.
+A: bigger
+Steps: Double the g.
+Level: 1
+
+Q: Complete with the right form of “bad”: This is the ___ road in the district.
+A: worst
+Steps: bad, worse, worst
+Level: 1
+
+Q: She speaks ___.
+a) soft
+b) softly
+c) softer than
+A: b
+Steps: How does she speak? Adverb
+Level: 1
+
+Q: Which word is an adverb of time?
+a) yesterday
+b) here
+c) quickly
+A: a
+Steps: When?
+Level: 1
+
+Q: Which sentence is right?
+a) This is easier.
+b) This is most easy.
+c) This is more easier.
+A: a
+Level: 2
+
+Q: Write the opposite of “wide”.
+A: narrow
+Level: 2
+
+Q: Where does “always” go?
+a) He comes late always to school.
+b) He always comes late.
+c) Always he late comes.
+A: b
+Steps: Before the main verb
+Level: 3
+
+Q: Compare yourself with a friend in two sentences. [2]
+A: For example: I am taller than Thoko. Thoko runs faster than I do.
+Level: 3
+
+# Prepositions
+Q: Complete with one word: The meeting starts ___ nine o’clock.
+A: at
+Simple: “At” for a clock time, “on” for a day, “in” for a month or year.
+Hint: It is a clock time.
+
+Q: Complete with one word: She was born ___ 2012.
+A: in
+Hint: A year is a long time.
+
+Words: Time and place
+at = a point: at noon, at the gate
+on = a day or a surface: on Monday, on the table
+in = a longer time or a space: in July, in the box
+under = below something
+between = with one on each side
+among = in the middle of many
+
+## The whole topic
+Q: Complete with one word: The book is ___ the table. You can see it there.
+A: on
+Level: 1
+
+Q: Complete with one word: The milk is ___ the bottle.
+A: in / inside
+Level: 1
+
+Q: Complete with one word: The shop is ___ the bank and the church.
+A: between
+Steps: between two
+Level: 1
+
+Q: Complete with one word: We sleep ___ night.
+A: at
+Steps: at night, in the morning
+Level: 1
+
+Q: She goes to school ___ foot.
+a) with
+b) by
+c) on
+A: c
+Steps: on foot, by bus
+Level: 2
+
+Q: Complete with one word: My birthday is ___ March.
+A: in
+Steps: in + month
+Level: 2
+
+Q: Which one is right?
+a) I am waiting for you.
+b) I am waiting you.
+c) I am waiting to you.
+A: a
+Level: 3
+
+Q: Describe where things are in your classroom. Use three prepositions. [3]
+A: For example: The board is on the wall. The bin is behind the door. My desk is between the window and the cupboard.
+Level: 3
+
+# Capital letters and punctuation
+Q: Which sentence is right?
+a) on tuesday we visited lake malawi.
+b) On Tuesday we visited Lake Malawi.
+c) On Tuesday We visited lake Malawi.
+A: b
+Hint: Look for the start of the sentence, a day, and the name of a place.
+
+Q: Write with the right signs and capital letters: wheres my pen asked mphatso [3]
+A: “Where’s my pen?” asked Mphatso.
+Hint: What was spoken goes between quotation marks.
+Hint: “Where is” becomes “where’s”.
+Mistake: Putting the question mark after the quotation mark. It belongs to what was asked.
+
+Words: Signs
+full stop = ends a statement
+comma = a short pause; separates things in a list
+apostrophe = shows a missing letter or an owner
+question mark = ends a question
+exclamation mark = shows strong feeling
+quotation marks = stand round spoken words
+
+## The whole topic
+Q: What does every sentence begin with?
+a) a comma
+b) a full stop
+c) a capital letter
+A: c
+Level: 1
+
+Q: Which word always has a capital letter?
+a) I
+b) mother in “my mother”
+c) school
+A: a
+Level: 1
+
+Q: Which one is right?
+a) It is Monday.
+b) it is monday.
+c) It is Monday
+A: a
+Level: 1
+
+Q: Which sign ends a question?
+a) .
+b) !
+c) ?
+A: c
+Level: 1
+
+Q: Which one is right?
+a) I have a pen a book, and a ruler.
+b) I have, a pen a book and a ruler.
+c) I have a pen, a book and a ruler.
+A: c
+Level: 2
+
+Q: “Can't” is short for …
+a) can to
+b) cannot
+c) can it
+A: b
+Level: 2
+
+Q: Write with the right signs and capital letters: my sister tawina was born in nkhata bay in june [2]
+A: My sister Tawina was born in Nkhata Bay in June.
+Level: 3
+
+Q: Write two sentences about your family. Use a comma in one of them. [2]
+A: For example: I have two brothers, a sister and a baby cousin. We live in Ntcheu.
+Level: 3
+
+# Sentence types
+Q: What kind of sentence is “Close the door, please”?
+a) a statement
+b) a question
+c) a command
+A: c
+Hint: What does the speaker want the other person to do?
+
+Q: Turn into a question: She likes mangoes. [1]
+A: Does she like mangoes?
+Simple: “Does” takes the -s away from the verb.
+Hint: Start with “Does”.
+Mistake: Writing “Does she likes”. The ending moves to “does”.
+
+Words: Kinds of sentences
+statement = tells something
+question = asks something
+command = tells someone to do something
+exclamation = shows strong feeling
+negative = says that something is not so
+
+## The whole topic
+Q: “What a big fish!” is …
+a) an order
+b) a question
+c) an exclamation
+A: c
+Level: 1
+
+Q: “The sun rises in the east.” is …
+a) a question
+b) a statement
+c) an order
+A: b
+Steps: It says something.
+Level: 1
+
+Q: Which sentence is a question?
+a) What is the time?
+b) Tell me the time.
+c) It is time.
+A: a
+Level: 1
+
+Q: Which one is a polite request?
+a) Could you give me some water, please?
+b) Give me water!
+c) I want water!
+A: a
+Level: 1
+
+Q: Complete with one word: ___ do you live? In Mchinji.
+A: Where
+Steps: A place
+Level: 2
+
+Q: Make negative: He plays the drum. [1]
+A: He does not play the drum.
+Level: 2
+
+Q: Turn into a question: They went to the market. [1]
+A: Did they go to the market?
+Level: 3
+
+Q: Write one statement, one question and one order about a dog. [3]
+A: For example: The dog is hungry. Is the dog hungry? Feed the dog!
+Level: 3

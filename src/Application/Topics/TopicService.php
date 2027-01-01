@@ -127,10 +127,38 @@ final class TopicService
         return $this->topics->lessons($id);
     }
 
-    /** @return list<array{id: int, form: int, subject: string, label: string}> */
-    public function options(): array
+    /**
+     * The topics a student may choose from: their own forms and subjects, under headings.
+     * @return array<string, list<array{id: int, form: int, subject: string, label: string}>>
+     */
+    public function groupsFor(int $userId): array
     {
-        return $this->topics->options();
+        $profile = $this->studentProfile($userId);
+        $groups = [];
+        foreach ($profile !== null ? $this->topics->options() : [] as $o) {
+            if (self::mayBrowse($profile, $o['form'], $o['subject'])) {
+                $groups['Form ' . $o['form'] . ' · ' . Subjects::NAMES[$o['subject']]][] = $o;
+            }
+        }
+
+        return $groups;
+    }
+
+    /**
+     * The topics of one form and subject only: what every topic list offers after those two are chosen.
+     * @return list<array{id: int, form: int, subject: string, label: string}>
+     */
+    public function optionsFor(int $form, string $subject, bool $mainOnly = false): array
+    {
+        return $this->topics->options($form, $subject, $mainOnly);
+    }
+
+    /** Does the topic belong to this form and subject? */
+    public function matches(int $topicId, int $form, string $subject): bool
+    {
+        $t = $this->topics->find($topicId);
+
+        return $t !== null && (int) $t['form'] === $form && $t['subject'] === $subject;
     }
 
     /**
@@ -172,24 +200,92 @@ final class TopicService
      * @param array<string, string> $input
      * @return array<string, string> errors
      */
-    public function update(int $id, array $input): array
+    public function update(int $id, array $input, ?int $userId = null): array
     {
-        $title = self::oneLine($input['title'] ?? '', 200);
-        if (mb_strlen($title) < 2) {
-            return ['title' => 'Type the topic title.'];
+        $topic = $this->topics->find($id);
+        $d = self::cleanDetails($input);
+        if ($topic === null || $d['errors'] !== []) {
+            return $d['errors'];
         }
         $unit = self::oneLine($input['unit'] ?? '', 150);
         $objectives = trim(str_replace("\r\n", "\n", $input['objectives'] ?? ''));
-        $this->topics->update(
-            $id,
-            $unit === '' ? null : $unit,
-            $title,
-            $objectives === '' ? null : mb_substr($objectives, 0, 3000),
-            max(-32000, min(32000, (int) ($input['sort_order'] ?? 0))),
-            ($input['is_active'] ?? '') === '1'
-        );
+        $active = ($input['is_active'] ?? '') === '1';
+        $changes = self::differences($topic, ['unit' => $unit === '' ? null : $unit, 'objectives' => $objectives === '' ? null : mb_substr($objectives, 0, 3000),
+            'sort_order' => max(-32000, min(32000, (int) ($input['sort_order'] ?? 0))), 'is_active' => $active ? 1 : 0] + $d['clean']);
+        if ($changes !== []) {
+            $this->topics->change($id, $changes, !isset($changes['is_active']) ? 'changed' : ($active ? 'restored' : 'archived'), $userId);
+        }
 
         return [];
+    }
+
+    /** What a topic is described by, besides its place. */
+    public const DETAILS = ['title' => 'Title', 'code' => 'Syllabus code', 'term' => 'Term', 'description' => 'Short description', 'sort_order' => 'Order', 'syllabus_ref' => 'Syllabus reference'];
+
+    /**
+     * Checks title, code, term, description and syllabus reference; only the keys that were sent are returned. Pure.
+     * @param array<string, string> $input
+     * @return array{errors: array<string, string>, clean: array<string, string|int|null>}
+     */
+    public static function cleanDetails(array $input): array
+    {
+        $errors = [];
+        $clean = ['title' => self::oneLine($input['title'] ?? '', 200)];
+        if (mb_strlen((string) $clean['title']) < 2) {
+            $errors['title'] = 'Type the topic title.';
+        }
+        foreach (['code' => 30, 'syllabus_ref' => 150] as $f => $max) {
+            if (isset($input[$f])) {
+                $clean[$f] = self::oneLine($input[$f], $max) ?: null;
+            }
+        }
+        if (isset($input['description'])) {
+            $clean['description'] = mb_substr(trim(str_replace("\r\n", "\n", $input['description'])), 0, 1000) ?: null;
+        }
+        if (isset($input['term'])) {
+            if (!in_array($input['term'], ['', '1', '2', '3'], true)) {
+                $errors['term'] = 'Choose term 1, 2 or 3.';
+            }
+            $clean['term'] = $input['term'] === '' ? null : (int) $input['term'];
+        }
+
+        return ['errors' => $errors, 'clean' => $clean];
+    }
+
+    /**
+     * The fields whose value would change. Pure.
+     * @param array<string, mixed> $topic
+     * @param array<string, mixed> $new
+     * @return array<string, array{from: mixed, to: mixed}>
+     */
+    public static function differences(array $topic, array $new): array
+    {
+        $out = [];
+        foreach ($new as $f => $to) {
+            if ((string) ($topic[$f] ?? '') !== (string) ($to ?? '')) {
+                $out[$f] = ['from' => $topic[$f] ?? null, 'to' => $to];
+            }
+        }
+
+        return $out;
+    }
+
+    /**
+     * Puts an accepted suggestion into the catalogue: only the fields it was about are touched.
+     * @param array<string, mixed> $new
+     */
+    public function accept(int $id, array $new, string $action, int $userId, int $suggestionId): void
+    {
+        $topic = $this->topics->find($id);
+        if ($topic !== null) {
+            $this->topics->change($id, self::differences($topic, $new), $action, $userId, $suggestionId);
+        }
+    }
+
+    /** @return list<array<string, mixed>> with changes as a list, newest first */
+    public function versions(int $id): array
+    {
+        return array_map(static fn (array $v): array => ['changes' => (array) json_decode((string) $v['changes'], true)] + $v, $this->topics->versions($id));
     }
 
     /**

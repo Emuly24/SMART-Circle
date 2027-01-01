@@ -36,7 +36,7 @@ final class MailTest extends TestCase
     public function testDecisionEmails(): void
     {
         $app = ['full_name' => 'Chikondi Banda', 'form' => 2, 'reference' => 'SC-27-ABCDE'];
-        $a = DecisionEmail::build($app, 'admitted', 'https://smartcircle.gt.tc', 'LQ4PQG87');
+        $a = DecisionEmail::build($app, 'admitted', 'https://smartcircle.gt.tc', 'https://smartcircle.gt.tc/letters/LQ4PQG87');
         self::assertSame('Welcome to SMART Circle, Chikondi!', $a['subject']);
         self::assertStringContainsString('https://smartcircle.gt.tc/letters/LQ4PQG87', $a['text']);
         self::assertStringNotContainsString('setup code:', strtolower($a['text']), 'the setup code is never emailed');

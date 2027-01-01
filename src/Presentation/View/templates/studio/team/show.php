@@ -37,6 +37,7 @@ $wa = $code !== null ? 'https://wa.me/' . ltrim((string) $t['phone'], '+') . '?t
             <input type="hidden" name="active" value="<?= $t['status'] === 'removed' || $t['status'] === 'declined' ? '1' : '0' ?>">
             <button type="submit" class="btn btn--small <?= $t['status'] === 'removed' || $t['status'] === 'declined' ? 'btn--ghost' : 'btn--danger' ?>"><?= $t['status'] === 'removed' || $t['status'] === 'declined' ? 'Restore' : 'Remove from the team' ?></button>
         </form>
+        <?= $view->partial('member_removal', ['id' => (int) $t['user_id'], 'name' => (string) $t['full_name']]) ?>
     </div>
 </section>
 <script src="<?= e($asset('js/confirm.js')) ?>" defer></script>

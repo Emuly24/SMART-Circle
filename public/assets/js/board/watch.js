@@ -1,12 +1,14 @@
 /**
- * Student/tutor watch page: download the lesson (with progress), then replay it.
+ * The lesson page: downloads the lesson (with progress), plays it, takes questions about a moment, and remembers
+ * where the student stopped.
  */
-
 import { decodeLesson } from './lesson-file.js';
-import { formatTime, LessonPlayer } from './player.js';
+import { PlayerUi } from './player-ui.js';
+import { LessonPlayer } from './player.js';
 
 const $ = (sel) => document.querySelector(sel);
 const root = $('#watch');
+const list = (name) => JSON.parse(root.dataset[name] || '[]');
 
 async function download(url, expectedSize, onProgress) {
     const res = await fetch(url, { credentials: 'same-origin' });
@@ -27,24 +29,44 @@ async function download(url, expectedSize, onProgress) {
     return new Blob(chunks);
 }
 
+/** "#t=200" (seconds) in the address opens a moment. */
+const askedFor = () => (/^#t=(\d+)$/.exec(window.location.hash) || [])[1];
+
+/** Remembers the place: on this device at once, on the site when the lesson pauses, every two minutes, and on leaving. */
+async function keepPlace(ui, player) {
+    if (!('keepsPlace' in root.dataset)) return;
+    const { send } = await import('/assets/js/outbox.js');
+    const id = root.dataset.lesson;
+    let sentAt = -1;
+    let sentTime = Date.now();
+    let furthest = 0;
+    const save = (t) => {
+        if (Math.abs(t - sentAt) < 3000) return;
+        sentAt = t;
+        sentTime = Date.now();
+        send(`/lessons/${id}/progress`, { position: Math.round(t), furthest: Math.round(furthest) }, { key: `progress-${id}` });
+    };
+    ui.onTime = (t, playing) => {
+        if (!playing) return;
+        furthest = Math.max(furthest, t);
+        if (Date.now() - sentTime > 120000) save(t);
+    };
+    ui.onPause = (t) => { if (furthest > 0) save(t); };
+    const leave = () => { if (furthest > 0) save(player.time()); };
+    window.addEventListener('pagehide', leave);
+    document.addEventListener('visibilitychange', () => { if (document.hidden && player.playing) leave(); });
+}
+
 async function main() {
     const status = $('#load-status');
     const bar = $('#load-bar');
-    let blob;
+    let decoded;
     try {
-        blob = await download(root.dataset.src, Number(root.dataset.size), (got, total) => {
+        decoded = await decodeLesson(await download(root.dataset.src, Number(root.dataset.size), (got, total) => {
             const pct = Math.min(100, Math.round((got / total) * 100));
             bar.style.width = `${pct}%`;
             status.textContent = `Loading lesson… ${pct}% of ${(total / 1048576).toFixed(1)} MB`;
-        });
-    } catch (err) {
-        status.textContent = err.message;
-        return;
-    }
-
-    let decoded;
-    try {
-        decoded = await decodeLesson(blob);
+        }));
     } catch (err) {
         status.textContent = err.message;
         return;
@@ -52,35 +74,25 @@ async function main() {
 
     $('#overlay').hidden = true;
     const player = new LessonPlayer($('#replay'), decoded.lesson, decoded.audio);
-    const play = $('#play');
-    const seek = $('#seek');
-    player.onTick = (t, playing) => {
-        $('#play-time').textContent = `${formatTime(t)} / ${formatTime(player.duration)}`;
-        seek.value = player.duration ? String(Math.round((t / player.duration) * 1000)) : '0';
-        play.textContent = playing ? '❚❚' : '▶';
-        play.setAttribute('aria-label', playing ? 'Pause' : 'Play');
-    };
-    player.onTick(0, false);
-    play.disabled = false;
-    seek.disabled = false;
-
-    play.addEventListener('click', async () => {
-        if (player.playing) {
-            player.pause();
-            return;
-        }
-        try {
-            await player.play();
-        } catch (err) {
+    const asking = $('#ask-dialog') ? await import('/assets/js/ask.js') : null;
+    const ui = new PlayerUi({
+        onAsk: asking?.askAbout,
+        onError(err) {
             $('#overlay').hidden = false;
             status.textContent = `This phone could not play the voice (${err.message || err.name}). Try another browser such as Chrome.`;
-        }
+        },
     });
-    seek.addEventListener('input', () => player.seek((Number(seek.value) / 1000) * player.duration));
-    document.querySelectorAll('[data-rate]').forEach((btn) => btn.addEventListener('click', () => {
-        player.setRate(Number(btn.dataset.rate));
-        document.querySelectorAll('[data-rate]').forEach((b) => b.classList.toggle('is-active', b === btn));
-    }));
+    if (asking) asking.askAbout.onSent = ({ time_ms: t, body }) => ui.addAsked(t, body);
+    const moment = askedFor();
+    ui.attach(player, { chapters: list('chapters'), captions: list('captions'), asked: list('asked'), resume: moment ? 0 : Number(root.dataset.resume) });
+    if (moment) ui.go(Number(moment) * 1000);
+    window.addEventListener('hashchange', () => {
+        const t = askedFor();
+        if (!t) return;
+        ui.go(Number(t) * 1000);
+        root.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    });
+    await keepPlace(ui, player);
 }
 
 main();

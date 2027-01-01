@@ -12,6 +12,8 @@ $kb = static fn (int $bytes): string => $bytes >= 1048576 ? round($bytes / 10485
         <h1>Free library</h1>
         <p class="lead">Handouts from SMART Circle lessons, free for every student, parent and teacher. No account needed. Read them here, print them or save them as PDF.</p>
 
+        <p><a class="english-door" href="/english"><strong>English words</strong> <span>Idioms, phrasal verbs, tenses and more: more than 32,000 entries to read and practise</span></a></p>
+
         <form method="get" action="/library" class="filters library-filters">
             <label>Form
                 <select name="form">
@@ -27,7 +29,7 @@ $kb = static fn (int $bytes): string => $bytes >= 1048576 ? round($bytes / 10485
         </form>
 
         <?php if ($notes === [] && $handouts === []): ?>
-            <div class="card"><p>No handouts here yet<?= $filters['form'] !== null || $filters['subject'] !== null ? ' for this choice. Try all forms or all subjects' : '. New ones are added as lessons are recorded' ?>.</p></div>
+            <div class="card"><?= $figure('maria', 'think', 'think') ?><p>No handouts here yet<?= $filters['form'] !== null || $filters['subject'] !== null ? ' for this choice. Try all forms or all subjects' : '. New ones are added as lessons are recorded' ?>.</p></div>
         <?php endif; ?>
 
         <?php if ($notes !== []): ?>

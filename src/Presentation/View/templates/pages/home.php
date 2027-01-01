@@ -1,7 +1,6 @@
 <?php
 /**
  * @var list<array{key: string, name: string, blurb: string}> $subjects
- * @var \SmartCircle\Application\Admissions\SeatChart|null $chart
  * @var bool $isOpen
  * @var array<string, mixed>|null $member the signed-in person (role, user), or null for visitors
  * @var callable $asset
@@ -13,9 +12,9 @@
             <p class="eyebrow">Free · Forms 1–4 · Malawi</p>
             <h1>Understand it. <span class="text-accent">Apply it.</span></h1>
             <p class="lead">
-                Free extra help in Mathematics, Physics, Chemistry, Biology and English grammar
+                Free extra help in Mathematics, Physics, Chemistry, Biology, Agriculture and English grammar
                 for serious Form 1–4 students. You tell us exactly which topic is giving you trouble,
-                and the lesson is made for you, with real-life examples from Malawi.
+                and the lesson is made for you, with real applications in everyday life.
             </p>
             <div class="hero__actions">
                 <?php if ($member !== null): ?>
@@ -23,14 +22,14 @@
                     <a class="btn btn--ghost" href="/about">Our story</a>
                 <?php elseif ($isOpen): ?>
                     <a class="btn btn--green" href="/apply">Apply now. It's free</a>
-                    <a class="btn btn--ghost" href="/about">How it works</a>
+                    <a class="btn btn--ghost" href="<?= !empty($tourOn) ? '/tour' : '/about' ?>">How it works</a>
                 <?php else: ?>
                     <a class="btn" href="/about">How it works</a>
                     <span class="hero__note">Applications open soon</span>
                 <?php endif; ?>
             </div>
             <?php if ($member === null): ?>
-                <p class="hero__links"><a href="/apply/status">Check my application</a> · <a href="/welcome">Admitted? Set up my account</a></p>
+                <p class="hero__links"><a href="/apply/status">Check my application</a> · <a href="/welcome">Admitted? Set up my account</a><?php if (!empty($joinOn)): ?> · <a href="/join">For parents, in one minute</a><?php endif; ?></p>
             <?php else: ?>
                 <p class="hero__links">Welcome back, <?= e(explode(' ', (string) ($member['user']['full_name'] ?? ''))[0]) ?>.</p>
             <?php endif; ?>
@@ -80,8 +79,8 @@
             <?php endforeach; ?>
         </div>
         <p class="note">
-            Forms 1–2 take all five. In Forms 3–4, science students (Physics and Chemistry) take all five;
-            humanities students take Mathematics, Biology and English grammar.
+            Forms 1–2 take all six. In Forms 3–4, science students (Physics and Chemistry) take all six;
+            humanities students take Mathematics, Biology, Agriculture and English grammar.
         </p>
     </div>
 </section>
@@ -104,11 +103,10 @@
         <div>
             <h2>A small, serious class</h2>
             <p>
-                <?= e(isset($chart) && $chart !== null ? $chart->totalSeats() : 24) ?> places across Forms 1–4, with seats kept for both girls and boys in every form, from different schools. Day scholars,
+                Girls and boys from different schools learn together in every form. Day scholars,
                 boarders, self-boarders and evening-class students are all welcome.
                 It costs no money: students pay with discipline.
             </p>
-            <?= $view->partial('seat_chart', ['chart' => $chart]) ?>
             <p>
                 Every lesson answers two questions: <strong>why does this matter?</strong> and
                 <strong>where will I use it in real life?</strong>

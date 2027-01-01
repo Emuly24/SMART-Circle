@@ -31,6 +31,15 @@ final class PartnerController
     ) {
     }
 
+    /** @var (\Closure(array<string, mixed>): array{invitations: list<array<string, mixed>>, topics: array<string, array<int, string>>})|null */
+    private ?\Closure $guestData = null;
+
+    /** Invitations to present a lesson, and the topics to choose from (feature partner_guest_presenter). */
+    public function setGuestData(\Closure $data): void
+    {
+        $this->guestData = $data;
+    }
+
     public function certificate(Request $request): Response
     {
         $id = (int) $request->param('id');
@@ -80,6 +89,8 @@ final class PartnerController
             'letters' => $this->partners->letters((int) $partner['id']),
             'progress' => $schoolId > 0 ? $this->schools->progress($schoolId) : [],
             'names' => Subjects::NAMES,
+            'invitations' => $this->guestData !== null ? ($this->guestData)($partner)['invitations'] : null,
+            'inviteTopics' => $this->guestData !== null ? ($this->guestData)($partner)['topics'] : [],
             'contribution' => $this->certificates?->counts((int) $partner['id']) ?? [],
         ]));
     }

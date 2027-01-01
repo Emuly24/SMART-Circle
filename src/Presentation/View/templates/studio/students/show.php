@@ -2,6 +2,8 @@
 /**
  * @var array<string, mixed> $s
  * @var array<string, string> $channels
+ * @var array{options: list<array<string, mixed>>, mine: ?array<string, mixed>}|null $classInfo
+ * @var array<string, list<array<string, mixed>>> $topicGroups
  * @var array<string, string> $names
  * @var array<string, string> $errors
  * @var array<string, string> $old
@@ -47,6 +49,43 @@ $types = ['lesson' => 'Watched', 'work' => 'Handed in', 'request' => 'Asked for'
             </div>
         </div>
 
+        <div class="card section-card" id="topics">
+            <h2 class="h3">Topics</h2>
+            <?php if ($classInfo !== null && ($classInfo['options'] !== [] || $classInfo['mine'] !== null)): ?>
+                <form method="post" action="/studio/students/<?= e($s['id']) ?>/class" class="form"><?= $csrf->field() ?>
+                    <div class="field-row"><label class="field"><span class="field__label">Class at school</span>
+                        <select name="class_id"><option value="">Not chosen: the whole school’s ticks count</option><?php foreach ($classInfo['options'] as $o): ?><option value="<?= e($o['id']) ?>" <?= (int) ($classInfo['mine']['id'] ?? 0) === (int) $o['id'] ? 'selected' : '' ?>>Form <?= e($s['form']) ?> <?= e($o['name']) ?></option><?php endforeach; ?></select></label>
+                        <button type="submit" class="btn btn--small">Save the class</button></div></form>
+            <?php endif; ?>
+            <details><summary><strong>Open a topic early</strong></summary>
+                <p class="muted">Only for a real reason. The student sees your note, and the honesty report counts it as early access.</p>
+                <form method="post" action="/studio/students/<?= e($s['id']) ?>/open-early" class="form"><?= $csrf->field() ?>
+                    <label class="field"><span class="field__label">Topic</span>
+                        <select name="topic_id" required><option value="">Choose…</option><?php foreach ($topicGroups as $g => $list): ?><optgroup label="<?= e($g) ?>"><?php foreach ($list as $o): ?><option value="<?= e($o['id']) ?>"><?= e($o['label']) ?></option><?php endforeach; ?></optgroup><?php endforeach; ?></select></label>
+                    <label class="field"><span class="field__label">Note to the student</span><input type="text" name="note" maxlength="300" required placeholder="e.g. Your school has no Chemistry teacher this term, so we go ahead together."></label>
+                    <div class="form-actions"><button type="submit" class="btn btn--small">Open it early</button></div></form></details>
+        </div>
+
+        <?php if ($s['english'] !== []): ?>
+            <div class="card section-card">
+                <h2 class="h3">English words</h2>
+                <p class="note">Totals this student chose to save from the playground.</p>
+                <ul class="timeline"><?php foreach ($s['english'] as $t => $p): ?>
+                    <li><?= e(\SmartCircle\Support\EnglishTopics::ALL[$t]['short']) ?>: <?= e($p['words_read']) ?> read, <?= e($p['answered']) ?> questions answered, <?= e($p['got_it']) ?> “Got it” <span class="muted">(<?= e(date('j M', (int) strtotime((string) $p['updated_at']))) ?>)</span></li>
+                <?php endforeach; ?></ul>
+            </div>
+        <?php endif; ?>
+
+        <?php if ($s['practice'] !== []): ?>
+            <div class="card section-card">
+                <h2 class="h3">Practice</h2>
+                <p class="note">Totals this student chose to save from the playground.</p>
+                <ul class="timeline"><?php foreach ($s['practice'] as $p): ?>
+                    <li><?= e($p['title']) ?> <span class="muted">(<?= e(\SmartCircle\Support\Subjects::NAMES[$p['subject']] ?? '') ?>)</span>: <?= e($p['answered']) ?> questions answered, <?= e($p['got_it']) ?> “Got it”, <?= e($p['partly']) ?> “Partly there” <span class="muted">(<?= e(date('j M', (int) strtotime((string) $p['updated_at']))) ?>)</span></li>
+                <?php endforeach; ?></ul>
+            </div>
+        <?php endif; ?>
+
         <div class="card section-card">
             <h2 class="h3">Recent activity</h2>
             <?php if ($s['timeline'] === []): ?><p class="muted">Nothing yet.</p><?php else: ?>
@@ -75,6 +114,8 @@ $types = ['lesson' => 'Watched', 'work' => 'Handed in', 'request' => 'Asked for'
                 <?php endforeach; ?></ul>
             <?php endif; ?>
         </div>
+
+        <?= $view->partial('member_removal', ['id' => (int) $s['id'], 'name' => (string) $s['full_name']]) ?>
 
         <div class="card section-card" id="private-room">
             <h2 class="h3">Private room</h2>

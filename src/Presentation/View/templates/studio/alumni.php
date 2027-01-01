@@ -20,6 +20,7 @@
                         <?php if ((bool) $a['can_mentor']): ?><p><span class="chip chip--recorded">Can mentor</span> <?= e($a['mentor_note'] ?? '') ?></p><?php endif; ?>
                         <div class="contact-buttons">
                             <a class="btn btn--small" href="/messages/new?to=<?= e($a['user_id']) ?>">Message</a>
+                            <a class="btn btn--small btn--ghost" href="/studio/members/<?= e($a['user_id']) ?>/remove">Remove…</a>
                             <?php $ph = \SmartCircle\Support\PhoneNumber::normalize((string) $a['phone']); if ($ph !== null): ?>
                                 <a class="btn btn--small btn--ghost" href="tel:<?= e($ph) ?>">Call</a>
                                 <a class="btn btn--small btn--ghost" href="https://wa.me/<?= e(ltrim($ph, '+')) ?>" target="_blank" rel="noopener">WhatsApp</a>

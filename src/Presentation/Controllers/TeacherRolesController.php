@@ -19,7 +19,7 @@ use SmartCircle\Support\Subjects;
 /** Question Contributor and Guest Teacher: the teacher's pages and the tutor's decisions. */
 final class TeacherRolesController
 {
-    private const QUESTION_FIELDS = ['form', 'subject', 'topic_id', 'type', 'prompt', 'marks', 'correct', 'answer', 'unit', 'tolerance_pct', 'unit_required', 'accepted', 'model_answer', 'is_application'];
+    private const QUESTION_FIELDS = ['form', 'subject', 'topic_id', 'type', 'prompt', 'marks', 'correct', 'answer', 'unit', 'tolerance_pct', 'unit_required', 'accepted', 'model_answer', 'draw', 'paper', 'is_application'];
 
     public function __construct(
         private readonly QuestionSuggestionService $suggestions,
@@ -47,6 +47,7 @@ final class TeacherRolesController
             $in[$f] = $request->input($f);
         }
         $in['options'] = $request->inputList('options');
+        $in['tools'] = $request->input('tools_shown') === '1' ? $request->inputList('tools') : null;
         $r = $this->suggestions->suggest((int) $this->context->userId(), $in);
         if ($r['errors'] !== []) {
             return $this->questionsPage(['id' => null] + $r['clean'], $r['errors'], 422);
@@ -80,7 +81,7 @@ final class TeacherRolesController
     {
         $id = (int) $request->param('id');
         $on = $request->input('guest') === '1';
-        $this->guests->setGuest($id, $on);
+        $this->guests->setGuest($id, $on, (int) $this->context->userId(), (int) $request->input('days'));
         $this->session->flash('success', $on ? 'They can now record lessons in their subjects. You publish each one.' : 'They can no longer record lessons. Their lessons stay.');
 
         return Response::redirect('/studio/partners/' . $id);
@@ -101,8 +102,7 @@ final class TeacherRolesController
             'errors' => $errors,
             'names' => array_intersect_key(Subjects::NAMES, array_flip($subjects)),
             'types' => Marker::TYPES,
-            'topicOptions' => array_values(array_map(static fn (array $o): array => ['label' => 'Form ' . $o['form'] . ' · ' . (Subjects::NAMES[$o['subject']] ?? '') . ' · ' . $o['label']] + $o,
-                array_filter($this->topics->options(), static fn (array $o): bool => in_array($o['subject'], $subjects, true)))),
+            'topicOptions' => $this->topics->optionsFor((int) ($q['form'] ?? 1), (string) ($q['subject'] ?? '')),
             'mine' => $this->suggestions->mine($uid),
         ]), $status);
     }

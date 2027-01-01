@@ -42,14 +42,20 @@ final class CommunityController
 
     /* ---------- Lesson discussions ---------- */
 
+    /** 'lesson' or 'note', from the address. */
+    private static function kind(Request $request): string
+    {
+        return str_starts_with($request->path, '/notes/') ? 'note' : 'lesson';
+    }
+
     public function comment(Request $request): Response
     {
+        $kind = self::kind($request);
         $id = (int) $request->param('id');
-        $parent = (int) $request->input('parent_id');
-        $error = $this->discussion->post($id, $this->uid(), $this->role(), (string) ($this->context->user()['full_name'] ?? ''), $request->input('body'), $parent > 0 ? $parent : null, $request->input('time'));
-        $this->session->flash(...($error === '' ? ['success', 'Posted. You will be told when someone replies.'] : ['error', $error]));
+        $r = $this->discussion->post($kind, $id, $this->uid(), $this->role(), (string) ($this->context->user()['full_name'] ?? ''), $request->allInput());
+        $this->session->flash(...($r['error'] === '' ? ['success', 'Posted. You will be told when someone replies.'] : ['error', $r['error']]));
 
-        return Response::redirect('/lessons/' . $id . '#discussion');
+        return Response::redirect('/' . $kind . 's/' . $id . '#discussion');
     }
 
     public function react(Request $request): Response
@@ -72,18 +78,19 @@ final class CommunityController
     {
         $id = (int) $request->param('id');
         $on = $request->input('on') === '1';
-        if (!$this->discussion->follow($id, $this->uid(), $this->role(), $on)) {
+        $kind = self::kind($request);
+        if (!$this->discussion->follow($kind, $id, $this->uid(), $this->role(), $on)) {
             throw new HttpException(404);
         }
         $this->session->flash('info', $on ? 'You will be told about new comments.' : 'You will no longer be told about new comments.');
 
-        return Response::redirect('/lessons/' . $id . '#discussion');
+        return Response::redirect('/' . $kind . 's/' . $id . '#discussion');
     }
 
     public function moderateComment(Request $request): Response
     {
         $id = (int) $request->param('id');
-        $lesson = match ($request->param('action')) {
+        $place = match ($request->param('action')) {
             'hide' => $this->discussion->setHidden($id, true, $this->uid()),
             'show' => $this->discussion->setHidden($id, false, $this->uid()),
             'approve' => $this->discussion->approve($id, true),
@@ -91,7 +98,7 @@ final class CommunityController
             default => throw new HttpException(404),
         } ?? throw new HttpException(404);
 
-        return Response::redirect($request->input('back') === 'community' ? '/studio/community' : '/lessons/' . $lesson . '#comment-' . $id);
+        return Response::redirect($request->input('back') === 'community' ? '/studio/community' : $place);
     }
 
     public function exitTicket(Request $request): Response
@@ -234,7 +241,7 @@ final class CommunityController
     {
         $b = $request->input('back');
 
-        return preg_match('#^/(lessons/\d+|community/tags/[a-z0-9_]+)$#', $b) ? $b : '/community';
+        return preg_match('#^/(lessons/\d+|notes/\d+|community/tags/[a-z0-9_]+)$#', $b) ? $b : '/community';
     }
 
     private function wallPage(string $error, int $status = 200): Response
@@ -244,7 +251,7 @@ final class CommunityController
             'posts' => $this->challenges->wall(),
             'mine' => $this->role() === 'student' ? $this->challenges->myPosts($this->uid()) : [],
             'error' => $error,
-            'topicOptions' => $this->topics->options(),
+            'topicGroups' => $this->role() === 'student' ? $this->topics->groupsFor($this->uid()) : [],
         ]), $status);
     }
 
@@ -259,7 +266,7 @@ final class CommunityController
             'errors' => $errors,
             'old' => $old,
             'names' => Subjects::NAMES,
-            'topicOptions' => $this->topics->options(),
+            'topicOptions' => $this->topics->optionsFor((int) ($old['form'] ?? 1), (string) ($old['subject'] ?? array_key_first(Subjects::NAMES))),
         ]), $status);
     }
 }

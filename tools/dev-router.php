@@ -12,6 +12,12 @@ $path = parse_url((string) ($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PATH) ?: '/
 $file = realpath(__DIR__ . '/../public' . $path);
 $public = realpath(__DIR__ . '/../public');
 
+// .htaccess denies dotfiles; so does this.
+if (preg_match('#(^|/)\.#', $path) === 1) {
+    http_response_code(403);
+    exit;
+}
+
 if ($path !== '/' && $file !== false && $public !== false && str_starts_with($file, $public) && is_file($file)) {
     return false;
 }

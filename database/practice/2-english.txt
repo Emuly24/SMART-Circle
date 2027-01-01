@@ -1,0 +1,619 @@
+# Continuous and perfect tenses
+Q: Complete with the right form of “read”: Be quiet, please. Your father ___ the newspaper.
+A: is reading / 's reading
+Simple: It happens now, while I speak.
+Hint: “Be quiet” tells you that it is going on at this moment.
+Steps: 1. Happening now: present continuous
+2. is + reading
+Mistake: Leaving out “is”.
+
+Q: Complete with “since” or “for”: I have lived in Mzuzu ___ 2019.
+A: since
+Hint: Is 2019 a point in time, or a length of time?
+Steps: 1. “Since” stands with the point at which it began.
+2. “For” stands with the length: for five years.
+
+Words: Which tense?
+present continuous = is happening now
+present perfect = happened before now and still matters
+past continuous = was going on when something else happened
+past perfect = happened before something else in the past
+present perfect continuous = began earlier and is still going on
+
+## The whole topic
+Q: Complete with the right form of “play”: The children are ___ outside.
+A: playing
+Steps: are + -ing
+Level: 1
+
+Q: Complete with the right form of “write”: I have ___ three letters today.
+A: written
+Steps: write, wrote, written
+Level: 1
+
+Q: Which sentence is right?
+a) I am know him.
+b) I know him.
+c) I am knowing him.
+A: b
+Steps: “Know” is not used with -ing.
+Level: 1
+
+Q: Complete with “since” or “for”: We have waited ___ an hour.
+A: for
+Steps: for + how long
+Level: 1
+
+Q: They ___ football when it began to rain.
+a) have played
+b) play
+c) were playing
+A: c
+Steps: The long action was going on.
+Level: 2
+
+Q: Complete with one word: Have you ___ been to Nkhotakota?
+A: ever
+Steps: At any time in your life
+Level: 2
+
+Q: “She has gone to town” means …
+a) she is there now or on her way
+b) she is back
+c) she will go
+A: a
+Steps: “She has been to town” means that she is back.
+Level: 2
+
+Q: Complete with the right form of “leave”: When we came, the bus had already ___.
+A: left
+Steps: had + past participle
+Level: 3
+
+Q: Write one sentence about what you are doing now and one about what you have done today. [2]
+A: For example: I am doing my English exercise. I have fetched water and swept the yard.
+Level: 3
+
+# Concord: subject-verb agreement
+Q: Complete with “is” or “are”: Neither Chikondi nor Tawina ___ late today.
+A: is
+Simple: With “neither … nor”, the verb listens to the name next to it.
+Hint: Look at the second name.
+Steps: 1. “Tawina” is one person.
+2. So: is
+Mistake: Counting two people and writing “are”.
+
+Q: Complete with “was” or “were”: The teacher, together with her students, ___ at the gate.
+A: was
+Hint: Cover the words between the commas.
+Level: 2
+
+Words: Tricky subjects
+together with = does not change the number of the subject
+each of the boys = singular: each of the boys has
+a number of = plural: a number of students are
+the number of = singular: the number of students is
+mathematics = singular: mathematics is
+
+## The whole topic
+Q: Complete with “is” or “are”: The bag of potatoes ___ heavy.
+A: is
+Steps: The subject is “bag”.
+Level: 1
+
+Q: Complete with “has” or “have”: My parents ___ a small shop.
+A: have
+Level: 1
+
+Q: Complete with “do” or “does”: ___ your sister speak Yao?
+A: Does
+Steps: She does
+Level: 1
+
+Q: Which sentence is right?
+a) Nobody are know the answer.
+b) Nobody know the answer.
+c) Nobody knows the answer.
+A: c
+Steps: “Nobody” is singular.
+Level: 1
+
+Q: Complete with “is” or “are”: Rice and beans ___ cooking in two pots.
+A: are
+Steps: Two things
+Level: 2
+
+Q: Complete with “was” or “were”: There ___ three eggs in the basket.
+A: were
+Steps: The verb agrees with “eggs”.
+Level: 2
+
+Q: Physics ___ my favourite subject.
+a) were
+b) are
+c) is
+A: c
+Steps: One subject
+Level: 3
+
+Q: Correct the mistakes: My brother and me plays in the same team. [2]
+A: My brother and I play in the same team.
+Level: 3
+
+# Articles
+Q: Complete with “a” or “an”: She is ___ honest girl.
+A: an
+Simple: Listen, do not look. The h in “honest” is silent, so the word begins with the sound o.
+Hint: Say “honest” aloud. What is the first sound?
+Mistake: Writing “a” because the first letter is a consonant.
+
+Q: Complete with one article: ___ sun rises in the east.
+A: the
+Hint: There is only one.
+
+Words: Which article?
+a = before a consonant sound: a university
+an = before a vowel sound: an hour
+the = for something both of us know
+no article = for things in general: Dogs bark.
+
+## The whole topic
+Q: Complete with “a” or “an”: He wears ___ uniform.
+A: a
+Steps: It starts with the sound “you”.
+Level: 1
+
+Q: Complete with “a” or “an”: We waited ___ hour.
+A: an
+Steps: The h is silent.
+Level: 1
+
+Q: Which sentence is right?
+a) I go to the bed at nine.
+b) I go to a bed at nine.
+c) I go to bed at nine.
+A: c
+Steps: No article in “go to bed”, “go to school”.
+Level: 1
+
+Q: Complete with one article: I saw a dog. ___ dog was brown.
+A: The
+Steps: Now we know which dog.
+Level: 1
+
+Q: Which name needs “the”?
+a) Lake Malawi
+b) Malawi
+c) Shire River
+A: c
+Steps: Rivers take “the”; single lakes and most countries do not.
+Level: 2
+
+Q: Which sentence is right?
+a) Honesty is best policy.
+b) Honesty is the best policy.
+c) Honesty is a best policy.
+A: b
+Steps: Superlatives take “the”.
+Level: 2
+
+Q: In which sentence is the gap left empty?
+a) We eat … lunch at noon.
+b) She is … nurse.
+c) He plays … guitar.
+A: a
+Steps: Meals take no article.
+Level: 3
+
+Q: Put in articles where they are needed: Mother bought umbrella and pair of shoes. Umbrella is red. [3]
+A: Mother bought an umbrella and a pair of shoes. The umbrella is red.
+Level: 3
+
+# Conjunctions
+Q: Complete with “although” or “because”: ___ it was raining, we went on playing.
+A: although
+Simple: “Although” says: you would expect something else.
+Hint: Is the rain the reason for playing?
+
+Q: Join with “so that”: Speak loudly. Everyone must hear you. [1]
+A: Speak loudly so that everyone can hear you.
+
+Words: Joining words
+because = gives a reason
+although = against what you would expect
+unless = if not
+until = up to the time when
+while = at the same time as
+therefore = as a result
+
+## The whole topic
+Q: Complete with “and” or “but”: She is small ___ strong.
+A: but
+Steps: A surprise
+Level: 1
+
+Q: Complete with one word: You can have tea ___ coffee. Choose one.
+A: or
+Level: 1
+
+Q: Complete with one word: Wait here ___ I come back.
+A: until / till
+Level: 1
+
+Q: ___ you hurry, you will miss the bus.
+a) If
+b) Because
+c) Unless
+A: c
+Steps: Unless = if not
+Level: 1
+
+Q: Complete with one word: Neither Mary ___ John came.
+A: nor
+Steps: neither … nor
+Level: 2
+
+Q: Complete with one word: She was tired, ___ she went to bed early.
+A: so
+Steps: A result
+Level: 2
+
+Q: “He speaks as if he were the chief” means …
+a) he is the chief
+b) he is not the chief but sounds like it
+c) he wants to see the chief
+A: b
+Level: 3
+
+Q: Join in two ways: He was ill. He went to work. [2]
+A: Although he was ill, he went to work. He was ill, but he went to work.
+Level: 3
+
+# Question tags
+Q: Complete the tag: You are coming, ___ you?
+A: aren't / are not
+Simple: The tag says the opposite of the sentence. Yes-sentence, no-tag.
+Hint: The sentence is positive, so the tag is negative.
+Steps: 1. Verb: are
+2. Opposite: aren’t
+
+Q: Complete the tag: He plays football, ___ he?
+A: doesn't / does not
+Hint: There is no helping verb. Which one does a question need?
+Steps: 1. Question: Does he play football?
+2. Tag: doesn’t he?
+Mistake: Using “isn’t it” for everything.
+
+Words: Match the tags
+She can swim, = can't she?
+They didn't come, = did they?
+It is cold, = isn't it?
+We have eaten, = haven't we?
+He won't mind, = will he?
+
+## The whole topic
+Q: Complete the tag: She is not here, ___ she?
+A: is
+Steps: Negative sentence, positive tag
+Level: 1
+
+Q: Complete the tag: We can go now, ___ we?
+A: can't / cannot
+Level: 1
+
+Q: Complete the tag: You saw him, ___ you?
+A: didn't
+Steps: Past: did
+Level: 1
+
+Q: Complete the tag: They have eaten, ___ they?
+A: haven't
+Level: 1
+
+Q: Let's sing, ___?
+a) shall we
+b) will you
+c) do we
+A: a
+Steps: After “let's”
+Level: 2
+
+Q: I am late, ___?
+a) am not I
+b) isn't I
+c) aren't I
+A: c
+Steps: A special form
+Level: 2
+
+Q: Nobody called, ___?
+a) did they
+b) did nobody
+c) didn't they
+A: a
+Steps: “Nobody” is already negative.
+Level: 3
+
+Q: Add tags: It rained last night. You don't eat fish. [2]
+A: It rained last night, didn't it? You don't eat fish, do you?
+Level: 3
+
+# Simple, compound and complex sentences
+Q: What kind of sentence is “When the bell rang, we left the room”?
+a) simple
+b) compound
+c) complex
+A: c
+Hint: Can “When the bell rang” stand alone?
+Steps: 1. It cannot stand alone: a dependent clause.
+2. With an independent clause it makes a complex sentence.
+
+Q: Make one complex sentence: The girl won a prize. She lives next door. [2]
+A: The girl who lives next door won a prize.
+Simple: Put the second fact right behind the person it is about.
+Hint: Use “who” in the place of “she”.
+
+Words: Sentences
+clause = a group of words with a subject and a verb
+independent clause = can stand alone
+dependent clause = cannot stand alone
+compound sentence = two independent clauses joined by and, but, or, so
+complex sentence = an independent and a dependent clause
+
+## The whole topic
+Q: “The baby slept.” This is …
+a) a complex sentence
+b) a simple sentence
+c) a compound sentence
+A: b
+Steps: One main clause
+Level: 1
+
+Q: “The baby slept and the mother sang.” This is …
+a) complex
+b) compound
+c) simple
+A: b
+Steps: Two main clauses joined with “and”
+Level: 1
+
+Q: Which word starts a dependent clause?
+a) and
+b) because
+c) but
+A: b
+Steps: It cannot stand alone.
+Level: 1
+
+Q: Complete with one word: The man ___ repaired my bicycle is kind.
+A: who / that
+Level: 1
+
+Q: Which one is not a full sentence?
+a) Stop!
+b) Birds fly.
+c) After the game.
+A: c
+Steps: It has no verb.
+Level: 2
+
+Q: Which one is a run-on sentence?
+a) When I was hungry, I ate.
+b) I came, and I saw.
+c) I was hungry I ate.
+A: c
+Steps: Two sentences without a full stop or a joining word
+Level: 2
+
+Q: In “If you call, I will come”, the main clause is …
+a) If you call
+b) you call
+c) I will come
+A: c
+Level: 3
+
+Q: Make a compound sentence and a complex sentence from: It was late. We went on working. [2]
+A: It was late, but we went on working. Although it was late, we went on working.
+Level: 3
+
+# Direct and reported speech
+Q: Complete: “I am tired,” said Yamikani. → Yamikani said that he ___ tired.
+A: was
+Simple: When you tell it later, the verb takes one step back into the past.
+Hint: am → ?
+Steps: 1. Present becomes past: am → was
+
+Q: Change into reported speech: “We will help you tomorrow,” they told me. [3]
+A: They told me that they would help me the next day.
+Hint: will → would
+Hint: Who are “we” and “you”? What does “tomorrow” become?
+Mistake: Leaving “tomorrow” as it is. When you report it, tomorrow may be over.
+Level: 2
+
+Words: Time words step back
+now = then
+today = that day
+tomorrow = the next day
+yesterday = the day before
+here = there
+ago = before
+
+## The whole topic
+Q: Complete: “I live in Dedza,” she said. → She said that she ___ in Dedza.
+A: lived
+Steps: live becomes lived
+Level: 1
+
+Q: Complete: “We are hungry,” they said. → They said that they ___ hungry.
+A: were
+Level: 1
+
+Q: “I love my school,” said Ben. → Ben said that he loved …
+a) your school
+b) my school
+c) his school
+A: c
+Steps: The pronoun changes with the speaker.
+Level: 1
+
+Q: Complete with one word: “Go away!” she told him. → She told him ___ go away.
+A: to
+Steps: An order: to + verb
+Level: 1
+
+Q: “I will phone you,” Ruth told me. → Ruth told me that she ___ me.
+a) phoned
+b) will phone
+c) would phone
+A: c
+Steps: will becomes would
+Level: 2
+
+Q: “Are you ready?” he asked us. → He asked us …
+a) if we were ready
+b) are we ready
+c) that we were ready
+A: a
+Level: 2
+
+Q: Report: “I bought this dress yesterday,” she said. [3]
+A: She said that she had bought that dress the day before.
+Level: 3
+
+Q: Change into direct speech: Father told me to close the gate. [2]
+A: “Close the gate,” Father told me.
+Level: 3
+
+# Active and passive voice
+Q: Complete: The dog chased the cat. → The cat ___ by the dog.
+A: was chased
+Simple: In the passive the spotlight is on the one to whom something is done.
+Hint: be + past participle
+Steps: 1. Past: was
+2. Participle: chased
+Mistake: Writing “was chase”.
+
+Q: Change into the passive: Farmers grow maize in every district. [2]
+A: Maize is grown in every district by farmers.
+Hint: The tense stays the same: simple present.
+
+Words: The passive in each tense
+is cleaned = simple present
+was cleaned = simple past
+is being cleaned = present continuous
+has been cleaned = present perfect
+will be cleaned = future
+
+## The whole topic
+Q: Complete: My aunt made this basket. → This basket was ___ by my aunt.
+A: made
+Steps: make, made, made
+Level: 1
+
+Q: Complete: They sell fish here. → Fish ___ sold here.
+A: is
+Steps: Present: is + past participle
+Level: 1
+
+Q: Which one is passive?
+a) The teacher praised us.
+b) We were praised by the teacher.
+c) We praised the teacher.
+A: b
+Level: 1
+
+Q: Complete: Somebody stole the goats. → The goats ___ stolen.
+A: were
+Steps: Past, plural
+Level: 1
+
+Q: In “The letter was sent by Grace”, who did it?
+a) nobody
+b) the letter
+c) Grace
+A: c
+Level: 2
+
+Q: Change into the passive: The rain destroyed two houses. [2]
+A: Two houses were destroyed by the rain.
+Level: 2
+
+Q: Change into the passive: They will build a new school. [2]
+A: A new school will be built.
+Level: 3
+
+Q: Change into the active: The song was written by our teacher. [1]
+A: Our teacher wrote the song.
+Level: 3
+
+# Punctuation
+Q: Which one is right?
+a) The girls’ dormitory is clean. (many girls)
+b) The girls dormitory is clean. (many girls)
+c) The girl’s dormitory is clean. (many girls)
+A: a
+Hint: Plural first, and then the apostrophe.
+
+Q: Put in the commas: My brother who lives in Blantyre is a nurse. (I have only one brother.) [2]
+A: My brother, who lives in Blantyre, is a nurse.
+Simple: If you can leave the words out and everybody still knows who is meant, put commas round them.
+
+Words: More signs
+colon = introduces a list or an explanation
+semicolon = joins two sentences that belong together
+hyphen = joins words: a ten-year-old girl
+brackets = add something extra
+dash = a strong pause
+
+## The whole topic
+Q: Which one is right?
+a) The dogs tail is long.
+b) The dog's tail is long.
+c) The dogs' tail is long.
+A: b
+Steps: One dog: 's
+Level: 1
+
+Q: “You’re” is short for …
+a) you were
+b) your
+c) you are
+A: c
+Level: 1
+
+Q: Which one is right?
+a) Where are you going?
+b) Where are you going.
+c) where are you going?
+A: a
+Level: 1
+
+Q: Which sentence uses commas well?
+a) Yes I will come.
+b) Yes, I will come.
+c) Yes I, will come.
+A: b
+Steps: A comma after yes or no
+Level: 1
+
+Q: Where do quotation marks go?
+a) around names
+b) around the exact words of a speaker
+c) around every sentence
+A: b
+Level: 2
+
+Q: Which one is right?
+a) We live in zomba.
+b) We live in Zomba.
+c) we live in Zomba.
+A: b
+Level: 2
+
+Q: Put in the signs and capital letters: can you help me asked tadala [3]
+A: “Can you help me?” asked Tadala.
+Level: 3
+
+Q: Put in the commas: Limbani our captain scored ran to us and laughed. [2]
+A: Limbani, our captain, scored, ran to us and laughed.
+Level: 3

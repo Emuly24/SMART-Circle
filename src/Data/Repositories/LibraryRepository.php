@@ -66,6 +66,11 @@ final class LibraryRepository
         );
     }
 
+    public function isPublished(int $noteId): bool
+    {
+        return $this->db->scalar("SELECT 1 FROM notes WHERE id = ? AND status = 'published'", [$noteId]) !== null;
+    }
+
     /** @return list<array<string, mixed>> text and picture blocks only: exercises are for admitted students */
     public function blocks(int $noteId): array
     {

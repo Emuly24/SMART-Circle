@@ -99,7 +99,7 @@ LID=$(sql "SELECT id FROM lessons LIMIT 1")
 [[ -n "$LID" ]] && sql "INSERT IGNORE INTO lesson_views (user_id, lesson_id) VALUES ($SID, $LID)"
 M=$(curl -s -b "$TJ" "$BASE/studio/guardians/$SID")
 check "monthly update in Chichewa"         "uthenga wachidule" "$M"
-check "  with this month's name"           "mwezi wa $(php -r 'echo ["Januwale","Febuluwale","Malichi","Epulo","Meyi","Juni","Julayi","Ogasiti","Seputembala","Okutobala","Novembala","Disembala"][(int) date("n") - 1];')" "$M"
+check "  with this month's name"           "mwezi wa $(php -r 'echo ["Januwale","Febuluwale","Malichi","Epulo","Meyi","Juni","Julayi","Ogasiti","Seputembala","Okutobala","Novembala","Disembala"][(int) $argv[1] - 1];' "$(TZ=Africa/Blantyre date +%-m)")" "$M"
 check "  not yet sent in the list"         "update not sent" "$(curl -s -b "$TJ" "$BASE/studio/guardians")"
 check "log the monthly update"             "303" "$(post "$TJ" "/studio/guardians/$SID" "/studio/guardians/$SID/sent" --data-urlencode what=monthly --data-urlencode channel=whatsapp | cut -c1-3)"
 check "  list shows it sent"               "update sent" "$(curl -s -b "$TJ" "$BASE/studio/guardians")"

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace SmartCircle\Presentation\Controllers;
 
+use SmartCircle\Application\Community\DiscussionService;
 use SmartCircle\Application\Topics\RequestService;
 use SmartCircle\Application\Topics\TopicService;
 use SmartCircle\Presentation\Http\Context;
@@ -23,6 +24,7 @@ final class StudioTopicController
         private readonly Session $session,
         private readonly View $view,
         private readonly Context $context = new Context(),
+        private readonly ?DiscussionService $discussion = null,
     ) {
     }
 
@@ -56,6 +58,7 @@ final class StudioTopicController
         return Response::html($this->view->render('studio/requests/show', [
             'title' => 'Request: ' . $detail['topic_title'],
             'r' => $detail,
+            'questions' => $this->discussion?->questions($this->context->canTeach(...), true, (int) $detail['topic_id']) ?? [],
             'names' => Subjects::NAMES,
             'struggles' => RequestService::STRUGGLES,
             'short' => RequestService::STRUGGLES_SHORT,
@@ -121,10 +124,10 @@ final class StudioTopicController
     {
         $topic = $this->topicOr404($request);
         $input = [];
-        foreach (['title', 'unit', 'objectives', 'sort_order', 'is_active'] as $f) {
+        foreach (['title', 'unit', 'code', 'term', 'description', 'objectives', 'syllabus_ref', 'sort_order', 'is_active'] as $f) {
             $input[$f] = $request->input($f);
         }
-        $errors = $this->topics->update((int) $topic['id'], $input);
+        $errors = $this->topics->update((int) $topic['id'], $input, $this->context->userId());
         if ($errors !== []) {
             return $this->editPage(array_merge($topic, $input), $errors, 422);
         }
@@ -153,9 +156,22 @@ final class StudioTopicController
         return Response::html($this->view->render('studio/topics/edit', [
             'title' => 'Edit topic',
             'topic' => $topic,
+            'versions' => $this->topics->versions((int) $topic['id']),
             'names' => Subjects::NAMES,
             'errors' => $errors,
         ]), $status);
+    }
+
+    /** The topics of one form and subject, for topic lists on other pages. */
+    public function options(Request $request): Response
+    {
+        $form = (int) $request->query('form');
+        $subject = $request->query('subject');
+
+        return Response::json(['topics' => array_map(
+            static fn (array $o): array => ['id' => $o['id'], 'label' => $o['label']],
+            $this->context->role() === 'partner' || $this->context->canTeach($subject) ? $this->topics->optionsFor($form, $subject, $request->query('main') === '1') : []
+        )]);
     }
 
     /** @return array{0: int, 1: string} */

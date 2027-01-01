@@ -3,6 +3,7 @@
  * @var int $form
  * @var string $subject
  * @var list<array<string, mixed>> $questions
+ * @var list<array{section: ?array<string, mixed>, questions: list<array<string, mixed>>}> $groups
  * @var array<string, string> $names
  * @var array<string, string> $types
  */
@@ -13,7 +14,7 @@ $q = static fn (int $f, string $s): string => '/studio/questions?form=' . $f . '
         <p class="crumbs"><a href="/dashboard">Dashboard</a> · <a href="/studio/assessments">Exams &amp; assignments</a></p>
         <div class="title-row">
             <h1>Question bank</h1>
-            <div class="title-row__actions"><a class="btn btn--small" href="/studio/questions/new?form=<?= e($form) ?>&amp;subject=<?= e($subject) ?>">New question</a></div>
+            <div class="title-row__actions"><a class="btn btn--small" href="/studio/questions/new?form=<?= e($form) ?>&amp;subject=<?= e($subject) ?>">New question</a> <a class="btn btn--small btn--ghost" href="/studio/questions/section?form=<?= e($form) ?>&amp;subject=<?= e($subject) ?>">Add many at once</a></div>
         </div>
         <p class="lead">Write each question once, then reuse it in exams, assignments and exercises.</p>
         <nav class="tabs tabs--small" aria-label="Form">
@@ -28,22 +29,13 @@ $q = static fn (int $f, string $s): string => '/studio/questions?form=' . $f . '
         <?php if ($questions === []): ?>
             <div class="card"><p>No questions yet for Form <?= e($form) ?> <?= e($names[$subject]) ?>.</p></div>
         <?php else: ?>
-            <ol class="question-list">
-                <?php foreach ($questions as $item): ?>
-                    <li class="question-row">
-                        <a href="/studio/questions/<?= e($item['id']) ?>">
-                            <span class="question-row__meta">
-                                <span class="chip"><?= e($types[$item['type']] ?? $item['type']) ?></span>
-                                <span class="chip"><?= e($item['marks']) ?> mark<?= (int) $item['marks'] === 1 ? '' : 's' ?></span>
-                                <?php if ($item['is_application']): ?><span class="chip chip--lesson">Real life</span><?php endif; ?>
-                                <?php if ($item['topic_title']): ?><span class="muted"><?= e($item['topic_title']) ?></span><?php else: ?><span class="tag">No topic</span><?php endif; ?>
-                                <?php if ((int) $item['used'] > 0): ?><span class="muted">· in <?= e($item['used']) ?></span><?php endif; ?>
-                            </span>
-                            <span class="question-row__prompt"><?= e(mb_strimwidth((string) $item['prompt'], 0, 160, '…')) ?></span>
-                        </a>
-                    </li>
-                <?php endforeach; ?>
-            </ol>
+            <?php foreach ($groups as $g): ?>
+                <?php if ($g['section'] !== null): ?><div class="title-row bank-section"><h2 class="h3"><?= e(\SmartCircle\Application\Assessments\QuestionSectionService::label($g['section'])) ?></h2>
+                    <div class="title-row__actions"><a class="btn btn--small btn--ghost" href="/studio/questions/sections/<?= e($g['section']['id']) ?>">Edit section</a></div></div>
+                <?php elseif (count($groups) > 1): ?><h2 class="h3 bank-section">Without a section</h2><?php endif; ?>
+                <?= $view->partial('question_rows', ['questions' => $g['questions']]) ?>
+            <?php endforeach; ?>
+            <?= $view->partial('question_add_bar', ['to' => 'form=' . $form . '&subject=' . $subject]) ?>
         <?php endif; ?>
     </div>
 </section>

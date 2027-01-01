@@ -6,6 +6,7 @@ namespace SmartCircle\Application\Assessments;
 
 use SmartCircle\Application\Notifications\NotificationService;
 use SmartCircle\Application\Topics\AccessService;
+use SmartCircle\Application\Topics\TopicService;
 use SmartCircle\Data\Repositories\AssessmentRepository;
 use SmartCircle\Data\Repositories\QuestionRepository;
 use SmartCircle\Data\Repositories\SubmissionRepository;
@@ -30,6 +31,7 @@ final class AssessmentService
         private readonly SubmissionRepository $submissions,
         private readonly NotificationService $notifications,
         private readonly AccessService $access,
+        private readonly TopicService $topics,
     ) {
     }
 
@@ -54,6 +56,10 @@ final class AssessmentService
     public function saveQuestion(?int $id, array $input, int $tutorId): array
     {
         $v = QuestionForm::validate($input);
+        $c = $v['clean'];
+        if ($v['errors'] === [] && $c['topic_id'] !== null && !$this->topics->matches((int) $c['topic_id'], (int) $c['form'], (string) $c['subject'])) {
+            $v['errors']['topic_id'] = 'Choose a topic from the same form and subject (or none).';
+        }
         if ($v['errors'] !== []) {
             return ['errors' => $v['errors'], 'id' => null];
         }
@@ -184,15 +190,27 @@ final class AssessmentService
         if ($a === null || $q === null) {
             return 'Question not found.';
         }
-        if ((int) $q['form'] !== (int) $a['form'] || $q['subject'] !== $a['subject']) {
-            return 'Only questions from the same form and subject can be added.';
-        }
-        if ($a['status'] !== 'draft' && $this->submissions->forAssessment($assessmentId) !== []) {
-            return 'Students have already started. Questions can no longer change.';
+        if (($error = $this->cannotAdd($assessmentId, (int) $q['form'], (string) $q['subject'])) !== '') {
+            return $error;
         }
         $this->assessments->addQuestion($assessmentId, $questionId);
 
         return '';
+    }
+
+    /** Why questions of this form and subject cannot be added, or ''. */
+    public function cannotAdd(int $assessmentId, int $form, string $subject): string
+    {
+        $a = $this->assessments->find($assessmentId);
+        if ($a === null) {
+            return 'Not found.';
+        }
+        if ($form !== (int) $a['form'] || $subject !== $a['subject']) {
+            return 'Only questions from the same form and subject can be added.';
+        }
+
+        return $a['status'] !== 'draft' && $this->submissions->forAssessment($assessmentId) !== []
+            ? 'Students have already started. Questions can no longer change.' : '';
     }
 
     public function removeQuestion(int $assessmentId, int $questionId): string
@@ -361,6 +379,31 @@ final class AssessmentService
         $this->submissions->mark($submissionId, $marks, round($total, 2), mb_substr(trim($overall), 0, 3000), $tutorId);
 
         return [];
+    }
+
+    /** The right answer as students read it ('' when the tutor marks it). @param array<string, mixed> $q */
+    public static function rightAnswer(array $q): string
+    {
+        $d = $q['data'];
+
+        return match ($q['type']) {
+            'mcq' => (string) ($d['options'][(int) ($d['correct'] ?? 0)] ?? ''),
+            'numeric' => trim(self::number((float) ($d['answer'] ?? 0)) . ' ' . ($d['unit'] ?? '')),
+            'grammar_fill' => implode(' / ', array_slice((array) ($d['accepted'] ?? []), 0, 3)),
+            default => '',
+        };
+    }
+
+    /** 0.25, 1200, 6.02 × 10^{23} */
+    private static function number(float $n): string
+    {
+        if ($n != 0.0 && (abs($n) >= 1e7 || abs($n) < 1e-4)) {
+            [$a, $power] = explode('e', sprintf('%.3e', $n));
+
+            return rtrim(rtrim($a, '0'), '.') . ' × 10^{' . (int) $power . '}';
+        }
+
+        return rtrim(rtrim(number_format($n, 5, '.', ''), '0'), '.');
     }
 
     public static function fmt(float $n): string

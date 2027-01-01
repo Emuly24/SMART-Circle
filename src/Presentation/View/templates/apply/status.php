@@ -1,18 +1,11 @@
 <?php
 /**
  * @var array<string, mixed> $app
+ * @var array{label: string, message: string} $status
  * @var bool $canTakeQuiz
  * @var list<array<string, mixed>> $letters
  */
-$messages = [
-    'submitted' => ['Received', 'The tutor has not reviewed your application yet.'],
-    'shortlisted' => ['Shortlisted', 'Good news: you are on the shortlist. The tutor will decide soon.'],
-    'admitted' => ['Admitted', 'Congratulations! You have a place in SMART Circle. The tutor will give you a setup code; then open "Set up my account".'],
-    'waitlisted' => ['Waiting list', 'The seats for your form are full for now. You are on the waiting list and will be told if a seat opens.'],
-    'declined' => ['Not admitted this time', 'Thank you for applying. You can still use the free lesson handouts in the library, and apply again next intake.'],
-    'withdrawn' => ['Withdrawn', 'This application was withdrawn.'],
-];
-[$label, $message] = $messages[$app['status']] ?? ['Received', ''];
+[$label, $message] = [$status['label'], $status['message']];
 ?>
 <section class="section">
     <div class="container narrow-wide">

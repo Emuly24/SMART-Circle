@@ -29,26 +29,52 @@ final class CoverageRepository
     }
 
     /**
-     * Replace one school's reports for the given topics.
+     * Replace one school's reports for the given topics. Every change is written into the log.
      * @param array<int, string> $statuses topic id => status ('' = not yet, removes the report)
      */
-    public function save(int $schoolId, array $statuses, int $reportedBy, string $source = 'partner'): void
+    public function save(int $schoolId, array $statuses, int $reportedBy, string $source = 'partner', ?string $reason = null): void
     {
-        $this->db->transaction(function (Database $db) use ($schoolId, $statuses, $reportedBy, $source): void {
+        $this->db->transaction(function (Database $db) use ($schoolId, $statuses, $reportedBy, $source, $reason): void {
+            $now = $this->statuses($schoolId, array_keys($statuses));
             foreach ($statuses as $topicId => $status) {
-                if ($status === '') {
-                    $db->run('DELETE FROM topic_coverage WHERE school_id = ? AND topic_id = ?', [$schoolId, $topicId]);
+                $from = $now[$topicId] ?? null;
+                if ($from === ($status === '' ? null : $status)) {
                     continue;
                 }
-                $db->run(
-                    'INSERT INTO topic_coverage (school_id, topic_id, status, source, reported_by) VALUES (?, ?, ?, ?, ?)
-                     ON DUPLICATE KEY UPDATE reported_by = IF(status = VALUES(status), reported_by, VALUES(reported_by)),
-                        source = IF(status = VALUES(status), source, VALUES(source)),
-                        reported_at = IF(status = VALUES(status), reported_at, NOW()), status = VALUES(status)',
-                    [$schoolId, $topicId, $status, $source, $reportedBy]
-                );
+                if ($status === '') {
+                    $db->run('DELETE FROM topic_coverage WHERE school_id = ? AND topic_id = ?', [$schoolId, $topicId]);
+                } else {
+                    $db->run(
+                        'INSERT INTO topic_coverage (school_id, topic_id, status, source, reported_by) VALUES (?, ?, ?, ?, ?)
+                         ON DUPLICATE KEY UPDATE reported_by = VALUES(reported_by), source = VALUES(source), reported_at = NOW(), status = VALUES(status)',
+                        [$schoolId, $topicId, $status, $source, $reportedBy]
+                    );
+                }
+                self::log($db, $schoolId, null, $topicId, $from, $status === '' ? null : $status, null, $status === '' ? $reason : null, $reportedBy);
             }
         });
+    }
+
+    /** @param list<int> $topicIds @return array<int, string> topic id => status */
+    public function statuses(int $schoolId, array $topicIds): array
+    {
+        $out = [];
+        foreach ($topicIds === [] ? [] : $this->db->all(
+            'SELECT topic_id, status FROM topic_coverage WHERE school_id = ? AND topic_id IN (' . implode(',', array_fill(0, count($topicIds), '?')) . ')',
+            [$schoolId, ...$topicIds]
+        ) as $r) {
+            $out[(int) $r['topic_id']] = (string) $r['status'];
+        }
+
+        return $out;
+    }
+
+    public static function log(Database $db, int $schoolId, ?int $classId, int $topicId, ?string $from, ?string $to, ?string $taughtOn, ?string $reason, int $userId): void
+    {
+        $db->run(
+            'INSERT INTO coverage_log (school_id, class_id, topic_id, from_status, to_status, taught_on, reason, user_id) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+            [$schoolId, $classId, $topicId, $from, $to, $taughtOn, $reason, $userId]
+        );
     }
 
     /**

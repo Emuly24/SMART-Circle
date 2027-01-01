@@ -1,0 +1,851 @@
+# Problem Solving
+Q: A clinic sees more cases of diarrhoea after the first rains. Which hypothesis can be tested?
+a) The rains are bad luck
+b) Rain washes waste into the wells that people drink from
+c) People should be more careful
+A: b
+Simple: A good hypothesis tells you what to go and measure.
+Hint: For which one could you collect evidence?
+Steps: 1. Water from the wells can be tested before and after the rains.
+
+Q: Plan how you would test the hypothesis about the wells. Name the evidence you need. [4]
+A: Take water samples from the same wells before and after the first rains and test them for germs. Compare the number of cases among people who boil their water and people who do not. Repeat at several wells.
+
+Words: Testing ideas
+testable = evidence can show whether it is right
+correlation = two things change together
+cause = one thing makes the other happen
+control group = the group for comparison
+placebo = a treatment without an active substance
+
+## The whole topic
+Q: What comes first when you solve a problem in science?
+a) Draw a graph
+b) Ask a clear question
+c) Write the conclusion
+A: b
+Steps: Without a clear question you do not know what to measure.
+Level: 1
+
+Q: A farmer says: “My beans die because of ants.” What is this sentence before it is tested?
+a) a law
+b) a hypothesis
+c) a result
+A: b
+Steps: It is a possible explanation that can be tested.
+Level: 1
+
+Q: You test whether salt water slows germination. What do you change on purpose?
+a) the number of seeds
+b) the temperature
+c) the amount of salt
+A: c
+Steps: This is the independent variable.
+Level: 1
+
+Q: In the same test, what do you measure?
+a) how many seeds germinate
+b) the size of the pot
+c) the amount of salt
+A: a
+Steps: This is the dependent variable.
+Level: 1
+
+Q: In a test 18 of 24 seeds germinate. What percentage is that?
+A: 75
+Steps: 1. 18 ÷ 24 = 0.75
+2. 0.75 × 100 = 75
+Level: 2
+
+Q: The results do not agree with your hypothesis. What do you do?
+a) leave the results out
+b) say so, and think of a new hypothesis
+c) change the results
+A: b
+Steps: Honest results are useful, also when they surprise you.
+Level: 2
+
+Q: Why should another group be able to repeat your experiment? [2]
+A: If others get the same result with the same method, the result is probably true and not chance. So the method must be written down clearly.
+Level: 3
+
+Q: Fish in a pond die after heavy rain. Write two hypotheses, and say how to test one. [4]
+A: 1. Fertiliser was washed in and the oxygen ran out. 2. A poison was washed in. Test for 1: measure the oxygen in the water for some days after rain and compare it with a pond that gets no water from fields.
+Level: 3
+
+# Investigative Techniques and Skills
+Q: You mark 50 fish and let them go. Later you catch 40 fish, and 10 of them are marked. About how many fish are in the pond? [3]
+A: 200
+Simple: A quarter of the second catch is marked. So the 50 marked fish are about a quarter of all.
+Hint: What part of the second catch is marked?
+Steps: 1. frac{10}{40} = frac{1}{4}
+2. 50 is a quarter of 200.
+Level: 2
+
+Q: Which graph shows best how the height of a plant changes from day to day?
+a) a pie chart
+b) a line graph
+c) a bar chart
+A: b
+Hint: Time goes on without a break.
+Steps: 1. Values that change over time are joined by a line.
+
+Words: Techniques
+capture-recapture = counting animals by marking them
+transect = a line along which you count
+random sample = everyone has the same chance to be chosen
+mean = the sum divided by the number
+anomalous result = one that does not fit the others
+
+## The whole topic
+Q: Which instrument catches small insects by sucking?
+a) a pooter
+b) a quadrat
+c) a sweep net
+A: a
+Steps: You suck at one tube and the insect falls into the jar.
+Level: 1
+
+Q: What is a quadrat used for?
+a) measuring rain
+b) catching fish
+c) counting plants in a known area
+A: c
+Steps: It is a square frame that you lay on the ground at random.
+Level: 1
+
+Q: Five quadrats of 1 m² hold 4, 6, 5, 7 and 3 plants. What is the mean number for one quadrat?
+A: 5
+Steps: 1. 4 + 6 + 5 + 7 + 3 = 25
+2. 25 ÷ 5 = 5
+Level: 1
+
+Q: The field in this study is 200 m², with 5 plants for each 1 m². About how many plants are in the field?
+A: 1000
+Steps: 1. 200 × 5 = 1,000
+Level: 1
+
+Q: Why do you throw the quadrat at random?
+a) It is faster.
+b) So that you do not choose only the full places.
+c) So that you hit more plants.
+A: b
+Steps: Choosing would make the result too high or too low.
+Level: 2
+
+Q: Which food test uses Benedict's solution and heat?
+a) the test for fat
+b) the test for protein
+c) the test for reducing sugar
+A: c
+Steps: It goes from blue to brick-red when sugar is there.
+Level: 2
+
+Q: A food turns purple with the biuret test. What does it contain?
+a) fat
+b) starch
+c) protein
+A: c
+Steps: Biuret: blue becomes purple with protein.
+Level: 3
+
+Q: Describe how you test a groundnut for fat. [3]
+A: Crush it and shake it with ethanol. Pour the clear liquid into water. A cloudy white mixture shows that there is fat.
+Level: 3
+
+# Tropisms (Plant hormones and tropisms)
+Q: A shoot bends towards a window. On which side is there more auxin?
+a) on the side with light
+b) on the side in the shade
+c) the same on both sides
+A: b
+Simple: Auxin makes the cells of the shoot grow longer. The side that grows more pushes the tip over to the other side.
+Hint: Which side must grow faster so that it bends to the light?
+Steps: 1. Auxin gathers on the shaded side.
+2. That side grows faster, and the shoot bends to the light.
+Mistake: Thinking that the light side grows more.
+
+Q: Roots grow downwards even if the pot lies on its side. What is this response called?
+a) positive geotropism
+b) negative geotropism
+c) phototropism
+A: a
+Hint: Towards gravity means positive.
+
+Words: How plants respond
+phototropism = growing in response to light
+geotropism = growing in response to gravity
+hydrotropism = growing in response to water
+auxin = a hormone that makes shoot cells longer
+ethene = a gas that ripens fruit
+nastic movement = a movement that does not depend on direction
+
+Practical: Roots know where down is
+Aim: To see how roots respond to gravity.
+Safety: Nothing here is dangerous. Wash your hands after touching mouldy seeds.
+Apparatus: three bean seeds that have begun to grow, damp cotton wool or paper, a clear jar, tape
+Method: 1. Fix the seeds to the inside of the jar with damp paper, each root pointing another way: down, up and sideways.
+2. Keep the jar damp and dark.
+3. Draw the roots every day for four days.
+4. Turn the jar on its side and wait two more days.
+Observations: day | root 1 | root 2 | root 3
+Conclusion: Which way did all the roots grow in the end? What happened after you turned the jar?
+
+## The whole topic
+Q: What is a tropism?
+a) growth of a part of a plant towards or away from something
+b) the opening of a flower
+c) the loss of water
+A: a
+Steps: The direction depends on where the stimulus comes from.
+Level: 1
+
+Q: Growth towards light is called …
+a) hydrotropism
+b) phototropism
+c) gravitropism
+A: b
+Steps: Photo means light.
+Level: 1
+
+Q: Roots grow towards water. This is …
+a) hydrotropism
+b) thigmotropism
+c) phototropism
+A: a
+Steps: Hydro means water.
+Level: 1
+
+Q: Where is auxin made in a shoot?
+a) in the old leaves
+b) in the tip
+c) in the roots
+A: b
+Steps: That is why a shoot without its tip stops bending.
+Level: 1
+
+Q: The tip of a shoot is covered with black paper, and light comes from one side. What happens?
+a) It bends strongly.
+b) It grows straight up.
+c) It bends away.
+A: b
+Steps: The tip feels the light. Covered, it feels nothing.
+Level: 2
+
+Q: What does much auxin do in a shoot?
+a) It stops the cells.
+b) It kills the cells.
+c) It makes the cells grow longer.
+A: c
+Steps: The side with more auxin grows longer, so the shoot bends the other way.
+Level: 2
+
+Q: What does much auxin do in a root?
+a) It speeds up the growth.
+b) Nothing
+c) It slows the growth.
+A: c
+Steps: So the lower side of a root grows less, and the root bends down.
+Level: 3
+
+Q: Give two uses of plant hormones on a farm. [2]
+A: Rooting powder helps cuttings to make roots. Some weedkillers are strong auxins that kill broad-leaved weeds. Ethene makes bananas ripe.
+Level: 3
+
+# Excretion
+Q: Glucose is filtered out of the blood in the kidney, but healthy urine contains none. Why? [2]
+A: All of it is taken back into the blood in the first part of the tubule, by active transport.
+Simple: The kidney throws everything out of the drawer first, and then puts the good things back.
+Hint: What happens between filtration and the bladder?
+
+Q: You drink very little on a hot day. What does ADH do?
+a) More water is taken back and the urine is dark
+b) Less water is taken back and there is much urine
+c) Nothing
+A: a
+Hint: The body wants to save water.
+Steps: 1. More ADH makes the collecting ducts let more water back.
+
+Order: How urine is made
+Blood under pressure enters the glomerulus
+Small molecules are filtered into the capsule
+Glucose, useful salts and water are taken back
+The rest flows through the collecting duct
+Urine passes down the ureter to the bladder
+
+Words: The kidney
+nephron = one of a million tiny filters
+glomerulus = a knot of capillaries
+reabsorption = taking useful things back
+ADH = the hormone that saves water
+dialysis = a machine does the work of the kidneys
+deamination = the liver makes urea from amino acids
+
+## The whole topic
+Q: What is excretion?
+a) sweating only
+b) getting rid of undigested food
+c) getting rid of waste made in the cells
+A: c
+Steps: Undigested food was never part of the cells. Losing it is egestion.
+Level: 1
+
+Q: Where is urea made?
+a) in the kidney
+b) in the liver
+c) in the bladder
+A: b
+Steps: The liver breaks down amino acids that are not needed. The kidney only takes the urea out.
+Level: 1
+
+Q: Put the path of urine in order.
+a) kidney, urethra, bladder, ureter
+b) kidney, ureter, bladder, urethra
+c) bladder, kidney, ureter, urethra
+A: b
+Steps: The ureters go to the bladder. The urethra leads out.
+Level: 1
+
+Q: Where does filtration happen in a nephron?
+a) in the collecting duct
+b) in the loop of Henle
+c) in the glomerulus
+A: c
+Steps: The blood there is under high pressure.
+Level: 1
+
+Q: Which of these should not be in the urine of a healthy person?
+a) salts
+b) protein
+c) urea
+A: b
+Steps: Protein molecules are too big to pass the filter.
+Level: 2
+
+Q: What does sweating mainly do?
+a) It cools the body.
+b) It makes urea.
+c) It removes carbon dioxide.
+A: a
+Steps: Evaporating sweat takes heat from the skin.
+Level: 2
+
+Q: A kidney machine cleans 300 cm³ of blood a minute. How many litres does it clean in 4 hours?
+A: 72
+Steps: 1. 4 hours = 240 minutes
+2. 300 × 240 = 72,000 cm³ = 72 litres
+Level: 3
+
+Q: What is the difference between dialysis and a kidney transplant? Give one advantage of each. [4]
+A: Dialysis cleans the blood with a machine several times a week; no operation with a donor is needed. A transplant gives the person a healthy kidney; they can live without the machine, but must take medicine so that the body does not reject it.
+Level: 3
+
+# Genetics
+Q: T (tall) is dominant over t (short). Two Tt plants are crossed. What percentage of the offspring is likely to be short? [3]
+A: 25
+Simple: To be short, a plant must get a t from both parents.
+Hint: Draw a Punnett square.
+Hint: TT, Tt, Tt, tt
+Steps: 1. One of four is tt.
+2. 25%
+Mistake: Counting Tt as short. One T is enough to be tall.
+Drill: punnett
+
+Q: Who decides whether a baby is a boy or a girl?
+a) the egg, with X or Y
+b) the sperm, with X or Y
+c) both in the same way
+A: b
+Hint: A woman is XX. Which chromosomes can her egg carry?
+Steps: 1. Every egg carries X.
+2. A sperm carries X (girl) or Y (boy).
+
+Words: Inheritance
+gene = a piece of DNA that carries one instruction
+allele = one form of a gene
+dominant = shows even if there is only one
+recessive = shows only if there are two
+genotype = the alleles, such as Tt
+phenotype = what you can see
+heterozygous = two different alleles
+mutation = a change in the DNA
+
+## The whole topic
+Q: What is a gene?
+a) a kind of blood
+b) a whole cell
+c) a piece of DNA that controls a feature
+A: c
+Steps: Genes lie on chromosomes.
+Level: 1
+
+Q: How many chromosomes does a human body cell have?
+A: 46
+Steps: 23 pairs
+Level: 1
+
+Q: How many chromosomes does a human egg cell have?
+A: 23
+Steps: Half of 46. The sperm brings the other half.
+Level: 1
+
+Q: A plant has the alleles Tt. What is it called?
+a) homozygous recessive
+b) homozygous dominant
+c) heterozygous
+A: c
+Steps: The two alleles are different.
+Level: 1
+
+Q: What is the phenotype?
+a) the number of chromosomes
+b) what you can see or measure
+c) the alleles
+A: b
+Steps: The alleles are the genotype.
+Level: 2
+
+Q: Tt is crossed with tt. What percentage of the young plants is expected to be short?
+A: 50
+Steps: Half get T from the first parent and half get t. All get t from the other.
+Level: 2
+
+Q: Two parents without sickle-cell disease have a child with it. What are the parents?
+a) both have two sickle alleles
+b) both are carriers
+c) only the mother carries the allele
+A: b
+Steps: The child needs one sickle allele from each parent.
+Level: 2
+
+Q: Why are more boys than girls colour-blind?
+a) Boys have weaker eyes.
+b) The gene is on the X chromosome, and boys have only one.
+c) The gene is on the Y chromosome.
+A: b
+Steps: A girl needs the allele on both X chromosomes.
+Level: 3
+
+Q: What is a mutation? Give one cause. [2]
+A: A mutation is a change in a gene or a chromosome. Radiation, some chemicals, or a mistake when DNA is copied can cause it.
+Level: 3
+
+# Ecosystems
+Q: Plants in a field hold 20,000 kJ of energy. About 10% passes to the next level each time. How much reaches the animals that eat the plant-eaters, in kJ? [2]
+A: 200
+Simple: At each meal most of the energy is lost as heat and in waste.
+Hint: Take 10% twice.
+Steps: 1. Plant-eaters: 2,000 kJ
+2. Those that eat them: 200 kJ
+Mistake: Taking 20% once. That gives 4,000.
+
+Q: Fertiliser is washed into a lake. Explain how this can kill fish. [4]
+A: The water plants and algae grow very fast and cover the surface. Plants below get no light and die. Bacteria that break them down use up the oxygen, and the fish suffocate. This is eutrophication.
+Level: 2
+
+Words: Ecosystems
+trophic level = a step in a food chain
+biomass = the mass of living things
+nitrogen fixation = bacteria turn nitrogen gas into nitrates
+succession = one community takes the place of another over time
+biodiversity = how many different species there are
+eutrophication = too many nutrients in water
+
+## The whole topic
+Q: Which living things make food in an ecosystem?
+a) consumers
+b) producers
+c) decomposers
+A: b
+Steps: Green plants use light to make food.
+Level: 1
+
+Q: What do decomposers do?
+a) They eat living animals.
+b) They break down dead material and set minerals free.
+c) They make sugar with light.
+A: b
+Steps: Without them the minerals would stay in dead bodies.
+Level: 1
+
+Q: Why does a pyramid of energy always get narrower at the top?
+a) The top animals sleep more.
+b) The plants grow too slowly.
+c) Energy is lost as heat and waste at each step.
+A: c
+Steps: Only about a tenth is passed on.
+Level: 1
+
+Q: Maize holds 50,000 kJ. 10% goes to the chickens that eat it, and 10% of that to people. How many kJ reach the people?
+A: 500
+Steps: 1. 10% of 50,000 = 5,000
+2. 10% of 5,000 = 500
+Level: 1
+
+Q: Which process takes carbon dioxide out of the air?
+a) burning
+b) respiration
+c) photosynthesis
+A: c
+Steps: Plants build the carbon into sugar.
+Level: 2
+
+Q: Which bacteria live in the roots of beans?
+a) bacteria that cause cholera
+b) nitrogen-fixing bacteria
+c) bacteria that make vinegar
+A: b
+Steps: They turn nitrogen from the air into compounds the plant can use.
+Level: 2
+
+Q: A new fish is brought into a lake and eats the eggs of the others. This is an example of …
+a) succession
+b) recycling
+c) an invasive species
+A: c
+Steps: It upsets the balance of the food web.
+Level: 3
+
+Q: Give three ways to protect the forests of your district. [3]
+A: Plant new trees, use stoves that need less wood, protect reserves and cut only some trees, teach people, and use other sources of energy.
+Level: 3
+
+# Co-ordination
+Q: You touch a hot pot and pull your hand away before you feel pain. What is this?
+a) a reflex action
+b) a voluntary action
+c) a hormone
+A: a
+Simple: The message takes a short cut through the spinal cord and does not wait for the brain.
+Hint: Did you decide to do it?
+Steps: 1. Receptor → sensory neurone → spinal cord → motor neurone → muscle
+
+Q: What does insulin do, and where is it made? [2]
+A: The pancreas makes it. It lowers the sugar in the blood, because the liver and muscles store glucose as glycogen.
+
+Order: A reflex arc
+A receptor in the skin is stimulated
+A sensory neurone carries the impulse
+A relay neurone in the spinal cord passes it on
+A motor neurone carries it out
+A muscle moves the hand away
+
+Words: Messages in the body
+neurone = a nerve cell
+synapse = the small gap between two neurones
+hormone = a chemical message in the blood
+adrenaline = prepares the body to fight or run
+cerebellum = the part of the brain for balance
+homeostasis = keeping the inside of the body steady
+
+## The whole topic
+Q: Which part of the nervous system lies in the skull and the backbone?
+a) the central nervous system
+b) the peripheral system
+c) the hormone system
+A: a
+Steps: It is the brain and the spinal cord.
+Level: 1
+
+Q: Which neurone carries a message from the skin to the spinal cord?
+a) a muscle fibre
+b) a motor neurone
+c) a sensory neurone
+A: c
+Steps: Motor neurones carry messages to muscles and glands.
+Level: 1
+
+Q: How does a message cross a synapse?
+a) as sound
+b) as a spark
+c) as a chemical
+A: c
+Steps: The chemical crosses the small gap and starts a new impulse.
+Level: 1
+
+Q: Which part of the eye can change its shape to focus?
+a) the cornea
+b) the retina
+c) the lens
+A: c
+Steps: The ciliary muscles change it.
+Level: 1
+
+Q: What does the pupil do in bright light?
+a) It gets larger.
+b) It gets smaller.
+c) It does not change.
+A: b
+Steps: The iris protects the retina.
+Level: 2
+
+Q: Which hormone prepares the body to run or fight?
+a) insulin
+b) oestrogen
+c) adrenaline
+A: c
+Steps: The heart beats faster and more sugar goes to the muscles.
+Level: 2
+
+Q: A person cannot see far things clearly, only near ones. Which lens helps?
+a) a converging (convex) lens
+b) a flat glass
+c) a diverging (concave) lens
+A: c
+Steps: In short sight the picture falls in front of the retina.
+Level: 2
+
+Q: A nerve impulse travels 1.2 m at 60 m/s. How many milliseconds does it take?
+A: 20
+Steps: 1. t = 1.2 ÷ 60 = 0.02 s
+2. = 20 ms
+Level: 3
+
+Q: Compare nerves and hormones. Give three differences. [3]
+A: Nerves send electrical messages, hormones are chemicals in the blood. Nerves are fast and act for a short time; hormones are slower and last longer. Nerves reach one place, hormones can act on many organs.
+Level: 3
+
+# Human Diseases
+Q: Why does an antibiotic not help against influenza?
+a) Influenza is caused by a virus
+b) The dose is too small
+c) It works only for children
+A: a
+Hint: What do antibiotics kill?
+Steps: 1. Antibiotics act on bacteria, not on viruses.
+
+Q: Why must a TB patient take the medicine for six months, even when they feel well after one? [2]
+A: Some bacteria are still alive. If the patient stops, those that are hardest to kill multiply and can become resistant to the drug.
+Simple: If you pull out only most of the weeds, the toughest ones grow back.
+
+Words: Health
+vaccine = a harmless form of a germ that trains the body
+active immunity = the body makes its own antibodies
+passive immunity = antibodies come from outside, such as from the mother
+carrier = has the germ but no signs of illness
+diabetes = the body cannot control the sugar in the blood
+hypertension = blood pressure that is too high
+
+## The whole topic
+Q: What causes malaria?
+a) dirty water
+b) a parasite called Plasmodium
+c) a virus
+A: b
+Steps: The mosquito only carries it.
+Level: 1
+
+Q: How does cholera spread?
+a) through mosquito bites
+b) through the air
+c) through water and food with germs from faeces
+A: c
+Steps: Clean water, toilets and washed hands stop it.
+Level: 1
+
+Q: What does a vaccine do?
+a) It trains the body to fight a germ before the illness comes.
+b) It kills all germs in the body.
+c) It lowers the fever.
+A: a
+Steps: The body makes memory cells and antibodies.
+Level: 1
+
+Q: Which cells make antibodies?
+a) platelets
+b) white blood cells (lymphocytes)
+c) red blood cells
+A: b
+Steps: Each antibody fits one kind of germ.
+Level: 1
+
+Q: How is HIV not passed on?
+a) from mother to baby
+b) by shaking hands
+c) by unprotected sex
+A: b
+Steps: HIV lives in some body fluids, not on the skin.
+Level: 2
+
+Q: Bilharzia is caught by …
+a) mosquito bites
+b) standing in water where infected snails live
+c) eating raw meat
+A: b
+Steps: The larvae from the snails go through the skin.
+Level: 2
+
+Q: In a village of 800 people 48 have malaria. What percentage is that?
+A: 6
+Steps: 1. 48 ÷ 800 = 0.06
+Level: 3
+
+Q: A friend stops an antibiotic when they feel better. Explain why this is dangerous. [3]
+A: Some bacteria are still alive, and they are the strongest ones. They multiply, the illness comes back, and the medicine may not work any more because the bacteria have become resistant.
+Level: 3
+
+# Cancer
+Q: What is cancer?
+a) cells that divide without control
+b) a kind of bacteria
+c) a lack of vitamins
+A: a
+Simple: Normal cells listen to a stop sign. Cancer cells do not.
+Hint: It starts in the cells of the body itself.
+Steps: 1. Damaged genes make cells divide again and again.
+
+Q: Name three things that raise the risk of cancer, and say why an early check-up matters. [4]
+A: For example: smoking, much alcohol, some viruses such as HPV, and too much ultraviolet light. Found early, a tumour is small and can often be treated before it spreads.
+
+Words: Cancer
+tumour = a lump of cells that divide too much
+benign = does not spread
+malignant = spreads to other parts
+carcinogen = something that can cause cancer
+chemotherapy = treatment with medicines that kill dividing cells
+screening = looking for a disease before there are signs
+
+## The whole topic
+Q: What goes wrong in cancer?
+a) Cells divide without control.
+b) Cells stop dividing.
+c) Cells lose their water.
+A: a
+Steps: They form a lump, called a tumour.
+Level: 1
+
+Q: What is a malignant tumour?
+a) one that grows into other tissue and can spread
+b) one that stays in one place and is harmless
+c) a broken bone
+A: a
+Steps: A benign tumour stays where it is.
+Level: 1
+
+Q: Which habit is the biggest cause of lung cancer?
+a) smoking
+b) running
+c) drinking tea
+A: a
+Steps: Tobacco smoke holds many substances that damage DNA.
+Level: 1
+
+Q: Which virus can lead to cancer of the cervix?
+a) HPV
+b) the influenza virus
+c) the measles virus
+A: a
+Steps: That is why girls are offered the HPV vaccine.
+Level: 1
+
+Q: What helps to prevent skin cancer?
+a) cold baths
+b) more salt
+c) shade, a hat and long sleeves
+A: c
+Steps: Ultraviolet rays damage the DNA of skin cells. People with albinism need this most.
+Level: 2
+
+Q: What is radiotherapy?
+a) treating cancer with strong rays
+b) an operation
+c) a special diet
+A: a
+Steps: The rays kill the cells that divide fast.
+Level: 2
+
+Q: Is cancer passed from person to person?
+a) yes, by touching
+b) no
+c) yes, by eating together
+A: b
+Steps: A person with cancer needs company, not distance.
+Level: 3
+
+Q: Name three ways to treat cancer. [3]
+A: Surgery takes the tumour out, radiotherapy kills cells with rays, and chemotherapy kills cells with medicines.
+Level: 3
+
+# Evolution
+Q: Insects in a field are sprayed every year, and every year fewer die. Why?
+a) Each insect gets used to the spray
+b) Those that resist survive and have young
+c) The spray becomes old
+A: b
+Simple: The spray does not teach the insects anything. It only chooses who stays alive.
+Hint: Who is left to have young after spraying?
+Steps: 1. A few insects are resistant by chance.
+2. They survive and pass their genes on.
+Mistake: Writing that an animal changes because it wants or needs to.
+
+Q: State two kinds of evidence for evolution. [2]
+A: Fossils that show how living things changed with time, and similar bones in different animals, such as the arm of a person, the wing of a bat and the flipper of a whale.
+
+Words: Evolution
+natural selection = those best suited survive and have young
+variation = differences within a species
+adaptation = a feature that helps to survive
+fossil = remains or traces of something that lived long ago
+extinct = no longer exists anywhere
+homologous structures = the same plan used for different work
+
+## The whole topic
+Q: Who explained evolution by natural selection?
+a) Gregor Mendel
+b) Louis Pasteur
+c) Charles Darwin
+A: c
+Steps: He published his book in 1859.
+Level: 1
+
+Q: What does “survival of the fittest” mean?
+a) The strongest muscles win.
+b) Those that suit their surroundings best leave more young.
+c) The oldest survive.
+A: b
+Steps: Fit means fitting, not strong.
+Level: 1
+
+Q: Where do new features in a species come from at first?
+a) from exercise
+b) from wishes
+c) from mutations
+A: c
+Steps: Selection then keeps the useful ones.
+Level: 1
+
+Q: What are fossils?
+a) young bones
+b) rocks from space
+c) remains or prints of living things from long ago
+A: c
+Steps: Deeper layers of rock hold older ones.
+Level: 1
+
+Q: The arm of a person and the wing of a bat have the same bones. What does this show?
+a) Both can fly.
+b) They have a common ancestor.
+c) Bats were people.
+A: b
+Steps: Such parts are called homologous.
+Level: 2
+
+Q: Which one is artificial selection?
+a) A farmer breeds only from the best goats.
+b) Lions catch the slowest zebra.
+c) Birds fly south.
+A: a
+Steps: People choose, not nature.
+Level: 2
+
+Q: Why are sickle-cell carriers common where there is much malaria?
+a) Malaria makes the allele.
+b) Carriers survive malaria better.
+c) The climate is hot.
+A: b
+Steps: They leave more children, so the allele stays.
+Level: 3
+
+Q: Explain in four steps how bacteria become resistant to an antibiotic. [4]
+A: 1. By chance a few bacteria have a mutation that protects them. 2. The antibiotic kills the others. 3. The resistant ones survive and divide. 4. After some time most of the bacteria are resistant.
+Level: 3

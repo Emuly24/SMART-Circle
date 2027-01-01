@@ -5,13 +5,13 @@ These rules apply to every change, by humans or AI assistants.
 ## 1. What SMART Circle is
 
 A free, **replay-based** support programme for Form 1–4 students in Malawi (by default **24**: 3 girls and
-3 boys per form; the admin can raise the seats per form and gender) in **Mathematics, Physics, Chemistry, Biology and English grammar**.
+3 boys per form; the admin can raise the seats per form and gender) in **Mathematics, Physics, Chemistry, Biology, Agriculture and English grammar**.
 Students request topics their school has covered; the tutor records lessons on an iPad board;
 every lesson answers "why does this matter / where is it used in real life?".
-Admitted students get everything; the public gets free PDF handouts from each lesson.
+Admitted students get everything; the public gets free PDF handouts from each lesson and every public set of notes as a booklet (PDF and print).
 
-- Forms 1–2: all five subjects. Forms 3–4 science track (Physics **and** Chemistry): all five.
-  Forms 3–4 humanities track: Mathematics, Biology, English grammar.
+- Forms 1–2: all six subjects. Forms 3–4 science track (Physics **and** Chemistry): all six.
+  Forms 3–4 humanities track: Mathematics, Biology, Agriculture, English grammar. The list lives in `Support/Subjects.php`.
 - Day scholars, boarders, self-boarders and evening-class students are all welcome.
 - **Guardians** need not be present when a student applies. After admission the tutor sends a ready-made message in
   the guardian's language (`GuardianMessages`: Chichewa or English); the guardian confirms with their `/g/{token}` link
@@ -22,20 +22,27 @@ Admitted students get everything; the public gets free PDF handouts from each le
 - **Honesty rule:** a topic, its lessons, requests and (later) exercises open to a student only when
   their own school has taught it (`AccessService`). Never bypass it; early access is a tutor decision.
 - **Roles:** `tutor` (the admin), `team` (volunteer tutors: only their own subjects, enforced by `SubjectGuard`;
-  they agree to `TeamAgreement` first), `student`, `partner` (school teachers), `alumni`. Pages and menus follow the
+  they agree to `TeamAgreement` first), `student`, `partner` (school teachers), `head_teacher` (reads their school's numbers, changes nothing), `alumni`. Pages and menus follow the
   signed-in role. Practice accounts (`users.is_practice`) exist only for the admin's "Try as" test mode.
-- Brand: logo, colours and typography in `brand/README.md` — use them everywhere.
+- **Alumni Bridge:** alumni are helped with their own applications first; until the tutor or coordinator marks them as settled in, they
+  give no advice in their own words (`AlumniBridgeService::voice`, `docs/alumni.md`).
+- Brand: logo, colours and typography in `brand/README.md` — use them everywhere. The people of the story are fixed: `brand/characters.md`.
 
 ## 2. Layout and layers
 
 ```
 public/            Web root: index.php (front controller), assets/ (css, js, fonts, brand)
-src/Presentation/  HTTP in, HTML/JSON out: App, Http/, Middleware/, Controllers/, View/templates/
+src/Presentation/  HTTP in, HTML/JSON out: App, Http/, Middleware/, Controllers/, View/templates/, Api/ (docs/api.md), Story/ (docs/story.md)
 src/Application/   Use-cases and rules, grouped by domain (Auth, Install, ...)
 src/Data/          Database, session handler, migrator, Repositories/
 src/Support/       Cross-cutting helpers (Config, Logger, PhoneNumber, e())
 config/            app.php (defaults), bootstrap.php (autoload + config)
+bin/               Command line only, for a stronger host: jobs.php (cron), push-keys.php (docs/upgrades.md)
 database/migrations/  NNNN_name.sql, applied in order by the web installer / admin page
+database/english/     Word lists of the English section, written by tools/build-english.php (docs/english.md)
+database/practice/    Practice drafts for every topic; a tutor publishes them (docs/practice.md)
+database/notes/       Ready-made notes with exercises and pictures; the tutor adds them with one button (docs/authoring.md)
+database/writing/     What each kind of writing is made of, with examples (docs/writing.md)
 storage/           logs, uploads, cache, sessions (pre-install) — never web-reachable
 tests/             PHPUnit (dev only, never deployed)
 brand/             Logo sources, PNG exports, brand guide
@@ -74,7 +81,7 @@ Only `Request::fromGlobals()` reads superglobals; only `Session` touches `$_SESS
 
 | Constraint | Rule |
 |---|---|
-| No `mail()` | Email goes out through Zoho SMTP (tutor@smartcircle.gt.tc, set in secrets.php) from a queue. Replies arrive in Zoho, not the site. |
+| No `mail()` | Email goes out through Zoho SMTP (smartcircle@zohomail.com, set in secrets.php) from a queue. Replies arrive in Zoho, not the site. |
 | No cron | Scheduled work runs lazily on normal requests or from an admin button. |
 | No shell / long scripts | No `exec`/`shell_exec`/`proc_open`, no `sleep()`, keep requests short. |
 | ~50,000 hits/day | Avoid polling; replays and static files only. |
@@ -85,10 +92,12 @@ Only `Request::fromGlobals()` reads superglobals; only `Session` touches `$_SESS
 ## 5. Workflow
 
 - Work on a branch (`v2/...`); never commit to `main` directly.
-- Before committing: `composer lint` and `composer test` (PHPUnit), plus `tools/e2e.sh`,
-  `tools/e2e-lessons.sh`, `tools/e2e-admissions.sh`,
-  `tools/e2e-topics.sh`, `tools/e2e-partners.sh`, `tools/e2e-honesty.sh`, `tools/e2e-assessments.sh`, `tools/e2e-notes.sh`, `tools/e2e-grades.sh`, `tools/e2e-support.sh`, `tools/e2e-maneb.sh`, `tools/e2e-team.sh`, `tools/e2e-guardians.sh`, `tools/e2e-contrib.sh`, `tools/e2e-feel.sh`, `tools/e2e-teach.sh`, `tools/e2e-learning.sh`, `tools/e2e-library.sh`, `tools/e2e-reviews.sh`, `tools/e2e-site.sh`, `tools/e2e-email.sh` (with `tools/fake-smtp.py`), `tools/e2e-engagement.sh`, `tools/e2e-roles.sh`, `tools/e2e-community.sh`, `tools/e2e-letters.sh` (letters and sharing), `tools/e2e-security.sh` (attacks that must fail: CSRF, XSS, SQL injection, access, uploads, headers) and `tools/e2e-update.sh` (destructive: test databases only) when a database is available (ideally also against
-  Apache, which honours the .htaccess files).
+- Before committing: `composer lint`, `composer test` (PHPUnit) and, when a database is available, `tools/e2e-all.sh` (test databases
+  only). It installs once and runs every `tools/e2e-*.sh` suite in parallel, each on its own copy; name suites to run only those
+  (`tools/e2e-all.sh e2e-notes`), and use `FEATURES=on` or `off` to switch every feature flag. A new area gets its own `tools/e2e-<area>.sh`,
+  which must create its own data. CI runs all of them. Ideally also try Apache, which honours the .htaccess files.
+- Anything InfinityFree cannot run goes behind a flag in `config/features.php`, with a working fallback and an entry in `docs/upgrades.md`.
+  The plan and decisions are in `docs/roadmap.md`.
 - After adding a migration, run `php tools/build-schema.php` to refresh `database/schema.sql`
   (a unit test fails if it is out of date). See `docs/database.md`.
 - New tables arrive as migrations; on the live site the tutor applies them with the dashboard's "Update database" button.

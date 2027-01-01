@@ -45,6 +45,9 @@ return [
         'install_token'      => '',
     ],
 
+    // Keys for messages to phones (flag realtime_push), made with bin/push-keys.php. Only in secrets.php.
+    'push' => ['public_key' => '', 'private_key' => ''],
+
     'mail' => [
         // Zoho SMTP (outbound only; replies arrive in the Zoho inbox).
         'host'       => 'smtp.zoho.com',
@@ -58,6 +61,12 @@ return [
         // Emails sent per batch when the admin area is opened (no cron on InfinityFree).
         'batch_size' => 10,
     ],
+
+    // Limits on public forms per internet connection. 1 = normal; raise it if a whole school shares one connection.
+    'guard' => ['per_ip' => 1],
+
+    // Cloudflare Turnstile keys (docs/upgrades.md); used only when the 'turnstile' feature is on.
+    'turnstile' => ['site_key' => '', 'secret_key' => ''],
 
     'admissions' => [
         // Spam protection without outside services.

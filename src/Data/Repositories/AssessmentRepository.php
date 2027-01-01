@@ -97,13 +97,13 @@ final class AssessmentRepository
     /** @return list<array<string, mixed>> questions in order, with the marks that apply */
     public function questions(int $assessmentId): array
     {
-        return array_map([QuestionRepository::class, 'decode'], $this->db->all(
+        return QuestionSectionRepository::attach($this->db, array_map([QuestionRepository::class, 'decode'], $this->db->all(
             'SELECT q.*, t.title AS topic_title, aq.sort_order, COALESCE(aq.marks_override, q.marks) AS max_marks
              FROM assessment_questions aq JOIN questions q ON q.id = aq.question_id
              LEFT JOIN topics t ON t.id = q.topic_id
              WHERE aq.assessment_id = ? ORDER BY aq.sort_order, q.id',
             [$assessmentId]
-        ));
+        )));
     }
 
     public function addQuestion(int $assessmentId, int $questionId): void

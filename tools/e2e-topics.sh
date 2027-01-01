@@ -123,7 +123,7 @@ echo "Publishing a linked lesson answers the request"
 TID=$(sql "SELECT id FROM users WHERE phone='+265999123456'")
 sql "INSERT INTO lessons (title, sha256, duration_ms, size_bytes, created_by) VALUES ('E2E Units lesson', REPEAT('a', 64), 60000, 1000, $TID)"
 LID=$(sql "SELECT id FROM lessons WHERE title='E2E Units lesson' ORDER BY id DESC LIMIT 1")
-check "edit page offers topics"            "data-subject=\"physics\"" "$(curl -s -b "$TJ" "$BASE/studio/lessons/$LID")"
+check "edit page offers topics"            'data-topics="/topic-options"' "$(curl -s -b "$TJ" "$BASE/studio/lessons/$LID")"
 lesson() { post "$TJ" "/studio/lessons/$LID" "/studio/lessons/$LID" --data-urlencode "title=E2E Units lesson" --data-urlencode form=3 \
     --data-urlencode "subject=$1" --data-urlencode "topic_id=$2" --data-urlencode "why_it_matters=Prices and medicine doses" \
     --data-urlencode "where_in_malawi=Fuel at the filling station" --data-urlencode "careers=Pharmacist" \

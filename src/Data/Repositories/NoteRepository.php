@@ -31,6 +31,16 @@ final class NoteRepository
         );
     }
 
+    public function setSummary(int $id, ?string $summary): void
+    {
+        $this->db->run('UPDATE notes SET summary = ? WHERE id = ?', [$summary, $id]);
+    }
+
+    public function setKind(int $id, string $kind): void
+    {
+        $this->db->run('UPDATE notes SET kind = ? WHERE id = ?', [$kind, $id]);
+    }
+
     /** @return array<string, mixed>|null */
     public function find(int $id): ?array
     {
@@ -73,12 +83,90 @@ final class NoteRepository
         $this->db->run('DELETE FROM notes WHERE id = ?', [$id]);
     }
 
+    /** Ready-made sets that were added. @return array<string, int> file => note id (nothing until the database is updated) */
+    public function readyKeys(): array
+    {
+        try {
+            return array_map('intval', array_column($this->db->all('SELECT id, ready_key FROM notes WHERE ready_key IS NOT NULL'), 'id', 'ready_key'));
+        } catch (\PDOException $e) {
+            return $e->getCode() === '42S22' ? [] : throw $e;
+        }
+    }
+
+    public function setReadyKey(int $id, string $key): void
+    {
+        $this->db->run('UPDATE notes SET ready_key = ? WHERE id = ?', [$key, $id]);
+    }
+
+    /** @return array<int, int> note id => exercises this student has handed in */
+    public function exercisesDone(int $userId): array
+    {
+        return array_map('intval', array_column($this->db->all(
+            "SELECT b.note_id, COUNT(*) AS done FROM note_blocks b JOIN submissions s ON s.assessment_id = b.assessment_id
+             WHERE b.type = 'checkpoint' AND s.user_id = ? AND s.status <> 'in_progress' GROUP BY b.note_id",
+            [$userId]
+        ), 'done', 'note_id'));
+    }
+
     /* ---------- Blocks ---------- */
 
     /** @return list<array<string, mixed>> in reading order */
     public function blocks(int $noteId): array
     {
         return $this->db->all('SELECT * FROM note_blocks WHERE note_id = ? ORDER BY sort_order, id', [$noteId]);
+    }
+
+    /** Texts and pictures of all notes, in reading order. @return list<array<string, mixed>> */
+    public function readableBlocks(): array
+    {
+        return $this->db->all("SELECT id, note_id, type, body FROM note_blocks WHERE type IN ('text', 'image') ORDER BY note_id, sort_order, id");
+    }
+
+    /**
+     * Text blocks that hold every one of the words (letters and digits only), by the beginning of a word.
+     * @param list<string> $words
+     * @return list<int> block ids
+     */
+    public function searchBlocks(array $words, bool $indexed, int $limit = 200): array
+    {
+        $words = array_slice(array_values(array_filter($words, static fn (string $w): bool => preg_match('/^[\p{L}\p{N}]{2,40}$/u', $w) === 1)), 0, 6);
+        if ($words === []) {
+            return [];
+        }
+        $limit = max(1, min(500, $limit));
+        // The index leaves out words of one or two letters, so those search the slow way.
+        if ($indexed && min(array_map('mb_strlen', $words)) >= 3) {
+            try {
+                return $this->ids("SELECT id FROM note_blocks WHERE type IN ('text', 'image') AND MATCH (body) AGAINST (? IN BOOLEAN MODE) LIMIT $limit",
+                    [implode(' ', array_map(static fn (string $w): string => '+' . $w . '*', $words))]);
+            } catch (\PDOException $e) {
+                if (!$this->makeIndex($e)) {
+                    throw $e;
+                }
+
+                return $this->searchBlocks($words, true, $limit);
+            }
+        }
+
+        return $this->ids("SELECT id FROM note_blocks WHERE type IN ('text', 'image')" . str_repeat(' AND body LIKE ?', count($words)) . " ORDER BY id DESC LIMIT $limit",
+            array_map(static fn (string $w): string => '%' . $w . '%', $words));
+    }
+
+    /** The first search after switching full_text_search on makes the index. 1191 = there is none. */
+    private function makeIndex(\PDOException $e): bool
+    {
+        if (($e->errorInfo[1] ?? 0) !== 1191) {
+            return false;
+        }
+        $this->db->run('ALTER TABLE note_blocks ADD FULLTEXT KEY ft_note_blocks_body (body)');
+
+        return true;
+    }
+
+    /** @param list<string> $values @return list<int> */
+    private function ids(string $sql, array $values): array
+    {
+        return array_map('intval', array_column($this->db->all($sql, $values), 'id'));
     }
 
     /** @return array<string, mixed>|null */
@@ -102,6 +190,18 @@ final class NoteRepository
         $this->db->run('UPDATE note_blocks SET align = ? WHERE id = ?', [$align, $blockId]);
     }
 
+    /** What a picture shows, in words (nothing happens until the database has the column). */
+    public function setAlt(int $blockId, ?string $alt): void
+    {
+        try {
+            $this->db->run('UPDATE note_blocks SET alt = ? WHERE id = ?', [$alt, $blockId]);
+        } catch (\PDOException $e) {
+            if ($alt !== null && $e->getCode() !== '42S22') {
+                throw $e;
+            }
+        }
+    }
+
     public function updateBody(int $id, ?string $body): void
     {
         $this->db->run('UPDATE note_blocks SET body = ? WHERE id = ?', [$body, $id]);
@@ -121,6 +221,12 @@ final class NoteRepository
             return;
         }
         [$ids[$i], $ids[$j]] = [$ids[$j], $ids[$i]];
+        $this->setOrder($ids);
+    }
+
+    /** @param list<int> $ids every block of one note, in order */
+    public function setOrder(array $ids): void
+    {
         $this->db->transaction(function (Database $db) use ($ids): void {
             foreach ($ids as $k => $id) {
                 $db->run('UPDATE note_blocks SET sort_order = ? WHERE id = ?', [($k + 1) * 10, $id]);

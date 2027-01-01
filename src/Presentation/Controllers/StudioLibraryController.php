@@ -27,7 +27,12 @@ final class StudioLibraryController
             'off' => false,
             default => throw new HttpException(404),
         };
-        $this->library->setNoteInLibrary($id, $on);
+        $error = $this->library->setNoteInLibrary($id, $on);
+        if ($error !== '') {
+            $this->session->flash('error', $error);
+
+            return Response::redirect('/studio/notes/' . $id . '#booklet');
+        }
         $this->session->flash('success', $on
             ? 'Added to the free library. Once published, anyone can read its text and pictures (never the exercises).'
             : 'Taken out of the free library.');

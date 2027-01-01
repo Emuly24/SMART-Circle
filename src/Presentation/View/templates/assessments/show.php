@@ -5,6 +5,9 @@
  * @var array<string, string> $names
  * @var array<string, string> $kinds
  * @var array<string, string> $states
+ * @var list<array<string, mixed>> $drawn questions whose drawing can still be changed
+ * @var array<int, array<string, mixed>> $drawings
+ * @var bool $canvasOn
  * @var \SmartCircle\Presentation\Http\Csrf $csrf
  */
 ?>
@@ -30,6 +33,14 @@
                 <p><a class="btn" href="/assessments/<?= e($a['id']) ?>/take">Continue</a></p>
             <?php elseif ($state === 'results'): ?>
                 <p><a class="btn" href="/assessments/<?= e($a['id']) ?>/result">See your results</a></p>
+            <?php elseif ($drawn !== []): ?>
+                <h2 class="h3">Your drawings</h2>
+                <p class="muted">You can still change these until the tutor marks your work.</p>
+                <?php foreach ($drawn as $q): ?>
+                    <?= $view->partial('draw_box', ['name' => $a['id'] . ':' . $q['id'], 'url' => '/assessments/' . $a['id'] . '/drawings/' . $q['id'], 'photoUrl' => '', 'qid' => $q['id'], 'drawing' => $q['drawing'],
+                        'now' => $drawings[$q['id']]['now'] ?? null, 'label' => 'Question ' . $q['number'], 'canvasOn' => $canvasOn]) ?>
+                <?php endforeach; ?>
+                <?= $view->partial('draw_script', ['questions' => $drawn]) ?>
             <?php elseif ($state === 'locked'): ?>
                 <p>SMART Circle only tests you on what your own school has already taught. This opens when your school reports it has taught every topic in it.</p>
             <?php endif; ?>
