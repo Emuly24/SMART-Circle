@@ -43,6 +43,7 @@ final class NoteService
         private readonly NotificationService $notifications,
         private readonly string $storageRoot,
         private readonly ?BookletService $booklets = null,
+        private readonly bool $indexed = false,
     ) {
     }
 
@@ -124,6 +125,25 @@ final class NoteService
         }
 
         return array_map(static fn (array $n): array => ['note' => $n, 'sections' => NoteSections::of($blocks[(int) $n['id']] ?? [])], $this->notes->all());
+    }
+
+    /**
+     * Sections anywhere in the notes that hold all the words: note id => section numbers. With full_text_search the database's index finds them.
+     * @return array<int, list<int>>
+     */
+    public function searchSections(string $text): array
+    {
+        $hits = array_flip($this->notes->searchBlocks(preg_split('/[^\p{L}\p{N}]+/u', mb_strtolower($text), -1, PREG_SPLIT_NO_EMPTY) ?: [], $this->indexed));
+        $out = [];
+        foreach ($hits === [] ? [] : $this->allSections() as ['note' => $n, 'sections' => $sections]) {
+            foreach ($sections as $i => $s) {
+                if (array_intersect_key($hits, array_flip(array_map('intval', array_column($s['blocks'], 'id')))) !== []) {
+                    $out[(int) $n['id']][] = $i;
+                }
+            }
+        }
+
+        return $out;
     }
 
     /** @return array<string, mixed>|null */

@@ -56,6 +56,17 @@ final class BoardController
         return Response::json(['notes' => $list]);
     }
 
+    /** Sections that hold the words further on than the picker's own copy reaches. Names and texts are in the picker already. */
+    public function search(Request $request): Response
+    {
+        $found = [];
+        foreach ($this->notes->searchSections(mb_substr($request->query('q'), 0, 100)) as $id => $sections) {
+            $found[] = ['id' => $id, 'parts' => $sections];
+        }
+
+        return Response::json(['found' => $found]);
+    }
+
     /** One note, section by section. */
     public function note(Request $request): Response
     {

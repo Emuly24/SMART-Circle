@@ -16,7 +16,7 @@ $others = array_values(array_filter($others, static fn (array $c): bool => !in_a
         <h1>My classes</h1>
         <p class="lead">Tick what each of your classes has covered. A ticked topic opens for the SMART Circle students of that class, and only for them.</p>
         <?php if ($classes === []): ?>
-            <div class="card"><p>No classes yet. Add your first one below.</p></div>
+            <div class="card"><?= $figure('sokoloku', 'point') ?><p>No classes yet. Add your first one below.</p></div>
         <?php else: ?>
             <ul class="class-list">
                 <?php foreach ($classes as $c): ?>

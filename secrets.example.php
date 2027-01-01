@@ -40,6 +40,9 @@ return [
     // Where emails about waiting work go (new applications, re-checks, reports ...). Empty: the address under 'mail'.
     // 'tutor_action_email' => 'smartcircle@zohomail.com',
 
+    // Only with the feature realtime_push (docs/upgrades.md): what `php bin/push-keys.php` prints.
+    // 'push' => ['public_key' => '', 'private_key' => ''],
+
     // Zoho Mail SMTP: the address the site sends from (and that letters show for replies). See docs/email.md.
     'mail' => [
         'username' => 'smartcircle@zohomail.com',

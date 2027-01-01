@@ -184,7 +184,7 @@ $user = $ctx->user();
     <div class="container site-footer__inner">
         <img src="<?= e($asset('brand/logo-horizontal-dark.svg')) ?>" alt="" width="180" height="46">
         <p><?= e($tagline) ?> Free support for Form 1–4 students in Malawi.</p>
-        <p class="site-footer__links"><a href="/about">About &amp; our story</a> · <a href="/philosophy">Our philosophy</a> · <a href="/team">Our team</a> · <?php if ($alumniBridge ?? false): ?><a href="/alumni-bridge">Alumni Bridge</a> · <?php endif; ?><a href="/library">Free library</a> · <a href="/english">English words</a> · <a href="/playground">Playground</a> · <a href="/results">MANEB results</a> · <a href="/safeguarding">Safeguarding &amp; privacy</a> · <a href="/verify">Verify a document</a></p>
+        <p class="site-footer__links"><a href="/about">About &amp; our story</a> · <?php if (!empty($tourOn)): ?><a href="/tour">See how it works</a> · <?php endif; ?><a href="/philosophy">Our philosophy</a> · <a href="/team">Our team</a> · <?php if ($alumniBridge ?? false): ?><a href="/alumni-bridge">Alumni Bridge</a> · <?php endif; ?><a href="/library">Free library</a> · <a href="/english">English words</a> · <a href="/playground">Playground</a> · <a href="/results">MANEB results</a> · <a href="/safeguarding">Safeguarding &amp; privacy</a> · <a href="/verify">Verify a document</a></p>
         <?php if (!empty($appOn)): ?><p class="install-app" hidden><button type="button" class="btn btn--small">Put SMART Circle on my phone</button> <span hidden>Tap your browser’s Share button, then “Add to Home Screen”.</span></p><?php endif; ?>
         <p class="site-footer__small">&copy; <?= e(date('Y')) ?> <?= e($appName) ?> · Free, always. No favours of any kind.</p>
     </div>
@@ -194,6 +194,7 @@ $user = $ctx->user();
 <?php if (($user['role'] ?? '') === 'student'): ?><script type="module" src="/assets/js/outbox.js"></script>
 <?php endif; ?><script src="<?= e($asset('js/tour.js')) ?>" defer></script>
 <script src="<?= e($asset('js/share.js')) ?>" defer></script>
-<?php if (!empty($cardsOn) && $user !== null && ($path ?? '') !== '/dashboard'): ?><script type="module" src="<?= e($asset('js/home/track.js')) ?>"></script>
+<?php if (!empty($liveOn) && $user !== null): ?><script type="module" src="<?= e($asset('js/live.js')) ?>"></script>
+<?php endif; ?><?php if (!empty($cardsOn) && $user !== null && ($path ?? '') !== '/dashboard'): ?><script type="module" src="<?= e($asset('js/home/track.js')) ?>"></script>
 <?php endif; ?></body>
 </html>

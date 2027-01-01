@@ -6,6 +6,7 @@ namespace SmartCircle\Presentation\Controllers;
 
 use SmartCircle\Application\Notifications\NotificationService;
 use SmartCircle\Presentation\Http\Context;
+use SmartCircle\Presentation\Http\NotificationStream;
 use SmartCircle\Presentation\Http\Request;
 use SmartCircle\Presentation\Http\Response;
 use SmartCircle\Presentation\Http\Session;
@@ -27,6 +28,15 @@ final class NotificationController
             'title' => 'Notifications',
             'items' => $this->notifications->recent((int) $this->context->userId()),
         ]));
+    }
+
+    /** The bell, kept up to date while a page is open. */
+    public function stream(Request $request): Response
+    {
+        $id = (int) $this->context->userId();
+        session_write_close(); // or this long answer would hold up the person's other pages
+
+        return NotificationStream::open($request, $this->notifications, $id);
     }
 
     public function markRead(Request $request): Response

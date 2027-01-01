@@ -84,4 +84,25 @@ final class VisitRepository
             [$from, $to]
         ));
     }
+
+    /** Adds up every finished day that is not added up yet. Single visits are deleted after a while; these sums stay. */
+    public function addUpDays(): int
+    {
+        return $this->db->run(
+            'INSERT IGNORE INTO visit_days (day, views, visitors, members, seconds)
+             SELECT DATE(v.created_at), COUNT(*), COUNT(DISTINCT v.visitor), COUNT(DISTINCT v.user_id), COALESCE(SUM(v.seconds), 0)
+             FROM page_views v LEFT JOIN users u ON u.id = v.user_id
+             WHERE v.created_at < CURDATE() AND v.created_at >= (SELECT COALESCE(MAX(d.day) + INTERVAL 1 DAY, \'2000-01-01\') FROM visit_days d) AND ' . self::REAL . '
+             GROUP BY DATE(v.created_at)'
+        )->rowCount();
+    }
+
+    /** The newest months, from the sums. @return list<array{month: string, views: int, visitors: float, members: float, seconds: int}> */
+    public function monthly(int $months = 24): array
+    {
+        return array_map(static fn (array $r): array => ['month' => (string) $r['month'], 'views' => (int) $r['views'], 'visitors' => (float) $r['visitors'], 'members' => (float) $r['members'], 'seconds' => (int) $r['seconds']], $this->db->all(
+            "SELECT DATE_FORMAT(day, '%Y-%m') AS month, SUM(views) AS views, SUM(visitors) / COUNT(*) AS visitors, SUM(members) / COUNT(*) AS members, SUM(seconds) AS seconds
+             FROM visit_days GROUP BY month ORDER BY month DESC LIMIT " . max(1, min(120, $months))
+        ));
+    }
 }

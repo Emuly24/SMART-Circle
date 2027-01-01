@@ -72,7 +72,7 @@ done
 HDRS=$(curl -s -D - -o /dev/null "$BASE/")
 check "CSP header"                       "Content-Security-Policy: default-src 'self'" "$HDRS"
 check "frame protection header"          "X-Frame-Options: DENY" "$HDRS"
-check "session cookie is HttpOnly"       "HttpOnly" "$HDRS"
+check "session cookie is HttpOnly"       "HttpOnly" "$(curl -s -D - -o /dev/null "$BASE/login")"
 check "stylesheet served"                "200" "$(status "$BASE/assets/css/app.css")"
 check "logo served"                      "200" "$(status "$BASE/assets/brand/logo-horizontal.svg")"
 check "font served"                      "200" "$(status "$BASE/assets/fonts/inter-regular.woff2")"

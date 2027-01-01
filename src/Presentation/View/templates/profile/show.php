@@ -82,6 +82,14 @@ $roles = ['tutor' => 'Admin', 'team' => 'SMART Circle Team', 'student' => 'Stude
             <label class="choice choice--block"><input type="checkbox" name="email_notifications" value="1" <?= (int) ($user['email_notifications'] ?? 1) === 1 ? 'checked' : '' ?>> Also send my notifications to this email</label>
             <div class="form-actions"><button type="submit" class="btn btn--small">Save</button></div>
         </form>
+        <?php if (($pushKey ?? '') !== ''): ?>
+            <div class="card" id="push" data-key="<?= e($pushKey) ?>">
+                <h2 class="h3">Messages on this device</h2>
+                <p class="muted">Hear about a new lesson, an answer or a mark also when the site is closed. Only the title is shown, because phones are shared. Logging out switches it off.</p>
+                <p role="status"></p>
+                <div class="form-actions"><button type="button" class="btn btn--small" hidden>Switch on for this device</button></div>
+            </div>
+        <?php endif; ?>
         <?php if (!empty($devices)): ?>
             <div class="card" id="devices">
                 <h2 class="h3">Devices with the app</h2>
@@ -97,3 +105,4 @@ $roles = ['tutor' => 'Admin', 'team' => 'SMART Circle Team', 'student' => 'Stude
     </div>
 </section>
 <script src="<?= e($asset('js/photo.js')) ?>" defer></script>
+<?php if (($pushKey ?? '') !== ''): ?><script type="module" src="<?= e($asset('js/push.js')) ?>"></script><?php endif; ?>

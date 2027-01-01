@@ -28,6 +28,13 @@ if ('serviceWorker' in navigator && 'caches' in window) {
     }).catch(() => { /* the site works without it */ });
 }
 
+// Messages to this device stop when its person logs out, or when somebody else signs in.
+document.querySelectorAll('form[action="/logout"]').forEach((f) => f.addEventListener('submit', () => { if (recall('sc-push')) remember('sc-push', 'stop'); }));
+const told = recall('sc-push');
+if (told && 'serviceWorker' in navigator && (told === 'stop' || (user !== '' && told !== user && !document.querySelector('.practice-bar')))) {
+    navigator.serviceWorker.getRegistration().then((r) => r?.pushManager?.getSubscription()).then((s) => s?.unsubscribe()).then(() => remember('sc-push', null)).catch(() => {});
+}
+
 // ----- No internet, and what waits -----
 const strip = document.createElement('p');
 strip.className = 'net-strip no-print';

@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+# End-to-end test of the story: /tour and /join in both languages, the map, the links to them, and the people on empty pages.
+#   BASE_URL=... MYSQL="..." tools/e2e-story.sh      Needs an installed server; changes nothing. Follows FEATURES.
+set -euo pipefail
+BASE="${BASE_URL:?}"; PASS=0; FAIL=0
+check() { if [[ "$3" == *"$2"* ]]; then PASS=$((PASS+1)); echo "  ok   $1"; else FAIL=$((FAIL+1)); echo "  FAIL $1 (expected '$2', got '${3:0:200}')"; fi; }
+refute() { if [[ "$3" != *"$2"* ]]; then PASS=$((PASS+1)); echo "  ok   $1"; else FAIL=$((FAIL+1)); echo "  FAIL $1 (did not expect '$2')"; fi; }
+code() { curl -s -o /dev/null -w '%{http_code}' "$@"; }
+
+if [[ "${FEATURES:-}" == off ]]; then
+    check "no tour" 404 "$(code "$BASE/tour")"; check "no join page" 404 "$(code "$BASE/join")"; check "no map" 404 "$(code "$BASE/tour/map.pdf")"
+    H=$(curl -s "$BASE/"); refute "no links to them" 'href="/tour"' "$H"; refute "  nor to join" 'href="/join"' "$H"
+    refute "errors without a picture" 'class="figure"' "$(curl -s "$BASE/nowhere")"
+else
+    P=$(curl -s "$BASE/tour"); check "the tour" "See how it works" "$P"; check "  first scene" 'id="scene-apply"' "$P"; check "  last scene" 'id="scene-share"' "$P"
+    check "  36 scenes" "36" "$(grep -o 'id="scene-[a-z_0-9]*"' <<<"$P" | grep -vc 'scene-end')"
+    check "  the code to join" "/join" "$P"; refute "  no inline styles" ' style="' "$P"
+    check "in Chichewa" "Onani mmene zimayendera" "$(curl -s "$BASE/tour?lang=ny")"; check "  another language: English" "See how it works" "$(curl -s "$BASE/tour?lang=xx")"
+    J=$(curl -s "$BASE/join"); check "the join page" "What parents should know" "$J"; check "  says what matters" "no strangers can message your child" "$J"; check "  in Chichewa" "Zimene makolo ayenera kudziwa" "$(curl -s "$BASE/join?lang=ny")"
+    check "the map" "How SMART Circle fits together" "$(curl -s "$BASE/tour/map")"; check "  as a PDF" "%PDF" "$(curl -s "$BASE/tour/map.pdf" | head -c 4)"; check "  again, from the kept copy" "%PDF" "$(curl -s "$BASE/tour/map.pdf" | head -c 4)"
+    H=$(curl -s "$BASE/"); check "the home page leads to the tour" 'href="/tour"' "$H"; check "  and to the join page" 'href="/join"' "$H"
+    check "a wrong address: Osman thinks along" 'class="figure"' "$(curl -s "$BASE/nowhere")"
+    F=$(grep -o '/media/[^"]*\.mp4' <<<"$P$J" | head -1 || true)
+    if [[ -n "$F" ]]; then check "the film can be downloaded" 200 "$(code "$BASE$F")"; fi
+fi
+echo; echo "$PASS passed, $FAIL failed"; [[ $FAIL == 0 ]]

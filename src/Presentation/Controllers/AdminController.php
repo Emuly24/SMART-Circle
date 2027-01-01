@@ -62,7 +62,7 @@ final class AdminController
     {
         return Response::html($this->view->render('studio/practice', [
             'title' => 'Try as',
-            'labels' => PracticeService::LABELS,
+            'labels' => $this->practice->labels(),
             'exists' => $this->practice->exists(),
         ]));
     }
@@ -73,7 +73,7 @@ final class AdminController
         $userId = $this->practice->account($request->input('as'), $adminId) ?? throw new HttpException(404);
         $this->session->login($userId);
         $this->session->set('practice_admin', $adminId);
-        $this->session->flash('info', 'You are now trying SMART Circle as ' . (PracticeService::LABELS[$request->input('as')] ?? 'a practice account') . '.');
+        $this->session->flash('info', 'You are now trying SMART Circle as ' . ($this->practice->labels()[$request->input('as')] ?? 'a practice account') . '.');
 
         return Response::redirect('/dashboard');
     }

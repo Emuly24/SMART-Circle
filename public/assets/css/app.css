@@ -2190,3 +2190,42 @@ button.writer__tip { cursor: pointer; }
 }
 html[data-motion="reduce"]::view-transition-group(*), html[data-motion="reduce"]::view-transition-old(*), html[data-motion="reduce"]::view-transition-new(*) { animation: none; }
 .minimal .card section + section, .minimal .card section + p { margin-top: 16px; }
+
+/* ---------- The people of the SMART Circle story (Presentation/Story/Figures.php, brand/characters) ---------- */
+:root {
+    --fig-skin-1: #C68A5C; --fig-skin-1-shade: #AD7347;
+    --fig-skin-2: #96603A; --fig-skin-2-shade: #7D4D2C;
+    --fig-skin-3: #6B4127; --fig-skin-3-shade: #56321C;
+    --fig-hair: #1E1A1D; --fig-grey: #8B8F99; --fig-face: #1B1216; --fig-laugh: #FFFFFF;
+    --fig-navy: #233A66; --fig-olive: #6B7A3A; --fig-trousers: #3B4358; --fig-white: #FFFFFF; --fig-line: #AEB9C9; --fig-shade: rgba(20, 33, 61, .16);
+    --fig-blue: #1D4E89; --fig-green: #1F9D6B; --fig-amber: #F2A900; --fig-orange: #C2410C; --fig-purple: #7B3FA0; --fig-pink: #BE185D; --fig-ink: #14213D; --fig-screen: #CFE3F8;
+}
+.fig-skin1 { --fig-skin: var(--fig-skin-1); --fig-skin-shade: var(--fig-skin-1-shade); }
+.fig-skin2 { --fig-skin: var(--fig-skin-2); --fig-skin-shade: var(--fig-skin-2-shade); }
+.fig-skin3 { --fig-skin: var(--fig-skin-3); --fig-skin-shade: var(--fig-skin-3-shade); }
+.fig-wear-blue { --fig-wear: var(--fig-blue); } .fig-wear-green { --fig-wear: var(--fig-green); } .fig-wear-amber { --fig-wear: var(--fig-amber); }
+.fig-wear-orange { --fig-wear: var(--fig-orange); } .fig-wear-purple { --fig-wear: var(--fig-purple); } .fig-wear-pink { --fig-wear: var(--fig-pink); }
+.fig-wear-navy { --fig-wear: var(--fig-navy); } .fig-wear-olive { --fig-wear: var(--fig-olive); }
+.fig-skin { fill: var(--fig-skin); } .fig-skin-dark { fill: var(--fig-skin-shade); } .fig-hair { fill: var(--fig-hair); } .fig-grey { fill: var(--fig-grey); }
+.fig-top { fill: var(--fig-wear); } .fig-white { fill: var(--fig-white); stroke: var(--fig-line); stroke-width: 1; } .fig-trousers { fill: var(--fig-trousers); } .fig-shoe, .fig-ink, .fig-belt { fill: var(--fig-ink); } .fig-sock { fill: var(--fig-white); }
+.fig-wrap { fill: var(--fig-amber); } .fig-wear-amber .fig-wrap { fill: var(--fig-orange); } .fig-spark { fill: var(--fig-amber); } .fig-screen { fill: var(--fig-screen); } .fig-cover { fill: var(--fig-blue); } .fig-shadow { fill: var(--fig-shade); }
+.fig-cheek { fill: var(--fig-orange); opacity: .28; } .fig-laugh { fill: var(--fig-laugh); stroke: var(--fig-face); stroke-width: 2; stroke-linejoin: round; }
+.fig-limb { fill: none; stroke: var(--fig-skin); stroke-width: 12; stroke-linecap: round; stroke-linejoin: round; } .fig-limb--leg { stroke-width: 13; }
+.fig-sleeve { fill: none; stroke: var(--fig-wear); stroke-width: 16; stroke-linecap: round; stroke-linejoin: round; }
+.fig--alice .fig-sleeve, .fig--tadala .fig-sleeve, .fig--taina .fig-sleeve, .fig--amayi .fig-sleeve { stroke: var(--fig-white); }
+.fig-line, .fig-fold, .fig-weave, .fig-face, .fig-pen, .fig-ring, .fig-braid, .fig-glasses { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.fig-line { stroke: var(--fig-line); stroke-width: 1.6; } .fig-fold { stroke: var(--fig-shade); stroke-width: 2; } .fig-weave { stroke: var(--fig-ink); stroke-width: 2.4; opacity: .55; }
+.fig-face { stroke: var(--fig-face); stroke-width: 2.6; } .fig-face--thin { stroke-width: 1.9; } .fig-pen { stroke: var(--fig-amber); stroke-width: 4; } .fig-ring { stroke: var(--fig-white); stroke-width: 3; }
+.fig-braid { stroke: var(--fig-grey); stroke-width: 1.5; stroke-dasharray: 3 5; } .fig-glasses { stroke: var(--fig-white); stroke-width: 1.8; }
+.figure { display: block; width: auto; height: 150px; margin-inline: auto; }
+@media (prefers-reduced-motion: no-preference) {
+    .fig-eyes { transform-box: fill-box; transform-origin: center; animation: fig-blink 4.6s infinite; }
+    .fig-arm--wave { transform-origin: 27px -156px; animation: fig-wave 1.3s ease-in-out infinite alternate; }
+    .fig-arm--write { animation: fig-write .7s ease-in-out infinite alternate; }
+    .fig-body { animation: fig-breathe 2.6s ease-in-out infinite alternate; }
+}
+@keyframes fig-blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+@keyframes fig-wave { from { transform: rotate(-5deg); } to { transform: rotate(9deg); } }
+@keyframes fig-write { from { transform: translate(0, 0); } to { transform: translate(2px, 3px); } }
+@keyframes fig-breathe { from { transform: translateY(0); } to { transform: translateY(1.6px); } }
+@media print { .fig * { animation: none !important; } }

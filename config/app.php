@@ -45,6 +45,9 @@ return [
         'install_token'      => '',
     ],
 
+    // Keys for messages to phones (flag realtime_push), made with bin/push-keys.php. Only in secrets.php.
+    'push' => ['public_key' => '', 'private_key' => ''],
+
     'mail' => [
         // Zoho SMTP (outbound only; replies arrive in the Zoho inbox).
         'host'       => 'smtp.zoho.com',

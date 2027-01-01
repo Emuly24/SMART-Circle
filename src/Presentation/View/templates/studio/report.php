@@ -87,6 +87,17 @@ $statusLabel = static fn (string $s): string => ucfirst(str_replace('_', ' ', $s
             </div>
         </div>
 
+        <?php if (!empty($r['months'])): ?>
+        <div class="card section-card" id="months">
+            <h2 class="h3">Month by month</h2>
+            <p class="muted">Only sums, kept for good. The single visits behind them are deleted after <?= e(\SmartCircle\Application\Admin\VisitTracker::KEEP_DAYS) ?> days.</p>
+            <div class="table-wrap"><table class="table">
+                <thead><tr><th>Month</th><th>Pages seen</th><th>Visitors a day</th><th>Members a day</th><th>Time on the site</th></tr></thead>
+                <tbody><?php foreach ($r['months'] as $m): ?><tr><th scope="row"><?= e(date('F Y', (int) strtotime($m['month'] . '-01'))) ?></th><td><?= e(number_format($m['views'])) ?></td><td><?= e(round($m['visitors'], 1)) ?></td><td><?= e(round($m['members'], 1)) ?></td><td><?= e(\SmartCircle\Application\Admin\ActivityReportService::duration((float) $m['seconds'])) ?></td></tr><?php endforeach; ?></tbody>
+            </table></div>
+        </div>
+        <?php endif; ?>
+
         <?php if (!empty($r['visits'])): $v = $r['visits']; $maxDay = max([1, ...array_column($v['daily'], 'views')]); $dur = [\SmartCircle\Application\Admin\ActivityReportService::class, 'duration']; ?>
         <div class="card section-card report-visits" id="visits">
             <h2 class="h3">Site visits</h2>

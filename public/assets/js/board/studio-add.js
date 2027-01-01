@@ -136,6 +136,7 @@ function setUpPoints(input, paper, put, close) {
 
 function setUpNotes(open, put, startSlides) {
     let notes = null;
+    let deeper = new Map();     // note id => parts that the site found further on in their text
     const list = $('#notes-list');
     const search = $('#notes-search');
     const subject = $('#notes-subject');
@@ -148,7 +149,8 @@ function setUpNotes(open, put, startSlides) {
         for (const n of notes) {
             if ((subject.value && n.subject !== subject.value) || (form.value && String(n.form) !== form.value)) continue;
             const about = `${n.title} ${n.topic} ${n.subject} form ${n.form} ${n.kind}`.toLowerCase();
-            const parts = n.parts.map((p, i) => ({ ...p, i })).filter((p) => words.every((w) => about.includes(w) || p.title.toLowerCase().includes(w) || p.text.toLowerCase().includes(w)));
+            const parts = n.parts.map((p, i) => ({ ...p, i }))
+                .filter((p) => deeper.get(n.id)?.includes(p.i) || words.every((w) => about.includes(w) || p.title.toLowerCase().includes(w) || p.text.toLowerCase().includes(w)));
             if (parts.length) found.push([n, parts]);
         }
         if (found.length === 0) {
@@ -216,6 +218,21 @@ function setUpNotes(open, put, startSlides) {
             message(String(err.message).includes('403') ? 'Written notes are for tutors. You can still add pictures and tables.' : 'Your notes could not be loaded. Check the connection and open this again.');
         }
     };
+    // The list here holds the beginning of every part and answers at once; the site looks through the whole text.
+    let asked = 0;
+    const searchDeeper = async () => {
+        const mine = ++asked;
+        const words = search.value.trim();
+        await new Promise((r) => setTimeout(r, 350));
+        if (mine !== asked || !navigator.onLine) return;
+        try {
+            const { found } = words.length < 3 ? { found: [] } : await getJson(`/studio/notes/board-search?q=${encodeURIComponent(words)}`);
+            if (mine !== asked) return;
+            deeper = new Map(found.map((f) => [f.id, f.parts]));
+            show();
+        } catch (e) { /* the list on the device still answers */ }
+    };
+    search.addEventListener('input', () => { deeper = new Map(); searchDeeper(); });
     [search, subject, form].forEach((f) => f.addEventListener('input', () => { if (notes) show(); }));
     $('#notes-open').addEventListener('click', () => {
         open('#notes-panel', $('#add-menu'));

@@ -97,6 +97,53 @@ final class NoteRepository
         return $this->db->all("SELECT id, note_id, type, body FROM note_blocks WHERE type IN ('text', 'image') ORDER BY note_id, sort_order, id");
     }
 
+    /**
+     * Text blocks that hold every one of the words (letters and digits only), by the beginning of a word.
+     * @param list<string> $words
+     * @return list<int> block ids
+     */
+    public function searchBlocks(array $words, bool $indexed, int $limit = 200): array
+    {
+        $words = array_slice(array_values(array_filter($words, static fn (string $w): bool => preg_match('/^[\p{L}\p{N}]{2,40}$/u', $w) === 1)), 0, 6);
+        if ($words === []) {
+            return [];
+        }
+        $limit = max(1, min(500, $limit));
+        // The index leaves out words of one or two letters, so those search the slow way.
+        if ($indexed && min(array_map('mb_strlen', $words)) >= 3) {
+            try {
+                return $this->ids("SELECT id FROM note_blocks WHERE type IN ('text', 'image') AND MATCH (body) AGAINST (? IN BOOLEAN MODE) LIMIT $limit",
+                    [implode(' ', array_map(static fn (string $w): string => '+' . $w . '*', $words))]);
+            } catch (\PDOException $e) {
+                if (!$this->makeIndex($e)) {
+                    throw $e;
+                }
+
+                return $this->searchBlocks($words, true, $limit);
+            }
+        }
+
+        return $this->ids("SELECT id FROM note_blocks WHERE type IN ('text', 'image')" . str_repeat(' AND body LIKE ?', count($words)) . " ORDER BY id DESC LIMIT $limit",
+            array_map(static fn (string $w): string => '%' . $w . '%', $words));
+    }
+
+    /** The first search after switching full_text_search on makes the index. 1191 = there is none. */
+    private function makeIndex(\PDOException $e): bool
+    {
+        if (($e->errorInfo[1] ?? 0) !== 1191) {
+            return false;
+        }
+        $this->db->run('ALTER TABLE note_blocks ADD FULLTEXT KEY ft_note_blocks_body (body)');
+
+        return true;
+    }
+
+    /** @param list<string> $values @return list<int> */
+    private function ids(string $sql, array $values): array
+    {
+        return array_map('intval', array_column($this->db->all($sql, $values), 'id'));
+    }
+
     /** @return array<string, mixed>|null */
     public function block(int $id): ?array
     {

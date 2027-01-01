@@ -32,7 +32,7 @@ $acc = $q['accuracy'] ?? ['answered' => 0, 'correct' => 0];
         <?php endif; ?>
 
         <?php if ($q === null || $q['questions'] === []): ?>
-            <div class="card"><p class="muted">No questions are ready for you yet. They come from topics your school has taught; check back after the next lessons.</p></div>
+            <div class="card"><?= $figure('alice', 'think', 'think') ?><p class="muted">No questions are ready for you yet. They come from topics your school has taught; check back after the next lessons.</p></div>
         <?php else: ?>
             <?php if ($q['done_this_week'] && $results === null): ?><p class="note">You have done this week’s Quick 5. Here are five more for extra practice.</p><?php endif; ?>
             <form method="post" action="/quick5" class="exam-form">

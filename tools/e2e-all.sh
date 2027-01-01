@@ -16,6 +16,7 @@ PRE="sce2e_"; [[ "$FEATURES" == default ]] || PRE="sce2e_${FEATURES}_"  # so tha
 CLIENT="$(command -v mariadb || command -v mysql)"; DUMP="$(command -v mariadb-dump || command -v mysqldump)"
 CONN=(-h"$HOST" -P"$DBPORT" -u"$DBU"); [[ -z "$DBP" ]] || CONN+=(-p"$DBP")
 TOKEN="e2e-install-token-0123456789"
+PUSH_KEYS="$(php "$ROOT/bin/push-keys.php")"   # new ones for every run
 
 secrets() { # dir db port smtp-port -> secrets.php
     cat > "$1/secrets.php" <<PHP
@@ -29,6 +30,7 @@ return [
   'guard' => ['per_ip' => ${PER_IP:-1000}],
   'mail' => ['host' => '127.0.0.1', 'port' => $4, 'encryption' => 'none', 'username' => '$( [[ "$4" == 0 ]] || echo test )', 'password' => '$( [[ "$4" == 0 ]] || echo test-only )', 'from_email' => 'smartcircle@zohomail.com'],
   'paths' => ['storage' => '$1/storage'],
+  $PUSH_KEYS
   'features' => '$FEATURES' === 'default' ? [] : array_fill_keys(\$flags, '$FEATURES' === 'on'),
 ];
 PHP

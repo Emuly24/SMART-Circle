@@ -22,6 +22,7 @@ final class ActivityReportService
     public function __construct(
         private readonly ReportRepository $reports,
         private readonly ?VisitRepository $visits = null,
+        private readonly bool $history = false,
     ) {
     }
 
@@ -116,6 +117,7 @@ final class ActivityReportService
             'quiet' => $this->reports->quietStudents(),
             'audit' => $this->reports->auditLog($a, $b),
             'visits' => $this->visitReport($a, $b),
+            'months' => $this->history && $this->visits !== null ? $this->visits->monthly() : [],
         ];
     }
 

@@ -6,9 +6,11 @@ namespace SmartCircle\Application\Jobs;
 
 use SmartCircle\Application\Actions\TutorActionNotifier;
 use SmartCircle\Application\Mail\MailService;
+use SmartCircle\Application\Notifications\PushService;
 use SmartCircle\Application\Students\DigestService;
 use SmartCircle\Application\Students\SeatCheckService;
 use SmartCircle\Data\Repositories\MailRepository;
+use SmartCircle\Data\Repositories\VisitRepository;
 
 /**
  * Scheduled work without cron: after a page has been sent, whichever job is due runs once
@@ -22,6 +24,8 @@ final class JobRunner
         private readonly DigestService $digest,
         private readonly MailService $mail,
         private readonly ?TutorActionNotifier $actions = null,
+        private readonly ?PushService $push = null,
+        private readonly ?VisitRepository $visits = null,
     ) {
     }
 
@@ -43,7 +47,29 @@ final class JobRunner
                 $this->jobs->jobResult('actions', 'Emailed ' . $n . ' waiting item' . ($n === 1 ? '' : 's'));
             }
         }
+        if ($this->visits !== null && $this->jobs->claimJob('visit_days')) {
+            $this->jobs->jobResult('visit_days', 'Added up ' . $this->visits->addUpDays() . ' days');
+        }
         $this->mail->runIfDue();
+        if ($this->push !== null && $this->push->key() !== '' && ($this->jobs->claimJob('push') || $somethingNew)) {
+            $n = $this->push->run();
+            if ($n > 0) {
+                $this->jobs->jobResult('push', 'Told ' . $n . ' device' . ($n === 1 ? '' : 's'));
+            }
+        }
+    }
+
+    /** From bin/jobs.php, the server's own timer. */
+    public function runFromTimer(): void
+    {
+        $this->jobs->touchJob('worker');
+        $this->runDue();
+    }
+
+    /** Does the server's own timer do the work? When it has been silent for 10 minutes, visits start it again. */
+    public function timerRuns(): bool
+    {
+        return $this->jobs->ranWithin('worker', 10);
     }
 
     /** @return array<string, mixed>|null */

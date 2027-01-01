@@ -12,13 +12,13 @@ use SmartCircle\Application\Auth\AuthService;
 use SmartCircle\Application\Notifications\NotificationService;
 use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\Csrf;
+use SmartCircle\Presentation\Http\NotificationStream;
 use SmartCircle\Presentation\Http\Request;
 use SmartCircle\Presentation\Http\Response;
 
 /** Signing in, devices, notifications and sync. */
 final class AccountApi
 {
-    private const STREAM_SECONDS = 25;
 
     /** @param \Closure(): void $letGo ends the session, so that a long answer does not hold up the person's other pages */
     public function __construct(
@@ -127,26 +127,8 @@ final class AccountApi
     /** New notifications as they are made. Ends after 25 seconds; the app connects again with Last-Event-ID. */
     public function stream(Request $request): Response
     {
-        $uid = $this->uid();
-        $last = $request->header('Last-Event-ID');
-        $after = ctype_digit($last) ? (int) $last : (int) ($this->notifications->page($uid, null, 1)[0]['id'] ?? 0);
         ($this->letGo)();
 
-        return Response::stream(function () use ($uid, $after): void {
-            $end = microtime(true) + self::STREAM_SECONDS;
-            echo "retry: 3000\n\n";
-            do {
-                foreach ($this->notifications->since($uid, $after) as $n) {
-                    $after = (int) $n['id'];
-                    echo "id: $after\nevent: notification\ndata: " . json_encode(Shapes::notification($n), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . "\n\n";
-                }
-                echo ": here\n\n";
-                flush();
-                if (connection_aborted() === 1) {
-                    return;
-                }
-                sleep(2);
-            } while (microtime(true) < $end);
-        }, 'text/event-stream')->withHeader('X-Accel-Buffering', 'no');
+        return NotificationStream::open($request, $this->notifications, $this->uid());
     }
 }

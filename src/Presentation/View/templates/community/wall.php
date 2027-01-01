@@ -26,7 +26,7 @@ $status = ['pending' => 'Waiting for the tutor', 'visible' => 'On the wall', 'hi
             </form>
             <?php if ($mine !== []): ?><p class="muted">Your photos: <?php foreach ($mine as $m): ?><span class="chip"><?= e($status[$m['status']] ?? '') ?></span> <?php endforeach; ?></p><?php endif; ?>
         <?php endif; ?>
-        <?php if ($posts === []): ?><div class="card"><p>No photos yet. Be the first!</p></div><?php else: ?>
+        <?php if ($posts === []): ?><div class="card"><?= $figure('angella', 'wave', 'glad') ?><p>No photos yet. Be the first!</p></div><?php else: ?>
             <ul class="wall-grid"><?php foreach ($posts as $p): ?>
                 <li><figure class="wall-card<?= $p['featured'] ? ' wall-card--featured' : '' ?>"><img src="/community/wall/<?= e($p['id']) ?>/photo" alt="<?= e($p['caption']) ?>" loading="lazy">
                     <figcaption><?= $p['featured'] ? '⭐ ' : '' ?><?= e($p['caption']) ?><br><span class="muted"><?= e($p['author']) ?><?= $p['topic_title'] ? ' · ' . e($p['topic_title']) : '' ?></span>

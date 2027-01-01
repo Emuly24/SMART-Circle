@@ -29,7 +29,7 @@ $kb = static fn (int $bytes): string => $bytes >= 1048576 ? round($bytes / 10485
         </form>
 
         <?php if ($notes === [] && $handouts === []): ?>
-            <div class="card"><p>No handouts here yet<?= $filters['form'] !== null || $filters['subject'] !== null ? ' for this choice. Try all forms or all subjects' : '. New ones are added as lessons are recorded' ?>.</p></div>
+            <div class="card"><?= $figure('tadala', 'think', 'think') ?><p>No handouts here yet<?= $filters['form'] !== null || $filters['subject'] !== null ? ' for this choice. Try all forms or all subjects' : '. New ones are added as lessons are recorded' ?>.</p></div>
         <?php endif; ?>
 
         <?php if ($notes !== []): ?>

@@ -26,17 +26,18 @@ Admitted students get everything; the public gets free PDF handouts from each le
   signed-in role. Practice accounts (`users.is_practice`) exist only for the admin's "Try as" test mode.
 - **Alumni Bridge:** alumni are helped with their own applications first; until the tutor or coordinator marks them as settled in, they
   give no advice in their own words (`AlumniBridgeService::voice`, `docs/alumni.md`).
-- Brand: logo, colours and typography in `brand/README.md` — use them everywhere.
+- Brand: logo, colours and typography in `brand/README.md` — use them everywhere. The people of the story are fixed: `brand/characters.md`.
 
 ## 2. Layout and layers
 
 ```
 public/            Web root: index.php (front controller), assets/ (css, js, fonts, brand)
-src/Presentation/  HTTP in, HTML/JSON out: App, Http/, Middleware/, Controllers/, View/templates/
+src/Presentation/  HTTP in, HTML/JSON out: App, Http/, Middleware/, Controllers/, View/templates/, Api/ (docs/api.md), Story/ (docs/story.md)
 src/Application/   Use-cases and rules, grouped by domain (Auth, Install, ...)
 src/Data/          Database, session handler, migrator, Repositories/
 src/Support/       Cross-cutting helpers (Config, Logger, PhoneNumber, e())
 config/            app.php (defaults), bootstrap.php (autoload + config)
+bin/               Command line only, for a stronger host: jobs.php (cron), push-keys.php (docs/upgrades.md)
 database/migrations/  NNNN_name.sql, applied in order by the web installer / admin page
 database/english/     Word lists of the English section, written by tools/build-english.php (docs/english.md)
 database/practice/    Practice drafts for every topic; a tutor publishes them (docs/practice.md)

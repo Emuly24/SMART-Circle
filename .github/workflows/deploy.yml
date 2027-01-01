@@ -27,6 +27,9 @@ jobs:
           composer install --no-interaction --no-progress
           vendor/bin/phpunit
 
+      - name: The story is complete
+        run: tools/build_videos.sh --dry-run
+
       - name: The lesson board's own tests
         run: node --test tests/js/*.test.mjs
 

@@ -11,7 +11,7 @@ namespace SmartCircle\Application\Home;
  */
 final class OfflineRules
 {
-    private const PUBLIC = '#^/($|about$|philosophy$|team$|alumni-bridge$|library(/|$)|playground(/|$)|results$|safeguarding$|english($|/(?!writing/mine)))#';
+    private const PUBLIC = '#^/($|about$|tour(/map)?$|join$|philosophy$|team$|alumni-bridge$|library(/|$)|playground(/|$)|results$|safeguarding$|english($|/(?!writing/mine)))#';
     private const MEMBERS = '#^/(notes|lessons|topics)($|/\d+$)#';
     private const MONTH = 30 * 86400;
 

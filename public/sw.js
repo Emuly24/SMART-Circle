@@ -139,3 +139,17 @@ self.addEventListener('fetch', (event) => {
         event.respondWith(fetch(req).catch(() => caches.open(SAVED).then((c) => c.match(req)).then((hit) => hit || Response.error())));
     }
 });
+
+// ----- Messages while the site is closed (flag realtime_push) -----
+self.addEventListener('push', (event) => {
+    let d = {};
+    try { d = event.data.json(); } catch (e) { /* shown without words of its own */ }
+    event.waitUntil(self.registration.showNotification('SMART Circle', { body: d.title || 'There is something new for you.', icon: '/assets/brand/icon-192.png', tag: 'news', data: typeof d.link === 'string' && /^\/(?![/\\])/.test(d.link) ? d.link : '/notifications' }));
+});
+self.addEventListener('notificationclick', (event) => {
+    event.notification.close();
+    event.waitUntil(self.clients.matchAll({ type: 'window' }).then((open) => {
+        const page = open.find((c) => c.visibilityState === 'visible') || open[0];
+        return page ? page.navigate(event.notification.data).then((c) => c && c.focus()) : self.clients.openWindow(event.notification.data);
+    }));
+});

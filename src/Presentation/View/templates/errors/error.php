@@ -7,6 +7,7 @@
 ?>
 <section class="section">
     <div class="container narrow center">
+        <?= isset($figure) ? $figure('osman', (int) $status === 404 ? 'think' : 'wave', 'kind') : '' ?>
         <p class="error-code"><?= e($status) ?></p>
         <h1><?= e($message) ?></h1>
         <?php if ($detail !== ''): ?>

@@ -22,14 +22,14 @@
                     <a class="btn btn--ghost" href="/about">Our story</a>
                 <?php elseif ($isOpen): ?>
                     <a class="btn btn--green" href="/apply">Apply now. It's free</a>
-                    <a class="btn btn--ghost" href="/about">How it works</a>
+                    <a class="btn btn--ghost" href="<?= !empty($tourOn) ? '/tour' : '/about' ?>">How it works</a>
                 <?php else: ?>
                     <a class="btn" href="/about">How it works</a>
                     <span class="hero__note">Applications open soon</span>
                 <?php endif; ?>
             </div>
             <?php if ($member === null): ?>
-                <p class="hero__links"><a href="/apply/status">Check my application</a> · <a href="/welcome">Admitted? Set up my account</a></p>
+                <p class="hero__links"><a href="/apply/status">Check my application</a> · <a href="/welcome">Admitted? Set up my account</a><?php if (!empty($joinOn)): ?> · <a href="/join">For parents, in one minute</a><?php endif; ?></p>
             <?php else: ?>
                 <p class="hero__links">Welcome back, <?= e(explode(' ', (string) ($member['user']['full_name'] ?? ''))[0]) ?>.</p>
             <?php endif; ?>

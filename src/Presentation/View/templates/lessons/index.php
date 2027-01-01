@@ -15,7 +15,7 @@
         <?php endif; ?>
 
         <?php if ($lessons === []): ?>
-            <div class="card"><p>No lessons have been published yet.</p></div>
+            <div class="card"><?= $figure('alice', 'book') ?><p>No lessons have been published yet.</p></div>
         <?php else: ?>
             <div class="lesson-grid">
                 <?php foreach ($lessons as $lesson): ?>

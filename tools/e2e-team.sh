@@ -193,9 +193,21 @@ check "  back to admin"                    "303" "$(post "$TJ" / /practice/visit
 check "  admin again"                      "dashboard-summary" "$(curl -s -b "$TJ" "$BASE/dashboard")"
 refute "  no visitor bar"                  "Visitor preview" "$(curl -s -b "$TJ" "$BASE/dashboard")"
 check "a stranger cannot use the way back" "403" "$(post "$WORK/stranger.txt" / /practice/visitor/leave | cut -c1-3)"
-check "  practice users exist"             "8" "$(sql "SELECT COUNT(*) FROM users WHERE is_practice=1")"
+check "  practice users exist"             "$([[ "${FEATURES:-}" == off ]] && echo 8 || echo 13)" "$(sql "SELECT COUNT(*) FROM users WHERE is_practice=1")"
 check "practice accounts cannot log in"    "422" "$(login "$WORK/p.txt" 0100000001 anything123)"
 check "reset practice data"                "303" "$(post "$TJ" /studio/practice /studio/practice/reset | cut -c1-3)"
+if [[ "${FEATURES:-}" != off ]]; then
+    post "$TJ" /studio/practice /studio/practice/enter --data-urlencode as=partner >/dev/null
+    check "Mrs. Sokoloku has notes to check"  "The cell (practice)" "$(curl -s -b "$TJ" "$BASE/partner/reviews")"
+    check "  an invitation"                   "1" "$(sql "SELECT COUNT(*) FROM guest_invitations g JOIN users u ON u.id=g.user_id WHERE u.is_practice=1")"
+    check "  and nothing is published"        "0 0" "$(sql "SELECT (SELECT COUNT(*) FROM notes n JOIN users u ON u.id=n.created_by WHERE u.is_practice=1 AND n.status<>'draft'), (SELECT COUNT(*) FROM alumni_story_cards s JOIN users u ON u.id=s.user_id WHERE u.is_practice=1 AND s.status<>'pending')")"
+    post "$TJ" /dashboard /practice/leave >/dev/null
+    for who in tadala partner2 team2 alumni alumni2 alumni3 head; do
+        post "$TJ" /studio/practice /studio/practice/enter --data-urlencode as=$who >/dev/null
+        check "  $who has a home page"        "(practice)" "$(curl -s -b "$TJ" "$BASE/dashboard")"; post "$TJ" /dashboard /practice/leave >/dev/null
+    done
+    post "$TJ" /studio/practice /studio/practice/reset >/dev/null
+fi
 check "  all gone"                         "0 0" "$(sql "SELECT (SELECT COUNT(*) FROM users WHERE is_practice=1), (SELECT COUNT(*) FROM schools WHERE is_practice=1)")"
 
 echo "Settings and backup"

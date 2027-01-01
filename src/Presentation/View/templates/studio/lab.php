@@ -35,7 +35,7 @@
                 <button type="button" class="menu__item" data-tool="arrow" title="Arrow: drag">➜ Arrow</button>
                 <button type="button" class="menu__item" data-tool="rect" title="Box: drag (nearly square becomes a square)">▭ Box</button>
                 <button type="button" class="menu__item" data-tool="ellipse" title="Circle or oval: drag">◯ Circle</button>
-                <button type="button" class="menu__item" id="shapes-open" title="Ready-made illustrations for every subject">🔌 Ready-made shapes…</button>
+                <button type="button" class="menu__item" id="shapes-open"<?= empty($shapesOn) ? ' hidden' : '' ?> title="Ready-made illustrations for every subject">🔌 Ready-made shapes…</button>
                 <button type="button" class="menu__item" id="objects-open">🧮 Maths and science objects… <small>long division, angles, graphs, equations, circuits; change the values any time</small></button>
                 <button type="button" class="menu__item" id="practical-open">🧪 Practical… <small>steps to tick off, with the diagram</small></button>
             </div>

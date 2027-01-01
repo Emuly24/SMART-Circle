@@ -43,7 +43,9 @@ Never start a stage on a failing suite (`tools/e2e-all.sh`).
    The English pages and their playground are done (`docs/english.md`; the tutor approved the design).
 6. **People:** partner teachers are done: classes and ticks per class, syllabus suggestions with versions, comments on notes, progress as numbers, guest invitations (flags `partner_*` in `docs/upgrades.md`). The head teacher view is done (`head_teacher_view`). The Alumni Bridge is done (`alumni_bridge`, `docs/alumni.md`). Action emails are done (`tutor_action_email`, `action_queue_admin`, `docs/email.md`).
 7. **Everywhere:** livelier dashboards, greetings and Explore are done (`greeting_pool`, `dashboard_adaptive`, `explore_popup`, `docs/ux.md`). The installable site with offline reading is done (`offline_app`, `docs/offline.md`). The interface for apps is done (`api_v1`, [api.md](api.md)); the apps themselves wait for another host.
-8. **Story:** characters, `/tour` and `/join` pages, video builder; then Flutter after the host move.
+8. **Story** (done, [story.md](story.md)): characters, `/tour` and `/join` in English and Chichewa, the map, the video builder, practice accounts with the names of the story. One flag, `cartoon_video_export`, stands for the three export flags that were asked for.
+9. **For a stronger host** (done, [upgrades.md](upgrades.md)): shared copies of public pages, the server's own timer, messages to phones, the live bell, a search index; sums of visits by month on any host.
+10. **After the move:** the Flutter apps, on `/api/v1`.
 
 ## Needed from the tutor
 

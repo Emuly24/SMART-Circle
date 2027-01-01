@@ -15,7 +15,7 @@
             <p class="muted">You can write to the tutor about your studies. For something private, use the <a href="/support">private room</a>.</p>
         <?php endif; ?>
         <?php if ($items === []): ?>
-            <div class="card"><p class="muted">No messages yet.</p></div>
+            <div class="card"><?= $figure('osman', 'wave') ?><p class="muted">No messages yet.</p></div>
         <?php else: ?>
             <ul class="inbox">
                 <?php foreach ($items as $c): $unread = (int) $c['unread'] > 0; ?>

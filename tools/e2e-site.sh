@@ -138,7 +138,10 @@ echo "Site visits"
 UA="Mozilla/5.0 (Linux; Android 13; TECNO) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36"
 sql "DELETE FROM page_views"
 VJ="$WORK/v.txt"
-H=$(curl -s -D - -o /dev/null -A "$UA" -c "$VJ" -e "https://www.facebook.com/somepost" "$BASE/library" | tr -d '\r')
+# With edge_cache a public page carries no cookie, so the visitor is counted from the first page with a form on.
+if [[ "${FEATURES:-}" == on ]]; then H=$(curl -s -D - -o /dev/null -A "$UA" -c "$VJ" "$BASE/login" | tr -d '\r'); sleep 0.2; sql "DELETE FROM page_views"
+    curl -s -o /dev/null -A "$UA" -b "$VJ" -e "https://www.facebook.com/somepost" "$BASE/library"
+else H=$(curl -s -D - -o /dev/null -A "$UA" -c "$VJ" -e "https://www.facebook.com/somepost" "$BASE/library" | tr -d '\r'); fi
 check "a visitor cookie is set"             "sc_v=" "$H"
 check "  HttpOnly"                          "HttpOnly" "$(grep -i 'sc_v' <<<"$H")"
 curl -s -o /dev/null -A "$UA" -b "$VJ" -c "$VJ" "$BASE/about"

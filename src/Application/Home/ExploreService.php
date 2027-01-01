@@ -10,13 +10,14 @@ use SmartCircle\Application\Settings\SettingsService;
 final class ExploreService
 {
     /** Pages where nothing should call for attention: logging in, forms that matter, tests, private talks, recording and editing. */
-    private const QUIET = '#^/(login|password|welcome|install|apply|g|support|practice|safeguarding/report|team/agreement|partner/(join|agreement)|alumni/(join|welcome)|verify/)(/|$|\?)|^/assessments/\d++(?!/result)|^/studio/(lab|support|settings|backup)|^/studio/.+/(edit|new)$|^/studio/(notes|lessons|questions|playground|admissions)/.+|^/messages/|^/office-hours/|/present$#';
+    private const QUIET = '#^/(join|login|password|welcome|install|apply|g|support|practice|safeguarding/report|team/agreement|partner/(join|agreement)|alumni/(join|welcome)|verify/)(/|$|\?)|^/assessments/\d++(?!/result)|^/studio/(lab|support|settings|backup)|^/studio/.+/(edit|new)$|^/studio/(notes|lessons|questions|playground|admissions)/.+|^/messages/|^/office-hours/|/present$#';
 
     private const EVERYONE = [
         '/library' => ['Free library', 'Notes, slides and handouts for everyone.'],
         '/playground' => ['Playground', 'Learn by doing: hints, worked samples and games.'],
         '/english' => ['English words', 'Idioms, tenses, question tags and more.'],
         '/philosophy' => ['Our philosophy', 'Why every lesson asks “where is this used?”'],
+        '/tour' => ['See how it works', 'The story of Alice and Tadala, as a film.'],
     ];
     /** role => address => [title, one line]; guests have '' */
     private const BY_ROLE = [
@@ -39,7 +40,7 @@ final class ExploreService
         '/lessons' => ['/notes' => ['Read it too', 'Notes and slides at your own pace.'], '/playground' => ['Try it yourself', 'Questions on what you have watched.']],
     ];
 
-    public function __construct(private readonly SettingsService $settings, private readonly bool $alumniBridge = true)
+    public function __construct(private readonly SettingsService $settings, private readonly bool $alumniBridge = true, private readonly bool $tour = true)
     {
     }
 
@@ -63,6 +64,9 @@ final class ExploreService
         $links = (self::BY_ROLE[$role] ?? []) + self::EVERYONE;
         if (!$this->alumniBridge) {
             unset($links['/alumni-bridge']);
+        }
+        if (!$this->tour) {
+            unset($links['/tour']);
         }
         unset($related[$path], $links[$path]);
 

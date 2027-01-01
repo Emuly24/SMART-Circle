@@ -187,6 +187,60 @@ The timer sends the time and a signature of it, nothing else. The site answers w
 
 **Fallback:** Apps ask for new notifications when they are opened and with each sync.
 
+## `character_system`
+
+**What:** Alice, Tadala, Osman and the others, drawn by PHP from one list (Application/Story/Cast), appear in the tour, the short film and on empty pages. **Default:** on. **Needs:** Nothing beyond InfinityFree.
+
+**Fallback:** The same pages with only the screens and the cards.
+
+## `character_empty_states`
+
+**What:** A person from the story keeps an empty page or an error page company, never scolding. **Default:** on. **Needs:** Nothing beyond InfinityFree; needs character_system.
+
+**Fallback:** The words alone.
+
+## `tour_page`
+
+**What:** The tour at /tour: the whole story from applying to the alumni, in English and Chichewa, and a map of one page to print. **Default:** on. **Needs:** Nothing beyond InfinityFree.
+
+**Fallback:** “How it works” opens the About page.
+
+## `tour_cartoon`
+
+**What:** The tour moves while you scroll, and plays as a film. **Default:** on. **Needs:** Nothing beyond InfinityFree. People who chose less movement see still pictures.
+
+**Fallback:** The same pictures, still.
+
+## `join_page`
+
+**What:** The page for new students and parents at /join: a film of under a minute, how to join, and the facts. **Default:** on. **Needs:** Nothing beyond InfinityFree.
+
+**Fallback:** The application page and the About page.
+
+## `join_cartoon`
+
+**What:** The film on /join plays. **Default:** on. **Needs:** Nothing beyond InfinityFree.
+
+**Fallback:** Its scenes stand below each other, still.
+
+## `cartoon_video_files`
+
+**What:** The films as video files to share on WhatsApp, offered on /tour and /join when they are in public/media. **Default:** on. **Needs:** Nothing beyond InfinityFree: each file stays under 10 MB.
+
+**Fallback:** The films play on the pages, without files.
+
+## `cartoon_video_export`
+
+**What:** tools/build_videos.sh may write new video files of the tour and the short film. **Default:** off. **Needs:** A computer with PHP, Chromium (Playwright) and FFmpeg. It never runs on the website.
+
+**Fallback:** The files made earlier, and the films on the pages.
+
+## `youth_cast`
+
+**What:** “Try as” practice accounts carry the names of the story (Alice, Tadala, Maupo …), with sample work to look at. **Default:** on. **Needs:** Nothing beyond InfinityFree.
+
+**Fallback:** Practice accounts with plain names such as “Practice Student (Form 1)”.
+
 ## `practice_generators`
 
 **What:** “Try one like it” in the practice library and the playground: 65 makers build new questions of the same kind, with new
@@ -217,3 +271,64 @@ phone networks and school connections; raise them all with `'guard' => ['per_ip'
 
 If Cloudflare cannot be reached from the server, the form is accepted on the built-in checks and the problem is written to
 `storage/logs`: a student is never locked out by someone else's outage.
+
+## `shape_library`
+
+**What:** more than 200 ready-made drawings for every subject, in the *Draw* menu of the lesson board. **Default:** on. **Needs:** nothing.
+
+**Fallback:** pen, lines, boxes and circles, the maths and science objects, and pictures from the device. Lessons that used the drawings still play.
+
+## `full_text_search`
+
+**What:** while recording, the search for notes looks through every word of every note. With the flag on, the database answers from a full-text
+index instead of reading all notes. **Default:** off. **Needs:** permission to make such an index (InnoDB, MySQL 5.6 or MariaDB 10.0 and newer).
+
+**Turning it on:** `'features' => ['full_text_search' => true],`. The first search makes the index (a second for a thousand notes). It is not in
+a migration, so that a host without it can never stop an update. **Fallback:** the same search without the index; it also runs for words of one or two letters.
+
+## `analytics_pipeline`
+
+**What:** once a day the site adds up yesterday's visits (pages, different visitors and members, time) in the table `visit_days`. The activity
+report then shows *Month by month*, for as many years as the site runs. **Default:** on. **Needs:** nothing. No visitor can be recognised in the sums, and nothing leaves the site.
+
+**Fallback:** the report shows at most 180 days, because single visits are deleted after that.
+
+## `edge_cache`
+
+**What:** public pages (home, library, tour, English lists ...) say `Cache-Control: public, s-maxage=300` to visitors without a cookie of ours, and carry
+no cookie. A CDN then answers for the site. **Default:** off. **Needs:** your own domain behind a CDN, for example the free plan of Cloudflare.
+
+**Turning it on, in this order:** 1. In Cloudflare make a Cache Rule: *eligible for cache* when the request has no cookie (`not http.cookie contains "smartcircle="
+and not http.cookie contains "sc_v="`), and *bypass* for everything else. 2. Add `'features' => ['edge_cache' => true],`. 3. Open the site signed in
+and check that you see your own name. Changes reach visitors within 5 minutes. Pages with a form, and pages of people who signed in, are never shared. First visits are then not
+in our visit counts; the CDN counts them.
+
+**Fallback:** PHP makes each page; a browser that has it gets a few bytes when nothing changed (`ETag`).
+
+## `background_jobs`
+
+**What:** the server's timer runs `bin/jobs.php`: emails, messages to phones, seat checks, the Monday digest, daily sums. **Default:** off.
+**Needs:** a host with cron and PHP on the command line.
+
+**Turning it on:** add `'features' => ['background_jobs' => true],` and this line to cron: `* * * * * php /path/to/site/bin/jobs.php`.
+
+**Fallback:** the work runs after ordinary page visits. It also takes over by itself when the timer has not run for 10 minutes, so nothing waits when cron breaks.
+
+## `realtime_push`
+
+**What:** people switch on *Messages on this device* in their profile and then hear about news while the site is closed (Web Push). The message holds the title only and is encrypted
+for that device; logging out ends it. **Default:** off. **Needs:** `offline_app`, https, PHP with openssl and curl, and a host that lets PHP call
+`fcm.googleapis.com`, `updates.push.services.mozilla.com`, `*.push.apple.com` and `*.notify.windows.com`.
+
+**Turning it on:** run `php bin/push-keys.php` on your own computer, put what it prints into `/secrets.php`, and add `'features' => ['realtime_push' => true],`.
+Keep the keys: with new ones everybody has to switch it on again. iPhones need the site on the home screen first.
+
+**Fallback:** the bell on the site, and email for those who gave an address.
+
+## Asked for, and answered in another way
+
+- **WebSockets** (`websockets`): news travels only from the site to the person, and `realtime_stream` does that over ordinary HTTP. A WebSocket server would be a second program to keep running and would add nothing today.
+- **Handwriting with a trained model** (`ink_ml`): shapes are read on the device by comparing points; see [roadmap.md](roadmap.md).
+- **Native video** (`native_video`): lessons are recordings of strokes and sound, about a hundredth of the data of a film. The only films are those of the tour (`cartoon_video_files`).
+- **Writing studio** (`writing_studio`): built and always on ([writing.md](writing.md)); it needs nothing that InfinityFree lacks, so there is nothing to switch.
+- **Flags with another name:** `recaptcha_turnstile` is `turnstile`; `tour_video_export` and `join_video_export` are `cartoon_video_export`.

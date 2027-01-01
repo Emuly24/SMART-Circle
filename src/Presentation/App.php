@@ -19,6 +19,7 @@ use SmartCircle\Presentation\Controllers\CommunityController;
 use SmartCircle\Data\Repositories\BookletRepository;
 use SmartCircle\Data\Repositories\ChallengeRepository;
 use SmartCircle\Data\Repositories\ProgressRepository;
+use SmartCircle\Data\Repositories\PushRepository;
 use SmartCircle\Data\Repositories\DiscussionRepository;
 use SmartCircle\Application\Community\ChallengeService;
 use SmartCircle\Application\Community\ProgressService;
@@ -119,6 +120,7 @@ use SmartCircle\Application\Learning\ImpactService;
 use SmartCircle\Application\Learning\Quick5Service;
 use SmartCircle\Application\Maneb\ManebService;
 use SmartCircle\Application\Notifications\NotificationService;
+use SmartCircle\Application\Notifications\PushService;
 use SmartCircle\Application\OfficeHours\OfficeHoursService;
 use SmartCircle\Application\Practice\PracticeService;
 use SmartCircle\Application\Profile\AvatarService;
@@ -210,6 +212,7 @@ use SmartCircle\Presentation\Controllers\ContributionController;
 use SmartCircle\Presentation\Controllers\GradesController;
 use SmartCircle\Presentation\Controllers\GuardianController;
 use SmartCircle\Presentation\Controllers\ProfileController;
+use SmartCircle\Presentation\Controllers\PushController;
 use SmartCircle\Presentation\Controllers\MessageController;
 use SmartCircle\Presentation\Controllers\ModerationController;
 use SmartCircle\Presentation\Controllers\StudentsController;
@@ -240,7 +243,9 @@ use SmartCircle\Presentation\Controllers\QuizBankController;
 use SmartCircle\Presentation\Controllers\StudioTopicController;
 use SmartCircle\Presentation\Controllers\TopicController;
 use SmartCircle\Presentation\Controllers\PageController;
+use SmartCircle\Presentation\Controllers\StoryController;
 use SmartCircle\Presentation\Controllers\StudioController;
+use SmartCircle\Presentation\Story\Figures;
 use SmartCircle\Presentation\Controllers\UploadController;
 use SmartCircle\Presentation\Controllers\WelcomeController;
 use SmartCircle\Presentation\Http\Context;
@@ -313,7 +318,7 @@ final class App
     {
         if ($this->visitDb === null || $this->context->visitorPreview() !== null || $request->method !== 'GET' || $response->status !== 200
             || !str_starts_with((string) $response->header('Content-Type'), 'text/html')
-            || VisitTracker::isRobot($request->header('User-Agent'))) {
+            || VisitTracker::isRobot($request->header('User-Agent')) || $this->forEveryone($request, $response)) {
             return $response;
         }
         $id = $request->cookie('sc_v');
@@ -445,7 +450,12 @@ final class App
                     return $gate;
                 }
             } else {
-                $this->afterResponse = fn () => $this->engagement($db)['jobs']->runDue(null, $this->notifications($db)->toldUrgent() || ($request->isPost() && $request->path === '/apply'));
+                $this->afterResponse = function () use ($db, $request): void {
+                    $jobs = $this->engagement($db)['jobs'];
+                    if (!$this->features->on('background_jobs') || !$jobs->timerRuns()) {
+                        $jobs->runDue(null, $this->notifications($db)->toldUrgent() || ($request->isPost() && $request->path === '/apply'));
+                    }
+                };
                 $this->visitDb = $db;
             }
         } elseif ($request->path !== '/install') {
@@ -617,7 +627,7 @@ final class App
         $settingsService = new SettingsService(new SettingsRepository($db));
         $siteAssetCtl = new SiteAssetController(new SiteAssetService(new SettingsRepository($db), $this->storage('')), $this->session);
         $teamCtl = new TeamController($this->team($db, $users, $audit), $this->context, $this->session, $this->view);
-        $adminCtl = new AdminController($settingsService, new PracticeService(new PracticeRepository($db), $audit),
+        $adminCtl = new AdminController($settingsService, new PracticeService(new PracticeRepository($db), $audit, $this->features->on('youth_cast')),
             new BackupService(new BackupRepository($db), $audit), $this->context, $this->session, $this->view);
         $guardianCtl = new GuardianController(new GuardianService(new GuardianRepository($db), new OverviewRepository($db), $this->notifications($db),
             $this->config->string('app.url'), $settingsService->tutorWhatsapp(...), $this->engagement($db)['templates']), $this->context, $this->session, $this->view, $this->mail($db), $formGuard);
@@ -658,7 +668,7 @@ final class App
         $pages->setMemberHome($memberSummary);
         $bookletService = new BookletService(new BookletRepository($db), new NoteRepository($db), $this->storage(''), new RateLimiter(new RateLimitRepository($db)), $this->features->on('booklet_metadata'));
         $noteService = new NoteService(new NoteRepository($db), new AssessmentRepository($db), new SubmissionRepository($db), new TopicRepository($db),
-            new StudentRepository($db), $accessService, $examService, $this->notifications($db), $this->storage(''), $bookletService);
+            new StudentRepository($db), $accessService, $examService, $this->notifications($db), $this->storage(''), $bookletService, $this->features->on('full_text_search'));
         $studioAssess = new StudioAssessmentController($assessmentService, new QuestionSectionService(new QuestionSectionRepository($db), $assessmentService, $topicService), $topicService, $this->context, $this->session, $this->view, $recheckService, $drawingService);
         $assessCtl = new AssessmentController($examService, $this->context, $this->session, $this->view, $recheckService, $drawingService);
         $noteReviews = new NoteReviewService(new ReviewRepository($db), $this->notifications($db), $this->storage(''));
@@ -717,9 +727,11 @@ final class App
         if ($home !== null) {
             $dashboard->setGreeting($home->greeting(...));
         }
+        $this->view->share('shapesOn', $this->features->on('shape_library'));
+        $this->view->share('liveOn', $this->features->on('realtime_stream') && $this->context->practiceAdmin() === null);
         $this->view->share('cardsOn', $this->features->on('dashboard_adaptive'));
         if ($this->features->on('explore_popup')) {
-            $explore = new ExploreService($settingsService, $this->features->on('alumni_bridge'));
+            $explore = new ExploreService($settingsService, $this->features->on('alumni_bridge'), $this->features->on('tour_page'));
             $this->view->share('explore', fn (string $path): ?array => $explore->forPage($path, (string) ($this->context->role() ?? '')));
         }
         $dashboard->setRooms(static fn (int $userId): array => (new MessageRepository($db))->inbox($userId, 'support'));
@@ -730,6 +742,15 @@ final class App
         $r->get('/', $pages->home(...));
         $r->get('/about', $pages->about(...));
         $r->get('/philosophy', $pages->philosophy(...));
+        $storyCtl = new StoryController($settingsService, $this->features, $this->view, $this->config->string('app.url'), $this->root . '/public', $this->storage('cache'));
+        if ($this->features->on('tour_page')) {
+            $r->get('/tour', $storyCtl->tour(...));
+            $r->get('/tour/map', $storyCtl->map(...));
+            $r->get('/tour/map.pdf', $storyCtl->mapPdf(...));
+        }
+        if ($this->features->on('join_page')) {
+            $r->get('/join', $storyCtl->join(...));
+        }
         $r->get('/safeguarding', $pages->safeguarding(...));
 
         // Accounts
@@ -784,6 +805,13 @@ final class App
         // Notifications (the bell)
         $r->get('/notifications', $notificationsCtl->index(...), [$member]);
         $r->post('/notifications/read', $notificationsCtl->markRead(...), [$csrf, $member]);
+        if ($this->features->on('realtime_stream')) {
+            $r->get('/notifications/stream', $notificationsCtl->stream(...), [$member]);
+        }
+        $pushCtl = new PushController($this->push($db), $this->context);
+        $r->post('/push', $pushCtl->add(...), [$csrf, $member]);
+        $r->post('/push/remove', $pushCtl->remove(...), [$csrf]);
+        $this->view->share('pushKey', $this->push($db)->key());
 
         // Tutor: ranked topic requests and the topic catalogue
         $r->get('/studio/requests', $studioTopics->requests(...), [$teacher, $onboarded, $guard()]);
@@ -876,6 +904,7 @@ final class App
         $r->get('/studio/notes/guide', $studioNotes->guide(...), [new RequireRole($this->context, $this->returnTo, ['tutor', 'team', 'partner'])]);
         $r->post('/studio/notes/preview', $studioNotes->preview(...), [$csrf, new RequireRole($this->context, $this->returnTo, ['tutor', 'team', 'partner'])]);
         $r->get('/studio/notes/board-list', $board->notes(...), [$teacher, $onboarded, $guard()]);
+        $r->get('/studio/notes/board-search', $board->search(...), [$teacher, $onboarded, $guard()]);
         $r->get('/studio/notes/{id}', $studioNotes->edit(...), [$teacher, $onboarded, $guard('note')]);
         $r->get('/studio/notes/{id}/board', $board->note(...), [$teacher, $onboarded, $guard('note')]);
         $r->post('/studio/board/picture', $board->picture(...), [$csrf, ...$recorder, $onboarded]);
@@ -1195,7 +1224,7 @@ final class App
             $r->post('/hooks/actions', $actionsCtl->timer(...)); // no form and no session: signed by our own timer
         }
         $r->get('/studio/mail', $mailCtl->index(...), [$tutor]);
-        $reportCtl = new ReportController(new \SmartCircle\Application\Admin\ActivityReportService(new \SmartCircle\Data\Repositories\ReportRepository($db), new VisitRepository($db)), $this->view);
+        $reportCtl = new ReportController(new \SmartCircle\Application\Admin\ActivityReportService(new \SmartCircle\Data\Repositories\ReportRepository($db), new VisitRepository($db), $this->features->on('analytics_pipeline')), $this->view);
         $r->get('/studio/report', $reportCtl->show(...), [$tutor]);
         $r->get('/studio/report.csv', $reportCtl->csv(...), [$tutor]);
         $r->post('/studio/mail/send', $mailCtl->sendNow(...), [$csrf, $tutor]);
@@ -1379,6 +1408,17 @@ final class App
             $this->features->on('tutor_action_email') ? $this->actionEmail() : '', $this->features->on('tutor_action_email') ? TutorActionNotifier::COVERS : []);
     }
 
+    private ?PushService $push = null;
+
+    /** Messages to phones while the site is closed (flag realtime_push, keys in secrets.php). */
+    private function push(Database $db): PushService
+    {
+        $mail = $this->config->string('mail.from_email') ?: $this->config->string('mail.username');
+
+        return $this->push ??= new PushService(new PushRepository($db), $this->features->on('realtime_push') && $this->features->on('offline_app'),
+            $this->config->string('push.public_key'), $this->config->string('push.private_key'), $mail !== '' ? 'mailto:' . $mail : $this->config->string('app.url'));
+    }
+
     private ?TutorActionNotifier $tutorActions = null;
 
     private function tutorActions(Database $db): TutorActionNotifier
@@ -1439,20 +1479,46 @@ final class App
             $access = new AccessService(new AccessRepository($db), new TopicRepository($db), new CoverageRepository($db), $this->notifications($db), new RevisionMode(new CalendarRepository($db)), $this->features->on('partner_topic_ticks'));
             $digest = new DigestService($repo, new StudentRepository($db), $access, $this->notifications($db), $seats);
             $this->engagement = ['seats' => $seats, 'templates' => $templates, 'jobs' => new JobRunner(new MailRepository($db), $seats, $digest, $this->mail($db),
-                $this->features->on('tutor_action_email') || $this->features->on('action_queue_admin') ? $this->tutorActions($db) : null)];
+                $this->features->on('tutor_action_email') || $this->features->on('action_queue_admin') ? $this->tutorActions($db) : null,
+                $this->push($db), $this->features->on('analytics_pipeline') ? new VisitRepository($db) : null)];
         }
 
         return $this->engagement;
     }
 
-    /** Work that runs after the page has been sent (no cron on InfinityFree): seat checks, the digest, queued emails. */
     /** /api/v1: whether a token came with the request, and the device it belongs to. */
     private bool $apiToken = false;
     private ?int $apiDevice = null;
 
+    /** Work that runs after the page has been sent (no cron on InfinityFree): seat checks, the digest, queued emails. */
     private ?\Closure $afterResponse = null;
     /** Set when the site is installed and up to date: page visits are counted. */
     private ?Database $visitDb = null;
+
+    /** From bin/jobs.php: the waiting work, started by the server's own timer (flag background_jobs). */
+    public function runJobs(): bool
+    {
+        if (!$this->features->on('background_jobs')) {
+            fwrite(STDERR, "background_jobs is off: visits to the site do this work.\n");
+
+            return false;
+        }
+        $db = new Database($this->config->string('db.host'), $this->config->int('db.port', 3306), $this->config->string('db.name'), $this->config->string('db.user'), $this->config->string('db.password'));
+        try {
+            if ((new Migrator($db, $this->root . '/database/migrations'))->pending() !== []) {
+                fwrite(STDERR, "The site waits for \"Update database\".\n");
+
+                return false;
+            }
+            $this->engagement($db)['jobs']->runFromTimer();
+        } catch (Throwable $e) {
+            $this->logger->exception($e);
+
+            return false;
+        }
+
+        return true;
+    }
 
     public function afterResponse(): void
     {
@@ -1543,6 +1609,10 @@ final class App
         $this->view->share('ctx', $this->context);
         $this->view->share('csrf', $this->csrf);
         $this->view->share('contactEmail', $this->contactEmail());
+        $this->view->share('tourOn', $this->features->on('tour_page'));
+        $this->view->share('joinOn', $this->features->on('join_page'));
+        $drawn = $this->features->on('character_system') && $this->features->on('character_empty_states');
+        $this->view->share('figure', static fn (string $who, string $pose = 'rest', string $mood = 'smile'): string => $drawn ? Figures::picture($who, $pose, $mood) : '');
         $this->view->share('siteUrl', rtrim($this->config->string('app.url'), '/'));
         $this->view->share('shareLink', fn (string $path, string $title = ''): string
             => ShareLinks::url($this->config->string('app.share_url'), $this->config->string('app.url'), $path, $title));
@@ -1695,15 +1765,27 @@ final class App
         if ($seconds > 0) {
             $response = $response->withHeader('X-Offline-Copy', (string) $seconds);
         }
-        if ($seconds > 0 && $this->context->isGuest() && $response->header('Cache-Control') === null && $response->body !== '') {
+        $shared = $this->forEveryone($request, $response);
+        if (($shared || $seconds > 0) && $this->context->isGuest() && $response->header('Cache-Control') === null && $response->body !== '') {
             $tag = substr(hash('sha256', $response->body), 0, 24);
-            $response = $response->withHeader('Cache-Control', 'private, no-cache')->withHeader('ETag', 'W/"' . $tag . '"');
+            // Shared: nobody's session goes with it (Response::send). Browsers ask again; the network in front of the site answers for 5 minutes.
+            $response = $response->withHeader('Cache-Control', $shared ? 'public, max-age=0, s-maxage=300, stale-while-revalidate=60' : 'private, no-cache')->withHeader('ETag', 'W/"' . $tag . '"');
             if (str_contains($request->header('If-None-Match'), $tag)) {
                 return $response->notModified();
             }
         }
 
         return $response;
+    }
+
+    /** May a shared cache give this page to other visitors (flag edge_cache)? Only public pages without a form, asked for by a browser without our cookies. */
+    private function forEveryone(Request $request, Response $response): bool
+    {
+        return $this->features->on('edge_cache') && $request->method === 'GET' && $response->status === 200 && $response->body !== ''
+            && $this->context->isGuest() && $this->context->visitorPreview() === null
+            && $request->cookie($this->config->string('session.name', 'smartcircle')) === '' && $request->cookie('sc_v') === ''
+            && str_starts_with((string) $response->header('Content-Type'), 'text/html') && OfflineRules::keepFor($request->path, '', 0) > 0
+            && !str_contains($response->body, 'name="_token"') && !str_contains($response->body, 'name="csrf-token"');
     }
 
     private function withSecurityHeaders(Response $response, bool $https = false): Response
