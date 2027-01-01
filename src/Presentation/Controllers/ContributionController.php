@@ -151,7 +151,7 @@ final class ContributionController
     {
         $error = $this->contributions->decide((int) $request->param('id'), $request->input('decision') === 'add', $request->input('title'),
             $request->input('note'), (int) $this->context->userId());
-        $this->session->flash(...($error === null ? ['success', $request->input('decision') === 'add' ? 'Added to the topic catalogue.' : 'Declined; the teacher has been told.'] : ['error', $error]));
+        $this->session->flash(...($error === null ? ['success', $request->input('decision') === 'add' ? 'Accepted. The topic catalogue is up to date.' : 'Declined; the teacher has been told.'] : ['error', $error]));
 
         return Response::redirect('/studio/contributions#suggestions');
     }

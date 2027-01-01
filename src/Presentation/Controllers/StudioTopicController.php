@@ -124,10 +124,10 @@ final class StudioTopicController
     {
         $topic = $this->topicOr404($request);
         $input = [];
-        foreach (['title', 'unit', 'objectives', 'sort_order', 'is_active'] as $f) {
+        foreach (['title', 'unit', 'code', 'term', 'description', 'objectives', 'syllabus_ref', 'sort_order', 'is_active'] as $f) {
             $input[$f] = $request->input($f);
         }
-        $errors = $this->topics->update((int) $topic['id'], $input);
+        $errors = $this->topics->update((int) $topic['id'], $input, $this->context->userId());
         if ($errors !== []) {
             return $this->editPage(array_merge($topic, $input), $errors, 422);
         }
@@ -156,6 +156,7 @@ final class StudioTopicController
         return Response::html($this->view->render('studio/topics/edit', [
             'title' => 'Edit topic',
             'topic' => $topic,
+            'versions' => $this->topics->versions((int) $topic['id']),
             'names' => Subjects::NAMES,
             'errors' => $errors,
         ]), $status);

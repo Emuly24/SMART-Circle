@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace SmartCircle\Presentation\Controllers;
 
 use SmartCircle\Application\Reviews\LessonReviewService;
+use SmartCircle\Application\Reviews\NoteCommentService;
 use SmartCircle\Application\Reviews\NoteReviewService;
 use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\HttpException;
@@ -23,6 +24,7 @@ final class ReviewController
         private readonly Session $session,
         private readonly View $view,
         private readonly ?LessonReviewService $lessonReviews = null,
+        private readonly ?NoteCommentService $comments = null,
     ) {
     }
 
@@ -60,6 +62,44 @@ final class ReviewController
             : 'Thank you. The tutor has your suggestions.');
 
         return Response::redirect('/partner/reviews');
+    }
+
+    /* ---------- Comments (teachers and tutors) ---------- */
+
+    public function comment(Request $request): Response
+    {
+        $id = $this->commentable($request);
+        $parent = (int) $request->input('parent_id');
+        $error = $this->comments?->add($id, (int) $this->context->userId(), (string) ($this->context->user()['full_name'] ?? ''), $request->input('body'), $parent > 0 ? $parent : null);
+        $this->session->flash(...($error === '' ? ['success', 'Comment added.'] : ['error', (string) $error]));
+
+        return Response::redirect($this->commentsPage($id));
+    }
+
+    public function resolveComment(Request $request): Response
+    {
+        $id = $this->commentable($request);
+        if ($this->comments?->resolve($id, (int) $request->param('comment'), (int) $this->context->userId(), $this->context->role() !== 'partner', $request->input('done') === '1') !== true) {
+            throw new HttpException(403, 'Only the person who wrote it or a tutor can do this.');
+        }
+
+        return Response::redirect($this->commentsPage($id));
+    }
+
+    /** Partners: notes sent to them in their subjects. Tutors: SubjectGuard has checked the note. */
+    private function commentable(Request $request): int
+    {
+        $id = (int) $request->param('id');
+        if ($this->context->role() === 'partner' && $this->reviews->forReviewer((int) $this->context->userId(), $id) === null) {
+            throw new HttpException(404);
+        }
+
+        return $id;
+    }
+
+    private function commentsPage(int $id): string
+    {
+        return ($this->context->role() === 'partner' ? '/partner/reviews/' : '/studio/notes/') . $id . '#comments';
     }
 
     public function image(Request $request): Response
@@ -123,6 +163,7 @@ final class ReviewController
         return Response::html($this->view->render('partner/review', [
             'title' => 'Check: ' . $r['note']['title'],
             'r' => $r,
+            'threads' => $this->comments?->threads($id),
             'errors' => $errors,
             'old' => $old,
             'names' => Subjects::NAMES,

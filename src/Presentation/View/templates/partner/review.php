@@ -4,6 +4,7 @@
  * @var array<string, string> $errors
  * @var array<string, string> $old
  * @var array<string, string> $names
+ * @var list<array<string, mixed>>|null $threads null when comments are off
  * @var \SmartCircle\Presentation\Http\Csrf $csrf
  */
 use SmartCircle\Presentation\View\NoteMarkup;
@@ -63,6 +64,8 @@ $cp = 0;
                 <div class="form-actions"><button type="submit" class="btn btn--green">Send my decision</button></div>
             </form>
         </div>
+
+        <?php if (($threads ?? null) !== null): ?><?= $view->partial('note_comments', ['threads' => $threads, 'action' => '/partner/reviews/' . $id . '/comments', 'meId' => (int) $me['id'], 'isStaff' => false]) ?><?php endif; ?>
 
         <?php if ($r['history'] !== []): ?>
             <h2>Earlier checks</h2>

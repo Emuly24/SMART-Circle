@@ -31,8 +31,9 @@ $mine = $request !== null && !empty($request['joined']);
             <?php if ($parent !== null): ?> › <a href="/topics/<?= e($parent['id']) ?>"><?= e($parent['title']) ?></a><?php endif; ?>
         </p>
         <p><span class="badge badge--<?= e($subject) ?>"><?= e($names[$subject]) ?></span>
-            <?php if ($topic['unit']): ?><span class="muted"> · <?= e($topic['unit']) ?></span><?php endif; ?></p>
+            <?php if ($topic['unit']): ?><span class="muted"> · <?= e($topic['unit']) ?></span><?php endif; ?><?php if ($topic['code'] ?? null): ?><span class="muted"> · <?= e($topic['code']) ?></span><?php endif; ?><?php if ($topic['term'] ?? null): ?><span class="muted"> · Term <?= e($topic['term']) ?></span><?php endif; ?></p>
         <h1><?= e($topic['title']) ?></h1>
+        <?php if ($topic['description'] ?? null): ?><p class="lead"><?= nl2br(e($topic['description'])) ?></p><?php endif; ?>
         <?php if ($topic['objectives']): ?><p class="lead"><?= nl2br(e($topic['objectives'])) ?></p><?php endif; ?>
 
         <?php if ($children !== []): ?>

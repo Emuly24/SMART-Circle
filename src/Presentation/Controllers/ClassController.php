@@ -126,7 +126,7 @@ final class ClassController
     public function end(Request $request): Response
     {
         $class = $this->classOr404($request);
-        $this->classes->end((int) $class['id']);
+        $this->classes->end((int) $class['id'], $this->uid());
         $this->session->flash('info', 'Class closed. The school-wide ticks count for its students again.');
 
         return Response::redirect('/studio/schools/' . $class['school_id']);
@@ -137,7 +137,7 @@ final class ClassController
         $id = (int) $request->param('id');
         $profile = $this->topics->studentProfile($id) ?? throw new HttpException(404);
         $class = $request->input('class_id');
-        $error = $this->classes->place($profile, $class === '' ? null : (int) $class);
+        $error = $this->classes->place($profile, $class === '' ? null : (int) $class, $this->uid());
         $this->session->flash(...($error === '' ? ['success', 'Class saved.'] : ['error', $error]));
 
         return Response::redirect('/studio/students/' . $id . '#topics');

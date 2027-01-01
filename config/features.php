@@ -69,6 +69,24 @@ return [
             'needs'    => 'Nothing beyond InfinityFree.',
             'fallback' => 'Teachers tick for the whole school.',
         ],
+        'partner_syllabus' => [
+            'default'  => true,
+            'what'     => 'Partner teachers see the whole topic list of their subjects, suggest changes (title, code, term, description, order, reference) or archiving, and ask for lessons; the tutor accepts each one.',
+            'needs'    => 'Nothing beyond InfinityFree.',
+            'fallback' => 'Teachers suggest a missing topic on the Contribute page only.',
+        ],
+        'partner_note_review' => [
+            'default'  => true,
+            'what'     => 'Comments in threads between partner teachers and tutors on notes that are being checked, with @mentions.',
+            'needs'    => 'Nothing beyond InfinityFree.',
+            'fallback' => 'Teachers approve or ask for changes with one comment, as before.',
+        ],
+        'partner_guest_presenter' => [
+            'default'  => true,
+            'what'     => 'The tutor invites a partner teacher to present one lesson until a chosen day; the teacher agrees to the guest presenter agreement before the first recording.',
+            'needs'    => 'Nothing beyond InfinityFree.',
+            'fallback' => 'The tutor switches guest teaching on and off by hand on the teacher\'s page.',
+        ],
         'practice_generators' => [
             'default'  => true,
             'what'     => '“Try one like it”: new questions of the same kind, with new numbers, hints and steps, made on the student’s device.',

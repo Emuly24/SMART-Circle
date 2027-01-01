@@ -72,6 +72,7 @@ $here = static fn (int $at): string => '<p class="note-insert"><a class="btn btn
             <?php endif; ?>
         </div>
 
+        <?php if (($threads ?? null) !== null && ($threads !== [] || ($review['state'] ?? 'none') !== 'none')): ?><?= $view->partial('note_comments', ['threads' => $threads, 'action' => $base . '/comments', 'meId' => (int) $ctx->userId(), 'isStaff' => true]) ?><?php endif; ?>
         <?php if ($booklet !== null): ?><?= $view->partial('booklet_card', $booklet + ['tool' => $tool, 'note' => ['audience' => !empty($note['in_library']) ? 'public' : 'students'] + $note]) ?><?php endif; ?>
 
         <div class="card assess-actions">

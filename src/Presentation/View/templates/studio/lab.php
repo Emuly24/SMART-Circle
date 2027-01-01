@@ -12,6 +12,7 @@
         <button type="button" class="seg__btn is-active" data-mode="record" role="tab" aria-selected="true">Board</button>
         <button type="button" class="seg__btn" data-mode="replay" role="tab" aria-selected="false">Replay</button>
     </div>
+    <?php if ($ctx->isGuestTeacher()): ?><span class="chip chip--planned guest-mark">Guest: <?= e($ctx->user()['full_name'] ?? '') ?></span><?php endif; ?>
     <div class="studio-bar__status" id="status" aria-live="polite">Ready</div>
 </header>
 

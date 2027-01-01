@@ -24,7 +24,7 @@
                     <?php foreach ($lessons as $lesson): $id = (int) $lesson['id']; ?>
                         <tr>
                             <td><a href="/studio/lessons/<?= e($id) ?>"><?= e($lesson['title']) ?></a>
-                                <?php if (empty($isGuest) && isset($guestLessons[$id])): ?><br><span class="muted">Guest teacher: <?= e($guestLessons[$id]['name']) ?></span><?php if ($lesson['status'] !== 'published' && $guestLessons[$id]['submitted_at'] !== null): ?> <span class="tag tag--ready">Asks you to publish</span><?php endif; ?><?php endif; ?></td>
+                                <?php if (empty($isGuest) && isset($guestLessons[$id])): ?><br><span class="muted">Guest tutor: <?= e($guestLessons[$id]['name']) ?></span><?php if ($lesson['status'] !== 'published' && $guestLessons[$id]['submitted_at'] !== null): ?> <span class="tag tag--ready">Asks you to publish</span><?php endif; ?><?php endif; ?></td>
                             <td>
                                 <?= $lesson['form'] ? 'Form ' . e($lesson['form']) : '<span class="muted">No form</span>' ?>
                                 <?php if ($lesson['subject']): ?><span class="badge badge--<?= e($lesson['subject']) ?>"><?= e($subjects[$lesson['subject']] ?? '') ?></span><?php endif; ?>

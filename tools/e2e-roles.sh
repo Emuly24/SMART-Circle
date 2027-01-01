@@ -83,6 +83,11 @@ post "$TJ" "/studio/partners/$P1" "/studio/partners/$P1/guest" --data-urlencode 
 check "made a guest teacher"               "1" "$(sql "SELECT guest_teacher FROM partner_profiles WHERE user_id=$P1")"
 check "  told"                             "You can now record lessons as a guest teacher" "$(curl -s -b "$PJ" "$BASE/notifications")"
 check "  dashboard: record a lesson"       'href="/studio/lab"' "$(curl -s -b "$PJ" "$BASE/dashboard")"
+if [[ "$(code -b "$PJ" "$BASE/partner/guest-agreement")" == 200 ]]; then
+    check "  agreement comes first"            "/partner/guest-agreement" "$(curl -s -o /dev/null -w '%{redirect_url}' -b "$PJ" "$BASE/studio/lab")"
+    check "  must be ticked"                   "422" "$(post "$PJ" /partner/guest-agreement /partner/guest-agreement)"
+    post "$PJ" /partner/guest-agreement /partner/guest-agreement --data-urlencode agree=1 >/dev/null
+fi
 check "  board opens"                      "200" "$(code -b "$PJ" "$BASE/studio/lab")"
 check "other partners still kept out"      "403" "$(code -b "$OJ" "$BASE/studio/lab")"
 # Record (a tiny lesson file) and upload it as the guest teacher.
@@ -117,7 +122,7 @@ check "  tutor sees who recorded it"       "Recorded by guest teacher" "$(curl -
 post "$TJ" "/studio/lessons/$GL" "/studio/lessons/$GL" "${FIELDS[@]}" --data-urlencode action=publish >/dev/null
 check "tutor publishes"                    "published" "$(sql "SELECT status FROM lessons WHERE id=$GL")"
 check "  guest thanked"                    "Your lesson is published: E2E Roles Guest Motion" "$(curl -s -b "$PJ" "$BASE/notifications")"
-check "students see the guest teacher"     "Guest teacher: <strong>Kondwani Mbewe</strong>, E2E Roles Secondary" "$(curl -s -b "$SJ" "$BASE/lessons/$GL")"
+check "students see the guest teacher"     "Guest tutor: <strong>Kondwani Mbewe</strong>, E2E Roles Secondary" "$(curl -s -b "$SJ" "$BASE/lessons/$GL")"
 check "guest cannot edit it now (403)"     "403" "$(post "$PJ" "/studio/lessons/$GL" "/studio/lessons/$GL" "${FIELDS[@]}")"
 check "  nor delete it (403)"              "403" "$(post "$PJ" /studio/lessons "/studio/lessons/$GL/delete")"
 

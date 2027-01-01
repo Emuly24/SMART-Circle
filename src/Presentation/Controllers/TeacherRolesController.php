@@ -81,7 +81,7 @@ final class TeacherRolesController
     {
         $id = (int) $request->param('id');
         $on = $request->input('guest') === '1';
-        $this->guests->setGuest($id, $on);
+        $this->guests->setGuest($id, $on, (int) $this->context->userId(), (int) $request->input('days'));
         $this->session->flash('success', $on ? 'They can now record lessons in their subjects. You publish each one.' : 'They can no longer record lessons. Their lessons stay.');
 
         return Response::redirect('/studio/partners/' . $id);

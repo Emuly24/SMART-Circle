@@ -94,6 +94,24 @@ beyond InfinityFree.
 
 **Fallback:** the school-wide ticks (*Topics taught*) alone decide. Classes and their ticks are kept for the day the flag is on again.
 
+## `partner_syllabus`
+
+**What:** Partner teachers see the whole topic list of their subjects, suggest changes (title, code, term, description, order, reference) or archiving, and ask for lessons; the tutor accepts each one. **Default:** on. **Needs:** nothing beyond InfinityFree.
+
+**Fallback:** Teachers suggest a missing topic on the Contribute page only. What was kept stays for the day the flag is on again.
+
+## `partner_note_review`
+
+**What:** Comments in threads between partner teachers and tutors on notes that are being checked, with @mentions. **Default:** on. **Needs:** nothing beyond InfinityFree.
+
+**Fallback:** Teachers approve or ask for changes with one comment, as before. What was kept stays for the day the flag is on again.
+
+## `partner_guest_presenter`
+
+**What:** The tutor invites a partner teacher to present one lesson until a chosen day; the teacher agrees to the guest presenter agreement before the first recording. **Default:** on. **Needs:** nothing beyond InfinityFree.
+
+**Fallback:** The tutor switches guest teaching on and off by hand on the teacher's page. What was kept stays for the day the flag is on again.
+
 ## `practice_generators`
 
 **What:** “Try one like it” in the practice library and the playground: 65 makers build new questions of the same kind, with new

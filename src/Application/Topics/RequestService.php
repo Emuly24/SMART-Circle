@@ -151,6 +151,39 @@ final class RequestService
     }
 
     /**
+     * A partner teacher asks for a lesson their class needs. It joins the same list as the students' requests.
+     * @param list<string> $subjects what they teach
+     * @return string error ('' when asked)
+     */
+    public function askAsTeacher(int $topicId, int $userId, string $name, array $subjects, string $details): string
+    {
+        $topic = $this->topics->find($topicId);
+        if ($topic === null || !(bool) $topic['is_active'] || !in_array($topic['subject'], $subjects, true)) {
+            return 'Choose a topic in one of your subjects.';
+        }
+        $details = trim(str_replace("\r\n", "\n", $details));
+        if (mb_strlen($details) < 10 || mb_strlen($details) > 1000) {
+            return 'Say what the lesson should help with (10 to 1000 characters).';
+        }
+        $existing = $this->requests->forTopic($topicId);
+        if ($existing === null) {
+            $id = $this->requests->create($topicId, $userId, 'idea', $details, false, null);
+        } else {
+            $id = (int) $existing['id'];
+            if ((int) $existing['user_id'] === $userId) {
+                return 'You have already asked for this lesson.';
+            }
+            $this->requests->vote($id, $userId, 'idea', $details);
+            if (in_array($existing['status'], ['recorded', 'closed'], true)) {
+                $this->requests->setStatus($id, 'open');
+            }
+        }
+        $this->notifications->notifyTutors('request_new', $name . ' asks for a lesson: ' . $topic['title'], mb_substr($details, 0, 200), '/studio/requests/' . $id);
+
+        return '';
+    }
+
+    /**
      * The tutor's ranked list, with the struggle breakdown for each request.
      * @param array{form?: int, subject?: string, status?: string} $filter
      * @return list<array<string, mixed>>

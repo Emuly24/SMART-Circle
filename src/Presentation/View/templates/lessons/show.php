@@ -26,7 +26,7 @@ $icons = ['why_it_matters' => '💡', 'where_in_malawi' => '🌍', 'careers' => 
             <?php if ($lesson['form']): ?><span>Form <?= e($lesson['form']) ?></span><?php endif; ?>
             <?php if ($lesson['status'] !== 'published'): ?><span class="tag">Draft: only you can see this</span><?php endif; ?>
         </p>
-        <?php if (!empty($guestCredit)): ?><p class="guest-credit">👩🏽‍🏫 Guest teacher: <strong><?= e($guestCredit['name']) ?></strong><?= $guestCredit['school'] ? ', ' . e($guestCredit['school']) : '' ?></p><?php endif; ?>
+        <?php if (!empty($guestCredit)): ?><p class="guest-credit">👩🏽‍🏫 Guest tutor: <strong><?= e($guestCredit['name']) ?></strong><?= $guestCredit['school'] ? ', ' . e($guestCredit['school']) : '' ?></p><?php endif; ?>
         <?= $view->partial('review_badge', ['approval' => $approval ?? null, 'sigBase' => '/reviews/lessons/']) ?>
         <?php if ($topic !== null): ?>
             <p class="note lesson-for">Topic: <a href="/topics/<?= e($topic['id']) ?>"><?= e($topic['title']) ?></a>. For students whose school has taught this topic.</p>

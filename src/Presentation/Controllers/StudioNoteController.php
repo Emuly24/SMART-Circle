@@ -8,6 +8,7 @@ use SmartCircle\Application\Booklets\BookletService;
 use SmartCircle\Application\Notes\NoteImport;
 use SmartCircle\Application\Notes\NoteService;
 use SmartCircle\Application\Notes\NoteSlides;
+use SmartCircle\Application\Reviews\NoteCommentService;
 use SmartCircle\Application\Reviews\NoteReviewService;
 use SmartCircle\Application\Topics\TopicService;
 use SmartCircle\Presentation\Http\Context;
@@ -33,6 +34,7 @@ final class StudioNoteController
         private readonly View $view,
         private readonly ?NoteReviewService $reviews = null,
         private readonly ?NoteImport $import = null,
+        private readonly ?NoteCommentService $comments = null,
     ) {
     }
 
@@ -297,6 +299,7 @@ final class StudioNoteController
             'topicOptions' => $this->topics->optionsFor((int) $note['form'], (string) $note['subject']),
             'review' => $this->reviews?->state((int) $note['id']),
             'reviewHistory' => $this->reviews?->history((int) $note['id']) ?? [],
+            'threads' => $this->comments?->threads((int) $note['id']),
         ]), $status);
     }
 

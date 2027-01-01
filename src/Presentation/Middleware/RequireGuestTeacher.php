@@ -22,6 +22,11 @@ final class RequireGuestTeacher implements Middleware
             throw new HttpException(403, 'Ask the tutor to make you a guest teacher to record lessons.');
         }
 
+        if ($this->context->needsGuestAgreement()) {
+            return $request->method === 'GET' && !str_contains($request->header('Accept'), 'application/json')
+                ? Response::redirect('/partner/guest-agreement') : throw new HttpException(403, 'Please agree to the guest presenter agreement first. It is on your dashboard.');
+        }
+
         return $next($request);
     }
 }

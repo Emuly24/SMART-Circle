@@ -82,6 +82,7 @@ $states = ['pending' => ['Waiting for the tutor', 'chip--open'], 'added' => ['Ad
         <div class="card section-card" id="suggest">
             <h2 class="h3">3. Is a topic missing?</h2>
             <p class="muted">The topic list was drafted from the national syllabus. If your syllabus has something we missed, suggest it; the tutor adds it.</p>
+            <?php if (!empty($partnerSyllabus)): ?><p><a href="/partner/topics">Open the whole topic list</a> to correct a topic, add its code and term, or ask for a lesson.</p><?php endif; ?>
             <form method="post" action="/partner/contribute/suggest" class="form">
                 <?= $csrf->field() ?>
                 <div class="field-row">

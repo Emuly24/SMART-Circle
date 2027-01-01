@@ -87,6 +87,19 @@ final class Context
         $this->guestTeacher = $guest;
     }
 
+    private bool $needsGuestAgreement = false;
+
+    /** A guest teacher who must still agree to the guest presenter agreement before recording. */
+    public function setNeedsGuestAgreement(bool $needs): void
+    {
+        $this->needsGuestAgreement = $needs;
+    }
+
+    public function needsGuestAgreement(): bool
+    {
+        return $this->needsGuestAgreement;
+    }
+
     public function isGuestTeacher(): bool
     {
         return $this->guestTeacher;

@@ -7,6 +7,7 @@ namespace SmartCircle\Application\Topics;
 use SmartCircle\Application\Calendar\RevisionMode;
 use SmartCircle\Application\Notifications\NotificationService;
 use SmartCircle\Data\Repositories\AccessRepository;
+use SmartCircle\Data\Repositories\AuditLogRepository;
 use SmartCircle\Data\Repositories\CoverageRepository;
 use SmartCircle\Data\Repositories\TopicRepository;
 use SmartCircle\Support\Subjects;
@@ -73,6 +74,7 @@ final class AccessService
         private readonly RevisionMode $revision = new RevisionMode(),
         /** Whether ticks for a single class count (feature partner_topic_ticks). */
         private readonly bool $classTicks = true,
+        private readonly ?AuditLogRepository $audit = null,
     ) {
     }
 
@@ -412,6 +414,7 @@ final class AccessService
         $key = [$userId . ':' . $topicId => true];
         $before = array_intersect_key($this->openSet(null, [$topicId]), $key);
         $this->access->grantException($userId, $topicId, mb_substr($note, 0, 300), $tutorId);
+        $this->audit?->record($tutorId, 'topic_open_early', 'Student ' . $userId . ', topic ' . $topicId . ': ' . mb_substr($note, 0, 300));
         $this->notifyUnlocked($before, array_intersect_key($this->openSet(null, [$topicId]), $key), 'Opened early for you');
 
         return '';

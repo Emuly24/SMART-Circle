@@ -7,6 +7,7 @@ namespace SmartCircle\Application\Partners;
 use SmartCircle\Application\Notifications\NotificationService;
 use SmartCircle\Application\Topics\AccessService;
 use SmartCircle\Application\Topics\TopicService;
+use SmartCircle\Data\Repositories\AuditLogRepository;
 use SmartCircle\Data\Repositories\ClassRepository;
 use SmartCircle\Support\Subjects;
 
@@ -25,6 +26,7 @@ final class ClassService
         private readonly TopicService $topics,
         private readonly AccessService $access,
         private readonly NotificationService $notifications,
+        private readonly ?AuditLogRepository $audit = null,
     ) {
     }
 
@@ -96,6 +98,7 @@ final class ClassService
         foreach ($subjects as $s) {
             $this->classes->addTeacher($id, $userId, $s);
         }
+        $this->audit?->record($userId, 'class_join', 'Form ' . $form . ' ' . $name . ' (' . $id . '): ' . implode(', ', $subjects));
         if ($first) {
             $this->notifications->notify($this->classes->unplaced($schoolId, $form), 'class', 'Which class are you in?',
                 'Your teachers now tell SMART Circle what each class has covered. Choose your class so that the right topics open for you.', '/topics');
@@ -107,11 +110,13 @@ final class ClassService
     public function leave(int $classId, int $userId): void
     {
         $this->classes->removeTeacher($classId, $userId);
+        $this->audit?->record($userId, 'class_leave', 'Class ' . $classId);
     }
 
-    public function end(int $classId): void
+    public function end(int $classId, int $tutorId): void
     {
         $this->classes->end($classId);
+        $this->audit?->record($tutorId, 'class_end', 'Class ' . $classId);
     }
 
     /* ---------- Ticks ---------- */
@@ -241,16 +246,17 @@ final class ClassService
             return 'You have already chosen your class. Ask the tutor if it is wrong.';
         }
 
-        return $this->place($profile, $classId);
+        return $this->place($profile, $classId, (int) $profile['user_id']);
     }
 
     /** The tutor sets or clears a student's class. @param array<string, mixed> $profile @return string error or '' */
-    public function place(array $profile, ?int $classId): string
+    public function place(array $profile, ?int $classId, int $byUser): string
     {
         if ($classId !== null && !in_array($classId, array_map(static fn (array $o): int => (int) $o['id'], $this->forStudent($profile)['options']), true)) {
             return 'Choose a class of this school and form.';
         }
         $this->classes->setStudent((int) $profile['user_id'], $classId);
+        $this->audit?->record($byUser, 'class_student', 'Student ' . $profile['user_id'] . ': class ' . ($profile['class_id'] ?? 'none') . ' -> ' . ($classId ?? 'none'));
 
         return '';
     }

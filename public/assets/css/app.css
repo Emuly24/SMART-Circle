@@ -2033,3 +2033,28 @@ button.writer__tip { cursor: pointer; }
 .class-card h2, .class-card p { margin: 0; }
 .class-card__links { display: flex; flex-wrap: wrap; gap: 8px; }
 .cov-row__day { font: 500 .78rem var(--font-body); color: var(--slate); white-space: nowrap; }
+
+/* ---------- Partner teachers: syllabus, comments on notes ---------- */
+.syllabus-list, .syllabus-list ul { list-style: none; margin: 0; padding: 0; }
+.syllabus-list > li { padding: 8px 0; border-top: 1px solid var(--line); font-weight: 600; }
+.syllabus-list > li:first-child { border-top: 0; }
+.syllabus-list ul { padding-left: 18px; font-weight: 400; }
+.syllabus-list ul li { padding: 3px 0; }
+.topic-changes { margin: 4px 0 8px; padding-left: 18px; overflow-wrap: anywhere; }
+.topic-changes del { color: var(--slate); }
+.topic-changes ins { text-decoration: none; font-weight: 600; }
+.note-thread { border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin: 0 0 12px; }
+.note-thread summary { cursor: pointer; font-weight: 600; }
+.note-thread--done { opacity: .8; }
+.note-comment { margin: 10px 0; }
+.note-comment p { margin: 0; overflow-wrap: anywhere; }
+.note-comment--reply { margin-left: 14px; padding-left: 12px; border-left: 3px solid var(--line); }
+.guest-mark { white-space: nowrap; }
+.note-thread .inline-form { display: block; margin-top: 10px; }
+#roles .h4 { margin-top: 22px; }
+#roles select[name="days"] { min-height: 44px; padding: 8px 12px; margin: 0 0 10px; font: inherit; color: var(--ink); background: var(--surface); border: 1.5px solid var(--field-border); border-radius: 10px; }
+.section-card .table-wrap + .note { margin-top: 12px; }
+@media (max-width: 400px) {
+    .cov-row__choices { display: grid; grid-template-columns: 1fr 1fr; width: 100%; gap: 6px; }
+    .cov-row__choices .cov-choice { justify-content: flex-start; padding: 6px 12px; }
+}
