@@ -11,8 +11,7 @@ $user = $ctx->user() ?? [];
 <section class="section">
     <div class="container">
         <p class="eyebrow">Tutor</p>
-        <h1>Welcome, <?= e(explode(' ', (string) ($user['full_name'] ?? ''))[0]) ?></h1>
-        <p class="lead">Your control centre. Each area below switches on as it is built.</p>
+        <?= $view->partial('greeting', ['greeting' => $greeting ?? null, 'hello' => 'Welcome, ' . explode(' ', (string) ($user['full_name'] ?? ''))[0], 'line' => 'Your control centre: everything you look after.']) ?>
 
         <?php if ($pendingUpdates !== []): ?>
             <div class="alert alert--info update-banner">
@@ -28,7 +27,7 @@ $user = $ctx->user() ?? [];
         <?php if (!empty($actions)): ?><?= $view->partial('action_card', ['actions' => $actions]) ?><?php endif; ?>
         <?php if (!empty($attention)): ?><?= $view->partial('summary_tiles', ['m' => $attention]) ?><?php endif; ?>
         <?= $view->partial('room_card', ['rooms' => $rooms ?? [], 'role' => 'tutor']) ?>
-        <div class="tile-grid">
+        <div class="tile-grid"<?= !empty($cardsOn) ? ' data-cards' : '' ?>>
             <a class="tile tile--link" href="/studio/report"><h2>Activity report</h2><p>Everything that happened in a week, month or term: students, lessons, marking, messages, partners. Print it or download it.</p><span class="tag tag--ready">Open</span></a>
             <a class="tile tile--link" href="/studio/practice"><h2>Try as</h2><p>See every page as a student, teacher, alumnus or team tutor, with practice accounts.</p><span class="tag tag--ready">Open</span></a>
             <a class="tile tile--link" href="/studio/impact"><h2>Impact</h2><p>Entry quiz against this term’s average, lessons watched and Quick 5.</p><span class="tag tag--ready">Open</span></a>
@@ -65,3 +64,4 @@ $user = $ctx->user() ?? [];
         </div>
     </div>
 </section>
+<?php if (!empty($cardsOn)): ?><script type="module" src="<?= e($asset('js/home/dashboard.js')) ?>"></script><?php endif; ?>

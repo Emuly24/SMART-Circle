@@ -109,7 +109,7 @@ check "  student told"                     "Welcome to Form 3" "$(curl -s -b "$J
 check "  others unchanged"                 "1" "$(sql "SELECT form FROM student_profiles WHERE user_id=$R4")"
 
 echo "Alumni"
-check "alumni dashboard"                   "Welcome back, Rhoda" "$(curl -s -b "$J1" "$BASE/dashboard")"
+check "alumni dashboard"                   "SMART Circle alumni" "$(curl -s -b "$J1" "$BASE/dashboard")"
 check "  no lessons for alumni"            "403" "$(code -b "$J1" "$BASE/lessons")"
 check "  no topics for alumni"             "403" "$(code -b "$J1" "$BASE/topics")"
 check "  no revision page"                 "403" "$(code -b "$J1" "$BASE/revision")"

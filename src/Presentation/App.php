@@ -83,6 +83,8 @@ use SmartCircle\Application\Reviews\NoteReviewService;
 use SmartCircle\Application\Auth\AuthService;
 use SmartCircle\Application\Booklets\BookletService;
 use SmartCircle\Application\Calendar\CalendarService;
+use SmartCircle\Application\Home\ExploreService;
+use SmartCircle\Application\Home\HomeService;
 use SmartCircle\Application\Calendar\RevisionMode;
 use SmartCircle\Application\English\EnglishService;
 use SmartCircle\Application\Playground\PlaygroundService;
@@ -151,6 +153,7 @@ use SmartCircle\Data\Repositories\OverviewRepository;
 use SmartCircle\Data\Repositories\CoverageRepository;
 use SmartCircle\Data\Repositories\LibraryRepository;
 use SmartCircle\Data\Mail\SmtpTransport;
+use SmartCircle\Data\Repositories\GreetingRepository;
 use SmartCircle\Data\Repositories\MailRepository;
 use SmartCircle\Data\Repositories\NoteRepository;
 use SmartCircle\Data\Repositories\ReviewRepository;
@@ -685,6 +688,15 @@ final class App
             });
         $dashboard->setLearning(static fn (int $userId): array => ['ask_feedback' => $feedbackService->shouldAsk($userId)]);
         $dashboard->setSummary($memberSummary);
+        $home = $this->features->on('greeting_pool') ? new HomeService(new GreetingRepository($db), $settingsService, $accessService) : null;
+        if ($home !== null) {
+            $dashboard->setGreeting($home->greeting(...));
+        }
+        $this->view->share('cardsOn', $this->features->on('dashboard_adaptive'));
+        if ($this->features->on('explore_popup')) {
+            $explore = new ExploreService($settingsService, $this->features->on('alumni_bridge'));
+            $this->view->share('explore', fn (string $path): ?array => $explore->forPage($path, (string) ($this->context->role() ?? '')));
+        }
         $dashboard->setRooms(static fn (int $userId): array => (new MessageRepository($db))->inbox($userId, 'support'));
         $pages->setQuote($settingsService->philosophyQuote(...));
         $pages->setOpenIntake($applicationService->openIntake(...));
@@ -1189,6 +1201,10 @@ final class App
         $r->get('/profile', $profileCtl->show(...), [$member, $onboarded]);
         $r->post('/profile/photo', $profileCtl->savePhoto(...), [$csrf, $member, $onboarded]);
         $r->post('/profile/email', $profileCtl->saveEmail(...), [$csrf, $member, $onboarded]);
+        if ($home !== null) {
+            $profileCtl->setHome($home);
+            $r->post('/profile/greeting', $profileCtl->saveGreeting(...), [$csrf, $member, $onboarded]);
+        }
         $r->post('/profile/title', $profileCtl->saveTitle(...), [$csrf, $member, $onboarded]);
         $r->post('/profile/bio', $profileCtl->saveBio(...), [$csrf, $member, $onboarded]);
         $r->post('/studio/people/{id}/title', $profileCtl->setTitleFor(...), [$csrf, $tutor]);

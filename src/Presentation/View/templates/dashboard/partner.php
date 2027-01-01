@@ -9,7 +9,7 @@ $user = $ctx->user() ?? [];
 <section class="section">
     <div class="container narrow-wide">
         <p class="eyebrow">School partner</p>
-        <h1>Welcome, <?= e(explode(' ', (string) ($user['full_name'] ?? ''))[0]) ?></h1>
+        <?= $view->partial('greeting', ['greeting' => $greeting ?? null, 'hello' => 'Welcome, ' . explode(' ', (string) ($user['full_name'] ?? ''))[0], 'line' => '', 'keep' => true]) ?>
         <?php if ($calendar !== null): ?><?= $view->partial('term_strip', ['today' => $calendar['today']]) ?><?php endif; ?>
         <?php if ($summary === null): ?>
             <p class="lead">Your account is not linked to a school yet. Please contact the tutor.</p>
@@ -51,6 +51,7 @@ $user = $ctx->user() ?? [];
                 <?php if ($work['classes'] === []): ?><p>Do your classes move at different speeds? <a href="/partner/classes">Add your classes</a> and tick topics for each one.</p>
                 <?php else: ?><ul class="timeline"><?php foreach ($work['classes'] as $c): ?><li><a href="/partner/classes/<?= e($c['id']) ?>">Form <?= e($c['form']) ?> <?= e($c['name']) ?></a> <span class="muted">· <?= e($c['students']) ?> student<?= (int) $c['students'] === 1 ? '' : 's' ?> · tick what you covered this week</span></li><?php endforeach; ?></ul><?php endif; ?></div>
         <?php endif; ?>
+        <div class="card-stack"<?= !empty($cardsOn) ? ' data-cards' : '' ?>>
         <?php if ($summary !== null): ?><a class="card section-card community-card" href="/partner/progress"><span><strong>How our students are doing</strong><br><span class="muted">Lessons watched, practice and marked work in your subjects, for the group.</span></span></a><?php endif; ?>
         <?php if (!empty($partnerSyllabus) && $summary !== null): ?><a class="card section-card community-card" href="/partner/topics"><span><strong>Syllabus topics, and ask for a lesson</strong><br><span class="muted">Correct the topic list in your subjects, or ask for a lesson your class needs.</span></span></a><?php endif; ?>
         <?php if ($ctx->isGuestTeacher()): ?>
@@ -66,6 +67,8 @@ $user = $ctx->user() ?? [];
         <a class="card section-card community-card" href="/partner/contribute">
             <span><strong>Help keep SMART Circle accurate</strong><br><span class="muted">Confirm your school’s calendar, share your syllabus or scheme of work, and suggest missing topics.</span></span>
         </a>
+        </div>
         <?= $view->partial('community') ?>
     </div>
 </section>
+<?php if (!empty($cardsOn)): ?><script type="module" src="<?= e($asset('js/home/dashboard.js')) ?>"></script><?php endif; ?>

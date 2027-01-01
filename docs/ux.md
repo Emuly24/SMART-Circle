@@ -1,0 +1,34 @@
+# How the site feels
+
+Calm first: nothing moves for ever, nothing pops up by itself, and nobody is made to feel guilty. Everything below works from
+320 px, with the keyboard, in every theme, and as plain links without scripts. "Less movement" in the theme menu, or the device's own
+setting, turns all movement off.
+
+## Greetings (`greeting_pool`)
+
+- Words live in `Application/Home/Greetings.php`: greetings for morning, afternoon, evening and night, and a line for each role, in English
+  and Chichewa. On the morning of a school day students get a line about school. Keep at least six in each list: a test checks it.
+- The time is Malawi's (the site's time zone). A greeting stays for that part of the day; none of the last five comes back (`greeting_state`).
+- People choose English, Chichewa or both in their profile. **The Chichewa lines are drafts for a fluent speaker to check.**
+- Students also see, when there is one: a word from the tutor (*Studio > Settings*, with a last day), the lesson they left half-way, and a
+  re-check on its way. The lesson is asked of `AccessService` each time, so a topic that is closed is never offered.
+
+## Cards that remember (`dashboard_adaptive`)
+
+- A card's id is the address it opens. Every page notes which card it belongs to (`home/track.js`), on this device only. Nothing is sent.
+- Order (`home/cards.js`, pure and tested): pinned cards in the person's own order; then a blend of how lately, how often and the usual
+  place. The usual place counts most for a card nobody uses, so the page stays familiar. The order changes when the dashboard opens, never while reading.
+- The ⋯ menu says why a card is where it is, and pins, moves or hides it. Pinned cards can also be dragged. *Reset my cards* forgets everything.
+- To give a page such cards: put `data-cards` on the element around the links and load `js/home/dashboard.js`.
+
+## Explore (`explore_popup`)
+
+- `ExploreService` chooses the links: what goes well with the page, then places for the person's role. The page adds its own headings.
+- The tutor adds links in *Studio > Settings*, one on each line: `/page | /address | Title | One line`. Only addresses on this site are taken.
+- It never opens by itself. Someone who reads to the end sees one quiet question, and not again on that page for 24 hours.
+- It is absent where attention matters (`ExploreService::QUIET`): logging in, applying, tests, private talks, recording and editing.
+
+## Small movements
+
+Cards lift by 2 px and press in slightly, appear one after another (40 ms, five at most) and glide to a new place. Numbers on a dashboard count
+up once, in half a second. Bars fill once.

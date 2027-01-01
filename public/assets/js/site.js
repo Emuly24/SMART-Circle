@@ -67,10 +67,25 @@
                     }
                 });
             }, { rootMargin: '0px 0px -5% 0px' });
-            items.forEach((item) => { item.classList.add('reveal-item'); io.observe(item); });
+            items.forEach((item, i) => { item.classList.add('reveal-item', `reveal-item--${i % 5}`); io.observe(item); });
             // Never leave anything hidden (e.g. printing, or an observer that does not fire).
             window.setTimeout(() => items.forEach((item) => item.classList.add('is-visible')), 2500);
         }
+    }
+
+    // ----- Numbers on a dashboard count up once; the real number is there from the start for everyone who reads it -----
+    if (!calm && document.body.dataset.path === '/dashboard') {
+        document.querySelectorAll('.stat-tile__n').forEach((n) => {
+            const to = /^\d{1,5}$/.test(n.textContent.trim()) ? Number(n.textContent) : 0;
+            if (to < 5) return;
+            const t0 = performance.now();
+            const step = (t) => {
+                const p = Math.min(1, Math.max(0, (t - t0) / 500));
+                n.textContent = String(p === 1 ? to : Math.round(to * (0.6 + 0.4 * (1 - (1 - p) ** 3))));
+                if (p < 1) requestAnimationFrame(step);
+            };
+            requestAnimationFrame(step);
+        });
     }
 
     // ----- Logging out removes lessons saved for offline on this device -----

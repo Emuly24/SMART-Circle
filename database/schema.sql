@@ -3487,11 +3487,25 @@ CREATE TABLE tutor_action_mutes (
 
 INSERT INTO scheduled_jobs (name, interval_minutes) VALUES ('actions', 1);
 
+-- ---------------------------------------------------------------------
+-- Migration 0046_greetings
+-- ---------------------------------------------------------------------
+-- Greetings on the dashboard: the language a person chose, and the last ones they saw, so that none comes back too soon.
+CREATE TABLE greeting_state (
+    user_id  INT UNSIGNED NOT NULL,
+    language VARCHAR(5)   NOT NULL DEFAULT 'mixed' COMMENT 'mixed | en | ny',
+    slot     VARCHAR(20)  NOT NULL DEFAULT '' COMMENT 'The part of the day the current greeting belongs to',
+    hello    VARCHAR(40)  NOT NULL DEFAULT '' COMMENT 'Which greeting and which line are shown now',
+    recent   VARCHAR(500) NOT NULL DEFAULT '' COMMENT 'The last five of each, newest first',
+    PRIMARY KEY (user_id),
+    CONSTRAINT fk_greeting_state_user FOREIGN KEY (user_id) REFERENCES users (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- Record the migrations above as applied.
 CREATE TABLE IF NOT EXISTS schema_migrations (
     version    VARCHAR(100) NOT NULL PRIMARY KEY,
     applied_at DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures'), ('0032_question_sections'), ('0033_entry_quiz'), ('0034_quiz_drafts'), ('0035_lesson_moments'), ('0036_philosophy_passage'), ('0037_student_drawings'), ('0038_english'), ('0039_writing'), ('0040_booklets'), ('0041_playground'), ('0042_school_classes'), ('0043_partner_work'), ('0044_alumni_bridge'), ('0045_tutor_actions');
+INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures'), ('0032_question_sections'), ('0033_entry_quiz'), ('0034_quiz_drafts'), ('0035_lesson_moments'), ('0036_philosophy_passage'), ('0037_student_drawings'), ('0038_english'), ('0039_writing'), ('0040_booklets'), ('0041_playground'), ('0042_school_classes'), ('0043_partner_work'), ('0044_alumni_bridge'), ('0045_tutor_actions'), ('0046_greetings');
 
 SET FOREIGN_KEY_CHECKS = 1;

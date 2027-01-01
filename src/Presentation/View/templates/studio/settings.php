@@ -29,6 +29,14 @@ $err = static fn (string $f): string => isset($errors[$f]) ? '<span class="field
             <label class="field"><span class="field__label">Quotation on the philosophy page</span>
                 <textarea name="philosophy_quote" rows="8" maxlength="3000"><?= e($old['philosophy_quote'] ?? '') ?></textarea><?= $err('philosophy_quote') ?>
                 <span class="field__hint">A passage by Najwa Zebian (Mind Platter), copied word for word from the book, without quotation marks. Put * around words to underline them, *like this*. It is shown with the author and book named. Leave empty to show none.</span></label>
+            <label class="field"><span class="field__label">A word to all students</span>
+                <input type="text" name="student_nudge" maxlength="240" value="<?= e($old['student_nudge'] ?? '') ?>" placeholder="MANEB starts soon: one topic a day is enough."><?= $err('student_nudge') ?>
+                <span class="field__hint">Shown at the top of every student’s dashboard. Kind and short works best.</span></label>
+            <label class="field"><span class="field__label">Show it until <span class="muted">(optional)</span></span>
+                <input type="date" name="student_nudge_until" value="<?= e($old['student_nudge_until'] ?? '') ?>"></label>
+            <label class="field"><span class="field__label">More links in the Explore window</span>
+                <textarea name="explore_links" rows="4" maxlength="5000" placeholder="/library | /english/writing | Write about it | Turn your notes into a short speech."><?= e($old['explore_links'] ?? '') ?></textarea><?= $err('explore_links') ?>
+                <span class="field__hint">One on each line: the page it is shown on | the page it leads to | title | one line about it. Use pages that everyone can open.</span></label>
             <div class="form-actions"><button type="submit" class="btn btn--small">Save</button></div>
         </form>
         <a class="card section-card community-card" href="/studio/templates"><span><strong>Message templates</strong><br><span class="muted">Change the wording of guardian messages, decision emails and the nudge to quiet students.</span></span></a>

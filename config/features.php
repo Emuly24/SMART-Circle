@@ -117,6 +117,24 @@ return [
             'needs'    => 'Nothing beyond InfinityFree.',
             'fallback' => 'The tutor finds waiting work on each page, as before.',
         ],
+        'greeting_pool' => [
+            'default'  => true,
+            'what'     => 'Dashboards greet people for the time of day, in English, Chichewa or both, without repeating the last five; students also see a word from the tutor, the lesson they left half-way and a re-check on its way.',
+            'needs'    => 'Nothing beyond InfinityFree.',
+            'fallback' => 'The dashboard shows a plain “Hello” and one fixed line.',
+        ],
+        'dashboard_adaptive' => [
+            'default'  => true,
+            'what'     => 'Dashboard cards remember on the device what a person uses: recently used ones come first, and cards can be pinned, moved or hidden. Nothing is sent to the site.',
+            'needs'    => 'Nothing beyond InfinityFree.',
+            'fallback' => 'All cards stay in their usual order.',
+        ],
+        'explore_popup' => [
+            'default'  => true,
+            'what'     => 'A small Explore button opens a window with links that fit the page. It stays away from logging in, forms, tests, private talks and recording.',
+            'needs'    => 'Nothing beyond InfinityFree.',
+            'fallback' => 'The links at the foot of every page.',
+        ],
         'practice_generators' => [
             'default'  => true,
             'what'     => '“Try one like it”: new questions of the same kind, with new numbers, hints and steps, made on the student’s device.',

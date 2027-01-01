@@ -187,7 +187,7 @@ check "dashboard links the certificate"    "/letters/$PCODE" "$(curl -s -b "$W" 
 check "certificate lists the vows"         "I will challenge the tutor constructively." "$(curl -s -b "$W" "$BASE/letters/$PCODE")"
 check "certificate is verifiable"          "Genuine" "$(curl -s "$BASE/verify/$PCODE")"
 check "tutor sees goals and habits"        "growth-minded" "$(curl -s -b "$TJ" "$BASE/studio/admissions/$ID")"
-check "student dashboard after onboarding" "Hello, Chikondi" "$(curl -s -b "$W" "$BASE/dashboard")"
+check "student dashboard after onboarding" "Chikondi" "$(curl -s -b "$W" "$BASE/dashboard" | grep '<h1')"
 check "code cannot be reused"              "do not match" "$(W2="$WORK/w2.txt"; T=$(token "$W2" "$BASE/welcome"); curl -s -b "$W2" -c "$W2" --data-urlencode "_token=$T" --data-urlencode "phone=0991000002" --data-urlencode "code=$CODE" "$BASE/welcome")"
 L2="$WORK/l2.txt"; T=$(token "$L2" "$BASE/login")
 check "normal login with new password"     "303 $BASE/dashboard" "$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' -b "$L2" -c "$L2" --data-urlencode "_token=$T" --data-urlencode "phone=0991000002" --data-urlencode "password=my-new-pass-1" "$BASE/login")"

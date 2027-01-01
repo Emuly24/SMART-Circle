@@ -178,6 +178,7 @@ $user = $ctx->user();
     <?= $content ?>
 </main>
 
+<?php if (isset($explore) && ($ex = $explore($path ?? '/')) !== null): ?><?= $view->partial('explore', ['ex' => $ex]) ?><?php endif; ?>
 <footer class="site-footer">
     <div class="container site-footer__inner">
         <img src="<?= e($asset('brand/logo-horizontal-dark.svg')) ?>" alt="" width="180" height="46">
@@ -190,5 +191,6 @@ $user = $ctx->user();
 <?php if (($user['role'] ?? '') === 'student'): ?><script type="module" src="/assets/js/outbox.js"></script>
 <?php endif; ?><script src="<?= e($asset('js/tour.js')) ?>" defer></script>
 <script src="<?= e($asset('js/share.js')) ?>" defer></script>
-</body>
+<?php if (!empty($cardsOn) && $user !== null && ($path ?? '') !== '/dashboard'): ?><script type="module" src="<?= e($asset('js/home/track.js')) ?>"></script>
+<?php endif; ?></body>
 </html>

@@ -73,6 +73,14 @@ final class DashboardController
         $this->actions = $actions;
     }
 
+    /** @var (\Closure(int, string, string, ?array<string, mixed>): array<string, mixed>)|null the greeting for the time of day */
+    private ?\Closure $greeting = null;
+
+    public function setGreeting(\Closure $greeting): void
+    {
+        $this->greeting = $greeting;
+    }
+
     public function setSchool(\Closure $school): void
     {
         $this->school = $school;
@@ -90,14 +98,19 @@ final class DashboardController
             default => 'dashboard/student',
         };
 
+        $calendar = $this->calendarInfo !== null ? ($this->calendarInfo)((int) $this->context->userId(), $role) : null;
+        $pending = $role === 'tutor' ? $this->installer->pendingUpdates() : [];
+        $name = trim((string) ($this->context->user()['full_name'] ?? ''));
+
         return Response::html($this->view->render($template, [
             'title' => 'Dashboard',
-            'pendingUpdates' => $role === 'tutor' ? $this->installer->pendingUpdates() : [],
+            'greeting' => $this->greeting !== null && $pending === [] ? ($this->greeting)((int) $this->context->userId(), $role, $role === 'head_teacher' ? $name : explode(' ', $name)[0], $calendar['today'] ?? null) : null,
+            'pendingUpdates' => $pending,
             'summary' => $role === 'partner' && $this->partnerSummary !== null ? ($this->partnerSummary)((int) $this->context->userId()) : null,
             'head' => $role === 'head_teacher' && $this->school !== null ? ($this->school)() : null,
             'pledge' => $role === 'student' && $this->studentPledge !== null ? ($this->studentPledge)((int) $this->context->userId()) : null,
             'feedback' => $role === 'student' && $this->studentFeedback !== null ? ($this->studentFeedback)((int) $this->context->userId()) : [],
-            'calendar' => $this->calendarInfo !== null ? ($this->calendarInfo)((int) $this->context->userId(), $role) : null,
+            'calendar' => $calendar,
             'attention' => in_array($role, ['tutor', 'team'], true) && $this->summary !== null ? ($this->summary)() : null,
             'actions' => $role === 'tutor' && $this->actions !== null ? ($this->actions)() : null,
             'bridge' => $this->bridge !== null ? ($this->bridge)($role, (int) $this->context->userId()) : null,

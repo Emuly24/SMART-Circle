@@ -84,7 +84,7 @@ T=$(token "$BASE/login")
 check "wrong password is rejected"       "incorrect" "$(body -d "_token=$T&phone=0999123456&password=wrong-password" "$BASE/login")"
 T=$(token "$BASE/login")
 check "correct login goes to dashboard"  "303 $BASE/dashboard" "$(status -d "_token=$T&phone=+265%20999%20123%20456&password=correct-horse-1" "$BASE/login")"
-check "tutor dashboard shows"            "Welcome, Tutor" "$(body "$BASE/dashboard")"
+check "tutor dashboard shows"            "Recording studio" "$(body "$BASE/dashboard")"
 check "login page redirects when logged in" "303 $BASE/dashboard" "$(status "$BASE/login")"
 check "logout without CSRF is refused"  "403" "$(status -X POST "$BASE/logout")"
 T=$(token "$BASE/dashboard")

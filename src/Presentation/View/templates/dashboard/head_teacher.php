@@ -9,7 +9,7 @@ $who = trim((string) ($ctx->user()['full_name'] ?? ''));
 <section class="section section--tight">
     <div class="container">
         <p class="eyebrow">Head teacher</p>
-        <h1>Welcome, <?= e($who) ?></h1>
+        <?= $view->partial('greeting', ['greeting' => $greeting ?? null, 'hello' => 'Welcome, ' . $who, 'line' => '', 'keep' => true]) ?>
         <?php if (!empty($calendar)): ?><?= $view->partial('term_strip', ['today' => $calendar['today']]) ?><?php endif; ?>
         <?php if ($head === null): ?>
             <div class="card"><p>The school overview is not open at the moment. The tutor can send you the school summary; please <a href="/messages/new">write to them</a>.</p></div>

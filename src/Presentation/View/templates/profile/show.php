@@ -67,6 +67,12 @@ $roles = ['tutor' => 'Admin', 'team' => 'SMART Circle Team', 'student' => 'Stude
                 <div class="form-actions"><button type="submit" class="btn btn--small">Save</button></div>
             </form>
         <?php endif; ?>
+        <?php if (!empty($greetingLanguages)): ?>
+            <form method="post" action="/profile/greeting" class="form card" id="greeting"><?= $csrf->field() ?>
+                <label class="field"><span class="field__label">Greetings on my dashboard</span>
+                    <select name="language"><?php foreach ($greetingLanguages as $k => $label): ?><option value="<?= e($k) ?>" <?= $k === ($greetingLanguage ?? 'mixed') ? 'selected' : '' ?>><?= e($label) ?></option><?php endforeach; ?></select></label>
+                <div class="form-actions"><button type="submit" class="btn btn--small">Save</button></div></form>
+        <?php endif; ?>
         <form method="post" action="/profile/email" class="form card" id="email">
             <?= $csrf->field() ?>
             <h2 class="h3">Email</h2>

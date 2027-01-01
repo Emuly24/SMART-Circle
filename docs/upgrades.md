@@ -151,6 +151,24 @@ The timer sends the time and a signature of it, nothing else. The site answers w
 
 **Fallback:** The tutor finds waiting work on each page, as before.
 
+## `greeting_pool`
+
+**What:** Dashboards greet people for the time of day, in English, Chichewa or both, without repeating the last five; students also see a word from the tutor, the lesson they left half-way and a re-check on its way. **Default:** on. **Needs:** Nothing beyond InfinityFree.
+
+**Fallback:** The dashboard shows a plain “Hello” and one fixed line.
+
+## `dashboard_adaptive`
+
+**What:** Dashboard cards remember on the device what a person uses: recently used ones come first, and cards can be pinned, moved or hidden. Nothing is sent to the site. **Default:** on. **Needs:** Nothing beyond InfinityFree.
+
+**Fallback:** All cards stay in their usual order.
+
+## `explore_popup`
+
+**What:** A small Explore button opens a window with links that fit the page. It stays away from logging in, forms, tests, private talks and recording. **Default:** on. **Needs:** Nothing beyond InfinityFree.
+
+**Fallback:** The links at the foot of every page.
+
 ## `practice_generators`
 
 **What:** “Try one like it” in the practice library and the playground: 65 makers build new questions of the same kind, with new
