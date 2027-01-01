@@ -3,10 +3,12 @@
  * One recording is one part. Pausing never ends it; only "Stop & save" makes a part, and "Discard" makes none.
  */
 
-import { BoardState, COLORS, Renderer } from './board-core.js';
+import { Renderer } from './board-core.js';
+import { setUpDesk, showBoardState } from './board-desk.js';
 import { BoardInput } from './board-input.js';
 import { bounds } from './board-geom.js';
 import { Paper } from './board-paper.js';
+import { printPage } from './board-print.js';
 import { boardSvg } from './board-svg.js';
 import { chaptersOf } from './chapters.js';
 import { deleteLocal, encodeLesson, saveLocal } from './lesson-file.js';
@@ -15,7 +17,7 @@ import { LessonClock, VoiceRecorder } from './recorder.js';
 import { setUpAdding } from './studio-add.js';
 import { openLesson, refreshLibrary, replay } from './studio-replay.js';
 import { setUpSuggestions } from './suggest.js';
-import { $, $$, ask, closeDialog, el, formatBytes, openDialog, say, setting, setUpMenus } from './studio-ui.js';
+import { $, $$, ask, closeDialog, el, formatBytes, openDialog, say, setting } from './studio-ui.js';
 
 /* ---------------- The board ---------------- */
 
@@ -38,16 +40,10 @@ const input = new BoardInput(canvas, renderer, () => clock.now(), (event) => {
 
 input.onChange = () => {
     const { page, pageIndex, pages } = input.state;
-    $('#fingers-draw').checked = input.fingersDraw;
     $('#page-label').textContent = `Page ${pageIndex + 1}${pages.length > 1 ? ` of ${pages.length}` : ''}`;
     $('#page-prev').disabled = pageIndex === 0;
     $('#hide-notes').checked = !page.paper;
-    $('#undo').disabled = input.history.length === 0;
-    $('#redo').disabled = input.redoStack.length === 0;
-    const seen = 1000 / page.view.z;
-    $('#board-scroll').hidden = page.h <= seen + 1;
-    $('#scroll-up').disabled = page.view.y <= 0;
-    $('#scroll-down').disabled = page.view.y >= page.h - seen - 1;
+    showBoardState(input);
 };
 input.onHint = say;
 const suggestions = setUpSuggestions({ input, renderer, canvas });
@@ -69,83 +65,14 @@ document.fonts?.ready.then(() => {
     input.redraw();
 });
 
-const pickTool = (tool) => {
-    input.tool = tool;
-    if (tool !== 'select') input.select(null);
-    $$('[data-tool]').forEach((b) => {
-        b.classList.toggle('is-active', b.dataset.tool === tool);
-        b.setAttribute('aria-pressed', String(b.dataset.tool === tool));
-    });
-    $('#draw-menu').classList.toggle('is-active', ['line', 'arrow', 'rect', 'ellipse'].includes(tool));
-    canvas.classList.toggle('is-choosing', tool === 'select');
-    say(document.querySelector(`[data-tool="${tool}"]`).title.replace(/ \([A-Z]\)$/, ''));
-};
-const pickColor = (name) => {
-    input.color = COLORS[name];
-    if (input.selection) input.restyleSelection({ color: COLORS[name] });
-    else if (['eraser', 'laser', 'point'].includes(input.tool)) pickTool('pen');
-    $$('[data-color]').forEach((b) => b.classList.toggle('is-active', b.dataset.color === name));
-};
-const pickSize = (size) => {
-    input.penWidth = size;
-    if (input.selection) input.restyleSelection({ width: size });
-    $$('[data-size]').forEach((b) => b.classList.toggle('is-active', Number(b.dataset.size) === size));
-};
-const clearBoard = (what) => {
-    const done = input.clear(what);
-    say(done ? `${{ marks: 'Highlights and pointer marks cleared.', ink: 'Your ink is cleared. The notes stay.', page: 'The page is blank.' }[what]} Undo brings it back.` : 'There is nothing to clear here.');
-};
+const desk = setUpDesk({ input, canvas });
+const { pickTool, clearBoard } = desk;
 const nextPage = () => input.goToPage(input.state.pageIndex + 1);
 
-$$('[data-tool]').forEach((b) => b.addEventListener('click', () => pickTool(b.dataset.tool)));
-$$('[data-color]').forEach((b) => b.addEventListener('click', () => pickColor(b.dataset.color)));
-$$('[data-size]').forEach((b) => b.addEventListener('click', () => pickSize(Number(b.dataset.size))));
-$$('[data-clear]').forEach((b) => b.addEventListener('click', () => clearBoard(b.dataset.clear)));
-$('#undo').addEventListener('click', () => input.undo());
-$('#redo').addEventListener('click', () => input.redo());
 $('#page-prev').addEventListener('click', () => input.goToPage(input.state.pageIndex - 1));
 $('#page-next').addEventListener('click', nextPage);
-$('#scroll-up').addEventListener('click', () => input.scrollBy(-0.6));
-$('#scroll-down').addEventListener('click', () => input.scrollBy(0.6));
-$('#more-space').addEventListener('click', () => input.addSpace());
-$('#zoom-in').addEventListener('click', () => input.zoomBy(1.4));
-$('#zoom-out').addEventListener('click', () => input.zoomBy(1 / 1.4));
-$('#zoom-fit').addEventListener('click', () => input.zoomBy(0));
 $('#hide-notes').addEventListener('change', (e) => input.showNotes(!e.target.checked));
-$('#fingers-draw').addEventListener('change', (e) => { input.fingersDraw = e.target.checked; });
-$('#text-centred').addEventListener('change', (e) => { input.textCentred = e.target.checked; });
-$('#select-copy').addEventListener('click', () => input.duplicateSelection());
-$('#select-delete').addEventListener('click', () => input.deleteSelection());
-setUpMenus();
 setting('noise', $('#noise-reduction'), (on) => { voice.noiseReduction = on; });
-setting('still', $('#reduce-motion'), (on) => {
-    if (on) document.documentElement.dataset.motion = 'reduce';
-    else delete document.documentElement.dataset.motion;
-});
-
-// Type tool: tap the board, type a line (text or an equation), press Enter.
-const entry = $('#text-entry');
-const entryInput = $('#text-input');
-let entryPoint = null;
-input.onTextRequest = (p) => {
-    entryPoint = p;
-    entry.hidden = false;
-    entryInput.value = '';
-    entryInput.focus();
-};
-const closeEntry = () => { entry.hidden = true; entryPoint = null; };
-entry.addEventListener('submit', (e) => {
-    e.preventDefault();
-    if (entryPoint) input.addText(entryInput.value, entryPoint);
-    closeEntry();
-});
-$('#text-cancel').addEventListener('click', closeEntry);
-entryInput.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeEntry();
-    // Enter starts a new line; Ctrl/Cmd + Enter adds the text.
-    if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); entry.requestSubmit(); }
-});
-$('#text-size').addEventListener('change', (e) => { input.textSize = Number(e.target.value); });
 
 // Full screen: the board fills the screen (the top bar hides; the tools stay).
 async function toggleFullScreen() {
@@ -183,15 +110,7 @@ $('#snapshot').addEventListener('click', () => {
         return;
     }
     const height = Math.min(input.state.page.h, Math.max(1000, Math.ceil((bounds(drawn())?.[3] || 0) + 40)));
-    const pic = el('canvas');
-    const print = new Renderer(pic);
-    print.dpr = 1;
-    print.setSize(1600, height);
-    Object.assign(print, { scale: 1, offsetX: 0, offsetY: 0 });
-    const state = new BoardState();
-    drawn().forEach((s) => state.apply(s));
-    print.tall = height;
-    print.render(state);
+    const pic = printPage(drawn(), { height });
     pic.toBlob((blob) => { if (blob) download(blob, `board-page-${input.state.pageIndex + 1}.png`); }, 'image/png');
 });
 $('#snapshot-svg').addEventListener('click', () => {
@@ -433,30 +352,16 @@ canvas.addEventListener('pointerleave', () => { mouse = null; });
 
 const KEYS = {
     r: recordKey, s: stopRecording, d: discardRecording, c: () => clearBoard('marks'), C: () => clearBoard('page'),
-    p: () => pickTool('pen'), h: () => pickTool('highlighter'), e: () => pickTool('eraser'), l: () => pickTool('laser'), t: () => pickTool('text'), v: () => pickTool('select'),
+    l: () => pickTool('laser'), ...desk.keys,
     n: () => $('#notes-open').click(), f: toggleFullScreen, '?': () => openDialog($('#keys-dialog')),
-    '[': () => stepSize(-1), ']': () => stepSize(1),
     ArrowLeft: () => input.goToPage(input.state.pageIndex - 1), ArrowRight: nextPage, PageUp: () => input.goToPage(input.state.pageIndex - 1), PageDown: nextPage,
-    ArrowUp: () => input.scrollBy(-0.3), ArrowDown: () => input.scrollBy(0.3),
-    '+': () => input.zoomBy(1.4), '=': () => input.zoomBy(1.4), '-': () => input.zoomBy(1 / 1.4), 0: () => input.zoomBy(0),
-    Delete: () => input.deleteSelection(), Backspace: () => input.deleteSelection(), Escape: () => input.select(null),
 };
-['ink', 'blue', 'green', 'red', 'amber', 'purple'].forEach((name, i) => { KEYS[i + 1] = () => pickColor(name); });
-function stepSize(by) {
-    const sizes = $$('[data-size]').map((b) => Number(b.dataset.size));
-    pickSize(sizes[Math.max(0, Math.min(sizes.length - 1, sizes.indexOf(input.penWidth) + by))]);
-}
 
 document.addEventListener('keydown', (e) => {
     const typing = e.target.closest('input:not([type=checkbox]):not([type=radio]), textarea, select, dialog, .board-panel, .menu__list');
     if (typing || $('#mode-record').hidden || e.altKey) return;
     if (e.ctrlKey || e.metaKey) {
-        const key = e.key.toLowerCase();
-        if (key === 'z') e.shiftKey ? input.redo() : input.undo();
-        else if (key === 'y') input.redo();
-        else if (key === 'd' && input.selection) input.duplicateSelection();
-        else return;
-        e.preventDefault();
+        desk.controlKey(e);
         return;
     }
     if (e.key === ' ') {

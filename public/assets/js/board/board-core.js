@@ -205,11 +205,11 @@ export class BoardState {
 }
 
 /** Keeps a view inside its page. */
-export function clampView(view, height) {
+export function clampView(view, height, tall = PAGE_H) {
     const z = Math.max(1, Math.min(4, view.z));
     return {
         x: Math.round(Math.max(0, Math.min(PAGE_W - PAGE_W / z, view.x))),
-        y: Math.round(Math.max(0, Math.min(height - PAGE_H / z, view.y))),
+        y: Math.round(Math.max(0, Math.min(height - tall / z, view.y))),
         z: Math.round(z * 100) / 100,
     };
 }
@@ -219,12 +219,13 @@ export function clampView(view, height) {
  * under it the canvas is see-through; without one it paints the page itself.
  */
 export class Renderer {
-    constructor(canvas, { background = '#FFFFFF', grid = false, paper = null } = {}) {
+    constructor(canvas, { background = '#FFFFFF', grid = false, paper = null, fill = false } = {}) {
         this.canvas = canvas;
         this.ctx = canvas.getContext('2d');
         this.background = background;
         this.grid = grid;
         this.paper = paper;
+        this.fill = fill;          // use all the height of an upright phone: the window onto the page becomes taller
         this.tall = PAGE_H;        // height of the window onto the page; more when a whole page is saved as a picture
         this.base = document.createElement('canvas');   // finished ink, drawn once
         this.work = document.createElement('canvas');   // finished ink + the stroke being drawn
@@ -256,7 +257,8 @@ export class Renderer {
         const scale = Math.min(this.canvas.width / PAGE_W, this.canvas.height / PAGE_H);
         this.scale = scale;
         this.offsetX = (this.canvas.width - PAGE_W * scale) / 2;
-        this.offsetY = (this.canvas.height - PAGE_H * scale) / 2;
+        if (this.fill) this.tall = Math.max(PAGE_H, Math.floor(this.canvas.height / scale));
+        this.offsetY = (this.canvas.height - (this.fill ? this.tall : PAGE_H) * scale) / 2;
     }
 
     /** Screen (client) coordinates -> page units. */
@@ -327,7 +329,7 @@ export class Renderer {
             ctx.save();
             ctx.globalAlpha = 1 - k;
             ctx.beginPath();
-            ctx.rect(this.offsetX + PAGE_W * this.scale * inset, this.offsetY + PAGE_H * this.scale * inset, PAGE_W * this.scale * (1 - 2 * inset), PAGE_H * this.scale * (1 - 2 * inset));
+            ctx.rect(this.offsetX + PAGE_W * this.scale * inset, this.offsetY + this.tall * this.scale * inset, PAGE_W * this.scale * (1 - 2 * inset), this.tall * this.scale * (1 - 2 * inset));
             ctx.clip();
             const layer = this.work;
             const lc = layer.getContext('2d');
@@ -353,7 +355,7 @@ export class Renderer {
         this.ctx.save();
         this.ctx.beginPath();
         this.ctx.setTransform(1, 0, 0, 1, 0, 0);
-        this.ctx.rect(this.offsetX, this.offsetY, PAGE_W * this.scale, PAGE_H * this.scale);
+        this.ctx.rect(this.offsetX, this.offsetY, PAGE_W * this.scale, this.tall * this.scale);
         this.ctx.clip();
         this.place(this.ctx);
         draw(this.ctx);

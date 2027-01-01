@@ -8,6 +8,7 @@ use SmartCircle\Application\Assessments\AssessmentService;
 use SmartCircle\Application\Assessments\Marker;
 use SmartCircle\Application\Assessments\QuestionSectionService;
 use SmartCircle\Application\Assessments\RecheckService;
+use SmartCircle\Application\Drawings\DrawingService;
 use SmartCircle\Application\Topics\TopicService;
 use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\HttpException;
@@ -21,7 +22,7 @@ use SmartCircle\Support\Subjects;
 final class StudioAssessmentController
 {
     private const QUESTION_FIELDS = ['form', 'subject', 'topic_id', 'type', 'prompt', 'marks', 'is_application',
-        'correct', 'answer', 'tolerance_pct', 'unit', 'unit_required', 'accepted', 'model_answer', 'section_id', 'section_number', 'section_title', 'section_instructions'];
+        'correct', 'answer', 'tolerance_pct', 'unit', 'unit_required', 'accepted', 'model_answer', 'draw', 'paper', 'section_id', 'section_number', 'section_title', 'section_instructions'];
     private const DETAIL_FIELDS = ['kind', 'title', 'form', 'subject', 'instructions', 'opens_at', 'closes_at', 'duration_min'];
 
     public function __construct(
@@ -32,6 +33,7 @@ final class StudioAssessmentController
         private readonly Session $session,
         private readonly View $view,
         private readonly ?RecheckService $rechecks = null,
+        private readonly ?DrawingService $drawings = null,
     ) {
     }
 
@@ -442,6 +444,7 @@ final class StudioAssessmentController
         return Response::html($this->view->render('studio/rechecks/show', [
             'title' => 'Re-check: ' . $r['full_name'],
             'r' => $r,
+            'drawing' => ($this->drawings?->forSubmission((int) $r['submission_id']) ?? [])[(int) $r['question_id']]['now'] ?? null,
             'errors' => $errors,
             'old' => $old,
         ]), $status);
@@ -457,6 +460,7 @@ final class StudioAssessmentController
         return Response::html($this->view->render('studio/assessments/mark', [
             'title' => 'Mark: ' . $view['submission']['full_name'],
             'v' => $view,
+            'drawings' => $this->drawings?->forSubmission($id) ?? [],
             'errors' => $errors,
             'old' => $old,
             'types' => Marker::TYPES,
@@ -520,6 +524,7 @@ final class StudioAssessmentController
             $in[$f] = $request->input($f);
         }
         $in['options'] = $request->inputList('options');
+        $in['tools'] = $request->input('tools_shown') === '1' ? $request->inputList('tools') : null;
 
         return $in;
     }
@@ -534,7 +539,7 @@ final class StudioAssessmentController
             default => ['model_answer' => $in['model_answer']],
         };
 
-        return ['id' => $id] + $in + ['data' => $data];
+        return ['id' => $id] + $in + ['data' => $data + ['draw' => $in['draw'] === '1', 'paper' => $in['paper'], 'tools' => $in['tools']]];
     }
 
     /** @return array<string, string> */

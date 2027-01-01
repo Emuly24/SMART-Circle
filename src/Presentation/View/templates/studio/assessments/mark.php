@@ -4,6 +4,8 @@
  * @var array<string, string> $errors
  * @var array<string, mixed> $old
  * @var array<string, string> $types
+ * @var array<int, array{now: ?array<string, mixed>, later: list<array<string, mixed>>}> $drawings by question id
+ * @var bool $canvasOn
  * @var \SmartCircle\Presentation\Http\Csrf $csrf
  */
 use SmartCircle\Presentation\View\NoteMarkup;
@@ -33,12 +35,19 @@ $shown = static function (array $q, string $answer): string {
                 $auto = $ans['auto_score'] ?? null;
                 $typed = $old['score'][$qid] ?? ($ans['manual_score'] ?? '');
                 $answer = (string) ($ans['answer'] ?? ''); ?>
-                <div class="card mark-q<?= $auto === null ? ' mark-q--manual' : '' ?>">
+                <div class="card mark-q<?= $auto === null ? ' mark-q--manual' : '' ?>" id="q<?= $qid ?>">
                     <p class="question-row__meta"><strong>Q<?= $i + 1 ?></strong> <span class="chip"><?= e($types[$q['type']] ?? '') ?></span>
                         <span class="chip"><?= e($fmt($q['max_marks'])) ?> marks</span></p>
                     <div class="mark-q__prompt note-prose"><?= NoteMarkup::render((string) $q['prompt']) ?></div>
                     <div class="mark-q__answer"><span class="muted">Answer:</span> <?= $answer === '' ? '<em class="muted">No answer</em>' : nl2br(e($shown($q, $answer))) ?></div>
-                    <?php if ($q['type'] === 'short_text' && !empty($q['data']['model_answer'])): ?>
+                    <?php $versions = $drawings[$qid] ?? ['now' => null, 'later' => []]; if ($versions['now'] !== null): ?>
+                        <?= $view->partial('mark_drawing', ['d' => $versions['now'], 'name' => (string) $s['full_name'], 'submissionId' => (int) $s['id'], 'canvasOn' => $canvasOn]) ?>
+                    <?php endif; ?>
+                    <?php foreach ($versions['later'] as $d): ?>
+                        <details class="draw-later"<?= empty($d['marks_path']) ? ' open' : '' ?>><summary><?= $d['stage'] === 'late' ? 'This drawing arrived after the end: you decide whether it counts' : 'A new try after your feedback' ?> <span class="muted">· <?= e(date('j M, H:i', (int) strtotime((string) $d['created_at']))) ?></span></summary>
+                            <?= $view->partial('mark_drawing', ['d' => $d, 'name' => (string) $s['full_name'], 'submissionId' => (int) $s['id'], 'canvasOn' => $canvasOn]) ?></details>
+                    <?php endforeach; ?>
+                    <?php if (in_array($q['type'], ['short_text', 'drawing'], true) && !empty($q['data']['model_answer'])): ?>
                         <div class="mark-q__model note-prose"><span class="muted">Model answer:</span> <?= NoteMarkup::render((string) $q['data']['model_answer']) ?></div>
                     <?php elseif ($q['type'] === 'mcq'): ?>
                         <p class="mark-q__model"><span class="muted">Correct:</span> <?= e($q['data']['options'][(int) ($q['data']['correct'] ?? 0)] ?? '') ?></p>
@@ -66,3 +75,4 @@ $shown = static function (array $q, string $answer): string {
         </form>
     </div>
 </section>
+<?php if ($drawings !== []): ?><script type="module" src="<?= e($asset('js/drawings.js')) ?>"></script><?php endif; ?>

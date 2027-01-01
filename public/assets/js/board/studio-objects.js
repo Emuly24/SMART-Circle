@@ -284,7 +284,7 @@ export function setUpObjects({ input, open, close, put, choose }) {
         if (shown < all) replace(item, { ...v, step: shown + 1 });
     });
 
-    setUpPracticals({ open, put, start: (k, v) => { start(k, v); open('#objects-panel', $('#draw-menu')); } });
+    if ($('#practical-panel')) setUpPracticals({ open, put, start: (k, v) => { start(k, v); open('#objects-panel', $('#draw-menu')); } });
 
     return {
         onSelect() {

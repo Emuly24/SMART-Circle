@@ -3,6 +3,7 @@
  * @var array<string, mixed> $r
  * @var array<string, string> $errors
  * @var array<string, string> $old
+ * @var array<string, mixed>|null $drawing
  * @var \SmartCircle\Presentation\Http\Csrf $csrf
  */
 $fmt = static fn ($n): string => \SmartCircle\Application\Assessments\AssessmentService::fmt((float) $n);
@@ -19,9 +20,10 @@ $current = $r['manual_score'] ?? $r['auto_score'];
         <div class="card">
             <div class="note-prose"><?= \SmartCircle\Presentation\View\NoteMarkup::render((string) $r['prompt']) ?></div>
             <div class="mark-q__answer"><span class="muted">Their answer:</span> <?= $shown === '' ? '<em class="muted">No answer</em>' : nl2br(e($shown)) ?></div>
+            <?php if ($drawing !== null): ?><?= $view->partial('drawing', ['d' => $drawing, 'alt' => 'Their drawing']) ?><script type="module" src="<?= e($asset('js/drawings.js')) ?>"></script><?php endif; ?>
             <?php if ($r['type'] === 'mcq'): ?><p class="mark-q__model"><span class="muted">Correct:</span> <?= e($r['data']['options'][(int) ($r['data']['correct'] ?? 0)] ?? '') ?></p><?php endif; ?>
             <?php if ($r['type'] === 'numeric'): ?><p class="mark-q__model"><span class="muted">Correct:</span> <?= e($r['data']['answer'] ?? '') ?> <?= e($r['data']['unit'] ?? '') ?></p><?php endif; ?>
-            <?php if ($r['type'] === 'short_text' && !empty($r['data']['model_answer'])): ?><p class="mark-q__model"><span class="muted">Model answer:</span> <?= nl2br(e($r['data']['model_answer'])) ?></p><?php endif; ?>
+            <?php if (in_array($r['type'], ['short_text', 'drawing'], true) && !empty($r['data']['model_answer'])): ?><p class="mark-q__model"><span class="muted">Model answer:</span> <?= nl2br(e($r['data']['model_answer'])) ?></p><?php endif; ?>
             <p>Current mark: <strong><?= e($current === null ? '0' : $fmt($current)) ?> / <?= e($fmt($r['max_marks'])) ?></strong></p>
             <h2 class="h3">Their reason</h2>
             <blockquote class="recheck-reason"><?= nl2br(e($r['reason'])) ?></blockquote>

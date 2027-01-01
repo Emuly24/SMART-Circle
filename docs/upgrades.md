@@ -19,6 +19,23 @@ smoothly. **Default:** on. **Needs:** nothing on the server.
 **Fallback:** the plain canvas, with the same result. It takes over by itself on devices without WebGL2 or with only slow, simulated
 graphics, and when the chip lets go of the page. Turn the flag off only if a device shows wrong ink: `'features' => ['ink_webgl' => false],`.
 
+## `student_canvas`
+
+**What:** students draw answers, working in the entry quiz and questions about a lesson on a canvas with the tools of the lesson board
+(`/sketch`), and the tutor writes on a layer over the drawing. **Default:** on. **Needs:** nothing beyond InfinityFree. A drawing is one
+request of at most about 1 MB (usually under 300 KB), and the pictures are files in `storage/drawings/`.
+
+**Fallback:** students add a photo of their work on paper, and the tutor answers in words. Drawings already sent stay visible, with the
+tutor's writing. Turn it off if `storage/` runs out of space: `'features' => ['student_canvas' => false],`.
+
+## `student_canvas_vector`
+
+**What:** the strokes of each drawing are kept in the database beside its picture, so that it can be opened again and every line changed.
+**Default:** on. **Needs:** up to about 500 KB of database space for a very full drawing (most need 20 to 60 KB).
+
+**Fallback:** only the picture is kept. Opening a drawing again means drawing on top of it. Turn it off if the database comes near the
+host's limit: `'features' => ['student_canvas_vector' => false],`.
+
 ## `turnstile`
 
 **What:** Cloudflare Turnstile checks that a person, not a program, is filling in a public form. **Default:** off.

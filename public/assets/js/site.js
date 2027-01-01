@@ -34,6 +34,15 @@
         } catch (e) { /* not saved, still applied for this page */ }
         sync();
     };
+    const still = document.querySelector('[data-less-motion]');
+    if (still) {
+        still.checked = root.dataset.motion === 'reduce';
+        still.addEventListener('change', () => {
+            if (still.checked) root.dataset.motion = 'reduce';
+            else delete root.dataset.motion;
+            try { window.localStorage.setItem('sc-board-still', still.checked ? '1' : '0'); } catch (e) { /* until the page closes */ }
+        });
+    }
     const sync = () => {
         const choice = current();
         document.querySelectorAll('[data-theme-choice]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.themeChoice === choice)));
@@ -45,7 +54,7 @@
     sync();
 
     // ----- Gentle entrance: cards ease in as they scroll into view -----
-    const calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const calm = root.dataset.motion === 'reduce' || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
     if (!calm && 'IntersectionObserver' in window && !root.hasAttribute('data-theme-fixed')) {
         const items = document.querySelectorAll('.site-main .tile, .site-main .section-card, .site-main .student-row, .site-main .inbox-row, .site-main .card');
         if (items.length > 0) {
@@ -67,7 +76,7 @@
     // ----- Logging out removes lessons saved for offline on this device -----
     document.querySelectorAll('form[action="/logout"]').forEach((form) => {
         form.addEventListener('submit', () => {
-            try { localStorage.removeItem('sc-offline-index'); } catch (e) { /* private mode */ }
+            try { localStorage.removeItem('sc-offline-index'); localStorage.removeItem('sc-sketch-draft'); } catch (e) { /* private mode */ }
             if ('caches' in window) { caches.delete('sc-offline-v1'); }
             if ('indexedDB' in window) { indexedDB.deleteDatabase('sc-outbox'); }
         });

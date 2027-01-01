@@ -2,7 +2,7 @@
 (function () {
     'use strict';
     const box = document.querySelector('.js-passage');
-    if (!box || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (!box || document.documentElement.getAttribute('data-motion') === 'reduce' || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     const path = box.querySelector('.passage__verses');
     const verses = [...box.querySelectorAll('.verse')];

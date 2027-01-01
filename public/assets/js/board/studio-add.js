@@ -14,9 +14,8 @@ import { setUpObjects } from './studio-objects.js';
 import { pointsHtml } from '/assets/js/slide-points.js';
 import { $, $$, el, getJson, say } from './studio-ui.js';
 
-/** @param {{input: import('./board-input.js').BoardInput, paper: import('./board-paper.js').Paper, hold: () => void, goOn: () => void, isHeld: () => boolean, choose: () => void}} studio */
-export function setUpAdding(studio) {
-    const { input, paper } = studio;
+/** One panel open at a time. @param {{hold: () => void, goOn: () => void, isHeld: () => boolean}} studio */
+export function setUpPanels(studio) {
     let panel = null;
     let opener = null;
 
@@ -39,6 +38,15 @@ export function setUpAdding(studio) {
     $$('[data-close]').forEach((b) => b.addEventListener('click', close));
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && panel) close(); });
 
+    return { open, close, get isOpen() { return panel !== null; } };
+}
+
+/** Everything the studio can add. @param {object} studio as for setUpPanels, with input, paper and choose */
+export function setUpAdding(studio) {
+    const { input, paper } = studio;
+    const panels = setUpPanels(studio);
+    const { open, close } = panels;
+
     /** Puts HTML on the paper: on a new page (or this one while it is empty), or under what is on this page. */
     async function put(title, html, where = 'new', src = null) {
         const ready = await carryPictures(html);
@@ -57,7 +65,7 @@ export function setUpAdding(studio) {
 
     const objects = setUpObjects({ input, open, close, put, choose: studio.choose });
 
-    return { close, onSelect: objects.onSelect, nextPoint: flip.next, get isOpen() { return panel !== null; } };
+    return { close, onSelect: objects.onSelect, nextPoint: flip.next, get isOpen() { return panels.isOpen; } };
 }
 
 /* ---------- Slides, one point at a time ---------- */
@@ -337,7 +345,7 @@ function setUpPictures(open, put) {
 
 /* ---------- Ready-made shapes ---------- */
 
-function setUpShapes(open, close, input) {
+export function setUpShapes(open, close, input) {
     input.buildShape = buildShape;
     const list = $('#shapes-list');
     const build = () => {

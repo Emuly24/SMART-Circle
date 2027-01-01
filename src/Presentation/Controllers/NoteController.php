@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace SmartCircle\Presentation\Controllers;
 
 use SmartCircle\Application\Community\DiscussionService;
+use SmartCircle\Application\Drawings\DrawingService;
 use SmartCircle\Application\Lessons\WatchService;
 use SmartCircle\Application\Notes\NoteService;
 use SmartCircle\Application\Notes\NoteSlides;
@@ -28,6 +29,7 @@ final class NoteController
         private readonly ?NoteReviewService $reviews = null,
         private readonly ?DiscussionService $discussion = null,
         private readonly ?WatchService $watch = null,
+        private readonly ?DrawingService $drawings = null,
     ) {
     }
 
@@ -53,7 +55,10 @@ final class NoteController
             $thread['comments'] = array_values(array_filter($thread['comments'], static fn (array $c): bool => $r['hidden'] === 0 || $c['note_block_id'] === null || in_array((int) $c['note_block_id'], $open, true)));
         }
 
+        $attempts = array_filter(array_column($r['locked'] ? [] : $r['blocks'], 'attempt'));
+
         return Response::html($this->view->render('notes/show', [
+            'drawings' => array_reduce($attempts, fn (array $all, array $at): array => $all + ($this->drawings?->forSubmission((int) $at['submission']['id']) ?? []), []),
             'title' => (string) $r['note']['title'],
             'r' => $r,
             'thread' => $thread,

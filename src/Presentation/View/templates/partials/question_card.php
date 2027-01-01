@@ -12,6 +12,7 @@ $where = trim(($q['section'] ?? '') . ($at !== '' ? ($q['section'] ? ', ' : '') 
 <p class="muted"><?= $q['target_type'] === 'note' ? 'Notes' : 'Lesson' ?>: <a href="<?= e($q['moment_url']) ?>"><?= e($q['place_title']) ?><?= $where !== '' ? ' · ' . e($where) : '' ?></a></p>
 <?php if ($q['quote'] !== null): ?><blockquote class="asked-about"><?= e($q['quote']) ?></blockquote><?php endif; ?>
 <p class="comment__body"><?= $q['html'] ?></p>
+<?php if (!empty($q['drawing'])): ?><?= $view->partial('drawing', ['d' => $q['drawing'], 'alt' => 'Drawing by ' . $q['author'], 'class' => 'drawing--small']) ?><?php endif; ?>
 <?php if ($q['replies'] !== []): ?>
     <ul class="comment__replies">
         <?php foreach ($q['replies'] as $r): ?>

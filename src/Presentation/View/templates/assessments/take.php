@@ -2,6 +2,7 @@
 /**
  * @var array<string, mixed> $at
  * @var array<string, string> $names
+ * @var array<int, array<string, mixed>> $drawings
  * @var \SmartCircle\Presentation\Http\Csrf $csrf
  */
 $a = $at['assessment'];
@@ -16,7 +17,7 @@ $fmt = static fn ($n): string => \SmartCircle\Application\Assessments\Assessment
         <?php if ($a['instructions']): ?><p class="assess-instructions"><?= nl2br(e($a['instructions'])) ?></p><?php endif; ?>
         <form method="post" action="/assessments/<?= e($a['id']) ?>/save" class="form exam-form" id="exam">
             <?= $csrf->field() ?>
-            <?= $view->partial('question_fields', ['questions' => $at['questions'], 'answers' => $at['answers']]) ?>
+            <?= $view->partial('question_fields', ['questions' => $at['questions'], 'answers' => $at['answers'], 'assessmentId' => (int) $a['id'], 'drawings' => $drawings]) ?>
             <input type="hidden" name="action" value="save" class="js-exam-action">
             <div class="form-actions form-actions--sticky">
                 <button type="submit" name="action" value="save" class="btn btn--ghost">Save and continue later</button>
@@ -25,4 +26,5 @@ $fmt = static fn ($n): string => \SmartCircle\Application\Assessments\Assessment
         </form>
     </div>
 </section>
+<?= $view->partial('draw_script', ['questions' => $at['questions']]) ?>
 <script src="<?= e($asset('js/exam.js')) ?>" defer></script>

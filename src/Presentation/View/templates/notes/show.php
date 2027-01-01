@@ -2,6 +2,8 @@
 /**
  * @var array<string, mixed> $r
  * @var array<string, string> $names
+ * @var array<int, array<string, mixed>> $drawings by question id
+ * @var bool $canvasOn
  * @var \SmartCircle\Presentation\Http\Csrf $csrf
  * @var array<string, mixed>|null $approval
  */
@@ -10,6 +12,7 @@ use SmartCircle\Presentation\View\NoteMarkup;
 $n = $r['note'];
 $texts = $r['locked'] ? [] : array_column(array_filter($r['blocks'], static fn (array $b): bool => $b['type'] === 'text'), 'body', 'id');
 $contents = NoteMarkup::contents(array_combine(array_map(static fn (int $id): string => 's' . $id, array_keys($texts)), array_map('strval', $texts)));
+$draws = array_filter(array_merge(...array_map(static fn (array $b): array => array_column($b['attempt']['questions'] ?? [], 'drawing'), array_values($r['blocks'] ?? []))));
 $fmt = static fn ($x): string => \SmartCircle\Application\Assessments\AssessmentService::fmt((float) $x);
 ?>
 <section class="section section--tight">
@@ -17,7 +20,7 @@ $fmt = static fn ($x): string => \SmartCircle\Application\Assessments\Assessment
         <p class="crumbs"><a href="/notes">Notes &amp; slides</a></p>
         <p><span class="badge badge--<?= e($n['subject']) ?>"><?= e($names[$n['subject']] ?? '') ?></span> <span class="muted"><?= e($n['topic_title']) ?></span></p>
         <h1><?= e($n['title']) ?></h1>
-        <?php if (!$r['locked']): ?><button type="button" class="btn btn--small btn--ghost offline-save js-offline-save" hidden data-offline-title="<?= e($n['title']) ?>" data-offline-extra="/assets/js/ask.js /assets/js/outbox.js /notes/<?= e($n['id']) ?>/slides <?= e($asset('js/slides.js')) ?> /assets/js/slide-points.js"><span class="js-offline-label">Save for offline</span></button><?php endif; ?>
+        <?php if (!$r['locked']): ?><button type="button" class="btn btn--small btn--ghost offline-save js-offline-save" hidden data-offline-title="<?= e($n['title']) ?>" data-offline-extra="/assets/js/ask.js /assets/js/outbox.js /notes/<?= e($n['id']) ?>/slides <?= e($asset('js/slides.js')) ?> /assets/js/slide-points.js /assets/js/sketchpad.js<?= $draws !== [] && $canvasOn ? ' ' . e($asset('js/draw.js')) . ' ' . $view->partial('sketch_files') : '' ?>"><span class="js-offline-label">Save for offline</span></button><?php endif; ?>
         <?php if (!$r['locked']): ?><p><a class="btn btn--small<?= $n['kind'] === 'slides' ? '' : ' btn--ghost' ?>" href="/notes/<?= e($n['id']) ?>/slides"><?= $n['kind'] === 'slides' ? '▶ Start the slides' : 'Show as slides' ?></a></p><?php endif; ?>
         <?php if ($r['locked']): ?>
             <div class="card locked-card"><p class="locked-card__icon" aria-hidden="true">🔒</p>
@@ -50,7 +53,7 @@ $fmt = static fn ($x): string => \SmartCircle\Application\Assessments\Assessment
                         <?php if ($at !== null): ?>
                             <form method="post" action="/notes/<?= e($n['id']) ?>/checkpoint/<?= e($bid) ?>" class="form exam-form js-confirm" data-confirm="Submit your answers? You cannot change them afterwards.">
                                 <?= $csrf->field() ?>
-                                <?= $view->partial('question_fields', ['questions' => $at['questions'], 'answers' => $at['answers']]) ?>
+                                <?= $view->partial('question_fields', ['questions' => $at['questions'], 'answers' => $at['answers'], 'assessmentId' => (int) $b['assessment_id'], 'drawings' => $drawings]) ?>
                                 <div class="form-actions"><button type="submit" class="btn btn--green">Submit and continue</button></div>
                             </form>
                         <?php endif; ?>
@@ -72,6 +75,7 @@ $fmt = static fn ($x): string => \SmartCircle\Application\Assessments\Assessment
         <?php endif; ?>
     </div>
 </section>
+<?php if ($draws !== []): ?><script type="module" src="<?= e($asset('js/draw.js')) ?>"></script><?php endif; ?>
 <script type="module" src="<?= e($asset('js/note-ask.js')) ?>"></script>
 <script src="<?= e($asset('js/confirm.js')) ?>" defer></script>
 <script src="<?= e($asset('js/note-contents.js')) ?>" defer></script>

@@ -2982,11 +2982,64 @@ INSERT INTO settings (name, value) VALUES ('philosophy_quote', '')
 UPDATE settings SET value = 'Educate me, not by making me memorize facts, but by teaching me how to *read between the lines*, how to *critically think*, how to *deeply understand*. Educate me by *respecting me*. Educate me by treating me *as a human*. Educate me by showing me that *you make mistakes* just like I do. Educate me by showing me that I am not perfect, and *neither are you*. As long as I can teach myself to *get back up*, it''s okay if I fall down. Educate me by telling me *where to look*, but not what to see. Educate me by *respecting yourself* so that I may respect you, so that I may respect myself. Educate me by seeing *the best in me* because, while you might not know it, you may be my only hope. Educate me by *believing in me*. Make me believe that *no question is ever stupid* and no dream is ever too big. Educate me by making me *love to learn*. Educate me by *taking away the fear* of tests, marks, and standardization. Where I start and where I end are not as important as *the journey* I had to take from one to the other. Educate me by making me more dependent *on myself* and less dependent on you. Educate me by making me *want to learn* on my own. Educate me by making education about me, about making me *a lifelong learner*, by making me able to teach myself. Educate me by making me *think of the world*, not just words and pictures in a textbook. Educate me by empowering me, by making me truly believe that *I can make a difference* in the world, because while I am unique, I am not living alone. Educate me by telling me *the sky is my limit*. Put me at the intersection and equip me with the skills, not only the knowledge, to *choose which path to take*.'
 WHERE name = 'philosophy_quote' AND value = '';
 
+-- ---------------------------------------------------------------------
+-- Migration 0037_student_drawings
+-- ---------------------------------------------------------------------
+-- SMART Circle v2: drawings and photos of paper that students add to answers, questions and the entry quiz, and the
+-- tutor's writing on them. The tutor's marks are a layer of their own: the student's drawing never changes.
+
+CREATE TABLE answer_attachments (
+    id                INT UNSIGNED      NOT NULL AUTO_INCREMENT,
+    user_id           INT UNSIGNED      NULL COMMENT 'The student; NULL for an applicant',
+    application_id    INT UNSIGNED      NULL COMMENT 'Working in the entry quiz',
+    entry_question_id INT UNSIGNED      NULL,
+    submission_id     INT UNSIGNED      NULL COMMENT 'An answer in an exam, assignment or exercise',
+    question_id       INT UNSIGNED      NULL,
+    comment_id        INT UNSIGNED      NULL COMMENT 'A question asked under a lesson or notes',
+    kind              VARCHAR(10)       NOT NULL DEFAULT 'drawing' COMMENT 'drawing | photo',
+    stage             VARCHAR(20)       NOT NULL DEFAULT 'answer' COMMENT 'answer | late (after the end of an exam) | revision (after marking)',
+    file_path         VARCHAR(255)      NOT NULL,
+    mime              VARCHAR(20)       NOT NULL,
+    width             SMALLINT UNSIGNED NOT NULL,
+    height            SMALLINT UNSIGNED NOT NULL,
+    bytes             INT UNSIGNED      NOT NULL,
+    strokes           MEDIUMTEXT        NULL COMMENT 'JSON: the drawing itself, so that it can be opened and changed',
+    client_key        CHAR(36)          NULL COMMENT 'Sent twice by a device after a lost reply: stored once',
+    created_at        DATETIME          NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (id),
+    UNIQUE KEY uq_answer_attachments_key (client_key),
+    KEY idx_answer_attachments_answer (submission_id, question_id),
+    KEY idx_answer_attachments_comment (comment_id),
+    KEY idx_answer_attachments_application (application_id, entry_question_id),
+    KEY idx_answer_attachments_user (user_id),
+    CONSTRAINT fk_answer_attachments_user FOREIGN KEY (user_id) REFERENCES users (id) ON DELETE CASCADE,
+    CONSTRAINT fk_answer_attachments_application FOREIGN KEY (application_id) REFERENCES applications (id) ON DELETE CASCADE,
+    CONSTRAINT fk_answer_attachments_entry_question FOREIGN KEY (entry_question_id) REFERENCES entry_quiz_questions (id) ON DELETE CASCADE,
+    CONSTRAINT fk_answer_attachments_submission FOREIGN KEY (submission_id) REFERENCES submissions (id) ON DELETE CASCADE,
+    CONSTRAINT fk_answer_attachments_question FOREIGN KEY (question_id) REFERENCES questions (id) ON DELETE CASCADE,
+    CONSTRAINT fk_answer_attachments_comment FOREIGN KEY (comment_id) REFERENCES comments (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE answer_feedback_layers (
+    attachment_id INT UNSIGNED NOT NULL,
+    tutor_id      INT UNSIGNED NULL,
+    file_path     VARCHAR(255) NOT NULL COMMENT 'See-through PNG, the same size as the drawing',
+    bytes         INT UNSIGNED NOT NULL,
+    strokes       MEDIUMTEXT   NULL,
+    updated_at    DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    PRIMARY KEY (attachment_id),
+    CONSTRAINT fk_answer_feedback_layers_attachment FOREIGN KEY (attachment_id) REFERENCES answer_attachments (id) ON DELETE CASCADE,
+    CONSTRAINT fk_answer_feedback_layers_tutor FOREIGN KEY (tutor_id) REFERENCES users (id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+ALTER TABLE entry_quiz_questions
+    ADD COLUMN allow_drawing TINYINT(1) NOT NULL DEFAULT 0 COMMENT 'Applicants may show their working';
+
 -- Record the migrations above as applied.
 CREATE TABLE IF NOT EXISTS schema_migrations (
     version    VARCHAR(100) NOT NULL PRIMARY KEY,
     applied_at DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures'), ('0032_question_sections'), ('0033_entry_quiz'), ('0034_quiz_drafts'), ('0035_lesson_moments'), ('0036_philosophy_passage');
+INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures'), ('0032_question_sections'), ('0033_entry_quiz'), ('0034_quiz_drafts'), ('0035_lesson_moments'), ('0036_philosophy_passage'), ('0037_student_drawings');
 
 SET FOREIGN_KEY_CHECKS = 1;

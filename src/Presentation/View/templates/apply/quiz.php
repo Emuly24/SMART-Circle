@@ -3,6 +3,8 @@
  * @var array<string, mixed> $app
  * @var list<array{id: int, subject: string, question: string, options: array<string, string>}> $questions
  * @var int $minutes
+ * @var array<int, array<string, mixed>> $drawings by question id
+ * @var bool $canvasOn
  * @var \SmartCircle\Presentation\Http\Csrf $csrf
  * @var callable $asset
  */
@@ -27,10 +29,15 @@ $names = \SmartCircle\Support\Subjects::NAMES;
                             <strong><?= 'ABCD'[$n] ?>.</strong> <?= e($q['options'][$letter]) ?>
                         </label>
                     <?php endforeach; ?>
+                    <?php if ($q['draw']): ?>
+                        <?= $view->partial('draw_box', ['name' => 'quiz:' . $app['reference'] . ':' . $q['id'], 'url' => '/apply/quiz/draw/' . $q['id'], 'base' => '/apply/quiz/drawings/', 'photoUrl' => '', 'qid' => $q['id'],
+                            'drawing' => ['tools' => array_keys(\SmartCircle\Application\Drawings\DrawingRules::TOOLS), 'paper' => 'blank'], 'now' => $drawings[$q['id']] ?? null, 'label' => 'Your working', 'extra' => ['reference' => $app['reference']], 'canvasOn' => $canvasOn]) ?>
+                    <?php endif; ?>
                 </fieldset>
             <?php endforeach; ?>
             <button type="submit" class="btn btn--block btn--green">Submit my answers</button>
         </form>
     </div>
 </section>
+<?php if (array_filter(array_column($questions, 'draw')) !== []): ?><script type="module" src="<?= e($asset('js/draw.js')) ?>"></script><?php endif; ?>
 <script src="<?= e($asset('js/quiz.js')) ?>" defer></script>

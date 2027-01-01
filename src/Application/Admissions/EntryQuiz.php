@@ -127,6 +127,7 @@ final class EntryQuiz
             'subject' => (string) $q['subject'],
             'question' => (string) $q['question'],
             'options' => self::options($q, (int) $app['id']),
+            'draw' => (int) $q['allow_drawing'] === 1,
         ], $this->quiz->questionsOf((int) $app['id']));
     }
 

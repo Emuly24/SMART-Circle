@@ -447,7 +447,7 @@ export class BoardInput {
     }
 
     setView(view) {
-        const next = clampView(view, this.state.page.h);
+        const next = clampView(view, this.state.page.h, this.renderer.tall);
         this.state.apply({ type: 'view', quick: true, ...next });
         if (performance.now() - (this.viewSent || 0) > VIEW_EVERY_MS) this.recordView();
         this.redraw();
@@ -467,7 +467,7 @@ export class BoardInput {
     /** Scroll by a part of what is seen (buttons and keys). */
     scrollBy(share) {
         const { view, h } = this.state.page;
-        const next = clampView({ ...view, y: view.y + (PAGE_H / view.z) * share }, h);
+        const next = clampView({ ...view, y: view.y + (this.renderer.tall / view.z) * share }, h, this.renderer.tall);
         if (next.y === view.y) return false;
         this.state.apply({ type: 'view', ...next });
         this.recordView();
@@ -688,7 +688,7 @@ export class BoardInput {
     /** The part of the page on the screen: [left, top, right, bottom]. */
     visible() {
         const { x, y, z } = this.state.page.view;
-        return [x, y, x + PAGE_W / z, y + PAGE_H / z];
+        return [x, y, x + PAGE_W / z, y + this.renderer.tall / z];
     }
 
     /** Lowest thing on the page, so that new content goes under it. */
@@ -704,7 +704,7 @@ export class BoardInput {
         const item = this.add({ type: 'notes', id: newId(), t: this.now, html, y, h, title, ...(src ? { src } : {}) });
         if (y > 0) {
             const { view, h: height } = this.state.page;
-            this.state.apply({ type: 'view', ...clampView({ ...view, y: y - 60 }, height) });
+            this.state.apply({ type: 'view', ...clampView({ ...view, y: y - 60 }, height, this.renderer.tall) });
             this.recordView();
         }
         return item;

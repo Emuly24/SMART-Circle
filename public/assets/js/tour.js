@@ -94,7 +94,7 @@
         if (target) { target.classList.remove('tour-target'); }
         target = document.querySelector(steps[i][0]);
         target.classList.add('tour-target');
-        var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var reduce = document.documentElement.getAttribute('data-motion') === 'reduce' || window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
         if (!panel) {
             panel = el('div', 'tour-panel');

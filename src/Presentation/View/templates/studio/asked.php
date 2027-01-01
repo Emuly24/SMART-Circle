@@ -29,3 +29,4 @@
         <?php endforeach; ?>
     </div>
 </section>
+<script type="module" src="<?= e($asset('js/drawings.js')) ?>"></script>

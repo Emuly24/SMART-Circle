@@ -25,6 +25,7 @@ use SmartCircle\Application\Partners\QuestionSuggestionService;
 use SmartCircle\Presentation\Middleware\RequireGuestTeacher;
 use SmartCircle\Data\Repositories\GuestRepository;
 use SmartCircle\Application\Partners\GuestTeacherService;
+use SmartCircle\Presentation\Controllers\DrawingController;
 use SmartCircle\Presentation\Controllers\EngagementController;
 use SmartCircle\Data\Repositories\TemplateRepository;
 use SmartCircle\Data\Repositories\EngagementRepository;
@@ -51,6 +52,8 @@ use SmartCircle\Application\Assessments\ExamService;
 use SmartCircle\Application\Assessments\QuestionSectionService;
 use SmartCircle\Application\Assessments\RecheckService;
 use SmartCircle\Application\Library\LibraryService;
+use SmartCircle\Application\Drawings\DrawingFile;
+use SmartCircle\Application\Drawings\DrawingService;
 use SmartCircle\Application\Mail\EmailSettings;
 use SmartCircle\Application\Mail\MailService;
 use SmartCircle\Application\Moderation\ModerationService;
@@ -130,6 +133,7 @@ use SmartCircle\Data\Repositories\PledgeRepository;
 use SmartCircle\Data\Repositories\SchoolRepository;
 use SmartCircle\Data\Repositories\TextbookRepository;
 use SmartCircle\Data\Repositories\DocumentRepository;
+use SmartCircle\Data\Repositories\DrawingRepository;
 use SmartCircle\Data\Repositories\EntryQuizRepository;
 use SmartCircle\Data\Repositories\IntakeRepository;
 use SmartCircle\Data\Repositories\StudentRepository;
@@ -433,6 +437,7 @@ final class App
         );
         $this->formGuard = $formGuard;
         $this->view->share('inkGl', $this->features->on('ink_webgl'));
+        $this->view->share('canvasOn', $this->features->on('student_canvas'));
         $this->view->share('guardFields', $formGuard->fields(...));
 
         $pages = new PageController($this->view);
@@ -456,9 +461,14 @@ final class App
         );
         $guestTeachers = new GuestTeacherService(new GuestRepository($db), $this->notifications($db));
         $lessonReviews = new LessonReviewService(new LessonReviewRepository($db), new ReviewRepository($db), $this->notifications($db), $this->storage(''));
-        $discussionService = new DiscussionService(new DiscussionRepository($db), $lessonService, $accessService, $topicService, $this->notifications($db), new NoteRepository($db));
+        $examService = new ExamService(new AssessmentRepository($db), new SubmissionRepository($db), new StudentRepository($db), $accessService, $this->notifications($db));
+        $drawingRepo = new DrawingRepository($db);
+        $drawingService = new DrawingService($drawingRepo, new DrawingFile($this->storage('')), $examService, new AssessmentRepository($db), new SubmissionRepository($db), $this->notifications($db),
+            $this->features->on('student_canvas_vector'));
+        $discussionService = new DiscussionService(new DiscussionRepository($db), $lessonService, $accessService, $topicService, $this->notifications($db), new NoteRepository($db), $drawingRepo);
+        $drawingCtl = new DrawingController($drawingService, $examService, $discussionService, $this->context, $this->session, $this->view, $this->features->on('student_canvas'));
         $watchService = new WatchService(new WatchRepository($db));
-        $questionsCtl = new QuestionController(new AskService($discussionService, $requestService, $topicService), $discussionService, $watchService, $this->context, $this->session, $this->csrf, $this->view);
+        $questionsCtl = new QuestionController(new AskService($discussionService, $requestService, $topicService, $drawingService), $discussionService, $watchService, $this->context, $this->session, $this->csrf, $this->view);
         $progressService = new ProgressService(new ProgressRepository($db), $this->notifications($db));
         $lessons = new LessonController($lessonService, $this->context, $this->session, $this->view, $topicService, $accessService, $guestTeachers, $lessonReviews, $discussionService, $progressService, $watchService);
         $communityCtl = new CommunityController($discussionService, new ChallengeService(new ChallengeRepository($db), new DiscussionRepository($db), new StudentRepository($db), $accessService,
@@ -486,9 +496,9 @@ final class App
         $quizBank = new QuizBank($entryQuizRepo, $topicService);
         $quizBankCtl = new QuizBankController($quizBank, $this->session, $this->view);
         $reviewService = new ReviewService($db, $applicationRepo, $intakeRepo, $users, new StudentRepository($db), $documentService, $audit);
-        $apply = new ApplyController($applicationService, $documentService, $entryQuiz, $this->session, $this->context, $this->view, $formGuard, $this->mail($db)->enabled());
+        $apply = new ApplyController($applicationService, $documentService, $entryQuiz, $this->session, $this->context, $this->view, $formGuard, $this->mail($db)->enabled(), $drawingService);
         $letterLinks = new LetterLinks($this->signer, $this->config->string('app.url'));
-        $admissions = new AdmissionsController($reviewService, $applicationService, $documentService, $entryQuiz, $quizBank, $this->context, $this->session, $this->view, $letterLinks, $this->mail($db), $this->config->string('app.url'), $this->engagement($db)['templates']);
+        $admissions = new AdmissionsController($reviewService, $applicationService, $documentService, $entryQuiz, $quizBank, $this->context, $this->session, $this->view, $letterLinks, $this->mail($db), $this->config->string('app.url'), $this->engagement($db)['templates'], $drawingService);
         $welcome = new WelcomeController($this->accountSetup($db, $users, $audit), $this->session, $this->context, $this->view, $this->returnTo, $formGuard);
         $docs = new DocumentController($documentService, $this->context, $this->session, $this->view, $this->config->string('app.url'), $letterLinks, (new SettingsService(new SettingsRepository($db)))->tutorWhatsapp(...));
         $onboarded = new RequireOnboarded($this->context);
@@ -544,7 +554,6 @@ final class App
             $studentForm, $this->context, $this->session, $this->view);
         $gradesCtl = new GradesController($gradeService, $calendarService, $this->context, $this->session, $this->view);
         $assessmentService = new AssessmentService(new QuestionRepository($db), new AssessmentRepository($db), new SubmissionRepository($db), $this->notifications($db), $accessService, $topicService);
-        $examService = new ExamService(new AssessmentRepository($db), new SubmissionRepository($db), new StudentRepository($db), $accessService, $this->notifications($db));
         $recheckService = new RecheckService(new RecheckRepository($db), new SubmissionRepository($db), new AssessmentRepository($db), $this->notifications($db));
         $memberSummary = function () use ($assessmentService, $recheckService, $messageService, $accessService, $gradeService): ?array {
             $uid = $this->context->userId();
@@ -569,8 +578,8 @@ final class App
         $pages->setMemberHome($memberSummary);
         $noteService = new NoteService(new NoteRepository($db), new AssessmentRepository($db), new SubmissionRepository($db), new TopicRepository($db),
             new StudentRepository($db), $accessService, $examService, $this->notifications($db), $this->storage(''));
-        $studioAssess = new StudioAssessmentController($assessmentService, new QuestionSectionService(new QuestionSectionRepository($db), $assessmentService, $topicService), $topicService, $this->context, $this->session, $this->view, $recheckService);
-        $assessCtl = new AssessmentController($examService, $this->context, $this->session, $this->view, $recheckService);
+        $studioAssess = new StudioAssessmentController($assessmentService, new QuestionSectionService(new QuestionSectionRepository($db), $assessmentService, $topicService), $topicService, $this->context, $this->session, $this->view, $recheckService, $drawingService);
+        $assessCtl = new AssessmentController($examService, $this->context, $this->session, $this->view, $recheckService, $drawingService);
         $noteReviews = new NoteReviewService(new ReviewRepository($db), $this->notifications($db), $this->storage(''));
         $reviewCtl = new ReviewController($noteReviews, $this->context, $this->session, $this->view, $lessonReviews);
         $libraryService = new LibraryService(new LibraryRepository($db), $this->storage(''));
@@ -578,7 +587,7 @@ final class App
         $studioLibrary = new StudioLibraryController($libraryService, $this->session);
         $board = new BoardController($noteService, $this->context, $this->view, new RateLimiter(new RateLimitRepository($db)));
         $studioNotes = new StudioNoteController($noteService, $topicService, $this->context, $this->session, $this->view, $noteReviews, new NoteImport($noteService));
-        $notesCtl = new NoteController($noteService, $this->context, $this->session, $this->view, $noteReviews, $discussionService, $watchService);
+        $notesCtl = new NoteController($noteService, $this->context, $this->session, $this->view, $noteReviews, $discussionService, $watchService, $drawingService);
         $honesty = new HonestyController($accessService, $schoolService, $this->context, $this->session, $this->view);
         $partnersCtl = new PartnerController($partnerService, $schoolService, $this->context, $this->session, $this->view,
             new ContributionCertificateService(new ContributionStatsRepository($db), new PartnerRepository($db), $documentService, $this->notifications($db)));
@@ -632,6 +641,13 @@ final class App
         $r->get('/apply/quiz', $apply->quiz(...));
         $r->post('/apply/quiz/start', $apply->startQuiz(...), [$csrf]);
         $r->post('/apply/quiz', $apply->submitQuiz(...), [$csrf]);
+        $r->post('/apply/quiz/draw/{question}', $apply->drawQuiz(...), [$csrf]);
+        $r->get('/apply/quiz/drawings/{drawing}', $apply->quizDrawing(...));
+        $r->get('/apply/quiz/drawings/{drawing}/strokes', $apply->quizStrokes(...));
+        $r->post('/apply/quiz/drawings/{drawing}/remove', $apply->removeQuizDrawing(...), [$csrf]);
+
+        // Drawings: the page to draw on, and what students add to their answers and questions
+        $r->get('/sketch', $drawingCtl->pad(...));
         $r->get('/apply/done', $apply->done(...));
         $r->get('/apply/status', $apply->statusForm(...));
         $r->post('/apply/status', $apply->status(...), [$csrf]);
@@ -717,6 +733,12 @@ final class App
         $r->post('/assessments/{id}/save', $assessCtl->save(...), [$csrf, $student, $onboarded]);
         $r->get('/assessments/{id}/result', $assessCtl->result(...), [$student, $onboarded]);
 
+        $r->post('/assessments/{id}/drawings/{question}', $drawingCtl->save(...), [$csrf, $student, $onboarded]);
+        $r->post('/assessments/{id}/photos/{question}', $drawingCtl->photo(...), [$csrf, $student, $onboarded]);
+        $r->post('/drawings/{id}/remove', $drawingCtl->remove(...), [$csrf, $student, $onboarded]);
+        $r->get('/drawings/{id}', $drawingCtl->show(...), [$member, $onboarded]);
+        $r->get('/drawings/{id}/marks', $drawingCtl->marks(...), [$member, $onboarded]);
+        $r->get('/drawings/{id}/strokes', $drawingCtl->strokes(...), [$member, $onboarded]);
         $r->post('/assessments/{id}/recheck', $assessCtl->recheck(...), [$csrf, $student, $onboarded]);
 
         // Notes and slides: students read up to each checkpoint
@@ -1006,6 +1028,8 @@ final class App
         $r->get('/studio/assessments/{id}/submissions', $studioAssess->submissions(...), [$teacher, $onboarded, $guard('assessment')]);
         $r->post('/studio/assessments/{id}/{action}', $studioAssess->action(...), [$csrf, $teacher, $onboarded, $guard('assessment')]);
         $r->get('/studio/submissions/{id}', $studioAssess->markForm(...), [$teacher, $onboarded, $guard('submission')]);
+        $r->post('/studio/submissions/{id}/drawings/{drawing}', $drawingCtl->saveMarks(...), [$csrf, $teacher, $onboarded, $guard('submission')]);
+        $r->post('/studio/submissions/{id}/drawings/{drawing}/clear', $drawingCtl->clearMarks(...), [$csrf, $teacher, $onboarded, $guard('submission')]);
         $r->post('/studio/submissions/{id}', $studioAssess->mark(...), [$csrf, $teacher, $onboarded, $guard('submission')]);
 
         // Tutor: recording studio and lesson management
@@ -1034,6 +1058,7 @@ final class App
         $r->get('/studio/admissions', $admissions->index(...), [$tutor]);
         $r->get('/studio/admissions/intake', $admissions->intakeForm(...), [$tutor]);
         $r->post('/studio/admissions/intake', $admissions->intakeSave(...), [$csrf, $tutor]);
+        $r->get('/studio/admissions/{id}/drawings/{drawing}', $admissions->quizDrawing(...), [$tutor]);
         $r->get('/studio/admissions/{id}', $admissions->show(...), [$tutor]);
         $r->post('/studio/admissions/{id}/decision', $admissions->decide(...), [$csrf, $tutor]);
         $r->post('/studio/admissions/{id}/code', $admissions->newCode(...), [$csrf, $tutor]);
@@ -1260,6 +1285,8 @@ final class App
     private function withSecurityHeaders(Response $response, bool $https = false): Response
     {
         // Cloudflare's check may load only on the pages that show it, and only while it is switched on.
+        // Only the drawing page may be shown inside another page, and only inside ours.
+        $framed = $response->header('X-Frame-Options') === 'SAMEORIGIN';
         $challenge = $this->formGuard?->challengeShown() === true ? ' https://challenges.cloudflare.com' : '';
         if ($https) {
             // Browsers then always use https for this site (no downgrade on public Wi-Fi).
@@ -1275,14 +1302,14 @@ final class App
             ->withHeader('Cross-Origin-Opener-Policy', 'same-origin')
             ->withHeader('Cross-Origin-Resource-Policy', 'same-origin')
             ->withHeader('X-Permitted-Cross-Domain-Policies', 'none')
-            ->withHeader('X-Frame-Options', 'DENY')
+            ->withHeader('X-Frame-Options', $framed ? 'SAMEORIGIN' : 'DENY')
             ->withHeader('Referrer-Policy', 'same-origin')
             ->withHeader('Permissions-Policy', 'camera=(self), microphone=(self), geolocation=()')
             ->withHeader(
                 'Content-Security-Policy',
                 "default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; "
                 . "style-src 'self'; script-src 'self'$challenge; frame-src 'self'$challenge; font-src 'self'; connect-src 'self'; "
-                . "object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+                . "object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors " . ($framed ? "'self'" : "'none'")
             );
     }
 

@@ -15,6 +15,7 @@ use SmartCircle\Application\Admissions\EntryQuiz;
 use SmartCircle\Application\Admissions\LetterLinks;
 use SmartCircle\Application\Admissions\QuizBank;
 use SmartCircle\Application\Admissions\ReviewService;
+use SmartCircle\Application\Drawings\DrawingService;
 use SmartCircle\Application\Mail\MailService;
 use SmartCircle\Application\Templates\TemplateService;
 use SmartCircle\Presentation\Http\Context;
@@ -41,6 +42,7 @@ final class AdmissionsController
         private readonly ?MailService $mail = null,
         private readonly string $siteUrl = '',
         private readonly ?TemplateService $templates = null,
+        private readonly ?DrawingService $drawings = null,
     ) {
     }
 
@@ -76,6 +78,7 @@ final class AdmissionsController
             'app' => $app,
             'answers' => $answers = $this->entryQuiz->answers((int) $app['id']),
             'went' => EntryQuiz::summary($answers),
+            'drawings' => $this->drawings?->forApplication((int) $app['id']) ?? [],
             'covered' => $this->entryQuiz->coveredTopics($app),
             'letters' => $this->documents->forApplication((int) $app['id']),
             'hasSeat' => $intake !== null && $this->review->seatChart($intake)->hasSeat((int) $app['form'], (string) $app['gender']),
@@ -87,6 +90,11 @@ final class AdmissionsController
             'whatsappText' => AdmissionMessages::whatsapp($app, ($letter = $this->currentLetter((int) $app['id'])) !== null ? $this->letterLinks->url($letter) : null, is_string($setupCode) ? $setupCode : null, $this->siteUrl),
             'byEmail' => AdmissionMessages::channel($app, $this->mail?->enabled() ?? false) === AdmissionMessages::EMAIL,
         ]));
+    }
+
+    public function quizDrawing(Request $request): Response
+    {
+        return DrawingController::picture($this->drawings?->file($this->drawings->ofApplication((int) $request->param('drawing'), (int) $request->param('id')) ?? throw new HttpException(404)));
     }
 
     public function decide(Request $request): Response

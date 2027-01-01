@@ -19,7 +19,7 @@ use SmartCircle\Support\Subjects;
 /** Question Contributor and Guest Teacher: the teacher's pages and the tutor's decisions. */
 final class TeacherRolesController
 {
-    private const QUESTION_FIELDS = ['form', 'subject', 'topic_id', 'type', 'prompt', 'marks', 'correct', 'answer', 'unit', 'tolerance_pct', 'unit_required', 'accepted', 'model_answer', 'is_application'];
+    private const QUESTION_FIELDS = ['form', 'subject', 'topic_id', 'type', 'prompt', 'marks', 'correct', 'answer', 'unit', 'tolerance_pct', 'unit_required', 'accepted', 'model_answer', 'draw', 'paper', 'is_application'];
 
     public function __construct(
         private readonly QuestionSuggestionService $suggestions,
@@ -47,6 +47,7 @@ final class TeacherRolesController
             $in[$f] = $request->input($f);
         }
         $in['options'] = $request->inputList('options');
+        $in['tools'] = $request->input('tools_shown') === '1' ? $request->inputList('tools') : null;
         $r = $this->suggestions->suggest((int) $this->context->userId(), $in);
         if ($r['errors'] !== []) {
             return $this->questionsPage(['id' => null] + $r['clean'], $r['errors'], 422);

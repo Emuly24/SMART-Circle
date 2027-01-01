@@ -82,6 +82,7 @@ final class QuizBank
             'correct' => (string) ($in['correct'] ?? ''),
             'explanation' => $text('explanation', 1000),
             'is_active' => empty($in['is_active']) ? 0 : 1,
+            'allow_drawing' => empty($in['allow_drawing']) ? 0 : 1,
         ];
         $errors = [];
         if (!isset(self::LEVELS[$level])) {

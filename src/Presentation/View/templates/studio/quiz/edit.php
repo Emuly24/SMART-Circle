@@ -34,6 +34,7 @@ $err = static fn (string $k): string => isset($errors[$k]) ? '<span class="field
                 <?= $err('options') ?><?= $err('correct') ?>
             </fieldset>
             <label class="field"><span class="field__label">Why is it right? <em>(for you, when you talk to the student)</em></span><textarea name="explanation" rows="2" maxlength="1000"><?= e($q['explanation']) ?></textarea></label>
+            <label class="choice"><input type="checkbox" name="allow_drawing" value="1" <?= !empty($q['allow_drawing']) ? 'checked' : '' ?>> Room to draw or show their working <span class="muted">(you see it with their answers; it does not change the score)</span></label>
             <label class="choice"><input type="checkbox" name="is_active" value="1" <?= $q['is_active'] || $q['is_draft'] ? 'checked' : '' ?>> Use this question</label>
             <div class="form-actions"><button type="submit" class="btn">Save question</button></div>
         </form>

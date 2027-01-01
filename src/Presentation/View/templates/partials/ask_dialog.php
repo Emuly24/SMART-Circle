@@ -3,6 +3,7 @@
  * "Ask about this": filled in by ask.js for the moment or the part of the notes that was chosen.
  * @var string $place lesson | note
  * @var int $placeId
+ * @var bool $canvasOn
  * @var bool $canRequest offer to ask for the topic to be explained again (a student, and the page has a topic)
  */
 ?>
@@ -13,6 +14,14 @@
         <blockquote class="asked-about" id="ask-quote" hidden></blockquote>
         <label class="field"><span class="field__label">Your question</span>
             <textarea id="ask-body" rows="4" maxlength="2000" required placeholder="What is not clear yet?"></textarea></label>
+        <div class="draw-box" id="ask-drawing" data-canvas="<?= $canvasOn ? '1' : '0' ?>">
+            <button type="button" class="draw-box__thumb" id="ask-drawing-open" hidden aria-label="Change your drawing"><img alt="Your drawing"></button>
+            <div class="draw-box__actions">
+                <?php if ($canvasOn): ?><button type="button" class="btn btn--small btn--ghost" id="ask-draw">Add a drawing</button><?php endif; ?>
+                <label class="btn btn--small btn--ghost file-btn">Photo of my paper<input type="file" class="sr-only" id="ask-photo" accept="image/*"></label>
+                <button type="button" class="btn btn--small btn--ghost" id="ask-drawing-remove" hidden>Remove</button>
+            </div>
+        </div>
         <?php if ($canRequest): ?>
             <label class="choice"><input type="checkbox" id="ask-again"> <span>Please explain this topic again in a new lesson</span></label>
             <label class="field" id="ask-struggle" hidden><span class="field__label">How are you stuck?</span>

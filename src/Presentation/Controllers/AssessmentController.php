@@ -7,6 +7,7 @@ namespace SmartCircle\Presentation\Controllers;
 use SmartCircle\Application\Assessments\AssessmentService;
 use SmartCircle\Application\Assessments\ExamService;
 use SmartCircle\Application\Assessments\RecheckService;
+use SmartCircle\Application\Drawings\DrawingService;
 use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\HttpException;
 use SmartCircle\Presentation\Http\Request;
@@ -35,6 +36,7 @@ final class AssessmentController
         private readonly Session $session,
         private readonly View $view,
         private readonly ?RecheckService $rechecks = null,
+        private readonly ?DrawingService $drawings = null,
     ) {
     }
 
@@ -60,6 +62,10 @@ final class AssessmentController
             'names' => Subjects::NAMES,
             'kinds' => AssessmentService::KINDS,
             'states' => self::STATES,
+            // Until it is marked, a drawing in untimed work can still be changed.
+            'drawn' => $v['state'] === 'submitted' && $this->drawings?->stageOf((int) $v['assessment']['id'], $this->userId()) === 'answer'
+                ? $this->exams->drawnQuestions((int) $v['assessment']['id']) : [],
+            'drawings' => $v['submission'] !== null ? $this->drawings?->forSubmission((int) $v['submission']['id']) ?? [] : [],
         ]));
     }
 
@@ -86,6 +92,7 @@ final class AssessmentController
         return Response::html($this->view->render('assessments/take', [
             'title' => (string) $attempt['assessment']['title'],
             'at' => $attempt,
+            'drawings' => $this->drawings?->forSubmission((int) $attempt['submission']['id']) ?? [],
             'names' => Subjects::NAMES,
         ]));
     }
@@ -126,6 +133,7 @@ final class AssessmentController
         return Response::html($this->view->render('assessments/result', [
             'title' => 'Results: ' . $r['assessment']['title'],
             'r' => $r,
+            'drawings' => $this->drawings?->forSubmission((int) $r['submission']['id']) ?? [],
             'names' => Subjects::NAMES,
             'rechecks' => $this->rechecks?->history((int) $r['submission']['id']) ?? [],
             'canRecheck' => $this->rechecks !== null && RecheckService::windowOpen(RecheckService::visibleSince($r['submission'], $r['assessment'])),

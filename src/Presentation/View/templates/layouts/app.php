@@ -13,6 +13,7 @@
  * @var callable|null $unreadCount
  * @var callable|null $messageCount
  * @var callable|null $community
+ * @var bool $formToken a page of a visitor who sends things without a form
  */
 $user = $ctx->user();
 ?>
@@ -51,7 +52,7 @@ $user = $ctx->user();
     <link rel="manifest" href="/manifest.webmanifest">
     <script src="<?= e($asset('js/theme.js')) ?>"></script>
     <link rel="stylesheet" href="<?= e($asset('css/app.css')) ?>">
-    <?php if ($user !== null): ?><meta name="user-ref" content="<?= e($user['id']) ?>"><meta name="csrf-token" content="<?= e($csrf->token()) ?>"><?php endif; ?>
+    <?php if ($user !== null): ?><meta name="user-ref" content="<?= e($user['id']) ?>"><meta name="csrf-token" content="<?= e($csrf->token()) ?>"><?php elseif (!empty($formToken)): ?><meta name="csrf-token" content="<?= e($csrf->token()) ?>"><?php endif; ?>
 </head>
 <body data-role="<?= e($user['role'] ?? 'guest') ?>" data-path="<?= e($path ?? '/') ?>"<?= $ctx->visitorPreview() !== null ? ' data-first-visit="1"' : '' ?>>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -126,6 +127,7 @@ $user = $ctx->user();
                     <button type="button" data-theme-choice="dark" aria-pressed="false"><span aria-hidden="true">🌙</span> Dark</button>
                     <button type="button" data-theme-choice="auto" aria-pressed="false"><span aria-hidden="true">⚙</span> Same as my device</button>
                     <p class="theme-menu__hint">Eye comfort uses warm, softer colours for long reading.</p>
+                    <label class="theme-menu__still"><input type="checkbox" data-less-motion> Less movement <small>no sliding or fading, on this device</small></label>
                 </div>
             </details>
         </nav>

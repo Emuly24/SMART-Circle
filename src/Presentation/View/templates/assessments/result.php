@@ -7,9 +7,12 @@
  * @var array<int, list<array<string, mixed>>> $rechecks question id => history
  * @var bool $canRecheck
  * @var int $windowDays
+ * @var array<int, array{now: ?array<string, mixed>, later: list<array<string, mixed>>}> $drawings
+ * @var bool $canvasOn
  * @var \SmartCircle\Presentation\Http\Csrf $csrf
  */
 use SmartCircle\Application\Assessments\Feedback;
+use SmartCircle\Application\Drawings\DrawingRules;
 use SmartCircle\Presentation\View\Icons;
 use SmartCircle\Presentation\View\NoteMarkup;
 
@@ -54,6 +57,7 @@ foreach ($r['questions'] as $q) {
                     <span class="chip"><?= e($fmt($got)) ?> / <?= e($fmt($q['max_marks'])) ?></span></p>
                 <div class="note-prose"><?= NoteMarkup::render((string) $q['prompt']) ?></div>
                 <p><span class="muted">Your answer:</span> <?= $shown === '' ? '<em class="muted">No answer</em>' : nl2br(e($shown)) ?></p>
+                <?php $versions = $drawings[$qid] ?? ['now' => null, 'later' => []]; if ($versions['now'] !== null): ?><?= $view->partial('drawing', ['d' => $versions['now'], 'alt' => 'Your drawing for question ' . ($i + 1)]) ?><?php endif; ?>
                 <?php if ($status !== 'got_it'): ?>
                     <?php if ($q['type'] === 'mcq'): ?><p><span class="muted">The answer:</span> <?= NoteMarkup::inline((string) ($q['data']['options'][(int) ($q['data']['correct'] ?? 0)] ?? '')) ?></p><?php endif; ?>
                     <?php if ($q['type'] === 'numeric'): ?><p><span class="muted">The answer:</span> <?= e($q['data']['answer'] ?? '') ?> <?= e($q['data']['unit'] ?? '') ?></p><?php endif; ?>
@@ -66,6 +70,15 @@ foreach ($r['questions'] as $q) {
                 <?php endforeach; ?>
                 <?php if (!empty($ans['feedback'])): ?><div class="fb-note"><p><?= nl2br(e($ans['feedback'])) ?></p></div><?php endif; ?>
 
+                <?php $drawing = DrawingRules::forQuestion($q); if ($drawing !== null): ?>
+                    <?php foreach ($versions['later'] as $n => $d): ?>
+                        <details class="draw-later"><summary><?= $d['stage'] === 'late' ? 'Arrived after the end' : 'Your new try ' . ($n + 1) ?> <span class="muted">· <?= e(date('j M, H:i', (int) strtotime((string) $d['created_at']))) ?><?= !empty($d['marks_path']) ? ' · the tutor wrote on it' : '' ?></span></summary>
+                            <?= $view->partial('drawing', ['d' => $d, 'alt' => 'Your later drawing for question ' . ($i + 1)]) ?></details>
+                    <?php endforeach; ?>
+                    <?php if (count($versions['later']) < DrawingRules::MAX_LATER): ?>
+                        <?= $view->partial('draw_box', ['name' => $a['id'] . ':' . $qid, 'url' => '/assessments/' . $a['id'] . '/drawings/' . $qid, 'photoUrl' => '', 'qid' => $qid, 'drawing' => $drawing, 'now' => null, 'label' => 'Question ' . ($i + 1), 'again' => true, 'canvasOn' => $canvasOn]) ?>
+                    <?php endif; ?>
+                <?php endif; ?>
                 <?php foreach ($history as $h): ?>
                     <div class="recheck recheck--<?= e($h['status']) ?>">
                         <p><strong>You asked for a re-check</strong> <span class="muted">· <?= e(date('j M', (int) strtotime((string) $h['created_at']))) ?></span><br><?= nl2br(e($h['reason'])) ?></p>
@@ -94,3 +107,5 @@ foreach ($r['questions'] as $q) {
         <?php if ($canRecheck): ?><p class="note">You can ask for a re-check within <?= e($windowDays) ?> days of getting your marks. Polite, clear reasons help everyone.</p><?php endif; ?>
     </div>
 </section>
+<?= $view->partial('draw_script', ['questions' => array_map(static fn (array $q): array => ['drawing' => DrawingRules::forQuestion($q)], $r['questions'])]) ?>
+<?php if ($drawings !== []): ?><script type="module" src="<?= e($asset('js/drawings.js')) ?>"></script><?php endif; ?>

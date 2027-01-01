@@ -89,14 +89,18 @@ async function deliver(item, again = true) {
  * Sends something now, or keeps it for later.
  * @param {string} url
  * @param {object} data
- * @param {{key?: string}} [options] a key of your own replaces what waits under it (the latest place in a lesson, say)
+ * @param {{key?: string, keep?: boolean}} [options] a key of your own replaces what waits under it (the latest place in a
+ *   lesson, say); keep: too much work to lose, so it is kept on the device first, in case the page is left while it goes
  */
-export async function send(url, data, { key = newKey() } = {}) {
+export async function send(url, data, { key = newKey(), keep = false } = {}) {
     const item = { key, url, data, user: user(), at: Date.now(), tries: 0, next: 0 };
+    // Tried again by another page only when this one had time to finish.
+    if (keep) await store('readwrite', (s) => s.put({ ...item, next: item.at + 60000 })).catch(() => {});
     if (navigator.onLine) {
         const r = await deliver(item);
         if (r.state !== 'waiting') {
-            await store('readwrite', (s) => s.delete(key)).catch(() => {});
+            const now = await store('readonly', (s) => s.get(key)).catch(() => null);
+            if (!now || now.at <= item.at) await store('readwrite', (s) => s.delete(key)).catch(() => {});
             return r;
         }
     }
@@ -109,6 +113,18 @@ export async function send(url, data, { key = newKey() } = {}) {
 
     return { state: 'waiting' };
 }
+
+/** What waits under a key, if anything. */
+export async function waitingFor(key) {
+    // Opening the store would create it.
+    const known = await (indexedDB.databases?.() ?? [{ name: DB }]);
+    if (!known.some((d) => d.name === DB)) return null;
+    const item = await store('readonly', (s) => s.get(key)).catch(() => null);
+
+    return item && item.user === user() ? item : null;
+}
+
+export const forget = (key) => store('readwrite', (s) => s.delete(key)).catch(() => {});
 
 let running = null;
 /** Sends what waits. Safe to call at any time. */

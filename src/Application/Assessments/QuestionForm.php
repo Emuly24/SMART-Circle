@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace SmartCircle\Application\Assessments;
 
+use SmartCircle\Application\Drawings\DrawingRules;
 use SmartCircle\Support\Subjects;
 
 /** Validates the tutor's question form and turns it into the stored JSON data. */
@@ -11,7 +12,8 @@ final class QuestionForm
 {
     /**
      * @param array<string, mixed> $in form, subject, topic_id, type, prompt, marks, is_application,
-     *   options (list), correct, answer, tolerance_pct, unit, unit_required, accepted, model_answer
+     *   options (list), correct, answer, tolerance_pct, unit, unit_required, accepted, model_answer,
+     *   draw, paper, tools (list; left out = all)
      * @return array{errors: array<string, string>, clean: array<string, mixed>}
      */
     public static function validate(array $in): array
@@ -69,8 +71,16 @@ final class QuestionForm
                 $errors['accepted'] = 'Give at least one accepted answer (one per line).';
             }
             $data = ['accepted' => $accepted];
-        } elseif ($type === 'short_text') {
+        } elseif ($type === 'short_text' || $type === 'drawing') {
             $data = ['model_answer' => trim((string) ($in['model_answer'] ?? ''))];
+        }
+
+        if ($type === 'drawing' || ($in['draw'] ?? '') === '1') {
+            $data += $type === 'drawing' ? [] : ['draw' => true];
+            $data['paper'] = isset(DrawingRules::PAPERS[$in['paper'] ?? '']) ? $in['paper'] : 'blank';
+            if (is_array($in['tools'] ?? null)) {
+                $data['tools'] = array_values(array_intersect(array_keys(DrawingRules::TOOLS), $in['tools']));
+            }
         }
 
         $topic = (int) ($in['topic_id'] ?? 0);

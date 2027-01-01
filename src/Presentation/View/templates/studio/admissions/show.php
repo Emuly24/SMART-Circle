@@ -137,9 +137,11 @@ $waLink = 'https://wa.me/' . $waPhone . '?text=' . rawurlencode($whatsappText);
                             <?php if ($a['topic_title'] !== null): ?><span class="muted"><?= e($a['topic_title']) ?></span><?php endif; ?>
                             <p><?= e($a['question']) ?></p>
                             <p class="muted">Answer: <strong><?= e($a['option_' . $a['correct']]) ?></strong><?php if (!$ok): ?> · They chose: <?= $a['chosen'] !== null ? e($a['option_' . $a['chosen']]) : 'nothing' ?><?php endif; ?></p>
+                            <?php if (isset($drawings[(int) $a['id']])): ?><?= $view->partial('drawing', ['d' => $drawings[(int) $a['id']], 'alt' => 'Their working', 'base' => '/studio/admissions/' . $app['id'] . '/drawings/']) ?><?php endif; ?>
                         </li>
                     <?php endforeach; ?>
                 </ol>
+                <?php if ($drawings !== []): ?><script type="module" src="<?= e($asset('js/drawings.js')) ?>"></script><?php endif; ?>
             <?php endif; ?>
             <?php if ($covered !== []): ?>
                 <details class="covered-report">

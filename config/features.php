@@ -21,6 +21,18 @@ return [
             'needs'    => 'Nothing on the server: a phone, tablet or computer with WebGL2. Slow or old devices are noticed and use the fallback.',
             'fallback' => 'The same ink on a plain canvas.',
         ],
+        'student_canvas' => [
+            'default'  => true,
+            'what'     => 'Students draw answers, working and questions on a canvas with the tools of the lesson board, and the tutor writes on them.',
+            'needs'    => 'Nothing beyond InfinityFree: one small request for each drawing (at most about 1 MB) and disk space for the pictures.',
+            'fallback' => 'A photo of their work on paper; the tutor answers in words.',
+        ],
+        'student_canvas_vector' => [
+            'default'  => true,
+            'what'     => 'The strokes of a drawing are kept with its picture, so that every line can be changed later.',
+            'needs'    => 'Nothing on the server except a little more space in the database (up to about 500 KB for a very full drawing).',
+            'fallback' => 'Only the picture is kept: opening a drawing again means drawing on top of it.',
+        ],
         'turnstile' => [
             'default'  => false,
             'what'     => 'Cloudflare Turnstile check on public forms, on top of the built-in spam protection.',

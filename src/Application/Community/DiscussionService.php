@@ -9,6 +9,7 @@ use SmartCircle\Application\Notifications\NotificationService;
 use SmartCircle\Application\Topics\AccessService;
 use SmartCircle\Application\Topics\TopicService;
 use SmartCircle\Data\Repositories\DiscussionRepository;
+use SmartCircle\Data\Repositories\DrawingRepository;
 use SmartCircle\Data\Repositories\MemberRepository;
 use SmartCircle\Data\Repositories\NoteRepository;
 
@@ -30,6 +31,7 @@ final class DiscussionService
         private readonly TopicService $topics,
         private readonly NotificationService $notifications,
         private readonly ?NoteRepository $notes = null,
+        private readonly ?DrawingRepository $drawings = null,
     ) {
     }
 
@@ -88,10 +90,12 @@ final class DiscussionService
     public function thread(int $id, int $userId, string $role, string $type = 'lesson'): array
     {
         $rows = $this->repo->thread($type, $id, $role === 'tutor');
+        $drawings = $this->drawingsOf($rows);
         $byParent = [];
         foreach ($rows as $r) {
             $r['author'] = self::displayName($r);
             $r['html'] = self::format((string) $r['body']);
+            $r['drawing'] = $drawings[(int) $r['id']] ?? null;
             $byParent[(int) ($r['parent_id'] ?? 0)][] = $r;
         }
         $top = [];
@@ -312,8 +316,16 @@ final class DiscussionService
             $replies[(int) $r['parent_id']][] = $r + ['author' => self::displayName($r), 'html' => self::format((string) $r['body'])];
         }
 
-        return array_map(static fn (array $c): array => ['author' => self::displayName($c), 'html' => self::format((string) $c['body']), 'replies' => $replies[(int) $c['id']] ?? [],
+        $drawings = $this->drawingsOf($rows);
+
+        return array_map(static fn (array $c): array => ['author' => self::displayName($c), 'html' => self::format((string) $c['body']), 'drawing' => $drawings[(int) $c['id']] ?? null, 'replies' => $replies[(int) $c['id']] ?? [],
             'moment_url' => self::momentUrl($c)] + $c, $rows);
+    }
+
+    /** @param list<array<string, mixed>> $comments @return array<int, array<string, mixed>> comment id => the drawing added to it */
+    private function drawingsOf(array $comments): array
+    {
+        return array_column($this->drawings?->forComments(array_map(static fn (array $c): int => (int) $c['id'], $comments)) ?? [], null, 'comment_id');
     }
 
     /** The exact place a question is about, as someone who teaches opens it. Pure. @param array<string, mixed> $c */

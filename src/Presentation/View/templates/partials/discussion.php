@@ -22,7 +22,7 @@ $item = static function (array $c, bool $reply) use (&$item, $csrf, $back, $thre
         . ($hidden ? ' <span class="chip">Hidden from students</span>' : '') . '</p>'
         . (!$gone && $c['section'] !== null ? '<p class="muted comment__where">' . (empty($c['note_block_id']) ? e($c['section']) : '<a href="#block-' . e($c['note_block_id']) . '">' . e($c['section']) . '</a>') . '</p>' : '')
         . (!$gone && $c['quote'] !== null ? '<blockquote class="asked-about">' . e($c['quote']) . '</blockquote>' : '')
-        . ($gone ? '<p class="tombstone">' . e(\SmartCircle\Application\Moderation\ModerationService::TOMBSTONE) . '</p>' : '<p class="comment__body">' . $c['html'] . '</p>') . '<div class="comment__actions">';
+        . ($gone ? '<p class="tombstone">' . e(\SmartCircle\Application\Moderation\ModerationService::TOMBSTONE) . '</p>' : '<p class="comment__body">' . $c['html'] . '</p>' . (!empty($c['drawing']) ? $view->partial('drawing', ['d' => $c['drawing'], 'alt' => 'Drawing by ' . $c['author'], 'class' => 'drawing--small']) : '')) . '<div class="comment__actions">';
     foreach ($gone ? [] : \SmartCircle\Application\Community\DiscussionService::REACTIONS as $kind => $label) {
         if ($kind === 'same_question' && $reply) {
             continue;
@@ -76,3 +76,4 @@ $item = static function (array $c, bool $reply) use (&$item, $csrf, $back, $thre
         <ul class="comments"><?php foreach ($thread['comments'] as $c) { echo $item($c, false); } ?></ul>
     <?php endif; ?>
 </section>
+<?php if (array_filter(array_column($thread['comments'], 'drawing')) !== []): ?><script type="module" src="<?= e($asset('js/drawings.js')) ?>"></script><?php endif; ?>

@@ -143,17 +143,17 @@ final class EntryQuizRepository
     /** @param array<string, mixed> $q cleaned by QuizBank. Saving by the tutor approves it. */
     public function save(?int $id, array $q): int
     {
-        $values = [$q['form'], $q['subject'], $q['topic_id'], $q['question'], $q['option_a'], $q['option_b'], $q['option_c'], $q['option_d'], $q['correct'], $q['explanation'], $q['is_active']];
+        $values = [$q['form'], $q['subject'], $q['topic_id'], $q['question'], $q['option_a'], $q['option_b'], $q['option_c'], $q['option_d'], $q['correct'], $q['explanation'], $q['is_active'], $q['allow_drawing']];
         if ($id === null) {
             return $this->db->insert(
-                'INSERT INTO entry_quiz_questions (form, subject, topic_id, question, option_a, option_b, option_c, option_d, correct, explanation, is_active, sort_order)
-                 VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1000)',
+                'INSERT INTO entry_quiz_questions (form, subject, topic_id, question, option_a, option_b, option_c, option_d, correct, explanation, is_active, allow_drawing, sort_order)
+                 VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1000)',
                 $values
             );
         }
         $this->db->run(
             'UPDATE entry_quiz_questions SET form = ?, subject = ?, topic_id = ?, question = ?, option_a = ?, option_b = ?, option_c = ?, option_d = ?,
-             correct = ?, explanation = ?, is_active = ?, is_draft = 0 WHERE id = ?',
+             correct = ?, explanation = ?, is_active = ?, allow_drawing = ?, is_draft = 0 WHERE id = ?',
             [...$values, $id]
         );
 

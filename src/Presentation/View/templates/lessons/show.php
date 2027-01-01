@@ -20,7 +20,7 @@ $icons = ['why_it_matters' => '💡', 'where_in_malawi' => '🌍', 'careers' => 
         <h1 class="lesson-title"><?= e($lesson['title']) ?></h1>
         <button type="button" class="btn btn--small btn--ghost offline-save js-offline-save" hidden
             data-offline-title="<?= e($lesson['title']) ?>"
-            data-offline-extra="/lessons/<?= e($lesson['id']) ?>/file <?php foreach (['lesson-file', 'player', 'player-ui', 'chapters', 'board-core', 'board-geom', 'board-paper', 'board-stamps', 'ink-gl'] as $module): ?>/assets/js/board/<?= $module ?>.js <?php endforeach; ?>/assets/js/ask.js /assets/js/outbox.js"><span class="js-offline-label">Save for offline</span></button>
+            data-offline-extra="/lessons/<?= e($lesson['id']) ?>/file <?php foreach (['lesson-file', 'player', 'player-ui', 'chapters', 'board-core', 'board-geom', 'board-paper', 'board-stamps', 'ink-gl'] as $module): ?>/assets/js/board/<?= $module ?>.js <?php endforeach; ?>/assets/js/ask.js /assets/js/outbox.js /assets/js/sketchpad.js"><span class="js-offline-label">Save for offline</span></button>
         <p class="lesson-meta">
             <?php if ($lesson['subject']): ?><span class="badge badge--<?= e($lesson['subject']) ?>"><?= e($subjects[$lesson['subject']] ?? '') ?></span><?php endif; ?>
             <?php if ($lesson['form']): ?><span>Form <?= e($lesson['form']) ?></span><?php endif; ?>

@@ -10,6 +10,7 @@ use SmartCircle\Application\Admissions\ApplicationForm;
 use SmartCircle\Application\Admissions\ApplicationService;
 use SmartCircle\Application\Admissions\DocumentService;
 use SmartCircle\Application\Admissions\EntryQuiz;
+use SmartCircle\Application\Drawings\DrawingService;
 use SmartCircle\Application\Security\FormGuard;
 use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\HttpException;
@@ -36,6 +37,7 @@ final class ApplyController
         private readonly View $view,
         private readonly FormGuard $guard,
         private readonly bool $emailOn = false,
+        private readonly ?DrawingService $drawings = null,
     ) {
     }
 
@@ -98,7 +100,46 @@ final class ApplyController
             'app' => $app,
             'questions' => $this->entryQuiz->questions($app),
             'minutes' => EntryQuiz::MINUTES,
+            'drawings' => $this->drawings?->forApplication((int) $app['id']) ?? [],
+            'formToken' => true,
         ]));
+    }
+
+    /* Working drawn in the quiz. Only the application of this session counts, whatever the page sends. */
+
+    public function drawQuiz(Request $request): Response
+    {
+        $app = $this->sessionApplication();
+        $in = $request->json();
+        if ($this->drawings === null || ($in['reference'] ?? '') !== $app['reference']) {
+            // A drawing that waited on a shared phone belongs to somebody else's application.
+            return Response::json(['ok' => false, 'error' => 'This drawing belongs to another application.'], 422);
+        }
+
+        return DrawingController::saved($this->drawings->saveQuiz($app, (int) $request->param('question'), $this->drawings->read($in)));
+    }
+
+    public function quizDrawing(Request $request): Response
+    {
+        return DrawingController::picture($this->drawings?->file($this->ownDrawing($request)));
+    }
+
+    public function quizStrokes(Request $request): Response
+    {
+        return DrawingController::strokesResponse((string) $this->drawings?->strokes((int) $this->ownDrawing($request)['id']));
+    }
+
+    public function removeQuizDrawing(Request $request): Response
+    {
+        $error = $this->drawings?->removeQuiz($this->sessionApplication(), (int) $request->param('drawing')) ?? '';
+
+        return Response::json(['ok' => $error === '', 'error' => $error], $error === '' ? 200 : 422);
+    }
+
+    /** @return array<string, mixed> */
+    private function ownDrawing(Request $request): array
+    {
+        return $this->drawings?->ofApplication((int) $request->param('drawing'), (int) $this->sessionApplication()['id']) ?? throw new HttpException(404);
     }
 
     /** They ticked what their class has covered: draw their questions and start the clock. */

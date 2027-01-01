@@ -1714,3 +1714,50 @@ body.has-full-deck { overflow: hidden; }
     .slide, .deck.is-live .slide, .deck.is-live .slide[hidden] { display: block; aspect-ratio: auto; max-height: none; min-height: 0; break-inside: avoid; margin-bottom: 12px; }
     .deck.is-live .is-waiting { visibility: visible; }
 }
+
+/* ---------- "Less movement" in the theme menu: for the whole site, whatever the device says ---------- */
+:root[data-motion="reduce"], :root[data-motion="reduce"] *, :root[data-motion="reduce"] *::before, :root[data-motion="reduce"] *::after {
+    animation-duration: .001ms !important; animation-delay: 0ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; transition-delay: 0ms !important; scroll-behavior: auto !important;
+}
+.theme-menu__still { display: block; padding: 8px 10px; font-size: .92rem; cursor: pointer; }
+.theme-menu__still input { width: 18px; height: 18px; margin: 0 6px 0 0; vertical-align: -3px; accent-color: var(--green-text); }
+.theme-menu__still small { display: block; color: var(--slate); }
+
+/* ---------- Drawings in answers and questions ---------- */
+.draw-box { margin: 14px 0 4px; padding: 12px 14px; border: 1px dashed var(--field-border); border-radius: var(--radius-small); }
+.draw-box .field__label { margin: 0 0 8px; }
+.draw-box__thumb { display: block; padding: 0; border: 1px solid var(--line); border-radius: var(--radius-small); background: #FFFFFF; overflow: hidden; cursor: pointer; max-width: min(100%, 420px); }
+.draw-box__thumb[hidden] { display: none; }
+.draw-box__thumb img { display: block; width: auto; height: auto; max-width: 100%; max-height: 260px; }
+.draw-box__thumb:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.draw-box__state { margin: 8px 0; font-size: .92rem; color: var(--slate); }
+.draw-box__state:empty { display: none; }
+.draw-box__state[data-state="waiting"]::before { content: "⏳ "; }
+.draw-box__state[data-state="refused"] { color: var(--ink); font-weight: 600; }
+.draw-box__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.file-btn { cursor: pointer; }
+.file-btn:focus-within { outline: 3px solid var(--link); outline-offset: 2px; }
+html:not(.js) .draw-box .file-btn { padding: 8px 12px; }
+html:not(.js) .draw-box .sr-only { position: static; width: auto; height: auto; clip: auto; margin: 0; overflow: visible; }
+
+.drawing { margin: 12px 0; max-width: 760px; }
+.drawing--small { max-width: 420px; }
+.drawing__window { overflow: auto; max-height: 75vh; border: 1px solid var(--line); border-radius: var(--radius-small); background: #FFFFFF; }
+.drawing__window:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.drawing__sheet { position: relative; width: 100%; }
+.drawing__sheet img { display: block; width: 100%; height: auto; }
+.drawing__sheet .drawing__marks { position: absolute; inset: 0; height: 100%; }
+.drawing.is-close .drawing__sheet { width: 230%; }
+.drawing.is-unmarked .drawing__marks { display: none; }
+.drawing__bar, .write-on { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 8px; }
+.write-on[hidden] { display: none; }
+.draw-later { margin: 10px 0; }
+.draw-later summary { cursor: pointer; font-weight: 600; min-height: 32px; }
+
+.sketch-dialog { width: 100vw; max-width: none; height: 100vh; height: 100dvh; max-height: none; margin: 0; padding: 0; border: 0; background: #14213D; color: #FFFFFF; overflow: hidden; }
+.sketch-dialog iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; opacity: 0; }
+.sketch-dialog.is-ready iframe { opacity: 1; }
+.sketch-dialog__wait { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 12px; padding: 24px; text-align: center; }
+.sketch-dialog:not(.is-ready) iframe { pointer-events: none; }
+.sketch-dialog__wait .btn { color: #FFFFFF; border-color: rgba(255, 255, 255, .7); }
+html.is-drawing { overflow: hidden; }
