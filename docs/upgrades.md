@@ -169,6 +169,12 @@ The timer sends the time and a signature of it, nothing else. The site answers w
 
 **Fallback:** The links at the foot of every page.
 
+## `offline_app`
+
+**What:** The site works as an app: scripts and fonts are read from the device, pages opened lately open without internet for as long as a login lasts (public pages: a month), a strip shows what waits to be sent, and the site can be put on the home screen. **Default:** on. **Needs:** Nothing beyond InfinityFree.
+
+**Fallback:** Only lessons and notes saved with “Save for offline” open without internet.
+
 ## `practice_generators`
 
 **What:** “Try one like it” in the practice library and the playground: 65 makers build new questions of the same kind, with new

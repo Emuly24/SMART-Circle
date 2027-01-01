@@ -91,7 +91,7 @@
     // ----- Logging out removes lessons saved for offline on this device -----
     document.querySelectorAll('form[action="/logout"]').forEach((form) => {
         form.addEventListener('submit', () => {
-            try { localStorage.removeItem('sc-offline-index'); localStorage.removeItem('sc-sketch-draft'); } catch (e) { /* private mode */ }
+            try { localStorage.removeItem('sc-offline-index'); localStorage.removeItem('sc-pages'); localStorage.removeItem('sc-user'); localStorage.removeItem('sc-sketch-draft'); } catch (e) { /* private mode */ }
             // Writing that is safe on the site leaves this device; what is only here waits for the same person.
             try {
                 Object.keys(localStorage).filter((k) => /^sc-writing:\d+$/.test(k)).forEach((k) => {
@@ -100,7 +100,7 @@
                     if (Object.keys(w.drafts || {}).length === 0) { localStorage.removeItem(k); } else { localStorage.setItem(k, JSON.stringify(w)); }
                 });
             } catch (e) { /* private mode */ }
-            if ('caches' in window) { caches.delete('sc-offline-v1'); }
+            if ('caches' in window) { caches.delete('sc-offline-v1'); caches.delete('sc-pages-v1'); }
             if ('indexedDB' in window) { indexedDB.deleteDatabase('sc-outbox'); }
         });
     });

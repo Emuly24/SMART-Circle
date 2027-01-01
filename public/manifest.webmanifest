@@ -1,4 +1,5 @@
 {
+    "id": "/dashboard",
     "name": "SMART Circle",
     "short_name": "SMART Circle",
     "description": "Free replay lessons for Form 1-4 students in Malawi.",
@@ -8,7 +9,43 @@
     "background_color": "#FFFFFF",
     "theme_color": "#1D4E89",
     "icons": [
-        { "src": "/assets/brand/icon-192.png", "sizes": "192x192", "type": "image/png" },
-        { "src": "/assets/brand/icon-512.png", "sizes": "512x512", "type": "image/png" }
+        {
+            "src": "/assets/brand/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/assets/brand/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "/assets/brand/icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "lang": "en",
+    "categories": [
+        "education"
+    ],
+    "shortcuts": [
+        {
+            "name": "Lessons",
+            "url": "/lessons"
+        },
+        {
+            "name": "Notes",
+            "url": "/notes"
+        },
+        {
+            "name": "Playground",
+            "url": "/playground"
+        },
+        {
+            "name": "English words",
+            "url": "/english"
+        }
     ]
 }

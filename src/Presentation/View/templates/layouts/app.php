@@ -50,6 +50,7 @@ $user = $ctx->user();
     <link rel="icon" href="<?= e($asset('brand/favicon-32.png')) ?>" sizes="32x32" type="image/png">
     <link rel="apple-touch-icon" href="<?= e($asset('brand/apple-touch-icon-180.png')) ?>">
     <link rel="manifest" href="/manifest.webmanifest">
+    <?php if (!empty($offlineCopy)): ?><meta name="offline-copy" content="1"><?php endif; ?>
     <script src="<?= e($asset('js/theme.js')) ?>"></script>
     <link rel="stylesheet" href="<?= e($asset('css/app.css')) ?>">
     <?php if ($user !== null): ?><meta name="user-ref" content="<?= e($user['id']) ?>"><meta name="csrf-token" content="<?= e($csrf->token()) ?>"><?php elseif (!empty($formToken)): ?><meta name="csrf-token" content="<?= e($csrf->token()) ?>"><?php endif; ?>
@@ -184,10 +185,12 @@ $user = $ctx->user();
         <img src="<?= e($asset('brand/logo-horizontal-dark.svg')) ?>" alt="" width="180" height="46">
         <p><?= e($tagline) ?> Free support for Form 1–4 students in Malawi.</p>
         <p class="site-footer__links"><a href="/about">About &amp; our story</a> · <a href="/philosophy">Our philosophy</a> · <a href="/team">Our team</a> · <?php if ($alumniBridge ?? false): ?><a href="/alumni-bridge">Alumni Bridge</a> · <?php endif; ?><a href="/library">Free library</a> · <a href="/english">English words</a> · <a href="/playground">Playground</a> · <a href="/results">MANEB results</a> · <a href="/safeguarding">Safeguarding &amp; privacy</a> · <a href="/verify">Verify a document</a></p>
+        <?php if (!empty($appOn)): ?><p class="install-app" hidden><button type="button" class="btn btn--small">Put SMART Circle on my phone</button> <span hidden>Tap your browser’s Share button, then “Add to Home Screen”.</span></p><?php endif; ?>
         <p class="site-footer__small">&copy; <?= e(date('Y')) ?> <?= e($appName) ?> · Free, always. No favours of any kind.</p>
     </div>
 </footer>
 <script src="<?= e($asset('js/site.js')) ?>" defer></script>
+<?php if (!empty($appOn)): ?><script type="module" src="<?= e($asset('js/pwa.js')) ?>"></script><?php endif; ?>
 <?php if (($user['role'] ?? '') === 'student'): ?><script type="module" src="/assets/js/outbox.js"></script>
 <?php endif; ?><script src="<?= e($asset('js/tour.js')) ?>" defer></script>
 <script src="<?= e($asset('js/share.js')) ?>" defer></script>

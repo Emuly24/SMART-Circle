@@ -110,6 +110,7 @@ export async function send(url, data, { key = newKey(), keep = false } = {}) {
         return { state: 'refused', body: { error: 'This could not be sent, and this browser cannot keep it. Copy your words and try again later.' } };
     }
     schedule(30000);
+    document.dispatchEvent(new CustomEvent('outbox', { detail: { item, state: 'waiting' } }));
 
     return { state: 'waiting' };
 }
@@ -122,6 +123,14 @@ export async function waitingFor(key) {
     const item = await store('readonly', (s) => s.get(key)).catch(() => null);
 
     return item && item.user === user() ? item : null;
+}
+
+/** How many things of this person wait. */
+export async function waiting() {
+    const known = await (indexedDB.databases?.() ?? [{ name: DB }]);
+    if (!known.some((d) => d.name === DB)) return 0;
+
+    return (await store('readonly', (s) => s.getAll()).catch(() => [])).filter((i) => i.user === user()).length;
 }
 
 export const forget = (key) => store('readwrite', (s) => s.delete(key)).catch(() => {});

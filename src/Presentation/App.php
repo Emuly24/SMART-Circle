@@ -85,6 +85,7 @@ use SmartCircle\Application\Booklets\BookletService;
 use SmartCircle\Application\Calendar\CalendarService;
 use SmartCircle\Application\Home\ExploreService;
 use SmartCircle\Application\Home\HomeService;
+use SmartCircle\Application\Home\OfflineRules;
 use SmartCircle\Application\Calendar\RevisionMode;
 use SmartCircle\Application\English\EnglishService;
 use SmartCircle\Application\Playground\PlaygroundService;
@@ -247,6 +248,7 @@ use SmartCircle\Presentation\View\View;
 use SmartCircle\Support\Config;
 use SmartCircle\Support\Features;
 use SmartCircle\Support\Logger;
+use SmartCircle\Support\AssetBuild;
 use SmartCircle\Support\Signer;
 use Throwable;
 
@@ -291,7 +293,7 @@ final class App
             $response = $this->errorPage(500, HttpException::defaultMessage(500), $detail);
         }
 
-        return $this->withSecurityHeaders($this->countVisit($request, $response), $request->isHttps());
+        return $this->withSecurityHeaders($this->forDevices($request, $this->countVisit($request, $response)), $request->isHttps());
     }
 
     /** Counts a page seen (pages only: no files, forms or errors) for the activity report. Never breaks a page. */
@@ -450,6 +452,9 @@ final class App
 
             return $userId === null ? 0 : (new MessageRepository($db))->unreadConversations($userId);
         });
+
+        $this->view->share('appOn', $this->features->on('offline_app'));
+        $this->view->share('offlineCopy', $this->offlineSeconds($request) > 0);
 
         $router = $this->routes($auth, $installer, $db);
 
@@ -1559,6 +1564,44 @@ final class App
             'title' => 'Setup needed',
             'message' => $message,
         ], 'layouts/minimal'), 503);
+    }
+
+    /** Seconds a device may keep this page to read without internet; 0 for never. */
+    private function offlineSeconds(Request $request): int
+    {
+        if ($request->method !== 'GET' || !$this->features->on('offline_app') || $this->context->practiceAdmin() !== null || $this->context->visitorPreview() !== null) {
+            return 0;
+        }
+
+        return OfflineRules::keepFor($request->path, (string) ($this->context->role() ?? ''), $this->config->int('session.idle_timeout', 28800));
+    }
+
+    /**
+     * What the offline helper (/sw.js) and the browser need to know about a page: the version of the site's files, whether a copy may
+     * be kept, and, for visitors who are not signed in, a fingerprint, so that an unchanged page is not sent again.
+     */
+    private function forDevices(Request $request, Response $response): Response
+    {
+        if ($request->method !== 'GET' || !str_starts_with((string) $response->header('Content-Type'), 'text/html')) {
+            return $response;
+        }
+        $response = $response->withHeader('X-Build', $this->features->on('offline_app') ? AssetBuild::id($this->root . '/public/assets', $this->storage('cache/build.txt')) : 'off');
+        if ($response->status !== 200) {
+            return $response;
+        }
+        $seconds = $this->offlineSeconds($request);
+        if ($seconds > 0) {
+            $response = $response->withHeader('X-Offline-Copy', (string) $seconds);
+        }
+        if ($seconds > 0 && $this->context->isGuest() && $response->header('Cache-Control') === null && $response->body !== '') {
+            $tag = substr(hash('sha256', $response->body), 0, 24);
+            $response = $response->withHeader('Cache-Control', 'private, no-cache')->withHeader('ETag', 'W/"' . $tag . '"');
+            if (str_contains($request->header('If-None-Match'), $tag)) {
+                return $response->notModified();
+            }
+        }
+
+        return $response;
     }
 
     private function withSecurityHeaders(Response $response, bool $https = false): Response

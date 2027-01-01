@@ -2177,3 +2177,16 @@ button.writer__tip { cursor: pointer; }
     html.js-reveal .reveal-item--4 { transition-delay: 160ms; }
     html.js-reveal a.reveal-item.is-visible:hover { transform: translateY(-2px); transition-delay: 0ms; }
 }
+
+/* The site as an app: the strip about the internet, and moving between pages */
+.net-strip { position: fixed; left: max(16px, env(safe-area-inset-left)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 29; margin: 0; max-width: min(360px, calc(100vw - 170px)); padding: 8px 14px; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-left: 4px solid var(--amber); border-radius: var(--radius-small); box-shadow: var(--shadow); font-size: .88rem; }
+.net-strip[hidden] { display: none; }
+@media (max-width: 560px) { .net-strip { bottom: calc(max(16px, env(safe-area-inset-bottom)) + 56px); max-width: calc(100vw - 32px); } }
+@media (prefers-reduced-motion: no-preference) {
+    @view-transition { navigation: auto; }
+    .site-header { view-transition-name: site-header; }
+    @supports (view-transition-name: none) { .site-main { animation: none; } }
+    ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .18s; }
+}
+html[data-motion="reduce"]::view-transition-group(*), html[data-motion="reduce"]::view-transition-old(*), html[data-motion="reduce"]::view-transition-new(*) { animation: none; }
+.minimal .card section + section, .minimal .card section + p { margin-top: 16px; }

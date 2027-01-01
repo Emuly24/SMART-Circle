@@ -52,7 +52,7 @@ check "  frame-ancestors none" "frame-ancestors 'none'" "$H"
 check "no MIME sniffing" "X-Content-Type-Options: nosniff" "$H"
 check "referrer kept on this site" "Referrer-Policy: same-origin" "$H"
 check "cross-origin opener isolated" "Cross-Origin-Opener-Policy: same-origin" "$H"
-check "pages not cached (shared phones)" "Cache-Control: private, no-store" "$H"
+check "public pages are never reused unchecked" "Cache-Control: private, no-" "$H"
 refute "PHP version not advertised" "X-Powered-By" "$H"
 check "HSTS when served over https" "Strict-Transport-Security: max-age=31536000" "$(headers -H 'X-Forwarded-Proto: https' "$BASE/")"
 refute "  not over plain http" "Strict-Transport-Security" "$H"
@@ -66,6 +66,7 @@ BEFORE=$(grep smartcircle "$A" | awk '{print $7}')
 login "$A" 0997000001 student-pass-1
 AFTER=$(grep smartcircle "$A" | awk '{print $7}')
 check "logged in" "action=\"/logout\"" "$(curl -s -b "$A" "$BASE/dashboard")"
+for p in /dashboard /notes /library; do check "signed in, $p is never cached (shared phones)" "Cache-Control: private, no-store" "$(curl -s -D - -o /dev/null -b "$A" "$BASE$p")"; done
 refute "session id changes at login (no fixation)" "$BEFORE" "$AFTER"
 FIX="$WORK/fix.txt"
 printf '127.0.0.1\tFALSE\t/\tFALSE\t0\tsmartcircle\tattackerchosen1234567890abcdef\n' > "$FIX"

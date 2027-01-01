@@ -63,6 +63,15 @@ final class Response
         return new self('', $status, ['Location' => $location]);
     }
 
+    /** The same headers without the page: the browser has it already. */
+    public function notModified(): self
+    {
+        $clone = new self('', 304, $this->headers);
+        $clone->cookies = $this->cookies;
+
+        return $clone;
+    }
+
     public function withHeader(string $name, string $value): self
     {
         $clone = clone $this;

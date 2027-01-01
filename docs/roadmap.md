@@ -42,7 +42,7 @@ Never start a stage on a failing suite (`tools/e2e-all.sh`).
    The practice library and the playground are done (`docs/practice.md`), with a draft for each of the 243 main topics.
    The English pages and their playground are done (`docs/english.md`; the tutor approved the design).
 6. **People:** partner teachers are done: classes and ticks per class, syllabus suggestions with versions, comments on notes, progress as numbers, guest invitations (flags `partner_*` in `docs/upgrades.md`). The head teacher view is done (`head_teacher_view`). The Alumni Bridge is done (`alumni_bridge`, `docs/alumni.md`). Action emails are done (`tutor_action_email`, `action_queue_admin`, `docs/email.md`).
-7. **Everywhere:** livelier dashboards, greetings and Explore are done (`greeting_pool`, `dashboard_adaptive`, `explore_popup`, `docs/ux.md`). Next: full PWA with offline reading and outbox, then `/api/v1`.
+7. **Everywhere:** livelier dashboards, greetings and Explore are done (`greeting_pool`, `dashboard_adaptive`, `explore_popup`, `docs/ux.md`). The installable site with offline reading is done (`offline_app`, `docs/offline.md`). Next: `/api/v1`.
 8. **Story:** characters, `/tour` and `/join` pages, video builder; then Flutter after the host move.
 
 ## Needed from the tutor

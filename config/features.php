@@ -135,6 +135,12 @@ return [
             'needs'    => 'Nothing beyond InfinityFree.',
             'fallback' => 'The links at the foot of every page.',
         ],
+        'offline_app' => [
+            'default'  => true,
+            'what'     => 'The site works as an app: scripts and fonts are read from the device, pages opened lately open without internet for as long as a login lasts (public pages: a month), a strip shows what waits to be sent, and the site can be put on the home screen.',
+            'needs'    => 'Nothing beyond InfinityFree.',
+            'fallback' => 'Only lessons and notes saved with “Save for offline” open without internet.',
+        ],
         'practice_generators' => [
             'default'  => true,
             'what'     => '“Try one like it”: new questions of the same kind, with new numbers, hints and steps, made on the student’s device.',

@@ -5,7 +5,7 @@
  */
 (function () {
     if (!('serviceWorker' in navigator) || !('caches' in window)) { return; }
-    navigator.serviceWorker.register('/sw.js').catch(function () { /* offline saving is optional */ });
+    navigator.serviceWorker.register('/sw.js').catch(function () { /* offline saving is optional */ }); // the same one as in pwa.js
 
     var button = document.querySelector('.js-offline-save');
     if (!button) { return; }

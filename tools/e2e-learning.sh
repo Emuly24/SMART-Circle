@@ -106,6 +106,20 @@ LID=$(sql "SELECT id FROM lessons WHERE status='published' LIMIT 1")
 if [[ -n "$LID" ]]; then
     check "  lesson page offers saving"    "js-offline-save" "$(curl -s -b "$TJ" "$BASE/lessons/$LID")"
 fi
+if [[ "${FEATURES:-}" != off ]]; then
+    H=$(curl -s -D - -o "$WORK/lib.html" "$BASE/library")
+    check "  a page says its build"        "X-Build: " "$H"; refute "  which is on" "X-Build: off" "$H"
+    check "  public pages may be kept"     "X-Offline-Copy: 2592000" "$H"
+    TAG=$(grep -i '^ETag:' <<<"$H" | tr -d '\r' | cut -d' ' -f2)
+    check "  unchanged: not sent again"    "304" "$(code -H "If-None-Match: $TAG" "$BASE/library")"
+    check "  signed in: only as long as a login" "X-Offline-Copy: 28800" "$(curl -s -D - -o /dev/null -b "$A" "$BASE/notes")"
+    refute "  and no fingerprint"          "ETag" "$(curl -s -D - -o /dev/null -b "$A" "$BASE/library")"
+    refute "  never the dashboard"         "X-Offline-Copy" "$(curl -s -D - -o /dev/null -b "$A" "$BASE/dashboard")"
+    refute "  never messages"              "X-Offline-Copy" "$(curl -s -D - -o /dev/null -b "$A" "$BASE/messages")"
+else
+    check "  switched off: the helper is told" "X-Build: off" "$(curl -s -D - -o /dev/null "$BASE/library")"
+    refute "  no copies"                   "X-Offline-Copy" "$(curl -s -D - -o /dev/null "$BASE/library")"
+fi
 check "  logging out clears saved lessons" "caches.delete('sc-offline-v1')" "$(curl -s "$BASE/assets/js/site.js")"
 
 echo
