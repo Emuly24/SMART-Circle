@@ -2222,7 +2222,7 @@ html[data-motion="reduce"]::view-transition-group(*), html[data-motion="reduce"]
 .fig-cheek { fill: var(--fig-orange); opacity: .28; } .fig-laugh { fill: var(--fig-laugh); stroke: var(--fig-face); stroke-width: 2; stroke-linejoin: round; }
 .fig-limb { fill: none; stroke: var(--fig-skin); stroke-width: 12; stroke-linecap: round; stroke-linejoin: round; } .fig-limb--leg { stroke-width: 13; }
 .fig-sleeve { fill: none; stroke: var(--fig-wear); stroke-width: 16; stroke-linecap: round; stroke-linejoin: round; }
-.fig--alice .fig-sleeve, .fig--tadala .fig-sleeve, .fig--taina .fig-sleeve, .fig--amayi .fig-sleeve { stroke: var(--fig-white); }
+.fig--alice .fig-sleeve, .fig--maria .fig-sleeve, .fig--aaron .fig-sleeve, .fig--taina .fig-sleeve, .fig--amayi .fig-sleeve { stroke: var(--fig-white); }
 .fig-line, .fig-fold, .fig-weave, .fig-face, .fig-pen, .fig-ring, .fig-braid, .fig-glasses { fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .fig-line { stroke: var(--fig-line); stroke-width: 1.6; } .fig-fold { stroke: var(--fig-shade); stroke-width: 2; } .fig-weave { stroke: var(--fig-ink); stroke-width: 2.4; opacity: .55; }
 .fig-face { stroke: var(--fig-face); stroke-width: 2.6; } .fig-face--thin { stroke-width: 1.9; } .fig-pen { stroke: var(--fig-amber); stroke-width: 4; } .fig-ring { stroke: var(--fig-white); stroke-width: 3; }

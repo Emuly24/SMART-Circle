@@ -113,20 +113,21 @@ final class Panels
 
     private static function mail(): string
     {
-        return self::phone('Mail', self::box(40, 54, 160, 78, 'st-amber-tint', '<path class="st-amber" d="M40 64q0 -10 10 -10v78q-10 0 -10 -10Z"/>' . self::t(58, 76, 'Action needed', 'st-b') . self::t(58, 96, '2 applications') . self::t(58, 114, 'just arrived'), 1)
-            . self::button(54, 144, 132, 'Open', 3) . self::box(40, 190, 74, 72, 'st-field', self::t(77, 213, 'Alice', 'st-mid st-b') . self::t(77, 231, 'Form 1', 'st-mid st-small') . self::t(77, 251, 'seat free', 'st-mid st-small st-go'), 4)
-            . self::box(126, 190, 74, 72, 'st-field', self::t(163, 213, 'Tadala', 'st-mid st-b') . self::t(163, 231, 'Form 3', 'st-mid st-small') . self::t(163, 251, 'full', 'st-mid st-small'), 5), 'st-ink2');
+        $card = static fn (int $x, string $name, string $form, int $step): string => self::box($x, 196, 53, 58, 'st-field', self::t($x + 26.5, 221, $name, 'st-mid st-b') . self::t($x + 26.5, 240, $form, 'st-mid st-small'), $step);
+
+        return self::phone('Mail', self::box(40, 54, 160, 78, 'st-amber-tint', '<path class="st-amber" d="M40 64q0 -10 10 -10v78q-10 0 -10 -10Z"/>' . self::t(58, 76, 'Action needed', 'st-b') . self::t(58, 96, '3 applications') . self::t(58, 114, 'just arrived'), 1)
+            . self::button(54, 144, 132, 'Open', 3) . $card(38, 'Alice', 'Form 1', 4) . $card(93, 'Maria', 'Form 3', 5) . $card(148, 'Aaron', 'Form 3', 6), 'st-ink2');
     }
 
     private static function letter(): string
     {
         return self::page('SMART Circle', self::t(16, 68, 'Dear Alice,') . self::t(16, 92, 'You are admitted!', 'st-big st-go', 2) . self::lines(16, 110, [200, 180, 196, 120])
-            . self::t(16, 184, 'Your setup code', 'st-quiet') . self::box(14, 192, 212, 42, 'st-blue-tint', self::t(120, 221, 'K7M2 9QRT', 'st-code st-mid'), 4) . '<path class="st-stroke" d="M18 268q14 -18 22 -4t20 -6 18 2"/>' . self::t(90, 270, 'Osman, tutor', 'st-small'), 'st-greend');
+            . self::t(16, 184, 'Your setup code', 'st-quiet') . self::box(14, 192, 212, 42, 'st-blue-tint', self::t(120, 221, 'K7M2 9QRT', 'st-code st-mid'), 4) . '<path class="st-stroke" d="M18 268q14 -18 22 -4t20 -6 18 2"/>' . self::t(90, 270, 'Lead Tutor', 'st-small'), 'st-greend');
     }
 
     private static function chat(): string
     {
-        return self::phone('Osman, SMART Circle', self::box(40, 54, 150, 118, 'st-green-tint', self::t(50, 75, 'Moni Amayi!') . self::t(50, 94, 'Alice walandiridwa') . self::t(50, 113, 'mu SMART Circle.') . self::t(50, 132, 'Ndi zaulere.') . self::t(50, 158, 'Tsimikizani apa ›', 'st-link'), 1)
+        return self::phone('SMART Circle', self::box(40, 54, 150, 118, 'st-green-tint', self::t(50, 75, 'Moni Amayi!') . self::t(50, 94, 'Alice walandiridwa') . self::t(50, 113, 'mu SMART Circle.') . self::t(50, 132, 'Ndi zaulere.') . self::t(50, 158, 'Tsimikizani apa ›', 'st-link'), 1)
             . self::box(56, 184, 144, 92, 'st-paper2', self::t(128, 205, 'Mumamudziwa Alice?', 'st-mid st-small st-b') . self::button(68, 214, 56, 'Inde') . self::button(132, 214, 56, 'Ayi', 0, 'st-slate'), 3) . self::tick(118, 216, 4) . self::t(128, 266, 'Zikomo!', 'st-mid st-go st-b', 5), 'st-greend');
     }
 
@@ -134,7 +135,7 @@ final class Panels
 
     private static function keep(): string
     {
-        return self::page('Dear Tadala,', self::t(16, 62, 'There was no seat this time.') . self::t(16, 82, 'This stays open to you:', 'st-b', 1) . self::rows([['Free library', 'tick', 'green-tint'], ['English words', 'tick', 'green-tint'], ['Playground', 'tick', 'green-tint']], 96, 14, 212, 36)
+        return self::page('Dear Aaron,', self::t(16, 62, 'There was no place this time.') . self::t(16, 82, 'This stays open to you:', 'st-b', 1) . self::rows([['Free library', 'tick', 'green-tint'], ['English words', 'tick', 'green-tint'], ['Playground', 'tick', 'green-tint']], 96, 14, 212, 36)
             . self::button(14, 240, 212, 'Apply again next time', 6, 'st-blue'), 'st-amberd');
     }
 
@@ -204,7 +205,7 @@ final class Panels
             . '<g class="a a5"><rect x="46" y="204" width="148" height="12" class="st-blue-tint2"/><rect x="46" y="222" width="148" height="12" class="st-blue-tint2"/><path class="st-stroke-blue" d="M46 204h148v12H46ZM120 204v12M46 222h148v12H46ZM83 222v12M120 222v12M157 222v12"/></g>' . self::box(14, 246, 212, 30, 'st-greend', self::t(120, 266, 'Changed to: Got it', 'st-on st-mid st-b'), 6, 15));
     }
 
-    /* ---------- Tadala is stuck, and asks for help ---------- */
+    /* ---------- Maria is stuck, and asks for help ---------- */
 
     private static function worries(): string
     {
@@ -255,22 +256,22 @@ final class Panels
 
     private static function role_learn(): string
     {
-        return self::roles('We learn', [['Alice', 'Student, Form 1', ''], ['Tadala', 'Student, Form 3', ''], ['Amayi', 'Alice’s mother', ''], ['Abambo', 'Alice’s father', '']], 'st-blue');
+        return self::roles('We learn', [['Alice', 'Student, Form 1', ''], ['Maria', 'Student, Form 3', ''], ['Mrs. Chisale', 'Alice’s mother', ''], ['Mr. Chisale', 'Alice’s father', '']], 'st-blue');
     }
 
     private static function role_teach(): string
     {
-        return self::roles('We teach', [['Osman', 'Our tutor', 'reads every application'], ['Maupo', 'Maths and Physics', 'teaches and marks'], ['Taina', 'Chemistry', 'teaches and marks']], 'st-greend');
+        return self::roles('We teach', [['Lead Tutor', 'reads every application', 'and records lessons'], ['Maupo', 'Maths and Physics', 'teaches and marks'], ['Taina', 'Chemistry', 'teaches and marks']], 'st-greend');
     }
 
     private static function role_check(): string
     {
-        return self::roles('We check', [['Mrs. Sokoloku', 'Biology teacher', 'checks our notes'], ['Mr. Kanthuzi', 'English teacher', 'checks our notes'], ['Mphatso', 'Head teacher', 'sees the whole school']], 'st-amberd');
+        return self::roles('We check', [['Mrs. Sokoloku', 'Biology teacher', 'checks our notes'], ['Mr. Kanthuzi', 'English teacher', 'checks our notes'], ['Mr. Nelson Osman', 'Head teacher', 'sees the whole school']], 'st-amberd');
     }
 
     private static function role_guide(): string
     {
-        return self::roles('We show the road', [['Esau', 'After Form 4', 'helps with college forms'], ['Tasneem', 'After Form 4', 'NCHE and the loans board'], ['Angella', 'Medical imaging, year 1', 'keeps others going']], 'st-greend');
+        return self::roles('We show the road', [['Francis', 'After Form 4', 'helps with college forms'], ['Tasneem', 'After Form 4', 'NCHE and the loans board'], ['Angella', 'Medical imaging, year 1', 'keeps others going']], 'st-greend');
     }
 
     private static function found(): string
@@ -281,13 +282,13 @@ final class Panels
 
     private static function try_one(): string
     {
-        return self::page('Electrolysis, question 1', self::t(16, 64, 'How many moles are in', 'st-b') . self::t(16, 82, '12 g of magnesium?', 'st-b') . self::t(16, 100, '(1 mol Mg = 24 g)', 'st-small') . self::box(14, 110, 212, 40, 'st-field', self::t(28, 136, '12 × 24 = 288', 'st-hand st-big', 1))
+        return self::page('The mole, question 1', self::t(16, 64, 'How many moles are in', 'st-b') . self::t(16, 82, '12 g of magnesium?', 'st-b') . self::t(16, 100, '(1 mol Mg = 24 g)', 'st-small') . self::box(14, 110, 212, 40, 'st-field', self::t(28, 136, '12 × 24 = 288', 'st-hand st-big', 1))
             . self::box(14, 160, 78, 30, 'st-amber', self::t(53, 180, 'Not yet', 'st-mid st-b'), 3, 15) . self::box(14, 200, 212, 74, 'st-amber-tint', self::t(26, 222, 'Next step', 'st-b') . self::t(26, 242, 'Is 12 g more or less') . self::t(26, 261, 'than one mole?'), 5));
     }
 
     private static function ask(): string
     {
-        return self::phone('Ask for this topic', self::box(40, 52, 160, 40, 'st-green-tint', self::t(52, 69, 'Electrolysis', 'st-b') . self::t(52, 85, 'taught at school', 'st-small') . '', 1) . self::tick(184, 72, 2)
+        return self::phone('Ask for this topic', self::box(40, 52, 160, 40, 'st-green-tint', self::t(52, 69, 'The mole', 'st-b') . self::t(52, 85, 'taught at school', 'st-small') . '', 1) . self::tick(184, 72, 2)
             . self::t(44, 112, 'Where do you get lost?', 'st-quiet') . self::box(40, 120, 160, 78, 'st-field', self::t(50, 142, 'We get lost when', 'st-hand', 3) . self::t(50, 162, 'grams become', 'st-hand', 3) . self::t(50, 182, 'moles.', 'st-hand', 4), 0, 6)
             . self::button(44, 208, 152, 'Ask for help', 5, 'st-greend') . self::t(120, 268, 'Sent to the tutor', 'st-mid st-go st-b', 6));
     }
@@ -306,13 +307,13 @@ final class Panels
 
     private static function solved(): string
     {
-        return self::page('Electrolysis, question 1', self::t(16, 64, '12 g of magnesium', 'st-b') . self::box(14, 74, 212, 40, 'st-field', self::t(28, 100, '12 ÷ 24 = 0.5 mol', 'st-hand st-big', 1)) . self::box(14, 124, 212, 62, 'st-greend', self::t(120, 164, 'Got it!', 'st-on st-mid st-huge'), 3)
+        return self::page('The mole, question 1', self::t(16, 64, '12 g of magnesium', 'st-b') . self::box(14, 74, 212, 40, 'st-field', self::t(28, 100, '12 ÷ 24 = 0.5 mol', 'st-hand st-big', 1)) . self::box(14, 124, 212, 62, 'st-greend', self::t(120, 164, 'Got it!', 'st-on st-mid st-huge'), 3)
             . self::t(16, 212, 'Chemistry: moles', '', 4) . self::tick(210, 207, 4) . self::t(16, 240, 'Maths: quadratics', '', 5) . self::tick(210, 235, 5) . self::t(16, 268, 'English: tenses', '', 6) . self::tick(210, 263, 6), 'st-greend');
     }
 
     private static function proud(): string
     {
-        return self::board(self::t(14, 46, 'Moles, by Tadala', 'st-big st-b', 1) . self::t(14, 84, '24 g  →  1 mol', 'st-hand st-big', 2) . self::t(14, 116, '12 g  →  0.5 mol', 'st-hand st-big', 3) . self::t(14, 148, '48 g  →  2 mol', 'st-hand st-big', 4) . self::tick(196, 110, 4) . self::tick(196, 142, 5) . self::tick(196, 78, 3)
+        return self::board(self::t(14, 46, 'Moles, by Maria', 'st-big st-b', 1) . self::t(14, 84, '24 g  →  1 mol', 'st-hand st-big', 2) . self::t(14, 116, '12 g  →  0.5 mol', 'st-hand st-big', 3) . self::t(14, 148, '48 g  →  2 mol', 'st-hand st-big', 4) . self::tick(196, 110, 4) . self::tick(196, 142, 5) . self::tick(196, 78, 3)
             . '<g class="a a-pop a6"><path class="st-amber" d="M50 168l8 16 18 2 -13 13 3 18 -16 -8 -16 8 3 -18 -13 -13 18 -2Z"/></g>' . self::t(92, 200, 'Ask, try, explain.', 'st-b', 6));
     }
 
@@ -340,7 +341,7 @@ final class Panels
 
     private static function queue(): string
     {
-        return self::page('Good evening, Osman', self::rows([['Re-check: Alice', 'tick', 'amber-tint'], ['Guardian replied', 'tick', 'amber-tint'], ['Letter to mark', 'none', 'tint']], 54) . self::box(14, 200, 212, 74, 'st-mist', self::t(28, 224, 'Most used this week', 'st-quiet') . self::t(28, 246, 'Marking · Recording', 'st-b') . self::t(28, 264, 'Move or hide any card', 'st-small'), 5));
+        return self::page('Good evening!', self::rows([['Re-check: Alice', 'tick', 'amber-tint'], ['Guardian replied', 'tick', 'amber-tint'], ['Letter to mark', 'none', 'tint']], 54) . self::box(14, 200, 212, 74, 'st-mist', self::t(28, 224, 'Most used this week', 'st-quiet') . self::t(28, 246, 'Marking · Recording', 'st-b') . self::t(28, 264, 'Move or hide any card', 'st-small'), 5));
     }
 
     private static function checklist(): string
@@ -399,7 +400,7 @@ final class Panels
 
     private static function guest(): string
     {
-        return self::page('Food tests', self::box(154, 50, 72, 26, 'st-amber', self::t(190, 68, 'Guest', 'st-mid st-b'), 2, 13) . self::t(16, 69, 'Mrs. Sokoloku', 'st-b') . self::rack(150) . self::box(14, 206, 212, 30, 'st-amber-tint', self::t(120, 226, 'Waits for the tutor', 'st-mid'), 3, 15) . self::box(14, 206, 212, 30, 'st-greend', self::t(120, 226, 'Published by Osman', 'st-on st-mid st-b'), 6, 15) . self::t(16, 264, 'Asked for by Form 4', 'st-small'), 'st-greend');
+        return self::page('Food tests', self::box(154, 50, 72, 26, 'st-amber', self::t(190, 68, 'Guest', 'st-mid st-b'), 2, 13) . self::t(16, 69, 'Mrs. Sokoloku', 'st-b') . self::rack(150) . self::box(14, 206, 212, 30, 'st-amber-tint', self::t(120, 226, 'Waits for the tutor', 'st-mid'), 3, 15) . self::box(14, 206, 212, 30, 'st-greend', self::t(120, 226, 'Published', 'st-on st-mid st-b'), 6, 15) . self::t(16, 264, 'Asked for by Form 4', 'st-small'), 'st-greend');
     }
 
     private static function rack(int $y): string
@@ -446,7 +447,7 @@ final class Panels
     private static function guide(): string
     {
         return self::page('How to apply', self::box(14, 52, 190, 36, 'st-blue-tint', self::t(26, 75, 'Where do I get the form?'), 1) . '<g class="a a3"><rect x="14" y="100" width="212" height="174" rx="10" class="st-amber-tint"/><path class="st-red" d="M196 92a9 9 0 1 1 10 10l-8 12 -2 -14Z"/></g>'
-            . self::t(28, 124, '1  Choose a programme', '', 3) . self::t(28, 148, '2  Get the official form', '', 4) . self::t(28, 172, '3  Copy your certificates', '', 4) . self::t(28, 196, '4  Loans board: by the date', '', 5) . '<path class="st-edge" d="M28 212h184"/>' . self::t(28, 234, 'Esau and Tasneem', 'st-b', 5) . self::t(28, 254, 'Checked by Osman', 'st-small', 6));
+            . self::t(28, 124, '1  Choose a programme', '', 3) . self::t(28, 148, '2  Get the official form', '', 4) . self::t(28, 172, '3  Copy your certificates', '', 4) . self::t(28, 196, '4  Loans board: by the date', '', 5) . '<path class="st-edge" d="M28 212h184"/>' . self::t(28, 234, 'Francis and Tasneem', 'st-b', 5) . self::t(28, 254, 'Checked by the tutor', 'st-small', 6));
     }
 
     /** Angella's road in three pictures: the lamp and the book, the lesson to replay, the X-ray picture of a first-year student in medical imaging. */

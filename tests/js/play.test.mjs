@@ -18,8 +18,8 @@ test('the approved script: every line once, in its order, one voice after the ot
 });
 
 test('whoever speaks is in the picture, or their letter, lesson or call is', () => {
-    // Voices from elsewhere: Clive's letters and the monthly message are read over the phone that shows them, and on the call Clive has half of the picture.
-    const away = { letters: 'osman', call: 'osman', never: 'osman', dozen: 'osman' }, f = film('9x16');
+    // Voices from elsewhere: the lead tutor's letters and the monthly message are read over the phone that shows them, and on the call he has half of the picture.
+    const away = { letters: 'lead', call: 'lead', never: 'lead', dozen: 'lead' }, f = film('9x16');
     for (const s of f.list) for (const l of s.says) {
         if (!l.who || s.key === 'end') continue;
         if (!s.people.some((p) => p.key === l.who)) assert.equal(away[s.key], l.who, `${s.key}: ${l.who} speaks, but is not there`);
@@ -28,9 +28,9 @@ test('whoever speaks is in the picture, or their letter, lesson or call is', () 
 });
 
 test('people turn to whoever speaks', () => {
-    const f = film('9x16'), s = f.list.find((x) => x.key === 'quiet_class'), aaron = s.people.find((p) => p.key === 'limbani'), tadala = s.people.find((p) => p.key === 'tadala');
-    const reply = s.says[1]; // Tadala, on the left, answers Aaron
-    assert.ok(aaron.v('turn', reply.b - .1) < -.2 && tadala.v('turn', reply.b - .1) > .2);
+    const f = film('9x16'), s = f.list.find((x) => x.key === 'quiet_class'), aaron = s.people.find((p) => p.key === 'aaron'), maria = s.people.find((p) => p.key === 'maria');
+    const reply = s.says[1]; // Maria, on the left, answers Aaron
+    assert.ok(aaron.v('turn', reply.b - .1) < -.2 && maria.v('turn', reply.b - .1) > .2);
 });
 
 test('known poses, and no hand jumps, in every format and with quick or slow voices', () => {

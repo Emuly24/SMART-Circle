@@ -28,7 +28,7 @@ final class PlayTest extends TestCase
     public function testEveryoneHasALook(): void
     {
         foreach (array_keys(Play::PEOPLE) as $key) {
-            self::assertTrue($key === 'limbani' || isset(Cast::PEOPLE[$key]), $key);
+            self::assertTrue(isset(Cast::PEOPLE[$key]), $key);
         }
     }
 

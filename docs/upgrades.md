@@ -189,7 +189,7 @@ The timer sends the time and a signature of it, nothing else. The site answers w
 
 ## `character_system`
 
-**What:** Alice, Tadala, Osman and the others, drawn by PHP from one list (Application/Story/Cast), appear in the tour, the short film and on empty pages. **Default:** on. **Needs:** Nothing beyond InfinityFree.
+**What:** Alice, Maria, Aaron and the others, drawn by PHP from one list (Application/Story/Cast), appear in the tour, the short film and on empty pages. **Default:** on. **Needs:** Nothing beyond InfinityFree.
 
 **Fallback:** The same pages with only the screens and the cards.
 
@@ -237,7 +237,7 @@ The timer sends the time and a signature of it, nothing else. The site answers w
 
 ## `youth_cast`
 
-**What:** “Try as” practice accounts carry the names of the story (Alice, Tadala, Maupo …), with sample work to look at. **Default:** on. **Needs:** Nothing beyond InfinityFree.
+**What:** “Try as” practice accounts carry the names of the story (Alice, Maria, Maupo …), with sample work to look at. **Default:** on. **Needs:** Nothing beyond InfinityFree.
 
 **Fallback:** Practice accounts with plain names such as “Practice Student (Form 1)”.
 

@@ -100,7 +100,7 @@ for (const job of list.split(',')) {
         let srt = '', vtt = 'WEBVTT\n\n', n = 0;
         for (const l of plan.said) {
             const from = l.a - startAt - a, to = l.b - startAt - a; if (from < 0 || from >= b - a) continue;
-            const text = (l.who ? (film === 'play' ? data.play.people[l.who][0] : data.names[l.who]) + ': ' : '') + l.words; n++;
+            const text = (l.who ? (film === 'play' ? data.play.people[l.who][0] : data.full[l.who]) + ': ' : '') + l.words; n++;
             srt += `${n}\n${stamp(from, ',')} --> ${stamp(to, ',')}\n${text}\n\n`; vtt += `${stamp(from, '.')} --> ${stamp(to, '.')}\n${text}\n\n`;
         }
         writeFileSync(join(folder, name + '.srt'), srt); writeFileSync(join(folder, name + '.vtt'), vtt);

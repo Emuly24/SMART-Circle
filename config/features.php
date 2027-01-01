@@ -155,7 +155,7 @@ return [
         ],
         'character_system' => [
             'default'  => true,
-            'what'     => 'Alice, Tadala, Osman and the others, drawn by PHP from one list (Application/Story/Cast), appear in the tour, the short film and on empty pages.',
+            'what'     => 'Alice, Maria, Aaron and the others, drawn by PHP from one list (Application/Story/Cast), appear in the tour, the short film and on empty pages.',
             'needs'    => 'Nothing beyond InfinityFree.',
             'fallback' => 'The same pages with only the screens and the cards.',
         ],
@@ -203,7 +203,7 @@ return [
         ],
         'youth_cast' => [
             'default'  => true,
-            'what'     => '“Try as” practice accounts carry the names of the story (Alice, Tadala, Maupo …), with sample work to look at.',
+            'what'     => '“Try as” practice accounts carry the names of the story (Alice, Maria, Maupo …), with sample work to look at.',
             'needs'    => 'Nothing beyond InfinityFree.',
             'fallback' => 'Practice accounts with plain names such as “Practice Student (Form 1)”.',
         ],

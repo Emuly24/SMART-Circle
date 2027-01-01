@@ -98,7 +98,7 @@ export const WAYS = {
     student: { rest: ['sides', 'clasp', 'cradle', 'sides'], heart: ['joy', 'clasp', 'chest'], glad: ['pump', 'joy', 'clap'] },
     grown: { rest: ['clasp', 'behind', 'hip', 'sides'], heart: ['clasp', 'chest', 'clasp'], glad: ['clap', 'pump', 'clap'] },
 };
-const STUDENTS = ['limbani', 'alice', 'tadala', 'mate1', 'mate2', 'mate3', 'mate4'];
+const STUDENTS = ['aaron', 'alice', 'maria', 'mate1', 'mate2', 'mate3', 'mate4'];
 
 const P = {};
 const path = (d) => (P[d] ??= new Path2D(d));

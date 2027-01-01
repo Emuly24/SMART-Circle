@@ -15,12 +15,12 @@ else
     P=$(curl -s "$BASE/tour"); check "the tour" "See how it works" "$P"; check "  first why we exist" 'id="scene-why"' "$P"; check "  last scene" 'id="scene-share"' "$P"
     check "  49 scenes" "49" "$(grep -o 'id="scene-[a-z_0-9]*"' <<<"$P" | grep -vc 'scene-end')"
     check "  why it exists" "That is why we exist." "$P"; check "  who it is" "And who are we?" "$P"; check "  Angella tells it herself" "We started with one book" "$P"
-    check "  the code to join" "/join" "$P"; refute "  no inline styles" ' style="' "$P"; check "  Tadala asks for help in her own words" "We get lost when grams become moles" "$P"
+    check "  the code to join" "/join" "$P"; refute "  no inline styles" ' style="' "$P"; check "  Maria asks for help in her own words" "We get lost when grams become moles" "$P"
     check "in Chichewa" "Onani mmene zimayendera" "$(curl -s "$BASE/tour?lang=ny")"; check "  another language: English" "See how it works" "$(curl -s "$BASE/tour?lang=xx")"
     J=$(curl -s "$BASE/join"); check "the join page" "What parents should know" "$J"; check "  says what matters" "no strangers can message your child" "$J"; check "  in Chichewa" "Zimene makolo ayenera kudziwa" "$(curl -s "$BASE/join?lang=ny")"
     check "the map" "How SMART Circle fits together" "$(curl -s "$BASE/tour/map")"; check "  as a PDF" "%PDF" "$(curl -s "$BASE/tour/map.pdf" | head -c 4)"; check "  again, from the kept copy" "%PDF" "$(curl -s "$BASE/tour/map.pdf" | head -c 4)"
     H=$(curl -s "$BASE/"); check "the home page leads to the tour" 'href="/tour"' "$H"; check "  and to the join page" 'href="/join"' "$H"
-    check "a wrong address: Osman thinks along" 'class="figure"' "$(curl -s "$BASE/nowhere")"
+    check "a wrong address: the lead tutor thinks along" 'class="figure"' "$(curl -s "$BASE/nowhere")"
     F=$(grep -o '/media/[^"]*\.mp4' <<<"$P$J" | head -1 || true)
     if [[ -n "$F" ]]; then
         check "the film can be downloaded" 200 "$(code "$BASE$F")"; check "  it plays on the tour" 'id="film"' "$P"; check "  and on the join page" '<video' "$J"; check "  nothing is loaded before play" 'preload="none"' "$P$J"

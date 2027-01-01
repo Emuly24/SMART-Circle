@@ -202,7 +202,7 @@ if [[ "${FEATURES:-}" != off ]]; then
     check "  an invitation"                   "1" "$(sql "SELECT COUNT(*) FROM guest_invitations g JOIN users u ON u.id=g.user_id WHERE u.is_practice=1")"
     check "  and nothing is published"        "0 0" "$(sql "SELECT (SELECT COUNT(*) FROM notes n JOIN users u ON u.id=n.created_by WHERE u.is_practice=1 AND n.status<>'draft'), (SELECT COUNT(*) FROM alumni_story_cards s JOIN users u ON u.id=s.user_id WHERE u.is_practice=1 AND s.status<>'pending')")"
     post "$TJ" /dashboard /practice/leave >/dev/null
-    for who in tadala partner2 team2 alumni alumni2 alumni3 head; do
+    for who in maria partner2 team2 alumni alumni2 alumni3 head; do
         post "$TJ" /studio/practice /studio/practice/enter --data-urlencode as=$who >/dev/null
         check "  $who has a home page"        "(practice)" "$(curl -s -b "$TJ" "$BASE/dashboard")"; post "$TJ" /dashboard /practice/leave >/dev/null
     done

@@ -9,7 +9,7 @@
         <h1>Notes &amp; slides</h1>
         <p class="lead">Read at your own pace. Each exercise opens the next part when you submit it.</p>
         <?php if ($items === []): ?>
-            <div class="card"><?= $figure('tadala', 'book') ?><p>No notes yet. You will get a notification when new notes are ready for you.</p></div>
+            <div class="card"><?= $figure('maria', 'book') ?><p>No notes yet. You will get a notification when new notes are ready for you.</p></div>
         <?php else: ?>
             <div class="lesson-grid">
                 <?php foreach ($items as $n): $locked = !$n['access']['open']; $total = (int) $n['checkpoints']; ?>

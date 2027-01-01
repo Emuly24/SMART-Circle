@@ -19,7 +19,7 @@ $parts = $films[0]['parts'] ?? []; // the animated film, spoken in English
     <div class="container narrow-wide">
         <p class="eyebrow"><?= $ny ? 'Ulendo wa SMART Circle' : 'The SMART Circle tour' ?></p>
         <h1><?= $ny ? 'Onani mmene zimayendera' : 'See how it works' ?></h1>
-        <p class="lead"><?= $ny ? 'Onani amene ndife ndi chifukwa chake tilipo: thandizo laulere la Form 1 mpaka Form 4, kuti mumvetse zimene mukuphunzira. Tsatirani Alice, Tadala ndi anthu owathandiza.' : 'This is who we are and why we are here: free help for Form 1 to Form 4, so that you understand what you learn. Follow Alice, Tadala and the people around them.' ?></p>
+        <p class="lead"><?= $ny ? 'Onani amene ndife ndi chifukwa chake tilipo: thandizo laulere la Form 1 mpaka Form 4, kuti mumvetse zimene mukuphunzira. Tsatirani Alice, Maria ndi anthu owathandiza.' : 'This is who we are and why we are here: free help for Form 1 to Form 4, so that you understand what you learn. Follow Alice, Maria and the people around them.' ?></p>
         <p class="hero__actions">
             <?php if ($parts !== []): ?><a class="btn" href="#film"><?= $ny ? 'Onerani kanema (Chingerezi)' : 'Watch the film' ?></a><?php endif; ?>
             <?php if ($moving && ($ny || $parts === [])): ?><button type="button" class="btn<?= $parts === [] ? '' : ' btn--ghost' ?> js-film-open" hidden><?= $ny ? 'Onerani ngati kanema' : 'Play it as a film' ?></button><?php endif; ?>

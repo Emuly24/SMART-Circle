@@ -66,6 +66,8 @@ final class Figures
         return $neck . match ($top) {
             // White shirt, tie and skirt in the school's colour.
             'uniform' => '<path class="fig-white" d="M-30 -158q4 -12 18 -13l12 6 12 -6q14 1 18 13l-3 60H-27Z"/><path class="fig-top" d="M-28 -104H28L34 -52Q0 -44 -34 -52Z"/><path class="fig-top" d="M-4 -163h8l3 34 -7 9 -7 -9Z"/><path class="fig-line" d="M-12 -171l12 10 12 -10"/><path class="fig-fold" d="M-12 -100l-4 48M12 -100l4 48"/>',
+            // The same school, in trousers.
+            'boy' => '<path class="fig-white" d="M-30 -158q4 -12 18 -13l12 6 12 -6q14 1 18 13l-3 68H-27Z"/><path class="fig-top" d="M-4 -163h8l3 34 -7 9 -7 -9Z"/><path class="fig-line" d="M-12 -171l12 10 12 -10"/>',
             'shirt' => $body . '<path class="fig-line" d="M0 -164V-92"/><path class="fig-white" d="M-13 -172l13 10 13 -10 -4 -3 -9 6 -9 -6Z"/><path class="fig-belt" d="M-27 -96H27v7H-27Z"/>',
             'tee' => $body . '<g transform="translate(0 -130)"><circle class="fig-ring" r="11"/><circle class="fig-spark" r="4"/></g>',
             'coat' => '<path class="fig-top" d="M-22 -170h44v76h-44Z"/><path class="fig-white" d="M-32 -158q4 -12 20 -13l8 30v71h-32ZM32 -158q-4 -12 -20 -13l-8 30v71h32Z"/><path class="fig-line" d="M-4 -141l-8 -30M4 -141l8 -30M14 -128h10"/>',

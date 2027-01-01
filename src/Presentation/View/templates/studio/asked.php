@@ -15,7 +15,7 @@
         <p class="lead">What students asked under lessons and notes, with the exact words or moment they mean.</p>
         <p class="tabs-line"><a class="btn btn--small <?= $all ? 'btn--ghost' : '' ?>" href="/studio/asked"<?= $all ? '' : ' aria-current="page"' ?>>Waiting for an answer</a>
             <a class="btn btn--small <?= $all ? '' : 'btn--ghost' ?>" href="/studio/asked?all=1"<?= $all ? ' aria-current="page"' : '' ?>>All questions</a></p>
-        <?php if ($questions === []): ?><div class="card"><?= $figure('osman', 'cheer', 'glad') ?><p><?= $all ? 'No questions yet.' : 'Every question has an answer. 🎉' ?></p></div><?php endif; ?>
+        <?php if ($questions === []): ?><div class="card"><?= $figure('lead', 'cheer', 'glad') ?><p><?= $all ? 'No questions yet.' : 'Every question has an answer. 🎉' ?></p></div><?php endif; ?>
         <?php foreach ($questions as $q): $id = (int) $q['id']; $f = $failed[$id] ?? null; ?>
             <article class="card question-card" id="question-<?= e($id) ?>">
                 <?= $view->partial('question_card', ['q' => $q, 'names' => $names]) ?>

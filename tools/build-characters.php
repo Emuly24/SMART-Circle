@@ -41,7 +41,7 @@ foreach (Cast::POSES as $pose => $label) {
 }
 $people .= '</div><h2>Faces</h2><div class="sheet sheet--small">';
 foreach (Cast::MOODS as $mood => $label) {
-    $people .= '<figure>' . Figures::picture('osman', 'rest', $mood) . '<figcaption>' . e($label) . "</figcaption></figure>\n";
+    $people .= '<figure>' . Figures::picture('lead', 'rest', $mood) . '<figcaption>' . e($label) . "</figcaption></figure>\n";
 }
 $people .= '</div><h2>The cards</h2><p>Every card is something that exists on the site.</p><div class="sheet sheet--small">';
 foreach (array_keys(Scenes::CARDS) as $card) {

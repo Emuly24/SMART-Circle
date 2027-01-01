@@ -29,20 +29,20 @@ final class PracticeService
     /** With the names of the story (flag youth_cast): these replace or join the accounts above. */
     public const CAST = [
         'student1' => ['student', 'Alice (practice)', '+265100000001', 'female', 1, 'general'],
-        'tadala' => ['student', 'Tadala (practice)', '+265100000009', 'female', 4, 'science'],
+        'maria' => ['student', 'Maria (practice)', '+265100000009', 'female', 3, 'science'],
         'partner' => ['partner', 'Mrs. Sokoloku (practice)', '+265100000005', 'female', null, null, 'biology'],
         'partner2' => ['partner', 'Mr. Kanthuzi (practice)', '+265100000010', 'male', null, null, 'english'],
-        'head' => ['head_teacher', 'Mphatso (practice)', '+265100000008', 'female', null, null],
+        'head' => ['head_teacher', 'Mr. Nelson Osman (practice)', '+265100000008', 'male', null, null],
         'team' => ['team', 'Maupo (practice)', '+265100000007', 'male', null, null, 'mathematics,physics'],
         'team2' => ['team', 'Taina (practice)', '+265100000011', 'female', null, null, 'chemistry'],
         'alumni' => ['alumni', 'Angella (practice)', '+265100000006', 'female', 4, 'science', 'settled'],
-        'alumni2' => ['alumni', 'Esau (practice)', '+265100000012', 'male', 4, 'science', 'preparing'],
+        'alumni2' => ['alumni', 'Francis (practice)', '+265100000012', 'male', 4, 'science', 'preparing'],
         'alumni3' => ['alumni', 'Tasneem (practice)', '+265100000013', 'female', 4, 'humanities', 'waiting'],
     ];
     private const CAST_LABELS = [
-        'student1' => 'Alice · Form 1', 'tadala' => 'Tadala · Form 4 science', 'partner' => 'Mrs. Sokoloku · Partner teacher, Biology', 'partner2' => 'Mr. Kanthuzi · Partner teacher, English',
-        'head' => 'Mphatso · Head teacher', 'team' => 'Maupo · Team tutor, Maths and Physics', 'team2' => 'Taina · Team tutor, Chemistry',
-        'alumni' => 'Angella · Alumna, settled in', 'alumni2' => 'Esau · Alumnus, preparing', 'alumni3' => 'Tasneem · Alumna, waiting',
+        'student1' => 'Alice · Form 1', 'maria' => 'Maria · Form 3 science', 'partner' => 'Mrs. Sokoloku · Partner teacher, Biology', 'partner2' => 'Mr. Kanthuzi · Partner teacher, English',
+        'head' => 'Mr. Nelson Osman · Head teacher', 'team' => 'Maupo · Team tutor, Maths and Physics', 'team2' => 'Taina · Team tutor, Chemistry',
+        'alumni' => 'Angella · Alumna, settled in', 'alumni2' => 'Francis · Alumnus, preparing', 'alumni3' => 'Tasneem · Alumna, waiting',
     ];
 
     public const LABELS = [
@@ -100,7 +100,7 @@ final class PracticeService
         $this->practice->coverage($school, $ids['partner']);
         if ($this->cast) {
             $this->practice->sampleClass($school, 1, 'East', $ids['partner2'], 'english');
-            $this->practice->sampleClass($school, 4, 'Science', $ids['partner'], 'biology');
+            $this->practice->sampleClass($school, 3, 'Science', $ids['partner'], 'biology');
             $this->practice->sampleNote($ids['team2'], $ids['partner'], 'Mrs. Sokoloku (practice)', 'Practice Secondary School');
             $this->practice->sampleInvitation($ids['partner'], $adminId);
             // Her story waits for the tutor's approval, and the notes stay a draft: nothing of this reaches real students.

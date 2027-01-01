@@ -17,7 +17,7 @@ final class ExploreService
         '/playground' => ['Playground', 'Learn by doing: hints, worked samples and games.'],
         '/english' => ['English words', 'Idioms, tenses, question tags and more.'],
         '/philosophy' => ['Our philosophy', 'Why every lesson asks “where is this used?”'],
-        '/tour' => ['See how it works', 'The story of Alice and Tadala, as a film.'],
+        '/tour' => ['See how it works', 'The story of Alice and Maria, as a film.'],
     ];
     /** role => address => [title, one line]; guests have '' */
     private const BY_ROLE = [

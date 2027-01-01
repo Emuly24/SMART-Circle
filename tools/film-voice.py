@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The voices of the film files: reads lines as JSON on stdin and writes one WAV for each. Developers only.
 
-  python3 tools/film-voice.py <model folder> <out folder> < [{"who": "tadala", "text": "..."}]
+  python3 tools/film-voice.py <model folder> <out folder> < [{"who": "maria", "text": "..."}]
   prints [{"file": "...", "ms": 1234, "env": [[how far the mouth is open, how round], ... 30 a second]}]
 
 Everyone has a voice of their own; a line without "who" is the narrator. Lines that were spoken before are kept in the out folder.
@@ -20,19 +20,18 @@ import soundfile as sf
 from kokoro_onnx import Kokoro
 
 LANG = 'en-gb'
-# who => [voice, speed, pitch]. The storyteller ('') is a man whom nobody in the story sounds like: next to the girls and women, who speak most,
-# it is always clear who speaks. Pitch 1.06 is a semitone higher: younger.
+# who => [voice, speed, pitch]. The storyteller ('') and the lead tutor are one person, the founder, so they have one voice. Nobody else sounds like him. Pitch 1.06 is a semitone higher: younger.
 VOICES = {
-    '': ['am_michael', 1.08, 1.0], 'tadala': ['bf_emma', 1.04, 1.05], 'alice': ['bf_lily', 1.04, 1.13], 'taina': ['af_bella', 1.04, 1.0], 'osman': ['bm_george', 1.06, .95], 'maupo': ['bm_fable', 1.05, 1.06],
-    'sokoloku': ['af_kore', 1.0, 1.0], 'kanthuzi': ['bm_lewis', 1.04, .95], 'amayi': ['af_sarah', 1.1, .93], 'abambo': ['am_onyx', 1.12, .95], 'mphatso': ['bm_daniel', 1.04, .96], 'esau': ['am_puck', 1.05, 1.05],
-    'limbani': ['am_liam', 1.04, 1.07], 'tasneem': ['bf_alice', 1.04, 1.0], 'angella': ['af_nova', 1.05, 1.0],
+    '': ['am_michael', 1.08, 1.0], 'maria': ['bf_emma', 1.04, 1.05], 'alice': ['bf_lily', 1.04, 1.13], 'taina': ['af_bella', 1.04, 1.0], 'lead': ['am_michael', 1.08, 1.0], 'maupo': ['bm_fable', 1.05, 1.06],
+    'sokoloku': ['af_kore', 1.0, 1.0], 'kanthuzi': ['bm_lewis', 1.04, .95], 'amayi': ['af_sarah', 1.1, .93], 'abambo': ['am_onyx', 1.12, .95], 'nelson': ['bm_daniel', 1.04, .96], 'francis': ['am_puck', 1.05, 1.05],
+    'aaron': ['am_liam', 1.04, 1.07], 'tasneem': ['bf_alice', 1.04, 1.0], 'angella': ['af_nova', 1.05, 1.0],
 }
 FPS = 30
 
 # Names and Chichewa words, as they are said (IPA). Everything else follows the rules of English.
 SAID = {
-    'Mwadzuka bwanji': 'mwadzˈuːka bwˈandʒi', 'Chichewa': 'tʃˌiːtʃˈɛwa', 'Amayi': 'amˈaji', 'Tadala': 'tadˈaːla', 'Maupo': 'maˈuːpo',
-    'Blessings Emulyn': 'blˈɛsɪŋz ˈɛmʊlɪn', 'Taina': 'taˈiːna', 'Osman': 'ˈɒzman', 'Sokoloku': 'sˌokolˈoːku', 'Inde': 'ˈinde', 'Malawi': 'malˈaːwi', 'Zomba': 'zˈɒmba', 'Blantyre': 'blˈantaɪə', 'Lilongwe': 'lilˈɒŋɡweɪ',
+    'Mwadzuka bwanji': 'mwadzˈuːka bwˈandʒi', 'Chichewa': 'tʃˌiːtʃˈɛwa', 'Amayi': 'amˈaji', 'Maria': 'mæɹˈiːə', 'Mangani': 'maŋɡˈaːni', 'Chisale': 'tʃisˈaːle', 'Nelson Osman': 'nˈɛlsən ˈɒzman', 'Aaron': 'ˈɛəɹən', 'Maupo': 'maˈuːpo',
+    'Blessings Emulyn': 'blˈɛsɪŋz ˈɛmʊlɪn', 'Taina': 'taˈiːna', 'Sokoloku': 'sˌokolˈoːku', 'Inde': 'ˈinde', 'Malawi': 'malˈaːwi', 'Zomba': 'zˈɒmba', 'Blantyre': 'blˈantaɪə', 'Lilongwe': 'lilˈɒŋɡweɪ',
 }
 # Written for the eye, changed for the ear.
 READ = [(r'\bMrs\.', 'Missis'), (r'\bMr\.', 'Mister'), (r'\b0?(\d{1,2}):0?(\d{1,2})\b', r'\1 minutes \2'), (r'[“”"]', ''), ('’', "'"), (r'\bPDF\b', 'P D F'), (r'\bQR\b', 'Q R'), (r'\bNCHE\b', 'N C H E'), (r'…', '.'), (r'\s+', ' ')]

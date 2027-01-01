@@ -35,7 +35,7 @@ final class StoryController
 
     public function tour(Request $request): Response
     {
-        return $this->page($request, 'tour', ['title' => 'See how it works', 'description' => 'Follow Alice, Tadala and the people around them through SMART Circle: from applying, to lessons that work offline, to life after Form 4.'], 'tour_cartoon');
+        return $this->page($request, 'tour', ['title' => 'See how it works', 'description' => 'Follow Alice, Maria and the people around them through SMART Circle: from applying, to lessons that work offline, to life after Form 4.'], 'tour_cartoon');
     }
 
     public function join(Request $request): Response

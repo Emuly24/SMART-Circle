@@ -31,7 +31,7 @@ test('the short film: stuck, asking for help, glad, and what parents should know
 });
 
 test('words on the picture: short pieces, no word lost, a name stays together', () => {
-    const text = 'Osman invites Mrs. Sokoloku, who presents it as a guest. He watches it before it goes out, every time, without exception.';
+    const text = 'The lead tutor invites Mrs. Sokoloku, who presents it as a guest. He watches it before it goes out, every time, without exception.';
     const parts = phrases(text, 60).map((p) => (Array.isArray(p) ? p[0] : p.text ?? p));
     assert.equal(parts.join(' ').replace(/\u00a0/g, ' ').replace(/\s+/g, ' '), text);
     assert.ok(parts.every((p) => p.length <= 66 && !/Mrs\.$/.test(p)), parts.join(' | '));
@@ -83,7 +83,9 @@ test('people move, each in an own way: known poses, no jumps of a hand, differen
 test('everyone is named with a role, and everyone speaks as "we"', () => {
     for (const job of ['tour', 'join']) {
         const f = film({ film: job }), said = f.list.filter((s) => ['learners', 'teachers', 'school', 'road'].includes(s.key)).map((s) => s.lines[0][1]).join(' ');
-        for (const name of Object.values(data.names)) assert.ok(said.includes(name), `${job}: ${name}`);
+        for (const [key, name] of Object.entries(data.names)) if (key !== 'aaron') assert.ok(said.toLowerCase().includes(name.toLowerCase()) || said.includes(data.full[key]), `${job}: ${name}`);
+        const comes = f.list.find((s) => s.people?.some((p) => p.key === 'aaron') || data.scenes[s.key]?.people.some(([p]) => p === 'aaron')); // not admitted at first, so he is named where he comes in
+        assert.ok(comes.lines[0][1].includes('Aaron'), `${job}: Aaron`);
         for (const s of f.list) for (const [who, words] of s.lines) assert.ok(!/\b(I|me|my|mine|myself)\b/.test(words), `${s.key}, ${who}: ${words}`);
     }
     for (const key of Object.keys(data.names)) assert.ok(data.jobs[key][0] && data.jobs[key][1], key);

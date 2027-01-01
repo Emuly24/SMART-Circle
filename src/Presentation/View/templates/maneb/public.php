@@ -10,7 +10,7 @@
         <h1>MANEB results</h1>
         <p class="lead">How SMART Circle students did, from the results they chose to share. Grades are only counted with the student’s permission.</p>
         <?php if ($groups === []): ?>
-            <div class="card"><?= $figure('esau', 'cheer', 'glad') ?><p class="muted">No results shared yet. Our first students write MANEB in 2027.</p></div>
+            <div class="card"><?= $figure('francis', 'cheer', 'glad') ?><p class="muted">No results shared yet. Our first students write MANEB in 2027.</p></div>
         <?php endif; ?>
         <?php foreach ($groups as $g): ?>
             <div class="card section-card">

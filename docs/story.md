@@ -15,7 +15,8 @@ One story explains SMART Circle everywhere: on `/tour`, on `/join`, on empty pag
 ## Rules
 
 - **One chain.** Every scene takes a card that an earlier scene handed on, and the last one leads back to the first. Cards show real things on the site.
-- **Tadala's road.** She is stuck, tells a friend, asks for help in her own words, gets a lesson for exactly that step, tries again, and explains it to her class.
+- **Maria's road.** She is stuck, tells a friend, asks for help in her own words, gets a lesson for exactly that step, tries again, and explains it to her class.
+- **Aaron's road.** Her classmate is not admitted the first time, keeps learning with what is open to everyone, and applies again. It is the same in the new short film.
   She looks worried or puzzled, never ashamed, and nobody laughs at her.
 - **Made like an advertisement.** First why we exist (the problem that a student knows), then who we are, then everyone by name with a role (`learners`, `teachers`,
   `school`, `road`), then one student's way from stuck to "Got it", then Angella, the facts for parents, and one thing to do: apply, or send it to a student who is stuck.
@@ -73,7 +74,8 @@ silent until people record them, and the site does not ship them. These are comp
 ## The new short film
 
 `src/Application/Story/Play.php` holds the script that the lead tutor wrote and approved: 14 scenes, every word, who says it and how fast. Change words only there.
-Its people have their real or chosen names (`Play::PEOPLE`); the keys are the same as in `Cast`, so their looks stay. Unlike the older films, people here say "I" about themselves.
+Its people have their real or chosen names (`Play::PEOPLE`); the keys are the same as in `Cast`, so names and looks agree with the tour. Only the mother and the father differ: here they are Maria's and Aaron's, in the tour Alice's (`Play::LOOKS`).
+The lead tutor has no name in the films and on the tour, only the label "Lead Tutor", and speaks with the storyteller's voice: both are the founder. Unlike the older films, people here say "I" about themselves.
 
 `tools/film/play.js` stages it like a play. Each *set* is a place with some of the lines, and says what people do, when the camera cuts to whom, and which phone screen
 or page fills the picture. Times are tied to the lines and to single words, so a new voice moves everything with it. Who is not told otherwise turns to whoever speaks.
@@ -91,5 +93,5 @@ Real people speak their own part: record with their permission (for anyone under
 
 ## Practice accounts
 
-With the flag `youth_cast`, *Try as* lets the tutor enter as Alice, Tadala, Mrs. Sokoloku and the others, at a practice school with two classes, notes to check, an
+With the flag `youth_cast`, *Try as* lets the tutor enter as Alice, Maria, Mrs. Sokoloku and the others, at a practice school with two classes, notes to check, an
 invitation and a story that waits for approval. None of it reaches real students. To get the new names, press *Reset practice data* once.

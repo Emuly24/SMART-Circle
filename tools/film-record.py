@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Cuts a recording of a real person into the lines of the film. Developers only.
 
-  python3 tools/film-record.py <recorded folder> <sound file> [pieces, such as 1,3] < [{"who": "osman", "text": "..."}]
+  python3 tools/film-record.py <recorded folder> <sound file> [pieces, such as 1,3] < [{"who": "lead", "text": "..."}]
 
 Each scene is one sound file; its lines stand in order, with about two seconds of silence between them (at least GAP). Each line becomes one WAV,
 cleaned a little and as loud as the other voices. film-voice.py then takes it in place of the computer voice wherever the same person says the
