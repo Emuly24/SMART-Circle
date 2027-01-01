@@ -10,6 +10,7 @@ use SmartCircle\Application\Assessments\QuestionSectionService;
 use SmartCircle\Application\Assessments\RecheckService;
 use SmartCircle\Application\Drawings\DrawingService;
 use SmartCircle\Application\Topics\TopicService;
+use SmartCircle\Application\Writing\WritingService;
 use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\HttpException;
 use SmartCircle\Presentation\Http\Request;
@@ -400,12 +401,21 @@ final class StudioAssessmentController
 
     /* ---------- Marking queue and re-checks ---------- */
 
+    private ?WritingService $writing = null;
+
+    public function setWriting(WritingService $writing): void
+    {
+        $this->writing = $writing;
+    }
+
     public function queue(Request $request): Response
     {
         return Response::html($this->view->render('studio/marking', [
             'title' => 'Marking',
             'rows' => $this->mine($this->assessments->toMark()),
-            'openRechecks' => $this->rechecks?->countOpen() ?? 0,
+            'openRechecks' => ($this->rechecks?->countOpen() ?? 0) + ($this->context->canTeach('english') ? $this->writing?->countOpenRechecks() ?? 0 : 0),
+            'pieces' => $this->context->canTeach('english') ? $this->writing?->toMark() ?? [] : [],
+            'writing' => $this->writing?->kinds() ?? [],
             'kinds' => AssessmentService::KINDS + ['note_check' => 'Checkpoint in notes'],
         ]));
     }
@@ -415,6 +425,7 @@ final class StudioAssessmentController
         return Response::html($this->view->render('studio/rechecks/index', [
             'title' => 'Re-check requests',
             'rows' => $this->mine($this->rechecks?->all() ?? []),
+            'pieces' => $this->context->canTeach('english') ? $this->writing?->rechecks() ?? [] : [],
         ]));
     }
 

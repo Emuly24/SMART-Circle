@@ -27,6 +27,7 @@ use SmartCircle\Data\Repositories\GuestRepository;
 use SmartCircle\Application\Partners\GuestTeacherService;
 use SmartCircle\Presentation\Controllers\DrawingController;
 use SmartCircle\Presentation\Controllers\EnglishController;
+use SmartCircle\Presentation\Controllers\WritingController;
 use SmartCircle\Presentation\Controllers\EngagementController;
 use SmartCircle\Data\Repositories\TemplateRepository;
 use SmartCircle\Data\Repositories\EngagementRepository;
@@ -65,6 +66,7 @@ use SmartCircle\Application\Auth\AuthService;
 use SmartCircle\Application\Calendar\CalendarService;
 use SmartCircle\Application\Calendar\RevisionMode;
 use SmartCircle\Application\English\EnglishService;
+use SmartCircle\Application\Writing\WritingService;
 use SmartCircle\Application\Grades\GradeService;
 use SmartCircle\Application\Guardians\GuardianService;
 use SmartCircle\Application\Members\MemberRemovalService;
@@ -106,6 +108,7 @@ use SmartCircle\Data\Repositories\QuestionSectionRepository;
 use SmartCircle\Data\Repositories\SubmissionRepository;
 use SmartCircle\Data\Repositories\AccessRepository;
 use SmartCircle\Data\EnglishCorpus;
+use SmartCircle\Data\WritingGuides;
 use SmartCircle\Data\Repositories\AuditLogRepository;
 use SmartCircle\Data\Repositories\BackupRepository;
 use SmartCircle\Data\Repositories\PracticeRepository;
@@ -138,6 +141,7 @@ use SmartCircle\Data\Repositories\TextbookRepository;
 use SmartCircle\Data\Repositories\DocumentRepository;
 use SmartCircle\Data\Repositories\DrawingRepository;
 use SmartCircle\Data\Repositories\EnglishRepository;
+use SmartCircle\Data\Repositories\WritingRepository;
 use SmartCircle\Data\Repositories\EntryQuizRepository;
 use SmartCircle\Data\Repositories\IntakeRepository;
 use SmartCircle\Data\Repositories\StudentRepository;
@@ -559,7 +563,8 @@ final class App
         $gradesCtl = new GradesController($gradeService, $calendarService, $this->context, $this->session, $this->view);
         $assessmentService = new AssessmentService(new QuestionRepository($db), new AssessmentRepository($db), new SubmissionRepository($db), $this->notifications($db), $accessService, $topicService);
         $recheckService = new RecheckService(new RecheckRepository($db), new SubmissionRepository($db), new AssessmentRepository($db), $this->notifications($db));
-        $memberSummary = function () use ($assessmentService, $recheckService, $messageService, $accessService, $gradeService): ?array {
+        $writingService = new WritingService(new WritingGuides(dirname(__DIR__, 2) . '/database/writing'), new WritingRepository($db), $this->notifications($db));
+        $memberSummary = function () use ($writingService, $assessmentService, $recheckService, $messageService, $accessService, $gradeService): ?array {
             $uid = $this->context->userId();
             if ($uid === null) {
                 return null;
@@ -567,13 +572,14 @@ final class App
             $role = (string) $this->context->role();
             $toMark = array_filter($assessmentService->toMark(), fn (array $r): bool => $this->context->canTeach((string) $r['subject']));
             $student = $role === 'student' ? $gradeService->student($uid) : null;
+            $english = in_array($role, ['tutor', 'team'], true) && $this->context->canTeach('english');
 
             return [
                 'role' => $role,
                 'user' => $this->context->user(),
                 'unread' => $messageService->unread($uid),
-                'to_mark' => in_array($role, ['tutor', 'team'], true) ? count($toMark) : 0,
-                'rechecks' => $role === 'tutor' ? $recheckService->countOpen() : 0,
+                'to_mark' => in_array($role, ['tutor', 'team'], true) ? count($toMark) + ($english ? $writingService->countToMark() : 0) : 0,
+                'rechecks' => $role === 'tutor' ? $recheckService->countOpen() + $writingService->countOpenRechecks() : 0,
                 'subjects' => $this->context->subjects(),
                 'revision' => $student !== null ? $accessService->revision((int) $student['form']) : null,
                 'form' => $student !== null ? (int) $student['form'] : null,
@@ -590,6 +596,8 @@ final class App
         $libraryCtl = new LibraryController($libraryService, $this->view, $this->config->string('app.url'), $noteReviews, $this->context);
         $englishService = new EnglishService(new EnglishCorpus(dirname(__DIR__, 2) . '/database/english'), new EnglishRepository($db));
         $englishCtl = new EnglishController($englishService, $this->context, $this->session, $this->view, $this->features->on('english_corpus_edge'));
+        $writingCtl = new WritingController($writingService, $settingsService, $this->context, $this->session, $this->view, $this->config->string('app.url'));
+        $studioAssess->setWriting($writingService);
         $studioLibrary = new StudioLibraryController($libraryService, $this->session);
         $board = new BoardController($noteService, $this->context, $this->view, new RateLimiter(new RateLimitRepository($db)));
         $studioNotes = new StudioNoteController($noteService, $topicService, $this->context, $this->session, $this->view, $noteReviews, new NoteImport($noteService));
@@ -862,6 +870,19 @@ final class App
         // English: word lists, guides and the playground (no account needed), and corrections to the lists
         $r->get('/english', $englishCtl->index(...));
         $r->post('/english/progress', $englishCtl->save(...), [$csrf, $student]);
+        // The writing studio: guides and the writer for everyone; drafts and sending for students; answers by teachers of English
+        $r->get('/english/writing', $writingCtl->index(...));
+        $r->get('/english/writing/drafts', $writingCtl->drafts(...), [$student]);
+        $r->post('/english/writing/drafts', $writingCtl->saveDraft(...), [$csrf, $student]);
+        $r->post('/english/writing/drafts/delete', $writingCtl->deleteDraft(...), [$csrf, $student]);
+        $r->post('/english/writing/send', $writingCtl->send(...), [$csrf, $student]);
+        $r->get('/english/writing/sent/{id}', $writingCtl->sent(...), [$student]);
+        $r->post('/english/writing/sent/{id}/recheck', $writingCtl->askRecheck(...), [$csrf, $student]);
+        $r->get('/english/writing/{kind}', $writingCtl->kind(...));
+        $r->get('/english/writing/{kind}/write', $writingCtl->write(...));
+        $r->get('/studio/writing/{id}', $writingCtl->read(...), [$teacher, $onboarded]);
+        $r->post('/studio/writing/{id}', $writingCtl->mark(...), [$csrf, $teacher, $onboarded]);
+        $r->post('/studio/writing/{id}/recheck', $writingCtl->decideRecheck(...), [$csrf, $teacher, $onboarded]);
         $r->get('/english/{topic}', $englishCtl->topic(...));
         $r->get('/english/{topic}/guide', $englishCtl->guide(...));
         $r->get('/english/{topic}/practise', $englishCtl->practise(...));

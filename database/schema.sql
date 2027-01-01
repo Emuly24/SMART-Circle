@@ -3068,11 +3068,78 @@ CREATE TABLE english_progress (
     CONSTRAINT fk_english_progress_user FOREIGN KEY (user_id) REFERENCES users (id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- ---------------------------------------------------------------------
+-- Migration 0039_writing
+-- ---------------------------------------------------------------------
+-- SMART Circle v2: the writing studio. What to write and how is in files (database/writing). Here are a student's drafts, which
+-- nobody else can see, the pieces they chose to send, the marking of those, and re-checks.
+
+CREATE TABLE writing_drafts (
+    id         INT UNSIGNED       NOT NULL AUTO_INCREMENT,
+    user_id    INT UNSIGNED       NOT NULL,
+    uid        CHAR(36)           NOT NULL COMMENT 'Made by the device, so that a draft can begin without internet',
+    copy_of    CHAR(36)           NULL     COMMENT 'The draft this was split from: two devices changed it at the same time',
+    device     CHAR(36)           NOT NULL COMMENT 'The device that saved it last',
+    rev        INT UNSIGNED       NOT NULL DEFAULT 1,
+    kind       VARCHAR(30)        NOT NULL,
+    title      VARCHAR(150)       NOT NULL DEFAULT '',
+    prompt     VARCHAR(500)       NOT NULL DEFAULT '',
+    parts      MEDIUMTEXT         NOT NULL COMMENT 'JSON: part => words',
+    edited_at  BIGINT UNSIGNED    NOT NULL COMMENT 'Milliseconds, by the clock of the device',
+    created_at DATETIME           NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at DATETIME           NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    PRIMARY KEY (id),
+    UNIQUE KEY uq_writing_draft (user_id, uid),
+    CONSTRAINT fk_writing_drafts_user FOREIGN KEY (user_id) REFERENCES users (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE writing_pieces (
+    id           INT UNSIGNED       NOT NULL AUTO_INCREMENT,
+    user_id      INT UNSIGNED       NOT NULL,
+    send_key     CHAR(36)           NOT NULL COMMENT 'The same piece sent twice is stored once',
+    draft_uid    CHAR(36)           NOT NULL,
+    kind         VARCHAR(30)        NOT NULL,
+    title        VARCHAR(150)       NOT NULL DEFAULT '',
+    prompt       VARCHAR(500)       NOT NULL DEFAULT '',
+    parts        MEDIUMTEXT         NOT NULL,
+    words        SMALLINT UNSIGNED  NOT NULL DEFAULT 0,
+    submitted_at DATETIME           NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    marks        TEXT               NULL COMMENT 'JSON: question => got_it, partly or not_yet',
+    part_notes   TEXT               NULL COMMENT 'JSON: part => a note beside it',
+    did_well     TEXT               NULL,
+    off_track    TEXT               NULL,
+    next_step    TEXT               NULL,
+    marked_by    INT UNSIGNED       NULL,
+    marked_at    DATETIME           NULL,
+    PRIMARY KEY (id),
+    UNIQUE KEY uq_writing_piece (user_id, send_key),
+    KEY ix_writing_marked (marked_at, submitted_at),
+    CONSTRAINT fk_writing_pieces_user FOREIGN KEY (user_id) REFERENCES users (id) ON DELETE CASCADE,
+    CONSTRAINT fk_writing_pieces_marker FOREIGN KEY (marked_by) REFERENCES users (id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE writing_rechecks (
+    id         INT UNSIGNED                     NOT NULL AUTO_INCREMENT,
+    piece_id   INT UNSIGNED                     NOT NULL,
+    reason     TEXT                             NOT NULL,
+    status     ENUM('open', 'upheld', 'changed') NOT NULL DEFAULT 'open',
+    reply      TEXT                             NULL,
+    old_marks  TEXT                             NOT NULL,
+    new_marks  TEXT                             NULL,
+    decided_by INT UNSIGNED                     NULL,
+    created_at DATETIME                         NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    decided_at DATETIME                         NULL,
+    PRIMARY KEY (id),
+    KEY ix_writing_rechecks_status (status, created_at),
+    CONSTRAINT fk_writing_rechecks_piece FOREIGN KEY (piece_id) REFERENCES writing_pieces (id) ON DELETE CASCADE,
+    CONSTRAINT fk_writing_rechecks_user FOREIGN KEY (decided_by) REFERENCES users (id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- Record the migrations above as applied.
 CREATE TABLE IF NOT EXISTS schema_migrations (
     version    VARCHAR(100) NOT NULL PRIMARY KEY,
     applied_at DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures'), ('0032_question_sections'), ('0033_entry_quiz'), ('0034_quiz_drafts'), ('0035_lesson_moments'), ('0036_philosophy_passage'), ('0037_student_drawings'), ('0038_english');
+INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures'), ('0032_question_sections'), ('0033_entry_quiz'), ('0034_quiz_drafts'), ('0035_lesson_moments'), ('0036_philosophy_passage'), ('0037_student_drawings'), ('0038_english'), ('0039_writing');
 
 SET FOREIGN_KEY_CHECKS = 1;

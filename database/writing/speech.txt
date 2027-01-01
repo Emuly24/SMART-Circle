@@ -1,0 +1,58 @@
+name: Speech
+intro: Words written to be heard. Your listeners cannot turn back a page, so make every sentence easy to follow.
+words: 200-350
+register: formal
+checks: address_listeners, thanks
+
+## part: greeting | Greeting
+help: Greet the most important person first, then the others. Keep it short.
+starts: The head teacher, members of staff, parents and fellow students, / Honourable guests, ladies and gentlemen, / Good morning, everyone.
+
+## part: opening | Opening | body
+help: Catch them in the first ten seconds: a question, a surprising fact or a very short story. Then say what you will talk about.
+starts: How many of you / Imagine that / Three years ago, / Today I want to speak about
+
+## part: middle | Your points | body, long
+help: Two or three points, no more. Give each its own paragraph, and count them aloud: first, second, finally. Add an example that your listeners know.
+starts: Let me begin with / My second point is / Think of / Finally,
+
+## part: ending | Ending | body
+help: Say your main idea again in new words, and tell them what to do. Finish with your strongest sentence, then thank them.
+starts: So, I ask you / Let us / Remember: / Thank you.
+
+## tone
+- Write short sentences. Read each one aloud; if you need a breath, cut it.
+- Speak to them: you, we, our school.
+- Say important words three times: "We read to learn. We read to grow. We read to be free."
+- Respect your listeners, also when you do not agree with them.
+
+## mistakes
+- Greeting everybody for a whole minute. Your listeners stop listening.
+- "Without wasting time". These words waste time.
+- "I have come to the end of my boring speech". Never say it is boring.
+- Five or six points. Nobody remembers them.
+
+## model: Speak to your school about why students should plant trees.
+@greeting
+The head teacher, members of staff and fellow students, good morning.
+>> The most important person first, and only one line.
+@opening
+How many of you walked to school today? Please raise your hand. Now keep it up if you walked in the shade. Look around. There are not many hands left. Twenty years ago, my mother tells me, the whole road was green. Today I want to speak about how we can bring that shade back.
+>> A question that everyone can answer with a hand wakes the listeners. What they see becomes the reason for the speech.
+@middle
+Let me begin with water. When rain falls on bare ground, it runs away and takes the soil with it. Where there are trees, the water stays, and our boreholes stay full. A tree is a water tank that nobody has to paint.
+
+My second point is food. A mango tree costs less than one exercise book. In five years it feeds a family each December, and it goes on doing so for forty years. Which other gift lasts so long?
+
+Finally, think of our work in this school. On hot afternoons the children in the last classroom cannot concentrate. Six trees on the west side would cool that room, and they need no electricity.
+>> Three points, each with its own paragraph and a signal: begin, second, finally. Each has an example that the listeners know. "A water tank that nobody has to paint" is easy to remember.
+@ending
+So, I ask you for one thing. Next Friday, bring one seedling and one old plastic bottle for watering. Six hundred students, six hundred trees. We did not cut down the old shade. But we can be the ones who plant the new one. Thank you.
+>> It asks for one clear action with a day. The short numbers stay in the mind. The last idea is the strongest.
+
+## prompts
+- You have been chosen as head girl or head boy. Thank the students and say what you will work for.
+- Speak to Form 1 students on their first day. What do you wish someone had told you?
+- Speak at a meeting of parents about why girls and boys both need time to study at home.
+- Your favourite teacher is leaving. Give the farewell speech.
+- Speak to your class about using a phone to learn, and not only to chat.

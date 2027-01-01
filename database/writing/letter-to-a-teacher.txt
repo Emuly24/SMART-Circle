@@ -1,0 +1,95 @@
+name: Letter to a teacher
+intro: Ask a teacher you respect to become a SMART Circle partner teacher. The letter is ready: choose the subject, make it your own and send it.
+words: 180-320
+register: formal
+checks: formal_close, subject_line, thanks, own_words
+fill: subject
+ready: yes
+
+## part: address | Your address and the date
+help: At the top right. Your own address, then the date.
+starts: P.O. Box 12, Zomba
+
+## part: their_address | Their name and school
+help: On the left. Ask for the right spelling of the name.
+starts: Mrs G. Banda,
+
+## part: greeting | Greeting
+help: "Dear", the title and the surname, with a comma.
+starts: Dear Mr Phiri, / Dear Mrs Banda,
+
+## part: subject | Subject line
+help: Name the subject that you ask them to help with, so that they see it first.
+starts: HELP WITH {SUBJECT} FOR SMART CIRCLE STUDENTS
+
+## part: opening | What you ask | body
+help: Say at once which subject you ask them to help with, and that they may choose another one that they love to teach.
+starts: I am writing to ask you to help students with {subject}. / If there is another subject that you deeply love to teach,
+
+## part: middle | What SMART Circle is | body, long
+help: What it is, what it believes in, how students join and what each of them gets. Keep only what this teacher needs to know.
+starts: SMART Circle is / Students join by / Our vision is
+
+## part: why | Why this teacher | body
+help: The most important paragraph, and only you can write it. Say what this teacher did that helped you or others.
+starts: I thought of you because / I still remember the lesson when
+
+## part: ending | The next step | body
+help: How to join and how to see the site. Ask for a small first step, and thank them.
+starts: To join, please send a message to / You can look at everything first at
+
+## part: close | Close, signature and full name
+help: You used the name, so write "Yours sincerely,". Then your signature and your full name.
+starts: Yours sincerely,
+
+## tone
+- Ask; do not beg and do not command. A teacher is free to say no.
+- Be exact: which subject, how much time, what happens first.
+- Praise what you have really seen. Empty praise sounds false.
+- Give it by hand if you can, and say thank you when they have read it.
+
+## mistakes
+- Leaving the paragraph "Why this teacher" as it is in the example.
+- Promising money. Everyone in SMART Circle helps for free, and nobody asks for favours.
+- Writing three pages. One page is read, three are put away.
+
+## model: Ask a teacher to help with a subject, as a partner teacher.
+@address
+Your address
+Today's date
+>> Put in your own address and the date before you send it.
+@their_address
+The teacher's name
+The school
+>> Write the name as they write it themselves.
+@greeting
+Dear Mr or Mrs (surname),
+>> Put in the right title and surname.
+@subject
+HELP WITH {SUBJECT} FOR SMART CIRCLE STUDENTS
+>> The subject comes first, so the teacher knows at once what you ask.
+@opening
+I am writing to ask whether you would help secondary school students with {subject}, as a partner teacher of SMART Circle. If there is another subject that you deeply love to teach, please choose that one instead.
+>> One clear request, and a free choice. People do best what they love.
+@middle
+SMART Circle is a free support programme for Form 1 to Form 4 students in Malawi. Its vision is that every student understands what they learn and can use it in real life. It believes in understanding before memorising, in honesty, in encouragement, and in help without money or favours.
+
+Students apply on the website and write a short entry quiz. Those who are admitted get recorded lessons they can watch again, notes, exercises marked with encouragement, and answers to their questions, only on topics their own school has taught. Those who are not admitted can use the free library of notes, and may apply again.
+
+The lessons can be watched at any time, also on a small phone, and nobody has to travel. A few teachers who check that the notes are right, and say which topics have been taught, help hundreds of students at once.
+>> What it is, how students join and what each of them gets, and why help matters. Three short paragraphs, no big words.
+@why
+I thought of you because you explain things until the last person in the class has understood. I have heard other students say the same.
+>> Replace this with something true that you have seen yourself. This is what will make them say yes.
+@ending
+You can look at everything first at {site}. To join, please send a WhatsApp message to the tutor and ask for your setup code: {whatsapp}. You choose how much time you give. Thank you for reading this letter, and for your work every day.
+>> A small first step, the address, and thanks. Nothing is promised that is not true.
+@close
+Yours sincerely,
+Your full name
+>> "Dear" with a name goes with "sincerely".
+
+## prompts
+- Ask a teacher at your own school to help with the subject they teach best.
+- Ask a teacher who taught you in primary school, and who has moved to a secondary school.
+- Ask a retired teacher in your area.

@@ -1,0 +1,89 @@
+name: Business letter
+intro: A formal letter to an office, a school, a company or a person you do not know well: to apply, to ask, to complain or to thank.
+words: 120-220
+register: formal
+checks: formal_close, subject_line
+
+## part: address | Your address and the date
+help: At the top right. Your own address, then the date on a new line.
+starts: P.O. Box 12, Zomba / Area 25, Lilongwe
+
+## part: their_address | Their address
+help: On the left, lower down. Their position, the organisation and its address.
+starts: The Manager, / The Head Teacher, / The District Education Manager,
+
+## part: greeting | Greeting
+help: "Dear Sir or Madam," when you do not know the name. "Dear Mrs Banda," when you do.
+starts: Dear Sir or Madam, / Dear Mr Phiri, / Dear Mrs Banda,
+
+## part: subject | Subject line
+help: What the letter is about, in a few words, in capital letters. No full stop.
+starts: APPLICATION FOR THE POST OF / REQUEST FOR / COMPLAINT ABOUT
+
+## part: opening | First paragraph: why you write | body
+help: One or two sentences. Say at once what you want. Do not ask about their health.
+starts: I am writing to apply for / I am writing to ask whether / I wish to complain about / I refer to your letter of
+
+## part: middle | The facts | body, long
+help: One or two paragraphs. Give the facts that the reader needs to decide: who, what, when, how much. Leave out everything else.
+starts: I am a Form 4 student at / On 3 May I bought / We would need
+
+## part: ending | What you ask them to do | body
+help: Say clearly what should happen next, and how they can reach you.
+starts: I would be grateful if you could / Please let me know by / I can be reached on / I look forward to hearing from you.
+
+## part: close | Close, signature and full name
+help: "Yours faithfully," after "Dear Sir or Madam,". "Yours sincerely," after a name. Then your signature, and your full name.
+starts: Yours faithfully, / Yours sincerely,
+
+## tone
+- No short forms: I am, do not, cannot.
+- Be polite and exact. "I would be grateful if" is better than "I want".
+- No slang, no jokes and no exclamation marks.
+- Even in a complaint, give facts and not insults.
+
+## mistakes
+- "Dear Mrs Banda" and "Yours faithfully" in the same letter. A name goes with "sincerely".
+- "I look forward to hear from you". After "look forward to" comes -ing: "to hearing".
+- "I am humbly and kindly requesting". One polite word is enough: "I am writing to request".
+- Ending "Yours Faithfully" with two capital letters. Only the first word has one.
+
+## model: Write to the manager of a shop to ask for holiday work.
+@address
+P.O. Box 88, Kasungu
+2 June 2026
+>> Your address and the date, so that they can answer.
+@their_address
+The Manager
+Chikondi Hardware
+P.O. Box 15, Kasungu
+>> The position and the organisation. You may not know the name.
+@greeting
+Dear Sir or Madam,
+>> The name is not known, so this greeting is right. It decides the close at the end.
+@subject
+APPLICATION FOR HOLIDAY WORK
+>> The manager knows at once what the letter is about, and can pass it to the right person.
+@opening
+I am writing to ask whether you need help in your shop during the school holiday, from 20 July to 5 September.
+>> One sentence says what and when. No long greetings.
+@middle
+I am a Form 3 student at Kasungu Community Day Secondary School. I am seventeen years old. Mathematics is my best subject, and last year I kept the accounts of our school tuck shop for two terms without an error.
+
+I can lift and pack goods, write receipts and serve customers in Chichewa, Chitumbuka and English. My form teacher, Mrs Ngwira, has agreed to tell you about my work and behaviour.
+>> Only facts that help the manager to decide. "Without an error" is proof, not boasting. The second paragraph adds what the writer can do and who can confirm it.
+@ending
+I would be grateful if I could come to see you on any afternoon after two o'clock. My telephone number is on the envelope. I look forward to hearing from you.
+>> It says what should happen next. "Look forward to hearing" is correct.
+@close
+Yours faithfully,
+L. Mwale
+Limbani Mwale
+>> "Sir or Madam" goes with "faithfully". First the signature, then the full name.
+
+## prompts
+- Write to your head teacher to ask for permission to start a reading club. Say when, where and who will look after it.
+- You bought a school bag and it broke after two days. Write to the shop.
+- Write to a company to ask whether your class may visit it. Explain what you hope to learn.
+- Apply for the post of librarian's assistant at the district library.
+- Write to the council about a broken borehole in your area. Give facts that will make them act.

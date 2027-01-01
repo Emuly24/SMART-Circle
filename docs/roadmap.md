@@ -38,6 +38,7 @@ Never start a stage on a failing suite (`tools/e2e-all.sh`).
    download for little gain.
 5. **Practice:** PDF booklets with details page and QR code; practice library and playground; English pages and writing studio.
    Includes the writing templates (casual and business letter, speech, short story, composition) with models and exercises.
+   The writing studio is done (`docs/writing.md`). Its text is typed; the drawing canvas was left out there, because a teacher answers part by part.
    The English pages and their playground are done (`docs/english.md`; the tutor approved the design).
 6. **People:** class coverage and note review for partners; guest presenters; head teacher view; Alumni Bridge; action emails.
 7. **Everywhere:** `/api/v1`, offline reading and outbox, full PWA, livelier dashboards, greetings, Explore.

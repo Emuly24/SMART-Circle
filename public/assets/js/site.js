@@ -77,6 +77,14 @@
     document.querySelectorAll('form[action="/logout"]').forEach((form) => {
         form.addEventListener('submit', () => {
             try { localStorage.removeItem('sc-offline-index'); localStorage.removeItem('sc-sketch-draft'); } catch (e) { /* private mode */ }
+            // Writing that is safe on the site leaves this device; what is only here waits for the same person.
+            try {
+                Object.keys(localStorage).filter((k) => /^sc-writing:\d+$/.test(k)).forEach((k) => {
+                    const w = JSON.parse(localStorage.getItem(k));
+                    Object.values(w.drafts || {}).forEach((d) => { if (d.sent >= d.edited) { delete w.drafts[d.uid]; } });
+                    if (Object.keys(w.drafts || {}).length === 0) { localStorage.removeItem(k); } else { localStorage.setItem(k, JSON.stringify(w)); }
+                });
+            } catch (e) { /* private mode */ }
             if ('caches' in window) { caches.delete('sc-offline-v1'); }
             if ('indexedDB' in window) { indexedDB.deleteDatabase('sc-outbox'); }
         });

@@ -1,0 +1,58 @@
+name: Composition
+intro: A piece of writing on a subject you are given: you describe, explain or tell what happened.
+words: 200-400
+register: neutral
+checks: title
+
+## part: title | Title
+help: A few words that fit your text. No full stop.
+starts: The Day / A Place I / Why
+
+## part: opening | Introduction | body
+help: One paragraph. Bring the reader into the subject and show where you are going. Do not write "In this composition I am going to write about".
+starts: Nobody in our village / If you walk / Everyone has / It was
+
+## part: middle | Body | body, long
+help: Three or four paragraphs with one main idea in each. Begin each with its main idea, then add details, reasons or examples.
+starts: The first thing / Another reason / At that moment / In addition, / However,
+
+## part: ending | Conclusion | body
+help: One paragraph. Leave the reader with a thought: what you learned, or why it matters. Add no new facts.
+starts: Since that day / Looking back, / This is why / Perhaps
+
+## tone
+- Plan for five minutes first: write one word for each paragraph.
+- Use your senses: what could you see, hear, smell and feel?
+- Mix short and long sentences.
+- Keep to one time. If you begin in the past, stay in the past.
+
+## mistakes
+- Changing from past to present in the middle of a story.
+- Beginning every sentence with "Then" or "I".
+- Big words that you are not sure of. A simple word in the right place is better.
+- Forgetting paragraphs. The marker looks for them first.
+
+## model: Describe a place that is important to you.
+@title
+The Bench Under the Mango Tree
+>> Short and exact. It makes the reader want to know why a bench matters.
+@opening
+Behind my grandfather's house in Ntcheu stands a wooden bench with three legs. The fourth is a brick. Visitors walk past it without looking, but for our family it is the most important place in the world.
+>> It begins with a picture, not with "I am going to describe". The brick is a detail that nobody could invent. The last sentence says what the text is about.
+@middle
+In the early morning the bench belongs to my grandmother. She sits there shelling groundnuts, and the shells fall with a dry sound like small rain. The smell of woodsmoke comes from the kitchen, and the chickens wait near her feet for what she drops.
+
+By noon the tree gives the only shade in the yard. My cousins push each other for the best end of the bench, the one that does not move. It was here that I learned to read. My uncle wrote letters in the dust with a stick, and I rubbed them out with my foot when I knew them.
+
+In the evening it is quiet again. My grandfather comes out with his radio and sits without speaking. Once I asked him why he did not buy a new bench. He thought for a while. "Your father made this one when he was ten," he said. "It is the only thing he ever made that did not fall down."
+>> Three paragraphs, three times of the day: the order is easy to follow. We hear, smell and see. The spoken words at the end bring the grandfather to life. Every sentence is in the right tense.
+@ending
+I have sat on better chairs since then, in offices and in buses. But when I have to make a difficult decision, I close my eyes and I am back on that bench, with one hand on the brick. Some places do not need to be beautiful to be important.
+>> It does not repeat the text. It says what the place means, and the last sentence is true for every reader.
+
+## prompts
+- Describe a market on a busy day. Let the reader hear and smell it.
+- Write about a person who changed the way you think.
+- "It was the longest night of my life." Write a composition that begins with this sentence.
+- Explain why some young people leave school, and what could help them to stay.
+- Write about something you made or repaired with your own hands.

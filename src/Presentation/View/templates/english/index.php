@@ -23,10 +23,13 @@ use SmartCircle\Presentation\View\WordText;
             </figure>
         <?php endif; ?>
 
+        <a class="english-door" href="/english/writing"><strong>Writing studio</strong> <span>Letters, speeches, reports, debates, stories: see how they are made, and write your own.</span></a>
+
+        <h2>Words and patterns</h2>
         <div class="english-topics">
             <?php foreach ($topics as $slug => $t): ?>
                 <article class="english-topic" data-english-topic="<?= e($slug) ?>">
-                    <h2 class="h3"><a href="/english/<?= e($slug) ?>"><?= e($t['name']) ?></a></h2>
+                    <h3><a href="/english/<?= e($slug) ?>"><?= e($t['name']) ?></a></h3>
                     <p><?= e($t['intro']) ?></p>
                     <p class="english-topic__sample"><?= WordText::html($t['sample']) ?></p>
                     <p class="english-topic__foot"><span><?= e(number_format($counts[$slug])) ?> <?= e($t['many']) ?></span>

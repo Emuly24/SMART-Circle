@@ -1,0 +1,82 @@
+name: Report
+intro: Facts in a clear order, written for someone who must decide something: what was done, what was found and what should happen.
+words: 180-350
+register: formal
+checks: title, no_i
+
+## part: title | Title
+help: Say exactly what the report is about, with the place and the date.
+starts: REPORT ON / REPORT ON THE VISIT TO
+
+## part: details | To, from and date
+help: Who asked for it, who wrote it, and when.
+starts: To: The Head Teacher
+
+## part: opening | Introduction | body
+help: What the report is for, and how you got the facts.
+starts: This report describes / The purpose of this report is / Information was collected by
+
+## part: middle | Findings | body, long
+help: What you found, in order. Use numbers, or small headings. Only facts here: what was seen, counted or said.
+starts: 1. / It was found that / Of the forty students asked, / The roof
+
+## part: conclusion | Conclusion | body
+help: What the facts mean, in two or three sentences.
+starts: It is clear that / The main cause is / In general,
+
+## part: ending | Recommendations | body
+help: What should be done, by whom and by when.
+starts: It is recommended that / The committee should / Before the rains,
+
+## tone
+- Write without feelings: "Three windows are broken", not "It is terrible".
+- The passive is useful: "Forty students were asked".
+- Use the past for what was done and seen.
+- Numbers are stronger than "many" and "some".
+
+## mistakes
+- Writing it as a story, from the morning to the evening. Put the facts in order of importance.
+- Opinions among the findings. They belong in the conclusion.
+- Recommendations that nobody can carry out. Say who, what and when.
+- Forgetting to say how the facts were collected.
+
+## model: The head teacher asked you to report on the school library.
+@title
+REPORT ON THE USE OF THE SCHOOL LIBRARY, TERM 2
+>> What, where and when. It can be found again next year.
+@details
+To: The Head Teacher
+From: Alinafe Chirwa, Library Prefect
+Date: 30 June 2026
+>> The reader, the writer and the date, one on each line.
+@opening
+The purpose of this report is to show how the library was used in Term 2, and why fewer students came than in Term 1. The register was counted for ten weeks, and sixty students from all forms were asked three questions.
+>> What it is for, and where the facts come from. Now the reader can trust the numbers.
+@middle
+1. Visits. There were 412 visits, compared with 655 in Term 1. Most were made by Form 4 students.
+
+2. Opening hours. The library is open from one to two o'clock. Forty-one of the sixty students said that they eat or fetch water at that time.
+
+3. Books. Of 1,200 books, 340 are textbooks for the old syllabus. No new books have come since 2023.
+
+4. Light. Two of the four lamps do not work, so the back tables cannot be used after four o'clock.
+>> Numbered facts with figures. No word says whether this is good or bad.
+@conclusion
+The library is used less mainly because it is open when students are busy. Old books and poor light are further reasons.
+>> Now the writer says what the facts mean, and which reason is the main one.
+@ending
+It is recommended that:
+
+1. The library opens from three to five o'clock from the first week of Term 3. Two prefects have offered to help.
+
+2. The two lamps are replaced before the term begins.
+
+3. The old textbooks are given to a school that can use them, to make room for new ones.
+>> Each step says what and when, and it can be done. The offer of help makes it easy to say yes.
+
+## prompts
+- Report on an accident at school: what happened, why, and how to prevent the next one.
+- Your class visited a farm, a factory or an office. Write a report for your teacher.
+- Ask twenty students how they travel to school and how long it takes. Report what you find.
+- Write a report on an experiment: aim, method, results and conclusion.
+- Report on the condition of the water points in your area.

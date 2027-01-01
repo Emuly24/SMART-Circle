@@ -1,0 +1,69 @@
+name: Short story
+intro: One person wants something, something stands in the way, and in the end something has changed.
+words: 230-500
+register: neutral
+checks: title, speech_marks
+
+## part: title | Title
+help: A few words that make the reader curious without telling the end.
+starts: The Last / The Boy Who / A Key Without
+
+## part: opening | Beginning: who, where, and what they want | body
+help: Start close to the action. Show us one person, one place and one wish.
+starts: The bus had already gone when / Nobody believed / Every evening,
+
+## part: problem | The problem | body
+help: Something goes wrong, or a difficult choice appears. Make it hard for your person.
+starts: But that morning / Then she noticed / There was only one
+
+## part: middle | It gets harder | body, long
+help: Your person tries, and it does not work at first. Use a few spoken words. Slow down at the most exciting moment.
+starts: At first / "Wait," / He tried again. / Her hands
+
+## part: ending | Ending | body
+help: The problem is solved, or it is not, but your person is no longer the same. Do not end with "and then I woke up".
+starts: It was only later / From that day / She smiled and
+
+## tone
+- Show it. Instead of "She was afraid", write "Her hands would not open the door".
+- Few people: two or three are enough.
+- Put spoken words in speech marks, with a new line for each speaker.
+- Cut the first paragraph when you have finished. The story often begins with the second.
+
+## mistakes
+- Telling a whole life. A short story is one day, or one hour.
+- "Once upon a time there lived a certain man". Begin with something happening.
+- Solving everything with luck or a dream.
+- Explaining the lesson at the end. Let the reader find it.
+
+## model: Write a story about an honest decision.
+@title
+Two Thousand Kwacha
+>> It names the thing that the story turns on, and nothing more.
+@opening
+Yankho counted the money again under the light of the shop window. There were five hundred kwacha from washing cars, and three hundred from his aunt. The examination fee was two thousand. Tomorrow was the last day.
+>> We know at once who, where and what he wants, and that time is short. No long history.
+@problem
+The woman in the green headscarf came out with her baby and her shopping, and climbed into the minibus. Something fell. When the minibus had gone, Yankho saw the purse lying in the dust. Inside was a clinic card, a photograph, and two thousand kwacha exactly.
+>> Chance brings the problem, not the answer. "Exactly" makes the choice painful.
+@middle
+He looked up the road. It was empty. Nobody had seen.
+
+He walked home with the purse inside his shirt, and it seemed to grow heavier at every corner. His mother was stirring the relish. "You are quiet," she said. "Did they pay you?"
+
+"Yes," said Yankho. It was the first lie of the evening, and it tasted of metal.
+
+He took out the clinic card to throw it away. The baby was called Blessings. Next to tomorrow's date someone had written: operation, bring payment. Yankho put down his plate. Then he began to run.
+>> He does the wrong thing first, so he seems real. Short lines make us feel his fear. We are not told "He felt guilty"; the purse grows heavy and the lie tastes of metal. The card turns the story.
+@ending
+It was almost midnight when he found the house near the clinic. The woman held the purse with both hands and could not speak. She offered him a hundred kwacha. He shook his head.
+
+He did not write the examination that year. But on Saturdays he still washes cars outside the shop, and sometimes a small boy called Blessings comes to help him, and makes everything wetter than before.
+>> There is a price, so the ending is honest. No lesson is explained. The last picture shows that it was worth it.
+
+## prompts
+- Write a story that ends with the words: "She never told anyone who had opened the gate."
+- A student finds the examination paper a day before the examination.
+- Two friends want the same place in the team.
+- The river has risen, and someone must still cross it.
+- Write a story in which the most important thing is never said aloud.
