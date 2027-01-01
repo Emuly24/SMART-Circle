@@ -1,0 +1,254 @@
+# Problem Solving
+Q: A clinic sees more cases of diarrhoea after the first rains. Which hypothesis can be tested?
+a) The rains are bad luck
+b) Rain washes waste into the wells that people drink from
+c) People should be more careful
+A: b
+Simple: A good hypothesis tells you what to go and measure.
+Hint: For which one could you collect evidence?
+Steps: 1. Water from the wells can be tested before and after the rains.
+
+Q: Plan how you would test the hypothesis about the wells. Name the evidence you need. [4]
+A: Take water samples from the same wells before and after the first rains and test them for germs. Compare the number of cases among people who boil their water and people who do not. Repeat at several wells.
+
+Words: Testing ideas
+testable = evidence can show whether it is right
+correlation = two things change together
+cause = one thing makes the other happen
+control group = the group for comparison
+placebo = a treatment without an active substance
+
+# Investigative Techniques and Skills
+Q: You mark 50 fish and let them go. Later you catch 40 fish, and 10 of them are marked. About how many fish are in the pond? [3]
+A: 200
+Simple: A quarter of the second catch is marked. So the 50 marked fish are about a quarter of all.
+Hint: What part of the second catch is marked?
+Steps: 1. frac{10}{40} = frac{1}{4}
+2. 50 is a quarter of 200.
+Level: 2
+
+Q: Which graph shows best how the height of a plant changes from day to day?
+a) a pie chart
+b) a line graph
+c) a bar chart
+A: b
+Hint: Time goes on without a break.
+Steps: 1. Values that change over time are joined by a line.
+
+Words: Techniques
+capture-recapture = counting animals by marking them
+transect = a line along which you count
+random sample = everyone has the same chance to be chosen
+mean = the sum divided by the number
+anomalous result = one that does not fit the others
+
+# Tropisms (Plant hormones and tropisms)
+Q: A shoot bends towards a window. On which side is there more auxin?
+a) on the side with light
+b) on the side in the shade
+c) the same on both sides
+A: b
+Simple: Auxin makes the cells of the shoot grow longer. The side that grows more pushes the tip over to the other side.
+Hint: Which side must grow faster so that it bends to the light?
+Steps: 1. Auxin gathers on the shaded side.
+2. That side grows faster, and the shoot bends to the light.
+Mistake: Thinking that the light side grows more.
+
+Q: Roots grow downwards even if the pot lies on its side. What is this response called?
+a) positive geotropism
+b) negative geotropism
+c) phototropism
+A: a
+Hint: Towards gravity means positive.
+
+Words: How plants respond
+phototropism = growing in response to light
+geotropism = growing in response to gravity
+hydrotropism = growing in response to water
+auxin = a hormone that makes shoot cells longer
+ethene = a gas that ripens fruit
+nastic movement = a movement that does not depend on direction
+
+Practical: Roots know where down is
+Aim: To see how roots respond to gravity.
+Safety: Nothing here is dangerous. Wash your hands after touching mouldy seeds.
+Apparatus: three bean seeds that have begun to grow, damp cotton wool or paper, a clear jar, tape
+Method: 1. Fix the seeds to the inside of the jar with damp paper, each root pointing another way: down, up and sideways.
+2. Keep the jar damp and dark.
+3. Draw the roots every day for four days.
+4. Turn the jar on its side and wait two more days.
+Observations: day | root 1 | root 2 | root 3
+Conclusion: Which way did all the roots grow in the end? What happened after you turned the jar?
+
+# Excretion
+Q: Glucose is filtered out of the blood in the kidney, but healthy urine contains none. Why? [2]
+A: All of it is taken back into the blood in the first part of the tubule, by active transport.
+Simple: The kidney throws everything out of the drawer first, and then puts the good things back.
+Hint: What happens between filtration and the bladder?
+
+Q: You drink very little on a hot day. What does ADH do?
+a) More water is taken back and the urine is dark
+b) Less water is taken back and there is much urine
+c) Nothing
+A: a
+Hint: The body wants to save water.
+Steps: 1. More ADH makes the collecting ducts let more water back.
+
+Order: How urine is made
+Blood under pressure enters the glomerulus
+Small molecules are filtered into the capsule
+Glucose, useful salts and water are taken back
+The rest flows through the collecting duct
+Urine passes down the ureter to the bladder
+
+Words: The kidney
+nephron = one of a million tiny filters
+glomerulus = a knot of capillaries
+reabsorption = taking useful things back
+ADH = the hormone that saves water
+dialysis = a machine does the work of the kidneys
+deamination = the liver makes urea from amino acids
+
+# Genetics
+Q: T (tall) is dominant over t (short). Two Tt plants are crossed. What percentage of the offspring is likely to be short? [3]
+A: 25
+Simple: To be short, a plant must get a t from both parents.
+Hint: Draw a Punnett square.
+Hint: TT, Tt, Tt, tt
+Steps: 1. One of four is tt.
+2. 25%
+Mistake: Counting Tt as short. One T is enough to be tall.
+Drill: punnett
+
+Q: Who decides whether a baby is a boy or a girl?
+a) the egg, with X or Y
+b) the sperm, with X or Y
+c) both in the same way
+A: b
+Hint: A woman is XX. Which chromosomes can her egg carry?
+Steps: 1. Every egg carries X.
+2. A sperm carries X (girl) or Y (boy).
+
+Words: Inheritance
+gene = a piece of DNA that carries one instruction
+allele = one form of a gene
+dominant = shows even if there is only one
+recessive = shows only if there are two
+genotype = the alleles, such as Tt
+phenotype = what you can see
+heterozygous = two different alleles
+mutation = a change in the DNA
+
+# Ecosystems
+Q: Plants in a field hold 20,000 kJ of energy. About 10% passes to the next level each time. How much reaches the animals that eat the plant-eaters, in kJ? [2]
+A: 200
+Simple: At each meal most of the energy is lost as heat and in waste.
+Hint: Take 10% twice.
+Steps: 1. Plant-eaters: 2,000 kJ
+2. Those that eat them: 200 kJ
+Mistake: Taking 20% once. That gives 4,000.
+
+Q: Fertiliser is washed into a lake. Explain how this can kill fish. [4]
+A: The water plants and algae grow very fast and cover the surface. Plants below get no light and die. Bacteria that break them down use up the oxygen, and the fish suffocate. This is eutrophication.
+Level: 2
+
+Words: Ecosystems
+trophic level = a step in a food chain
+biomass = the mass of living things
+nitrogen fixation = bacteria turn nitrogen gas into nitrates
+succession = one community takes the place of another over time
+biodiversity = how many different species there are
+eutrophication = too many nutrients in water
+
+# Co-ordination
+Q: You touch a hot pot and pull your hand away before you feel pain. What is this?
+a) a reflex action
+b) a voluntary action
+c) a hormone
+A: a
+Simple: The message takes a short cut through the spinal cord and does not wait for the brain.
+Hint: Did you decide to do it?
+Steps: 1. Receptor → sensory neurone → spinal cord → motor neurone → muscle
+
+Q: What does insulin do, and where is it made? [2]
+A: The pancreas makes it. It lowers the sugar in the blood, because the liver and muscles store glucose as glycogen.
+
+Order: A reflex arc
+A receptor in the skin is stimulated
+A sensory neurone carries the impulse
+A relay neurone in the spinal cord passes it on
+A motor neurone carries it out
+A muscle moves the hand away
+
+Words: Messages in the body
+neurone = a nerve cell
+synapse = the small gap between two neurones
+hormone = a chemical message in the blood
+adrenaline = prepares the body to fight or run
+cerebellum = the part of the brain for balance
+homeostasis = keeping the inside of the body steady
+
+# Human Diseases
+Q: Why does an antibiotic not help against influenza?
+a) Influenza is caused by a virus
+b) The dose is too small
+c) It works only for children
+A: a
+Hint: What do antibiotics kill?
+Steps: 1. Antibiotics act on bacteria, not on viruses.
+
+Q: Why must a TB patient take the medicine for six months, even when they feel well after one? [2]
+A: Some bacteria are still alive. If the patient stops, those that are hardest to kill multiply and can become resistant to the drug.
+Simple: If you pull out only most of the weeds, the toughest ones grow back.
+
+Words: Health
+vaccine = a harmless form of a germ that trains the body
+active immunity = the body makes its own antibodies
+passive immunity = antibodies come from outside, such as from the mother
+carrier = has the germ but no signs of illness
+diabetes = the body cannot control the sugar in the blood
+hypertension = blood pressure that is too high
+
+# Cancer
+Q: What is cancer?
+a) cells that divide without control
+b) a kind of bacteria
+c) a lack of vitamins
+A: a
+Simple: Normal cells listen to a stop sign. Cancer cells do not.
+Hint: It starts in the cells of the body itself.
+Steps: 1. Damaged genes make cells divide again and again.
+
+Q: Name three things that raise the risk of cancer, and say why an early check-up matters. [4]
+A: For example: smoking, much alcohol, some viruses such as HPV, and too much ultraviolet light. Found early, a tumour is small and can often be treated before it spreads.
+
+Words: Cancer
+tumour = a lump of cells that divide too much
+benign = does not spread
+malignant = spreads to other parts
+carcinogen = something that can cause cancer
+chemotherapy = treatment with medicines that kill dividing cells
+screening = looking for a disease before there are signs
+
+# Evolution
+Q: Insects in a field are sprayed every year, and every year fewer die. Why?
+a) Each insect gets used to the spray
+b) Those that resist survive and have young
+c) The spray becomes old
+A: b
+Simple: The spray does not teach the insects anything. It only chooses who stays alive.
+Hint: Who is left to have young after spraying?
+Steps: 1. A few insects are resistant by chance.
+2. They survive and pass their genes on.
+Mistake: Writing that an animal changes because it wants or needs to.
+
+Q: State two kinds of evidence for evolution. [2]
+A: Fossils that show how living things changed with time, and similar bones in different animals, such as the arm of a person, the wing of a bat and the flipper of a whale.
+
+Words: Evolution
+natural selection = those best suited survive and have young
+variation = differences within a species
+adaptation = a feature that helps to survive
+fossil = remains or traces of something that lived long ago
+extinct = no longer exists anywhere
+homologous structures = the same plan used for different work

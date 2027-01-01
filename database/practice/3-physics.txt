@@ -1,0 +1,364 @@
+# Measurements II
+Q: The main scale of a vernier calliper shows 2.3 cm and the 6th mark of the vernier lines up. What is the reading, in cm? [2]
+A: 2.36
+Within: 0
+Simple: The main scale gives the big part, and the small sliding scale adds the next figure.
+Hint: Each vernier mark is worth 0.01 cm.
+Steps: 1. 2.3 cm + 6 × 0.01 cm
+2. = 2.36 cm
+Mistake: Adding 0.6 instead of 0.06.
+
+Q: Write 0.000045 m in standard form. Which power of ten is it? (4.5 × 10 to the power …) [1]
+A: -5
+Hint: How many places does the point move to stand after the 4?
+Steps: 1. Five places to the right
+2. 4.5 × 10^{−5} m
+
+Words: Measuring well
+accuracy = how close a result is to the true value
+precision = how close repeated results are to each other
+parallax error = reading a scale from the side
+zero error = the instrument does not show 0 when it should
+significant figures = the figures that carry meaning
+micrometer screw gauge = measures to 0.01 mm
+
+# Scientific Investigations
+Q: You test whether a longer wire has more resistance. Which variable do you change on purpose?
+a) the length of the wire
+b) the thickness of the wire
+c) the resistance
+A: a
+Simple: Change one thing, measure one thing, and keep all the others the same. Otherwise you cannot know what made the difference.
+Hint: The independent variable is the one you choose.
+Steps: 1. Length is changed (independent).
+2. Resistance is measured (dependent).
+3. Thickness, material and temperature stay the same (controlled).
+
+Q: The results 12.1, 12.3, 15.9 and 12.2 were measured. What should you do about 15.9? [2]
+A: It does not fit the others. Repeat the measurement. If it was a mistake, leave it out of the mean and say so in the report.
+Mistake: Quietly deleting a value, or changing it so that it fits.
+
+Order: An investigation
+Ask a question
+Write a hypothesis that can be tested
+Plan: which variable to change, to measure and to keep the same
+Carry out the experiment and write the results in a table
+Draw a graph and look for a pattern
+Write a conclusion and say what could be done better
+
+Words: Variables
+independent variable = the one you change on purpose
+dependent variable = the one you measure
+controlled variable = the one you keep the same
+fair test = only one thing is changed at a time
+line of best fit = a line that passes close to all points
+
+# The kinetic theory of matter
+Q: Smoke specks in air move about in a zigzag under a microscope. Why? [2]
+A: Invisible fast-moving particles of air hit the specks from all sides, and never equally on each side. This is Brownian motion.
+Simple: Think of a big light ball in a crowd where everybody bumps into it by chance.
+Hint: The specks do not move by themselves. What hits them?
+Mistake: Saying that the smoke specks are alive, or that wind moves them.
+
+Q: What happens to the particles of a gas when it is heated in a closed tin?
+a) They become larger
+b) They move faster and hit the walls harder
+c) There are more of them
+A: b
+Hint: What does temperature tell you about particles?
+Steps: 1. More heat means more kinetic energy.
+2. Harder and more frequent hits: the pressure rises.
+
+Words: Particles
+Brownian motion = the zigzag movement of small specks
+diffusion = particles spread from where there are many to where there are few
+kinetic theory = matter is made of particles that always move
+intermolecular forces = the pull between particles
+latent heat = heat that changes the state, not the temperature
+
+# Thermometry
+Q: Change 27 °C to kelvin. [1]
+A: 300
+Simple: The kelvin scale starts at the coldest possible point, 273 degrees below the freezing point of water.
+Hint: Add 273.
+Steps: 1. 27 + 273 = 300 K
+Mistake: Writing °K. The unit is only K.
+
+Q: An unmarked thermometer stands at 4 cm in melting ice and at 24 cm in steam. What temperature is it when it stands at 14 cm? Answer in °C. [3]
+A: 50
+Hint: How many centimetres are there for 100 °C?
+Hint: How far is 14 cm above the ice point?
+Steps: 1. 24 − 4 = 20 cm for 100 °C
+2. 14 − 4 = 10 cm
+3. frac{10}{20} × 100 = 50 °C
+Mistake: Working out frac{14}{24} × 100.
+Level: 2
+
+Words: Temperature
+lower fixed point = melting ice, 0 °C
+upper fixed point = steam above boiling water, 100 °C
+absolute zero = 0 K, or −273 °C
+clinical thermometer = measures the temperature of the body
+thermocouple = two metals that give a voltage when heated
+
+# Pressure
+Q: A woman of 600 N stands on heels with an area of 0.0002 m². What pressure do they make, in Pa? [2]
+A: 3000000
+Simple: The same weight on a smaller area presses harder. That is why a sharp knife cuts.
+Hint: P = frac{F}{A}
+Steps: 1. 600 ÷ 0.0002
+2. = 3,000,000 Pa
+Drill: pressure
+
+Q: In a hydraulic press, 50 N act on an area of 0.01 m². What force does the other piston of 0.2 m² give, in N? [3]
+A: 1000
+Hint: The pressure is the same on both sides.
+Steps: 1. P = 50 ÷ 0.01 = 5,000 Pa
+2. F = 5,000 × 0.2 = 1,000 N
+Level: 2
+Drill: liquid-pressure
+
+Words: Pressure at work
+hydraulic press = uses a liquid to make a force larger
+Pascal's principle = pressure on a closed liquid is passed on equally everywhere
+piston = a disc that moves in a cylinder
+siphon = a tube that carries liquid over an edge to a lower place
+altitude = height above sea level; the air pressure falls with it
+
+# Gas Laws
+Q: A gas has a volume of 600 cm³ at 100 kPa. It is pressed into 200 cm³ at the same temperature. What is the pressure now, in kPa? [2]
+A: 300
+Simple: A third of the space: the particles hit the walls three times as often.
+Hint: P_1V_1 = P_2V_2
+Steps: 1. 100 × 600 = P_2 × 200
+2. P_2 = 300 kPa
+Drill: gas-law
+
+Q: A gas fills 300 cm³ at 27 °C. What is its volume at 127 °C and the same pressure, in cm³? [3]
+A: 400
+Hint: Change to kelvin first.
+Hint: 300 K and 400 K
+Steps: 1. frac{300}{300} = frac{V_2}{400}
+2. V_2 = 400 cm³
+Mistake: Using 27 and 127. The gas laws work only with kelvin.
+Level: 2
+Drill: gas-law
+
+Words: Gas laws
+Boyle's law = at the same temperature, P × V stays the same
+Charles' law = at the same pressure, V ÷ T stays the same
+pressure law = at the same volume, P ÷ T stays the same
+ideal gas = a gas whose particles do not pull on each other
+kelvin = the unit of temperature in the gas laws
+
+# Scalars and Vectors
+Q: Forces of 6 N to the east and 8 N to the north act on a stone. How large is the resultant, in N? [3]
+A: 10
+Simple: Walk 6 steps east, then 8 steps north. How far are you from the start?
+Hint: The two forces make a right angle.
+Steps: 1. R^2 = 6^2 + 8^2 = 100
+2. R = 10 N
+Mistake: Adding 6 + 8 = 14. That works only when both act in the same direction.
+Drill: pythagoras
+
+Q: Which of these is a vector?
+a) mass
+b) temperature
+c) velocity
+d) time
+A: c
+Hint: Which one needs a direction?
+Steps: 1. Velocity is speed in a direction.
+
+Words: Size and direction
+scalar = has size only, such as mass
+vector = has size and direction, such as force
+resultant = one vector that replaces several
+component = one part of a vector, along a chosen direction
+equilibrium = the resultant force is zero
+
+# Linear Motion
+Q: A car starts from rest and accelerates at 3 m/s² for 4 s. How far does it travel, in metres? [2]
+A: 24
+Simple: It starts slowly and becomes faster, so use the formula that adds up all those changing speeds.
+Hint: s = ut + ½at²
+Hint: “From rest” means u = 0.
+Steps: 1. s = 0 + ½ × 3 × 4^2
+2. = 24 m
+Mistake: Forgetting to square the time.
+Level: 2
+Drill: acceleration
+
+Q: A stone falls from rest for 2 s. How fast is it then, in m/s? (g = 10 m/s²) [2]
+A: 20
+Hint: v = u + gt
+Steps: 1. v = 0 + 10 × 2 = 20 m/s
+
+Words: Linear motion
+uniform velocity = the same speed in a straight line
+free fall = only gravity acts
+retardation = negative acceleration
+terminal velocity = the steady speed when air resistance equals the weight
+initial velocity = the velocity at the start, u
+
+# Work and Energy
+Q: A girl carries a pail of 150 N up a slope to a tap tank 4 m higher. How much work does she do against gravity, in J? [2]
+A: 600
+Simple: Only the height counts for the work against gravity, not how long the path is.
+Hint: W = force × distance in the direction of the force.
+Steps: 1. W = 150 × 4 = 600 J
+Drill: work
+
+Q: She needs 20 s for it. What is her power, in W? [1]
+A: 30
+Hint: P = frac{W}{t}
+Steps: 1. 600 ÷ 20 = 30 W
+Drill: work
+
+Words: Work, energy, power
+work = force × distance moved in its direction
+joule = the unit of work and energy
+power = work done in each second
+watt = one joule in one second
+mechanical energy = kinetic and potential energy together
+
+# Machines
+Q: A pulley system has a velocity ratio of 4 and lifts a load of 300 N with an effort of 100 N. What is its efficiency, in percent? [3]
+A: 75
+Simple: A perfect machine gives back all the work you put in. Real ones lose some to friction.
+Hint: First find the mechanical advantage.
+Hint: efficiency = frac{MA}{VR} × 100%
+Steps: 1. MA = 300 ÷ 100 = 3
+2. frac{3}{4} × 100 = 75%
+Level: 2
+Drill: machine
+
+Q: Name two ways to make a machine more efficient. [2]
+A: Oil the moving parts to reduce friction, and use lighter moving parts.
+
+Words: Machines
+mechanical advantage = load ÷ effort
+velocity ratio = distance moved by effort ÷ distance moved by load
+inclined plane = a slope that makes lifting easier
+gear = a wheel with teeth that turns another
+screw = an inclined plane wound round a rod
+
+# Electric Current and Potential Difference (Basic circuit symbols)
+Q: A charge of 30 C passes through a lamp in 60 s. What is the current, in A? [2]
+A: 0.5
+Simple: Count how much charge passes in one second.
+Hint: I = frac{Q}{t}
+Steps: 1. 30 ÷ 60 = 0.5 A
+
+Q: Draw the circuit symbols of a cell, a switch, a lamp, a fixed resistor, an ammeter and a voltmeter. [6]
+Paper: blank
+A: Cell: a long thin line and a short thick one. Switch: a gap with a tilted line. Lamp: a circle with a cross. Resistor: a rectangle. Ammeter: a circle with A. Voltmeter: a circle with V.
+Mistake: Drawing pictures of the real things.
+
+Words: Current and voltage
+coulomb = the unit of charge
+ampere = one coulomb in one second
+potential difference = energy given to each coulomb
+electromotive force = the whole voltage of a cell when no current flows
+conventional current = flows from + to −
+
+# Electrical Resistance (Ohm's Law)
+Q: A resistor has 12 V across it and 0.4 A through it. What is its resistance, in Ω? [2]
+A: 30
+Hint: R = frac{V}{I}
+Steps: 1. 12 ÷ 0.4 = 30 Ω
+Drill: ohm
+
+Q: Resistors of 6 Ω and 3 Ω are joined in parallel. What is the total resistance, in Ω? [2]
+A: 2
+Simple: Two doors let people out faster than one. So the total resistance is less than the smaller one.
+Hint: frac{1}{R} = frac{1}{6} + frac{1}{3}
+Steps: 1. frac{1}{6} + frac{2}{6} = frac{3}{6} = frac{1}{2}
+2. R = 2 Ω
+Mistake: Stopping at frac{1}{2}. That is 1 ÷ R; turn it over.
+Level: 2
+Drill: resistors
+
+Words: Resistance
+Ohm's law = current grows in step with voltage when the temperature stays the same
+ohmic conductor = its graph of V against I is a straight line through 0
+rheostat = a resistor that you can change
+resistivity = how strongly a material resists current
+filament lamp = its resistance grows as it gets hotter
+
+Practical: Current and voltage of a resistor
+Aim: To find the resistance of a resistor and check Ohm's law.
+Safety: Use cells, never the mains. Switch off between readings so that the resistor stays cool.
+Apparatus: two or three cells, a resistor, an ammeter, a voltmeter, a rheostat, a switch, wires
+Method: 1. Join the cells, switch, rheostat, resistor and ammeter in series.
+2. Join the voltmeter across the resistor.
+3. Close the switch and read both meters.
+4. Move the rheostat and take five pairs of readings.
+5. Draw a graph of V against I.
+Observations: V (V) | I (A) | V ÷ I (Ω)
+Conclusion: Is the graph a straight line through the origin? Its gradient is the resistance. Give it with its unit.
+
+# Electric Circuit, Energy and Power
+Q: An iron of 1,000 W is used for 3 hours. One unit costs K150. What does it cost, in kwacha? [3]
+A: 450
+Simple: One unit is one kilowatt for one hour.
+Hint: Change watts to kilowatts.
+Hint: units = kW × hours
+Steps: 1. 1,000 W = 1 kW
+2. 1 × 3 = 3 units
+3. 3 × 150 = K450
+Drill: power
+
+Q: What current does a lamp of 60 W take from 240 V, in A? [2]
+A: 0.25
+Hint: P = VI
+Steps: 1. I = 60 ÷ 240 = 0.25 A
+
+Words: Electricity at home
+kilowatt-hour = one unit on the electricity bill
+live wire = carries the voltage; brown
+neutral wire = completes the circuit; blue
+earth wire = carries current away when something is wrong; green and yellow
+circuit breaker = switches off when the current is too large
+
+# Oscillations and Waves (Characteristics of waves)
+Q: A wave has a frequency of 50 Hz and a wavelength of 6 m. How fast does it travel, in m/s? [2]
+A: 300
+Simple: 50 waves pass every second and each is 6 m long.
+Hint: v = fλ
+Steps: 1. 50 × 6 = 300 m/s
+Drill: wave
+
+Q: Draw a transverse wave and mark one wavelength and the amplitude. [3]
+Paper: grid
+A: The wavelength goes from crest to crest. The amplitude goes from the middle line to a crest, not from the bottom to the top.
+Mistake: Marking the amplitude from trough to crest. That is twice as much.
+
+Words: Waves
+wavelength = the distance from crest to crest
+frequency = waves in each second
+amplitude = the greatest distance from the middle line
+period = the time of one wave
+transverse wave = shakes across the direction of travel
+longitudinal wave = shakes along the direction of travel
+
+# Sound
+Q: A boy claps 170 m from a cliff and hears the echo after 1 s. How fast does sound travel, in m/s? [2]
+A: 340
+Simple: The sound goes to the cliff and also comes back.
+Hint: How far does the sound travel altogether?
+Steps: 1. 2 × 170 = 340 m
+2. 340 ÷ 1 = 340 m/s
+Mistake: Using only 170 m.
+Drill: speed
+
+Q: Why can you not hear a bell ring in an empty jar from which the air was pumped? [1]
+A: Sound needs a material to travel through. Without air nothing carries it to the glass.
+
+Words: Sound
+pitch = how high or low a sound is; it depends on the frequency
+loudness = depends on the amplitude
+echo = sound that comes back from a surface
+ultrasound = too high for people to hear
+vibration = a quick movement to and fro
+resonance = a thing swings strongly because it is pushed at its own frequency

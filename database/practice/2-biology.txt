@@ -1,0 +1,189 @@
+# Human nutrition
+Q: Where does the digestion of starch begin?
+a) in the mouth
+b) in the stomach
+c) in the large intestine
+A: a
+Simple: Chew a piece of nsima for a long time and it begins to taste sweet: starch is turning into sugar.
+Hint: Saliva contains an enzyme.
+Steps: 1. Amylase in saliva starts to break starch down.
+
+Q: Complete: Nsima gives mostly carbohydrates, and beans give mostly ___.
+A: protein / proteins
+Hint: It is the food for growth and repair.
+Steps: 1. Beans, fish, eggs and meat give protein.
+
+Words: Food and digestion
+carbohydrates = give energy
+proteins = for growth and repair
+fats = store energy and keep us warm
+enzyme = breaks food down faster
+villi = tiny fingers that take up food
+peristalsis = waves of muscle that push food along
+fibre = keeps the gut working
+
+Practical: Food tests
+Aim: To find starch and fat in foods from home.
+Safety: Iodine stains skin and clothes. Do not eat foods that were tested.
+Apparatus: small pieces of potato, bread, egg white, groundnut and cucumber; iodine; brown paper; a plate
+Method: 1. Put a drop of iodine on each food and look at the colour.
+2. Rub each food on brown paper and let it dry.
+3. Hold the paper against the light. A clear spot that stays shows fat.
+Observations: food | colour with iodine | spot on paper | starch? | fat?
+Conclusion: Which foods contain starch and which fat? Which two would you put together in a meal, and what is still missing?
+
+# Respiration
+Q: What is the difference between breathing and respiration? [2]
+A: Breathing is moving air in and out of the lungs. Respiration happens in every cell: glucose is broken down to release energy.
+Simple: Breathing is the delivery of oxygen to the house. Respiration is the cooking fire inside.
+Hint: Which one happens in every cell?
+Mistake: Using the two words as if they meant the same.
+
+Q: What do muscles make when they work so hard that there is too little oxygen?
+a) lactic acid
+b) ethanol
+c) starch
+A: a
+Hint: It makes your legs burn.
+Steps: 1. Without oxygen, glucose becomes lactic acid and gives only a little energy.
+
+Words: Releasing energy
+aerobic respiration = with oxygen; gives much energy
+anaerobic respiration = without oxygen; gives little energy
+alveoli = tiny air sacs in the lungs
+diaphragm = the muscle under the lungs
+fermentation = yeast makes alcohol and carbon dioxide
+oxygen debt = the extra oxygen needed after hard work
+
+# Transport in humans
+Q: Which blood vessel carries blood with much oxygen from the lungs to the heart?
+a) pulmonary artery
+b) pulmonary vein
+c) aorta
+A: b
+Simple: Veins bring blood to the heart, arteries take it away. So the one that comes from the lungs is a vein.
+Hint: “Pulmonary” means of the lungs. Does the blood go to the heart or away from it?
+Steps: 1. To the heart: vein
+2. From the lungs: pulmonary vein
+Mistake: Thinking that all veins carry blood without oxygen. This one is special.
+
+Q: A student counts 18 heartbeats in 15 seconds. What is the pulse rate for one minute? [1]
+A: 72
+Hint: How many times does 15 seconds fit into a minute?
+Steps: 1. 18 × 4 = 72
+
+Words: Blood
+red blood cells = carry oxygen
+white blood cells = fight germs
+platelets = help blood to clot
+plasma = the liquid part; carries food and waste
+artery = takes blood away from the heart
+vein = brings blood back to the heart
+capillary = the thinnest vessel, where things are exchanged
+
+Practical: Your pulse
+Aim: To see how exercise changes the heartbeat.
+Safety: Do not take part if you are ill or a doctor told you not to run.
+Apparatus: a watch with seconds
+Method: 1. Sit still for five minutes. Count your pulse for 30 seconds and double it.
+2. Run on the spot for two minutes.
+3. Count your pulse at once, and then after each minute until it is as before.
+Observations: time after exercise (min) | pulse (beats per minute)
+Conclusion: How much did your pulse rise, and how long did it take to come back? Explain why muscles need more blood when they work.
+
+# Reproduction in plants
+Q: What is pollination?
+a) Pollen moves from an anther to a stigma
+b) A seed starts to grow
+c) Pollen joins the egg cell
+A: a
+Hint: Something is carried from one part of a flower to another.
+Steps: 1. Pollination is only the journey of the pollen.
+2. Fertilisation comes later, when the cells join.
+Mistake: Mixing up pollination and fertilisation.
+
+Q: Maize has no bright petals and no smell. How is it pollinated, and how is it built for this? [3]
+A: By the wind. It makes a lot of light pollen in tassels high up, and the long silks of the cobs catch it.
+
+Order: From flower to new plant
+Pollen lands on the stigma
+A tube grows down to the ovule
+The male cell joins the egg cell
+The ovule becomes a seed and the ovary a fruit
+The seed is carried away
+The seed takes up water and germinates
+
+Words: Flowers and seeds
+anther = makes pollen
+stigma = catches pollen
+ovary = becomes the fruit
+ovule = becomes the seed
+germination = a seed begins to grow
+dispersal = seeds are carried away from the parent plant
+
+# Ecology
+Q: Grass → grasshopper → frog → snake. What happens first if all the frogs die?
+a) There are more grasshoppers
+b) There are more snakes
+c) There is more grass
+A: a
+Simple: Nobody is left to eat the grasshoppers, so they multiply. Then the grass becomes less.
+Hint: Who was eaten by frogs?
+Steps: 1. Grasshoppers lose their enemy and increase.
+2. Snakes lose their food and decrease.
+
+Q: In ten squares of 1 m² there are 40 weeds altogether. About how many weeds are there in a garden of 200 m²? [2]
+A: 800
+Hint: How many are in one square metre?
+Steps: 1. 40 ÷ 10 = 4 for each m²
+2. 4 × 200 = 800
+Drill: population
+
+Words: Living together
+producer = makes its own food: a green plant
+consumer = eats other living things
+decomposer = breaks down what is dead
+habitat = the place where something lives
+food web = many food chains joined together
+predator = hunts other animals
+
+# Common diseases in Malawi
+Q: How does malaria pass from one person to another?
+a) through dirty water
+b) through the bite of a female Anopheles mosquito
+c) through the air
+A: b
+Hint: Which insect bites at night?
+Steps: 1. The mosquito takes in the parasite with blood and gives it to the next person.
+
+Q: Give three ways in which a village can fight malaria. [3]
+A: For example: sleep under treated nets, drain standing water, close windows with netting, spray the walls inside houses, and go to the health centre quickly when there is fever.
+
+Words: How diseases spread
+malaria = by a mosquito bite
+cholera = by dirty water and food
+tuberculosis = through the air when someone coughs
+bilharzia = by worms that enter the skin in fresh water
+HIV = by blood, sex, or from mother to child
+vector = an animal that carries a disease
+
+# Excretion
+Q: Which organ makes urine?
+a) the liver
+b) the kidney
+c) the bladder
+A: b
+Hint: The bladder only stores it.
+Steps: 1. The kidneys filter the blood and make urine.
+2. The bladder keeps it until you go to the toilet.
+Mistake: Counting faeces as excretion. Most of it was never inside the cells of the body; getting rid of it is egestion.
+
+Q: Name three organs that excrete waste, and one waste product of each. [3]
+A: Lungs: carbon dioxide. Kidneys: urea in urine. Skin: salts in sweat.
+
+Words: Getting rid of waste
+urea = made in the liver from extra protein
+ureter = the tube from a kidney to the bladder
+urethra = the tube that lets urine out
+sweat = cools the body and carries out salts
+egestion = removing food that was not digested

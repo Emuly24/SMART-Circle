@@ -1,0 +1,169 @@
+# Motion
+Q: A minibus travels from Lilongwe to Salima, 100 km, in 1.25 hours. What is its average speed? Write the unit. [2]
+A: 80 km/h
+Simple: Average speed tells you how far it goes in one hour, if it always went equally fast.
+Hint: speed = frac{distance}{time}
+Steps: 1. v = 100 km ÷ 1.25 h
+2. = 80 km/h
+Mistake: Writing 1 hour 25 minutes for 1.25 h. It is 1 hour 15 minutes.
+Drill: speed
+
+Q: A runner speeds up from 2 m/s to 8 m/s in 3 s. What is the acceleration? Write the unit. [2]
+A: 2 m/s²
+Hint: By how much does the speed grow each second?
+Steps: 1. a = frac{8 − 2}{3}
+2. = 2 m/s²
+Drill: acceleration
+
+Words: Motion
+distance = how far something travels
+displacement = how far from the start, and in which direction
+speed = distance covered in each unit of time
+velocity = speed in a given direction
+acceleration = how quickly the velocity changes
+
+# Energy
+Q: What is the kinetic energy of a ball of 0.4 kg that flies at 10 m/s? Write the unit. [2]
+A: 20 J
+Simple: A moving thing can do work. The faster it moves, the more, and the speed counts twice.
+Hint: KE = ½mv²
+Hint: Square only the speed.
+Steps: 1. v^2 = 100
+2. ½ × 0.4 × 100 = 20 J
+Mistake: Squaring 0.4 × 10.
+Level: 2
+Drill: kinetic
+
+Q: Which energy change happens in a solar lamp while it is charging?
+a) light to electrical to chemical
+b) chemical to light
+c) heat to light
+A: a
+Hint: What goes in, and where is it stored?
+Steps: 1. The panel changes light into electrical energy.
+2. The battery stores it as chemical energy.
+
+Words: Kinds of energy
+kinetic energy = energy of moving things
+potential energy = energy from height or stretching
+chemical energy = energy stored in food, fuel and batteries
+renewable = does not run out, such as sun, wind and water
+conservation of energy = energy is never made or lost, only changed
+
+# Refraction of light
+Q: A straight stick looks bent where it enters water. Why? [2]
+A: Light from the part under water changes direction when it leaves the water, because it travels faster in air. So that part seems to be in another place.
+Simple: When a cart rolls from sand onto a hard road at an angle, one wheel speeds up first and the cart turns. Light does the same.
+Hint: Where does the light change its speed?
+
+Q: Draw how a ray of light passes through a rectangular glass block when it enters at an angle. [3]
+Paper: blank
+A: Going in, the ray bends towards the normal. Going out, it bends away from the normal. The ray that leaves is parallel to the one that came in, but moved to the side.
+Mistake: Forgetting to draw the normals.
+
+Words: Refraction
+refraction = light changes direction when it enters another material
+refractive index = how strongly a material bends light
+critical angle = the angle at which light just cannot leave
+total internal reflection = all the light stays inside
+converging lens = brings rays together
+
+# Static electricity
+Q: A plastic comb is rubbed on dry hair and picks up small pieces of paper. What moved between the hair and the comb?
+a) electrons
+b) protons
+c) atoms
+A: a
+Simple: Rubbing wipes tiny negative bits from one thing to the other.
+Hint: Which particles are on the outside of atoms?
+Steps: 1. Electrons move from the hair to the comb.
+2. The comb becomes negative, the hair positive.
+Mistake: Saying that positive charges move.
+
+Q: Why does a tall building have a lightning conductor? [2]
+A: It is a thick metal strip from above the roof into the ground. It gives the charge an easy way to the earth, so that the current does not pass through the building.
+
+Words: Charges at rest
+charge = positive or negative electricity
+earthing = letting charge flow to the ground
+like charges = push each other away
+unlike charges = pull each other together
+electroscope = shows whether something is charged
+
+# Current electricity
+Q: A current of 0.5 A flows through a lamp with a resistance of 12 Ω. What is the voltage across it? Write the unit. [2]
+A: 6 V
+Simple: Voltage is the push, current is the flow, and resistance is how narrow the pipe is.
+Hint: V = IR
+Steps: 1. V = 0.5 × 12
+2. = 6 V
+Drill: ohm
+
+Q: Two resistors of 4 Ω and 6 Ω are joined in series. What is the total resistance, in Ω? [1]
+A: 10
+Hint: The current must pass both.
+Steps: 1. 4 + 6 = 10 Ω
+Drill: resistors
+
+Words: Current
+current = how much charge flows each second
+voltage = the push that drives the current
+resistance = how hard it is for current to flow
+fuse = a thin wire that melts when the current is too large
+series = one after the other, in a single path
+parallel = side by side, in separate paths
+
+# Pressure in liquids and gases
+Q: What pressure does water make at a depth of 5 m? (density 1,000 kg/m³, g = 10 N/kg) Answer in Pa. [2]
+A: 50000
+Simple: The deeper you dive, the more water lies on top of you.
+Hint: P = hρg
+Steps: 1. P = 5 × 1,000 × 10
+2. = 50,000 Pa
+Drill: liquid-pressure
+
+Q: Why is a dam wall thicker at the bottom than at the top? [2]
+A: The pressure of the water grows with depth, so it pushes hardest at the bottom. The wall must be strongest there.
+
+Words: Pressure
+pressure = force on each unit of area
+pascal = one newton on one square metre
+atmospheric pressure = the push of the air around us
+barometer = measures the pressure of the air
+manometer = compares the pressure of a gas with that of the air
+
+Practical: Holes in a bottle
+Aim: To see how the pressure in water changes with depth.
+Safety: An adult makes the holes. Wipe up water from the floor.
+Apparatus: a tall plastic bottle, a nail, tape, water, a ruler
+Method: 1. Make three equal holes at different heights, one above the other.
+2. Cover them with tape and fill the bottle with water.
+3. Stand it at the edge of a table over a basin and pull off the tape.
+4. Measure how far each jet reaches.
+Observations: depth of hole below the surface (cm) | distance the water reaches (cm)
+Conclusion: Which hole sends the water furthest? What does this tell you about pressure and depth?
+
+# Simple machines
+Q: A lever lifts a load of 300 N with an effort of 100 N. What is its mechanical advantage? [1]
+A: 3
+Simple: It tells you how many times the machine makes your push stronger.
+Hint: MA = frac{load}{effort}
+Steps: 1. 300 ÷ 100 = 3
+Mistake: Writing a unit. Newtons divided by newtons leave only a number.
+Drill: machine
+
+Q: In a wheelbarrow, where is the load?
+a) between the pivot and the effort
+b) between the effort and the handles
+c) at the pivot
+A: a
+Hint: The pivot is the wheel, and you lift at the handles.
+Steps: 1. Wheel (pivot), then load, then hands (effort): a lever of the second class.
+
+Words: Machines
+effort = the force you put in
+load = the force you move or lift
+pivot = the point about which a lever turns
+velocity ratio = how far the effort moves for each metre the load moves
+efficiency = how much of the work put in is useful
+pulley = a wheel with a rope in its groove

@@ -1,0 +1,179 @@
+# Soil chemistry
+Q: A soil has a pH of 4.8. What should the farmer add for maize?
+a) sulphur
+b) lime
+c) more ammonium fertiliser
+A: b
+Simple: Lime works on a sour soil as ash or soda works on a sour stomach.
+Hint: Maize likes a pH of about 5.5 to 7. Is this soil too acidic or too alkaline?
+Steps: 1. pH 4.8 is too acidic.
+2. Lime makes it less acidic.
+
+Q: Name two ways in which soil becomes acidic. [2]
+A: Heavy rain washes out calcium and magnesium (leaching), and many years of ammonium fertiliser make the soil acidic.
+
+Words: Soil chemistry
+soil pH = how acidic or alkaline a soil is
+cation exchange = soil grains hold and swap nutrients
+leaching = water washes nutrients down out of reach
+macronutrients = needed in large amounts: N, P, K, Ca, Mg, S
+micronutrients = needed in tiny amounts, such as zinc and boron
+saline soil = a soil with too much salt
+
+Practical: Is your soil acidic?
+Aim: To compare the pH of two soils.
+Safety: Wash your hands after touching soil and chemicals.
+Apparatus: two soil samples, clean (distilled or rain) water, two jars, litmus or universal indicator paper, or a home-made indicator
+Method: 1. Mix one part of soil with two parts of water.
+2. Stir for two minutes and let it settle.
+3. Dip the indicator into the clear water on top.
+4. Compare the colour with the chart.
+Observations: soil from | colour | pH or acidic, neutral, alkaline
+Conclusion: Which soil needs lime? Which crops in your area grow well on it?
+
+# Crop improvement
+Q: Why should a farmer not keep the grain of hybrid maize as seed?
+a) It does not grow at all
+b) The next plants are uneven and yield less
+c) It is poisonous
+A: b
+Simple: The strength of a hybrid lasts one generation, as the parents’ features get mixed again in the next.
+Hint: What happens to hybrid vigour in the second generation?
+
+Q: Describe the steps of mass selection. [3]
+A: Choose many of the best plants in the field, mix their seed and plant it. Choose the best plants again, and repeat this for several seasons.
+
+Words: Better plants
+selection = keeping seed from the best plants
+hybrid vigour = the offspring does better than both parents
+emasculation = taking off the anthers before crossing
+pure line = all plants are the same and stay the same
+tissue culture = growing plants from small pieces in a laboratory
+variety = a kind of crop with its own features
+
+# Crop rotation and farming systems
+Q: Which rotation is best?
+a) maize → maize → maize
+b) maize → groundnuts → cotton
+c) tobacco → tomatoes → potatoes
+A: b
+Hint: Look for a legume. Avoid crops of one family after each other.
+Steps: 1. Tobacco, tomatoes and potatoes belong to one family and share diseases.
+2. Groundnuts add nitrogen.
+
+Q: Name three things to think about when you plan a rotation. [3]
+A: For example: shallow and deep roots take turns, a legume is included, plants of one family do not follow each other, and heavy feeders come after a legume.
+
+Words: Farming systems
+monocropping = the same crop year after year
+crop rotation = crops take turns on a field
+fallow = land is left to rest
+agroforestry = trees and crops together
+conservation agriculture = little digging, covered soil, and rotation
+shifting cultivation = moving to new land when the old is tired
+
+# Irrigation and drainage
+Q: A pump gives 2 litres each second. How many cubic metres does it give in one hour? (1 m³ = 1,000 litres) [3]
+A: 7.2
+Hint: How many seconds has an hour?
+Steps: 1. 2 × 3,600 = 7,200 litres
+2. 7,200 ÷ 1,000 = 7.2 m³
+Level: 2
+Drill: units
+
+Q: Which irrigation method wastes the least water?
+a) flooding
+b) drip irrigation
+c) furrow irrigation
+A: b
+Hint: Which one brings water only to the roots?
+
+Words: Water on the farm
+drip irrigation = water drops slowly at each plant
+sprinkler = spreads water like rain
+furrow irrigation = water runs between the ridges
+waterlogging = the soil is full of water and roots get no air
+drain = a channel that takes extra water away
+treadle pump = a pump worked with the feet
+
+# Cash crop production
+Q: Why are the tops of tobacco plants broken off?
+a) so that the leaves grow larger and heavier
+b) so that they flower earlier
+c) so that they need no fertiliser
+A: a
+Simple: The plant would spend its food on flowers and seeds. Without them, it goes into the leaves.
+Hint: What does the farmer sell?
+
+Q: Give two reasons why Malawi should grow more cash crops than tobacco alone. [2]
+A: For example: when the price of one crop falls, another still brings money; fewer people smoke; and growing one crop all the time tires the soil and spreads diseases.
+
+Words: Cash crops
+topping = breaking off the flower of tobacco
+suckering = taking off side shoots
+curing = drying tobacco leaves with care
+ginning = separating cotton from its seed
+ratoon crop = sugar cane that grows again from the old roots
+plucking = picking tea: two leaves and a bud
+
+# Livestock nutrition
+Q: A cow of 400 kg eats dry matter of 2.5% of its weight each day. How many kilograms is that? [2]
+A: 10
+Hint: Find 1% first.
+Steps: 1. 1% of 400 kg = 4 kg
+2. 2.5 × 4 = 10 kg
+Drill: percentage
+
+Q: What is the difference between a maintenance ration and a production ration? [2]
+A: A maintenance ration only keeps the animal alive and at the same weight. A production ration is given on top of it, for milk, growth, eggs or work.
+
+Words: Feeding animals
+roughage = feed with much fibre, such as grass and hay
+concentrate = feed with much energy or protein
+ration = the feed for one animal for one day
+silage = green feed kept without air
+rumen = the largest part of a cow’s stomach
+mineral lick = a block that gives salt and minerals
+digestibility = how much of a feed the animal can use
+
+# Farm structures
+Q: In which direction should the long sides of a poultry house face in Malawi?
+a) north and south
+b) east and west
+c) it does not matter
+A: a
+Simple: The sun rises in the east and sets in the west. So only the short ends should look there.
+Hint: Where does the hot morning and afternoon sun come from?
+Steps: 1. The house runs from east to west.
+2. Its long sides face north and south, so less sun shines in.
+
+Q: Name four features of a good grain store. [4]
+A: It is dry, it lets air through, rats cannot climb in (metal guards on the legs), it is raised from the ground, it is easy to clean, and its roof does not leak.
+
+Words: Buildings and fences
+foundation = carries the whole building
+dip tank = where cattle are treated against ticks
+crush = a narrow passage that holds an animal still
+farrowing pen = where a sow has her piglets
+rat guard = metal round a pole that rats cannot pass
+damp-proof course = keeps water from rising in walls
+
+# Agricultural economics
+Q: Many tomatoes reach the market on the same day. What happens to the price?
+a) It rises
+b) It falls
+c) It stays the same
+A: b
+Simple: When everybody has tomatoes, each seller must offer a better price to find a buyer.
+Hint: More supply, the same demand.
+
+Q: A farmer adds bags of fertiliser one by one. The harvest grows by 8, then 5, then 2, then 0 bags of maize. What is this law called, and what does it tell the farmer? [3]
+A: The law of diminishing returns. Each extra bag brings less, so the farmer should stop when an extra bag costs more than the maize it brings.
+
+Words: Economics
+demand = how much people want to buy at a price
+supply = how much sellers offer at a price
+opportunity cost = what you give up when you choose
+fixed costs = stay the same however much you produce
+variable costs = grow when you produce more
+capital = money, tools and buildings used to produce

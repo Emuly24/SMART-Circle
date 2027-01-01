@@ -1,0 +1,194 @@
+# Introduction to biology
+Q: Which of these is studied in biology?
+a) how rocks are made
+b) how a maize plant grows
+c) how a radio works
+A: b
+Simple: “Bio” means life. Biology asks how living things are built and how they live.
+Hint: Which one is alive?
+Steps: 1. Maize is a living thing.
+
+Q: Give two reasons why biology is useful to a farmer. [2]
+A: For example: to know what plants need to grow, to fight pests and diseases, to keep animals healthy, or to choose better seed.
+
+Words: Parts of biology
+botany = the study of plants
+zoology = the study of animals
+ecology = how living things and their surroundings affect each other
+microbiology = the study of very small living things
+genetics = how features pass from parents to children
+
+# Characteristics of living things
+Q: A car moves, uses fuel and gives off gases. Why is it not a living thing? [2]
+A: It does not grow, does not reproduce, and does not respond to its surroundings by itself. A living thing shows all seven characteristics.
+Simple: One sign of life is not enough. All seven must be there.
+Hint: Go through the seven characteristics and look for those that are missing.
+Mistake: Saying “because it is made of metal”. What counts is what it does.
+
+Q: A plant on a window sill bends towards the light. Which characteristic does this show?
+a) excretion
+b) sensitivity
+c) reproduction
+A: b
+Hint: It notices something and reacts.
+Steps: 1. Reacting to light is sensitivity.
+
+Words: Seven signs of life
+movement = changing place or position
+respiration = getting energy from food
+sensitivity = noticing changes and reacting
+growth = becoming larger for good
+reproduction = making young ones
+excretion = getting rid of waste made in the body
+nutrition = taking in or making food
+
+# Cells
+Q: Which part do plant cells have that animal cells do not?
+a) nucleus
+b) cell wall
+c) cell membrane
+A: b
+Simple: Plants have no bones. Strong walls round each cell keep them upright.
+Hint: Three things are special to plant cells: cell wall, chloroplasts, a large vacuole.
+Steps: 1. Both kinds have a nucleus and a membrane. Only plants have a cell wall.
+
+Q: Draw a plant cell and label six parts. [6]
+Paper: blank
+A: A box with a double outline (cell wall and cell membrane), cytoplasm, a nucleus near the side, a large vacuole in the middle and some chloroplasts. Lines are drawn with a ruler and do not cross.
+Mistake: Arrows that end beside the part instead of touching it.
+
+Words: Parts of a cell
+nucleus = controls what the cell does
+cell membrane = decides what goes in and out
+cytoplasm = the jelly where the work of the cell happens
+chloroplast = makes food with the help of light
+vacuole = a store of cell sap
+mitochondrion = releases energy from food
+tissue = many cells of the same kind that work together
+
+# Using a microscope
+Q: The eyepiece magnifies 10 times and the objective 40 times. What is the total magnification? [1]
+A: 400
+Simple: The second lens enlarges what the first has enlarged already, so you multiply.
+Hint: Multiply the two.
+Steps: 1. 10 × 40 = 400
+Mistake: Adding them: 50.
+
+Q: A cell is 0.05 mm wide. In a drawing it is 20 mm wide. What is the magnification of the drawing? [2]
+A: 400
+Hint: magnification = frac{size of the drawing}{real size}
+Steps: 1. 20 ÷ 0.05 = 400
+Drill: magnification
+
+Order: Look at an onion cell
+Peel a thin skin from an onion
+Lay it flat in a drop of water on a slide
+Add a drop of iodine
+Lower the cover slip slowly so that no bubbles are caught
+Start with the lowest objective
+Focus, and then turn to a higher one
+
+Words: The microscope
+eyepiece = the lens you look through
+objective = the lens above the slide
+stage = holds the slide
+mirror = sends light through the slide
+coarse focus = moves it quickly, for the low power
+fine focus = makes the picture sharp
+
+# Classification of living things
+Q: A bat has hair, flies, and feeds its young on milk. What is it?
+a) a bird
+b) a mammal
+c) an insect
+A: b
+Simple: Do not look at what an animal can do. Look at how its body is built and how it feeds its young.
+Hint: Which group feeds its young on milk?
+Steps: 1. Hair and milk: a mammal
+Mistake: Choosing “bird” because it flies.
+
+Q: Name the five groups of vertebrates and give one Malawian example of each. [5]
+A: For example: fish (chambo), amphibians (frog), reptiles (crocodile), birds (fish eagle), mammals (hippo).
+
+Words: Groups
+vertebrate = has a backbone
+invertebrate = has no backbone
+insect = six legs and three body parts
+arachnid = eight legs, such as a spider
+species = living things that can have fertile young together
+key = questions that lead you to the name of a living thing
+
+# Nutrition in plants
+Q: A leaf is tested with iodine and turns blue-black. What does it contain?
+a) protein
+b) starch
+c) fat
+A: b
+Simple: Plants make sugar in the light and store it as starch. Iodine shows where the store is.
+Hint: Iodine is the test for one food.
+Steps: 1. Blue-black with iodine means starch.
+
+Q: Write the word equation for photosynthesis. [3]
+A: carbon dioxide + water → glucose + oxygen (with light and chlorophyll)
+Mistake: Writing light as a substance. It gives the energy and stands above the arrow.
+
+Words: Food for plants
+photosynthesis = making food with light
+chlorophyll = the green colour that catches light
+stomata = tiny holes in the leaf for gases
+glucose = the sugar that is made
+nitrogen = a mineral for green leaves; without it they turn yellow
+
+Practical: Does a leaf need light?
+Aim: To show that a leaf makes starch only where light reaches it.
+Safety: Alcohol catches fire easily. Heat it only in a water bath, with the flame put out first, and only with your teacher.
+Apparatus: a potted plant, black paper, clips, hot water, alcohol, iodine, a white plate
+Method: 1. Keep the plant in the dark for two days.
+2. Cover a part of one leaf with black paper.
+3. Put the plant in the sun for a day.
+4. Dip the leaf in hot water, then take out its green colour in warm alcohol.
+5. Rinse it and drop iodine on it.
+Observations: part of the leaf | colour with iodine | starch?
+Conclusion: Where was starch made? Why was the plant kept in the dark first?
+
+# Organisation of the human body
+Q: Put in order from the smallest to the largest: organ, cell, system, tissue.
+a) cell, tissue, organ, system
+b) tissue, cell, organ, system
+c) cell, organ, tissue, system
+A: a
+Simple: Bricks make a wall, walls make a room, rooms make a house.
+Hint: What is everything made of?
+Steps: 1. Cells → tissue → organ → system → body
+
+Q: Which system do the heart, blood and blood vessels belong to, and what does it do? [2]
+A: The circulatory system. It carries oxygen, food and waste round the body.
+
+Words: Systems
+digestive system = breaks down food
+respiratory system = takes in oxygen
+nervous system = carries messages
+skeletal system = supports and protects
+excretory system = removes waste
+circulatory system = carries things in the blood
+
+# Health and hygiene
+Q: Why should you wash your hands with soap after using the toilet? [2]
+A: Germs from faeces stay on the hands and get into the mouth with food. Soap loosens them so that the water takes them away. This prevents cholera and diarrhoea.
+Simple: Germs are too small to see, so clean-looking hands may still carry them.
+Hint: What could be on your hands that you cannot see?
+
+Q: Which disease is caused by a lack of vitamin C?
+a) scurvy
+b) malaria
+c) kwashiorkor
+A: a
+Hint: Malaria comes from a parasite, and kwashiorkor from a lack of protein.
+Steps: 1. Scurvy: bleeding gums from too little vitamin C
+
+Words: Staying well
+hygiene = keeping clean to stay healthy
+pathogen = a germ that causes disease
+balanced diet = the right amounts of all food groups
+vaccination = trains the body to fight a disease
+sanitation = clean toilets and safe removal of waste

@@ -1,0 +1,190 @@
+# Agriculture and its importance in Malawi
+Q: Which crop earns Malawi the most money from other countries?
+a) tobacco
+b) maize
+c) cassava
+A: a
+Hint: Maize is mostly eaten at home.
+Steps: 1. Tobacco is the main export, followed by tea and sugar.
+
+Q: Give three ways in which agriculture helps your district. [3]
+A: For example: it gives food, work and income, and raw materials for factories, such as cotton and sugar cane.
+
+Words: Kinds of farming
+subsistence farming = growing food mostly for the family
+commercial farming = growing to sell
+mixed farming = crops and animals on one farm
+cash crop = a crop grown to be sold
+food crop = a crop grown to be eaten
+export = selling to other countries
+
+# Farm tools and equipment
+Q: Which tool is best for making ridges?
+a) a hoe
+b) a rake
+c) a sickle
+A: a
+Hint: A rake levels and a sickle cuts.
+
+Q: How should you look after a hoe so that it lasts? Give three points. [3]
+A: Clean off the soil after work, dry it and oil the blade, keep it sharp, make sure the handle is tight, and store it in a dry place.
+Simple: Water and soil that stay on iron make it rust.
+Hint: What makes iron rust?
+
+Words: Tools and their work
+rake = levels the soil and gathers stones
+panga knife = cuts branches
+watering can = gives water gently to seedlings
+sprayer = puts chemicals on plants
+trowel = lifts seedlings when transplanting
+wheelbarrow = carries soil and manure
+
+# Soil
+Q: Which soil holds the most water?
+a) sandy soil
+b) clay soil
+c) loam
+A: b
+Simple: Clay has very tiny grains with tiny gaps that hold on to water. Sand has large gaps and lets it run through.
+Hint: Which one has the smallest grains?
+Mistake: Thinking that holding most water means best for crops. Clay can become too wet; loam is usually best.
+
+Q: Name the four main things that soil is made of. [4]
+A: Mineral grains, humus (organic matter), water and air.
+
+Words: Soil
+humus = dark rotted plant and animal matter
+loam = a good mixture of sand, silt and clay
+topsoil = the dark upper layer where most roots live
+subsoil = the layer below the topsoil
+texture = how large the grains are
+drainage = how easily water passes through
+
+Practical: What is in your soil?
+Aim: To see the parts of a soil and compare two soils.
+Safety: Wash your hands after touching soil. Keep the glass away from the edge.
+Apparatus: two clear bottles with lids, soil from two places, water, a ruler
+Method: 1. Fill a third of each bottle with one soil.
+2. Add water until it is nearly full and close it.
+3. Shake for one minute and let it stand until the next day.
+4. Measure the height of each layer. Sand is at the bottom, then silt, then clay. Humus floats.
+Observations: soil from | sand (cm) | silt (cm) | clay (cm) | humus
+Conclusion: Which soil has more sand and which more clay? Which would you choose for vegetables, and why?
+
+# Growing crops
+Q: Rows of maize are 75 cm apart, with one plant every 25 cm. How many square metres does one plant have? [2]
+A: 0.1875
+Simple: Each plant owns a small rectangle of ground.
+Hint: Change to metres: 0.75 m and 0.25 m
+Steps: 1. 0.75 × 0.25 = 0.1875 m²
+Drill: farm-area
+
+Q: Why should you plant maize with the first good rains? [2]
+A: The crop then has water for as long as possible while it grows, and it also uses the nitrogen that the first rains set free in the soil.
+
+Order: From field to store
+Clear the land
+Make ridges
+Plant with the first good rains
+Weed and add fertiliser
+Harvest when the cobs are dry
+Shell and dry the grain
+Store it in a dry, clean place
+
+Words: Crop work
+spacing = the distance between plants and rows
+thinning = taking out extra seedlings
+weeding = removing unwanted plants
+mulching = covering the soil with dry grass
+transplanting = moving seedlings from the nursery to the field
+germination test = finding out how many seeds grow
+
+# Vegetable production
+Q: Why are tomato seedlings grown in a nursery first?
+a) The small plants can be watched and protected
+b) They need no water there
+c) They never need transplanting
+A: a
+Hint: Where is it easier to look after a thousand tiny plants?
+
+Q: How do you prepare seedlings for life in the field in the last week? [2]
+A: Harden them off: give them less water and more sun little by little, so that they become strong.
+Simple: Nobody goes from the bed straight into a race.
+
+Words: In the vegetable garden
+nursery = a small bed for young plants
+hardening off = making seedlings strong before transplanting
+staking = tying a plant to a stick
+pruning = cutting off extra shoots
+top dressing = giving fertiliser while the plant grows
+succession planting = planting a little every few weeks
+
+# Livestock and their uses
+Q: Which animal gives both milk and manure, and can pull a cart?
+a) a hen
+b) an ox or cow
+c) a rabbit
+A: b
+Hint: Which one is strong enough to pull?
+
+Q: Name three things besides meat that farm animals give us. [3]
+A: For example: milk, eggs, skins, wool, manure, power for carts and ploughs, and money when they are sold.
+
+Words: Animals on the farm
+ruminant = has four parts to its stomach and chews the cud
+non-ruminant = has a simple stomach, such as a pig
+draught animal = pulls a plough or cart
+dairy cattle = kept for milk
+beef cattle = kept for meat
+hide = the skin of a large animal
+
+# Poultry production
+Q: A farmer has 40 hens, and 30 of them lay an egg each day. What is the laying percentage? [2]
+A: 75
+Hint: What fraction of the hens lays?
+Steps: 1. frac{30}{40} × 100 = 75%
+
+Q: Why must a brooder for day-old chicks be warm? [2]
+A: Chicks have only soft down and cannot keep themselves warm. When they are cold they crowd together, and some are crushed or fall ill.
+Simple: Watch the chicks: if they huddle they are cold, if they move far from the lamp they are too hot.
+Hint: What covers a chick’s body?
+
+Words: Poultry
+broiler = a chicken kept for meat
+layer = a hen kept for eggs
+brooder = a warm place for chicks
+litter = dry material on the floor
+Newcastle disease = a deadly virus; chickens can be vaccinated
+free range = birds walk about and find part of their food
+
+# Weather and farming
+Q: Which instrument measures rainfall?
+a) a rain gauge
+b) a thermometer
+c) a wind vane
+A: a
+
+Q: A rain gauge shows 12 mm on Monday, 0 mm on Tuesday and 21 mm on Wednesday. What is the total, in mm? [1]
+A: 33
+Within: 0
+Hint: Add the three days.
+Steps: 1. 12 + 0 + 21 = 33 mm
+
+Words: Weather
+weather = what the air is like today
+climate = the usual weather over many years
+humidity = how much water vapour is in the air
+dry spell = days without rain in the rainy season
+wind vane = shows where the wind comes from
+frost = frozen dew that kills plants
+
+Practical: A rain gauge from a bottle
+Aim: To measure the rain at your home.
+Safety: Ask an adult to cut the bottle, and cover the sharp edge with tape.
+Apparatus: a straight plastic bottle, a knife, tape, a ruler, a few stones
+Method: 1. Cut off the top third, turn it over and put it into the bottle as a funnel.
+2. Put stones in the bottom and add water up to a line. Call this line zero.
+3. Fix the ruler to the side and stand the bottle in the open, away from trees and roofs.
+4. Read it every morning at the same time and pour the water out down to zero.
+Observations: day | rain (mm)
+Conclusion: Which was the wettest day? Has enough rain fallen to plant? (Farmers often wait for about 25 mm within a few days.)

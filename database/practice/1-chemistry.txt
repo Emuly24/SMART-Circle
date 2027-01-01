@@ -1,0 +1,214 @@
+# Introduction to chemistry and laboratory safety
+Q: Some acid splashes on your hand. What do you do first?
+a) Wash it with plenty of running water
+b) Rub it dry with a cloth
+c) Put a strong base on it
+A: a
+Simple: Water carries the acid away before it can burn. Every second counts.
+Hint: What takes the acid away at once and harms nobody?
+Steps: 1. Rinse under running water for several minutes.
+2. Tell the teacher.
+Mistake: Putting a base on it: that burns as well and makes heat.
+
+Q: Why must you never taste a chemical in the laboratory, even if it looks like salt? [1]
+A: Many dangerous substances look like harmless ones, and even a little can poison you.
+
+Words: Danger signs
+flammable = catches fire easily
+corrosive = eats away skin and metal
+toxic = poisonous
+irritant = makes skin or eyes sore
+oxidising = makes other things burn more strongly
+goggles = protect your eyes
+
+# Laboratory apparatus
+Q: Which one measures 25 cm³ of a liquid most exactly?
+a) a beaker
+b) a pipette
+c) a test tube
+A: b
+Hint: Which one is made to deliver one exact volume?
+Steps: 1. A pipette has one mark for exactly 25 cm³.
+2. The marks of a beaker are only rough.
+
+Q: Draw a beaker on a tripod with a gauze, heated by a Bunsen burner. Name the parts. [4]
+Paper: blank
+A: A simple outline, as if cut in half: burner below, tripod, gauze on top, beaker with liquid on the gauze. Straight lines with names, and no shading.
+Mistake: Drawing it like a photo. Scientific drawings are simple outlines.
+
+Words: What is it for?
+Bunsen burner = heats things with a flame
+tripod stand = holds what is heated
+filter funnel = holds the filter paper
+measuring cylinder = measures the volume of liquids
+evaporating dish = dries a solution
+tongs = hold hot things
+burette = lets out measured drops of liquid
+
+# Matter and its states
+Q: Water boils in a pot. What are the bubbles made of?
+a) air
+b) water vapour
+c) hydrogen and oxygen
+A: b
+Simple: Boiling only pushes the water particles apart. They are still water.
+Hint: Boiling is a change of state, not a new substance.
+Steps: 1. Liquid water becomes gas inside the liquid.
+Mistake: Thinking that water splits into hydrogen and oxygen.
+
+Q: Why does the smell of cooking reach the next house? [2]
+A: Particles from the food spread through the air by diffusion, from where there are many to where there are few.
+
+Words: States and changes
+solid = keeps its shape and volume
+liquid = keeps its volume but takes the shape of its container
+gas = fills all the space it has
+melting point = the temperature at which a solid becomes liquid
+boiling point = the temperature at which a liquid boils
+sublimation = solid straight to gas
+
+# Elements, compounds and mixtures
+Q: Which of these is a compound?
+a) air
+b) iron
+c) water
+d) soil
+A: c
+Simple: In a compound different atoms are tightly joined, always in the same numbers. In a mixture they only lie beside each other.
+Hint: Which one has a formula with two kinds of atoms?
+Steps: 1. Water is H_2O: hydrogen and oxygen joined together.
+2. Iron is an element; air and soil are mixtures.
+
+Q: Give two differences between a mixture and a compound. [2]
+A: A mixture can be separated by simple means such as filtering; a compound only by a chemical reaction. In a mixture the parts keep their properties; a compound has new ones.
+
+Words: Pure or not
+element = only one kind of atom
+compound = two or more elements joined chemically
+mixture = substances together that are not joined
+atom = the smallest part of an element
+molecule = two or more atoms joined together
+alloy = a mixture of metals, such as brass
+
+# Separation of mixtures
+Q: How do you get salt back from salt water?
+a) filtration
+b) evaporation
+c) with a magnet
+A: b
+Simple: The salt particles are far too small for a filter. But salt does not fly away when the water does.
+Hint: The salt is dissolved. Would it stay in the filter paper?
+Steps: 1. Heat the solution. The water leaves as vapour and the salt stays.
+Mistake: Choosing filtration. Dissolved things pass through the paper.
+
+Q: Sand, salt and iron filings are mixed. Describe how you would separate all three. [4]
+A: Take out the iron filings with a magnet. Add water and stir, so that the salt dissolves. Filter: the sand stays in the paper. Evaporate the water from the filtrate, and the salt is left.
+Level: 2
+
+Order: Separate sand and salt
+Add water and stir
+Pour the mixture through filter paper
+Wash the sand with a little clean water
+Heat the filtrate until crystals appear
+Let the rest of the water dry off slowly
+
+Words: Ways to separate
+filtration = a solid that does not dissolve from a liquid
+evaporation = a dissolved solid from a liquid
+distillation = a pure liquid from a solution
+chromatography = colours from an ink
+decanting = pouring off a liquid from what has settled
+separating funnel = two liquids that do not mix
+
+Practical: The colours in ink
+Aim: To find out how many colours are in a black pen.
+Apparatus: a strip of filter paper or white tissue, a felt pen that runs in water, a glass, a little water, a pencil, a stick
+Safety: Nothing here is dangerous. Protect your clothes from the ink.
+Method: 1. Draw a pencil line 2 cm from the end of the strip.
+2. Put a small dot of ink on the line and let it dry.
+3. Hang the strip in the glass so that the end touches the water but the dot does not.
+4. Wait until the water has nearly reached the top.
+5. Measure how far each colour moved.
+Observations: colour | distance moved (cm)
+Conclusion: Is black ink a pure substance or a mixture? How do you know? Why was the line drawn with a pencil?
+
+# Physical and chemical changes
+Q: Which one is a chemical change?
+a) ice melts
+b) a nail rusts
+c) sugar dissolves in tea
+A: b
+Simple: After a chemical change there is something new that was not there before.
+Hint: In which case is there a new substance?
+Steps: 1. Rust is a new substance, made from iron, oxygen and water.
+
+Q: Name three signs of a chemical change. [3]
+A: For example: a gas is given off, the colour changes, heat or light is given out, a solid appears in a liquid, or it is hard to get the first substances back.
+
+Words: Changes
+physical change = no new substance is made
+chemical change = a new substance is made
+reactant = what you start with
+product = what is made
+precipitate = a solid that appears when two solutions are mixed
+reversible = can go back easily
+
+# Air and burning
+Q: About what percentage of the air is oxygen? [1]
+A: 21
+Within: 5%
+Hint: It is about one fifth.
+Steps: 1. Nitrogen 78%, oxygen 21%, other gases 1%
+Mistake: Thinking that air is mostly oxygen.
+
+Q: Why does sand put out a small fire? [2]
+A: It covers the fire and keeps the air away. Without oxygen nothing burns.
+Simple: A fire needs three friends: fuel, heat and oxygen. Take one away and it dies.
+Hint: Which of the three does sand take away?
+
+Words: Burning and rusting
+combustion = burning with oxygen
+fire triangle = fuel, heat and oxygen
+rusting = iron reacts with water and oxygen
+galvanising = covering iron with zinc
+soot = carbon from fuel that does not burn completely
+carbon monoxide = a poisonous gas from a fire with too little air
+
+Practical: What makes nails rust?
+Aim: To find out what iron needs in order to rust.
+Safety: Nails are sharp. Wash your hands afterwards.
+Apparatus: three clean nails, three glasses or jars with lids, water, boiled water, cooking oil
+Method: 1. Jar 1: a nail in ordinary water.
+2. Jar 2: a nail in water that was boiled and cooled, with oil on top.
+3. Jar 3: a nail in a dry closed jar.
+4. Look at them every day for a week.
+Observations: day | water and air | water only | air only
+Conclusion: In which jar did the nail rust? What two things does rusting need? How does paint protect iron?
+
+# Water
+Q: How do you test whether a clear liquid contains water?
+a) White anhydrous copper sulphate turns blue
+b) It puts out a flame
+c) Limewater turns milky
+A: a
+Hint: Which substance changes its colour with water?
+Steps: 1. Anhydrous copper sulphate is white and turns blue with water.
+2. This shows that there is water, not that it is pure. Pure water boils at 100 °C.
+
+Q: Describe two ways to make river water safer to drink at home. [2]
+A: Let it settle and pour it through a clean cloth, then boil it for some minutes, or add the right amount of chlorine (such as WaterGuard) and wait as the label says.
+
+Order: How a town cleans its water
+Large things are held back by screens
+The mud settles in tanks
+The water passes through sand and gravel
+Chlorine is added to kill germs
+It is pumped to tanks and taps
+
+Words: Water
+solvent = a liquid that dissolves other things
+solute = what is dissolved
+hard water = makes little foam with soap
+soft water = makes much foam with soap
+water cycle = evaporation, clouds, rain, rivers
+chlorination = adding chlorine to kill germs

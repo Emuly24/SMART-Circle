@@ -1,0 +1,314 @@
+# Indices
+Q: Simplify x^5 × x^3. Which power of x is it? [1]
+A: 8
+Simple: x^5 is five x’s multiplied together. Three more make eight.
+Hint: Write all the x’s out.
+Steps: 1. Same base, multiplied: add the powers
+2. 5 + 3 = 8, so it is x^8
+Mistake: Multiplying the powers to get x^{15}.
+Drill: indices
+
+Q: What is 2^{−3}? Write it like 1/5. [2]
+A: 1/8
+Hint: A negative power means “one over”.
+Steps: 1. 2^{−3} = frac{1}{2^3}
+2. = frac{1}{8}
+Mistake: Writing −8 or −6. The minus sign turns the number over; it does not make it negative.
+Level: 2
+
+Words: Powers
+base = the number that is multiplied by itself
+index = the small number that says how many times
+power of zero = always 1, for any base except 0
+reciprocal = one divided by the number
+standard form = a number from 1 up to 10, times a power of ten
+
+# Factorisation
+Q: Factorise x^2 + 7x + 12 = (x + a)(x + b). Write your answer as (x + 3)(x + …): what is the missing number? [2]
+A: 4
+Simple: Look for two numbers that multiply to the last number and add up to the middle one.
+Hint: Which pairs multiply to 12?
+Hint: Which of them add up to 7?
+Steps: 1. Pairs for 12: 1 and 12, 2 and 6, 3 and 4
+2. 3 + 4 = 7
+3. x^2 + 7x + 12 = (x + 3)(x + 4)
+Sample: 3 × 4 = 12 and 3 + 4 = 7 // find the two numbers
+x^2 + 7x + 12 = (x + 3)(x + 4) // put one in each bracket
+x^2 + 4x + 3x + 12 ✓ // expand to check
+Mistake: Choosing 2 and 6: they multiply to 12 but add up to 8.
+Drill: factorise
+
+Q: Factorise completely 6ab + 9a. [2]
+A: 3a(2b + 3)
+Hint: What goes into both terms?
+Steps: 1. Both have 3 and a.
+2. 6ab ÷ 3a = 2b and 9a ÷ 3a = 3
+3. 3a(2b + 3)
+Mistake: Taking out only 3 and leaving 3(2ab + 3a). “Completely” means nothing common is left.
+
+Words: Factors
+factorise = write as a product
+common factor = something that divides every term
+difference of two squares = a^2 − b^2 = (a + b)(a − b)
+trinomial = an expression with three terms
+expand = the opposite of factorise
+
+# Simultaneous linear equations
+Q: 2 pens and 1 ruler cost K900. 1 pen and 1 ruler cost K600. What does one pen cost, in kwacha? [3]
+A: 300
+Simple: Both shoppers bought one ruler. The one who paid more has one more pen, so the difference is the price of a pen.
+Hint: Call the prices p and r: 2p + r = 900 and p + r = 600.
+Hint: Take the second equation from the first.
+Steps: 1. (2p + r) − (p + r) = 900 − 600
+2. p = 300
+3. r = 600 − 300 = 300
+Sample: 2p + r = 900 (1) // one equation for each shopper
+p + r = 600 (2) // number them
+(1) − (2): p = 300 // the rulers cancel
+r = 600 − 300 = 300 // put p into (2)
+Level: 2
+Drill: simultaneous
+
+Order: Solve two equations by elimination
+Number the two equations
+Multiply one of them, if needed, so that one letter has the same number in both
+Add or subtract to remove that letter
+Solve the equation that is left
+Put the value into one of the first equations to find the other letter
+Check both values in the other equation
+
+Words: Two equations
+simultaneous = true at the same time
+elimination = removing one letter by adding or subtracting
+substitution = putting an expression in the place of a letter
+point of intersection = where the two lines cross on a graph
+
+# Pythagoras' theorem
+Q: The two short sides of a right-angled triangle are 6 cm and 8 cm. Find the longest side. Write the unit. [3]
+A: 10 cm
+Simple: Draw a square on each side. The two small squares together are as big as the large one.
+Hint: a^2 + b^2 = c^2
+Hint: 36 + 64 = 100
+Steps: 1. c^2 = 6^2 + 8^2 = 36 + 64 = 100
+2. c = √100 = 10 cm
+Mistake: Adding 6 and 8. Square first, then add, then take the root.
+Drill: pythagoras
+
+Q: A ladder 13 m long reaches 12 m up a wall. How far is its foot from the wall, in metres? [3]
+A: 5
+Hint: The ladder is the longest side.
+Hint: Here you subtract.
+Steps: 1. d^2 = 13^2 − 12^2 = 169 − 144 = 25
+2. d = 5 m
+Mistake: Adding the squares although the longest side is already known.
+Level: 2
+Drill: pythagoras
+
+Words: The right-angled triangle
+hypotenuse = the longest side, opposite the right angle
+legs = the two sides that make the right angle
+Pythagorean triple = three whole numbers that fit, such as 3, 4, 5
+square root = the number that was multiplied by itself
+
+# Circles: circumference and area
+Q: A round table has a radius of 7 cm in a drawing. What is its area in the drawing, in cm²? Use π = 3.142. [2]
+A: 153.958
+Hint: Area = πr²
+Hint: Square 7 first.
+Steps: 1. 7^2 = 49
+2. 3.142 × 49 = 153.958, about 154 cm²
+Mistake: Working out (π × 7)^2. Only the radius is squared.
+Drill: circle
+
+Q: A bicycle wheel has a diameter of 70 cm. How far does it roll in one turn, in cm? Use π = 3.142. [2]
+A: 219.94
+Simple: Paint a dot on the tyre. When it touches the ground again, the whole rim has rolled along the road.
+Hint: Circumference = π × diameter.
+Steps: 1. 3.142 × 70 = 219.94 cm
+Drill: circle
+
+Words: Parts of a circle
+radius = from the centre to the edge
+diameter = right across through the centre
+circumference = the distance round a circle
+chord = a line joining two points of the circle
+arc = a part of the circumference
+sector = a slice between two radii
+
+# Volume and surface area of solids
+Q: A water tank is 2 m long, 1.5 m wide and 1 m high. How many litres does it hold? (1 m³ = 1,000 litres) [3]
+A: 3000
+Simple: Volume counts cubes. First find how many cubic metres fit, then change each into 1,000 litres.
+Hint: Volume = length × width × height.
+Hint: 3 m³
+Steps: 1. 2 × 1.5 × 1 = 3 m³
+2. 3 × 1,000 = 3,000 litres
+Drill: volume
+
+Q: A closed box is a cube with sides of 5 cm. What is its surface area, in cm²? [2]
+A: 150
+Hint: How many faces has a cube?
+Steps: 1. One face: 5 × 5 = 25 cm²
+2. Six faces: 6 × 25 = 150 cm²
+Mistake: Giving the volume, 125 cm³.
+
+Words: Solids
+volume = the space a solid takes up
+capacity = how much a container can hold
+prism = a solid with the same shape all along its length
+cylinder = a prism with a circle at each end
+net = the flat shape that folds into a solid
+face = a flat surface of a solid
+
+# Bearings and scale drawing
+Q: Village B is due east of village A. What is the bearing of B from A? Write three figures. [1]
+A: 090
+Simple: Face north, then turn to the right like the hands of a clock. How far you turn is the bearing.
+Hint: North is 000°.
+Steps: 1. From north to east is a quarter turn clockwise: 90°
+2. With three figures: 090°
+Mistake: Writing 90 with two figures.
+
+Q: On a map with the scale 1 : 50,000, two markets are 6 cm apart. How far apart are they really, in kilometres? [3]
+A: 3
+Hint: 1 cm on the map is 50,000 cm on the ground.
+Hint: 100,000 cm = 1 km
+Steps: 1. 6 × 50,000 = 300,000 cm
+2. 300,000 ÷ 100,000 = 3 km
+Level: 2
+
+Words: Finding the way
+bearing = an angle from north, turning clockwise, with three figures
+scale = how much smaller a drawing is than the real thing
+back bearing = the bearing for the way back; it differs by 180°
+compass = shows where north is
+clockwise = turning as the hands of a clock do
+
+# Basic trigonometry
+Q: In a right-angled triangle the side opposite angle A is 3 cm and the hypotenuse is 5 cm. What is sin A, as a decimal? [1]
+A: 0.6
+Simple: Sine, cosine and tangent are only names for “this side divided by that side”.
+Hint: SOH: sine = opposite ÷ hypotenuse
+Steps: 1. sin A = frac{3}{5}
+2. = 0.6
+Mistake: Using the adjacent side. Point at the angle first, then look across.
+
+Q: A pole casts a shadow 10 m long when the sun is 35° above the ground. How high is the pole, in metres? (tan 35° = 0.7002) [3]
+A: 7.002
+Hint: You know the adjacent side and want the opposite one.
+Hint: TOA
+Steps: 1. tan 35° = frac{height}{10}
+2. height = 10 × 0.7002 = 7.0 m
+Level: 2
+Drill: trig-side
+
+Words: Sides and ratios
+opposite side = the side across from the angle
+adjacent side = the side next to the angle, not the longest one
+sine = opposite ÷ hypotenuse
+cosine = adjacent ÷ hypotenuse
+tangent = opposite ÷ adjacent
+angle of elevation = how far you look up from the level
+
+# Linear graphs and gradient
+Q: What is the gradient of the line through (1, 2) and (4, 11)? [2]
+A: 3
+Simple: Gradient tells you how many steps up you climb for each step to the right.
+Hint: gradient = frac{change in y}{change in x}
+Steps: 1. Change in y: 11 − 2 = 9
+2. Change in x: 4 − 1 = 3
+3. 9 ÷ 3 = 3
+Mistake: Putting the change in x on top.
+Drill: gradient
+
+Q: Where does the line y = 4x − 6 cut the y-axis? Give the value of y. [1]
+A: -6
+Hint: On the y-axis x is 0.
+Steps: 1. y = 4 × 0 − 6 = −6
+
+Words: Straight lines
+gradient = how steep a line is
+y-intercept = where a line cuts the y-axis
+parallel lines = lines with the same gradient
+y = mx + c = the equation of a line with gradient m and intercept c
+
+# Linear inequalities
+Q: Solve 2x + 3 > 11.
+a) x > 4
+b) x < 4
+c) x > 7
+d) x = 4
+A: a
+Simple: Solve it as an equation. The answer is not one number but all numbers on one side.
+Hint: Take 3 from both sides.
+Steps: 1. 2x > 8
+2. x > 4
+Mistake: Writing x = 4. The sign must stay a “greater than”.
+
+Q: What is the smallest whole number for which 3x ≥ 16? [2]
+A: 6
+Hint: Divide by 3: x ≥ 5.33…
+Steps: 1. x ≥ 5.33
+2. The next whole number is 6.
+Mistake: Rounding 5.33 down to 5: 3 × 5 = 15 is too small.
+
+Words: Signs
+greater than = written >
+less than = written <
+at least = the same or more, written ≥
+at most = the same or less, written ≤
+flip the sign = what you do when you multiply or divide both sides by a negative number
+
+# Statistics
+Q: The marks 4, 5, 5, 6, 8, 8, 8, 9 were given in a test. What is the median? [2]
+A: 7
+Simple: Line the students up from the lowest to the highest mark and look at the middle. With eight, the middle lies between two of them.
+Hint: There are 8 marks: which two are in the middle?
+Steps: 1. The 4th is 6 and the 5th is 8.
+2. (6 + 8) ÷ 2 = 7
+Mistake: Choosing 8 because it comes most often. That is the mode.
+Drill: mean
+
+Q: In a table, 3 families have 2 children, 5 have 4 and 2 have 5. What is the mean number of children? [3]
+A: 3.6
+Hint: How many children are there altogether?
+Hint: How many families?
+Steps: 1. 3 × 2 + 5 × 4 + 2 × 5 = 36 children
+2. 3 + 5 + 2 = 10 families
+3. 36 ÷ 10 = 3.6
+Mistake: Dividing by 3 because the table has three rows.
+Level: 2
+
+Words: Describing data
+frequency table = a table that shows how often each value comes
+histogram = bars that touch, for grouped data
+median = the middle value in order
+mode = the most common value
+range = how far apart the smallest and largest are
+
+# Consumer arithmetic
+Q: A trader buys a goat for K40,000 and sells it for K46,000. What is the percentage profit? [3]
+A: 15 %
+Simple: Ask: for every K100 that was spent, how many kwacha came back extra?
+Hint: How much is the profit in kwacha?
+Hint: Compare it with what the trader paid.
+Steps: 1. Profit = 46,000 − 40,000 = 6,000
+2. frac{6,000}{40,000} × 100 = 15%
+Mistake: Dividing by the selling price.
+Drill: percentage-change
+
+Q: Atupele borrows K50,000 at 12% simple interest a year. How much interest is there after 2 years, in kwacha? [2]
+A: 12000
+Hint: Find the interest for one year first.
+Steps: 1. One year: 12% of 50,000 = 6,000
+2. Two years: 12,000
+Drill: simple-interest
+
+Words: Money
+profit = selling price minus cost price, when it is positive
+loss = when the selling price is less than the cost
+discount = money taken off the price
+interest = what is paid for using somebody’s money
+principal = the money that was lent or saved
+commission = pay that is a part of what you sell
+hire purchase = paying a deposit and then parts of the price

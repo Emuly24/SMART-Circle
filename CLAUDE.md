@@ -37,6 +37,7 @@ src/Support/       Cross-cutting helpers (Config, Logger, PhoneNumber, e())
 config/            app.php (defaults), bootstrap.php (autoload + config)
 database/migrations/  NNNN_name.sql, applied in order by the web installer / admin page
 database/english/     Word lists of the English section, written by tools/build-english.php (docs/english.md)
+database/practice/    Practice drafts for every topic; a tutor publishes them (docs/practice.md)
 database/writing/     What each kind of writing is made of, with examples (docs/writing.md)
 storage/           logs, uploads, cache, sessions (pre-install) — never web-reachable
 tests/             PHPUnit (dev only, never deployed)

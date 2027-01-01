@@ -1,0 +1,432 @@
+# Quadratic Equations
+Q: Solve x^2 − 5x + 6 = 0. What is the larger value of x? [3]
+A: 3
+Simple: If two numbers multiply to zero, one of them must be zero. So write the equation as two brackets multiplied together.
+Hint: Which two numbers multiply to 6 and add up to −5?
+Hint: (x − 2)(x − 3) = 0
+Steps: 1. (x − 2)(x − 3) = 0
+2. x − 2 = 0 or x − 3 = 0
+3. x = 2 or x = 3, so the larger one is 3
+Sample: x^2 − 5x + 6 = 0 // one side must be zero
+(x − 2)(x − 3) = 0 // −2 × −3 = 6 and −2 − 3 = −5
+x = 2 or x = 3 // each bracket gives one answer
+Mistake: Writing x = −2 or x = −3. The sign changes when the bracket is zero.
+Drill: quadratic
+
+Q: A garden is 3 m longer than it is wide. Its area is 40 m². How wide is it, in metres? [4]
+A: 5
+Hint: Call the width x. How long is it?
+Hint: x(x + 3) = 40
+Steps: 1. x^2 + 3x − 40 = 0
+2. (x + 8)(x − 5) = 0
+3. x = −8 or x = 5. A width cannot be negative, so it is 5 m.
+Level: 3
+
+Order: Solve by completing the square
+Divide so that x^2 has the coefficient 1
+Move the constant to the other side
+Add the square of half the coefficient of x to both sides
+Write the left side as a square
+Take the square root of both sides, with ±
+Solve for x
+
+Words: Quadratics
+quadratic equation = an equation whose highest power is x^2
+roots = the solutions of the equation
+discriminant = b^2 − 4ac
+completing the square = making one side a perfect square
+quadratic formula = gives x from a, b and c for every quadratic
+
+# Irrational Numbers
+Q: Simplify √72 as a√2. What is a? [2]
+A: 6
+Simple: Look for a square number hiding inside. It can leave the root.
+Hint: Which square number goes into 72?
+Hint: 72 = 36 × 2
+Steps: 1. √72 = √36 × √2
+2. = 6√2
+Mistake: Stopping at 3√8. 8 still has the square number 4 inside.
+Drill: surds
+
+Q: Rationalise the denominator of frac{6}{√3}. [2]
+A: 2√3
+Hint: Multiply top and bottom by √3.
+Steps: 1. frac{6 × √3}{√3 × √3} = frac{6√3}{3}
+2. = 2√3
+Level: 2
+
+Words: Numbers and roots
+rational number = can be written as a fraction of whole numbers
+irrational number = cannot be written as a fraction, such as √2 and π
+surd = a root that does not come out exactly
+rationalise = remove the root from the bottom of a fraction
+conjugate = the same two terms with the other sign between them
+
+# Circle Geometry (Chord Properties)
+Q: A chord is 16 cm long and the radius is 10 cm. How far is the chord from the centre, in cm? [3]
+A: 6
+Simple: The line from the centre to the middle of the chord makes a right angle. So there is a right-angled triangle waiting for Pythagoras.
+Hint: The perpendicular from the centre halves the chord.
+Hint: The sides are 8, d and 10.
+Steps: 1. Half the chord: 8 cm
+2. d^2 = 10^2 − 8^2 = 36
+3. d = 6 cm
+Mistake: Using 16 instead of its half.
+Level: 2
+Drill: pythagoras
+
+Q: Two chords of a circle are equal. What can you say about their distances from the centre, and why? [2]
+A: They are the same distance from the centre. Each half chord, the radius and the distance make a right-angled triangle. Two sides are equal in both triangles, so the third sides are equal too.
+
+Words: Chords
+chord = a line joining two points of a circle
+perpendicular bisector = cuts a line in half at a right angle
+equidistant = at the same distance
+segment = the part of a circle cut off by a chord
+arc = a part of the circumference
+
+# Algebraic Fractions
+Q: Simplify frac{x^2 − 9}{x + 3}. [2]
+A: x − 3
+Simple: You may cancel only what is multiplied. So first turn the top into brackets.
+Hint: The top is a difference of two squares.
+Steps: 1. x^2 − 9 = (x + 3)(x − 3)
+2. Cancel (x + 3)
+3. x − 3
+Mistake: Cancelling the x’s or the 3’s one by one. They are added, not multiplied.
+
+Q: Solve frac{x}{2} + frac{x}{3} = 10. What is x? [3]
+A: 12
+Hint: Multiply every term by 6.
+Steps: 1. 3x + 2x = 60
+2. 5x = 60
+3. x = 12
+Mistake: Forgetting to multiply the 10 as well.
+Level: 2
+
+Order: Add two algebraic fractions
+Factorise the denominators
+Find the lowest common denominator
+Write each fraction with that denominator
+Add or subtract the numerators
+Simplify the answer
+
+Words: Fractions with letters
+lowest common denominator = the smallest expression that all bottoms go into
+cancel = divide top and bottom by the same factor
+undefined = when the bottom would be zero
+numerator = the top of a fraction
+
+# Sets
+Q: In a class of 35, 20 students like football, 18 like netball and 8 like both. How many like neither? [3]
+A: 5
+Simple: Those who like both are counted twice when you add 20 and 18. Take them away once.
+Hint: Draw two circles that overlap and start in the middle.
+Hint: Only football: 20 − 8
+Steps: 1. Only football 12, both 8, only netball 10
+2. 12 + 8 + 10 = 30
+3. 35 − 30 = 5
+Mistake: 20 + 18 = 38 is more than the class has: the 8 were counted twice.
+Level: 2
+
+Q: A = {1, 2, 3, 4} and B = {3, 4, 5}. Which set is A ∩ B?
+a) {1, 2, 3, 4, 5}
+b) {3, 4}
+c) {1, 2}
+d) {5}
+A: b
+Hint: ∩ means “in both”.
+Steps: 1. 3 and 4 are in A and also in B.
+
+Words: Sets
+union = everything in one set or the other, or in both
+intersection = what is in both sets
+complement = what is not in the set
+subset = a set that lies completely inside another
+empty set = a set with nothing in it
+universal set = everything we are talking about
+
+# Mapping and Functions
+Q: f(x) = 3x − 4. Find f(5). [1]
+A: 11
+Simple: A function is a machine. Put 5 in, it does its work, and a number comes out.
+Hint: Put 5 in the place of x.
+Steps: 1. f(5) = 3 × 5 − 4
+2. = 11
+
+Q: f(x) = 2x + 6. Find the inverse of f. [3]
+A: f^{−1}(x) = frac{x − 6}{2}
+Hint: Write y = 2x + 6 and make x the subject.
+Steps: 1. y − 6 = 2x
+2. x = frac{y − 6}{2}
+3. Write x in the place of y.
+Sample: y = 2x + 6 // call the result y
+x = frac{y − 6}{2} // undo the last step first
+f^{−1}(x) = frac{x − 6}{2} // change the letter
+Mistake: Writing frac{1}{2x + 6}. The inverse undoes the function; it is not “one over” it.
+Level: 2
+
+Words: Functions
+domain = the values you may put in
+range = the values that come out
+function = gives exactly one result for each value
+inverse function = goes back from the result to the start
+composite function = one function after another
+many-to-one = several values give the same result
+
+# Circle Geometry (Angle Properties)
+Q: An arc makes an angle of 110° at the centre of a circle. What angle does it make at the circumference, in degrees? [1]
+A: 55
+Simple: The centre is nearer to the arc, so the arc looks twice as wide from there.
+Hint: The angle at the centre is twice the angle at the circumference.
+Steps: 1. 110° ÷ 2 = 55°
+Mistake: Doubling instead of halving.
+
+Q: ABCD is a cyclic quadrilateral and angle A is 78°. What is angle C, in degrees? [2]
+A: 102
+Hint: A and C are opposite each other.
+Steps: 1. Opposite angles of a cyclic quadrilateral add up to 180°.
+2. 180° − 78° = 102°
+
+Words: Angles in circles
+angle in a semicircle = always 90°
+cyclic quadrilateral = all four corners lie on one circle
+angles in the same segment = they are equal
+subtend = to make an angle at a point
+exterior angle of a cyclic quadrilateral = equals the opposite inside angle
+
+# Transformation
+Q: The point (3, 5) is reflected in the x-axis. What is the y coordinate of its image? [1]
+A: -5
+Simple: The x-axis is the mirror. The image is as far below as the point is above.
+Hint: x stays the same.
+Steps: 1. (3, 5) → (3, −5)
+Mistake: Changing the sign of x. That is a reflection in the y-axis.
+
+Q: A triangle with an area of 6 cm² is enlarged with scale factor 3. What is the area of its image, in cm²? [2]
+A: 54
+Hint: Both the base and the height become 3 times as long.
+Steps: 1. Area factor: 3^2 = 9
+2. 6 × 9 = 54 cm²
+Mistake: Multiplying the area by 3 only.
+Level: 2
+
+Words: Moving shapes
+translation = a slide without turning
+reflection = a mirror image
+rotation = a turn about a point
+enlargement = the same shape in another size
+scale factor = how many times longer the sides become
+invariant point = a point that does not move
+
+# Change of Subject of a Formula
+Q: Make r the subject of A = πr^2. [2]
+A: r = √(frac{A}{π})
+Simple: Undress the letter: take off the last thing that was put on it first.
+Hint: First divide by π.
+Hint: Then take the square root.
+Steps: 1. r^2 = frac{A}{π}
+2. r = √(frac{A}{π})
+
+Q: Make t the subject of v = u + at. [2]
+A: t = frac{v − u}{a}
+Hint: Take u away first.
+Steps: 1. v − u = at
+2. t = frac{v − u}{a}
+Mistake: Dividing only v by a: frac{v}{a} − u.
+
+Words: Formulas
+subject = the letter that stands alone on one side
+formula = a rule written with letters
+transpose = move a term to the other side with the opposite work
+factor out = take the wanted letter out of two terms
+
+# Exponential and Logarithmic Equations
+Q: Solve 2^{x + 1} = 16. What is x? [2]
+A: 3
+Simple: Write both sides as powers of the same number. Then the small numbers must be equal.
+Hint: Write 16 as a power of 2.
+Steps: 1. 16 = 2^4
+2. x + 1 = 4
+3. x = 3
+Mistake: Dividing 16 by 2.
+
+Q: Work out log_{10} 4 + log_{10} 25. [2]
+A: 2
+Hint: Adding logarithms means multiplying the numbers.
+Steps: 1. log_{10} (4 × 25) = log_{10} 100
+2. = 2, because 10^2 = 100
+Mistake: Adding the numbers: log 29.
+Level: 2
+Drill: logs
+
+Words: Logarithms
+logarithm = the power to which the base must be raised
+exponent = another word for power or index
+log of a product = the sum of the logs
+log of a quotient = the difference of the logs
+log of 1 = 0 in every base
+
+# Trigonometry (Sine and Cosine graphs)
+Q: What is the largest value of y = 3 sin x? [1]
+A: 3
+Simple: The sine wave swings between −1 and 1. The 3 in front stretches it three times as high.
+Hint: What is the largest value of sin x?
+Steps: 1. sin x is at most 1
+2. 3 × 1 = 3
+
+Q: Sketch y = sin x from 0° to 360°. Mark where it cuts the x-axis and its highest and lowest points. [4]
+Paper: grid
+A: A smooth wave that starts at (0°, 0), rises to (90°, 1), comes back to (180°, 0), falls to (270°, −1) and ends at (360°, 0).
+Mistake: Joining the points with straight lines.
+
+Words: Waves on a graph
+amplitude = the height of the wave from its middle line
+period = how many degrees until the wave repeats
+maximum = the highest value
+sine graph = starts at 0
+cosine graph = starts at 1
+
+# Similarity
+Q: Two triangles are similar. Sides of 4 cm and 6 cm belong together. Another side of the smaller one is 10 cm. How long is its partner, in cm? [2]
+A: 15
+Simple: Similar shapes are like a photo and its enlargement: everything grows by the same factor.
+Hint: By which factor does the triangle grow?
+Steps: 1. 6 ÷ 4 = 1.5
+2. 10 × 1.5 = 15 cm
+Mistake: Adding 2 because 6 − 4 = 2. Similar shapes are multiplied, not added to.
+Drill: similar
+
+Q: Two similar tins have heights in the ratio 1 : 2. The smaller one holds 300 cm³. How much does the larger one hold, in cm³? [2]
+A: 2400
+Hint: Length, width and height all double.
+Steps: 1. Volume factor: 2^3 = 8
+2. 300 × 8 = 2,400 cm³
+Level: 3
+
+Words: Same shape
+similar = the same shape, perhaps another size
+congruent = the same shape and the same size
+corresponding sides = sides that belong together
+area factor = the scale factor squared
+volume factor = the scale factor cubed
+
+# Coordinate Geometry (Midpoint Formula)
+Q: A is (2, 3) and B is (8, 11). What is the x coordinate of the midpoint of AB? [1]
+A: 5
+Simple: The midpoint is the average of the two ends.
+Hint: Add the two x values and halve them.
+Steps: 1. (2 + 8) ÷ 2 = 5 (and y = (3 + 11) ÷ 2 = 7)
+Mistake: Subtracting: (8 − 2) ÷ 2 = 3 is half the distance, not the place.
+Drill: gradient
+
+Q: How long is the line from (1, 2) to (4, 6)? [2]
+A: 5
+Hint: Draw a right-angled triangle under the line.
+Steps: 1. Across: 3, up: 4
+2. √(3^2 + 4^2) = √25 = 5
+Level: 2
+
+Words: Points and lines
+midpoint = the point halfway between two others
+gradient = change in y ÷ change in x
+distance formula = Pythagoras’ theorem with coordinates
+perpendicular gradients = they multiply to −1
+collinear = lying on one straight line
+
+# Variations
+Q: y varies directly as x^2, and y = 12 when x = 2. What is y when x = 5? [3]
+A: 75
+Simple: Find the hidden number k once, and then you can answer every question about y.
+Hint: y = kx^2. Find k first.
+Hint: 12 = k × 4
+Steps: 1. k = 12 ÷ 4 = 3
+2. y = 3 × 25 = 75
+Mistake: Forgetting the square and using y = kx.
+Drill: variation
+
+Q: Six people dig a field in 10 days. How many days do 15 people need, at the same speed? [2]
+A: 4
+Hint: More people, fewer days.
+Steps: 1. 6 × 10 = 60 days of work
+2. 60 ÷ 15 = 4 days
+Drill: variation
+
+Words: Kinds of variation
+direct variation = y = kx
+inverse variation = y = k ÷ x
+joint variation = one amount varies with the product of two others
+partial variation = a fixed part and a part that varies
+constant of variation = the number k that stays the same
+
+# Graphs of Quadratic Functions
+Q: What is the x coordinate of the lowest point of y = x^2 − 6x + 5? [2]
+A: 3
+Simple: The curve is a mirror image of itself. The lowest point lies exactly halfway between the places where it cuts the x-axis.
+Hint: x = −frac{b}{2a}
+Steps: 1. a = 1, b = −6
+2. x = frac{6}{2} = 3
+Mistake: Losing the minus sign in the formula.
+
+Q: Draw the graph of y = x^2 − 4x + 3 for x from 0 to 4. [4]
+Paper: grid
+A: A smooth U through (0, 3), (1, 0), (2, −1), (3, 0) and (4, 3). Its lowest point is (2, −1) and it cuts the x-axis at 1 and 3.
+Hint: Make a table of values.
+Mistake: A flat or pointed bottom. The curve is round there.
+
+Words: The parabola
+parabola = the curve of a quadratic function
+turning point = where the curve stops falling and starts rising
+axis of symmetry = the line that cuts the curve into two mirror halves
+roots on the graph = where the curve cuts the x-axis
+minimum = the lowest point of a U
+
+# Inequalities
+Q: Which values of x satisfy x^2 − x − 6 < 0?
+a) x < −2
+b) −2 < x < 3
+c) x > 3
+d) x < −2 or x > 3
+A: b
+Simple: The curve is a U. It is below zero only between the two places where it cuts the axis.
+Hint: Factorise: (x − 3)(x + 2)
+Hint: Sketch the curve. Where is it under the x-axis?
+Steps: 1. It cuts the axis at x = −2 and x = 3.
+2. Between them the curve lies below zero.
+Mistake: Writing two separate answers, x < 3 and x < −2.
+Level: 2
+
+Q: Shade the region where x ≥ 1, y ≥ 0 and x + y ≤ 5. [4]
+Paper: grid
+A: A triangle with corners (1, 0), (5, 0) and (1, 4). All three borders are solid lines, because the signs include “equal”.
+
+Words: Regions
+solid line = the border belongs to the region
+dotted line = the border does not belong to it
+region = all points that fit the inequalities
+test point = a point you try to see which side is right
+
+# Statistics
+Q: The ages 10, 12, 14, 16 and 18 have a mean of 14. What is the variance? [3]
+A: 8
+Simple: Variance measures how far the values are spread around the mean.
+Hint: How far is each age from 14?
+Hint: Square the distances and find their mean.
+Steps: 1. Distances: −4, −2, 0, 2, 4
+2. Squares: 16, 4, 0, 4, 16, together 40
+3. 40 ÷ 5 = 8 (the standard deviation is √8 = 2.83)
+Mistake: Forgetting to square: the distances always add up to 0.
+Level: 2
+
+Q: In a group “10 to 20 years”, which age do you use to estimate the mean? [1]
+A: 15
+Hint: Take the middle of the group.
+Steps: 1. (10 + 20) ÷ 2 = 15
+
+Words: Spread
+standard deviation = the square root of the variance
+variance = the mean of the squared distances from the mean
+cumulative frequency = the running total
+quartile = one of three values that cut the data into four equal parts
+interquartile range = upper quartile minus lower quartile
+class mark = the middle of a group

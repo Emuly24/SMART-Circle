@@ -1,0 +1,237 @@
+# Experimental techniques
+Q: Ethanol boils at 78 °C and water at 100 °C. Which method separates them?
+a) filtration
+b) fractional distillation
+c) evaporation to dryness
+A: b
+Simple: Warm the mixture slowly. The one that boils first leaves first, and you catch it.
+Hint: Both are liquids that mix. What is different?
+Steps: 1. Their boiling points differ.
+2. Ethanol vapour comes over first and is cooled back to liquid.
+
+Q: In chromatography a dye moves 4 cm while the solvent moves 10 cm. What is its R_{f} value? [2]
+A: 0.4
+Hint: R_{f} = frac{distance of the dye}{distance of the solvent}
+Steps: 1. 4 ÷ 10 = 0.4
+Mistake: Turning it over. The value is never more than 1.
+
+Words: Techniques
+distillate = the liquid collected in distillation
+filtrate = the liquid that passes the filter paper
+residue = what stays in the filter paper
+condenser = cools vapour back to liquid
+crystallisation = solid crystals form from a solution
+saturated solution = no more solid dissolves at this temperature
+
+# Nitrogen, Sulphur and Phosphorus
+Q: What is the percentage by mass of nitrogen in ammonium nitrate, NH_4NO_3? (N = 14, H = 1, O = 16) [3]
+A: 35
+Simple: Ask how much of the whole mass comes from nitrogen. Farmers want to know this when they compare fertilisers.
+Hint: M_{r} = 80
+Hint: There are two nitrogen atoms.
+Steps: 1. M_{r} = 14 + 4 + 14 + 48 = 80
+2. frac{28}{80} × 100 = 35%
+Mistake: Counting only one nitrogen atom.
+Level: 2
+Drill: percent-mass
+
+Q: Balance: N_2 + H_2 → NH_3. Write the whole equation. [2]
+A: N_2 + 3H_2 → 2NH_3
+Hint: Two N on the left need 2NH_3.
+Steps: 1. 2NH_3 has 6 H, so 3H_2 are needed.
+Drill: balance
+
+Order: The contact process for sulphuric acid
+Sulphur is burnt to sulphur dioxide
+Sulphur dioxide reacts with oxygen over a catalyst to sulphur trioxide
+Sulphur trioxide is dissolved in concentrated sulphuric acid to make oleum
+Oleum is mixed with water to give sulphuric acid
+
+Words: Three non-metals
+Haber process = makes ammonia from nitrogen and hydrogen
+contact process = makes sulphuric acid
+ammonia = a sharp-smelling gas that turns damp red litmus blue
+acid rain = rain with sulphur dioxide and nitrogen oxides in it
+vulcanisation = making rubber harder with sulphur
+fertiliser = gives plants nitrogen, phosphorus and potassium
+
+# Chemical bonding and properties of matter
+Q: Why does solid salt not conduct electricity, although melted salt does? [2]
+A: In the solid the ions are held in fixed places. When it is melted they can move and carry the charge.
+Simple: To carry something, you must be able to walk.
+Hint: What must be free to move?
+Mistake: Saying that electrons move in melted salt. It is the ions.
+
+Q: Draw a dot-and-cross diagram of water, H_2O. Show only the outer electrons. [3]
+Paper: blank
+A: Oxygen in the middle shares one pair of electrons with each hydrogen. Oxygen also has two pairs that are not shared, so there are eight electrons round it.
+
+Words: Bonds
+ionic bond = electrons pass from a metal to a non-metal
+covalent bond = a pair of electrons is shared
+metallic bond = positive ions in a sea of free electrons
+ion = an atom that has lost or gained electrons
+giant structure = bonds go on through the whole solid
+van der Waals forces = weak pulls between molecules
+
+# Stoichiometry
+Q: How many moles are 20 g of sodium hydroxide, NaOH? (M_{r} = 40) [2]
+A: 0.5
+Simple: A mole is a packet, like a dozen. One packet of NaOH weighs 40 g.
+Hint: n = frac{m}{M}
+Steps: 1. 20 ÷ 40 = 0.5 mol
+Drill: moles
+
+Q: 2Mg + O_2 → 2MgO. What mass of MgO is made from 12 g of magnesium, in g? (Mg = 24, O = 16) [3]
+A: 20
+Hint: How many moles of magnesium are 12 g?
+Hint: The equation says that 2 mol Mg give 2 mol MgO.
+Steps: 1. 12 ÷ 24 = 0.5 mol Mg
+2. 0.5 mol MgO
+3. 0.5 × 40 = 20 g
+Sample: n(Mg) = frac{12}{24} = 0.5 mol // grams to moles first
+Mg : MgO = 2 : 2 = 1 : 1 // read the ratio from the equation
+n(MgO) = 0.5 mol // use the ratio
+m = 0.5 × 40 = 20 g // moles back to grams
+Mistake: Comparing grams with the numbers of the equation. They count moles.
+Level: 2
+Drill: mr
+
+Words: Counting atoms
+mole = 6.02 × 10^{23} particles
+molar mass = the mass of one mole, in g/mol
+empirical formula = the simplest ratio of atoms
+molecular formula = the real number of atoms in a molecule
+concentration = moles in each dm³
+limiting reactant = the one that is used up first
+
+# Chemical Reactions
+Q: Zinc is put into blue copper sulphate solution. What happens?
+a) Nothing
+b) Copper appears and the blue colour fades
+c) The solution turns green
+A: b
+Simple: The stronger metal takes the place of the weaker one.
+Hint: Zinc is more reactive than copper.
+Steps: 1. Zn + CuSO_4 → ZnSO_4 + Cu
+
+Q: A reaction takes in heat and its beaker becomes cold. What is it called, and what is the sign of its energy change? [2]
+A: Endothermic; the energy change is positive.
+
+Words: Types of reaction
+combination = two substances become one
+decomposition = one substance becomes several
+displacement = one element takes the place of another
+double decomposition = two compounds change partners
+exothermic = gives out heat
+endothermic = takes in heat
+
+# Alkanols
+Q: What is the formula of ethanol?
+a) CH_3OH
+b) C_2H_5OH
+c) C_3H_7OH
+A: b
+Hint: “Eth-” means two carbon atoms.
+Steps: 1. Two carbon atoms and the group –OH
+Drill: homologous
+
+Q: Sugar solution with yeast is kept warm without air. Name the alkanol and the gas that are made. [2]
+A: Ethanol and carbon dioxide. The process is called fermentation.
+
+Words: Alkanols
+functional group = the part of a molecule that decides how it reacts
+hydroxyl group = –OH
+fermentation = yeast turns sugar into ethanol and carbon dioxide
+dehydration = taking water out
+primary alkanol = its –OH is on a carbon at the end of the chain
+methanol = a poisonous alkanol with one carbon atom
+
+# Alkanals and Alkanones
+Q: Which reagent gives a silver mirror with an alkanal, but not with an alkanone?
+a) Tollens' reagent
+b) limewater
+c) litmus
+A: a
+Hint: The name of the test is “silver mirror test”.
+Steps: 1. Alkanals are oxidised easily and turn silver ions into silver.
+2. Alkanones are not.
+
+Q: What is the difference between the structures of an alkanal and an alkanone? [2]
+A: Both have a carbonyl group, C=O. In an alkanal it is at the end of the chain and carries a hydrogen atom. In an alkanone it is between two other carbon atoms.
+
+Words: The carbonyl group
+carbonyl group = C=O
+alkanal = name ends in -al
+alkanone = name ends in -one
+propanone = the simplest alkanone; removes nail varnish
+Fehling's solution = turns from blue to red-brown with alkanals
+
+# Alkanoic Acids
+Q: Vinegar contains ethanoic acid. What do you see when it meets baking soda?
+a) bubbles of carbon dioxide
+b) a silver mirror
+c) nothing
+A: a
+Hint: What does every acid do with a carbonate?
+Steps: 1. Acid + hydrogencarbonate → salt + water + carbon dioxide
+
+Q: How many carbon atoms does butanoic acid have? [1]
+A: 4
+Hint: “But-” as in butane.
+Drill: homologous
+
+Words: Alkanoic acids
+carboxyl group = –COOH
+methanoic acid = the acid in the sting of ants
+ethanoic acid = the acid in vinegar
+weak acid = only few of its molecules split into ions
+oxidation of ethanol = gives ethanoic acid
+
+# Alkanoates (Esters)
+Q: Ethanol reacts with ethanoic acid. What is the name of the ester?
+a) ethyl ethanoate
+b) methyl ethanoate
+c) ethyl methanoate
+A: a
+Simple: The first name comes from the alkanol, the second from the acid.
+Hint: Both parts have two carbon atoms.
+Steps: 1. Ethanol gives “ethyl”, ethanoic acid gives “ethanoate”.
+Mistake: Putting the acid first.
+
+Q: What is made when cooking oil is boiled with sodium hydroxide, and what is this reaction called? [2]
+A: Soap and glycerol. The reaction is saponification.
+
+Words: Esters
+esterification = acid + alkanol ⇌ ester + water
+hydrolysis = an ester is split by water
+saponification = making soap from fat and an alkali
+concentrated sulphuric acid = the catalyst that also takes up water
+fruity smell = how you notice many esters
+
+# Identification of unknown organic compounds (Flow diagrams)
+Q: An unknown liquid turns bromine water from brown to colourless. What is it likely to be?
+a) an alkane
+b) an alkene
+c) an alkanol
+A: b
+Hint: Which family has a double bond that can open?
+Steps: 1. The double bond of an alkene adds bromine at once.
+2. Alkanes do not, in the dark.
+
+Q: You have three unlabelled bottles: hexene, ethanol and ethanoic acid. Write a plan to tell them apart. [4]
+A: Test a little of each with sodium hydrogencarbonate: the one that fizzes is ethanoic acid. Shake the others with bromine water: the one that makes it colourless is hexene. The one left is ethanol; it gives bubbles of hydrogen with a small piece of sodium.
+Level: 2
+
+Order: A flow diagram for an unknown liquid
+Add sodium hydrogencarbonate: bubbles mean an alkanoic acid
+If there are none, add bromine water: no colour means an alkene
+If it stays brown, warm with Tollens' reagent: a silver mirror means an alkanal
+If nothing happens, test for an ester, an alkanone or an alkane
+
+Words: Tests
+bromine water = becomes colourless with a double bond
+sodium hydrogencarbonate = fizzes with an acid
+Tollens' reagent = a silver mirror with an alkanal
+sodium metal = gives hydrogen with an alkanol
+fruity smell = a sign of an ester

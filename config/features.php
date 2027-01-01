@@ -63,6 +63,12 @@ return [
             'needs'    => 'A domain behind a CDN that obeys Cache-Control, such as the free plan of Cloudflare (needs a domain of your own).',
             'fallback' => 'The site sends the files itself. A device that has one only asks whether it changed.',
         ],
+        'practice_generators' => [
+            'default'  => true,
+            'what'     => '“Try one like it”: new questions of the same kind, with new numbers, hints and steps, made on the student’s device.',
+            'needs'    => 'Nothing: it works without internet too.',
+            'fallback' => 'Students practise the questions the tutors wrote.',
+        ],
         'turnstile' => [
             'default'  => false,
             'what'     => 'Cloudflare Turnstile check on public forms, on top of the built-in spam protection.',

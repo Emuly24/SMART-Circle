@@ -52,6 +52,7 @@ $user = $ctx->user() ?? [];
             <a class="tile tile--link" href="/studio/admissions"><h2>Admissions</h2><p>Seat chart, applications, entry quizzes, decisions and letters.</p><span class="tag tag--ready">Review applications</span></a>
             <a class="tile tile--link" href="/studio/notes"><h2>Notes &amp; slides</h2><p>Write notes or build slides with checkpoint exercises inside.</p><span class="tag tag--ready">Open</span></a>
             <a class="tile tile--link" href="/studio/english"><h2>English words</h2><p>Check the word lists: entries held back for you, and your corrections.</p><span class="tag tag--ready">Open</span></a>
+            <a class="tile tile--link" href="/studio/playground"><h2>Practice library</h2><p>Questions with hints and samples, words and practicals for each topic. Drafts are waiting for you to read.</p><span class="tag tag--ready">Open</span></a>
             <a class="tile tile--link" href="/studio/marking"><h2>Marking</h2><p>Everything waiting for your marks, and students’ re-check requests.</p><span class="tag tag--ready">Mark</span></a>
             <a class="tile tile--link" href="/studio/grades"><h2>Grades</h2><p>Gradebook by form, term grades and term reports.</p><span class="tag tag--ready">Open</span></a>
             <a class="tile tile--link" href="/studio/calendar"><h2>Academic calendar</h2><p>Terms, MANEB dates and every school’s own dates.</p><span class="tag tag--ready">Open</span></a>

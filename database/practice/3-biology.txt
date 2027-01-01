@@ -1,0 +1,276 @@
+# Problem solving
+Q: Maize plants near a wall are yellow and short, those in the open field are green. What is the best next step?
+a) Write down a hypothesis that you can test
+b) Cut down the yellow plants
+c) Decide at once that there is a pest
+A: a
+Simple: A problem is solved like a case by a detective: first a good guess, then the proof.
+Hint: What comes between a question and an experiment?
+Steps: 1. For example: “The plants near the wall get less light.”
+2. Then plan a fair test.
+
+Q: Write a hypothesis for this question: does watering in the evening help beans more than watering at noon? [2]
+A: Beans watered in the evening grow taller in four weeks than beans given the same water at noon, because less water evaporates.
+Mistake: Writing a question or a wish. A hypothesis says what you expect and can be shown to be wrong.
+
+Order: Solve a problem like a scientist
+Notice and describe the problem
+Ask a question
+Write a hypothesis
+Test it with a fair experiment
+Look at the results
+Draw a conclusion and share it
+
+Words: Thinking like a scientist
+hypothesis = an explanation that can be tested
+prediction = what you expect to see if the hypothesis is right
+evidence = facts that support or contradict an idea
+inference = what you work out from what you see
+conclusion = the answer that the results give
+
+# Investigative skills and techniques
+Q: You test the effect of fertiliser on beans. What is the control?
+a) beans with double fertiliser
+b) beans with the same care but no fertiliser
+c) maize with fertiliser
+A: b
+Simple: The control is the one you leave alone, so that you have something to compare with.
+Hint: Everything is the same, except the one thing you test.
+Steps: 1. Same soil, water and light, but no fertiliser.
+
+Q: Why do you use ten plants in each group and not only one? [1]
+A: One plant may be weak or strong by chance. The mean of many is more reliable.
+
+Words: Good investigations
+control = the group for comparison
+sample = a part that stands for the whole
+quadrat = a square frame for counting plants
+bias = something that pushes results to one side
+reliable = comes out the same when it is repeated
+reagent = a chemical used in a test
+
+# Photosynthesis
+Q: What limits photosynthesis on a bright, warm day when there is plenty of water?
+a) light
+b) carbon dioxide
+c) temperature
+A: b
+Simple: A queue moves only as fast as its slowest worker. The thing that is shortest sets the speed.
+Hint: There is only about 0.04% of it in the air.
+Steps: 1. Light, warmth and water are there. Carbon dioxide is scarce.
+
+Q: Explain how a leaf is built for photosynthesis. Give three features. [6]
+A: It is broad, so that it catches much light. It is thin, so that gases reach the cells quickly. It has many chloroplasts near the top side. Stomata let carbon dioxide in. Veins bring water and take sugar away.
+Hint: For each feature, say how it helps.
+Mistake: Listing features without saying how they help.
+
+Words: Inside a leaf
+palisade layer = long cells full of chloroplasts
+spongy layer = loose cells with air spaces
+stomata = holes for gases
+guard cells = open and close the stomata
+cuticle = a layer of wax that keeps water in
+light stage = light splits water and oxygen is given off
+dark stage = carbon dioxide is built into sugar
+
+# Transport in plants
+Q: Which tissue carries water up from the roots?
+a) xylem
+b) phloem
+c) epidermis
+A: a
+Hint: Phloem carries sugar.
+Steps: 1. Xylem: water and minerals, upwards only
+2. Phloem: sugar, up and down
+
+Q: On which day does a plant lose most water? [1]
+a) cool, still and damp
+b) hot, windy and dry
+c) hot, still and damp
+A: b
+Simple: It is the same with washing on a line.
+Hint: When does washing dry fastest?
+Steps: 1. Heat, wind and dry air all speed up evaporation.
+
+Words: Water in plants
+transpiration = water leaves through the leaves as vapour
+osmosis = water moves through a membrane to where there is less water
+active transport = moving against the gradient, using energy
+translocation = sugar is carried in the phloem
+root hair = makes the surface of a root larger
+wilting = leaves hang because the cells have lost water
+
+Practical: Osmosis in a potato
+Aim: To see how water moves in and out of potato cells.
+Safety: Cut away from your fingers. Do not eat the pieces.
+Apparatus: a potato, a knife, a ruler, three cups, water, salt
+Method: 1. Cut three strips of the same length and measure them.
+2. Cup 1: clean water. Cup 2: water with a little salt. Cup 3: water with three spoons of salt.
+3. Leave one strip in each for an hour.
+4. Dry and measure them again. Bend them: are they stiff or soft?
+Observations: cup | first length (mm) | last length (mm) | stiff or soft
+Conclusion: In which cup did water go into the cells and in which did it leave? Use the word osmosis.
+
+# Human Digestive System
+Q: Where is most digested food taken into the blood?
+a) stomach
+b) small intestine
+c) large intestine
+A: b
+Hint: Where are the villi?
+Steps: 1. The villi of the ileum make a very large surface.
+
+Q: What does bile do, and where is it made? [2]
+A: The liver makes it. It breaks fat into tiny drops, so that lipase can reach it, and it makes the food less acidic.
+Mistake: Calling bile an enzyme. It breaks up drops; it does not digest.
+
+Order: The way of food
+mouth
+gullet
+stomach
+duodenum
+ileum
+large intestine
+rectum
+anus
+
+Words: Digestion
+amylase = breaks down starch
+protease = breaks down protein
+lipase = breaks down fat
+pepsin = works in the acid of the stomach
+absorption = digested food goes into the blood
+assimilation = cells use the food
+
+# Human circulatory system
+Q: Why does the left ventricle have a thicker wall than the right one? [2]
+A: The left ventricle pumps blood round the whole body, the right one only to the lungs nearby. So the left one needs more strength.
+Simple: To throw a stone further, you need a stronger arm.
+Hint: Where does each of them send its blood?
+
+Q: Which blood group can be given to everyone in an emergency?
+a) AB
+b) O
+c) A
+A: b
+Hint: Which one has neither antigen A nor B?
+Steps: 1. Red cells of group O (Rh negative) carry none of these antigens.
+
+Words: The heart
+atrium = receives blood
+ventricle = pumps blood out
+valve = lets blood flow one way only
+double circulation = blood passes the heart twice in one round
+coronary arteries = feed the heart muscle itself
+haemoglobin = the red substance that holds oxygen
+antibody = made by white cells against one kind of germ
+
+# Human respiratory system
+Q: What happens when you breathe in?
+a) The diaphragm moves down and the chest becomes larger
+b) The diaphragm moves up
+c) The ribs move down
+A: a
+Simple: Pull out the handle of a pump and air flows in by itself.
+Hint: The chest must become larger so that air flows in.
+Steps: 1. The diaphragm flattens and the ribs move up and out.
+2. The pressure falls, and air flows in.
+
+Q: Give three features of the alveoli that make them good at exchanging gases. [3]
+A: There are very many, so the surface is large. Their walls are only one cell thick. They are moist and have many capillaries around them.
+
+Words: Breathing
+trachea = the windpipe
+bronchi = its two branches
+alveoli = where gases are exchanged
+pleura = smooth skin round the lungs
+cilia = tiny hairs that sweep dust out
+tidal volume = the air of one normal breath
+
+# Locomotion
+Q: What kind of joint is the elbow?
+a) hinge joint
+b) ball-and-socket joint
+c) fixed joint
+A: a
+Simple: It opens and closes like a door.
+Hint: In how many directions can it bend?
+Steps: 1. One direction only: a hinge
+
+Q: Explain how the biceps and triceps bend and straighten the arm. [3]
+A: Muscles can only pull. The biceps shortens and the arm bends, while the triceps relaxes. Then the triceps shortens and the arm straightens. They are an antagonistic pair.
+Mistake: Saying that a muscle pushes the bone.
+
+Words: Bones and muscles
+tendon = joins muscle to bone
+ligament = joins bone to bone
+cartilage = smooth cover on the ends of bones
+synovial fluid = oils the joint
+vertebra = one bone of the backbone
+antagonistic muscles = one bends, the other straightens
+
+# Reproduction
+Q: Where does fertilisation normally take place in a woman?
+a) in the ovary
+b) in the oviduct
+c) in the uterus
+A: b
+Hint: The egg meets the sperm on its way to the uterus.
+Steps: 1. They meet in the oviduct (fallopian tube).
+2. The embryo then settles in the uterus.
+
+Q: In a cycle of 28 days, on about which day is the egg released? [1]
+A: 14
+Within: 8%
+Hint: About the middle.
+
+Words: Human reproduction
+ovulation = an egg leaves the ovary
+menstruation = the lining of the uterus is shed
+placenta = passes oxygen and food to the baby
+umbilical cord = joins the baby to the placenta
+testes = make sperm and testosterone
+oestrogen = builds up the lining of the uterus
+progesterone = keeps the lining ready
+
+# Human diseases
+Q: What does HIV attack?
+a) red blood cells
+b) white blood cells
+c) bones
+A: b
+Simple: HIV attacks the soldiers of the body. Without them, other diseases win easily.
+Hint: Which cells protect us from germs?
+Steps: 1. HIV destroys certain white blood cells (helper T cells).
+2. Medicine (ARVs) keeps the virus down, so that people stay well.
+
+Q: Give the difference between a communicable and a non-communicable disease, with one example of each. [4]
+A: A communicable disease passes from one person to another, for example tuberculosis. A non-communicable one does not, for example diabetes.
+
+Words: Diseases
+pathogen = a living thing that causes disease
+antibiotic = kills bacteria, not viruses
+immunity = the body can fight a disease
+incubation period = the time from infection to the first signs
+epidemic = many people become ill at the same time
+drug resistance = germs are no longer killed by a medicine
+
+# Human Population
+Q: A village of 2,000 people has 80 births and 20 deaths in a year. Nobody moves. By what percentage does it grow? [3]
+A: 3
+Hint: How many people more are there?
+Steps: 1. 80 − 20 = 60
+2. frac{60}{2,000} × 100 = 3%
+Level: 2
+Drill: population
+
+Q: Give two problems of a fast-growing population, and one thing a country can do. [3]
+A: For example: too few schools and hospitals, and too little land. The country can offer family planning and keep girls in school longer.
+
+Words: Population
+birth rate = births for each 1,000 people in a year
+death rate = deaths for each 1,000 people in a year
+migration = moving from one place to another
+population density = people on each square kilometre
+age pyramid = a graph of how many people there are of each age
+family planning = choosing how many children to have and when

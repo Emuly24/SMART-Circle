@@ -1,0 +1,326 @@
+# Thermal expansion
+Q: Why are small gaps left between the rails of a railway? [2]
+A: The rails become longer when it is hot. Without gaps they would push against each other and bend.
+Simple: Hot particles shake more and need more room, so the whole rail grows a little.
+Hint: What does metal do on a hot day?
+
+Q: A steel bar of 2 m is warmed by 50 °C. By how many millimetres does it grow? (linear expansivity 0.000012 per °C) [3]
+A: 1.2
+Hint: growth = length × expansivity × rise in temperature
+Hint: Change metres to millimetres at the end.
+Steps: 1. 2 × 0.000012 × 50 = 0.0012 m
+2. = 1.2 mm
+Level: 2
+
+Words: Expansion
+expansion = growing when heated
+contraction = shrinking when cooled
+bimetallic strip = two metals joined; it bends when heated
+linear expansivity = how much one metre grows for each degree
+anomalous expansion of water = water grows when it cools from 4 °C to 0 °C
+
+# Newton's laws of motion
+Q: A resultant force of 30 N acts on a mass of 6 kg. What is its acceleration? Write the unit. [2]
+A: 5 m/s²
+Simple: The same push moves an empty wheelbarrow faster than a full one.
+Hint: F = ma
+Steps: 1. a = 30 ÷ 6
+2. = 5 m/s²
+Drill: force
+
+Q: A passenger falls forward when the minibus brakes. Explain it with one of Newton’s laws. [2]
+A: By the first law, a body keeps moving until a force acts on it. The brakes stop the bus, but the passenger goes on moving forward. A seat belt gives the force that is needed.
+Mistake: Saying that a force pushes the passenger forward.
+
+Words: Newton's laws
+first law = nothing changes its motion without a force
+second law = F = ma
+third law = every action has an equal and opposite reaction
+inertia = the tendency to keep moving, or to stay at rest
+momentum = mass × velocity
+
+# Frictional force
+Q: A box of 200 N needs a push of 60 N to keep moving steadily. What is the coefficient of friction? [2]
+A: 0.3
+Hint: At a steady speed, friction is as large as the push.
+Hint: μ = frac{friction}{normal force}
+Steps: 1. 60 ÷ 200 = 0.3
+Mistake: Giving it a unit. Newtons cancel.
+
+Q: Give one case where friction helps and one where it is a problem. [2]
+A: Helps: tyres grip the road, shoes do not slip. Problem: parts of an engine wear out and get hot.
+
+Words: Friction
+static friction = acts before something moves
+kinetic friction = acts while it slides
+lubricant = oil or grease that lowers friction
+coefficient of friction = friction ÷ normal force
+normal force = the push of a surface at a right angle to it
+
+# Hooke's law
+Q: A spring stretches 3 cm with a load of 6 N. How far does it stretch with 10 N, in cm? [2]
+A: 5
+Simple: Each newton stretches it by the same amount.
+Hint: How far does 1 N stretch it?
+Steps: 1. 3 ÷ 6 = 0.5 cm for each newton
+2. 10 × 0.5 = 5 cm
+Mistake: Using the whole length of the spring instead of how much it grew.
+Drill: hooke
+
+Q: Draw the graph of load against extension for a spring that is loaded beyond its elastic limit. [3]
+Paper: grid
+A: A straight line from the origin that bends at the elastic limit. The limit is marked where the line stops being straight.
+
+Words: Springs
+extension = how much longer something becomes
+elastic limit = beyond it, the spring does not go back to its first length
+spring constant = force for each unit of extension
+plastic deformation = a change of shape that stays
+proportional = growing in the same steps
+
+Practical: Stretching a spring or rubber band
+Aim: To see how the extension changes with the load.
+Safety: Keep your feet away from under the load.
+Apparatus: a spring or strong rubber band, a small bag, equal stones or coins, a ruler, a nail
+Method: 1. Hang the spring beside the ruler and read its length.
+2. Hang the bag on it and add one stone at a time.
+3. Read the length each time and work out the extension.
+4. Take the stones off again and see whether it goes back.
+5. Draw a graph of load against extension.
+Observations: number of stones | length (cm) | extension (cm)
+Conclusion: Is the graph straight? Up to which load does the spring obey Hooke’s law?
+
+# Uniform circular motion
+Q: A stone on a string goes round a circle of radius 2 m at 4 m/s. What is its centripetal acceleration, in m/s²? [2]
+A: 8
+Hint: a = frac{v^2}{r}
+Steps: 1. 4^2 = 16
+2. 16 ÷ 2 = 8 m/s²
+Level: 2
+
+Q: The string breaks. Which way does the stone fly?
+a) straight on, along the tangent
+b) straight away from the centre
+c) to the centre
+A: a
+Simple: Only the string made it turn. Without the string it goes straight on, in the direction it had at that moment.
+Hint: Newton’s first law.
+Steps: 1. No force, so no change of direction.
+Mistake: Choosing “away from the centre”.
+
+Words: Going round
+centripetal force = pulls towards the centre
+period = the time of one turn
+frequency = turns in each second
+angular velocity = the angle turned in each second
+tangent = the line that touches the circle at one point
+
+# Moments of forces
+Q: A child of 300 N sits 2 m from the pivot of a seesaw. How far from the pivot must a child of 400 N sit to balance it, in m? [3]
+A: 1.5
+Simple: The heavier child must sit closer, as with a long and a short handle.
+Hint: clockwise moment = anticlockwise moment
+Steps: 1. 300 × 2 = 600 N m
+2. 600 ÷ 400 = 1.5 m
+Drill: moment
+
+Q: Why does a racing car have a low and wide body? [2]
+A: A low centre of gravity and a wide base make it stable, so it does not turn over easily in bends.
+
+Words: Turning
+moment = force × perpendicular distance from the pivot
+centre of gravity = the point where the weight seems to act
+stable equilibrium = comes back after a small push
+couple = two equal forces that turn in the same sense
+principle of moments = in balance, both turning effects are equal
+
+# Magnetism
+Q: How can you make a steel needle into a magnet with another magnet? [2]
+A: Stroke it many times from one end to the other with the same pole, always in the same direction, lifting the magnet high on the way back.
+Simple: Inside steel are many tiny magnets that point everywhere. Stroking combs them into one direction.
+
+Q: Draw the magnetic field lines around a bar magnet. [3]
+Paper: blank
+A: Curved lines that leave the north pole and enter the south pole, with arrows, never crossing, and closest together at the poles.
+Mistake: Lines that cross, or no arrows.
+
+Words: Magnets
+domain = a small region whose tiny magnets point the same way
+demagnetise = take away the magnetism by heating or hammering
+soft iron = is magnetised and loses it easily
+steel = keeps its magnetism
+keeper = a piece of soft iron that protects stored magnets
+
+# Electromagnetism
+Q: Which change makes an electromagnet stronger?
+a) fewer turns of wire
+b) more current
+c) a wooden core
+A: b
+Hint: Three things help: current, turns, and a core of soft iron.
+Steps: 1. More current makes a stronger field.
+
+Q: Describe what happens in an electric bell after the switch is pressed. [4]
+A: Current flows and the electromagnet pulls the iron arm. The hammer hits the gong. This opens the contact, the current stops, and the spring pulls the arm back. The contact closes and it starts again.
+
+Order: How an electric bell rings
+The switch is pressed and current flows
+The electromagnet pulls the iron arm
+The hammer hits the gong
+The contact opens and the current stops
+The spring pulls the arm back and the contact closes again
+
+Words: Electricity and magnets
+solenoid = a long coil of wire
+electromagnet = a coil with an iron core; a magnet only while current flows
+relay = a small current switches a large one
+motor effect = a wire with current is pushed in a magnetic field
+commutator = turns the current round in a motor at each half turn
+
+# Electromagnetic induction
+Q: A transformer has 200 turns on the primary coil and 50 on the secondary. The primary voltage is 240 V. What is the secondary voltage, in V? [2]
+A: 60
+Simple: The voltage follows the turns: a quarter of the turns, a quarter of the voltage.
+Hint: frac{V_s}{V_p} = frac{N_s}{N_p}
+Steps: 1. 50 ÷ 200 = frac{1}{4}
+2. 240 ÷ 4 = 60 V
+
+Q: Why does a transformer not work with a battery? [2]
+A: A battery gives a steady current. Its magnetic field does not change, so no voltage is induced in the second coil.
+Mistake: Saying that a battery is too weak.
+
+Words: Induction
+induced voltage = made by a changing magnetic field
+Lenz's law = the induced current works against what causes it
+step-up transformer = makes the voltage higher
+step-down transformer = makes the voltage lower
+alternator = a generator that makes alternating current
+eddy currents = unwanted currents in an iron core
+
+# Introduction to digital electronics
+Q: The inputs of an AND gate are 1 and 0. What is the output? [1]
+A: 0
+Simple: An AND gate is like a door with two locks: both must be open.
+Hint: AND needs both.
+Steps: 1. 1 AND 0 = 0
+
+Q: Which gate has the output 1 when at least one input is 1?
+a) AND
+b) OR
+c) NOT
+A: b
+Steps: 1. OR: one or the other, or both.
+
+Words: Electronics
+diode = lets current pass in one direction only
+transistor = works as a switch or makes signals stronger
+semiconductor = conducts better than an insulator and less well than a metal
+logic gate = a circuit that decides from its inputs
+truth table = lists the output for all inputs
+rectifier = changes alternating current into direct current
+
+# Electromagnetic Spectrum
+Q: Which has the longest wavelength?
+a) gamma rays
+b) visible light
+c) radio waves
+A: c
+Hint: The order from long to short: radio, microwave, infrared, light, ultraviolet, X-rays, gamma.
+Steps: 1. Radio waves are at the long end.
+
+Q: A radio station sends at 100 MHz. What is the wavelength, in m? (speed of light 300,000,000 m/s; 1 MHz = 1,000,000 Hz) [3]
+A: 3
+Hint: λ = frac{v}{f}
+Steps: 1. f = 100,000,000 Hz
+2. 300,000,000 ÷ 100,000,000 = 3 m
+Level: 2
+
+Order: From the longest to the shortest wavelength
+radio waves
+microwaves
+infrared
+visible light
+ultraviolet
+X-rays
+gamma rays
+
+Words: What the waves do
+infrared = heat from a fire; remote controls
+ultraviolet = burns the skin; kills germs
+X-rays = pictures of bones
+microwaves = mobile phones and cooking
+gamma rays = treat cancer; come from nuclei
+
+# Light and lenses
+Q: An object stands 30 cm in front of a converging lens with a focal length of 10 cm. How far behind the lens is the image, in cm? [3]
+A: 15
+Hint: frac{1}{f} = frac{1}{u} + frac{1}{v}
+Hint: frac{1}{v} = frac{1}{10} − frac{1}{30}
+Steps: 1. frac{1}{v} = frac{3}{30} − frac{1}{30} = frac{2}{30}
+2. v = 15 cm
+Mistake: Forgetting to turn the fraction over at the end.
+Level: 2
+Drill: refraction
+
+Q: Draw a ray diagram for an object further from a converging lens than twice the focal length. [4]
+Paper: grid
+A: One ray goes in parallel to the axis and out through the focus. Another passes straight through the centre. They meet between F and 2F on the other side: the image is real, upside down and smaller.
+
+Words: Lenses and eyes
+focal length = the distance from the lens to the focus
+real image = can be caught on a screen
+virtual image = can only be seen through the lens
+short sight = far things are blurred; a diverging lens helps
+long sight = near things are blurred; a converging lens helps
+magnification = size of the image ÷ size of the object
+
+# Isotopes
+Q: Carbon-12 and carbon-14 are isotopes. What is different?
+a) the number of protons
+b) the number of neutrons
+c) the number of electrons
+A: b
+Simple: Isotopes are like twins with different weights. They have the same protons, but not the same number of neutrons.
+Hint: The same element always has the same number of protons.
+Steps: 1. Both have 6 protons.
+2. 12 − 6 = 6 and 14 − 6 = 8 neutrons
+
+Q: How many neutrons does an atom with the mass number 37 and the proton number 17 have? [1]
+A: 20
+Hint: mass number = protons + neutrons
+Steps: 1. 37 − 17 = 20
+Drill: atom
+
+Words: The nucleus
+isotopes = atoms with the same protons but different neutrons
+proton number = the number of protons
+mass number = protons and neutrons together
+nucleon = a proton or a neutron
+unstable nucleus = breaks up and sends out radiation
+
+# Radioactivity
+Q: A sample of 80 g has a half-life of 5 days. How much is left after 15 days, in g? [2]
+A: 10
+Simple: After each half-life, half of what was left is still there. It is never all gone at once.
+Hint: How many half-lives are 15 days?
+Steps: 1. 15 ÷ 5 = 3 half-lives
+2. 80 → 40 → 20 → 10 g
+Mistake: Dividing 80 by 3.
+Drill: half-life
+
+Q: Uranium-238 (92 protons) sends out an alpha particle. What is the mass number of what is left? [1]
+A: 234
+Within: 0
+Hint: An alpha particle has 2 protons and 2 neutrons.
+Steps: 1. 238 − 4 = 234 (and 92 − 2 = 90 protons: thorium)
+Drill: nucleus
+
+Words: Radiation
+alpha particle = a helium nucleus; stopped by paper
+beta particle = a fast electron; stopped by aluminium
+gamma ray = a wave with much energy; weakened by thick lead
+half-life = the time in which half of the nuclei break up
+background radiation = the little radiation that is always around us
+Geiger counter = counts radiation
+fission = a large nucleus splits
+fusion = small nuclei join

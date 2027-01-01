@@ -1,0 +1,241 @@
+# Introduction to physics and laboratory safety
+Q: Water from a broken beaker lies on the floor of the laboratory. What should you do first?
+a) Tell the teacher and keep others away
+b) Pick up the glass with your hands
+c) Go on with your experiment
+A: a
+Simple: Broken glass cuts and a wet floor makes people slip. So first make sure that nobody gets hurt.
+Hint: Who could be hurt in the next minute?
+Steps: 1. Keep others away and tell the teacher.
+2. The pieces are swept up with a brush and dustpan, never with bare hands.
+Mistake: Cleaning up quietly so that nobody is angry. Accidents must always be reported.
+
+Q: Give one example of how physics is used in your home, and say which idea of physics it uses. [2]
+A: For example: a cooking pot is made of metal because metal conducts heat well, and its handle is made of wood or plastic because these conduct heat badly.
+
+Words: In the laboratory
+hypothesis = a clever guess that you can test
+observation = what you see, hear or measure
+apparatus = the things used in an experiment
+flammable = catches fire easily
+conclusion = what the results tell you
+variable = something that can change in an experiment
+
+# Measurements I
+Q: A table is 1.25 m long. How long is that in centimetres? [1]
+A: 125
+Simple: One metre is a hundred centimetres, so you need many more of the small ones.
+Hint: 1 m = 100 cm
+Steps: 1. 1.25 × 100 = 125 cm
+Mistake: Dividing by 100.
+Drill: units
+
+Q: Which instrument measures the thickness of a coin best?
+a) a tape measure
+b) a metre rule
+c) a vernier calliper
+A: c
+Hint: Which one shows the smallest parts of a millimetre?
+Steps: 1. A metre rule shows 1 mm; a vernier calliper shows 0.1 mm.
+
+Words: Quantities and units
+length = measured in metres (m)
+mass = measured in kilograms (kg)
+time = measured in seconds (s)
+temperature = measured in kelvin (K)
+electric current = measured in amperes (A)
+
+Practical: How long does one swing take?
+Aim: To find the time of one swing of a pendulum.
+Safety: Keep the swinging stone away from faces.
+Apparatus: a stone or nut, 1 m of string, a watch with seconds, a nail or branch to hang it from
+Method: 1. Hang the stone on the string so that it swings freely.
+2. Pull it a little to the side and let it go.
+3. Time 20 full swings (there and back).
+4. Divide the time by 20.
+5. Shorten the string and repeat.
+Observations: length of string (cm) | time for 20 swings (s) | time for one swing (s)
+Conclusion: Say what happened to the time when the string became shorter. Then say why you timed 20 swings and not one.
+
+# Density
+Q: A stone has a mass of 60 g and a volume of 24 cm³. Find its density. Write the unit. [2]
+A: 2.5 g/cm³
+Simple: Density tells you how heavy one little cube of the stone is.
+Hint: density = frac{mass}{volume}
+Hint: 60 ÷ 24
+Steps: 1. ρ = frac{m}{V}
+2. = frac{60 g}{24 cm³}
+3. = 2.5 g/cm³
+Sample: ρ = frac{m}{V} // write the formula first
+= frac{60 g}{24 cm^3} // put in the numbers with their units
+= 2.5 g/cm³ // the unit comes from g divided by cm³
+Mistake: Dividing volume by mass.
+Drill: density
+
+Q: Cooking oil floats on water. What does this tell you about their densities? [1]
+A: Cooking oil has a lower density than water (about 0.9 g/cm³ against 1.0 g/cm³).
+Mistake: Saying that oil is “lighter”. A full drum of oil is heavier than a cup of water. Compare equal volumes.
+
+Words: Density
+density = the mass of one unit of volume
+displacement = the liquid that is pushed away by an object in it
+measuring cylinder = shows the volume of a liquid
+balance = measures mass
+float = stay on top, because the density is lower
+
+Practical: The density of a stone
+Aim: To find the density of a stone of any shape.
+Safety: Lower the stone gently: a falling stone breaks the glass.
+Apparatus: a stone, a balance, a measuring cylinder or a clear bottle with marks, water, thread
+Method: 1. Weigh the dry stone.
+2. Pour water into the cylinder and read the volume at the bottom of the curve.
+3. Lower the stone on a thread until it is covered. Read the volume again.
+4. The difference is the volume of the stone.
+5. Divide the mass by the volume.
+Observations: mass (g) | first volume (cm³) | second volume (cm³) | volume of stone (cm³) | density (g/cm³)
+Conclusion: Give the density with its unit. Say what could make your result too high or too low, for example water splashing out.
+
+# Forces
+Q: What is the weight of a bag of maize with a mass of 50 kg? (g = 10 N/kg) Write the unit. [2]
+A: 500 N
+Simple: The Earth pulls each kilogram with about 10 newtons.
+Hint: W = mg
+Steps: 1. W = 50 × 10
+2. = 500 N
+Mistake: Writing kg. Weight is a force, so it is measured in newtons.
+Drill: weight
+
+Q: You push a heavy box and it does not move. Which force balances your push? [1]
+A: Friction between the box and the floor. It is as large as your push and acts in the opposite direction.
+
+Words: Forces
+force = a push or a pull
+friction = a force between surfaces that rub
+weight = the pull of the Earth on an object
+mass = how much matter there is; it stays the same everywhere
+newton = the unit of force
+resultant force = one force that does the work of all of them
+
+# States of matter
+Q: Why can you press the air in a bicycle pump together, but not water?
+a) Air particles are far apart
+b) Air particles are smaller
+c) Water particles do not move
+A: a
+Simple: Think of people on a football field and people in a full minibus. Only on the field is there room to move closer.
+Hint: How much empty space lies between the particles?
+Steps: 1. In a gas the particles are far apart, so they can be pushed closer.
+2. In a liquid they already touch.
+
+Q: Describe how the particles move in a solid, a liquid and a gas. [3]
+A: Solid: they shake in fixed places. Liquid: they touch, but slide past each other. Gas: they are far apart and move fast in all directions.
+Mistake: Saying that the particles of a solid do not move at all.
+
+Words: Changes of state
+melting = solid to liquid
+freezing = liquid to solid
+evaporation = liquid to gas at the surface, at any temperature
+boiling = liquid to gas all through, at one temperature
+condensation = gas to liquid
+sublimation = solid straight to gas
+
+# Heat transfer
+Q: Why does the metal spoon in hot nsima feel hotter than a wooden one? [2]
+A: Metal is a good conductor, so heat travels quickly through the spoon to your hand. Wood is a poor conductor.
+Simple: Metal passes heat on like people passing buckets at a fire. Wood hardly passes any on.
+Hint: Both spoons are in the same hot food. Which one brings the heat to your hand?
+Mistake: Saying that wood is cold.
+
+Q: How does heat reach the Earth from the sun?
+a) conduction
+b) convection
+c) radiation
+A: c
+Hint: There is nothing between the sun and the Earth.
+Steps: 1. Conduction and convection need particles.
+2. Only radiation crosses empty space.
+
+Words: Heat on the move
+conduction = heat passes from particle to particle
+convection = warm liquid or gas rises and carries heat along
+radiation = heat travels as rays, even through empty space
+insulator = lets little heat through
+conductor = lets heat through easily
+
+Order: Warm air in a room
+Air near the fire is heated
+It expands and becomes less dense
+The warm air rises
+Cooler air flows in to take its place
+
+Practical: Which cup keeps tea hot?
+Aim: To compare materials that keep heat in.
+Safety: Hot water burns. Ask an adult to pour it, and keep small children away.
+Apparatus: three equal cups, hot water, cloth, paper, a thermometer (or a clean finger on the outside of the cup), a watch
+Method: 1. Wrap one cup in cloth and one in paper. Leave one without anything.
+2. Pour the same amount of hot water into each and cover them.
+3. Measure the temperature every 5 minutes.
+Observations: time (min) | no cover (°C) | paper (°C) | cloth (°C)
+Conclusion: Which cup cooled most slowly? Explain it with the air that is caught in the material.
+
+# Light
+Q: A ray hits a mirror at 35° to the normal. At what angle does it leave, in degrees from the normal? [1]
+A: 35
+Simple: Light bounces off a mirror as a ball bounces off a smooth wall.
+Hint: The two angles are equal.
+Steps: 1. Angle of incidence = angle of reflection = 35°
+Mistake: Measuring from the mirror. Angles are measured from the normal.
+
+Q: Draw a ray diagram that shows how a stick makes a shadow on the ground when the sun is low. [3]
+Paper: blank
+A: Straight parallel rays come from the side with the sun. One passes the top of the stick and meets the ground. The ground between the stick and that point is the shadow. Rays are drawn with a ruler and have arrows.
+Mistake: Rays without arrows, or bent rays.
+
+Words: Light
+normal = a line at a right angle to the surface
+opaque = lets no light through
+transparent = lets light through clearly
+translucent = lets some light through, but you cannot see clearly
+eclipse of the sun = the moon stands between the sun and the Earth
+
+# Simple electric circuits
+Q: A torch does not light. The bulb and the cells are good. Give two other things to check. [2]
+A: Whether the switch closes the circuit, and whether the cells lie the right way round with clean contacts.
+Simple: Current needs a whole round road. One gap anywhere and nothing flows.
+Hint: The circuit must be closed all the way round.
+
+Q: Draw a circuit with a cell, a switch, a lamp, and an ammeter that measures the current through the lamp. [4]
+Paper: blank
+A: All four are in one loop (in series), drawn with their symbols. The ammeter stands in the line, not beside the lamp.
+Mistake: Putting the ammeter across the lamp like a voltmeter.
+
+Words: Circuits
+cell = pushes the current round
+ammeter = measures current; joined in series
+voltmeter = measures voltage; joined in parallel
+conductor = lets current flow
+insulator = does not let current flow
+short circuit = a path with almost no resistance; it gets hot
+
+# Magnets
+Q: Which of these does a magnet attract?
+a) copper
+b) iron
+c) aluminium
+d) plastic
+A: b
+Hint: Only iron, steel, nickel and cobalt are magnetic.
+Steps: 1. Iron is magnetic. Copper and aluminium are metals, but not magnetic.
+Mistake: Thinking that every metal is attracted.
+
+Q: How can you find out whether an iron bar is a magnet, if you have a magnet to test it with? [2]
+A: Bring each end near one pole of the magnet. If one end is pushed away, the bar is a magnet. Attraction alone proves nothing, because plain iron is attracted too.
+Simple: Pulling can happen to any piece of iron. Only a real magnet can push.
+Hint: What can two magnets do that iron and a magnet cannot?
+
+Words: Magnets
+pole = the end of a magnet, where it is strongest
+repel = push away
+attract = pull closer
+magnetic field = the space where a magnet pulls or pushes
+compass = a small magnet that points north

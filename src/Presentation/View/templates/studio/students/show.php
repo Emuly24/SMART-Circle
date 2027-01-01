@@ -57,6 +57,16 @@ $types = ['lesson' => 'Watched', 'work' => 'Handed in', 'request' => 'Asked for'
             </div>
         <?php endif; ?>
 
+        <?php if ($s['practice'] !== []): ?>
+            <div class="card section-card">
+                <h2 class="h3">Practice</h2>
+                <p class="note">Totals this student chose to save from the playground.</p>
+                <ul class="timeline"><?php foreach ($s['practice'] as $p): ?>
+                    <li><?= e($p['title']) ?> <span class="muted">(<?= e(\SmartCircle\Support\Subjects::NAMES[$p['subject']] ?? '') ?>)</span>: <?= e($p['answered']) ?> questions answered, <?= e($p['got_it']) ?> “Got it”, <?= e($p['partly']) ?> “Partly there” <span class="muted">(<?= e(date('j M', (int) strtotime((string) $p['updated_at']))) ?>)</span></li>
+                <?php endforeach; ?></ul>
+            </div>
+        <?php endif; ?>
+
         <div class="card section-card">
             <h2 class="h3">Recent activity</h2>
             <?php if ($s['timeline'] === []): ?><p class="muted">Nothing yet.</p><?php else: ?>

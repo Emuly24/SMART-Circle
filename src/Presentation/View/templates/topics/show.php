@@ -7,6 +7,7 @@
  * @var array<string, mixed>|null $request
  * @var list<array<string, mixed>> $books
  * @var array{open: bool, basis: ?string, state: string} $access
+ * @var bool $practice
  * @var array<string, string> $states
  * @var bool $isStudent
  * @var array<string, string> $names
@@ -66,6 +67,10 @@ $mine = $request !== null && !empty($request['joined']);
                     </a>
                 <?php endforeach; ?>
             </div>
+        <?php endif; ?>
+
+        <?php if ($practice): ?>
+            <div class="card"><h2 class="h3">Learn by doing</h2><p>Questions with hints and worked samples, words and practicals. Your answers stay on your device.</p><p><a class="btn" href="/playground/<?= e($topic['id']) ?>">Practise this topic</a></p></div>
         <?php endif; ?>
 
         <?php if ($request !== null): ?>

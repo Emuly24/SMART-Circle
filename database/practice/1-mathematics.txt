@@ -1,0 +1,331 @@
+# Numbers and place value
+Q: What is the value of the digit 7 in 47,305? [1]
+A: 7000
+Simple: Where a digit stands decides how much it is worth, as the same coin is worth more in the thousands jar than in the ones jar.
+Hint: Name the places from the right: ones, tens, hundreds, …
+Hint: 7 stands in the fourth place from the right.
+Steps: 1. From the right: 5 ones, 0 tens, 3 hundreds, 7 thousands.
+2. 7 thousands = 7,000
+Mistake: Writing only “7”. The question asks what the digit is worth, not which digit it is.
+
+Q: Write 3,864 to the nearest hundred. [1]
+A: 3900
+Within: 0
+Hint: Look only at the digit to the right of the hundreds.
+Steps: 1. The hundreds digit is 8 and the next digit is 6.
+2. 6 is 5 or more, so round up: 3,900
+Mistake: Forgetting the zeros and writing 39.
+
+Words: Kinds of numbers
+factor = a number that divides another exactly
+multiple = what you get when you multiply a number by 1, 2, 3, …
+prime number = a number with exactly two factors, 1 and itself
+even number = a number that 2 divides exactly
+square number = a number multiplied by itself, such as 25
+digit = one of the signs 0 to 9
+
+# Fractions, decimals and percentages
+Q: Tawina reads frac{1}{4} of a book on Monday and frac{2}{5} on Tuesday. What fraction has Tawina read? Write it like 7/12. [3]
+A: 13/20
+Simple: You cannot add quarters and fifths as they are, just as you cannot add cups and buckets. First cut both into pieces of the same size.
+Hint: Make the bottoms the same first.
+Hint: 4 and 5 both go into 20.
+Hint: frac{1}{4} = frac{5}{20}
+Steps: 1. Common denominator: 20
+2. frac{1}{4} = frac{5}{20} and frac{2}{5} = frac{8}{20}
+3. frac{5}{20} + frac{8}{20} = frac{13}{20}
+Sample: frac{1}{4} + frac{2}{5} // write what the question asks
+= frac{5}{20} + frac{8}{20} // same bottoms, so the pieces have the same size
+= frac{13}{20} // add only the tops
+Mistake: Adding tops and bottoms: frac{3}{9} is less than frac{2}{5}, so it cannot be right.
+Level: 2
+Drill: fraction-add
+
+Q: A radio costs K24,000. Its price falls by 15%. How much is taken off, in kwacha? [2]
+A: 3600
+Hint: 15% means 15 out of every 100.
+Hint: What is 1% of 24,000?
+Steps: 1. 1% of 24,000 = 240
+2. 15% = 15 × 240 = 3,600
+Mistake: Giving the new price (K20,400) when the question asks how much is taken off.
+Drill: percentage
+
+Words: Parts of a whole
+numerator = the top number of a fraction
+denominator = the bottom number: into how many equal parts the whole is cut
+improper fraction = a fraction whose top is larger than its bottom
+mixed number = a whole number and a fraction together
+percentage = a fraction out of 100
+equivalent fractions = fractions that look different but have the same value
+
+# Ratio, rate and proportion
+Q: Chikondi and Limbani share K6,000 in the ratio 2 : 3. How much does Limbani get, in kwacha? [3]
+A: 3600
+Simple: Think of equal small heaps. Chikondi takes 2 heaps and Limbani takes 3, so the money is cut into 5 heaps.
+Hint: How many equal parts are there altogether?
+Hint: One part is 6,000 ÷ 5.
+Steps: 1. Parts: 2 + 3 = 5
+2. One part: 6,000 ÷ 5 = 1,200
+3. Limbani: 3 × 1,200 = 3,600
+Sample: 2 + 3 = 5 parts // first count all parts
+6,000 ÷ 5 = 1,200 // the worth of one part
+3 × 1,200 = K3,600 // Limbani has 3 parts
+2 × 1,200 = K2,400, and 3,600 + 2,400 = 6,000 // check that both shares make the whole
+Mistake: Dividing 6,000 by 3 because Limbani’s number is 3.
+Drill: ratio
+
+Q: Four exercise books cost K2,800. What do seven cost at the same price, in kwacha? [2]
+A: 4900
+Hint: What does one cost?
+Steps: 1. One book: 2,800 ÷ 4 = 700
+2. Seven books: 7 × 700 = 4,900
+
+Words: Comparing amounts
+ratio = compares two amounts of the same kind, such as 2 : 3
+rate = compares amounts of different kinds, such as kilometres in one hour
+direct proportion = when one amount doubles, the other doubles too
+inverse proportion = when one amount doubles, the other halves
+unit price = the cost of one
+simplify = divide both sides by the same number
+
+# Directed numbers
+Q: In a cold store it is −4 °C. The temperature falls by 7 degrees. What is it now, in °C? [1]
+A: -11
+Simple: Picture a ladder beside a well. Zero is the ground, negative numbers are steps down. Falling means going further down.
+Hint: Draw a number line and stand at −4.
+Hint: Falling means moving to the left.
+Steps: 1. −4 − 7
+2. = −11
+Mistake: Working out 7 − 4 = 3. Both numbers go downwards here.
+Drill: directed
+
+Q: Work out (−6) × (−3). [1]
+A: 18
+Hint: Multiply 6 and 3 first.
+Hint: Two negative signs: what happens to the sign?
+Steps: 1. 6 × 3 = 18
+2. Negative × negative = positive, so the answer is 18.
+Mistake: Writing −18. Only one negative sign would give that.
+Drill: directed
+
+Words: Negative and positive
+integer = a whole number: negative, zero or positive
+negative number = a number less than zero
+number line = a line on which numbers grow to the right
+opposite numbers = two numbers that add up to zero, such as 5 and −5
+debt = money you owe; it can be written as a negative number
+
+# Algebraic expressions
+Q: Simplify 5a + 3b − 2a + b. [2]
+A: 3a + 4b
+Simple: Letters stand for things. Five mangoes and three bananas, less two mangoes, plus one banana: count mangoes with mangoes.
+Hint: Collect the terms with the same letter.
+Hint: b means 1b.
+Steps: 1. a terms: 5a − 2a = 3a
+2. b terms: 3b + b = 4b
+3. Together: 3a + 4b
+Sample: 5a − 2a + 3b + b // move each term with its own sign
+= 3a + 4b // stop here: a and b are different things
+Mistake: Going on to 7ab. Unlike terms cannot be added.
+
+Q: Find the value of 4x − 3 when x = 5. [2]
+A: 17
+Hint: 4x means 4 × x.
+Steps: 1. 4 × 5 = 20
+2. 20 − 3 = 17
+Mistake: Writing 45 − 3. 4x is “4 times x”, not the digits 4 and 5 side by side.
+
+Words: Parts of an expression
+term = a piece of an expression, such as 3x or 7
+coefficient = the number in front of a letter
+constant = a term without a letter
+like terms = terms with the same letters and powers
+expand = multiply out the brackets
+substitute = put a number in the place of a letter
+
+# Linear equations
+Q: Solve 3x + 5 = 20. What is x? [2]
+A: 5
+Simple: The equation is a balance. Take the same from both pans and it stays level, until x stands alone.
+Hint: Take 5 from both sides.
+Hint: Then divide both sides by 3.
+Steps: 1. 3x = 20 − 5 = 15
+2. x = 15 ÷ 3 = 5
+Sample: 3x + 5 = 20 // copy the equation
+3x = 15 // take 5 from both sides
+x = 5 // divide both sides by 3
+3 × 5 + 5 = 20 ✓ // put the answer back to check it
+Mistake: Adding 5 instead of taking it away. Do the opposite of what you see.
+Drill: linear-eq
+
+Q: I think of a number, double it and add 9. The result is 31. What is my number? [3]
+A: 11
+Hint: Call the number x and write the story as an equation.
+Hint: 2x + 9 = 31
+Steps: 1. 2x + 9 = 31
+2. 2x = 22
+3. x = 11
+Level: 2
+Drill: linear-eq-both
+
+Order: Solve 5x − 4 = 2x + 11
+Take 2x from both sides: 3x − 4 = 11
+Add 4 to both sides: 3x = 15
+Divide both sides by 3: x = 5
+Put x = 5 back into the first equation to check
+
+Words: Equations
+equation = says that two expressions are equal
+unknown = the letter whose value you look for
+solution = the value that makes the equation true
+inverse operation = the opposite work, such as subtracting for adding
+balance = doing the same to both sides
+
+# Angles and lines
+Q: Two angles on a straight line are x and 125°. Find x, in degrees. [1]
+A: 55
+Simple: Half a turn is 180°. If one part of it is known, the rest is what is left.
+Hint: What do angles on a straight line add up to?
+Steps: 1. x + 125° = 180°
+2. x = 55°
+Mistake: Using 90° or 360° instead of 180°.
+Drill: angles
+
+Q: A line cuts two parallel lines. Which pair of angles is always equal?
+a) corresponding angles
+b) co-interior angles
+c) angles on a straight line
+A: a
+Hint: Look for the shape of the letter F.
+Steps: 1. Corresponding angles sit in the same corner at each crossing.
+2. The lines are parallel, so they are equal. Co-interior angles add up to 180°.
+
+Words: Names of angles
+acute angle = less than 90°
+right angle = exactly 90°
+obtuse angle = between 90° and 180°
+reflex angle = more than 180°
+alternate angles = equal angles in a Z between parallel lines
+co-interior angles = angles inside a U between parallel lines; they add up to 180°
+
+Words: Names of lines
+parallel lines = lines that never meet
+perpendicular lines = lines that meet at 90°
+transversal = a line that cuts two or more others
+vertex = the point where two lines meet
+
+# Triangles and polygons
+Q: Two angles of a triangle are 48° and 67°. Find the third, in degrees. [2]
+A: 65
+Simple: Tear off the three corners of a paper triangle and put them side by side: they always make a straight line.
+Hint: The three angles add up to 180°.
+Steps: 1. 48° + 67° = 115°
+2. 180° − 115° = 65°
+Mistake: Taking only one of the two angles from 180°.
+Drill: angles
+
+Q: What do the inside angles of a hexagon add up to, in degrees? [2]
+A: 720
+Hint: How many triangles can you draw from one corner?
+Hint: A hexagon has 6 sides and gives 4 triangles.
+Steps: 1. 6 − 2 = 4 triangles
+2. 4 × 180° = 720°
+Level: 2
+Drill: polygon
+
+Words: Triangles
+equilateral triangle = all three sides are equal
+isosceles triangle = two sides are equal
+scalene triangle = no sides are equal
+right-angled triangle = one angle is 90°
+
+Words: Polygons
+pentagon = five sides
+hexagon = six sides
+octagon = eight sides
+regular polygon = all sides and all angles are equal
+
+# Perimeter and area
+Q: A classroom floor is 8 m long and 6 m wide. Find its area. Write the unit. [2]
+A: 48 m²
+Simple: Area tells you how many square tiles of 1 m by 1 m cover the floor: 6 rows with 8 tiles each.
+Hint: Length × width.
+Hint: The unit is a square.
+Steps: 1. Area = 8 m × 6 m
+2. = 48 m²
+Mistake: Writing 48 m. Metres measure a length; an area needs square metres.
+Drill: area
+
+Q: A triangular flower bed has a base of 5 m and a height of 4 m. What is its area, in m²? [2]
+A: 10
+Hint: It is half of a rectangle.
+Steps: 1. ½ × 5 × 4
+2. = 10 m²
+Mistake: Forgetting the half.
+Drill: area
+
+Words: Measuring shapes
+perimeter = the distance all the way round a shape
+area = how much surface a shape covers
+base = the side on which the height stands
+height = the distance at a right angle to the base
+hectare = 10,000 square metres
+
+# Collecting and presenting data
+Q: Five students have 3, 7, 4, 7 and 9 exercise books. What is the mean? [2]
+A: 6
+Simple: Put all the books on one table and share them out equally. What each one gets is the mean.
+Hint: Add them all.
+Hint: Divide by how many students there are.
+Steps: 1. 3 + 7 + 4 + 7 + 9 = 30
+2. 30 ÷ 5 = 6
+Drill: mean
+
+Q: In a class of 40, 10 students walk to school. How big is their part of a pie chart, in degrees? [2]
+A: 90
+Hint: The whole circle is 360°.
+Hint: What fraction of the class walks?
+Steps: 1. frac{10}{40} = frac{1}{4}
+2. frac{1}{4} × 360° = 90°
+Mistake: Using the percentage (25) as degrees.
+Level: 2
+
+Q: Draw a bar chart: 8 students like maize porridge, 12 like rice, 5 like bananas. [4]
+Paper: grid
+A: Three bars of the same width with gaps between them, heights 8, 12 and 5. Both axes have a name, and the numbers go up in equal steps from 0.
+Mistake: Axes without names, or bars of different widths.
+
+Words: Averages and charts
+mean = the total shared equally
+median = the middle value when the data is in order
+mode = the value that comes most often
+range = largest minus smallest
+tally = marks in groups of five for counting
+frequency = how often a value comes
+
+# Coordinates and graphs
+Q: Point A is 3 to the right of the origin and 2 below it. Which are its coordinates?
+a) (2, 3)
+b) (3, −2)
+c) (−2, 3)
+d) (−3, 2)
+A: b
+Simple: First walk along the corridor (x), then take the stairs (y).
+Hint: The first number says how far to the right.
+Steps: 1. 3 to the right: x = 3
+2. 2 down: y = −2
+3. (3, −2)
+Mistake: Changing the order of the two numbers.
+
+Q: Draw the graph of y = 2x + 1 for x from −2 to 3. [4]
+Paper: grid
+A: A straight line through (−2, −3), (−1, −1), (0, 1), (1, 3), (2, 5) and (3, 7), drawn with a ruler, with both axes named.
+Hint: Make a table of values first.
+Hint: When x = 0, y = 1.
+
+Words: The graph
+origin = the point (0, 0)
+x-axis = the line that goes across
+y-axis = the line that goes up
+quadrant = one of the four parts of the plane
+coordinates = two numbers that say where a point is

@@ -85,6 +85,15 @@ Booklets for students are never shared this way. **Default:** off. **Needs:** a 
 `/library/notes/*/booklet.pdf`. A change to the notes then reaches everybody within a day, or at once when you purge the CDN. Notes taken
 out of the library also stay in the CDN until then, so purge it after taking something out.
 
+## `practice_generators`
+
+**What:** “Try one like it” in the practice library and the playground: 65 makers build new questions of the same kind, with new
+numbers, hints and worked steps (`public/assets/js/practice/drills.js`). **Default:** on. **Needs:** nothing. They run on the student's
+device, so they cost the site no hits and work without internet.
+
+**Fallback:** students practise only the questions that tutors wrote. Turn it off if a maker asks something wrong, until it is put right:
+`'features' => ['practice_generators' => false],`.
+
 ## `turnstile`
 
 **What:** Cloudflare Turnstile checks that a person, not a program, is filling in a public form. **Default:** off.

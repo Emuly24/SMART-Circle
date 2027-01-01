@@ -1,0 +1,190 @@
+# Atomic structure
+Q: An atom of sodium has the atomic number 11 and the mass number 23. How many neutrons does it have? [1]
+A: 12
+Simple: The mass number counts all the heavy particles in the middle. Take away the protons and the neutrons are left.
+Hint: neutrons = mass number − atomic number
+Steps: 1. 23 − 11 = 12
+Drill: atom
+
+Q: Write the electron arrangement of chlorine (atomic number 17). [1]
+A: 2.8.7
+Hint: The first shell holds 2 and the second 8.
+Steps: 1. 2 + 8 = 10
+2. 17 − 10 = 7 are left for the third shell
+Mistake: Filling the shells equally.
+Drill: atom
+
+Words: Inside the atom
+proton = positive, in the nucleus
+neutron = no charge, in the nucleus
+electron = negative, in the shells
+nucleus = the small heavy centre of an atom
+isotopes = atoms with the same protons but different neutrons
+valence electrons = the electrons in the outer shell
+
+# The periodic table
+Q: An element has the electron arrangement 2.8.2. In which group is it? [1]
+A: 2
+Simple: The number of electrons on the outside tells the group, and the number of shells tells the period.
+Hint: Look at the last number.
+Steps: 1. Two outer electrons: Group 2
+2. Three shells: Period 3 (it is magnesium)
+Mistake: Counting the shells for the group.
+
+Q: Why do sodium and potassium react in the same way? [1]
+A: Both have one electron in their outer shell, and reactions depend on the outer electrons.
+
+Words: The table
+group = a column; the same number of outer electrons
+period = a row; the same number of shells
+alkali metals = Group 1: soft and very reactive
+halogens = Group 7: coloured, reactive non-metals
+noble gases = Group 8 (or 0): they hardly react
+transition metals = the block in the middle, such as iron and copper
+
+# Chemical formulae and equations
+Q: Magnesium ions are Mg^{2+} and chloride ions are Cl^−. What is the formula of magnesium chloride?
+a) MgCl
+b) MgCl_2
+c) Mg_2Cl
+A: b
+Simple: The charges must cancel, as a debt of 2 needs two notes of 1.
+Hint: How many Cl^− balance one Mg^{2+}?
+Steps: 1. +2 needs −1 and −1
+2. MgCl_2
+Drill: formula
+
+Q: Balance: Mg + O_2 → MgO. Write the whole equation. [2]
+A: 2Mg + O_2 → 2MgO
+Hint: There are two oxygen atoms on the left.
+Hint: Change only the numbers in front.
+Steps: 1. Two O on the left need 2MgO on the right.
+2. 2MgO needs 2Mg on the left.
+Sample: Mg + O_2 → MgO // write the right formulae
+Mg + O_2 → 2MgO // now there are two O on both sides
+2Mg + O_2 → 2MgO // now there are two Mg on both sides
+Mistake: Writing MgO_2. That is another substance.
+Drill: balance
+
+Words: Writing chemistry
+chemical formula = shows which atoms are joined, and how many
+valency = how many bonds an atom can make
+coefficient = the large number in front of a formula
+subscript = the small number in a formula
+state symbols = (s), (l), (g) and (aq)
+aqueous = dissolved in water
+
+# Acids, bases and indicators
+Q: Ash in water turns red litmus blue. What is it?
+a) an acid
+b) a base
+c) neutral
+A: b
+Hint: Acids turn blue litmus red. What do bases do?
+Steps: 1. Red to blue: a base
+Mistake: Mixing up the two. **B**ase turns litmus **b**lue.
+
+Q: Complete in words: hydrochloric acid + sodium hydroxide → ___ + water
+A: sodium chloride
+Simple: An acid and a base make a salt and water. The salt takes its first name from the base and its last name from the acid.
+Hint: Hydrochloric acid makes chlorides.
+Steps: 1. Sodium from the base, chloride from the acid
+
+Words: Sour and soapy
+acid = pH below 7; tastes sour
+base = pH above 7; feels soapy
+alkali = a base that dissolves in water
+neutral = pH 7, such as pure water
+indicator = changes colour with acids and bases
+neutralisation = acid + base → salt + water
+
+Practical: An indicator from flowers
+Aim: To make an indicator and test things from the kitchen.
+Safety: Use only things from the kitchen. Do not taste the mixtures, and keep battery acid and drain cleaner away.
+Apparatus: red hibiscus petals or red cabbage, warm water, small cups, lemon juice, vinegar, ash water, soap water, clean water, sugar water
+Method: 1. Crush the petals in warm water until it is coloured, and pour off the liquid.
+2. Put a little of each thing in its own cup.
+3. Add the same number of drops of your indicator to each.
+4. Write down the colours.
+Observations: substance | colour | acid, neutral or base
+Conclusion: Which things are acids and which are bases? Which colour shows each? What do you notice about clean water?
+
+# Hydrogen and oxygen
+Q: A glowing splint is put into a test tube of gas and bursts into flame. Which gas is it?
+a) hydrogen
+b) oxygen
+c) carbon dioxide
+A: b
+Hint: Which gas makes things burn better?
+Steps: 1. Oxygen relights a glowing splint.
+2. Hydrogen burns with a “pop”.
+Mistake: Mixing up the glowing splint (oxygen) and the burning splint (hydrogen).
+
+Q: Balance: H_2O_2 → H_2O + O_2. Write the whole equation. [2]
+A: 2H_2O_2 → 2H_2O + O_2
+Hint: Count the oxygen atoms first.
+Steps: 1. Left: 2 × 2 = 4 O
+2. Right: 2 + 2 = 4 O
+Drill: balance
+
+Words: Two gases
+catalyst = speeds up a reaction and is not used up
+manganese dioxide = the catalyst for making oxygen from hydrogen peroxide
+oxide = a compound with oxygen
+downward displacement of water = collecting a gas over water
+reduction = taking oxygen away
+oxidation = joining with oxygen
+
+# Metals and non-metals
+Q: Which metal reacts with cold water and must be kept under oil?
+a) copper
+b) iron
+c) sodium
+A: c
+Hint: Which one stands highest in the reactivity series?
+Steps: 1. Sodium reacts quickly with water and air.
+
+Q: Give three properties that most metals share. [3]
+A: They conduct heat and electricity, they shine, and they can be hammered into sheets or drawn into wires.
+
+Order: From the most to the least reactive
+potassium
+sodium
+calcium
+magnesium
+zinc
+iron
+copper
+
+Words: Metals
+malleable = can be hammered into sheets
+ductile = can be drawn into wires
+reactivity series = metals in the order of how strongly they react
+ore = rock from which a metal is taken
+displacement = a more reactive metal pushes out a less reactive one
+corrosion = a metal is eaten away by air and water
+
+# Carbon and its compounds
+Q: Carbon dioxide is passed through limewater. What do you see?
+a) It turns milky
+b) It turns blue
+c) It burns
+A: a
+Hint: A white solid is made.
+Steps: 1. Calcium carbonate, a white solid, is made: the limewater turns milky.
+
+Q: Diamond and graphite are both carbon. Why is one hard and the other soft? [2]
+A: In diamond every atom is joined strongly to four others in all directions. In graphite the atoms lie in layers that slide over each other easily.
+Simple: Bricks with cement make a strong wall. Sheets of paper in a pile slide.
+
+Q: How many carbon atoms does one molecule of propane, C_3H_8, have? [1]
+A: 3
+Drill: homologous
+
+Words: Carbon
+allotropes = different forms of the same element
+hydrocarbon = made of carbon and hydrogen only
+fossil fuel = coal, oil and gas from things that lived long ago
+carbonate = gives off carbon dioxide with acid
+photosynthesis = takes carbon dioxide out of the air
+incomplete combustion = burning with too little air; gives carbon monoxide

@@ -1,0 +1,311 @@
+# Matrices
+Q: A matrix has the rows (3  2) and (4  5). What is its determinant? [1]
+A: 7
+Simple: Multiply along the two diagonals and take the second from the first.
+Hint: ad − bc
+Steps: 1. 3 × 5 = 15 and 2 × 4 = 8
+2. 15 − 8 = 7
+Mistake: Multiplying along the rows.
+Drill: matrix
+
+Q: A is a 2 × 3 matrix. Which of these can be multiplied on its right side?
+a) a 2 × 3 matrix
+b) a 3 × 1 matrix
+c) a 2 × 2 matrix
+A: b
+Hint: The inner numbers must be equal.
+Steps: 1. (2 × 3)(3 × 1): the inner numbers are both 3.
+2. The answer is a 2 × 1 matrix.
+
+Words: Matrices
+matrix = numbers in rows and columns
+order = the number of rows × the number of columns
+determinant = ad − bc for a 2 × 2 matrix
+identity matrix = the matrix that changes nothing when you multiply by it
+inverse matrix = gives the identity matrix when multiplied with the first one
+singular matrix = has a determinant of zero and no inverse
+
+# Tangents to the circle
+Q: PT is a tangent of 12 cm from P to a circle with centre O and radius 5 cm. How far is P from O, in cm? [3]
+A: 13
+Simple: A tangent and the radius to the point where it touches always make a right angle.
+Hint: Where is the right angle?
+Hint: Use Pythagoras with 5 and 12.
+Steps: 1. Angle OTP = 90°
+2. OP^2 = 5^2 + 12^2 = 169
+3. OP = 13 cm
+Mistake: Putting the right angle at O.
+Drill: pythagoras
+
+Q: The angle between a tangent and a chord is 64°. What is the angle in the alternate segment, in degrees? [1]
+A: 64
+Hint: The two angles are equal.
+Steps: 1. Alternate segment theorem: the angle between tangent and chord equals the angle in the alternate segment.
+
+Words: Tangents
+tangent = a line that touches a circle at one point
+point of contact = where the tangent touches
+secant = a line that cuts the circle twice
+alternate segment = the part of the circle on the other side of the chord
+tangents from one point = they are equal in length
+
+# Simultaneous Linear and Quadratic Equations
+Q: Solve y = x + 1 and y = x^2 − 1. What is the larger value of x? [4]
+A: 2
+Simple: Both right sides are y, so they are equal to each other.
+Hint: x + 1 = x^2 − 1
+Hint: x^2 − x − 2 = 0
+Steps: 1. x^2 − x − 2 = 0
+2. (x − 2)(x + 1) = 0
+3. x = 2 (y = 3) or x = −1 (y = 0)
+Sample: y = x + 1 (1), y = x^2 − 1 (2) // number the equations
+x + 1 = x^2 − 1 // put (1) into (2)
+x^2 − x − 2 = 0 // everything to one side
+x = 2 or x = −1 // factorise and solve
+(2, 3) and (−1, 0) // give y for each x
+Mistake: Stopping at x. Each x has its own y.
+Level: 2
+Drill: quadratic
+
+Order: A line and a curve
+Make x or y the subject of the linear equation
+Put it into the quadratic equation
+Bring all terms to one side
+Solve the quadratic equation
+Put each answer back into the linear equation
+Write the answers as pairs
+
+Words: Line and curve
+substitution = putting one equation into the other
+points of intersection = where the line and the curve meet
+tangent line = the two answers are the same point
+linear equation = has no powers above 1
+
+# Progressions
+Q: What is the 10th term of 4, 7, 10, …? [2]
+A: 31
+Simple: To reach the 10th term you take only 9 steps, as the first term is already there.
+Hint: How much is added each time?
+Hint: T_{10} = a + 9d
+Steps: 1. a = 4, d = 3
+2. 4 + 9 × 3 = 31
+Mistake: Adding 10 steps instead of 9.
+Drill: sequence
+
+Q: Find the sum of the first 6 terms of 2, 6, 18, …  [3]
+A: 728
+Hint: Each term is 3 times the one before.
+Hint: S = frac{a(r^n − 1)}{r − 1}
+Steps: 1. a = 2, r = 3
+2. frac{2(3^6 − 1)}{3 − 1} = 729 − 1 = 728
+Level: 2
+
+Words: Progressions
+arithmetic progression = the same number is added each time
+geometric progression = each term is multiplied by the same number
+common difference = what is added each time
+common ratio = what each term is multiplied by
+sum to infinity = a ÷ (1 − r), when r is between −1 and 1
+
+# Travel Graphs
+Q: On a speed-time graph a bus speeds up from 0 to 20 m/s in 10 s, keeps this speed for 30 s, and stops in 5 s. How far does it travel, in metres? [4]
+A: 750
+Simple: The space under a speed-time graph is the distance, because speed × time = distance.
+Hint: The area is a trapezium.
+Hint: The parallel sides are 45 s and 30 s.
+Steps: 1. ½ × (45 + 30) × 20
+2. = 750 m
+Mistake: Multiplying 20 by 45, as if the bus drove at full speed all the time.
+Level: 2
+
+Q: What does a flat line on a distance-time graph tell you?
+a) The speed is constant.
+b) The object does not move.
+c) The object comes back.
+A: b
+Hint: Time goes on. What happens to the distance?
+Steps: 1. The distance stays the same while time passes, so nothing moves.
+
+Words: Travel graphs
+gradient of a distance-time graph = the speed
+gradient of a speed-time graph = the acceleration
+area under a speed-time graph = the distance
+deceleration = slowing down
+average speed = whole distance ÷ whole time
+
+# Advanced Trigonometry
+Q: In triangle ABC, a = 8 cm, angle A = 30° and angle B = 45°. Find b, in cm. (sin 30° = 0.5, sin 45° = 0.7071) [3]
+A: 11.31
+Simple: In every triangle the longer side lies opposite the larger angle. The sine rule says exactly how.
+Hint: frac{a}{sin A} = frac{b}{sin B}
+Steps: 1. b = frac{8 × 0.7071}{0.5}
+2. = 11.3 cm
+Mistake: Using the sine rule when you know two sides and the angle between them. That needs the cosine rule.
+Level: 2
+
+Q: Two sides of a triangle are 5 cm and 8 cm with 60° between them. How long is the third side, in cm? (cos 60° = 0.5) [3]
+A: 7
+Hint: a^2 = b^2 + c^2 − 2bc cos A
+Steps: 1. a^2 = 25 + 64 − 2 × 5 × 8 × 0.5
+2. = 89 − 40 = 49
+3. a = 7 cm
+Mistake: Working out (89 − 80) × 0.5. Multiply before you subtract.
+Level: 2
+Drill: elevation
+
+Words: Any triangle
+sine rule = for two angles and a side, or two sides and an angle opposite one of them
+cosine rule = for three sides, or two sides and the angle between them
+area of a triangle = ½ab sin C
+angle of depression = how far you look down from the level
+included angle = the angle between two sides
+
+# Polynomials
+Q: f(x) = x^3 − 2x^2 + 3x − 5 is divided by (x − 2). What is the remainder? [2]
+A: 1
+Simple: You need not divide. Put in the number that makes the divisor zero, and the remainder comes out.
+Hint: Find f(2).
+Steps: 1. f(2) = 8 − 8 + 6 − 5
+2. = 1
+Mistake: Putting in −2. x − 2 is zero when x = +2.
+
+Q: (x − 1) is a factor of x^3 + kx − 5. What is k? [2]
+A: 4
+Hint: A factor leaves no remainder: f(1) = 0.
+Steps: 1. 1 + k − 5 = 0
+2. k = 4
+Level: 2
+
+Words: Polynomials
+degree = the highest power
+remainder theorem = dividing by (x − a) leaves f(a)
+factor theorem = (x − a) is a factor when f(a) = 0
+quotient = the result of a division
+cubic = a polynomial of degree 3
+
+# Probability
+Q: A box holds 5 red and 3 blue pens. Two are taken without putting the first back. What is the probability that both are red? Write it like 3/8. [3]
+A: 5/14
+Simple: After the first red pen there are only 4 red ones left, and only 7 pens altogether.
+Hint: The first: frac{5}{8}
+Hint: The second: frac{4}{7}
+Steps: 1. frac{5}{8} × frac{4}{7} = frac{20}{56}
+2. = frac{5}{14}
+Mistake: Using frac{5}{8} twice. Nothing was put back.
+Level: 2
+Drill: probability
+
+Q: The probability of rain tomorrow is 0.35. What is the probability that it does not rain? [1]
+A: 0.65
+Hint: One of the two must happen.
+Steps: 1. 1 − 0.35 = 0.65
+
+Words: Chance
+event = something that may happen
+outcome = one possible result
+mutually exclusive = they cannot both happen
+independent events = one does not change the chance of the other
+sample space = all possible outcomes
+tree diagram = branches that show one event after another
+
+# Vectors
+Q: a = (3, −1) and b = (2, 5). What is the y component of 2a + b? [2]
+A: 3
+Simple: A vector is a walk: so many steps across and so many up. Do the walks one after the other.
+Hint: Double both numbers of a first.
+Steps: 1. 2a = (6, −2)
+2. (6 + 2, −2 + 5) = (8, 3)
+
+Q: How long is the vector (6, −8)? [2]
+A: 10
+Hint: Use Pythagoras.
+Steps: 1. √(36 + 64) = √100
+2. = 10
+Mistake: Writing 36 − 64. A square is never negative.
+Drill: vector
+
+Words: Vectors
+vector = has size and direction
+scalar = has only size
+magnitude = the length of a vector
+position vector = goes from the origin to a point
+parallel vectors = one is a multiple of the other
+resultant = one vector that does the work of several
+
+# Linear Programming
+Q: A tailor makes x shirts and y skirts. A shirt takes 2 hours and a skirt 3 hours. There are 24 hours. Which inequality fits?
+a) 2x + 3y ≤ 24
+b) 2x + 3y ≥ 24
+c) 3x + 2y ≤ 24
+A: a
+Simple: The time that is used may be less than what there is, or the same, but never more.
+Hint: x shirts take 2x hours.
+Steps: 1. Time used: 2x + 3y
+2. At most 24 hours: 2x + 3y ≤ 24
+Mistake: Reading “at most” as ≥.
+
+Q: The corners of a region are (0, 0), (6, 0), (4, 3) and (0, 5). The profit is P = 200x + 300y. What is the largest profit? [3]
+A: 1700
+Hint: The best point is always a corner.
+Steps: 1. (6, 0): 1,200; (4, 3): 800 + 900 = 1,700; (0, 5): 1,500
+2. The largest is 1,700, at (4, 3).
+Level: 2
+
+Order: Solve a linear programming problem
+Choose letters for the unknown numbers
+Write the limits as inequalities
+Draw the lines and shade what is not wanted
+Find the corners of the region that is left
+Put each corner into the profit or cost
+Choose the best corner and answer in words
+
+Words: Planning with inequalities
+constraint = a limit that must be kept
+objective function = what should be as large or as small as possible
+feasible region = all points that keep every limit
+optimal solution = the best point
+non-negative = zero or more
+
+# Mensuration
+Q: A cone has a radius of 3 cm and a height of 4 cm. What is its curved surface area, in cm²? Use π = 3.142. [3]
+A: 47.13
+Simple: Cut a cone open and it becomes a slice of a circle. The edge of the slice is the slant height, not the height.
+Hint: First find the slant height.
+Hint: l = √(3^2 + 4^2) = 5
+Steps: 1. l = 5 cm
+2. πrl = 3.142 × 3 × 5 = 47.13 cm²
+Mistake: Using the height 4 in the place of the slant height.
+Level: 2
+Drill: volume
+
+Q: A sphere has a radius of 3 cm. What is its surface area, in cm²? Use π = 3.142. [2]
+A: 113.112
+Hint: 4πr²
+Steps: 1. 4 × 3.142 × 9 = 113.1 cm²
+
+Words: Solids and slices
+slant height = along the sloping side of a cone
+frustum = a cone with its top cut off
+sector = a slice of a circle
+hemisphere = half of a sphere
+curved surface area = the surface without the flat ends
+
+# Graphs of Cubic Functions
+Q: How many times does y = (x − 1)(x + 2)(x − 4) cut the x-axis? [1]
+A: 3
+Simple: The curve meets the x-axis wherever y is zero, and that is where one of the brackets is zero.
+Hint: When is each bracket zero?
+Steps: 1. x = 1, x = −2 and x = 4
+2. Three places
+
+Q: Draw the graph of y = x^3 − 4x for x from −3 to 3. [4]
+Paper: grid
+A: A smooth curve through (−3, −15), (−2, 0), (−1, 3), (0, 0), (1, −3), (2, 0) and (3, 15), with one hill on the left and one valley on the right.
+Hint: Make a table of values.
+Mistake: Calculating (−3)^3 as +27. Three negative numbers multiply to a negative one.
+
+Words: Cubic curves
+cubic function = its highest power is x^3
+turning points = a cubic curve has two of them or none
+y-intercept = the value when x is 0
+roots = where the curve cuts the x-axis

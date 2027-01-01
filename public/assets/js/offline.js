@@ -28,7 +28,7 @@
         var urls = [page];
         (button.getAttribute('data-offline-extra') || '').split(' ').forEach(function (u) { if (u) { urls.push(u); } });
         document.querySelectorAll('link[rel="stylesheet"][href^="/"], script[src^="/"]').forEach(function (n) { urls.push(n.getAttribute('href') || n.getAttribute('src')); });
-        document.querySelectorAll('.reader img[src^="/notes/"]').forEach(function (img) { urls.push(img.getAttribute('src')); });
+        document.querySelectorAll('.reader img[src^="/notes/"], img[src^="/assets/brand/"]').forEach(function (img) { urls.push(img.getAttribute('src')); });
         caches.open('sc-offline-v1').then(function (cache) {
             return Promise.all(urls.map(function (u) { return cache.add(new Request(u, { credentials: 'same-origin' })).catch(function () { return null; }); }));
         }).then(function () {

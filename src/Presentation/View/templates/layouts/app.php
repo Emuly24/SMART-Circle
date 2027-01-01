@@ -70,6 +70,7 @@ $user = $ctx->user();
             <?php if ($user === null): ?>
                 <a href="/" <?= ($path ?? '') === '/' ? 'aria-current="page"' : '' ?>>Home</a>
                 <a href="/library" <?= str_starts_with($path ?? '', '/library') ? 'aria-current="page"' : '' ?>>Library</a>
+                <a href="/playground" <?= str_starts_with($path ?? '', '/playground') ? 'aria-current="page"' : '' ?>>Playground</a>
                 <a href="/english" <?= str_starts_with($path ?? '', '/english') ? 'aria-current="page"' : '' ?>>English</a>
                 <a href="/about" <?= ($path ?? '') === '/about' ? 'aria-current="page"' : '' ?>>About</a>
                 <a href="/team" <?= ($path ?? '') === '/team' ? 'aria-current="page"' : '' ?>>Team</a>
@@ -103,6 +104,7 @@ $user = $ctx->user();
                 <?php else: ?>
                     <a href="/topics" <?= str_starts_with($path ?? '', '/topics') ? 'aria-current="page"' : '' ?>>Topics</a>
                     <a href="/notes" <?= str_starts_with($path ?? '', '/notes') ? 'aria-current="page"' : '' ?>>Notes</a>
+                    <a href="/playground" <?= str_starts_with($path ?? '', '/playground') ? 'aria-current="page"' : '' ?>>Practise</a>
                     <a href="/assessments" <?= str_starts_with($path ?? '', '/assessments') ? 'aria-current="page"' : '' ?>>Exams</a>
                     <a href="/community" <?= str_starts_with($path ?? '', '/community') ? 'aria-current="page"' : '' ?>>Community</a>
                 <?php endif; ?>
@@ -176,7 +178,7 @@ $user = $ctx->user();
     <div class="container site-footer__inner">
         <img src="<?= e($asset('brand/logo-horizontal-dark.svg')) ?>" alt="" width="180" height="46">
         <p><?= e($tagline) ?> Free support for Form 1–4 students in Malawi.</p>
-        <p class="site-footer__links"><a href="/about">About &amp; our story</a> · <a href="/philosophy">Our philosophy</a> · <a href="/team">Our team</a> · <a href="/library">Free library</a> · <a href="/english">English words</a> · <a href="/results">MANEB results</a> · <a href="/safeguarding">Safeguarding &amp; privacy</a> · <a href="/verify">Verify a document</a></p>
+        <p class="site-footer__links"><a href="/about">About &amp; our story</a> · <a href="/philosophy">Our philosophy</a> · <a href="/team">Our team</a> · <a href="/library">Free library</a> · <a href="/english">English words</a> · <a href="/playground">Playground</a> · <a href="/results">MANEB results</a> · <a href="/safeguarding">Safeguarding &amp; privacy</a> · <a href="/verify">Verify a document</a></p>
         <p class="site-footer__small">&copy; <?= e(date('Y')) ?> <?= e($appName) ?> · Free, always. No favours of any kind.</p>
     </div>
 </footer>

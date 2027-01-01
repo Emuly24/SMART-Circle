@@ -1,0 +1,181 @@
+# Continuous and perfect tenses
+Q: Complete with the right form of “read”: Be quiet, please. Your father ___ the newspaper.
+A: is reading / 's reading
+Simple: It happens now, while I speak.
+Hint: “Be quiet” tells you that it is going on at this moment.
+Steps: 1. Happening now: present continuous
+2. is + reading
+Mistake: Leaving out “is”.
+
+Q: Complete with “since” or “for”: I have lived in Mzuzu ___ 2019.
+A: since
+Hint: Is 2019 a point in time, or a length of time?
+Steps: 1. “Since” stands with the point at which it began.
+2. “For” stands with the length: for five years.
+
+Words: Which tense?
+present continuous = is happening now
+present perfect = happened before now and still matters
+past continuous = was going on when something else happened
+past perfect = happened before something else in the past
+present perfect continuous = began earlier and is still going on
+
+# Concord: subject-verb agreement
+Q: Complete with “is” or “are”: Neither Chikondi nor Tawina ___ late today.
+A: is
+Simple: With “neither … nor”, the verb listens to the name next to it.
+Hint: Look at the second name.
+Steps: 1. “Tawina” is one person.
+2. So: is
+Mistake: Counting two people and writing “are”.
+
+Q: Complete with “was” or “were”: The teacher, together with her students, ___ at the gate.
+A: was
+Hint: Cover the words between the commas.
+Level: 2
+
+Words: Tricky subjects
+together with = does not change the number of the subject
+each of the boys = singular: each of the boys has
+a number of = plural: a number of students are
+the number of = singular: the number of students is
+mathematics = singular: mathematics is
+
+# Articles
+Q: Complete with “a” or “an”: She is ___ honest girl.
+A: an
+Simple: Listen, do not look. The h in “honest” is silent, so the word begins with the sound o.
+Hint: Say “honest” aloud. What is the first sound?
+Mistake: Writing “a” because the first letter is a consonant.
+
+Q: Complete with one article: ___ sun rises in the east.
+A: the
+Hint: There is only one.
+
+Words: Which article?
+a = before a consonant sound: a university
+an = before a vowel sound: an hour
+the = for something both of us know
+no article = for things in general: Dogs bark.
+
+# Conjunctions
+Q: Complete with “although” or “because”: ___ it was raining, we went on playing.
+A: although
+Simple: “Although” says: you would expect something else.
+Hint: Is the rain the reason for playing?
+
+Q: Join with “so that”: Speak loudly. Everyone must hear you. [1]
+A: Speak loudly so that everyone can hear you.
+
+Words: Joining words
+because = gives a reason
+although = against what you would expect
+unless = if not
+until = up to the time when
+while = at the same time as
+therefore = as a result
+
+# Question tags
+Q: Complete the tag: You are coming, ___ you?
+A: aren't / are not
+Simple: The tag says the opposite of the sentence. Yes-sentence, no-tag.
+Hint: The sentence is positive, so the tag is negative.
+Steps: 1. Verb: are
+2. Opposite: aren’t
+
+Q: Complete the tag: He plays football, ___ he?
+A: doesn't / does not
+Hint: There is no helping verb. Which one does a question need?
+Steps: 1. Question: Does he play football?
+2. Tag: doesn’t he?
+Mistake: Using “isn’t it” for everything.
+
+Words: Match the tags
+She can swim, = can't she?
+They didn't come, = did they?
+It is cold, = isn't it?
+We have eaten, = haven't we?
+He won't mind, = will he?
+
+# Simple, compound and complex sentences
+Q: What kind of sentence is “When the bell rang, we left the room”?
+a) simple
+b) compound
+c) complex
+A: c
+Hint: Can “When the bell rang” stand alone?
+Steps: 1. It cannot stand alone: a dependent clause.
+2. With an independent clause it makes a complex sentence.
+
+Q: Make one complex sentence: The girl won a prize. She lives next door. [2]
+A: The girl who lives next door won a prize.
+Simple: Put the second fact right behind the person it is about.
+Hint: Use “who” in the place of “she”.
+
+Words: Sentences
+clause = a group of words with a subject and a verb
+independent clause = can stand alone
+dependent clause = cannot stand alone
+compound sentence = two independent clauses joined by and, but, or, so
+complex sentence = an independent and a dependent clause
+
+# Direct and reported speech
+Q: Complete: “I am tired,” said Yamikani. → Yamikani said that he ___ tired.
+A: was
+Simple: When you tell it later, the verb takes one step back into the past.
+Hint: am → ?
+Steps: 1. Present becomes past: am → was
+
+Q: Change into reported speech: “We will help you tomorrow,” they told me. [3]
+A: They told me that they would help me the next day.
+Hint: will → would
+Hint: Who are “we” and “you”? What does “tomorrow” become?
+Mistake: Leaving “tomorrow” as it is. When you report it, tomorrow may be over.
+Level: 2
+
+Words: Time words step back
+now = then
+today = that day
+tomorrow = the next day
+yesterday = the day before
+here = there
+ago = before
+
+# Active and passive voice
+Q: Complete: The dog chased the cat. → The cat ___ by the dog.
+A: was chased
+Simple: In the passive the spotlight is on the one to whom something is done.
+Hint: be + past participle
+Steps: 1. Past: was
+2. Participle: chased
+Mistake: Writing “was chase”.
+
+Q: Change into the passive: Farmers grow maize in every district. [2]
+A: Maize is grown in every district by farmers.
+Hint: The tense stays the same: simple present.
+
+Words: The passive in each tense
+is cleaned = simple present
+was cleaned = simple past
+is being cleaned = present continuous
+has been cleaned = present perfect
+will be cleaned = future
+
+# Punctuation
+Q: Which one is right?
+a) The girls’ dormitory is clean. (many girls)
+b) The girls dormitory is clean. (many girls)
+c) The girl’s dormitory is clean. (many girls)
+A: a
+Hint: Plural first, and then the apostrophe.
+
+Q: Put in the commas: My brother who lives in Blantyre is a nurse. (I have only one brother.) [2]
+A: My brother, who lives in Blantyre, is a nurse.
+Simple: If you can leave the words out and everybody still knows who is meant, put commas round them.
+
+Words: More signs
+colon = introduces a list or an explanation
+semicolon = joins two sentences that belong together
+hyphen = joins words: a ten-year-old girl
+brackets = add something extra
+dash = a strong pause

@@ -44,6 +44,7 @@ $user = $ctx->user() ?? [];
             <a class="tile tile--link" href="/notes"><h2>Notes &amp; slides</h2><p>Read at your own pace; each exercise opens the next part.</p><span class="tag tag--ready">Read</span></a>
             <a class="tile tile--link" href="/assessments"><h2>Exams &amp; assignments</h2><p>Tests on topics your school has taught, with marks and comments.</p><span class="tag tag--ready">Open</span></a>
             <a class="tile tile--link" href="/grades"><h2>My grades</h2><p>Your term grade in each subject, and your term reports.</p><span class="tag tag--ready">See grades</span></a>
+            <a class="tile tile--link" href="/playground"><h2>Playground</h2><p>Learn by doing: questions with hints, worked samples, practicals and games on topics your school has taught.</p><span class="tag tag--ready">Practise</span></a>
             <a class="tile tile--link" href="/quick5"><h2>Quick 5</h2><p>Five quick questions a week on topics you have met. Keep your streak going.</p><span class="tag tag--ready">Start</span></a>
             <a class="tile tile--link" href="/english"><h2>English words</h2><p>Idioms, phrasal verbs, tenses, question tags and more, with a playground to practise.</p><span class="tag tag--ready">Explore</span></a>
             <a class="tile tile--link" href="/english/writing"><h2>Writing studio</h2><p>Letters, speeches, reports and stories, one part at a time. Your teacher can read them.</p><span class="tag tag--ready">Write</span></a>

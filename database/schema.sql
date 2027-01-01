@@ -3165,11 +3165,44 @@ CREATE TABLE generated_booklets (
     CONSTRAINT fk_booklets_note FOREIGN KEY (note_id) REFERENCES notes (id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- ---------------------------------------------------------------------
+-- Migration 0041_playground
+-- ---------------------------------------------------------------------
+-- Practice for every topic: one page of questions, words, orders and practicals, kept as the text the tutor types.
+
+CREATE TABLE practice_pages (
+    topic_id     INT UNSIGNED NOT NULL,
+    body         MEDIUMTEXT   NOT NULL COMMENT 'PracticeText format (docs/practice.md)',
+    live         MEDIUMTEXT   NULL COMMENT 'What students see; NULL = not published',
+    counts       VARCHAR(500) NOT NULL DEFAULT '{}' COMMENT 'JSON about live: questions, words, practicals, parts',
+    is_public    TINYINT(1)   NOT NULL DEFAULT 0 COMMENT 'Open to everyone, without an account',
+    updated_by   INT UNSIGNED NULL,
+    updated_at   DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    published_at DATETIME     NULL,
+    PRIMARY KEY (topic_id),
+    CONSTRAINT fk_practice_pages_topic FOREIGN KEY (topic_id) REFERENCES topics (id) ON DELETE CASCADE,
+    CONSTRAINT fk_practice_pages_user FOREIGN KEY (updated_by) REFERENCES users (id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Only what a student chose to save: totals, never single answers.
+CREATE TABLE practice_progress (
+    user_id    INT UNSIGNED       NOT NULL,
+    topic_id   INT UNSIGNED       NOT NULL,
+    answered   MEDIUMINT UNSIGNED NOT NULL DEFAULT 0,
+    got_it     MEDIUMINT UNSIGNED NOT NULL DEFAULT 0,
+    partly     MEDIUMINT UNSIGNED NOT NULL DEFAULT 0,
+    updated_at DATETIME           NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    PRIMARY KEY (user_id, topic_id),
+    KEY idx_practice_progress_topic (topic_id),
+    CONSTRAINT fk_practice_progress_user FOREIGN KEY (user_id) REFERENCES users (id) ON DELETE CASCADE,
+    CONSTRAINT fk_practice_progress_topic FOREIGN KEY (topic_id) REFERENCES topics (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- Record the migrations above as applied.
 CREATE TABLE IF NOT EXISTS schema_migrations (
     version    VARCHAR(100) NOT NULL PRIMARY KEY,
     applied_at DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures'), ('0032_question_sections'), ('0033_entry_quiz'), ('0034_quiz_drafts'), ('0035_lesson_moments'), ('0036_philosophy_passage'), ('0037_student_drawings'), ('0038_english'), ('0039_writing'), ('0040_booklets');
+INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures'), ('0032_question_sections'), ('0033_entry_quiz'), ('0034_quiz_drafts'), ('0035_lesson_moments'), ('0036_philosophy_passage'), ('0037_student_drawings'), ('0038_english'), ('0039_writing'), ('0040_booklets'), ('0041_playground');
 
 SET FOREIGN_KEY_CHECKS = 1;

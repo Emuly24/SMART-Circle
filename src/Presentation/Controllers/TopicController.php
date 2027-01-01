@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace SmartCircle\Presentation\Controllers;
 
+use SmartCircle\Application\Playground\PlaygroundService;
 use SmartCircle\Application\Topics\AccessService;
 use SmartCircle\Application\Topics\RequestService;
 use SmartCircle\Application\Topics\TopicService;
@@ -25,6 +26,7 @@ final class TopicController
         private readonly Session $session,
         private readonly View $view,
         private readonly ?AccessService $access = null,
+        private readonly ?PlaygroundService $playground = null,
     ) {
     }
 
@@ -141,6 +143,7 @@ final class TopicController
             'lessons' => $this->topics->lessons($id),
             'books' => $this->topics->textbookRefs($id, $profile),
             'access' => $access,
+            'practice' => $access['open'] && $this->playground?->has($id) === true,
             'states' => AccessService::STATES,
             'request' => $this->requests->forTopic($id, (int) $this->context->userId()),
             'isStudent' => $this->context->role() === 'student',

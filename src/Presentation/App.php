@@ -29,6 +29,7 @@ use SmartCircle\Data\Repositories\GuestRepository;
 use SmartCircle\Application\Partners\GuestTeacherService;
 use SmartCircle\Presentation\Controllers\DrawingController;
 use SmartCircle\Presentation\Controllers\EnglishController;
+use SmartCircle\Presentation\Controllers\PlaygroundController;
 use SmartCircle\Presentation\Controllers\WritingController;
 use SmartCircle\Presentation\Controllers\EngagementController;
 use SmartCircle\Data\Repositories\TemplateRepository;
@@ -69,6 +70,7 @@ use SmartCircle\Application\Booklets\BookletService;
 use SmartCircle\Application\Calendar\CalendarService;
 use SmartCircle\Application\Calendar\RevisionMode;
 use SmartCircle\Application\English\EnglishService;
+use SmartCircle\Application\Playground\PlaygroundService;
 use SmartCircle\Application\Writing\WritingService;
 use SmartCircle\Application\Grades\GradeService;
 use SmartCircle\Application\Guardians\GuardianService;
@@ -144,6 +146,7 @@ use SmartCircle\Data\Repositories\TextbookRepository;
 use SmartCircle\Data\Repositories\DocumentRepository;
 use SmartCircle\Data\Repositories\DrawingRepository;
 use SmartCircle\Data\Repositories\EnglishRepository;
+use SmartCircle\Data\Repositories\PlaygroundRepository;
 use SmartCircle\Data\Repositories\WritingRepository;
 use SmartCircle\Data\Repositories\EntryQuizRepository;
 use SmartCircle\Data\Repositories\IntakeRepository;
@@ -485,7 +488,8 @@ final class App
         $communityCtl = new CommunityController($discussionService, new ChallengeService(new ChallengeRepository($db), new DiscussionRepository($db), new StudentRepository($db), $accessService,
             new TopicRepository($db), $this->notifications($db), $this->storage('')), $progressService, $topicService, $this->context, $this->session, $this->view);
         $lessonReviewCtl = new LessonReviewController($lessonReviews, $lessonService, $this->context, $this->session, $this->view, $watchService);
-        $topicsCtl = new TopicController($topicService, $requestService, $this->context, $this->session, $this->view, $accessService);
+        $playground = new PlaygroundService(new PlaygroundRepository($db), $topicService, $accessService, dirname(__DIR__, 2) . '/database/practice');
+        $topicsCtl = new TopicController($topicService, $requestService, $this->context, $this->session, $this->view, $accessService, $playground);
         $studioTopics = new StudioTopicController($topicService, $requestService, $this->session, $this->view, $this->context, $discussionService);
         $notificationsCtl = new NotificationController($this->notifications($db), $this->context, $this->session, $this->view);
         $uploads = new UploadController($uploadService, $this->context);
@@ -521,7 +525,7 @@ final class App
         $calendarCtl = new CalendarController($calendarService, $partnerService, $this->context, $this->session, $this->view);
         $messageService = new MessageService(new MessageRepository($db), $this->notifications($db), $accessService->allStudents(...));
         $supportService = new SupportService(new MessageRepository($db), $messageService, $this->notifications($db));
-        $overviewService = new StudentOverviewService(new OverviewRepository($db), $gradeService, $calendarService, new EnglishRepository($db));
+        $overviewService = new StudentOverviewService(new OverviewRepository($db), $gradeService, $calendarService, new EnglishRepository($db), new PlaygroundRepository($db));
         $messagesCtl = new MessageController($messageService, $this->context, $this->session, $this->view);
         $supportCtl = new SupportController($supportService, $overviewService, $this->context, $this->session, $this->view);
         $studentsCtl = new StudentsController($overviewService, $this->context, $this->session, $this->view);
@@ -600,6 +604,7 @@ final class App
         $libraryCtl = new LibraryController($libraryService, $this->view, $this->features->on('pdf_booklets'), $noteReviews, $this->context);
         $englishService = new EnglishService(new EnglishCorpus(dirname(__DIR__, 2) . '/database/english'), new EnglishRepository($db));
         $englishCtl = new EnglishController($englishService, $this->context, $this->session, $this->view, $this->features->on('english_corpus_edge'));
+        $playgroundCtl = new PlaygroundController($playground, $topicService, $this->context, $this->session, $this->view, $this->features->on('practice_generators'));
         $writingCtl = new WritingController($writingService, $settingsService, $this->context, $this->session, $this->view, $this->config->string('app.url'));
         $studioAssess->setWriting($writingService);
         $studioLibrary = new StudioLibraryController($libraryService, $this->session);
@@ -881,6 +886,15 @@ final class App
         $r->get('/library/notes/{id}/images/{block}', $libraryCtl->image(...));
         $r->get('/library/lessons/{id}/handout', $libraryCtl->handout(...));
 
+        // The practice library and playground: public where the tutor allows it; students see what their school has taught
+        $r->get('/playground', $playgroundCtl->index(...));
+        $r->post('/playground/progress', $playgroundCtl->save(...), [$csrf, $student]);
+        $r->get('/playground/{id}', $playgroundCtl->topic(...));
+        $r->get('/playground/{id}/items', $playgroundCtl->items(...));
+        $r->get('/studio/playground', $playgroundCtl->studio(...), [$teacher, $onboarded]);
+        $r->post('/studio/playground/drafts', $playgroundCtl->publishDrafts(...), [$csrf, $teacher, $onboarded]);
+        $r->get('/studio/playground/{id}', $playgroundCtl->edit(...), [$teacher, $onboarded]);
+        $r->post('/studio/playground/{id}', $playgroundCtl->update(...), [$csrf, $teacher, $onboarded]);
         // English: word lists, guides and the playground (no account needed), and corrections to the lists
         $r->get('/english', $englishCtl->index(...));
         $r->post('/english/progress', $englishCtl->save(...), [$csrf, $student]);

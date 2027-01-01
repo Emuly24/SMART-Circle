@@ -1,0 +1,267 @@
+# Parts of speech
+Q: Which part of speech is “round” in “The Earth goes round the sun”?
+a) adjective
+b) preposition
+c) noun
+A: b
+Simple: The same word can do different jobs, as the same person can be a teacher and a mother.
+Hint: It stands before a noun and connects it with the verb.
+Steps: 1. “a round table”: adjective; “a round of golf”: noun
+2. Here: round the sun, a preposition
+
+Q: Complete with the right form of “decide”: They made a wise ___.
+A: decision
+Hint: After “a wise” comes a noun.
+
+Words: Word families
+advise (verb) = advice (noun)
+strong (adjective) = strength (noun)
+succeed (verb) = success (noun)
+choose (verb) = choice (noun)
+poor (adjective) = poverty (noun)
+believe (verb) = belief (noun)
+
+# Tenses and conditionals
+Q: Complete with the right form of “study”: If you ___ hard, you will pass.
+A: study
+Simple: “Will” has already been used in the other half. The if-half stays in the present.
+Hint: Type 1: if + simple present, will + verb
+Mistake: Writing “If you will study”.
+
+Q: Complete with the right form of “be”: If I ___ you, I would see a doctor.
+A: were
+Hint: I am not you, so it is not real: type 2.
+
+Q: Complete with the right form of “leave”: By the time we arrived, the bus ___.
+A: had left
+Hint: Which happened first?
+Steps: 1. First the bus left, then we arrived.
+2. The earlier past: had + left
+Level: 2
+
+Words: Conditionals
+type 0 = always true: If you heat ice, it melts.
+type 1 = likely: If it rains, we will stay.
+type 2 = not real now: If I had wings, I would fly.
+type 3 = too late: If I had known, I would have come.
+unless = if not
+
+# Concord: subject-verb agreement
+Q: Complete with “has” or “have”: One of the windows ___ been broken.
+A: has
+Simple: How many windows are broken? One.
+Hint: Cover “of the windows”.
+
+Q: Complete with “is” or “are”: Five thousand kwacha ___ too much for that book.
+A: is
+Hint: Here the money is one amount.
+Steps: 1. Amounts of money, time and distance count as one.
+
+Words: Singular or plural?
+either of them = singular: either of them is
+the police = plural: the police are
+none of the water = singular: none of the water is
+bread and butter = one dish, so singular
+physics = singular: physics is
+
+# Question tags
+Q: Complete the tag: Let’s go home, ___ we?
+A: shall
+Simple: “Let’s” has its own tag. Learn it by heart.
+Hint: We want to do something together.
+
+Q: Complete the tag: Nobody called, ___ they?
+A: did
+Hint: “Nobody” makes the sentence negative.
+Steps: 1. The sentence is negative, so the tag is positive.
+2. Simple past: did
+Mistake: Writing “didn’t they”.
+Level: 2
+
+Words: Special tags
+I am late, = aren't I?
+Let's start, = shall we?
+Close the door, = will you?
+Nothing matters, = does it?
+He hardly speaks, = does he?
+
+# Prepositions
+Q: Complete with one word: She is very good ___ chemistry.
+A: at
+Hint: The same word follows “bad” and “clever”.
+
+Q: Complete with one word: The result depends ___ the weather.
+A: on / upon
+
+Q: Complete with one word: He was accused ___ stealing a bicycle.
+A: of
+Level: 2
+Mistake: Writing “accused for”.
+
+Words: Words that go together
+interested = in
+afraid = of
+different = from
+married = to
+responsible = for
+proud = of something you did
+angry = with a person
+
+# Phrasal verbs
+Q: What does “put off” mean in “The match was put off until Saturday”?
+a) cancelled
+b) postponed
+c) lost
+A: b
+Hint: There is still a match, but later.
+Mistake: “Call off” means cancel; “put off” means do it later.
+
+Q: Complete with one word: I cannot give ___ now. I have almost finished!
+A: up
+Hint: To stop trying
+
+Words: With look, get and give
+look after = take care of
+look for = try to find
+look forward to = wait for with joy
+get on with = be friends with
+get over = become well again
+give in = stop fighting
+run out of = have nothing left
+
+# Comparative structures
+Q: Complete with the right form of “bad”: Today’s storm was ___ than yesterday’s.
+A: worse
+Hint: bad, …, worst
+Mistake: Writing “badder” or “more worse”.
+
+Q: Complete with one word: Mphatso is as tall ___ his father.
+A: as
+Hint: as … as
+
+Q: Join: Maize is cheap. Rice is not so cheap. Begin: Rice … [2]
+A: Rice is more expensive than maize. (Or: Rice is not as cheap as maize.)
+
+Words: Comparing
+good = better, best
+far = farther, farthest
+little = less, least
+many = more, most
+the more … the more = both grow together
+by far = used to make a superlative stronger
+
+# Order of adjectives
+Q: Which order is right?
+a) a beautiful old wooden house
+b) a wooden old beautiful house
+c) an old beautiful wooden house
+A: a
+Simple: Say first what you think, then facts about size, age and colour, and the material last.
+Hint: opinion – size – age – shape – colour – origin – material
+Steps: 1. beautiful (opinion), old (age), wooden (material)
+
+Q: Put in the right order: bag / leather / small / a / brown [1]
+A: a small brown leather bag
+
+Words: Kinds of adjectives
+opinion = lovely, ugly
+size = tiny, large
+age = new, ancient
+colour = green, dark
+origin = Malawian, Chinese
+material = cotton, clay
+
+# Phrases and clauses
+Q: “Because she was ill” is …
+a) a phrase
+b) a dependent clause
+c) a sentence
+A: b
+Hint: It has a subject and a verb. Can it stand alone?
+
+Q: Complete with one word: The boy ___ bicycle was stolen went to the police.
+A: whose
+Hint: The bicycle belongs to the boy.
+
+Words: Phrases and clauses
+noun phrase = the tall man with a hat
+relative clause = who lives next door
+adverbial clause = when the rain stopped
+noun clause = what she said
+phrase = a group of words without a subject and verb
+
+# Vocabulary and word choice
+Q: Complete with “effect” or “affect”: The drought had a bad ___ on the harvest.
+A: effect
+Simple: **A**ffect is an **a**ction, **e**ffect is the **e**nd result.
+Hint: After “a bad” comes a noun.
+
+Q: Which word fits? He is so ___ that he shares everything.
+a) generous
+b) mean
+c) proud
+A: a
+
+Words: Easily mixed up
+lend = give for a time
+borrow = take for a time
+lose = no longer have
+loose = not tight
+quiet = without noise
+quite = fairly
+principal = the head of a college
+
+# Direct and reported speech
+Q: Complete: “Where do you live?” she asked me. → She asked me where I ___.
+A: lived
+Simple: A reported question is no longer a question, so there is no “did” and no question mark.
+Hint: Where I … (statement order)
+Mistake: Writing “where did I live”.
+
+Q: Report: “Don’t touch the wire!” the teacher told us. [2]
+A: The teacher told us not to touch the wire.
+Hint: Commands become “to” + verb.
+
+Words: Verbs for reporting
+ordered = told someone strongly to do something
+begged = asked with strong feeling
+admitted = said that it was true
+denied = said that it was not true
+suggested = gave an idea
+promised = said that one would surely do it
+
+# Active and passive voice
+Q: Complete: They are building a new bridge. → A new bridge is ___ built.
+A: being
+Hint: The work is going on now.
+
+Q: Change into the passive: Somebody has stolen my bicycle. [2]
+A: My bicycle has been stolen.
+Simple: Leave out “by somebody”. It tells nothing.
+Hint: has + been + participle
+
+Words: When do we use the passive?
+we do not know who did it = My pen was taken.
+it is clear who did it = The thief was arrested.
+the thing matters more = The bridge was built in 2015.
+in a report of an experiment = The water was heated.
+
+# Punctuation
+Q: Which one is right?
+a) The dog wagged it’s tail.
+b) The dog wagged its tail.
+c) The dog wagged its’ tail.
+A: b
+Simple: Say “it is” in its place. If this makes no sense, there is no apostrophe.
+Hint: “It’s” always means “it is” or “it has”.
+
+Q: Put in the signs: we need the following things chalk paper and glue [3]
+A: We need the following things: chalk, paper and glue.
+Hint: A colon comes before the list.
+
+Words: Choose the sign
+list after a full sentence = colon
+two sentences that belong together = semicolon
+extra information = a pair of commas
+owner = apostrophe
+title of a book = quotation marks or underlining

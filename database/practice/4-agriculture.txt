@@ -1,0 +1,182 @@
+# Climate change and agriculture
+Q: Which practice helps most when rains become less certain?
+a) planting one late-ripening variety everywhere
+b) planting drought-tolerant varieties and covering the soil
+c) burning crop remains
+A: b
+Hint: Which one saves water in the soil?
+
+Q: Explain how trees on a farm help against climate change and its effects. [3]
+A: They take up carbon dioxide and store carbon. Their roots and leaves protect the soil from heavy rain. They give shade, and their leaves feed the soil.
+
+Words: A changing climate
+greenhouse gas = keeps heat near the Earth
+adaptation = changing how we farm to live with the new climate
+mitigation = doing something against the cause
+drought = a long time with too little rain
+carbon sequestration = storing carbon in trees and soil
+climate-smart agriculture = more food, less risk and fewer gases
+
+# Livestock health
+Q: Which disease is spread by ticks?
+a) East Coast fever
+b) Newcastle disease
+c) foot rot
+A: a
+Hint: Newcastle disease is a virus of chickens, and foot rot comes from wet ground.
+
+Q: Give four signs that a cow is ill. [4]
+A: For example: it does not eat or chew the cud, stands away from the others, has a dull rough coat, a dry nose, a fever, diarrhoea or a cough, or its milk drops suddenly.
+Simple: Know your animals when they are well, and you notice at once when something is wrong.
+
+Words: Healthy animals
+tick = a small animal that sucks blood and carries diseases
+dipping = treating cattle against ticks
+deworming = giving medicine against worms
+quarantine = keeping new or sick animals apart
+mastitis = an infected udder
+zoonosis = a disease that passes from animals to people
+
+# Livestock breeding
+Q: A local cow is crossed with a Friesian bull. What part of the calf’s genes is Friesian, in percent? [1]
+A: 50
+Hint: Half comes from each parent.
+
+Q: The calf from this cross grows up and is mated with a Friesian bull again. What part of the next calf is Friesian, in percent? [2]
+A: 75
+Simple: Half from the father, who is all Friesian, and half of what the mother has.
+Hint: 50 from the father, and half of the mother’s 50.
+Steps: 1. Father: 50%
+2. Mother: half of 50% = 25%
+3. 75%
+Level: 2
+Drill: punnett
+
+Q: Give two advantages of artificial insemination. [2]
+A: One good bull can have very many calves, the farmer need not keep a bull, and diseases of mating are not spread.
+
+Words: Breeding
+cross-breeding = mating animals of different breeds
+inbreeding = mating close relatives; the young are often weak
+upgrading = mating with a better breed again and again
+heat = the time when a female accepts the male
+gestation = the time of pregnancy; about 283 days in cattle
+culling = taking poor animals out of the herd
+
+# Dairy and beef production
+Q: A cow gives 12 litres of milk a day, sold at K600 a litre. Feed and work cost K4,500 a day. What is left each day, in kwacha? [3]
+A: 2700
+Hint: How much does the milk bring?
+Steps: 1. 12 × 600 = 7,200
+2. 7,200 − 4,500 = 2,700
+Drill: farm-profit
+
+Q: Why must milk be cooled soon after milking? [2]
+A: Warm milk is good food for bacteria. They multiply quickly and make it sour. Cold slows them down.
+
+Order: Clean milking by hand
+Wash your hands and the udder
+Dry the udder with a clean cloth
+Milk the first drops into a cup and look at them
+Milk quickly and gently into a clean bucket
+Dip the teats
+Strain the milk and cool it
+
+Words: Milk and meat
+colostrum = the first milk, rich in antibodies
+lactation = the time in which a cow gives milk
+dry period = the weeks without milking before the next calf
+pasteurisation = heating milk to kill germs
+feedlot = where cattle are fattened
+dehorning = taking off horns while the animal is young
+
+# Forestry and pasture
+Q: A pasture can feed 20 cattle, but 35 graze on it. What will happen?
+a) overgrazing and erosion
+b) better grass
+c) nothing
+A: a
+Hint: Is the number of animals above the carrying capacity?
+
+Q: How does rotational grazing help the grass? [2]
+A: The animals move from one paddock to the next, so that the grass can rest and grow again. The roots stay strong, and the dung is spread.
+
+Words: Trees and grass
+carrying capacity = how many animals a pasture can feed
+paddock = a fenced part of a pasture
+hay = dried grass
+browse = leaves and twigs that goats eat
+woodlot = a small forest planted for wood
+coppicing = new shoots grow from a cut tree
+afforestation = planting trees where there were none
+
+# Farm mechanisation
+Q: A tractor ploughs 0.5 hectares in one hour. How many hours does it need for 6 hectares? [2]
+A: 12
+Hint: How long for one hectare?
+Steps: 1. 1 ÷ 0.5 = 2 hours for each hectare
+2. 6 × 2 = 12 hours
+
+Q: Give two advantages and two disadvantages of using a tractor on small fields. [4]
+A: Advantages: the work is done quickly and on time, and hard ground can be broken. Disadvantages: it costs much money for fuel and repairs, it needs large fields to pay, it presses the soil together, and it takes work from people.
+
+Words: Machines on the farm
+plough = turns the soil over
+harrow = breaks up lumps and levels the soil
+planter = puts seed in rows
+ridger = makes ridges
+power take-off = a turning shaft of the tractor that drives other machines
+four-stroke engine = intake, compression, power, exhaust
+soil compaction = soil pressed hard by heavy wheels
+
+# Farm planning and budgeting
+Q: Maize on one hectare brings K900,000. Its variable costs are K380,000. What is its gross margin, in kwacha? [2]
+A: 520000
+Simple: The gross margin lets you compare crops: which one leaves the most for each hectare?
+Hint: gross margin = income − variable costs
+Steps: 1. 900,000 − 380,000 = 520,000
+Drill: farm-profit
+
+Q: What is a partial budget used for?
+a) to plan the whole farm
+b) to see whether one change is worth it
+c) to pay workers
+A: b
+Hint: “Partial” means only a part.
+
+Order: Make a farm plan
+Write down what you want to reach
+List your land, money, tools and people
+List crops and animals that suit the place
+Work out the gross margin of each
+Choose the best mixture
+Write a budget and a calendar
+Compare the results with the plan at the end
+
+Words: Planning
+gross margin = income minus variable costs
+fixed costs = rent and other costs that do not change
+cash flow = when money comes in and goes out
+break-even point = income just covers the costs
+depreciation = a tool loses value each year
+risk = the chance that something goes wrong
+
+# Agricultural development
+Q: What does an agricultural extension worker do?
+a) collects taxes
+b) brings new knowledge to farmers and their problems to researchers
+c) buys all the maize
+A: b
+Simple: The extension worker is a bridge between the research station and the field.
+
+Q: Name three things that hold back farming in Malawi, and suggest one way to improve each. [6]
+A: For example: small fields – use better seed and two crops in one field. Few loans – farmers form savings groups and cooperatives. Bad roads – sell together and ask for repairs. Uncertain rain – irrigate and plant drought-tolerant crops.
+Level: 2
+
+Words: Development
+extension = advice and training for farmers
+subsidy = the state pays part of a price
+land tenure = who may use land and how
+food security = everybody has enough good food at all times
+field day = farmers visit a field to learn
+demonstration plot = a field that shows a better way

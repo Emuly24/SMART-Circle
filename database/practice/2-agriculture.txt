@@ -1,0 +1,174 @@
+# Soil fertility
+Q: A 50 kg bag of fertiliser is marked 23:10:5. How many kilograms of nitrogen are in it? [2]
+A: 11.5
+Simple: The three numbers say how many parts out of a hundred are nitrogen, phosphorus and potassium.
+Hint: The first number is the percentage of nitrogen.
+Steps: 1. 23% of 50 kg
+2. = 0.23 × 50 = 11.5 kg
+Mistake: Saying 23 kg. That would be in a bag of 100 kg.
+Drill: percentage
+
+Q: The older leaves of maize turn yellow from the tip along the middle. Which nutrient is missing?
+a) nitrogen
+b) phosphorus
+c) potassium
+A: a
+Hint: Which one makes leaves green?
+Steps: 1. Without nitrogen, the plant moves it from old leaves to young ones.
+
+Words: Feeding the soil
+nitrogen = for green leaves
+phosphorus = for strong roots
+potassium = for healthy stems and fruit
+compost = rotted plant material
+farmyard manure = dung and bedding that has rotted
+green manure = a young crop dug into the soil
+liming = adding lime to make soil less acidic
+
+Order: Make a compost heap
+Choose a shady place and loosen the ground
+Lay down coarse stalks
+Add green plants and dry leaves in layers
+Add some manure and a little soil to each layer
+Water it and cover it
+Turn it after about three weeks
+Use it when it is dark and crumbly
+
+# Soil erosion and conservation
+Q: On a slope, how should ridges run?
+a) up and down the slope
+b) across the slope
+c) in any direction
+A: b
+Simple: Ridges across the slope are like many small walls. Each one stops the water.
+Hint: Which way slows down running water?
+Steps: 1. Contour ridges hold the water, so that it sinks in.
+
+Q: Explain two ways in which vetiver grass or trees protect the soil. [2]
+A: Their roots hold the soil together, and their leaves break the force of the raindrops. A hedge along the contour also slows the water and catches soil.
+
+Words: Losing and saving soil
+sheet erosion = a thin layer is washed off everywhere
+gully erosion = water cuts deep channels
+contour = a line on which all points are equally high
+box ridges = small banks between ridges that hold rain
+terrace = a flat step on a slope
+overgrazing = too many animals eat the grass away
+
+# Maize production
+Q: A farmer harvests 60 bags of 50 kg from 1.5 hectares. What is the yield for one hectare, in kilograms? [3]
+A: 2000
+Hint: How many kilograms are there altogether?
+Steps: 1. 60 × 50 = 3,000 kg
+2. 3,000 ÷ 1.5 = 2,000 kg for each hectare
+Level: 2
+Drill: farm-area
+
+Q: What damage does the fall armyworm do, and what can a farmer do early? [3]
+A: The caterpillars eat the young leaves in the heart of the plant and leave ragged holes. The farmer should check the plants often, crush eggs and caterpillars, plant early, and use a recommended pesticide if many plants are attacked.
+
+Words: Maize
+hybrid seed = from two selected lines; buy it new each year
+open-pollinated variety = seed can be kept for some years
+basal dressing = fertiliser at planting
+top dressing = fertiliser when the maize is about knee-high
+striga = a weed that lives on the roots of maize
+tassel = the male flower at the top
+
+# Legume production
+Q: Why do groundnuts and beans need little nitrogen fertiliser?
+a) They need no nitrogen
+b) Bacteria in their roots fix nitrogen from the air
+c) Their seeds contain enough
+A: b
+Simple: The bacteria live in small knots on the roots. They get sugar from the plant and pay with nitrogen.
+Hint: What are the small knots on their roots?
+
+Q: Why should maize be grown after groundnuts? [1]
+A: The groundnuts leave nitrogen in the soil, and maize needs much of it.
+
+Words: Legumes
+root nodules = knots on the roots with useful bacteria
+nitrogen fixation = nitrogen from the air becomes food for plants
+pegging = groundnut stalks grow into the soil to make pods
+rosette = a virus disease of groundnuts spread by aphids
+aflatoxin = a poison made by mould on damp groundnuts
+intercropping = growing two crops in the same field
+
+# Crop pests and diseases
+Q: Which method controls pests without chemicals?
+a) crop rotation
+b) spraying
+c) seed dressing
+A: a
+Hint: If its food is gone next year, what happens to the pest?
+
+Q: Give four rules for spraying a pesticide safely. [4]
+A: For example: read the label, wear gloves and cover nose and mouth, do not spray against the wind, never eat or smoke while spraying, wash afterwards, keep the chemical away from children, and wait the number of days on the label before harvesting.
+
+Words: Protecting crops
+pest = an animal that damages crops
+fungicide = kills fungi
+insecticide = kills insects
+herbicide = kills weeds
+biological control = using a pest’s natural enemy
+resistant variety = a kind that the disease hardly harms
+integrated pest management = using several methods together
+
+# Rabbit and goat production
+Q: How long is a rabbit pregnant?
+a) about 30 days
+b) about 90 days
+c) about 150 days
+A: a
+Hint: A goat needs about 150 days.
+
+Q: Why should a goat house have a raised floor with gaps? [2]
+A: Dung and urine fall through, so the goats stay dry and clean. This prevents foot rot, worms and lung diseases.
+
+Words: Small animals
+doe = a female rabbit or goat
+buck = a male rabbit or goat
+kid = a young goat
+hutch = a house for rabbits
+kindling = a rabbit gives birth
+weaning = taking the young off milk
+castration = making a male unable to breed
+
+# Farm records
+Q: A farmer writes down how many eggs are laid each day. Which kind of record is this?
+a) production record
+b) inventory
+c) labour record
+A: a
+
+Q: Give two reasons why farm records are useful. [2]
+A: For example: they show whether the farm makes a profit, they help to plan the next season, and a bank may ask for them before it gives a loan.
+Simple: Memory forgets. Paper does not.
+
+Words: Writing it down
+inventory = a list of everything the farm owns
+production record = what the farm produced
+input record = seed, fertiliser and other things used
+cash book = money in and money out
+farm diary = what was done each day
+
+# Farm business
+Q: A farmer sells 30 bags of maize at K28,000 each. All costs together are K520,000. What is the profit, in kwacha? [3]
+A: 320000
+Hint: How much money comes in?
+Steps: 1. Income: 30 × 28,000 = 840,000
+2. Profit: 840,000 − 520,000 = 320,000
+Mistake: Calling the whole income profit.
+Drill: farm-profit
+
+Q: Prices of maize are lowest just after the harvest. What can a farmer do about it? [2]
+A: Store the grain safely and sell it later, sell together with others in a cooperative, or make flour and sell that.
+
+Words: Farming for money
+income = money that comes in
+expenditure = money that goes out
+profit = income minus costs
+loss = when costs are higher than income
+cooperative = farmers who buy and sell together
+value addition = making a product worth more, such as flour from maize
