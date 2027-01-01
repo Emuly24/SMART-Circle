@@ -55,6 +55,7 @@ post "$TJ" "/studio/questions/new?form=2&subject=physics" /studio/questions --da
 Q=$(sql "SELECT id FROM questions WHERE prompt LIKE 'E2E-REV unit%'")
 post "$TJ" "/studio/assessments/$CP" "/studio/assessments/$CP/questions" --data-urlencode "question_id=$Q" >/dev/null
 post "$TJ" "$E" "$E/publish" >/dev/null
+post "$TJ" "$E" "$E/booklet" --data-urlencode "summary=Force on an area" --data-urlencode "objectives=Calculate pressure" >/dev/null
 post "$TJ" "$E" "$E/library/on" >/dev/null
 check "editor offers a check"              "Ask a teacher to check" "$(curl -s -b "$TJ" "$BASE$E")"
 check "not in a teacher's list yet"        "Nothing to check right now" "$(curl -s -b "$PJ" "$BASE/partner/reviews")"

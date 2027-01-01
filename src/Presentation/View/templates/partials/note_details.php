@@ -22,4 +22,4 @@ $err = static fn (string $f): string => isset($errors[$f]) ? '<span class="field
 <label class="field"><span class="field__label">Topic <span class="muted">(students get these notes once their school has taught it)</span></span>
     <?= $view->partial('topic_select', ['topicOptions' => $topicOptions, 'selected' => (int) ($note['topic_id'] ?? 0), 'empty' => 'Choose…']) ?><?= $err('topic_id') ?></label>
 <label class="field"><span class="field__label">Short summary <span class="muted">(optional, shown in the list)</span></span>
-    <textarea name="summary" rows="2"><?= e($note['summary'] ?? '') ?></textarea></label>
+    <textarea name="summary" rows="2"><?= e($note['summary'] ?? '') ?></textarea><?= $err('summary') ?></label>

@@ -39,6 +39,30 @@ return [
             'needs'    => 'A domain behind a CDN that obeys Cache-Control, such as the free plan of Cloudflare (needs a domain of your own).',
             'fallback' => 'The site sends the files itself. Each is about 20 KB, and a device that has one only asks whether it changed.',
         ],
+        'booklet_metadata' => [
+            'default'  => true,
+            'what'     => 'The tutor gives a booklet its objectives, dedication and authors, with a checklist before publishing.',
+            'needs'    => 'Nothing beyond InfinityFree.',
+            'fallback' => 'Booklets use the headings and the name of the person who made the notes; nothing is asked before publishing.',
+        ],
+        'booklet_qr' => [
+            'default'  => true,
+            'what'     => 'Booklets carry a QR code that opens the website.',
+            'needs'    => 'Nothing: the site makes the code itself.',
+            'fallback' => 'The address in words.',
+        ],
+        'pdf_booklets' => [
+            'default'  => true,
+            'what'     => 'Notes can be downloaded as a PDF booklet, made by PHP without any other program.',
+            'needs'    => 'Nothing beyond InfinityFree: the PHP parts dom, zlib and gd, about a second for a new booklet, and 50 to 500 KB of disk space each.',
+            'fallback' => 'The same booklet as a page to print, or to save as a PDF with the browser.',
+        ],
+        'pdf_booklets_edge' => [
+            'default'  => false,
+            'what'     => 'A content delivery network keeps the PDF booklets of the free library close to the readers.',
+            'needs'    => 'A domain behind a CDN that obeys Cache-Control, such as the free plan of Cloudflare (needs a domain of your own).',
+            'fallback' => 'The site sends the files itself. A device that has one only asks whether it changed.',
+        ],
         'turnstile' => [
             'default'  => false,
             'what'     => 'Cloudflare Turnstile check on public forms, on top of the built-in spam protection.',

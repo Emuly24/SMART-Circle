@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace SmartCircle\Application\Library;
 
+use SmartCircle\Application\Booklets\BookletService;
 use SmartCircle\Data\Repositories\LibraryRepository;
 use SmartCircle\Support\Subjects;
 use SmartCircle\Support\UploadedFile;
@@ -20,6 +21,7 @@ final class LibraryService
     public function __construct(
         private readonly LibraryRepository $library,
         private readonly string $storageRoot,
+        private readonly ?BookletService $booklets = null,
     ) {
     }
 
@@ -79,9 +81,15 @@ final class LibraryService
 
     /* ---------- The tutor ---------- */
 
-    public function setNoteInLibrary(int $noteId, bool $on): void
+    /** @return string error: published notes need a description and objectives before everyone can read them */
+    public function setNoteInLibrary(int $noteId, bool $on): string
     {
-        $this->library->setNoteInLibrary($noteId, $on);
+        $error = $on && $this->library->isPublished($noteId) ? $this->booklets?->missingForEveryone($noteId) ?? '' : '';
+        if ($error === '') {
+            $this->library->setNoteInLibrary($noteId, $on);
+        }
+
+        return $error;
     }
 
     /** @return string error ('' when saved) */

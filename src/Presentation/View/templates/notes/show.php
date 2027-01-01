@@ -66,7 +66,8 @@ $fmt = static fn ($x): string => \SmartCircle\Application\Assessments\Assessment
             <?= $view->partial('note_tables', ['texts' => $texts]) ?>
             <?php if ($r['hidden'] === 0): ?><?= $view->partial('review_badge', ['approval' => $approval ?? null]) ?><?php endif; ?>
             <?php if ($r['hidden'] === 0 && $r['total_checkpoints'] === $r['done']): ?>
-                <div class="card reader__end"><p>🎉 You have finished these notes. Well done!</p></div>
+                <div class="card reader__end"><p>🎉 You have finished these notes. Well done!</p>
+                    <p>Keep them as a booklet: <?php if ($pdfOn): ?><a class="btn btn--small" href="/notes/<?= e($n['id']) ?>/booklet.pdf">Download PDF</a> <?php endif; ?><a class="btn btn--small btn--ghost" href="/notes/<?= e($n['id']) ?>/booklet">Print</a></p></div>
             <?php endif; ?>
             <?php if (!empty($thread)): ?>
                 <?= $view->partial('discussion', ['place' => 'note', 'placeId' => (int) $n['id'], 'thread' => $thread, 'isTutor' => false]) ?>

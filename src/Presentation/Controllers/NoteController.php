@@ -30,6 +30,7 @@ final class NoteController
         private readonly ?DiscussionService $discussion = null,
         private readonly ?WatchService $watch = null,
         private readonly ?DrawingService $drawings = null,
+        private readonly bool $pdfOn = true,
     ) {
     }
 
@@ -64,6 +65,7 @@ final class NoteController
             'thread' => $thread,
             'moments' => $r['locked'] ? [] : $this->watch?->momentsForNote($id, fn (?int $topic): bool => $topic === null || $topic === (int) $r['note']['topic_id'] || ($this->discussion?->topicOpen($topic, $uid) ?? false)) ?? [],
             'names' => Subjects::NAMES,
+            'pdfOn' => $this->pdfOn,
             'approval' => $r['locked'] ? null : $this->reviews?->approval((int) $r['note']['id']),
         ]), $r['locked'] ? 403 : 200);
     }

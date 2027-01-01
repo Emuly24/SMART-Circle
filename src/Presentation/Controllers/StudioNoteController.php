@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace SmartCircle\Presentation\Controllers;
 
+use SmartCircle\Application\Booklets\BookletService;
 use SmartCircle\Application\Notes\NoteImport;
 use SmartCircle\Application\Notes\NoteService;
 use SmartCircle\Application\Notes\NoteSlides;
@@ -33,6 +34,15 @@ final class StudioNoteController
         private readonly ?NoteReviewService $reviews = null,
         private readonly ?NoteImport $import = null,
     ) {
+    }
+
+    private ?BookletService $booklets = null;
+    private bool $pdfOn = true;
+
+    public function setBooklets(BookletService $booklets, bool $pdfOn): void
+    {
+        $this->booklets = $booklets;
+        $this->pdfOn = $pdfOn;
     }
 
     public function index(Request $request): Response
@@ -93,7 +103,7 @@ final class StudioNoteController
 
     public function edit(Request $request): Response
     {
-        return $this->editor($this->noteOr404($request), [], 200, ctype_digit($request->query('after')) ? (int) $request->query('after') : null, $request->query('made') === '1');
+        return $this->editor($this->noteOr404($request), [], 200, ctype_digit($request->query('after')) ? (int) $request->query('after') : null, $request->query('made') === '1', $request->query('publish') === '1');
     }
 
     public function update(Request $request): Response
@@ -223,6 +233,10 @@ final class StudioNoteController
         $id = (int) $note['id'];
         switch ($request->param('action')) {
             case 'publish':
+                // The button on the page asks for the checklist first, if something on it is still open.
+                if ($request->input('check') === '1' && array_intersect(array_column($this->checklist($note), 'state'), ['needed', 'suggested']) !== []) {
+                    return Response::redirect('/studio/notes/' . $id . '?publish=1#booklet');
+                }
                 $this->flash($this->notes->publish($id), 'Published. Students whose school has taught this topic have been told.');
                 break;
             case 'unpublish':
@@ -264,7 +278,7 @@ final class StudioNoteController
     }
 
     /** @param array<string, mixed> $note @param array<string, string> $errors */
-    private function editor(array $note, array $errors, int $status = 200, ?int $after = null, bool $made = false): Response
+    private function editor(array $note, array $errors, int $status = 200, ?int $after = null, bool $made = false, bool $publishing = false): Response
     {
         return Response::html($this->view->render('studio/notes/edit', [
             'title' => (string) $note['title'],
@@ -272,6 +286,10 @@ final class StudioNoteController
             'blocks' => $blocks = $this->notes->blocksForEditor((int) $note['id']),
             'advice' => NoteSlides::advice($blocks, (string) $note['title']),
             'made' => $made,
+            'booklet' => $this->booklets === null ? null : [
+                'details' => $this->booklets->details($note, $blocks), 'checklist' => $this->checklist($note), 'files' => $this->booklets->files((int) $note['id']),
+                'publishing' => $publishing && $note['status'] !== 'published', 'pdfOn' => $this->pdfOn,
+            ],
             'after' => $after,
             'errors' => $errors,
             'names' => $this->subjectNames(),
@@ -310,6 +328,13 @@ final class StudioNoteController
     private function noteOr404(Request $request): array
     {
         return $this->notes->find((int) $request->param('id')) ?? throw new HttpException(404);
+    }
+
+    /** @param array<string, mixed> $note @return list<array<string, string>> empty when booklets have no details */
+    private function checklist(array $note): array
+    {
+        return $this->booklets !== null && $this->booklets->editable()
+            ? BookletService::checklist($note, $this->booklets->details($note, $this->notes->blocksForEditor((int) $note['id']))) : [];
     }
 
     /** Subjects this person may choose (team tutors: only their own). @return array<string, string> */

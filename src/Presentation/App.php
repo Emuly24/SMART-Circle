@@ -5,9 +5,11 @@ declare(strict_types=1);
 namespace SmartCircle\Presentation;
 
 use SmartCircle\Support\ShareLinks;
+use SmartCircle\Presentation\Controllers\BookletController;
 use SmartCircle\Presentation\Controllers\InvitationController;
 use SmartCircle\Application\Partners\InvitationService;
 use SmartCircle\Presentation\Controllers\CommunityController;
+use SmartCircle\Data\Repositories\BookletRepository;
 use SmartCircle\Data\Repositories\ChallengeRepository;
 use SmartCircle\Data\Repositories\ProgressRepository;
 use SmartCircle\Data\Repositories\DiscussionRepository;
@@ -63,6 +65,7 @@ use SmartCircle\Application\Notes\NoteImport;
 use SmartCircle\Application\Notes\NoteService;
 use SmartCircle\Application\Reviews\NoteReviewService;
 use SmartCircle\Application\Auth\AuthService;
+use SmartCircle\Application\Booklets\BookletService;
 use SmartCircle\Application\Calendar\CalendarService;
 use SmartCircle\Application\Calendar\RevisionMode;
 use SmartCircle\Application\English\EnglishService;
@@ -586,14 +589,15 @@ final class App
             ];
         };
         $pages->setMemberHome($memberSummary);
+        $bookletService = new BookletService(new BookletRepository($db), new NoteRepository($db), $this->storage(''), new RateLimiter(new RateLimitRepository($db)), $this->features->on('booklet_metadata'));
         $noteService = new NoteService(new NoteRepository($db), new AssessmentRepository($db), new SubmissionRepository($db), new TopicRepository($db),
-            new StudentRepository($db), $accessService, $examService, $this->notifications($db), $this->storage(''));
+            new StudentRepository($db), $accessService, $examService, $this->notifications($db), $this->storage(''), $bookletService);
         $studioAssess = new StudioAssessmentController($assessmentService, new QuestionSectionService(new QuestionSectionRepository($db), $assessmentService, $topicService), $topicService, $this->context, $this->session, $this->view, $recheckService, $drawingService);
         $assessCtl = new AssessmentController($examService, $this->context, $this->session, $this->view, $recheckService, $drawingService);
         $noteReviews = new NoteReviewService(new ReviewRepository($db), $this->notifications($db), $this->storage(''));
         $reviewCtl = new ReviewController($noteReviews, $this->context, $this->session, $this->view, $lessonReviews);
-        $libraryService = new LibraryService(new LibraryRepository($db), $this->storage(''));
-        $libraryCtl = new LibraryController($libraryService, $this->view, $this->config->string('app.url'), $noteReviews, $this->context);
+        $libraryService = new LibraryService(new LibraryRepository($db), $this->storage(''), $bookletService);
+        $libraryCtl = new LibraryController($libraryService, $this->view, $this->features->on('pdf_booklets'), $noteReviews, $this->context);
         $englishService = new EnglishService(new EnglishCorpus(dirname(__DIR__, 2) . '/database/english'), new EnglishRepository($db));
         $englishCtl = new EnglishController($englishService, $this->context, $this->session, $this->view, $this->features->on('english_corpus_edge'));
         $writingCtl = new WritingController($writingService, $settingsService, $this->context, $this->session, $this->view, $this->config->string('app.url'));
@@ -601,7 +605,9 @@ final class App
         $studioLibrary = new StudioLibraryController($libraryService, $this->session);
         $board = new BoardController($noteService, $this->context, $this->view, new RateLimiter(new RateLimitRepository($db)));
         $studioNotes = new StudioNoteController($noteService, $topicService, $this->context, $this->session, $this->view, $noteReviews, new NoteImport($noteService));
-        $notesCtl = new NoteController($noteService, $this->context, $this->session, $this->view, $noteReviews, $discussionService, $watchService, $drawingService);
+        $notesCtl = new NoteController($noteService, $this->context, $this->session, $this->view, $noteReviews, $discussionService, $watchService, $drawingService, $this->features->on('pdf_booklets'));
+        $bookletCtl = new BookletController($bookletService, $libraryService, $noteService, $noteReviews, $settingsService, $this->context, $this->session, $this->view, $this->features, $this->config->string('app.url'), $this->root . '/public');
+        $studioNotes->setBooklets($bookletService, $this->features->on('pdf_booklets'));
         $honesty = new HonestyController($accessService, $schoolService, $this->context, $this->session, $this->view);
         $partnersCtl = new PartnerController($partnerService, $schoolService, $this->context, $this->session, $this->view,
             new ContributionCertificateService(new ContributionStatsRepository($db), new PartnerRepository($db), $documentService, $this->notifications($db)));
@@ -760,6 +766,8 @@ final class App
         $r->get('/notes/{id}', $notesCtl->show(...), [$student, $onboarded]);
         $r->get('/notes/{id}/slides', $notesCtl->slides(...), [$student, $onboarded]);
         $r->post('/notes/{id}/checkpoint/{block}', $notesCtl->submit(...), [$csrf, $student, $onboarded]);
+        $r->get('/notes/{id}/booklet', $bookletCtl->studentPrint(...), [$student, $onboarded]);
+        $r->get('/notes/{id}/booklet.pdf', $bookletCtl->studentPdf(...), [$student, $onboarded]);
         $r->get('/notes/{id}/images/{block}', $notesCtl->image(...), [$student, $onboarded]);
 
         // Tutor: notes and slides
@@ -774,6 +782,11 @@ final class App
         $r->get('/studio/notes/{id}', $studioNotes->edit(...), [$teacher, $onboarded, $guard('note')]);
         $r->get('/studio/notes/{id}/board', $board->note(...), [$teacher, $onboarded, $guard('note')]);
         $r->post('/studio/board/picture', $board->picture(...), [$csrf, ...$recorder, $onboarded]);
+        $r->get('/studio/notes/{id}/booklet', $bookletCtl->studioPrint(...), [$teacher, $onboarded, $guard('note')]);
+        $r->get('/studio/notes/{id}/booklet.pdf', $bookletCtl->studioPdf(...), [$teacher, $onboarded, $guard('note')]);
+        $r->post('/studio/notes/{id}/booklet', $bookletCtl->save(...), [$csrf, $teacher, $onboarded, $guard('note')]);
+        $r->post('/studio/notes/{id}/booklet/skip', $bookletCtl->skip(...), [$csrf, $teacher, $onboarded, $guard('note')]);
+        $r->post('/studio/notes/{id}/booklet/again', $bookletCtl->again(...), [$csrf, $teacher, $onboarded, $guard('note')]);
         $r->post('/studio/notes/{id}', $studioNotes->update(...), [$csrf, $teacher, $onboarded, $guard('note')]);
         $r->get('/studio/notes/{id}/slides', $studioNotes->slides(...), [$teacher, $onboarded, $guard('note')]);
         $r->post('/studio/notes/{id}/slides', $studioNotes->updateSlide(...), [$csrf, $teacher, $onboarded, $guard('note')]);
@@ -863,7 +876,8 @@ final class App
         $r->get('/go/{type}/{id}', $libraryCtl->go(...));
         $r->get('/library/notes/{id}', $libraryCtl->note(...));
         $r->get('/library/notes/{id}/slides', $libraryCtl->slides(...));
-        $r->get('/library/notes/{id}/print', $libraryCtl->printNote(...));
+        $r->get('/library/notes/{id}/print', $bookletCtl->libraryPrint(...));
+        $r->get('/library/notes/{id}/booklet.pdf', $bookletCtl->libraryPdf(...));
         $r->get('/library/notes/{id}/images/{block}', $libraryCtl->image(...));
         $r->get('/library/lessons/{id}/handout', $libraryCtl->handout(...));
 

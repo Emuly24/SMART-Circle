@@ -23,6 +23,17 @@ Headings, bold, italics, small letters above and below, lists (1. a) i) and bull
 pictures, simple equations (fractions, powers, roots). "Figure 1: …" under a picture becomes its caption, and a short
 line all in bold becomes a heading. Left out: colours, fonts, text boxes, drawings made in Word. PDF is not accepted.
 
+## Booklets
+
+Every set of notes is also a booklet: **Download PDF** and **Print** on its page, for the public library and for students.
+
+- On the notes' page in the studio, **Booklet details** holds the short description for the cover, the objectives, a dedication and the names.
+  Objectives are proposed from your headings until you save your own.
+- **Publish** shows a short checklist first. Anything can be skipped, except that notes for everyone need a title, a topic, a short
+  description and objectives.
+- A new PDF is made by itself when the notes, the details or the booklet's design change. **Make the PDF again** is there for when you want to be sure.
+- Exercises never go into a booklet. Students get it when they have finished the notes, and it says "For SMART Circle students".
+
 ## For developers
 
 | File | Job |
@@ -33,6 +44,10 @@ line all in bold becomes a heading. Left out: colours, fonts, text boxes, drawin
 | `Support/NoteLink` | Which link targets are allowed; `/go/{type}/{id}` sends each role to its own page |
 | `Application/Notes/DocxReader`, `NoteImport` | "Send me your notes" |
 
+- **Booklets:** `templates/booklet/booklet.php` is the only template. The browser prints it with `booklet.css`; `BookletPdf` reads the same
+  HTML and sets it with `Support/Pdf` (no library, no outside program). A new `bk-` class needs a style in both; `BookletTest` checks that,
+  the colours, and that everything can be read in grey. Raise `BookletPdf::VERSION` when the PDF code changes.
+  Fonts are cut down by `tools/build-fonts.py`. Files are kept in `storage/cache/booklets`, listed in `generated_booklets`.
 - Notes are stored as the text the writer typed, never as HTML. Never add a second parser or renderer.
 - `note_blocks.sort_order` is the position. A new order is one POST to `/studio/notes/{id}/order` with every part's id;
   it is refused when the parts changed meanwhile.

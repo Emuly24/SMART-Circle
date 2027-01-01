@@ -37,7 +37,7 @@ $here = static fn (int $at): string => '<p class="note-insert"><a class="btn btn
             <div class="decision__buttons">
                 <?= $note['status'] === 'published'
                     ? $tool($base . '/unpublish', 'Unpublish', 'btn btn--small btn--ghost')
-                    : $tool($base . '/publish', 'Publish to students', 'btn btn--small btn--green') ?>
+                    : $tool($base . '/publish', 'Publish to students', 'btn btn--small btn--green', ['check' => '1']) ?>
                 <?= $tool($base . '/delete', 'Delete', 'btn btn--small btn--danger', [], 'Delete these notes for good?') ?>
             </div>
             <p class="note">Students read up to each checkpoint. The next part is not even sent to their phone until they submit the exercise.</p>
@@ -71,6 +71,8 @@ $here = static fn (int $at): string => '<p class="note-insert"><a class="btn btn
                 </div>
             <?php endif; ?>
         </div>
+
+        <?php if ($booklet !== null): ?><?= $view->partial('booklet_card', $booklet + ['tool' => $tool, 'note' => ['audience' => !empty($note['in_library']) ? 'public' : 'students'] + $note]) ?><?php endif; ?>
 
         <div class="card assess-actions">
             <p><strong><?= $note['kind'] === 'slides' ? 'These open as slides.' : 'These open as written notes.' ?></strong> Both come from the same text: change one and the other follows.</p>

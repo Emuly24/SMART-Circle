@@ -31,6 +31,11 @@ final class NoteRepository
         );
     }
 
+    public function setSummary(int $id, ?string $summary): void
+    {
+        $this->db->run('UPDATE notes SET summary = ? WHERE id = ?', [$summary, $id]);
+    }
+
     public function setKind(int $id, string $kind): void
     {
         $this->db->run('UPDATE notes SET kind = ? WHERE id = ?', [$kind, $id]);

@@ -8,7 +8,7 @@ A free, **replay-based** support programme for Form 1–4 students in Malawi (by
 3 boys per form; the admin can raise the seats per form and gender) in **Mathematics, Physics, Chemistry, Biology, Agriculture and English grammar**.
 Students request topics their school has covered; the tutor records lessons on an iPad board;
 every lesson answers "why does this matter / where is it used in real life?".
-Admitted students get everything; the public gets free PDF handouts from each lesson.
+Admitted students get everything; the public gets free PDF handouts from each lesson and every public set of notes as a booklet (PDF and print).
 
 - Forms 1–2: all six subjects. Forms 3–4 science track (Physics **and** Chemistry): all six.
   Forms 3–4 humanities track: Mathematics, Biology, Agriculture, English grammar. The list lives in `Support/Subjects.php`.

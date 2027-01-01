@@ -6,6 +6,7 @@ namespace SmartCircle\Application\Notes;
 
 use SmartCircle\Application\Assessments\AssessmentService;
 use SmartCircle\Application\Assessments\ExamService;
+use SmartCircle\Application\Booklets\BookletService;
 use SmartCircle\Application\Notifications\NotificationService;
 use SmartCircle\Application\Topics\AccessService;
 use SmartCircle\Data\Repositories\AssessmentRepository;
@@ -41,6 +42,7 @@ final class NoteService
         private readonly ExamService $exams,
         private readonly NotificationService $notifications,
         private readonly string $storageRoot,
+        private readonly ?BookletService $booklets = null,
     ) {
     }
 
@@ -95,6 +97,9 @@ final class NoteService
         $hasCheckpoints = array_filter($this->notes->blocks($id), static fn (array $b): bool => $b['type'] === 'checkpoint') !== [];
         if ($current !== null && $hasCheckpoints && ((int) $current['form'] !== $v['clean']['form'] || $current['subject'] !== $v['clean']['subject'])) {
             return ['errors' => ['form' => 'Remove the checkpoints first to change the form or subject.'], 'id' => null];
+        }
+        if ($current !== null && $v['clean']['summary'] === null && $current['summary'] !== null && $current['status'] === 'published' && (int) $current['in_library'] === 1) {
+            return ['errors' => ['summary' => 'These notes are open to everyone, so they need a short summary.'], 'id' => null];
         }
         $this->notes->update($id, $v['clean']);
 
@@ -359,6 +364,9 @@ final class NoteService
                 return 'Every checkpoint needs at least one question. Open it and add questions from the bank.';
             }
         }
+        if ((int) ($note['in_library'] ?? 0) === 1 && ($missing = $this->booklets?->missingForEveryone($noteId) ?? '') !== '') {
+            return $missing;
+        }
         $this->notes->setStatus($noteId, 'published');
         $this->assessments->setStatusForNote($noteId, 'published');
 
@@ -395,6 +403,7 @@ final class NoteService
                 @unlink($this->storageRoot . '/' . $b['image_path']);
             }
         }
+        $this->booklets?->forget($noteId);
         $this->notes->delete($noteId);
 
         return '';

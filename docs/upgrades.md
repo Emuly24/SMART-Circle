@@ -49,6 +49,42 @@ bytes). Each round of practice needs at most six files.
 `/english/*/data/*`. A correction to a word then reaches everybody within an hour on devices, and at once when you purge the CDN
 (otherwise within a week).
 
+## `booklet_metadata`
+
+**What:** objectives, a dedication and the authors of a booklet, and the checklist before notes are published (*Studio > Notes > Booklet*).
+**Default:** on. **Needs:** nothing beyond InfinityFree.
+
+**Fallback:** objectives are made from the headings, the author is the person who made the notes, and nothing is asked before
+publishing. What was saved before is kept for the day the flag is on again.
+
+## `booklet_qr`
+
+**What:** the QR code on the second page of each booklet. The site makes it itself (`Support/QrCode.php`); no service sees it.
+**Default:** on. **Needs:** nothing. **Fallback:** the address of the site in words, which is there in any case.
+
+## `pdf_booklets`
+
+**What:** *Download PDF* for notes in the free library, and for students who have finished their notes. PHP writes the file itself and
+keeps it in `storage/cache/booklets/` until something in the booklet changes. **Default:** on. **Needs:** nothing beyond InfinityFree:
+the PHP extensions dom, zlib and gd, up to about a second for a new booklet, and 50 to 500 KB for each file. At most 15 new booklets in
+15 minutes for one connection and 120 in an hour for the whole site; a file that exists already does not count.
+
+**Fallback:** the same booklet as a page to print (`/library/notes/{id}/print`), which every browser can also save as a PDF. Turn the
+flag off if `storage/` runs out of space: `'features' => ['pdf_booklets' => false],`. The files in `storage/cache/booklets/` can be
+deleted at any time.
+
+## `pdf_booklets_edge`
+
+**What:** the PDF booklets of the free library may be kept by a shared cache, so that a popular booklet costs the site one hit a day.
+Booklets for students are never shared this way. **Default:** off. **Needs:** a domain of your own behind a CDN that obeys
+`Cache-Control`, for example the free plan of Cloudflare.
+
+**Fallback:** PHP sends the files with an `ETag`, and a device that has one only asks whether it changed.
+
+**Turning it on:** add `'features' => ['pdf_booklets_edge' => true],` to `/secrets.php`, and let the CDN cache the path
+`/library/notes/*/booklet.pdf`. A change to the notes then reaches everybody within a day, or at once when you purge the CDN. Notes taken
+out of the library also stay in the CDN until then, so purge it after taking something out.
+
 ## `turnstile`
 
 **What:** Cloudflare Turnstile checks that a person, not a program, is filling in a public form. **Default:** off.

@@ -1934,3 +1934,15 @@ button.writer__tip { cursor: pointer; }
     .writer-paper[open] { position: static; width: 100%; max-width: none; max-height: none; margin: 0; padding: 0; overflow: visible; background: none; }
     .writer-paper .sheet { border: 0; box-shadow: none; padding: 0; margin: 0; background: none; color: CanvasText; color-scheme: light; }
 }
+
+/* The booklet of some notes, and its checklist (editor) */
+.booklet-card h2 { margin: 0 0 6px; font-size: 1.15rem; }
+.checklist { list-style: none; margin: 12px 0; padding: 0; display: grid; gap: 8px; }
+.checklist__item { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px 10px; }
+.checklist__item > div { flex: 1 1 200px; min-width: 0; }
+.checklist__item .note { margin: 2px 0 0; }
+.checklist__sign { flex: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; border: 2px solid var(--field-border); color: var(--slate); line-height: 1; }
+.checklist__item--done .checklist__sign { border-color: var(--green); color: var(--green-text); }
+.checklist__item--needed .checklist__sign { border-color: var(--amber); background: var(--amber-tint); color: var(--amber-text); }
+.booklet-card__details { margin: 0 0 12px; }
+.booklet-card__details summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--link); }

@@ -21,7 +21,7 @@ final class LibraryController
     public function __construct(
         private readonly LibraryService $library,
         private readonly View $view,
-        private readonly string $appUrl,
+        private readonly bool $pdfOn = true,
         private readonly ?NoteReviewService $reviews = null,
         private readonly ?Context $context = null,
     ) {
@@ -40,7 +40,7 @@ final class LibraryController
 
     public function note(Request $request): Response
     {
-        return Response::html($this->view->render('library/note', $this->noteData($request) + ['print' => false]));
+        return Response::html($this->view->render('library/note', $this->noteData($request)));
     }
 
     /** The handout as slides, for a teacher with a projector or a phone. */
@@ -79,11 +79,6 @@ final class LibraryController
         });
     }
 
-    public function printNote(Request $request): Response
-    {
-        return Response::html($this->view->render('library/note', $this->noteData($request) + ['print' => true], 'layouts/print'));
-    }
-
     public function image(Request $request): Response
     {
         $img = $this->library->image((int) $request->param('id'), (int) $request->param('block')) ?? throw new HttpException(404);
@@ -105,10 +100,8 @@ final class LibraryController
     {
         $note = $this->library->note((int) $request->param('id')) ?? throw new HttpException(404);
 
-        $site = (string) preg_replace('#^https?://#', '', rtrim($this->appUrl, '/'));
-
         return ['title' => (string) $note['title'], 'description' => 'Free handout (Form ' . $note['form'] . ', ' . (Subjects::NAMES[$note['subject']] ?? '') . ')'
-            . (($note['summary'] ?? '') !== '' ? ': ' . $note['summary'] : '') . '. From SMART Circle, free for everyone.', 'note' => $note, 'names' => Subjects::NAMES, 'applyAt' => $site === '' ? '' : $site . '/apply',
-            'approval' => $this->reviews?->approval((int) $note['id'])];
+            . (($note['summary'] ?? '') !== '' ? ': ' . $note['summary'] : '') . '. From SMART Circle, free for everyone.', 'note' => $note, 'names' => Subjects::NAMES,
+            'pdfOn' => $this->pdfOn, 'approval' => $this->reviews?->approval((int) $note['id'])];
     }
 }
