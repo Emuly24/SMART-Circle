@@ -2185,7 +2185,8 @@ button.writer__tip { cursor: pointer; }
     html.js-reveal .reveal-item--2 { transition-delay: 80ms; }
     html.js-reveal .reveal-item--3 { transition-delay: 120ms; }
     html.js-reveal .reveal-item--4 { transition-delay: 160ms; }
-    html.js-reveal a.reveal-item.is-visible:hover { transform: translateY(-2px); transition-delay: 0ms; }
+    html.js-reveal a.reveal-item.is-visible:hover { transform: translateY(-2px); transition-delay: 0ms; transition-duration: .18s; }
+    html.js-reveal a.reveal-item.is-visible:active { transform: scale(.98); transition-delay: 0ms; transition-duration: .08s; }
 }
 
 /* The site as an app: the strip about the internet, and moving between pages */

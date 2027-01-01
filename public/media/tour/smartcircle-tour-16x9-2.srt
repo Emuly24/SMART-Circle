@@ -1,116 +1,116 @@
 1
-00:00:00,360 --> 00:00:02,211
-Two students apply on one phone.
+00:00:00,360 --> 00:00:02,812
+Alice, Maria and Aaron apply on one phone.
 
 2
-00:00:02,891 --> 00:00:04,729
+00:00:03,492 --> 00:00:05,330
 The tutor’s phone rings at once.
 
 3
-00:00:05,409 --> 00:00:06,611
-Alice is admitted!
+00:00:06,010 --> 00:00:07,861
+Alice and Maria are admitted!
 
 4
-00:00:07,609 --> 00:00:09,829
+00:00:08,542 --> 00:00:10,763
 A rough sketch becomes a true triangle.
 
 5
-00:00:10,510 --> 00:00:12,057
+00:00:11,443 --> 00:00:12,991
 The board counts the atoms.
 
 6
-00:00:12,738 --> 00:00:15,337
+00:00:13,671 --> 00:00:16,270
 Notes slide in. The lesson never stops.
 
 7
-00:00:16,207 --> 00:00:17,702
+00:00:17,140 --> 00:00:18,635
 Nobody should be stuck alone.
 
 8
-00:00:19,307 --> 00:00:28,164
-Tadala, in Form 3, works hard every evening. But moles in chemistry, quadratic equations and English tenses will not stay in her head.
+00:00:20,240 --> 00:00:29,033
+Maria, in Form 3, works hard every evening. But moles in chemistry, quadratic equations and English tenses will not stay in her head.
 
 9
-00:00:28,484 --> 00:00:31,657
-Tadala: We read it again and again. Why is it still not clear?
+00:00:29,353 --> 00:00:32,526
+Maria Mangani: We read it again and again. Why is it still not clear?
 
 10
-00:00:31,977 --> 00:00:35,817
+00:00:32,846 --> 00:00:36,686
 Being stuck does not mean you are not clever. It is where learning starts.
 
 11
-00:00:37,637 --> 00:00:44,336
+00:00:38,506 --> 00:00:45,205
 On the way to school Alice sees that her friend is sad. Somebody has sent Alice a link: free lessons, and tutors who answer.
 
 12
-00:00:44,656 --> 00:00:48,092
-Alice: You are not alone. Look, here we can ask for help!
+00:00:45,525 --> 00:00:48,962
+Alice Chisale: You are not alone. Look, here we can ask for help!
 
 13
-00:00:48,413 --> 00:00:50,686
-Tadala: Really? Then let us try.
+00:00:49,282 --> 00:00:51,555
+Maria Mangani: Really? Then let us try.
 
 14
-00:00:51,006 --> 00:00:53,968
+00:00:51,875 --> 00:00:54,838
 Telling one person that you are stuck is the first step.
 
 15
-00:00:55,589 --> 00:00:58,375
+00:00:56,458 --> 00:00:59,244
 Free means free. Your fee is your commitment.
 
 16
-00:00:59,694 --> 00:01:07,393
-Alice, in Form 1, and Tadala, in Form 3, fill in the form on a shared phone. An email address is a choice, not a must.
+00:01:00,564 --> 00:01:09,608
+Alice, in Form 1, and Maria and her classmate Aaron, in Form 3, fill in the form on a shared phone. An email address is a choice, not a must.
 
 17
-00:01:07,713 --> 00:01:10,543
+00:01:09,928 --> 00:01:12,759
 Applying is free and takes about 15 minutes.
 
 18
-00:01:12,364 --> 00:01:20,742
+00:01:14,579 --> 00:01:22,957
 Alice ticks what her class has covered. Her quiz asks only about Standard 8 and those first Form 1 topics, and no two quizzes are the same.
 
 19
-00:01:21,062 --> 00:01:25,488
-Alice: Fractions, yes. We did those. We can try this.
+00:01:23,277 --> 00:01:27,703
+Alice Chisale: Fractions, yes. We did those. We can try this.
 
 20
-00:01:25,808 --> 00:01:28,390
+00:01:28,023 --> 00:01:30,605
 We look for where you are, not for who is best.
 
 21
-00:01:30,210 --> 00:01:36,924
-Osman’s phone says “Action needed”. One tap opens both applications. A person reads each one and decides.
+00:01:32,425 --> 00:01:39,480
+The lead tutor’s phone says “Action needed”. One tap opens all three applications. A person reads each one and decides.
 
 22
-00:01:37,244 --> 00:01:40,580
-Osman: Two new students. Let us read every word.
+00:01:39,800 --> 00:01:42,728
+Lead Tutor: Three new students. Let us read every word.
 
 23
-00:01:40,900 --> 00:01:44,729
-Osman: Nobody is chosen by a machine, and nobody waits for weeks.
+00:01:43,048 --> 00:01:46,762
+Lead Tutor: Nobody is chosen by a machine, and nobody waits for weeks.
 
 24
-00:01:46,549 --> 00:01:50,542
-Alice is admitted. Her letter brings a setup code for her own account.
+00:01:48,582 --> 00:01:53,924
+Alice is admitted, and so is Maria. Each letter brings a setup code for their own account.
 
 25
-00:01:50,862 --> 00:01:53,559
-Alice: Amayi, look! We have a place!
+00:01:54,244 --> 00:01:56,941
+Alice Chisale: Amayi, look! We have a place!
 
 26
-00:01:53,879 --> 00:01:57,354
+00:01:57,261 --> 00:02:00,736
 With the code you choose your own password. We never ask for it.
 
 27
-00:01:59,174 --> 00:02:04,711
-Amayi gets a message in Chichewa and confirms with two taps. Alice is already learning.
+00:02:02,556 --> 00:02:08,747
+Mrs. Chisale gets a message in Chichewa and confirms with two taps. Alice is already learning.
 
 28
-00:02:05,031 --> 00:02:08,016
-Amayi: It is in our own language. Two taps, and it is done.
+00:02:09,067 --> 00:02:12,051
+Mrs. Chisale: It is in our own language. Two taps, and it is done.
 
 29
-00:02:08,336 --> 00:02:11,518
+00:02:12,371 --> 00:02:15,553
 You confirm when you can. Your child is never blocked.
 

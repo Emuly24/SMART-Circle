@@ -10,7 +10,7 @@
   },
   {
    "file": "smartcircle-tour-16x9-2",
-   "seconds": 133,
+   "seconds": 137,
    "chapters": [
     "stuck",
     "apply"
@@ -18,7 +18,7 @@
   },
   {
    "file": "smartcircle-tour-16x9-3",
-   "seconds": 170,
+   "seconds": 171,
    "chapters": [
     "again",
     "first"
@@ -26,7 +26,7 @@
   },
   {
    "file": "smartcircle-tour-16x9-4",
-   "seconds": 130,
+   "seconds": 126,
    "chapters": [
     "help",
     "write"
@@ -34,7 +34,7 @@
   },
   {
    "file": "smartcircle-tour-16x9-5",
-   "seconds": 152,
+   "seconds": 151,
    "chapters": [
     "board",
     "partners",
@@ -43,7 +43,7 @@
   },
   {
    "file": "smartcircle-tour-16x9-6",
-   "seconds": 152,
+   "seconds": 154,
    "chapters": [
     "head",
     "helped",
