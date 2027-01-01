@@ -51,6 +51,7 @@ $icons = ['why_it_matters' => '💡', 'where_in_malawi' => '🌍', 'careers' => 
         </div>
         <?php if (!empty($ticket)): ?><?= $view->partial('exit_ticket', ['lessonId' => (int) $lesson['id'], 'ticket' => $ticket['saved']]) ?><?php endif; ?>
         <?php if (!empty($thread)): ?><?= $view->partial('discussion', ['place' => 'lesson', 'placeId' => (int) $lesson['id'], 'thread' => $thread, 'isTutor' => !empty($isTutor)]) ?><?php endif; ?>
+        <?php if (!empty($corrections)): ?><?= $view->partial('corrections', ['place' => 'lesson', 'placeId' => (int) $lesson['id'], 'corrections' => $corrections, 'unsent' => $unsent, 'canSend' => $keepsPlace && $lesson['status'] === 'published']) ?><?php endif; ?>
         <?php if (!empty($thread)): ?><?= $view->partial('ask_dialog', ['place' => 'lesson', 'placeId' => (int) $lesson['id'], 'canRequest' => $keepsPlace && $topic !== null]) ?><?php endif; ?>
     </div>
 </section>

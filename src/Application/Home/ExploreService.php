@@ -35,6 +35,7 @@ final class ExploreService
         '/english' => ['/english/writing' => ['Use your words', 'Write a letter, a speech or a story.']],
         '/playground' => ['/library' => ['Read first', 'The notes behind the questions.']],
         '/about' => ['/philosophy' => ['Our philosophy', 'What we believe about learning.']],
+        '/grades' => ['/journey' => ['My journey', 'Where you started, and how far you have come.']],
         '/results' => ['/revision' => ['Revision plan', 'For students in an examination form.']],
         '/notes' => ['/playground' => ['Practise what you read', 'Questions with hints, and worked samples.']],
         '/lessons' => ['/notes' => ['Read it too', 'Notes and slides at your own pace.'], '/playground' => ['Try it yourself', 'Questions on what you have watched.']],

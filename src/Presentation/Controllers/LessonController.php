@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace SmartCircle\Presentation\Controllers;
 
+use SmartCircle\Application\Community\CorrectionService;
 use SmartCircle\Application\Community\DiscussionService;
 use SmartCircle\Application\Community\ProgressService;
 use SmartCircle\Application\Lessons\LessonService;
@@ -38,6 +39,7 @@ final class LessonController
         private readonly ?DiscussionService $discussion = null,
         private readonly ?ProgressService $progress = null,
         private readonly ?WatchService $watch = null,
+        private readonly ?CorrectionService $corrections = null,
     ) {
     }
 
@@ -105,6 +107,8 @@ final class LessonController
             'guestCredit' => $this->guests?->credit((int) $lesson['id']),
             'approval' => $this->reviews?->approval((int) $lesson['id']),
             'thread' => $thread,
+            'corrections' => $thread !== null ? $this->corrections?->forPage('lesson', (int) $lesson['id'], (int) $this->context->userId()) : null,
+            'unsent' => $student ? CorrectionController::takeUnsent($this->session, 'lesson', (int) $lesson['id']) : null,
             'extras' => $this->watch?->forPlayer((int) $lesson['id'], $student ? (int) $this->context->userId() : null, (int) $lesson['duration_ms']) ?? ['chapters' => [], 'captions' => [], 'speaker' => null, 'resume' => 0],
             'asked' => self::askedMoments($thread['comments'] ?? []),
             'keepsPlace' => $student,

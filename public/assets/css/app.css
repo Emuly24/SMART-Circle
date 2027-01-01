@@ -2239,3 +2239,26 @@ html[data-motion="reduce"]::view-transition-group(*), html[data-motion="reduce"]
 @keyframes fig-write { from { transform: translate(0, 0); } to { transform: translate(2px, 3px); } }
 @keyframes fig-breathe { from { transform: translateY(0); } to { transform: translateY(1.6px); } }
 @media print { .fig * { animation: none !important; } }
+
+/* My journey, and "I think something is wrong here" */
+.journey-next { border-left: 5px solid var(--green); }
+.next-steps, .journey-subjects, .corrections__fixed, .corrections__mine { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
+.next-steps li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 12px; margin: 0; }
+.journey-subjects li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6px 14px; margin: 0; padding: 12px 0; border-top: 1px solid var(--line); }
+.journey-subjects li:first-child { border-top: 0; padding-top: 0; }
+.journey-subjects .badge { grid-column: 1 / -1; justify-self: start; }
+.journey-subjects__then, .journey-subjects__now { display: grid; gap: 4px; justify-items: start; align-content: start; }
+.journey-road { margin: 10px 0 0; padding: 0; list-style: none; }
+.journey-road li { position: relative; display: grid; gap: 2px; margin: 0; padding: 0 0 16px 24px; border-left: 2px solid var(--line); }
+.journey-road li::before { content: ""; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--green); }
+.journey-road li:last-child { border-left-color: transparent; }
+.corrections { margin-top: 28px; }
+.corrections__fixed li, .corrections__mine li { margin: 0; padding: 4px 0 4px 12px; border-left: 3px solid var(--line); overflow-wrap: anywhere; }
+.corrections__fixed li { border-left-color: var(--green); }
+.corrections li p { margin: 2px 0; }
+.corrections__form { margin-top: 14px; }
+.corrections__form summary { cursor: pointer; font-weight: 600; color: var(--link); padding: 8px 0; }
+.discussion__welcome { margin: 10px 0 4px; }
+@media (min-width: 640px) { .journey-subjects li { grid-template-columns: 150px minmax(0, 1fr) minmax(0, 1fr); align-items: center; } .journey-subjects .badge { grid-column: auto; } }
+@media print { .corrections__form, .corrections__mine { display: none; } }
+.next-steps + p { margin-top: 14px; }

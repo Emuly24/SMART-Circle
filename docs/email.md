@@ -40,7 +40,7 @@ The wording of the decision emails can be changed in *Studio > Settings > Messag
 `TutorActionNotifier` is the only place that decides what is time-sensitive, and when it is emailed.
 
 - **It reads, it is not told.** About once a minute, after a page visit, `TutorActionRepository` looks at what is waiting where it lives:
-  applications without a decision, guardians to follow up, open re-checks, teachers who want to join, lessons ready to publish,
+  applications without a decision, guardians to follow up, open re-checks, mistakes that students found, teachers who want to join, lessons ready to publish,
   reports, private rooms, the Alumni Bridge, and a waiting database update. So no feature can forget to report something, and an item
   closes by itself when the work is done. To add a kind: one query in `SOURCES` and one line in `TYPES`.
 - **When:** urgent kinds at once; the others are collected for 10 minutes and come in one email. Each thing is emailed once at most.

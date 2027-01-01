@@ -64,6 +64,7 @@ $item = static function (array $c, bool $reply) use (&$item, $csrf, $back, $thre
         <form method="post" action="<?= e($back) ?>/follow" class="inline-form"><?= $csrf->field() ?><input type="hidden" name="on" value="<?= $thread['following'] ? '0' : '1' ?>">
             <button type="submit" class="btn btn--small btn--ghost"><?= $thread['following'] ? 'Stop following' : 'Follow' ?></button></form>
     </div>
+    <p class="discussion__welcome"><strong>No question is too small.</strong> If you wonder about something, someone else does too.</p>
     <p class="muted">Ask about anything in <?= $about ?>; classmates and the tutor answer. Be kind. Write <strong>@Name</strong> to mention someone here (or @tutor) and <strong>#word</strong> to tag a topic.</p>
     <form method="post" action="<?= e($back) ?>/comments" class="form discussion__new"><?= $csrf->field() ?>
         <label class="field"><span class="field__label">Your question or comment</span><textarea name="body" rows="3" maxlength="2000" required></textarea></label>
@@ -72,7 +73,7 @@ $item = static function (array $c, bool $reply) use (&$item, $csrf, $back, $thre
         </div><?php endif; ?>
         <div class="form-actions"><button type="submit" class="btn">Post</button></div>
     </form>
-    <?php if ($thread['comments'] === []): ?><p class="muted">No questions yet. Be the first!</p><?php else: ?>
+    <?php if ($thread['comments'] === []): ?><p class="muted">Nobody has asked yet. Where did you have to stop and think? Start there.</p><?php else: ?>
         <ul class="comments"><?php foreach ($thread['comments'] as $c) { echo $item($c, false); } ?></ul>
     <?php endif; ?>
 </section>

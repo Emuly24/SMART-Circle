@@ -6,6 +6,7 @@ namespace SmartCircle\Presentation\Controllers;
 
 use SmartCircle\Application\Calendar\CalendarService;
 use SmartCircle\Application\Grades\GradeService;
+use SmartCircle\Application\Learning\JourneyService;
 use SmartCircle\Presentation\Http\Context;
 use SmartCircle\Presentation\Http\HttpException;
 use SmartCircle\Presentation\Http\Request;
@@ -23,6 +24,7 @@ final class GradesController
         private readonly Context $context,
         private readonly Session $session,
         private readonly View $view,
+        private readonly JourneyService $journey,
     ) {
     }
 
@@ -42,6 +44,7 @@ final class GradesController
             'names' => Subjects::NAMES,
             'categories' => GradeService::CATEGORIES,
             'weights' => $this->grades->weights(),
+            'next' => $this->journey->next($userId),
         ]));
     }
 

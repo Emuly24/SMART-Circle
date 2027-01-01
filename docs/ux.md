@@ -28,6 +28,19 @@ setting, turns all movement off.
 - It never opens by itself. Someone who reads to the end sees one quiet question, and not again on that page for 24 hours.
 - It is absent where attention matters (`ExploreService::QUIET`): logging in, applying, tests, private talks, recording and editing.
 
+## Marks, mistakes and questions
+
+The passage on */philosophy* is the measure for these pages.
+
+- **My grades** opens with what a grade is not, and the next step (`JourneyService::next`), before any letter or number.
+- **My journey** (`/journey`, `JourneyService`) is a student's own page: what they wrote when they applied, each subject then (entry quiz)
+  and now (the last five marked pieces), what they have done, and first steps with their dates. Words only, no percentages, no comparison
+  with others, and nothing that has not been released yet.
+- **"I think something is wrong here"** stands under every lesson and all notes (`CorrectionService`, table `content_corrections`). The honesty
+  rule applies, ten a day. The tutor, or a team tutor of the subject, answers in *Students' questions > Something may be wrong*, always with a reason. If the
+  student was right, the page shows the correction to everyone, thanking a student without a name. Otherwise only that student sees the answer.
+- **Empty question boxes invite**: "No question is too small", never just "No questions yet".
+
 ## Small movements
 
 Cards lift by 2 px and press in slightly, appear one after another (40 ms, five at most) and glide to a new place. Numbers on a dashboard count

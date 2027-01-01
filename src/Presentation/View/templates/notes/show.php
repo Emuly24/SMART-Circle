@@ -73,6 +73,9 @@ $fmt = static fn ($x): string => \SmartCircle\Application\Assessments\Assessment
                 <div class="card reader__end"><p>🎉 You have finished these notes. Well done!</p>
                     <p>Keep them as a booklet: <?php if ($pdfOn): ?><a class="btn btn--small" href="/notes/<?= e($n['id']) ?>/booklet.pdf">Download PDF</a> <?php endif; ?><a class="btn btn--small btn--ghost" href="/notes/<?= e($n['id']) ?>/booklet">Print</a></p></div>
             <?php endif; ?>
+            <?php if (!empty($corrections)): // what was put right may speak of a part that is not open yet ?>
+                <?= $view->partial('corrections', ['place' => 'note', 'placeId' => (int) $n['id'], 'corrections' => $r['hidden'] === 0 ? $corrections : ['fixed' => []] + $corrections, 'unsent' => $unsent, 'canSend' => true]) ?>
+            <?php endif; ?>
             <?php if (!empty($thread)): ?>
                 <?= $view->partial('discussion', ['place' => 'note', 'placeId' => (int) $n['id'], 'thread' => $thread, 'isTutor' => false]) ?>
                 <?= $view->partial('ask_dialog', ['place' => 'note', 'placeId' => (int) $n['id'], 'canRequest' => true]) ?>

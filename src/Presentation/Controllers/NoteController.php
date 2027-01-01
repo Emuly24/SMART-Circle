@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace SmartCircle\Presentation\Controllers;
 
+use SmartCircle\Application\Community\CorrectionService;
 use SmartCircle\Application\Community\DiscussionService;
 use SmartCircle\Application\Drawings\DrawingService;
 use SmartCircle\Application\Lessons\WatchService;
@@ -31,6 +32,7 @@ final class NoteController
         private readonly ?WatchService $watch = null,
         private readonly ?DrawingService $drawings = null,
         private readonly bool $pdfOn = true,
+        private readonly ?CorrectionService $corrections = null,
     ) {
     }
 
@@ -63,6 +65,8 @@ final class NoteController
             'title' => (string) $r['note']['title'],
             'r' => $r,
             'thread' => $thread,
+            'corrections' => $r['locked'] ? null : $this->corrections?->forPage('note', $id, $uid),
+            'unsent' => $r['locked'] ? null : CorrectionController::takeUnsent($this->session, 'note', $id),
             'moments' => $r['locked'] ? [] : $this->watch?->momentsForNote($id, fn (?int $topic): bool => $topic === null || $topic === (int) $r['note']['topic_id'] || ($this->discussion?->topicOpen($topic, $uid) ?? false)) ?? [],
             'names' => Subjects::NAMES,
             'pdfOn' => $this->pdfOn,

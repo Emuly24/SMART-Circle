@@ -3590,11 +3590,36 @@ ALTER TABLE notes
     ADD COLUMN ready_key VARCHAR(80) NULL COMMENT 'File in database/notes these notes were made from',
     ADD UNIQUE KEY uq_notes_ready_key (ready_key);
 
+-- ---------------------------------------------------------------------
+-- Migration 0050_corrections
+-- ---------------------------------------------------------------------
+-- "I think something is wrong here": a student tells the tutor what looks wrong in a lesson or in notes. Every one is answered and kept.
+
+CREATE TABLE content_corrections (
+    id             INT UNSIGNED NOT NULL AUTO_INCREMENT,
+    target_type    VARCHAR(20)  NOT NULL COMMENT 'lesson | note',
+    target_id      INT UNSIGNED NOT NULL,
+    user_id        INT UNSIGNED NOT NULL,
+    body           TEXT         NOT NULL COMMENT 'What looks wrong, and why',
+    lesson_time_ms INT UNSIGNED NULL,
+    status         VARCHAR(20)  NOT NULL DEFAULT 'open' COMMENT 'open | fixed (the student was right) | kept (it is correct as it is)',
+    reply          TEXT         NULL,
+    replied_by     INT UNSIGNED NULL,
+    replied_at     DATETIME     NULL,
+    created_at     DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (id),
+    KEY idx_content_corrections_target (target_type, target_id, status),
+    KEY idx_content_corrections_user (user_id, created_at),
+    KEY idx_content_corrections_status (status, created_at),
+    CONSTRAINT fk_content_corrections_user FOREIGN KEY (user_id) REFERENCES users (id) ON DELETE CASCADE,
+    CONSTRAINT fk_content_corrections_replied_by FOREIGN KEY (replied_by) REFERENCES users (id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- Record the migrations above as applied.
 CREATE TABLE IF NOT EXISTS schema_migrations (
     version    VARCHAR(100) NOT NULL PRIMARY KEY,
     applied_at DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures'), ('0032_question_sections'), ('0033_entry_quiz'), ('0034_quiz_drafts'), ('0035_lesson_moments'), ('0036_philosophy_passage'), ('0037_student_drawings'), ('0038_english'), ('0039_writing'), ('0040_booklets'), ('0041_playground'), ('0042_school_classes'), ('0043_partner_work'), ('0044_alumni_bridge'), ('0045_tutor_actions'), ('0046_greetings'), ('0047_api'), ('0048_stronger_host'), ('0049_ready_notes');
+INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures'), ('0032_question_sections'), ('0033_entry_quiz'), ('0034_quiz_drafts'), ('0035_lesson_moments'), ('0036_philosophy_passage'), ('0037_student_drawings'), ('0038_english'), ('0039_writing'), ('0040_booklets'), ('0041_playground'), ('0042_school_classes'), ('0043_partner_work'), ('0044_alumni_bridge'), ('0045_tutor_actions'), ('0046_greetings'), ('0047_api'), ('0048_stronger_host'), ('0049_ready_notes'), ('0050_corrections');
 
 SET FOREIGN_KEY_CHECKS = 1;

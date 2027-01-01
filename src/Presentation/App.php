@@ -20,9 +20,12 @@ use SmartCircle\Data\Repositories\BookletRepository;
 use SmartCircle\Data\Repositories\ChallengeRepository;
 use SmartCircle\Data\Repositories\ProgressRepository;
 use SmartCircle\Data\Repositories\PushRepository;
+use SmartCircle\Data\Repositories\CorrectionRepository;
+use SmartCircle\Data\Repositories\JourneyRepository;
 use SmartCircle\Data\Repositories\DiscussionRepository;
 use SmartCircle\Application\Community\ChallengeService;
 use SmartCircle\Application\Community\ProgressService;
+use SmartCircle\Application\Community\CorrectionService;
 use SmartCircle\Application\Community\DiscussionService;
 use SmartCircle\Data\Repositories\ContributionStatsRepository;
 use SmartCircle\Application\Partners\ContributionCertificateService;
@@ -114,10 +117,12 @@ use SmartCircle\Application\Lessons\LessonService;
 use SmartCircle\Application\Lessons\UploadService;
 use SmartCircle\Application\Lessons\WatchService;
 use SmartCircle\Application\Community\AskService;
+use SmartCircle\Presentation\Controllers\CorrectionController;
 use SmartCircle\Presentation\Controllers\QuestionController;
 use SmartCircle\Data\Repositories\WatchRepository;
 use SmartCircle\Application\Learning\FeedbackService;
 use SmartCircle\Application\Learning\ImpactService;
+use SmartCircle\Application\Learning\JourneyService;
 use SmartCircle\Application\Learning\Quick5Service;
 use SmartCircle\Application\Maneb\ManebService;
 use SmartCircle\Application\Notifications\NotificationService;
@@ -550,11 +555,13 @@ final class App
         $drawingService = new DrawingService($drawingRepo, new DrawingFile($this->storage('')), $examService, new AssessmentRepository($db), new SubmissionRepository($db), $this->notifications($db),
             $this->features->on('student_canvas_vector'));
         $discussionService = new DiscussionService(new DiscussionRepository($db), $lessonService, $accessService, $topicService, $this->notifications($db), new NoteRepository($db), $drawingRepo);
+        $correctionService = new CorrectionService(new CorrectionRepository($db), $discussionService, $this->notifications($db));
+        $correctionsCtl = new CorrectionController($correctionService, $this->context, $this->session, $this->view);
         $drawingCtl = new DrawingController($drawingService, $examService, $discussionService, $this->context, $this->session, $this->view, $this->features->on('student_canvas'));
         $watchService = new WatchService(new WatchRepository($db));
         $questionsCtl = new QuestionController(new AskService($discussionService, $requestService, $topicService, $drawingService), $discussionService, $watchService, $this->context, $this->session, $this->csrf, $this->view);
         $progressService = new ProgressService(new ProgressRepository($db), $this->notifications($db));
-        $lessons = new LessonController($lessonService, $this->context, $this->session, $this->view, $topicService, $accessService, $guestTeachers, $lessonReviews, $discussionService, $progressService, $watchService);
+        $lessons = new LessonController($lessonService, $this->context, $this->session, $this->view, $topicService, $accessService, $guestTeachers, $lessonReviews, $discussionService, $progressService, $watchService, $correctionService);
         $communityCtl = new CommunityController($discussionService, new ChallengeService(new ChallengeRepository($db), new DiscussionRepository($db), new StudentRepository($db), $accessService,
             new TopicRepository($db), $this->notifications($db), $this->storage('')), $progressService, $topicService, $this->context, $this->session, $this->view);
         $lessonReviewCtl = new LessonReviewController($lessonReviews, $lessonService, $this->context, $this->session, $this->view, $watchService);
@@ -640,9 +647,10 @@ final class App
         $learningRepo = new LearningRepository($db);
         $feedbackService = new FeedbackService($learningRepo, $calendarService);
         $quick5Service = new Quick5Service($learningRepo, new StudentRepository($db), $accessService);
+        $journeyService = new JourneyService(new JourneyRepository($db), new EntryQuizRepository($db), new CorrectionRepository($db));
         $learningCtl = new LearningController($quick5Service, $feedbackService, new ImpactService($learningRepo, $gradeService, $calendarService),
-            $studentForm, $this->context, $this->session, $this->view);
-        $gradesCtl = new GradesController($gradeService, $calendarService, $this->context, $this->session, $this->view);
+            $studentForm, $this->context, $this->session, $this->view, $journeyService);
+        $gradesCtl = new GradesController($gradeService, $calendarService, $this->context, $this->session, $this->view, $journeyService);
         $assessmentService = new AssessmentService(new QuestionRepository($db), new AssessmentRepository($db), new SubmissionRepository($db), $this->notifications($db), $accessService, $topicService);
         $recheckService = new RecheckService(new RecheckRepository($db), new SubmissionRepository($db), new AssessmentRepository($db), $this->notifications($db));
         $writingService = new WritingService(new WritingGuides(dirname(__DIR__, 2) . '/database/writing'), new WritingRepository($db), $this->notifications($db));
@@ -688,7 +696,7 @@ final class App
         $studioNotes = new StudioNoteController($noteService, $topicService, $this->context, $this->session, $this->view, $noteReviews, new NoteImport($noteService), $noteComments);
         $readyNotes = new ReadyNotesController(new ReadyNotes($this->root . '/database/notes', new NoteRepository($db), $noteService, new TopicRepository($db), new AssessmentRepository($db),
             new QuestionRepository($db), $bookletService, $libraryService), $this->context, $this->session, $this->view);
-        $notesCtl = new NoteController($noteService, $this->context, $this->session, $this->view, $noteReviews, $discussionService, $watchService, $drawingService, $this->features->on('pdf_booklets'));
+        $notesCtl = new NoteController($noteService, $this->context, $this->session, $this->view, $noteReviews, $discussionService, $watchService, $drawingService, $this->features->on('pdf_booklets'), $correctionService);
         $bookletCtl = new BookletController($bookletService, $libraryService, $noteService, $noteReviews, $settingsService, $this->context, $this->session, $this->view, $this->features, $this->config->string('app.url'), $this->root . '/public');
         $studioNotes->setBooklets($bookletService, $this->features->on('pdf_booklets'));
         $honesty = new HonestyController($accessService, $schoolService, $this->context, $this->session, $this->view);
@@ -950,6 +958,10 @@ final class App
         $r->post('/ask', $questionsCtl->ask(...), [$csrf, $talker, $onboarded]);
         $r->post('/lessons/{id}/progress', $questionsCtl->progress(...), [$csrf, $student, $onboarded]);
         $r->get('/session/token', $questionsCtl->token(...), [$member]);
+        $r->post('/lessons/{id}/corrections', $correctionsCtl->send(...), [$csrf, $student, $onboarded]);
+        $r->post('/notes/{id}/corrections', $correctionsCtl->send(...), [$csrf, $student, $onboarded]);
+        $r->get('/studio/corrections', $correctionsCtl->index(...), [$teacher, $onboarded]);
+        $r->post('/studio/corrections/{id}', $correctionsCtl->answer(...), [$csrf, $teacher, $onboarded]);
         $r->get('/studio/asked', $questionsCtl->index(...), [$teacher, $onboarded]);
         $r->post('/studio/asked/{id}', $questionsCtl->reply(...), [$csrf, $teacher, $onboarded]);
         $r->post('/lessons/{id}/exit-ticket', $communityCtl->exitTicket(...), [$csrf, $student, $onboarded]);
@@ -1298,6 +1310,7 @@ final class App
         $r->get('/studio/feedback', $learningCtl->feedbackReport(...), [$tutor]);
 
         // Grades and the academic calendar
+        $r->get('/journey', $learningCtl->journey(...), [$student, $onboarded]);
         $r->get('/grades', $gradesCtl->mine(...), [$student, $onboarded]);
         $r->get('/studio/grades', $gradesCtl->book(...), [$tutor]);
         $r->get('/studio/grades/settings', $gradesCtl->settings(...), [$tutor]);

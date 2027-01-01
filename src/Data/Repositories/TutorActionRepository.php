@@ -26,6 +26,9 @@ final class TutorActionRepository
              FROM recheck_requests r JOIN submissions s ON s.id = r.submission_id JOIN assessments a ON a.id = s.assessment_id JOIN users u ON u.id = r.user_id AND u.is_practice = 0 WHERE r.status = 'open'",
         'writing' => "SELECT r.id AS ref, CONCAT('Re-check asked for a piece of writing (no. ', r.piece_id, ')') AS title, CONCAT('/studio/writing/', r.piece_id) AS link
              FROM writing_rechecks r JOIN writing_pieces p ON p.id = r.piece_id JOIN users u ON u.id = p.user_id AND u.is_practice = 0 WHERE r.status = 'open'",
+        'correction' => "SELECT c.id AS ref, CONCAT('Something may be wrong in ', IF(c.target_type = 'note', 'notes: ', 'a lesson: '), COALESCE(l.title, n.title)) AS title, '/studio/corrections' AS link
+             FROM content_corrections c JOIN users u ON u.id = c.user_id AND u.is_practice = 0 LEFT JOIN lessons l ON c.target_type = 'lesson' AND l.id = c.target_id
+             LEFT JOIN notes n ON c.target_type = 'note' AND n.id = c.target_id WHERE c.status = 'open' AND (l.id IS NOT NULL OR n.id IS NOT NULL)",
         'join' => "SELECT p.user_id AS ref, CONCAT('A teacher wants to join: ', u.full_name) AS title, CONCAT('/studio/partners/', p.user_id) AS link
              FROM partner_profiles p JOIN users u ON u.id = p.user_id AND u.status = 'active' AND u.is_practice = 0 WHERE p.verified_at IS NULL
              UNION ALL SELECT CONCAT('guest-', i.id), CONCAT('A teacher will present a lesson: ', t.title), CONCAT('/studio/partners/', i.user_id)

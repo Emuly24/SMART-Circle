@@ -12,7 +12,7 @@
         <h2 id="ask-title" class="h3">Ask about this</h2>
         <p class="muted" id="ask-where"></p>
         <blockquote class="asked-about" id="ask-quote" hidden></blockquote>
-        <label class="field"><span class="field__label">Your question</span>
+        <label class="field"><span class="field__label">Your question <span class="muted">(no question is too small)</span></span>
             <textarea id="ask-body" rows="4" maxlength="2000" required placeholder="What is not clear yet?"></textarea></label>
         <div class="draw-box" id="ask-drawing" data-canvas="<?= $canvasOn ? '1' : '0' ?>">
             <button type="button" class="draw-box__thumb" id="ask-drawing-open" hidden aria-label="Change your drawing"><img alt="Your drawing"></button>

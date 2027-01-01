@@ -28,13 +28,14 @@ final class TutorActionNotifier
         'application' => ['New applications', false],
         'recheck' => ['Re-checks of marks', false],
         'writing' => ['Re-checks of writing', false],
+        'correction' => ['Mistakes that students found', false],
         'guardian' => ['Guardians to follow up', false],
         'join' => ['Teachers who want to join', false],
         'lesson' => ['Lessons ready to publish', false],
         'alumni' => ['Alumni Bridge', false],
     ];
     /** Notification kinds that these emails already cover, so the same address is not told twice. */
-    public const COVERS = ['recheck', 'report', 'support', 'alumni_question', 'alumni_settled', 'alumni_guide', 'alumni_story'];
+    public const COVERS = ['recheck', 'correction', 'report', 'support', 'alumni_question', 'alumni_settled', 'alumni_guide', 'alumni_story'];
     public const WAIT_MINUTES = 10;
     public const MUTE_HOURS = 24;
     private const IN_ONE_EMAIL = 12;
