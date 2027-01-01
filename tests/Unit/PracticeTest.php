@@ -136,6 +136,11 @@ final class PracticeTest extends TestCase
                 $items = array_merge(...array_column($r['parts'], 'items'));
                 self::assertNotSame([], $items, $at);
                 self::assertGreaterThanOrEqual(4, array_sum(array_map(static fn (array $w): int => count($w['rows']), array_merge(...array_column($r['parts'], 'words')))), $at);
+                // Enough questions for the whole topic, and none of them twice.
+                self::assertGreaterThanOrEqual(8, count($items), "$at: too few questions");
+                $asked = array_map(static fn (array $q): string => $q['prompt'] . json_encode($q['data']['options'] ?? []), $items);
+                self::assertSame(count($asked), count(array_unique($asked)), "$at: a question twice");
+                self::assertSame([1, 2, 3], array_values(array_unique(self::sorted(array_column($items, 'level')))), "$at: easy, steady and hard ones");
                 foreach ($items as $q) {
                     self::assertTrue($q['drill'] === '' || isset(PracticeDrills::ALL[$q['drill']]), $at);
                     if ($q['type'] === 'numeric') {
@@ -152,5 +157,13 @@ final class PracticeTest extends TestCase
             }
         }
         self::assertSame(243, $drafts, "every main topic of the migrations has a draft");
+    }
+
+    /** @param list<int> $of @return list<int> */
+    private static function sorted(array $of): array
+    {
+        sort($of);
+
+        return $of;
     }
 }

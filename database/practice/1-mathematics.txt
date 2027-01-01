@@ -24,6 +24,56 @@ even number = a number that 2 divides exactly
 square number = a number multiplied by itself, such as 25
 digit = one of the signs 0 to 9
 
+## The whole topic
+Q: Which number is the largest?
+a) 9,899
+b) 10,001
+c) 9,989
+A: b
+Steps: It has five digits.
+Level: 1
+
+Q: Write twelve thousand and forty in digits.
+A: 12040
+Steps: 12,040
+Level: 1
+
+Q: What is the smallest prime number?
+A: 2
+Steps: 1 is not a prime number.
+Level: 1
+
+Q: What is the highest common factor of 12 and 18?
+A: 6
+Steps: 12 = 6 × 2 and 18 = 6 × 3
+Level: 1
+
+Q: What is the lowest common multiple of 4 and 6?
+A: 12
+Steps: 4, 8, 12 and 6, 12
+Level: 2
+
+Q: Work out 5 + 3 × 4.
+A: 17
+Steps: Multiply first.
+Level: 2
+
+Q: 84 as a product of prime numbers is …
+a) 4 × 21
+b) 2 × 2 × 3 × 7
+c) 2 × 6 × 7
+A: b
+Level: 2
+
+Q: How many factors has 24?
+A: 8
+Steps: 1, 2, 3, 4, 6, 8, 12 and 24
+Level: 3
+
+Q: Two bells ring together at 6 o'clock. One rings every 12 minutes, the other every 15 minutes. When do they ring together again? [2]
+A: The lowest common multiple of 12 and 15 is 60. So they ring together again after 60 minutes, at 7 o'clock.
+Level: 3
+
 # Fractions, decimals and percentages
 Q: Tawina reads frac{1}{4} of a book on Monday and frac{2}{5} on Tuesday. What fraction has Tawina read? Write it like 7/12. [3]
 A: 13/20
@@ -58,6 +108,57 @@ mixed number = a whole number and a fraction together
 percentage = a fraction out of 100
 equivalent fractions = fractions that look different but have the same value
 
+## The whole topic
+Q: Which fraction is the same as frac{6}{8}?
+a) frac{2}{3}
+b) frac{3}{4}
+c) frac{4}{5}
+A: b
+Steps: Divide both by 2.
+Level: 1
+
+Q: Write frac{3}{5} as a decimal.
+A: 0.6
+Steps: 3 ÷ 5
+Level: 1
+
+Q: Write 0.35 as a percentage. Give only the number.
+A: 35
+Steps: 0.35 × 100
+Level: 1
+
+Q: What is frac{2}{3} of 60?
+A: 40
+Steps: 60 ÷ 3 × 2
+Level: 1
+
+Q: frac{3}{4} ÷ frac{1}{2} is …
+a) frac{3}{8}
+b) 3
+c) 1.5
+A: c
+Steps: Turn the second one round and multiply.
+Level: 2
+
+Q: 18 of 30 students are girls. What percentage is that?
+A: 60
+Steps: 18 ÷ 30 × 100
+Level: 2
+
+Q: A price rises from K500 to K600. By what percentage?
+A: 20
+Steps: 100 ÷ 500 × 100
+Level: 2
+
+Q: Work out 0.4 × 0.3.
+A: 0.12
+Steps: 4 × 3 = 12, with two decimal places
+Level: 3
+
+Q: A farmer plants frac{1}{2} of the land with maize and frac{1}{3} with beans. What part is left? If this part is 2 hectares, how large is the farm? [3]
+A: frac{1}{2} + frac{1}{3} = frac{5}{6}, so frac{1}{6} is left. The farm has 6 × 2 = 12 hectares.
+Level: 3
+
 # Ratio, rate and proportion
 Q: Chikondi and Limbani share K6,000 in the ratio 2 : 3. How much does Limbani get, in kwacha? [3]
 A: 3600
@@ -88,6 +189,52 @@ inverse proportion = when one amount doubles, the other halves
 unit price = the cost of one
 simplify = divide both sides by the same number
 
+## The whole topic
+Q: Simplify the ratio 12 : 18.
+a) 6 : 9
+b) 2 : 3
+c) 3 : 2
+A: b
+Steps: Divide both by 6.
+Level: 1
+
+Q: Concrete is mixed 1 : 2 : 4. How many pails of stones go with 3 pails of cement?
+A: 12
+Steps: 3 × 4
+Level: 1
+
+Q: A bus drives 150 km in 3 hours. How many km does it drive in one hour?
+A: 50
+Steps: 150 ÷ 3
+Level: 1
+
+Q: 6 workers need 10 days for a job. How many days do 4 workers need?
+A: 15
+Steps: Fewer workers, more days: 60 ÷ 4
+Level: 1
+
+Q: Share K9,000 in the ratio 1 : 2 : 3. How many kwacha is the largest part?
+A: 4500
+Steps: 6 parts of K1,500
+Level: 2
+
+Q: Which one is the better buy?
+a) 1 kg for K1,600
+b) 2 kg for K3,000
+c) 5 kg for K7,000
+A: c
+Steps: K1,500, K1,400 and K1,600 a kg
+Level: 2
+
+Q: On a map 1 cm stands for 5 km. How many km are 7 cm?
+A: 35
+Steps: 7 × 5
+Level: 3
+
+Q: A recipe for 4 people needs 600 g of rice and 2 tomatoes. How much is needed for 10 people? [2]
+A: For each person 150 g and half a tomato. For ten: 1,500 g of rice and 5 tomatoes.
+Level: 3
+
 # Directed numbers
 Q: In a cold store it is −4 °C. The temperature falls by 7 degrees. What is it now, in °C? [1]
 A: -11
@@ -114,6 +261,54 @@ negative number = a number less than zero
 number line = a line on which numbers grow to the right
 opposite numbers = two numbers that add up to zero, such as 5 and −5
 debt = money you owe; it can be written as a negative number
+
+## The whole topic
+Q: Which temperature is the lowest?
+a) −2 °C
+b) 0 °C
+c) −9 °C
+A: c
+Steps: Furthest left on the number line
+Level: 1
+
+Q: Work out −5 + 8.
+A: 3
+Steps: Start at −5 and go 8 to the right.
+Level: 1
+
+Q: Work out 4 − 11.
+A: -7
+Steps: Start at 4 and go 7 below zero.
+Level: 1
+
+Q: Work out 6 − (−3).
+A: 9
+Steps: Taking away a minus is adding.
+Level: 1
+
+Q: Work out (−20) ÷ 5.
+A: -4
+Steps: Different signs: minus
+Level: 2
+
+Q: Work out (−2) × 3 × (−4).
+A: 24
+Steps: Two minus signs make plus.
+Level: 2
+
+Q: You have a debt of K700 and pay back K450. What is your balance, in kwacha?
+A: -250
+Steps: −700 + 450
+Level: 2
+
+Q: The mean of −3, 5 and −8 is …
+A: -2
+Steps: −6 ÷ 3
+Level: 3
+
+Q: Write a short story from real life for 3 − 5 = −2. [1]
+A: For example: It was 3 °C in the evening. In the night it became 5 degrees colder, so it was −2 °C.
+Level: 3
 
 # Algebraic expressions
 Q: Simplify 5a + 3b − 2a + b. [2]
@@ -142,6 +337,59 @@ constant = a term without a letter
 like terms = terms with the same letters and powers
 expand = multiply out the brackets
 substitute = put a number in the place of a letter
+
+## The whole topic
+Q: What does 3n mean?
+a) 3 + n
+b) n − 3
+c) 3 × n
+A: c
+Level: 1
+
+Q: A pen costs p kwacha. What do five pens cost?
+a) p + 5
+b) 5p
+c) p ÷ 5
+A: b
+Level: 1
+
+Q: Simplify 7x − 2x + x.
+a) 5x
+b) 6x
+c) 9x
+A: b
+Steps: 7 − 2 + 1
+Level: 1
+
+Q: Expand 3(a + 4).
+a) 3a + 4
+b) a + 12
+c) 3a + 12
+A: c
+Steps: Multiply both by 3.
+Level: 1
+
+Q: What is 2a + 3b when a = 4 and b = 1?
+A: 11
+Steps: 8 + 3
+Level: 2
+
+Q: What is x^2 − 1 when x = −3?
+A: 8
+Steps: (−3) × (−3) = 9
+Level: 2
+
+Q: Expand and simplify 2(x + 3) − (x − 1).
+a) 3x + 5
+b) x + 7
+c) x + 5
+A: b
+Steps: 2x + 6 − x + 1
+Level: 3
+
+Q: A rectangle has the sides x + 2 and x. Write its perimeter as simply as you can. [2]
+A: 2(x + 2) + 2x = 4x + 4
+Level: 3
 
 # Linear equations
 Q: Solve 3x + 5 = 20. What is x? [2]
@@ -181,6 +429,46 @@ solution = the value that makes the equation true
 inverse operation = the opposite work, such as subtracting for adding
 balance = doing the same to both sides
 
+## The whole topic
+Q: Solve x + 8 = 15.
+A: 7
+Steps: Take away 8.
+Level: 1
+
+Q: Solve 4x = 36.
+A: 9
+Steps: Divide by 4.
+Level: 1
+
+Q: Solve 2x − 7 = 11.
+A: 9
+Steps: 2x = 18
+Level: 1
+
+Q: Solve 5x = 2x + 12.
+A: 4
+Steps: 3x = 12
+Level: 1
+
+Q: Solve 3(x − 2) = 15.
+A: 7
+Steps: x − 2 = 5
+Level: 2
+
+Q: Solve frac{x}{4} + 1 = 6.
+A: 20
+Steps: frac{x}{4} = 5
+Level: 2
+
+Q: Three consecutive numbers add up to 72. What is the smallest?
+A: 23
+Steps: 3n + 3 = 72
+Level: 3
+
+Q: A mother is four times as old as her son. Together they are 50 years old. How old are they? Show your equation. [3]
+A: x + 4x = 50, so x = 10. The son is 10 and the mother 40.
+Level: 3
+
 # Angles and lines
 Q: Two angles on a straight line are x and 125°. Find x, in degrees. [1]
 A: 55
@@ -214,6 +502,51 @@ perpendicular lines = lines that meet at 90°
 transversal = a line that cuts two or more others
 vertex = the point where two lines meet
 
+## The whole topic
+Q: How many degrees has a right angle?
+A: 90
+Steps: A quarter turn
+Level: 1
+
+Q: An angle of 130° is …
+a) reflex
+b) obtuse
+c) acute
+A: b
+Steps: Between 90° and 180°
+Level: 1
+
+Q: Two lines cross. One angle is 70°. What is the angle opposite it, in degrees?
+A: 70
+Steps: Opposite angles are equal.
+Level: 1
+
+Q: Three angles round a point are 110°, 90° and x. What is x, in degrees?
+A: 160
+Steps: 360° − 200°
+Level: 1
+
+Q: What is the complement of 35°, in degrees?
+A: 55
+Steps: Together 90°
+Level: 2
+
+Q: Two lines never meet. They are …
+a) parallel
+b) equal
+c) perpendicular
+A: a
+Level: 2
+
+Q: Through how many degrees does the minute hand of a clock turn in 20 minutes?
+A: 120
+Steps: 6° for each minute
+Level: 3
+
+Q: A line cuts two parallel lines. One angle is 65°. Draw it and write in all eight angles. [3]
+A: Four angles are 65° and four are 115°.
+Level: 3
+
 # Triangles and polygons
 Q: Two angles of a triangle are 48° and 67°. Find the third, in degrees. [2]
 A: 65
@@ -245,6 +578,52 @@ hexagon = six sides
 octagon = eight sides
 regular polygon = all sides and all angles are equal
 
+## The whole topic
+Q: A triangle with three equal sides is called …
+a) equilateral
+b) isosceles
+c) scalene
+A: a
+Steps: Each angle is 60°.
+Level: 1
+
+Q: An isosceles triangle has an angle of 40° at the top. What is each angle at the bottom, in degrees?
+A: 70
+Steps: (180° − 40°) ÷ 2
+Level: 1
+
+Q: What do the angles of a quadrilateral add up to, in degrees?
+A: 360
+Steps: Two triangles
+Level: 1
+
+Q: The outside angle of a triangle is 110°. One of the far inside angles is 45°. What is the other, in degrees?
+A: 65
+Steps: 110° − 45°
+Level: 1
+
+Q: How large is each outside angle of a regular pentagon, in degrees?
+A: 72
+Steps: 360° ÷ 5
+Level: 2
+
+Q: A regular polygon has outside angles of 30°. How many sides has it?
+A: 12
+Steps: 360 ÷ 30
+Level: 2
+
+Q: Which shape always has four equal sides?
+a) trapezium
+b) rectangle
+c) rhombus
+A: c
+Steps: A square is a special one.
+Level: 3
+
+Q: Can a triangle have sides of 3 cm, 4 cm and 9 cm? Explain. [2]
+A: No. 3 + 4 = 7 is less than 9. The two short sides would not meet.
+Level: 3
+
 # Perimeter and area
 Q: A classroom floor is 8 m long and 6 m wide. Find its area. Write the unit. [2]
 A: 48 m²
@@ -270,6 +649,46 @@ area = how much surface a shape covers
 base = the side on which the height stands
 height = the distance at a right angle to the base
 hectare = 10,000 square metres
+
+## The whole topic
+Q: A rectangle is 7 cm long and 4 cm wide. What is its perimeter, in cm?
+A: 22
+Steps: 2 × (7 + 4)
+Level: 1
+
+Q: A square has an area of 49 cm². How long is its side, in cm?
+A: 7
+Steps: 7 × 7
+Level: 1
+
+Q: A parallelogram has a base of 9 cm and a height of 5 cm. What is its area, in cm²?
+A: 45
+Steps: base × height
+Level: 1
+
+Q: A trapezium has parallel sides of 6 cm and 10 cm and a height of 4 cm. What is its area, in cm²?
+A: 32
+Steps: ½ × (6 + 10) × 4
+Level: 1
+
+Q: How many m² are 2 hectares?
+A: 20000
+Steps: 1 hectare = 10,000 m²
+Level: 2
+
+Q: An L-shaped room is a rectangle of 6 m by 5 m with a corner of 2 m by 2 m cut out. What is its area, in m²?
+A: 26
+Steps: 30 − 4
+Level: 2
+
+Q: How many tiles of 20 cm by 20 cm cover a floor of 3 m by 2 m?
+A: 150
+Steps: 6 m² ÷ 0.04 m²
+Level: 3
+
+Q: You have 24 m of wire for a chicken run. Which rectangle gives the most space? Try at least three. [3]
+A: 10 × 2 = 20 m², 8 × 4 = 32 m², 7 × 5 = 35 m², 6 × 6 = 36 m². The square gives the most.
+Level: 3
 
 # Collecting and presenting data
 Q: Five students have 3, 7, 4, 7 and 9 exercise books. What is the mean? [2]
@@ -303,6 +722,52 @@ range = largest minus smallest
 tally = marks in groups of five for counting
 frequency = how often a value comes
 
+## The whole topic
+Q: You ask each student in the class about their way to school. This is …
+a) a guess
+b) a survey
+c) an experiment
+A: b
+Level: 1
+
+Q: What does four strokes with a line through them mean in a tally?
+a) 4
+b) 5
+c) 10
+A: b
+Level: 1
+
+Q: Find the mode of 2, 4, 4, 5, 7.
+A: 4
+Steps: It comes most often.
+Level: 1
+
+Q: Find the median of 8, 3, 5, 9, 1.
+A: 5
+Steps: In order: 1, 3, 5, 8, 9
+Level: 1
+
+Q: In a pictogram one picture stands for 4 cows. How many cows are 6 and a half pictures?
+A: 26
+Steps: 6.5 × 4
+Level: 2
+
+Q: Which chart shows best how a temperature changes in a day?
+a) a line graph
+b) a pie chart
+c) a pictogram
+A: a
+Level: 2
+
+Q: A part of a pie chart has 72°. What percentage is that?
+A: 20
+Steps: 72 ÷ 360 × 100
+Level: 3
+
+Q: Write two good questions for a survey about reading at your school. Say why “You like reading, don't you?” is a bad one. [3]
+A: For example: How many books did you read last month? Where do you get your books? The bad question pushes people towards “yes”.
+Level: 3
+
 # Coordinates and graphs
 Q: Point A is 3 to the right of the origin and 2 below it. Which are its coordinates?
 a) (2, 3)
@@ -329,3 +794,53 @@ x-axis = the line that goes across
 y-axis = the line that goes up
 quadrant = one of the four parts of the plane
 coordinates = two numbers that say where a point is
+
+## The whole topic
+Q: In (4, 7), what is 4?
+a) the x coordinate
+b) the gradient
+c) the y coordinate
+A: a
+Steps: Along first, then up.
+Level: 1
+
+Q: Where is (−2, 5)?
+a) right and up
+b) left and down
+c) left and up
+A: c
+Level: 1
+
+Q: y = 3x − 2. What is y when x = 4?
+A: 10
+Steps: 3 × 4 − 2
+Level: 1
+
+Q: Which point lies on y = x + 3?
+a) (5, 2)
+b) (2, 5)
+c) (3, 3)
+A: b
+Steps: 2 + 3 = 5
+Level: 1
+
+Q: A (1, 2), B (5, 2), C (5, 6) and D make a square. What is the y coordinate of D?
+A: 6
+Steps: D is (1, 6).
+Level: 2
+
+Q: y = 5 − x cuts the x-axis. At which x?
+A: 5
+Steps: y = 0
+Level: 2
+
+Q: All points with x = 2 lie on …
+a) a circle
+b) a flat line
+c) an upright line
+A: c
+Level: 3
+
+Q: A tank has 20 litres, and 5 litres a minute run in. Make a table for 0 to 4 minutes and describe the graph. [3]
+A: 0: 20, 1: 25, 2: 30, 3: 35, 4: 40. It is a straight line that starts at 20 and rises by 5 each minute.
+Level: 3

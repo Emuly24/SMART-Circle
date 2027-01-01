@@ -36,6 +36,12 @@ BASE_URL=http://127.0.0.1:8100 EXPORT=1 tools/build_videos.sh join:9x16:ny    # 
 
 The address on the last card and in its code is the `app.url` of the site you point at, so set that to the real address. The film is a clock over the page: every run
 gives the same pictures. The files go to `public/media/`, with subtitles (`.srt`, `.vtt`) and a poster. `/tour` and `/join` offer each file they find there.
+
+**The voice.** English films have a narrator who reads the words of each scene; a scene waits until its sentence is finished. Tell the builder where the voice is:
+`VOICE_MODEL=folder VOICE_PYTHON=python3`. The folder holds `model.onnx` and `voices.npz` of Kokoro-82M (Apache-2.0, free to use and share), and Python needs
+`kokoro-onnx` and `soundfile`. Without these settings the films are silent. How names and Chichewa words are said stands at the top of `tools/film-voice.py`. There is no
+natural Chichewa voice, so the Chichewa films stay silent until a person records them. It is a computer voice: say so when somebody asks who is speaking.
+
 Each must stay under 10 MB. Share them on WhatsApp or YouTube; the pages themselves play the film without downloading a video.
 
 ## Practice accounts

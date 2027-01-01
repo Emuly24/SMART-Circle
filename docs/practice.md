@@ -14,7 +14,9 @@ playground made from the same material. Tutors write it at `/studio/playground` 
 
 `database/practice/{form}-{subject}.txt` has a draft for each of the 243 main topics. `# Title` must be the title of a topic. Nobody but
 tutors sees a draft until a tutor publishes it; after that, the text in the database counts and the file is no longer read for that topic.
-`PracticeTest::testDrafts` reads every draft, marks its number answers, and fails when a topic has none.
+`PracticeTest::testDrafts` reads every draft, marks its number answers, and fails when a topic has fewer than 8 questions, asks one twice or has no easy, steady or
+hard ones. The part *The whole topic* goes once through everything a topic covers; together the drafts hold about 2,500 questions. `/studio/playground` publishes the
+drafts of a class and subject together: tick the topics that were read. A topic published earlier keeps its own text; delete it there to get the new draft.
 
 ## The format
 

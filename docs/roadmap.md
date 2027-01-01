@@ -39,7 +39,7 @@ Never start a stage on a failing suite (`tools/e2e-all.sh`).
 5. **Practice:** PDF booklets with details page and QR code; practice library and playground; English pages and writing studio.
    Includes the writing templates (casual and business letter, speech, short story, composition) with models and exercises.
    Booklets are done (`docs/authoring.md`). The writing studio is done (`docs/writing.md`). Its text is typed; the drawing canvas was left out there, because a teacher answers part by part.
-   The practice library and the playground are done (`docs/practice.md`), with a draft for each of the 243 main topics.
+   The practice library and the playground are done (`docs/practice.md`), with a draft for each of the 243 main topics that covers the whole topic (8 questions or more, about 2,500 in all).
    32 ready-made sets of notes are done: one for each subject in each form, and eight that were asked for (`docs/authoring.md`).
    The English pages and their playground are done (`docs/english.md`; the tutor approved the design).
 6. **People:** partner teachers are done: classes and ticks per class, syllabus suggestions with versions, comments on notes, progress as numbers, guest invitations (flags `partner_*` in `docs/upgrades.md`). The head teacher view is done (`head_teacher_view`). The Alumni Bridge is done (`alumni_bridge`, `docs/alumni.md`). Action emails are done (`tutor_action_email`, `action_queue_admin`, `docs/email.md`).

@@ -21,6 +21,60 @@ past perfect continuous = had been waiting
 mixed conditional = If I had studied, I would be a doctor now.
 Had I known = If I had known
 
+## The whole topic
+Q: Complete with the right form of “finish”: When I arrived, they ___ already finished eating. Use one word.
+A: had
+Steps: The eating was over before I arrived: past perfect.
+Level: 1
+
+Q: Which sentence is right?
+a) I have seen him yesterday.
+b) I had see him yesterday.
+c) I saw him yesterday.
+A: c
+Steps: “Yesterday” is a finished time, so use the simple past.
+Level: 1
+
+Q: Complete with the right form of “rain”: If it ___ tomorrow, we will stay at home.
+A: rains
+Steps: First conditional: present after “if”.
+Level: 1
+
+Q: Complete with the right form of “know”: If I ___ her number, I would call her.
+A: knew
+Steps: Second conditional: it is not so now.
+Level: 1
+
+Q: If you ___ earlier, you would have got a seat.
+a) came
+b) had come
+c) would come
+A: b
+Steps: Third conditional: the past cannot be changed.
+Level: 2
+
+Q: Complete with the right form of “be”: I wish I ___ taller.
+A: were / was
+Steps: “Wish” about now takes the past.
+Level: 2
+
+Q: By this time next year I ___ school.
+a) have finished
+b) will have finished
+c) finish
+A: b
+Steps: It will be over before a time in the future.
+Level: 2
+
+Q: Complete with the right form of “wait”: I have been ___ for two hours.
+A: waiting
+Steps: have been + -ing
+Level: 3
+
+Q: Rewrite, beginning with “Had”: If I had known, I would have helped. [1]
+A: Had I known, I would have helped.
+Level: 3
+
 # Concord: subject-verb agreement
 Q: Complete with “was” or “were”: The quality of the mangoes ___ excellent.
 A: was
@@ -43,6 +97,57 @@ each = always singular
 majority of + plural = plural: the majority of students are
 two-thirds of + uncountable = singular: two-thirds of the land is
 
+## The whole topic
+Q: Complete with “is” or “are”: The news ___ good.
+A: is
+Steps: “News” looks plural but is singular.
+Level: 1
+
+Q: Complete with “has” or “have”: Neither the teacher nor the students ___ arrived.
+A: have
+Steps: The verb agrees with the nearer one: students.
+Level: 1
+
+Q: Complete with “was” or “were”: One of my brothers ___ ill.
+A: was
+Steps: The subject is “one”.
+Level: 1
+
+Q: Which sentence is right?
+a) Mathematics is hard.
+b) Mathematics were hard.
+c) Mathematics are hard.
+A: a
+Steps: Names of school subjects are singular.
+Level: 1
+
+Q: Complete with “is” or “are”: A number of books ___ missing.
+A: are
+Steps: “A number of” means many.
+Level: 2
+
+Q: Complete with “is” or “are”: The number of books ___ small.
+A: is
+Steps: Here the subject is “the number”.
+Level: 2
+
+Q: Bread and butter ___ my favourite breakfast.
+a) are
+b) is
+c) were
+A: b
+Steps: Together they are one thing.
+Level: 2
+
+Q: Complete with “do” or “does”: Each of the girls ___ her own washing.
+A: does
+Steps: “Each” is singular.
+Level: 3
+
+Q: Correct the mistakes: The furnitures in this rooms is old. [2]
+A: The furniture in this room is old. (“Furniture” has no plural; one room, or: these rooms.)
+Level: 3
+
 # Question tags
 Q: Complete the tag: I’m right, ___ I?
 A: aren't
@@ -64,6 +169,60 @@ rarely = very few times
 scarcely = only just, almost not
 barely = only just enough
 
+## The whole topic
+Q: Complete the tag: She can swim, ___ she?
+A: can't / cannot
+Steps: Positive sentence, negative tag.
+Level: 1
+
+Q: Complete the tag: You have not eaten, ___ you?
+A: have
+Steps: Negative sentence, positive tag.
+Level: 1
+
+Q: Complete the tag: They went home, ___ they?
+A: didn't
+Steps: Past without a helping verb: did.
+Level: 1
+
+Q: Everybody has arrived, ___?
+a) haven't they
+b) has they
+c) hasn't he
+A: a
+Steps: “Everybody” takes “they” in the tag.
+Level: 1
+
+Q: Complete the tag: Close the door, ___ you?
+A: will / would
+Steps: After an order.
+Level: 2
+
+Q: There is some milk left, ___?
+a) is there
+b) isn't there
+c) isn't it
+A: b
+Steps: “There” comes back in the tag.
+Level: 2
+
+Q: Complete the tag: He never complains, ___ he?
+A: does
+Steps: “Never” makes the sentence negative.
+Level: 2
+
+Q: She used to live here, ___?
+a) usedn't she
+b) didn't she
+c) wasn't she
+A: b
+Steps: “Used to” takes did.
+Level: 3
+
+Q: Write two sentences with question tags that you could say on a bus. [2]
+A: For example: This bus goes to Zomba, doesn't it? You aren't getting off here, are you?
+Level: 3
+
 # Prepositions
 Q: Complete with one word: She insisted ___ paying for the meal.
 A: on / upon
@@ -82,6 +241,58 @@ by means of = with the help of
 with regard to = about
 in accordance with = as the rules say
 at the expense of = so that something else suffers
+
+## The whole topic
+Q: Complete with one word: He is afraid ___ snakes.
+A: of
+Steps: afraid of
+Level: 1
+
+Q: Complete with one word: We arrived ___ the airport at six.
+A: at
+Steps: arrive at a place, arrive in a town or country
+Level: 1
+
+Q: Complete with one word: She is married ___ a doctor.
+A: to
+Steps: married to
+Level: 1
+
+Q: Complete with one word: I am looking forward ___ seeing you.
+A: to
+Steps: And then the -ing form.
+Level: 1
+
+Q: He apologised ___ being late.
+a) of
+b) for
+c) about
+A: b
+Steps: apologise to a person for something
+Level: 2
+
+Q: Complete with one word: The book consists ___ ten chapters.
+A: of
+Steps: consist of
+Level: 2
+
+Q: Which one is right?
+a) We discussed the plan.
+b) We discussed on the plan.
+c) We discussed about the plan.
+A: a
+Steps: “Discuss” takes no preposition.
+Level: 2
+
+Q: Complete with one word: She succeeded ___ passing the exam.
+A: in
+Steps: succeed in
+Level: 3
+
+Q: Complete with one word: He congratulated me ___ my results.
+A: on
+Steps: congratulate somebody on something
+Level: 3
 
 # Phrasal verbs
 Q: What does “turn down” mean in “She turned down the offer”?
@@ -106,6 +317,66 @@ fall out with = quarrel with
 make up for = put something right again
 take after = look or be like a parent
 
+## The whole topic
+Q: “Look after” means …
+a) search
+b) take care of
+c) admire
+A: b
+Steps: She looks after her little brother.
+Level: 1
+
+Q: “The car broke down” means …
+a) it fell into pieces
+b) it stopped working
+c) it was stolen
+A: b
+Steps: Machines break down.
+Level: 1
+
+Q: Complete with one word: Please switch ___ the light when you leave.
+A: off
+Steps: off: stop it
+Level: 1
+
+Q: “She came across an old photo” means …
+a) she found it by chance
+b) she threw it away
+c) she took it
+A: a
+Steps: Nobody was looking for it.
+Level: 1
+
+Q: Complete with one word: I have run ___ of sugar.
+A: out
+Steps: run out of: have none left
+Level: 2
+
+Q: Which one means “continue”?
+a) give up
+b) carry on
+c) put off
+A: b
+Steps: Carry on with your work.
+Level: 2
+
+Q: “He takes after his mother” means …
+a) he looks or behaves like her
+b) he follows her
+c) he helps her
+A: a
+Steps: Used for people in a family.
+Level: 2
+
+Q: Complete with one word: They set ___ early to reach Mzuzu by noon.
+A: off / out
+Steps: begin a journey
+Level: 3
+
+Q: Use “look into” and “look up” in two sentences of your own. [2]
+A: The police are looking into the theft. I looked up the word in a dictionary.
+Level: 3
+
 # Comparative structures
 Q: Complete with one word: The ___ you practise, the better you become.
 A: more
@@ -127,6 +398,59 @@ slightly = a little: slightly taller
 twice as … as = two times: twice as long as
 superior = better, followed by “to”
 
+## The whole topic
+Q: Complete with the right form of “good”: This is the ___ mango I have ever eaten.
+A: best
+Steps: good, better, best
+Level: 1
+
+Q: Complete with one word: Chisomo is taller ___ her sister.
+A: than
+Steps: Comparative + than
+Level: 1
+
+Q: Which sentence is right?
+a) She is most older than me.
+b) She is older than me.
+c) She is more older than me.
+A: b
+Steps: Never “more” and -er together.
+Level: 1
+
+Q: Complete with the right form of “little”: We have ___ rain this year than last year.
+A: less
+Steps: little, less, least
+Level: 1
+
+Q: The more you read, ___.
+a) the more you know
+b) more you know
+c) you know more
+A: a
+Steps: The … the …
+Level: 2
+
+Q: Complete with one word: I would rather walk ___ wait for the bus.
+A: than
+Steps: would rather … than
+Level: 2
+
+Q: Which one means the same as “Nobody in the class is as fast as Limbani”?
+a) Limbani is the fastest in the class.
+b) Limbani is faster than one student.
+c) Limbani is fast.
+A: a
+Level: 2
+
+Q: Complete with one word: This bag is twice ___ heavy as mine.
+A: as
+Steps: twice as … as
+Level: 3
+
+Q: Compare a bicycle and a minibus in three sentences. [3]
+A: A minibus is faster than a bicycle. A bicycle is much cheaper to use. A bicycle is not as comfortable in the rain as a minibus.
+Level: 3
+
 # Order of adjectives
 Q: Which order is right?
 a) two large round Malawian clay pots
@@ -147,6 +471,61 @@ shape = comes before colour: round red
 origin = comes before material: Malawian clay
 purpose = comes last, next to the noun: a cooking pot
 
+## The whole topic
+Q: Which order is right?
+a) a wooden big box
+b) a box big wooden
+c) a big wooden box
+A: c
+Steps: Size comes before material.
+Level: 1
+
+Q: Which order is right?
+a) a small red beautiful bird
+b) a beautiful small red bird
+c) a red small beautiful bird
+A: b
+Steps: Opinion, size, colour.
+Level: 1
+
+Q: Which order is right?
+a) two young black goats
+b) young two black goats
+c) two black young goats
+A: a
+Steps: Number, age, colour.
+Level: 1
+
+Q: Put the words in order and write only the three adjectives: a dress / cotton / lovely / white
+A: lovely white cotton
+Steps: Opinion, colour, material.
+Level: 1
+
+Q: Put the words in order and write only the three adjectives: a table / round / small / wooden
+A: small round wooden
+Steps: Size, shape, material.
+Level: 2
+
+Q: What usually stands directly before the noun?
+a) size
+b) opinion
+c) material or purpose
+A: c
+Steps: a steel cooking pot
+Level: 2
+
+Q: Which one is right?
+a) a big ugly old house
+b) an ugly big old house
+c) an old big ugly house
+A: b
+Steps: Opinion, size, age.
+Level: 3
+
+Q: Describe your school bag with three adjectives in the right order. [2]
+A: For example: a strong blue plastic bag (opinion, colour, material).
+Level: 3
+
 # Phrases and clauses
 Q: What is the underlined part? I know **where he lives**.
 a) a noun clause
@@ -166,6 +545,69 @@ adverb clause of reason = because he was ill
 adverb clause of purpose = so that we could see
 adverb clause of concession = although it was late
 participle phrase = walking home, she …
+
+## The whole topic
+Q: Which one is a clause?
+a) the tall man
+b) when he came
+c) under the tree
+A: b
+Steps: It has a subject and a verb.
+Level: 1
+
+Q: “The man who sold the bus is my uncle.” What is “who sold the bus”?
+a) a relative clause
+b) an adverb clause
+c) a noun clause
+A: a
+Steps: It tells us which man.
+Level: 1
+
+Q: Complete with one word: The woman ___ son won the race cried.
+A: whose
+Steps: It shows belonging.
+Level: 1
+
+Q: “I stayed because it rained.” What is “because it rained”?
+a) an adverb clause of reason
+b) a noun clause
+c) a relative clause
+A: a
+Steps: It answers the question why.
+Level: 1
+
+Q: “What he said surprised us.” What is “What he said”?
+a) a noun clause
+b) an adverb clause
+c) a phrase
+A: a
+Steps: It is the subject of the sentence.
+Level: 2
+
+Q: Complete with one word: This is the village ___ I was born.
+A: where
+Steps: For a place
+Level: 2
+
+Q: Which sentence needs commas?
+a) The book that I want is sold.
+b) The boy who shouted is ill.
+c) My father who is sixty still farms.
+A: c
+Steps: I have only one father. So the clause is extra: My father, who is sixty, still farms.
+Level: 2
+
+Q: “Running along the road” is …
+a) a sentence
+b) a phrase
+c) a clause
+A: b
+Steps: There is no subject.
+Level: 3
+
+Q: Join with a participle: She saw the snake. She ran away. Begin: Seeing … [2]
+A: Seeing the snake, she ran away.
+Level: 3
 
 # Sentence transformation
 Q: Rewrite, beginning with “So”: The tea was so hot that I could not drink it. [2]
@@ -190,6 +632,51 @@ It is time + past = We should do it now
 I wish + past = I am sorry that it is not so
 not only … but also = both
 
+## The whole topic
+Q: Rewrite, beginning with “Although”: He is poor, but he is happy. [2]
+A: Although he is poor, he is happy.
+Level: 1
+
+Q: Rewrite, beginning with “Hardly”: As soon as we sat down, the lights went out. [2]
+A: Hardly had we sat down when the lights went out.
+Level: 1
+
+Q: Rewrite with “enough”: She is so young that she cannot vote. [2]
+A: She is not old enough to vote.
+Level: 1
+
+Q: Rewrite, beginning with “It is”: To swim here is dangerous. [1]
+A: It is dangerous to swim here.
+Level: 1
+
+Q: Rewrite with “in spite of”: Although it rained, they played. [2]
+A: In spite of the rain, they played.
+Level: 2
+
+Q: Which one means the same as “I last saw him in May”?
+a) I have seen him in May.
+b) I have not seen him since May.
+c) I did not see him in May.
+A: b
+Level: 2
+
+Q: Which one means the same as “You need not come”?
+a) You must not come.
+b) You do not have to come.
+c) You should not come.
+A: b
+Steps: “Must not” is a ban. “Need not” leaves the choice to you.
+Level: 2
+
+Q: Complete so that the meaning stays: He started to work here in 2020. He has worked here ___ 2020.
+A: since
+Steps: since + the beginning
+Level: 3
+
+Q: Rewrite, beginning with “Not only”: She sings and she also dances. [2]
+A: Not only does she sing, but she also dances.
+Level: 3
+
 # Direct and reported speech
 Q: Report: “Have you finished your work?” Mother asked Thoko. [2]
 A: Mother asked Thoko if (or whether) she had finished her work.
@@ -212,6 +699,57 @@ this = that
 last week = the week before
 next year = the following year
 
+## The whole topic
+Q: Complete: “I am ill,” said Peter. → Peter said that he ___ ill.
+A: was
+Steps: am becomes was
+Level: 1
+
+Q: Complete: “We have won,” they said. → They said that they ___ won.
+A: had
+Steps: have becomes had
+Level: 1
+
+Q: “I will come tomorrow,” she said. → She said that she would come …
+a) the next day
+b) tomorrow
+c) yesterday
+A: a
+Steps: The day changes with the speaker.
+Level: 1
+
+Q: “Where is the bank?” he asked. → He asked …
+a) where was the bank
+b) where is the bank
+c) where the bank was
+A: c
+Steps: In reported questions the subject comes before the verb.
+Level: 1
+
+Q: Complete with one word: “Do you like tea?” she asked. → She asked ___ I liked tea.
+A: if / whether
+Steps: For a yes-or-no question
+Level: 2
+
+Q: Report: “Please help me,” the girl said to the nurse. [2]
+A: The girl asked the nurse to help her.
+Level: 2
+
+Q: Report: “Do not swim here,” the guard told them. [2]
+A: The guard told them not to swim there.
+Level: 2
+
+Q: “Let's start,” said Ann. → Ann …
+a) suggested starting
+b) said let's start
+c) told to start
+A: a
+Level: 3
+
+Q: Change into direct speech: She asked me what my name was. [2]
+A: “What is your name?” she asked me.
+Level: 3
+
 # Active and passive voice
 Q: Change into the passive: People say that he is rich. Begin: He … [2]
 A: He is said to be rich.
@@ -231,6 +769,54 @@ is believed to be = people think that it is
 was made to wait = someone made them wait
 has it been paid? = a question in the passive
 needs cleaning = must be cleaned
+
+## The whole topic
+Q: Complete: The cook burnt the rice. → The rice ___ burnt by the cook.
+A: was
+Steps: Past: was + past participle
+Level: 1
+
+Q: Complete: They will open the clinic in May. → The clinic will ___ opened in May.
+A: be
+Steps: will be + past participle
+Level: 1
+
+Q: Complete: Somebody has broken the window. → The window has ___ broken.
+A: been
+Steps: has been + past participle
+Level: 1
+
+Q: Which sentence is passive?
+a) The dog was fed.
+b) The dog has eaten.
+c) The dog was sleeping.
+A: a
+Steps: Somebody else did it to the dog.
+Level: 1
+
+Q: Change into the passive: People speak English in many countries. [2]
+A: English is spoken in many countries.
+Level: 2
+
+Q: Change into the passive: When did they build this bridge? [2]
+A: When was this bridge built?
+Level: 2
+
+Q: Change into the active: The letter was written by my sister. [1]
+A: My sister wrote the letter.
+Level: 2
+
+Q: When is the passive most useful?
+a) in stories only
+b) when we do not know who did it, or it does not matter
+c) always
+A: b
+Steps: My phone was stolen.
+Level: 3
+
+Q: Change into the passive, beginning with “It”: People believe that the chief is ill. [2]
+A: It is believed that the chief is ill.
+Level: 3
 
 # Vocabulary and word choice
 Q: Complete with “complement” or “compliment”: She paid me a ___ on my essay.
@@ -257,6 +843,57 @@ permanent = for always
 unanimous = everybody agrees
 orphan = a child whose parents have died
 
+## The whole topic
+Q: Complete with “advice” or “advise”: She gave me good ___.
+A: advice
+Steps: The noun has a c, the verb an s.
+Level: 1
+
+Q: Complete with “lose” or “loose”: Do not ___ your ticket.
+A: lose
+Steps: “Loose” means not tight.
+Level: 1
+
+Q: Complete with “borrow” or “lend”: May I ___ your pen?
+A: borrow
+Steps: You take it: borrow. You give it: lend.
+Level: 1
+
+Q: Which word means the same as “brave”?
+a) proud
+b) angry
+c) courageous
+A: c
+Level: 1
+
+Q: Which word is the opposite of “generous”?
+a) rich
+b) mean
+c) kind
+A: b
+Level: 2
+
+Q: Write one word: a person who writes books.
+A: author / writer
+Level: 2
+
+Q: “He kicked the bucket” means …
+a) he cleaned the house
+b) he died
+c) he was angry
+A: b
+Steps: It is an idiom, and not a polite one.
+Level: 2
+
+Q: Complete with “principal” or “principle”: The ___ spoke to all students.
+A: principal
+Steps: A principal is a person. A principle is a rule.
+Level: 3
+
+Q: Make a noun from “poor”: Many families live in ___.
+A: poverty
+Level: 3
+
 # Punctuation
 Q: Which sentence uses the semicolon correctly?
 a) It was late; we went home.
@@ -276,3 +913,63 @@ apostrophe after the s = one thing belongs to many: the boys’ books
 hyphen = a well-known author
 ellipsis = three dots for something left out
 capital letter = starts a quotation that is a full sentence
+
+## The whole topic
+Q: Which sentence is right?
+a) It's raining.
+b) Its raining.
+c) Its' raining.
+A: a
+Steps: It's = it is
+Level: 1
+
+Q: Where does the apostrophe go: the books of two girls?
+a) the girl's books
+b) the girls books
+c) the girls' books
+A: c
+Steps: More than one girl: after the s.
+Level: 1
+
+Q: Which one uses commas well?
+a) I bought salt, sugar and tea.
+b) I, bought salt sugar and tea.
+c) I bought salt sugar, and tea.
+A: a
+Steps: Commas stand between the things in a list.
+Level: 1
+
+Q: What ends this sentence: “What a beautiful day”?
+a) a full stop
+b) a question mark
+c) an exclamation mark
+A: c
+Steps: It shows a strong feeling.
+Level: 1
+
+Q: What does a colon do in “Bring three things: a pen, a ruler and water”?
+a) It says that a list follows.
+b) It ends the sentence.
+c) It asks.
+A: a
+Level: 2
+
+Q: Which one is right?
+a) “Come here,” she said.
+b) “Come here” she said.
+c) “Come here”, she said
+A: a
+Steps: The comma stands inside the quotation marks.
+Level: 2
+
+Q: Put in the signs and capital letters: on monday mr phiri our head teacher said where are your books [4]
+A: On Monday Mr Phiri, our head teacher, said, “Where are your books?”
+Level: 3
+
+Q: A hyphen is right in …
+a) a ten-year-old boy
+b) ten-years boys
+c) the boy is ten-years-old
+A: a
+Steps: The three words work as one adjective before the noun.
+Level: 3

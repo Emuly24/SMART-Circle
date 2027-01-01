@@ -34,6 +34,64 @@ Water it and cover it
 Turn it after about three weeks
 Use it when it is dark and crumbly
 
+## The whole topic
+Q: What is a fertile soil?
+a) a dry soil
+b) a soil that gives plants what they need
+c) a soil full of stones
+A: b
+Steps: It has nutrients, air, water and humus.
+Level: 1
+
+Q: Which one is an organic manure?
+a) CAN
+b) compost
+c) urea
+A: b
+Steps: It is made from plants and animal waste.
+Level: 1
+
+Q: Which nutrient helps roots and seeds most?
+a) phosphorus
+b) nitrogen
+c) iron
+A: a
+Steps: Lack of it makes leaves purple.
+Level: 1
+
+Q: What does humus do?
+a) It makes soil hard.
+b) It holds water and nutrients.
+c) It feeds the weeds only.
+A: b
+Steps: It is dark and comes from dead plants and animals.
+Level: 1
+
+Q: A field needs 4 bags of fertiliser for a hectare. How many bags do 2.5 hectares need?
+A: 10
+Steps: 4 × 2.5
+Level: 2
+
+Q: When is top dressing given to maize?
+a) before the land is cleared
+b) some weeks after planting, when the maize is knee-high
+c) after the harvest
+A: b
+Steps: Then the plant needs most nitrogen.
+Level: 2
+
+Q: Why is fertiliser covered with soil?
+a) to hide it from others
+b) so that it does not wash away or go into the air
+c) to cool it
+A: b
+Steps: Put it beside the plant and not on the leaves.
+Level: 3
+
+Q: Describe how you make a heap of good compost. [4]
+A: Put down dry stalks, then green leaves, then animal manure and some soil, in layers. Water it. Cover it with grass. Turn it every two to three weeks. It is ready after about two to three months, when it is dark and crumbly.
+Level: 3
+
 # Soil erosion and conservation
 Q: On a slope, how should ridges run?
 a) up and down the slope
@@ -55,6 +113,64 @@ box ridges = small banks between ridges that hold rain
 terrace = a flat step on a slope
 overgrazing = too many animals eat the grass away
 
+## The whole topic
+Q: What is soil erosion?
+a) the top soil being carried away
+b) digging a pit
+c) soil getting warmer
+A: a
+Steps: Water and wind carry it.
+Level: 1
+
+Q: Which soil is washed away most easily?
+a) soil under grass
+b) soil under trees
+c) bare soil on a slope
+A: c
+Steps: Roots and leaves hold the soil.
+Level: 1
+
+Q: What is a gully?
+a) a deep channel cut by running water
+b) a small dam
+c) a kind of plough
+A: a
+Steps: It begins with small rills.
+Level: 1
+
+Q: Which habit makes erosion worse?
+a) planting trees
+b) mulching
+c) burning the bush every year
+A: c
+Steps: The soil lies bare when the rains come.
+Level: 1
+
+Q: What does mulch do?
+a) It breaks the force of the raindrops.
+b) It warms the soil in summer.
+c) It feeds rats only.
+A: a
+Steps: It also keeps the soil moist.
+Level: 2
+
+Q: What are box ridges for?
+a) to make paths
+b) to keep goats out
+c) to hold rain water between the ridges
+A: c
+Steps: So it sinks in and does not run off.
+Level: 2
+
+Q: Two centimetres of soil are lost from 1 hectare (10,000 m²). How many cubic metres is that?
+A: 200
+Steps: 0.02 m × 10,000 m²
+Level: 3
+
+Q: A farmer's field lies on a hill and has small channels in it after each storm. Give four pieces of advice. [4]
+A: Make ridges along the contour. Plant vetiver grass in lines. Cover the soil with crop remains. Fill the small channels with stones or branches. Plant trees on the steepest part, and do not burn.
+Level: 3
+
 # Maize production
 Q: A farmer harvests 60 bags of 50 kg from 1.5 hectares. What is the yield for one hectare, in kilograms? [3]
 A: 2000
@@ -74,6 +190,64 @@ basal dressing = fertiliser at planting
 top dressing = fertiliser when the maize is about knee-high
 striga = a weed that lives on the roots of maize
 tassel = the male flower at the top
+
+## The whole topic
+Q: What is the best depth for planting maize?
+a) about 5 cm
+b) on top of the soil
+c) 20 cm
+A: a
+Steps: Too deep, and the shoot does not reach the light.
+Level: 1
+
+Q: How many weeks after planting must the first weeding be done?
+a) after 8 weeks
+b) at harvest
+c) within 2 to 3 weeks
+A: c
+Steps: Weeds take food and light from the small plants.
+Level: 1
+
+Q: How do you know that maize is ripe?
+a) The leaves are dark green.
+b) The husks are dry and a black spot is at the base of the grain.
+c) The silk is white.
+A: b
+Steps: The grain is then hard.
+Level: 1
+
+Q: Why must maize be dried well before storing?
+a) to make it sweet
+b) so that it does not get mould
+c) to make it heavier
+A: b
+Steps: Mould can make a poison called aflatoxin.
+Level: 1
+
+Q: Which insect bores holes in stored maize?
+a) the larger grain borer or the weevil
+b) the bee
+c) the ladybird
+A: a
+Steps: Use airtight bags or a treated store.
+Level: 2
+
+Q: Seed: 25 kg is enough for one hectare. How many kg are needed for 0.4 hectares?
+A: 10
+Steps: 25 × 0.4
+Level: 2
+
+Q: Streak disease of maize is carried by …
+a) rats
+b) leafhoppers
+c) wind
+A: b
+Steps: Plant early and use resistant seed.
+Level: 3
+
+Q: Put these in order and give a reason for the first: weeding, land preparation, harvest, planting, top dressing. [3]
+A: Land preparation, planting, weeding, top dressing, harvest. The land is made ready first so that planting can begin with the first good rains.
+Level: 3
 
 # Legume production
 Q: Why do groundnuts and beans need little nitrogen fertiliser?
@@ -95,6 +269,64 @@ rosette = a virus disease of groundnuts spread by aphids
 aflatoxin = a poison made by mould on damp groundnuts
 intercropping = growing two crops in the same field
 
+## The whole topic
+Q: Which one is a legume?
+a) cassava
+b) soya
+c) maize
+A: b
+Steps: Beans, peas, groundnuts and soya are legumes.
+Level: 1
+
+Q: What lives in the small knobs on the roots of beans?
+a) bacteria that take nitrogen from the air
+b) worms
+c) water
+A: a
+Steps: They are called nodules.
+Level: 1
+
+Q: Where do groundnuts grow?
+a) on the roots of trees
+b) on the branches
+c) under the soil
+A: c
+Steps: The flower sends a peg down into the soil.
+Level: 1
+
+Q: Why is soya so good for food?
+a) It has much protein.
+b) It has much water.
+c) It has no fat.
+A: a
+Steps: About 40%.
+Level: 1
+
+Q: Which disease makes dark spots on groundnut leaves?
+a) leaf spot
+b) streak
+c) mastitis
+A: a
+Steps: Rotate crops and use healthy seed.
+Level: 2
+
+Q: From 1 hectare come 900 kg of groundnuts in the shell. 70% of this is kernels. How many kg of kernels is that?
+A: 630
+Steps: 900 × 0.7
+Level: 2
+
+Q: How do you know that groundnuts are ready?
+a) The leaves are small.
+b) The flowers open.
+c) The inside of the shell is dark.
+A: c
+Steps: Pull up one or two plants and look.
+Level: 3
+
+Q: How do you dry and store groundnuts so that no mould grows? [3]
+A: Turn the plants upside down in the sun for some days, or hang them on racks. Pick out broken and mouldy nuts. Store them dry and in the shell, in clean sacks, off the ground, in an airy room.
+Level: 3
+
 # Crop pests and diseases
 Q: Which method controls pests without chemicals?
 a) crop rotation
@@ -114,6 +346,64 @@ herbicide = kills weeds
 biological control = using a pest’s natural enemy
 resistant variety = a kind that the disease hardly harms
 integrated pest management = using several methods together
+
+## The whole topic
+Q: Which one is a disease and not a pest?
+a) the stalk borer
+b) maize streak
+c) the aphid
+A: b
+Steps: A virus causes it. Pests are animals.
+Level: 1
+
+Q: What do aphids do?
+a) eat roots
+b) help the plant
+c) suck juice from the plant and carry viruses
+A: c
+Steps: Look under young leaves.
+Level: 1
+
+Q: Which animal helps the farmer by eating aphids?
+a) the ladybird
+b) the locust
+c) the weevil
+A: a
+Steps: This is biological control.
+Level: 1
+
+Q: What is striga (witchweed)?
+a) a fungus
+b) a weed that takes food from the roots of maize
+c) an insect
+A: b
+Steps: Pull it out before it makes seed. Legumes help.
+Level: 1
+
+Q: What does a fungicide kill?
+a) insects
+b) fungi
+c) weeds
+A: b
+Steps: Insecticides kill insects, herbicides weeds.
+Level: 2
+
+Q: Late blight destroys potatoes and …
+a) maize
+b) groundnuts
+c) tomatoes
+A: c
+Steps: It spreads fast in cool, wet weather.
+Level: 2
+
+Q: A label says 20 ml for 10 litres of water. How many ml are needed for a sprayer of 15 litres?
+A: 30
+Steps: 2 ml for each litre
+Level: 3
+
+Q: Explain “integrated pest management” with three examples. [4]
+A: It means using several ways together and poison only when nothing else helps. Examples: rotate crops, plant early, use resistant seed, pick off caterpillars by hand, protect ladybirds, and spray only when many plants are attacked.
+Level: 3
 
 # Rabbit and goat production
 Q: How long is a rabbit pregnant?
@@ -135,6 +425,65 @@ kindling = a rabbit gives birth
 weaning = taking the young off milk
 castration = making a male unable to breed
 
+## The whole topic
+Q: What is a female goat called?
+a) a kid
+b) a doe
+c) a buck
+A: b
+Steps: The male is a buck, the young a kid.
+Level: 1
+
+Q: What do rabbits eat most?
+a) grass and leaves
+b) meat
+c) sand
+A: a
+Steps: Dry the wet grass a little first. Wet grass gives them diarrhoea.
+Level: 1
+
+Q: What does a mother rabbit do before she gives birth?
+a) She pulls out fur and makes a nest.
+b) She sleeps.
+c) She stops eating for a week.
+A: a
+Steps: Give her a nest box with dry grass.
+Level: 1
+
+Q: A doe has 7 young four times a year. One in seven dies. How many live in a year?
+A: 24
+Steps: 1. 7 × 4 = 28
+2. 28 − 4 = 24
+Level: 1
+
+Q: How long is a goat pregnant?
+a) about 5 months
+b) about 1 month
+c) about 9 months
+A: a
+Steps: 150 days
+Level: 2
+
+Q: Why are male goats that are not for breeding castrated?
+a) They get fatter and quieter, and cannot breed.
+b) They grow horns.
+c) They bleat less loudly.
+A: a
+Steps: So only the best buck is the father.
+Level: 2
+
+Q: A goat has diarrhoea and is thin with pale eyelids. What is the most likely cause?
+a) worms
+b) too much sun
+c) old age
+A: a
+Steps: Deworm the herd and move it to clean grass.
+Level: 3
+
+Q: Compare keeping rabbits and keeping goats. Give two advantages of each. [4]
+A: Rabbits need little space and little money, and have many young soon. Goats find their own food, give milk, more meat and money in one sale, and manure.
+Level: 3
+
 # Farm records
 Q: A farmer writes down how many eggs are laid each day. Which kind of record is this?
 a) production record
@@ -152,6 +501,61 @@ production record = what the farm produced
 input record = seed, fertiliser and other things used
 cash book = money in and money out
 farm diary = what was done each day
+
+## The whole topic
+Q: Which book shows the money that comes in and goes out?
+a) a cash book
+b) a diary
+c) a stock list
+A: a
+Steps: Write it on the same day.
+Level: 1
+
+Q: What is an inventory?
+a) a letter
+b) a list of everything the farm owns, with its value
+c) a plan for next year
+A: b
+Steps: Make it once a year.
+Level: 1
+
+Q: Which record helps you to choose the best goats for breeding?
+a) prices of maize
+b) births and weights
+c) rainfall
+A: b
+Steps: The best mother can be seen in the numbers.
+Level: 1
+
+Q: Income: K90,000 and K60,000. Costs: K45,000 and K25,000. What is left, in kwacha?
+A: 80000
+Steps: 150,000 − 70,000
+Level: 1
+
+Q: A cow gave 8, 9, 7, 10, 9, 8 and 5 litres in a week. What is the mean for a day, in litres?
+A: 8
+Steps: 56 ÷ 7
+Level: 2
+
+Q: Look at the week of that cow. What should the farmer do?
+a) nothing at all
+b) check the cow, because the last day is much lower
+c) sell the milk for more
+A: b
+Steps: Good records give an early warning.
+Level: 2
+
+Q: Who besides the farmer may ask for the records?
+a) a bank that gives a loan
+b) the neighbour's children
+c) nobody
+A: a
+Steps: They show that the farm can pay back.
+Level: 3
+
+Q: Draw a table for a record of a maize field. Which columns do you need? [3]
+A: For example: date, work done, what was used and how much, cost, who did it, remarks (weather, pests). At the end the harvest in bags and the price.
+Level: 3
 
 # Farm business
 Q: A farmer sells 30 bags of maize at K28,000 each. All costs together are K520,000. What is the profit, in kwacha? [3]
@@ -172,3 +576,58 @@ profit = income minus costs
 loss = when costs are higher than income
 cooperative = farmers who buy and sell together
 value addition = making a product worth more, such as flour from maize
+
+## The whole topic
+Q: What is profit?
+a) income minus costs
+b) the price of seed
+c) all the money you get
+A: a
+Steps: If costs are higher than the income, it is a loss.
+Level: 1
+
+Q: Which one is a cost?
+a) selling eggs
+b) a good harvest
+c) buying feed
+A: c
+Steps: You pay for it.
+Level: 1
+
+Q: A farmer sells 200 eggs at K250 each. Costs are K32,000. What is the profit, in kwacha?
+A: 18000
+Steps: 50,000 − 32,000
+Level: 1
+
+Q: What makes the price of tomatoes fall?
+a) few tomatoes at the market
+b) many tomatoes at the market at the same time
+c) a holiday
+A: b
+Steps: Much supply, low price.
+Level: 1
+
+Q: What is the break-even point?
+a) where income is just as large as the costs
+b) the best price
+c) the day of the harvest
+A: a
+Steps: No profit and no loss
+Level: 2
+
+Q: The costs are K120,000 and a bag sells for K20,000. How many bags must be sold to break even?
+A: 6
+Steps: 120,000 ÷ 20,000
+Level: 2
+
+Q: Which one adds value to milk?
+a) making it into yoghurt
+b) pouring it away
+c) adding water
+A: a
+Steps: Adding water is cheating.
+Level: 3
+
+Q: You want to start with 10 hens for eggs. Write a small plan: what must you buy, what does it earn? [4]
+A: Costs: hens, a house, feeders, feed each week, vaccines. Income: eggs each week, old hens sold at the end, manure. Compare the income and the costs of one month and say to whom you will sell.
+Level: 3

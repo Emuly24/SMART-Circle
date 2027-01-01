@@ -6,6 +6,7 @@
 #   BASE_URL=http://127.0.0.1:8100 EXPORT=1 tools/build_videos.sh [film:format[:lang] ...]
 #
 # film: tour | join    format: 16x9 | 9x16 | 1x1    lang: en | ny
+# A voice for the English films: VOICE_MODEL (folder with model.onnx and voices.npz) and VOICE_PYTHON, see docs/story.md. Without it: silent.
 # Settings: FPS (30), WORKERS (3), OUT (public/media), SITE_NAME (the address shown on the last card is that of BASE_URL's site).
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"

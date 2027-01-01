@@ -32,6 +32,64 @@ Method: 1. Put a drop of iodine on each food and look at the colour.
 Observations: food | colour with iodine | spot on paper | starch? | fat?
 Conclusion: Which foods contain starch and which fat? Which two would you put together in a meal, and what is still missing?
 
+## The whole topic
+Q: Which food group builds and repairs the body?
+a) carbohydrates
+b) fats
+c) proteins
+A: c
+Steps: Beans, fish, eggs, meat and milk.
+Level: 1
+
+Q: Which one is a balanced meal?
+a) nsima with salt
+b) nsima, beans, green vegetables and a fruit
+c) three plates of rice
+A: b
+Steps: Something from each group.
+Level: 1
+
+Q: A lack of iron causes …
+a) goitre
+b) anaemia
+c) rickets
+A: b
+Steps: Iron is needed for red blood.
+Level: 1
+
+Q: Which vitamin is in carrots, mangoes and dark green leaves, and helps the eyes?
+a) vitamin A
+b) vitamin D
+c) vitamin C
+A: a
+Steps: Without it people cannot see well at dusk.
+Level: 1
+
+Q: What does fibre do?
+a) It keeps the bowels moving.
+b) It builds bones.
+c) It gives energy.
+A: a
+Steps: It is in whole grain, fruit and vegetables.
+Level: 2
+
+Q: Where is digested food taken into the blood?
+a) in the stomach
+b) in the small intestine
+c) in the mouth
+A: b
+Steps: Through the villi.
+Level: 2
+
+Q: 100 g of maize flour give 1,500 kJ. How many kJ are in 250 g?
+A: 3750
+Steps: 1,500 × 2.5
+Level: 3
+
+Q: A child is thin, has a swollen belly and light hair. What is the illness, what is its cause and what helps? [3]
+A: It is kwashiorkor. It comes from too little protein. Beans, eggs, fish, milk and soya porridge help, and the child should be taken to the clinic.
+Level: 3
+
 # Respiration
 Q: What is the difference between breathing and respiration? [2]
 A: Breathing is moving air in and out of the lungs. Respiration happens in every cell: glucose is broken down to release energy.
@@ -54,6 +112,67 @@ alveoli = tiny air sacs in the lungs
 diaphragm = the muscle under the lungs
 fermentation = yeast makes alcohol and carbon dioxide
 oxygen debt = the extra oxygen needed after hard work
+
+## The whole topic
+Q: What is respiration for?
+a) to set free energy from food
+b) to make food
+c) to clean the blood
+A: a
+Steps: All living cells do it, day and night.
+Level: 1
+
+Q: What is made in respiration with oxygen?
+a) sugar and oxygen
+b) alcohol
+c) carbon dioxide and water
+A: c
+Steps: And energy
+Level: 1
+
+Q: Where in the cell does respiration with oxygen happen?
+a) in the mitochondria
+b) in the cell wall
+c) in the vacuole
+A: a
+Steps: Muscle cells have many.
+Level: 1
+
+Q: Yeast respires without oxygen. What does it make?
+a) alcohol and carbon dioxide
+b) oxygen
+c) lactic acid only
+A: a
+Steps: Baking and brewing use it.
+Level: 1
+
+Q: Why does bread rise?
+a) The flour grows.
+b) Yeast makes bubbles of carbon dioxide.
+c) The water boils.
+A: b
+Steps: The bubbles are caught in the dough.
+Level: 2
+
+Q: Germinating beans in a flask make a thermometer rise. What does this show?
+a) Beans drink water.
+b) Respiration gives out heat.
+c) The sun shines.
+A: b
+Steps: Boiled beans do not do it.
+Level: 2
+
+Q: Why do you breathe hard after a race?
+a) to lose water
+b) to cool the lungs
+c) to get oxygen that breaks down the lactic acid
+A: c
+Steps: This is the oxygen debt.
+Level: 3
+
+Q: Write the word equation for respiration with oxygen. Compare it with photosynthesis. [3]
+A: Glucose + oxygen → carbon dioxide + water (+ energy). It is photosynthesis turned round: there light energy is used to build glucose, here energy is set free from it.
+Level: 3
 
 # Transport in humans
 Q: Which blood vessel carries blood with much oxygen from the lungs to the heart?
@@ -91,6 +210,64 @@ Method: 1. Sit still for five minutes. Count your pulse for 30 seconds and doubl
 Observations: time after exercise (min) | pulse (beats per minute)
 Conclusion: How much did your pulse rise, and how long did it take to come back? Explain why muscles need more blood when they work.
 
+## The whole topic
+Q: Which cells carry oxygen?
+a) red blood cells
+b) white blood cells
+c) platelets
+A: a
+Steps: They hold haemoglobin.
+Level: 1
+
+Q: What is the liquid part of blood called?
+a) urine
+b) plasma
+c) serum of the eye
+A: b
+Steps: It carries food, waste and hormones.
+Level: 1
+
+Q: How many rooms has the human heart?
+a) 2
+b) 3
+c) 4
+A: c
+Steps: Two atria and two ventricles
+Level: 1
+
+Q: Which room of the heart has the thickest wall?
+a) the left ventricle
+b) the right ventricle
+c) the right atrium
+A: a
+Steps: It pumps blood to the whole body.
+Level: 1
+
+Q: Which vessels are so thin that food and oxygen can pass out?
+a) capillaries
+b) veins
+c) arteries
+A: a
+Steps: One layer of cells
+Level: 2
+
+Q: You cut an artery. How does the blood flow?
+a) in bright red spurts
+b) slowly and dark
+c) not at all
+A: a
+Steps: Press hard on the wound and get help.
+Level: 2
+
+Q: A resting heart beats 72 times a minute. How often does it beat in an hour?
+A: 4320
+Steps: 72 × 60
+Level: 3
+
+Q: Why does the pulse get faster when you run? [2]
+A: The muscles need more oxygen and food. So the heart pumps faster and brings more blood to them, and takes away more carbon dioxide and heat.
+Level: 3
+
 # Reproduction in plants
 Q: What is pollination?
 a) Pollen moves from an anther to a stigma
@@ -121,6 +298,64 @@ ovule = becomes the seed
 germination = a seed begins to grow
 dispersal = seeds are carried away from the parent plant
 
+## The whole topic
+Q: Which part of the flower makes pollen?
+a) the ovary
+b) the petal
+c) the anther
+A: c
+Steps: Anther and filament make the stamen.
+Level: 1
+
+Q: What becomes of the ovary after fertilisation?
+a) the root
+b) the seed
+c) the fruit
+A: c
+Steps: The ovules become the seeds.
+Level: 1
+
+Q: Which flowers are made for insects?
+a) flowers with very much dry pollen
+b) large, coloured and sweet-smelling
+c) small and green
+A: b
+Steps: They offer nectar.
+Level: 1
+
+Q: What does a seed need to germinate?
+a) only soil
+b) water, oxygen and warmth
+c) light, soil and manure
+A: b
+Steps: Most seeds can germinate in the dark.
+Level: 1
+
+Q: How are the seeds of the black jack spread?
+a) by wind
+b) by water
+c) by sticking to animals and clothes
+A: c
+Steps: They have small hooks.
+Level: 2
+
+Q: Growing cassava from pieces of the stem is …
+a) vegetative reproduction
+b) germination
+c) pollination
+A: a
+Steps: The new plants are the same as the mother.
+Level: 2
+
+Q: Of 50 seeds 46 germinate. What is the germination percentage?
+A: 92
+Steps: 46 ÷ 50 × 100
+Level: 3
+
+Q: Explain the difference between pollination and fertilisation. [2]
+A: Pollination is when pollen lands on the stigma. Fertilisation is when the male cell from the pollen joins with the egg cell in the ovule.
+Level: 3
+
 # Ecology
 Q: Grass → grasshopper → frog → snake. What happens first if all the frogs die?
 a) There are more grasshoppers
@@ -147,6 +382,67 @@ habitat = the place where something lives
 food web = many food chains joined together
 predator = hunts other animals
 
+## The whole topic
+Q: What is a habitat?
+a) the food of an animal
+b) the place where a living thing lives
+c) a group of lions
+A: b
+Steps: A pond is the habitat of a frog.
+Level: 1
+
+Q: Where does the energy in a food chain come from first?
+a) the soil
+b) the top animal
+c) the sun
+A: c
+Steps: Plants catch it.
+Level: 1
+
+Q: What do the arrows in a food chain mean?
+a) “eats”
+b) “is larger than”
+c) “is eaten by”
+A: c
+Steps: They show where the energy goes.
+Level: 1
+
+Q: Which one is a predator?
+a) the zebra
+b) grass
+c) the lion
+A: c
+Steps: It hunts others: the prey.
+Level: 1
+
+Q: Which living things break down dead leaves?
+a) grass
+b) eagles
+c) fungi and bacteria
+A: c
+Steps: They are decomposers.
+Level: 2
+
+Q: All the fish of one kind in a lake are …
+a) a habitat
+b) a community
+c) a population
+A: c
+Steps: All the kinds together are a community.
+Level: 2
+
+Q: Which one harms Lake Malawi?
+a) fishing with mosquito nets
+b) a closed season
+c) fishing with large holes in the net
+A: a
+Steps: They catch even the smallest fish.
+Level: 3
+
+Q: Draw a food web with maize, a rat, a chicken, a snake, a hawk and a person. Say who would suffer if farmers poisoned all rats. [4]
+A: Maize is eaten by rats, chickens and people. Rats and chickens are eaten by snakes and hawks, and chickens by people. Snakes and hawks would lose food and take more chickens, and they could also be poisoned by eating the rats.
+Level: 3
+
 # Common diseases in Malawi
 Q: How does malaria pass from one person to another?
 a) through dirty water
@@ -166,6 +462,64 @@ tuberculosis = through the air when someone coughs
 bilharzia = by worms that enter the skin in fresh water
 HIV = by blood, sex, or from mother to child
 vector = an animal that carries a disease
+
+## The whole topic
+Q: Which disease is spread by dirty water?
+a) tuberculosis
+b) typhoid
+c) malaria
+A: b
+Steps: Cholera too.
+Level: 1
+
+Q: Tuberculosis passes from person to person …
+a) through handshakes only
+b) through mosquito bites
+c) through the air when somebody coughs
+A: c
+Steps: Open windows and cover your mouth.
+Level: 1
+
+Q: Who should be tested for HIV?
+a) everybody who wants to know and protect themselves and others
+b) only sick people
+c) only mothers
+A: a
+Steps: With early treatment people stay healthy.
+Level: 1
+
+Q: Where do mosquitoes lay their eggs?
+a) in trees
+b) in dry sand
+c) in standing water
+A: c
+Steps: Empty old tyres, tins and pots.
+Level: 1
+
+Q: Which worm enters through bare feet?
+a) the tapeworm
+b) the earthworm
+c) the hookworm
+A: c
+Steps: Shoes and toilets protect.
+Level: 2
+
+Q: What makes the bilharzia chain break?
+a) eating less salt
+b) swimming at noon
+c) using toilets and not water, and keeping snails away
+A: c
+Steps: The eggs then do not reach the water.
+Level: 2
+
+Q: In a school with 600 students, 15% had malaria in January. How many was that?
+A: 90
+Steps: 600 × 0.15
+Level: 3
+
+Q: A child has a high fever and shivers. What should the family do, and what should they not do? [3]
+A: Go to the clinic the same day for a test, and take all the medicine that is given. Give water and keep the child cool. They should not wait for days or use old tablets from a neighbour.
+Level: 3
 
 # Excretion
 Q: Which organ makes urine?
@@ -187,3 +541,64 @@ ureter = the tube from a kidney to the bladder
 urethra = the tube that lets urine out
 sweat = cools the body and carries out salts
 egestion = removing food that was not digested
+
+## The whole topic
+Q: Which waste do the lungs excrete?
+a) urea
+b) salt
+c) carbon dioxide
+A: c
+Steps: And some water vapour
+Level: 1
+
+Q: What does the skin excrete?
+a) bile
+b) oxygen
+c) sweat with water and salts
+A: c
+Steps: Sweat also cools.
+Level: 1
+
+Q: Where is urine stored?
+a) in the liver
+b) in the bladder
+c) in the kidney
+A: b
+Steps: Until you go to the toilet
+Level: 1
+
+Q: Which tubes lead from the kidneys to the bladder?
+a) veins
+b) arteries
+c) ureters
+A: c
+Steps: There are two.
+Level: 1
+
+Q: On a hot day you drink little. What is your urine like?
+a) blue
+b) little and dark
+c) much and clear
+A: b
+Steps: The body keeps its water.
+Level: 2
+
+Q: Getting rid of faeces is not excretion. Why?
+a) It is too slow.
+b) It is food that was never digested, not waste from the cells.
+c) It happens at night.
+A: b
+Steps: It is called egestion.
+Level: 2
+
+Q: What is good for the kidneys?
+a) much salt
+b) many painkillers
+c) enough clean water
+A: c
+Steps: Too much salt raises the blood pressure.
+Level: 3
+
+Q: Draw the urinary system and label four parts. [4]
+A: Two kidneys, a ureter from each kidney, the bladder, and the urethra that leads out.
+Level: 3

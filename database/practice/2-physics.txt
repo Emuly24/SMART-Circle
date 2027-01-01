@@ -22,6 +22,56 @@ speed = distance covered in each unit of time
 velocity = speed in a given direction
 acceleration = how quickly the velocity changes
 
+## The whole topic
+Q: A walker covers 3 km in 45 minutes. What is the speed, in km/h?
+A: 4
+Steps: 1. 45 min = 0.75 h
+2. 3 ÷ 0.75 = 4
+Level: 1
+
+Q: What is 90 km/h in m/s?
+A: 25
+Steps: 90,000 m ÷ 3,600 s
+Level: 1
+
+Q: A bus drives at 20 m/s for 2 minutes. How far does it go, in m?
+A: 2400
+Steps: 20 × 120
+Level: 1
+
+Q: What does a flat line in a distance-time graph mean?
+a) steady speed
+b) The thing stands still.
+c) It speeds up.
+A: b
+Steps: The distance does not change.
+Level: 1
+
+Q: What does a flat line in a speed-time graph mean?
+a) It moves with a steady speed.
+b) It stands still.
+c) It goes back.
+A: a
+Steps: The speed does not change.
+Level: 2
+
+Q: What is the difference between speed and velocity?
+a) Speed is larger.
+b) none
+c) Velocity also has a direction.
+A: c
+Steps: 20 m/s is a speed. 20 m/s to the north is a velocity.
+Level: 2
+
+Q: A car at 24 m/s stops in 6 s. How much speed does it lose each second, in m/s²?
+A: 4
+Steps: 24 ÷ 6
+Level: 3
+
+Q: A minibus stops three times on its way of 60 km and needs 1.5 hours. Find its average speed. Was it ever faster than that? [3]
+A: 60 ÷ 1.5 = 40 km/h. Yes: it stood still at times, so it must have driven faster than 40 km/h in between.
+Level: 3
+
 # Energy
 Q: What is the kinetic energy of a ball of 0.4 kg that flies at 10 m/s? Write the unit. [2]
 A: 20 J
@@ -50,6 +100,66 @@ chemical energy = energy stored in food, fuel and batteries
 renewable = does not run out, such as sun, wind and water
 conservation of energy = energy is never made or lost, only changed
 
+## The whole topic
+Q: What is the unit of energy?
+a) watt
+b) newton
+c) joule
+A: c
+Steps: Watt is for power.
+Level: 1
+
+Q: A mango hangs high on a tree. Which energy has it?
+a) potential
+b) kinetic
+c) electrical
+A: a
+Steps: Because of its height
+Level: 1
+
+Q: It falls. What happens to this energy?
+a) It becomes light.
+b) It becomes kinetic energy.
+c) It is lost.
+A: b
+Steps: The mango gets faster.
+Level: 1
+
+Q: A bag of 20 kg is lifted by 1.5 m. What is the gain in potential energy, in J? (g = 10 N/kg)
+A: 300
+Steps: m × g × h
+Level: 1
+
+Q: Which energy is in food, wood and batteries?
+a) chemical
+b) sound
+c) nuclear
+A: a
+Steps: It is set free in a reaction.
+Level: 2
+
+Q: A lamp takes 50 J and gives 10 J of light. What is its efficiency, in percent?
+A: 20
+Steps: The rest becomes heat.
+Level: 2
+
+Q: A girl does 1,200 J of work in 60 s. What is her power, in W?
+A: 20
+Steps: P = W ÷ t
+Level: 2
+
+Q: Which source of energy will run out one day?
+a) coal
+b) wind
+c) the sun
+A: a
+Steps: It took millions of years to form.
+Level: 3
+
+Q: Name the energy changes when you cook on a charcoal stove and when you ride a bicycle. [2]
+A: Stove: chemical energy of the charcoal becomes heat and a little light. Bicycle: chemical energy of your food becomes kinetic energy and heat.
+Level: 3
+
 # Refraction of light
 Q: A straight stick looks bent where it enters water. Why? [2]
 A: Light from the part under water changes direction when it leaves the water, because it travels faster in air. So that part seems to be in another place.
@@ -67,6 +177,64 @@ refractive index = how strongly a material bends light
 critical angle = the angle at which light just cannot leave
 total internal reflection = all the light stays inside
 converging lens = brings rays together
+
+## The whole topic
+Q: What is refraction?
+a) light thrown back
+b) light changing its direction when it goes into another material
+c) light being stopped
+A: b
+Steps: Its speed changes.
+Level: 1
+
+Q: Light goes from air into glass. Which way does it bend?
+a) not at all
+b) away from the normal
+c) towards the normal
+A: c
+Steps: It gets slower.
+Level: 1
+
+Q: Light goes straight along the normal into water. What happens?
+a) It bends strongly.
+b) It goes on without bending.
+c) It turns back.
+A: b
+Steps: It only gets slower.
+Level: 1
+
+Q: White light passes through a prism. What do you see?
+a) only red
+b) only white
+c) the colours of the rainbow
+A: c
+Steps: Each colour bends by a different amount.
+Level: 1
+
+Q: Which colour bends most?
+a) violet
+b) red
+c) green
+A: a
+Steps: Red bends least.
+Level: 2
+
+Q: A fish seems to be …
+a) less deep than it is
+b) exactly where it is
+c) deeper than it is
+A: a
+Steps: So aim below it.
+Level: 2
+
+Q: Light has a speed of 300,000 km/s in air and 200,000 km/s in glass. What is the refractive index of the glass?
+A: 1.5
+Steps: 300,000 ÷ 200,000
+Level: 3
+
+Q: How does a rainbow come about? [3]
+A: Sunlight enters raindrops and is bent. The colours are bent by different amounts, so they separate. They are reflected at the back of the drop and leave it. You see it with the sun behind you.
+Level: 3
 
 # Static electricity
 Q: A plastic comb is rubbed on dry hair and picks up small pieces of paper. What moved between the hair and the comb?
@@ -90,6 +258,67 @@ like charges = push each other away
 unlike charges = pull each other together
 electroscope = shows whether something is charged
 
+## The whole topic
+Q: Which charges attract each other?
+a) two negative ones
+b) two positive ones
+c) a positive and a negative one
+A: c
+Steps: Like charges repel.
+Level: 1
+
+Q: What moves when a plastic ruler is rubbed with a cloth?
+a) protons
+b) atoms
+c) electrons
+A: c
+Steps: The one that gets them becomes negative.
+Level: 1
+
+Q: Which material holds a static charge best?
+a) plastic
+b) copper
+c) iron
+A: a
+Steps: In metals the charge runs off.
+Level: 1
+
+Q: What is lightning?
+a) a very large spark between clouds or from a cloud to the ground
+b) light from the moon
+c) burning gas
+A: a
+Steps: Charge jumps through the air.
+Level: 1
+
+Q: Where is it most dangerous in a storm?
+a) inside a car
+b) under a single tall tree
+c) inside a house
+A: b
+Steps: Lightning often strikes the highest point.
+Level: 2
+
+Q: Why does a fuel lorry have a chain or a strap that touches the ground?
+a) to slow it
+b) to lead away charge so that there is no spark
+c) to make noise
+A: b
+Steps: A spark could light the fuel.
+Level: 2
+
+Q: Two balloons rubbed with the same cloth …
+a) attract each other
+b) do nothing
+c) repel each other
+A: c
+Steps: They have the same charge.
+Level: 3
+
+Q: You take off a nylon shirt in the dark and see small sparks. Explain this. [2]
+A: The shirt rubbed on your skin or on another shirt, and electrons went from one to the other. When they are pulled apart, the charges jump back through the air as small sparks.
+Level: 3
+
 # Current electricity
 Q: A current of 0.5 A flows through a lamp with a resistance of 12 Ω. What is the voltage across it? Write the unit. [2]
 A: 6 V
@@ -112,6 +341,65 @@ resistance = how hard it is for current to flow
 fuse = a thin wire that melts when the current is too large
 series = one after the other, in a single path
 parallel = side by side, in separate paths
+
+## The whole topic
+Q: Which instrument measures current?
+a) a voltmeter
+b) a thermometer
+c) an ammeter
+A: c
+Steps: It is connected in series.
+Level: 1
+
+Q: What is the unit of voltage?
+a) ampere
+b) watt
+c) volt
+A: c
+Level: 1
+
+Q: A lamp takes 0.25 A from a 12 V battery. What is its resistance, in Ω?
+A: 48
+Steps: R = V ÷ I
+Level: 1
+
+Q: What current flows through 30 Ω at 6 V, in A?
+A: 0.2
+Steps: I = V ÷ R
+Level: 1
+
+Q: Which one is a conductor?
+a) wood
+b) rubber
+c) copper
+A: c
+Steps: Metals conduct.
+Level: 2
+
+Q: One lamp in a series circuit breaks. What do the others do?
+a) nothing
+b) They get brighter.
+c) They go out.
+A: c
+Steps: The only path is broken.
+Level: 2
+
+Q: Two lamps in parallel are joined to 6 V. What is the voltage across each, in V?
+A: 6
+Steps: In parallel each has the full voltage.
+Level: 2
+
+Q: What is the danger of many plugs in one socket?
+a) The lamps get cold.
+b) The bill gets smaller.
+c) The wires get too hot.
+A: c
+Steps: The current becomes too large.
+Level: 3
+
+Q: Draw a circuit with a battery, a switch and two lamps in parallel. Say why houses are wired in parallel. [4]
+A: The line from the battery goes through the switch and then divides into two branches with one lamp each. In parallel each lamp has the full voltage, and can be switched on and off alone.
+Level: 3
 
 # Pressure in liquids and gases
 Q: What pressure does water make at a depth of 5 m? (density 1,000 kg/m³, g = 10 N/kg) Answer in Pa. [2]
@@ -143,6 +431,61 @@ Method: 1. Make three equal holes at different heights, one above the other.
 Observations: depth of hole below the surface (cm) | distance the water reaches (cm)
 Conclusion: Which hole sends the water furthest? What does this tell you about pressure and depth?
 
+## The whole topic
+Q: In a liquid the pressure …
+a) is the same everywhere
+b) falls with the depth
+c) rises with the depth
+A: c
+Steps: More liquid lies above.
+Level: 1
+
+Q: At the same depth the pressure acts …
+a) in all directions
+b) only sideways
+c) only downwards
+A: a
+Steps: Holes at the same height squirt equally far.
+Level: 1
+
+Q: What is the pressure of oil at a depth of 2 m, in Pa? (density 800 kg/m³, g = 10 N/kg)
+A: 16000
+Steps: h × ρ × g
+Level: 1
+
+Q: Two bottles are filled to the same height. One is wide, one narrow. Where is the pressure at the bottom larger?
+a) in the wide one
+b) in the narrow one
+c) It is the same.
+A: c
+Steps: Only depth and density count.
+Level: 1
+
+Q: Which machine works with pressure in a liquid?
+a) a bicycle chain
+b) the brakes of a car
+c) a lever
+A: b
+Steps: Liquids cannot be pressed together, so they pass the push on.
+Level: 2
+
+Q: Why can you lift a cup with a suction cap on it?
+a) The rubber is magnetic.
+b) The air outside presses on the cap.
+c) Glue holds it.
+A: b
+Steps: Almost no air is left inside.
+Level: 2
+
+Q: The air presses with 100,000 Pa on a table of 0.5 m². What force is that, in N?
+A: 50000
+Steps: F = p × A
+Level: 3
+
+Q: A plastic bottle with three holes, one above the other, is filled with water. Draw and explain what you see. [3]
+A: The water from the lowest hole shoots out furthest, from the highest hole least far. The pressure is largest at the bottom because more water lies above.
+Level: 3
+
 # Simple machines
 Q: A lever lifts a load of 300 N with an effort of 100 N. What is its mechanical advantage? [1]
 A: 3
@@ -167,3 +510,61 @@ pivot = the point about which a lever turns
 velocity ratio = how far the effort moves for each metre the load moves
 efficiency = how much of the work put in is useful
 pulley = a wheel with a rope in its groove
+
+## The whole topic
+Q: What is a simple machine for?
+a) It makes work easier.
+b) It makes things lighter.
+c) It makes energy.
+A: a
+Steps: For example by turning a small force into a larger one.
+Level: 1
+
+Q: What is the fixed point of a lever called?
+a) load
+b) fulcrum (pivot)
+c) effort
+A: b
+Steps: The lever turns around it.
+Level: 1
+
+Q: Which one is a wedge?
+a) a wheel
+b) a rope
+c) an axe
+A: c
+Steps: It splits the wood apart.
+Level: 1
+
+Q: A single fixed pulley, as at a well: what is its advantage?
+a) You can pull downwards, which is easier.
+b) The load is halved.
+c) It saves energy.
+A: a
+Steps: The force stays the same, but its direction changes.
+Level: 1
+
+Q: A ramp is 5 m long and 1 m high. A box of 500 N is pushed up without friction. What force is needed, in N?
+A: 100
+Steps: 500 × 1 = F × 5
+Level: 2
+
+Q: You use a longer spanner. Turning the nut is …
+a) the same
+b) easier
+c) harder
+A: b
+Steps: The same force has a larger moment.
+Level: 2
+
+Q: Where do you hold scissors to cut something hard?
+a) with the thing near the pivot
+b) anywhere
+c) with the thing at the tip
+A: a
+Steps: Near the pivot the force is larger.
+Level: 3
+
+Q: Name three simple machines in your home and say how each one helps. [3]
+A: For example: a knife is a wedge and parts the food. A bottle opener is a lever and gives a large force. A wheelbarrow is a lever with a wheel and lets you carry a heavy load.
+Level: 3

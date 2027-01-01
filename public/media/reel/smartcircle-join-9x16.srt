@@ -7,38 +7,38 @@ Two students apply on one phone.
 Alice is admitted!
 
 3
-00:00:07,000 --> 00:00:10,500
+00:00:07,000 --> 00:00:11,203
 You confirm when you can. Your child is never blocked.
 
 4
-00:00:10,500 --> 00:00:14,000
+00:00:11,203 --> 00:00:14,703
 Pause anywhere, and ask about that moment.
 
 5
-00:00:14,000 --> 00:00:17,500
+00:00:14,703 --> 00:00:18,415
 Draw with a finger. The lines snap clean.
 
 6
-00:00:17,500 --> 00:00:21,000
+00:00:18,415 --> 00:00:22,063
 No red crosses. Always a next step.
 
 7
-00:00:21,000 --> 00:00:24,500
+00:00:22,063 --> 00:00:27,107
 Not admitted? The library stays yours. Apply again.
 
 8
-00:00:24,500 --> 00:00:28,000
+00:00:27,107 --> 00:00:30,607
 After Form 4, we help with college forms.
 
 9
-00:00:28,000 --> 00:00:31,500
+00:00:30,607 --> 00:00:34,107
 Then they guide the next students.
 
 10
-00:00:31,500 --> 00:00:37,500
+00:00:34,107 --> 00:00:49,023
 For parents. Free, always. Safe: no strangers can message your child. Works with weak internet, and offline. No live classes to miss: replay any time. We do not punish or report attendance. No advertising
 
 11
-00:00:37,500 --> 00:00:42,500
+00:00:49,023 --> 00:00:54,023
 Apply for free. Form 1 to Form 4.
 
