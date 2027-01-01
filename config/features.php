@@ -179,7 +179,7 @@ return [
         ],
         'join_page' => [
             'default'  => true,
-            'what'     => 'The page for new students and parents at /join: a film of two minutes that says who we are and why, how to join, and the facts.',
+            'what'     => 'The page for new students and parents at /join: a film of two and a half minutes that says why we exist, who we are and what each of us does, how to join, and the facts.',
             'needs'    => 'Nothing beyond InfinityFree.',
             'fallback' => 'The application page and the About page.',
         ],

@@ -13,7 +13,7 @@ final class Stage
     public static function draw(array $scene, string $label, bool $people = true): string
     {
         $who = $scene['people'];
-        $spots = match (count($who)) { 1 => [[88, 1.06, false]], 2 => [[86, 1.0, false], [514, 1.0, true]], default => [[86, 1.0, false], [552, .94, true], [466, .84, true]] };
+        $spots = match (count($who)) { 1 => [[88, 1.06, false]], 2 => [[86, 1.0, false], [514, 1.0, true]], 4 => [[46, .86, false], [134, .86, false], [466, .86, true], [554, .86, true]], default => [[86, 1.0, false], [552, .94, true], [466, .84, true]] };
         $out = '';
         foreach ($people ? array_reverse($who, true) : [] as $i => [$key, $pose, $mood]) {
             [$x, $scale, $flip] = $spots[$i];

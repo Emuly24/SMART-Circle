@@ -17,7 +17,10 @@ One story explains SMART Circle everywhere: on `/tour`, on `/join`, on empty pag
 - **One chain.** Every scene takes a card that an earlier scene handed on, and the last one leads back to the first. Cards show real things on the site.
 - **Tadala's road.** She is stuck, tells a friend, asks for help in her own words, gets a lesson for exactly that step, tries again, and explains it to her class.
   She looks worried or puzzled, never ashamed, and nobody laughs at her.
-- **Why and who.** The film says early why SMART Circle exists and who it is (`why`, `who`), each chapter starts with something we stand for (`VALUES`), and every film
+- **Made like an advertisement.** First why we exist (the problem that a student knows), then who we are, then everyone by name with a role (`learners`, `teachers`,
+  `school`, `road`), then one student's way from stuck to "Got it", then Angella, the facts for parents, and one thing to do: apply, or send it to a student who is stuck.
+- **We, not I.** Everyone in the story speaks as "we"; a test looks for "I", "me" and "my". Next to the name of who speaks stands the role (`Cast::PEOPLE`, `job`).
+- **Why and who.** Each chapter starts with something we stand for (`VALUES`), and every film
   ends with the promise. The words come from the About page and `Identity`. The tour is cut where a chapter starts, so each part that is shared alone says it too.
 - **One person, one voice.** People say only what they would say about themselves. What SMART Circle promises is said by the storyteller, whose voice nobody in the
   story has, or by somebody whose work it is (`SAYS`). While one speaks, all other mouths stay closed.
@@ -59,7 +62,7 @@ A new scene needs an entry in `DIRECTION`; a test fails without one. Every pictu
 **Files.** They go to `public/media/`: the film, its words (`.srt`, `.vtt`), a poster, and a small `.json` that says which chapters are in which part. The host
 takes files up to 10 MB, so the tour is cut into parts where a chapter ends; the whole tour in one piece stays in `storage/cache/films/whole/`, for YouTube or
 Facebook. `/tour` and `/join` play the parts they find and offer them for download. Without files the pages play the story themselves, in words.
-The short film takes about two minutes: longer than one WhatsApp status (90 seconds), which takes it in two parts.
+The short film takes about two and a half minutes: longer than one WhatsApp status (90 seconds), which takes it in parts.
 
 **Voices.** Each person has a voice and the mouth follows it; a scene waits until its sentence is finished. Tell the builder where the voices are:
 `VOICE_MODEL=folder VOICE_PYTHON=python3`. The folder holds `model.onnx` and `voices.npz` of Kokoro-82M (Apache-2.0, free to use and share), and Python needs

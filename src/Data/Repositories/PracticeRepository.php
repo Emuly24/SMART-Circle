@@ -143,7 +143,7 @@ final class PracticeRepository
 
     public function sampleStory(int $userId): void
     {
-        $this->db->run("INSERT INTO alumni_story_cards (user_id, headline, started, helped, now_text) VALUES (?, 'From one borrowed book to nursing', 'I shared one Biology book with four classmates.', 'I replayed the lessons at night, and had help with the forms.', 'I am in my first year of nursing.')", [$userId]);
+        $this->db->run("INSERT INTO alumni_story_cards (user_id, headline, started, helped, now_text) VALUES (?, 'From one borrowed book to medical imaging', 'Five of us shared one Biology book.', 'We replayed the lessons at night, and had help with the forms.', 'First year of medical imaging.')", [$userId]);
     }
 
     /** @return array<string, mixed>|null */

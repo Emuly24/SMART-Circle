@@ -39,9 +39,9 @@ test('words on the picture: short pieces, no word lost, a name stays together', 
 
 test('why we exist and who we are: early in both films, at the start of each chapter, and at the end', () => {
     const tour = film({ film: 'tour' }), join = film({ film: 'join' }), keys = (f) => f.list.map((s) => s.key);
-    assert.ok(keys(join).indexOf('why') < 4 && keys(join).indexOf('who') === keys(join).indexOf('why') + 1);
-    assert.deepEqual(tour.list.filter((s) => s.key === 'chapter').map((s) => s.chapter), ['hello', ...Object.keys(data.chapters)]);
-    tour.list.forEach((s, i) => { const c = data.scenes[s.key]?.chapter; if (c && !s.teaser) assert.equal(c, tour.list.slice(0, i).filter((x) => x.key === 'chapter').at(-1).chapter, s.key); });
+    assert.ok(JSON.stringify(keys(join).slice(0, 6)) === JSON.stringify(['why', 'who', 'learners', 'teachers', 'school', 'road']));
+    assert.deepEqual(tour.list.filter((s) => s.key === 'chapter').map((s) => s.chapter), ['hello', ...Object.keys(data.chapters).slice(1)]);
+    tour.list.forEach((s, i) => { const c = data.scenes[s.key]?.chapter; if (c && !s.teaser && c !== 'who') assert.equal(c, tour.list.slice(0, i).filter((x) => x.key === 'chapter').at(-1).chapter, s.key); });
     for (const f of [tour, join]) assert.ok(f.list.at(-1).lines[0][1].includes(data.promise[0]));
 });
 
@@ -78,4 +78,13 @@ test('people move, each in an own way: known poses, no jumps of a hand, differen
     }
     const ways = Object.keys(LOOKS).map((k) => JSON.stringify(new Actor(k, { pose: [[0, 'rest'], [2, 'heart'], [4, 'cheer'], [6, 'rest']] }).keys.map(([, n]) => n)));
     assert.ok(new Set(ways).size >= 5, 'everyone stands alike');
+});
+
+test('everyone is named with a role, and everyone speaks as "we"', () => {
+    for (const job of ['tour', 'join']) {
+        const f = film({ film: job }), said = f.list.filter((s) => ['learners', 'teachers', 'school', 'road'].includes(s.key)).map((s) => s.lines[0][1]).join(' ');
+        for (const name of Object.values(data.names)) assert.ok(said.includes(name), `${job}: ${name}`);
+        for (const s of f.list) for (const [who, words] of s.lines) assert.ok(!/\b(I|me|my|mine|myself)\b/.test(words), `${s.key}, ${who}: ${words}`);
+    }
+    for (const key of Object.keys(data.names)) assert.ok(data.jobs[key][0] && data.jobs[key][1], key);
 });

@@ -10,6 +10,7 @@ final class Coverage
     /** @var array<string, string> */
     public const MUST_SHOW = [
         'identity' => 'Why SMART Circle exists, and who it is',
+        'roles' => 'Everyone by name, and what each one does',
         'struggle' => 'A student who is stuck, asks for help, tries again and ends up glad',
         'application' => 'Applying, with the message that fits whether an email was given',
         'decision' => 'Admission letters, and a kind letter that says what a student keeps',

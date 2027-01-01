@@ -40,7 +40,7 @@ final class StoryController
 
     public function join(Request $request): Response
     {
-        return $this->page($request, 'join', ['title' => 'Join SMART Circle', 'description' => 'Free lessons for Form 1–4 students in Malawi, in two minutes: why we are here, who we are, how to join, and what parents should know.'], 'join_cartoon');
+        return $this->page($request, 'join', ['title' => 'Join SMART Circle', 'description' => 'Free lessons for Form 1–4 students in Malawi, in two and a half minutes: why we are here, who we are, how to join, and what parents should know.'], 'join_cartoon');
     }
 
     /** The whole chain on one page, to print. */

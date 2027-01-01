@@ -7,9 +7,9 @@ import { C, LOOKS, Actor, TAU, clamp, lerp, ease, back, bounce, between, during,
 import * as P from './places.js';
 
 const FORMATS = {
-    '9x16': { w: 620, h: 1102, cy: 330, one: 0, two: 158, three: [-196, 8, 200], k: 1.42, px: 0, px2: 0, py: -142, ps: 1.33, cap: 806, size: 31, chars: 34 },
-    '16x9': { w: 1100, h: 619, cy: 384, one: -270, two: 372, three: [-390, 300, 456], k: 1.42, px: 130, px2: 0, py: 112, ps: 1.38, cap: 638, size: 25, chars: 62 },
-    '1x1': { w: 820, h: 820, cy: 322, one: -236, two: 296, three: [-312, 236, 352], k: 1.36, px: 122, px2: 0, py: 4, ps: 1.42, cap: 672, size: 30, chars: 46 },
+    '9x16': { w: 620, h: 1102, cy: 330, one: 0, two: 158, three: [-196, 8, 200], four: [-228, -80, 76, 226], small: .84, k: 1.42, px: 0, px2: 0, py: -142, ps: 1.33, tag: 20, cap: 806, size: 31, chars: 34 },
+    '16x9': { w: 1100, h: 619, cy: 384, one: -270, two: 372, three: [-390, 300, 456], four: [-455, -285, 285, 455], small: .9, k: 1.42, px: 130, px2: 0, py: 112, ps: 1.38, tag: 20, cap: 638, size: 25, chars: 62 },
+    '1x1': { w: 820, h: 820, cy: 322, one: -236, two: 296, three: [-312, 236, 352], four: [-336, -226, 226, 338], small: .76, k: 1.36, px: 122, px2: 0, py: 4, ps: 1.42, tag: 18, cap: 672, size: 30, chars: 46 },
 };
 const INK = '#14213D';
 const MOODS = { smile: { smile: .45 }, glad: { smile: .95, cheek: 1 }, kind: { smile: .55, cheek: 1 }, calm: { smile: .2 }, think: { smile: -.1, worry: .45, eyeY: -.3 } };
@@ -49,6 +49,14 @@ const hop = (a, n = 3, h = 34) => { const k = [[a, 0]]; for (let i = 0; i < n; i
 const TABLE = 496;
 /** the short film */
 const s2 = (m) => m.n1 - m.n0 < 9;
+/** The moment when a word is said. */
+const mention = (l, word, last = false) => { const i = last ? l.words.lastIndexOf(word) : l.words.indexOf(word); return i < 0 ? l.a : lerp(l.a, l.b, i / l.words.length); };
+/** Everyone is named, steps forward with a wave, and then does what this person does. names: in the order of the rows on the screen. */
+function roles(m, names, does, more = {}) {
+    const at = names.map((n) => Math.max(.5, mention(m.says[0], n, more.last) - .15)), who = {};
+    names.forEach((n, i) => { const key = n.toLowerCase(), own = m.says.slice(1).find((l) => l.who === key), a = at[i], k = [[0, ['sides', 'clasp', 'behind', 'rest'][i]], [a, 'wave'], [a + 1.3, does[key]]]; if (own) k.push([Math.max(a + 1.8, own.a - .1), 'tell']); k.push([m.end - .7, i % 2 ? 'heart' : 'joy']); who[key] = { pose: k.filter((x, j) => !j || x[0] > k[j - 1][0]), smile: [[0, .4], [a, 1]], cheek: 1, hop: hop(a, 1, 16) }; });
+    return { near: 0, music: 'lift', steps: [0, ...at, ...Array(7).fill(m.end)], tags: names.map((n, i) => [n.toLowerCase(), at[i]]), who };
+}
 const LOST = ['12 g?', 'x²', 'went?', 'mol', '√'];
 
 export const DIRECTION = {
@@ -59,11 +67,17 @@ export const DIRECTION = {
     friend: (m, f) => ({ who: {
         tadala: { x: [[0, f.w / 2 + 90], [1.7, f.two]], turn: [[0, -.8], [m.n1 - .4, -.5]], smile: [[0, -.5], [m.s0, -.2], [m.s1, .6], [m.s1 + .6, .9]], worry: [[0, .9], [m.s1 - .4, .7], [m.s1, 0]], eyeY: [[0, .9], [m.s0 - .3, .9], [m.s0, 0]], tilt: [[0, .09], [m.s0, 0]], pose: [[0, 'sad'], [m.s1, 'heart'], [m.end - 1, 'cheer']], bag: 1 },
         alice: { x: [[0, -f.w / 2 - 90], [1.5, -f.two]], pose: [[0, 'rest'], [1, 'wave'], [2, 'phone'], [m.s0, 'tell'], [m.s1 - .4, 'phone'], [m.end - .9, 'cheer']], smile: .9, hop: hop(m.end - .9, 2, 20), bag: 1 } } }),
-    why: (m, f) => ({ near: 0, who: { osman: { pose: [[0, 'clasp'], [m.n0 + .7, 'open'], [m.n0 + 2.6, 'hip'], [m.n0 + 5.2, 'present'], [m.n0 + 8, 'clasp'], [m.s0 - .2, 'tell']], smile: [[0, .4], [m.s0, .7]], brow: [[.3, 0], [.7, 1], [1.8, 0]] } } }),
-    who: (m, f) => ({ near: 0, crowd: CIRCLE, burst: m.n1 - .4, steps: [0, ...[1, 2, 3, 4, 5].map((i) => m.n0 + 1 + i * (s2(m) ? .62 : .72)), m.n1 - 1.2], who: {
+    why: (m, f) => { const n = m.says[0], o = m.says[1], turn = mention(n, 'You are not'), us = mention(n, 'That is why'); return { near: 0, music: 'low', hour: [[0, 0], [turn, .05], [us + .6, .8], [m.end, 1]], panelAt: mention(o, 'We want') - .7, steps: [0, mention(o, 'understand'), mention(o, 'use it'), mention(o, 'help others'), o.b, m.end, m.end, m.end], who: {
+        tadala: { turn: [[0, 0], [us - .4, .3], [us, .5]], tilt: [[0, .09], [turn, .05], [us, 0]], worry: [[0, .9], [turn + .6, .5], [us + .6, 0]], smile: [[0, -.5], [turn + .6, -.1], [us + .5, .5], [o.b, .9]], eyeY: [[0, .9], [turn - .2, .8], [turn, 0]], pose: [[0, 'book'], [n.a + 1.5, 'head'], [turn, 'sad'], [us + .4, 'heart'], [o.b - .3, 'joy']] },
+        osman: { x: [[0, f.w / 2 + 120], [us - 1.5, f.w / 2 + 120], [us - .1, f.two]], pose: [[0, 'rest'], [us - .1, 'open'], [o.a - .2, 'tell']], smile: [[0, .5], [o.a, .8]] } } }; },
+    who: (m, f) => ({ near: 0, crowd: CIRCLE, burst: m.n1 - .4, steps: [0, ...[1, 2, 3, 4, 5].map((i) => m.n0 + (s2(m) ? .6 : 1) + i * (s2(m) ? .3 : .72)), m.n1 - 1.2], who: {
         osman: { ...(f.w > 1000 ? { x: -500 } : {}), pose: [[0, 'wave'], [2.2, 'open'], [m.n0 + 6, 'tell'], [m.n0 + 7, 'behind'], [m.end - 1.3, 'wave']], smile: .9 },
         amayi: { ...(f.w > 1000 ? { x: 366 } : {}), pose: [[0, 'clasp'], [1.8, 'wave'], [3.6, 'heart'], [m.end - 1.2, 'clap']], smile: 1 },
         sokoloku: { ...(f.w > 1000 ? { x: 492 } : {}), pose: [[0, 'sides'], [2.4, 'wave'], [4.4, 'clasp'], [m.end - 1.1, 'open']], smile: .9 } } }),
+    learners: (m, f) => roles(m, ['Alice', 'Tadala', 'Amayi', 'Abambo'], { alice: 'joy', tadala: 'book', amayi: 'clap', abambo: 'hip' }),
+    teachers: (m, f) => ({ ...roles(m, ['Osman', 'Maupo', 'Taina'], { osman: 'present', maupo: 'write', taina: 'count' }) }),
+    school: (m, f) => roles(m, ['Sokoloku', 'Kanthuzi', 'Mphatso'], { sokoloku: 'write', kanthuzi: 'book', mphatso: 'behind' }),
+    road: (m, f) => roles(m, ['Esau', 'Tasneem', 'Angella'], { esau: 'phone', tasneem: 'write', angella: 'chest' }, { last: true }),
     apply: (m, f) => ({ hour: .8, who: { alice: { pose: [[0, 'type'], [m.n1, 'phone']], hop: hop(m.end - .8, 1, 18) }, tadala: { worry: [[0, .4], [m.end - 1, 0]], smile: [[0, 0], [m.end - 1, .6]], pose: [[0, 'rest'], [m.n0 + .6, 'think'], [m.n0 + 3, 'type']] } } }),
     quiz: (m) => ({ hour: .7, who: { alice: { pose: [[0, 'phone'], [1, 'think'], [m.n0 + (m.n1 - m.n0) * .6, 'type'], [m.n1, 'tell'], [m.end - .7, 'cheer']], worry: [[0, .3], [m.n1 - 1, 0]], smile: [[0, .1], [m.n1 - .8, .8]] } } }),
     decide: (m, f) => ({ who: { osman: { pose: [[0, 'write'], [m.n0 + .3, 'phone'], [m.n1, 'tell']], ring: [m.n0 - .2, m.n0 + 1.3], eyeY: [[0, .5], [m.n1, 0]], brow: [[m.n0, 0], [m.n0 + .3, 1], [m.n0 + 1.4, 0]] } }, air: (g, t) => rings(g, t, f.one + 26, 395, during(t, m.n0 - .2, m.n0 + 1.5)) }),
@@ -129,7 +143,7 @@ export class Film {
         canvas.width = Math.round(this.f.w * job.scale / 2) * 2; canvas.height = Math.round(this.f.h * job.scale / 2) * 2;
         this.canvas = canvas; this.g = canvas.getContext('2d', { alpha: false }); this.g.imageSmoothingQuality = 'high';
         const S = data.scenes, chapters = Object.keys(data.chapters), card = (k) => ({ key: 'chapter', chapter: k }), short = (k) => ({ key: k, short: true }), long = (k) => ({ key: k, short: false });
-        this.list = job.film === 'join' ? [...data.reel.map(short), { key: 'facts' }, { key: 'end' }] : [card('hello'), ...data.opening.map((k) => ({ ...short(k), teaser: true })), ...chapters.flatMap((c) => [card(c), ...Object.keys(S).filter((k) => S[k].chapter === c).map(long)]), { key: 'end' }];
+        this.list = job.film === 'join' ? [...data.reel.map(short), { key: 'facts' }, { key: 'end' }] : chapters.flatMap((c, i) => [...(i === 1 ? data.opening.map((k) => ({ ...short(k), teaser: true })) : []), card(i ? c : 'hello'), ...Object.keys(S).filter((k) => S[k].chapter === c).map(long)]).concat({ key: 'end' });
         for (const s of this.list) s.lines = this.words(s);
     }
 
@@ -138,7 +152,7 @@ export class Film {
         const i = this.ny ? 1 : 0, d = this.data;
         if (s.key === 'facts') return [[null, this.ny ? 'Kwa makolo.' : 'For parents.'], ...d.facts.map((x) => ['osman', x[i]])]; // one person says them all: the tutor, to Alice's parents
         if (s.key === 'chapter') return [[null, s.chapter === 'hello' ? d.hello[i] : d.values[s.chapter][i]]];
-        if (s.key === 'end') return [[null, 'SMART Circle. ' + d.promise[i]], [null, this.ny ? 'Lembetsani kwaulere. Form 1 mpaka Form 4.' : 'Apply for free. Form 1 to Form 4.']];
+        if (s.key === 'end') return [[null, 'SMART Circle. ' + d.promise[i]], [null, this.ny ? 'Lembetsani kwaulere lero. Form 1 mpaka Form 4.' : 'Apply for free today. Form 1 to Form 4.'], [null, this.ny ? 'Mukudziwa wophunzira amene wasowa chochita? M’tumizireni kanemayu.' : 'Do you know a student who is stuck? Send them this film.']];
         const c = d.scenes[s.key], talk = (c.talk || []).filter((x) => !s.short || (x[3] && !s.teaser)).map((x) => [x[0], x[1 + i]]);
         if (s.short) return [[null, c.short[i]], ...talk];
         return [[null, c[this.ny ? 'ny' : 'en'][0]], ...talk, [SAYS[s.key] || null, c[this.ny ? 'ny' : 'en'][1]]];
@@ -171,14 +185,14 @@ export class Film {
     /** Puts the people of a scene on their places and gives them something to do until its last picture. */
     stage(s) {
         const { f } = this, scene = this.data.scenes[s.key], who = scene.people, d = s.d = DIRECTION[s.key](s.m, f), n = who.length;
-        const spots = n === 1 ? [f.one] : n === 2 ? [-f.two, f.two] : f.three, m = s.m;
+        const spots = n === 1 ? [f.one] : n === 2 ? [-f.two, f.two] : n === 4 ? f.four : f.three, m = s.m;
         s.people = who.map(([key, , mood], i) => {
             const mine = d.who?.[key] || {}, side = spots[i] > (n === 1 ? f.px - 1 : 20) && !(n === 1) ? -1 : 1, talk = s.says.filter((l) => l.who === key), base = MOODS[mood] || {};
             const look = [[0, side * .45]], eye = [[0, side * .5]], smile = [[0, base.smile ?? .3]];
             for (const l of s.says.slice(1)) { const own = l.who === key; look.push([l.a - .25, own ? side * .12 : side * .45], [l.b, side * .35]); eye.push([l.a - .2, own ? 0 : side * .7], [l.b + .1, side * .2]); }
             for (let q = 1.6; q < m.len; q += 2.2) eye.push([q, 0]);
             if (talk.length) smile.push([talk[0].a, Math.max(.55, base.smile ?? .4)]);
-            const t = { k: n === 3 ? f.k * (f.tall ? .93 : .9) : f.k, x: spots[i], flip: side < 0, turn: look, eyeX: eye, ...base, ...mine };
+            const t = { k: n === 4 ? f.k * f.small : n === 3 ? f.k * (f.tall ? .93 : .9) : f.k, x: spots[i], flip: side < 0, turn: look, eyeX: eye, ...base, ...mine };
             t.smile = mine.smile ?? (talk.length && typeof (base.smile) === 'number' ? smile : base.smile ?? .3);
             if (t.lean === undefined) t.lean = [...Array(Math.ceil(s.len / 1.5) + 1).keys()].map((q) => [q * 1.5, (q % 2 ? 1 : -1) * (.02 + rnd(q + i * 7) * .025)]);
             if (t.brow === undefined && talk.length) t.brow = talk.flatMap((l) => { const o = [[l.a - .1, 0]]; for (let q = l.a + .2, z = 1; q < l.b - .3; q += .75, z ^= 1) o.push([q, z * .9]); return [...o, [l.b, 0]]; });
@@ -262,6 +276,7 @@ export class Film {
         s.crowd?.forEach((p) => p.draw(g, t));
         s.people.forEach((p) => p.draw(g, t));
         if (!(f.w === f.h || f.tall || s.people.length === 1)) this.panel(s, t);
+        for (const [key, a] of d.tags || []) { const p = s.people.find((q) => q.key === key), u = back(between(t, a, a + .35)); if (u <= 0) continue; const name = this.data.names[key]; g.font = `700 ${f.tag}px Inter`; const w = g.measureText(name).width + 26; g.save(); g.translate(p.v('x', t), f.tall ? 648 : 628 - 92); g.scale(u, u); box(g, -w / 2, -17, w, 34, 17, C.amber); P.text(g, name, 0, f.tag * .36, f.tag, INK); g.restore(); }
         d.front?.(g, t); s.people.forEach((p) => p.arms(g)); d.air?.(g, t);
         if (s.mates) s.mates.forEach((p, i) => { const n = s.mates.length, x = (i - (n - 1) / 2) * (f.w / (n + .2)) , y = f.tall ? 752 : 706; p.d.x = x; p.d.y = y; if (!f.tall && n < 3) return; p.draw(g, t); P.desk(g, x, y, .9); });
         if (d.burst) { P.confetti(g, f.tall ? 0 : f.one * .4, 420, t - d.burst, 70, f.tall ? 420 : 460); if (t > d.burst && t < d.burst + 2.4) stars(g, t, s.people[0].v('x', t), 300); }
@@ -278,7 +293,7 @@ export class Film {
         const { g, f } = this;
         const one = s.people.length === 1, W = 240 * f.ps, px = (one ? f.px : f.px2) + 0, cx = px, cy = f.py + 145 * f.ps;
         // The card that an earlier scene handed on.
-        const ci = ease(between(t, s.short ? 0 : .15, p.open)); if (t < p.open + .2 && cin) { const q = 1 - between(t, p.open, p.open + .2); g.save(); g.globalAlpha *= q; g.translate(lerp(px - f.w * .72, cx, ci), lerp(cy + 130, cy, ci) - Math.sin(ci * Math.PI) * 70); g.rotate((1 - ci) * -.35 + Math.sin(t * 9) * .02); g.drawImage(cin, -92 * 1.25, -28 * 1.25, 184 * 1.25, 56 * 1.25); g.restore(); }
+        const ci = ease(between(t, s.short ? 0 : .15, p.open)); if (t < p.open + .2 && cin && s.key !== 'why') { const q = 1 - between(t, p.open, p.open + .2); g.save(); g.globalAlpha *= q; g.translate(lerp(px - f.w * .72, cx, ci), lerp(cy + 130, cy, ci) - Math.sin(ci * Math.PI) * 70); g.rotate((1 - ci) * -.35 + Math.sin(t * 9) * .02); g.drawImage(cin, -92 * 1.25, -28 * 1.25, 184 * 1.25, 56 * 1.25); g.restore(); }
         const o = back(between(t, p.open, p.open + .5)), c = ease(between(t, p.close, p.close + .3)), size = o * (1 - c);
         if (size > .01) {
             const calm = Math.exp(-Math.max(0, t - p.open - .4) * 1.6), bob = Math.sin((t - p.open) * 5) * 7 * calm, tip = (Math.sin((t - p.open) * 4) * .02 + (1 - o) * .2) * calm; // it swings in and comes to rest, so that the words are easy to read
@@ -335,7 +350,8 @@ export class Film {
         const top = f.cy - f.h / 2, tall = f.tall, sq = f.w === f.h, ly = tall ? top + 150 : top + f.h * (sq ? .145 : .22), lx = tall || sq ? 0 : -f.w * .2, i = this.ny ? 1 : 0;
         P.logo(g, lx, ly, tall ? 1.45 : sq ? 1.05 : .95, t, between(t, .1, 1.1));
         const u = back(between(t, .5, 1)); g.save(); g.translate(lx, ly + (tall ? 134 : 104)); g.scale(u, u); P.text(g, 'SMART Circle', 0, 0, tall ? 62 : 52, '#fff', { font: 'Inter Display' }); g.restore();
-        g.globalAlpha = ease(between(t, .9, 1.4)); P.text(g, data.promise[i], lx, ly + (tall ? 180 : 142), tall ? 27 : 24, '#FFE08A', { weight: 600 }); g.globalAlpha = 1;
+        const ask = between(t, s.says[2].a - .3, s.says[2].a + .2), say = (a, x) => { g.globalAlpha = a; P.text(g, x, lx, ly + (tall ? 180 : 142), tall ? 27 : 24, '#FFE08A', { weight: 600 }); g.globalAlpha = 1; };
+        say(ease(between(t, .9, 1.4)) * (1 - ask), data.promise[i]); say(ask, this.ny ? 'Tumizani kwa wophunzira mmodzi' : 'Send it to one student who is stuck');
         const w = back(between(t, s.says[1].a - .2, s.says[1].a + .3)) * (1 + Math.sin(t * 5) * .02); g.save(); g.translate(lx, ly + (tall ? 240 : 196)); g.scale(w, w); const b = tall ? 430 : 400; box(g, -b / 2, -32, b, 62, 31, C.amber); P.text(g, this.ny ? 'Lembetsani kwaulere' : 'Apply for free, Form 1–4', 0, 11, 30, INK); g.restore();
         const size = tall ? 176 : 164, qx = tall || sq ? 0 : f.w * .27, qy = tall ? ly + 380 : sq ? ly + 326 : top + f.h * .31, q = ease(between(t, 1.4, 2)), n = data.qr.length, c = size / (n + 6);
         g.save(); g.translate(qx, qy); g.rotate((1 - q) * .8); g.scale(q, q); box(g, -size / 2, -size / 2, size, size, 12, '#fff'); g.fillStyle = INK; data.qr.forEach((row, y) => [...row].forEach((v, x) => { if (v && v !== '0') g.fillRect(-size / 2 + (x + 3) * c, -size / 2 + (y + 3) * c, c + .15, c + .15); })); g.restore();
@@ -375,11 +391,11 @@ export class Film {
         l.parts ??= phrases(l.words, f.chars * 2);
         const all = l.parts.reduce((n, p) => n + p.length, 0); let a = l.a, part = l.parts[0], from = l.a;
         for (const p of l.parts) { const d = (l.b - l.a) * p.length / all; if (t >= a || p === l.parts[0]) { part = p; from = a; } a += d; }
-        g.font = `700 ${f.size}px Inter`; const rows = lines(part, f.chars), w = Math.max(...rows.map((r) => g.measureText(r).width)) + 52, h = rows.length * f.size * 1.28 + 24, u = back(between(t, from - .05, from + .2)), y = f.cap - h / 2;
+        g.font = `700 ${f.size}px Inter`; const rows = lines(part, f.chars), wide = Math.max(...rows.map((r) => g.measureText(r).width)), fit = Math.min(1, (f.w - 88) / wide), size = f.size * fit, w = wide * fit + 52, h = rows.length * size * 1.28 + 24, u = back(between(t, from - .05, from + .2)), y = f.cap - h / 2;
         g.save(); g.translate(0, y + h / 2); g.scale(.94 + .06 * u, .94 + .06 * u); g.translate(0, -h / 2); g.globalAlpha = clamp(between(t, l.a - .05, l.a + .1) * (1 - between(t, l.b + .14, l.b + .28)));
         box(g, -w / 2, 0, w, h, 18, l.who ? '#fff' : 'rgba(20,33,61,.9)');
-        { const name = l.who ? this.data.names[l.who] : this.ny ? 'Wofotokoza' : 'Storyteller'; g.font = '700 19px Inter'; const nw = g.measureText(name).width + 28; box(g, -w / 2 + 18, -19, nw, 31, 15, l.who ? C.amber : '#5B6B8C'); P.text(g, name, -w / 2 + 32, 3, 19, l.who ? INK : '#fff', { align: 'left' }); }
-        rows.forEach((r, i) => P.text(g, r, 0, 12 + f.size * 1.28 * (i + .76) + 3, f.size, l.who ? INK : '#fff')); g.restore();
+        { const name = l.who ? `${this.data.names[l.who]} · ${this.data.jobs[l.who][this.ny ? 1 : 0]}` : this.ny ? 'Wofotokoza' : 'Storyteller'; g.font = '700 19px Inter'; const nw = g.measureText(name).width + 28; box(g, -w / 2 + 18, -19, nw, 31, 15, l.who ? C.amber : '#5B6B8C'); P.text(g, name, -w / 2 + 32, 3, 19, l.who ? INK : '#fff', { align: 'left' }); }
+        rows.forEach((r, i) => P.text(g, r, 0, 12 + size * 1.28 * (i + .76) + 3, size, l.who ? INK : '#fff')); g.restore();
     }
 }
 
