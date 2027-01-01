@@ -23,6 +23,8 @@ final class AlumniController
         private readonly Context $context,
         private readonly Session $session,
         private readonly View $view,
+        /** @var (\Closure(int): array<string, mixed>)|null the alumnus's journey, with the Alumni Bridge on */
+        private readonly ?\Closure $journey = null,
     ) {
     }
 
@@ -54,6 +56,7 @@ final class AlumniController
             'p' => $p,
             'doing' => AlumniService::NOW_DOING,
             'needs' => AlumniService::NEEDS,
+            'journey' => $this->journey === null ? null : ($this->journey)($this->uid()),
             'errors' => $errors,
             'old' => $old,
         ]), $status);
@@ -67,6 +70,7 @@ final class AlumniController
             'title' => 'Alumni community',
             'posts' => $this->alumni->posts($this->role()),
             'kinds' => AlumniService::KINDS,
+            'mine' => $this->alumni->kindsFor($this->role(), $this->uid()),
             'canWrite' => AlumniService::mayWrite($this->role()),
             'isTutor' => $this->role() === 'tutor',
             'errors' => [],
@@ -83,6 +87,7 @@ final class AlumniController
                 'title' => 'Alumni community',
                 'posts' => $this->alumni->posts($this->role()),
                 'kinds' => AlumniService::KINDS,
+                'mine' => $this->alumni->kindsFor($this->role(), $this->uid()),
                 'canWrite' => AlumniService::mayWrite($this->role()),
                 'isTutor' => $this->role() === 'tutor',
                 'errors' => $r['errors'],

@@ -44,6 +44,28 @@ final class SettingsService
         return $v !== null && $v !== '' ? $v : null;
     }
 
+    /** Who looks after the alumni; "Maria" until the coordinator is chosen. */
+    public function coordinator(): string
+    {
+        $v = trim((string) $this->settings->get('alumni_coordinator'));
+
+        return $v !== '' ? $v : 'Maria';
+    }
+
+    /** Their team account, if they have one. */
+    public function coordinatorId(): ?int
+    {
+        $v = (int) $this->settings->get('alumni_coordinator_id');
+
+        return $v > 0 ? $v : null;
+    }
+
+    public function saveCoordinator(string $name, ?int $userId): void
+    {
+        $this->settings->set('alumni_coordinator', mb_substr(trim((string) preg_replace('/\s+/u', ' ', $name)), 0, 80));
+        $this->settings->set('alumni_coordinator_id', (string) ($userId ?? ''));
+    }
+
     /** A wa.me link to the tutor, optionally with a message. */
     public function tutorWhatsappLink(string $text = ''): ?string
     {

@@ -93,6 +93,12 @@ return [
             'needs'    => 'Nothing beyond InfinityFree.',
             'fallback' => 'The tutor opens the same summary on the school\'s page and prints it or sends the PDF.',
         ],
+        'alumni_bridge' => [
+            'default'  => true,
+            'what'     => 'Alumni are helped step by step with their own applications first. Once settled in, they answer students\' questions, write guides that are checked, and tell their stories. Public page /alumni-bridge.',
+            'needs'    => 'Nothing beyond InfinityFree.',
+            'fallback' => 'The alumni page, the community board and the tutor\'s list of alumni, as before.',
+        ],
         'practice_generators' => [
             'default'  => true,
             'what'     => '“Try one like it”: new questions of the same kind, with new numbers, hints and steps, made on the student’s device.',

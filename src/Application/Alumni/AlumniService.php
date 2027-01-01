@@ -38,6 +38,8 @@ final class AlumniService
         private readonly AlumniRepository $alumni,
         private readonly CommunityRepository $community,
         private readonly NotificationService $notifications,
+        /** @var (\Closure(string, int): string)|null what someone may write (AlumniBridgeService::voice); null: everything */
+        private readonly ?\Closure $voice = null,
     ) {
     }
 
@@ -97,6 +99,21 @@ final class AlumniService
         return in_array($role, ['alumni', 'tutor'], true);
     }
 
+    /** Until they have settled in, alumni ask here; advice and stories come later. @return array<string, string> */
+    public function kindsFor(string $role, int $userId): array
+    {
+        return match ($this->voiceOf($role, $userId)) {
+            'words' => self::KINDS,
+            'guides' => ['question' => self::KINDS['question']],
+            default => [],
+        };
+    }
+
+    private function voiceOf(string $role, int $userId): string
+    {
+        return $role === 'alumni' && $this->voice !== null ? ($this->voice)($role, $userId) : 'words';
+    }
+
     /** @return list<array<string, mixed>> */
     public function posts(string $role): array
     {
@@ -123,6 +140,8 @@ final class AlumniService
         }
         if (!isset(self::KINDS[$kind])) {
             $errors['kind'] = 'Choose what kind of post it is.';
+        } elseif ($errors === [] && !isset($this->kindsFor($role, $userId)[$kind])) {
+            $errors['kind'] = $this->kindsFor($role, $userId) === [] ? 'You cannot write here at the moment. Please message the tutor.' : 'First we help you: until you have settled in, you can ask questions here. Stories and advice come after that.';
         }
         $title = trim($title);
         if ($title === '' || mb_strlen($title) > 150) {
@@ -150,6 +169,10 @@ final class AlumniService
         $p = $this->post($postId, $role);
         if ($p === null || !self::mayWrite($role) || $p['post']['status'] !== 'visible') {
             return 'You cannot reply here.';
+        }
+        $voice = $this->voiceOf($role, $userId);
+        if ($voice === '' || ($voice === 'guides' && (int) $p['post']['user_id'] !== $userId)) {
+            return $voice === '' ? 'You cannot write here at the moment. Please message the tutor.' : 'You can reply to others once you have settled in. Until then, your own next step comes first.';
         }
         if (($e = self::checkBody($body)) !== null) {
             return $e;

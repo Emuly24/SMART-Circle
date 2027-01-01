@@ -24,6 +24,8 @@ Admitted students get everything; the public gets free PDF handouts from each le
 - **Roles:** `tutor` (the admin), `team` (volunteer tutors: only their own subjects, enforced by `SubjectGuard`;
   they agree to `TeamAgreement` first), `student`, `partner` (school teachers), `head_teacher` (reads their school's numbers, changes nothing), `alumni`. Pages and menus follow the
   signed-in role. Practice accounts (`users.is_practice`) exist only for the admin's "Try as" test mode.
+- **Alumni Bridge:** alumni are helped with their own applications first; until the tutor or coordinator marks them as settled in, they
+  give no advice in their own words (`AlumniBridgeService::voice`, `docs/alumni.md`).
 - Brand: logo, colours and typography in `brand/README.md` — use them everywhere.
 
 ## 2. Layout and layers

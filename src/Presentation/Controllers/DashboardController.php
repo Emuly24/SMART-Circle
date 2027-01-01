@@ -57,6 +57,14 @@ final class DashboardController
     /** @var (\Closure(): ?array<string, mixed>)|null the whole school in numbers, for head teachers */
     private ?\Closure $school = null;
 
+    /** @var (\Closure(string, int): ?array<string, mixed>)|null the Alumni Bridge, for alumni, students and the coordinator */
+    private ?\Closure $bridge = null;
+
+    public function setBridge(\Closure $bridge): void
+    {
+        $this->bridge = $bridge;
+    }
+
     public function setSchool(\Closure $school): void
     {
         $this->school = $school;
@@ -83,6 +91,7 @@ final class DashboardController
             'feedback' => $role === 'student' && $this->studentFeedback !== null ? ($this->studentFeedback)((int) $this->context->userId()) : [],
             'calendar' => $this->calendarInfo !== null ? ($this->calendarInfo)((int) $this->context->userId(), $role) : null,
             'attention' => in_array($role, ['tutor', 'team'], true) && $this->summary !== null ? ($this->summary)() : null,
+            'bridge' => $this->bridge !== null ? ($this->bridge)($role, (int) $this->context->userId()) : null,
             'learning' => $role === 'student' && $this->learning !== null ? ($this->learning)((int) $this->context->userId()) : [],
             'rooms' => in_array($role, ['student', 'tutor'], true) && $this->rooms !== null ? ($this->rooms)((int) $this->context->userId()) : [],
         ]));

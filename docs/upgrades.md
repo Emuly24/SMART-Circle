@@ -118,6 +118,12 @@ beyond InfinityFree.
 
 **Fallback:** The tutor opens the same summary on the school's page and prints it or sends the PDF.
 
+## `alumni_bridge`
+
+**What:** Alumni are helped step by step with their own applications first. Once settled in, they answer students' questions, write guides that are checked, and tell their stories. Public page /alumni-bridge. **Default:** on. **Needs:** nothing beyond InfinityFree.
+
+**Fallback:** The alumni page, the community board and the tutor's list of alumni, as before.
+
 ## `practice_generators`
 
 **What:** “Try one like it” in the practice library and the playground: 65 makers build new questions of the same kind, with new

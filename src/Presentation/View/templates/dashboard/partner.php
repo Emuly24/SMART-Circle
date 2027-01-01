@@ -56,6 +56,7 @@ $user = $ctx->user() ?? [];
         <?php if ($ctx->isGuestTeacher()): ?>
             <a class="card section-card community-card" href="/studio/lab"><span><strong>Record a lesson</strong><br><span class="muted">You are a guest tutor. Record on the board, then send the lesson to the tutor, who publishes it with your name. <span class="nowrap">See <u>My lessons</u>.</span></span></span></a>
         <?php endif; ?>
+        <?php if ($alumniBridge && $summary !== null): ?><a class="card section-card community-card" href="/alumni/guides"><span><strong>After Form 4: the Alumni Bridge</strong><br><span class="muted">Check guides about applying, answer questions, and choose alumni stories for students.</span></span></a><?php endif; ?>
         <a class="card section-card community-card" href="/partner/questions">
             <span><strong>Suggest questions</strong><br><span class="muted">Exercise and exam questions in your subjects. Good ones join the question bank with your name.</span></span>
         </a>

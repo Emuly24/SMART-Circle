@@ -63,6 +63,7 @@ use SmartCircle\Application\Admissions\LetterLinks;
 use SmartCircle\Application\Admissions\QuizBank;
 use SmartCircle\Application\Admissions\ReviewService;
 use SmartCircle\Application\Admin\BackupService;
+use SmartCircle\Application\Alumni\AlumniBridgeService;
 use SmartCircle\Application\Alumni\AlumniService;
 use SmartCircle\Application\Alumni\YearEndService;
 use SmartCircle\Application\Assessments\AssessmentService;
@@ -132,6 +133,7 @@ use SmartCircle\Data\Repositories\BackupRepository;
 use SmartCircle\Data\Repositories\PracticeRepository;
 use SmartCircle\Data\Repositories\SettingsRepository;
 use SmartCircle\Data\Repositories\TeamRepository;
+use SmartCircle\Data\Repositories\AlumniBridgeRepository;
 use SmartCircle\Data\Repositories\AlumniRepository;
 use SmartCircle\Data\Repositories\CommunityRepository;
 use SmartCircle\Data\Repositories\ManebRepository;
@@ -175,6 +177,7 @@ use SmartCircle\Data\Repositories\UserRepository;
 use SmartCircle\Presentation\Controllers\AdmissionsController;
 use SmartCircle\Presentation\Controllers\AdminController;
 use SmartCircle\Presentation\Controllers\TeamController;
+use SmartCircle\Presentation\Controllers\AlumniBridgeController;
 use SmartCircle\Presentation\Controllers\AlumniController;
 use SmartCircle\Presentation\Controllers\ManebController;
 use SmartCircle\Presentation\Controllers\OfficeHoursController;
@@ -560,9 +563,14 @@ final class App
         };
         $manebCtl = new ManebController(new ManebService(new ManebRepository($db), $studentRepo, $accessService, $this->notifications($db)),
             $studentRepo->profile(...), $this->context, $this->session, $this->view);
-        $alumniService = new AlumniService(new AlumniRepository($db), new CommunityRepository($db), $this->notifications($db));
+        $bridgeOn = $this->features->on('alumni_bridge');
+        $this->view->share('alumniBridge', $bridgeOn);
+        $bridgeSettings = new SettingsService(new SettingsRepository($db));
+        $bridge = new AlumniBridgeService(new AlumniBridgeRepository($db), $this->notifications($db), $auditLog, $bridgeSettings->coordinatorId(...));
+        $alumniService = new AlumniService(new AlumniRepository($db), new CommunityRepository($db), $this->notifications($db), $bridgeOn ? $bridge->voice(...) : null);
         $alumniCtl = new AlumniController($alumniService, new YearEndService(new AlumniRepository($db), $this->notifications($db), $audit, $classTicks),
-            $studentForm, $this->context, $this->session, $this->view);
+            $studentForm, $this->context, $this->session, $this->view,
+            $bridgeOn ? static fn (int $id): array => ['j' => $bridge->journey($id), 'coordinator' => $bridgeSettings->coordinator()] : null);
         $officeIds = static function (string $audience) use ($accessService, $messageService): array {
             if ($audience === 'alumni') {
                 return array_map(static fn (array $p): int => (int) $p['id'], $messageService->alumni());
@@ -1048,6 +1056,42 @@ final class App
         $r->post('/results/mine', $manebCtl->saveResults(...), [$csrf, $booker, $onboarded]);
         $r->get('/studio/results', $manebCtl->studio(...), [$tutor]);
         $r->post('/studio/results/{id}/verify', $manebCtl->verify(...), [$csrf, $tutor]);
+        if ($bridgeOn) {
+            $bridgeCtl = new AlumniBridgeController($bridge, $bridgeSettings, new AvatarService($users, $this->storage('')), $this->team($db, $users, $auditLog), $studentForm, $this->context, $this->session, $this->view);
+            $dashboard->setBridge(static fn (string $role, int $id): ?array => match ($role) {
+                'alumni' => $bridge->journey($id),
+                'student' => ($studentForm($id) ?? 0) >= 3 ? ['story' => $bridge->storyOfTheWeek()] : null,
+                'team' => $bridge->isStaff($role, $id) ? ['coordinates' => true] : null,
+                default => null,
+            });
+            $r->get('/alumni-bridge', $bridgeCtl->about(...));
+            $r->get('/alumni-bridge/photo/{id}', $bridgeCtl->photo(...));
+            $r->post('/alumni/stage', $bridgeCtl->saveStage(...), [$csrf, $alumnus]);
+            $r->post('/alumni/steps', $bridgeCtl->saveSteps(...), [$csrf, $alumnus]);
+            $r->post('/alumni/settled', $bridgeCtl->askSettled(...), [$csrf, $alumnus]);
+            $r->get('/alumni/story', $bridgeCtl->story(...), [$alumnus]);
+            $r->post('/alumni/story', $bridgeCtl->saveStory(...), [$csrf, $alumnus]);
+            $r->post('/alumni/story/remove', $bridgeCtl->removeStory(...), [$csrf, $alumnus]);
+            $r->get('/alumni/stories', $bridgeCtl->stories(...), [$member, $onboarded]);
+            $r->post('/alumni/stories/{id}/review', $bridgeCtl->reviewStory(...), [$csrf, $member, $onboarded]);
+            $r->get('/alumni/guides', $bridgeCtl->guides(...), [$member, $onboarded]);
+            $r->post('/alumni/guides', $bridgeCtl->addGuide(...), [$csrf, $member, $onboarded]);
+            $r->get('/alumni/guides/{id}', $bridgeCtl->guide(...), [$member, $onboarded]);
+            $r->post('/alumni/guides/{id}/edit', $bridgeCtl->editGuide(...), [$csrf, $teacher, $onboarded]);
+            $r->post('/alumni/guides/{id}/review', $bridgeCtl->reviewGuide(...), [$csrf, $member, $onboarded]);
+            $r->get('/alumni/questions', $bridgeCtl->questions(...), [$member, $onboarded]);
+            $r->post('/alumni/questions', $bridgeCtl->ask(...), [$csrf, $member, $onboarded]);
+            $r->get('/alumni/questions/{id}', $bridgeCtl->question(...), [$member, $onboarded]);
+            $r->post('/alumni/questions/{id}/answer', $bridgeCtl->answer(...), [$csrf, $member, $onboarded]);
+            $r->post('/alumni/questions/{id}/show', $bridgeCtl->showQuestion(...), [$csrf, $teacher, $onboarded]);
+            $r->post('/alumni/answers/{id}/review', $bridgeCtl->reviewAnswer(...), [$csrf, $member, $onboarded]);
+            $r->get('/studio/alumni-bridge', $bridgeCtl->desk(...), [$teacher, $onboarded]);
+            $r->post('/studio/alumni-bridge/coordinator', $bridgeCtl->saveCoordinator(...), [$csrf, $tutor]);
+            $r->post('/studio/alumni-bridge/stories/{id}', $bridgeCtl->reviewStory(...), [$csrf, $teacher, $onboarded]);
+            $r->get('/studio/alumni-bridge/{id}', $bridgeCtl->person(...), [$teacher, $onboarded]);
+            $r->post('/studio/alumni-bridge/{id}', $bridgeCtl->savePerson(...), [$csrf, $teacher, $onboarded]);
+            $r->post('/studio/alumni-bridge/{id}/steps', $bridgeCtl->savePersonSteps(...), [$csrf, $teacher, $onboarded]);
+        }
         $r->get('/alumni', $alumniCtl->home(...), [$alumnus]);
         $r->post('/alumni', $alumniCtl->saveProfile(...), [$csrf, $alumnus]);
         $r->get('/alumni/community', $alumniCtl->community(...), [$member, $onboarded]);

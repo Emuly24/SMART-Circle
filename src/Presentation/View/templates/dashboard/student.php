@@ -50,11 +50,15 @@ $user = $ctx->user() ?? [];
             <a class="tile tile--link" href="/english/writing"><h2>Writing studio</h2><p>Letters, speeches, reports and stories, one part at a time. Your teacher can read them.</p><span class="tag tag--ready">Write</span></a>
             <a class="tile tile--link" href="/office-hours"><h2>Office hours</h2><p>Book a call with the tutor when you are stuck.</p><span class="tag tag--ready">Book</span></a>
             <?php if (($calendar['form'] ?? 0) >= 2): ?><a class="tile tile--link" href="/results/mine"><h2>MANEB results</h2><p>Share your results when they come out, and help those coming after you.</p><span class="tag tag--ready">Open</span></a><?php endif; ?>
+            <?php if (($calendar['form'] ?? 0) >= 3 && $alumniBridge): ?><a class="tile tile--link" href="/alumni/questions"><h2>After Form 4</h2><p>Ask alumni about applications, loans and courses, and read checked guides.</p><span class="tag tag--ready">Ask</span></a><?php endif; ?>
             <?php if (($calendar['form'] ?? 0) >= 3): ?><a class="tile tile--link" href="/alumni/community"><h2>From our alumni</h2><p>Stories and opportunities from students who went before you.</p><span class="tag tag--ready">Read</span></a><?php endif; ?>
             <a class="tile tile--link" href="/messages"><h2>Messages</h2><p>Write to the tutor and read announcements.</p><span class="tag tag--ready">Open</span></a>
             <a class="tile tile--link" href="/support"><h2>Talk privately</h2><p>Something affecting your studies? A private, kept room with the tutor.</p><span class="tag tag--ready">Open</span></a>
             <a class="tile tile--link" href="/notifications"><h2>Notifications</h2><p>Find out when a lesson you asked for is planned or ready.</p><span class="tag tag--ready">Open</span></a>
         </div>
+        <?php if (!empty($bridge['story'])): $s = $bridge['story']; ?>
+            <aside class="card section-card story-nudge" aria-label="From our alumni"><p class="eyebrow">Someone who was where you are</p><p><strong><?= e($s['headline']) ?></strong></p><p><?= e(mb_strimwidth((string) $s['now_text'], 0, 200, '…')) ?></p><p class="muted"><?= e(explode(' ', (string) $s['full_name'])[0]) ?>, SMART Circle alumni · <a href="/alumni/stories">Read the whole story</a></p></aside>
+        <?php endif; ?>
         <?= $view->partial('community') ?>
     </div>
 </section>

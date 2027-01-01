@@ -2065,3 +2065,37 @@ button.writer__tip { cursor: pointer; }
 .table--all th[scope="row"], .table--all .btn, .table--all td .muted { white-space: nowrap; }
 .table--all .inline-form { display: inline-block; margin: 2px 0; }
 @media (max-width: 760px) { .table--all { min-width: 640px; } }
+
+/* Alumni Bridge */
+.bridge-ways { list-style: none; padding: 0; margin: 0 0 32px; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.bridge-ways__no { width: 40px; height: 40px; margin: 0 0 12px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; color: var(--on-brand); background: var(--btn-blue); }
+.bridge-ways li:last-child .bridge-ways__no { background: var(--green-tint); color: var(--green-text); }
+.story-grid { display: grid; gap: 16px; margin: 16px 0 32px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.story-card__head { display: flex; gap: 12px; align-items: center; margin-bottom: 12px; }
+.story-card__head p, .story-card__head h3 { margin: 0; }
+.story-card__path { list-style: none; margin: 0; padding: 0 0 0 20px; border-left: 3px solid var(--green-tint); display: grid; gap: 12px; }
+.story-card__path li { position: relative; }
+.story-card__path li::before { content: ""; position: absolute; left: -28px; top: 5px; width: 13px; height: 13px; border-radius: 50%; background: var(--green-text); }
+.story-card__path p { margin: 2px 0 0; }
+.guide-fold { margin: 12px 0; }
+.guide-fold summary, .journey-steps summary { cursor: pointer; min-height: 40px; }
+.guide-fold { padding: 12px 20px; }
+.guide-fold summary { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
+.guide-fold summary::after { content: "+"; margin-left: auto; font-size: 1.3rem; color: var(--link); }
+.guide-fold[open] summary::after { content: "−"; }
+.bridge-desk h2 { margin-top: 32px; }
+.journey-steps { margin: 16px 0; }
+.journey-steps summary { font-weight: 600; color: var(--link); }
+.stage-track { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 12px 0; }
+.stage-track li { padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); font-size: .85rem; color: var(--slate); }
+.stage-track .is-done { background: var(--green-tint); color: var(--green-text); border-color: transparent; }
+.stage-track .is-now { background: var(--btn-blue); color: var(--on-brand); border-color: transparent; font-weight: 700; }
+.note-callout { padding: 10px 14px; border-left: 4px solid var(--amber); background: var(--amber-tint); border-radius: var(--radius); }
+.inline-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin-bottom: 12px; }
+.apply-steps { list-style: none; padding: 0; margin: 0 0 16px; display: grid; gap: 12px; }
+.apply-step { padding: 12px 16px; border: 1px solid var(--line); border-left: 5px solid var(--line); border-radius: var(--radius); }
+.apply-step { display: grid; gap: 10px; }
+.apply-step__label { margin: 0; }
+.apply-step--doing { border-left-color: var(--amber); }
+.apply-step--done { border-left-color: var(--green-text); }
+.story-nudge p { margin: 4px 0; }

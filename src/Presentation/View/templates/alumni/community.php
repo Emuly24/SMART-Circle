@@ -2,6 +2,7 @@
 /**
  * @var list<array<string, mixed>> $posts
  * @var array<string, string> $kinds
+ * @var array<string, string> $mine the kinds this person may post
  * @var bool $canWrite
  * @var bool $isTutor
  * @var array<string, string> $errors
@@ -26,12 +27,13 @@ $err = static fn (string $f): string => isset($errors[$f]) ? '<span class="field
                 <?php endforeach; ?>
             </ul>
         <?php endif; ?>
-        <?php if ($canWrite): ?>
+        <?php if ($canWrite && $mine !== []): ?>
             <form method="post" action="/alumni/community" class="form card">
                 <?= $csrf->field() ?>
                 <h2 class="h3">New post</h2>
+                <?php if (count($mine) === 1): ?><p class="muted">First we help you, so for now you can ask questions here. Stories and advice come when you have settled in.</p><?php endif; ?>
                 <div class="field-row">
-                    <label class="field"><span class="field__label">Kind</span><select name="kind"><?php foreach ($kinds as $k => $l): ?><option value="<?= e($k) ?>" <?= ($old['kind'] ?? '') === $k ? 'selected' : '' ?>><?= e($l) ?></option><?php endforeach; ?></select><?= $err('kind') ?></label>
+                    <label class="field"><span class="field__label">Kind</span><select name="kind"><?php foreach ($mine as $k => $l): ?><option value="<?= e($k) ?>" <?= ($old['kind'] ?? '') === $k ? 'selected' : '' ?>><?= e($l) ?></option><?php endforeach; ?></select><?= $err('kind') ?></label>
                     <label class="field"><span class="field__label">Title</span><input type="text" name="title" maxlength="150" required value="<?= e($old['title'] ?? '') ?>"><?= $err('title') ?></label>
                 </div>
                 <label class="field"><span class="field__label">Post</span><textarea name="body" rows="5" maxlength="4000" required><?= e($old['body'] ?? '') ?></textarea><?= $err('body') ?></label>
