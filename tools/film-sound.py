@@ -101,6 +101,19 @@ def effect(name):
             j = int(i * .07 * RATE)
             w[j:j + len(p)] += p[:len(w) - j] * .34
         return w
+    if name == 'bell':  # a school bell, three strokes
+        w = np.zeros(int(1.5 * RATE), dtype=np.float32)
+        t = line(.8)
+        stroke = sum(np.sin(2 * np.pi * f * t) * np.exp(-t * d) for f, d in [(1180, 6), (2370, 9), (3160, 13)]).astype(np.float32) * .07
+        for i in range(3):
+            j = int(i * .3 * RATE)
+            w[j:j + len(stroke)] += stroke
+        return w
+    if name == 'back':  # a lesson that runs backwards
+        return sum((np.pad(sweep(500 + 260 * i, 1100 + 260 * i, .14, 5), (int(i * .16 * RATE), int((4 - i) * .16 * RATE))) for i in range(5))) * .16
+    if name == 'night':  # crickets
+        t = line(7)
+        return (np.sin(2 * np.pi * 4300 * t) * (np.sin(2 * np.pi * 21 * t) > 0) * ((t % .9) < .34) * .03 * np.minimum(1, (7 - t) / 2)).astype(np.float32)
     t = line(.42)  # whoosh: air that comes and goes
     w = np.convolve(noise.normal(size=len(t)), np.ones(28) / 28, 'same')
     return (w * np.sin(np.pi * t / .42) ** 2 * .42).astype(np.float32)

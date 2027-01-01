@@ -75,6 +75,21 @@ export const POSES = {
     point: { l: HANG, r: [84, -178, 18, 'point', -.35] },
     present: { l: HANG, r: [78, -146, 20, 'flat', -.25] },
     throw: { l: [-25, -131, 30, 'flat', .25], r: [72, -186, 20, 'open', -.5] },
+    /* Between two people. R: to the right of the picture, L: to the left. fixed: never mirrored. */
+    touchR: { l: HANG, r: [74, -150, 14, 'flat', .25], fixed: 1 }, touchL: { l: [-74, -150, 14, 'flat', PI - .25], r: HUNG, fixed: 1 },
+    giveR: { l: HANG, r: [66, -128, 30, 'flat', -.12], fixed: 1 }, giveL: { l: [-66, -128, 30, 'flat', PI + .12], r: HUNG, fixed: 1 },
+    hugR: { l: [26, -126, 32, 'flat', .1], r: [70, -146, 20, 'flat', .15], fixed: 1 }, hugL: { l: [-70, -146, 20, 'flat', PI - .15], r: [-26, -126, 32, 'flat', PI - .1], fixed: 1 },
+    pointL: { l: [-84, -172, 18, 'point', PI + .3], r: HUNG, fixed: 1 }, pointR: { l: HANG, r: [84, -172, 18, 'point', -.3], fixed: 1 },
+    thumbR: { l: HANG, r: [30, -140, 34, 'point', -.1], fixed: 1 },
+    stir: { l: HANG, r: [44, -104, 30, 'fist', .9], fixed: 1, down: .5, move: (t) => [0, 0, Math.cos(t * 4) * 9, Math.sin(t * 4) * 3] },
+    dry: { l: [-8, -104, 30, 'flat', .3], r: [9, -106, 32, 'flat', PI - .3], move: (t) => [Math.sin(t * 9) * 4, 0, -Math.sin(t * 9) * 4, 0] },
+    ear: { l: [-4, -108, 22, 'relax', .3], r: [29, -199, 14, 'fist', -1.5], hold: 'ear' },
+    lift: { l: [-31, -231, 20, 'pinch', -1.3], r: [31, -231, 24, 'pinch', -1.85], fixed: 1 },
+    show: { l: HANG, r: [50, -138, 34, 'pinch', -1.3], fixed: 1 },
+    flat: { l: [-24, -131, 30, 'flat', .25], r: [20, -131, 30, 'flat', PI - .25], fixed: 1 },
+    cover: { l: [-26, -131, 30, 'flat', .25], r: [-4, -133, 34, 'flat', PI - .1], fixed: 1, down: .4 },
+    place: { l: [-24, -131, 30, 'flat', .25], r: [34, -136, 34, 'pinch', .9], fixed: 1, down: .6, move: (t) => [0, 0, Math.sin(t * 2.6) * 16, -Math.max(0, Math.cos(t * 5.2)) * 9] },
+    hands: { l: [-36, -222, 10, 'open', -1.75], r: HUNG, fixed: 1 },
     clap: { l: [-8, -134, 32, 'flat', -.95], r: [8, -134, 32, 'flat', -2.2], move: (t) => { const d = Math.max(0, Math.sin(t * 13)) * 11; return [-d, 0, d, 0]; } },
 };
 /** What people do with their hands while they speak, one after the other, and what a short word of the direction means for different people. */
@@ -83,7 +98,7 @@ export const WAYS = {
     student: { rest: ['sides', 'clasp', 'cradle', 'sides'], heart: ['joy', 'clasp', 'chest'], glad: ['pump', 'joy', 'clap'] },
     grown: { rest: ['clasp', 'behind', 'hip', 'sides'], heart: ['clasp', 'chest', 'clasp'], glad: ['clap', 'pump', 'clap'] },
 };
-const STUDENTS = ['alice', 'tadala', 'mate1', 'mate2', 'mate3', 'mate4'];
+const STUDENTS = ['limbani', 'alice', 'tadala', 'mate1', 'mate2', 'mate3', 'mate4'];
 
 const P = {};
 const path = (d) => (P[d] ??= new Path2D(d));
@@ -139,7 +154,7 @@ export class Actor {
     /** d: tracks by name; pose: [[time, name], …]; says: the lines this person speaks */
     constructor(key, d, says = []) {
         this.key = key; this.look = LOOKS[key]; this.says = says; this.seed = [...key].reduce((n, c) => n + c.charCodeAt(0), 0) % 97;
-        this.d = { x: 0, y: 600, k: 1.42, turn: null, lean: 0, tilt: 0, smile: .3, worry: 0, brow: 0, lid: 0, eyeX: 0, eyeY: 0, sit: 0, hop: 0, cheek: 0, pose: [[0, 'rest']], ...d };
+        this.d = { x: 0, y: 600, k: 1.42, turn: null, lean: 0, tilt: 0, smile: .3, worry: 0, brow: 0, lid: 0, eyeX: 0, eyeY: 0, sit: 0, hop: 0, cheek: 0, nod: 0, pose: [[0, 'rest']], ...d };
         this.others = []; // what everybody else says: meanwhile this mouth stays closed
         this.keys = this.plan(); this.lefty = this.seed % 3 === 1;
     }
@@ -170,7 +185,7 @@ export class Actor {
 
     /** Both hands now: [x, y, z, shape, angle, still going: 0 … 1], from the pose before to this one, each hand in its own time. */
     hands(t, i = this.now(t), open = 0) {
-        const [start, name] = this.keys[i], p = POSES[name], turned = this.lefty && !p.hold && !['desk', 'lean', 'think', 'point', 'present', 'throw', 'raise'].includes(name), m = p.move ? p.move(t + this.seed * .1) : [0, 0, 0, 0], s = this.seed + i;
+        const [start, name] = this.keys[i], p = POSES[name], turned = this.lefty && !p.hold && !p.fixed && !['desk', 'lean', 'think', 'point', 'present', 'throw', 'raise'].includes(name), m = p.move ? p.move(t + this.seed * .1) : [0, 0, 0, 0], s = this.seed + i;
         const flip = ([x, y, z, h, a]) => [-x, y, z, h, a === null ? null : PI - a], L = turned ? flip(p.r) : p.l, R = turned ? flip(p.l) : p.r, mv = turned ? [-m[2], m[3], -m[0], m[1]] : m;
         const life = (q, n) => (q[3] === 'hidden' || q[2] < 0 ? [0, 0] : [drift(t * 1.1, s + n) * 1.5, drift(t * .9, s + n + 4) * 1.3]);
         const to = [[L, mv[0], mv[1]], [R, mv[2], mv[3]]].map(([q, x, y], n) => { const [lx, ly] = life(q, n); return [q[0] + x + lx, q[1] + y + ly - (TALK.includes(name) && q[1] < -112 ? open * 4 : 0), q[2], q[3], q[4]]; });
@@ -242,7 +257,7 @@ export class Actor {
         const sway = F * clamp((this.v('x', t - .12) - x) / k * .35, -14, 14) + drift(t, s) * 1.6;
         const hair = C['fig-hair'];
         const headShift = turn * 3, calmOpen = [0, 1, 2, 3].reduce((n, q) => n + this.voice(t - q * .07)[0], 0) / 4, tilt = this.v('tilt', t) + lerp(was.tilt || 0, pose.tilt || 0, since) + drift(t * 1.3, s + 9) * (talking ? .045 : .022) + calmOpen * .03;
-        const nod = calmOpen * 2.6 + down * 4;
+        const nod = calmOpen * 2.6 + down * 4 + this.v('nod', t) * 5;
         const onHead = (fn) => { g.save(); g.translate(headShift, -172 + nod - breath * .5); g.rotate(tilt); g.translate(0, 172); fn(); g.restore(); };
         onHead(() => {
             if (look.hair === 'braids') {
@@ -373,6 +388,7 @@ export class Actor {
             box(g, -9.5, -17, 19, 35, 4, C['fig-ink']); box(g, -8.3, -15.8, 16.6, 32.6, 3.2, '#2C3A5A'); box(g, -6.6, -14, 7, 8.5, 2.4, C['fig-ink']); dot(g, -3.1, -11.8, 1.5, '#8FB4DC'); dot(g, -3.1, -8, 1.5, '#8FB4DC');
             if (both) { wrap(-10, 3, -1, 3, 5, 8); wrap(10, 3, 1, 3, 5, 8); dot(g, -11, 9, 5.5, skin, 8); dot(g, 11, 9, 5.5, skin, 8); const tap = Math.max(0, Math.sin(t * 8)) * 1.6; limb(g, [[11, 2], [8.5, -18 + tap]].map(([a, b]) => [a, Math.max(b, -4 + tap)]), skin, 4); }
             else { dot(g, 10, 9, 6, skin, 8.5); wrap(10, 1, 1, 4, 4.9, 11); limb(g, [[-9, 8], [-10.4, 0]], skin, 4); }
+        } else if (name === 'ear') { g.translate(r[0] + 1, r[1] - 8); g.rotate(.12); box(g, -5, -17, 10, 34, 4, C['fig-ink']); wrap(6, -4, 1, 4, 4.6, 10);
         } else if (name === 'book') {
             const x = (l[0] + r[0]) / 2, y = (l[1] + r[1]) / 2 - 9, f = (t * .17 + this.seed * .1) % 1; g.translate(x, y);
             fill(g, 'M-29 -17Q-14 -23 0 -15Q14 -23 29 -17V-12H-29Z', '#F7F9FC'); line(g, 'M-27 -17.6Q-14 -22 0 -14.6Q14 -22 27 -17.6', C['fig-line'], 1.2);

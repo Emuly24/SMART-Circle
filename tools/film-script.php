@@ -11,6 +11,7 @@ declare(strict_types=1);
 require dirname(__DIR__) . '/config/bootstrap.php';
 
 use SmartCircle\Application\Story\Cast;
+use SmartCircle\Application\Story\Play;
 use SmartCircle\Application\Story\Scenes;
 use SmartCircle\Presentation\Story\Panels;
 use SmartCircle\Presentation\Story\Stage;
@@ -31,6 +32,7 @@ foreach (array_unique(array_column(Scenes::ALL, 'panel')) as $name) {
 echo json_encode([
     'scenes' => Scenes::ALL, 'chapters' => Scenes::CHAPTERS, 'values' => Scenes::VALUES, 'hello' => Scenes::HELLO, 'promise' => Scenes::PROMISE, 'opening' => Scenes::OPENING, 'reel' => Scenes::REEL, 'facts' => Scenes::FACTS,
     'looks' => array_map(static fn (array $p): array => $p['look'], Cast::PEOPLE), 'jobs' => array_map(static fn (array $p): array => $p['job'], Cast::PEOPLE), 'names' => array_map(static fn (array $p): string => $p['name'], Cast::PEOPLE),
+    'play' => ['scenes' => Play::SCENES, 'people' => Play::PEOPLE, 'looks' => ['limbani' => Play::AARON]],
     'colours' => $colours, 'screens' => $screens, 'cards' => array_combine(array_keys(Scenes::CARDS), array_map(Stage::cardPicture(...), array_keys(Scenes::CARDS))),
     'qr' => QrCode::matrix($site . '/join'), 'site' => (string) preg_replace('#^https?://#', '', $site),
 ], JSON_THROW_ON_ERROR | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);

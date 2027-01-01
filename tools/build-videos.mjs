@@ -16,9 +16,9 @@ const { chromium } = require('playwright');
 const [site, out, list, fpsText, workersText] = process.argv.slice(2);
 const fps = Number(fpsText), workers = Number(workersText), HERE = dirname(fileURLToPath(import.meta.url)), ROOT = dirname(HERE), WORK = process.env.WORK || join(ROOT, 'storage', 'cache', 'films'); // never in public/
 const VOICE = process.env.VOICE_MODEL || '', PYTHON = process.env.VOICE_PYTHON || 'python3';
-const NAMES = { tour: ['tour', 'smartcircle-tour'], join: ['reel', 'smartcircle-join'] };
+const NAMES = { tour: ['tour', 'smartcircle-tour'], join: ['reel', 'smartcircle-join'], play: ['reel', 'smartcircle-film'] };
 /** The short side in pixels, and how finely the pictures are kept (x264: a lower number is finer). */
-const SIZE = { 'tour:16x9': 720, 'tour:9x16': 540, 'tour:1x1': 540 }, CRF = { tour: process.env.TOUR_CRF || '28', join: process.env.JOIN_CRF || '26' };
+const SIZE = { 'tour:16x9': 720, 'tour:9x16': 540, 'tour:1x1': 540 }, CRF = { tour: process.env.TOUR_CRF || '28', join: process.env.JOIN_CRF || '26', play: process.env.PLAY_CRF || '28' };
 const LIMIT = 9_700_000; // the host takes files up to 10 MB: a longer film is cut into parts where a chapter ends
 const SIDE = { '9x16': 620, '16x9': 619, '1x1': 820 };
 const ONLY = (process.env.ONLY || '').split('-').map(Number); // seconds from-to: a piece, to look at
@@ -55,7 +55,8 @@ for (const job of list.split(',')) {
             for (const [k, list] of Object.entries(pictures.screens)) layers[k] = await Promise.all(list.map(async (l) => ({ ...l, img: l.png ? await load(l.png) : null })));
             for (const [k, png] of Object.entries(pictures.cards)) cards[k] = await load(png);
             const { Film } = await import('/tools/film/film.js');
-            window.film = new Film(document.createElement('canvas'), data, job, layers, cards);
+            const Made = job.film === 'play' ? (await import('/tools/film/play.js')).Play : Film;
+            window.film = new Made(document.createElement('canvas'), data, job, layers, cards);
         }, [data, { film, format, lang, scale }, pictures]);
         return page;
     };
@@ -99,13 +100,13 @@ for (const job of list.split(',')) {
         let srt = '', vtt = 'WEBVTT\n\n', n = 0;
         for (const l of plan.said) {
             const from = l.a - startAt - a, to = l.b - startAt - a; if (from < 0 || from >= b - a) continue;
-            const text = (l.who ? data.names[l.who] + ': ' : '') + l.words; n++;
+            const text = (l.who ? (film === 'play' ? data.play.people[l.who][0] : data.names[l.who]) + ': ' : '') + l.words; n++;
             srt += `${n}\n${stamp(from, ',')} --> ${stamp(to, ',')}\n${text}\n\n`; vtt += `${stamp(from, '.')} --> ${stamp(to, '.')}\n${text}\n\n`;
         }
         writeFileSync(join(folder, name + '.srt'), srt); writeFileSync(join(folder, name + '.vtt'), vtt);
     };
     const poster = async (name, at) => writeFileSync(join(folder, name + '.jpg'), Buffer.from(await first.evaluate((at) => { film.draw(at * 1000); return film.canvas.toDataURL('image/jpeg', .84).slice(23); }, at), 'base64'));
-    const whole = join(folder, base + '.mp4'), joy = await first.evaluate(() => { const s = film.list.find((x) => x.key === 'got_it'); return s.at + s.m.s1 - .6; });
+    const whole = join(folder, base + '.mp4'), joy = await first.evaluate(() => { if (film.poster) return film.poster; const s = film.list.find((x) => x.key === 'got_it'); return s.at + s.m.s1 - .6; });
     for (const old of readdirSync(folder)) if (new RegExp(`^${base}(-\\d+)?\\.(mp4|jpg|srt|vtt|json)$`).test(old)) rmSync(join(folder, old)); // the last run may have had more parts
     await make(whole, 0, length, CRF[film]);
     const names = [];
@@ -114,7 +115,7 @@ for (const job of list.split(',')) {
     if (statSync(whole).size <= LIMIT || ONLY.length === 2) {
         words2(base, 0, length); await poster(base, joy); note(base, 0, length);
     } else {
-        const ends = await first.evaluate(() => { const o = []; let was = null; for (const s of film.list) { const c = s.teaser || s.chapter === 'hello' ? null : s.chapter ?? film.data.scenes[s.key]?.chapter ?? was; if (was && c !== was) o.push(s.at); was = c; } return o; });
+        const ends = await first.evaluate(() => { if (film.poster) return film.list.filter((s, i) => i && s.scene !== film.list[i - 1].scene).map((s) => s.at); const o = []; let was = null; for (const s of film.list) { const c = s.teaser || s.chapter === 'hello' ? null : s.chapter ?? film.data.scenes[s.key]?.chapter ?? was; if (was && c !== was) o.push(s.at); was = c; } return o; });
         for (let n = Math.ceil(statSync(whole).size / (LIMIT * .96)); ; n++) {
             const cuts = [0, ...[...Array(n - 1).keys()].map((i) => ends.reduce((a, b) => (Math.abs(b - length * (i + 1) / n) < Math.abs(a - length * (i + 1) / n) ? b : a))), length].filter((x, i, l) => i === 0 || x > l[i - 1]);
             const files = cuts.slice(1).map((_, i) => join(folder, `${base}-${i + 1}.mp4`));
@@ -124,7 +125,7 @@ for (const job of list.split(',')) {
             break;
         }
         // The whole film in one file is for sharing by hand; it does not go to the website.
-        mkdirSync(join(WORK, 'whole'), { recursive: true }); copyFileSync(whole, join(WORK, 'whole', base + '.mp4')); rmSync(whole);
+        mkdirSync(join(WORK, 'whole'), { recursive: true }); copyFileSync(whole, join(WORK, 'whole', base + '.mp4')); words2(base, 0, length); for (const end of ['.srt', '.vtt']) { copyFileSync(join(folder, base + end), join(WORK, 'whole', base + end)); rmSync(join(folder, base + end)); } rmSync(whole);
     }
     writeFileSync(join(folder, base + '.json'), JSON.stringify(list, null, 1) + '\n'); // which chapters each part shows: /tour reads it
     await first.context().close();
@@ -183,7 +184,7 @@ async function layers() {
 /** One sound file for each line, in the voice of the one who speaks. @returns {{file: string, ms: number, env: number[][]}[]} */
 function speak(lines) {
     if (!existsSync(join(VOICE, 'model.onnx'))) throw new Error('No model.onnx in VOICE_MODEL');
-    const r = spawnSync(PYTHON, [join(HERE, 'film-voice.py'), VOICE, process.env.VOICE_CACHE || join(WORK, 'voice')], { input: JSON.stringify(lines.map(([who, text]) => ({ who, text }))), encoding: 'utf8', maxBuffer: 1 << 28 });
+    const r = spawnSync(PYTHON, [join(HERE, 'film-voice.py'), VOICE, process.env.VOICE_CACHE || join(WORK, 'voice')], { input: JSON.stringify(lines.map(([who, text, pace]) => ({ who, text, pace }))), encoding: 'utf8', maxBuffer: 1 << 28 });
     if (r.status !== 0) throw new Error(r.stderr);
     return JSON.parse(r.stdout);
 }

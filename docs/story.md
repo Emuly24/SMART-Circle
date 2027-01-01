@@ -70,6 +70,22 @@ The short film takes about two and a half minutes: longer than one WhatsApp stat
 `kokoro-onnx`, `soundfile` and `numpy`. Without these settings the films are silent. There is no natural Chichewa voice, so Chichewa films (`join:9x16:ny`) stay
 silent until people record them, and the site does not ship them. These are computer voices: say so when somebody asks who is speaking.
 
+## The new short film
+
+`src/Application/Story/Play.php` holds the script that the lead tutor wrote and approved: 14 scenes, every word, who says it and how fast. Change words only there.
+Its people have their real or chosen names (`Play::PEOPLE`); the keys are the same as in `Cast`, so their looks stay. Unlike the older films, people here say "I" about themselves.
+
+`tools/film/play.js` stages it like a play. Each *set* is a place with some of the lines, and says what people do, when the camera cuts to whom, and which phone screen
+or page fills the picture. Times are tied to the lines and to single words, so a new voice moves everything with it. Who is not told otherwise turns to whoever speaks.
+Things and screens are in `tools/film/things.js`; the screens show only words that the site has.
+
+```
+SITE=https://example.org EXPORT=1 tools/build_videos.sh play:9x16    # also play:16x9 and play:1x1
+```
+
+`tests/js/play.test.mjs` checks that every line is there once and in order, that whoever speaks is in the picture, that no hand jumps, and that each screen stays long enough to read.
+Real people speak their own part: record with their permission (for anyone under 18, a parent's too), cut with `tools/film-record.py`, and set `VOICE_RECORDED`.
+
 ## Practice accounts
 
 With the flag `youth_cast`, *Try as* lets the tutor enter as Alice, Tadala, Mrs. Sokoloku and the others, at a practice school with two classes, notes to check, an

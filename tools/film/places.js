@@ -21,7 +21,7 @@ export function tree(g, x, y, k, t, color = '#2E8B57') {
     g.globalAlpha *= .16; for (const [cx, cy, r] of [[-40, -250, 26], [26, -258, 30], [70, -196, 22], [-72, -186, 22]]) dot(g, cx + w, cy, r, '#fff');
     g.restore();
 }
-function hut(g, x, y, k) { g.save(); g.translate(x, y); g.scale(k, k); box(g, -46, -62, 92, 62, 4, '#C98A55'); box(g, -12, -44, 24, 44, 3, '#6B3F22'); g.fillStyle = '#9A6B35'; g.beginPath(); g.moveTo(-66, -56); g.lineTo(0, -120); g.lineTo(66, -56); g.fill(); line(g, 'M-50 -62L0 -112M-24 -60L0 -112M24 -60L0 -112M50 -62L0 -112', 'rgba(60,35,15,.35)', 3); g.restore(); }
+export function hut(g, x, y, k) { g.save(); g.translate(x, y); g.scale(k, k); box(g, -46, -62, 92, 62, 4, '#C98A55'); box(g, -12, -44, 24, 44, 3, '#6B3F22'); g.fillStyle = '#9A6B35'; g.beginPath(); g.moveTo(-66, -56); g.lineTo(0, -120); g.lineTo(66, -56); g.fill(); line(g, 'M-50 -62L0 -112M-24 -60L0 -112M24 -60L0 -112M50 -62L0 -112', 'rgba(60,35,15,.35)', 3); g.restore(); }
 export function grass(g, x, y, t, k = 1) { for (let i = -2; i <= 2; i++) limb(g, [[x + i * 5 * k, y], [x + i * 9 * k + Math.sin(t * 2 + x + i) * 3 * k, y - (18 - Math.abs(i) * 3) * k]], '#4B8B3B', 3 * k); }
 
 /** Countryside. late: 0 morning … 1 sunset. cam: moves the far things less than the near ones. */
@@ -68,16 +68,16 @@ export function written(g, s, x, y, size, color, u, o = {}) {
 export function book(g, t) { g.save(); fill(g, 'M-34 -12q17 -7 34 2 17 -9 34 -2v30q-17 -6 -34 3 -17 -9 -34 -3Z', '#fff'); line(g, 'M0 -10v30M-27 -4q12 -4 21 1M-27 4q12 -4 21 1M7 -2q9 -5 20 -2M7 6q9 -5 20 -2', C['fig-line'], 2); fill(g, 'M-37 17q19 -7 37 3 18 -10 37 -3v6q-19 -6 -37 3 -18 -9 -37 -3Z', C.blue); g.restore(); }
 
 /** A room in the evening. hour: 0 night, 1 day; the lamp and the sky follow. */
-export function home(g, t, hour) {
+export function home(g, t, hour, bare = false) {
     const day = clamp(hour);
     const c = (a, b) => `rgb(${a.map((v, i) => Math.round(lerp(v, b[i], day))).join()})`;
     wash(g, [[0, c([54, 42, 66], [236, 196, 150])], [1, c([86, 62, 74], [248, 222, 184])]]);
     for (let r = 0; r < 14; r++) for (let i = -9; i < 10; i++) { g.fillStyle = c([72, 54, 72], [226, 182, 134]); g.globalAlpha = .35; g.beginPath(); g.roundRect(i * 150 + (r % 2) * 75, -420 + r * 68, 142, 60, 6); g.fill(); g.globalAlpha = 1; }
-    box(g, -372, 46, 244, 224, 10, '#6B4325'); g.save(); g.beginPath(); g.rect(-360, 58, 220, 200); g.clip();
+    if (!bare) { box(g, -372, 46, 244, 224, 10, '#6B4325'); g.save(); g.beginPath(); g.rect(-360, 58, 220, 200); g.clip();
     const s = g.createLinearGradient(0, 58, 0, 258); s.addColorStop(0, c([14, 20, 52], [120, 190, 236])); s.addColorStop(1, c([48, 54, 110], [214, 238, 250])); g.fillStyle = s; g.fillRect(-360, 58, 220, 200);
     for (let i = 0; i < 26; i++) { g.globalAlpha = (1 - day) * (.4 + .6 * Math.abs(Math.sin(t * 1.6 + i))); dot(g, -356 + rnd(i) * 212, 62 + rnd(i + 30) * 140, 1.2 + rnd(i) * 1.4, '#fff'); } g.globalAlpha = 1;
     const down = day * 430; dot(g, -200, 108 + down, 21, '#FFF2C9'); dot(g, -191, 101 + down, 18, c([20, 26, 60], [130, 196, 238])); if (day > .1) { const sy = 330 - day * 200; glow(g, -290, sy, 90, 'rgba(255,240,170,.9)', day); dot(g, -290, sy, 20, '#FFE9A0'); cloud(g, -230 + Math.sin(t * .3) * 30, 110, .45, day); }
-    hills(g, 262, 40, c([24, 32, 58], [110, 166, 110]), 0, 3); g.restore(); g.fillStyle = '#6B4325'; g.fillRect(-253, 50, 6, 216); g.fillRect(-366, 154, 232, 6);
+    hills(g, 262, 40, c([24, 32, 58], [110, 166, 110]), 0, 3); g.restore(); g.fillStyle = '#6B4325'; g.fillRect(-253, 50, 6, 216); g.fillRect(-366, 154, 232, 6); }
     g.fillStyle = c([62, 42, 40], [190, 134, 84]); g.fillRect(-FAR, 530, FAR * 2, 800); dot(g, 0, 640, 420, c([92, 52, 52], [200, 96, 66]), 46); dot(g, 0, 640, 350, c([120, 76, 52], [236, 170, 90]), 34);
     box(g, 250, 230, 170, 12, 4, '#6B4325'); for (let i = 0; i < 6; i++) box(g, 262 + i * 24, 176 + rnd(i) * 14, 18, 54 - rnd(i) * 14, 2, [C.blue, C.green, C.amber, '#BE185D', C['fig-purple'], C['fig-orange']][i]);
 }

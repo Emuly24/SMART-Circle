@@ -6,7 +6,7 @@
 import { C, LOOKS, Actor, TAU, clamp, lerp, ease, back, bounce, between, during, rnd, dot, box, limb, track } from './rig.js';
 import * as P from './places.js';
 
-const FORMATS = {
+export const FORMATS = {
     '9x16': { w: 620, h: 1102, cy: 330, one: 0, two: 158, three: [-196, 8, 200], four: [-228, -80, 76, 226], small: .84, k: 1.42, px: 0, px2: 0, py: -142, ps: 1.33, tag: 20, cap: 806, size: 31, chars: 34 },
     '16x9': { w: 1100, h: 619, cy: 384, one: -270, two: 372, three: [-390, 300, 456], four: [-455, -285, 285, 455], small: .9, k: 1.42, px: 130, px2: 0, py: 112, ps: 1.38, tag: 20, cap: 638, size: 25, chars: 62 },
     '1x1': { w: 820, h: 820, cy: 322, one: -236, two: 296, three: [-312, 236, 352], four: [-336, -226, 226, 338], small: .76, k: 1.36, px: 122, px2: 0, py: 4, ps: 1.42, tag: 18, cap: 672, size: 30, chars: 46 },
@@ -26,7 +26,7 @@ const CIRCLE = ['tadala', 'alice', 'abambo', 'kanthuzi', 'mphatso', 'maupo', 'ta
 /* ---------- Small things that people and places need in single scenes ---------- */
 
 /** Questions, numbers and letters that circle a head; solved: they turn into ticks. */
-function thoughts(g, t, x, y, list, a, solved = 0) {
+export function thoughts(g, t, x, y, list, a, solved = 0) {
     list.forEach((s, i) => {
         const u = i / list.length * TAU + t * (.7 - solved * .2), px = x + Math.cos(u) * (134 + solved * 26 + Math.sin(t * 2 + i) * 8), py = y - solved * 70 + Math.sin(u) * 34 + Math.sin(t * 2.6 + i * 2) * 7, k = (.8 + .25 * Math.sin(u)) * a;
         if (k <= .02) return;
@@ -36,16 +36,16 @@ function thoughts(g, t, x, y, list, a, solved = 0) {
         g.restore();
     });
 }
-function rings(g, t, x, y, a = 1) { for (let i = 0; i < 3; i++) { const u = (t * 1.3 + i / 3) % 1; g.globalAlpha = (1 - u) * .8 * a; g.strokeStyle = C.amber; g.lineWidth = 5; g.beginPath(); g.arc(x, y, 18 + u * 46, -2.4, -.7); g.stroke(); } g.globalAlpha = 1; }
-function hearts(g, t, x, y) { for (let i = 0; i < 5; i++) { const u = t * .45 - i * .17; if (u < 0 || u > 1) continue; g.save(); g.globalAlpha = 1 - u; g.translate(x + Math.sin(u * 7 + i) * 24 + (i - 2) * 22, y - u * 150); const k = 1 + .2 * Math.sin(t * 8); g.scale(k, k); g.fillStyle = '#E4537E'; g.beginPath(); g.moveTo(0, 7); g.bezierCurveTo(-18, -6, -8, -18, 0, -8); g.bezierCurveTo(8, -18, 18, -6, 0, 7); g.fill(); g.restore(); } }
-function paperBall(g, u, x, y, x2, y2) { if (u <= 0) return; u = clamp(u); const px = lerp(x, x2, u), py = lerp(y, y2, u) - Math.sin(u * Math.PI) * 130; g.save(); g.translate(px, py); g.rotate(u * 12); dot(g, 0, 0, 15, '#fff'); limb(g, [[-8, -5], [3, 2], [8, -6]], '#AEB9C9', 2); limb(g, [[-5, 7], [4, 4]], '#AEB9C9', 2); g.restore(); }
+export function rings(g, t, x, y, a = 1) { for (let i = 0; i < 3; i++) { const u = (t * 1.3 + i / 3) % 1; g.globalAlpha = (1 - u) * .8 * a; g.strokeStyle = C.amber; g.lineWidth = 5; g.beginPath(); g.arc(x, y, 18 + u * 46, -2.4, -.7); g.stroke(); } g.globalAlpha = 1; }
+export function hearts(g, t, x, y) { for (let i = 0; i < 5; i++) { const u = t * .45 - i * .17; if (u < 0 || u > 1) continue; g.save(); g.globalAlpha = 1 - u; g.translate(x + Math.sin(u * 7 + i) * 24 + (i - 2) * 22, y - u * 150); const k = 1 + .2 * Math.sin(t * 8); g.scale(k, k); g.fillStyle = '#E4537E'; g.beginPath(); g.moveTo(0, 7); g.bezierCurveTo(-18, -6, -8, -18, 0, -8); g.bezierCurveTo(8, -18, 18, -6, 0, 7); g.fill(); g.restore(); } }
+export function paperBall(g, u, x, y, x2, y2) { if (u <= 0) return; u = clamp(u); const px = lerp(x, x2, u), py = lerp(y, y2, u) - Math.sin(u * Math.PI) * 130; g.save(); g.translate(px, py); g.rotate(u * 12); dot(g, 0, 0, 15, '#fff'); limb(g, [[-8, -5], [3, 2], [8, -6]], '#AEB9C9', 2); limb(g, [[-5, 7], [4, 4]], '#AEB9C9', 2); g.restore(); }
 function atoms(g, t, x, y, a) { for (let m = 0; m < 2; m++) for (let i = 0; i < 3; i++) { const u = t * 1.4 + m * 3.1, cx = x + Math.cos(u * .6) * 90, cy = y + Math.sin(u * .9) * 26, q = i ? u * 2 + i * 2.1 : 0; g.globalAlpha = a; dot(g, cx + (i ? Math.cos(q) * 24 : 0), cy + (i ? Math.sin(q) * 20 : 0), i ? 11 : 17, i ? C.blue : C.amber); g.globalAlpha = 1; } }
 function dozen(g, t, x, y, a) { for (let i = 0; i < 12; i++) { const u = clamp((t - i * .09) * 2.2); if (u <= 0) continue; const row = Math.floor(i / 4), tx = x + (i % 4 - 1.5) * 27, ty = y + row * 29 + Math.sin(t * 3 + i) * 3; g.globalAlpha = a; dot(g, lerp(x, tx, back(u)), lerp(y + 90, ty, back(u)), 11, '#D98F4A', 13); dot(g, lerp(x, tx, back(u)) - 3, lerp(y + 90, ty, back(u)) - 4, 3, '#F8DDBB'); g.globalAlpha = 1; } }
-function stars(g, t, x, y) { for (let i = 0; i < 7; i++) { const u = (t * .8 + i / 7) % 1, a = i * 2.4; g.save(); g.globalAlpha = Math.sin(u * Math.PI); g.translate(x + Math.cos(a) * (60 + u * 70), y + Math.sin(a) * (40 + u * 50)); g.rotate(t * 2 + i); g.fillStyle = C.amber; g.beginPath(); for (let q = 0; q < 10; q++) { const r = q % 2 ? 5 : 12, z = q / 10 * TAU; g.lineTo(Math.cos(z) * r, Math.sin(z) * r); } g.fill(); g.restore(); } }
+export function stars(g, t, x, y) { for (let i = 0; i < 7; i++) { const u = (t * .8 + i / 7) % 1, a = i * 2.4; g.save(); g.globalAlpha = Math.sin(u * Math.PI); g.translate(x + Math.cos(a) * (60 + u * 70), y + Math.sin(a) * (40 + u * 50)); g.rotate(t * 2 + i); g.fillStyle = C.amber; g.beginPath(); for (let q = 0; q < 10; q++) { const r = q % 2 ? 5 : 12, z = q / 10 * TAU; g.lineTo(Math.cos(z) * r, Math.sin(z) * r); } g.fill(); g.restore(); } }
 
 /* ---------- The direction: what is special in each scene. m: its moments; who: tracks for each person ---------- */
 
-const hop = (a, n = 3, h = 34) => { const k = [[a, 0]]; for (let i = 0; i < n; i++) k.push([a + i * .46 + .22, h * (1 - i * .14)], [a + i * .46 + .46, 0]); return k; };
+export const hop = (a, n = 3, h = 34) => { const k = [[a, 0]]; for (let i = 0; i < n; i++) k.push([a + i * .46 + .22, h * (1 - i * .14)], [a + i * .46 + .46, 0]); return k; };
 const TABLE = 496;
 /** the short film */
 const s2 = (m) => m.n1 - m.n0 < 9;
@@ -357,7 +357,7 @@ export class Film {
         g.save(); g.translate(qx, qy); g.rotate((1 - q) * .8); g.scale(q, q); box(g, -size / 2, -size / 2, size, size, 12, '#fff'); g.fillStyle = INK; data.qr.forEach((row, y) => [...row].forEach((v, x) => { if (v && v !== '0') g.fillRect(-size / 2 + (x + 3) * c, -size / 2 + (y + 3) * c, c + .15, c + .15); })); g.restore();
         g.globalAlpha = ease(between(t, 1.7, 2.2)); P.text(g, data.site, qx, qy + size / 2 + 34, 29, '#FFE08A'); g.globalAlpha = 1;
         // Everyone is there, and everyone is glad in an own way.
-        const back1 = ['osman', 'kanthuzi', 'sokoloku', 'abambo', 'mphatso', 'maupo', 'esau'], front = ['angella', 'tadala', 'alice', 'amayi', 'taina', 'tasneem'], rows = tall || sq ? [back1, front] : [[...back1.slice(0, 4), ...front, ...back1.slice(4)]], ways = ['up', 'wave', 'clap', 'pump', 'wave', 'joy'];
+        const back1 = ['osman', 'kanthuzi', 'sokoloku', 'abambo', 'mphatso', 'maupo', 'esau'], front = ['angella', 'tadala', ...(LOOKS.limbani ? ['limbani'] : []), 'alice', 'amayi', 'taina', 'tasneem'], rows = tall || sq ? [back1, front] : [[...back1.slice(0, 4), ...front, ...back1.slice(4)]], ways = ['up', 'wave', 'clap', 'pump', 'wave', 'joy'];
         s.crowd ??= rows.flatMap((row, r) => row.map((key, i) => new Actor(key, { k: tall ? .8 : sq ? .6 : .72, x: (i - (row.length - 1) / 2) * (f.w - 76) / (tall || sq ? 6.6 : row.length), y: top + f.h - (tall ? 168 - r * 74 : sq ? 58 - r * 44 : 12), smile: 1, cheek: 1, flip: i > row.length / 2,
             pose: [[0, 'rest'], [.4 + ((i * 5 + r * 3) % 7) * .14, ways[(i + r * 2) % 6]], [2.6 + ((i * 3) % 5) * .3, ways[(i * 2 + r + 1) % 6]], [5 + (i % 4) * .3, 'heart']], hop: (i + r) % 3 ? 0.001 : hop(.5 + i * .13, 4, 26) })));
         s.crowd.forEach((p) => p.draw(g, t)); P.confetti(g, 0, qy, t - .9, 90, 520);
@@ -404,7 +404,7 @@ export function phrases(text, max) {
     const out = [];
     for (const s of text.replace(/\b(Mrs?)\. /g, '$1\u2024\u00a0').match(/[^.!?]+[.!?]+[”"]?\s*|[^.!?]+$/g) || [text]) {
         let rest = s.trim().replace(/\u2024/g, '.');
-        while (rest.length > max) { let cut = rest.lastIndexOf(', ', max); if (cut < max * .4) cut = rest.lastIndexOf(' ', max); if (cut < 1) break; out.push(rest.slice(0, cut + 1).trim()); rest = rest.slice(cut + 1).trim(); }
+        while (rest.length > max) { let cut = Math.max(rest.lastIndexOf(', ', max), rest.lastIndexOf(': ', max)); if (cut < max * .4) cut = rest.lastIndexOf(' ', max); if (cut < 1) break; out.push(rest.slice(0, cut + 1).trim()); rest = rest.slice(cut + 1).trim(); }
         if (rest) { const last = out[out.length - 1]; if (last && last.length + rest.length < max * .6) out[out.length - 1] = last + ' ' + rest; else out.push(rest); }
     }
     return out;
@@ -417,5 +417,5 @@ function lines(text, max) {
 }
 /** Rows of at most so many letters. */
 /** The same number of rows, all about as long: no word stands alone. */
-function even(text, max) { const n = wrap(text, max).length; while (max > 8 && wrap(text, max - 1).length === n) max--; return wrap(text, max); }
+export function even(text, max) { const n = wrap(text, max).length; while (max > 8 && wrap(text, max - 1).length === n) max--; return wrap(text, max); }
 function wrap(text, max) { const out = ['']; for (const w of text.split(' ')) { const last = out[out.length - 1]; if (last && last.length + w.length + 1 > max) out.push(w); else out[out.length - 1] = last ? last + ' ' + w : w; } return out; }

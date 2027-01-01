@@ -25,17 +25,17 @@ LANG = 'en-gb'
 VOICES = {
     '': ['am_michael', 1.08, 1.0], 'tadala': ['bf_emma', 1.04, 1.05], 'alice': ['bf_lily', 1.04, 1.13], 'taina': ['af_bella', 1.04, 1.0], 'osman': ['bm_george', 1.06, .95], 'maupo': ['bm_fable', 1.05, 1.06],
     'sokoloku': ['af_kore', 1.0, 1.0], 'kanthuzi': ['bm_lewis', 1.04, .95], 'amayi': ['af_sarah', 1.1, .93], 'abambo': ['am_onyx', 1.12, .95], 'mphatso': ['bm_daniel', 1.04, .96], 'esau': ['am_puck', 1.05, 1.05],
-    'tasneem': ['bf_alice', 1.04, 1.0], 'angella': ['af_nova', 1.05, 1.0],
+    'limbani': ['am_liam', 1.04, 1.07], 'tasneem': ['bf_alice', 1.04, 1.0], 'angella': ['af_nova', 1.05, 1.0],
 }
 FPS = 30
 
 # Names and Chichewa words, as they are said (IPA). Everything else follows the rules of English.
 SAID = {
     'Mwadzuka bwanji': 'mwadzˈuːka bwˈandʒi', 'Chichewa': 'tʃˌiːtʃˈɛwa', 'Amayi': 'amˈaji', 'Tadala': 'tadˈaːla', 'Maupo': 'maˈuːpo',
-    'Blessings Emulyn': 'blˈɛsɪŋz ˈɛmʊlɪn', 'Taina': 'taˈiːna', 'Osman': 'ˈɒzman', 'Sokoloku': 'sˌokolˈoːku', 'Malawi': 'malˈaːwi', 'Zomba': 'zˈɒmba', 'Blantyre': 'blˈantaɪə', 'Lilongwe': 'lilˈɒŋɡweɪ',
+    'Blessings Emulyn': 'blˈɛsɪŋz ˈɛmʊlɪn', 'Taina': 'taˈiːna', 'Osman': 'ˈɒzman', 'Sokoloku': 'sˌokolˈoːku', 'Inde': 'ˈinde', 'Malawi': 'malˈaːwi', 'Zomba': 'zˈɒmba', 'Blantyre': 'blˈantaɪə', 'Lilongwe': 'lilˈɒŋɡweɪ',
 }
 # Written for the eye, changed for the ear.
-READ = [(r'\bMrs\.', 'Missis'), (r'\bMr\.', 'Mister'), (r'\b0?(\d{1,2}):0?(\d{1,2})\b', r'\1 minutes \2'), (r'[“”"]', ''), ('’', "'"), (r'\bPDF\b', 'P D F'), (r'\bQR\b', 'Q R'), (r'\bNCHE\b', 'N C H E'), (r'\s+', ' ')]
+READ = [(r'\bMrs\.', 'Missis'), (r'\bMr\.', 'Mister'), (r'\b0?(\d{1,2}):0?(\d{1,2})\b', r'\1 minutes \2'), (r'[“”"]', ''), ('’', "'"), (r'\bPDF\b', 'P D F'), (r'\bQR\b', 'Q R'), (r'\bNCHE\b', 'N C H E'), (r'…', '.'), (r'\s+', ' ')]
 
 
 def sounds(k: Kokoro, text: str) -> str:
@@ -73,6 +73,7 @@ def main() -> None:
     k, result = None, []
     for item in json.load(sys.stdin):
         voice, speed, pitch = VOICES[item.get('who') or '']
+        speed = round(speed * float(item.get('pace') or 1), 3)  # the direction of a line: below 1 is slower, such as tired or moved
         key = hashlib.sha256(json.dumps([item['text'], voice, speed, pitch, SAID, READ], ensure_ascii=False).encode()).hexdigest()[:20]
         file = folder / f'{key}.wav'
         real = Path(os.environ.get('VOICE_RECORDED', '')) / (hashlib.sha256(json.dumps([item.get('who') or '', item['text']], ensure_ascii=False).encode()).hexdigest()[:20] + '.wav')
