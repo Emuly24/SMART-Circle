@@ -286,3 +286,13 @@ body.board-focus .board-wrap { padding: 2px; }
     .sketch__bar .btn--green { margin-left: auto; }
     .sketch__title { max-width: 46vw; }
 }
+
+/* Two rows of tools on a phone: the page needs the room. The names stay for screen readers. */
+@media (max-width: 599px) {
+    .sketch .toolbar { gap: 6px; padding: 6px; }
+    .sketch .tool-group { gap: 3px; }
+    .sketch .tool { min-width: 40px; width: 40px; height: 40px; min-height: 40px; padding: 0; justify-content: center; }
+    .sketch .tool > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    .sketch .size { width: 30px; min-width: 30px; height: 40px; padding: 0; }
+    .sketch .swatch { width: 28px; height: 28px; }
+}

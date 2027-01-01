@@ -133,6 +133,7 @@ check "still hidden until results are out" "404" "$(code -b "$A" "$BASE/drawings
 sql "UPDATE assessments SET results_at=NOW() WHERE id=$HOME_ID"
 P=$(curl -s -b "$A" "$BASE/assessments/$HOME_ID/result")
 check "she sees her drawing and the marks" "src=\"/drawings/$D3/marks" "$P"
+check "  under words that say so"          "The drawing below" "$P"
 check "  which can be switched off"        "Hide the tutor’s writing" "$P"
 check "  the layer opens now"              "200" "$(code -b "$A" "$BASE/drawings/$D3/marks")"
 

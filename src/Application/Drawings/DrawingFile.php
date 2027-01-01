@@ -113,6 +113,39 @@ final class DrawingFile
         return !str_contains($relative, '..') && is_file($path) ? $path : null;
     }
 
+    /**
+     * Takes away the files of one month that nothing points to any more: their homework or question was deleted. Files of
+     * the last day stay, because their row may be about to be written.
+     * @param callable(list<string>): list<string> $used which of these paths are still in use
+     */
+    public function sweep(string $month, callable $used): int
+    {
+        if (preg_match('/^\d{4}-\d{2}$/', $month) !== 1) {
+            return 0;
+        }
+        $paths = [];
+        foreach (glob(rtrim($this->storageRoot, '/') . '/drawings/' . $month . '/*.{png,jpg}', GLOB_BRACE) ?: [] as $file) {
+            if ((int) @filemtime($file) < time() - 86400) {
+                $paths[] = 'drawings/' . $month . '/' . basename($file);
+            }
+        }
+        $gone = 0;
+        foreach (array_chunk($paths, 200) as $some) {
+            foreach (array_diff($some, $used($some)) as $path) {
+                $this->drop($path);
+                $gone++;
+            }
+        }
+
+        return $gone;
+    }
+
+    /** @return list<string> months that have pictures, e.g. 2027-01 */
+    public function months(): array
+    {
+        return array_map('basename', glob(rtrim($this->storageRoot, '/') . '/drawings/*', GLOB_ONLYDIR) ?: []);
+    }
+
     public function drop(?string $relative): void
     {
         $path = $relative === null ? null : $this->path($relative);

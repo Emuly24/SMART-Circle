@@ -88,6 +88,17 @@ Every set of notes can be read as **notes** or shown as **slides**. There is no 
 
 Students get slides only as far as they may read: nothing after an unfinished exercise is sent. The rules are in `Application/Notes/NoteSlides.php`.
 
+## Questions answered with a drawing
+
+- Choose the type **Drawing (you mark it)**, or tick **Students may add a drawing or a photo of their paper** on any other type. Choose plain, graph
+  or lined paper and the tools students may use. The pen, eraser and undo are always there.
+- Students draw on the page, or send a photo of their paper. Without internet the drawing waits on their device and is sent later.
+- While marking, **Write on it** puts your writing on a layer of its own; the student's drawing never changes. **Words** has short, kind
+  words ready to place. The student can show or hide your writing once results are out.
+- Homework can be changed until you mark it. After that a new drawing is kept beside the marked one as a new try (up to 5).
+- In a timed exam, a drawing that arrives after the end is kept apart and labelled. You decide whether it counts.
+- In the entry quiz, tick **Room to draw or show their working** on a question. You see it with their answers; it does not change the score.
+
 ## Maths and science objects, and practicals
 
 **Shapes > Maths and science objects** has drawings that know what they show. Fill in the values, watch the preview and put it on the board.

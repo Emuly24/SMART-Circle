@@ -82,6 +82,27 @@ final class DrawingsTest extends TestCase
         self::assertNull(DrawingFile::photo('not a picture'));
     }
 
+    public function testOnlyOldFilesNobodyUsesAreTidiedAway(): void
+    {
+        $root = sys_get_temp_dir() . '/sc-drawings-' . bin2hex(random_bytes(6));
+        $files = new DrawingFile($root);
+        $png = ['bytes' => $this->picture(10, 10, 'imagepng'), 'mime' => 'image/png', 'width' => 10, 'height' => 10];
+        [$used, $left, $new] = [(string) $files->keep($png), (string) $files->keep($png), (string) $files->keep($png)];
+        touch($root . '/' . $used, time() - 90000);
+        touch($root . '/' . $left, time() - 90000);
+        $month = $files->months()[0];
+        self::assertSame(0, $files->sweep('../..', static fn (array $p): array => []));
+        self::assertSame(1, $files->sweep($month, static fn (array $p): array => [$used]));
+        self::assertNotNull($files->path($used));
+        self::assertNull($files->path($left));
+        self::assertNotNull($files->path($new), 'its row may be on its way');
+        $files->drop($used);
+        $files->drop($new);
+        rmdir($root . '/drawings/' . $month);
+        rmdir($root . '/drawings');
+        rmdir($root);
+    }
+
     public function testQuestionFormKeepsTheDrawingChoices(): void
     {
         $base = ['form' => '1', 'subject' => 'biology', 'prompt' => 'Draw and label a plant cell.', 'marks' => '4'];

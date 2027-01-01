@@ -19,7 +19,7 @@ $current = $r['manual_score'] ?? $r['auto_score'];
         <p class="lead"><?= e($r['assessment_title']) ?></p>
         <div class="card">
             <div class="note-prose"><?= \SmartCircle\Presentation\View\NoteMarkup::render((string) $r['prompt']) ?></div>
-            <div class="mark-q__answer"><span class="muted">Their answer:</span> <?= $shown === '' ? '<em class="muted">No answer</em>' : nl2br(e($shown)) ?></div>
+            <div class="mark-q__answer"><span class="muted">Their answer:</span> <?= $shown === '' ? '<em class="muted">' . ($drawing !== null ? 'The drawing below' : 'No answer') . '</em>' : nl2br(e($shown)) ?></div>
             <?php if ($drawing !== null): ?><?= $view->partial('drawing', ['d' => $drawing, 'alt' => 'Their drawing']) ?><script type="module" src="<?= e($asset('js/drawings.js')) ?>"></script><?php endif; ?>
             <?php if ($r['type'] === 'mcq'): ?><p class="mark-q__model"><span class="muted">Correct:</span> <?= e($r['data']['options'][(int) ($r['data']['correct'] ?? 0)] ?? '') ?></p><?php endif; ?>
             <?php if ($r['type'] === 'numeric'): ?><p class="mark-q__model"><span class="muted">Correct:</span> <?= e($r['data']['answer'] ?? '') ?> <?= e($r['data']['unit'] ?? '') ?></p><?php endif; ?>

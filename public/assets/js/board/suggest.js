@@ -48,8 +48,14 @@ class Recogniser {
     }
 
     async locally(id, data) {
-        const { recognise } = await import('./recogniser.js');
-        this.finish(id, recognise(data));
+        try {
+            const { recognise } = await import('./recogniser.js');
+            this.finish(id, recognise(data));
+        } catch {
+            // No internet before it was ever loaded: no offers now, and a new start with the next stroke.
+            this.worker = undefined;
+            this.finish(id, { shapes: [], symbols: [] });
+        }
     }
 
     finish(id, answer) {

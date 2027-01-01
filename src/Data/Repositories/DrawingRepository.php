@@ -52,6 +52,17 @@ final class DrawingRepository
         return $this->db->all('SELECT ' . self::COLUMNS . self::FROM . 'WHERE ' . implode(' AND ', array_map(static fn (string $c): string => 'd.' . $c . ' = ?', array_keys($where))) . ' ORDER BY d.id', array_values($where));
     }
 
+    /** @param non-empty-list<string> $paths @return list<string> those a drawing or a layer of marks still uses */
+    public function usedPaths(array $paths): array
+    {
+        $in = implode(',', array_fill(0, count($paths), '?'));
+
+        return array_map('strval', array_column($this->db->all(
+            "SELECT file_path FROM answer_attachments WHERE file_path IN ($in) UNION SELECT file_path FROM answer_feedback_layers WHERE file_path IN ($in)",
+            [...$paths, ...$paths]
+        ), 'file_path'));
+    }
+
     /** @param list<int> $ids @return list<array<string, mixed>> */
     public function forComments(array $ids): array
     {

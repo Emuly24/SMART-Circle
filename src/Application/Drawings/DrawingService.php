@@ -55,6 +55,11 @@ final class DrawingService
         }
         $id = $this->drawings->add($where + ['kind' => $read['kind'], 'file_path' => $path, 'mime' => $read['picture']['mime'], 'width' => $read['picture']['width'],
             'height' => $read['picture']['height'], 'bytes' => strlen($read['picture']['bytes']), 'strokes' => $read['strokes'], 'client_key' => $read['key'], 'stage' => 'answer']);
+        // No cron on the host: now and then, one month of pictures is tidied after deleted homework and questions.
+        $months = $this->files->months();
+        if ($months !== [] && random_int(1, 50) === 1) {
+            $this->files->sweep($months[array_rand($months)], $this->drawings->usedPaths(...));
+        }
 
         return $this->drawings->find($id);
     }

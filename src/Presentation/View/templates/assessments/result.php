@@ -56,7 +56,7 @@ foreach ($r['questions'] as $q) {
                     <span class="fb fb--<?= e($status) ?>"><?= Icons::feedback($status) ?> <?= e($label) ?></span>
                     <span class="chip"><?= e($fmt($got)) ?> / <?= e($fmt($q['max_marks'])) ?></span></p>
                 <div class="note-prose"><?= NoteMarkup::render((string) $q['prompt']) ?></div>
-                <p><span class="muted">Your answer:</span> <?= $shown === '' ? '<em class="muted">No answer</em>' : nl2br(e($shown)) ?></p>
+                <p><span class="muted">Your answer:</span> <?= $shown === '' ? '<em class="muted">' . (($drawings[$qid]['now'] ?? null) !== null ? 'The drawing below' : 'No answer') . '</em>' : nl2br(e($shown)) ?></p>
                 <?php $versions = $drawings[$qid] ?? ['now' => null, 'later' => []]; if ($versions['now'] !== null): ?><?= $view->partial('drawing', ['d' => $versions['now'], 'alt' => 'Your drawing for question ' . ($i + 1)]) ?><?php endif; ?>
                 <?php if ($status !== 'got_it'): ?>
                     <?php if ($q['type'] === 'mcq'): ?><p><span class="muted">The answer:</span> <?= NoteMarkup::inline((string) ($q['data']['options'][(int) ($q['data']['correct'] ?? 0)] ?? '')) ?></p><?php endif; ?>

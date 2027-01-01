@@ -39,7 +39,7 @@ $shown = static function (array $q, string $answer): string {
                     <p class="question-row__meta"><strong>Q<?= $i + 1 ?></strong> <span class="chip"><?= e($types[$q['type']] ?? '') ?></span>
                         <span class="chip"><?= e($fmt($q['max_marks'])) ?> marks</span></p>
                     <div class="mark-q__prompt note-prose"><?= NoteMarkup::render((string) $q['prompt']) ?></div>
-                    <div class="mark-q__answer"><span class="muted">Answer:</span> <?= $answer === '' ? '<em class="muted">No answer</em>' : nl2br(e($shown($q, $answer))) ?></div>
+                    <div class="mark-q__answer"><span class="muted">Answer:</span> <?= $answer === '' ? '<em class="muted">' . (($drawings[$qid]['now'] ?? null) !== null ? 'The drawing below' : 'No answer') . '</em>' : nl2br(e($shown($q, $answer))) ?></div>
                     <?php $versions = $drawings[$qid] ?? ['now' => null, 'later' => []]; if ($versions['now'] !== null): ?>
                         <?= $view->partial('mark_drawing', ['d' => $versions['now'], 'name' => (string) $s['full_name'], 'submissionId' => (int) $s['id'], 'canvasOn' => $canvasOn]) ?>
                     <?php endif; ?>
