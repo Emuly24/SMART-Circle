@@ -14,7 +14,7 @@ final class Cast
     public const PEOPLE = [
         'alice' => ['name' => 'Alice', 'role' => 'Student, Form 1', 'badge' => 'Form 1', 'about' => 'The youngest. She starts with what Standard 8 taught her and sees Form 1 only.',
             'look' => ['size' => .84, 'skin' => 2, 'hair' => 'puffs', 'top' => 'uniform', 'color' => 'blue']],
-        'tadala' => ['name' => 'Tadala', 'role' => 'Student, Form 4 science', 'badge' => 'Form 4', 'about' => 'Not admitted in Form 3, kept learning from the public library, and was admitted for Form 4.',
+        'tadala' => ['name' => 'Tadala', 'role' => 'Student, Form 4 science', 'badge' => 'Form 4', 'about' => 'Was stuck on moles, quadratics and tenses. Not admitted in Form 3, kept learning, was admitted for Form 4, asked for help, and now explains it to others.',
             'look' => ['size' => .96, 'skin' => 3, 'hair' => 'braids', 'top' => 'uniform', 'color' => 'green']],
         'osman' => ['name' => 'Osman', 'role' => 'Tutor', 'badge' => 'Tutor', 'about' => 'Reads every application, teaches on the board and looks after everyone.',
             'look' => ['size' => 1, 'skin' => 2, 'hair' => 'short', 'top' => 'shirt', 'color' => 'navy', 'glasses' => true]],

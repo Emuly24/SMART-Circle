@@ -127,6 +127,7 @@ self.addEventListener('fetch', (event) => {
     const req = event.request;
     const url = new URL(req.url);
     if (req.method !== 'GET' || url.origin !== self.location.origin) return;
+    if (url.pathname.startsWith('/media/')) return; // films: the browser asks for pieces of them by itself
     // Saved lesson files and note pictures: from the device first (no data used).
     if (/^\/lessons\/\d+\/file$/.test(url.pathname) || /^\/notes\/\d+\/images\/\d+$/.test(url.pathname)) {
         event.respondWith(caches.open(SAVED).then((c) => c.match(req)).then((hit) => hit || fetch(req)));

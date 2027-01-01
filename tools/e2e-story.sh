@@ -12,15 +12,19 @@ if [[ "${FEATURES:-}" == off ]]; then
     H=$(curl -s "$BASE/"); refute "no links to them" 'href="/tour"' "$H"; refute "  nor to join" 'href="/join"' "$H"
     refute "errors without a picture" 'class="figure"' "$(curl -s "$BASE/nowhere")"
 else
-    P=$(curl -s "$BASE/tour"); check "the tour" "See how it works" "$P"; check "  first scene" 'id="scene-apply"' "$P"; check "  last scene" 'id="scene-share"' "$P"
-    check "  36 scenes" "36" "$(grep -o 'id="scene-[a-z_0-9]*"' <<<"$P" | grep -vc 'scene-end')"
-    check "  the code to join" "/join" "$P"; refute "  no inline styles" ' style="' "$P"
+    P=$(curl -s "$BASE/tour"); check "the tour" "See how it works" "$P"; check "  first scene: a student who is stuck" 'id="scene-stuck"' "$P"; check "  last scene" 'id="scene-share"' "$P"
+    check "  43 scenes" "43" "$(grep -o 'id="scene-[a-z_0-9]*"' <<<"$P" | grep -vc 'scene-end')"
+    check "  the code to join" "/join" "$P"; refute "  no inline styles" ' style="' "$P"; check "  Tadala asks for help in her own words" "I get lost when grams become moles" "$P"
     check "in Chichewa" "Onani mmene zimayendera" "$(curl -s "$BASE/tour?lang=ny")"; check "  another language: English" "See how it works" "$(curl -s "$BASE/tour?lang=xx")"
     J=$(curl -s "$BASE/join"); check "the join page" "What parents should know" "$J"; check "  says what matters" "no strangers can message your child" "$J"; check "  in Chichewa" "Zimene makolo ayenera kudziwa" "$(curl -s "$BASE/join?lang=ny")"
     check "the map" "How SMART Circle fits together" "$(curl -s "$BASE/tour/map")"; check "  as a PDF" "%PDF" "$(curl -s "$BASE/tour/map.pdf" | head -c 4)"; check "  again, from the kept copy" "%PDF" "$(curl -s "$BASE/tour/map.pdf" | head -c 4)"
     H=$(curl -s "$BASE/"); check "the home page leads to the tour" 'href="/tour"' "$H"; check "  and to the join page" 'href="/join"' "$H"
     check "a wrong address: Osman thinks along" 'class="figure"' "$(curl -s "$BASE/nowhere")"
     F=$(grep -o '/media/[^"]*\.mp4' <<<"$P$J" | head -1 || true)
-    if [[ -n "$F" ]]; then check "the film can be downloaded" 200 "$(code "$BASE$F")"; fi
+    if [[ -n "$F" ]]; then
+        check "the film can be downloaded" 200 "$(code "$BASE$F")"; check "  it plays on the tour" 'id="film"' "$P"; check "  and on the join page" '<video' "$J"; check "  nothing is loaded before play" 'preload="none"' "$P$J"
+        for U in $(grep -oE '/media/[^"?]*\.(mp4|jpg|vtt)' <<<"$P$J" | sort -u); do [[ "$(code "$BASE$U")" == 200 ]] || { check "  $U is there" 200 missing; }; done
+        check "  in Chichewa the page plays the story itself" "js-film-frame" "$(curl -s "$BASE/join?lang=ny")"
+    fi
 fi
 echo; echo "$PASS passed, $FAIL failed"; [[ $FAIL == 0 ]]

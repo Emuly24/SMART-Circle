@@ -5,13 +5,14 @@
  * @var bool $moving
  * @var bool $people
  * @var bool $tourOn
- * @var list<array{href: string, label: string, mb: float}> $films
+ * @var list<array{label: string, parts: list<array{href: string, poster: string, words: string, mb: float, minutes: string, chapters: string}>}> $films
  * @var string|null $whatsapp
  */
 use SmartCircle\Application\Story\Scenes;
 
 $ny = $lang === 'ny';
 $order = [...array_map(static fn (string $k): string => $k . '*', Scenes::REEL), 'facts', 'end'];
+$video = $ny ? null : ($films[0]['parts'][0] ?? null); // the animated film is spoken in English
 ?>
 <link rel="stylesheet" href="<?= e($asset('css/story.css')) ?>">
 <section class="section join">
@@ -32,10 +33,14 @@ $order = [...array_map(static fn (string $k): string => $k . '*', Scenes::REEL),
             <h2 class="h3"><?= $ny ? 'Zimene makolo ayenera kudziwa' : 'What parents should know' ?></h2>
             <ul class="join__facts"><?php foreach (Scenes::FACTS as $f): ?><li><?= e($f[$ny ? 1 : 0]) ?></li><?php endforeach; ?></ul>
             <p><?php if ($tourOn): ?><a href="/tour<?= $ny ? '?lang=ny' : '' ?>"><?= $ny ? 'Onani ulendo wonse' : 'See the whole tour' ?></a> · <?php endif; ?><a href="/safeguarding" lang="en">Safeguarding and privacy</a></p>
-            <?php if ($films !== []): ?><p><?= $ny ? 'Tsitsani kuti mugawane:' : 'Download to share:' ?> <?php foreach ($films as $i => $f): ?><?= $i > 0 ? ' · ' : '' ?><a href="<?= e($f['href']) ?>" download><?= e($f['label']) ?></a> (<?= e($f['mb']) ?> MB)<?php endforeach; ?></p><?php endif; ?>
+            <?php if ($films !== []): ?><p><?= $ny ? 'Tsitsani kuti mugawane:' : 'Download to share:' ?> <?php foreach ($films as $i => $f): foreach ($f['parts'] as $part): ?><?= $i > 0 ? ' · ' : '' ?><a href="<?= e($part['href']) ?>" download><?= e($f['label']) ?></a> (<?= e($part['mb']) ?> MB)<?php endforeach; endforeach; ?></p><?php endif; ?>
         </div>
         <div class="join__film">
-            <div class="film-frame js-film-frame" hidden></div>
+            <?php if ($video !== null): ?>
+            <?= $view->partial('story_video', ['part' => $video, 'name' => 'The short film']) ?>
+            <p class="muted">With sound. <?= e($video['minutes']) ?> minutes, <?= e($video['mb']) ?> MB when you press play.</p>
+            <details class="join__script"><summary>The film in words and pictures</summary>
+            <?php else: ?><div class="film-frame js-film-frame" hidden></div><?php endif; ?>
             <div class="tale tale--reel js-story" data-sequence="<?= e(implode(' ', $order)) ?>" data-moving="<?= $moving ? '1' : '0' ?>">
                 <?php foreach (Scenes::REEL as $k): ?><?= $view->partial('story_scene', ['key' => $k, 'scene' => Scenes::ALL[$k], 'lang' => $lang, 'people' => $people, 'number' => 0, 'brief' => true]) ?><?php endforeach; ?>
                 <article class="scene scene--facts" data-scene="facts" data-chapter="facts" data-seconds="6">
@@ -43,6 +48,7 @@ $order = [...array_map(static fn (string $k): string => $k . '*', Scenes::REEL),
                 </article>
                 <?= $view->partial('story_end', ['lang' => $lang, 'qr' => $qr, 'qrSize' => $qrSize, 'site' => $site, 'whatsapp' => $whatsapp]) ?>
             </div>
+            <?php if ($video !== null): ?></details><?php endif; ?>
         </div>
     </div>
 </section>

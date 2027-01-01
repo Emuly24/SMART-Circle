@@ -204,6 +204,59 @@ final class Panels
             . '<g class="a a5"><rect x="46" y="204" width="148" height="12" class="st-blue-tint2"/><rect x="46" y="222" width="148" height="12" class="st-blue-tint2"/><path class="st-stroke-blue" d="M46 204h148v12H46ZM120 204v12M46 222h148v12H46ZM83 222v12M120 222v12M157 222v12"/></g>' . self::box(14, 246, 212, 30, 'st-greend', self::t(120, 266, 'Changed to: Got it', 'st-on st-mid st-b'), 6, 15));
     }
 
+    /* ---------- Tadala is stuck, and asks for help ---------- */
+
+    private static function worries(): string
+    {
+        $row = static fn (int $y, string $c, string $subject, string $what, int $s): string => self::box(14, $y, 212, 60, 'st-mist', "<rect x=\"14\" y=\"$y\" width=\"8\" height=\"60\" rx=\"4\" class=\"$c\"/>" . self::t(34, $y + 24, $subject, 'st-b') . self::t(34, $y + 45, $what, 'st-hand'), $s)
+            . '<g class="a a-pop a' . ($s + 3) . '"><circle cx="204" cy="' . ($y + 30) . '" r="13" class="st-amber"/>' . self::t(204, $y + 36, '?', 'st-big st-mid') . '</g>';
+
+        return self::page('Still not clear', $row(54, 'sub-chemistry', 'Chemistry', '12 g = ? mol', 1) . $row(122, 'sub-mathematics', 'Mathematics', 'x² − 5x + 6 = 0', 2) . $row(190, 'sub-english', 'English', 'go, went, have …', 3) . self::t(16, 274, 'My list for tonight', 'st-small'), 'st-ink2');
+    }
+
+    private static function found(): string
+    {
+        return self::phone('From my cousin', self::box(40, 54, 160, 96, 'st-blue', '<circle cx="120" cy="88" r="20" class="st-ring"/><circle cx="120" cy="88" r="7" class="st-amber"/>' . self::t(120, 136, 'SMART Circle', 'st-on st-mid st-b'), 1, 12)
+            . self::t(44, 176, 'Free lessons', 'st-b', 2) . self::tick(188, 171, 2) . self::t(44, 204, 'Ask a tutor', 'st-b', 3) . self::tick(188, 199, 3) . self::button(44, 226, 152, 'See how it works', 5, 'st-greend'));
+    }
+
+    private static function try_one(): string
+    {
+        return self::page('Electrolysis, question 1', self::t(16, 64, 'How many moles are in', 'st-b') . self::t(16, 82, '12 g of magnesium?', 'st-b') . self::t(16, 100, '(1 mol Mg = 24 g)', 'st-small') . self::box(14, 110, 212, 40, 'st-field', self::t(28, 136, '12 × 24 = 288', 'st-hand st-big', 1))
+            . self::box(14, 160, 78, 30, 'st-amber', self::t(53, 180, 'Not yet', 'st-mid st-b'), 3, 15) . self::box(14, 200, 212, 74, 'st-amber-tint', self::t(26, 222, 'Next step', 'st-b') . self::t(26, 242, 'Is 12 g more or less') . self::t(26, 261, 'than one mole?'), 5));
+    }
+
+    private static function ask(): string
+    {
+        return self::phone('Ask for this topic', self::box(40, 52, 160, 40, 'st-green-tint', self::t(52, 69, 'Electrolysis', 'st-b') . self::t(52, 85, 'taught at school', 'st-small') . '', 1) . self::tick(184, 72, 2)
+            . self::t(44, 112, 'Where do you get lost?', 'st-quiet') . self::box(40, 120, 160, 78, 'st-field', self::t(50, 142, 'I get lost when', 'st-hand', 3) . self::t(50, 162, 'grams become', 'st-hand', 3) . self::t(50, 182, 'moles.', 'st-hand', 4), 0, 6)
+            . self::button(44, 208, 152, 'Ask for help', 5, 'st-greend') . self::t(120, 268, 'Sent to the tutor', 'st-mid st-go st-b', 6));
+    }
+
+    private static function moles(): string
+    {
+        $dot = static fn (int $x, int $y): string => "<circle cx=\"$x\" cy=\"$y\" r=\"8\" class=\"st-amber\"/>";
+        $eggs = '';
+        for ($i = 0; $i < 12; $i++) {
+            $eggs .= $dot(22 + ($i % 6) * 18, 62 + intdiv($i, 6) * 19);
+        }
+
+        return self::board(self::t(14, 42, '1 dozen = 12', 'st-b', 1) . '<g class="a a1">' . $eggs . '</g>' . self::t(140, 42, '1 mole Mg', 'st-b', 2) . '<g class="a a2"><path class="st-slate" d="M142 86h84l-8 12h-68Z"/><path class="st-blue-tint2" d="M160 86l6 -26h36l6 26Z"/></g>' . self::t(184, 80, '24 g', 'st-mid st-b', 2)
+            . '<path class="st-edge" d="M8 112h224"/>' . self::t(14, 142, 'moles = grams ÷ 24', 'st-hand st-big', 3) . self::t(14, 176, '12 g ÷ 24 g = 0.5 mol', 'st-b', 4) . '<path class="st-stroke-green st-draw a5" pathLength="1" d="M108 183q40 6 84 0"/><g class="a a6"><rect x="10" y="192" width="220" height="36" rx="8" class="st-green-tint"/>' . self::t(120, 215, 'In real life: fertiliser, medicine', 'st-mid st-small st-b') . '</g>', 'Grams to moles');
+    }
+
+    private static function solved(): string
+    {
+        return self::page('Electrolysis, question 1', self::t(16, 64, '12 g of magnesium', 'st-b') . self::box(14, 74, 212, 40, 'st-field', self::t(28, 100, '12 ÷ 24 = 0.5 mol', 'st-hand st-big', 1)) . self::box(14, 124, 212, 62, 'st-greend', self::t(120, 164, 'Got it!', 'st-on st-mid st-huge'), 3)
+            . self::t(16, 212, 'Chemistry: moles', '', 4) . self::tick(210, 207, 4) . self::t(16, 240, 'Maths: quadratics', '', 5) . self::tick(210, 235, 5) . self::t(16, 268, 'English: tenses', '', 6) . self::tick(210, 263, 6), 'st-greend');
+    }
+
+    private static function proud(): string
+    {
+        return self::board(self::t(14, 46, 'Moles, by Tadala', 'st-big st-b', 1) . self::t(14, 84, '24 g  →  1 mol', 'st-hand st-big', 2) . self::t(14, 116, '12 g  →  0.5 mol', 'st-hand st-big', 3) . self::t(14, 148, '48 g  →  2 mol', 'st-hand st-big', 4) . self::tick(196, 110, 4) . self::tick(196, 142, 5) . self::tick(196, 78, 3)
+            . '<g class="a a-pop a6"><path class="st-amber" d="M50 168l8 16 18 2 -13 13 3 18 -16 -8 -16 8 3 -18 -13 -13 18 -2Z"/></g>' . self::t(92, 200, 'Ask, try, explain.', 'st-b', 6));
+    }
+
     /* ---------- English, and no internet ---------- */
 
     private static function offline(): string

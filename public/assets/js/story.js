@@ -1,7 +1,7 @@
 /*
  * The story on /tour and /join. Scenes play once when they come into view, and the same scenes play as a film.
- * All movement is CSS, and the film is a clock over it: seek(ms) gives exactly the same picture every time, which is how
- * tools/build_videos.sh turns the film into a video. Without this script the pages show every scene, finished.
+ * All movement is CSS, and the film is a clock over it. Without this script the pages show every scene, finished.
+ * Where the animated films are on the server, the pages offer those instead, and this script only starts the next part.
  */
 const FULL = 1, SHORT = .5;
 
@@ -29,6 +29,17 @@ export function at(steps, ms) {
 if (typeof document !== 'undefined') {
     const story = document.querySelector('.js-story');
     if (story) start(story);
+    // The animated film: only one part speaks at a time, and the next part follows by itself.
+    const parts = [...document.querySelectorAll('.js-films .js-video')];
+    parts.forEach((v, i) => {
+        v.addEventListener('play', () => parts.forEach((o) => { if (o !== v) o.pause(); }));
+        v.addEventListener('ended', () => {
+            const next = parts[i + 1];
+            if (!next) return;
+            const full = document.fullscreenElement === v ? document.exitFullscreen() : Promise.resolve();
+            full.catch(() => {}).then(() => { next.scrollIntoView({ block: 'center' }); return next.play(); }).catch(() => {});
+        });
+    });
 }
 
 function start(story) {
@@ -37,7 +48,6 @@ function start(story) {
     const moving = story.dataset.moving === '1';
     const frame = document.querySelector('.js-film-frame');
     const scenes = [...story.querySelectorAll('.scene')];
-    const query = new URLSearchParams(location.search);
 
     if (moving && !calm() && !frame && 'IntersectionObserver' in window) {
         story.classList.add('is-moving');
@@ -54,9 +64,7 @@ function start(story) {
     const map = Object.fromEntries(scenes.map((s) => [s.dataset.scene, { el: s, seconds: Number(s.dataset.seconds || 0), words: (s.querySelector('.scene__what')?.textContent || '').trim().split(/\s+/).length }]));
     const steps = plan(story.dataset.sequence, map, Boolean(frame));
     const open = document.querySelector('.js-film-open');
-    if (query.has('film')) {          // for tools/build_videos.sh: only the film, moved by seek()
-        window.storyFilm = film(document.body, { full: true, bare: true });
-    } else if (frame) {
+    if (frame) {
         frame.hidden = false;
         const f = film(frame, {});
         if (calm()) f.pause(); else f.play();
@@ -65,14 +73,14 @@ function start(story) {
         open.addEventListener('click', () => film(document.body, { full: true, back: open }).play());
     }
 
-    function film(parent, { full = false, bare = false, back = null }) {
+    function film(parent, { full = false, back = null }) {
         const total = steps.reduce((n, s) => n + s.ms, 0);
         const ny = story.closest('[lang]')?.lang === 'ny';
         const box = document.createElement('div');
-        box.className = 'film is-moving' + (full ? ' film--full' : '') + (bare ? ' film--bare' : '');
-        box.setAttribute('role', full && !bare ? 'dialog' : 'group');
+        box.className = 'film is-moving' + (full ? ' film--full' : '');
+        box.setAttribute('role', full ? 'dialog' : 'group');
         box.setAttribute('aria-label', ny ? 'Kanema' : 'Film');
-        if (full && !bare) box.setAttribute('aria-modal', 'true');
+        if (full) box.setAttribute('aria-modal', 'true');
         box.append(make('div', 'film__line', '<i></i>'));
         const mark = new Image();
         mark.src = '/assets/brand/logo-mark-dark.svg'; mark.alt = ''; mark.className = 'film__mark';
@@ -166,34 +174,32 @@ function start(story) {
             main.textContent = playing ? '❚❚' : '▶';
             main.setAttribute('aria-label', playing ? (ny ? 'Imitsani' : 'Pause') : (ny ? 'Yambani' : 'Play'));
         }
-        if (!bare) {
-            const bar = make('div', 'film__bar');
-            const button = (text, name, run) => { const b = make('button'); b.type = 'button'; b.textContent = text; b.setAttribute('aria-label', name); b.addEventListener('click', run); bar.append(b); return b; };
-            button('‹', ny ? 'Chakumbuyo' : 'Back one scene', () => jump(shown - 1));
-            main = button('▶', 'Play', () => { if (playing) pause(); else play(); });
-            button('›', ny ? 'Chotsatira' : 'Next scene', () => jump(shown + 1));
-            if (Object.keys(names).length > 0) {
-                chapters = make('select');
-                chapters.setAttribute('aria-label', ny ? 'Mitu' : 'Chapters');
-                Object.entries(names).forEach(([id, name]) => chapters.append(new Option(name, id)));
-                chapters.addEventListener('change', () => jump(steps.findIndex((s) => !s.short && map[s.key].el.dataset.chapter === chapters.value)));
-                bar.append(chapters);
-            } else bar.append(make('span', 'film__gap'));
-            const words = button('CC', ny ? 'Mawu' : 'Words', () => words.setAttribute('aria-pressed', String(!box.classList.toggle('no-words'))));
-            words.setAttribute('aria-pressed', 'true');
-            box.append(bar);
-            addEventListener('keydown', keys);
-            if (full) {
-                const x = make('button', 'film__close');
-                x.type = 'button'; x.textContent = '×'; x.setAttribute('aria-label', ny ? 'Tsekani' : 'Close');
-                x.addEventListener('click', close);
-                box.append(x);
-                document.body.classList.add('no-scroll');
-            }
-            document.addEventListener('visibilitychange', () => { if (document.hidden && playing) pause(); });
+        const bar = make('div', 'film__bar');
+        const button = (text, name, run) => { const b = make('button'); b.type = 'button'; b.textContent = text; b.setAttribute('aria-label', name); b.addEventListener('click', run); bar.append(b); return b; };
+        button('‹', ny ? 'Chakumbuyo' : 'Back one scene', () => jump(shown - 1));
+        main = button('▶', 'Play', () => { if (playing) pause(); else play(); });
+        button('›', ny ? 'Chotsatira' : 'Next scene', () => jump(shown + 1));
+        if (Object.keys(names).length > 0) {
+            chapters = make('select');
+            chapters.setAttribute('aria-label', ny ? 'Mitu' : 'Chapters');
+            Object.entries(names).forEach(([id, name]) => chapters.append(new Option(name, id)));
+            chapters.addEventListener('change', () => jump(steps.findIndex((s) => !s.short && map[s.key].el.dataset.chapter === chapters.value)));
+            bar.append(chapters);
+        } else bar.append(make('span', 'film__gap'));
+        const words = button('CC', ny ? 'Mawu' : 'Words', () => words.setAttribute('aria-pressed', String(!box.classList.toggle('no-words'))));
+        words.setAttribute('aria-pressed', 'true');
+        box.append(bar);
+        addEventListener('keydown', keys);
+        if (full) {
+            const x = make('button', 'film__close');
+            x.type = 'button'; x.textContent = '×'; x.setAttribute('aria-label', ny ? 'Tsekani' : 'Close');
+            x.addEventListener('click', close);
+            box.append(x);
+            document.body.classList.add('no-scroll');
         }
+        document.addEventListener('visibilitychange', () => { if (document.hidden && playing) pause(); });
         parent.append(box);
-        if (full && !bare) main.focus();
+        if (full) main.focus();
 
         return { play, pause, seek, close, total, steps };
     }

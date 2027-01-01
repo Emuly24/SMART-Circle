@@ -1,0 +1,41 @@
+{
+ "lang": "en",
+ "parts": [
+  {
+   "file": "smartcircle-tour-9x16-1",
+   "seconds": 140,
+   "chapters": [
+    "stuck",
+    "apply",
+    "again"
+   ]
+  },
+  {
+   "file": "smartcircle-tour-9x16-2",
+   "seconds": 182,
+   "chapters": [
+    "first",
+    "help"
+   ]
+  },
+  {
+   "file": "smartcircle-tour-9x16-3",
+   "seconds": 139,
+   "chapters": [
+    "write",
+    "board",
+    "partners"
+   ]
+  },
+  {
+   "file": "smartcircle-tour-9x16-4",
+   "seconds": 131,
+   "chapters": [
+    "practical",
+    "head",
+    "helped",
+    "helping"
+   ]
+  }
+ ]
+}

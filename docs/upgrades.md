@@ -213,7 +213,7 @@ The timer sends the time and a signature of it, nothing else. The site answers w
 
 ## `join_page`
 
-**What:** The page for new students and parents at /join: a film of under a minute, how to join, and the facts. **Default:** on. **Needs:** Nothing beyond InfinityFree.
+**What:** The page for new students and parents at /join: a film of a minute and a half, how to join, and the facts. **Default:** on. **Needs:** Nothing beyond InfinityFree.
 
 **Fallback:** The application page and the About page.
 
@@ -225,7 +225,7 @@ The timer sends the time and a signature of it, nothing else. The site answers w
 
 ## `cartoon_video_files`
 
-**What:** The films as video files to share on WhatsApp, offered on /tour and /join when they are in public/media. **Default:** on. **Needs:** Nothing beyond InfinityFree: each file stays under 10 MB.
+**What:** The animated films with voices, made from the story: they play on /tour and /join and can be shared on WhatsApp, when they are in public/media. **Default:** on. **Needs:** Nothing beyond InfinityFree: each file stays under 10 MB, so the tour comes in parts.
 
 **Fallback:** The films play on the pages, without files.
 

@@ -9,15 +9,17 @@ namespace SmartCircle\Application\Story;
  * Every scene takes over a card that an earlier scene handed on ('in' => 'out'); a unit test checks the whole chain.
  *
  * 'en' and 'ny' are [what happens, what this means for you]. The Chichewa is a draft for a fluent speaker to check.
- * 'short' is the line for the film's opening and for the reel.
+ * 'short' is the line for the film's opening and for the reel. 'talk' is what the people say: [who, en, ny, also in the reel].
  */
 final class Scenes
 {
     /** chapter => [title en, title ny, part of the chain] */
     public const CHAPTERS = [
+        'stuck' => ['Tadala is stuck', 'Tadala wasowa chochita', 'A'],
         'apply' => ['Two students apply', 'Ophunzira awiri alembetsa', 'A'],
         'again' => ['Not admitted this time', 'Osalandiridwa pa nthawi ino', 'B'],
         'first' => ['Alice’s first lesson', 'Phunziro loyamba la Alice', 'C'],
+        'help' => ['Tadala asks for help', 'Tadala apempha thandizo', 'C'],
         'write' => ['English, and learning offline', 'Chingerezi, ndi kuphunzira popanda intaneti', 'C'],
         'board' => ['The tutor’s board', 'Bolodi la mphunzitsi', 'D'],
         'partners' => ['The team and the partner teachers', 'Aphunzitsi othandiza', 'D'],
@@ -30,6 +32,7 @@ final class Scenes
     /** card key => [line 1, line 2, colour role, sign]: real things on the site, never a picture of an idea */
     public const CARDS = [
         'tour_link' => ['The tour', 'shared link', 'blue', 'link'],
+        'stuck' => ['Stuck', 'on three topics', 'amber', 'ask'],
         'applications' => ['2 applications', 'just sent', 'blue', 'form'],
         'quiz' => ['Entry quiz', 'answered', 'green', 'tick'],
         'decision' => ['Decision', 'by the tutor', 'blue', 'form'],
@@ -45,6 +48,11 @@ final class Scenes
         'drawing' => ['My drawing', 'in my answer', 'blue', 'pen'],
         'feedback' => ['Partly there', 'next step', 'amber', 'tick'],
         'recheck' => ['Re-check', 'answered', 'green', 'tick'],
+        'next_step' => ['Not yet', 'and one next step', 'amber', 'tick'],
+        'my_request' => ['My request', 'taught at school', 'blue', 'ask'],
+        'mole_lesson' => ['The lesson', 'I asked for', 'green', 'play'],
+        'got_it' => ['Got it', 'after trying again', 'green', 'tick'],
+        'proud' => ['Explained', 'to a classmate', 'green', 'star'],
         'booklet' => ['Booklet', 'saved on phone', 'green', 'book'],
         'words' => ['20 words', 'practised', 'pink', 'book'],
         'my_letter' => ['My letter', 'sent for marking', 'pink', 'letter'],
@@ -67,13 +75,23 @@ final class Scenes
     /** The first 15 seconds of the film. */
     public const OPENING = ['apply', 'decide', 'letter', 'board', 'balance', 'add'];
     /** The reel on /join, before the facts for parents and the end card. */
-    public const REEL = ['apply', 'letter', 'guardian', 'lesson', 'drawing', 'marking', 'not_yet', 'helped', 'guide'];
+    public const REEL = ['stuck', 'friend', 'apply', 'letter', 'guardian', 'not_yet', 'lesson', 'drawing', 'marking', 'ask_help', 'explain', 'got_it', 'helped', 'guide', 'shine'];
 
     /**
      * @var array<string, array{chapter: string, place: string, people: list<array{0: string, 1: string, 2: string}>, panel: string, in: string, also?: string, out: string,
-     *   en: array{0: string, 1: string}, ny: array{0: string, 1: string}, covers: list<string>, link?: array{0: string, 1: string}, short?: array{0: string, 1: string}}>
+     *   en: array{0: string, 1: string}, ny: array{0: string, 1: string}, covers: list<string>, link?: array{0: string, 1: string}, short?: array{0: string, 1: string}, talk?: list<array{0: string, 1: string, 2: string, 3: bool}>}>
      */
     public const ALL = [
+        'stuck' => ['chapter' => 'stuck', 'place' => 'home', 'people' => [['tadala', 'think', 'think']], 'panel' => 'worries', 'in' => 'tour_link', 'out' => 'stuck',
+            'en' => ['Tadala, in Form 3, works hard every evening. But moles in chemistry, quadratic equations and English tenses will not stay in her head.', 'Being stuck does not mean you are not clever. It is where learning starts.'],
+            'ny' => ['Tadala wa mu Form 3 amalimbikira madzulo aliwonse. Koma ma mole a mu Chemistry, ma quadratic equation ndi ma tense a Chingerezi sakumulowa.', 'Kusamvetsa sikutanthauza kuti ndinu wosazindikira. Ndi pamene kuphunzira kumayambira.'],
+            'short' => ['Tadala works hard, but three topics will not stay in.', 'Tadala amalimbikira, koma mitu itatu sikumulowa.'],
+            'talk' => [['tadala', 'I read it again and again. Why can’t I get this?', 'Ndawerenga mobwerezabwereza. Bwanji sindikumvetsa?', true]], 'covers' => ['struggle']],
+        'friend' => ['chapter' => 'stuck', 'place' => 'village', 'people' => [['alice', 'phone', 'glad'], ['tadala', 'think', 'calm']], 'panel' => 'found', 'in' => 'stuck', 'also' => 'tour_link', 'out' => 'tour_link',
+            'en' => ['On the way to school Alice sees that her friend is sad. Somebody has sent Alice a link: free lessons, and tutors who answer.', 'Telling one person that you are stuck is the first step.'],
+            'ny' => ['Popita kusukulu Alice aona kuti mnzake wakhumudwa. Alice walandira linki: maphunziro aulere, ndi aphunzitsi oyankha mafunso.', 'Kuuza munthu mmodzi kuti simukumvetsa ndi sitepe yoyamba.'],
+            'short' => ['Alice has found free lessons, and tutors who answer.', 'Alice wapeza maphunziro aulere, ndi aphunzitsi oyankha.'],
+            'talk' => [['alice', 'You are not alone. Look, here we can ask for help!', 'Suli wekha. Taona, apa tingapemphe thandizo!', true], ['tadala', 'Really? Then let us try.', 'Zoonadi? Tiyeni tiyese.', false]], 'covers' => ['struggle', 'sharing']],
         'apply' => ['chapter' => 'apply', 'place' => 'home', 'people' => [['alice', 'phone', 'smile'], ['tadala', 'phone', 'think']], 'panel' => 'form', 'in' => 'tour_link', 'out' => 'applications',
             'en' => ['Alice, in Form 1, and Tadala, in Form 3, fill in the form on a shared phone. An email address is a choice, not a must.', 'Applying is free and takes about 15 minutes.'],
             'ny' => ['Alice wa mu Form 1 ndi Tadala wa mu Form 3 alemba fomu pa foni imodzi. Imelo si yokakamiza.', 'Kulembetsa ndi kwaulere ndipo kumatenga mphindi 15.'],
@@ -131,6 +149,25 @@ final class Scenes
         'recheck' => ['chapter' => 'first', 'place' => 'home', 'people' => [['alice', 'phone', 'glad'], ['maupo', 'wave', 'smile']], 'panel' => 'recheck', 'in' => 'feedback', 'out' => 'recheck',
             'en' => ['Alice thinks one answer was right, and asks for a re-check within 7 days. Maupo looks again and explains the decision.', 'Asking “why?” is part of learning here.'],
             'ny' => ['Alice akuganiza kuti yankho lina linali lolondola, ndipo apempha kuti liwonedwenso pasanathe masiku 7. Maupo aliwonanso.', 'Kufunsa “chifukwa chiyani?” ndi mbali ya kuphunzira.'], 'covers' => ['marking']],
+        'lost' => ['chapter' => 'help', 'place' => 'home', 'people' => [['tadala', 'write', 'think']], 'panel' => 'try_one', 'in' => 'feedback', 'out' => 'next_step',
+            'en' => ['Tadala is in Form 4 now, and in electrolysis the moles are back. They are still hard, but she tries the exercise anyway. The answer comes back as “Not yet”, with one clear next step.', '“Not yet” is not the end. It tells you where to look.'],
+            'ny' => ['Tadala tsopano ali mu Form 4, ndipo mu electrolysis ma mole abweranso. Akumuvutabe, koma ayesa funso. Yankho libwera ndi “Not yet”, ndi malangizo amodzi omveka.', '“Not yet” si mapeto. Ikukuuzani pamene mungayang’ane.'],
+            'talk' => [['tadala', 'So I multiplied, but I should divide. Why?', 'Ndiye ndinachulukitsa, koma ndimayenera kugawa. Chifukwa chiyani?', false]], 'covers' => ['struggle', 'marking']],
+        'ask_help' => ['chapter' => 'help', 'place' => 'home', 'people' => [['tadala', 'phone', 'calm'], ['osman', 'phone', 'kind']], 'panel' => 'ask', 'in' => 'next_step', 'out' => 'my_request',
+            'en' => ['She does not give up, and she does not hide it. Her class has covered electrolysis, so she asks for that topic, and writes exactly where she gets lost. Osman’s phone rings.', 'Ask in your own words. No question is too small.'],
+            'ny' => ['Sakutaya mtima, ndipo sakubisa. Kalasi yake yaphunzira mutuwu, choncho aupempha, ndi kulemba pamene akusokonekera. Foni ya Osman ilira.', 'Funsani m’mawu anu. Palibe funso laling’ono.'],
+            'short' => ['Tadala gets her seat, and asks for help.', 'Tadala wapeza malo, ndipo apempha thandizo.'],
+            'talk' => [['tadala', 'Please help me. I get lost when grams become moles.', 'Chonde ndithandizeni. Ndimasokonekera magalamu akamasanduka ma mole.', true], ['osman', 'Thank you for asking, Tadala. We will make that lesson.', 'Zikomo pofunsa, Tadala. Tipanga phunziro limenelo.', false]], 'covers' => ['struggle', 'honesty']],
+        'explain' => ['chapter' => 'help', 'place' => 'lab', 'people' => [['taina', 'point', 'glad']], 'panel' => 'moles', 'in' => 'my_request', 'out' => 'mole_lesson',
+            'en' => ['Taina records a lesson for exactly that step: what one mole is, why we divide, and where bakers, chemists and fertiliser makers use it.', 'Every lesson says where you meet it in real life.'],
+            'ny' => ['Taina ajambula phunziro la pamenepo: mole ndi chiyani, chifukwa chiyani timagawa, ndi kumene ophika buledi ndi opanga feteleza amaigwiritsa ntchito.', 'Phunziro lililonse limanena kumene mungaligwiritse ntchito pa moyo.'],
+            'short' => ['Taina records a lesson for that very step.', 'Taina ajambula phunziro la pamenepo.'],
+            'talk' => [['taina', 'A mole is like a dozen: a number we count with. So divide the grams by the mass of one mole.', 'Mole ili ngati dazeni: nambala yowerengera. Choncho gawani magalamu ndi kulemera kwa mole imodzi.', true]], 'covers' => ['struggle', 'lesson_player']],
+        'got_it' => ['chapter' => 'help', 'place' => 'home', 'people' => [['tadala', 'cheer', 'glad']], 'panel' => 'solved', 'in' => 'mole_lesson', 'out' => 'got_it',
+            'en' => ['Tadala plays that part three times, tries again, and this time it says “Got it”. Then she opens quadratics in the free library, and tenses in the English pages, and learns them the same way.', 'Stop, go back, try again. Nobody is counting how often.'],
+            'ny' => ['Tadala abwereza gawolo katatu, ayesanso, ndipo tsopano pabwera “Got it”. Kenako atsegula ma quadratic mu laibulale yaulere ndi ma tense mu masamba a Chingerezi, ndi kuphunzira chimodzimodzi.', 'Imitsani, bwererani, yesaninso. Palibe amene akuwerengera.'],
+            'short' => ['She replays it, and tries again.', 'Abwereza, ndipo ayesanso.'],
+            'talk' => [['tadala', 'Twelve divided by twenty-four is half a mole. I get it! I get it!', 'Twelve kugawa ndi twenty-four ndi theka la mole. Ndamvetsa! Ndamvetsa!', true]], 'covers' => ['struggle', 'marking']],
         'offline' => ['chapter' => 'write', 'place' => 'bus', 'people' => [['alice', 'book', 'smile']], 'panel' => 'offline', 'in' => 'recheck', 'out' => 'booklet',
             'en' => ['On the bus there is no network. Alice reads her booklet and answers. “Waiting to send: 1” leaves when the internet is back.', 'Download once, learn all week.'],
             'ny' => ['M’basi mulibe netiweki. Alice awerenga kabuku kake ndi kuyankha. Mayankho amatumizidwa netiweki ikabwera.', 'Tsitsani kamodzi, phunzirani sabata yonse.'], 'covers' => ['offline', 'booklet']],
@@ -193,7 +230,12 @@ final class Scenes
         'story' => ['chapter' => 'helping', 'place' => 'campus', 'people' => [['angella', 'wave', 'glad'], ['alice', 'book', 'smile'], ['tadala', 'rest', 'smile']], 'panel' => 'story', 'in' => 'guide', 'out' => 'story',
             'en' => ['Angella tells where she started, what helped, and where she is now. Alice and Tadala read it when they like.', 'One true story helps more than ten speeches.'],
             'ny' => ['Angella afotokoza pamene anayambira, chimene chinamuthandiza, ndi pamene ali lero.', 'Nkhani imodzi yoona imathandiza kuposa malankhulidwe khumi.'], 'covers' => ['alumni_stories'], 'link' => ['/alumni-bridge', 'Read the stories']],
-        'share' => ['chapter' => 'helping', 'place' => 'village', 'people' => [['angella', 'phone', 'smile'], ['esau', 'wave', 'smile'], ['tasneem', 'wave', 'glad']], 'panel' => 'share', 'in' => 'story', 'out' => 'tour_link',
+        'shine' => ['chapter' => 'helping', 'place' => 'class', 'people' => [['tadala', 'point', 'glad'], ['alice', 'cheer', 'glad'], ['sokoloku', 'rest', 'kind']], 'panel' => 'proud', 'in' => 'got_it', 'out' => 'proud',
+            'en' => ['In class the teacher asks who can explain moles. Tadala’s hand is the first one up. She shows it on the board, and the whole class claps.', 'The one who was stuck can become the one who explains.'],
+            'ny' => ['M’kalasi aphunzitsi afunsa amene angafotokoze ma mole. Tadala ndi woyamba kukweza dzanja. Afotokoza pa bolodi, ndipo kalasi yonse iwomba m’manja.', 'Amene anasokonekera akhoza kukhala wofotokozera ena.'],
+            'short' => ['Now Tadala explains it to her class.', 'Tsopano Tadala afotokozera kalasi yake.'],
+            'talk' => [['tadala', 'I was stuck too. I asked for help. You can do it!', 'Inenso ndinasowa chochita. Ndinapempha thandizo. Inunso mungathe!', true]], 'covers' => ['struggle']],
+        'share' => ['chapter' => 'helping', 'place' => 'village', 'people' => [['angella', 'phone', 'smile'], ['esau', 'wave', 'smile'], ['tasneem', 'wave', 'glad']], 'panel' => 'share', 'in' => 'story', 'also' => 'proud', 'out' => 'tour_link',
             'en' => ['They send this tour to friends and younger cousins. Somewhere a student opens it on a shared phone, and the circle begins again.', 'Who could you send it to?'],
             'ny' => ['Atumiza ulendowu kwa anzawo ndi abale awo. Kwinakwake wophunzira atsegula pa foni yobwereka, ndipo zimayambiranso.', 'Inuyo mungatumizire ndani?'], 'covers' => ['sharing'], 'link' => ['/apply', 'Start here']],
     ];

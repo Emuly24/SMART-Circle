@@ -9,6 +9,7 @@ final class Coverage
 {
     /** @var array<string, string> */
     public const MUST_SHOW = [
+        'struggle' => 'A student who is stuck, asks for help, tries again and ends up glad',
         'application' => 'Applying, with the message that fits whether an email was given',
         'decision' => 'Admission letters, and a kind letter that says what a student keeps',
         'guardian' => 'The guardian’s ready-made message and two-tap confirmation',

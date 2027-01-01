@@ -15,6 +15,8 @@ One story explains SMART Circle everywhere: on `/tour`, on `/join`, on empty pag
 ## Rules
 
 - **One chain.** Every scene takes a card that an earlier scene handed on, and the last one leads back to the first. Cards show real things on the site.
+- **Tadala's road.** She is stuck, tells a friend, asks for help in her own words, gets a lesson for exactly that step, tries again, and explains it to her class.
+  She looks worried or puzzled, never ashamed, and nobody laughs at her.
 - **Alumni are helped first.** They guide students only after they have settled in.
 - **Nothing is missing.** A test fails when a point of `Coverage` is shown by no scene.
 - **Nothing the site does not have.** Fingerprint unlock and the phone apps join the story when they exist.
@@ -25,24 +27,38 @@ One story explains SMART Circle everywhere: on `/tour`, on `/join`, on empty pag
 
 Edit the lists, then run `php tools/build-characters.php`. It checks the story and writes the two sheets again. `tools/build_videos.sh --dry-run` only checks (CI does this).
 
-## Video files
+## The animated films
 
-Only on a developer's computer, with PHP, Node with Playwright, and FFmpeg:
+The films tell the same story as the pages, but everyone walks, talks, blinks and points, and the screens draw themselves. Nothing in them is a still
+picture. They are made only on a developer's computer, with PHP, Node with Playwright, and FFmpeg; no running site is needed:
 
 ```
-BASE_URL=http://127.0.0.1:8100 EXPORT=1 tools/build_videos.sh                 # all four files
-BASE_URL=http://127.0.0.1:8100 EXPORT=1 tools/build_videos.sh join:9x16:ny    # one: film, format, language
+SITE=https://example.org EXPORT=1 tools/build_videos.sh                    # all four films
+SITE=https://example.org EXPORT=1 tools/build_videos.sh join:9x16          # one: film, format
+SITE=https://example.org EXPORT=1 ONLY=40-64 OUT=/tmp/look tools/build_videos.sh join:9x16   # only these seconds, to look at a change
 ```
 
-The address on the last card and in its code is the `app.url` of the site you point at, so set that to the real address. The film is a clock over the page: every run
-gives the same pictures. The files go to `public/media/`, with subtitles (`.srt`, `.vtt`) and a poster. `/tour` and `/join` offer each file they find there.
+| What | Where |
+|---|---|
+| The words, who says them (`talk`), and the order | `Scenes.php`, read through `tools/film-script.php` |
+| The people: joints, poses, faces, mouths | `tools/film/rig.js` |
+| Rooms, country, things | `tools/film/places.js` |
+| Who does what in each scene (`DIRECTION`), the camera, words on the picture | `tools/film/film.js` |
+| Voices, and how names are said | `tools/film-voice.py` |
+| Music and effects, made by calculation | `tools/film-sound.py` |
+| Pictures, sound and files put together | `tools/build-videos.mjs` |
 
-**The voice.** English films have a narrator who reads the words of each scene; a scene waits until its sentence is finished. Tell the builder where the voice is:
+A new scene needs an entry in `DIRECTION`; a test fails without one. Every picture depends on the time alone, so each run gives the same film.
+
+**Files.** They go to `public/media/`: the film, its words (`.srt`, `.vtt`), a poster, and a small `.json` that says which chapters are in which part. The host
+takes files up to 10 MB, so the tour is cut into parts where a chapter ends; the whole tour in one piece stays in `storage/cache/films/whole/`, for YouTube or
+Facebook. `/tour` and `/join` play the parts they find and offer them for download. Without files the pages play the story themselves, in words.
+The short film is shorter than 90 seconds, so that it fits a WhatsApp status.
+
+**Voices.** Each person has a voice and the mouth follows it; a scene waits until its sentence is finished. Tell the builder where the voices are:
 `VOICE_MODEL=folder VOICE_PYTHON=python3`. The folder holds `model.onnx` and `voices.npz` of Kokoro-82M (Apache-2.0, free to use and share), and Python needs
-`kokoro-onnx` and `soundfile`. Without these settings the films are silent. How names and Chichewa words are said stands at the top of `tools/film-voice.py`. There is no
-natural Chichewa voice, so the Chichewa films stay silent until a person records them. It is a computer voice: say so when somebody asks who is speaking.
-
-Each must stay under 10 MB. Share them on WhatsApp or YouTube; the pages themselves play the film without downloading a video.
+`kokoro-onnx`, `soundfile` and `numpy`. Without these settings the films are silent. There is no natural Chichewa voice, so Chichewa films (`join:9x16:ny`) stay
+silent until people record them, and the site does not ship them. These are computer voices: say so when somebody asks who is speaking.
 
 ## Practice accounts
 

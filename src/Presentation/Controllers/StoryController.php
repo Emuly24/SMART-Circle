@@ -17,10 +17,10 @@ use SmartCircle\Support\QrCode;
 /** The story of SMART Circle: the tour, the short film for new students and parents, and the map on one page. */
 final class StoryController
 {
-    /** Films that tools/build_videos.sh made, offered when the file is there: name => [file, label en, label ny] */
+    /** Films that tools/build_videos.sh made, offered when they are there: name => [file without ending, label en, label ny]. The first one plays on the page. */
     private const FILMS = [
-        'tour' => [['tour/smartcircle-tour-16x9.mp4', 'Wide, for a computer or projector', 'Yotambalala, ya kompyuta'], ['tour/smartcircle-tour-9x16.mp4', 'Tall, for WhatsApp', 'Yaitali, ya WhatsApp']],
-        'join' => [['reel/smartcircle-join-9x16.mp4', 'Tall, for WhatsApp status', 'Yaitali, ya WhatsApp status'], ['reel/smartcircle-join-1x1.mp4', 'Square, for posts', 'Yofanana mbali zonse']],
+        'tour' => [['tour/smartcircle-tour-16x9', 'Wide, for a computer or projector', 'Yotambalala, ya kompyuta'], ['tour/smartcircle-tour-9x16', 'Tall, for WhatsApp', 'Yaitali, ya WhatsApp']],
+        'join' => [['reel/smartcircle-join-9x16', 'Tall, for WhatsApp status', 'Yaitali, ya WhatsApp status'], ['reel/smartcircle-join-1x1', 'Square, for posts', 'Yofanana mbali zonse']],
     ];
 
     public function __construct(
@@ -40,7 +40,7 @@ final class StoryController
 
     public function join(Request $request): Response
     {
-        return $this->page($request, 'join', ['title' => 'Join SMART Circle', 'description' => 'Free lessons for Form 1–4 students in Malawi, in under a minute: how to join, and what parents should know.'], 'join_cartoon');
+        return $this->page($request, 'join', ['title' => 'Join SMART Circle', 'description' => 'Free lessons for Form 1–4 students in Malawi, in a minute and a half: how to join, and what parents should know.'], 'join_cartoon');
     }
 
     /** The whole chain on one page, to print. */
@@ -73,9 +73,9 @@ final class StoryController
         $lang = $request->query('lang') === 'ny' ? 'ny' : 'en';
         $films = [];
         foreach ($this->features->on('cartoon_video_files') ? self::FILMS[$name] : [] as [$file, $en, $ny]) {
-            $path = $this->publicDir . '/media/' . $file;
-            if (is_file($path)) {
-                $films[] = ['href' => '/media/' . $file, 'label' => $lang === 'ny' ? $ny : $en, 'mb' => max(.1, round((int) filesize($path) / 1048576, 1))];
+            $parts = $this->parts($file, $lang === 'ny' ? 1 : 0);
+            if ($parts !== []) {
+                $films[] = ['label' => $lang === 'ny' ? $ny : $en, 'parts' => $parts];
             }
         }
 
@@ -85,6 +85,32 @@ final class StoryController
             'qr' => QrCode::path($this->home() . '/join'), 'qrSize' => count(QrCode::matrix($this->home() . '/join')),
             'site' => (string) preg_replace('#^https?://#', '', $this->home()), 'joinOn' => $this->features->on('join_page'), 'tourOn' => $this->features->on('tour_page'),
         ]));
+    }
+
+    /**
+     * The files of one film. The host takes files up to 10 MB, so a long film comes in parts that end where a chapter ends.
+     *
+     * @return list<array{href: string, poster: string, words: string, mb: float, minutes: string, chapters: string}>
+     */
+    private function parts(string $file, int $words): array
+    {
+        $base = $this->publicDir . '/media/' . $file;
+        $list = is_file($base . '.json') ? json_decode((string) file_get_contents($base . '.json'), true) : null;
+        $parts = [];
+        foreach (is_array($list) ? (array) ($list['parts'] ?? []) : [] as $p) {
+            $name = is_array($p) ? (string) ($p['file'] ?? '') : '';
+            $path = dirname($base) . '/' . $name;
+            if (preg_match('/^[a-z0-9-]+$/', $name) !== 1 || !is_file($path . '.mp4')) {
+                return []; // a film with a hole in it is not offered
+            }
+            $size = (int) filesize($path . '.mp4');
+            $url = '/media/' . dirname($file) . '/' . $name;
+            $seconds = (int) ($p['seconds'] ?? 0);
+            $titles = array_map(static fn (mixed $c): string => Scenes::CHAPTERS[(string) $c][$words] ?? '', (array) ($p['chapters'] ?? []));
+            $parts[] = ['href' => "$url.mp4?v=$size", 'poster' => "$url.jpg?v=$size", 'words' => "$url.vtt?v=$size", 'mb' => max(.1, round($size / 1048576, 1)), 'minutes' => sprintf('%d:%02d', intdiv($seconds, 60), $seconds % 60), 'chapters' => implode(' · ', array_filter($titles))];
+        }
+
+        return $parts;
     }
 
     private function mapHtml(): string

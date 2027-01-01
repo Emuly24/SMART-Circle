@@ -179,7 +179,7 @@ return [
         ],
         'join_page' => [
             'default'  => true,
-            'what'     => 'The page for new students and parents at /join: a film of under a minute, how to join, and the facts.',
+            'what'     => 'The page for new students and parents at /join: a film of a minute and a half, how to join, and the facts.',
             'needs'    => 'Nothing beyond InfinityFree.',
             'fallback' => 'The application page and the About page.',
         ],
@@ -191,9 +191,9 @@ return [
         ],
         'cartoon_video_files' => [
             'default'  => true,
-            'what'     => 'The films as video files to share on WhatsApp, offered on /tour and /join when they are in public/media.',
-            'needs'    => 'Nothing beyond InfinityFree: each file stays under 10 MB.',
-            'fallback' => 'The films play on the pages, without files.',
+            'what'     => 'The animated films with voices, made from the story: they play on /tour and /join and can be shared on WhatsApp, when they are in public/media.',
+            'needs'    => 'Nothing beyond InfinityFree: each file stays under 10 MB, so the tour comes in parts.',
+            'fallback' => 'The pages play the same story themselves, with words instead of voices.',
         ],
         'cartoon_video_export' => [
             'default'  => false,

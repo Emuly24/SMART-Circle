@@ -22,6 +22,8 @@ RewriteRule ^ index.php [L,QSA]
 </IfModule>
 <IfModule mod_mime.c>
     AddType font/woff2 .woff2
+    AddType video/mp4 .mp4
+    AddType text/vtt .vtt
     AddType application/manifest+json .webmanifest
 </IfModule>
 
