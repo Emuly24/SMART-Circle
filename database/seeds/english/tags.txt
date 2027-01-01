@@ -1,0 +1,96 @@
+# sentence | tag | wrong tags | rule   (group lines begin with ##)
+## With "be" and "have"
+It is hot today|isn't it|doesn't it, is it, hasn't it|The sentence has "is", so the tag uses "is" and turns negative.
+You are in Form 2|aren't you|isn't it, are you, don't you|The sentence has "are", so the tag uses "are" and turns negative.
+They are not ready|are they|aren't they, do they, have they|A negative sentence takes a positive tag.
+Tamanda is your sister|isn't she|is she, doesn't she, isn't it|Change the name to a pronoun: Tamanda becomes "she".
+The roads were muddy|weren't they|didn't they, were they, aren't they|"Were" is repeated, and "the roads" becomes "they".
+It was not your fault|was it|wasn't it, did it, is it|A negative sentence takes a positive tag.
+Mr Phiri was late|wasn't he|didn't he, was he, isn't he|"Was" is repeated, and the man becomes "he".
+This book is yours|isn't it|isn't this, doesn't it, is it|"This" and "that" become "it" in the tag.
+Those are your shoes|aren't they|aren't those, isn't it, are they|"These" and "those" become "they" in the tag.
+That was a good lesson|wasn't it|wasn't that, didn't it, was it|"That" becomes "it" in the tag.
+You have got a pen|haven't you|don't you, have you, aren't you|"Have got" uses "have" in the tag.
+She has got two brothers|hasn't she|doesn't she, has she, isn't she|"Has got" uses "has" in the tag.
+You have a pen|don't you|aren't you, do you, isn't it|When "have" is the main verb and means "own", we usually use "do".
+They had lunch at noon|didn't they|weren't they, did they, wasn't it|"Had lunch" is a main verb in the past, so the tag uses "did".
+Nsima is made from maize|isn't it|doesn't it, is it, aren't they|In the passive, repeat the form of "be".
+The letters were posted|weren't they|didn't they, were they, aren't they|In the passive, repeat the form of "be".
+## "I am" and "let's"
+I am late|aren't I|amn't I, am I, don't I|"I am" is special. Its tag is "aren't I".
+I am next|aren't I|am not I, am I, isn't it|"I am" is special. Its tag is "aren't I".
+I am your friend|aren't I|don't I, am I, isn't it|"I am" is special. Its tag is "aren't I".
+I am not late|am I|aren't I, do I, is it|"I am not" has the normal tag "am I".
+I am not in your group|am I|aren't I, do I, was I|"I am not" has the normal tag "am I".
+Let's go home|shall we|will we, don't we, let us|"Let's" always takes "shall we".
+Let's play football|shall we|don't we, will you, do we|"Let's" always takes "shall we".
+Let's not argue|shall we|will you, don't we, do we|"Let's not" also takes "shall we".
+Let's start the meeting|shall we|will we, aren't we, do we|"Let's" always takes "shall we".
+Let us help you|will you|shall we, do we, don't you|Here "let us" means "allow us", so the tag asks the other person: "will you?"
+## Orders and requests
+Open the window|will you|do you, are you, isn't it|An order takes "will you", "would you" or "could you".
+Close the door, please|will you|do you, shall we, don't you|An order takes "will you", "would you" or "could you".
+Pass me the salt|will you|do you, shall we, aren't you|An order takes "will you", "would you" or "could you".
+Don't be late|will you|do you, won't you, are you|A negative order takes "will you".
+Don't forget your books|will you|do you, don't you, shall we|A negative order takes "will you".
+Don't touch that wire|will you|do you, won't you, shall we|A negative order takes "will you".
+Have a seat|won't you|haven't you, don't you, shall we|A kind invitation takes "won't you".
+Come in|won't you|don't you, aren't you, shall we|A kind invitation takes "won't you".
+Take care of yourself|won't you|don't you, shall we, aren't you|A kind wish takes "won't you".
+Be quiet|will you|are you, do you, shall we|An order takes "will you", "would you" or "could you".
+## "There is" and "there are"
+There is a clinic near here|isn't there|isn't it, is there, doesn't it|Keep the word "there" in the tag.
+There are forty pupils|aren't there|aren't they, are there, isn't it|Keep the word "there" in the tag.
+There was a storm last night|wasn't there|wasn't it, was there, didn't it|Keep the word "there" in the tag.
+There is no water|is there|isn't there, isn't it, does it|"No" makes the sentence negative, so the tag is positive.
+There were no buses|were there|weren't there, were they, did they|"No" makes the sentence negative, so the tag is positive.
+There has been a mistake|hasn't there|hasn't it, has there, isn't there|"There has been" takes "hasn't there".
+There will be a test|won't there|won't it, will there, isn't there|Repeat "will" and keep "there".
+There isn't any sugar|is there|isn't there, is it, does it|A negative sentence takes a positive tag.
+## Nobody, everyone and something
+Nobody came|did they|didn't they, did he not, did it|"Nobody" is negative, so the tag is positive. It becomes "they".
+No one knows the answer|do they|don't they, does it, doesn't he|"No one" is negative, so the tag is positive. It becomes "they".
+Nobody is at home|are they|aren't they, is it, isn't he|"Nobody" becomes "they", so "is" changes to "are".
+Everyone passed|didn't they|did they, didn't it, hasn't he|"Everyone" becomes "they" in the tag.
+Everybody is here|aren't they|isn't it, are they, isn't there|"Everybody" becomes "they", so "is" changes to "are".
+Everyone has a book|don't they|hasn't it, do they, isn't it|"Everyone" becomes "they", and "has" is the main verb here.
+Someone has taken my pen|haven't they|hasn't it, have they, didn't he|"Someone" becomes "they", so "has" changes to "have".
+Somebody called|didn't they|did they, didn't it, wasn't it|"Somebody" becomes "they" in the tag.
+Anybody can join|can't they|can they, can't it, don't they|"Anybody" becomes "they" in the tag.
+Nothing happened|did it|didn't it, did they, was it|"Nothing" is negative and becomes "it".
+Nothing is impossible|is it|isn't it, are they, does it|"Nothing" is negative and becomes "it".
+Everything is ready|isn't it|aren't they, is it, doesn't it|"Everything" becomes "it".
+Something smells good|doesn't it|does it, don't they, isn't it|"Something" becomes "it".
+## Never, hardly, seldom and few
+She never tells lies|does she|doesn't she, is she, has she|"Never" makes the sentence negative, so the tag is positive.
+You have never been to Karonga|have you|haven't you, did you, are you|"Never" makes the sentence negative, so the tag is positive.
+He hardly speaks|does he|doesn't he, is he, has he|"Hardly" means "almost not", so the tag is positive.
+They seldom visit us|do they|don't they, are they, did they|"Seldom" means "not often", so the tag is positive.
+It rarely rains in August|does it|doesn't it, is it, isn't it|"Rarely" means "not often", so the tag is positive.
+We scarcely had time|did we|didn't we, hadn't we, are we|"Scarcely" means "almost not", so the tag is positive.
+Few people know this|do they|don't they, does it, are they|"Few" means "not many", so the tag is positive.
+A few people know this|don't they|do they, doesn't it, aren't they|"A few" means "some", so the sentence is positive.
+Little was said|was it|wasn't it, did it, is it|"Little" means "not much", so the tag is positive.
+You could barely see him|could you|couldn't you, did you, can you|"Barely" means "almost not", so the tag is positive.
+Neither of them came|did they|didn't they, did it, weren't they|"Neither" is negative, so the tag is positive.
+## Used to, had better, would rather and others
+You used to live in Mzuzu|didn't you|usedn't it, did you, don't you|"Used to" is a past form, so the tag uses "did".
+She used to sing|didn't she|did she, doesn't she, wasn't she|"Used to" is a past form, so the tag uses "did".
+We had better hurry|hadn't we|didn't we, had we, shouldn't it|"Had better" uses "had" in the tag.
+You'd better see a doctor|hadn't you|wouldn't you, had you, didn't you|Here "'d" means "had".
+He'd rather stay|wouldn't he|hadn't he, would he, didn't he|Here "'d" means "would".
+You'd like some tea|wouldn't you|hadn't you, would you, don't you|Here "'d" means "would".
+She'd finished before noon|hadn't she|wouldn't she, had she, didn't she|Here "'d" means "had", because "finished" is a past participle.
+He's finished the work|hasn't he|isn't he, has he, doesn't he|Here "'s" means "has", because "finished" follows it.
+He's working now|isn't he|hasn't he, is he, doesn't he|Here "'s" means "is", because an -ing form follows it.
+We have to pay|don't we|haven't we, do we, aren't we|"Have to" uses "do" in the tag.
+He has to leave early|doesn't he|hasn't he, does he, isn't he|"Has to" uses "does" in the tag.
+They ought to help|shouldn't they|don't they, should they, aren't they|"Ought to" usually takes "shouldn't".
+## "I think" and two-part sentences
+I think she is right|isn't she|don't I, is she, doesn't she|After "I think", the tag follows the second part.
+I don't think he will come|will he|do I, won't he, doesn't he|The "not" belongs to the second part, so the tag is positive.
+I believe they won|didn't they|don't I, did they, weren't they|After "I believe", the tag follows the second part.
+I suppose you are tired|aren't you|don't I, are you, don't you|After "I suppose", the tag follows the second part.
+I don't suppose you have change|do you|don't you, do I, have I|The "not" belongs to the second part, so the tag is positive.
+She said she was ill|didn't she|wasn't she, did she, isn't she|With other people, the tag follows the first verb: "said".
+If it rains, we will stay|won't we|doesn't it, will we, isn't it|The tag follows the main part: "we will stay".

@@ -33,6 +33,12 @@ return [
             'needs'    => 'Nothing on the server except a little more space in the database (up to about 500 KB for a very full drawing).',
             'fallback' => 'Only the picture is kept: opening a drawing again means drawing on top of it.',
         ],
+        'english_corpus_edge' => [
+            'default'  => false,
+            'what'     => 'A content delivery network keeps the files of the English word lists for the playground close to the students.',
+            'needs'    => 'A domain behind a CDN that obeys Cache-Control, such as the free plan of Cloudflare (needs a domain of your own).',
+            'fallback' => 'The site sends the files itself. Each is about 20 KB, and a device that has one only asks whether it changed.',
+        ],
         'turnstile' => [
             'default'  => false,
             'what'     => 'Cloudflare Turnstile check on public forms, on top of the built-in spam protection.',

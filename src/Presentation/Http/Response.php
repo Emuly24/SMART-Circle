@@ -90,6 +90,12 @@ final class Response
         if (!headers_sent()) {
             header_remove('X-Powered-By'); // never advertise the PHP version
             http_response_code($this->status);
+            if (str_starts_with($this->headers['Cache-Control'] ?? '', 'public') && $this->cookies === []) {
+                // Shared caches may keep this: it carries nobody's session, and PHP's own "do not cache" headers go.
+                header_remove('Set-Cookie');
+                header_remove('Pragma');
+                header_remove('Expires');
+            }
             foreach ($this->headers as $name => $value) {
                 header($name . ': ' . $value);
             }

@@ -36,6 +36,7 @@ src/Data/          Database, session handler, migrator, Repositories/
 src/Support/       Cross-cutting helpers (Config, Logger, PhoneNumber, e())
 config/            app.php (defaults), bootstrap.php (autoload + config)
 database/migrations/  NNNN_name.sql, applied in order by the web installer / admin page
+database/english/     Word lists of the English section, written by tools/build-english.php (docs/english.md)
 storage/           logs, uploads, cache, sessions (pre-install) — never web-reachable
 tests/             PHPUnit (dev only, never deployed)
 brand/             Logo sources, PNG exports, brand guide

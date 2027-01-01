@@ -95,6 +95,7 @@ jobs:
             node_modules/**
             tests/**
             tools/**
+            database/seeds/english/**
             brand/**
             docs/**
             .phpunit.cache/**

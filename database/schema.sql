@@ -3035,11 +3035,44 @@ CREATE TABLE answer_feedback_layers (
 ALTER TABLE entry_quiz_questions
     ADD COLUMN allow_drawing TINYINT(1) NOT NULL DEFAULT 0 COMMENT 'Applicants may show their working';
 
+-- ---------------------------------------------------------------------
+-- Migration 0038_english
+-- ---------------------------------------------------------------------
+-- SMART Circle v2: the English word lists. The words themselves are files in database/english (built by tools/build-english.php),
+-- not rows, so that they cost the database nothing. Here are only the tutor's corrections to them, and the summary a student
+-- chooses to save. What someone reads or answers in the playground stays on their own device.
+
+CREATE TABLE english_fixes (
+    topic      VARCHAR(30)        NOT NULL,
+    entry_id   SMALLINT UNSIGNED  NOT NULL COMMENT 'The number of the entry in its list',
+    hidden     TINYINT(1)         NULL COMMENT '1 = not shown, 0 = shown though the list holds it back, NULL = as in the list',
+    term       VARCHAR(200)       NULL COMMENT 'NULL = as in the list; the same for the next three',
+    meaning    VARCHAR(500)       NULL,
+    example    VARCHAR(500)       NULL,
+    note       VARCHAR(500)       NULL,
+    user_id    INT UNSIGNED       NULL,
+    updated_at DATETIME           NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    PRIMARY KEY (topic, entry_id),
+    CONSTRAINT fk_english_fixes_user FOREIGN KEY (user_id) REFERENCES users (id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE english_progress (
+    user_id    INT UNSIGNED       NOT NULL,
+    topic      VARCHAR(30)        NOT NULL,
+    words_read SMALLINT UNSIGNED  NOT NULL DEFAULT 0,
+    answered   MEDIUMINT UNSIGNED NOT NULL DEFAULT 0 COMMENT 'Playground questions answered',
+    got_it     MEDIUMINT UNSIGNED NOT NULL DEFAULT 0,
+    partly     MEDIUMINT UNSIGNED NOT NULL DEFAULT 0,
+    updated_at DATETIME           NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    PRIMARY KEY (user_id, topic),
+    CONSTRAINT fk_english_progress_user FOREIGN KEY (user_id) REFERENCES users (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- Record the migrations above as applied.
 CREATE TABLE IF NOT EXISTS schema_migrations (
     version    VARCHAR(100) NOT NULL PRIMARY KEY,
     applied_at DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures'), ('0032_question_sections'), ('0033_entry_quiz'), ('0034_quiz_drafts'), ('0035_lesson_moments'), ('0036_philosophy_passage'), ('0037_student_drawings');
+INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures'), ('0032_question_sections'), ('0033_entry_quiz'), ('0034_quiz_drafts'), ('0035_lesson_moments'), ('0036_philosophy_passage'), ('0037_student_drawings'), ('0038_english');
 
 SET FOREIGN_KEY_CHECKS = 1;

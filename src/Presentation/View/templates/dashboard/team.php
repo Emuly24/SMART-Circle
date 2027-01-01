@@ -15,6 +15,7 @@ $names = \SmartCircle\Support\Subjects::NAMES;
             <a class="tile tile--link" href="/studio/notes"><h2>Notes &amp; slides</h2><p>Write notes or slides with checkpoint exercises.</p><span class="tag tag--ready">Open</span></a>
             <a class="tile tile--link" href="/studio/questions"><h2>Question bank</h2><p>Questions for tests, assignments and checkpoints.</p><span class="tag tag--ready">Open</span></a>
             <a class="tile tile--link" href="/studio/assessments"><h2>Exams &amp; assignments</h2><p>Build and publish them in your subjects.</p><span class="tag tag--ready">Open</span></a>
+            <?php if ($ctx->canTeach('english')): ?><a class="tile tile--link" href="/studio/english"><h2>English words</h2><p>Check and correct the word lists.</p><span class="tag tag--ready">Open</span></a><?php endif; ?>
             <a class="tile tile--link" href="/studio/marking"><h2>Marking</h2><p>Encouraging marks and feedback, and re-check requests.</p><span class="tag tag--ready">Mark</span></a>
             <a class="tile tile--link" href="/studio/asked"><h2>Students’ questions</h2><p>What students asked about an exact moment of a lesson or part of the notes.</p><span class="tag tag--ready">Answer</span></a>
             <a class="tile tile--link" href="/studio/requests"><h2>Topic requests</h2><p>What students in your subjects are asking for.</p><span class="tag tag--ready">See</span></a>

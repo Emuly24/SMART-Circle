@@ -36,6 +36,19 @@ tutor's writing. Turn it off if `storage/` runs out of space: `'features' => ['s
 **Fallback:** only the picture is kept. Opening a drawing again means drawing on top of it. Turn it off if the database comes near the
 host's limit: `'features' => ['student_canvas_vector' => false],`.
 
+## `english_corpus_edge`
+
+**What:** the files of the English word lists (`/english/{topic}/data/{n}`, 100 words each) may be kept by a shared cache, so that the
+playground loads from a server near the student and costs the site no hits. **Default:** off. **Needs:** a domain of your own behind a
+CDN that obeys `Cache-Control`, for example the free plan of Cloudflare.
+
+**Fallback:** PHP sends the files with an `ETag`. A device keeps what it has loaded and only asks whether it changed (an answer of a few
+bytes). Each round of practice needs at most six files.
+
+**Turning it on:** add `'features' => ['english_corpus_edge' => true],` to `/secrets.php`, and let the CDN cache the path
+`/english/*/data/*`. A correction to a word then reaches everybody within an hour on devices, and at once when you purge the CDN
+(otherwise within a week).
+
 ## `turnstile`
 
 **What:** Cloudflare Turnstile checks that a person, not a program, is filling in a public form. **Default:** off.

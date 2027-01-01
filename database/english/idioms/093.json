@@ -1,0 +1,18 @@
+[
+{"i":9201,"t":"you're the doctor","m":"I will do what you say","x":"\"Take this road.\" \"**You're the doctor**.\"","g":24},
+{"i":9202,"t":"you're welcome","m":"a reply to thanks","x":"\"Thank you!\" \"**You're welcome**.\"","g":24,"k":"welcome"},
+{"i":9203,"t":"if you've seen one, you've seen them all","m":"they are all the same","x":"I do not visit malls. **If you've seen one, you've seen them all**.","g":24,"k":"seen"},
+{"i":9204,"t":"young at heart","m":"old but with youthful feelings","x":"Grandfather is **young at heart**.","g":24,"k":"heart"},
+{"i":9205,"t":"yours truly","m":"me (humorous)","x":"Who washed the plates? **Yours truly**!","g":24},
+{"i":9206,"t":"not be yourself","m":"not feel or act normally","x":"You are **not yourself** today.","g":24,"k":"yourself"},
+{"i":9207,"t":"youth is wasted on the young","m":"children do not value being young","x":"Grandpa watched us and said, \"**Youth is wasted on the young**.\"","g":24},
+{"i":9208,"t":"from A to Z","m":"completely, every part","x":"She knows this book **from A to Z**.","g":25},
+{"i":9209,"t":"zero hour","m":"the time when something important starts","x":"**Zero hour** is six o'clock.","g":25,"k":"hour"},
+{"i":9210,"t":"a zero-sum game","m":"a situation where one gains only if another loses","x":"Trade is not **a zero-sum game**.","g":25,"k":"game"},
+{"i":9211,"t":"from zero to hero","m":"suddenly successful","x":"One goal took him **from zero to hero**.","g":25},
+{"i":9212,"t":"zero tolerance","m":"no bad act is allowed","x":"The school has **zero tolerance** of bullying.","g":25},
+{"i":9213,"t":"zip it","m":"be quiet","x":"\"**Zip it**!\" said my sister.","g":25},
+{"i":9214,"t":"zip your lip","m":"be quiet","x":"**Zip your lip** and listen.","g":25,"k":"lip"},
+{"i":9215,"t":"in the zone","m":"completely focused","x":"When she runs, she is **in the zone**.","g":25},
+{"i":9216,"t":"like a zoo","m":"noisy and disorganised","x":"The classroom was **like a zoo**.","g":25}
+]

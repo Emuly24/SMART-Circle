@@ -26,6 +26,7 @@ use SmartCircle\Presentation\Middleware\RequireGuestTeacher;
 use SmartCircle\Data\Repositories\GuestRepository;
 use SmartCircle\Application\Partners\GuestTeacherService;
 use SmartCircle\Presentation\Controllers\DrawingController;
+use SmartCircle\Presentation\Controllers\EnglishController;
 use SmartCircle\Presentation\Controllers\EngagementController;
 use SmartCircle\Data\Repositories\TemplateRepository;
 use SmartCircle\Data\Repositories\EngagementRepository;
@@ -63,6 +64,7 @@ use SmartCircle\Application\Reviews\NoteReviewService;
 use SmartCircle\Application\Auth\AuthService;
 use SmartCircle\Application\Calendar\CalendarService;
 use SmartCircle\Application\Calendar\RevisionMode;
+use SmartCircle\Application\English\EnglishService;
 use SmartCircle\Application\Grades\GradeService;
 use SmartCircle\Application\Guardians\GuardianService;
 use SmartCircle\Application\Members\MemberRemovalService;
@@ -103,6 +105,7 @@ use SmartCircle\Data\Repositories\QuestionRepository;
 use SmartCircle\Data\Repositories\QuestionSectionRepository;
 use SmartCircle\Data\Repositories\SubmissionRepository;
 use SmartCircle\Data\Repositories\AccessRepository;
+use SmartCircle\Data\EnglishCorpus;
 use SmartCircle\Data\Repositories\AuditLogRepository;
 use SmartCircle\Data\Repositories\BackupRepository;
 use SmartCircle\Data\Repositories\PracticeRepository;
@@ -134,6 +137,7 @@ use SmartCircle\Data\Repositories\SchoolRepository;
 use SmartCircle\Data\Repositories\TextbookRepository;
 use SmartCircle\Data\Repositories\DocumentRepository;
 use SmartCircle\Data\Repositories\DrawingRepository;
+use SmartCircle\Data\Repositories\EnglishRepository;
 use SmartCircle\Data\Repositories\EntryQuizRepository;
 use SmartCircle\Data\Repositories\IntakeRepository;
 use SmartCircle\Data\Repositories\StudentRepository;
@@ -510,7 +514,7 @@ final class App
         $calendarCtl = new CalendarController($calendarService, $partnerService, $this->context, $this->session, $this->view);
         $messageService = new MessageService(new MessageRepository($db), $this->notifications($db), $accessService->allStudents(...));
         $supportService = new SupportService(new MessageRepository($db), $messageService, $this->notifications($db));
-        $overviewService = new StudentOverviewService(new OverviewRepository($db), $gradeService, $calendarService);
+        $overviewService = new StudentOverviewService(new OverviewRepository($db), $gradeService, $calendarService, new EnglishRepository($db));
         $messagesCtl = new MessageController($messageService, $this->context, $this->session, $this->view);
         $supportCtl = new SupportController($supportService, $overviewService, $this->context, $this->session, $this->view);
         $studentsCtl = new StudentsController($overviewService, $this->context, $this->session, $this->view);
@@ -584,6 +588,8 @@ final class App
         $reviewCtl = new ReviewController($noteReviews, $this->context, $this->session, $this->view, $lessonReviews);
         $libraryService = new LibraryService(new LibraryRepository($db), $this->storage(''));
         $libraryCtl = new LibraryController($libraryService, $this->view, $this->config->string('app.url'), $noteReviews, $this->context);
+        $englishService = new EnglishService(new EnglishCorpus(dirname(__DIR__, 2) . '/database/english'), new EnglishRepository($db));
+        $englishCtl = new EnglishController($englishService, $this->context, $this->session, $this->view, $this->features->on('english_corpus_edge'));
         $studioLibrary = new StudioLibraryController($libraryService, $this->session);
         $board = new BoardController($noteService, $this->context, $this->view, new RateLimiter(new RateLimitRepository($db)));
         $studioNotes = new StudioNoteController($noteService, $topicService, $this->context, $this->session, $this->view, $noteReviews, new NoteImport($noteService));
@@ -852,6 +858,17 @@ final class App
         $r->get('/library/notes/{id}/print', $libraryCtl->printNote(...));
         $r->get('/library/notes/{id}/images/{block}', $libraryCtl->image(...));
         $r->get('/library/lessons/{id}/handout', $libraryCtl->handout(...));
+
+        // English: word lists, guides and the playground (no account needed), and corrections to the lists
+        $r->get('/english', $englishCtl->index(...));
+        $r->post('/english/progress', $englishCtl->save(...), [$csrf, $student]);
+        $r->get('/english/{topic}', $englishCtl->topic(...));
+        $r->get('/english/{topic}/guide', $englishCtl->guide(...));
+        $r->get('/english/{topic}/practise', $englishCtl->practise(...));
+        $r->get('/english/{topic}/data/{n}', $englishCtl->data(...));
+        $r->get('/studio/english', $englishCtl->review(...), [$teacher, $onboarded]);
+        $r->get('/studio/english/{topic}/{id}', $englishCtl->edit(...), [$teacher, $onboarded]);
+        $r->post('/studio/english/{topic}/{id}', $englishCtl->update(...), [$csrf, $teacher, $onboarded]);
 
         // Messages, the private room and the student overview
         $r->get('/messages', $messagesCtl->index(...), [$member, $onboarded]);

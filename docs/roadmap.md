@@ -38,12 +38,12 @@ Never start a stage on a failing suite (`tools/e2e-all.sh`).
    download for little gain.
 5. **Practice:** PDF booklets with details page and QR code; practice library and playground; English pages and writing studio.
    Includes the writing templates (casual and business letter, speech, short story, composition) with models and exercises.
-   *The English playground needs the tutor's approval of a design first.*
+   The English pages and their playground are done (`docs/english.md`; the tutor approved the design).
 6. **People:** class coverage and note review for partners; guest presenters; head teacher view; Alumni Bridge; action emails.
 7. **Everywhere:** `/api/v1`, offline reading and outbox, full PWA, livelier dashboards, greetings, Explore.
 8. **Story:** characters, `/tour` and `/join` pages, video builder; then Flutter after the host move.
 
 ## Needed from the tutor
 
-A check of the 32 draft Agriculture topics and the 208 draft entry quiz questions · English entry files and the six guide-part names · the exact Najwa Zebian quotation · verified NCHE and loans
+A check of the 32 draft Agriculture topics and the 208 draft entry quiz questions · the drafted English topics (collocations, confusable words, tenses, question tags, order of adjectives) · the exact Najwa Zebian quotation · verified NCHE and loans
 board guidance · the display name and mail settings in Zoho and the live `secrets.php` · the alumni coordinator.

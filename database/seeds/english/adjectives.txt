@@ -1,0 +1,51 @@
+# noun | sentence | opinion | size | age | shape | colour | origin | material | purpose
+bag|She carried {} to class.|beautiful|big, small|old, new||red, black|Malawian|leather|school
+table|We sat round {}.|lovely|large, long|old|round|brown|Kenyan|wooden|dining
+chair|He rested on {}.|comfortable|small|old||green||plastic|kitchen
+house|They live in {}.|pretty|little, big|new, old|square|white||brick|
+dress|Mary wore {} to the wedding.|pretty|long, short|new||yellow, blue|Nigerian|cotton|wedding
+shirt|He ironed {}.|smart|large|new, old||white, blue||cotton|school
+hat|My uncle bought {}.|funny|big|old|round|black|Mexican|straw|sun
+basket|She wove {}.|beautiful|small, large|new|round|brown|Malawian|bamboo|shopping
+pot|The soup is in {}.|useful|heavy, large|old|round|black||clay|cooking
+drum|They played {}.|wonderful|huge|ancient|round|brown|African|wooden|
+boat|We crossed the lake in {}.|strong|long, small|old|narrow|blue||wooden|fishing
+car|The doctor drives {}.|fast|small|new, old||red, silver|Japanese||racing
+bicycle|I ride {} to school.|good|small|old, new||green|Indian|steel|racing
+phone|He dropped {}.|expensive|tiny|new|flat|black|Chinese||
+knife|Cut it with {}.|sharp|long, short|old|||Swedish|steel|bread
+cup|Tea tastes good in {}.|nice|small|old|round|blue, white|Chinese|metal|tea
+ring|She lost {}.|precious|tiny|old|round||Indian|gold|wedding
+box|The papers are in {}.|strong|large, small|old|square|grey||metal, cardboard|tool
+blanket|The child slept under {}.|warm|thick, large|new||red|Scottish|woollen|
+shoes|He polished his {}.|comfortable|large|old, new||black, brown|Italian|leather|football
+ball|The children kicked {}.|cheap|small|new|round|white||rubber, plastic|
+bridge|We walked over {}.|dangerous|long, narrow|old|curved|||stone, wooden|
+clock|There is {} on the wall.|lovely|large|antique|round|brown|German|wooden|
+coat|In June she wears {}.|warm|long|new||grey|English|woollen|winter
+curtain|Close {}.|pretty|long|new||green||cotton|kitchen
+flag|The pupils waved {}.|bright|small, huge|new|triangular|red||paper|
+garden|Behind the school there is {}.|beautiful|tiny|old|square||||vegetable
+gate|The goats broke {}.|strong|tall|new||green||iron|garden
+jug|Pour the water from {}.|useful|tall|old||blue||glass|water
+kite|Limbani flew {}.|amazing|little|new|diamond-shaped|orange|Japanese|paper|
+lamp|We read by {}.|bright|small|old||yellow||glass|reading
+mat|The visitors sat on {}.|colourful|long|new|square||Malawian|reed|sleeping
+mirror|She looked in {}.|lovely|large|old|oval|||glass|bathroom
+necklace|The trader sold {}.|beautiful|long|antique||blue|Kenyan|glass|
+notebook|I need {} for the lesson.|cheap|thick, small|new|square|green||paper|science
+painting|The museum has {}.|famous|huge|ancient|||French|oil|
+pencil|He borrowed {}.|sharp|short|new|thin|red|German|wooden|drawing
+plate|The food came on {}.|nice|big|old|round|white||metal, plastic|dinner
+road|The bus took {}.|dusty|long, narrow|old|winding|||gravel|
+rope|They pulled the cow with {}.|strong|thick, long|old||brown||nylon|climbing
+ruler|Draw the line with {}.|cheap|long|new|straight|yellow||plastic, wooden|
+shed|The tools are in {}.|useful|small|old|rectangular|grey||metal|garden
+spoon|Stir it with {}.|good|large|old||brown||wooden|cooking
+statue|In the square stands {}.|impressive|enormous|ancient||white|Greek|marble|
+stool|Grandfather sat on {}.|simple|low|old|three-legged|brown|African|wooden|
+tent|The scouts slept in {}.|dry|large|new|round|green|American|canvas|camping
+toy|The baby held {}.|lovely|tiny|new|round|pink|Chinese|plastic|
+umbrella|She opened {}.|cheap|big|new|round|purple||nylon|sun
+vase|Put the flowers in {}.|elegant|tall|antique|narrow|blue|Chinese|glass|
+watch|My father gave me {}.|good|small|old|round|silver|Swiss|steel|sports
