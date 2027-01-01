@@ -1,0 +1,201 @@
+Title: Density: how heavy for its size
+Topic: Density
+Summary: What density means, how to measure it for a block, a stone and a liquid, and why some things float.
+Objectives:
+- Say what density means
+- Use the formula density = mass ÷ volume
+- Measure the density of a regular solid, a stone and a liquid
+- Change between g/cm^3 and kg/m^3
+- Explain why things float or sink
+===
+# 1. What is density?
+Hold a block of wood in one hand and a block of iron **of the same size** in the other. The iron feels much heavier.
+
+Iron has more mass packed into the same space. We say that iron is more **dense**.
+
+> Key idea: Density is the mass of each 1 cm^3 (or each 1 m^3) of a substance.
+
+= density = frac{mass}{volume}
+= ρ = frac{m}{V}
+
+The letter ρ is Greek. Say "roh".
+
+| What | Letter | Units |
+| mass | m | g or kg |
+| volume | V | cm^3 or m^3 |
+| density | ρ | g/cm^3 or kg/m^3 |
+
+> Real life: A bag of maize and a bag of cement can have the same size, but the cement is much harder to lift. Cement is denser.
+[picture: density-blocks | Three blocks of the same size. The dots show how much mass is packed in. | Blocks of wood, stone and iron with few, more and many dots; 0.6, 2.5 and 7.9 grams in each cubic centimetre]
+[exercise]
+Q: What does density tell you?
+a) how big a thing is
+b) the mass of each 1 cm^3
+c) how hot a thing is
+A: b
+Why: Density compares mass with volume. It is the mass of one unit of volume.
+
+Q: Two blocks have the same size. Block A is heavier. Which block is denser?
+a) block A
+b) block B
+c) they are the same
+A: a
+Why: The same volume with more mass means a bigger density.
+
+Q: Which unit is a unit of density?
+a) g
+b) cm^3
+c) g/cm^3
+A: c
+Why: Density is mass divided by volume, so its unit is grams divided by cm^3.
+[/exercise]
+# 2. Using the formula
+Follow three steps: write the formula, put in the numbers, work it out with the unit.
+
+> Example: A block has a mass of 200 g and a volume of 80 cm^3. Find its density.
+= ρ = frac{m}{V}
+= ρ = frac{200}{80}
+= ρ = 2.5 g/cm^3
+
+You can turn the formula around:
+= m = ρ × V
+= V = frac{m}{ρ}
+
+> Example: Cooking oil has a density of 0.9 g/cm^3. What is the mass of 500 cm^3 of oil?
+= m = 0.9 × 500 = 450 g
+
+## Changing units
+Water has a density of 1 g/cm^3. That is the same as 1000 kg/m^3.
+
+- g/cm^3 to kg/m^3: **multiply** by 1000
+- kg/m^3 to g/cm^3: **divide** by 1000
+
+> Careful: Do not mix units. Use g with cm^3, or kg with m^3.
+[exercise]
+Q: A stone has a mass of 60 g and a volume of 20 cm^3. What is its density in g/cm^3?
+A: 3 g/cm^3
+Why: 60 ÷ 20 = 3 g/cm^3.
+
+Q: Iron has a density of 7.9 g/cm^3. What is the mass of 10 cm^3 of iron, in grams?
+A: 79 g
+Why: m = ρ × V = 7.9 × 10 = 79 g.
+
+Q: Change 2.7 g/cm^3 into kg/m^3.
+A: 2700 kg/m^3
+Why: Multiply by 1000: 2.7 × 1000 = 2700. This is the density of aluminium.
+[/exercise]
+# 3. Measuring density
+You need two numbers: the mass and the volume. Use a **balance** for the mass. The way to find the volume depends on the shape.
+
+## A regular block
+Measure the sides with a ruler.
+= V = length × width × height
+
+> Example: A bar of soap is 8 cm long, 5 cm wide and 3 cm high. Its mass is 132 g.
+= V = 8 × 5 × 3 = 120 cm^3
+= ρ = frac{132}{120} = 1.1 g/cm^3
+
+## A stone (no regular shape)
+Use water in a **measuring cylinder**.
+1. Read the water level.
+2. Lower the stone on a thread until it is under water.
+3. Read the new level.
+4. The difference is the volume of the stone.
+
+## A liquid
+1. Find the mass of an empty beaker.
+2. Pour in a measured volume of liquid.
+3. Find the mass again. The difference is the mass of the liquid.
+
+> Tip: Put your eye level with the water when you read it. Read the bottom of the curve.
+[picture: density-stone | The water rises by the volume of the stone. | Two measuring cylinders: 50 cubic centimetres before, 80 after the stone is lowered in, so the stone is 30 cubic centimetres]
+[exercise]
+Q: Water is at 40 cm^3. A stone is lowered in and the water goes to 65 cm^3. What is the volume of the stone, in cm^3?
+A: 25 cm^3
+Why: 65 − 40 = 25 cm^3. The stone pushed up that much water.
+
+Q: That stone has a mass of 75 g. What is its density in g/cm^3?
+A: 3 g/cm^3
+Why: 75 ÷ 25 = 3 g/cm^3.
+
+Q: An empty beaker is 50 g. With 100 cm^3 of milk it is 153 g. What is the mass of the milk, in grams?
+A: 103 g
+Why: 153 − 50 = 103 g. Take away the mass of the beaker.
+[/exercise]
+# 4. Floating and sinking
+Compare the density of the thing with the density of the liquid.
+
+- **Less dense** than the liquid: it **floats**.
+- **Denser** than the liquid: it **sinks**.
+- **The same** density: it stays where you put it.
+
+| Substance | Density (g/cm^3) | In water |
+| cork | 0.2 | floats |
+| ice | 0.92 | floats |
+| water | 1.0 | |
+| stone | 2.5 | sinks |
+| iron | 7.9 | sinks |
+
+> Example: Why does a steel ship float? The ship is full of air. Its mass divided by its **whole** volume is less than 1 g/cm^3.
+
+> Real life: A fresh egg sinks in fresh water. Stir in enough salt and the egg rises, because salt water is denser than fresh water. Try it at home.
+[picture: density-float | Compare each thing with the liquid. | A jar of liquid with wood floating at the top, an egg staying in the middle and a stone at the bottom]
+[exercise]
+Q: Ice has a density of 0.92 g/cm^3. What does it do in water?
+a) sinks
+b) floats
+c) disappears at once
+A: b
+Why: 0.92 is less than 1.0, so ice floats.
+
+Q: A plastic block has a mass of 48 g and a volume of 40 cm^3. What does it do in water?
+a) sinks
+b) floats
+c) stays at the top
+A: a
+Why: ρ = 48 ÷ 40 = 1.2 g/cm^3. This is more than 1.0, so it sinks.
+
+Q: Oil floats on water. What does this tell you?
+a) Oil is denser than water
+b) Oil has no mass
+c) Oil is less dense than water
+A: c
+Why: The less dense liquid stays on top.
+[/exercise]
+# In short
+- Density is the mass of each unit of volume: ρ = frac{m}{V}
+- Use g with cm^3, or kg with m^3.
+- 1 g/cm^3 = 1000 kg/m^3
+- Stone: volume = new water level − old water level.
+- Less dense than the liquid floats. Denser sinks.
+[end exercise]
+Q: A wooden block is 10 cm long, 4 cm wide and 5 cm high. What is its volume in cm^3?
+A: 200 cm^3
+Why: 10 × 4 × 5 = 200 cm^3.
+
+Q: The same block has a mass of 140 g. What is its density in g/cm^3?
+A: 0.7 g/cm^3
+Why: 140 ÷ 200 = 0.7 g/cm^3.
+
+Q: Will that block float in water?
+a) yes
+b) no
+c) only if it is painted
+A: a
+Why: 0.7 is less than 1.0.
+
+Q: What is the volume, in cm^3, of 158 g of iron? (density 7.9 g/cm^3)
+A: 20 cm^3
+Why: V = m ÷ ρ = 158 ÷ 7.9 = 20 cm^3.
+
+Q: How do you find the volume of a small stone?
+a) measure it with a ruler
+b) weigh it twice
+c) see how much the water rises in a measuring cylinder
+A: c
+Why: A stone has no regular sides, so let the water measure it.
+
+Q: Sea water has a density of 1030 kg/m^3. What is that in g/cm^3?
+A: 1.03 g/cm^3
+Why: Divide by 1000: 1030 ÷ 1000 = 1.03.
+[/exercise]

@@ -361,6 +361,7 @@ html:not(.js) .theme-menu { display: none; }
 .table .badge { margin-left: 6px; }
 
 /* ---------- Lesson list ---------- */
+.card + h2, .lesson-grid + h2 { margin-top: 1.1em; }
 .lesson-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
 .lesson-card { display: flex; flex-direction: column; gap: 8px; padding: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); color: var(--ink); text-decoration: none; }
 .lesson-card:hover { border-color: var(--blue); color: var(--ink); }
@@ -949,6 +950,13 @@ details.card > summary, details.seats-card > summary { min-height: 44px; display
 .fb-note--did_well { background: var(--green-tint); }
 .fb-note--off_track { background: var(--amber-tint); }
 .fb-note--next_step { background: var(--blue-tint); }
+.fb-note--why { border-left: 4px solid var(--amber); }
+.exercise-review summary { cursor: pointer; font-weight: 700; padding: 8px 0; }
+.exercise-review ol { margin: 0; padding-left: 1.4em; }
+.exercise-review li { padding: 10px 0; border-top: 1px solid var(--line); }
+.exercise-review li:first-child { border-top: 0; }
+.exercise-review li p { margin: 4px 0; }
+.ready-answer { font-weight: 700; color: var(--green-text); }
 .feedback-fields { display: grid; gap: 10px; margin-top: 10px; }
 .recheck { border-left: 4px solid var(--slate); padding: 8px 12px; margin: 8px 0; background: var(--mist); border-radius: var(--radius-small); }
 .recheck--open { border-left-color: var(--amber); }
@@ -1304,6 +1312,8 @@ details.card > summary, details.seats-card > summary { min-height: 44px; display
 .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; font-size: .9em; line-height: 1.15; margin: 0 2px; }
 .frac__n { border-bottom: 1.5px solid currentColor; padding: 0 3px; }
 .frac__d { padding: 0 3px; }
+.nuclide { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: right; font-size: .72em; line-height: 1.15; margin-right: 1px; }
+.nuclide sup, .nuclide sub { font-size: 1em; line-height: inherit; vertical-align: baseline; position: static; }
 
 /* ---------- Notes editor: Insert toolbar ---------- */
 .insert-bar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 0 0 8px; }

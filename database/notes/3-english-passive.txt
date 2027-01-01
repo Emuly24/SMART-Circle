@@ -1,0 +1,239 @@
+Title: Active and passive voice
+Topic: Active and passive voice
+Summary: How to turn an active sentence into a passive one in every tense, and when the passive is the better choice.
+Objectives:
+- Tell an active sentence from a passive one
+- Make the passive with the verb be and the past participle
+- Use the passive in the common tenses and with can, must and will
+- Choose between active and passive
+===
+# 1. Who does it?
+Look at these two sentences. They tell the same thing.
+- **The dog** bit the boy. (active)
+- **The boy** was bitten by the dog. (passive)
+
+In the **active** voice, the subject **does** the action.
+In the **passive** voice, the subject **receives** the action.
+
+| Part | In the active | In the passive |
+| the dog | subject (the doer) | after *by* (the agent) |
+| the boy | object | subject |
+
+> Key idea: In the passive we put first what the action happens **to**.
+
+> Tip: Ask: does the subject do it? If yes, it is active. If something is done **to** the subject, it is passive.
+[picture: passive-swap | The object moves to the front. | Two sentences with crossing arrows: "The girl wrote a letter" becomes "A letter was written by the girl"]
+[exercise]
+Q: Which sentence is passive?
+a) The cook burnt the rice.
+b) The rice was burnt by the cook.
+c) The cook was tired.
+A: b
+Why: The rice receives the action, and we see was + past participle.
+
+Q: "The thief was caught by the police." Who did the action?
+a) the police
+b) the thief
+c) nobody
+A: a
+Why: The doer comes after "by".
+
+Q: In the passive, what becomes the subject?
+a) the doer
+b) the verb
+c) the object of the active sentence
+A: c
+Why: The object moves to the front.
+[/exercise]
+# 2. How to make it
+= passive = be + past participle
+
+Three steps:
+1. Put the object first.
+2. Use **be** in the same tense as the active verb.
+3. Add the **past participle** (the third form). Put the doer after **by**, if it is important.
+
+> Example: Farmers **grow** maize.
+1. Maize ...
+2. *grow* is present, so: Maize **is** ...
+3. Maize **is grown** by farmers.
+
+## Third forms you need often
+| Verb | Past | Past participle |
+| write | wrote | written |
+| eat | ate | eaten |
+| build | built | built |
+| steal | stole | stolen |
+| teach | taught | taught |
+| break | broke | broken |
+| cut | cut | cut |
+| make | made | made |
+
+> Careful: Look at the **new** subject when you choose *is* or *are*, *was* or *were*: The **window was** broken. The **windows were** broken.
+[exercise]
+Q: Write the past participle of "steal". The bicycle was ___.
+A: stolen
+Why: steal, stole, stolen.
+
+Q: Change into the passive: "They build houses." Houses ___ built.
+A: are
+Why: Build is present, and houses is plural.
+
+Q: "She cleaned the room." Which one is right?
+a) The room is cleaned by her.
+b) The room cleaned by her.
+c) The room was cleaned by her.
+A: c
+Why: Cleaned is past, so we use was + past participle. And she becomes her.
+[/exercise]
+# 3. The passive in each tense
+| Tense | Active | Passive |
+| Present simple | He **makes** it. | It **is made**. |
+| Present continuous | He **is making** it. | It **is being made**. |
+| Present perfect | He **has made** it. | It **has been made**. |
+| Past simple | He **made** it. | It **was made**. |
+| Past continuous | He **was making** it. | It **was being made**. |
+| Past perfect | He **had made** it. | It **had been made**. |
+| Future | He **will make** it. | It **will be made**. |
+
+**Helping verbs:** can, must, should, may + **be** + past participle.
+- You must wash the plates. The plates **must be washed**.
+
+> Remember: Continuous: **being**. Perfect: **been**. Will and can: **be**.
+
+> Careful: The main verb is always the **past participle**. Only *be* changes with the tense.
+[picture: passive-tenses | Only the form of be changes. | Four forms, It is, It was, It will be and It has been, all joined to the same past participle, made]
+[exercise]
+Q: Complete. "They are repairing the road." The road is ___ repaired.
+A: being
+Why: The continuous passive needs being.
+
+Q: Complete. "Somebody has taken my pen." My pen has ___ taken.
+A: been
+Why: The perfect passive needs been.
+
+Q: "The school will give the prizes." Which one is right?
+a) The prizes will give by the school.
+b) The prizes will be given by the school.
+c) The prizes are given by the school.
+A: b
+Why: will + be + past participle.
+[/exercise]
+# 4. When do we use the passive?
+Use the **passive** when:
+1. You do not know who did it: *My phone **was stolen**.*
+2. Everybody knows who did it: *The thief **was arrested**.* (by the police, of course)
+3. The action is more important than the doer: *The water **is heated** to 100 °C.* (science reports)
+4. You want to be polite: *A mistake **was made**.*
+
+Use the **active** when you want to be short, clear and strong: *We won the match.*
+
+Leave out *by people, by somebody, by them*. They tell nothing.
+- Weak: English is spoken by people here.
+- Better: English is spoken here.
+
+> Real life: Look at signs and notices: "Visitors **are requested** to report at the office." "Fish **sold** here." "The road **is closed**." The passive is everywhere.
+
+> Tip: In a practical report write: "The solution **was filtered**", not "I filtered the solution".
+[exercise]
+Q: Which is the best sentence for a science report?
+a) I heated the water.
+b) We did the heating of water.
+c) The water was heated.
+A: c
+Why: The action is important, not the person.
+
+Q: "My bag was stolen by somebody." What can you leave out?
+a) by somebody
+b) was
+c) stolen
+A: a
+Why: "By somebody" tells us nothing new.
+
+Q: When is the active voice better?
+a) when nobody knows the doer
+b) when you want to be short and strong
+c) in every notice
+A: b
+Why: "We won" is stronger than "The match was won by us".
+[/exercise]
+# 5. Questions, two objects and verbs without a passive
+## Questions
+Put *be* (or the helping verb) before the subject.
+- Did they clean the room? **Was the room cleaned?**
+- When will they open the shop? **When will the shop be opened?**
+
+## Two objects
+Some verbs have two objects: *give, send, teach, show, offer*. Two passives are possible.
+- They gave **Mary** a **prize**.
+- **Mary** was given a prize. (more usual)
+- **A prize** was given to Mary.
+
+## No passive
+A verb without an object has no passive: *sleep, arrive, go, die, happen*.
+- Wrong: The accident was happened at noon.
+- Right: The accident **happened** at noon.
+
+> Careful: "He was died" is wrong. Say "He **died**" or "He **was killed**".
+[exercise]
+Q: "Did they invite you?" Which passive question is right?
+a) Were you invited?
+b) Did you invited?
+c) Was invited you?
+A: a
+Why: Did is past, so were + you + invited.
+
+Q: Which sentence is right?
+a) The guests were arrived late.
+b) The guests arrived late.
+c) The guests was arrived late.
+A: b
+Why: Arrive has no object, so it has no passive.
+
+Q: Complete. "They showed us the school." We ___ shown the school.
+A: were
+Why: Past, and the subject is we.
+[/exercise]
+# In short
+- Active: the subject does it. Passive: it is done to the subject.
+- Passive = be + past participle.
+- Continuous: being. Perfect: been. Will, can, must: be.
+- Use *by* only if the doer is important.
+- No object, no passive.
+[end exercise]
+Q: Which sentence is active?
+a) The song was sung well.
+b) The window has been broken.
+c) The children planted a tree.
+A: c
+Why: The children do the action.
+
+Q: Complete. "Somebody cut the grass yesterday." The grass ___ cut yesterday.
+A: was
+Why: Yesterday shows that it is past. The grass is singular.
+
+Q: "You must wear a uniform." Which one is right?
+a) A uniform must be worn.
+b) A uniform must worn.
+c) A uniform must be wear.
+A: a
+Why: must + be + past participle: worn.
+
+Q: "They have built two classrooms." Which one is right?
+a) Two classrooms were built by they.
+b) Two classrooms have been built.
+c) Two classrooms has been built.
+A: b
+Why: Present perfect: have + been + built, and classrooms is plural.
+
+Q: Write the past participle of "write". The letter was ___ last week.
+A: written
+Why: write, wrote, written.
+
+Q: Which sentence is wrong?
+a) The match was won by our team.
+b) The food is being cooked.
+c) The bus was come late.
+A: c
+Why: Come has no object, so it has no passive. Say: The bus came late.
+[/exercise]

@@ -68,6 +68,12 @@ final class SubmissionRepository
         });
     }
 
+    /** @return list<int> questions answered with a drawing or a photo */
+    public function drawnQuestions(int $submissionId): array
+    {
+        return array_map('intval', array_column($this->db->all("SELECT DISTINCT question_id FROM answer_attachments WHERE submission_id = ? AND question_id IS NOT NULL AND stage = 'answer'", [$submissionId]), 'question_id'));
+    }
+
     /** @return array<int, array<string, mixed>> question id => answer row */
     public function answers(int $submissionId): array
     {

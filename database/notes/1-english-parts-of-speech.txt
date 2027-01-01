@@ -1,0 +1,253 @@
+Title: Parts of speech: every word has a job
+Topic: Parts of speech
+Summary: The eight jobs that words do in a sentence, with simple tests to find each one and many examples.
+Objectives:
+- Name the eight parts of speech
+- Find nouns, pronouns, verbs and adjectives in a sentence
+- Use adverbs, prepositions, conjunctions and interjections
+- See that one word can do different jobs
+===
+# 1. Nouns and pronouns
+In a football team every player has a job. In a sentence every word has a job too. There are **eight** jobs. We call them the **parts of speech**.
+
+## Nouns
+A **noun** is a name: of a person, a place, a thing or an idea.
+
+| Kind | Examples |
+| Common | girl, school, river |
+| Proper (capital letter) | Chisomo, Monday, Lilongwe |
+| Abstract (you cannot touch it) | love, courage, time |
+| Collective (a group) | team, family, herd |
+
+> Tip: Test: can you put **the**, **a** or **my** before it? *The river, a girl, my courage.* Then it is a noun.
+
+## Pronouns
+A **pronoun** stands in place of a noun, so that we do not repeat it.
+*I, you, he, she, it, we, they, me, him, her, us, them, who, this, mine*
+
+> Example: Chisomo lost the pen. **She** is looking for **it**.
+*She* = Chisomo. *It* = the pen.
+
+> Real life: When you write to ask for a job, good nouns make you clear: not "I did things" but "I kept the **records** of the **shop**".
+[picture: speech-eight | The eight jobs of words. | Eight boxes with an example in each: noun river, pronoun she, verb run, adjective tall, adverb quickly, preposition under, conjunction and, interjection oh]
+[exercise]
+Q: Which word is a noun? "The tall boy ran quickly."
+a) tall
+b) boy
+c) ran
+A: b
+Why: You can say "the boy" or "a boy". It names a person.
+
+Q: Which word is an abstract noun?
+a) honesty
+b) table
+c) goat
+A: a
+Why: You cannot see or touch honesty. It is an idea.
+
+Q: Fill in the pronoun. My brother is ill. ___ is in bed.
+A: He
+Why: One brother, and the word does the action, so we use he.
+[/exercise]
+# 2. Verbs
+A **verb** tells what somebody **does** or **is**. Every full sentence needs a verb.
+
+| Kind | Examples |
+| Action | run, write, cook, think |
+| Being | am, is, are, was, were |
+| Helping | can, will, must, have, do |
+
+> Example: Grandmother **is** kind. She **cooks** every day. She **can sing**.
+
+> Tip: Test: can you change its time? *Today I walk. Yesterday I walked.* Then it is a verb.
+
+> Careful: A helping verb works together with a main verb: *She **has finished** her work.* Both words together are the verb.
+[exercise]
+Q: Which word is the verb? "The old dog sleeps under the table."
+a) old
+b) under
+c) sleeps
+A: c
+Why: It tells what the dog does. Yesterday it slept.
+
+Q: Which word is the verb? "My parents are farmers."
+a) are
+b) parents
+c) farmers
+A: a
+Why: "Are" is a being verb. It does not show an action, but it is still a verb.
+
+Q: Which group of words has no verb?
+a) She laughed.
+b) The big red bus in the town
+c) Birds fly.
+A: b
+Why: Nothing happens, so it is not a full sentence yet. Add a verb: "The big red bus stopped in the town."
+[/exercise]
+# 3. Adjectives and adverbs
+## Adjectives
+An **adjective** tells more about a **noun**. It answers: what kind? which one? how many?
+*a **tall** tree, **three** eggs, **clean** water, **this** book*
+
+## Adverbs
+An **adverb** tells more about a **verb**, an adjective or another adverb. It answers: how? when? where? how often?
+*She sings **beautifully**. He came **yesterday**. Look **here**. They **often** help.*
+
+Many adverbs are made from an adjective + **-ly**: *slow, slowly; happy, happily*.
+
+> Careful: **Good** is an adjective. **Well** is the adverb.
+- She is a **good** singer. (tells about *singer*)
+- She sings **well**. (tells about *sings*)
+
+> Careful: These adverbs have no -ly: *fast, hard, late*. He works **hard**. ("Hardly" means almost not.)
+
+> Remember: **Ad**jective: noun. **Adverb**: verb. The word *verb* hides in *ad**verb***.
+[picture: speech-adjective-adverb | Ask which word it points to. | The sentence "The careful driver drives carefully": an arrow from careful to driver, and an arrow from carefully to drives]
+[exercise]
+Q: Which word is the adjective? "We bought fresh fish yesterday."
+a) bought
+b) fresh
+c) yesterday
+A: b
+Why: It tells what kind of fish.
+
+Q: Choose the right word. "He plays football very ___."
+a) good
+b) goodly
+c) well
+A: c
+Why: The word tells how he plays, so we need the adverb.
+
+Q: Make the adverb of "quiet". The baby is sleeping ___.
+A: quietly
+Why: Adjective + -ly tells how the baby sleeps.
+[/exercise]
+# 4. Prepositions, conjunctions, interjections
+## Prepositions
+A **preposition** shows place, time or direction. It stands before a noun or pronoun.
+*in, on, under, behind, between, at, to, from, with, during*
+
+| Time | Use | Example |
+| clock time | at | at seven o'clock |
+| days and dates | on | on Friday, on 6 July |
+| months, years, parts of the day | in | in May, in 2026, in the morning |
+
+## Conjunctions
+A **conjunction** joins words or sentences.
+*and, but, or, so, because, although, when, if*
+
+> Example: I was tired, **but** I finished my work, **because** the test was the next day.
+
+## Interjections
+An **interjection** shows a sudden feeling. It often has an exclamation mark.
+***Oh!** I forgot. **Wow!** You passed. **Ouch!***
+
+> Careful: Use interjections in stories and when you talk, not in letters for a job.
+[picture: speech-prepositions | A ball and a box show many prepositions. | Six small drawings of a ball and a box: in, on, under, behind, next to, between]
+[exercise]
+Q: Fill in the preposition. The exam begins ___ Monday.
+A: on
+Why: We use "on" with days and dates.
+
+Q: Which word is a conjunction? "She ran fast because it was late."
+a) because
+b) fast
+c) late
+A: a
+Why: It joins two parts and gives the reason.
+
+Q: What part of speech is "Ouch" in "Ouch! That hurts"?
+a) a verb
+b) a preposition
+c) an interjection
+A: c
+Why: It shows a sudden feeling.
+[/exercise]
+# 5. One word, different jobs
+The same word can do different jobs. So always look at the **whole sentence**.
+
+| Sentence | Job of the word |
+| I drink **water**. | noun (a thing) |
+| Please **water** the beans. | verb (an action) |
+| A **water** tank is near the house. | tells what kind of tank |
+
+| Sentence | Job of the word |
+| The race was **fast**. | adjective (about *race*) |
+| She ran **fast**. | adverb (about *ran*) |
+| We **fast** before the feast. | verb |
+
+> Key idea: Do not ask "What is this word?" Ask "**What is it doing here?**"
+
+> Example: "The **play** was good." You can say *the play*: noun. "The children **play** outside." They do it: verb.
+[exercise]
+Q: What is "cook" in "My uncle is a cook at the hospital"?
+a) a verb
+b) a noun
+c) an adjective
+A: b
+Why: "A cook" is a person, so here it is a noun.
+
+Q: What is "light" in "This bag is light"?
+a) an adjective
+b) a noun
+c) a verb
+A: a
+Why: It tells what kind of bag: not heavy.
+
+Q: In which sentence is "walk" a verb?
+a) We went for a walk.
+b) The walk was long.
+c) They walk to school.
+A: c
+Why: It tells what they do. In the others you find "a" or "the" before it.
+[/exercise]
+# In short
+| Part of speech | Job |
+| Noun | names |
+| Pronoun | stands for a noun |
+| Verb | shows doing or being |
+| Adjective | tells about a noun |
+| Adverb | tells about a verb |
+| Preposition | shows place or time |
+| Conjunction | joins |
+| Interjection | shows a feeling |
+[end exercise]
+Q: "They quickly crossed the river." What is "quickly"?
+a) an adjective
+b) an adverb
+c) a noun
+A: b
+Why: It tells how they crossed.
+
+Q: "The book is on the shelf." What is "on"?
+a) a preposition
+b) a conjunction
+c) a pronoun
+A: a
+Why: It shows the place of the book.
+
+Q: Which sentence has a proper noun?
+a) The teacher is late.
+b) A river is near.
+c) We met Thandiwe.
+A: c
+Why: Thandiwe is the name of one person, so it has a capital letter.
+
+Q: Fill in the conjunction that shows a reason. I stayed at home ___ I was ill.
+A: because / as / since
+Why: "Because" answers the question why.
+
+Q: Choose the right word. "She speaks English ___."
+a) fluent
+b) fluently
+c) fluency
+A: b
+Why: It tells how she speaks, so we need an adverb.
+
+Q: What is "plant" in "We plant trees every year"?
+a) a verb
+b) a noun
+c) an adverb
+A: a
+Why: It is what we do.
+[/exercise]

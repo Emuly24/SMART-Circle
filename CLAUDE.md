@@ -41,6 +41,7 @@ bin/               Command line only, for a stronger host: jobs.php (cron), push
 database/migrations/  NNNN_name.sql, applied in order by the web installer / admin page
 database/english/     Word lists of the English section, written by tools/build-english.php (docs/english.md)
 database/practice/    Practice drafts for every topic; a tutor publishes them (docs/practice.md)
+database/notes/       Ready-made notes with exercises and pictures; the tutor adds them with one button (docs/authoring.md)
 database/writing/     What each kind of writing is made of, with examples (docs/writing.md)
 storage/           logs, uploads, cache, sessions (pre-install) — never web-reachable
 tests/             PHPUnit (dev only, never deployed)

@@ -1,0 +1,240 @@
+Title: Direct and reported speech
+Topic: Direct and reported speech
+Summary: How to write the exact words of a speaker, and how to tell them again in your own sentence, step by step.
+Objectives:
+- Write direct speech with the right punctuation
+- Change tenses in reported speech
+- Change pronouns, time words and place words
+- Report questions, orders and requests
+===
+# 1. Two ways to tell what somebody said
+**Direct speech** gives the **exact words** of the speaker, inside quotation marks.
+- Mary said, "I am hungry."
+
+**Reported speech** tells the same thing in **our** sentence, without quotation marks.
+- Mary said that she was hungry.
+
+## Punctuation of direct speech
+1. Put a comma after *said*.
+2. Open the quotation marks.
+3. Begin the spoken words with a capital letter.
+4. Put the full stop, question mark or exclamation mark **inside**.
+5. Close the quotation marks.
+
+> Example: The teacher said, "Open your books."
+> If the spoken words come first: "Open your books," said the teacher.
+
+> Real life: A newspaper writes the exact words of a minister between quotation marks. If the writer changes the words, the marks must go.
+[picture: reported-two-ways | The same news, told in two ways. | Left: Mary with a speech bubble, I am hungry. Right: a friend tells another person, Mary said that she was hungry]
+[exercise]
+Q: Which sentence is direct speech?
+a) He said that he was tired.
+b) He said, "I am tired."
+c) He told me about his work.
+A: b
+Why: It gives the exact words between quotation marks.
+
+Q: Which one is written correctly?
+a) She said, "Come here."
+b) She said "come here".
+c) She said, Come "here."
+A: a
+Why: Comma after said, capital letter, and the full stop inside the marks.
+
+Q: What does reported speech NOT have?
+a) a verb
+b) a full stop
+c) quotation marks
+A: c
+Why: It is our own sentence, so there are no marks.
+[/exercise]
+# 2. The tense goes one step back
+When the reporting verb is in the past (*said, told*), the tense moves **one step back** into the past.
+
+| Direct | Reported |
+| "I **work** here." | He said that he **worked** there. |
+| "I **am working**." | He said that he **was working**. |
+| "I **worked** hard." | He said that he **had worked** hard. |
+| "I **have finished**." | He said that he **had finished**. |
+| "I **will come**." | He said that he **would come**. |
+| "I **can swim**." | He said that he **could swim**. |
+| "I **may** go." | He said that he **might** go. |
+| "I **must** go." | He said that he **had to** go. |
+
+> Key idea: Present becomes past. Past becomes past perfect (*had* + past participle).
+
+> Careful: Facts that are always true may stay in the present: The teacher said that water **boils** at 100 °C.
+
+> Tip: If the reporting verb is in the present, nothing changes: She **says** that she **likes** tea.
+[picture: reported-steps | One step back in time. | Four rows with arrows: am or is becomes was, work becomes worked, worked becomes had worked, will becomes would]
+[exercise]
+Q: Complete. "I like mangoes," said Peter. Peter said that he ___ mangoes.
+A: liked
+Why: Present becomes past: like becomes liked.
+
+Q: Complete. "We will win," they said. They said that they ___ win.
+A: would
+Why: Will becomes would.
+
+Q: "I saw a snake," she said. Which one is right?
+a) She said that she sees a snake.
+b) She said that she has saw a snake.
+c) She said that she had seen a snake.
+A: c
+Why: Past becomes past perfect: saw becomes had seen.
+[/exercise]
+# 3. Other words that change
+## Pronouns
+Ask: **who is speaking, and who is listening?**
+- "**I** love **my** school," said Grace. Grace said that **she** loved **her** school.
+- "**You** are late," he told **me**. He told me that **I** was late.
+
+## Time and place
+| Direct | Reported |
+| today | that day |
+| tonight | that night |
+| now | then |
+| yesterday | the day before |
+| tomorrow | the next day |
+| last week | the week before |
+| ago | before |
+| here | there |
+| this, these | that, those |
+
+> Example: "I will see you **here tomorrow**," said John.
+John said that **he would** see **me there the next day**.
+
+## Say or tell?
+- **say** something: He **said** that it was late.
+- **tell** somebody something: He **told me** that it was late.
+
+> Careful: Not "He said me" and not "He told that". After *tell* there is always a person.
+[exercise]
+Q: What does "yesterday" become in reported speech?
+a) tomorrow
+b) the day before
+c) that night
+A: b
+Why: When we report later, it is no longer our yesterday.
+
+Q: Choose the right word. She ___ me that she was busy.
+a) told
+b) said
+c) spoke
+A: a
+Why: A person (me) follows, so we use told.
+
+Q: "I lost my key," said James. James said that he had lost ___ key.
+A: his
+Why: "My" is James's, so in our sentence it is "his".
+[/exercise]
+# 4. Reporting questions
+Two things change: the **word order** and the **question mark**.
+
+## Questions with a question word
+Keep the question word. Then use normal order: subject + verb.
+- "Where **do you live**?" she asked. She asked me where **I lived**.
+- "What **is your name**?" he asked. He asked me what **my name was**.
+
+## Yes or no questions
+Use **if** or **whether**.
+- "**Are you** ready?" she asked. She asked me **if I was** ready.
+- "**Did you** see it?" he asked. He asked **whether I had seen** it.
+
+> Careful: No *do, does, did*, and no question mark in a reported question.
+- Wrong: She asked me where did I live?
+- Right: She asked me where I lived.
+[exercise]
+Q: "Where is the clinic?" the man asked. Which one is right?
+a) The man asked where was the clinic.
+b) The man asked where is the clinic?
+c) The man asked where the clinic was.
+A: c
+Why: Normal order (subject, then verb), past tense and no question mark.
+
+Q: Fill in the gap. "Do you play chess?" he asked. He asked me ___ I played chess.
+A: if / whether
+Why: It is a yes or no question, so we need if or whether.
+
+Q: "What do you want?" she asked. Which one is right?
+a) She asked what I wanted.
+b) She asked what did I want.
+c) She asked what do I want.
+A: a
+Why: Drop "do" and change want to wanted.
+[/exercise]
+# 5. Orders, requests and advice
+Use a verb like **told, asked, ordered, advised, warned** + person + **to** + verb.
+
+- "Sit down," he said. He **told us to sit** down.
+- "Please help me," she said. She **asked me to help** her.
+- "You should rest," said the nurse. The nurse **advised me to rest**.
+
+For "do not", use **not to**:
+- "Don't touch the wire!" he said. He **warned us not to touch** the wire.
+
+> Remember: Order: *told ... to*. Please: *asked ... to*. Don't: *not to*.
+
+> Real life: At a clinic the nurse speaks to you, and you must tell it at home: "The nurse told me to take one tablet every morning, and not to drink alcohol." Good reporting can save a life.
+[exercise]
+Q: "Close the door," the teacher said to Tom. Which one is right?
+a) The teacher told Tom close the door.
+b) The teacher told Tom to close the door.
+c) The teacher said Tom to close the door.
+A: b
+Why: told + person + to + verb.
+
+Q: "Don't be late," she said to us. She told us ___ be late.
+A: not to
+Why: "Don't" becomes "not to".
+
+Q: Which verb fits? "Please lend me a pen," said Ruth. Ruth ___ me to lend her a pen.
+a) ordered
+b) warned
+c) asked
+A: c
+Why: "Please" shows a request.
+[/exercise]
+# In short
+- Direct: exact words in quotation marks.
+- Reported: tense one step back, pronouns, time and place change.
+- Questions: normal order, *if* for yes or no, no question mark.
+- Orders: told somebody (not) to do something.
+- *Tell* needs a person. *Say* does not.
+[end exercise]
+Q: "I am writing a letter," said Ben. Ben said that he ___ writing a letter.
+A: was
+Why: Am writing becomes was writing.
+
+Q: "We arrived last week," they said. Which one is right?
+a) They said that they had arrived the week before.
+b) They said that we arrived last week.
+c) They said that they arrive last week.
+A: a
+Why: Past becomes past perfect, we becomes they, and last week becomes the week before.
+
+Q: "Can you swim?" he asked me. Which one is right?
+a) He asked me can I swim.
+b) He asked me that I could swim.
+c) He asked me if I could swim.
+A: c
+Why: Yes or no question: if, normal order, can becomes could.
+
+Q: What does "here" become?
+a) this
+b) there
+c) then
+A: b
+Why: The place is no longer near us when we report.
+
+Q: Choose the right sentence.
+a) He said me the truth.
+b) He told me the truth.
+c) He told that the truth.
+A: b
+Why: Tell + person + thing.
+
+Q: "Don't swim in the river," the man said. The man warned us ___ swim in the river.
+A: not to
+Why: A "don't" order becomes not to + verb.
+[/exercise]

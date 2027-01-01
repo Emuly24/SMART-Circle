@@ -1,0 +1,191 @@
+Title: Inside the atom
+Topic: Atomic structure
+Summary: The three particles in an atom, atomic number and mass number, electron shells and isotopes, with clear drawings.
+Objectives:
+- Name the three particles in an atom and say where they are
+- Use atomic number and mass number
+- Write and draw the electrons in shells for the first 20 elements
+- Explain what isotopes are
+===
+# 1. The three particles
+Everything is made of **atoms**. An atom is very small: about 5 million of them in a row would be 1 mm long.
+
+Inside an atom there are three kinds of particle:
+
+| Particle | Where | Charge | Relative mass |
+| Proton | nucleus | +1 | 1 |
+| Neutron | nucleus | 0 | 1 |
+| Electron | shells around it | −1 | almost 0 |
+
+The **nucleus** is the tiny centre. It holds almost all the mass. The electrons move around it in **shells**.
+
+> Key idea: An atom has the same number of protons and electrons. So its total charge is zero.
+
+> Tip: **P**roton is **p**ositive. **Neutr**on is **neutr**al. The **e**lectron has the other charge.
+
+> Real life: If an atom were as big as a football stadium, the nucleus would be the size of a bean in the middle. Most of an atom is empty.
+[picture: atom-parts | An atom of lithium: 3 protons, 4 neutrons and 3 electrons. | A nucleus with plus and plain balls in the centre and three electrons on two rings around it, each part named]
+[exercise]
+Q: Which particle has a positive charge?
+a) electron
+b) neutron
+c) proton
+A: c
+Why: Proton is positive. The electron is negative and the neutron has no charge.
+
+Q: Where are the neutrons?
+a) in the nucleus
+b) in the shells
+c) outside the atom
+A: a
+Why: Protons and neutrons are together in the nucleus.
+
+Q: An atom has 11 protons. How many electrons does it have?
+A: 11
+Why: In an atom the numbers of protons and electrons are equal.
+[/exercise]
+# 2. Atomic number and mass number
+The **atomic number** is the number of **protons**. It tells you which element it is.
+The **mass number** is the number of **protons and neutrons** together.
+
+= neutrons = mass number − atomic number
+
+On a symbol, the mass number stands at the top and the atomic number at the bottom.
+
+> Example: Sodium has mass number 23 and atomic number 11.
+= protons = 11
+= electrons = 11
+= neutrons = 23 − 11 = 12
+
+> Careful: The mass number is always the bigger number (only in hydrogen can they be the same).
+[picture: atom-symbol | How to read the symbol of an atom. | The symbol Na with 23 at the top left, named mass number, and 11 at the bottom left, named atomic number]
+[exercise]
+Q: What does the atomic number tell you?
+a) the number of neutrons
+b) the number of protons
+c) the mass of the atom in grams
+A: b
+Why: The atomic number counts the protons.
+
+Q: Aluminium has mass number 27 and atomic number 13. How many neutrons does it have?
+A: 14
+Why: 27 − 13 = 14.
+
+Q: An atom has 8 protons and 8 neutrons. What is its mass number?
+A: 16
+Why: 8 + 8 = 16. This is oxygen.
+[/exercise]
+# 3. Electrons in shells
+Electrons fill the shells from the inside to the outside.
+
+- The first shell holds up to **2**.
+- The second shell holds up to **8**.
+- The third shell holds up to **8** (for the first 20 elements).
+
+The way the electrons are placed is called the **electron configuration**.
+
+> Example: Chlorine has 17 electrons.
+= first shell: 2, and 15 are left
+= second shell: 8, and 7 are left
+= third shell: 7
+= electron configuration: 2, 8, 7
+
+| Element | Electrons | Configuration |
+| Carbon | 6 | 2, 4 |
+| Sodium | 11 | 2, 8, 1 |
+| Argon | 18 | 2, 8, 8 |
+| Calcium | 20 | 2, 8, 8, 2 |
+
+> Key idea: The electrons in the **outer shell** decide how an element reacts. Their number is also the group number in the periodic table (for groups I to VII).
+[picture: shells-sodium | Sodium: 2, 8, 1. Start filling from the inside. | Three rings around a nucleus marked 11p 12n, with 2, 8 and 1 electrons]
+[exercise]
+Q: What is the electron configuration of oxygen, which has 8 electrons?
+a) 2, 6
+b) 6, 2
+c) 8
+A: a
+Why: 2 electrons fill the first shell. The other 6 go into the second shell.
+
+Q: Magnesium has 12 electrons. How many are in its outer shell?
+A: 2
+Why: 2, 8, 2. The last number is the outer shell.
+
+Q: How many electrons can the first shell hold?
+A: 2
+Why: The first shell is the smallest. It is full with 2.
+[/exercise]
+# 4. Isotopes
+**Isotopes** are atoms of the same element with different numbers of **neutrons**.
+
+They have the same number of protons, so it is the same element. They react in the same way. Only their mass is different.
+
+| | Carbon-12 | Carbon-14 |
+| Protons | 6 | 6 |
+| Neutrons | 6 | 8 |
+| Electrons | 6 | 6 |
+
+## Why are some atomic masses not whole numbers?
+Chlorine has two isotopes. About 75% is chlorine-35 and about 25% is chlorine-37. The mean mass is:
+= frac{75 × 35 + 25 × 37}{100} = 35.5
+
+> Real life: Scientists use carbon-14 to find out how old bones and wood are. Hospitals use some isotopes to find and treat cancer.
+[picture: isotopes-carbon | Two isotopes of carbon. Count the neutrons. | Two nuclei: carbon-12 with 6 protons and 6 neutrons, carbon-14 with 6 protons and 8 neutrons]
+[exercise]
+Q: What is different in isotopes of one element?
+a) the number of protons
+b) the number of electrons
+c) the number of neutrons
+A: c
+Why: If the protons were different, it would be another element.
+
+Q: How many neutrons are in chlorine-37? Its atomic number is 17.
+A: 20
+Why: 37 − 17 = 20.
+
+Q: Do isotopes of an element react in the same way?
+a) Yes, because they have the same electrons
+b) No, because their mass is different
+c) Only when they are heated
+A: a
+Why: Reactions depend on the electrons, and these are the same.
+[/exercise]
+# In short
+- Protons (+) and neutrons (0) are in the nucleus. Electrons (−) are in shells.
+- Atomic number = protons.
+- Mass number = protons + neutrons.
+- Shells hold 2, 8, 8 for the first 20 elements.
+- Isotopes: same protons, different neutrons.
+[end exercise]
+Q: Which particle has almost no mass?
+a) proton
+b) electron
+c) neutron
+A: b
+Why: An electron is about 1840 times lighter than a proton.
+
+Q: Potassium has mass number 39 and atomic number 19. How many neutrons does it have?
+A: 20
+Why: 39 − 19 = 20.
+
+Q: What is the electron configuration of potassium (19 electrons)?
+a) 2, 8, 9
+b) 2, 8, 8, 1
+c) 2, 9, 8
+A: b
+Why: 2 + 8 + 8 = 18, and 1 is left for the fourth shell.
+
+Q: An atom has 9 protons, 10 neutrons and 9 electrons. What is its mass number?
+A: 19
+Why: 9 + 10 = 19. Electrons are not counted.
+
+Q: Fill in the gap. Atoms of the same element with different numbers of neutrons are called ___.
+A: isotopes
+Why: Carbon-12 and carbon-14 are isotopes.
+
+Q: Why is an atom neutral?
+a) It has no charges in it
+b) The neutrons stop the charges
+c) It has as many protons as electrons
+A: c
+Why: The positive and negative charges cancel each other.
+[/exercise]

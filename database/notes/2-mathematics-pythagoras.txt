@@ -1,0 +1,206 @@
+Title: Pythagoras' theorem
+Topic: Pythagoras' theorem
+Summary: How the three sides of a right-angled triangle are linked, and how to find a side that you cannot measure.
+Objectives:
+- Find the hypotenuse in a right-angled triangle
+- Use a^2 + b^2 = c^2 to find the longest side
+- Find one of the shorter sides
+- Check if a triangle has a right angle
+===
+# 1. The triangle and its longest side
+Pythagoras' theorem works only for triangles with a **right angle** (90°).
+
+The **hypotenuse** is:
+- the longest side
+- always opposite the right angle
+
+We call it **c**. The two shorter sides are **a** and **b**.
+
+> Tip: Put your finger on the right angle. Move it straight across the triangle. The side that it meets is the hypotenuse.
+
+## Squares, and back again
+To **square** a number, multiply it by itself: 5^2 = 5 × 5 = 25.
+The **square root** goes back: sqrt(25) = 5, because 5 × 5 = 25.
+
+| Number | 3 | 4 | 5 | 6 | 8 | 10 | 12 | 13 |
+| Square | 9 | 16 | 25 | 36 | 64 | 100 | 144 | 169 |
+[picture: pythagoras-triangle | The hypotenuse c is opposite the right angle. | A right-angled triangle with short sides a and b and the long side c; the right angle is marked with a small square]
+[exercise]
+Q: Where is the hypotenuse?
+a) next to the right angle
+b) opposite the right angle
+c) always at the bottom
+A: b
+Why: It is the side that does not touch the right angle.
+
+Q: What is 7^2?
+A: 49
+Why: 7 × 7 = 49. It is not 7 × 2.
+
+Q: What is the square root of 81?
+A: 9
+Why: 9 × 9 = 81.
+[/exercise]
+# 2. The theorem
+Draw a square on each side of the triangle. The two small squares together have the **same area** as the big one.
+
+= a^2 + b^2 = c^2
+
+For the triangle with sides 3, 4 and 5:
+= 3^2 + 4^2 = 9 + 16 = 25
+= 5^2 = 25
+
+> Key idea: Square the two short sides and add them. You get the square of the long side.
+
+> Real life: Builders use a rope with knots at 3, 4 and 5 steps to make the corner of a house exactly square. People have done this for thousands of years.
+[picture: pythagoras-squares | 9 and 16 together make 25. | Squares drawn on the sides of a 3, 4, 5 triangle with areas 9, 16 and 25]
+[exercise]
+Q: Which triangles can you use this theorem for?
+a) all triangles
+b) triangles with three equal sides
+c) triangles with a right angle
+A: c
+Why: The rule is true only when one angle is 90°.
+
+Q: The short sides are 6 and 8. What is the area of the square on the hypotenuse?
+A: 100
+Why: 6^2 + 8^2 = 36 + 64 = 100.
+
+Q: Which is the right way to write the theorem?
+a) a^2 + b^2 = c^2
+b) a + b = c
+c) a^2 + c^2 = b
+A: a
+Why: Square all three sides. c is the longest side.
+[/exercise]
+# 3. Finding the longest side
+Three steps: **square, add, square root**.
+
+> Example: The short sides are 5 cm and 12 cm. Find c.
+= c^2 = 5^2 + 12^2
+= c^2 = 25 + 144 = 169
+= c = sqrt(169) = 13 cm
+
+> Example: A learner walks 300 m east and then 400 m north. How far is the school gate in a straight line?
+= c^2 = 300^2 + 400^2
+= c^2 = 90 000 + 160 000 = 250 000
+= c = 500 m
+
+> Careful: Do not forget the square root at the end. And check: c must be longer than a and b.
+[exercise]
+Q: The short sides are 3 m and 4 m. What is the hypotenuse, in metres?
+A: 5 m
+Why: 9 + 16 = 25, and the square root of 25 is 5.
+
+Q: The short sides are 8 cm and 15 cm. What is the hypotenuse, in cm?
+A: 17 cm
+Why: 64 + 225 = 289, and 17 × 17 = 289.
+
+Q: A rectangle is 9 cm wide and 12 cm long. How long is its diagonal, in cm?
+A: 15 cm
+Why: The diagonal is the hypotenuse: 81 + 144 = 225, and the square root is 15.
+[/exercise]
+# 4. Finding a shorter side
+Now you know c and one short side. **Square, subtract, square root.**
+= a^2 = c^2 − b^2
+
+> Example: A ladder is 5 m long. Its foot is 3 m from the wall. How high does it reach?
+The ladder is the longest side, so c = 5.
+= a^2 = 5^2 − 3^2
+= a^2 = 25 − 9 = 16
+= a = 4 m
+
+> Remember: Longest side: **add**. Shorter side: **subtract**.
+
+> Careful: Always start with the longest side when you subtract.
+[picture: pythagoras-ladder | The ladder is the hypotenuse. | A ladder of 5 metres leans against a wall; its foot is 3 metres from the wall and the height is not known]
+[exercise]
+Q: c = 10 cm and b = 6 cm. What is a, in cm?
+A: 8 cm
+Why: 100 − 36 = 64, and the square root of 64 is 8.
+
+Q: A 13 m wire goes from the top of a pole to the ground, 5 m from the pole. How high is the pole, in metres?
+A: 12 m
+Why: The wire is the longest side: 169 − 25 = 144, and the square root is 12.
+
+Q: You know the hypotenuse and one short side. What do you do after squaring?
+a) add
+b) subtract
+c) multiply
+A: b
+Why: The missing short square is the big square without the other one.
+[/exercise]
+# 5. Is there a right angle?
+You can also use the theorem backwards. Square all three sides. If the two smaller squares add up to the biggest, the triangle has a right angle.
+
+> Example: The sides are 7, 24 and 25.
+= 7^2 + 24^2 = 49 + 576 = 625
+= 25^2 = 625
+They are equal, so there **is** a right angle.
+
+> Example: The sides are 4, 5 and 6.
+= 4^2 + 5^2 = 16 + 25 = 41
+= 6^2 = 36
+They are not equal, so there is **no** right angle.
+
+## Good to know
+These sets of whole numbers always work: 3, 4, 5 and 5, 12, 13 and 8, 15, 17 and 7, 24, 25. You can also double them: 6, 8, 10.
+
+> Real life: A carpenter checks a door frame in this way. If the sides are 60 cm and 80 cm, the diagonal must be exactly 100 cm.
+[exercise]
+Q: Does a triangle with sides 9, 12 and 15 have a right angle?
+a) yes
+b) no
+c) you cannot know
+A: a
+Why: 81 + 144 = 225 and 15^2 = 225.
+
+Q: Does a triangle with sides 5, 6 and 8 have a right angle?
+a) yes
+b) you cannot know
+c) no
+A: c
+Why: 25 + 36 = 61, but 8^2 = 64.
+
+Q: A door frame is 90 cm wide and 120 cm high. How long must the diagonal be, in cm?
+A: 150 cm
+Why: This is 3, 4, 5 times 30: 90, 120, 150.
+[/exercise]
+# In short
+- Only for triangles with a right angle.
+- The hypotenuse c is opposite the right angle.
+- a^2 + b^2 = c^2
+- Longest side: square, add, square root.
+- Shorter side: square, subtract, square root.
+- If the squares fit, there is a right angle.
+[end exercise]
+Q: The short sides are 9 cm and 40 cm. What is the hypotenuse, in cm?
+A: 41 cm
+Why: 81 + 1600 = 1681, and 41 × 41 = 1681.
+
+Q: The hypotenuse is 17 m and one side is 8 m. What is the other side, in metres?
+A: 15 m
+Why: 289 − 64 = 225, and the square root is 15.
+
+Q: A triangle has a right angle and its sides are 20, 29 and 21. Which side is the hypotenuse?
+a) 20
+b) 29
+c) 21
+A: b
+Why: The hypotenuse is always the longest side.
+
+Q: A boat sails 6 km west and 8 km south. How far is it from the start in a straight line, in km?
+A: 10 km
+Why: 36 + 64 = 100, and the square root is 10.
+
+Q: Two short sides are both 5 cm. What is c, to 1 decimal place, in cm?
+A: 7.1 cm
+Why: 25 + 25 = 50, and the square root of 50 is 7.07, which rounds to 7.1.
+
+Q: Which sides make a right angle?
+a) 6, 8, 10
+b) 2, 3, 4
+c) 5, 5, 5
+A: a
+Why: 36 + 64 = 100 = 10^2. The others do not fit.
+[/exercise]

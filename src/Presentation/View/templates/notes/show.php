@@ -13,6 +13,9 @@ $n = $r['note'];
 $texts = $r['locked'] ? [] : array_column(array_filter($r['blocks'], static fn (array $b): bool => $b['type'] === 'text'), 'body', 'id');
 $contents = NoteMarkup::contents(array_combine(array_map(static fn (int $id): string => 's' . $id, array_keys($texts)), array_map('strval', $texts)));
 $draws = array_filter(array_merge(...array_map(static fn (array $b): array => array_column($b['attempt']['questions'] ?? [], 'drawing'), array_values($r['blocks'] ?? []))));
+// The exercise handed in last shows its answers at once; the ones before it can be opened.
+$handed = array_filter($r['blocks'] ?? [], static fn (array $b): bool => $b['type'] === 'checkpoint' && $b['state'] === 'submitted');
+$newest = $handed === [] ? 0 : (int) end($handed)['id'];
 $fmt = static fn ($x): string => \SmartCircle\Application\Assessments\AssessmentService::fmt((float) $x);
 ?>
 <section class="section section--tight">
@@ -39,21 +42,22 @@ $fmt = static fn ($x): string => \SmartCircle\Application\Assessments\Assessment
                 <?php elseif ($b['state'] === 'submitted'):
                     $cp = $b['view']; $sub = $cp['submission']; ?>
                     <div class="card checkpoint checkpoint--done" id="block-<?= e($bid) ?>">
-                        <p class="checkpoint__title">✓ <?= $b['is_final'] ? 'End of unit exercise' : 'Checkpoint' ?> done</p>
+                        <p class="checkpoint__title">✓ <?= $b['is_final'] ? 'End exercise' : 'Exercise' ?> done</p>
                         <?php if ($cp['state'] === 'results'): ?>
                             <p>Score: <strong><?= e($fmt($sub['score'])) ?> / <?= e($fmt($sub['max_score'])) ?></strong> · <a href="/assessments/<?= e($b['assessment_id']) ?>/result">See your feedback</a></p>
+                            <?= $view->partial('exercise_review', ['result' => $b['result'], 'open' => $bid === $newest]) ?>
                         <?php else: ?>
                             <p class="muted">Submitted. The tutor will mark your written answers; your feedback will appear on your dashboard.</p>
                         <?php endif; ?>
                     </div>
                 <?php else: $at = $b['attempt']; ?>
                     <div class="card checkpoint checkpoint--active" id="block-<?= e($bid) ?>">
-                        <p class="checkpoint__title"><?= $b['is_final'] ? '🏁 End of unit exercise' : '✏️ Checkpoint' ?></p>
-                        <p class="muted">Answer these to open the next part. Do your best: your work will be marked with feedback to help you.</p>
+                        <p class="checkpoint__title"><?= $b['is_final'] ? '🏁 End exercise' : '✏️ Your turn' ?></p>
+                        <p class="muted">Answer every question <?= $r['hidden'] > 0 ? 'to open the next part' : 'to finish' ?>. You may look back at the part above. An answer that is not right also helps: you see why afterwards.</p>
                         <?php if ($at !== null): ?>
                             <form method="post" action="/notes/<?= e($n['id']) ?>/checkpoint/<?= e($bid) ?>" class="form exam-form js-confirm" data-confirm="Submit your answers? You cannot change them afterwards.">
                                 <?= $csrf->field() ?>
-                                <?= $view->partial('question_fields', ['questions' => $at['questions'], 'answers' => $at['answers'], 'assessmentId' => (int) $b['assessment_id'], 'drawings' => $drawings]) ?>
+                                <?= $view->partial('question_fields', ['questions' => $at['questions'], 'answers' => $at['answers'], 'assessmentId' => (int) $b['assessment_id'], 'drawings' => $drawings, 'mustTry' => true]) ?>
                                 <div class="form-actions"><button type="submit" class="btn btn--green">Submit and continue</button></div>
                             </form>
                         <?php endif; ?>

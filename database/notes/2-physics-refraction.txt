@@ -1,0 +1,210 @@
+Title: Refraction: why light bends
+Topic: Refraction of light
+Summary: Why light changes direction between air, water and glass, how to draw it, and how it makes a pool look shallow.
+Objectives:
+- Say what refraction is and why it happens
+- Draw a ray going into and out of glass
+- Calculate refractive index from depth or from angles
+- Explain the critical angle and total internal reflection
+===
+# 1. What is refraction?
+Put a pencil in a glass of water. It looks bent at the water. Take it out and it is straight.
+
+The pencil did not bend. The **light** did.
+
+**Refraction** is the change of direction of light when it goes from one substance into another.
+
+**Why does it happen?** Light has different speeds in different substances.
+- In air it is very fast.
+- In water it is slower.
+- In glass it is slower still.
+
+> Example: Think of a cart that rolls from a hard road into sand at an angle. One wheel reaches the sand first and slows down. The cart turns. Light does the same.
+
+> Key idea: Light bends because its speed changes.
+
+> Real life: People who spear fish learn to aim **below** the fish that they see. The light has bent, so the fish is deeper than it looks.
+[exercise]
+Q: What is refraction?
+a) light bouncing off a mirror
+b) light bending when it enters another substance
+c) light being made by a lamp
+A: b
+Why: Bouncing is reflection. Bending at the border between two substances is refraction.
+
+Q: Why does light bend?
+a) Its colour changes
+b) It gets tired
+c) Its speed changes
+A: c
+Why: Light is slower in water and glass than in air.
+
+Q: In which of these is light the fastest?
+a) air
+b) water
+c) glass
+A: a
+Why: Light travels at about 300 000 km each second in air, and slower in water and glass.
+[/exercise]
+# 2. Drawing the rays
+First draw the **normal**. It is a line at 90° to the surface, at the point where the ray hits.
+
+- The **angle of incidence (i)** is between the incoming ray and the normal.
+- The **angle of refraction (r)** is between the bent ray and the normal.
+
+Two rules:
+1. From air into glass or water (light slows down): the ray bends **towards** the normal. So r is smaller than i.
+2. From glass or water into air (light speeds up): the ray bends **away from** the normal. So r is bigger than i.
+
+> Remember: **S**lower: **to**wards. **F**aster: away **f**rom.
+
+> Careful: Measure the angles from the **normal**, not from the surface.
+
+If the ray hits at 90° to the surface (along the normal), it goes straight on. It slows down but does not bend.
+[picture: refraction-ray | Going into glass, the ray bends towards the normal. | A ray comes from the air at the top left, meets the glass at the normal line and goes on closer to the normal; i is bigger than r]
+[exercise]
+Q: From where do we measure the angle of incidence?
+a) the normal
+b) the surface
+c) the lamp
+A: a
+Why: Both angles are measured from the normal.
+
+Q: A ray goes from air into water. Which way does it bend?
+a) away from the normal
+b) towards the normal
+c) it does not bend at any angle
+A: b
+Why: Light slows down in water, so it bends towards the normal.
+
+Q: A ray hits a glass block along the normal. What happens?
+a) It bounces back
+b) It bends away
+c) It goes straight on
+A: c
+Why: All parts of the ray slow down at the same time, so it does not turn.
+[/exercise]
+# 3. Refractive index
+The **refractive index (n)** tells you how much a substance slows and bends light. It has no unit.
+
+| Substance | n |
+| air | 1.00 |
+| water | 1.33 |
+| glass | about 1.5 |
+| diamond | 2.4 |
+
+A bigger n means slower light and more bending.
+
+## From angles
+For light going from air into a substance:
+= n = frac{sin i}{sin r}
+
+> Example: i = 60° and r = 35°. (sin 60° = 0.866, sin 35° = 0.574)
+= n = frac{0.866}{0.574}
+= n = 1.51
+
+## From depth
+Water looks less deep than it is.
+= n = frac{real depth}{apparent depth}
+
+The **apparent depth** is how deep it *looks* from straight above.
+
+> Example: A well has water 4 m deep. It looks 3 m deep.
+= n = frac{4}{3} = 1.33
+
+> Careful: A river or a pool is always deeper than it looks. Never jump in because the bottom looks near.
+[picture: apparent-depth | The eye thinks that light comes in a straight line, so the coin seems higher. | Light from a coin under water bends away from the normal at the surface and reaches the eye; the dashed line back shows the coin higher than it is]
+[exercise]
+Q: A pool looks 1.5 m deep and is really 2 m deep. What is the refractive index of water from these numbers, to 2 decimal places?
+A: 1.33
+Why: n = real ÷ apparent = 2 ÷ 1.5 = 1.33.
+
+Q: A glass block is 6 cm thick and has n = 1.5. How thick does it look from above, in cm?
+A: 4 cm
+Why: apparent depth = real depth ÷ n = 6 ÷ 1.5 = 4 cm.
+
+Q: sin i = 0.75 and sin r = 0.5. What is n?
+A: 1.5
+Why: n = sin i ÷ sin r = 0.75 ÷ 0.5 = 1.5.
+[/exercise]
+# 4. Critical angle and total internal reflection
+Now let light go from **glass into air**. It bends away from the normal.
+
+1. Small angle: the light goes out into the air.
+2. Make the angle bigger. At one special angle the ray runs **along the surface**. This is the **critical angle (c)**.
+3. Make it bigger still. No light goes out. All of it is reflected inside. This is **total internal reflection**.
+
+= sin c = frac{1}{n}
+
+> Example: For glass with n = 1.5:
+= sin c = frac{1}{1.5} = 0.667
+= c = 42°
+
+Total internal reflection needs two things:
+- light going from the slower substance (glass) towards the faster one (air)
+- an angle bigger than the critical angle
+
+> Real life: Internet and phone messages cross the sea as light inside thin glass threads called **optical fibres**. The light hits the sides at big angles, so it stays inside. Doctors use the same fibres to look inside the body.
+[picture: critical-angle | The same glass, three angles. | Three drawings of light inside glass: at a small angle it goes out, at the critical angle it goes along the surface, at a bigger angle it comes back]
+[exercise]
+Q: What happens when the angle in the glass is bigger than the critical angle?
+a) All the light goes out
+b) All the light is reflected inside
+c) The light stops
+A: b
+Why: This is total internal reflection.
+
+Q: Which uses total internal reflection?
+a) a flat mirror
+b) a candle
+c) an optical fibre
+A: c
+Why: Light stays inside the glass thread because it is reflected again and again.
+
+Q: A substance has n = 2. What is the sine of its critical angle?
+A: 0.5
+Why: sin c = 1 ÷ n = 1 ÷ 2 = 0.5. So c is 30°.
+[/exercise]
+# In short
+- Refraction is bending because the speed of light changes.
+- Slower: towards the normal. Faster: away from the normal.
+- n = frac{sin i}{sin r} and n = frac{real depth}{apparent depth}
+- Water is always deeper than it looks.
+- Above the critical angle, all light is reflected inside: sin c = frac{1}{n}
+[end exercise]
+Q: What do we call the line at 90° to the surface?
+a) the ray
+b) the normal
+c) the image
+A: b
+Why: Angles of light are measured from the normal.
+
+Q: A ray leaves water and goes into air. Which way does it bend?
+a) away from the normal
+b) towards the normal
+c) back along its own path
+A: a
+Why: Light speeds up in air, so it bends away.
+
+Q: A tank is really 120 cm deep and looks 90 cm deep. What is n, to 2 decimal places?
+A: 1.33
+Why: 120 ÷ 90 = 1.33.
+
+Q: Light goes from air into glass. i = 45°. Which could be r?
+a) 45°
+b) 60°
+c) 28°
+A: c
+Why: Light slows down in glass, so r must be smaller than i.
+
+Q: A glass block has n = 1.5 and looks 8 cm thick. What is its real thickness in cm?
+A: 12 cm
+Why: real depth = n × apparent depth = 1.5 × 8 = 12 cm.
+
+Q: When can total internal reflection happen?
+a) when light goes from glass to air at a big angle
+b) when light goes from air to glass
+c) when light hits at 90° to the surface
+A: a
+Why: It needs a slower substance first, and an angle above the critical angle.
+[/exercise]

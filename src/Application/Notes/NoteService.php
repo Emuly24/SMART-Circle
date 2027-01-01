@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace SmartCircle\Application\Notes;
 
 use SmartCircle\Application\Assessments\AssessmentService;
+use SmartCircle\Application\Assessments\Attempt;
 use SmartCircle\Application\Assessments\ExamService;
 use SmartCircle\Application\Booklets\BookletService;
 use SmartCircle\Application\Notifications\NotificationService;
@@ -208,7 +209,7 @@ final class NoteService
     }
 
     /** A picture taken out of a document. @return bool false when it is not a picture we can show */
-    public function addImageData(int $noteId, string $data, string $ext, string $caption): bool
+    public function addImageData(int $noteId, string $data, string $ext, string $caption, string $alt = ''): bool
     {
         $mime = (string) (new \finfo(FILEINFO_MIME_TYPE))->buffer($data);
         $relative = 'uploads/notes/' . $noteId . '/' . bin2hex(random_bytes(8)) . '.' . (self::IMAGE_TYPES[$mime] ?? $ext);
@@ -218,7 +219,10 @@ final class NoteService
             || file_put_contents($path, $data) === false) {
             return false;
         }
-        $this->notes->addBlock($noteId, 'image', mb_substr(trim($caption), 0, 500) ?: null, $relative);
+        $block = $this->notes->addBlock($noteId, 'image', mb_substr(trim($caption), 0, 500) ?: null, $relative);
+        if (trim($alt) !== '') {
+            $this->notes->setAlt($block, mb_substr(trim($alt), 0, 300));
+        }
 
         return true;
     }
@@ -368,8 +372,8 @@ final class NoteService
         $this->notes->moveBlock($noteId, $blockId, $direction < 0 ? -1 : 1);
     }
 
-    /** Publish the notes and their checkpoints, and tell the students who can read them. */
-    public function publish(int $noteId): string
+    /** Publish the notes and their checkpoints, and tell the students who can read them (unless someone else tells them). */
+    public function publish(int $noteId, bool $tell = true): string
     {
         $note = $this->notes->find($noteId);
         if ($note === null) {
@@ -389,7 +393,32 @@ final class NoteService
         }
         $this->notes->setStatus($noteId, 'published');
         $this->assessments->setStatusForNote($noteId, 'published');
+        if ($tell) {
+            $this->notifications->notify($this->readers($note), 'notes_published', 'New ' . ($note['kind'] === 'slides' ? 'slides' : 'notes') . ': ' . $note['title'],
+                'Read them and do the exercises as you go.', '/notes/' . $noteId);
+        }
 
+        return '';
+    }
+
+    /** One message for many new notes: each student hears about those they can open. @param list<int> $noteIds */
+    public function tellReaders(array $noteIds): void
+    {
+        $count = [];
+        foreach ($noteIds as $id) {
+            foreach (($note = $this->notes->find($id)) !== null ? $this->readers($note) : [] as $student) {
+                $count[$student] = ($count[$student] ?? 0) + 1;
+            }
+        }
+        foreach (array_unique($count) as $n) {
+            $this->notifications->notify(array_keys($count, $n, true), 'notes_published', $n === 1 ? 'A new set of notes is open to you' : $n . ' new sets of notes are open to you',
+                'Read them and do the exercises as you go.', '/notes');
+        }
+    }
+
+    /** Students of the form and subject whose school has taught the topic. @param array<string, mixed> $note @return list<int> */
+    private function readers(array $note): array
+    {
         $readers = [];
         foreach ($this->access->allStudents() as $s) {
             if ((int) $s['form'] === (int) $note['form'] && in_array($note['subject'], Subjects::forTrack((string) $s['track']), true)) {
@@ -399,10 +428,8 @@ final class NoteService
                 }
             }
         }
-        $this->notifications->notify($readers, 'notes_published', 'New ' . ($note['kind'] === 'slides' ? 'slides' : 'notes') . ': ' . $note['title'],
-            'Read them and do the exercises as you go.', '/notes/' . $noteId);
 
-        return '';
+        return $readers;
     }
 
     public function unpublish(int $noteId): void
@@ -444,6 +471,7 @@ final class NoteService
         }
         $out = [];
         $notes = [];
+        $done = $this->notes->exercisesDone($userId);
         foreach ($profile['forms'] as $form) {
             array_push($notes, ...$this->notes->publishedForForm((int) $form));
         }
@@ -452,13 +480,7 @@ final class NoteService
                 continue;
             }
             $n['access'] = $decide((int) $n['topic_id']);
-            $done = 0;
-            foreach ($this->notes->blocks((int) $n['id']) as $b) {
-                if ($b['type'] === 'checkpoint' && $b['assessment_id'] !== null && self::submitted($this->submissions->forStudent((int) $b['assessment_id'], $userId))) {
-                    $done++;
-                }
-            }
-            $n['done'] = $done;
+            $n['done'] = $done[(int) $n['id']] ?? 0;
             $out[] = $n;
         }
 
@@ -520,6 +542,9 @@ final class NoteService
                 $aid = (int) $b['assessment_id'];
                 $b['view'] = $checkpoints[$aid];
                 $b['state'] = $states[$aid];
+                if (($b['view']['state'] ?? '') === 'results') {
+                    $b['result'] = $this->exams->result($aid, $userId);
+                }
                 if ($states[$aid] !== 'submitted') {
                     // The exercise itself, without answers (the exam engine hides them).
                     $this->exams->start($aid, $userId);
@@ -534,9 +559,9 @@ final class NoteService
     }
 
     /**
-     * Submit the checkpoint the student is on (no skipping ahead).
+     * Submit the checkpoint the student is on (no skipping ahead, and no empty answers).
      * @param array<string, mixed> $answers
-     * @return array{error: string, state: ?string}
+     * @return array{error: string, state: ?string, missing?: int} missing: the first question without a try
      */
     public function submitCheckpoint(int $noteId, int $blockId, int $userId, array $answers): array
     {
@@ -553,7 +578,13 @@ final class NoteService
         if ($active === null) {
             return ['error' => 'Finish the exercise you are on first.', 'state' => null];
         }
-        $res = $this->exams->save((int) $active['assessment_id'], $userId, $answers, true);
+        $exercise = (int) $active['assessment_id'];
+        $this->exams->save($exercise, $userId, $answers, false); // what they wrote is kept, whatever happens next
+        $missing = $this->exams->withoutTry($exercise, $userId);
+        if ($missing !== []) {
+            return ['error' => Attempt::message($missing), 'state' => 'in_progress', 'missing' => (int) array_key_first($missing)];
+        }
+        $res = $this->exams->save($exercise, $userId, [], true);
 
         return ['error' => $res['error'], 'state' => $res['state']];
     }

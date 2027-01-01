@@ -23,7 +23,7 @@ use SmartCircle\Support\Subjects;
 final class StudioAssessmentController
 {
     private const QUESTION_FIELDS = ['form', 'subject', 'topic_id', 'type', 'prompt', 'marks', 'is_application',
-        'correct', 'answer', 'tolerance_pct', 'unit', 'unit_required', 'accepted', 'model_answer', 'draw', 'paper', 'section_id', 'section_number', 'section_title', 'section_instructions'];
+        'correct', 'answer', 'tolerance_pct', 'unit', 'unit_required', 'accepted', 'model_answer', 'explain', 'draw', 'paper', 'section_id', 'section_number', 'section_title', 'section_instructions'];
     private const DETAIL_FIELDS = ['kind', 'title', 'form', 'subject', 'instructions', 'opens_at', 'closes_at', 'duration_min'];
 
     public function __construct(
@@ -550,7 +550,7 @@ final class StudioAssessmentController
             default => ['model_answer' => $in['model_answer']],
         };
 
-        return ['id' => $id] + $in + ['data' => $data + ['draw' => $in['draw'] === '1', 'paper' => $in['paper'], 'tools' => $in['tools']]];
+        return ['id' => $id] + $in + ['data' => $data + ['explain' => $in['explain'], 'draw' => $in['draw'] === '1', 'paper' => $in['paper'], 'tools' => $in['tools']]];
     }
 
     /** @return array<string, string> */

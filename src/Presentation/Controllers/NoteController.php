@@ -97,9 +97,12 @@ final class NoteController
         $res = $this->notes->submitCheckpoint($noteId, $blockId, (int) $this->context->userId(), is_array($all['answer'] ?? null) ? $all['answer'] : []);
         if ($res['error'] !== '') {
             $this->session->flash('error', $res['error']);
+            if (isset($res['missing'])) {
+                return Response::redirect('/notes/' . $noteId . '#q' . $res['missing']);
+            }
         } else {
             $this->session->flash('success', $res['state'] === 'results'
-                ? 'Well done! Exercise submitted and marked. The next part is open below.'
+                ? 'Well done! Your answers are marked: see what you got and why. The next part is open below.'
                 : 'Well done! Exercise submitted. The tutor will mark your written answers soon. The next part is open below.');
         }
 

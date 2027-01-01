@@ -96,11 +96,17 @@ check "the same notes as slides"           'class="slide slide--text"' "$D"
 check "  the exercise is the last slide"   "Go to the exercise" "$D"
 refute "  part two NOT sent as slides"     "E2E-SECRET-PART-TWO" "$D"
 check "skipping to the final is refused"   "Finish the exercise you are on first" "$(post "$R1" "/notes/$NOTE" "/notes/$NOTE/checkpoint/$B2" --data-urlencode "answer[$QW]=0" >/dev/null; curl -s -b "$R1" "$BASE/notes/$NOTE")"
+R=$(post "$R1" "/notes/$NOTE" "/notes/$NOTE/checkpoint/$B1" --data-urlencode "answer[$QM]=1" --data-urlencode "answer[$QS]=I don't know")
+check "a question without a try: stay"     "303 $BASE/notes/$NOTE#q$QS" "$R"
+P=$(curl -s -b "$R1" "$BASE/notes/$NOTE")
+check "  says which one"                   "Question 2 still needs an answer" "$P"
+refute "  the next part stays closed"      "E2E-SECRET-PART-TWO" "$P"
+check "  the other answer was kept"        "1" "$(sql "SELECT a.answer FROM submission_answers a JOIN submissions s ON s.id=a.submission_id WHERE s.assessment_id=$CP1 AND s.user_id=$R1ID AND a.question_id=$QM")"
 R=$(post "$R1" "/notes/$NOTE" "/notes/$NOTE/checkpoint/$B1" --data-urlencode "answer[$QM]=1" --data-urlencode "answer[$QS]=They count the cells to see if malaria is there.")
 check "submit checkpoint"                  "303 $BASE/notes/$NOTE#block-$B1" "$R"
 P=$(curl -s -b "$R1" "$BASE/notes/$NOTE")
 check "part two now open"                  "E2E-SECRET-PART-TWO" "$P"
-check "  checkpoint marked done"           "Checkpoint done" "$P"
+check "  checkpoint marked done"           "Exercise done" "$P"
 check "  waiting for the tutor's marks"    "The tutor will mark your written answers" "$P"
 check "second slide now opens"             "200" "$(code -b "$R1" "$BASE/notes/$NOTE/images/$IMG2")"
 check "tutor told there is marking"        "To mark: Checkpoint 1" "$(curl -s -b "$TJ" "$BASE/notifications")"

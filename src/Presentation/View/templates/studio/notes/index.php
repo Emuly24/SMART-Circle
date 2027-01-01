@@ -10,7 +10,7 @@
         <p class="crumbs"><a href="/dashboard">Dashboard</a></p>
         <div class="title-row">
             <h1>Notes &amp; slides</h1>
-            <div class="title-row__actions"><a class="btn btn--small" href="/studio/notes/new">New notes or slides</a> <a class="btn btn--small btn--ghost" href="/studio/notes/import">Send me your notes</a> <a class="btn btn--small btn--ghost" href="/studio/notes/guide">Formatting guide</a></div>
+            <div class="title-row__actions"><a class="btn btn--small" href="/studio/notes/new">New notes or slides</a> <a class="btn btn--small btn--ghost" href="/studio/notes/ready">Ready-made notes</a> <a class="btn btn--small btn--ghost" href="/studio/notes/import">Send me your notes</a> <a class="btn btn--small btn--ghost" href="/studio/notes/guide">Formatting guide</a></div>
         </div>
         <p class="lead">Students read up to each checkpoint exercise; the next part opens when they submit it.</p>
         <?php if ($notes === []): ?>

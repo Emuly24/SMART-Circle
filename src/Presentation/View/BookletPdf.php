@@ -22,7 +22,7 @@ use SmartCircle\Support\Pdf\PdfSvg;
 final class BookletPdf
 {
     /** Change it when the same HTML should give another PDF: it makes all kept files new. */
-    public const VERSION = '1';
+    public const VERSION = '2';
     /** The brand's colours (the light theme of app.css; a unit test compares them). */
     public const COLORS = [
         'blue' => '1D4E89', 'blue-tint' => 'E8EEF6', 'green' => '1F9D6B', 'green-text' => '157A52', 'green-tint' => 'E6F5EE',
@@ -278,7 +278,8 @@ final class BookletPdf
     {
         $style = self::TEXT[$e->tagName];
         $lines = count($this->lines([$e], $style, $this->right - $this->left));
-        if (!$this->room(max($this->gap, $style[3]) + $lines * $style[1] * $style[5] + 64)) {
+        $under = in_array($e->nextElementSibling?->tagName, ['h3', 'h4'], true); // a smaller heading comes along
+        if (!$this->room(max($this->gap, $style[3]) + $lines * $style[1] * $style[5] + ($under ? 110 : 64))) {
             $this->newPage(); // never alone at the foot of a page
         }
         $this->space($style[3]);

@@ -12,7 +12,7 @@ final class QuestionForm
 {
     /**
      * @param array<string, mixed> $in form, subject, topic_id, type, prompt, marks, is_application,
-     *   options (list), correct, answer, tolerance_pct, unit, unit_required, accepted, model_answer,
+     *   options (list), correct, answer, tolerance_pct, unit, unit_required, accepted, model_answer, explain,
      *   draw, paper, tools (list; left out = all)
      * @return array{errors: array<string, string>, clean: array<string, mixed>}
      */
@@ -81,6 +81,11 @@ final class QuestionForm
             if (is_array($in['tools'] ?? null)) {
                 $data['tools'] = array_values(array_intersect(array_keys(DrawingRules::TOOLS), $in['tools']));
             }
+        }
+
+        $explain = trim(str_replace("\r\n", "\n", (string) ($in['explain'] ?? '')));
+        if ($explain !== '') {
+            $data['explain'] = mb_substr($explain, 0, 1000);
         }
 
         $topic = (int) ($in['topic_id'] ?? 0);

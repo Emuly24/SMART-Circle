@@ -40,6 +40,7 @@ Never start a stage on a failing suite (`tools/e2e-all.sh`).
    Includes the writing templates (casual and business letter, speech, short story, composition) with models and exercises.
    Booklets are done (`docs/authoring.md`). The writing studio is done (`docs/writing.md`). Its text is typed; the drawing canvas was left out there, because a teacher answers part by part.
    The practice library and the playground are done (`docs/practice.md`), with a draft for each of the 243 main topics.
+   32 ready-made sets of notes are done: one for each subject in each form, and eight that were asked for (`docs/authoring.md`).
    The English pages and their playground are done (`docs/english.md`; the tutor approved the design).
 6. **People:** partner teachers are done: classes and ticks per class, syllabus suggestions with versions, comments on notes, progress as numbers, guest invitations (flags `partner_*` in `docs/upgrades.md`). The head teacher view is done (`head_teacher_view`). The Alumni Bridge is done (`alumni_bridge`, `docs/alumni.md`). Action emails are done (`tutor_action_email`, `action_queue_admin`, `docs/email.md`).
 7. **Everywhere:** livelier dashboards, greetings and Explore are done (`greeting_pool`, `dashboard_adaptive`, `explore_popup`, `docs/ux.md`). The installable site with offline reading is done (`offline_app`, `docs/offline.md`). The interface for apps is done (`api_v1`, [api.md](api.md)); the apps themselves wait for another host.
@@ -49,5 +50,5 @@ Never start a stage on a failing suite (`tools/e2e-all.sh`).
 
 ## Needed from the tutor
 
-A check of the 32 draft Agriculture topics and the 208 draft entry quiz questions · the drafted English topics (collocations, confusable words, tenses, question tags, order of adjectives) · the exact Najwa Zebian quotation · verified NCHE and loans
+A check of the 32 ready-made sets of notes against the syllabus · a check of the 32 draft Agriculture topics and the 208 draft entry quiz questions · the drafted English topics (collocations, confusable words, tenses, question tags, order of adjectives) · the exact Najwa Zebian quotation · verified NCHE and loans
 board guidance · the display name and mail settings in Zoho and the live `secrets.php` · the alumni coordinator.

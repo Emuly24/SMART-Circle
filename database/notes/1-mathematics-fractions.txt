@@ -1,0 +1,240 @@
+Title: Fractions, decimals and percentages
+Topic: Fractions, decimals and percentages
+Summary: Three ways to write a part of a whole, how to change from one to another, and how to add, subtract, multiply and divide fractions.
+Objectives:
+- Say what the two numbers in a fraction mean
+- Find equal fractions and simplify
+- Add, subtract, multiply and divide fractions
+- Change between fractions, decimals and percentages
+- Find a percentage of an amount
+===
+# 1. What is a fraction?
+Cut a loaf of bread into 4 **equal** parts and take 3. You have frac{3}{4} of the loaf.
+
+- The **bottom** number is the **denominator**. It tells how many equal parts make the whole.
+- The **top** number is the **numerator**. It tells how many parts you have.
+
+## Equal fractions
+Look at the picture. One half, two quarters and four eighths have the same length.
+= frac{1}{2} = frac{2}{4} = frac{4}{8}
+
+> Key idea: Multiply or divide the top **and** the bottom by the same number. The fraction stays equal.
+
+## Simplify
+To simplify, divide the top and the bottom by the same number until you cannot go on.
+
+> Example: Simplify frac{12}{18}.
+= frac{12 ÷ 6}{18 ÷ 6} = frac{2}{3}
+
+> Real life: Four friends share a plate of nsima equally. Each one gets a quarter. If one friend is away, each of the others gets a third, which is more.
+[picture: fraction-bars | Different numbers, the same length. | Three bars of equal length: one of 2 parts is shaded, two of 4 parts, four of 8 parts, all ending at the same line]
+[exercise]
+Q: In the fraction five sixths, what does the 6 tell you?
+a) how many parts you have
+b) how many equal parts make the whole
+c) how big the loaf is
+A: b
+Why: The bottom number, the denominator, tells how many equal parts there are.
+
+Q: Which fraction is equal to frac{1}{3}?
+a) frac{2}{6}
+b) frac{1}{6}
+c) frac{3}{1}
+A: a
+Why: Multiply the top and the bottom by 2: 1 × 2 = 2 and 3 × 2 = 6.
+
+Q: Simplify frac{10}{15}.
+a) frac{5}{3}
+b) frac{1}{5}
+c) frac{2}{3}
+A: c
+Why: Divide the top and the bottom by 5.
+[/exercise]
+# 2. Adding and subtracting
+## The same bottom number
+Add the tops. Keep the bottom.
+= frac{2}{7} + frac{3}{7} = frac{5}{7}
+
+> Careful: Never add the bottom numbers.
+
+## Different bottom numbers
+First make the bottoms the same.
+
+> Example: Find frac{1}{2} + frac{1}{3}.
+1. Find a number that both 2 and 3 go into: **6**.
+2. Change both fractions into sixths.
+= frac{1}{2} = frac{3}{6}
+= frac{1}{3} = frac{2}{6}
+3. Add the tops.
+= frac{3}{6} + frac{2}{6} = frac{5}{6}
+
+> Example: Find frac{3}{4} − frac{2}{5}. Both 4 and 5 go into 20.
+= frac{15}{20} − frac{8}{20} = frac{7}{20}
+
+> Tip: You can only add things of the same kind. Halves and thirds are different. Sixths and sixths are the same.
+[exercise]
+Q: Find frac{1}{5} + frac{3}{5}.
+a) frac{4}{10}
+b) frac{4}{5}
+c) frac{3}{25}
+A: b
+Why: The bottoms are the same, so add only the tops: 1 + 3 = 4.
+
+Q: Find frac{1}{2} + frac{1}{4}.
+a) frac{2}{6}
+b) frac{1}{8}
+c) frac{3}{4}
+A: c
+Why: One half is two quarters. Two quarters and one quarter make three quarters.
+
+Q: Find frac{5}{6} − frac{1}{3}.
+a) frac{1}{2}
+b) frac{4}{3}
+c) frac{4}{6}
+A: a
+Why: One third is two sixths. 5 − 2 = 3, so the answer is three sixths, which is one half.
+[/exercise]
+# 3. Multiplying and dividing
+## Multiply
+Top times top. Bottom times bottom. Then simplify.
+= frac{2}{3} × frac{3}{5} = frac{6}{15} = frac{2}{5}
+
+In mathematics, **of** means multiply.
+
+> Example: Find frac{3}{4} of 20.
+= 20 ÷ 4 = 5 (one quarter)
+= 5 × 3 = 15 (three quarters)
+
+## Divide
+Keep the first fraction. Change ÷ into ×. Turn the **second** fraction upside down.
+= frac{1}{2} ÷ frac{3}{4} = frac{1}{2} × frac{4}{3} = frac{4}{6} = frac{2}{3}
+
+> Remember: **Keep, change, flip.**
+
+> Real life: A farmer has 6 acres and plants maize on two thirds of the land. That is 6 ÷ 3 × 2 = 4 acres.
+[exercise]
+Q: Find frac{1}{2} × frac{3}{4}.
+a) frac{4}{6}
+b) frac{3}{8}
+c) frac{2}{3}
+A: b
+Why: 1 × 3 = 3 on the top and 2 × 4 = 8 on the bottom.
+
+Q: What is frac{2}{5} of 30?
+A: 12
+Why: One fifth of 30 is 6. Two fifths are 2 × 6 = 12.
+
+Q: Find frac{3}{5} ÷ frac{1}{5}.
+A: 3
+Why: Keep, change, flip: three fifths times 5 is 15 ÷ 5 = 3. There are three fifths in three fifths.
+[/exercise]
+# 4. Decimals and percentages
+**Per cent** means "out of 100". So 35% is 35 out of 100.
+
+| Fraction | Decimal | Percentage |
+| frac{1}{2} | 0.5 | 50% |
+| frac{1}{4} | 0.25 | 25% |
+| frac{3}{4} | 0.75 | 75% |
+| frac{1}{5} | 0.2 | 20% |
+| frac{1}{10} | 0.1 | 10% |
+
+## How to change
+- Fraction to decimal: divide the top by the bottom. 3 ÷ 4 = 0.75
+- Decimal to percentage: multiply by 100. 0.75 × 100 = 75%
+- Percentage to decimal: divide by 100. 35% = 0.35
+- Percentage to fraction: put it over 100 and simplify.
+
+> Example: Write 45% as a fraction.
+= frac{45}{100} = frac{9}{20}
+[picture: percent-grid | 35 squares of 100 are shaded. | A square of 100 small squares with 35 shaded, beside the same part written as a fraction, a decimal and a percentage]
+[exercise]
+Q: Write 0.6 as a percentage.
+A: 60%
+Why: 0.6 × 100 = 60.
+
+Q: Write frac{1}{4} as a decimal.
+A: 0.25
+Why: 1 ÷ 4 = 0.25.
+
+Q: Write 20% as a fraction in its simplest form.
+a) frac{1}{5}
+b) frac{20}{10}
+c) frac{1}{20}
+A: a
+Why: 20 over 100. Divide the top and the bottom by 20.
+[/exercise]
+# 5. Percentages in real life
+## Find a percentage of an amount
+Divide by 100, then multiply by the percentage.
+
+> Example: Find 15% of K2000.
+= 2000 ÷ 100 = 20
+= 20 × 15 = K300
+
+## Going up and going down
+> Example: A book costs K4000. The price goes up by 10%. What is the new price?
+= 10% of 4000 = K400
+= 4000 + 400 = K4400
+
+> Example: A shirt costs K5000. There is 20% off. What do you pay?
+= 20% of 5000 = K1000
+= 5000 − 1000 = K4000
+
+## One number as a percentage of another
+> Example: You get 18 out of 24 in a test. What percentage is that?
+= frac{18}{24} × 100 = 75%
+
+> Real life: Shops, banks and schools use percentages every day: a price that goes down, interest on money that you save, and your marks.
+[exercise]
+Q: What is 10% of K3500, in kwacha?
+A: 350
+Why: 3500 ÷ 100 × 10 = 350.
+
+Q: A bag of sugar costs K2000. The price goes up by 5%. What is the new price, in kwacha?
+A: 2100
+Why: 5% of 2000 is 100. 2000 + 100 = 2100.
+
+Q: 30 of 50 learners are girls. What percentage is that?
+A: 60%
+Why: 30 ÷ 50 × 100 = 60.
+[/exercise]
+# In short
+- Denominator: how many equal parts. Numerator: how many you have.
+- Add or subtract: make the bottoms the same first.
+- Multiply: top × top, bottom × bottom.
+- Divide: keep, change, flip.
+- Per cent means out of 100.
+[end exercise]
+Q: Simplify frac{18}{24}.
+a) frac{9}{8}
+b) frac{3}{4}
+c) frac{6}{12}
+A: b
+Why: Divide the top and the bottom by 6.
+
+Q: Find frac{2}{3} + frac{1}{4}.
+a) frac{11}{12}
+b) frac{3}{7}
+c) frac{3}{12}
+A: a
+Why: Use twelfths: 8 twelfths and 3 twelfths make 11 twelfths.
+
+Q: Find frac{2}{3} ÷ frac{1}{6}.
+A: 4
+Why: Keep, change, flip: two thirds times 6 is 12 ÷ 3 = 4.
+
+Q: Write 0.08 as a percentage.
+A: 8%
+Why: 0.08 × 100 = 8. Be careful: 0.8 would be 80%.
+
+Q: What is 25% of 80 kg, in kg?
+A: 20 kg
+Why: 25% is one quarter. 80 ÷ 4 = 20 kg.
+
+Q: Which is the biggest?
+a) 0.6
+b) frac{1}{2}
+c) 65%
+A: c
+Why: Write all as percentages: 60%, 50% and 65%.
+[/exercise]

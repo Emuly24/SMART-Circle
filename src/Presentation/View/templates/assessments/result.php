@@ -63,6 +63,7 @@ foreach ($r['questions'] as $q) {
                     <?php if ($q['type'] === 'numeric'): ?><p><span class="muted">The answer:</span> <?= e($q['data']['answer'] ?? '') ?> <?= e($q['data']['unit'] ?? '') ?></p><?php endif; ?>
                     <?php if ($q['type'] === 'grammar_fill'): ?><p><span class="muted">Accepted:</span> <?= e(implode(' / ', (array) ($q['data']['accepted'] ?? []))) ?></p><?php endif; ?>
                 <?php endif; ?>
+                <?php if (!empty($q['data']['explain'])): ?><div class="fb-note fb-note--why"><span class="fb-note__title">💡 Why</span><?= NoteMarkup::render((string) $q['data']['explain']) ?></div><?php endif; ?>
                 <?php foreach (['did_well' => ['👍', 'What you did well'], 'off_track' => ['🔎', 'Where it went off track'], 'next_step' => ['➡️', 'Your next step']] as $key => [$icon, $title]): ?>
                     <?php if (!empty($ans[$key])): ?>
                         <div class="fb-note fb-note--<?= e($key) ?>"><span class="fb-note__title"><?= $icon ?> <?= e($title) ?></span><p><?= nl2br(e($ans[$key])) ?></p></div>

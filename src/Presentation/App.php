@@ -87,6 +87,7 @@ use SmartCircle\Application\Mail\MailService;
 use SmartCircle\Application\Moderation\ModerationService;
 use SmartCircle\Application\Notes\NoteImport;
 use SmartCircle\Application\Notes\NoteService;
+use SmartCircle\Application\Notes\ReadyNotes;
 use SmartCircle\Application\Reviews\NoteReviewService;
 use SmartCircle\Application\Auth\AuthService;
 use SmartCircle\Application\Booklets\BookletService;
@@ -226,6 +227,7 @@ use SmartCircle\Presentation\Controllers\LessonController;
 use SmartCircle\Presentation\Controllers\LibraryController;
 use SmartCircle\Presentation\Controllers\MailController;
 use SmartCircle\Presentation\Controllers\NoteController;
+use SmartCircle\Presentation\Controllers\ReadyNotesController;
 use SmartCircle\Presentation\Controllers\SiteAssetController;
 use SmartCircle\Presentation\Controllers\ReviewController;
 use SmartCircle\Presentation\Controllers\NotificationController;
@@ -684,6 +686,8 @@ final class App
         $studioLibrary = new StudioLibraryController($libraryService, $this->session);
         $board = new BoardController($noteService, $this->context, $this->view, new RateLimiter(new RateLimitRepository($db)));
         $studioNotes = new StudioNoteController($noteService, $topicService, $this->context, $this->session, $this->view, $noteReviews, new NoteImport($noteService), $noteComments);
+        $readyNotes = new ReadyNotesController(new ReadyNotes($this->root . '/database/notes', new NoteRepository($db), $noteService, new TopicRepository($db), new AssessmentRepository($db),
+            new QuestionRepository($db), $bookletService, $libraryService), $this->context, $this->session, $this->view);
         $notesCtl = new NoteController($noteService, $this->context, $this->session, $this->view, $noteReviews, $discussionService, $watchService, $drawingService, $this->features->on('pdf_booklets'));
         $bookletCtl = new BookletController($bookletService, $libraryService, $noteService, $noteReviews, $settingsService, $this->context, $this->session, $this->view, $this->features, $this->config->string('app.url'), $this->root . '/public');
         $studioNotes->setBooklets($bookletService, $this->features->on('pdf_booklets'));
@@ -901,6 +905,10 @@ final class App
         $r->post('/studio/notes', $studioNotes->create(...), [$csrf, $teacher, $onboarded, $guard()]);
         $r->get('/studio/notes/import', $studioNotes->import(...), [$teacher, $onboarded, $guard()]);
         $r->post('/studio/notes/import', $studioNotes->import(...), [$csrf, $teacher, $onboarded, $guard()]);
+        $r->get('/studio/notes/ready', $readyNotes->index(...), [$teacher, $onboarded, $guard()]);
+        $r->post('/studio/notes/ready', $readyNotes->publish(...), [$csrf, new RequireRole($this->context, $this->returnTo, ['tutor', 'team']), $onboarded, $guard()]);
+        $r->get('/studio/notes/ready/pictures/{name}', $readyNotes->picture(...), [$teacher, $onboarded, $guard()]);
+        $r->get('/studio/notes/ready/{key}', $readyNotes->show(...), [$teacher, $onboarded, $guard()]);
         $r->get('/studio/notes/guide', $studioNotes->guide(...), [new RequireRole($this->context, $this->returnTo, ['tutor', 'team', 'partner'])]);
         $r->post('/studio/notes/preview', $studioNotes->preview(...), [$csrf, new RequireRole($this->context, $this->returnTo, ['tutor', 'team', 'partner'])]);
         $r->get('/studio/notes/board-list', $board->notes(...), [$teacher, $onboarded, $guard()]);

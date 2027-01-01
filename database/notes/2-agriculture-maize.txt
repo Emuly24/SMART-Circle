@@ -1,0 +1,244 @@
+Title: Growing maize well
+Topic: Maize production
+Summary: From choosing seed to safe storage: spacing, fertiliser, weeding, pests such as fall armyworm, harvesting, and working out the yield.
+Objectives:
+- Choose a good variety and prepare the land
+- Plant at the right time, depth and spacing
+- Use fertiliser and manure correctly
+- Control weeds, pests and diseases
+- Harvest, dry and store maize, and work out the yield
+===
+# 1. Before planting
+Maize is the most important food in many homes. A good harvest begins **before** the rain.
+
+## Choose the seed
+| Kind | Good | Not so good |
+| Local maize | stores well, seed can be kept | smaller harvest |
+| Hybrid maize | big harvest | buy new seed every year, needs fertiliser |
+| Open-pollinated (OPV) | seed can be kept for about 3 years | harvest in the middle |
+
+Where the rains are short, choose an **early** variety. It is ready before the rain stops.
+
+## Prepare the land
+1. Clear the field. Leave the old stalks as mulch, or bury them. Do not burn them.
+2. Make ridges **75 cm** apart, across the slope.
+3. Put in manure some weeks before planting.
+
+> Example: A simple seed test. Put 10 seeds on a wet cloth. Count after 5 days. If 9 have sprouted, germination is 90%. If fewer than 8 sprout, get other seed.
+
+> Real life: Do not keep seed from a hybrid. The next plants are weaker and uneven, and the harvest drops.
+[exercise]
+Q: Where the rains are short, which variety is best?
+a) a late variety
+b) an early variety
+c) any variety
+A: b
+Why: It ripens before the rain stops.
+
+Q: Of 20 seeds, 18 sprout. What is the germination percentage?
+A: 90%
+Why: 18 ÷ 20 × 100 = 90%.
+
+Q: Why should you buy new hybrid seed every year?
+a) Kept seed gives a smaller harvest
+b) Old seed is poisonous
+c) The seed changes into beans
+A: a
+Why: The good qualities of a hybrid do not stay in the next generation.
+[/exercise]
+# 2. Planting
+**When?** With the first good planting rains, when the soil is wet to a depth of about 15 cm. Each week of delay makes the harvest smaller.
+
+**How deep?** 3 to 5 cm.
+
+**How far apart?** Ridges 75 cm, and on the ridge 25 cm between the plants, with **one seed** in each hole.
+
+> Example: How many plants stand on one hectare (10 000 m^2)?
+= room for one plant = 0.75 × 0.25 = 0.1875 m^2
+= number of plants = frac{10 000}{0.1875} = about 53 300
+
+Plants that are too close fight for light, water and food. Plants that are too far apart waste land and let weeds grow.
+
+> Tip: Use a stick of 25 cm or a string with knots to keep the spacing right.
+
+About one week after the plants come up, **fill the gaps** with new seed (this is called supplying).
+[picture: maize-spacing | One seed in each hole: 75 cm between ridges, 25 cm between plants. | Two ridges seen from the side and above with maize plants; the distance between ridges is 75 centimetres and between plants 25 centimetres]
+[exercise]
+Q: How far apart are the ridges, in cm?
+A: 75 cm
+Why: 75 cm between ridges and 25 cm between plants gives about 53 000 plants on a hectare.
+
+Q: What happens if maize is planted too close together?
+a) The cobs become bigger
+b) No weeds can ever grow
+c) The plants fight for light, water and food
+A: c
+Why: Each plant gets too little, so the cobs are small.
+
+Q: When is the best time to plant?
+a) in the dry season
+b) with the first good rains
+c) at the end of the rains
+A: b
+Why: The plants then use the whole rainy season.
+[/exercise]
+# 3. Feeding the crop
+Maize needs three main foods:
+
+| Food | Work | Sign if there is too little |
+| Nitrogen (N) | green leaves, growth | old leaves turn **yellow** from the tip |
+| Phosphorus (P) | strong roots | leaves turn **purple** |
+| Potassium (K) | strong stalks, fights disease | edges of the leaves look **burnt** |
+
+## Two times of fertiliser
+1. **Basal dressing:** at planting or within a week. It has N, P and K for the roots.
+2. **Top dressing:** about 3 to 4 weeks later, when the maize is knee-high. It has mostly nitrogen, for example **urea** or CAN.
+
+Put it in a small hole about **5 to 10 cm from the plant** and cover it.
+
+> Careful: Fertiliser that touches the seed or the stem burns it. Urea that lies open on the ground is lost to the air.
+
+> Example: How much nitrogen is in a 50 kg bag of urea (46% N)?
+= 50 × frac{46}{100} = 23 kg
+
+> Real life: Manure and a little fertiliser **together** give better results than either one alone. Manure holds the water and the minerals.
+[picture: maize-fertiliser | Put it beside the plant, not on it, and cover it. | A young maize plant with a small hole 5 to 10 centimetres from the stem; fertiliser lies in the hole and is covered with soil]
+[exercise]
+Q: The old leaves of maize turn yellow from the tip. What is missing?
+a) nitrogen
+b) phosphorus
+c) water only
+A: a
+Why: Yellow old leaves are the sign of too little nitrogen.
+
+Q: When is top dressing done?
+a) before planting
+b) at harvest
+c) when the maize is knee-high
+A: c
+Why: Then the plant grows fast and needs much nitrogen.
+
+Q: A bag of 50 kg has 10% phosphorus. How many kg of phosphorus is that?
+A: 5 kg
+Why: 50 × 10 ÷ 100 = 5 kg.
+[/exercise]
+# 4. Weeds, pests and diseases
+**Weeds** take water, light and food. Weed first within 2 to 3 weeks, and again before the maize is as high as your chest. Later the maize shades them.
+
+**Striga** (witchweed) has pretty purple flowers, but it lives on the roots of maize and steals its food. Pull it out before it makes seed. Plant cowpeas or groundnuts there next year.
+
+| Problem | What you see | What to do |
+| Fall armyworm | holes in the young leaves, wet "sawdust" in the heart | look twice a week, crush eggs and worms, plant early, spray in the evening if many plants have it |
+| Stalk borer | rows of small holes, broken stalks | bury or feed old stalks, plant early |
+| Termites | plants fall over | use mulch and manure, harvest at once |
+| Maize streak virus | thin yellow lines along the leaves | plant varieties that resist it, pull out sick plants |
+
+> Careful: If you spray, wear gloves, a mask and long clothes. Read the label. Do not spray against the wind. Wash afterwards, and never use the bottle again.
+
+> Tip: The fall armyworm has a light **Y upside down** on its head and **four dark dots in a square** near its tail.
+[picture: maize-armyworm | Look for these signs of fall armyworm. | A caterpillar with an upside-down Y on its head and four dark dots in a square near the tail, beside a maize leaf with ragged holes]
+[exercise]
+Q: What does striga do?
+a) It lives on maize roots and takes their food
+b) It eats the cobs
+c) It gives nitrogen to the soil
+A: a
+Why: Striga is a parasite. It joins its roots to the maize roots.
+
+Q: You see ragged holes in young leaves and wet "sawdust". Which pest is it?
+a) termites
+b) fall armyworm
+c) weevils
+A: b
+Why: The worm feeds in the heart of the plant and leaves droppings like sawdust.
+
+Q: When should you weed for the first time?
+a) after harvest
+b) after 3 months
+c) within 2 to 3 weeks
+A: c
+Why: Young maize suffers most from weeds.
+[/exercise]
+# 5. Harvest, storage and yield
+Maize is ready when the leaves and husks are dry and there is a **black layer** at the base of the grain.
+
+1. Harvest quickly, so that termites and rain do not spoil it.
+2. Dry the grain in the sun on a clean mat, **not on the bare ground**, until it has only about **13% water**.
+3. Shell it and take out broken and mouldy grain.
+4. Store it in clean, dry, closed bags, off the floor and away from the wall. Airtight (PICS) bags stop weevils without poison.
+
+> Example: Bite a grain, or shake some in a dry bottle with a little salt. If it cracks hard, or if the salt does not stick to the bottle, it is dry enough.
+
+> Careful: Mould can make **aflatoxin**, a poison that you cannot see or boil away. Never eat mouldy maize or give it to animals.
+
+## Working out the yield
+= yield = frac{mass of grain}{area}
+
+> Example: A farmer harvests 1500 kg from 0.5 hectares.
+= yield = frac{1500}{0.5} = 3000 kg for each hectare
+
+And the profit:
+= profit = money from sales − all costs
+[picture: maize-storage | Dry, clean, closed and off the floor. | Maize bags on a wooden rack above the floor and away from the wall, in a dry store with a roof and a rat guard on the legs]
+[exercise]
+Q: How much water may be in maize that goes into the store?
+a) about 30%
+b) about 13%
+c) none at all
+A: b
+Why: At about 13% mould and insects cannot live well in the grain.
+
+Q: A field of 2 hectares gives 5000 kg. What is the yield, in kg for each hectare?
+A: 2500
+Why: 5000 ÷ 2 = 2500 kg for each hectare.
+
+Q: Why is mouldy maize dangerous?
+a) It can have a poison, aflatoxin
+b) It is too sweet
+c) It is hard to cook
+A: a
+Why: Aflatoxin damages the liver, and cooking does not destroy it.
+[/exercise]
+# In short
+- Good seed, early planting, right spacing: 75 cm × 25 cm, one seed.
+- Basal dressing at planting, top dressing at knee height.
+- Weed early. Look for fall armyworm twice a week.
+- Dry to 13%, then store closed and off the floor.
+- Yield = mass ÷ area.
+[end exercise]
+Q: How deep should maize seed be planted?
+a) 15 to 20 cm
+b) 3 to 5 cm
+c) on top of the soil
+A: b
+Why: There it is wet enough, and the shoot can still reach the light.
+
+Q: Maize leaves are purple. What is missing?
+a) nitrogen
+b) potassium
+c) phosphorus
+A: c
+Why: Purple leaves are a sign of too little phosphorus.
+
+Q: Maize sells for K50 000 a bag. A farmer sells 20 bags and had costs of K400 000. What is the profit, in kwacha?
+A: 600000
+Why: 20 × 50 000 = 1 000 000. 1 000 000 − 400 000 = K600 000.
+
+Q: Where do you put the fertiliser?
+a) 5 to 10 cm from the plant, covered with soil
+b) on the leaves
+c) touching the stem
+A: a
+Why: It feeds the roots without burning the plant.
+
+Q: How many maize plants can stand in a row of 50 m with 25 cm between them? (Divide the length by the space.)
+A: 200
+Why: 25 cm = 0.25 m. 50 ÷ 0.25 = 200 plants.
+
+Q: Which is a good way to dry maize?
+a) on the bare ground
+b) in a closed plastic bag in the sun
+c) on a clean mat in the sun
+A: c
+Why: On the ground it can get mould and aflatoxin. In a closed bag it stays wet.
+[/exercise]

@@ -1,0 +1,249 @@
+Title: Soil: where our food begins
+Topic: Soil
+Summary: What soil is made of, sand, clay and loam, the soil profile, acid soil, and how to keep soil fertile and stop erosion.
+Objectives:
+- Name what soil is made of
+- Compare sand, clay and loam
+- Describe a soil profile
+- Explain soil pH and how to correct acid soil
+- Protect soil from erosion and keep it fertile
+===
+# 1. What is soil made of?
+Soil is more than dirt. It is a mixture, and it is full of life.
+
+| Part | About how much | Why it matters |
+| Mineral particles | 45% | small pieces of rock; they give minerals |
+| Water | 25% | plants drink it, and minerals dissolve in it |
+| Air | 25% | roots and small animals breathe |
+| Organic matter (humus) | 5% | dead plants and animals; feeds the soil and holds water |
+
+Worms, insects and very small living things are also in the soil. They turn dead leaves into plant food.
+
+**How does soil form?** Sun, rain, wind and roots slowly break rock into small pieces. This is **weathering**. One centimetre of soil can need some hundred years.
+
+> Key idea: Soil forms very slowly and can be lost in one heavy rain. So we must protect it.
+
+> Example: Put some soil in a jar of water, shake it and wait one day. Sand lies at the bottom, then silt, then clay. Humus floats on top.
+
+> Real life: Look at the soil under a big tree. It is dark and soft, because leaves have rotted there for years. Crops like such soil.
+[picture: soil-jar | Shake soil with water and let it stand for a day. | A jar with layers from the bottom: gravel and sand, silt, clay, cloudy water, and humus floating on top]
+[exercise]
+Q: What is humus?
+a) small pieces of rock
+b) rotted plants and animals
+c) water in the soil
+A: b
+Why: Humus is organic matter that has rotted. It is dark and feeds the soil.
+
+Q: Why do roots need air in the soil?
+a) to breathe
+b) to make light
+c) to stay dry
+A: a
+Why: Roots are alive. They need oxygen for respiration.
+
+Q: In the jar test, which particles sink first?
+a) clay
+b) humus
+c) sand
+A: c
+Why: Grains of sand are the biggest and heaviest of the three.
+[/exercise]
+# 2. Sand, clay and loam
+| | Sandy soil | Clay soil | Loam |
+| Particles | big | very small | a mixture |
+| Feels | rough | smooth, sticky when wet | soft, a little rough |
+| Water | runs through fast | stays too long | holds enough and drains well |
+| Air | much | little | enough |
+| Plant food | washed out easily | holds much | holds much |
+| Digging | easy | heavy, hard when dry | easy |
+| Good for | groundnuts, cassava | rice | most crops, also maize |
+
+**Loam** is the best soil for most crops.
+
+> Example: The ribbon test. Wet some soil and roll it between your hands.
+- It falls apart: **sandy**.
+- It makes a short roll that breaks: **loam**.
+- It makes a long, smooth ring: **clay**.
+
+> Tip: You cannot change sand into clay. But **manure and compost** make both better: sand holds more water, and clay becomes looser.
+[picture: soil-types | Water runs fast through sand, slowly through clay. | Three funnels with sand, loam and clay; much water has passed through the sand, some through the loam and very little through the clay]
+[exercise]
+Q: Which soil lets water run through fastest?
+a) clay
+b) loam
+c) sandy soil
+A: c
+Why: There are big spaces between the big grains.
+
+Q: You roll wet soil into a long, smooth ring. Which soil is it?
+a) clay
+b) sandy soil
+c) gravel
+A: a
+Why: Very small clay particles stick together well.
+
+Q: What makes both sandy and clay soil better?
+a) more sand
+b) manure and compost
+c) burning the field
+A: b
+Why: Organic matter holds water in sand and opens up clay.
+[/exercise]
+# 3. The soil profile
+Dig a deep hole with straight sides. You see layers. Together they are the **soil profile**.
+
+| Layer | What it is like |
+| Topsoil (A) | dark, with humus, roots and worms; most fertile |
+| Subsoil (B) | lighter or red, fewer roots, minerals washed down from above |
+| Weathered rock (C) | broken pieces of rock |
+| Bedrock (D) | hard, solid rock |
+
+Most roots of crops live in the **topsoil**. It is often only 15 to 30 cm deep.
+
+> Real life: When builders dig a hole, look at its side. You can see the layers. Good builders keep the topsoil apart and put it back on the garden.
+[picture: soil-profile | The layers under your feet. | A cut through the ground with grass on top, dark topsoil with roots and a worm, red subsoil, broken rock and solid rock]
+[exercise]
+Q: Which layer is best for crops?
+a) the topsoil
+b) the subsoil
+c) the bedrock
+A: a
+Why: It has the most humus, air and living things.
+
+Q: Why is the topsoil dark?
+a) It is burnt
+b) It is always wet
+c) It has much humus
+A: c
+Why: Rotted plants make it dark.
+
+Q: What is the solid rock at the bottom called?
+a) subsoil
+b) bedrock
+c) loam
+A: b
+Why: The bedrock is the rock from which the soil slowly formed.
+[/exercise]
+# 4. Acid soil
+**pH** tells how acid a soil is, on a scale from 0 to 14.
+- below 7: **acid**
+- 7: **neutral**
+- above 7: **alkaline**
+
+Most crops like a pH from about **5.5 to 7**. Tea likes acid soil.
+
+**What makes soil acid?** Heavy rain washes out calcium. Using some fertilisers for many years, like ammonium sulphate, also does it.
+
+**What to do:** add **agricultural lime** (crushed limestone). Spread it some weeks before planting and mix it in. Wood ash also helps a little.
+
+> Example: How to test: mix some soil with clean water, let it settle, and dip in universal indicator paper. Compare the colour with the chart. Red or orange is acid, green is neutral, blue is alkaline.
+
+> Careful: Do not use lime and nitrogen fertiliser at the same time. Nitrogen would be lost to the air as ammonia gas.
+[exercise]
+Q: A soil has a pH of 4.5. What is it?
+a) acid
+b) neutral
+c) alkaline
+A: a
+Why: Every pH below 7 is acid, and 4.5 is too acid for most crops.
+
+Q: What do farmers add to acid soil?
+a) sand
+b) lime
+c) salt
+A: b
+Why: Lime is a base. It neutralises the acid.
+
+Q: What is the pH of a neutral soil?
+A: 7
+Why: 7 is the middle of the scale.
+[/exercise]
+# 5. Erosion and fertility
+**Erosion** means that wind or water carries the topsoil away.
+
+It is worst on slopes, on bare ground and where there are too many animals.
+
+## How to stop it
+| Method | How it helps |
+| Contour ridges | ridges across the slope stop the water |
+| Terraces | steps on steep hills |
+| Mulch or cover crops | protect the ground from the rain drops |
+| Trees and vetiver grass | roots hold the soil |
+| Box ridges | small cross-walls in the furrow keep the rain in |
+
+## How to keep soil fertile
+- Put back manure, compost and crop remains.
+- Change the crops each year (rotation), and plant beans or groundnuts.
+- Do not burn the crop remains.
+- Use the right fertiliser in the right amount.
+
+> Careful: Never make ridges that run **down** the slope. They become small rivers.
+
+> Real life: After a storm, look at a river. If the water is brown, the topsoil of somebody's field is in it.
+[picture: soil-contour | Ridges across the slope hold the water. Ridges down the slope lose the soil. | Two hills: on the left ridges run across the slope and water stays; on the right ridges run down the slope and water carries the soil away]
+[exercise]
+Q: How should ridges be made on a slope?
+a) down the slope
+b) in any direction
+c) across the slope
+A: c
+Why: Ridges across the slope stop the water, so it can go into the soil.
+
+Q: What does mulch do?
+a) It covers the soil and protects it
+b) It makes the soil acid
+c) It kills the worms
+A: a
+Why: Dry grass or leaves stop the drops from hitting the ground and keep the soil wet.
+
+Q: Why is burning crop remains bad?
+a) It makes the field too flat
+b) The humus that they could give is lost
+c) It brings too much rain
+A: b
+Why: Left on the field, they rot and feed the soil.
+[/exercise]
+# In short
+- Soil: mineral particles, water, air, humus and living things.
+- Sand drains fast, clay holds water, loam is best.
+- Topsoil is the most fertile layer.
+- pH below 7 is acid. Add lime.
+- Ridges across the slope, mulch and trees stop erosion.
+[end exercise]
+Q: Which soil is best for most crops?
+a) clay
+b) loam
+c) sand
+A: b
+Why: Loam holds enough water and food, and it has enough air.
+
+Q: What is weathering?
+a) the breaking of rock into small pieces
+b) the forecast for tomorrow
+c) washing soil away
+A: a
+Why: Sun, rain and roots break the rock. Washing away is erosion.
+
+Q: Fill in the gap. The dark, rotted part of soil is called ___.
+A: humus
+Why: Humus comes from dead plants and animals.
+
+Q: A field is on a steep hill. What is the best way to save the soil?
+a) burn the grass
+b) plough down the hill
+c) make terraces
+A: c
+Why: Terraces are like steps. Water slows down on each step.
+
+Q: A soil sample of 200 g is dried in the sun and then weighs 160 g. What percentage of the sample was water?
+A: 20%
+Why: 200 − 160 = 40 g of water. 40 ÷ 200 × 100 = 20%.
+
+Q: Which crop likes acid soil?
+a) tea
+b) none
+c) all crops
+A: a
+Why: Tea grows well in acid soil. Most other crops do not.
+[/exercise]

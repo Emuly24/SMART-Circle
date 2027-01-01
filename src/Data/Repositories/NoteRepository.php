@@ -83,6 +83,31 @@ final class NoteRepository
         $this->db->run('DELETE FROM notes WHERE id = ?', [$id]);
     }
 
+    /** Ready-made sets that were added. @return array<string, int> file => note id (nothing until the database is updated) */
+    public function readyKeys(): array
+    {
+        try {
+            return array_map('intval', array_column($this->db->all('SELECT id, ready_key FROM notes WHERE ready_key IS NOT NULL'), 'id', 'ready_key'));
+        } catch (\PDOException $e) {
+            return $e->getCode() === '42S22' ? [] : throw $e;
+        }
+    }
+
+    public function setReadyKey(int $id, string $key): void
+    {
+        $this->db->run('UPDATE notes SET ready_key = ? WHERE id = ?', [$key, $id]);
+    }
+
+    /** @return array<int, int> note id => exercises this student has handed in */
+    public function exercisesDone(int $userId): array
+    {
+        return array_map('intval', array_column($this->db->all(
+            "SELECT b.note_id, COUNT(*) AS done FROM note_blocks b JOIN submissions s ON s.assessment_id = b.assessment_id
+             WHERE b.type = 'checkpoint' AND s.user_id = ? AND s.status <> 'in_progress' GROUP BY b.note_id",
+            [$userId]
+        ), 'done', 'note_id'));
+    }
+
     /* ---------- Blocks ---------- */
 
     /** @return list<array<string, mixed>> in reading order */

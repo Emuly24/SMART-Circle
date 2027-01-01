@@ -23,6 +23,17 @@ Headings, bold, italics, small letters above and below, lists (1. a) i) and bull
 pictures, simple equations (fractions, powers, roots). "Figure 1: …" under a picture becomes its caption, and a short
 line all in bold becomes a heading. Left out: colours, fonts, text boxes, drawings made in Word. PDF is not accepted.
 
+## Ready-made notes
+
+**Notes & slides → Ready-made notes** offers sets that come with the site: at least one for each subject in each form. Open one to read
+it with its exercises and answers, then add it, or add all with one button. They become ordinary notes: everyone reads the text and
+pictures in the free library; admitted students also get the exercises. Changing or deleting yours never touches the file it came from.
+
+## Exercises in notes: try, then go on
+
+The next part opens only when **every** question has a try. A wrong answer is a try; an empty one, "?" or "I don't know" is not. What
+the student wrote so far is kept. After handing in, they see each answer and **why**, so give every question a `Why:`.
+
 ## Booklets
 
 Every set of notes is also a booklet: **Download PDF** and **Print** on its page, for the public library and for students.
@@ -48,6 +59,13 @@ Every set of notes is also a booklet: **Download PDF** and **Print** on its page
   HTML and sets it with `Support/Pdf` (no library, no outside program). A new `bk-` class needs a style in both; `BookletTest` checks that,
   the colours, and that everything can be read in grey. Raise `BookletPdf::VERSION` when the PDF code changes.
   Fonts are cut down by `tools/build-fonts.py`. Files are kept in `storage/cache/booklets`, listed in `generated_booklets`.
+- **Ready-made notes** are `database/notes/{form}-{subject}-{words}.txt`, read by `ReadyNotesText` and added by `ReadyNotes`. The head has
+  `Title:`, `Topic:` (exactly as in the topic list), `Summary:` and `Objectives:` (one a line), then `===`. Every line that starts with
+  `# ` begins a section; `[picture: name | caption | what it shows]` takes `database/notes/pictures/name.png`; `[exercise]` … `[/exercise]` and
+  `[end exercise]` … `[/exercise]` hold questions as in "Add many at once". Only kinds that are marked at once, each with a `Why:`.
+  `ReadyNotesTest` checks all of this for every file. Pictures are drawn by `tools/build-note-pictures.mjs` from `tools/note-pictures/`.
+  `notes.ready_key` remembers which set a note came from, so nothing is added twice.
+- What counts as a try is decided in `Application/Assessments/Attempt`.
 - Notes are stored as the text the writer typed, never as HTML. Never add a second parser or renderer.
 - `note_blocks.sort_order` is the position. A new order is one POST to `/studio/notes/{id}/order` with every part's id;
   it is refused when the parts changed meanwhile.
@@ -56,7 +74,7 @@ Every set of notes is also a booklet: **Download PDF** and **Print** on its page
 ## Questions
 
 - **Question bank → Add many at once** (also on every exam page): choose the topic and section, type `Q:` and `A:`
-  blocks, look at the preview, set the marks, save. All are saved together, or none.
+  blocks (and `Why:` for the reason students read afterwards), look at the preview, set the marks, save. All are saved together, or none.
 - A **section** has a number, a title and instructions. It belongs to the bank and goes along into every exam.
 - `QuestionBatch` reads the text, `QuestionForm` checks each question, `QuestionSectionService::commit` saves in one
   transaction. A text that changed after the preview is shown again before it can be saved.

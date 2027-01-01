@@ -50,6 +50,7 @@ $own = array_map('strval', (array) ($in['own'] ?? []));
                         <li><strong>A gap:</strong> type <code>___</code> in the question. Put <code> / </code> between answers that are all right. <em>Marked for you.</em></li>
                         <li><strong>Anything else</strong> is a written answer, and what you type after <code>A:</code> is your model answer. <em>You mark it.</em></li>
                         <li><code>[3]</code> at the end of a question gives it 3 marks. You can also change marks in the preview.</li>
+                        <li><code>Why:</code> under the answer tells students the reason. They read it after the exercise is marked.</li>
                     </ul></details>
                 <div class="form-actions"><button type="submit" name="do" value="preview" class="btn<?= $items === null ? '' : ' btn--ghost' ?>">👁 Preview<?= $items === null ? '' : ' again' ?></button></div>
             </div>

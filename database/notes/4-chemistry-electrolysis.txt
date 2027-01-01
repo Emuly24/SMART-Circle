@@ -1,0 +1,266 @@
+Title: Electrolysis: splitting with electricity
+Topic: Electrolysis
+Summary: How electricity splits melted and dissolved compounds, what forms at each electrode, and how copper is purified and metals are plated.
+Objectives:
+- Name the parts of an electrolytic cell
+- Say which ions move to the anode and which to the cathode
+- Write half equations for what happens at each electrode
+- Predict the products of melted and dissolved compounds
+- Describe how copper is purified and how electroplating works
+===
+# 1. What is electrolysis?
+**Electrolysis** means using electricity to break a compound into simpler substances.
+
+The compound must be **melted** or **dissolved in water**. Then its ions are free to move. In a solid, the ions are stuck, so no current flows.
+
+| Word | Meaning |
+| Electrolyte | the liquid that conducts and is split |
+| Electrode | a rod that carries current into the liquid |
+| Anode | the **positive** electrode (+) |
+| Cathode | the **negative** electrode (−) |
+| Cation | a positive ion, for example Na^+ |
+| Anion | a negative ion, for example Cl^{-} |
+
+> Tip: PANIC helps you: **P**ositive **A**node, **N**egative **I**s **C**athode.
+
+Opposite charges attract. So:
+- Cations (+) move to the cathode (−).
+- Anions (−) move to the anode (+).
+
+> Real life: Aluminium for pots and roofing sheets is made by electrolysis. So is the chlorine that makes town water safe.
+[picture: electrolysis-cell | An electrolytic cell. Each ion goes to the electrode with the opposite charge. | A battery joined to two rods in a beaker; positive ions move to the negative cathode and negative ions to the positive anode]
+[exercise]
+Q: Which electrode is positive in electrolysis?
+a) the anode
+b) the cathode
+c) both
+A: a
+Why: PANIC: Positive Anode, Negative Is Cathode.
+
+Q: Why does solid salt not conduct electricity?
+a) It has no ions
+b) Its ions cannot move
+c) It is too cold
+A: b
+Why: Solid salt is made of ions, but they are held in place. Melt it or dissolve it and they can move.
+
+Q: Fill in the gap. Positive ions move to the ___.
+A: cathode / negative electrode
+Why: The cathode is negative, and opposite charges attract.
+[/exercise]
+# 2. What happens at the electrodes
+At the electrodes, ions gain or lose electrons and become atoms or molecules.
+
+**At the cathode (−)** ions **gain** electrons. This is **reduction**.
+= Na^+ + e^{-} -> Na
+
+**At the anode (+)** ions **lose** electrons. This is **oxidation**.
+= 2Cl^{-} -> Cl_2 + 2e^{-}
+
+These are called **half equations**, because each shows one half of the change.
+
+> Remember: OIL RIG. **O**xidation **I**s **L**oss, **R**eduction **I**s **G**ain (of electrons).
+
+## Melted compounds
+A melted compound has only two kinds of ion, so it is easy:
+- the metal forms at the cathode
+- the non-metal forms at the anode
+
+> Example: Melted lead bromide, PbBr_2
+= Cathode: Pb^{2+} + 2e^{-} -> Pb
+= Anode: 2Br^{-} -> Br_2 + 2e^{-}
+You see shiny melted lead at the cathode and brown bromine gas at the anode.
+
+> Careful: Bromine and chlorine are poisonous. This is done by the teacher in a fume cupboard.
+[exercise]
+Q: What forms at the cathode when melted sodium chloride is electrolysed?
+a) chlorine
+b) hydrogen
+c) sodium
+A: c
+Why: Na^+ is positive, so it goes to the negative cathode and gains an electron: Na^+ + e^{-} -> Na.
+
+Q: What is the loss of electrons called?
+a) oxidation
+b) reduction
+c) neutralisation
+A: a
+Why: OIL RIG: Oxidation Is Loss.
+
+Q: How many electrons does one Cu^{2+} ion gain to become a copper atom?
+A: 2
+Why: The ion has a charge of 2+. It needs 2 electrons: Cu^{2+} + 2e^{-} -> Cu.
+[/exercise]
+# 3. Dissolved compounds
+Water also gives a few ions: H^+ and OH^{-}. So in a solution there are **two** kinds of ion at each electrode, and only one of them is changed.
+
+## At the cathode (−)
+Look at the **reactivity series**: potassium, sodium, calcium, magnesium, aluminium, zinc, iron, tin, lead, **hydrogen**, copper, silver, gold.
+
+- If the metal is **more** reactive than hydrogen, **hydrogen** gas forms.
+- If the metal is **less** reactive than hydrogen (copper, silver), the **metal** forms.
+
+= 2H^+ + 2e^{-} -> H_2
+
+## At the anode (+), with carbon electrodes
+- If there is a strong solution of chloride, bromide or iodide, the **halogen** forms.
+- If not (for example with sulphate or nitrate), **oxygen** forms.
+
+= 4OH^{-} -> O_2 + 2H_2O + 4e^{-}
+
+| Solution | Cathode | Anode |
+| Strong sodium chloride | hydrogen | chlorine |
+| Copper sulphate | copper | oxygen |
+| Dilute sulphuric acid | hydrogen | oxygen |
+
+> Example: Why does sodium not form from salt water? Sodium is more reactive than hydrogen. It likes to stay as an ion. So hydrogen forms instead.
+
+## Testing the gases
+- **Hydrogen:** a burning splint gives a "pop".
+- **Oxygen:** a glowing splint lights again.
+- **Chlorine:** damp blue litmus paper turns red and then white.
+[picture: electrolysis-choice | Which one forms? Two questions give the answer. | A chart: at the cathode, a metal above hydrogen gives hydrogen and a metal below it gives the metal; at the anode, a strong halide gives the halogen and anything else gives oxygen]
+[exercise]
+Q: What forms at the cathode when copper sulphate solution is electrolysed?
+a) hydrogen
+b) copper
+c) oxygen
+A: b
+Why: Copper is less reactive than hydrogen, so copper ions are the ones that change.
+
+Q: What forms at the cathode when potassium nitrate solution is electrolysed?
+a) potassium
+b) nitrogen
+c) hydrogen
+A: c
+Why: Potassium is more reactive than hydrogen, so hydrogen forms.
+
+Q: Which gas lights a glowing splint?
+a) oxygen
+b) hydrogen
+c) chlorine
+A: a
+Why: Things burn better in oxygen, so the glowing splint catches fire again.
+[/exercise]
+# 4. Purifying copper
+Copper for electric wires must be very pure. Impure copper is cleaned by electrolysis.
+
+| Part | What is used |
+| Anode (+) | a big block of **impure** copper |
+| Cathode (−) | a thin sheet of **pure** copper |
+| Electrolyte | copper sulphate solution |
+
+What happens:
+1. At the anode, copper atoms lose electrons and dissolve.
+2. The copper ions move through the solution.
+3. At the cathode, they gain electrons and stick to the sheet as pure copper.
+
+= Anode: Cu -> Cu^{2+} + 2e^{-}
+= Cathode: Cu^{2+} + 2e^{-} -> Cu
+
+The anode gets **thinner**. The cathode gets **thicker**. Dirt falls to the bottom as **anode sludge**. It can hold silver and gold.
+
+> Key idea: The blue colour of the solution stays the same, because one copper ion goes in for each one that comes out.
+
+> Real life: The wires that bring electricity to a school or a maize mill are made from copper or aluminium. Both metals are produced with electrolysis.
+[picture: copper-purify | Copper leaves the impure block and settles on the pure sheet. | Two copper plates in blue copper sulphate; the anode is getting thinner with sludge below it and the cathode is getting thicker]
+[exercise]
+Q: When copper is purified, which electrode is the impure copper?
+a) the cathode
+b) the anode
+c) either one
+A: b
+Why: The impure copper must dissolve. Atoms lose electrons at the anode.
+
+Q: What happens to the mass of the cathode?
+a) It goes up
+b) It goes down
+c) It stays the same
+A: a
+Why: Pure copper settles on the cathode, so it gets heavier.
+
+Q: What is the dirt under the anode called?
+a) electrolyte
+b) rust
+c) anode sludge
+A: c
+Why: Bits that do not dissolve fall down under the anode. That is the anode sludge.
+[/exercise]
+# 5. Electroplating
+**Electroplating** covers a metal thing with a thin layer of another metal. It makes the thing look better or stops it from rusting.
+
+Three rules:
+1. The thing to be covered is the **cathode**.
+2. The metal that covers it is the **anode**.
+3. The solution has ions of the **covering metal**.
+
+> Example: To put silver on a spoon, the spoon is the cathode, a silver bar is the anode, and the solution is silver nitrate.
+= Anode: Ag -> Ag^+ + e^{-}
+= Cathode: Ag^+ + e^{-} -> Ag
+
+> Real life: Bicycle parts and taps shine because they are plated with chromium. Food tins are made of steel with a thin layer of tin.
+[picture: electroplating-spoon | Silver moves from the bar to the spoon. | A spoon as cathode and a silver bar as anode in silver nitrate solution, joined to a battery]
+[exercise]
+Q: You want to cover an iron key with copper. What must be the cathode?
+a) the iron key
+b) a copper bar
+c) a carbon rod
+A: a
+Why: Metal ions gain electrons and settle at the cathode, so the thing to be covered goes there.
+
+Q: Which solution can be used to plate something with copper?
+a) sodium chloride
+b) copper sulphate
+c) pure water
+A: b
+Why: The solution must have ions of the covering metal. Copper sulphate has Cu^{2+}.
+
+Q: Give one reason for electroplating.
+a) to make iron rust faster
+b) to make a metal melt
+c) to stop rusting
+A: c
+Why: The thin layer keeps air and water away from the iron.
+[/exercise]
+# In short
+- Electrolysis splits a melted or dissolved compound with electricity.
+- PANIC: positive anode, negative is cathode.
+- OIL RIG: oxidation is loss, reduction is gain of electrons.
+- Melted: the metal at the cathode, the non-metal at the anode.
+- Dissolved: hydrogen forms at the cathode unless the metal is less reactive than hydrogen.
+- Purifying copper: impure copper is the anode.
+- Electroplating: the thing to be covered is the cathode.
+[end exercise]
+Q: What is an electrolyte?
+a) a metal rod
+b) a liquid that conducts electricity and is split
+c) a kind of battery
+A: b
+Why: The electrolyte has ions that are free to move, so it conducts and is split.
+
+Q: Melted aluminium oxide is electrolysed. What forms at the cathode?
+a) oxygen
+b) hydrogen
+c) aluminium
+A: c
+Why: Al^{3+} is positive. It goes to the cathode: Al^{3+} + 3e^{-} -> Al.
+
+Q: How many electrons does one Al^{3+} ion gain to become an atom?
+A: 3
+Why: The charge is 3+, so 3 electrons are needed.
+
+Q: Which gas forms at the anode from strong sodium chloride solution?
+a) chlorine
+b) oxygen
+c) hydrogen
+A: a
+Why: In a strong chloride solution, chloride ions lose their electrons: 2Cl^{-} -> Cl_2 + 2e^{-}.
+
+Q: Fill in the gap. Gaining electrons is called ___.
+A: reduction
+Why: OIL RIG: Reduction Is Gain.
+
+Q: In copper purification, 5 g of copper is lost from the anode and there is no dirt in it. How many grams settle on the cathode?
+A: 5 g
+Why: Every copper ion that leaves the anode is replaced by one that settles on the cathode.
+[/exercise]

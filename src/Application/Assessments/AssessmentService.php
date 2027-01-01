@@ -381,6 +381,31 @@ final class AssessmentService
         return [];
     }
 
+    /** The right answer as students read it ('' when the tutor marks it). @param array<string, mixed> $q */
+    public static function rightAnswer(array $q): string
+    {
+        $d = $q['data'];
+
+        return match ($q['type']) {
+            'mcq' => (string) ($d['options'][(int) ($d['correct'] ?? 0)] ?? ''),
+            'numeric' => trim(self::number((float) ($d['answer'] ?? 0)) . ' ' . ($d['unit'] ?? '')),
+            'grammar_fill' => implode(' / ', array_slice((array) ($d['accepted'] ?? []), 0, 3)),
+            default => '',
+        };
+    }
+
+    /** 0.25, 1200, 6.02 × 10^{23} */
+    private static function number(float $n): string
+    {
+        if ($n != 0.0 && (abs($n) >= 1e7 || abs($n) < 1e-4)) {
+            [$a, $power] = explode('e', sprintf('%.3e', $n));
+
+            return rtrim(rtrim($a, '0'), '.') . ' × 10^{' . (int) $power . '}';
+        }
+
+        return rtrim(rtrim(number_format($n, 5, '.', ''), '0'), '.');
+    }
+
     public static function fmt(float $n): string
     {
         return rtrim(rtrim(number_format($n, 2, '.', ''), '0'), '.');

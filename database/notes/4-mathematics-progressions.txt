@@ -1,0 +1,212 @@
+Title: Progressions: patterns that grow
+Topic: Progressions
+Summary: Arithmetic progressions that add the same number and geometric progressions that multiply by the same number, with their sums.
+Objectives:
+- Tell an arithmetic from a geometric progression
+- Find any term of each
+- Find the sum of the first n terms
+- Use progressions with savings and growth
+===
+# 1. Two kinds of pattern
+A **sequence** is a list of numbers in order. Each number is a **term**.
+
+**Arithmetic progression (AP):** you **add** the same number each time.
+= 3, 5, 7, 9, 11, ...
+The number that you add is the **common difference, d**. Here d = 2.
+
+**Geometric progression (GP):** you **multiply** by the same number each time.
+= 2, 6, 18, 54, ...
+The number that you multiply by is the **common ratio, r**. Here r = 3.
+
+| | AP | GP |
+| You | add d | multiply by r |
+| To find it | second term − first term | second term ÷ first term |
+
+The first term is called **a** in both.
+
+> Example: 20, 17, 14, 11, ... is an AP with d = 17 − 20 = −3. It goes down.
+
+> Example: 80, 40, 20, 10, ... is a GP with r = frac{40}{80} = frac{1}{2}.
+[picture: ap-steps | An AP grows in equal steps. | Bars of height 3, 5, 7, 9 and 11; each is 2 higher than the one before]
+[exercise]
+Q: What is the common difference of 4, 9, 14, 19, ...?
+A: 5
+Why: 9 − 4 = 5, and 14 − 9 = 5.
+
+Q: What kind of progression is 5, 10, 20, 40, ...?
+a) arithmetic
+b) geometric
+c) neither
+A: b
+Why: Each term is the one before times 2.
+
+Q: What is the common ratio of 3, 12, 48, ...?
+A: 4
+Why: 12 ÷ 3 = 4, and 48 ÷ 12 = 4.
+[/exercise]
+# 2. Any term of an AP
+Look at 3, 5, 7, 9, 11.
+
+| Term | How to get it |
+| first | 3 |
+| second | 3 + 1 × 2 |
+| third | 3 + 2 × 2 |
+| fourth | 3 + 3 × 2 |
+
+For the fourth term you add d only **3** times. So for the nth term you add it n − 1 times.
+= T_{n} = a + (n − 1)d
+
+> Example: Find the 20th term of 3, 5, 7, ...
+= a = 3, d = 2, n = 20
+= T_{20} = 3 + (20 − 1) × 2
+= T_{20} = 3 + 38 = 41
+
+> Example: Which term of 5, 8, 11, ... is 50?
+= 5 + (n − 1) × 3 = 50
+= (n − 1) × 3 = 45
+= n − 1 = 15
+= n = 16
+
+> Careful: Use n − 1, not n.
+[exercise]
+Q: What is the 10th term of 2, 6, 10, ...?
+A: 38
+Why: 2 + 9 × 4 = 2 + 36 = 38.
+
+Q: What is the 15th term of 50, 47, 44, ...?
+A: 8
+Why: d = −3. 50 + 14 × (−3) = 50 − 42 = 8.
+
+Q: Which term of 4, 7, 10, ... is 31?
+A: 10
+Why: 4 + (n − 1) × 3 = 31, so n − 1 = 9 and n = 10.
+[/exercise]
+# 3. The sum of an AP
+How much is 1 + 2 + 3 + ... + 10? Put the numbers in pairs:
+= 1 + 10 = 11, 2 + 9 = 11, 3 + 8 = 11, ...
+There are 5 pairs of 11. So the sum is 55.
+
+The same idea gives the formula:
+= S_{n} = frac{n}{2}(first + last)
+= S_{n} = frac{n}{2}[2a + (n − 1)d]
+
+Use the first one if you know the last term. Use the second one if you do not.
+
+> Example: Find the sum of the first 20 terms of 3, 5, 7, ...
+= S_{20} = frac{20}{2}[2 × 3 + 19 × 2]
+= S_{20} = 10 × [6 + 38]
+= S_{20} = 10 × 44 = 440
+
+> Real life: You save K500 in the first week, K600 in the second, K700 in the third and so on. The sum formula tells how much you have after 10 weeks, without adding ten numbers.
+[exercise]
+Q: What is 1 + 2 + 3 + ... + 20?
+A: 210
+Why: 20 ÷ 2 × (1 + 20) = 10 × 21 = 210.
+
+Q: What is the sum of the first 10 terms of 2, 5, 8, ...?
+A: 155
+Why: 5 × [4 + 9 × 3] = 5 × 31 = 155.
+
+Q: You save K500 in week 1, and K100 more each week. How much is saved after 10 weeks, in kwacha?
+A: 9500
+Why: 5 × [1000 + 9 × 100] = 5 × 1900 = 9500.
+[/exercise]
+# 4. Any term of a GP
+Look at 2, 6, 18, 54. Here r = 3.
+
+| Term | How to get it |
+| first | 2 |
+| second | 2 × 3 |
+| third | 2 × 3^2 |
+| fourth | 2 × 3^3 |
+
+= T_{n} = a × r^{n − 1}
+
+> Example: Find the 6th term of 2, 6, 18, ...
+= T_6 = 2 × 3^5
+= T_6 = 2 × 243 = 486
+
+> Careful: Work out the power first. 2 × 3^5 is **not** 6^5.
+
+> Real life: One message is sent to 2 friends. Each of them sends it to 2 more. After 10 steps it is sent to 2^{10} = 1024 people in one step. Germs in warm food grow in the same way.
+[picture: gp-tree | A GP with r = 2 grows very fast. | A tree that starts with 1 dot and doubles at each step: 1, 2, 4, 8]
+[exercise]
+Q: What is the 5th term of 1, 2, 4, ...?
+A: 16
+Why: 1 × 2^4 = 16.
+
+Q: What is the 4th term of 5, 15, 45, ...?
+A: 135
+Why: 5 × 3^3 = 5 × 27 = 135.
+
+Q: What is the 5th term of 64, 32, 16, ...?
+A: 4
+Why: r is a half: 64, 32, 16, 8, 4.
+[/exercise]
+# 5. The sum of a GP
+= S_{n} = frac{a(r^n − 1)}{r − 1} (good when r is more than 1)
+= S_{n} = frac{a(1 − r^n)}{1 − r} (good when r is less than 1)
+
+Both give the same answer. The right choice only keeps the numbers positive.
+
+> Example: Find the sum of the first 5 terms of 2, 6, 18, ...
+= S_5 = frac{2(3^5 − 1)}{3 − 1}
+= S_5 = frac{2 × 242}{2} = 242
+Check: 2 + 6 + 18 + 54 + 162 = 242. Correct!
+
+## The sum that never ends
+If r is between −1 and 1, the terms get smaller and smaller. Then the sum comes closer and closer to one number:
+= S = frac{a}{1 − r}
+
+> Example: 8 + 4 + 2 + 1 + ...
+= S = frac{8}{1 − 0.5} = frac{8}{0.5} = 16
+[exercise]
+Q: What is the sum of the first 6 terms of 1, 2, 4, ...?
+A: 63
+Why: (2^6 − 1) ÷ (2 − 1) = 64 − 1 = 63.
+
+Q: What is the sum of the first 4 terms of 3, 6, 12, ...?
+A: 45
+Why: 3 × (16 − 1) ÷ 1 = 45. Check: 3 + 6 + 12 + 24 = 45.
+
+Q: The sum 10 + 5 + 2.5 + ... goes on for ever. Which number does it come close to?
+A: 20
+Why: 10 ÷ (1 − 0.5) = 10 ÷ 0.5 = 20.
+[/exercise]
+# In short
+| | AP | GP |
+| nth term | a + (n − 1)d | a × r^{n − 1} |
+| sum | frac{n}{2}[2a + (n − 1)d] | frac{a(r^n − 1)}{r − 1} |
+- First decide: do I add or multiply?
+- Write a, d or r, and n. Then use the formula.
+[end exercise]
+Q: 7, 11, 15, 19, ... What is the 25th term?
+A: 103
+Why: 7 + 24 × 4 = 7 + 96 = 103.
+
+Q: Which one is a geometric progression?
+a) 1, 4, 9, 16
+b) 100, 90, 80, 70
+c) 100, 10, 1, 0.1
+A: c
+Why: Each term is the one before times 0.1.
+
+Q: What is the sum of the first 12 terms of 5, 7, 9, ...?
+A: 192
+Why: 6 × [10 + 11 × 2] = 6 × 32 = 192.
+
+Q: The first term of a GP is 3 and r = 2. What is the 8th term?
+A: 384
+Why: 3 × 2^7 = 3 × 128 = 384.
+
+Q: The 3rd term of an AP is 11 and the 5th term is 19. What is d?
+A: 4
+Why: From the 3rd to the 5th you add d two times: 19 − 11 = 8, and 8 ÷ 2 = 4.
+
+Q: A town has 1000 people. The number grows by 10% every year. Which progression is it?
+a) a GP with r = 1.1
+b) an AP with d = 10
+c) a GP with r = 10
+A: a
+Why: Growing by 10% means multiplying by 1.1 each year.
+[/exercise]

@@ -177,6 +177,8 @@ final class NoteMarkup
         $s = str_replace(['&lt;=&gt;', '-&gt;', '&lt;-', '&lt;=', '&gt;=', '!=', '+-', 'sqrt'], ['⇌', '→', '←', '≤', '≥', '≠', '±', '√'], $s);
         $s = (string) preg_replace('/\*\*(.+?)\*\*/u', '<strong>$1</strong>', $s);
         $s = (string) preg_replace('/(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])/u', '<em>$1</em>', $s);
+        // A nuclide such as ^{238}_{92}U: the two numbers stand one above the other, before the symbol
+        $s = (string) preg_replace('/\^\{(\d{1,3})\}_\{([-−]?\d{1,3})\}(?=[A-Za-z])/u', '<span class="nuclide"><sup>$1</sup><sub>$2</sub></span>', $s);
         $s = (string) preg_replace('/\^\{([^}]{1,20})\}/u', '<sup>$1</sup>', $s);
         $s = (string) preg_replace('/\^(-?[0-9a-zA-Z+]{1,6})/u', '<sup>$1</sup>', $s);
         $s = (string) preg_replace('/_\{([^}]{1,20})\}/u', '<sub>$1</sub>', $s);

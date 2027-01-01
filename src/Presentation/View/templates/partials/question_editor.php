@@ -61,6 +61,9 @@ $options = array_values(array_pad((array) ($d['options'] ?? []), 4, ''));
                 <textarea name="model_answer" rows="3"><?= e($d['model_answer'] ?? '') ?></textarea>
             </fieldset>
 
+            <label class="field"><span class="field__label">Why is this the answer? <span class="muted">(optional; students read it when their work is marked)</span></span>
+                <textarea name="explain" rows="2" maxlength="1000"><?= e($d['explain'] ?? '') ?></textarea></label>
+
             <div class="field" id="draw-option">
                 <label class="choice js-draw-choice"><input type="checkbox" name="draw" value="1" class="js-draw-on" <?= !empty($d['draw']) ? 'checked' : '' ?>> Students may add a drawing or a photo of their paper</label>
                 <?php $tools = is_array($d['tools'] ?? null) ? $d['tools'] : array_keys(DrawingRules::TOOLS); ?>

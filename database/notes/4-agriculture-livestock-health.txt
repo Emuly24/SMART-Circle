@@ -1,0 +1,247 @@
+Title: Livestock health: keeping animals well
+Topic: Livestock health
+Summary: How to see that an animal is ill, the main diseases and parasites, and how to prevent them with clean housing, vaccines and dipping.
+Objectives:
+- Tell a healthy animal from a sick one
+- Name the causes of disease
+- Describe important diseases and how to prevent them
+- Explain how ticks and worms live and how to control them
+- Plan good health care for a farm
+===
+# 1. Healthy or sick?
+Look at your animals every morning. An animal cannot tell you that it is ill, but it shows you.
+
+| Look at | Healthy | Sick |
+| Eating | eats and drinks well | stops eating, does not chew the cud |
+| Movement | walks with the others | stands alone, head down, limps |
+| Eyes | bright and clear | dull, red or wet |
+| Nose | wet and cool (cattle) | dry, or thick liquid comes out |
+| Coat | smooth and shiny | rough, hair stands up |
+| Dung | normal for the animal | very wet, hard or with blood |
+| Breathing | quiet | fast, or with coughing |
+
+## Body temperature
+Use a clean thermometer in the rectum.
+
+| Animal | Normal temperature |
+| Cattle | about 38.5 °C |
+| Goats and sheep | about 39.5 °C |
+| Pigs | about 39 °C |
+| Chickens | about 41.5 °C |
+
+> Example: A cow has 40.5 °C and does not eat. That is 2 °C too high. She has a **fever**. Keep her apart and call the veterinary assistant.
+
+> Real life: A farmer who sees the illness on the first day can often save the animal. After a week, it may be too late, and others may have it.
+[picture: livestock-signs | Learn to see the difference quickly. | Left: a healthy cow with its head up, bright eye and smooth coat. Right: a sick cow with its head down, rough coat and a thin body]
+[exercise]
+Q: Which is a sign of a sick animal?
+a) a shiny coat
+b) it stands alone and does not eat
+c) bright eyes
+A: b
+Why: Sick animals often leave the group and lose their appetite.
+
+Q: A goat has a temperature of 41.5 °C. The normal one is 39.5 °C. How many degrees is it too high?
+A: 2
+Why: 41.5 − 39.5 = 2 °C. The goat has a fever.
+
+Q: What should you do first with a sick animal?
+a) keep it apart from the others
+b) sell it quickly
+c) take it to the dip with the others
+A: a
+Why: Many diseases pass from one animal to another. Selling a sick animal spreads them.
+[/exercise]
+# 2. What causes disease?
+| Cause | Examples |
+| **Viruses** | Newcastle disease, foot-and-mouth disease, African swine fever, rabies |
+| **Bacteria** | mastitis, anthrax, blackleg |
+| **Protozoa** | East Coast fever, trypanosomiasis (nagana), coccidiosis |
+| **Parasites** | ticks, lice, worms, liver fluke |
+| **Poor feeding** | milk fever (too little calcium), weak bones |
+
+Germs pass from animal to animal through:
+- touch
+- dirty food and water
+- the air
+- **vectors**: ticks and tsetse flies that carry germs
+- shoes, buckets and lorries
+
+> Key idea: **Antibiotics kill bacteria, not viruses.** Against most viruses there is only one protection: a **vaccine** before the disease comes.
+
+> Careful: Some diseases pass from animals to people: **rabies**, **anthrax**, tuberculosis. Never open or eat an animal that died suddenly. Call the veterinary office.
+[exercise]
+Q: Which disease is caused by a virus?
+a) mastitis
+b) East Coast fever
+c) Newcastle disease
+A: c
+Why: It is a virus disease of chickens. So no medicine cures it, and a vaccine is needed.
+
+Q: What is a vector?
+a) an animal that carries germs to others
+b) a kind of medicine
+c) a sick cow
+A: a
+Why: Ticks carry East Coast fever. Tsetse flies carry nagana.
+
+Q: A cow dies suddenly. What should the family do?
+a) share the meat quickly
+b) leave it alone and call the veterinary office
+c) cut it open to look
+A: b
+Why: It could be anthrax, which can kill people too.
+[/exercise]
+# 3. Important diseases
+| Disease | Animal | Signs | Prevention |
+| Newcastle | chickens | twisted neck, green droppings, many die | vaccine (eye drops) every 3 to 4 months |
+| East Coast fever | cattle | swollen glands, high fever, hard breathing | dip or spray against ticks, vaccine |
+| Foot-and-mouth | cattle, goats, pigs | sores on the mouth and feet, limping | vaccine, do not move animals, report it |
+| Mastitis | cows, goats | hot, swollen udder; milk with lumps or blood | clean hands and udder, milk it out fully |
+| African swine fever | pigs | high fever, red skin, sudden death | no vaccine in common use: keep pigs in, no kitchen waste with pork |
+| Coccidiosis | young chickens | blood in the droppings | dry litter, medicine in the water |
+
+> Example: Test for mastitis: press the first milk of each teat into a dark cup. Lumps or blood mean mastitis. Do not sell this milk.
+
+> Real life: One small bottle of Newcastle vaccine can protect a hundred hens or more. If the neighbours share it, the whole village is protected.
+[exercise]
+Q: Chickens have twisted necks and green droppings, and many die. Which disease is it?
+a) mastitis
+b) Newcastle disease
+c) foot-and-mouth disease
+A: b
+Why: These are the signs of Newcastle disease.
+
+Q: How does a cow get East Coast fever?
+a) from a tick bite
+b) from too much sun
+c) from drinking milk
+A: a
+Why: The brown ear tick carries the germ. So fight the ticks.
+
+Q: How do you prevent mastitis?
+a) milk only once a week
+b) dip the udder in cold mud
+c) wash hands and udder and milk it out fully
+A: c
+Why: Bacteria enter through the teat. Cleanliness keeps them out.
+[/exercise]
+# 4. Parasites
+**Parasites** live on or in an animal and take its food or blood.
+
+- **External** (outside): ticks, lice, fleas, mites
+- **Internal** (inside): roundworms, tapeworms, liver fluke
+
+## The life of a tick
+1. The female falls to the ground and lays thousands of **eggs**.
+2. Tiny **larvae** (6 legs) climb on grass and then on an animal.
+3. They fall, change into **nymphs** (8 legs) and climb on another animal.
+4. They fall, become **adults**, and climb on again.
+
+**How to break the circle:** dip or spray every week in the rainy season, let pastures rest, cut long grass, and pick off big ticks.
+
+## Worms
+Signs: the animal becomes thin although it eats, has a big belly and a rough coat, and coughs.
+
+**What to do:** give worm medicine (**deworming**) at the start and at the end of the rains. Change the pasture. Keep water places clean and dry, because snails there carry **liver fluke**.
+
+> Careful: Give the dose for the **mass** of the animal. Too little does not kill the worms, and they get used to the medicine. After treatment, wait as long as the label says before you use milk or meat (the **withdrawal period**).
+
+> Example: The dose is 1 ml for each 10 kg. A goat has 35 kg.
+= dose = frac{35}{10} = 3.5 ml
+[picture: tick-cycle | Break the circle at any step. | A circle of four steps with arrows: eggs on the ground, larva with 6 legs, nymph with 8 legs, adult on a cow]
+[exercise]
+Q: Which one is an internal parasite?
+a) a tick
+b) a louse
+c) a roundworm
+A: c
+Why: It lives inside the gut. Ticks and lice live on the skin.
+
+Q: How many legs has a tick larva?
+A: 6
+Why: The larva has 6 legs. Nymphs and adults have 8.
+
+Q: The dose is 1 ml for each 10 kg. How many ml does a calf of 80 kg need?
+A: 8 ml
+Why: 80 ÷ 10 = 8 ml.
+[/exercise]
+# 5. Prevention is cheaper than cure
+1. **Housing:** dry, clean, with fresh air. Not too many animals in one place.
+2. **Food and water:** enough, clean and balanced.
+3. **Vaccination:** follow the calendar of the veterinary office.
+4. **Dipping and deworming:** at the right time.
+5. **Quarantine:** keep new animals apart for **2 to 4 weeks**.
+6. **Isolation:** keep sick animals apart. Feed them last.
+7. **Dead animals:** burn them or bury them deep with lime.
+8. **Records:** write down births, illnesses, treatments and costs.
+
+> Example: Is it worth it? A farmer has 30 hens worth K8000 each. The vaccine costs K200 for each hen.
+= cost of vaccine = 30 × 200 = K6000
+= value of the hens = 30 × 8000 = K240 000
+It costs less than **one** hen to protect all of them.
+
+> Real life: At the gate of a good farm there is a tray with disinfectant for shoes. Germs travel on feet.
+[picture: livestock-prevention | Eight ways to keep animals healthy. | A clean animal house in the middle and eight labels: clean house, good food and water, vaccine, dipping, deworming, new animals apart, sick animals apart, records]
+[exercise]
+Q: How long should new animals be kept apart?
+a) one hour
+b) one day
+c) 2 to 4 weeks
+A: c
+Why: In this time a hidden illness shows itself before it reaches the others.
+
+Q: Why should sick animals be fed last?
+a) so that germs are not carried to the healthy ones
+b) because they are not hungry
+c) to save food
+A: a
+Why: Germs stick to hands, shoes and buckets.
+
+Q: A vaccine costs K250 for each hen. How much does it cost for 40 hens, in kwacha?
+A: 10000
+Why: 40 × 250 = K10 000.
+[/exercise]
+# In short
+- Look at the animals every day: eating, walking, eyes, coat, dung.
+- Viruses: vaccines. Bacteria: antibiotics.
+- Ticks carry disease. Dip or spray. Deworm before and after the rains.
+- Keep new and sick animals apart.
+- Give the right dose and wait before you use milk or meat.
+[end exercise]
+Q: Antibiotics do not help against ...
+a) bacteria
+b) viruses
+c) mastitis
+A: b
+Why: Antibiotics kill bacteria only. Against viruses we need vaccines.
+
+Q: Milk from one teat has lumps and blood. Which disease is it?
+a) Newcastle disease
+b) rabies
+c) mastitis
+A: c
+Why: Mastitis is an infection of the udder.
+
+Q: An animal eats much but is thin and has a big belly. What is the most likely cause?
+a) worms
+b) too much sun
+c) too much salt
+A: a
+Why: Worms in the gut take the food.
+
+Q: Fill in the gap. Keeping new animals apart for some weeks is called ___.
+A: quarantine
+Why: Isolation is for animals that are already sick.
+
+Q: The dose is 2 ml for each 50 kg. How many ml does a cow of 300 kg need?
+A: 12 ml
+Why: 300 ÷ 50 = 6, and 6 × 2 = 12 ml.
+
+Q: What is the withdrawal period?
+a) the time a sick animal sleeps
+b) the time to wait after medicine before using milk or meat
+c) the time between two meals
+A: b
+Why: Medicine stays in the milk and meat for some days and could harm people.
+[/exercise]
