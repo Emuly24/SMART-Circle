@@ -6,7 +6,7 @@
  * @var string|null $titleError
  * @var string|null $bioError
  */
-$roles = ['tutor' => 'Admin', 'team' => 'SMART Circle Team', 'student' => 'Student', 'partner' => 'Partner teacher', 'alumni' => 'Alumni'];
+$roles = ['tutor' => 'Admin', 'team' => 'SMART Circle Team', 'student' => 'Student', 'partner' => 'Partner teacher', 'head_teacher' => 'Head teacher', 'alumni' => 'Alumni'];
 ?>
 <section class="section section--tight">
     <div class="container narrow">

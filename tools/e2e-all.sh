@@ -12,6 +12,7 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 HOST="${DB_HOST:-127.0.0.1}"; DBPORT="${DB_PORT:-3306}"; DBU="${DB_USER:?}"; DBP="${DB_PASS:-}"
 JOBS="${JOBS:-$(nproc)}"; FIRST_PORT="${FIRST_PORT:-8200}"; FEATURES="${FEATURES:-default}"
 OUT="${OUT:-$(mktemp -d)}"; mkdir -p "$OUT"
+PRE="sce2e_"; [[ "$FEATURES" == default ]] || PRE="sce2e_${FEATURES}_"  # so that runs with other flags can go side by side (own FIRST_PORT and OUT)
 CLIENT="$(command -v mariadb || command -v mysql)"; DUMP="$(command -v mariadb-dump || command -v mysqldump)"
 CONN=(-h"$HOST" -P"$DBPORT" -u"$DBU"); [[ -z "$DBP" ]] || CONN+=(-p"$DBP")
 TOKEN="e2e-install-token-0123456789"
@@ -41,7 +42,7 @@ serve() { # dir port
 }
 
 run_suite() { # name number
-    local PER_IP name=$1 dir="$OUT/$1" port=$((FIRST_PORT + $2)) db="sce2e_${1//-/_}" smtp=0 rc=0 smtp_pid=""
+    local PER_IP name=$1 dir="$OUT/$1" port=$((FIRST_PORT + $2)) db="$PRE${1//-/_}" smtp=0 rc=0 smtp_pid=""
     rm -rf "$dir/storage"; mkdir -p "$dir"; cp -r "$OUT/base/storage" "$dir/storage"
     "$CLIENT" "${CONN[@]}" -e "DROP DATABASE IF EXISTS $db; CREATE DATABASE $db"
     "$CLIENT" "${CONN[@]}" "$db" < "$OUT/base/dump.sql"
@@ -67,13 +68,13 @@ if [[ ${#SUITES[@]} == 0 ]]; then for f in "$ROOT"/tools/e2e-*.sh; do n=$(basena
 
 # Install once (this is itself the foundation suite), then every other suite starts from a copy.
 rm -rf "$OUT/base/storage"; mkdir -p "$OUT/base/storage"  # an old run must not look installed
-"$CLIENT" "${CONN[@]}" -e "DROP DATABASE IF EXISTS sce2e_base; CREATE DATABASE sce2e_base"
-secrets "$OUT/base" sce2e_base "$FIRST_PORT" 0; serve "$OUT/base" "$FIRST_PORT"
+"$CLIENT" "${CONN[@]}" -e "DROP DATABASE IF EXISTS ${PRE}base; CREATE DATABASE ${PRE}base"
+secrets "$OUT/base" ${PRE}base "$FIRST_PORT" 0; serve "$OUT/base" "$FIRST_PORT"
 if BASE_URL="http://127.0.0.1:$FIRST_PORT" STORAGE_DIR="$OUT/base/storage" INSTALL_TOKEN="$TOKEN" bash "$ROOT/tools/e2e.sh" >"$OUT/base/out.log" 2>&1; then echo "ok    e2e"; else
     echo "FAIL  e2e"; grep FAIL "$OUT/base/out.log" | cut -c1-220; stop $SERVER; exit 1; fi
 stop $SERVER
-"$DUMP" "${CONN[@]}" sce2e_base > "$OUT/base/dump.sql"
-"$CLIENT" "${CONN[@]}" -e "DROP DATABASE sce2e_base"
+"$DUMP" "${CONN[@]}" ${PRE}base > "$OUT/base/dump.sql"
+"$CLIENT" "${CONN[@]}" -e "DROP DATABASE ${PRE}base"
 
 i=0
 for s in "${SUITES[@]}"; do

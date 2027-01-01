@@ -22,7 +22,7 @@ Admitted students get everything; the public gets free PDF handouts from each le
 - **Honesty rule:** a topic, its lessons, requests and (later) exercises open to a student only when
   their own school has taught it (`AccessService`). Never bypass it; early access is a tutor decision.
 - **Roles:** `tutor` (the admin), `team` (volunteer tutors: only their own subjects, enforced by `SubjectGuard`;
-  they agree to `TeamAgreement` first), `student`, `partner` (school teachers), `alumni`. Pages and menus follow the
+  they agree to `TeamAgreement` first), `student`, `partner` (school teachers), `head_teacher` (reads their school's numbers, changes nothing), `alumni`. Pages and menus follow the
   signed-in role. Practice accounts (`users.is_practice`) exist only for the admin's "Try as" test mode.
 - Brand: logo, colours and typography in `brand/README.md` — use them everywhere.
 

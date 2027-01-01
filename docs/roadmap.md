@@ -41,7 +41,7 @@ Never start a stage on a failing suite (`tools/e2e-all.sh`).
    Booklets are done (`docs/authoring.md`). The writing studio is done (`docs/writing.md`). Its text is typed; the drawing canvas was left out there, because a teacher answers part by part.
    The practice library and the playground are done (`docs/practice.md`), with a draft for each of the 243 main topics.
    The English pages and their playground are done (`docs/english.md`; the tutor approved the design).
-6. **People:** partner teachers are done: classes and ticks per class, syllabus suggestions with versions, comments on notes, progress as numbers, guest invitations (flags `partner_*` in `docs/upgrades.md`). Next: head teacher view; Alumni Bridge; action emails.
+6. **People:** partner teachers are done: classes and ticks per class, syllabus suggestions with versions, comments on notes, progress as numbers, guest invitations (flags `partner_*` in `docs/upgrades.md`). The head teacher view is done (`head_teacher_view`). Next: Alumni Bridge; action emails.
 7. **Everywhere:** `/api/v1`, offline reading and outbox, full PWA, livelier dashboards, greetings, Explore.
 8. **Story:** characters, `/tour` and `/join` pages, video builder; then Flutter after the host move.
 

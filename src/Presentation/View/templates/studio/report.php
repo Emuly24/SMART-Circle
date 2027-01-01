@@ -7,7 +7,7 @@
  */
 use SmartCircle\Support\Subjects;
 
-$roles = ['tutor' => 'Admin', 'team' => 'Team tutors', 'student' => 'Students', 'partner' => 'Partner teachers', 'alumni' => 'Alumni'];
+$roles = ['tutor' => 'Admin', 'team' => 'Team tutors', 'student' => 'Students', 'partner' => 'Partner teachers', 'head_teacher' => 'Head teachers', 'alumni' => 'Alumni'];
 $query = http_build_query(['period' => $r['period'], 'from' => $r['period'] === 'custom' ? $inFrom : '', 'to' => $r['period'] === 'custom' ? $inTo : '']);
 $statusLabel = static fn (string $s): string => ucfirst(str_replace('_', ' ', $s));
 ?>

@@ -54,12 +54,21 @@ final class DashboardController
         $this->summary = $summary;
     }
 
+    /** @var (\Closure(): ?array<string, mixed>)|null the whole school in numbers, for head teachers */
+    private ?\Closure $school = null;
+
+    public function setSchool(\Closure $school): void
+    {
+        $this->school = $school;
+    }
+
     public function index(Request $request): Response
     {
         $role = $this->context->role() ?? 'student';
         $template = match ($role) {
             'tutor' => 'dashboard/tutor',
             'partner' => 'dashboard/partner',
+            'head_teacher' => 'dashboard/head_teacher',
             'alumni' => 'dashboard/alumni',
             'team' => 'dashboard/team',
             default => 'dashboard/student',
@@ -69,6 +78,7 @@ final class DashboardController
             'title' => 'Dashboard',
             'pendingUpdates' => $role === 'tutor' ? $this->installer->pendingUpdates() : [],
             'summary' => $role === 'partner' && $this->partnerSummary !== null ? ($this->partnerSummary)((int) $this->context->userId()) : null,
+            'head' => $role === 'head_teacher' && $this->school !== null ? ($this->school)() : null,
             'pledge' => $role === 'student' && $this->studentPledge !== null ? ($this->studentPledge)((int) $this->context->userId()) : null,
             'feedback' => $role === 'student' && $this->studentFeedback !== null ? ($this->studentFeedback)((int) $this->context->userId()) : [],
             'calendar' => $this->calendarInfo !== null ? ($this->calendarInfo)((int) $this->context->userId(), $role) : null,

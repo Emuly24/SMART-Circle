@@ -353,7 +353,7 @@ html:not(.js) .theme-menu { display: none; }
 .real-life-fields legend { font-weight: 700; padding: 0 6px; }
 
 /* ---------- Tables ---------- */
-.table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.table-wrap { position: relative; overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
 .table { width: 100%; border-collapse: collapse; font-size: .95rem; }
 .table th, .table td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: middle; }
 .table th { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--slate); background: var(--mist); }
@@ -2058,3 +2058,10 @@ button.writer__tip { cursor: pointer; }
     .cov-row__choices { display: grid; grid-template-columns: 1fr 1fr; width: 100%; gap: 6px; }
     .cov-row__choices .cov-choice { justify-content: flex-start; padding: 6px 12px; }
 }
+.prewrap { white-space: pre-line; overflow-wrap: anywhere; }
+.stat-tiles + .section-card { margin-top: 22px; }
+/* Tables that show every column and scroll sideways inside their box on a phone */
+.table--all th:nth-child(3), .table--all td:nth-child(3) { display: table-cell; }
+.table--all th[scope="row"], .table--all .btn, .table--all td .muted { white-space: nowrap; }
+.table--all .inline-form { display: inline-block; margin: 2px 0; }
+@media (max-width: 760px) { .table--all { min-width: 640px; } }

@@ -98,6 +98,9 @@ $user = $ctx->user();
                     <a href="/partner/questions" <?= str_starts_with($path ?? '', '/partner/questions') ? 'aria-current="page"' : '' ?>>Suggest questions</a>
                     <?php if ($ctx->isGuestTeacher()): ?><a href="/studio/lessons" <?= str_starts_with($path ?? '', '/studio/lessons') ? 'aria-current="page"' : '' ?>>My lessons</a><?php endif; ?>
                     <a href="/partner/contribute" <?= str_starts_with($path ?? '', '/partner/contribute') ? 'aria-current="page"' : '' ?>>Contribute</a>
+                <?php elseif ($role === 'head_teacher'): ?>
+                    <?php if (!empty($headTeachers)): ?><a href="/school/summary">School summary</a><?php endif; ?>
+                    <a href="/library" <?= str_starts_with($path ?? '', '/library') ? 'aria-current="page"' : '' ?>>Library</a>
                 <?php elseif ($role === 'alumni'): ?>
                     <a href="/alumni/community" <?= str_starts_with($path ?? '', '/alumni/community') ? 'aria-current="page"' : '' ?>>Community</a>
                     <a href="/results/mine" <?= str_starts_with($path ?? '', '/results') ? 'aria-current="page"' : '' ?>>Results</a>

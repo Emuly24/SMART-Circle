@@ -36,7 +36,7 @@ final class SchoolRepository
             "SELECT s.*,
                     (SELECT COUNT(*) FROM student_profiles sp WHERE sp.school_id = s.id AND sp.status = 'active') AS students,
                     (SELECT COUNT(*) FROM partner_profiles pp JOIN users u ON u.id = pp.user_id
-                      WHERE pp.school_id = s.id AND u.status = 'active') AS partners,
+                      WHERE pp.school_id = s.id AND u.role = 'partner' AND u.status = 'active') AS partners,
                     (SELECT COUNT(*) FROM topic_coverage c WHERE c.school_id = s.id) AS coverage_rows,
                     NULLIF(GREATEST(COALESCE((SELECT MAX(c.reported_at) FROM topic_coverage c WHERE c.school_id = s.id), '1000-01-01'),
                                     COALESCE(s.coverage_checked_at, '1000-01-01')), '1000-01-01 00:00:00') AS coverage_updated

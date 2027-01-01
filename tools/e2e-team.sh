@@ -193,7 +193,7 @@ check "  back to admin"                    "303" "$(post "$TJ" / /practice/visit
 check "  admin again"                      "dashboard-summary" "$(curl -s -b "$TJ" "$BASE/dashboard")"
 refute "  no visitor bar"                  "Visitor preview" "$(curl -s -b "$TJ" "$BASE/dashboard")"
 check "a stranger cannot use the way back" "403" "$(post "$WORK/stranger.txt" / /practice/visitor/leave | cut -c1-3)"
-check "  practice users exist"             "7" "$(sql "SELECT COUNT(*) FROM users WHERE is_practice=1")"
+check "  practice users exist"             "8" "$(sql "SELECT COUNT(*) FROM users WHERE is_practice=1")"
 check "practice accounts cannot log in"    "422" "$(login "$WORK/p.txt" 0100000001 anything123)"
 check "reset practice data"                "303" "$(post "$TJ" /studio/practice /studio/practice/reset | cut -c1-3)"
 check "  all gone"                         "0 0" "$(sql "SELECT (SELECT COUNT(*) FROM users WHERE is_practice=1), (SELECT COUNT(*) FROM schools WHERE is_practice=1)")"

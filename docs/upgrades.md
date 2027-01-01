@@ -112,6 +112,12 @@ beyond InfinityFree.
 
 **Fallback:** The tutor switches guest teaching on and off by hand on the teacher's page. What was kept stays for the day the flag is on again.
 
+## `head_teacher_view`
+
+**What:** Head teachers sign in and see their whole school as numbers, what SMART Circle needs from the staff, and a summary to print or save as PDF. They change nothing. **Default:** on. **Needs:** nothing beyond InfinityFree.
+
+**Fallback:** The tutor opens the same summary on the school's page and prints it or sends the PDF.
+
 ## `practice_generators`
 
 **What:** “Try one like it” in the practice library and the playground: 65 makers build new questions of the same kind, with new

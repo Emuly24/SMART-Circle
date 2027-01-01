@@ -13,7 +13,7 @@ $with = array_values(array_filter($rows, static fn (array $r): bool => $r['stude
 <?php foreach ($subjects as $s): $mine = array_values(array_filter($with, static fn (array $r): bool => $r['subject'] === $s)); if ($mine === []) { continue; } ?>
     <section class="card section-card">
         <h2 class="h3"><span class="badge badge--<?= e($s) ?>"><?= e($names[$s]) ?></span></h2>
-        <div class="table-wrap" tabindex="0" role="region" aria-label="<?= e($names[$s]) ?>"><table class="table">
+        <div class="table-wrap" tabindex="0" role="region" aria-label="<?= e($names[$s]) ?>"><table class="table table--all">
             <thead><tr><th scope="col">Form</th><th scope="col">Students</th><th scope="col">Topics covered</th><th scope="col">Watched a lesson</th><th scope="col">Saved practice</th><th scope="col">Marked answers</th><th scope="col">Re-checks waiting</th><th scope="col">Lessons ready / waited for</th></tr></thead>
             <tbody><?php foreach ($mine as $r): ?>
                 <tr><th scope="row">Form <?= e($r['form']) ?></th><td><?= e($r['students']) ?></td><td><?= e($r['covered']) ?> of <?= e($r['topics']) ?></td>

@@ -62,11 +62,17 @@ final class PracticeRepository
         $this->db->run("INSERT INTO alumni_profiles (user_id, left_year, now_doing, institution) VALUES (?, YEAR(NOW()) - 1, 'university', 'Practice University')", [$userId]);
     }
 
-    public function partnerProfile(int $userId, int $schoolId, int $adminId): void
+    /** The practice school. */
+    public function school(): int
+    {
+        return (int) ($this->db->scalar('SELECT id FROM schools WHERE is_practice = 1 ORDER BY id LIMIT 1') ?? $this->createSchool('Practice Secondary School'));
+    }
+
+    public function partnerProfile(int $userId, int $schoolId, int $adminId, string $subjects = 'mathematics,physics,chemistry,biology,agriculture,english'): void
     {
         $this->db->run(
-            "INSERT INTO partner_profiles (user_id, school_id, subjects, verified_at, verified_by) VALUES (?, ?, 'mathematics,physics,chemistry,biology,agriculture,english', NOW(), ?)",
-            [$userId, $schoolId, $adminId]
+            "INSERT INTO partner_profiles (user_id, school_id, subjects, verified_at, verified_by) VALUES (?, ?, ?, NOW(), ?)",
+            [$userId, $schoolId, $subjects, $adminId]
         );
     }
 

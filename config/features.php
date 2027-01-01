@@ -87,6 +87,12 @@ return [
             'needs'    => 'Nothing beyond InfinityFree.',
             'fallback' => 'The tutor switches guest teaching on and off by hand on the teacher\'s page.',
         ],
+        'head_teacher_view' => [
+            'default'  => true,
+            'what'     => 'Head teachers sign in and see their whole school as numbers, what SMART Circle needs from the staff, and a summary to print or save as PDF. They change nothing.',
+            'needs'    => 'Nothing beyond InfinityFree.',
+            'fallback' => 'The tutor opens the same summary on the school\'s page and prints it or sends the PDF.',
+        ],
         'practice_generators' => [
             'default'  => true,
             'what'     => '“Try one like it”: new questions of the same kind, with new numbers, hints and steps, made on the student’s device.',

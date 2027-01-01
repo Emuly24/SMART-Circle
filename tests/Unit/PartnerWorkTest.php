@@ -6,6 +6,7 @@ namespace SmartCircle\Tests\Unit;
 
 use PHPUnit\Framework\TestCase;
 use SmartCircle\Application\Partners\GuestTeacherService;
+use SmartCircle\Application\Partners\HeadTeacherService;
 use SmartCircle\Application\Partners\SchoolProgressService;
 use SmartCircle\Application\Reviews\NoteCommentService;
 use SmartCircle\Application\Topics\TopicService;
@@ -42,6 +43,21 @@ final class PartnerWorkTest extends TestCase
         self::assertSame('invited', GuestTeacherService::stateOf($i, '2026-12-10'));
         self::assertSame('over', GuestTeacherService::stateOf($i, '2026-12-11'));
         self::assertSame('declined', GuestTeacherService::stateOf(['status' => 'declined'] + $i, '2026-12-11'));
+    }
+
+    public function testWhatTheSchoolIsAskedFor(): void
+    {
+        $row = static fn (string $s, int $covered, int $students = 2): array => ['form' => 2, 'subject' => $s, 'students' => $students, 'covered' => $covered, 'topics' => 9];
+        $ok = ['last' => '2026-12-01', 'days' => 2, 'stale' => false];
+        self::assertSame([], HeadTeacherService::needs([$row('physics', 3)], 2, $ok, ['physics'], 1), 'nothing missing: nothing asked');
+        self::assertSame([], HeadTeacherService::needs([$row('physics', 0, 0)], 0, $ok, [], 0), 'no students: nothing asked');
+        $n = HeadTeacherService::needs([$row('physics', 0), $row('biology', 4), $row('english', 0, 0)], 2, $ok, ['biology'], 0);
+        self::assertCount(3, $n);
+        self::assertStringContainsString('Form 2 (Physics)', $n[0]);
+        self::assertStringNotContainsString('English', implode(' ', $n));
+        self::assertStringContainsString('link for Physics', $n[1]);
+        self::assertStringContainsString('20 days', HeadTeacherService::needs([$row('physics', 3)], 2, ['last' => 'x', 'days' => 20, 'stale' => true], ['physics'], null)[0]);
+        self::assertStringContainsString('1 student of Zomba', HeadTeacherService::staffMessage('Zomba', 1, $n, 'https://x.test'));
     }
 
     public function testThreadsAndMentions(): void

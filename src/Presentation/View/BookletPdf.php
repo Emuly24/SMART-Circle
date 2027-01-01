@@ -574,14 +574,22 @@ final class BookletPdf
             $this->pdf->line($this->page, $this->left, $this->y, $this->left + $wide, $this->y, $head ? 1.6 : 0.5, self::color($head ? 'blue' : 'field-border'));
         };
         $head = $rows[0][0]->tagName === 'th' ? array_shift($rows) : null;
-        if ($head !== null) {
-            $draw($head, true);
-        }
-        foreach ($rows as $r) {
-            $height = 0;
+        $tall = function (array $r) use ($widths, $style): float {
+            $height = 0.0;
             foreach ($r as $i => $c) {
                 $height = max($height, array_sum(array_column($this->lines(self::nodes($c->childNodes), $style($c), $widths[$i]), 'height')));
             }
+
+            return $height;
+        };
+        if ($head !== null) {
+            if ($rows !== [] && !$this->room($tall($head) + $tall($rows[0]) + 4 * $pad)) {
+                $this->newPage(); // the headings never stand alone at the foot of a page
+            }
+            $draw($head, true);
+        }
+        foreach ($rows as $r) {
+            $height = $tall($r);
             if (!$this->room($height + 2 * $pad)) {
                 $this->newPage();
                 if ($head !== null) {

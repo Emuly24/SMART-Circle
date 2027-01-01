@@ -61,7 +61,7 @@ final class MessageService
     {
         if ($role === 'tutor' || $role === 'team') {
             $out = [];
-            foreach ($role === 'tutor' ? ['student', 'alumni', 'partner', 'tutor', 'team'] : ['student', 'tutor', 'team'] as $r) {
+            foreach ($role === 'tutor' ? ['student', 'alumni', 'partner', 'head_teacher', 'tutor', 'team'] : ['student', 'tutor', 'team'] as $r) {
                 foreach ($this->messages->people($r) as $p) {
                     if ((int) $p['id'] !== $userId) {
                         $out[] = $p + ['role' => $r];

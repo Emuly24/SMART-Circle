@@ -28,6 +28,9 @@ use SmartCircle\Presentation\Middleware\RequireGuestTeacher;
 use SmartCircle\Presentation\Middleware\SchoolGuard;
 use SmartCircle\Support\Subjects;
 use SmartCircle\Presentation\Controllers\PartnerWorkController;
+use SmartCircle\Presentation\Controllers\HeadTeacherController;
+use SmartCircle\Application\Partners\HeadTeacherService;
+use SmartCircle\Data\Repositories\HeadTeacherRepository;
 use SmartCircle\Data\Repositories\SchoolProgressRepository;
 use SmartCircle\Data\Repositories\NoteCommentRepository;
 use SmartCircle\Application\Reviews\NoteCommentService;
@@ -369,6 +372,9 @@ final class App
                 $user === null ? $this->session->logout() : $this->context->setUser($user);
                 if ($user !== null && $user['role'] === 'student') {
                     $this->context->setNeedsOnboarding($this->accountSetup($db, $users, $audit)->needsOnboarding((int) $user['id']));
+                }
+                if ($user !== null && $user['role'] === 'head_teacher') {
+                    $this->context->setSchoolId((new PartnerRepository($db))->schoolOf((int) $user['id']));
                 }
                 if ($user !== null && $user['role'] === 'partner') {
                     $this->context->setSchoolId((new PartnerRepository($db))->schoolOf((int) $user['id']));
@@ -903,8 +909,25 @@ final class App
 
         // Partner teachers: syllabus topics, progress of their students, invitations to present a lesson
         $workCtl = new PartnerWorkController($partnerService, $topicService, $contributionService, $requestService,
-            new SchoolProgressService(new SchoolProgressRepository($db), new CoverageRepository($db)), $guestTeachers, $this->context, $this->session, $this->view);
+            $schoolProgress = new SchoolProgressService(new SchoolProgressRepository($db), new CoverageRepository($db)), $guestTeachers, $this->context, $this->session, $this->view);
         $ownSchool = new SchoolGuard($this->context);
+        // The school in numbers: the tutor can always print or send it; head teachers see their own school
+        $headCtl = new HeadTeacherController(new HeadTeacherService($db, $users, new HeadTeacherRepository($db), new SchoolRepository($db), new StudentRepository($db), $schoolProgress,
+            $schoolService, $auditLog, new RateLimiter(new RateLimitRepository($db)), $classTicks !== null), $schoolService, $this->context, $this->session, $this->view,
+            $this->config->string('app.url'), $this->root . '/public');
+        $r->get('/studio/schools/{school}/report', $headCtl->summary(...), [$tutor]);
+        $r->get('/studio/schools/{school}/report.pdf', $headCtl->pdf(...), [$tutor]);
+        if ($this->features->on('head_teacher_view')) {
+            $headTeacher = new RequireRole($this->context, $this->returnTo, ['head_teacher']);
+            $this->view->share('headTeachers', true);
+            $dashboard->setSchool($headCtl->dashboard(...));
+            $r->get('/school/summary', $headCtl->summary(...), [$headTeacher, $ownSchool]);
+            $r->get('/school/summary.pdf', $headCtl->pdf(...), [$headTeacher, $ownSchool]);
+            $r->get('/studio/head-teachers', $headCtl->index(...), [$tutor]);
+            $r->post('/studio/head-teachers', $headCtl->invite(...), [$csrf, $tutor]);
+            $r->post('/studio/head-teachers/{id}/code', $headCtl->newCode(...), [$csrf, $tutor]);
+            $r->post('/studio/head-teachers/{id}/status', $headCtl->setStatus(...), [$csrf, $tutor]);
+        }
         $r->get('/partner/progress', $workCtl->progress(...), [$partner, $ownSchool]);
         if ($this->features->on('partner_syllabus')) {
             $r->get('/partner/topics', $workCtl->topics(...), [$partner, $ownSchool]);
