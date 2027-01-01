@@ -5,6 +5,13 @@ declare(strict_types=1);
 namespace SmartCircle\Presentation;
 
 use SmartCircle\Support\ShareLinks;
+use SmartCircle\Presentation\Api\AccountApi;
+use SmartCircle\Presentation\Api\ApiException;
+use SmartCircle\Presentation\Api\ApiGate;
+use SmartCircle\Presentation\Api\ApiRoutes;
+use SmartCircle\Presentation\Api\LearnApi;
+use SmartCircle\Presentation\Api\PeopleApi;
+use SmartCircle\Presentation\Api\StaffApi;
 use SmartCircle\Presentation\Controllers\BookletController;
 use SmartCircle\Presentation\Controllers\InvitationController;
 use SmartCircle\Application\Partners\InvitationService;
@@ -84,6 +91,10 @@ use SmartCircle\Application\Auth\AuthService;
 use SmartCircle\Application\Booklets\BookletService;
 use SmartCircle\Application\Calendar\CalendarService;
 use SmartCircle\Application\Home\ExploreService;
+use SmartCircle\Application\Api\MemberFeed;
+use SmartCircle\Application\Api\SyncService;
+use SmartCircle\Application\Api\TokenService;
+use SmartCircle\Application\Api\WriteLog;
 use SmartCircle\Application\Home\HomeService;
 use SmartCircle\Application\Home\OfflineRules;
 use SmartCircle\Application\Calendar\RevisionMode;
@@ -124,6 +135,7 @@ use SmartCircle\Data\Database;
 use SmartCircle\Data\DatabaseSessionHandler;
 use SmartCircle\Data\LessonStorage;
 use SmartCircle\Data\Migrator;
+use SmartCircle\Data\Repositories\ApiRepository;
 use SmartCircle\Data\Repositories\ApplicationRepository;
 use SmartCircle\Data\Repositories\AssessmentRepository;
 use SmartCircle\Data\Repositories\QuestionRepository;
@@ -286,11 +298,11 @@ final class App
         try {
             $response = $this->process($request);
         } catch (HttpException $e) {
-            $response = $this->errorPage($e->status, $e->getMessage());
+            $response = self::isApi($request) ? ApiException::forStatus($e->status, $e->getMessage()) : $this->errorPage($e->status, $e->getMessage());
         } catch (Throwable $e) {
             $this->logger->exception($e);
             $detail = $this->config->bool('app.debug') ? $e::class . ': ' . $e->getMessage() : '';
-            $response = $this->errorPage(500, HttpException::defaultMessage(500), $detail);
+            $response = self::isApi($request) ? ApiException::forStatus(500, HttpException::defaultMessage(500)) : $this->errorPage(500, HttpException::defaultMessage(500), $detail);
         }
 
         return $this->withSecurityHeaders($this->forDevices($request, $this->countVisit($request, $response)), $request->isHttps());
@@ -366,7 +378,11 @@ final class App
             return $this->setupNeededPage('The site cannot reach its database right now. Please try again in a few minutes.');
         }
 
-        $this->startSession($request, $installed ? new DatabaseSessionHandler($db) : null);
+        $this->apiToken = self::isApi($request) && $request->bearer() !== '';
+        // An app has no session: its token says who it is. Neither does a request to /api/v1 without our cookie.
+        if (!$this->apiToken && (!self::isApi($request) || $request->cookie($this->config->string('session.name', 'smartcircle')) !== '')) {
+            $this->startSession($request, $installed ? new DatabaseSessionHandler($db) : null);
+        }
 
         $auth = new AuthService(
             $users,
@@ -377,10 +393,14 @@ final class App
         );
 
         if ($installed) {
-            $userId = $this->session->userId();
+            $userId = $this->apiToken ? $this->tokenOwner($db, $request) : $this->session->userId();
             if ($userId !== null) {
                 $user = $auth->activeUser($userId);
-                $user === null ? $this->session->logout() : $this->context->setUser($user);
+                if ($user !== null) {
+                    $this->context->setUser($user);
+                } elseif (!$this->apiToken) {
+                    $this->session->logout();
+                }
                 if ($user !== null && $user['role'] === 'student') {
                     $this->context->setNeedsOnboarding($this->accountSetup($db, $users, $audit)->needsOnboarding((int) $user['id']));
                 }
@@ -456,12 +476,12 @@ final class App
         $this->view->share('appOn', $this->features->on('offline_app'));
         $this->view->share('offlineCopy', $this->offlineSeconds($request) > 0);
 
-        $router = $this->routes($auth, $installer, $db);
+        $router = $this->routes($auth, $installer, $db, $request);
 
         return $router->dispatch($request);
     }
 
-    private function routes(AuthService $auth, InstallService $installer, Database $db): Router
+    private function routes(AuthService $auth, InstallService $installer, Database $db, Request $request): Router
     {
         $r = new Router();
         $csrf = new VerifyCsrf($this->csrf, $this->context, $this->returnTo);
@@ -1204,6 +1224,10 @@ final class App
         $r->post('/studio/guardians/{id}/confirm', $guardianCtl->confirm(...), [$csrf, $tutor]);
         $r->post('/studio/guardians/{id}/sent', $guardianCtl->sent(...), [$csrf, $tutor]);
         $r->get('/profile', $profileCtl->show(...), [$member, $onboarded]);
+        if ($this->features->on('api_v1')) {
+            $profileCtl->setDevices($this->tokens($db));
+            $r->post('/profile/devices/{id}/sign-out', $profileCtl->closeDevice(...), [$csrf, $member]);
+        }
         $r->post('/profile/photo', $profileCtl->savePhoto(...), [$csrf, $member, $onboarded]);
         $r->post('/profile/email', $profileCtl->saveEmail(...), [$csrf, $member, $onboarded]);
         if ($home !== null) {
@@ -1328,6 +1352,17 @@ final class App
         $r->get('/install', $installCtl->show(...));
         $r->post('/install', $installCtl->run(...), [$csrf]);
 
+        if ($this->features->on('api_v1') && self::isApi($request)) {
+            $this->apiRoutes($r, $db, [
+                'learn' => static fn (): array => [$topicService, $requestService, $accessService, $lessonService, $watchService, $noteService, $examService, $recheckService],
+                'people' => fn (): array => [$libraryService, new GuardianService(new GuardianRepository($db), new OverviewRepository($db), $this->notifications($db),
+                    $this->config->string('app.url'), $settingsService->tutorWhatsapp(...), $this->engagement($db)['templates']), $partnerService, $schoolService, $classService,
+                    new HeadTeacherService($db, $users, new HeadTeacherRepository($db), new SchoolRepository($db), new StudentRepository($db), $schoolProgress,
+                        $schoolService, $auditLog, new RateLimiter(new RateLimitRepository($db)), $classTicks !== null), $bridge, $topicService],
+                'staff' => fn (): array => [$this->tutorActions($db), $requestService, $overviewService, new ModerationService(new ModerationRepository($db), $audit)],
+            ], $auth);
+        }
+
         return $r;
     }
 
@@ -1411,6 +1446,10 @@ final class App
     }
 
     /** Work that runs after the page has been sent (no cron on InfinityFree): seat checks, the digest, queued emails. */
+    /** /api/v1: whether a token came with the request, and the device it belongs to. */
+    private bool $apiToken = false;
+    private ?int $apiDevice = null;
+
     private ?\Closure $afterResponse = null;
     /** Set when the site is installed and up to date: page visits are counted. */
     private ?Database $visitDb = null;
@@ -1532,6 +1571,66 @@ final class App
         return Response::html($html, $status);
     }
 
+    private static function isApi(Request $request): bool
+    {
+        return str_starts_with($request->path, '/api/');
+    }
+
+    private ?TokenService $tokens = null;
+
+    private function tokens(Database $db): TokenService
+    {
+        return $this->tokens ??= new TokenService(new ApiRepository($db), new AuditLogRepository($db), $this->signer->derive('api'));
+    }
+
+    /** The member behind an app's token. Null also before "Update database", when the table is not there yet. */
+    private function tokenOwner(Database $db, Request $request): ?int
+    {
+        if (!$this->features->on('api_v1')) {
+            return null;
+        }
+        try {
+            $who = $this->tokens($db)->who($request->bearer());
+        } catch (PDOException) {
+            return null;
+        }
+        $this->apiDevice = $who['device'] ?? null;
+
+        return $who['user'] ?? null;
+    }
+
+    /**
+     * Registers /api/v1 from the list in ApiRoutes.
+     * @param array{learn: \Closure(): array<int, mixed>, people: \Closure(): array<int, mixed>, staff: \Closure(): array<int, mixed>} $services
+     */
+    private function apiRoutes(Router $r, Database $db, array $services, AuthService $auth): void
+    {
+        $repo = new ApiRepository($db);
+        $gate = new ApiGate($this->context, $this->csrf, new RateLimiter(new RateLimitRepository($db)), new WriteLog($repo, new AuditLogRepository($db)), $this->apiToken,
+            $this->config->int('guard.per_ip', 1));
+        $make = function (string $group) use ($db, $repo, $services, $auth): object {
+            if ($group === 'staff') {
+                return new StaffApi(...[...$services['staff'](), $this->context]);
+            }
+            if ($group === 'people') {
+                return new PeopleApi(...[...$services['people'](), $this->context, $this->features->on(...)]);
+            }
+            [$topics, $requests, $access, $lessons, $watch, $notes, $exams, $rechecks] = $services['learn']();
+            $feed = new MemberFeed($topics, $access, $requests, $lessons, $notes, $exams, $this->notifications($db));
+
+            return $group === 'learn' ? new LearnApi($feed, $topics, $requests, $access, $lessons, $watch, $notes, $exams, $rechecks, $this->context)
+                : new AccountApi($auth, $this->tokens($db), new SyncService($repo), $feed, $this->notifications($db), $this->context, $this->csrf, $this->apiDevice,
+                    $this->config->int('session.idle_timeout', 28800), static fn (): bool => session_write_close());
+        };
+        foreach (ApiRoutes::ALL as $route) {
+            if (isset($route['flag']) && !$this->features->on($route['flag'])) {
+                continue;
+            }
+            [$group, $action] = explode('.', $route[2]);
+            $r->add($route[0], ApiRoutes::BASE . $route[1], static fn (Request $q): Response => $gate->run($route, $q, static fn (Request $q): Response|array => $make($group)->$action($q)));
+        }
+    }
+
     /**
      * While database updates are pending, pages may need tables that do not exist yet. Only signing
      * in and out and the update itself run normally; the admin sees the update button, everyone
@@ -1544,6 +1643,9 @@ final class App
             || ($request->path === '/dashboard/database-update' && $request->isPost());
         if ($allowed) {
             return null;
+        }
+        if (self::isApi($request)) {
+            return ApiException::forStatus(503, 'The site is being updated. Please try again in a few minutes.')->withHeader('Retry-After', '600');
         }
         if ($this->context->isAdmin()) {
             return Response::html($this->view->render('errors/update_needed', [

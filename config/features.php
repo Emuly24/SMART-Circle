@@ -141,6 +141,18 @@ return [
             'needs'    => 'Nothing beyond InfinityFree.',
             'fallback' => 'Only lessons and notes saved with “Save for offline” open without internet.',
         ],
+        'api_v1' => [
+            'default'  => true,
+            'what'     => 'The interface for apps (/api/v1): signing in with tokens, sync, and everything a member may see or do, by the same rules as the site.',
+            'needs'    => 'Works on InfinityFree for the site itself. Phone apps need a host without InfinityFree’s browser check, which answers programs with a page of its own.',
+            'fallback' => 'The website does everything without it.',
+        ],
+        'realtime_stream' => [
+            'default'  => false,
+            'what'     => 'New notifications reach an open app at once (server-sent events, 25 seconds at a time).',
+            'needs'    => 'A host that allows long answers and many PHP processes at the same time.',
+            'fallback' => 'Apps ask for new notifications when they are opened and with each sync.',
+        ],
         'practice_generators' => [
             'default'  => true,
             'what'     => '“Try one like it”: new questions of the same kind, with new numbers, hints and steps, made on the student’s device.',

@@ -48,6 +48,12 @@ final class Signer
         return substr($this->mac($purpose . '|code', $value), 0, 20);
     }
 
+    /** A key of its own for another signing method (the tokens of /api/v1). */
+    public function derive(string $purpose): string
+    {
+        return $this->mac($purpose . '|key', '');
+    }
+
     private function mac(string $purpose, string $body): string
     {
         return self::encode(hash_hmac('sha256', $purpose . '|' . $body, $this->key, true));

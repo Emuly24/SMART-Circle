@@ -129,6 +129,21 @@ final class Request
         return (string) ($this->server[$key] ?? '');
     }
 
+    /**
+     * The access token of an app. Some servers keep "Authorization" from PHP or rename it, so the same value is also
+     * taken from X-Access-Token.
+     */
+    public function bearer(): string
+    {
+        foreach (['HTTP_AUTHORIZATION', 'REDIRECT_HTTP_AUTHORIZATION', 'REDIRECT_REDIRECT_HTTP_AUTHORIZATION'] as $k) {
+            if (preg_match('/^Bearer\s+(\S+)$/i', (string) ($this->server[$k] ?? ''), $m) === 1) {
+                return $m[1];
+            }
+        }
+
+        return trim($this->header('X-Access-Token'));
+    }
+
     public function isHttps(): bool
     {
         $https = (string) ($this->server['HTTPS'] ?? '');

@@ -70,6 +70,18 @@ final class NotificationService
         return $this->notifications->recent($userId);
     }
 
+    /** @return list<array<string, mixed>> one page, newest first */
+    public function page(int $userId, ?int $below, int $limit): array
+    {
+        return $this->notifications->page($userId, $below, $limit);
+    }
+
+    /** @return list<array<string, mixed>> what came after that one, oldest first */
+    public function since(int $userId, int $after): array
+    {
+        return $this->notifications->since($userId, $after);
+    }
+
     public function markAllRead(int $userId): void
     {
         $this->notifications->markAllRead($userId);

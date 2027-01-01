@@ -82,6 +82,18 @@ $roles = ['tutor' => 'Admin', 'team' => 'SMART Circle Team', 'student' => 'Stude
             <label class="choice choice--block"><input type="checkbox" name="email_notifications" value="1" <?= (int) ($user['email_notifications'] ?? 1) === 1 ? 'checked' : '' ?>> Also send my notifications to this email</label>
             <div class="form-actions"><button type="submit" class="btn btn--small">Save</button></div>
         </form>
+        <?php if (!empty($devices)): ?>
+            <div class="card" id="devices">
+                <h2 class="h3">Devices with the app</h2>
+                <ul class="plain-list">
+                    <?php foreach ($devices as $d): ?>
+                        <li><form method="post" action="/profile/devices/<?= e($d['id']) ?>/sign-out" class="inline-form"><?= $csrf->field() ?>
+                            <strong><?= e($d['name']) ?></strong> <span class="muted">last used <?= e(date('j M Y, H:i', (int) strtotime((string) $d['last_seen_at']))) ?></span>
+                            <button type="submit" class="btn btn--small btn--ghost">Sign out</button></form></li>
+                    <?php endforeach; ?>
+                </ul>
+            </div>
+        <?php endif; ?>
     </div>
 </section>
 <script src="<?= e($asset('js/photo.js')) ?>" defer></script>

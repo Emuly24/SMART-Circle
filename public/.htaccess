@@ -1,6 +1,8 @@
 # SMART Circle — public/ is the only web-reachable folder.
 Options -Indexes
 RewriteEngine On
+# Apps sign in with this header; some servers keep it from PHP.
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
 
 # Existing files (CSS, JS, fonts, images) are served directly; everything else goes to index.php.
 RewriteCond %{REQUEST_FILENAME} !-f

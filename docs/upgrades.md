@@ -175,6 +175,18 @@ The timer sends the time and a signature of it, nothing else. The site answers w
 
 **Fallback:** Only lessons and notes saved with “Save for offline” open without internet.
 
+## `api_v1`
+
+**What:** The interface for apps (/api/v1): signing in with tokens, sync, and everything a member may see or do, by the same rules as the site. **Default:** on. **Needs:** Works on InfinityFree for the site itself. Phone apps need a host without InfinityFree’s browser check, which answers programs with a page of its own.
+
+**Fallback:** The website does everything without it.
+
+## `realtime_stream`
+
+**What:** New notifications reach an open app at once (server-sent events, 25 seconds at a time). **Default:** off. **Needs:** A host that allows long answers and many PHP processes at the same time.
+
+**Fallback:** Apps ask for new notifications when they are opened and with each sync.
+
 ## `practice_generators`
 
 **What:** “Try one like it” in the practice library and the playground: 65 makers build new questions of the same kind, with new

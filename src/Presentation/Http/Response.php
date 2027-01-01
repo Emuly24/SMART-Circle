@@ -43,6 +43,53 @@ final class Response
         return $response;
     }
 
+    /**
+     * A stretch of bytes out of files that follow one another (answers "Range" requests).
+     * @param list<string> $paths
+     */
+    public static function range(array $paths, string $contentType, int $total, int $from, int $to): self
+    {
+        $response = new self('', 206, [
+            'Content-Type' => $contentType,
+            'Content-Length' => (string) ($to - $from + 1),
+            'Content-Range' => "bytes $from-$to/$total",
+            'Accept-Ranges' => 'bytes',
+        ]);
+        $response->stream = static function () use ($paths, $from, $to): void {
+            $at = 0;
+            foreach ($paths as $path) {
+                $size = (int) filesize($path);
+                $start = max(0, $from - $at);
+                $left = min($size, $to - $at + 1) - $start;
+                $at += $size;
+                if ($left <= 0) {
+                    continue;
+                }
+                $f = fopen($path, 'rb');
+                if ($f === false) {
+                    return;
+                }
+                fseek($f, $start);
+                while ($left > 0 && ($piece = fread($f, max(1, min(65536, $left)))) !== false && $piece !== '') {
+                    echo $piece;
+                    $left -= strlen($piece);
+                }
+                fclose($f);
+            }
+        };
+
+        return $response;
+    }
+
+    /** @param \Closure(): void $write writes the body itself, piece by piece */
+    public static function stream(\Closure $write, string $contentType): self
+    {
+        $response = new self('', 200, ['Content-Type' => $contentType, 'Cache-Control' => 'no-cache']);
+        $response->stream = $write;
+
+        return $response;
+    }
+
     public static function html(string $body, int $status = 200): self
     {
         return new self($body, $status, ['Content-Type' => 'text/html; charset=utf-8']);

@@ -150,6 +150,12 @@ final class RequestService
         return ['errors' => [], 'outcome' => $already ? 'updated' : 'joined'];
     }
 
+    /** @return list<array<string, mixed>> what a student asked for, or joined */
+    public function ofStudent(int $userId): array
+    {
+        return $this->requests->ofStudent($userId);
+    }
+
     /**
      * A partner teacher asks for a lesson their class needs. It joins the same list as the students' requests.
      * @param list<string> $subjects what they teach
