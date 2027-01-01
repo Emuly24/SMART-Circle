@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace SmartCircle\Application\Jobs;
 
+use SmartCircle\Application\Actions\TutorActionNotifier;
 use SmartCircle\Application\Mail\MailService;
 use SmartCircle\Application\Students\DigestService;
 use SmartCircle\Application\Students\SeatCheckService;
@@ -20,10 +21,12 @@ final class JobRunner
         private readonly SeatCheckService $seats,
         private readonly DigestService $digest,
         private readonly MailService $mail,
+        private readonly ?TutorActionNotifier $actions = null,
     ) {
     }
 
-    public function runDue(?int $now = null): void
+    /** $somethingNew: this request may have made urgent work, so the tutor's queue is looked at now. */
+    public function runDue(?int $now = null, bool $somethingNew = false): void
     {
         $now ??= time();
         if (date('N', $now) === '1' && (int) date('G', $now) >= 6 && $this->jobs->claimJob('digest')) {
@@ -33,6 +36,12 @@ final class JobRunner
         if ($this->jobs->claimJob('seat_checks')) {
             $n = $this->seats->autoNudge($now);
             $this->jobs->jobResult('seat_checks', 'Nudged ' . $n . ' quiet student' . ($n === 1 ? '' : 's'));
+        }
+        if ($this->actions !== null && ($this->jobs->claimJob('actions') || $somethingNew)) {
+            $n = $this->actions->run();
+            if ($n > 0) {
+                $this->jobs->jobResult('actions', 'Emailed ' . $n . ' waiting item' . ($n === 1 ? '' : 's'));
+            }
         }
         $this->mail->runIfDue();
     }

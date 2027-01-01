@@ -65,6 +65,14 @@ final class DashboardController
         $this->bridge = $bridge;
     }
 
+    /** @var (\Closure(): array<string, mixed>)|null what waits for the tutor */
+    private ?\Closure $actions = null;
+
+    public function setActions(\Closure $actions): void
+    {
+        $this->actions = $actions;
+    }
+
     public function setSchool(\Closure $school): void
     {
         $this->school = $school;
@@ -91,6 +99,7 @@ final class DashboardController
             'feedback' => $role === 'student' && $this->studentFeedback !== null ? ($this->studentFeedback)((int) $this->context->userId()) : [],
             'calendar' => $this->calendarInfo !== null ? ($this->calendarInfo)((int) $this->context->userId(), $role) : null,
             'attention' => in_array($role, ['tutor', 'team'], true) && $this->summary !== null ? ($this->summary)() : null,
+            'actions' => $role === 'tutor' && $this->actions !== null ? ($this->actions)() : null,
             'bridge' => $this->bridge !== null ? ($this->bridge)($role, (int) $this->context->userId()) : null,
             'learning' => $role === 'student' && $this->learning !== null ? ($this->learning)((int) $this->context->userId()) : [],
             'rooms' => in_array($role, ['student', 'tutor'], true) && $this->rooms !== null ? ($this->rooms)((int) $this->context->userId()) : [],

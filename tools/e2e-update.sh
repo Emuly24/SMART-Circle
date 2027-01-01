@@ -19,6 +19,7 @@ login() { local T; T=$(token "$1" "$BASE/login"); curl -s -o /dev/null -b "$1" -
 sql "DELETE FROM login_attempts"
 TJ="$WORK/t.txt"; login "$TJ" 0999123456 correct-horse-1
 
+sql "UPDATE scheduled_jobs SET last_run_at = NULL WHERE name = 'actions'"
 echo "Undo the newest migration (as if new code was uploaded first)"
 $MYSQL -e "ALTER TABLE users DROP COLUMN avatar_at;
   ALTER TABLE applications DROP COLUMN guardian_whatsapp, DROP COLUMN guardian_email, DROP COLUMN guardian_language;
@@ -37,6 +38,10 @@ check "the login page still works"         "200" "$(code "$BASE/login")"
 GJ="$WORK/g.txt"; login "$GJ" 0999123456 correct-horse-1
 check "  signing in works"                 "One step to finish the update" "$(curl -s -b "$GJ" "$BASE/dashboard")"
 check "no error was logged as a crash"     "0" "$(grep -c "Unknown column 'avatar_at'" "${STORAGE_DIR:-/dev/null}/logs/app-$(date +%F).log" 2>/dev/null || echo 0)"
+
+if [[ "${FEATURES:-}" != off ]]; then
+    check "the tutor is emailed about it, once" "1" "$(sql "SELECT COUNT(*) FROM mail_queue WHERE template_key='tutor_action' AND subject LIKE '%Update database%'")"
+fi
 
 echo "The admin applies the update"
 T=$(token "$TJ" "$BASE/dashboard")

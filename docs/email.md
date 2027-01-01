@@ -34,3 +34,22 @@ the Zoho account itself: *Zoho Mail > Settings > Send mail as*, edit the address
 | gave no email (or email is off) | the tutor sends it on WhatsApp with one tap | in the same WhatsApp message |
 
 The wording of the decision emails can be changed in *Studio > Settings > Message templates*. Guardian messages are separate.
+
+## Emails about work that waits for the tutor
+
+`TutorActionNotifier` is the only place that decides what is time-sensitive, and when it is emailed.
+
+- **It reads, it is not told.** About once a minute, after a page visit, `TutorActionRepository` looks at what is waiting where it lives:
+  applications without a decision, guardians to follow up, open re-checks, teachers who want to join, lessons ready to publish,
+  reports, private rooms, the Alumni Bridge, and a waiting database update. So no feature can forget to report something, and an item
+  closes by itself when the work is done. To add a kind: one query in `SOURCES` and one line in `TYPES`.
+- **When:** urgent kinds at once; the others are collected for 10 minutes and come in one email. Each thing is emailed once at most.
+  At most 12 emails a day and 5 an hour (urgent: 24 and 10). What is over the limit stays in the queue.
+- **What it says:** a name and a reference, never what someone wrote. Private rooms and reports show only a number.
+- **Links** work for 3 days and lead to the exact page, which asks for the login as always.
+- **Where to:** `'tutor_action_email' => '...'` in `/secrets.php`; empty means the address under `mail`. That address no longer also gets
+  the ordinary notification email for the same things; the bell is unchanged.
+- **The tutor decides** on the dashboard card and at `/studio/actions`: done, pause a kind for 24 hours, what counts as urgent. The page also
+  shows the emails sent and why one failed.
+- On InfinityFree nothing runs without visitors, so an email leaves with the next page visit. `tutor_action_email_edge` in
+  [upgrades.md](upgrades.md) is the exact timer for a stronger host.

@@ -2099,3 +2099,21 @@ button.writer__tip { cursor: pointer; }
 .apply-step--doing { border-left-color: var(--amber); }
 .apply-step--done { border-left-color: var(--green-text); }
 .story-nudge p { margin: 4px 0; }
+
+/* Waiting for the tutor */
+.action-list { list-style: none; padding: 0; margin: 12px 0; display: grid; gap: 8px; }
+.action-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 10px 14px; border: 1px solid var(--line); border-left: 5px solid var(--blue); border-radius: var(--radius); background: var(--surface); }
+.action-row > a { flex: 1 1 260px; min-width: 0; font-weight: 600; overflow-wrap: anywhere; }
+.action-row--urgent { border-left-color: var(--amber); }
+.action-row__do { display: flex; gap: 6px; margin-left: auto; }
+.action-row__do form { margin: 0; }
+.table.table--fit { min-width: 0; }
+@media (max-width: 560px) { /* each kind on two lines: its name, then the choices */
+    .table--fit thead { display: none; }
+    .table--fit tr { display: grid; grid-template-columns: auto 1fr; align-items: center; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+    .table--fit td, .table.table--fit td:nth-child(3) { display: block; padding: 2px 0; border: 0; }
+    .table--fit td:first-child { grid-column: 1 / -1; font-weight: 600; }
+    .table--fit td:nth-child(2)::after { content: ' Urgent'; }
+    .table--fit td:nth-child(3) { text-align: right; }
+}
+.action-card { margin-bottom: 16px; }

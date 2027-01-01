@@ -24,7 +24,7 @@ secrets() { # dir db port smtp-port -> secrets.php
 return [
   'app' => ['debug' => true, 'url' => 'http://127.0.0.1:$3'],
   'db' => ['host' => '$HOST', 'port' => $DBPORT, 'name' => '$2', 'user' => '$DBU', 'password' => '$DBP'],
-  'security' => ['install_token' => '$TOKEN', 'login_max_attempts' => 3],
+  'security' => ['timer_key' => 'e2e-timer-key-for-tests-only-0001', 'install_token' => '$TOKEN', 'login_max_attempts' => 3],
   'admissions' => ['min_seconds_to_fill' => 0, 'max_per_ip_per_day' => 100],
   'guard' => ['per_ip' => ${PER_IP:-1000}],
   'mail' => ['host' => '127.0.0.1', 'port' => $4, 'encryption' => 'none', 'username' => '$( [[ "$4" == 0 ]] || echo test )', 'password' => '$( [[ "$4" == 0 ]] || echo test-only )', 'from_email' => 'smartcircle@zohomail.com'],
@@ -46,7 +46,7 @@ run_suite() { # name number
     rm -rf "$dir/storage"; mkdir -p "$dir"; cp -r "$OUT/base/storage" "$dir/storage"
     "$CLIENT" "${CONN[@]}" -e "DROP DATABASE IF EXISTS $db; CREATE DATABASE $db"
     "$CLIENT" "${CONN[@]}" "$db" < "$OUT/base/dump.sql"
-    if [[ "$name" == e2e-email ]]; then
+    if [[ "$name" == e2e-email || "$name" == e2e-actions ]]; then
         smtp=$((port + 500)); python3 "$ROOT/tools/fake-smtp.py" "$smtp" "$dir/mailbox" >/dev/null 2>&1 & smtp_pid=$!
     fi
     # Every suite uses one address, so only the suite about limits gets the real ones.

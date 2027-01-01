@@ -3454,11 +3454,44 @@ INSERT INTO alumni_guidance_posts (topic, title, body, status) VALUES
 ('documents', 'Papers to prepare before applications open', 'Most applications ask for papers that take time to get. Start early.\n\n- Your certificate or statement of results, and clear copies\n- Proof of who you are\n- Photos, if the form asks for them\n- Names and phone numbers of people who know your work, after you have asked them\n\nKeep the papers in one envelope, and a photo of each on a phone.', 'draft'),
 ('story', 'Telling your story clearly and honestly', 'Many forms ask you to write about yourself. Write what is true; a simple true story is stronger than a big one.\n\n1. Start with one real moment: something you saw, fixed, grew or wondered about.\n2. Say what you learned from it.\n3. Say what you want to study, and how the two fit together.\n4. Say how others will gain from it.\n5. Read it aloud, and take out every sentence you would not say to a friend.', 'draft');
 
+-- ---------------------------------------------------------------------
+-- Migration 0045_tutor_actions
+-- ---------------------------------------------------------------------
+-- Work that is waiting for the tutor: one row for each thing, so that each is emailed once at most.
+
+CREATE TABLE tutor_actions (
+    id         INT UNSIGNED NOT NULL AUTO_INCREMENT,
+    type       VARCHAR(20)  NOT NULL COMMENT 'application | guardian | recheck | writing | join | lesson | migration | report | private | alumni',
+    ref        VARCHAR(60)  NOT NULL COMMENT 'Which one: with the type, the event id',
+    title      VARCHAR(200) NOT NULL COMMENT 'A name and a reference at most: this is what the email shows',
+    link       VARCHAR(200) NOT NULL,
+    status     VARCHAR(10)  NOT NULL DEFAULT 'open' COMMENT 'open | done',
+    raised_at  DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    emailed_at DATETIME     NULL,
+    batch      CHAR(16)     NULL COMMENT 'The email it went out in',
+    done_at    DATETIME     NULL,
+    done_by    INT UNSIGNED NULL COMMENT 'Empty: closed by itself when the work was done',
+    PRIMARY KEY (id),
+    UNIQUE KEY uq_tutor_actions_event (type, ref),
+    KEY idx_tutor_actions_open (status, emailed_at, raised_at),
+    CONSTRAINT fk_tutor_actions_done_by FOREIGN KEY (done_by) REFERENCES users (id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE tutor_action_mutes (
+    type      VARCHAR(20)  NOT NULL,
+    until_at  DATETIME     NOT NULL,
+    muted_by  INT UNSIGNED NULL,
+    PRIMARY KEY (type),
+    CONSTRAINT fk_tutor_action_mutes_by FOREIGN KEY (muted_by) REFERENCES users (id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+INSERT INTO scheduled_jobs (name, interval_minutes) VALUES ('actions', 1);
+
 -- Record the migrations above as applied.
 CREATE TABLE IF NOT EXISTS schema_migrations (
     version    VARCHAR(100) NOT NULL PRIMARY KEY,
     applied_at DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures'), ('0032_question_sections'), ('0033_entry_quiz'), ('0034_quiz_drafts'), ('0035_lesson_moments'), ('0036_philosophy_passage'), ('0037_student_drawings'), ('0038_english'), ('0039_writing'), ('0040_booklets'), ('0041_playground'), ('0042_school_classes'), ('0043_partner_work'), ('0044_alumni_bridge');
+INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures'), ('0032_question_sections'), ('0033_entry_quiz'), ('0034_quiz_drafts'), ('0035_lesson_moments'), ('0036_philosophy_passage'), ('0037_student_drawings'), ('0038_english'), ('0039_writing'), ('0040_booklets'), ('0041_playground'), ('0042_school_classes'), ('0043_partner_work'), ('0044_alumni_bridge'), ('0045_tutor_actions');
 
 SET FOREIGN_KEY_CHECKS = 1;

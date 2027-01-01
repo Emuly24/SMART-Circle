@@ -124,6 +124,33 @@ beyond InfinityFree.
 
 **Fallback:** The alumni page, the community board and the tutor's list of alumni, as before.
 
+## `tutor_action_email`
+
+**What:** The tutor gets an email about work that cannot wait: urgent things at once, the rest together after 10 minutes, each thing once. **Default:** on. **Needs:** Zoho SMTP, which the site already uses.
+
+**Fallback:** The bell and the dashboard show the same work.
+
+## `tutor_action_email_edge`
+
+**What:** A timer outside the site (a free Cloudflare Worker) starts the check every few minutes, so emails go out even when nobody visits. **Default:** off. **Needs:** A host that lets a Worker call the site (InfinityFree's visitor check does not), a free Cloudflare account, and security.timer_key in secrets.php.
+
+**Fallback:** The check runs after ordinary page visits.
+
+**Turning it on**
+
+1. Make a long random key: `php -r "echo bin2hex(random_bytes(24));"`.
+2. In `/secrets.php`: `'features' => ['tutor_action_email_edge' => true], 'security' => ['timer_key' => 'that key'],`
+3. Deploy the timer: `npx wrangler deploy --config tools/cloudflare/wrangler-timer.toml`, then
+   `npx wrangler secret put TIMER_KEY --config tools/cloudflare/wrangler-timer.toml` and paste the same key.
+
+The timer sends the time and a signature of it, nothing else. The site answers with how many things it emailed.
+
+## `action_queue_admin`
+
+**What:** The card “Waiting for you” on the tutor's dashboard and the page /studio/actions: mark done, pause a kind for 24 hours, choose what is urgent, see the emails. **Default:** on. **Needs:** Nothing beyond InfinityFree.
+
+**Fallback:** The tutor finds waiting work on each page, as before.
+
 ## `practice_generators`
 
 **What:** “Try one like it” in the practice library and the playground: 65 makers build new questions of the same kind, with new

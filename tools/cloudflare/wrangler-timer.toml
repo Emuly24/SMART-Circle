@@ -1,0 +1,10 @@
+# Only for the feature tutor_action_email_edge: see docs/upgrades.md.
+name = "smart-circle-timer"
+main = "action-timer.js"
+compatibility_date = "2024-09-01"
+
+[vars]
+ORIGIN = "https://smartcircle.gt.tc"
+
+[triggers]
+crons = ["*/5 * * * *"]

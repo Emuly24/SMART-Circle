@@ -63,6 +63,7 @@ use SmartCircle\Application\Admissions\LetterLinks;
 use SmartCircle\Application\Admissions\QuizBank;
 use SmartCircle\Application\Admissions\ReviewService;
 use SmartCircle\Application\Admin\BackupService;
+use SmartCircle\Application\Actions\TutorActionNotifier;
 use SmartCircle\Application\Alumni\AlumniBridgeService;
 use SmartCircle\Application\Alumni\AlumniService;
 use SmartCircle\Application\Alumni\YearEndService;
@@ -134,6 +135,7 @@ use SmartCircle\Data\Repositories\PracticeRepository;
 use SmartCircle\Data\Repositories\SettingsRepository;
 use SmartCircle\Data\Repositories\TeamRepository;
 use SmartCircle\Data\Repositories\AlumniBridgeRepository;
+use SmartCircle\Data\Repositories\TutorActionRepository;
 use SmartCircle\Data\Repositories\AlumniRepository;
 use SmartCircle\Data\Repositories\CommunityRepository;
 use SmartCircle\Data\Repositories\ManebRepository;
@@ -178,6 +180,7 @@ use SmartCircle\Presentation\Controllers\AdmissionsController;
 use SmartCircle\Presentation\Controllers\AdminController;
 use SmartCircle\Presentation\Controllers\TeamController;
 use SmartCircle\Presentation\Controllers\AlumniBridgeController;
+use SmartCircle\Presentation\Controllers\TutorActionController;
 use SmartCircle\Presentation\Controllers\AlumniController;
 use SmartCircle\Presentation\Controllers\ManebController;
 use SmartCircle\Presentation\Controllers\OfficeHoursController;
@@ -411,12 +414,13 @@ final class App
             // New code waiting for "Update database": keep the site safe until the admin applies it.
             $pending = $installer->pendingUpdates();
             if ($pending !== []) {
+                $this->afterResponse = fn () => $this->tellOfUpdate($db, $pending);
                 $gate = $this->updateGate($request, $pending);
                 if ($gate !== null) {
                     return $gate;
                 }
             } else {
-                $this->afterResponse = fn () => $this->engagement($db)['jobs']->runDue();
+                $this->afterResponse = fn () => $this->engagement($db)['jobs']->runDue(null, $this->notifications($db)->toldUrgent() || ($request->isPost() && $request->path === '/apply'));
                 $this->visitDb = $db;
             }
         } elseif ($request->path !== '/install') {
@@ -1138,6 +1142,21 @@ final class App
         $r->post('/studio/templates/{key}', $engagementCtl->saveTemplate(...), [$csrf, $tutor]);
         $r->post('/studio/templates/{key}/reset', $engagementCtl->resetTemplate(...), [$csrf, $tutor]);
         $r->post('/studio/digest/send', $engagementCtl->digestNow(...), [$csrf, $tutor]);
+        // What waits for the tutor, and the links in the emails about it
+        $actionsCtl = new TutorActionController($this->tutorActions($db), $this->context, $this->session, $this->view, $this->config->string('security.timer_key'), fn () => $this->mail($db)->sendDue(5, 6.0));
+        if ($this->features->on('action_queue_admin')) {
+            $dashboard->setActions($this->tutorActions($db)->card(...));
+            $r->get('/studio/actions', $actionsCtl->index(...), [$tutor]);
+            $r->post('/studio/actions/done', $actionsCtl->allDone(...), [$csrf, $tutor]);
+            $r->post('/studio/actions/mute', $actionsCtl->mute(...), [$csrf, $tutor]);
+            $r->post('/studio/actions/urgent', $actionsCtl->urgent(...), [$csrf, $tutor]);
+            $r->post('/studio/actions/{id}/done', $actionsCtl->done(...), [$csrf, $tutor]);
+        }
+        $r->get('/studio/actions', static fn (Request $q): Response => Response::redirect('/dashboard')); // with the queue page off
+        $r->get('/go/action', $actionsCtl->go(...));
+        if ($this->features->on('tutor_action_email_edge')) {
+            $r->post('/hooks/actions', $actionsCtl->timer(...)); // no form and no session: signed by our own timer
+        }
         $r->get('/studio/mail', $mailCtl->index(...), [$tutor]);
         $reportCtl = new ReportController(new \SmartCircle\Application\Admin\ActivityReportService(new \SmartCircle\Data\Repositories\ReportRepository($db), new VisitRepository($db)), $this->view);
         $r->get('/studio/report', $reportCtl->show(...), [$tutor]);
@@ -1300,7 +1319,37 @@ final class App
 
     private function notifications(Database $db): NotificationService
     {
-        return $this->notifications ??= new NotificationService(new NotificationRepository($db), new UserRepository($db), $this->mail($db));
+        return $this->notifications ??= new NotificationService(new NotificationRepository($db), new UserRepository($db), $this->mail($db),
+            $this->features->on('tutor_action_email') ? $this->actionEmail() : '', $this->features->on('tutor_action_email') ? TutorActionNotifier::COVERS : []);
+    }
+
+    private ?TutorActionNotifier $tutorActions = null;
+
+    private function tutorActions(Database $db): TutorActionNotifier
+    {
+        return $this->tutorActions ??= new TutorActionNotifier(new TutorActionRepository($db), new SettingsRepository($db), $this->mail($db), new RateLimiter(new RateLimitRepository($db)),
+            new AuditLogRepository($db), Signer::fromConfig($this->config), $this->actionEmail(), $this->config->string('app.url'), $this->features->on('tutor_action_email'));
+    }
+
+    /** Where emails about waiting work go: tutor_action_email in secrets.php, else the SMART Circle mailbox. */
+    private function actionEmail(): string
+    {
+        $v = trim($this->config->string('tutor_action_email'));
+
+        return filter_var($v, FILTER_VALIDATE_EMAIL) !== false ? $v : $this->contactEmail();
+    }
+
+    /** New code waits for "Update database": tell the tutor once (the queue's own table may be part of that update). @param list<string> $pending */
+    private function tellOfUpdate(Database $db, array $pending): void
+    {
+        try {
+            if ((new MailRepository($db))->claimJob('actions')) {
+                $this->tutorActions($db)->run($pending);
+            }
+            $this->mail($db)->runIfDue();
+        } catch (PDOException) {
+            // an older database without these tables: the update page itself tells the tutor
+        }
     }
 
     private ?MailService $mailService = null;
@@ -1333,7 +1382,8 @@ final class App
             $seats = new SeatCheckService($repo, $this->notifications($db), $templates, new AuditLogRepository($db));
             $access = new AccessService(new AccessRepository($db), new TopicRepository($db), new CoverageRepository($db), $this->notifications($db), new RevisionMode(new CalendarRepository($db)), $this->features->on('partner_topic_ticks'));
             $digest = new DigestService($repo, new StudentRepository($db), $access, $this->notifications($db), $seats);
-            $this->engagement = ['seats' => $seats, 'templates' => $templates, 'jobs' => new JobRunner(new MailRepository($db), $seats, $digest, $this->mail($db))];
+            $this->engagement = ['seats' => $seats, 'templates' => $templates, 'jobs' => new JobRunner(new MailRepository($db), $seats, $digest, $this->mail($db),
+                $this->features->on('tutor_action_email') || $this->features->on('action_queue_admin') ? $this->tutorActions($db) : null)];
         }
 
         return $this->engagement;

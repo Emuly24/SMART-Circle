@@ -34,8 +34,9 @@ final class MailService
     /**
      * Queues an email. The body is plain text (blank lines make paragraphs; links are made clickable);
      * the branded HTML version is built from it.
+     * @param array<string, string> $buttons link => the words shown for it in the HTML version (only for links the site made itself)
      */
-    public function queue(string $toEmail, string $toName, string $subject, string $text, string $template, ?string $relatedType = null, ?int $relatedId = null, ?int $createdBy = null): bool
+    public function queue(string $toEmail, string $toName, string $subject, string $text, string $template, ?string $relatedType = null, ?int $relatedId = null, ?int $createdBy = null, array $buttons = []): bool
     {
         $toEmail = trim($toEmail);
         if (!filter_var($toEmail, FILTER_VALIDATE_EMAIL)) {
@@ -46,19 +47,22 @@ final class MailService
         $subject = NameTags::unmark($subject);
         $this->mail->queue([
             'to_email' => $toEmail, 'to_name' => trim((string) preg_replace('/\s+/', ' ', $toName)), 'subject' => mb_substr($subject, 0, 200),
-            'text' => NameTags::unmark($text), 'html' => self::html($subject, $text), 'template' => $template,
+            'text' => NameTags::unmark($text), 'html' => self::html($subject, $text, $buttons), 'template' => $template,
             'related_type' => $relatedType, 'related_id' => $relatedId, 'created_by' => $createdBy,
         ]);
 
         return true;
     }
 
-    /** Emails a notification to those of $userIds who have an email address and want notifications by email. */
-    public function notifyUsers(array $userIds, string $title, ?string $body, ?string $link): int
+    /** Emails a notification to those of $userIds who have an email address and want notifications by email; $not: an address that hears of it another way. */
+    public function notifyUsers(array $userIds, string $title, ?string $body, ?string $link, string $not = ''): int
     {
         $n = 0;
         $url = $link !== null && $link !== '' ? rtrim($this->siteUrl, '/') . $link : rtrim($this->siteUrl, '/') . '/notifications';
         foreach ($this->mail->notifiable($userIds) as $u) {
+            if ($not !== '' && strcasecmp(trim((string) $u['email']), $not) === 0) {
+                continue;
+            }
             $first = explode(' ', trim((string) $u['full_name']))[0];
             $text = "Hello {$first},\n\n" . $title . ($body !== null && $body !== '' ? "\n\n" . $body : '') . "\n\nOpen it: " . $url
                 . "\n\nYou get this email because you have notifications by email turned on. You can turn them off in your profile: " . rtrim($this->siteUrl, '/') . '/profile';
@@ -186,14 +190,18 @@ final class MailService
         return $this->mail->retryFailed();
     }
 
-    /** The branded HTML version of a plain-text email. Pure. Email clients need inline styles. */
-    public static function html(string $subject, string $text): string
+    /** The branded HTML version of a plain-text email. Pure. Email clients need inline styles. @param array<string, string> $buttons link => words */
+    public static function html(string $subject, string $text, array $buttons = []): string
     {
         $paras = preg_split('/\n{2,}/', trim($text)) ?: [];
         $body = '';
         foreach ($paras as $p) {
             $safe = htmlspecialchars($p, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
             $safe = (string) preg_replace('#(https?://[^\s<]+[^\s<.,;:!?)])#', '<a href="$1" style="color:#1D4E89;font-weight:600">$1</a>', $safe);
+            foreach ($buttons as $url => $label) {
+                $u = htmlspecialchars((string) $url, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+                $safe = str_replace('>' . $u . '</a>', '>' . htmlspecialchars($label, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '</a>', $safe);
+            }
             // Names put in with the one-click name tags: bold, in brand green.
             $safe = str_replace([NameTags::OPEN, NameTags::CLOSE], ['<strong style="color:' . NameTags::EMAIL_COLOUR . ';font-weight:700">', '</strong>'], $safe);
             $body .= '<p style="margin:0 0 14px;line-height:1.6;text-align:justify">' . nl2br($safe, false) . '</p>';

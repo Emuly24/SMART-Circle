@@ -15,6 +15,10 @@ final class NotificationService
         private readonly NotificationRepository $notifications,
         private readonly UserRepository $users,
         private readonly ?MailService $mail = null,
+        /** The address that gets the emails about waiting work, and the kinds those emails cover (TutorActionNotifier). */
+        private readonly string $actionEmail = '',
+        /** @var list<string> */
+        private readonly array $covered = [],
     ) {
     }
 
@@ -32,7 +36,16 @@ final class NotificationService
             $link
         );
         // Also by email, to those who have an address and want it (queued; sent after the page).
-        $this->mail?->notifyUsers($userIds, mb_substr($title, 0, 200), $body === null ? null : mb_substr($body, 0, 500), $link);
+        $this->mail?->notifyUsers($userIds, mb_substr($title, 0, 200), $body === null ? null : mb_substr($body, 0, 500), $link, in_array($type, $this->covered, true) ? $this->actionEmail : '');
+        $this->told = $this->told || in_array($type, $this->covered, true);
+    }
+
+    private bool $told = false;
+
+    /** Did this request make something that may be urgent for the tutor? */
+    public function toldUrgent(): bool
+    {
+        return $this->told;
     }
 
     /** @return list<int> */

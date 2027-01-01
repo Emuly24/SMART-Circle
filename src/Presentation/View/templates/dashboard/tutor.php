@@ -4,6 +4,7 @@
  * @var \SmartCircle\Presentation\Http\Csrf $csrf
  * @var list<string> $pendingUpdates
  * @var array<string, mixed>|null $calendar
+ * @var array{items: list<array<string, mixed>>, muted: int, troubled: int}|null $actions
  */
 $user = $ctx->user() ?? [];
 ?>
@@ -24,6 +25,7 @@ $user = $ctx->user() ?? [];
         <?php endif; ?>
 
         <?php if ($calendar !== null): ?><?= $view->partial('term_strip', ['today' => $calendar['today']]) ?><?php endif; ?>
+        <?php if (!empty($actions)): ?><?= $view->partial('action_card', ['actions' => $actions]) ?><?php endif; ?>
         <?php if (!empty($attention)): ?><?= $view->partial('summary_tiles', ['m' => $attention]) ?><?php endif; ?>
         <?= $view->partial('room_card', ['rooms' => $rooms ?? [], 'role' => 'tutor']) ?>
         <div class="tile-grid">

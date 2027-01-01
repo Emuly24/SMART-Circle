@@ -99,6 +99,24 @@ return [
             'needs'    => 'Nothing beyond InfinityFree.',
             'fallback' => 'The alumni page, the community board and the tutor\'s list of alumni, as before.',
         ],
+        'tutor_action_email' => [
+            'default'  => true,
+            'what'     => 'The tutor gets an email about work that cannot wait: urgent things at once, the rest together after 10 minutes, each thing once.',
+            'needs'    => 'Zoho SMTP, which the site already uses.',
+            'fallback' => 'The bell and the dashboard show the same work.',
+        ],
+        'tutor_action_email_edge' => [
+            'default'  => false,
+            'what'     => 'A timer outside the site (a free Cloudflare Worker) starts the check every few minutes, so emails go out even when nobody visits.',
+            'needs'    => 'A host that lets a Worker call the site (InfinityFree\'s visitor check does not), a free Cloudflare account, and security.timer_key in secrets.php.',
+            'fallback' => 'The check runs after ordinary page visits.',
+        ],
+        'action_queue_admin' => [
+            'default'  => true,
+            'what'     => 'The card “Waiting for you” on the tutor\'s dashboard and the page /studio/actions: mark done, pause a kind for 24 hours, choose what is urgent, see the emails.',
+            'needs'    => 'Nothing beyond InfinityFree.',
+            'fallback' => 'The tutor finds waiting work on each page, as before.',
+        ],
         'practice_generators' => [
             'default'  => true,
             'what'     => '“Try one like it”: new questions of the same kind, with new numbers, hints and steps, made on the student’s device.',
