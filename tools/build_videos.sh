@@ -5,11 +5,11 @@
 #   tools/build_videos.sh --dry-run                       checks that the story is complete and up to date (CI does this)
 #   SITE=https://example.org EXPORT=1 tools/build_videos.sh [film:format[:lang] ...]
 #
-# film: tour | join    format: 16x9 | 9x16 | 1x1    lang: en | ny
+# film: play (the short film on /join) | tour | join (the earlier short film)    format: 16x9 | 9x16 | 1x1    lang: en | ny
 # SITE is the address on the last card and in its code. Voices for the English films: VOICE_MODEL (folder with model.onnx and
 # voices.npz) and VOICE_PYTHON, see docs/story.md. Without them: silent.
 # Settings: FPS (30), WORKERS (3), OUT (public/media), WORK (storage/cache/films: voices, and each long film in one piece),
-# ONLY=40-64 (only these seconds, to look at a change), PRESET (slow), TOUR_CRF, JOIN_CRF, SIZE.
+# ONLY=40-64 (only these seconds, to look at a change), PRESET (slow), TOUR_CRF, PLAY_CRF, JOIN_CRF, SIZE.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 php "$ROOT/tools/build-characters.php" --check
@@ -19,7 +19,7 @@ if [[ "${EXPORT:-}" != 1 ]] && ! php -r 'require $argv[1] . "/config/bootstrap.p
 fi
 command -v ffmpeg >/dev/null || { echo "FFmpeg is missing." >&2; exit 2; }
 OUT="${OUT:-$ROOT/public/media}"
-JOBS=("$@"); [[ ${#JOBS[@]} -gt 0 ]] || JOBS=(join:9x16 join:1x1 tour:16x9 tour:9x16)
+JOBS=("$@"); [[ ${#JOBS[@]} -gt 0 ]] || JOBS=(play:9x16 play:1x1 tour:16x9 tour:9x16)
 NODE_PATH="${NODE_PATH:-$(npm root -g)}" node "$ROOT/tools/build-videos.mjs" "${SITE:?the address for the last card, such as https://example.org}" "$OUT" "$(IFS=,; echo "${JOBS[*]}")" "${FPS:-30}" "${WORKERS:-3}"
 # InfinityFree refuses files over 10 MB.
 find "$OUT" -name '*.mp4' -size +9800k -print | { ! grep . ; } || { echo "These files are too big for InfinityFree." >&2; exit 1; }

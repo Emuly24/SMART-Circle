@@ -20,7 +20,7 @@ final class StoryController
     /** Films that tools/build_videos.sh made, offered when they are there: name => [file without ending, label en, label ny]. The first one plays on the page. */
     private const FILMS = [
         'tour' => [['tour/smartcircle-tour-16x9', 'Wide, for a computer or projector', 'Yotambalala, ya kompyuta'], ['tour/smartcircle-tour-9x16', 'Tall, for WhatsApp', 'Yaitali, ya WhatsApp']],
-        'join' => [['reel/smartcircle-join-9x16', 'Tall, for WhatsApp status', 'Yaitali, ya WhatsApp status'], ['reel/smartcircle-join-1x1', 'Square, for posts', 'Yofanana mbali zonse']],
+        'join' => [['reel/smartcircle-film-9x16', 'Tall, for phones and WhatsApp', 'Yaitali, ya pa foni ndi WhatsApp'], ['reel/smartcircle-film-1x1', 'Square, for posts', 'Yofanana mbali zonse']],
     ];
 
     public function __construct(
@@ -40,7 +40,7 @@ final class StoryController
 
     public function join(Request $request): Response
     {
-        return $this->page($request, 'join', ['title' => 'Join SMART Circle', 'description' => 'Free lessons for Form 1–4 students in Malawi, in two and a half minutes: why we are here, who we are, how to join, and what parents should know.'], 'join_cartoon');
+        return $this->page($request, 'join', ['title' => 'Join SMART Circle', 'description' => 'Free lessons for Form 1–4 students in Malawi, in a film of five minutes: why we are here, who we are, how to join, and what parents should know.'], 'join_cartoon');
     }
 
     /** The whole chain on one page, to print. */

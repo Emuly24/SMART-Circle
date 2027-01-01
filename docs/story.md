@@ -42,7 +42,7 @@ The films tell the same story as the pages, but everyone walks, talks, blinks an
 picture. They are made only on a developer's computer, with PHP, Node with Playwright, and FFmpeg; no running site is needed:
 
 ```
-SITE=https://example.org EXPORT=1 tools/build_videos.sh                    # all four films
+SITE=https://example.org EXPORT=1 tools/build_videos.sh                    # the films on the site
 SITE=https://example.org EXPORT=1 tools/build_videos.sh join:9x16          # one: film, format
 SITE=https://example.org EXPORT=1 ONLY=40-64 OUT=/tmp/look tools/build_videos.sh join:9x16   # only these seconds, to look at a change
 ```
@@ -63,7 +63,7 @@ A new scene needs an entry in `DIRECTION`; a test fails without one. Every pictu
 **Files.** They go to `public/media/`: the film, its words (`.srt`, `.vtt`), a poster, and a small `.json` that says which chapters are in which part. The host
 takes files up to 10 MB, so the tour is cut into parts where a chapter ends; the whole tour in one piece stays in `storage/cache/films/whole/`, for YouTube or
 Facebook. `/tour` and `/join` play the parts they find and offer them for download. Without files the pages play the story themselves, in words.
-The short film takes about two and a half minutes: longer than one WhatsApp status (90 seconds), which takes it in parts.
+The short film takes five minutes: longer than one WhatsApp status (90 seconds), which takes it in parts cut where a scene ends.
 
 **Voices.** Each person has a voice and the mouth follows it; a scene waits until its sentence is finished. Tell the builder where the voices are:
 `VOICE_MODEL=folder VOICE_PYTHON=python3`. The folder holds `model.onnx` and `voices.npz` of Kokoro-82M (Apache-2.0, free to use and share), and Python needs
@@ -82,6 +82,9 @@ Things and screens are in `tools/film/things.js`; the screens show only words th
 ```
 SITE=https://example.org EXPORT=1 tools/build_videos.sh play:9x16    # also play:16x9 and play:1x1
 ```
+
+`/join` plays it in one piece, so the builder makes a copy under 10 MB for the website and keeps the better one in `storage/cache/films/whole/`, for WhatsApp and YouTube.
+Below the film stands its whole script, to read. In Chichewa, and without the files, the page plays the earlier story in words.
 
 `tests/js/play.test.mjs` checks that every line is there once and in order, that whoever speaks is in the picture, that no hand jumps, and that each screen stays long enough to read.
 Real people speak their own part: record with their permission (for anyone under 18, a parent's too), cut with `tools/film-record.py`, and set `VOICE_RECORDED`.

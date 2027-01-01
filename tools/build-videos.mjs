@@ -112,6 +112,12 @@ for (const job of list.split(',')) {
     const names = [];
     const list = { lang, parts: [] }, starts = await first.evaluate(() => film.list.filter((s) => !s.teaser && !s.short && film.data.scenes[s.key]).map((s) => [s.at, film.data.scenes[s.key].chapter]));
     const note = (name, a, b) => { names.push(name); list.parts.push({ file: name, seconds: Math.round(b - a), chapters: [...new Set(starts.filter(([at]) => at >= a - .01 && at < b - .01).map(([, c]) => c))] }); };
+    const keep = () => { mkdirSync(join(WORK, 'whole'), { recursive: true }); copyFileSync(whole, join(WORK, 'whole', base + '.mp4')); words2(base, 0, length); for (const end of ['.srt', '.vtt']) copyFileSync(join(folder, base + end), join(WORK, 'whole', base + end)); };
+    if (film === 'play' && ONLY.length !== 2) { // the Join page plays it in one piece: the good copy is for sharing by hand, a smaller one for the website
+        keep();
+        // one step more makes the file about 7.5% smaller: start close to the answer
+        for (let crf = Number(CRF[film]) + Math.max(1, Math.floor(Math.log(statSync(whole).size / LIMIT) / Math.log(1.08))); statSync(whole).size > LIMIT && crf <= 40; crf++) await make(whole, 0, length, String(crf));
+    }
     if (statSync(whole).size <= LIMIT || ONLY.length === 2) {
         words2(base, 0, length); await poster(base, joy); note(base, 0, length);
     } else {
@@ -125,7 +131,7 @@ for (const job of list.split(',')) {
             break;
         }
         // The whole film in one file is for sharing by hand; it does not go to the website.
-        mkdirSync(join(WORK, 'whole'), { recursive: true }); copyFileSync(whole, join(WORK, 'whole', base + '.mp4')); words2(base, 0, length); for (const end of ['.srt', '.vtt']) { copyFileSync(join(folder, base + end), join(WORK, 'whole', base + end)); rmSync(join(folder, base + end)); } rmSync(whole);
+        keep(); for (const end of ['.srt', '.vtt', '.mp4']) rmSync(join(folder, base + end));
     }
     writeFileSync(join(folder, base + '.json'), JSON.stringify(list, null, 1) + '\n'); // which chapters each part shows: /tour reads it
     await first.context().close();

@@ -25,6 +25,7 @@ else
     if [[ -n "$F" ]]; then
         check "the film can be downloaded" 200 "$(code "$BASE$F")"; check "  it plays on the tour" 'id="film"' "$P"; check "  and on the join page" '<video' "$J"; check "  nothing is loaded before play" 'preload="none"' "$P$J"
         for U in $(grep -oE '/media/[^"?]*\.(mp4|jpg|vtt)' <<<"$P$J" | sort -u); do [[ "$(code "$BASE$U")" == 200 ]] || { check "  $U is there" 200 missing; }; done
+        check "  the new short film" "/media/reel/smartcircle-film-9x16.mp4" "$J"; check "  its script to read" "This one says: not this time." "$J"; refute "  and not the earlier story" 'data-scene="stuck"' "$J"
         check "  in Chichewa the page plays the story itself" "js-film-frame" "$(curl -s "$BASE/join?lang=ny")"
     fi
 fi

@@ -8,6 +8,7 @@
  * @var list<array{label: string, parts: list<array{href: string, poster: string, words: string, mb: float, minutes: string, chapters: string}>}> $films
  * @var string|null $whatsapp
  */
+use SmartCircle\Application\Story\Play;
 use SmartCircle\Application\Story\Scenes;
 
 $ny = $lang === 'ny';
@@ -39,8 +40,15 @@ $video = $ny ? null : ($films[0]['parts'][0] ?? null); // the animated film is s
             <?php if ($video !== null): ?>
             <?= $view->partial('story_video', ['part' => $video, 'name' => 'The short film']) ?>
             <p class="muted">With sound. <?= e($video['minutes']) ?> minutes, <?= e($video['mb']) ?> MB when you press play.</p>
-            <details class="join__script"><summary>The film in words and pictures</summary>
-            <?php else: ?><div class="film-frame js-film-frame" hidden></div><?php endif; ?>
+            <details class="join__script"><summary>Read the film</summary>
+                <?php foreach (Play::SCENES as $scene): ?>
+                <h3><?= e($scene['title']) ?></h3>
+                <p class="muted"><?= e($scene['where']) ?></p>
+                <?php foreach ($scene['lines'] as [$who, $words]): ?><p><strong><?= e($who === null ? 'Storyteller' : Play::PEOPLE[$who][0]) ?>:</strong> <?= e($words) ?></p><?php endforeach; ?>
+                <?php endforeach; ?>
+            </details>
+            <?php else: ?>
+            <div class="film-frame js-film-frame" hidden></div>
             <div class="tale tale--reel js-story" data-sequence="<?= e(implode(' ', $order)) ?>" data-moving="<?= $moving ? '1' : '0' ?>">
                 <?php foreach (Scenes::REEL as $k): ?><?= $view->partial('story_scene', ['key' => $k, 'scene' => Scenes::ALL[$k], 'lang' => $lang, 'people' => $people, 'number' => 0, 'brief' => true]) ?><?php endforeach; ?>
                 <article class="scene scene--facts" data-scene="facts" data-chapter="facts" data-seconds="6">
@@ -48,7 +56,7 @@ $video = $ny ? null : ($films[0]['parts'][0] ?? null); // the animated film is s
                 </article>
                 <?= $view->partial('story_end', ['lang' => $lang, 'qr' => $qr, 'qrSize' => $qrSize, 'site' => $site, 'whatsapp' => $whatsapp]) ?>
             </div>
-            <?php if ($video !== null): ?></details><?php endif; ?>
+            <?php endif; ?>
         </div>
     </div>
 </section>
