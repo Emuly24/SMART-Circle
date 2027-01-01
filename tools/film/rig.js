@@ -30,33 +30,60 @@ export const LOOKS = {
     mate4: { size: .95, skin: 3, hair: 'short', top: 'boy', color: 'green' },
 };
 
-/** Where the hands go: left [x, y], right [x, y]; move: a small movement that belongs to the pose. */
-const POSES = {
-    rest: [[-35, -80], [35, -80]],
-    sad: [[-29, -76], [29, -76]],
-    think: [[14, -112], [13, -172], (t) => [0, 0, Math.sin(t * 2.6) * 2, Math.abs(Math.sin(t * 5)) * 3]],
-    head: [[-24, -214], [24, -214], (t) => [Math.sin(t * 6) * 3, 0, Math.sin(t * 6) * 3, 0]],
-    book: [[-20, -120], [20, -120], (t) => [0, Math.sin(t * 1.9) * 2, 0, Math.sin(t * 1.9 + .6) * 2]],
-    phone: [[-14, -112], [15, -128], (t) => [0, Math.sin(t * 2) * 2, 0, Math.sin(t * 2) * 2]],
-    type: [[6, -122], [17, -126], (t) => [Math.sin(t * 11) * 4, Math.abs(Math.sin(t * 15)) * 5, 0, 0]],
-    write: [[-16, -112], [10, -124], (t) => [0, 0, Math.sin(t * 13) * 4 + Math.sin(t * 2.3) * 9, Math.cos(t * 17) * 2 + Math.sin(t * 1.1) * 5]],
-    desk: [[-28, -122], [16, -122], (t) => [0, 0, Math.sin(t * 13) * 5 + Math.sin(t * 2.3) * 9, Math.cos(t * 17) * 2]],
-    lean: [[-20, -122], [18, -176], (t) => [Math.sin(t * 9) * 2, 0, 0, Math.sin(t * 1.4) * 2]],
-    raise: [[-30, -98], [40, -236], (t) => [0, 0, Math.sin(t * 7) * 6, Math.sin(t * 9) * 4]],
-    wave: [[-35, -84], [62, -208], (t) => [0, 0, Math.sin(t * 11) * 14, Math.cos(t * 11) * 3]],
-    cheer: [[-50, -228], [50, -228], (t) => [Math.sin(t * 12) * 6, Math.cos(t * 12) * 5, Math.sin(t * 12 + 1) * 6, Math.cos(t * 12 + 1) * 5]],
-    open: [[-56, -120], [56, -120], (t) => [Math.sin(t * 4) * 5, Math.cos(t * 5) * 6, Math.sin(t * 4 + 1) * 5, Math.cos(t * 5 + 1) * 6]],
-    shrug: [[-60, -152], [60, -152], (t) => [Math.sin(t * 5) * 4, Math.cos(t * 4) * 6, Math.sin(t * 5 + 2) * 4, Math.cos(t * 4 + 1) * 6]],
-    tell: [[-34, -84], [54, -144], (t) => [0, 0, Math.sin(t * 4.4) * 8, Math.cos(t * 5.2) * 9]],
-    point: [[-34, -84], [88, -182], (t) => [0, 0, Math.sin(t * 5) * 4, Math.cos(t * 6) * 4]],
-    heart: [[-8, -140], [9, -136], (t) => [0, Math.sin(t * 4) * 2, 0, Math.sin(t * 4) * 2]],
-    clap: [[-9, -146], [9, -146], (t) => { const d = Math.abs(Math.sin(t * 12)) * 16; return [-d, 0, d, 0]; }],
-    hold: [[-33, -130], [33, -130], (t) => [0, Math.sin(t * 2.4) * 3, 0, Math.sin(t * 2.4) * 3]],
-    throw: [[-30, -90], [84, -196]],
-    shoulder: [[-34, -84], [70, -148]],
+/** Slow movement that never repeats exactly: nobody stands like a statue, and nobody swings like a clock. */
+export const drift = (t, s) => Math.sin(t * .73 + s) * .55 + Math.sin(t * 1.27 + s * 2.3) * .3 + Math.sin(t * .31 + s * .7) * .35;
+/** A soft start and a soft stop, as an arm moves. */
+const reach = (u) => { u = clamp(u); return u * u * u * (u * (u * 6 - 15) + 10); };
+
+/**
+ * A pose: where each hand is [x, y, z (towards us), shape, direction of the fingers or null: as the arm points], the small movement that belongs
+ * to it (on x and y: left, left, right, right), what the hands hold, and how far the head looks down.
+ * The right hand of this list is on the right of the picture. Written for somebody who stands at 0,0 and is 250 high.
+ */
+const PI = Math.PI, HANG = [-35, -85, 5, 'relax', null], HUNG = [35, -85, 5, 'relax', null];
+const writes = (t) => { const u = (t * .42) % 1, x = u < .86 ? u / .86 : 1 - (u - .86) / .14; return [0, 0, x * 15 - 7 + Math.sin(t * 15) * 1.1, Math.cos(t * 19) * 1.2 - (u > .86 ? 3 : 0)]; };
+export const POSES = {
+    sides: { l: HANG, r: HUNG },
+    clasp: { l: [-3, -104, 24, 'relax', .3], r: [4, -106, 27, 'flat', PI - .35] },
+    cradle: { l: [-34, -86, 6, 'relax', null], r: [-26, -113, 25, 'grip', PI - .1] },
+    behind: { l: [-12, -102, -22, 'relax', 0], r: [12, -102, -22, 'relax', PI] },
+    hip: { l: HANG, r: [31, -106, 3, 'fist', 2.5] },
+    sad: { l: [-31, -84, 8, 'relax', null], r: [-24, -111, 25, 'grip', PI - .1], down: .8 },
+    think: { l: [4, -117, 20, 'flat', .1], r: [9, -171, 30, 'fist', -1.9], move: (t) => [0, 0, 0, Math.sin(t * 1.3) * 1.2] },
+    head: { l: [-25, -206, 16, 'flat', -1.15], r: [25, -206, 16, 'flat', -1.99], down: .45, move: (t) => [0, Math.sin(t * 1.9) * 1.5, 0, Math.sin(t * 1.9) * 1.5] },
+    book: { l: [-25, -113, 30, 'hidden', null], r: [25, -113, 30, 'hidden', null], hold: 'book', down: .9 },
+    phone: { l: HANG, r: [13, -126, 32, 'hidden', null], hold: 'phone', down: .8 },
+    /** One hand holds the phone, a finger of the other one draws on its screen: we see the finger move behind the phone. */
+    swipe: { l: [-12, -132, 27, 'point', -.35], r: [14, -124, 32, 'hidden', null], hold: 'phone', down: .9, move: (t) => [Math.sin(t * 2.6) * 5 + Math.sin(t * 1.1) * 3, Math.cos(t * 2.1) * 4, 0, 0] },
+    type: { l: [-9, -122, 32, 'hidden', null], r: [9, -122, 32, 'hidden', null], hold: 'phone2', down: .95 },
+    write: { l: [17, -108, 26, 'hidden', null], r: [6, -139, 24, 'pen', 2.3], hold: 'pad', down: .95, move: writes },
+    desk: { l: [-25, -131, 30, 'flat', .25], r: [13, -136, 30, 'pen', 2.3], down: .95, move: writes },
+    lean: { l: [-10, -131, 30, 'flat', .1], r: [22, -184, 20, 'fist', -1.7], down: .55, tilt: .1 },
+    raise: { l: [-8, -112, 24, 'relax', .2], r: [39, -222, 10, 'flat', -1.45], move: (t) => [0, 0, Math.sin(t * 2.3) * 2, 0] },
+    wave: { l: HANG, r: [50, -194, 18, 'open', -1.35], move: (t) => [0, 0, Math.sin(t * 9.5) * 8, Math.abs(Math.cos(t * 9.5)) * -2] },
+    up: { l: [-45, -216, 10, 'fist', -1.75], r: [45, -216, 10, 'fist', -1.4], move: (t) => [Math.sin(t * 7) * 2, Math.sin(t * 9) * 4, Math.sin(t * 7 + 1) * 2, Math.sin(t * 9 + .5) * 4] },
+    pump: { l: HANG, r: [33, -172, 24, 'fist', -1.5], move: (t) => [0, 0, 0, Math.max(0, Math.sin(t * 7)) * 7] },
+    joy: { l: [-4, -141, 27, 'flat', -1.1], r: [4, -141, 29, 'flat', -2.05], move: (t) => [0, Math.sin(t * 2.2), 0, Math.sin(t * 2.2)] },
+    chest: { l: HANG, r: [4, -140, 24, 'flat', PI + .2] },
+    open: { l: [-46, -116, 28, 'open', PI + .45], r: [46, -116, 28, 'open', -.45] },
+    shrug: { l: [-47, -131, 24, 'open', PI + .6], r: [47, -131, 24, 'open', -.6] },
+    offer: { l: HANG, r: [46, -121, 34, 'flat', -.2] },
+    beat: { l: [-7, -108, 22, 'relax', .2], r: [27, -131, 36, 'pinch', -1.0] },
+    count: { l: [-5, -120, 30, 'flat', .15], r: [6, -131, 33, 'point', 2.3], move: (t) => [0, 0, 0, Math.max(0, Math.sin(t * 5)) * 4] },
+    small: { l: [-14, -114, 30, 'relax', .5], r: [17, -119, 32, 'open', -.9] },
+    me: { l: [-8, -108, 20, 'relax', .2], r: [3, -139, 24, 'flat', PI + .2] },
+    point: { l: HANG, r: [84, -178, 18, 'point', -.35] },
+    present: { l: HANG, r: [78, -146, 20, 'flat', -.25] },
+    throw: { l: [-25, -131, 30, 'flat', .25], r: [72, -186, 20, 'open', -.5] },
+    clap: { l: [-8, -134, 32, 'flat', -.95], r: [8, -134, 32, 'flat', -2.2], move: (t) => { const d = Math.max(0, Math.sin(t * 13)) * 11; return [-d, 0, d, 0]; } },
 };
-/** What a pose holds in the hands. */
-const HOLDS = { phone: 'phone', type: 'phone', book: 'book', write: 'pad', desk: 'pen' };
+/** What people do with their hands while they speak, one after the other, and what a short word of the direction means for different people. */
+const TALK = ['beat', 'offer', 'small', 'count', 'open', 'beat', 'me', 'small'];
+export const WAYS = {
+    student: { rest: ['sides', 'clasp', 'cradle', 'sides'], heart: ['joy', 'clasp', 'chest'], glad: ['pump', 'joy', 'clap'] },
+    grown: { rest: ['clasp', 'behind', 'hip', 'sides'], heart: ['clasp', 'chest', 'clasp'], glad: ['clap', 'pump', 'clap'] },
+};
+const STUDENTS = ['alice', 'tadala', 'mate1', 'mate2', 'mate3', 'mate4'];
 
 const P = {};
 const path = (d) => (P[d] ??= new Path2D(d));
@@ -75,10 +102,37 @@ function joint(ax, ay, bx, by, l1, l2, side) {
     return [[ax + dx * m - dy * h, ay + dy * m + dx * h], [ax + dx * d, ay + dy * d]];
 }
 
-/** Which way an elbow points: outwards, and down when it can. Changes softly. */
-function elbowSide(s, sx, sy, hx, hy) {
-    const dx = hx - sx, dy = hy - sy; // the normal is (-dy, dx)
-    return Math.tanh((-dy * s * 1 + dx * .55) / 14);
+/** The elbow in space: it points down, outwards and a little back, as real elbows do, so an arm never bends the wrong way. */
+function elbow(side, s, h, l1, l2) {
+    let u = [h[0] - s[0], h[1] - s[1], h[2]], d = Math.hypot(...u) || 1; const far = Math.min(d, l1 + l2 - .4);
+    u = u.map((v) => v / d); d = far;
+    const pole = [side * .62, .7, -.42], on = pole[0] * u[0] + pole[1] * u[1] + pole[2] * u[2]; let w = pole.map((v, i) => v - u[i] * on); const n = Math.hypot(...w) || 1; w = w.map((v) => v / n);
+    const m = (l1 * l1 - l2 * l2 + d * d) / (2 * d), b = Math.sqrt(Math.max(0, l1 * l1 - m * m));
+    return [[s[0] + u[0] * m + w[0] * b, s[1] + u[1] * m + w[1] * b], [s[0] + u[0] * d, s[1] + u[1] * d]];
+}
+
+/** A limb that gets thinner towards its end. */
+function taper(g, a, b, ra, rb, color) {
+    const q = Math.atan2(b[1] - a[1], b[0] - a[0]); g.fillStyle = color; g.beginPath();
+    g.arc(a[0], a[1], ra, q + PI / 2, q - PI / 2); g.arc(b[0], b[1], rb, q - PI / 2, q + PI / 2); g.closePath(); g.fill();
+}
+
+/** A hand with fingers. a: where the fingers point; thumb: on which side the thumb is. */
+function hand(g, x, y, a, shape, skin, shade, thumb) {
+    if (shape === 'hidden') return;
+    g.save(); g.translate(x, y); g.rotate(a); g.scale(1, thumb); g.lineCap = 'round';
+    for (const more of [1.7, 0]) fingers(g, shape, more ? shade : skin, shade, more); // first a thin edge, so that a hand is seen in front of an arm or a face
+    g.restore();
+}
+function fingers(g, shape, skin, shade, more) {
+    const dot = (o, x, y, rx, color, ry) => { o.fillStyle = color; o.beginPath(); o.ellipse(x, y, rx + more / 2, ry + more / 2, 0, 0, TAU); o.fill(); };
+    const finger = (pts, w = 3.9) => limb(g, pts, skin, w + more), crease = (pts) => { if (!more) limb(g, pts, shade, .9); };
+    if (shape === 'open') { dot(g, 4.5, 0, 6.4, skin, 5.9); finger([[7, -3.8], [14.6, -6.4]]); finger([[8, -1.3], [17, -2.2]]); finger([[8, 1.5], [16.4, 2.2]]); finger([[7, 3.9], [13.6, 6.2]], 3.5); finger([[3, -4], [7, -10.5]], 4.2); }
+    else if (shape === 'flat') { dot(g, 4.5, 0, 6.2, skin, 5.3); g.fillStyle = skin; g.beginPath(); g.roundRect(4 - more / 2, -4.9 - more / 2, 13 + more, 9.8 + more, 4.2); g.fill(); crease([[10, -1.7], [15, -1.6]]); crease([[10, 1.6], [14.6, 1.6]]); finger([[3, -3.4], [9, -7]], 4); }
+    else if (shape === 'point') { dot(g, 4.6, .6, 6.2, skin, 5.6); finger([[7, -3], [18, -3.4]], 4); crease([[7, .4], [10.4, .6]]); crease([[6.6, 3], [9.8, 3.2]]); finger([[3, -3.4], [8, -.6]], 3.8); }
+    else if (shape === 'pinch') { dot(g, 4.5, .6, 6, skin, 5.4); finger([[7, -3], [12.6, -5.6], [14.4, -9]], 3.8); finger([[4, -4], [9, -9.4], [13, -9.8]], 3.8); finger([[8, 1.4], [12.4, .6]], 3.8); finger([[7, 4], [11, 3.8]], 3.5); }
+    else if (shape === 'relax') { dot(g, 4, 0, 5.9, skin, 5.1); finger([[6, -2.4], [12.2, -1.6], [14, 1]], 4); finger([[6, 1.6], [11.4, 2.6], [12.2, 4.4]], 4); crease([[8.6, .2], [12.4, 1.2]]); finger([[3, -3.4], [8.6, -5]], 3.9); }
+    else { dot(g, 5, 0, 6.6, skin, 6); crease([[6, -2.4], [10.4, -2.2]]); crease([[6.4, .2], [11, .3]]); crease([[6, 2.8], [10.2, 2.8]]); finger([[3.4, -4.4], [8, -4.6]], 3.8); }
 }
 
 export class Actor {
@@ -86,21 +140,49 @@ export class Actor {
     constructor(key, d, says = []) {
         this.key = key; this.look = LOOKS[key]; this.says = says; this.seed = [...key].reduce((n, c) => n + c.charCodeAt(0), 0) % 97;
         this.d = { x: 0, y: 600, k: 1.42, turn: null, lean: 0, tilt: 0, smile: .3, worry: 0, brow: 0, lid: 0, eyeX: 0, eyeY: 0, sit: 0, hop: 0, cheek: 0, pose: [[0, 'rest']], ...d };
+        this.others = []; // what everybody else says: meanwhile this mouth stays closed
+        this.keys = this.plan(); this.lefty = this.seed % 3 === 1;
     }
 
     v(name, t) { return track(this.d[name], t); }
 
-    pose(t) { let i = 0; const keys = this.d.pose; while (i + 1 < keys.length && t >= keys[i + 1][0]) i++; return keys[i][1]; }
+    /** The direction says "rest", "tell" or "glad"; here each person gets an own way to do it. Speaking becomes a row of gestures with pauses. */
+    plan() {
+        const ways = WAYS[STUDENTS.includes(this.key) ? 'student' : 'grown'], keys = this.d.pose, out = [], pick = (l, i) => l[(this.seed + i) % l.length], leaps = typeof this.d.hop !== 'number';
+        keys.forEach(([at, name], i) => {
+            const end = keys[i + 1]?.[0] ?? 1e9;
+            if (name === 'cheer') return out.push([at, leaps ? 'up' : pick(ways.glad, i)]);
+            if (ways[name]) return out.push([at, pick(ways[name], i)]);
+            if (name !== 'tell') return out.push([at, name]);
+            const lines = this.says.filter((l) => l.b > at && l.a < end);
+            if (!lines.length) return out.push([at, pick(ways.rest, i)]);
+            lines.forEach((l, j) => {
+                let t = Math.max(at, l.a - .15), n = 0;
+                while (t < Math.min(l.b - .5, end)) { out.push([t, TALK[(this.seed + i * 3 + j * 2 + n) % TALK.length]]); t += 1.5 + rnd(this.seed + n * 7 + i + j) * 1.1; n++; }
+                if (n === 0) out.push([t, 'small']);
+                if (l.b < end) out.push([l.b + .1, pick(ways.rest, i + j)]);
+            });
+        });
+        return out.sort((a, b) => a[0] - b[0]);
+    }
 
-    hands(t) {
-        const keys = this.d.pose;
-        let i = 0;
-        while (i + 1 < keys.length && t >= keys[i + 1][0]) i++;
-        const at = ([start, name]) => { const [l, r, move] = POSES[name], m = move ? move(t + this.seed) : [0, 0, 0, 0]; return [l[0] + m[0], l[1] + m[1], r[0] + m[2], r[1] + m[3]]; };
-        const now = at(keys[i]);
-        if (i === 0) return now;
-        const was = at(keys[i - 1]), b = back(between(t, keys[i][0], keys[i][0] + .42));
-        return now.map((n, j) => lerp(was[j], n, b));
+    now(t) { let i = 0; while (i + 1 < this.keys.length && t >= this.keys[i + 1][0]) i++; return i; }
+
+    /** Both hands now: [x, y, z, shape, angle, still going: 0 … 1], from the pose before to this one, each hand in its own time. */
+    hands(t, i = this.now(t), open = 0) {
+        const [start, name] = this.keys[i], p = POSES[name], turned = this.lefty && !p.hold && !['desk', 'lean', 'think', 'point', 'present', 'throw', 'raise'].includes(name), m = p.move ? p.move(t + this.seed * .1) : [0, 0, 0, 0], s = this.seed + i;
+        const flip = ([x, y, z, h, a]) => [-x, y, z, h, a === null ? null : PI - a], L = turned ? flip(p.r) : p.l, R = turned ? flip(p.l) : p.r, mv = turned ? [-m[2], m[3], -m[0], m[1]] : m;
+        const life = (q, n) => (q[3] === 'hidden' || q[2] < 0 ? [0, 0] : [drift(t * 1.1, s + n) * 1.5, drift(t * .9, s + n + 4) * 1.3]);
+        const to = [[L, mv[0], mv[1]], [R, mv[2], mv[3]]].map(([q, x, y], n) => { const [lx, ly] = life(q, n); return [q[0] + x + lx, q[1] + y + ly - (TALK.includes(name) && q[1] < -112 ? open * 4 : 0), q[2], q[3], q[4]]; });
+        if (i === 0) return to;
+        const lag = [(this.seed % 2) * .07, ((this.seed + 1) % 2) * .07];
+        if (t > start + 1.1) return to;
+        const from = this.hands(t, i - 1, open);
+        return to.map((q, n) => {
+            const a = from[n], far = Math.hypot(q[0] - a[0], q[1] - a[1]), u = reach((t - start - lag[n]) / (.34 + far / 210)), out = Math.sin(u * PI) * Math.min(12, far * .16);
+            if (u >= 1) return q; if (u <= 0) return a;
+            return [lerp(a[0], q[0], u) + (n ? out : -out), lerp(a[1], q[1], u), lerp(a[2], q[2], u) + out, far < 3 ? q[3] : u < .5 ? (a[3] === 'hidden' ? 'fist' : a[3]) : (u < .93 && q[3] === 'hidden' ? 'relax' : q[3]), a[4] === null || q[4] === null ? null : a[4] + Math.atan2(Math.sin(q[4] - a[4]), Math.cos(q[4] - a[4])) * u];
+        });
     }
 
     /** How far the mouth is open now, and how round. */
@@ -116,11 +198,13 @@ export class Actor {
     draw(g, t) {
         const { look } = this, k = look.size * this.v('k', t), s = this.seed;
         const x = this.v('x', t), vx = (this.v('x', t + .04) - this.v('x', t - .04)) / .08 / k;
-        const stride = clamp(Math.abs(vx) / 70), phase = x / k / 78 * (this.d.flip ? -1 : 1);
+        const stride = ease(clamp(Math.abs(vx) / 60)), phase = x / k / 104 * (this.d.flip ? -1 : 1);
         const F = this.d.flip ? -1 : 1, turn = F * (this.d.turn === null ? clamp(vx / 60, -1, 1) * .85 : clamp(this.v('turn', t) + clamp(vx / 60, -1, 1) * .6, -1, 1));
         const [open, round, talking] = this.voice(t);
-        const sit = this.v('sit', t), hop = this.v('hop', t), breath = Math.sin(t * 2 + s) * 1.3;
-        const step = Math.abs(Math.sin(phase * TAU)) * 5 * stride;
+        const sit = this.v('sit', t), hop = this.v('hop', t), breath = Math.sin(t * 1.55 + s) * 1.3;
+        const i = this.now(t), pose = POSES[this.keys[i][1]], since = ease((t - this.keys[i][0]) / .5), was = POSES[this.keys[Math.max(0, i - 1)][1]];
+        const down = lerp(was.down || 0, pose.down || 0, since), hips = (1 - stride) * (1 - sit) * track(this.weight ??= [...Array(30).keys()].map((n) => [n * (2.6 + rnd(s) * 1.6) + rnd(n + s) * 1.2, (n % 2 ? 1 : -1) * (2.2 + rnd(n * 3 + s) * 3.4)]), t); // the weight moves from one leg to the other, the feet stay
+        const step = (Math.abs(Math.sin(phase * TAU)) * 5 - 3) * stride - Math.abs(hips) * .12;
         const skin = C['fig-skin-' + look.skin], shade = C[`fig-skin-${look.skin}-shade`], wear = C['fig-' + look.color];
         g.save();
         g.translate(x, this.v('y', t));
@@ -134,29 +218,31 @@ export class Actor {
         // Legs, from the hips to where the feet are in this step.
         const long = ['dress', 'chitenje'].includes(look.top), skirt = look.top === 'uniform' || long, knees = [];
         const foot = (n) => {
-            const f = ((phase * dir + n * .5) % 1 + 1) % 1, S = 24 * stride * dir, stand = n ? 11 : -11;
-            const walk = f < .6 ? [lerp(S, -S, f / .6), 0] : [lerp(-S, S, ease((f - .6) / .4)), -Math.sin((f - .6) / .4 * Math.PI) * 15 * stride];
+            const f = ((phase * dir + n * .5) % 1 + 1) % 1, S = 31.2 * stride * dir, stand = n ? 11 : -11;
+            const walk = f < .6 ? [lerp(S, -S, f / .6), 0] : [lerp(-S, S, ease((f - .6) / .4)), -Math.sin((f - .6) / .4 * Math.PI) * 13 * stride];
             return [lerp(stand, walk[0] + stand * .25, stride), -8 + walk[1] + clamp(hop / 9, 0, 6)];
         };
         for (const n of turn > 0 ? [0, 1] : [1, 0]) {
-            const [fx, fy] = foot(n), hx = n ? 11 : -11, hy = -98 + up;
-            const [knee, end] = sit > .4 ? [[hx * 1.5, -54], [hx * 1.5, -8]] : joint(hx, hy, fx, fy, 48, 47, -dir * clamp(stride + Math.abs(up) / 30 + .25));
+            const [fx, fy] = foot(n), hx = (n ? 11 : -11) + hips, hy = -98 + up;
+            const [knee, end] = sit > .4 ? [[hx * 1.5, -54], [hx * 1.5, -8]] : joint(hx, hy, fx, fy, 48, 47, -(stride > .2 ? dir : n ? -1 : 1) * clamp(stride + Math.abs(up) / 30 + .3));
             knees.push(knee[0]);
-            limb(g, sit > .4 ? [knee, end] : [[hx, hy], knee, end], skirt ? skin : C['fig-trousers'], skirt ? 13 : 20);
+            const leg = skirt ? skin : C['fig-trousers'], [r1, r2, r3] = skirt ? [7.4, 6.6, 5] : [11, 9.4, 7.6];
+            if (sit <= .4) taper(g, [hx, hy], knee, r1, r2, leg);
+            taper(g, knee, end, r2, r3, leg);
             if (skirt && !long) limb(g, [[end[0], end[1] - 10], [end[0], end[1] - 2]], C['fig-white'], 14);
             g.save(); g.translate(end[0], end[1]);
             g.rotate((fy + 8 < -3 ? .35 : 0) * dir * stride);
             const toe = clamp(turn * 1.3, -1, 1);
-            g.fillStyle = C['fig-ink']; g.beginPath(); g.ellipse(toe * 5 + (n ? 2 : -2) * (1 - Math.abs(toe)), 4, 13, 6.5, 0, 0, TAU); g.fill();
+            g.fillStyle = C['fig-ink']; g.beginPath(); g.ellipse(toe * 6 + (n ? 3 : -3) * (1 - Math.abs(toe)), 4, 11.5 + Math.abs(toe) * 3, 6, 0, 0, TAU); g.fill();
             g.restore();
         }
 
-        g.translate(0, up);
-        g.translate(0, -98); g.rotate(this.v('lean', t) * F + turn * stride * .05); g.translate(0, 98);
-        const sway = F * clamp((this.v('x', t - .12) - x) / k * .35, -14, 14) + Math.sin(t * 1.7 + s) * 1.5;
+        g.translate(hips, up);
+        g.translate(0, -98); g.rotate(this.v('lean', t) * F + turn * stride * .07 + drift(t * .6, s) * .008 - hips * .004); g.translate(0, 98);
+        const sway = F * clamp((this.v('x', t - .12) - x) / k * .35, -14, 14) + drift(t, s) * 1.6;
         const hair = C['fig-hair'];
-        const headShift = turn * 3, tilt = this.v('tilt', t) + (talking ? Math.sin(t * 3.1 + s) * .035 + open * .03 : 0) + Math.sin(t * .9 + s) * .015;
-        const nod = talking ? open * 1.6 : 0;
+        const headShift = turn * 3, calmOpen = [0, 1, 2, 3].reduce((n, q) => n + this.voice(t - q * .07)[0], 0) / 4, tilt = this.v('tilt', t) + lerp(was.tilt || 0, pose.tilt || 0, since) + drift(t * 1.3, s + 9) * (talking ? .045 : .022) + calmOpen * .03;
+        const nod = calmOpen * 2.6 + down * 4;
         const onHead = (fn) => { g.save(); g.translate(headShift, -172 + nod - breath * .5); g.rotate(tilt); g.translate(0, 172); fn(); g.restore(); };
         onHead(() => {
             if (look.hair === 'braids') {
@@ -171,20 +257,24 @@ export class Actor {
             else if (look.hair === 'bun') dot(g, sway * .2 - turn * 5, -247, 14, hair);
         });
 
-        const H = this.hands(t), hb = -breath * .6;
-        const arm = (side) => {
-            const sx = side * 27, sy = -156 + hb, hx0 = H[side < 0 ? 0 : 2] + (stride > .05 ? Math.sin(phase * TAU * dir) * 22 * stride * side * -1 * (this.d.still ? 0 : 1) : 0), hy0 = H[side < 0 ? 1 : 3] + hb;
-            const [el, hand] = joint(sx, sy, hx0, hy0, 41, 41, elbowSide(side, sx, sy, hx0, hy0));
-            limb(g, [[sx, sy], el, hand], skin, 12);
-            const full = ['coat', 'suit'].includes(look.top);
-            limb(g, full ? [[sx, sy], el, [lerp(el[0], hand[0], .78), lerp(el[1], hand[1], .78)]] : [[sx, sy], [lerp(sx, el[0], .72), lerp(sy, el[1], .72)]], ['uniform', 'coat', 'boy', 'chitenje'].includes(look.top) ? '#F4F7FB' : wear, 16);
-            dot(g, hand[0], hand[1], 7.6, skin);
-            return hand;
+        const H = this.hands(t, i, calmOpen), hb = -breath * .6, arms = [null, null];
+        const swing = (n) => Math.sin(phase * TAU * dir) * 24 * stride * (n ? -1 : 1) * (pose.hold ? .15 : 1);
+        const solve = (n) => { const side = n ? 1 : -1, [x0, y0, z0] = H[n], close = 1 - Math.abs(turn) * stride * .7, sx = side * 26 * (1 - Math.abs(turn) * stride * .42), sy = -155 + hb, w = swing(n); return elbow(side, [sx, sy], [x0 * close + w, y0 + hb - Math.abs(w) * .16, z0], 38, 37).concat([[sx, sy]]); };
+        const sleeve = ['uniform', 'coat', 'boy', 'chitenje'].includes(look.top) ? '#F4F7FB' : wear, edge = ['uniform', 'coat', 'boy', 'chitenje'].includes(look.top) ? '#D9E1EC' : 'rgba(20,33,61,.22)';
+        const arm = (n) => {
+            const side = n ? 1 : -1, [el, wrist, sh] = solve(n), full = ['coat', 'suit'].includes(look.top), at = H[n];
+            const a = at[4] === null ? Math.atan2(wrist[1] - el[1], wrist[0] - el[0]) : at[4];
+            arms[n] = wrist;
+            taper(g, el, wrist, full ? 7.6 : 6.6, full ? 7 : 4.9, full ? sleeve : skin);
+            if (full) dot(g, wrist[0], wrist[1], 4.9, skin);
+            hand(g, wrist[0], wrist[1], a, at[3] === 'pen' || at[3] === 'grip' ? 'fist' : at[3], skin, shade, at[3] === 'relax' ? side : -side * -1 * (Math.cos(a) * side < -.2 ? -1 : 1));
+            if (at[3] === 'pen') { limb(g, [[wrist[0] - 9, wrist[1] + 11], [wrist[0] + 3, wrist[1] - 12]], C['fig-amber'], 3.2); limb(g, [[wrist[0] - 9, wrist[1] + 11], [wrist[0] - 8, wrist[1] + 9]], C['fig-ink'], 3.2); }
+            taper(g, sh, el, 8, full ? 7.8 : 6.7, full ? sleeve : skin);
+            if (!full) { const e = [lerp(sh[0], el[0], .62), lerp(sh[1], el[1], .62)]; taper(g, sh, e, 9.6, 9, sleeve); }
+            g.save(); g.globalAlpha *= .55; limb(g, [[sh[0] - side * 7, sh[1] + 7], [lerp(sh[0], el[0], .6) - side * 8, lerp(sh[1], el[1], .6) + 3]], edge, 1.4); g.restore(); // a thin shadow, so that the arm stands out from the body
         };
-        const farSide = turn > 0 ? -1 : 1, front = Math.abs(turn) < .35;
-        const has = HOLDS[this.pose(t)], held = this.d.holds || {};
-        let handL, handR;
-        if (!front && stride > .2) { if (farSide < 0) handL = arm(-1); else handR = arm(1); }
+        const farSide = turn > 0 ? 0 : 1, front = Math.abs(turn) < .35, late = (n) => this.d.table && H[n][1] < -100;
+        for (const n of [0, 1]) if (H[n][2] < -4 || (!front && stride > .2 && n === farSide)) arm(n);
 
         // The body, a little narrower when it turns.
         g.save(); g.scale(1 - Math.abs(turn) * .1, 1 + breath * .002);
@@ -222,7 +312,7 @@ export class Actor {
 
         // The head and its face.
         onHead(() => {
-            const fx = turn * 8, worry = this.v('worry', t), smile = this.v('smile', t), brow = this.v('brow', t);
+            const fx = turn * 8, worry = this.v('worry', t), hush = this.others.reduce((n, l) => Math.max(n, during(t, l.a - .3, l.b + .15, .25)), 0), smile = lerp(this.v('smile', t), Math.min(.74, this.v('smile', t)), hush), brow = this.v('brow', t);
             if (look.hair !== 'scarf') { dot(g, -26 + Math.max(0, turn) * 6, -204, 5.5, skin); dot(g, 26 + Math.min(0, turn) * 6, -204, 5.5, skin); }
             fill(g, 'M-26 -210q0 -32 26 -32t26 32q0 34 -26 35 -26 -1 -26 -35Z', skin);
             const cap = { flat: 'M-26 -212q-3 -18 0 -38h52q3 20 0 38 -4 -14 -8 -16h-36q-4 2 -8 16Z', grey: 'M-26 -206q-4 -38 26 -39 30 1 26 39 -4 -20 -12 -24h-28q-8 4 -12 24Z' }[look.hair] || 'M-27 -208q-4 -36 27 -37 31 1 27 37 -4 -16 -10 -19 -17 -6 -34 0 -6 3 -10 19Z';
@@ -232,8 +322,8 @@ export class Actor {
             else if (look.hair === 'wrap') { const w = look.color === 'amber' ? C['fig-orange'] : C['fig-amber']; fill(g, 'M-28 -212q-4 -30 20 -38 20 -10 34 6 8 12 2 32 -28 -12 -56 0Z', w); line(g, 'M-22 -226q20 -14 44 -6M-14 -240q14 -6 30 0', 'rgba(20,33,61,.5)', 2.4); fill(g, 'M20 -244q16 -12 18 2 -4 10 -16 6Z', w); }
             else fill(g, cap, look.hair === 'grey' ? C['fig-grey'] : hair);
             g.restore();
-            const b = (t + s * .37) % 3.4, blink = Math.max(b < .16 ? Math.sin(b / .16 * Math.PI) : 0, this.v('lid', t));
-            const ex = F * this.v('eyeX', t) + turn * .5, ey = this.v('eyeY', t);
+            const slot = Math.floor((t + s) / 2.7), b = t + s - slot * 2.7 - rnd(slot + s) * 2.3, blink = Math.max(b > 0 && b < .17 ? Math.sin(b / .17 * Math.PI) : 0, this.v('lid', t), down * .32);
+            const ex = F * this.v('eyeX', t) * (1 - down * .7) + turn * .5, ey = Math.max(this.v('eyeY', t), down * .95);
             for (const e of [-1, 1]) {
                 const cx = e * 11 + fx * (e * turn > 0 ? .75 : 1.05), cy = -207;
                 g.save(); g.beginPath(); g.ellipse(cx, cy, 6.3, 7.2, 0, 0, TAU); g.fillStyle = '#fff'; g.fill(); g.clip();
@@ -258,15 +348,43 @@ export class Actor {
             g.strokeStyle = C['fig-face']; g.lineWidth = 2.1; g.lineJoin = g.lineCap = 'round'; g.stroke(lips);
         });
 
-        handL ??= arm(-1); handR ??= arm(1);
-        if (has === 'phone') { g.save(); g.translate(handR[0] - 3, handR[1] - 12 + 0); g.rotate(-.12 + (this.d.ring && t > this.d.ring[0] && t < this.d.ring[1] ? Math.sin(t * 60) * .12 : 0)); box(g, -12, -21, 24, 41, 5, C['fig-ink']); box(g, -9.5, -17, 19, 31, 2, C['fig-screen']); box(g, -7, -12 + Math.sin(t * 1.3) * 3, 14, 6, 1.5, C['fig-blue']); box(g, -7, -2 + Math.sin(t * 1.3) * 3, 10, 2.5, 1, C['fig-line']); g.restore(); dot(g, handR[0] + 1, handR[1], 5.5, skin); }
-        if (has === 'book') { g.save(); g.translate((handL[0] + handR[0]) / 2, (handL[1] + handR[1]) / 2 - 8); fill(g, 'M-30 -14q15 -7 30 2 15 -9 30 -2v30q-15 -6 -30 3 -15 -9 -30 -3Z', '#F7F9FC'); line(g, 'M0 -12v30M-24 -6q11 -4 18 1M-24 2q11 -4 18 1M6 -5q9 -5 18 -1M6 3q9 -5 18 -1', C['fig-line'], 1.8); const f = (t * .32) % 1; if (f < .22) { const u = f / .22, x = Math.cos(u * Math.PI) * 29; g.fillStyle = '#fff'; g.strokeStyle = C['fig-line']; g.lineWidth = 1.4; g.beginPath(); g.moveTo(0, -12); g.quadraticCurveTo(x * .5, -12 - Math.sin(u * Math.PI) * 16, x, -14 - Math.sin(u * Math.PI) * 8); g.lineTo(x, 16 - Math.sin(u * Math.PI) * 8); g.quadraticCurveTo(x * .5, 18 - Math.sin(u * Math.PI) * 16, 0, 19); g.closePath(); g.fill(); g.stroke(); } fill(g, 'M-33 15q17 -6 33 3 16 -9 33 -3v6q-17 -5 -33 3 -16 -8 -33 -3Z', C['fig-blue']); g.restore(); dot(g, handL[0], handL[1], 6.5, skin); dot(g, handR[0], handR[1], 6.5, skin); }
-        if (has === 'pad') { g.save(); g.translate(2, -112); g.rotate(-.08); box(g, -24, -22, 46, 40, 3, '#F7F9FC'); box(g, -27, 14, 52, 6, 3, C['fig-blue']); for (let i = 0; i < 4; i++) box(g, -18, -15 + i * 7, Math.max(2, ((t * 9 + i * 5) % 32)), 2, 1, C['fig-line']); g.restore(); dot(g, handL[0], handL[1] + 2, 6.5, skin); }
-        if (has === 'pad' || has === 'pen') { limb(g, [[handR[0] - 7, handR[1] + 7], [handR[0] + 8, handR[1] - 17]], C['fig-amber'], 4); dot(g, handR[0], handR[1], 7, skin); }
-        if (held.both) { g.save(); g.translate((handL[0] + handR[0]) / 2, (handL[1] + handR[1]) / 2); held.both(g, t); g.restore(); }
-        if (held.right) { g.save(); g.translate(...handR); held.right(g, t); g.restore(); }
-        if (held.left) { g.save(); g.translate(...handL); held.left(g, t); g.restore(); }
-        if (held.both || held.right) { dot(g, handR[0], handR[1], 6, skin); if (held.both) dot(g, handL[0], handL[1], 6, skin); }
+        this.rest = { arm, arms, pose, was, since, skin, shade, late };
+        const after = () => {
+            const two = (pose.hold || '') !== '' && since > .55, hold = two ? pose.hold : since < .45 ? was.hold : null;
+            if (hold === 'pad' && !arms[1]) arm(1);
+            for (const n of [0, 1]) if (!arms[n]) arm(n);
+            if (hold) this.prop(g, t, hold, arms, skin, shade);
+        };
+        if (this.d.table) { const m = g.getTransform(), alpha = g.globalAlpha; this.later = (o) => { o.save(); o.setTransform(m); o.globalAlpha = alpha; after(); o.restore(); }; } else after();
+        g.restore();
+    }
+
+    /** The arms of somebody at a table, painted after the table: they lie on it. */
+    arms(g) { this.later?.(g); this.later = null; }
+
+    /** What people hold is turned to them, not to us: we see the back of a phone, the cover of a book and the board under the paper. */
+    prop(g, t, name, [l, r], skin, shade) {
+        const wrap = (x, y, side, n, step, len) => { for (let i = 0; i < n; i++) { limb(g, [[x, y + i * step], [x - side * len, y + i * step - 1.4]], skin, 4.3); if (i) limb(g, [[x, y + i * step - step / 2], [x - side * (len - 1), y + i * step - step / 2 - 1.4]], shade, .7); } };
+        g.save();
+        if (name === 'phone' || name === 'phone2') {
+            const both = name === 'phone2', x = both ? (l[0] + r[0]) / 2 : r[0] - 4, y = (both ? (l[1] + r[1]) / 2 : r[1]) - 11, ring = this.d.ring && t > this.d.ring[0] && t < this.d.ring[1];
+            g.translate(x, y); g.rotate((both ? 0 : .1) + (ring ? Math.sin(t * 55) * .07 : 0));
+            g.fillStyle = 'rgba(190,220,255,.5)'; g.beginPath(); g.roundRect(-9.8, -18.5, 19.6, 4, 2); g.fill();
+            box(g, -9.5, -17, 19, 35, 4, C['fig-ink']); box(g, -8.3, -15.8, 16.6, 32.6, 3.2, '#2C3A5A'); box(g, -6.6, -14, 7, 8.5, 2.4, C['fig-ink']); dot(g, -3.1, -11.8, 1.5, '#8FB4DC'); dot(g, -3.1, -8, 1.5, '#8FB4DC');
+            if (both) { wrap(-10, 3, -1, 3, 5, 8); wrap(10, 3, 1, 3, 5, 8); dot(g, -11, 9, 5.5, skin, 8); dot(g, 11, 9, 5.5, skin, 8); const tap = Math.max(0, Math.sin(t * 8)) * 1.6; limb(g, [[11, 2], [8.5, -18 + tap]].map(([a, b]) => [a, Math.max(b, -4 + tap)]), skin, 4); }
+            else { dot(g, 10, 9, 6, skin, 8.5); wrap(10, 1, 1, 4, 4.9, 11); limb(g, [[-9, 8], [-10.4, 0]], skin, 4); }
+        } else if (name === 'book') {
+            const x = (l[0] + r[0]) / 2, y = (l[1] + r[1]) / 2 - 9, f = (t * .17 + this.seed * .1) % 1; g.translate(x, y);
+            fill(g, 'M-29 -17Q-14 -23 0 -15Q14 -23 29 -17V-12H-29Z', '#F7F9FC'); line(g, 'M-27 -17.6Q-14 -22 0 -14.6Q14 -22 27 -17.6', C['fig-line'], 1.2);
+            if (f < .12) { const u = f / .12, px = Math.cos(u * PI) * 26; g.fillStyle = '#fff'; g.strokeStyle = C['fig-line']; g.lineWidth = 1; g.beginPath(); g.moveTo(0, -14); g.quadraticCurveTo(px * .5, -18 - Math.sin(u * PI) * 20, px, -17 - Math.sin(u * PI) * 12); g.lineTo(px * .96, -12); g.lineTo(0, -10); g.fill(); g.stroke(); }
+            fill(g, 'M-31 -14L-2 -11V21L-28 17Q-31 16 -31 13Z', C['fig-blue']); fill(g, 'M31 -14L2 -11V21L28 17Q31 16 31 13Z', C['fig-blue']); fill(g, 'M-3 -11.4H3V21.4H-3Z', 'rgba(20,33,61,.55)'); fill(g, 'M3 -11.4L31 -14V13Q31 16 28 17L3 20.6Z', 'rgba(255,255,255,.1)');
+            box(g, 9, -5, 14, 3, 1.5, 'rgba(255,255,255,.85)'); box(g, 9, 1, 10, 2.4, 1.2, C['fig-amber']);
+            for (const q of [-1, 1]) { dot(g, q * 27, 15, 5.4, skin, 6.4); wrap(q * 29, 6, q, 3, 4.6, 9); }
+        } else if (name === 'pad') {
+            g.translate(1, -117 + Math.sin(t * 1.55 + this.seed) * .6);
+            fill(g, 'M-23 -14H23V-9H-23Z', '#F7F9FC'); fill(g, 'M-25 -11H25L22 17Q22 19 19 19H-19Q-22 19 -22 17Z', '#9C6535'); fill(g, 'M-25 -11H25L24.6 -7H-24.6Z', '#7A4A26'); fill(g, 'M-19 -4H19L17 13H-17Z', 'rgba(255,255,255,.08)');
+            dot(g, 21, 11, 5.4, skin, 6); wrap(23, 3, 1, 4, 4.5, 9);
+        }
         g.restore();
     }
 }

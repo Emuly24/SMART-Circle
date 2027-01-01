@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import { Film, DIRECTION, phrases } from '../../tools/film/film.js';
+import { POSES, WAYS, Actor, LOOKS } from '../../tools/film/rig.js';
 
 const script = spawnSync('php', ['tools/film-script.php', 'https://example.org'], { encoding: 'utf8', maxBuffer: 1 << 26 });
 assert.equal(script.status, 0, script.stderr);
@@ -34,4 +35,47 @@ test('words on the picture: short pieces, no word lost, a name stays together', 
     const parts = phrases(text, 60).map((p) => (Array.isArray(p) ? p[0] : p.text ?? p));
     assert.equal(parts.join(' ').replace(/\u00a0/g, ' ').replace(/\s+/g, ' '), text);
     assert.ok(parts.every((p) => p.length <= 66 && !/Mrs\.$/.test(p)), parts.join(' | '));
+});
+
+test('why we exist and who we are: early in both films, at the start of each chapter, and at the end', () => {
+    const tour = film({ film: 'tour' }), join = film({ film: 'join' }), keys = (f) => f.list.map((s) => s.key);
+    assert.ok(keys(join).indexOf('why') < 4 && keys(join).indexOf('who') === keys(join).indexOf('why') + 1);
+    assert.deepEqual(tour.list.filter((s) => s.key === 'chapter').map((s) => s.chapter), ['hello', ...Object.keys(data.chapters)]);
+    tour.list.forEach((s, i) => { const c = data.scenes[s.key]?.chapter; if (c && !s.teaser) assert.equal(c, tour.list.slice(0, i).filter((x) => x.key === 'chapter').at(-1).chapter, s.key); });
+    for (const f of [tour, join]) assert.ok(f.list.at(-1).lines[0][1].includes(data.promise[0]));
+});
+
+test('one person, one voice: whoever speaks is there, and all other mouths stay closed', () => {
+    for (const job of ['tour', 'join']) {
+        const f = film({ film: job }); f.time(spoken(f));
+        for (const s of f.list) for (const l of s.says) {
+            if (!l.who || !s.people) continue;
+            const speaker = s.people.filter((p) => p.key === l.who); assert.equal(speaker.length, 1, `${s.key}: ${l.who} speaks, but is not there`);
+            for (const p of s.people) assert.equal(p.others.includes(l), p !== speaker[0], s.key);
+        }
+    }
+    assert.equal(new Set(film({ film: 'join' }).list.find((s) => s.key === 'facts').lines.slice(1).map(([who]) => who)).size, 1);
+});
+
+test('Angella tells her own story, in both films, and nothing of it is cut off', () => {
+    for (const job of ['tour', 'join']) {
+        const f = film({ film: job }); f.time(spoken(f));
+        const s = f.list.find((x) => x.key === 'story'); assert.equal(s.says.filter((l) => l.who === 'angella').length, 3);
+        for (let t = 0; t < s.len; t += .5) assert.deepEqual(f.camera(s, t), [1, 0, 0]);
+    }
+});
+
+test('people move, each in an own way: known poses, no jumps of a hand, different ways to stand', () => {
+    const known = new Set([...Object.keys(POSES), ...Object.keys(WAYS.student), 'tell', 'cheer']);
+    for (const job of ['tour', 'join']) {
+        const f = film({ film: job }); f.time(spoken(f));
+        for (const s of f.list) for (const p of s.people || []) {
+            for (const [, name] of p.d.pose) assert.ok(known.has(name), `${s.key}: ${name}`);
+            for (const [, name] of p.keys) assert.ok(POSES[name], `${s.key}: ${name}`);
+            if (s.teaser) continue;
+            let was = null; for (let t = 0; t < s.len; t += 1 / 30) { const h = p.hands(t); if (was) h.forEach((q, n) => assert.ok(Math.hypot(q[0] - was[n][0], q[1] - was[n][1]) < 22, `${s.key}: a hand of ${p.key} jumps at ${t.toFixed(2)}`)); was = h; }
+        }
+    }
+    const ways = Object.keys(LOOKS).map((k) => JSON.stringify(new Actor(k, { pose: [[0, 'rest'], [2, 'heart'], [4, 'cheer'], [6, 'rest']] }).keys.map(([, n]) => n)));
+    assert.ok(new Set(ways).size >= 5, 'everyone stands alike');
 });

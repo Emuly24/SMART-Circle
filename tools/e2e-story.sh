@@ -13,7 +13,8 @@ if [[ "${FEATURES:-}" == off ]]; then
     refute "errors without a picture" 'class="figure"' "$(curl -s "$BASE/nowhere")"
 else
     P=$(curl -s "$BASE/tour"); check "the tour" "See how it works" "$P"; check "  first scene: a student who is stuck" 'id="scene-stuck"' "$P"; check "  last scene" 'id="scene-share"' "$P"
-    check "  43 scenes" "43" "$(grep -o 'id="scene-[a-z_0-9]*"' <<<"$P" | grep -vc 'scene-end')"
+    check "  45 scenes" "45" "$(grep -o 'id="scene-[a-z_0-9]*"' <<<"$P" | grep -vc 'scene-end')"
+    check "  why it exists" "Why does SMART Circle exist?" "$P"; check "  who it is" "And who are we?" "$P"; check "  Angella tells it herself" "I started with one book" "$P"
     check "  the code to join" "/join" "$P"; refute "  no inline styles" ' style="' "$P"; check "  Tadala asks for help in her own words" "I get lost when grams become moles" "$P"
     check "in Chichewa" "Onani mmene zimayendera" "$(curl -s "$BASE/tour?lang=ny")"; check "  another language: English" "See how it works" "$(curl -s "$BASE/tour?lang=xx")"
     J=$(curl -s "$BASE/join"); check "the join page" "What parents should know" "$J"; check "  says what matters" "no strangers can message your child" "$J"; check "  in Chichewa" "Zimene makolo ayenera kudziwa" "$(curl -s "$BASE/join?lang=ny")"

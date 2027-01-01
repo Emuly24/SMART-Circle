@@ -213,7 +213,7 @@ The timer sends the time and a signature of it, nothing else. The site answers w
 
 ## `join_page`
 
-**What:** The page for new students and parents at /join: a film of a minute and a half, how to join, and the facts. **Default:** on. **Needs:** Nothing beyond InfinityFree.
+**What:** The page for new students and parents at /join: a film of two minutes that says who we are and why, how to join, and the facts. **Default:** on. **Needs:** Nothing beyond InfinityFree.
 
 **Fallback:** The application page and the About page.
 

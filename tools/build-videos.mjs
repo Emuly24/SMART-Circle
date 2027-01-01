@@ -114,13 +114,13 @@ for (const job of list.split(',')) {
     if (statSync(whole).size <= LIMIT || ONLY.length === 2) {
         words2(base, 0, length); await poster(base, joy); note(base, 0, length);
     } else {
-        const ends = await first.evaluate(() => { const o = []; let was = null; for (const s of film.list) { const c = s.teaser ? null : film.data.scenes[s.key]?.chapter ?? was; if (was && c !== was) o.push(s.at); was = c; } return o; });
+        const ends = await first.evaluate(() => { const o = []; let was = null; for (const s of film.list) { const c = s.teaser || s.chapter === 'hello' ? null : s.chapter ?? film.data.scenes[s.key]?.chapter ?? was; if (was && c !== was) o.push(s.at); was = c; } return o; });
         for (let n = Math.ceil(statSync(whole).size / (LIMIT * .96)); ; n++) {
             const cuts = [0, ...[...Array(n - 1).keys()].map((i) => ends.reduce((a, b) => (Math.abs(b - length * (i + 1) / n) < Math.abs(a - length * (i + 1) / n) ? b : a))), length].filter((x, i, l) => i === 0 || x > l[i - 1]);
             const files = cuts.slice(1).map((_, i) => join(folder, `${base}-${i + 1}.mp4`));
             await Promise.all(files.map((file, i) => make(file, cuts[i], cuts[i + 1], CRF[film])));
             if (files.some((file) => statSync(file).size > LIMIT) && n < 9) continue;
-            for (let i = 0; i < files.length; i++) { const name = `${base}-${i + 1}`; words2(name, cuts[i], cuts[i + 1]); await poster(name, joy >= cuts[i] && joy < cuts[i + 1] ? joy : cuts[i] + 7.5); note(name, cuts[i], cuts[i + 1]); }
+            for (let i = 0; i < files.length; i++) { const name = `${base}-${i + 1}`; words2(name, cuts[i], cuts[i + 1]); await poster(name, joy >= cuts[i] && joy < cuts[i + 1] ? joy : cuts[i] + 10); note(name, cuts[i], cuts[i + 1]); }
             break;
         }
         // The whole film in one file is for sharing by hand; it does not go to the website.

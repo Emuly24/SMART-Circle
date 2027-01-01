@@ -17,6 +17,12 @@ One story explains SMART Circle everywhere: on `/tour`, on `/join`, on empty pag
 - **One chain.** Every scene takes a card that an earlier scene handed on, and the last one leads back to the first. Cards show real things on the site.
 - **Tadala's road.** She is stuck, tells a friend, asks for help in her own words, gets a lesson for exactly that step, tries again, and explains it to her class.
   She looks worried or puzzled, never ashamed, and nobody laughs at her.
+- **Why and who.** The film says early why SMART Circle exists and who it is (`why`, `who`), each chapter starts with something we stand for (`VALUES`), and every film
+  ends with the promise. The words come from the About page and `Identity`. The tour is cut where a chapter starts, so each part that is shared alone says it too.
+- **One person, one voice.** People say only what they would say about themselves. What SMART Circle promises is said by the storyteller, whose voice nobody in the
+  story has, or by somebody whose work it is (`SAYS`). While one speaks, all other mouths stay closed.
+- **Nothing is cut off.** The camera comes only a little closer to a speaker: the screen and the listeners stay whole. Angella's scene does not move at all.
+- **Things are used as in real life.** A phone is turned to the one who holds it, a finger draws, a pen writes on paper that lies on something.
 - **Alumni are helped first.** They guide students only after they have settled in.
 - **Nothing is missing.** A test fails when a point of `Coverage` is shown by no scene.
 - **Nothing the site does not have.** Fingerprint unlock and the phone apps join the story when they exist.
@@ -41,7 +47,7 @@ SITE=https://example.org EXPORT=1 ONLY=40-64 OUT=/tmp/look tools/build_videos.sh
 | What | Where |
 |---|---|
 | The words, who says them (`talk`), and the order | `Scenes.php`, read through `tools/film-script.php` |
-| The people: joints, poses, faces, mouths | `tools/film/rig.js` |
+| The people: joints, hands, poses, each person's own way to stand and to speak (`POSES`, `WAYS`), faces, mouths | `tools/film/rig.js` |
 | Rooms, country, things | `tools/film/places.js` |
 | Who does what in each scene (`DIRECTION`), the camera, words on the picture | `tools/film/film.js` |
 | Voices, and how names are said | `tools/film-voice.py` |
@@ -53,7 +59,7 @@ A new scene needs an entry in `DIRECTION`; a test fails without one. Every pictu
 **Files.** They go to `public/media/`: the film, its words (`.srt`, `.vtt`), a poster, and a small `.json` that says which chapters are in which part. The host
 takes files up to 10 MB, so the tour is cut into parts where a chapter ends; the whole tour in one piece stays in `storage/cache/films/whole/`, for YouTube or
 Facebook. `/tour` and `/join` play the parts they find and offer them for download. Without files the pages play the story themselves, in words.
-The short film is shorter than 90 seconds, so that it fits a WhatsApp status.
+The short film takes about two minutes: longer than one WhatsApp status (90 seconds), which takes it in two parts.
 
 **Voices.** Each person has a voice and the mouth follows it; a scene waits until its sentence is finished. Tell the builder where the voices are:
 `VOICE_MODEL=folder VOICE_PYTHON=python3`. The folder holds `model.onnx` and `voices.npz` of Kokoro-82M (Apache-2.0, free to use and share), and Python needs

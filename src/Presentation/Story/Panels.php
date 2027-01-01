@@ -214,6 +214,31 @@ final class Panels
         return self::page('Still not clear', $row(54, 'sub-chemistry', 'Chemistry', '12 g = ? mol', 1) . $row(122, 'sub-mathematics', 'Mathematics', 'x² − 5x + 6 = 0', 2) . $row(190, 'sub-english', 'English', 'go, went, have …', 3) . self::t(16, 274, 'My list for tonight', 'st-small'), 'st-ink2');
     }
 
+    /** What SMART Circle wants for a student, with a small picture for each. */
+    private static function reasons(): string
+    {
+        $row = static fn (int $y, string $tint, string $picture, string $one, string $two, int $s): string => '<g class="a a' . $s . '"><rect x="14" y="' . $y . '" width="212" height="62" rx="12" class="' . $tint . '"/><g transform="translate(46 ' . ($y + 31) . ')">' . $picture . '</g>' . self::t(82, $y + 27, $one, 'st-big') . self::t(82, $y + 47, $two, 'st-small') . '</g>';
+
+        return self::page('Why we are here', $row(52, 'st-amber-tint', '<circle cx="0" cy="-5" r="14" class="st-amber"/><path class="st-ink" d="M-6 11h12v4h-12ZM-4 17h8v3h-8Z"/>', 'Understand it', 'not only remember it', 1)
+            . $row(122, 'st-green-tint', '<path class="st-wood" d="M-3 2h6v20h-6Z"/><path class="st-greend" d="M0 4q-22 -2 -20 -22q20 0 20 22q0 -22 20 -22q2 20 -20 22Z"/>', 'Use it in life', 'farm, market, clinic', 2)
+            . $row(192, 'st-blue-tint', '<circle cx="-11" cy="-9" r="8" class="st-blue"/><path class="st-blue" d="M-23 17q0 -16 12 -16t12 16Z"/><circle cx="12" cy="-7" r="7" class="st-greend"/><path class="st-greend" d="M2 17q0 -14 10 -14t11 14Z"/>', 'Help others', 'share what you know', 3)
+            . self::t(120, 277, 'School is more than exams', 'st-mid st-b st-go', 4), 'st-greend');
+    }
+
+    /** The circle itself: who belongs to it. */
+    private static function circle(): string
+    {
+        $who = ['Students' => [120, 74, 'st-blue'], 'Guardians' => [190, 126, 'st-amberd'], 'Teachers' => [164, 200, 'st-greend'], 'Schools' => [76, 200, 'st-purple'], 'Volunteers' => [50, 126, 'st-pink']];
+        $out = '<path class="st-stroke-green st-thick st-draw a1" pathLength="1" d="M120 76a70 70 0 1 1 -.1 0"/><circle cx="120" cy="146" r="33" class="st-blue"/><circle cx="120" cy="146" r="19" class="st-paper"/><circle cx="120" cy="146" r="9" class="st-amber"/>';
+        $i = 0;
+        foreach ($who as $name => [$x, $y, $class]) {
+            $i++;
+            $out .= '<g class="a a-pop a' . $i . '"><rect x="' . ($x - 44) . '" y="' . ($y - 14) . '" width="88" height="28" rx="14" class="' . $class . '"/>' . self::t($x, $y + 5, $name, 'st-on st-mid st-b') . '</g>';
+        }
+
+        return self::page('Who we are', $out . self::box(14, 232, 212, 46, 'st-green-tint', self::t(120, 251, 'Form 1 to Form 4', 'st-mid st-b') . self::t(120, 269, 'Free, always', 'st-mid st-b st-go'), 6, 12));
+    }
+
     private static function found(): string
     {
         return self::phone('From my cousin', self::box(40, 54, 160, 96, 'st-blue', '<circle cx="120" cy="88" r="20" class="st-ring"/><circle cx="120" cy="88" r="7" class="st-amber"/>' . self::t(120, 136, 'SMART Circle', 'st-on st-mid st-b'), 1, 12)
@@ -390,10 +415,16 @@ final class Panels
             . self::t(28, 124, '1  Choose a programme', '', 3) . self::t(28, 148, '2  Get the official form', '', 4) . self::t(28, 172, '3  Copy your certificates', '', 4) . self::t(28, 196, '4  Loans board: by the date', '', 5) . '<path class="st-edge" d="M28 212h184"/>' . self::t(28, 234, 'Esau and Tasneem', 'st-b', 5) . self::t(28, 254, 'Checked by Osman', 'st-small', 6));
     }
 
+    /** Angella's road in three pictures: the lamp and the book, the lesson she could replay, the nurse's cap. */
     private static function story(): string
     {
-        return self::page('Angella’s story', self::t(16, 66, 'Where I started', 'st-b', 1) . self::t(16, 84, 'A paraffin lamp, one book', 'st-small', 1) . self::t(16, 114, 'What helped me', 'st-b', 2) . self::t(16, 132, 'Lessons I could replay', 'st-small', 2) . self::t(16, 162, 'Where I am now', 'st-b', 3) . self::t(16, 180, 'First year, nursing', 'st-small', 3)
-            . '<path class="st-stroke-green st-thick st-draw a4" pathLength="1" d="M20 264q40 -4 60 -24t52 -14 82 -26"/><path class="st-amber a a-pop a6" d="M214 180l5 11 12 1 -9 8 3 12 -11 -6 -11 6 3 -12 -9 -8 12 -1Z"/>', 'st-greend');
+        $row = static fn (int $y, string $tint, string $picture, string $one, string $two, int $s): string => '<g class="a a' . $s . '"><rect x="14" y="' . $y . '" width="212" height="70" rx="12" class="' . $tint . '"/><g transform="translate(50 ' . ($y + 35) . ')">' . $picture . '</g>' . self::t(92, $y + 30, $one, 'st-b') . self::t(92, $y + 50, $two, 'st-small') . '</g>';
+
+        return self::page('Angella’s story', '<path class="st-line-path" d="M50 110V234"/>'
+            . $row(50, 'st-amber-tint', '<circle cx="-10" cy="-6" r="19" class="st-halo"/><path class="st-slate" d="M-20 18h20l-3 -8h-14Z"/><path class="st-glass" d="M-17 10q-6 -18 3 -30h8q9 12 3 30Z"/><path class="st-amber" d="M-10 8q-7 -7 0 -19q7 12 0 19Z"/><path class="st-blue" d="M4 8h26v10H4Z"/><path class="st-paper" d="M7 10.5h23v5H7Z"/>', 'Where I started', 'one lamp, one book', 1)
+            . $row(128, 'st-blue-tint', '<rect x="-15" y="-27" width="30" height="54" rx="6" class="st-ink"/><rect x="-11" y="-21" width="22" height="41" rx="2" class="st-paper"/><path class="st-stroke-green" d="M7 -4a8 8 0 1 0 1 6"/><path class="st-greend" d="M11 -9v9h-9ZM-3 -3v8l7 -4Z"/>', 'What helped me', 'lessons to replay', 2)
+            . $row(206, 'st-green-tint', '<path class="st-field" d="M-25 14l-4 -26q29 -16 58 0l-4 26q-25 -8 -50 0Z"/><path class="st-greend" d="M-4 -14h8v6h6v8h-6v6h-8v-6h-6v-8h6Z"/>', 'Where I am now', 'first year, nursing', 3)
+            . '<path class="st-amber a a-pop a4" d="M214 196l5 11 12 1 -9 8 3 12 -11 -6 -11 6 3 -12 -9 -8 12 -1Z"/>', 'st-greend');
     }
 
     private static function share(): string
