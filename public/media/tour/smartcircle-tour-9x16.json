@@ -3,34 +3,35 @@
  "parts": [
   {
    "file": "smartcircle-tour-9x16-1",
-   "seconds": 140,
+   "seconds": 191,
    "chapters": [
-    "stuck",
-    "apply",
-    "again"
+    "who",
+    "stuck"
    ]
   },
   {
    "file": "smartcircle-tour-9x16-2",
-   "seconds": 182,
+   "seconds": 248,
    "chapters": [
-    "first",
-    "help"
+    "apply",
+    "again",
+    "first"
    ]
   },
   {
    "file": "smartcircle-tour-9x16-3",
-   "seconds": 139,
+   "seconds": 208,
    "chapters": [
+    "help",
     "write",
-    "board",
-    "partners"
+    "board"
    ]
   },
   {
    "file": "smartcircle-tour-9x16-4",
-   "seconds": 131,
+   "seconds": 225,
    "chapters": [
+    "partners",
     "practical",
     "head",
     "helped",

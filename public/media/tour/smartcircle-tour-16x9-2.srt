@@ -1,88 +1,116 @@
 1
-00:00:00,750 --> 00:00:06,251
-There was no seat for Tadala this time. Her letter says so kindly, and lists what stays open to her.
+00:00:00,360 --> 00:00:02,211
+Two students apply on one phone.
 
 2
-00:00:06,572 --> 00:00:11,117
-Tadala: The library, the English pages and the playground are yours, admitted or not.
+00:00:02,891 --> 00:00:04,729
+The tutor’s phone rings at once.
 
 3
-00:00:12,936 --> 00:00:17,643
-So Tadala reads the free handouts, learns ten idioms a week and practises on the bus.
+00:00:05,409 --> 00:00:06,611
+Alice is admitted!
 
 4
-00:00:17,962 --> 00:00:20,045
-Tadala: You can start today, without an account.
+00:00:07,609 --> 00:00:09,829
+A rough sketch becomes a true triangle.
 
 5
-00:00:21,865 --> 00:00:29,884
-In the next intake Tadala applies for Form 4, science. A new quiz covers Form 3 and the first Form 4 topics. This time there is a seat.
+00:00:10,510 --> 00:00:12,057
+The board counts the atoms.
 
 6
-00:00:30,204 --> 00:00:32,564
-Osman: “Not this time” never means “never”.
+00:00:12,738 --> 00:00:15,337
+Notes slide in. The lesson never stops.
 
 7
-00:00:34,384 --> 00:00:41,066
-Both type their code, choose a password and put SMART Circle on the home screen. After a break they return to the page where they stopped.
+00:00:16,207 --> 00:00:17,702
+Nobody should be stuck alone.
 
 8
-00:00:41,387 --> 00:00:44,980
-Alice: It works in the browser of any phone. Nothing to buy.
+00:00:19,307 --> 00:00:28,164
+Tadala, in Form 3, works hard every evening. But moles in chemistry, quadratic equations and English tenses will not stay in her head.
 
 9
-00:00:46,800 --> 00:00:54,619
-“Mwadzuka bwanji, Alice?” Her home page greets her and puts first what she uses most. “Why is this here?” explains each card.
+00:00:28,484 --> 00:00:31,657
+Tadala: We read it again and again. Why is it still not clear?
 
 10
-00:00:54,938 --> 00:00:57,404
-Alice: You see the next small step, not a long list.
+00:00:31,977 --> 00:00:35,817
+Being stuck does not mean you are not clever. It is where learning starts.
 
 11
-00:00:59,223 --> 00:01:05,869
-Alice sees Form 1 only; Tadala sees her Form 4 science topics. A topic opens when their own school has taught it.
+00:00:37,637 --> 00:00:44,336
+On the way to school Alice sees that her friend is sad. Somebody has sent Alice a link: free lessons, and tutors who answer.
 
 12
-00:01:06,190 --> 00:01:09,982
-Alice: We support your teacher. We never run ahead of your class.
+00:00:44,656 --> 00:00:48,092
+Alice: You are not alone. Look, here we can ask for help!
 
 13
-00:01:11,801 --> 00:01:18,186
-Alice watches Maupo’s lesson on fractions. At 04:12 she pauses and asks about exactly that moment.
+00:00:48,413 --> 00:00:50,686
+Tadala: Really? Then let us try.
 
 14
-00:01:18,507 --> 00:01:22,735
-Alice: Replay any part as often as you like. Nobody is waiting.
+00:00:51,006 --> 00:00:53,968
+Telling one person that you are stuck is the first step.
 
 15
-00:01:24,555 --> 00:01:30,457
-They practise: subject, lesson, part. Match pairs, play Trio or sprint for the exam, with hints on the way.
+00:00:55,589 --> 00:00:58,375
+Free means free. Your fee is your commitment.
 
 16
-00:01:30,776 --> 00:01:34,637
-Alice: What you got wrong stays on your phone. It is for you alone.
+00:00:59,694 --> 00:01:07,393
+Alice, in Form 1, and Tadala, in Form 3, fill in the form on a shared phone. An email address is a choice, not a must.
 
 17
-00:01:36,457 --> 00:01:44,517
-Alice draws a fraction bar with her finger, and Tadala a long division and a ray diagram. The lines snap clean, and “Insert” puts them into the answer.
+00:01:07,713 --> 00:01:10,543
+Applying is free and takes about 15 minutes.
 
 18
-00:01:44,837 --> 00:01:48,287
-Alice: No printer, no scanner. Your finger is enough.
+00:01:12,364 --> 00:01:20,742
+Alice ticks what her class has covered. Her quiz asks only about Standard 8 and those first Form 1 topics, and no two quizzes are the same.
 
 19
-00:01:50,107 --> 00:01:58,227
-Maupo marks Alice’s mathematics and Taina marks Tadala’s chemistry: “Got it”, “Partly there” or “Not yet”, with what went well and the next step.
+00:01:21,062 --> 00:01:25,488
+Alice: Fractions, yes. We did those. We can try this.
 
 20
-00:01:58,547 --> 00:02:00,958
-Maupo: You will never see a red cross here.
+00:01:25,808 --> 00:01:28,390
+We look for where you are, not for who is best.
 
 21
-00:02:02,778 --> 00:02:09,517
-Alice thinks one answer was right, and asks for a re-check within 7 days. Maupo looks again and explains the decision.
+00:01:30,210 --> 00:01:36,924
+Osman’s phone says “Action needed”. One tap opens both applications. A person reads each one and decides.
 
 22
-00:02:09,837 --> 00:02:13,074
-Maupo: Asking “why?” is part of learning here.
+00:01:37,244 --> 00:01:40,580
+Osman: Two new students. Let us read every word.
+
+23
+00:01:40,900 --> 00:01:44,729
+Osman: Nobody is chosen by a machine, and nobody waits for weeks.
+
+24
+00:01:46,549 --> 00:01:50,542
+Alice is admitted. Her letter brings a setup code for her own account.
+
+25
+00:01:50,862 --> 00:01:53,559
+Alice: Amayi, look! We have a place!
+
+26
+00:01:53,879 --> 00:01:57,354
+With the code you choose your own password. We never ask for it.
+
+27
+00:01:59,174 --> 00:02:04,711
+Amayi gets a message in Chichewa and confirms with two taps. Alice is already learning.
+
+28
+00:02:05,031 --> 00:02:08,016
+Amayi: It is in our own language. Two taps, and it is done.
+
+29
+00:02:08,336 --> 00:02:11,518
+You confirm when you can. Your child is never blocked.
 

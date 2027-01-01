@@ -5,10 +5,12 @@
   prints [{"file": "...", "ms": 1234, "env": [[how far the mouth is open, how round], ... 30 a second]}]
 
 Everyone has a voice of their own; a line without "who" is the narrator. Lines that were spoken before are kept in the out folder.
+A line that a person has recorded (VOICE_RECORDED=folder, filled by film-record.py) is used in place of the computer voice.
 The model folder holds model.onnx and voices.npz of Kokoro-82M (Apache-2.0); see docs/story.md. Needs kokoro-onnx and soundfile.
 """
 import hashlib
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -73,6 +75,9 @@ def main() -> None:
         voice, speed, pitch = VOICES[item.get('who') or '']
         key = hashlib.sha256(json.dumps([item['text'], voice, speed, pitch, SAID, READ], ensure_ascii=False).encode()).hexdigest()[:20]
         file = folder / f'{key}.wav'
+        real = Path(os.environ.get('VOICE_RECORDED', '')) / (hashlib.sha256(json.dumps([item.get('who') or '', item['text']], ensure_ascii=False).encode()).hexdigest()[:20] + '.wav')
+        if real.is_file():
+            file = real
         if not file.exists():
             k = k or Kokoro(str(model / 'model.onnx'), str(model / 'voices.npz'))
             pieces = []

@@ -54,6 +54,7 @@ SITE=https://example.org EXPORT=1 ONLY=40-64 OUT=/tmp/look tools/build_videos.sh
 | Rooms, country, things | `tools/film/places.js` |
 | Who does what in each scene (`DIRECTION`), the camera, words on the picture | `tools/film/film.js` |
 | Voices, and how names are said | `tools/film-voice.py` |
+| Real voices: cuts a recording into lines (`VOICE_RECORDED=folder` uses them; never commit the recordings) | `tools/film-record.py` |
 | Music and effects, made by calculation | `tools/film-sound.py` |
 | Pictures, sound and files put together | `tools/build-videos.mjs` |
 
