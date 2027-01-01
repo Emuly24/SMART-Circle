@@ -88,6 +88,44 @@
         });
     }
 
+    // ----- A form on its way: its button says "Sending…", and a second tap does nothing -----
+    // Heard last (on window), so a question that was answered with No, or a page that sends by itself, is left alone.
+    const sending = new Map();
+    const settle = (form) => {
+        const was = sending.get(form);
+        if (!was) return;
+        sending.delete(form);
+        clearTimeout(was.timer);
+        form.removeAttribute('aria-busy');
+        if (!was.button) return;
+        was.button.classList.remove('is-sending');
+        was.button.removeAttribute('aria-disabled');
+        was.button.style.minWidth = '';
+        if (was.inside) was.button.replaceChildren(...was.inside);
+    };
+    window.addEventListener('submit', (e) => {
+        const form = e.target;
+        const button = e.submitter || form.querySelector('button[type="submit"], button:not([type])');
+        if (e.defaultPrevented || ((button && button.getAttribute('formmethod')) || form.getAttribute('method') || 'get').toLowerCase() !== 'post') return;
+        if (sending.has(form)) { e.preventDefault(); return; }
+        const files = [...form.querySelectorAll('input[type="file"]')].some((f) => f.files.length > 0);
+        // If no new page comes (a file to save, or the sending was stopped), the button is given back.
+        const was = { button, inside: null, timer: setTimeout(() => settle(form), files ? 180000 : 30000) };
+        sending.set(form, was);
+        form.setAttribute('aria-busy', 'true');
+        if (!button) return;
+        // Not "disabled": the browser would leave out which button was pressed.
+        button.setAttribute('aria-disabled', 'true');
+        if (!button.classList.contains('btn')) return;
+        button.style.minWidth = `${button.offsetWidth}px`;
+        was.inside = [...button.childNodes];
+        const plain = button.classList.contains('btn--danger') || form.getAttribute('action') === '/logout';
+        button.textContent = plain ? 'One moment…' : 'Sending…';
+        button.classList.add('is-sending');
+    });
+    // Coming back with the browser's Back button: the form is ready again.
+    window.addEventListener('pageshow', () => [...sending.keys()].forEach(settle));
+
     // ----- Logging out removes lessons saved for offline on this device -----
     document.querySelectorAll('form[action="/logout"]').forEach((form) => {
         form.addEventListener('submit', () => {

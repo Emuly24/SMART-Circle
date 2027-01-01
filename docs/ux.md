@@ -45,3 +45,6 @@ The passage on */philosophy* is the measure for these pages.
 
 Cards lift by 2 px and press in slightly, appear one after another (40 ms, five at most) and glide to a new place. Numbers on a dashboard count
 up once, in half a second. Bars fill once.
+
+A form that is sent says "Sending…" on its button, and a second tap does nothing (`site.js`, every POST form without extra work). The button comes
+back after 30 seconds (3 minutes with a file) or with the browser's Back button. Pages that send by themselves call `preventDefault()` and are left alone.

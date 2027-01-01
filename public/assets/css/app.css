@@ -2263,3 +2263,11 @@ html[data-motion="reduce"]::view-transition-group(*), html[data-motion="reduce"]
 @media (min-width: 640px) { .journey-subjects li { grid-template-columns: 150px minmax(0, 1fr) minmax(0, 1fr); align-items: center; } .journey-subjects .badge { grid-column: auto; } }
 @media print { .corrections__form, .corrections__mine { display: none; } }
 .next-steps + p { margin-top: 14px; }
+
+/* A form on its way */
+.btn.is-sending { cursor: progress; opacity: .85; }
+.btn.is-sending::before { content: ""; flex: 0 0 auto; width: 1em; height: 1em; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; }
+@media (prefers-reduced-motion: no-preference) {
+    :root:not([data-motion="reduce"]) .btn.is-sending::before { animation: sending-turn .8s linear infinite; }
+    @keyframes sending-turn { to { transform: rotate(360deg); } }
+}
