@@ -16,7 +16,7 @@ final class AlumniRepository
     public function promote(int $userId, int $form, string $track, ?int $schoolId): void
     {
         $this->db->run(
-            "UPDATE student_profiles SET form = ?, track = ?, school_id = COALESCE(?, school_id) WHERE user_id = ? AND status = 'active'",
+            "UPDATE student_profiles SET form = ?, track = ?, school_id = COALESCE(?, school_id), class_id = NULL WHERE user_id = ? AND status = 'active'",
             [$form, $track, $schoolId, $userId]
         );
     }
@@ -24,7 +24,7 @@ final class AlumniRepository
     public function graduate(int $userId, int $year): void
     {
         $this->db->transaction(function (Database $db) use ($userId, $year): void {
-            $db->run("UPDATE student_profiles SET status = 'graduated' WHERE user_id = ? AND status = 'active'", [$userId]);
+            $db->run("UPDATE student_profiles SET status = 'graduated', class_id = NULL WHERE user_id = ? AND status = 'active'", [$userId]);
             $db->run("UPDATE users SET role = 'alumni' WHERE id = ? AND role = 'student'", [$userId]);
             $db->run('INSERT IGNORE INTO alumni_profiles (user_id, left_year) VALUES (?, ?)', [$userId, $year]);
         });

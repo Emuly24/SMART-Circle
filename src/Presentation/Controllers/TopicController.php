@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace SmartCircle\Presentation\Controllers;
 
+use SmartCircle\Application\Partners\ClassService;
 use SmartCircle\Application\Playground\PlaygroundService;
 use SmartCircle\Application\Topics\AccessService;
 use SmartCircle\Application\Topics\RequestService;
@@ -27,6 +28,7 @@ final class TopicController
         private readonly View $view,
         private readonly ?AccessService $access = null,
         private readonly ?PlaygroundService $playground = null,
+        private readonly ?ClassService $classes = null,
     ) {
     }
 
@@ -67,6 +69,8 @@ final class TopicController
             'statuses' => RequestService::STATUSES,
             'forms' => $profile === null ? [1, 2, 3, 4] : ($profile['forms'] ?? [(int) $profile['form']]),
             'revision' => $profile['revision'] ?? null,
+            'classInfo' => $profile !== null ? $this->classes?->forStudent($profile) : null,
+            'ownForm' => (int) ($profile['form'] ?? 0),
         ]));
     }
 
@@ -144,6 +148,8 @@ final class TopicController
             'books' => $this->topics->textbookRefs($id, $profile),
             'access' => $access,
             'practice' => $access['open'] && $this->playground?->has($id) === true,
+            'taughtOn' => $access['state'] === 'class' ? $this->classes?->taughtOn((int) $this->context->userId(), $id) : null,
+            'tutorNote' => $access['state'] === 'exception' ? $this->access?->exceptionNote((int) $this->context->userId(), $id) : null,
             'states' => AccessService::STATES,
             'request' => $this->requests->forTopic($id, (int) $this->context->userId()),
             'isStudent' => $this->context->role() === 'student',

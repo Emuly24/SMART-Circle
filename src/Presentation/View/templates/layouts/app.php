@@ -90,6 +90,7 @@ $user = $ctx->user();
                     <a href="/studio/marking" <?= str_starts_with($path ?? '', '/studio/marking') ? 'aria-current="page"' : '' ?>>Marking</a>
                     <a href="/studio/asked" <?= str_starts_with($path ?? '', '/studio/asked') ? 'aria-current="page"' : '' ?>>Questions</a>
                 <?php elseif ($role === 'partner'): ?>
+                    <?php if (!empty($classTicks)): ?><a href="/partner/classes" <?= str_starts_with($path ?? '', '/partner/classes') ? 'aria-current="page"' : '' ?>>My classes</a><?php endif; ?>
                     <a href="/partner/coverage" <?= str_starts_with($path ?? '', '/partner/coverage') ? 'aria-current="page"' : '' ?>>Topics taught</a>
                     <a href="/partner/textbooks" <?= str_starts_with($path ?? '', '/partner/textbooks') ? 'aria-current="page"' : '' ?>>Textbooks</a>
                     <a href="/partner/calendar" <?= str_starts_with($path ?? '', '/partner/calendar') ? 'aria-current="page"' : '' ?>>Calendar</a>

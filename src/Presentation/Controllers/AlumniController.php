@@ -154,7 +154,7 @@ final class AlumniController
     public function applyYearEnd(Request $request): Response
     {
         $choices = (array) ($request->allInput()['s'] ?? []);
-        $r = $this->yearEnd->apply($choices, $this->uid(), $request->ip());
+        $r = $this->yearEnd->apply($choices, $this->uid(), $request->ip(), $request->input('close_classes') === '1');
         if ($r['errors'] !== []) {
             return $this->yearEndPage($r['errors'], $choices, 422);
         }
@@ -170,6 +170,7 @@ final class AlumniController
             'title' => 'End of the school year',
             'students' => $this->yearEnd->students(),
             'schools' => $this->yearEnd->schools(),
+            'oldClasses' => $this->yearEnd->oldClasses(),
             'actions' => YearEndService::ACTIONS,
             'errors' => $errors,
             'old' => $old,

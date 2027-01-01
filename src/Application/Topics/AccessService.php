@@ -15,6 +15,8 @@ use SmartCircle\Support\Subjects;
  * The honesty rule: SMART Circle reinforces what a student's OWN school has taught.
  * A topic (and its lessons, requests and later its exercises) is open to a student when:
  *   - their school reports it taught or being taught                       -> basis "school"
+ *     A tick for their own class (ClassService) goes before the school-wide ticks, both to open
+ *     and to close; where the class says nothing, the school-wide ticks count.
  *   - they report "my class has covered it" and no teacher reports that
  *     subject for their school yet (open at once, checked by the tutor)    -> basis "self"
  *     ... or the tutor confirmed their report                              -> basis "self"
@@ -28,11 +30,13 @@ final class AccessService
 {
     public const STATES = [
         'school' => 'Taught at your school',
+        'class' => 'Covered in your class',
         'self_confirmed' => 'Your class has covered it (confirmed)',
         'self_unverified' => 'Your class has covered it (you told us)',
         'exception' => 'Opened early by the tutor',
         'revision' => 'Open for MANEB revision',
         'class_not_yet' => 'Your class has not reached it yet',
+        'class_closed' => 'Your teacher has not covered it in your class yet',
         'awaiting_check' => 'Waiting for the tutor to check',
         'exception_pending' => 'Early access requested',
         'not_taught' => 'Not taught at your school yet',
@@ -45,11 +49,13 @@ final class AccessService
     /** Short labels for the tutor's screens. */
     public const TUTOR_STATES = [
         'school' => 'Taught at school',
+        'class' => 'Covered in class',
         'self_confirmed' => 'Class covered (confirmed)',
         'self_unverified' => 'Class covered (unchecked)',
         'exception' => 'Opened early',
         'revision' => 'MANEB revision',
         'class_not_yet' => 'Class not there yet',
+        'class_closed' => 'Class not there yet (teacher)',
         'awaiting_check' => 'Needs your check',
         'exception_pending' => 'Asked early',
         'not_taught' => 'Not taught yet',
@@ -65,6 +71,8 @@ final class AccessService
         private readonly CoverageRepository $coverage,
         private readonly NotificationService $notifications,
         private readonly RevisionMode $revision = new RevisionMode(),
+        /** Whether ticks for a single class count (feature partner_topic_ticks). */
+        private readonly bool $classTicks = true,
     ) {
     }
 
@@ -73,9 +81,10 @@ final class AccessService
      * @param array<int, string> $schoolCoverage topic => covered | covering | next
      * @param array<int, array{status: string, review: ?string}> $reports the student's own reports
      * @param array<int, string> $exceptions topic => pending | approved | declined
+     * @param array<int, string> $classCoverage topic => covered | covering | next | not_yet, for the student's own class
      * @return array{open: bool, basis: ?string, state: string}
      */
-    public static function decide(int $topicId, ?int $parentId, array $schoolCoverage, array $reports, array $exceptions, bool $subjectReported): array
+    public static function decide(int $topicId, ?int $parentId, array $schoolCoverage, array $reports, array $exceptions, bool $subjectReported, array $classCoverage = []): array
     {
         $ids = $parentId === null ? [$topicId] : [$topicId, $parentId];
         $first = static function (array $map) use ($ids): mixed {
@@ -98,7 +107,11 @@ final class AccessService
         if ($report !== null && $report['status'] === 'not_yet') {
             return $exception === 'approved' ? $open('exception', 'exception') : $locked('class_not_yet');
         }
-        foreach ($ids as $id) {
+        $class = $first($classCoverage);
+        if (in_array($class, ['covered', 'covering'], true)) {
+            return $open('school', 'class');
+        }
+        foreach ($class === null ? $ids : [] as $id) {
             if (in_array($schoolCoverage[$id] ?? '', ['covered', 'covering'], true)) {
                 return $open('school', 'school');
             }
@@ -120,7 +133,7 @@ final class AccessService
             return $locked('exception_pending');
         }
 
-        return $locked($subjectReported ? 'not_taught' : 'unknown');
+        return $locked($class !== null ? 'class_closed' : ($subjectReported ? 'not_taught' : 'unknown'));
     }
 
     /**
@@ -366,18 +379,47 @@ final class AccessService
 
     /* ---------- Tutor decisions ---------- */
 
-    public function decideException(int $userId, int $topicId, bool $approve, int $tutorId): void
+    public function decideException(int $userId, int $topicId, bool $approve, int $tutorId, string $note = ''): void
     {
+        $note = trim($note) === '' ? null : mb_substr(trim($note), 0, 300);
         $key = [$userId . ':' . $topicId => true];
         $before = array_intersect_key($this->openSet(null, [$topicId]), $key);
-        $this->access->decideException($userId, $topicId, $approve ? 'approved' : 'declined', $tutorId);
+        $this->access->decideException($userId, $topicId, $approve ? 'approved' : 'declined', $tutorId, $note);
         if ($approve) {
             $this->notifyUnlocked($before, array_intersect_key($this->openSet(null, [$topicId]), $key), 'Opened early for you');
         } else {
             $topic = $this->topics->find($topicId);
             $this->notifications->notify([$userId], 'exception_declined', 'Early access declined: ' . ($topic['title'] ?? ''),
-                'It will open when your school teaches it.', '/topics/' . $topicId);
+                $note ?? 'It will open when your school teaches it.', '/topics/' . $topicId);
         }
+    }
+
+    /**
+     * The tutor opens a topic early for one student without being asked. The note is kept and the student sees it.
+     * @return string error ('' when opened)
+     */
+    public function openEarly(int $userId, int $topicId, string $note, int $tutorId): string
+    {
+        $student = $this->access->students($userId)[0] ?? null;
+        $topic = $this->topics->find($topicId);
+        if ($student === null || $topic === null || !in_array($topic['subject'], Subjects::forTrack((string) $student['track']), true)) {
+            return 'Choose a topic this student takes.';
+        }
+        $note = trim($note);
+        if (mb_strlen($note) < 5) {
+            return 'Write a short note for the student that says why it is open early.';
+        }
+        $key = [$userId . ':' . $topicId => true];
+        $before = array_intersect_key($this->openSet(null, [$topicId]), $key);
+        $this->access->grantException($userId, $topicId, mb_substr($note, 0, 300), $tutorId);
+        $this->notifyUnlocked($before, array_intersect_key($this->openSet(null, [$topicId]), $key), 'Opened early for you');
+
+        return '';
+    }
+
+    public function exceptionNote(int $userId, int $topicId): ?string
+    {
+        return $this->access->exceptionNote($userId, $topicId);
     }
 
     /**
@@ -447,6 +489,9 @@ final class AccessService
         $schoolIds = array_values(array_unique(array_filter(array_map(static fn (array $s): int => (int) $s['school_id'], $students))));
         $coverage = $this->access->coverage($schoolIds);
         $reported = $this->access->reportedSubjects($schoolIds);
+        $classIds = $this->classTicks ? array_values(array_unique(array_filter(array_map(static fn (array $s): int => (int) ($s['class_id'] ?? 0), $students)))) : [];
+        $classCoverage = $this->access->classCoverage($classIds);
+        $classSubjects = $this->access->classSubjects($classIds);
         $reports = $this->access->reports($userIds);
         $exceptions = $this->access->exceptions($userIds);
         $subjects = $this->topics->subjectMap();
@@ -459,7 +504,9 @@ final class AccessService
             $cov = $coverage[$school] ?? [];
             $rep = $reports[$uid] ?? [];
             $exc = $exceptions[$uid] ?? [];
-            $subj = $reported[$school] ?? [];
+            $class = $this->classTicks ? (int) ($s['class_id'] ?? 0) : 0;
+            $inClass = $classCoverage[$class] ?? [];
+            $subj = array_merge($reported[$school] ?? [], $classSubjects[$class] ?? []);
             $revisionForms = $this->revision->for((int) $s['form'])['forms'] ?? [];
             $out[$uid] = static fn (int $topicId): array => self::withRevisionFor(self::decide(
                 $topicId,
@@ -467,7 +514,8 @@ final class AccessService
                 $cov,
                 $rep,
                 $exc,
-                in_array($subjects[$topicId] ?? '', $subj, true)
+                in_array($subjects[$topicId] ?? '', $subj, true),
+                $inClass
             ), $forms[$topicId] ?? null, $revisionForms);
         }
 

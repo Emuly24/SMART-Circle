@@ -63,6 +63,12 @@ return [
             'needs'    => 'A domain behind a CDN that obeys Cache-Control, such as the free plan of Cloudflare (needs a domain of your own).',
             'fallback' => 'The site sends the files itself. A device that has one only asks whether it changed.',
         ],
+        'partner_topic_ticks' => [
+            'default'  => true,
+            'what'     => 'Partner teachers add their own classes and tick what each has covered; the topic then opens for that class only.',
+            'needs'    => 'Nothing beyond InfinityFree.',
+            'fallback' => 'Teachers tick for the whole school.',
+        ],
         'practice_generators' => [
             'default'  => true,
             'what'     => '“Try one like it”: new questions of the same kind, with new numbers, hints and steps, made on the student’s device.',

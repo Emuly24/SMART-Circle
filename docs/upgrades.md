@@ -85,6 +85,15 @@ Booklets for students are never shared this way. **Default:** off. **Needs:** a 
 `/library/notes/*/booklet.pdf`. A change to the notes then reaches everybody within a day, or at once when you purge the CDN. Notes taken
 out of the library also stay in the CDN until then, so purge it after taking something out.
 
+## `partner_topic_ticks`
+
+**What:** partner teachers add their classes (*My classes*) and tick what each class has covered, with the day. A tick opens the topic for
+the students of that class only; taking it back needs a reason, closes the topic from then on and is kept in `coverage_log`. What a class
+says goes before the school-wide ticks. Students choose their class once; the tutor can correct it. **Default:** on. **Needs:** nothing
+beyond InfinityFree.
+
+**Fallback:** the school-wide ticks (*Topics taught*) alone decide. Classes and their ticks are kept for the day the flag is on again.
+
 ## `practice_generators`
 
 **What:** “Try one like it” in the practice library and the playground: 65 makers build new questions of the same kind, with new

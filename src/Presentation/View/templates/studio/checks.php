@@ -29,10 +29,13 @@ $total = count($checks['exceptions']) + count($checks['reports']);
                         <p><?= $topic($r, $names) ?> <span class="muted">· Form <?= e($r['topic_form']) ?></span></p>
                         <p><strong><?= e($r['full_name']) ?></strong> <span class="muted">· <?= e($r['school_name'] ?? 'No school') ?></span></p>
                         <blockquote><?= nl2br(e($r['reason'])) ?></blockquote>
-                        <div class="decision__buttons">
-                            <?= $button('/studio/checks/exception', $r, 'approve', 'Open early for this student', 'btn btn--small btn--green') ?>
-                            <?= $button('/studio/checks/exception', $r, 'decline', 'Decline', 'btn btn--small btn--ghost') ?>
-                        </div>
+                        <form method="post" action="/studio/checks/exception" class="form"><?= $csrf->field() ?>
+                            <input type="hidden" name="user_id" value="<?= e($r['user_id']) ?>"><input type="hidden" name="topic_id" value="<?= e($r['topic_id']) ?>">
+                            <label class="field"><span class="field__label">Note to the student <span class="muted">(optional, kept)</span></span><input type="text" name="note" maxlength="300"></label>
+                            <div class="decision__buttons">
+                                <button type="submit" name="decision" value="approve" class="btn btn--small btn--green">Open early for this student</button>
+                                <button type="submit" name="decision" value="decline" class="btn btn--small btn--ghost">Decline</button>
+                            </div></form>
                     </li>
                 <?php endforeach; ?>
             </ul>

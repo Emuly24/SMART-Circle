@@ -3198,11 +3198,83 @@ CREATE TABLE practice_progress (
     CONSTRAINT fk_practice_progress_topic FOREIGN KEY (topic_id) REFERENCES topics (id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- ---------------------------------------------------------------------
+-- Migration 0042_school_classes
+-- ---------------------------------------------------------------------
+-- Classes of a school (for example Form 2 East). A class teacher ticks what the class has covered; school-wide ticks stay.
+
+CREATE TABLE school_classes (
+    id         INT UNSIGNED     NOT NULL AUTO_INCREMENT,
+    school_id  INT UNSIGNED     NOT NULL,
+    form       TINYINT UNSIGNED NOT NULL,
+    name       VARCHAR(30)      NOT NULL COMMENT 'East, A, Blue ...',
+    created_by INT UNSIGNED     NULL,
+    created_at DATETIME         NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    ended_at   DATETIME         NULL COMMENT 'Set when its school year is over; its ticks then count for nobody',
+    PRIMARY KEY (id),
+    KEY idx_school_classes_school (school_id, form, ended_at),
+    CONSTRAINT fk_school_classes_school FOREIGN KEY (school_id) REFERENCES schools (id) ON DELETE CASCADE,
+    CONSTRAINT fk_school_classes_user FOREIGN KEY (created_by) REFERENCES users (id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE class_teachers (
+    class_id   INT UNSIGNED NOT NULL,
+    user_id    INT UNSIGNED NOT NULL,
+    subject    VARCHAR(20)  NOT NULL,
+    created_at DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (class_id, user_id, subject),
+    KEY idx_class_teachers_user (user_id),
+    CONSTRAINT fk_class_teachers_class FOREIGN KEY (class_id) REFERENCES school_classes (id) ON DELETE CASCADE,
+    CONSTRAINT fk_class_teachers_user FOREIGN KEY (user_id) REFERENCES users (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE class_coverage (
+    class_id    INT UNSIGNED NOT NULL,
+    topic_id    INT UNSIGNED NOT NULL,
+    status      VARCHAR(20)  NOT NULL COMMENT 'covered | covering | next | not_yet (taken back: closes the topic for the class)',
+    taught_on   DATE         NULL,
+    reported_by INT UNSIGNED NULL,
+    reported_at DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (class_id, topic_id),
+    KEY idx_class_coverage_topic (topic_id),
+    CONSTRAINT fk_class_coverage_class FOREIGN KEY (class_id) REFERENCES school_classes (id) ON DELETE CASCADE,
+    CONSTRAINT fk_class_coverage_topic FOREIGN KEY (topic_id) REFERENCES topics (id) ON DELETE CASCADE,
+    CONSTRAINT fk_class_coverage_user FOREIGN KEY (reported_by) REFERENCES users (id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Every change to a tick, for a class or the whole school. Never changed or deleted by the site.
+CREATE TABLE coverage_log (
+    id          BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+    school_id   INT UNSIGNED    NOT NULL,
+    class_id    INT UNSIGNED    NULL COMMENT 'NULL = the whole school',
+    topic_id    INT UNSIGNED    NOT NULL,
+    from_status VARCHAR(20)     NULL,
+    to_status   VARCHAR(20)     NULL,
+    taught_on   DATE            NULL,
+    reason      VARCHAR(300)    NULL,
+    user_id     INT UNSIGNED    NULL,
+    created_at  DATETIME        NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (id),
+    KEY idx_coverage_log_school (school_id, id),
+    KEY idx_coverage_log_class (class_id, id),
+    CONSTRAINT fk_coverage_log_school FOREIGN KEY (school_id) REFERENCES schools (id) ON DELETE CASCADE,
+    CONSTRAINT fk_coverage_log_class FOREIGN KEY (class_id) REFERENCES school_classes (id) ON DELETE CASCADE,
+    CONSTRAINT fk_coverage_log_topic FOREIGN KEY (topic_id) REFERENCES topics (id) ON DELETE CASCADE,
+    CONSTRAINT fk_coverage_log_user FOREIGN KEY (user_id) REFERENCES users (id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+ALTER TABLE student_profiles
+    ADD COLUMN class_id INT UNSIGNED NULL COMMENT 'Their class at school; chosen once by the student, changed by the tutor' AFTER school_id,
+    ADD CONSTRAINT fk_student_profiles_class FOREIGN KEY (class_id) REFERENCES school_classes (id) ON DELETE SET NULL;
+
+ALTER TABLE topic_exceptions
+    ADD COLUMN note VARCHAR(300) NULL COMMENT 'The tutor''s note, shown to the student' AFTER reason;
+
 -- Record the migrations above as applied.
 CREATE TABLE IF NOT EXISTS schema_migrations (
     version    VARCHAR(100) NOT NULL PRIMARY KEY,
     applied_at DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures'), ('0032_question_sections'), ('0033_entry_quiz'), ('0034_quiz_drafts'), ('0035_lesson_moments'), ('0036_philosophy_passage'), ('0037_student_drawings'), ('0038_english'), ('0039_writing'), ('0040_booklets'), ('0041_playground');
+INSERT INTO schema_migrations (version) VALUES ('0001_core'), ('0002_lessons'), ('0003_platform'), ('0004_seed'), ('0005_topics'), ('0006_honesty'), ('0007_assessments'), ('0008_identity'), ('0009_notes'), ('0010_calendar_grades'), ('0011_messages'), ('0012_maneb_alumni'), ('0013_team_practice'), ('0014_guardians_profiles'), ('0015_partner_contributions'), ('0016_message_quotes'), ('0017_note_figures'), ('0018_learning'), ('0019_library'), ('0020_reviews'), ('0021_email'), ('0022_engagement'), ('0023_teacher_roles'), ('0024_community'), ('0025_titles'), ('0026_page_views'), ('0027_team_bio'), ('0028_removal_moderation'), ('0029_rate_limits'), ('0030_agriculture'), ('0031_note_pictures'), ('0032_question_sections'), ('0033_entry_quiz'), ('0034_quiz_drafts'), ('0035_lesson_moments'), ('0036_philosophy_passage'), ('0037_student_drawings'), ('0038_english'), ('0039_writing'), ('0040_booklets'), ('0041_playground'), ('0042_school_classes');
 
 SET FOREIGN_KEY_CHECKS = 1;

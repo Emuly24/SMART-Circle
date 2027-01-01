@@ -66,6 +66,19 @@ final class Context
     /** The admin previewing the site as a first-time visitor (signed out), or null. */
     private ?int $visitorPreview = null;
 
+    private ?int $schoolId = null;
+
+    /** The school a partner teacher or head teacher works in. */
+    public function setSchoolId(?int $id): void
+    {
+        $this->schoolId = $id;
+    }
+
+    public function schoolId(): ?int
+    {
+        return $this->schoolId;
+    }
+
     private bool $guestTeacher = false;
 
     /** A partner teacher the tutor has made a guest teacher (records lessons in their subjects). */

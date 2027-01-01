@@ -2026,3 +2026,10 @@ button.writer__tip { cursor: pointer; }
 .checklist__item--needed .checklist__sign { border-color: var(--amber); background: var(--amber-tint); color: var(--amber-text); }
 .booklet-card__details { margin: 0 0 12px; }
 .booklet-card__details summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--link); }
+
+/* ---------- Classes of partner teachers ---------- */
+.class-list { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+.class-card { display: grid; gap: 6px; align-content: start; margin: 0; }
+.class-card h2, .class-card p { margin: 0; }
+.class-card__links { display: flex; flex-wrap: wrap; gap: 8px; }
+.cov-row__day { font: 500 .78rem var(--font-body); color: var(--slate); white-space: nowrap; }

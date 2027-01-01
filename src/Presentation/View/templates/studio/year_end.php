@@ -3,6 +3,7 @@
  * @var list<array<string, mixed>> $students
  * @var list<array<string, mixed>> $schools
  * @var array<string, string> $actions
+ * @var int $oldClasses
  * @var array<int, string> $errors
  * @var array<string, mixed> $old
  */
@@ -42,6 +43,7 @@
                         </li>
                     <?php endforeach; ?>
                 </ul>
+                <?php if (($oldClasses ?? 0) > 0): ?><label class="choice choice--block"><input type="checkbox" name="close_classes" value="1" checked> Close last year’s <?= e($oldClasses) ?> class<?= $oldClasses === 1 ? '' : 'es' ?>, so that old ticks do not open topics for new students. Teachers add their new classes.</label><?php endif; ?>
                 <div class="form-actions form-actions--sticky"><button type="submit" class="btn">Apply for every student</button></div>
             </form>
         <?php endif; ?>

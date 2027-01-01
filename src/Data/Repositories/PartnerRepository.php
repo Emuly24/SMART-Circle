@@ -47,6 +47,13 @@ final class PartnerRepository
         );
     }
 
+    public function schoolOf(int $userId): ?int
+    {
+        $v = $this->db->scalar('SELECT school_id FROM partner_profiles WHERE user_id = ?', [$userId]);
+
+        return $v === null ? null : (int) $v;
+    }
+
     public function setStatus(int $userId, string $status): void
     {
         $this->db->run("UPDATE users SET status = ? WHERE id = ? AND role = 'partner'", [$status, $userId]);

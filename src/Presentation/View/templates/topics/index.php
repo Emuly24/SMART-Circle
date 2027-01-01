@@ -9,6 +9,7 @@
  * @var list<array<string, mixed>> $tree
  * @var bool $isTutor
  * @var array<string, string> $statuses
+ * @var array{options: list<array<string, mixed>>, mine: ?array<string, mixed>}|null $classInfo
  */
 $chip = static function (array $t) use ($statuses): string {
     $html = '';
@@ -35,6 +36,7 @@ $chip = static function (array $t) use ($statuses): string {
         <?php if ($revision !== null): ?>
             <div class="alert alert--info revision-note"><strong>MANEB revision is open.</strong> Every Form <?= e(implode(' and Form ', $revision['forms'])) ?> topic is open to you until the exam ends. <a href="/revision">Your revision plan</a></div>
         <?php endif; ?>
+        <?php if (($classInfo ?? null) !== null): ?><?= $view->partial('class_picker', ['classInfo' => $classInfo, 'form' => $ownForm]) ?><?php endif; ?>
         <?php if (count($forms) > 1): ?>
             <nav class="tabs tabs--small" aria-label="Form">
                 <?php foreach ($forms as $f): ?>

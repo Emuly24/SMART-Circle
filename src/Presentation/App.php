@@ -25,6 +25,10 @@ use SmartCircle\Presentation\Controllers\TeacherRolesController;
 use SmartCircle\Data\Repositories\QuestionSuggestionRepository;
 use SmartCircle\Application\Partners\QuestionSuggestionService;
 use SmartCircle\Presentation\Middleware\RequireGuestTeacher;
+use SmartCircle\Presentation\Middleware\SchoolGuard;
+use SmartCircle\Application\Partners\ClassService;
+use SmartCircle\Data\Repositories\ClassRepository;
+use SmartCircle\Presentation\Controllers\ClassController;
 use SmartCircle\Data\Repositories\GuestRepository;
 use SmartCircle\Application\Partners\GuestTeacherService;
 use SmartCircle\Presentation\Controllers\DrawingController;
@@ -361,6 +365,7 @@ final class App
                     $this->context->setNeedsOnboarding($this->accountSetup($db, $users, $audit)->needsOnboarding((int) $user['id']));
                 }
                 if ($user !== null && $user['role'] === 'partner') {
+                    $this->context->setSchoolId((new PartnerRepository($db))->schoolOf((int) $user['id']));
                     $scope = (new GuestTeacherService(new GuestRepository($db), $this->notifications($db)))->scope((int) $user['id']);
                     if ($scope !== null) {
                         $this->context->setGuestTeacher(true);
@@ -452,6 +457,7 @@ final class App
         $this->formGuard = $formGuard;
         $this->view->share('inkGl', $this->features->on('ink_webgl'));
         $this->view->share('canvasOn', $this->features->on('student_canvas'));
+        $this->view->share('classTicks', $this->features->on('partner_topic_ticks'));
         $this->view->share('guardFields', $formGuard->fields(...));
 
         $pages = new PageController($this->view);
@@ -463,7 +469,9 @@ final class App
         $lessonStorage = new LessonStorage($this->storage(''));
         $revisionMode = new RevisionMode(new CalendarRepository($db));
         $topicService = new TopicService(new TopicRepository($db), new StudentRepository($db), new TextbookRepository($db), $revisionMode);
-        $accessService = new AccessService(new AccessRepository($db), new TopicRepository($db), new CoverageRepository($db), $this->notifications($db), $revisionMode);
+        $accessService = new AccessService(new AccessRepository($db), new TopicRepository($db), new CoverageRepository($db), $this->notifications($db), $revisionMode, $this->features->on('partner_topic_ticks'));
+        $classService = new ClassService(new ClassRepository($db), $topicService, $accessService, $this->notifications($db));
+        $classTicks = $this->features->on('partner_topic_ticks') ? $classService : null;
         $requestService = new RequestService(new TopicRepository($db), new TopicRequestRepository($db), $this->notifications($db), new CoverageRepository($db), $accessService, new AccessRepository($db));
         $lessonService = new LessonService($lessonRepo, $lessonStorage, $topicService, $requestService);
         $uploadService = new UploadService(
@@ -489,7 +497,7 @@ final class App
             new TopicRepository($db), $this->notifications($db), $this->storage('')), $progressService, $topicService, $this->context, $this->session, $this->view);
         $lessonReviewCtl = new LessonReviewController($lessonReviews, $lessonService, $this->context, $this->session, $this->view, $watchService);
         $playground = new PlaygroundService(new PlaygroundRepository($db), $topicService, $accessService, dirname(__DIR__, 2) . '/database/practice');
-        $topicsCtl = new TopicController($topicService, $requestService, $this->context, $this->session, $this->view, $accessService, $playground);
+        $topicsCtl = new TopicController($topicService, $requestService, $this->context, $this->session, $this->view, $accessService, $playground, $classTicks);
         $studioTopics = new StudioTopicController($topicService, $requestService, $this->session, $this->view, $this->context, $discussionService);
         $notificationsCtl = new NotificationController($this->notifications($db), $this->context, $this->session, $this->view);
         $uploads = new UploadController($uploadService, $this->context);
@@ -528,7 +536,7 @@ final class App
         $overviewService = new StudentOverviewService(new OverviewRepository($db), $gradeService, $calendarService, new EnglishRepository($db), new PlaygroundRepository($db));
         $messagesCtl = new MessageController($messageService, $this->context, $this->session, $this->view);
         $supportCtl = new SupportController($supportService, $overviewService, $this->context, $this->session, $this->view);
-        $studentsCtl = new StudentsController($overviewService, $this->context, $this->session, $this->view);
+        $studentsCtl = new StudentsController($overviewService, $this->context, $this->session, $this->view, $topicService, $classTicks);
         $studentRepo = new StudentRepository($db);
         $studentForm = static function (int $userId) use ($studentRepo): ?int {
             $p = $studentRepo->profile($userId);
@@ -538,7 +546,7 @@ final class App
         $manebCtl = new ManebController(new ManebService(new ManebRepository($db), $studentRepo, $accessService, $this->notifications($db)),
             $studentRepo->profile(...), $this->context, $this->session, $this->view);
         $alumniService = new AlumniService(new AlumniRepository($db), new CommunityRepository($db), $this->notifications($db));
-        $alumniCtl = new AlumniController($alumniService, new YearEndService(new AlumniRepository($db), $this->notifications($db), $audit),
+        $alumniCtl = new AlumniController($alumniService, new YearEndService(new AlumniRepository($db), $this->notifications($db), $audit, $classTicks),
             $studentForm, $this->context, $this->session, $this->view);
         $officeIds = static function (string $audience) use ($accessService, $messageService): array {
             if ($audience === 'alumni') {
@@ -616,7 +624,8 @@ final class App
         $honesty = new HonestyController($accessService, $schoolService, $this->context, $this->session, $this->view);
         $partnersCtl = new PartnerController($partnerService, $schoolService, $this->context, $this->session, $this->view,
             new ContributionCertificateService(new ContributionStatsRepository($db), new PartnerRepository($db), $documentService, $this->notifications($db)));
-        $schoolsCtl = new SchoolController($schoolService, $partnerService, $this->context, $this->session, $this->view);
+        $schoolsCtl = new SchoolController($schoolService, $partnerService, $this->context, $this->session, $this->view, $classTicks);
+        $classCtl = new ClassController($classService, $partnerService, $topicService, $accessService, $this->context, $this->session, $this->view);
         $partner = new RequireRole($this->context, $this->returnTo, ['partner']);
         $dashboard = new DashboardController($this->context, $this->view, $installer, $this->session, static function (int $userId) use ($partnerService, $schoolService): ?array {
             $p = $partnerService->find($userId);
@@ -727,6 +736,21 @@ final class App
         $r->get('/partner/coverage', $schoolsCtl->coverage(...), [$partner]);
         $r->post('/partner/coverage', $schoolsCtl->saveCoverage(...), [$csrf, $partner]);
         $r->post('/partner/coverage/checked', $schoolsCtl->markChecked(...), [$csrf, $partner]);
+        if ($classTicks !== null) {
+            $inSchool = new SchoolGuard($this->context);
+            $ownClass = new SchoolGuard($this->context, $classService->schoolOf(...), 'class');
+            $r->get('/partner/classes', $classCtl->index(...), [$partner, $inSchool]);
+            $r->post('/partner/classes', $classCtl->add(...), [$csrf, $partner, $inSchool]);
+            $r->get('/partner/classes/{class}', $classCtl->show(...), [$partner, $ownClass]);
+            $r->post('/partner/classes/{class}', $classCtl->save(...), [$csrf, $partner, $ownClass]);
+            $r->post('/partner/classes/{class}/leave', $classCtl->leave(...), [$csrf, $partner, $ownClass]);
+            $r->get('/studio/classes/{class}', $classCtl->show(...), [$tutor]);
+            $r->post('/studio/classes/{class}', $classCtl->save(...), [$csrf, $tutor]);
+            $r->post('/studio/classes/{class}/end', $classCtl->end(...), [$csrf, $tutor]);
+            $r->post('/studio/students/{id}/class', $classCtl->place(...), [$csrf, $tutor]);
+            $r->post('/my-class', $classCtl->choose(...), [$csrf, $student, $onboarded]);
+        }
+        $r->post('/studio/students/{id}/open-early', $classCtl->openEarly(...), [$csrf, $tutor]);
         $r->get('/partner/textbooks', $schoolsCtl->textbooks(...), [$partner]);
         $r->post('/partner/textbooks', $schoolsCtl->addTextbook(...), [$csrf, $partner]);
         $r->get('/partner/textbooks/{book}', $schoolsCtl->refs(...), [$partner]);
