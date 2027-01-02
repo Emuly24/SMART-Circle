@@ -1,6 +1,6 @@
 Title: Genetics: why we look like our parents
 Topic: Genetics
-Summary: Genes, chromosomes and alleles, how to draw a genetic cross, sickle cell and sex, and how variation helps life.
+Summary: Why you have your mother's nose and your father's feet. We open the cookbook of life, learn a few words with the help of pea plants, draw crosses step by step, and use them to understand sickle cell and why a mother is never to blame for having girls.
 Objectives:
 - Explain gene, chromosome, allele, dominant and recessive
 - Draw a cross with one pair of alleles
@@ -8,109 +8,179 @@ Objectives:
 - Explain how sex and sickle cell are inherited
 - Describe variation and mutation
 ===
-# 1. Genes and chromosomes
-Children look a little like their parents. The instructions for a body pass from parents to children. This is **heredity**. **Genetics** is the study of it.
+# Why this matters to you
+"You have your grandmother's eyes!" Perhaps somebody has said this to you. But how did her eyes get into *your* face? She never gave you anything of them. And why does your brother have them not?
 
-- The instructions are in the **nucleus** of each cell.
-- They are on long threads called **chromosomes**.
-- A **gene** is a short piece of a chromosome. It is the instruction for one thing, for example blood group.
-- Chromosomes are made of **DNA**.
+Now a sadder story. In one village a husband sends his wife away, because she has "only" given him daughters. Four girls, no boy. Everybody says it is her fault. **Is it?** After section 5 you will know the answer, and you can prove it with a pencil and a small square.
 
-People have **46** chromosomes in each body cell: **23 pairs**. One of each pair comes from the mother and one from the father. Egg and sperm cells have only **23**.
-= 23 (egg) + 23 (sperm) = 46 (child)
+And one more. Two healthy parents have a child who is always in pain, pale, often in hospital: **sickle cell disease**. The neighbours whisper about witchcraft. There is no witchcraft in it. There is a letter that was hidden in both parents.
 
-> Key idea: Think of a cookbook. The book is the nucleus, the chapters are the chromosomes, and each recipe is a gene.
+Genetics takes away blame and fear, and puts knowledge in their place. It also brings better maize and better goats. And in the MSCE the genetic cross is a question where you can get *all* the marks, because it is always done in the same way.
+[picture: gen-family | The same nose, the same eyes, and still nobody is quite the same. | A mother, a father and three children; small marks show which features came from whom: colour of shirt trim, size, hair]
+# Before we start
+## What is this topic about?
+> Imagine: a thick **cookbook** with 46 chapters. In it stands everything: how to make an eye, a nose, a fingernail. In each of your cells lies a copy of the whole book. You got **23 chapters from your mother and 23 from your father**. So for each dish you have *two* recipes, one from each. They may be the same, or a little different. Which one is cooked? That is the question of this topic.
 
-> Real life: Farmers use genetics when they keep the seed of the best plants or choose the best bull. The good qualities can pass to the next generation.
+## What you need from before
+- The **nucleus** is the office of the cell. Here lie the plans.
+- A new life begins when a **sperm** cell and an **egg** cell join.
+- Chance: one of four is frac{1}{4}, or 25%.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+These words look hard, and there are many. Do not learn them now. We will meet them one after the other.
+
+| Word | What it means, simply |
+| gene | one recipe in the book |
+| chromosome | one chapter: a long thread with many genes |
+| allele | one form of a recipe: "tall" or "short" |
+| dominant | the allele that always shows itself |
+| recessive | the quiet allele that shows only if it is alone with its like |
+| genotype | the letters: TT, Tt, tt |
+| phenotype | what you see: tall, short |
+| mutation | a printing mistake in the book |
+# 1. The cookbook in each cell
+Let us go in, from big to small:
 [picture: genes-chromosome | From the cell to the gene. | A cell with a nucleus, a pair of chromosomes taken out of it, and a piece of one chromosome marked as a gene made of DNA]
+1. Here is a **cell**. In it is the **nucleus**.
+2. In the nucleus lie long threads: the **chromosomes**.
+3. A small piece of a thread is a **gene**: the instruction for *one* thing, for example your blood group.
+4. The thread is made of a material called **DNA**.
+
+People have **46** chromosomes. They come in **23 pairs**. In each pair one is from the mother and one from the father.
+
+But wait. If the mother gave 46 and the father 46, the child would have 92! And the grandchild 184! So egg and sperm are special cells. They carry only **one half**:
+= 23 (egg) + 23 (sperm) = 46 (child)
+[picture: gen-half | Half from the mother, half from the father: a full book again. | An egg cell with 23 and a sperm cell with 23 join to one cell with 46]
+Which half? That is pure chance, each time new. So you and your brother got different halves. That is why he does not have your grandmother's eyes.
+
+> Real life: Farmers have used this for thousands of years without knowing the word. They kept the seed of the best plants and chose the best bull.
+
+> Stop and think: a goat has 60 chromosomes in each body cell. How many are in a sperm cell of a billy goat?
+Answer: Half: 30. With 30 from the egg there are 60 again.
 [exercise]
 Q: How many chromosomes are in a human egg cell?
 A: 23
-Why: An egg has half of 46. The other half comes from the sperm.
+Why: Half of 46. The sperm brings the other half.
 
 Q: What is a gene?
 a) a whole cell
 b) a piece of a chromosome that carries one instruction
 c) a kind of food
 A: b
-Why: One chromosome has very many genes.
+Why: One recipe in the book.
 
 Q: Where are the chromosomes?
 a) in the nucleus
 b) in the cell wall
 c) in the plasma of blood
 A: a
-Why: The nucleus controls the cell with its genes.
+Why: The nucleus is the office with the plans.
+
+Q: How many chromosomes are in a human body cell?
+A: 46
+Why: 23 pairs: 23 × 2 = 46.
 [/exercise]
-# 2. The words you need
-Genes come in different forms called **alleles**. For each gene you have two alleles, one from each parent.
+# 2. Two recipes, and only one is heard
+Over 150 years ago a monk called Gregor Mendel grew peas in the garden of his monastery. He crossed **tall** plants with **short** ones. What would you expect? Middle ones? He got **only tall** ones! The short ones had gone.
 
-| Word | Meaning | Example |
-| Dominant | shows even if there is only one; capital letter | T (tall) |
-| Recessive | shows only if there are two; small letter | t (short) |
-| Genotype | the alleles that you have | TT, Tt or tt |
-| Phenotype | what you can see | tall or short |
-| Homozygous | two equal alleles | TT or tt |
-| Heterozygous | two different alleles | Tt |
+Then he let these tall plants have young ones among themselves. And suddenly the **short** ones were back: one of four.
 
-> Example: In pea plants, tall (T) is dominant over short (t).
-| Genotype | Phenotype |
+Where had "short" been in the meantime? It had been there all the time. It had been **quiet**.
+
+> Imagine: two people in one room. One speaks with a loud voice, the other whispers. You stand outside. What do you hear? Only the loud one. But the quiet one is there too! Only when **two quiet** ones are in the room do you hear the whispering.
+
+So it is with the two recipes for one thing. The forms of a gene are called **alleles**.
+- The loud one is **dominant**. We write it with a **CAPITAL** letter: T (tall).
+- The quiet one is **recessive**. We write it with the **same small** letter: t (short).
+[picture: gen-loud | One loud voice is enough. The quiet one is heard only when two are together. | Three houses: TT with two loud voices, tall; Tt with one loud and one quiet voice, tall; tt with two quiet voices, short]
+Each plant has **two** letters. There are only three possibilities:
+
+| Letters (genotype) | What you see (phenotype) |
 | TT | tall |
-| Tt | **tall** (one T is enough) |
+| Tt | **tall** (one loud voice is enough) |
 | tt | short |
 
-> Remember: **Ge**notype = **ge**nes. **Ph**enotype = what you see, like a **ph**oto.
+Now the four words that everybody fears. Look how easy they are:
+- **Genotype:** the **gen**es, the letters.
+- **Phenotype:** what you see, as on a **ph**oto.
+- **Homozygous:** *homo* = same. Two equal letters: TT or tt.
+- **Heterozygous:** *hetero* = different. Two different letters: Tt.
 
-> Careful: Dominant does not mean better or more common. It only means that it shows.
+> Careful: Dominant does **not** mean better, stronger or more common. It only means: it is heard. Some dominant alleles are harmful and rare.
+
+> Stop and think: a plant is tall. Can you say for sure which letters it has?
+Answer: No! It can be TT or Tt. From outside you cannot see it. But a *short* plant is surely tt.
 [exercise]
 Q: T is tall and t is short. What does a plant with Tt look like?
 a) tall
 b) short
 c) in the middle
 A: a
-Why: One dominant allele is enough.
+Why: One loud voice is enough.
 
 Q: Which genotype is homozygous recessive?
 a) TT
 b) Tt
 c) tt
 A: c
-Why: Homozygous means two equal alleles. Small letters are recessive.
+Why: Two equal letters, and small ones.
 
 Q: What is a phenotype?
 a) the alleles of a living thing
 b) what you can see or measure
 c) a pair of chromosomes
 A: b
-Why: The genotype is the letters. The phenotype is how it looks.
+Why: Ph as in photo.
+
+Q: Fill in the gap. A living thing with two different alleles, like Tt, is called ___.
+A: heterozygous
+Why: Hetero means different.
 [/exercise]
-# 3. Drawing a cross
-A **cross** shows which children two parents can have. Use a square with four boxes (a **Punnett square**).
+# 3. Drawing a cross, step by step
+Two tall plants, both **Tt**. What will their children look like? We do not guess. We draw a square with four boxes (a **Punnett square**).
 
-> Example: Two tall pea plants, both **Tt**, are crossed.
+> Think of: two people who each hold two cards, T and t. Each throws **one** card on the table without looking. Which pairs can lie there? The square shows all of them.
 
-**Step 1.** Write the parents: Tt and Tt.
-**Step 2.** Each parent gives **one** allele: T or t.
-**Step 3.** Put one parent on top and the other at the side. Fill the boxes.
+**Step 1. Write down the parents.** Tt × Tt.
 
-| | T | t |
-| T | TT | Tt |
-| t | Tt | tt |
+**Step 2. What can each one give?** One letter: T or t.
 
-**Step 4.** Count.
-- Genotypes: 1 TT, 2 Tt, 1 tt
-- Phenotypes: **3 tall, 1 short**
-= ratio = 3 : 1
+**Step 3. Draw the square.** One parent on top, one at the side.
+
+| | **T** | **t** |
+| **T** | | |
+| **t** | | |
+
+**Step 4. Fill each box:** the letter from above and the letter from the side. Capital first.
+
+| | **T** | **t** |
+| **T** | TT | Tt |
+| **t** | Tt | tt |
+[picture: punnett-square | Fill each box with one letter from the top and one from the side. | A square with T and t of one parent on top and T and t of the other at the side; the boxes show TT, Tt, Tt and tt, three tall plants and one short plant]
+**Step 5. Count.**
+- Letters: 1 TT, 2 Tt, 1 tt.
+- To look at: TT, Tt, Tt are tall: **3**. tt is short: **1**.
+= tall : short = 3 : 1
 = chance of short = frac{1}{4} = 25%
 
-> Careful: 3 : 1 is a **chance**. It does not promise that one of every four is short. If you throw a coin twice, you do not always get one head.
+There it is, Mendel's one of four!
 
-## Another cross: Tt with tt
-| | t | t |
-| T | Tt | Tt |
-| t | tt | tt |
-Half are tall and half are short: 1 : 1.
-[picture: punnett-square | Fill each box with one letter from the top and one from the side. | A square with T and t of one parent on top and T and t of the other at the side; the boxes show TT, Tt, Tt and tt, three tall plants and one short plant]
+**Step 6. Answer in words.** "We expect three tall plants for each short one."
+
+> Careful: 3 : 1 is a **chance**, not a promise. Throw a coin twice. Do you always get one head and one tail? No. But throw it a hundred times, and it will be near fifty.
+
+## Another one: Tt × tt
+| | **t** | **t** |
+| **T** | Tt | Tt |
+| **t** | tt | tt |
+
+Two tall, two short: 1 : 1, half and half.
+
+> Stop and think: TT × tt. Draw the square yourself. What do the children look like?
+Answer: Each box is Tt. All are tall. And each one carries a quiet t. That was Mendel's first surprise.
 [exercise]
 Q: Two Tt plants are crossed. What percentage of the young plants is expected to be short?
 A: 25%
@@ -121,132 +191,243 @@ a) short
 b) tall
 c) half tall and half short
 A: b
-Why: All of them are Tt, and one T is enough.
+Why: All of them are Tt.
 
 Q: Tt is crossed with tt and gives 80 young plants. About how many are expected to be short?
 A: 40
-Why: Half of them are tt. Half of 80 is 40.
+Why: Half of them are tt: 80 ÷ 2 = 40.
+
+Q: What does one parent put into each box?
+a) both of its letters
+b) one of its letters
+c) no letter
+A: b
+Why: The child gets one from each parent.
 [/exercise]
-# 4. Boy or girl? Sickle cell
-## Sex
-One pair of chromosomes decides the sex: **XX** is a girl, **XY** is a boy.
-
-| | X | Y |
-| X | XX girl | XY boy |
-| X | XX girl | XY boy |
-
-The mother always gives X. The father gives X or Y. So **the sperm decides**, and the chance is **one half** each time.
-
-> Real life: In some families the mother is blamed when there are only girls. This is wrong. It depends on the sperm, and it is only chance. Nobody is to blame.
-
-## Sickle cell disease
-Here the red blood cells are bent like a sickle. They block small vessels, cause pain and carry less oxygen. The allele is recessive: a person is ill only with **two** of them.
-
-| Genotype | The person |
-| HbA HbA | healthy |
-| HbA HbS | a **carrier**: usually healthy, and less likely to get bad malaria |
-| HbS HbS | has sickle cell disease |
-
-If both parents are carriers, each child has a chance of frac{1}{4} of having the disease.
-
-> Tip: A blood test at a hospital can tell people if they are carriers.
+# 4. The hidden letter: sickle cell
+Normal red blood cells are round and soft. They slip through the finest pipes. In **sickle cell disease** they are bent and stiff, like a sickle for cutting grass.
 [picture: sickle-cells | Normal red cells pass easily. Sickle cells get stuck. | Left: round red cells flow through a vessel. Right: bent sickle cells block a narrow vessel]
+They get stuck. Behind them nothing moves. That hurts terribly. They also break early, so there are too few of them, and the person is pale and tired.
+
+The sickle allele is a **quiet** one. We write A for the normal one and S for the sickle one.
+
+| Letters | The person |
+| AA | healthy |
+| AS | healthy; but carries the quiet letter: a **carrier** |
+| SS | has sickle cell disease |
+
+Most carriers **do not know it**! Now two carriers marry. Draw the square:
+
+| | **A** | **S** |
+| **A** | AA | AS |
+| **S** | AS | SS |
+
+One of four: SS. For **each** child the chance is **25%**. Not because of a curse. Not because of guilt. Two quiet letters met.
+
+> Real life: AS has a strange good side. The malaria parasite does not like these blood cells. Carriers get bad malaria much less often. That is why this letter is common just where there is much malaria, as in Malawi.
+
+> Tip: A simple blood test at a hospital shows if you are a carrier. Couples can ask for it *before* they have children, and decide with knowledge.
+
+> Stop and think: one parent is AS, the other AA. Can a child have the disease?
+Answer: No. Draw it: AA, AA, AS, AS. Half of the children can be carriers, but for SS there must be an S from **both** sides.
 [exercise]
-Q: Which parent's cell decides the sex of the child?
+Q: Both parents are carriers of sickle cell. What is the chance, in per cent, that a child has the disease?
+A: 25%
+Why: One box of four is SS.
+
+Q: Two carriers have a child. What is the chance, in per cent, that the child is also a carrier?
+A: 50%
+Why: Two boxes of four are AS.
+
+Q: What is a carrier?
+a) a person who carries the allele but is not ill
+b) a person who passes the illness on by coughing
+c) a person with malaria
+A: a
+Why: The quiet letter is there, but the loud one is heard.
+[/exercise]
+# 5. Boy or girl? Who decides?
+> Imagine: two people throw coins. One coin has a head on **both** sides. The other has a head and a tail. Who decides if a tail comes up? Only the person with the second coin, and even that person cannot choose.
+
+One of the 23 pairs decides the sex. It has two kinds of chromosome: a big **X** and a small **Y**.
+- **XX:** a girl.
+- **XY:** a boy.
+
+What can the mother give? She has X and X. So she gives **always X**. She has no choice.
+
+What can the father give? He has X and Y. So he gives X **or** Y.
+[picture: gen-xy | Every egg carries X. The sperm carries X or Y. So the sperm decides. | An egg marked X in the middle; a sperm marked X leads to a girl XX, a sperm marked Y leads to a boy XY, each one half]
+| | **X** (father) | **Y** (father) |
+| **X** (mother) | XX girl | XY boy |
+| **X** (mother) | XX girl | XY boy |
+
+Half and half. And *who* brings the difference? The **sperm of the father**.
+
+So think back to the village and the mother of four girls. She has given an X each time, as every mother does. And the father? He cannot choose either. It is chance: which of millions of sperm arrives first.
+
+> Key idea: The sperm decides, and chance decides which sperm. **Nobody is to blame.**
+
+> Careful: "They have four girls, so now a boy *must* come!" No. Each time the chance is one half again. The coin does not remember.
+
+> Stop and think: a couple has five boys. What is the chance that the sixth child is a girl?
+Answer: One half. Exactly as at the first child.
+[exercise]
+Q: Which cell decides the sex of the child?
 a) the mother's egg
 b) both in the same way
 c) the father's sperm
 A: c
-Why: Every egg has X. A sperm has X or Y.
+Why: Each egg has X. A sperm has X or Y.
 
 Q: A couple has three girls. What is the chance that the next child is a boy?
 a) one half
 b) nearly certain
 c) one quarter
 A: a
-Why: Each time is new. The chance does not remember the earlier children.
+Why: Each time is new. The coin does not remember.
 
-Q: Both parents are carriers of sickle cell. What is the chance, in per cent, that a child has the disease?
-A: 25%
-Why: One box of four is HbS HbS.
+Q: What is the chance, in per cent, of a girl each time?
+A: 50
+Why: Two boxes of four are XX.
 [/exercise]
-# 5. Variation and mutation
-**Variation** means the differences between living things of the same kind.
-
-| Continuous | Discontinuous |
-| all values between two ends | only a few clear groups |
-| height, mass | blood group, sickle cell |
-| genes **and** surroundings | genes only |
-| drawn as a smooth curve | drawn as separate bars |
-
-> Example: Two maize plants have the same genes. One gets fertiliser and grows taller. This difference comes from the **surroundings**.
-
-A **mutation** is a sudden change in a gene or a chromosome. Radiation and some chemicals make it more likely. Some are harmful, many do nothing, and a few help.
-
-**Why variation matters:** when there is a new disease or a drought, some individuals can survive and have young ones. This is **natural selection**.
-
-> Real life: Some mosquitoes are not killed by common sprays. They survive and have young ones that also survive. So people must change the spray from time to time.
+# 6. All a little different: variation and mutation
+Look around in your class. Nobody is the same as another. This is **variation**. There are two kinds.
 [picture: variation-graphs | Height makes a smooth curve. Blood group makes separate bars. | Left: a bell-shaped curve of height. Right: four separate bars for blood groups A, B, AB and O]
+- **Continuous:** all steps between small and big. Example: height. Let the class stand in a line by height: it is like a ramp. **Genes and surroundings** both work on it: food, water, illness.
+- **Discontinuous:** only a few clear groups, nothing in between. Example: blood group. You have A, B, AB or O, never "a bit of A". Only the **genes** decide.
+
+> Example: Two maize plants from the same cob. One gets manure, the other stands on bare sand. One is two metres high, the other one metre. The recipe was nearly the same. The *kitchen* was different.
+
+## Mistakes in the book
+Each time a cell divides, the whole book must be copied. Sometimes there is a printing mistake: a **mutation**.
+- Most do nothing.
+- Some do harm.
+- A few are a gift.
+
+Radiation, tobacco smoke and some chemicals make more mistakes.
+
+## Why it is good that we are different
+> Imagine: a field with a thousand plants that are all exactly the same. A new illness comes. If it can kill one, it can kill **all**. Now a field with a thousand plants that are all a little different. The same illness comes. Nine hundred die. But a hundred have, by chance, a letter that protects them. They have young ones, and the young ones have the letter too. Next year the field is green again.
+
+This is called **natural selection**. The illness did not make the plants strong. It only left over those who already were.
+
+> Real life: Some mosquitoes do not die from the usual spray. Once there was perhaps one in a million. All others died, and this one had thousands of young. So the spray must be changed from time to time.
+
+> Stop and think: does a mosquito become strong *because* it was sprayed?
+Answer: No. It had the letter before, by chance. The spray only killed the others.
 [exercise]
 Q: Which one is continuous variation?
 a) blood group
 b) height
 c) being a boy or a girl
 A: b
-Why: People can have any height between the shortest and the tallest.
+Why: All steps between small and tall exist.
 
 Q: What is a mutation?
 a) a sudden change in a gene or chromosome
 b) a kind of cross
 c) a pair of alleles
 A: a
-Why: It is a change in the instructions of the cell.
+Why: A printing mistake in the book.
 
 Q: Why is variation useful for a species?
 a) It makes all plants equal
 b) It stops all diseases
 c) Some can survive when conditions change
 A: c
-Why: If all were the same, one disease could kill all of them.
+Why: If all were the same, one illness could kill all.
 [/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| dominant = better | dominant = it **shows** | some are harmful |
+| a tall plant is TT | TT **or Tt** | the t is hidden |
+| T for tall, s for short | **T and t** | one letter for one gene |
+| 3 : 1 means exactly three of four | it is a **chance** | the coin does not promise |
+| the mother decides the sex | the **sperm** does, by chance | she gives always X |
+| after three girls a boy must come | one half, each time | the coin has no memory |
+| both parents healthy, so the child is too | they may be **carriers** | the quiet letter |
+# Where you will meet it
+- **Before marriage:** a test for sickle cell.
+- **When blood is given:** the blood group must fit, and it comes from your parents.
+- **On the farm:** hybrid seed is a cross of two chosen parents. Its young ones are mixed again, so buy new seed.
+- **In court:** DNA can show who was there, and who is the father.
+- **At the clinic:** why each antibiotic must be taken to the end: else the strongest germs are left over.
 # In short
-- Genes are on chromosomes, in the nucleus. People have 23 pairs.
-- Dominant shows with one allele. Recessive needs two.
-- Genotype: letters. Phenotype: what you see.
-- Tt × Tt gives 3 : 1. Tt × tt gives 1 : 1.
-- XX girl, XY boy. The sperm decides.
+- Book = chromosomes (46, in 23 pairs). Recipe = gene. Form of the recipe = allele.
+- Capital: dominant, it shows with one. Small: recessive, it needs two.
+- Genotype: letters. Phenotype: photo.
+- Cross: parents, what each can give, square, fill, count, words.
+- Tt × Tt: 3 : 1. Tt × tt: 1 : 1. TT × tt: all tall.
+- XX girl, XY boy: the sperm decides, by chance.
 - Variation helps life to go on.
-[end exercise]
-Q: How many chromosomes are in a human body cell?
-A: 46
-Why: There are 23 pairs: 23 × 2 = 46.
 
+Now draw the XX and XY square for somebody at home, and explain why no mother is to blame.
+[end exercise]
 Q: Black hair (B) in goats is dominant over brown (b). Which genotype gives brown hair?
 a) BB
 b) Bb
 c) bb
 A: c
-Why: A recessive colour shows only when there are two small letters.
+Why: The quiet letter shows only when there are two.
 
 Q: Two Bb goats are mated. What is the expected ratio of black to brown?
 a) 3 : 1
 b) 1 : 1
 c) 1 : 3
 A: a
-Why: BB, Bb and Bb are black. Only bb is brown.
+Why: BB, Bb, Bb are black, only bb is brown.
 
-Q: Two carriers of sickle cell have a child. What is the chance, in per cent, that the child is also a carrier?
-A: 50%
-Why: Two boxes of four are HbA HbS.
-
-Q: Fill in the gap. A living thing with two different alleles, like Tt, is called ___.
-A: heterozygous
-Why: Hetero means different. Homo means the same.
+Q: Two Bb goats have 12 young ones in some years. About how many are expected to be brown?
+A: 3
+Why: One of four: 12 ÷ 4 = 3.
 
 Q: Two short plants (tt) are crossed. What can their young plants look like?
 a) some tall
 b) only short
 c) only tall
 A: b
-Why: There is no T to give, so all of them are tt.
+Why: There is no T to give.
+
+Q: Which word means "two equal alleles"?
+a) heterozygous
+b) dominant
+c) homozygous
+A: c
+Why: Homo means same.
+
+Q: A short pea plant has two tall parents. What are the letters of the parents?
+a) Tt and Tt
+b) TT and TT
+c) TT and Tt
+A: a
+Why: The child is tt, so each parent gave a t. But they are tall, so each has a T too.
+
+Q: A cell of a maize plant has 20 chromosomes. How many are in its egg cell?
+A: 10
+Why: Egg and sperm carry one half.
+
+Q: One parent is AS, the other AA. What is the chance, in per cent, that a child has sickle cell disease?
+A: 0
+Why: For SS there must be an S from both parents.
+
+Q: Which is discontinuous variation?
+a) mass
+b) blood group
+c) length of the foot
+A: b
+Why: There are only four clear groups.
+
+Q: Who gives the Y chromosome?
+a) always the father
+b) always the mother
+c) sometimes one, sometimes the other
+A: a
+Why: The mother has only X and X.
+
+Q: Why do some mosquitoes survive the spray?
+a) The spray makes them strong
+b) They learn to hold their breath
+c) By chance they had an allele that protects them
+A: c
+Why: The others die, and these have the young ones.
 [/exercise]

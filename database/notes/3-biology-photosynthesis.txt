@@ -1,70 +1,130 @@
 Title: Photosynthesis: how plants make food
 Topic: Photosynthesis
-Summary: What plants need to make food, the equation, how a leaf is built for the work, and what makes it faster or slower.
+Summary: How a leaf cooks sugar out of air, water and light, and why nobody on earth could eat without it. We visit the kitchen in the leaf, test it with iodine, and find out what makes it work faster or slower.
 Objectives:
 - Write the word and chemical equations
 - Explain how a leaf is suited to photosynthesis
 - Test a leaf for starch
 - Explain what limits the speed of photosynthesis
+- Compare photosynthesis and respiration
 ===
-# 1. What is photosynthesis?
-Plants do not eat. They make their own food.
+# Why this matters to you
+Plant one grain of maize in November. It weighs less than half a gram. In April a plant stands there, taller than you, with a cob that fills a family. It has grown a thousand times heavier.
 
-*Photo* means light. *Synthesis* means putting together. In **photosynthesis**, green plants put together carbon dioxide and water, with the energy of light.
+**Where did all this come from?**
 
+Most people say: "From the soil!" Hundreds of years ago a man called van Helmont did not believe it. He planted a small tree in a big pot and weighed the soil first. For five years he gave it only water. The tree became 74 kilograms heavier. And the soil? It had lost only about 60 **grams**!
+
+So where did 74 kilograms of wood come from? Out of **water** and… out of the **air**. Yes: your desk, your nsima, the cotton in your shirt are made of air and water, glued together with sunlight.
+
+This is the biggest magic trick on earth, and it happens quietly in each green leaf outside your window. Without it there is no maize, no goat, no fish, and no oxygen to breathe. If you know how the trick works, you also know what a field needs to give more.
+[picture: photo-tree | The tree grew by 74 kg. The soil lost only 60 g. So where did it come from? | Left: a small tree in a pot with a scale, year 0. Right: a big tree in the same pot, year 5, plus 74 kilograms; soil minus 60 grams]
+# Before we start
+## What is this topic about?
+> Imagine: a **kitchen**. To cook you need three things: *ingredients*, *fire*, and a *cook*. The leaf is a kitchen. The ingredients are water and a gas from the air. The fire is the sun. The cook wears green clothes and is called chlorophyll. The meal is sugar. And the smoke that leaves the chimney is **oxygen**!
+
+What is smoke for the plant is life for you.
+
+## What you need from before
+- Plant cells have **chloroplasts**: small green grains.
+- **Diffusion:** gases spread from much to little.
+- **Starch** turns iodine blue-black.
+- H_2O is water, CO_2 is carbon dioxide, O_2 is oxygen.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| photo | light |
+| synthesis | putting together |
+| chlorophyll | the green stuff that catches light |
+| glucose | a simple sugar |
+| stoma (many: stomata) | a tiny mouth in the leaf |
+| limiting factor | the one thing that holds everything back |
+| respiration | getting energy out of food |
+# 1. The recipe
+The name already tells it: *photo* = light, *synthesis* = putting together. **Putting together with light.**
+
+Every recipe has ingredients on one side and the meal on the other:
 = carbon dioxide + water -> glucose + oxygen
+
+Two more things are needed: **light** and **chlorophyll**. We write them above the arrow, because they are not used up. The fire and the cook are not in the soup.
+[picture: photosynthesis-summary | What goes in and what comes out. | A plant with the sun: light and carbon dioxide go into the leaf, water comes up from the roots, oxygen goes out and glucose is made]
+| What | Where it comes from |
+| carbon dioxide | from the air, through tiny mouths in the leaf |
+| water | from the soil, up through the roots |
+| light | from the sun |
+| chlorophyll | it is in the green grains |
+
+## The same with symbols
 = 6CO_2 + 6H_2O -> C_6H_{12}O_6 + 6O_2
 
-It needs two more things: **light** and **chlorophyll**. They are not used up, so we write them above the arrow.
+Do not be afraid of it. It says: *six* carbon dioxide and *six* water give *one* glucose and *six* oxygen.
 
-| What the plant needs | Where it comes from |
-| carbon dioxide | the air, through small holes in the leaf |
-| water | the soil, through the roots |
-| light | the sun |
-| chlorophyll | the green chloroplasts |
+Let us count if it is fair. **C** on the left: 6. On the right: 6. ✓ **H** on the left: 6 × 2 = 12. On the right: 12 ✓ **O** on the left: 6 × 2 + 6 = 18. On the right: 6 + 6 × 2 = 18 ✓ Nothing is lost.
 
-## What happens to the glucose?
-- Some is used at once for **energy**.
-- Some is stored as **starch**, for example in cassava and maize.
-- Some becomes **cellulose** for cell walls.
-- With minerals, some becomes **protein**.
+> Tip: Remember **6, 6, 1, 6**.
 
-> Real life: All our food comes from photosynthesis: the maize, and also the meat, because the cow ate grass. Even the oxygen that you breathe comes from it.
-[picture: photosynthesis-summary | What goes in and what comes out. | A plant with the sun: light and carbon dioxide go into the leaf, water comes up from the roots, oxygen goes out and glucose is made]
+## What does the plant do with the sugar?
+1. It **burns** some at once, for energy.
+2. It **stores** some as **starch**: in the grain of maize, in the root of cassava.
+3. It **builds** with some: cellulose for the walls of its cells.
+4. With minerals from the soil it makes **protein** from some.
+
+> Stop and think: a lion eats a zebra. Does the lion need photosynthesis?
+Answer: Yes! The zebra ate grass, and the grass made its food with light. Follow any food back, and you will arrive at a green leaf.
 [exercise]
 Q: Which gas do plants take in for photosynthesis?
 a) oxygen
 b) nitrogen
 c) carbon dioxide
 A: c
-Why: Carbon dioxide gives the carbon for glucose.
+Why: It brings the carbon for the sugar.
 
 Q: What does chlorophyll do?
 a) It catches light
 b) It takes in water
 c) It lets gases out
 A: a
-Why: Chlorophyll is the green substance that takes in light energy.
+Why: It is the green cook who works with the fire of the sun.
 
 Q: In the equation, how many molecules of CO_2 are needed for one molecule of glucose?
 A: 6
-Why: Glucose, C_6H_{12}O_6, has 6 carbon atoms, and each CO_2 brings one.
+Why: Glucose has 6 carbon atoms, and each CO_2 brings one.
+
+Q: What are the two products of photosynthesis?
+a) water and carbon dioxide
+b) glucose and oxygen
+c) starch and nitrogen
+A: b
+Why: The meal is glucose, and the "smoke" is oxygen.
 [/exercise]
-# 2. The leaf is a food factory
-| Part | How it helps |
-| wide and flat | catches much light |
-| thin | gases do not have far to go |
-| **palisade** cells near the top | full of chloroplasts, where the light is strongest |
-| air spaces in the **spongy** layer | gases move easily |
-| **stomata** (tiny holes) below | let CO_2 in and O_2 out |
-| **guard cells** | open and close each stoma |
-| **veins** | bring water (xylem) and carry food away (phloem) |
-| waxy layer on top | keeps water in |
+# 2. A visit to the kitchen: the leaf
+> Imagine: you are as small as a grain of dust, and you stand in front of a leaf as tall as a three-storey house. There is a glass roof, a hall full of green cooks, an airy room below, and small doors in the floor. Come in!
 
-> Example: Why are most stomata on the lower side? It is cooler and in the shade, so less water is lost.
+Pick a leaf. Hold it against the sun. What do you notice? It is **flat**, **wide**, **thin** and **green**, and it has lines in it. None of that is by chance. Each of these helps.
+- Wide and flat: it catches much light, like a mat in the sun.
+- Thin: gases do not have far to go.
+- Green: full of cooks.
+- Lines (**veins**): pipes for water and sugar.
 
-> Real life: On a hot, dry day the leaves of maize roll up. This saves water. But CO_2 cannot get in well, so the plant makes less food.
+Now we cut it and go in with a microscope. We walk from the roof to the cellar.
 [picture: leaf-section | A leaf cut across, seen with a microscope. | Layers from top to bottom: waxy layer, upper skin, tall palisade cells with many chloroplasts, spongy cells with air spaces and a vein, lower skin with a stoma between two guard cells]
+1. **The roof:** a layer of **wax**. Light comes through, water does not go out.
+2. **The cooks' floor:** tall **palisade** cells, side by side like people at a football match, packed with chloroplasts. They stand on top, because there the light is strongest.
+3. **The airy floor:** the **spongy** layer. Between the cells is much space. Here the gases walk about.
+4. **The pipes:** **xylem** brings the water up, **phloem** carries the sugar away.
+5. **The cellar with small doors:** tiny mouths, the **stomata**. Carbon dioxide comes in, oxygen goes out. Each mouth has two lips: the **guard cells**. They open and close it.
+[picture: photo-stoma | By day the mouth is open. When water is short, it closes. | Left: a stoma open between two curved guard cells, carbon dioxide going in and oxygen out; right: the same stoma closed]
+> Remember: **Xy**lem – wa**t**er goes **up**. **Ph**loem – **f**ood flows ("ph" sounds like "f").
+
+**Why are most of the mouths on the lower side?** There it is cool and shady. On top the sun would suck the water out.
+
+> Real life: Look at maize at noon in a dry week. Its leaves are **rolled up** like paper. It hides its mouths to save water. But closed mouths let no carbon dioxide in. So on such a day it makes hardly any food.
+
+> Stop and think: why do we find many chloroplasts in the palisade cells, and none in the root?
+Answer: The palisade cells stand in full light. The root lives in the dark, and a cook without fire is no use.
 [exercise]
 Q: Which layer has the most chloroplasts?
 a) the spongy layer
@@ -78,109 +138,152 @@ a) tiny holes in the leaf
 b) green grains
 c) roots
 A: a
-Why: Gases go in and out through the stomata.
+Why: They are the mouths through which gases go in and out.
 
 Q: Which part brings water to the leaf?
 a) phloem
 b) the waxy layer
 c) xylem
 A: c
-Why: Xylem carries water up. Phloem carries food.
+Why: Xylem: water up. Phloem: food away.
+
+Q: Why is a leaf thin?
+a) so that gases reach the cells quickly
+b) so that it is not heavy
+c) so that insects do not eat it
+A: a
+Why: A short way means quick diffusion.
 [/exercise]
-# 3. Testing a leaf for starch
-If a leaf has made food, it has starch. Test it like this:
+# 3. Prove it! The starch test
+How do we know that a leaf has cooked? We look into its **store room**. The leaf stores its sugar as starch. And for starch we have a spy: **iodine**. It turns **blue-black**.
 
-1. Put the leaf in **boiling water** for one minute. This kills it and makes it soft.
-2. Put it in **hot ethanol**. This takes out the green colour.
-3. Wash it in warm water. It becomes soft again.
-4. Drop **iodine** on it.
+But a leaf is green. On green you cannot see the colour. So first we must take the green out.
+[picture: photo-steps | Four steps: boil, take out the green, wash, iodine. | Four beakers: a leaf in boiling water, a leaf in a tube of ethanol standing in hot water, a pale leaf in warm water, a leaf with drops of iodine turning blue-black]
+1. **Boiling water**, one minute. It kills the leaf and opens its cells.
+2. **Hot ethanol.** It pulls out the green. The leaf becomes pale, and stiff like paper.
+3. **Warm water.** The leaf is soft again.
+4. **Iodine.** Blue-black: there is starch. Brown: there is none.
 
-**Blue-black** means starch. **Brown** means no starch.
+> Careful: Ethanol catches fire very easily. First **put out the flame**. Then warm the tube in a beaker of hot water.
 
-> Careful: Ethanol burns very easily. Turn off the flame. Warm the tube in a beaker of hot water.
+## Does it really need light?
+Now we do a fair test. Think with me: what must we do first?
 
-## Showing that light is needed
-1. Keep a plant in the dark for two days. It uses up its starch. Now it is **destarched**.
-2. Cover part of a leaf with black paper.
+1. Put the plant into a **dark** cupboard for two days. Why? It must eat up its old starch. Else we would find yesterday's food.
+2. Cover a part of one leaf with **black paper** on both sides.
 3. Put the plant in the sun for some hours.
-4. Test the leaf. Only the part that was **not** covered turns blue-black.
-
-> Key idea: Change only **one** thing, and keep everything else the same. Then you know that this one thing made the difference. This is a fair test.
+4. Take the leaf and do the starch test.
 [picture: starch-test | Only the part that had light made starch. | A leaf with a strip of black paper; after the iodine test the strip is brown and the rest is blue-black]
+Where the paper was, the leaf is **brown**: no light, no cooking, no starch. All around it is blue-black.
+
+> Key idea: In a **fair test** you change only **one** thing. The same leaf, the same water, the same air. Only the light is different. So it can only be the light.
+
+> Think of: two cakes. One tastes better. Was it the sugar or the oven? If you changed both, you will never know. Change one thing at a time.
+
+> Stop and think: some leaves are green with white spots. You do the starch test on one that stood in the sun. What do you expect?
+Answer: The green parts turn blue-black, the white ones stay brown. Without chlorophyll there is no cook.
 [exercise]
 Q: Why is the leaf put into hot ethanol?
 a) to add starch
 b) to take out the green colour
 c) to make it grow
 A: b
-Why: Without the green, you can see the colour of the iodine clearly.
+Why: Else you could not see the colour of the iodine.
 
 Q: Why is the plant first kept in the dark?
 a) to use up its starch
 b) to make it sleep
 c) to give it more water
 A: a
-Why: Then any starch that you find later was made during the test.
+Why: Then any starch that you find was made during the test.
 
 Q: The covered part of the leaf turns brown with iodine. What does this show?
 a) The paper was dirty
 b) It has much starch
 c) No starch was made without light
 A: c
-Why: Brown is the colour of iodine itself. There is no starch.
+Why: Brown is only the colour of iodine itself.
+
+Q: Which is the right order?
+a) iodine, ethanol, boiling water
+b) boiling water, ethanol, warm water, iodine
+c) ethanol, iodine, boiling water
+A: b
+Why: Kill it, take out the green, soften it, test it.
 [/exercise]
-# 4. What makes it faster or slower?
-Three things control the speed:
+# 4. Faster, slower: what holds it back?
+Three things decide how fast the kitchen works:
+- **Light:** more fire, faster cooking.
+- **Carbon dioxide:** more of the ingredient.
+- **Warmth:** warmer is faster, until about 35 °C. Above 45 °C the enzymes (the kitchen helpers) are destroyed, and everything stops.
 
-- **Light:** more light, faster.
-- **Carbon dioxide:** more CO_2, faster.
-- **Temperature:** warmer is faster, up to about 35 °C. When it is too hot, the enzymes are damaged and it stops.
+But they work **together**. And now comes the most important idea of this section.
 
-If only one of them is too low, it holds everything back. We call it the **limiting factor**.
-
-> Example: You have flour for 10 cakes and eggs for only 2. You can bake only 2 cakes. The eggs are the limiting factor.
-
-On the graph, the line goes up at first: light is the limiting factor. Then it is flat: more light does not help, because something else (CO_2 or temperature) is too low.
-
-> Real life: Farmers plant maize in rows with the right space, and they weed. So every leaf gets light, and every root gets water.
+> Imagine: you want to bake cakes. You have flour for 10 cakes, sugar for 10 cakes, and eggs for only **2**. How many cakes can you bake? Two! Would more flour help? No. More sugar? No. Only **eggs**. The eggs hold everything back. They are the **limiting factor**.
+[picture: photo-eggs | Flour for 10, sugar for 10, eggs for 2: you can bake only 2. | A big bag of flour for 10 cakes, a big bag of sugar for 10 cakes, a few eggs for 2 cakes, and two cakes]
+Now look at the graph and read it like a story, from left to right:
 [picture: photosynthesis-graph | At first light is the limit. Then something else is. | A graph of the speed of photosynthesis against light: it rises in a straight line and then becomes flat]
+- **The line climbs.** Each bit of light helps. So *light* is the limiting factor. (Early morning.)
+- **The line is flat.** More light does not help any more. Something *else* is too little now: carbon dioxide, or warmth. (Bright noon.)
+
+> Real life: This is why farmers plant maize with the right space, and weed early. Each leaf gets its light. And it is why plants in the shade of a wall stay small, even with much water and fertiliser. The eggs are missing, and you give more flour.
+
+## See it with your own eyes
+> Example: Take a green water plant from a pond or a slow stream. Put it in a glass of water and stand the glass in the sun. Wait some minutes, and look closely. Small **bubbles** rise from the plant! That is oxygen, fresh from the kitchen.
+1. Count the bubbles in one minute while the glass stands in full sun. Perhaps 30.
+2. Carry it into the shade of a tree and wait a little. Count again. Perhaps 12.
+3. Carry it into a dark room. Soon there are none.
+You have just measured the speed of photosynthesis, without any laboratory. More light, more bubbles. Now you can change one thing at a time, and ask the plant what it likes.
+
+Why must you wait a little each time? Because the plant needs some minutes to get used to the new place. And why do you count for a full minute, and not for five seconds? Because a longer count is fairer: one bubble too many does not matter so much.
+
+Try it with a friend. One counts, the other looks at the watch. Write the numbers in a small table: *sun, shade, dark*. Then draw three bars, and you have your first own graph about a living thing.
+
+> Stop and think: it is a cold, bright morning in June. Which factor holds the plants back?
+Answer: The warmth. There is light enough, and the same carbon dioxide as always.
 [exercise]
-Q: At noon the light is strong and it is warm, but the plant is in a closed box with very little CO_2. What is the limiting factor?
+Q: The light is strong and it is warm, but the plant is in a closed box with very little CO_2. What is the limiting factor?
 a) carbon dioxide
 b) light
 c) temperature
 A: a
-Why: It is the one that is too low.
+Why: It is the one that is too little: the eggs.
 
 Q: What happens to photosynthesis at 60 °C?
 a) It is fastest
 b) It makes more oxygen
-c) It stops, because the enzymes are damaged
+c) It stops, because the enzymes are destroyed
 A: c
-Why: Enzymes lose their shape when it is too hot.
+Why: Too much heat destroys them for ever.
 
 Q: The graph becomes flat when the light gets stronger. What does this mean?
 a) The plant is dead
 b) Light is no longer the limiting factor
 c) There is no more light
 A: b
-Why: Now CO_2 or temperature holds it back.
+Why: Now CO_2 or warmth holds it back.
 [/exercise]
-# 5. Photosynthesis and respiration
-Plants also **respire**, like us. They use glucose and oxygen to get energy, day and night.
+# 5. Plants breathe too
+Here many students fall into a hole. They think: *"Plants do photosynthesis, and animals do respiration."* No! Plants do **both**.
 
+> Think of: a cook. The cook makes food for the house. But the cook is hungry too, and must eat. To make food and to eat food are two different things. Photosynthesis **makes** the food. Respiration **uses** it, to get energy.
+[picture: photo-day-night | By day much oxygen goes out. At night only a little carbon dioxide. | Left: a plant in the sun with a big arrow oxygen out and a big arrow carbon dioxide in; right: a plant under the moon with a small arrow oxygen in and a small arrow carbon dioxide out]
 | | Photosynthesis | Respiration |
-| When? | only in light | day and night |
+| What for? | makes food | gets energy from food |
+| When? | only in light | **day and night** |
 | Where? | chloroplasts | mitochondria, in every cell |
 | Takes in | CO_2 and water | glucose and oxygen |
-| Gives out | glucose and oxygen | CO_2, water and energy |
-| Energy is | stored | released |
+| Gives out | glucose and oxygen | CO_2, water, energy |
 
-By day, photosynthesis is faster, so a plant gives out **oxygen**. By night, there is only respiration, so it gives out a little **carbon dioxide**.
+Look: one is the other backwards!
 
-> Careful: It is wrong to say that plants respire only at night. They respire **all the time**.
+- **By day** the plant makes much more oxygen than it uses. So oxygen goes out.
+- **By night** it only breathes. A little carbon dioxide goes out.
 
-> Real life: Trees take carbon dioxide from the air and store the carbon in their wood. Cutting and burning forests puts it back.
+> Careful: "Plants respire only at night" is **wrong**. They respire all the time. By day you only do not notice it.
+
+> Stop and think: is it dangerous to sleep in a room with one plant, because it takes your oxygen?
+Answer: No. One plant uses very little. Your brother in the next bed uses many times more, and you are not afraid of him.
 [exercise]
 Q: When do plants respire?
 a) only at night
@@ -194,58 +297,102 @@ a) carbon dioxide
 b) nitrogen
 c) oxygen
 A: c
-Why: By day photosynthesis is faster than respiration.
+Why: By day it makes much more than it uses.
 
 Q: Where does photosynthesis happen?
 a) in the chloroplasts
 b) in the mitochondria
 c) in the nucleus
 A: a
-Why: The chloroplasts hold the chlorophyll.
+Why: The chlorophyll is in the chloroplasts. In the mitochondria respiration happens.
 [/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| Plants get their food from the soil | they **make** it; the soil gives water and minerals | think of van Helmont's tree |
+| Plants breathe only at night | **day and night** | each cell needs energy |
+| CO_2 enters through the root | through the **stomata** | water comes through the root |
+| Xylem carries food | xylem: **water**; phloem: food | ph = f = food |
+| Iodine turns green with starch | **blue-black** | brown means no starch |
+| More light always helps | only until something else is missing | the limiting factor |
+# Where you will meet it
+- **On the farm:** space, weeding and water are all about photosynthesis.
+- **In a greenhouse:** farmers give warmth, light and even extra CO_2.
+- **In the forest:** a tree locks carbon from the air into its wood. Burning it gives the carbon back.
+- **On your plate:** each bite is stored sunlight. The energy with which you read this line came from the sun some months ago.
 # In short
-- carbon dioxide + water -> glucose + oxygen, with light and chlorophyll
-- Leaves are wide, thin and green, with stomata and veins.
-- Starch test: boil, ethanol, wash, iodine. Blue-black means starch.
-- Limiting factors: light, CO_2, temperature.
-- Photosynthesis needs light. Respiration goes on all the time.
+- carbon dioxide + water → glucose + oxygen, with light and chlorophyll (6, 6, 1, 6)
+- Leaf: wide, flat, thin, green. Palisade cells on top, stomata below, veins with xylem and phloem.
+- Starch test: boil, ethanol, warm water, iodine. Blue-black = starch.
+- Limiting factor: the one thing that is too little (light, CO_2, warmth).
+- Respiration goes on day and night.
+
+Now go outside, pick a leaf, and explain to somebody with the leaf in your hand how it cooks.
 [end exercise]
-Q: What are the two products of photosynthesis?
-a) water and carbon dioxide
-b) glucose and oxygen
-c) starch and nitrogen
-A: b
-Why: Carbon dioxide and water go in. Glucose and oxygen come out.
-
-Q: Why is a leaf thin?
-a) so that gases reach the cells quickly
-b) so that it is not heavy
-c) so that insects do not eat it
-A: a
-Why: A short way means quick diffusion.
-
 Q: Fill in the gap. In a leaf, glucose is stored as ___.
 A: starch
-Why: Starch does not dissolve, so it can be stored. We test for it with iodine.
+Why: Starch does not dissolve, so it can lie in the store room.
 
 Q: Which cells open and close the stomata?
 a) palisade cells
 b) root hair cells
 c) guard cells
 A: c
-Why: There are two guard cells around each stoma.
+Why: They are the two lips of each mouth.
 
-Q: Which is the right order for the starch test?
-a) iodine, ethanol, boiling water
-b) boiling water, ethanol, warm water, iodine
-c) ethanol, iodine, boiling water
+Q: Where did the 74 kg of van Helmont's tree come from?
+a) mostly from water and carbon dioxide
+b) from the soil
+c) from the pot
+A: a
+Why: The soil lost only about 60 grams.
+
+Q: Two plants: one in the light, one in the dark for three days. Which leaf turns blue-black with iodine?
+a) the one from the dark
+b) the one from the light
+c) both
 A: b
-Why: Kill the leaf, take out the green, soften it, then add iodine.
+Why: Only with light was starch made.
 
 Q: A farmer plants maize much too close together. Why is the harvest poor?
 a) The leaves shade each other and get little light
 b) The plants make too much oxygen
 c) The soil becomes too light
 A: a
-Why: Light becomes the limiting factor. The plants also fight for water and minerals.
+Why: Light becomes the limiting factor.
+
+Q: What does phloem carry?
+a) water to the leaf
+b) air
+c) sugar from the leaf to the other parts
+A: c
+Why: Phloem, food.
+
+Q: How many molecules of oxygen come out when one molecule of glucose is made?
+A: 6
+Why: 6, 6, 1, 6.
+
+Q: Why does the leaf close its stomata on a hot, dry day?
+a) to save water
+b) to keep the oxygen
+c) because it sleeps
+A: a
+Why: But then no carbon dioxide can come in, so it makes less food.
+
+Q: Flour for 8 cakes, sugar for 6, eggs for 3. How many cakes can you bake?
+A: 3
+Why: The eggs are the limiting factor.
+
+Q: Which sentence is right?
+a) Animals respire and plants do not
+b) Plants respire only in the dark
+c) Plants respire all the time and photosynthesise only in light
+A: c
+Why: They cook only by day, but they need energy day and night.
+
+Q: Which test is fair to show that light is needed?
+a) one plant in the dark with water, one in the light without water
+b) one leaf, half covered with black paper, all else the same
+c) two different plants in two different gardens
+A: b
+Why: Only one thing is different: the light.
 [/exercise]

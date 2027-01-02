@@ -1,6 +1,6 @@
 Title: The human circulatory system
 Topic: Human circulatory system
-Summary: How the heart pumps blood round the body, what blood is made of, the three kinds of blood vessel, and how to keep the heart healthy.
+Summary: Put your hand on your chest: something has been knocking there since before you were born. We ride with one red blood cell through the whole body, twice through the heart, and learn what blood is, how the pipes differ and how to keep the pump healthy.
 Objectives:
 - Name the four parts of blood and their work
 - Compare arteries, veins and capillaries
@@ -8,243 +8,375 @@ Objectives:
 - Explain double circulation
 - Say how to keep the heart healthy
 ===
-# 1. Why do we need it?
-Every cell needs food and oxygen and must get rid of waste. Most cells are far from the lungs and the gut. So the body needs a **transport system**.
+# Why this matters to you
+Put your right hand on the left side of your chest. Be quiet for a moment.
 
-The **circulatory system** has three parts:
-- the **heart**: the pump
-- the **blood vessels**: the pipes
-- the **blood**: the liquid that carries things
+*Lub-dub. Lub-dub. Lub-dub.*
 
-## What blood is made of
-| Part | What it does |
-| **Red blood cells** | carry oxygen with **haemoglobin** |
-| **White blood cells** | fight germs |
-| **Platelets** | help blood to clot and close a wound |
-| **Plasma** | yellow liquid that carries food, CO_2, urea, hormones and heat |
+It began about eight months before you were born. Since then it has not stopped once. Not when you slept. Not when you were sad. About 100 000 times each day. If it stops for five minutes, life is over.
 
-In the lungs, haemoglobin takes up oxygen. In the body, it gives the oxygen away.
+Now think of these things that you have seen:
+- Somebody cuts their leg with a panga, and the blood comes out **in jumps**. Another wound only drips. Why? And which one can kill in minutes?
+- A neighbour falls down at 50: "His blood pressure was high." Pressure of what?
+- You run for the bus, and your heart knocks up to your neck. Who told it to hurry?
+- A child with malaria is pale and cannot climb the hill. What does a mosquito have to do with breathing?
+
+All of these have one answer: the **circulatory system**. It is also one of the surest topics in the MSCE, with a drawing of the heart nearly every time.
+[picture: circ-knock | It has knocked since before you were born, about 100 000 times a day. | A person with a hand on the chest, a heart drawn on it, and the words lub-dub with a wavy line of beats]
+# Before we start
+## What is this topic about?
+> Imagine: a big city with millions of houses. Each house needs food and firewood every minute, and each makes rubbish every minute. Nobody may leave the house! So there must be roads to every door, and lorries that bring and fetch, day and night. The houses are your **cells**. The roads are the **blood vessels**. The lorries swim in the **blood**. And the engine that keeps everything moving is the **heart**.
+
+If the lorries stop, the houses in the city die. The brain dies first.
+
+## What you need from before
+- Cells need **oxygen** and food, and make **carbon dioxide** as waste.
+- In the lungs oxygen goes in and carbon dioxide goes out.
+- In the small intestine food goes into the blood.
+- **Diffusion:** from much to little; quick if the wall is thin.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| haemoglobin | the red stuff in blood that holds oxygen |
+| artery | a pipe **away** from the heart |
+| vein | a pipe back **to** the heart |
+| capillary | the thinnest pipe, thinner than a hair |
+| atrium (two: atria) | an upper room of the heart, a waiting room |
+| ventricle | a lower room of the heart, a pump room |
+| valve | a door that opens only one way |
+| pulmonary | of the lungs |
+# 1. What is blood?
+Blood looks like red paint. But let a tube of blood stand for some hours, and it separates: yellow water on top, red below. So blood is a *mixture*. Let us see who swims in it.
+[picture: blood-parts | The four parts of blood. | A drop of blood made bigger: round red cells with a pale middle, a large white cell with a nucleus, small platelets, all in plasma]
+1. **Red blood cells: the lorries.** Flat and round with a dip in the middle. They are full of **haemoglobin**. In one tiny drop there are about 5 million of them! They carry oxygen.
+2. **White blood cells: the soldiers.** Bigger, and few. Some *eat* germs. Others make **antibodies**, which stick to germs and mark them.
+3. **Platelets: the repair team.** Tiny pieces. When there is a hole, they run together and make a plug. The blood **clots**, and a crust grows over it.
+4. **Plasma: the river.** Yellow water in which everything swims: food, carbon dioxide, waste (urea), hormones, and heat.
+
+## How the lorry loads and unloads
+In the lungs there is much oxygen. Haemoglobin takes it, and becomes **bright red**. In the muscle there is little oxygen. Haemoglobin lets it go, and becomes **dark red**.
 = haemoglobin + oxygen <=> oxyhaemoglobin
 
-> Real life: The malaria parasite breaks red blood cells. So a person with malaria has less oxygen and feels weak and tired.
-[picture: blood-parts | The four parts of blood. | A drop of blood made bigger: round red cells with a pale middle, a large white cell with a nucleus, small platelets, all in plasma]
+The arrow goes both ways: loading in the lungs, unloading in the body.
+
+> Careful: Blood is never blue. In drawings we use blue for "little oxygen", only to see the difference. In truth it is dark red.
+
+> Real life: The malaria parasite goes into the red cells and breaks them. Fewer lorries, less oxygen. That is why a person with malaria is pale and weak. To build new red cells the body needs **iron**: leaves, beans, meat.
+
+> Stop and think: you have a small cut. First it bleeds, then it stops, then it gets a little red and warm. Who is working at each moment?
+Answer: First the platelets close the hole. Then white cells arrive to fight the germs, and more blood comes there: red and warm.
 [exercise]
 Q: Which part of the blood carries oxygen?
 a) platelets
 b) red blood cells
 c) white blood cells
 A: b
-Why: Red blood cells are full of haemoglobin, which holds oxygen.
+Why: They are full of haemoglobin.
 
-Q: You cut your finger and the bleeding stops. Which part of the blood helped?
+Q: You cut your finger and the bleeding stops. Which part helped?
 a) platelets
 b) plasma
 c) red blood cells
 A: a
-Why: Platelets start the clot that closes the wound.
+Why: They make the plug that closes the hole.
 
 Q: What do white blood cells do?
 a) carry food
 b) make the blood red
 c) fight germs
 A: c
-Why: Some eat germs. Others make antibodies against them.
+Why: They are the soldiers of the body.
+
+Q: Fill in the gap. The red substance that carries oxygen is called ___.
+A: haemoglobin / hemoglobin
+Why: It is in the red cells and needs iron.
 [/exercise]
-# 2. Blood vessels
-| | Artery | Vein | Capillary |
-| Carries blood | **away** from the heart | **to** the heart | between arteries and veins |
-| Wall | thick, with much muscle | thin | one cell thick |
-| Space inside | narrow | wide | very narrow |
-| Pressure | high | low | low |
-| Valves | no | yes | no |
-
-**Why is the wall of an artery thick?** The heart pushes blood into it with high pressure.
-
-**Why do veins have valves?** The pressure is low. Valves stop the blood from flowing back.
-
-**Why are capillaries so thin?** Oxygen and food must pass through the wall to the cells.
-
-> Remember: **A**rteries carry blood **a**way.
-
-> Careful: Arteries usually carry blood with much oxygen, but the **pulmonary artery** does not. It goes to the lungs.
-
-> Example: Put two fingers on the inside of your wrist, under the thumb. You feel your **pulse**. Each beat is a push of blood through an artery.
+# 2. Three kinds of pipe
+The roads in a country are not all the same. There are wide tar roads, small streets, and the footpath to your door. So it is in the body.
 [picture: blood-vessels | An artery, a vein and a capillary, cut across. | An artery with a thick wall and narrow space, a vein with a thin wall, wide space and a valve, and a very small capillary with a wall one cell thick]
+> Think of: a garden hose. Near the tap the water shoots, and the hose must be strong. Far away, where a hundred tiny holes water the beds, it only drips. Near the heart is the tap. Out in your fingertip are the tiny holes.
+
+**Arteries** carry blood **away** from the heart. The heart pushes hard, so the pressure is high. So the wall must be **thick** and strong, with much muscle. At each beat the wall jumps a little: this is your **pulse**.
+
+**Capillaries** are the footpaths. They go to every cell. They are so narrow that red cells must go through one behind the other. Their wall is only **one cell** thick. Why? So that oxygen and food can go out quickly, and waste can come in.
+
+**Veins** bring the blood back **to** the heart. The push is nearly gone, the pressure is low. So the wall can be thin. But now there is a problem: from your foot the blood must climb *up* more than a metre! What if it falls back? There are doors: **valves**. They open upwards and close behind the blood. And when you walk, the muscles of the leg squeeze the veins and push the blood up.
+[picture: circ-valve | The door opens upwards. If the blood wants to go back, it closes. | Two drawings of a vein: left the flaps are open and blood goes up; right blood pushes down and the flaps are closed]
+| | Artery | Vein | Capillary |
+| carries blood | **away** from the heart | **to** the heart | between the two |
+| wall | thick | thin | one cell |
+| space inside | narrow | wide | very narrow |
+| pressure | high | low | low |
+| valves | no | yes | no |
+
+> Remember: **A**rtery, **a**way. V**ein**, **in** to the heart.
+
+> Example: Find your pulse. Put two fingers (not the thumb) on the inside of your wrist, below your thumb. Count for 15 seconds. Then × 4. You counted 18? 18 × 4 = **72** beats in a minute.
+
+> Stop and think: a wound spurts bright red blood in jumps. Which pipe was cut, and what do you do?
+Answer: An artery: high pressure, and it jumps with each beat. This is dangerous. Press hard with a clean cloth, do not let go, lift the arm or leg, and get help at once.
 [exercise]
 Q: Which vessels carry blood away from the heart?
 a) arteries
 b) veins
 c) capillaries
 A: a
-Why: Arteries carry blood away. Veins bring it back.
+Why: Artery, away.
 
 Q: What do the valves in veins do?
 a) They make blood
 b) They push the blood
 c) They stop blood from flowing back
 A: c
-Why: The pressure in veins is low, so the blood could flow the wrong way.
-
-Q: You count 18 beats in 15 seconds. What is your pulse for one minute?
-A: 72
-Why: There are 4 times 15 seconds in a minute: 18 × 4 = 72 beats.
-[/exercise]
-# 3. The heart
-The heart is a pump made of muscle. It is about as big as your fist.
-
-It has **four rooms**:
-- two at the top: right **atrium** and left **atrium**. They take in blood.
-- two at the bottom: right **ventricle** and left **ventricle**. They push blood out.
-
-A wall, the **septum**, separates the right side from the left. So blood with much oxygen does not mix with blood with little oxygen.
-
-**Valves** between the rooms let blood go only one way. The sound "lub-dub" is the valves closing.
-
-**The left ventricle has the thickest wall**, because it pushes blood to the whole body. The right ventricle pushes it only to the lungs, which are near.
-
-> Careful: In a drawing, the **right** side of the heart is on **your left**. Think of a person who stands in front of you.
-[picture: heart-section | The heart cut open. Blue is blood with little oxygen, red is blood with much oxygen. | A heart with right atrium, right ventricle, left atrium and left ventricle, the vena cava, pulmonary artery, pulmonary vein and aorta, the valves, and the thick left wall]
-[exercise]
-Q: How many rooms has the human heart?
-A: 4
-Why: Two atria at the top and two ventricles at the bottom.
-
-Q: Which room has the thickest wall?
-a) right atrium
-b) left ventricle
-c) right ventricle
-A: b
-Why: It must push blood round the whole body.
-
-Q: What does the septum do?
-a) It separates the two sides
-b) It makes the sound of the heart
-c) It carries blood to the lungs
-A: a
-Why: It keeps the two kinds of blood from mixing.
-[/exercise]
-# 4. The journey of the blood
-Blood goes through the heart **twice** in one round. This is **double circulation**.
-
-**Round 1: to the lungs.**
-= right ventricle -> pulmonary artery -> lungs -> pulmonary vein -> left atrium
-In the lungs, blood takes up oxygen and gives away CO_2.
-
-**Round 2: to the body.**
-= left ventricle -> aorta -> body -> vena cava -> right atrium
-In the body, blood gives away oxygen and food and takes up CO_2.
-
-| Vessel | From | To | Oxygen |
-| Vena cava | body | right atrium | little |
-| Pulmonary artery | right ventricle | lungs | little |
-| Pulmonary vein | lungs | left atrium | much |
-| Aorta | left ventricle | body | much |
-
-> Key idea: *Pulmonary* always means "of the lungs".
-
-**Why twice?** Blood loses pressure in the lungs. The heart pushes it again, so it reaches the whole body quickly.
-
-> Tip: Draw a figure of eight: lungs at the top, heart in the middle, body at the bottom. Follow it with your finger.
-[picture: double-circulation | A figure of eight: heart, lungs, heart, body. | Lungs at the top, heart in the middle and body at the bottom; blue arrows carry blood with little oxygen, red arrows carry blood with much oxygen; the four large vessels are named]
-[exercise]
-Q: Which vessel carries blood from the heart to the lungs?
-a) the aorta
-b) the vena cava
-c) the pulmonary artery
-A: c
-Why: Pulmonary means of the lungs, and arteries carry blood away from the heart.
-
-Q: Where does blood go after the lungs?
-a) to the left atrium
-b) to the right atrium
-c) straight to the body
-A: a
-Why: It comes back through the pulmonary vein. Then the left side pumps it to the body.
-
-Q: How many times does blood pass through the heart in one full round?
-A: 2
-Why: Once on the way to the lungs and once on the way to the body.
-[/exercise]
-# 5. A healthy heart
-When you run, your muscles need more oxygen. So the heart beats faster, and you breathe faster.
-
-> Example: The heart pushes out 70 cm^3 in each beat and beats 70 times a minute.
-= 70 × 70 = 4900 cm^3 each minute
-That is almost 5 dm^3, about all the blood in the body, every minute!
-
-## When things go wrong
-| Problem | What happens |
-| High blood pressure | the heart works too hard and the vessels are damaged |
-| Heart attack | an artery of the heart is blocked, and part of the muscle dies |
-| Stroke | blood cannot reach part of the brain |
-| Anaemia | too little haemoglobin; the person is tired |
-
-## What you can do
-- Walk, run, dance or play football.
-- Eat vegetables, fruit and beans. Use little salt, sugar and oil.
-- Do not smoke. Drink no or little alcohol.
-- Adults should have their blood pressure checked.
-
-> Real life: First aid for heavy bleeding: press hard on the wound with a clean cloth, lift the arm or leg if you can, and get help at once.
-[exercise]
-Q: Why does the heart beat faster when you run?
-a) to cool the lungs
-b) because muscles need more oxygen
-c) to make new blood
-A: b
-Why: More beats carry more oxygen and food to the muscles.
-
-Q: The heart pushes out 80 cm^3 in each beat and beats 75 times a minute. How much blood is that in one minute, in cm^3?
-A: 6000 cm^3
-Why: 80 × 75 = 6000 cm^3, which is 6 dm^3.
-
-Q: What happens in a heart attack?
-a) The heart becomes too big
-b) The lungs are full of water
-c) An artery of the heart is blocked
-A: c
-Why: Part of the heart muscle gets no oxygen and dies.
-[/exercise]
-# In short
-- Blood: red cells, white cells, platelets, plasma.
-- Arteries: away, thick. Veins: back, valves. Capillaries: one cell thick.
-- The heart: two atria at the top, two ventricles at the bottom.
-- Right side: to the lungs. Left side: to the body.
-- Move, eat well and do not smoke.
-[end exercise]
-Q: Put in order: where does blood from the body enter the heart?
-a) left atrium
-b) right atrium
-c) left ventricle
-A: b
-Why: The vena cava brings it to the right atrium.
-
-Q: Which vessel has the highest pressure?
-a) the aorta
-b) the vena cava
-c) a capillary
-A: a
-Why: The left ventricle pushes the blood straight into the aorta.
-
-Q: Which vein carries blood with much oxygen?
-a) the vena cava
-b) a vein in the leg
-c) the pulmonary vein
-A: c
-Why: It brings blood from the lungs, where it took up oxygen.
-
-Q: Fill in the gap. The red substance that carries oxygen is called ___.
-A: haemoglobin / hemoglobin
-Why: It is in the red blood cells and needs iron.
+Why: The pressure is low, and the blood could fall back down.
 
 Q: Why are the walls of capillaries one cell thick?
 a) to hold high pressure
 b) so that food and oxygen pass through easily
 c) to keep germs out
 A: b
-Why: A thin wall means quick diffusion to the cells.
+Why: Short way, quick diffusion.
+
+Q: You count 20 beats in 15 seconds. What is your pulse for one minute?
+A: 80
+Why: 20 × 4 = 80.
+[/exercise]
+# 3. The pump: inside the heart
+Make a fist. This is about how big your heart is. It lies nearly in the middle of your chest, with its point to the left.
+
+> Imagine: a house with **four rooms**: two upstairs, two downstairs. Upstairs are the *waiting rooms* (**atria**). Blood comes in there and waits. Downstairs are the *pump rooms* (**ventricles**). They push it out. In the middle stands a thick wall without any door, from the roof to the floor (the **septum**). So these are really **two houses**, side by side.
+[picture: circ-house | Two houses side by side: waiting rooms above, pump rooms below. No door in the middle. | A house with four rooms: upper left right atrium, lower left right ventricle, upper right left atrium, lower right left ventricle with a thicker wall; one-way doors between up and down]
+**Why no door in the middle?** On the right side is blood that has given away its oxygen. On the left side is blood that is fresh from the lungs. If they mixed, the body would get half-empty lorries.
+
+**The doors between upstairs and downstairs** open only downwards: **valves**. When they shut, they clap. This clapping is what you hear: *lub-dub*.
+
+**Look at the walls.** The left pump room has a much **thicker** wall than the right one. Why? The right one pushes the blood only to the lungs, next door. The left one pushes it to your toes and up to your head.
+
+Now look at the real drawing. Find the four rooms first, then the pipes.
+[picture: heart-section | The heart cut open. Blue is blood with little oxygen, red is blood with much oxygen. | A heart with right atrium, right ventricle, left atrium and left ventricle, the vena cava, pulmonary artery, pulmonary vein and aorta, the valves, and the thick left wall]
+> Careful: In each drawing of the heart, the **right** side stands on **your left**. Why? Think of a friend who stands in front of you, face to face. Your friend's right hand is on your left. It is *their* heart, not yours.
+
+> Stop and think: which room has the thinnest walls: an atrium or a ventricle? Why?
+Answer: An atrium. It only has to push the blood one floor down.
+[exercise]
+Q: How many rooms has the human heart?
+A: 4
+Why: Two atria above and two ventricles below.
+
+Q: Which room has the thickest wall?
+a) right atrium
+b) left ventricle
+c) right ventricle
+A: b
+Why: It must push blood through the whole body.
+
+Q: What does the septum do?
+a) It separates the two sides
+b) It makes the sound of the heart
+c) It carries blood to the lungs
+A: a
+Why: So fresh and used blood do not mix.
+
+Q: What makes the sound "lub-dub"?
+a) the blood hits the ribs
+b) air in the heart
+c) the valves, when they shut
+A: c
+Why: First one pair of doors, then the other.
+[/exercise]
+# 4. The great journey: twice through the heart
+Now jump on. We ride on one red blood cell. Our name is Number 7. We have just left the big toe. Our lorry is empty: no oxygen, only a dark red colour. We are tired and want to go home.
+[picture: double-circulation | A figure of eight: heart, lungs, heart, body. | Lungs at the top, heart in the middle and body at the bottom; blue arrows carry blood with little oxygen, red arrows carry blood with much oxygen; the four large vessels are named]
+Put your finger on the picture and ride with us.
+
+1. Up through the long vein. The last, biggest pipe is the **vena cava**. It opens into the **right atrium**. We wait.
+2. The door opens. Down into the **right ventricle**. It squeezes: *push!*
+3. Out through the **pulmonary artery**, up to the **lungs**. Here the pipes are thin as nothing. Carbon dioxide out, oxygen in! We turn bright red.
+4. Back through the **pulmonary vein** into the **left atrium**. What? We are in the heart *again*?
+5. Down into the **left ventricle**, the strongest room. ***PUSH!***
+6. Out through the **aorta**, the biggest pipe of all. To the head, to the hands, to the big toe.
+7. In the toe we give our oxygen away. And now: up again through the long vein.
+
+The whole ride takes about **one minute**.
+
+So in one round the blood goes **twice** through the heart. This is **double circulation**:
+- **Small round:** right side → lungs → left side.
+- **Big round:** left side → body → right side.
+= right ventricle -> pulmonary artery -> lungs -> pulmonary vein -> left atrium
+= left ventricle -> aorta -> body -> vena cava -> right atrium
+
+**Why twice?** In the fine pipes of the lungs the blood loses its push. If it went on straight to the toe, it would creep. So it goes back to the pump and gets a second push.
+
+> Key idea: *Pulmonary* always means "of the lungs". The pulmonary **artery** is the only artery with *little* oxygen, and the pulmonary **vein** the only vein with *much*. The name says the **direction**, not the oxygen.
+
+> Tip: Draw a big 8. Write *lungs* at the top, *heart* in the middle, *body* at the bottom. Draw it three times today without looking.
+
+> Stop and think: Number 7 stands in the left atrium. Where was it just before, and where does it go next?
+Answer: Before: in the lungs (it came through the pulmonary vein). Next: into the left ventricle, and then through the aorta to the body.
+[exercise]
+Q: Which vessel carries blood from the heart to the lungs?
+a) the aorta
+b) the vena cava
+c) the pulmonary artery
+A: c
+Why: Pulmonary: of the lungs. Artery: away from the heart.
+
+Q: Where does blood go after the lungs?
+a) to the left atrium
+b) to the right atrium
+c) straight to the body
+A: a
+Why: Then it gets its second push from the left ventricle.
+
+Q: How many times does blood pass through the heart in one full round?
+A: 2
+Why: Once on the way to the lungs, once on the way to the body.
+
+Q: Which vein carries blood with much oxygen?
+a) the vena cava
+b) a vein in the leg
+c) the pulmonary vein
+A: c
+Why: It comes straight from the lungs.
+[/exercise]
+# 5. Keep the pump healthy
+> Imagine: it is market day, and everybody in town is buying. One lorry an hour is not enough any more. The driver must come more often, with a bigger load. Market day in your body is when you run.
+
+When you run, your muscles shout: "More oxygen!" So the heart beats faster and stronger, and you breathe faster.
+[picture: circ-run | Resting, walking, running: the muscles ask for more, and the heart answers. | Three persons sitting, walking and running with the beats in a minute: 70, 100 and 160]
+> Example: At each beat the heart pushes out 70 cm^3 (a small cup). It beats 70 times a minute.
+= 70 × 70 = 4900 cm^3 each minute
+That is nearly 5 litres: **all** the blood that you have, each minute!
+
+## When things go wrong
+> Think of: a water pipe in an old house. Year after year a little dirt sticks to the inside. The hole gets smaller. One day a small piece closes it, and no water comes out of the tap. In an artery, fat can stick to the wall in the same way.
+[picture: circ-blocked | Fat grows on the wall of the artery. The way gets narrow, and one day a clot closes it. | Three pipes cut along: a wide clean artery, one with yellow fat on the walls and a narrow way, and one closed by a clot]
+| Problem | What happens |
+| **heart attack** | an artery *of the heart itself* is closed; a part of the muscle dies |
+| **stroke** | the blood cannot reach a part of the brain; often one side of the body hangs down |
+| **high blood pressure** | the heart pushes against narrow pipes, day and night; you feel nothing! |
+| **anaemia** | too few red cells or too little iron: pale, tired |
+
+## What you can do, from today
+- **Move:** walk, dance, play football. The heart is a muscle, and it likes training.
+- **Eat** vegetables, fruit, beans. Little salt, sugar and oil.
+- **Do not smoke.** Smoke makes the pipes narrow.
+- Adults should have their **blood pressure measured** once a year. It costs nothing and hurts nobody.
+
+> Stop and think: why do doctors call high blood pressure "the silent killer"?
+Answer: Because it does not hurt. Many people feel well and learn about it only when they have a stroke. Only measuring shows it in time.
+[exercise]
+Q: Why does the heart beat faster when you run?
+a) to cool the lungs
+b) because muscles need more oxygen
+c) to make new blood
+A: b
+Why: More beats bring more oxygen and food.
+
+Q: The heart pushes out 80 cm^3 in each beat and beats 75 times a minute. How much blood is that in one minute, in cm^3?
+A: 6000 cm^3
+Why: 80 × 75 = 6000, which is 6 litres.
+
+Q: What happens in a heart attack?
+a) The heart becomes too big
+b) The lungs are full of water
+c) An artery of the heart is closed
+A: c
+Why: A part of the heart muscle gets no oxygen and dies.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| arteries carry fresh blood | arteries carry blood **away** | the pulmonary artery carries used blood |
+| used blood is blue | it is **dark red** | blue is only for drawings |
+| right side of the page = right side of the heart | it is on **your left** | the person faces you |
+| blood goes body → heart → body | body → heart → **lungs** → heart → body | twice through the heart |
+| white cells carry oxygen | **red** cells do | white ones fight germs |
+| the valves push the blood | the **muscle** pushes | valves only stop it from going back |
+# Where you will meet it
+- **First aid:** press on a bleeding wound. Never be afraid of pressing too hard.
+- **Giving blood:** from 16 or 18 years a healthy person can give half a litre. The body makes it again in some weeks, and it can save a mother or a child with malaria.
+- **At the clinic:** "120 over 80": the first number is the pressure when the heart pushes, the second when it rests.
+- **In sport:** a trained heart beats more slowly at rest, because each beat is stronger.
+# In short
+- Blood: red cells (oxygen), white cells (germs), platelets (clot), plasma (all the rest).
+- Artery: away, thick wall. Vein: back, valves. Capillary: one cell thick.
+- Heart: atria above wait, ventricles below push. The septum separates.
+- Body → vena cava → right side → pulmonary artery → lungs → pulmonary vein → left side → aorta → body.
+- Move, eat well, do not smoke.
+
+Now close the notes and tell the journey of Number 7 to somebody, from the big toe to the big toe.
+[end exercise]
+Q: Where does blood from the body enter the heart?
+a) left atrium
+b) right atrium
+c) left ventricle
+A: b
+Why: The vena cava brings it there.
+
+Q: Which vessel has the highest pressure?
+a) the aorta
+b) the vena cava
+c) a capillary
+A: a
+Why: The left ventricle pushes straight into it.
+
+Q: Which vessel carries blood from the lungs to the heart?
+a) the aorta
+b) the pulmonary artery
+c) the pulmonary vein
+A: c
+Why: Vein: in to the heart. Pulmonary: of the lungs.
+
+Q: Which part of blood is the yellow liquid?
+a) plasma
+b) haemoglobin
+c) platelets
+A: a
+Why: Everything else swims in it.
 
 Q: A heart beats 72 times a minute. How many times does it beat in 5 minutes?
 A: 360
-Why: 72 × 5 = 360 beats.
+Why: 72 × 5 = 360.
+
+Q: Why has the left ventricle a thicker wall than the right one?
+a) It holds more blood
+b) It pushes blood through the whole body
+c) It is older
+A: b
+Why: The right one pushes only to the lungs, next door.
+
+Q: What happens in the lungs?
+a) Blood takes up carbon dioxide
+b) Blood gives away food
+c) Blood takes up oxygen and gives away carbon dioxide
+A: c
+Why: It turns from dark red to bright red.
+
+Q: Which order is right?
+a) vena cava, right atrium, right ventricle, pulmonary artery
+b) vena cava, left atrium, left ventricle, aorta
+c) aorta, right atrium, right ventricle, lungs
+A: a
+Why: Used blood goes through the right side to the lungs.
+
+Q: Somebody is pale and tired and has little haemoglobin. Which food helps?
+a) sweets
+b) green leaves, beans and meat
+c) white rice
+A: b
+Why: They bring iron, which the body needs for haemoglobin.
+
+Q: At rest a heart beats 70 times a minute, when running 160 times. How many more beats is that in one minute?
+A: 90
+Why: 160 − 70 = 90.
+
+Q: Blood flows slowly and evenly from a wound and is dark red. Which vessel was most likely cut?
+a) an artery
+b) the heart
+c) a vein
+A: c
+Why: From an artery it would come in jumps and be bright red.
 [/exercise]

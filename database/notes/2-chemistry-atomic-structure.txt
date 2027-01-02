@@ -1,191 +1,379 @@
 Title: Inside the atom
 Topic: Atomic structure
-Summary: The three particles in an atom, atomic number and mass number, electron shells and isotopes, with clear drawings.
+Summary: Cut a nail in half, and again, and again. What is the last piece? We go inside it, meet three tiny particles, learn to read the numbers beside a symbol, and seat the electrons in their rows.
 Objectives:
 - Name the three particles in an atom and say where they are
 - Use atomic number and mass number
 - Write and draw the electrons in shells for the first 20 elements
 - Explain what isotopes are
 ===
-# 1. The three particles
-Everything is made of **atoms**. An atom is very small: about 5 million of them in a row would be 1 mm long.
+# Why this matters to you
+Look around you. A pen. A chair. Your hand. The air. All of them so different! Now the surprise: they are all built from the same **three** tiny things. Only the *number* of them is different.
 
-Inside an atom there are three kinds of particle:
+Salt makes your food taste good. It is made of a metal that **explodes** in water, and a gas that **kills**. How can two dangerous things become something that you put on your egg? Only who knows the inside of the atom can answer that.
 
-| Particle | Where | Charge | Relative mass |
-| Proton | nucleus | +1 | 1 |
-| Neutron | nucleus | 0 | 1 |
-| Electron | shells around it | −1 | almost 0 |
+With the atom we can treat cancer, find out how old a bone is, and make electricity. And in school it is the key to *all* of chemistry: bonding, the periodic table, equations, electrolysis. Many learners find chemistry hard only because they were never really taken inside the atom. So we go in now, slowly, hand in hand.
+[picture: atom-all | A pen, water, a hand: all are made of the same three tiny things. | A book, a cup of water and a person, each with an arrow to one set of three balls: red plus, grey plain, blue minus]
+# Before we start
+## What is this topic about?
+> Imagine: take an iron nail and cut it in the middle. Take one half and cut it again. And again. And again. After about 27 cuts your piece is so small that you can cut no more, if it is still to be *iron*. This last piece is an **atom** of iron. If you split it, it is not iron any more.
 
-The **nucleus** is the tiny centre. It holds almost all the mass. The electrons move around it in **shells**.
+How small is it? A human hair is as wide as about half a **million** atoms side by side. Nobody has seen inside one with the eye. But we know very well what is in there.
 
-> Key idea: An atom has the same number of protons and electrons. So its total charge is zero.
+## What you need from before
+- An **element** has only one kind of atom: iron, oxygen, gold.
+- Each element has a symbol: H, O, Na, Cl.
+- Plus and minus: equal numbers of + and − give zero.
 
-> Tip: **P**roton is **p**ositive. **Neutr**on is **neutr**al. The **e**lectron has the other charge.
+## What you will be able to do
+[objectives]
 
-> Real life: If an atom were as big as a football stadium, the nucleus would be the size of a bean in the middle. Most of an atom is empty.
+## Words you will meet
+| Word | What it means, simply |
+| atom | the smallest piece of an element |
+| nucleus | the tiny, heavy middle |
+| proton | heavy, **plus** |
+| neutron | heavy, no charge |
+| electron | very light, **minus**, outside |
+| atomic number | how many protons |
+| mass number | protons and neutrons together |
+| shell | a row of seats for electrons |
+| isotopes | the same element, but with more or fewer neutrons |
+# 1. Three tiny things
+> Imagine: a football stadium, quite empty. In the middle of the field lies **one groundnut**. High up, in the last rows, a few flies buzz around. That is an atom! The groundnut is the **nucleus**. The flies are the **electrons**. And all between them? Nothing. Empty.
+[picture: atom-stadium | If the atom were a stadium, the nucleus would be a groundnut in the middle. | A large oval stadium with a small groundnut in the centre marked nucleus and a few flies at the edge marked electrons, and the word empty between them]
+Yet nearly all the weight of the atom is in this groundnut. Let us open it.
 [picture: atom-parts | An atom of lithium: 3 protons, 4 neutrons and 3 electrons. | A nucleus with plus and plain balls in the centre and three electrons on two rings around it, each part named]
+| Particle | Charge | Mass | Where? |
+| **p**roton | **+1** (**p**lus) | 1 | in the nucleus |
+| **n**eutron | **0** (**n**othing) | 1 | in the nucleus |
+| electron | **−1** | nearly 0 (frac{1}{1840}) | outside, in shells |
+
+## How do we know, if nobody can see it?
+About a hundred years ago Ernest Rutherford shot tiny, fast particles at a very thin sheet of gold. Nearly all flew straight through, as if there were no gold at all. But a few came **back**! He said it was as if you shot a cannon ball at a piece of paper, and it jumped back and hit you. So the sheet must be nearly empty, with something very small and very heavy here and there. That was the nucleus. You do not always have to *see* a thing in order to know it. You can throw something at it, and watch.
+
+> Remember: **P**roton: **p**lus. **N**eutron: **n**eutral. Electron: what is left, minus.
+
+## Why do you not get a shock from a chair?
+It is full of charged particles! But in each atom there are **as many electrons as protons**. Three plus and three minus: together zero. An atom is **neutral**.
+= (+3) + (−3) = 0
+
+> Stop and think: an atom has 11 protons. How many electrons must it have?
+Answer: 11 too. Otherwise it would not be neutral.
 [exercise]
-Q: Which particle has a positive charge?
-a) electron
-b) neutron
-c) proton
+Q: Which particle has a negative charge?
+a) the proton
+b) the neutron
+c) the electron
 A: c
-Why: Proton is positive. The electron is negative and the neutron has no charge.
+Why: It flies outside, in the shells.
 
-Q: Where are the neutrons?
+Q: Where is nearly all the mass of an atom?
 a) in the nucleus
-b) in the shells
-c) outside the atom
+b) in the electrons
+c) in the empty space
 A: a
-Why: Protons and neutrons are together in the nucleus.
+Why: Protons and neutrons are heavy. Electrons weigh almost nothing.
 
-Q: An atom has 11 protons. How many electrons does it have?
-A: 11
-Why: In an atom the numbers of protons and electrons are equal.
+Q: An atom has 8 protons. How many electrons has it?
+A: 8
+Why: Plus and minus must be equal.
+
+Q: Why is an atom neutral?
+a) It has only neutrons
+b) It has as many protons as electrons
+c) It has no charges inside
+A: b
+Why: The plus and the minus cancel each other.
 [/exercise]
-# 2. Atomic number and mass number
-The **atomic number** is the number of **protons**. It tells you which element it is.
-The **mass number** is the number of **protons and neutrons** together.
+# 2. Two numbers that tell everything
+How do we know that an atom is sodium and not oxygen? We count its **protons**. This number is like a fingerprint, or the number on your ID card. 11 protons: always sodium. 8 protons: always oxygen. This is the **atomic number**.
 
+The second number says how **heavy** the atom is. What weighs something? Only protons and neutrons. So we count both together: **mass number**.
+[picture: atom-symbol | How to read the symbol of an atom. | The symbol Na with 23 at the top left, named mass number, and 11 at the bottom left, named atomic number]
+> Think of: a family of 23 people in one house. 11 of them are women. How many men are there? You take 23 − 11 = 12. You did not even need to think. It is the same here: 23 heavy particles, 11 of them protons. The rest are neutrons.
 = neutrons = mass number − atomic number
 
-On a symbol, the mass number stands at the top and the atomic number at the bottom.
+> Example: Sodium has the mass number 23 and the atomic number 11. What is in it?
+1. Protons: the atomic number. **11**
+2. Electrons: as many as protons. **11**
+3. Neutrons: 23 − 11 = **12**
 
-> Example: Sodium has mass number 23 and atomic number 11.
-= protons = 11
-= electrons = 11
-= neutrons = 23 − 11 = 12
+> Example: An atom has 17 protons and 18 neutrons. Find its two numbers.
+1. Atomic number = protons = **17**. In the table this is chlorine.
+2. Mass number = 17 + 18 = **35**.
 
-> Careful: The mass number is always the bigger number (only in hydrogen can they be the same).
-[picture: atom-symbol | How to read the symbol of an atom. | The symbol Na with 23 at the top left, named mass number, and 11 at the bottom left, named atomic number]
+> Tip: The **big** number is always the **mass** number. Only hydrogen with one proton and no neutron has 1 and 1.
+
+> Careful: Electrons are **never** counted in the mass number. They are as light as a feather beside an elephant.
+
+> Try it: aluminium has the mass number 27 and the atomic number 13. Find protons, neutrons and electrons before you look.
+Answer: 13 protons, 13 electrons, 27 − 13 = 14 neutrons.
 [exercise]
-Q: What does the atomic number tell you?
+Q: What does the atomic number tell us?
 a) the number of neutrons
 b) the number of protons
-c) the mass of the atom in grams
+c) the mass in grams
 A: b
-Why: The atomic number counts the protons.
+Why: It is the ID card of the element.
 
-Q: Aluminium has mass number 27 and atomic number 13. How many neutrons does it have?
-A: 14
-Why: 27 − 13 = 14.
-
-Q: An atom has 8 protons and 8 neutrons. What is its mass number?
-A: 16
-Why: 8 + 8 = 16. This is oxygen.
-[/exercise]
-# 3. Electrons in shells
-Electrons fill the shells from the inside to the outside.
-
-- The first shell holds up to **2**.
-- The second shell holds up to **8**.
-- The third shell holds up to **8** (for the first 20 elements).
-
-The way the electrons are placed is called the **electron configuration**.
-
-> Example: Chlorine has 17 electrons.
-= first shell: 2, and 15 are left
-= second shell: 8, and 7 are left
-= third shell: 7
-= electron configuration: 2, 8, 7
-
-| Element | Electrons | Configuration |
-| Carbon | 6 | 2, 4 |
-| Sodium | 11 | 2, 8, 1 |
-| Argon | 18 | 2, 8, 8 |
-| Calcium | 20 | 2, 8, 8, 2 |
-
-> Key idea: The electrons in the **outer shell** decide how an element reacts. Their number is also the group number in the periodic table (for groups I to VII).
-[picture: shells-sodium | Sodium: 2, 8, 1. Start filling from the inside. | Three rings around a nucleus marked 11p 12n, with 2, 8 and 1 electrons]
-[exercise]
-Q: What is the electron configuration of oxygen, which has 8 electrons?
-a) 2, 6
-b) 6, 2
-c) 8
-A: a
-Why: 2 electrons fill the first shell. The other 6 go into the second shell.
-
-Q: Magnesium has 12 electrons. How many are in its outer shell?
-A: 2
-Why: 2, 8, 2. The last number is the outer shell.
-
-Q: How many electrons can the first shell hold?
-A: 2
-Why: The first shell is the smallest. It is full with 2.
-[/exercise]
-# 4. Isotopes
-**Isotopes** are atoms of the same element with different numbers of **neutrons**.
-
-They have the same number of protons, so it is the same element. They react in the same way. Only their mass is different.
-
-| | Carbon-12 | Carbon-14 |
-| Protons | 6 | 6 |
-| Neutrons | 6 | 8 |
-| Electrons | 6 | 6 |
-
-## Why are some atomic masses not whole numbers?
-Chlorine has two isotopes. About 75% is chlorine-35 and about 25% is chlorine-37. The mean mass is:
-= frac{75 × 35 + 25 × 37}{100} = 35.5
-
-> Real life: Scientists use carbon-14 to find out how old bones and wood are. Hospitals use some isotopes to find and treat cancer.
-[picture: isotopes-carbon | Two isotopes of carbon. Count the neutrons. | Two nuclei: carbon-12 with 6 protons and 6 neutrons, carbon-14 with 6 protons and 8 neutrons]
-[exercise]
-Q: What is different in isotopes of one element?
-a) the number of protons
-b) the number of electrons
-c) the number of neutrons
-A: c
-Why: If the protons were different, it would be another element.
-
-Q: How many neutrons are in chlorine-37? Its atomic number is 17.
-A: 20
-Why: 37 − 17 = 20.
-
-Q: Do isotopes of an element react in the same way?
-a) Yes, because they have the same electrons
-b) No, because their mass is different
-c) Only when they are heated
-A: a
-Why: Reactions depend on the electrons, and these are the same.
-[/exercise]
-# In short
-- Protons (+) and neutrons (0) are in the nucleus. Electrons (−) are in shells.
-- Atomic number = protons.
-- Mass number = protons + neutrons.
-- Shells hold 2, 8, 8 for the first 20 elements.
-- Isotopes: same protons, different neutrons.
-[end exercise]
-Q: Which particle has almost no mass?
-a) proton
-b) electron
-c) neutron
-A: b
-Why: An electron is about 1840 times lighter than a proton.
-
-Q: Potassium has mass number 39 and atomic number 19. How many neutrons does it have?
+Q: Potassium has the mass number 39 and the atomic number 19. How many neutrons has it?
 A: 20
 Why: 39 − 19 = 20.
 
-Q: What is the electron configuration of potassium (19 electrons)?
-a) 2, 8, 9
-b) 2, 8, 8, 1
-c) 2, 9, 8
+Q: An atom has 6 protons and 8 neutrons. What is its mass number?
+A: 14
+Why: 6 + 8 = 14.
+
+Q: An atom has the atomic number 12 and the mass number 24. How many electrons has it?
+A: 12
+Why: As many as protons, and protons = atomic number.
+[/exercise]
+# 3. Seats for the electrons
+Where do the electrons fly? Not just anywhere. They have their places, in **shells** around the nucleus.
+
+> Imagine: a minibus that fills up. In the first row next to the driver there are only **2** seats. Everybody wants to sit there, near the warm engine. So it fills first. The second row has **8** seats. The third has **8** too. Nobody may sit in the back while there is still a free seat in front!
+[picture: atom-minibus | Fill from the front: 2 seats, then 8, then 8. | A minibus seen from above with three rows: 2 seats filled, 8 seats filled, 8 seats with one passenger; marked shells 1, 2 and 3]
+| Shell | Seats |
+| first | **2** |
+| second | **8** |
+| third | **8** (for the first 20 elements) |
+| fourth | the next ones |
+
+> Example: Chlorine has 17 electrons. Seat them!
+1. First shell: 2. Left over: 17 − 2 = 15.
+2. Second shell: 8. Left over: 15 − 8 = 7.
+3. Third shell: 7. Nobody is left.
+4. We write: **2, 8, 7**.
+5. Check: 2 + 8 + 7 = 17 ✓
+
+This way of writing is called the **electron configuration**.
+[picture: shells-sodium | Sodium: 2, 8, 1. Start filling from the inside. | Three rings around a nucleus marked 11p 12n, with 2, 8 and 1 electrons]
+## How to draw it
+1. Write the protons and neutrons into a small circle: 11p, 12n.
+2. Draw as many rings as there are shells.
+3. Put the electrons on them, from the inside. In **pairs**, it is easier to count.
+
+Here are the first twenty. Cover the last column with your hand and try each of them:
+
+| Element | Protons | Seats |
+| hydrogen H | 1 | 1 |
+| carbon C | 6 | 2, 4 |
+| nitrogen N | 7 | 2, 5 |
+| oxygen O | 8 | 2, 6 |
+| neon Ne | 10 | 2, 8 |
+| sodium Na | 11 | 2, 8, 1 |
+| magnesium Mg | 12 | 2, 8, 2 |
+| aluminium Al | 13 | 2, 8, 3 |
+| chlorine Cl | 17 | 2, 8, 7 |
+| argon Ar | 18 | 2, 8, 8 |
+| potassium K | 19 | 2, 8, 8, 1 |
+| calcium Ca | 20 | 2, 8, 8, 2 |
+
+> Careful: Potassium is 2, 8, 8, **1**, and not 2, 8, 9. The third row has 8 seats in this topic.
+
+> Try it: seat the electrons of sulphur (16 protons).
+Answer: 2, then 8, then 16 − 10 = 6. So 2, 8, 6.
+[exercise]
+Q: How many electrons can sit in the first shell?
+A: 2
+Why: There are two seats next to the driver.
+
+Q: What is the electron configuration of oxygen (8 electrons)?
+a) 8
+b) 2, 6
+c) 6, 2
 A: b
-Why: 2 + 8 + 8 = 18, and 1 is left for the fourth shell.
+Why: First 2 inside, then the other 6.
 
-Q: An atom has 9 protons, 10 neutrons and 9 electrons. What is its mass number?
-A: 19
-Why: 9 + 10 = 19. Electrons are not counted.
+Q: What is the electron configuration of calcium (20 electrons)?
+a) 2, 8, 8, 2
+b) 2, 8, 10
+c) 2, 18
+A: a
+Why: 2 + 8 + 8 + 2 = 20.
 
-Q: Fill in the gap. Atoms of the same element with different numbers of neutrons are called ___.
-A: isotopes
-Why: Carbon-12 and carbon-14 are isotopes.
+Q: An atom has the configuration 2, 8, 5. How many protons has it?
+A: 15
+Why: 2 + 8 + 5 = 15 electrons, and so 15 protons. It is phosphorus.
+[/exercise]
+# 4. The last row decides
+Now comes the reason why we do all this. When two atoms meet, which parts touch? The **outer** ones. So the **last shell** decides how an atom behaves: if it is wild or quiet, and whom it marries.
 
-Q: Why is an atom neutral?
-a) It has no charges in it
-b) The neutrons stop the charges
-c) It has as many protons as electrons
+> Think of: people in a village. When you meet somebody on the road, you see their clothes and face, not their bones. Atoms too know each other only from outside.
+[picture: atom-outer | The last shell decides. One too many, one too few, or just full. | Three atoms: sodium 2, 8, 1 with one electron in the last shell, wants to give one away; chlorine 2, 8, 7 wants one; neon 2, 8 is full and quiet]
+- **Neon: 2, 8.** The last row is full. It is content. It reacts with nobody.
+- **Sodium: 2, 8, 1.** One passenger sits alone in the back row. Sodium would love to give it away. Then the row before is the last one, and that is full!
+- **Chlorine: 2, 8, 7.** One seat is free. Chlorine pulls at any electron that comes near.
+
+What happens when sodium and chlorine meet? You guess it! One gives, one takes. Both are content, and there is **salt**. That is the answer to the riddle from the beginning. More of it you will find in the topic *Bonding*.
+
+## And the periodic table
+The number of electrons in the last shell tells the **group** (1 to 8, sometimes written as 0). The number of shells tells the **period**.
+- Sodium 2, 8, 1: 1 in the last shell: group **1**. Three shells: period **3**.
+- Oxygen 2, 6: group **6**, period **2**.
+
+> Real life: Group 1 metals, such as sodium and potassium, are so wild that they are kept under oil. All of them have one lonely passenger.
+
+> Stop and think: lithium is 2, 1. Will it behave like sodium or like neon?
+Answer: Like sodium. Both have one electron in the last shell. Lithium too is kept under oil.
+[exercise]
+Q: Which electrons decide how an atom reacts?
+a) those in the last shell
+b) those in the first shell
+c) those in the nucleus
+A: a
+Why: When atoms meet, the outer shells touch.
+
+Q: Magnesium is 2, 8, 2. In which group is it?
+A: 2
+Why: Two electrons in the last shell.
+
+Q: Why does neon not react?
+a) It has no electrons
+b) It is too heavy
+c) Its last shell is full
 A: c
-Why: The positive and negative charges cancel each other.
+Why: It is content: 2, 8.
+[/exercise]
+# 5. Twins with a different weight: isotopes
+Are all atoms of carbon the same? Nearly. All have 6 protons. Else they would not be carbon. But some have 6 neutrons and some have 8.
+
+> Imagine: twins. The same face, the same name, the same way of talking. But one of them carries a bag with two stones. The scale shows a difference, the teacher sees none. Such twins are **isotopes**: the same protons, but different **neutrons**.
+[picture: isotopes-carbon | Two isotopes of carbon. Count the neutrons. | Two nuclei: carbon-12 with 6 protons and 6 neutrons, carbon-14 with 6 protons and 8 neutrons]
+| | Carbon-12 | Carbon-14 |
+| protons | 6 | 6 |
+| neutrons | **6** | **8** |
+| electrons | 6 (2, 4) | 6 (2, 4) |
+| mass number | 12 | 14 |
+
+Because the electrons are the same, they **react in the same way**. Only the weight is different.
+
+## Why has chlorine the mass 35.5?
+Half a neutron? No, that does not exist. In nature there are two kinds of chlorine atoms: 75 of every 100 have mass 35, and 25 have mass 37. The table shows the **average**.
+
+> Example: Work it out, as with marks in a test.
+1. 75 atoms of 35: 75 × 35 = 2625
+2. 25 atoms of 37: 25 × 37 = 925
+3. Together: 2625 + 925 = 3550
+4. Shared among 100 atoms: 3550 ÷ 100 = **35.5**
+= frac{75 × 35 + 25 × 37}{100} = 35.5
+[picture: atom-average | 3 light ones for each heavy one. The average lies nearer to 35. | Four balls: three marked 35 and one marked 37, and a line from 35 to 37 with a mark at 35.5]
+Look: 35.5 is nearer to 35 than to 37, because there are more light ones. Always check that.
+
+> Real life: Carbon-14 breaks up very slowly. A living tree takes in new carbon all the time. A dead one does not. So from the carbon-14 that is left, people can say how old a piece of wood or bone is. It works for thousands of years. Other isotopes kill cancer cells.
+
+> Stop and think: chlorine-35 and chlorine-37 have 17 protons each. How many neutrons has each one?
+Answer: 35 − 17 = 18, and 37 − 17 = 20. Two more: these are the stones in the bag.
+[exercise]
+Q: What is different in isotopes of one element?
+a) the number of protons
+b) the number of neutrons
+c) the number of electrons
+A: b
+Why: Same protons, same electrons, other neutrons.
+
+Q: Carbon-14 has 6 protons. How many neutrons has it?
+A: 8
+Why: 14 − 6 = 8.
+
+Q: Why do isotopes of one element react in the same way?
+a) They have the same mass
+b) They have the same neutrons
+c) They have the same electrons
+A: c
+Why: The outer shell decides, and it is the same.
+
+Q: Of 100 atoms, 50 have mass 10 and 50 have mass 12. What is the average mass?
+A: 11
+Why: (50 × 10 + 50 × 12) ÷ 100 = 11.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| neutrons = atomic number | neutrons = mass number **−** atomic number | the atomic number counts protons |
+| mass number = protons + electrons | protons + **neutrons** | electrons weigh almost nothing |
+| potassium is 2, 8, 9 | 2, 8, 8, **1** | 8 seats in the third row |
+| fill the outer shell first | from the **inside** | nobody sits in the back while there is room in front |
+| isotopes have different protons | different **neutrons** | other protons: another element |
+| electrons are in the nucleus | protons and neutrons are | electrons fly outside |
+# Where you will meet it
+- **In the periodic table:** it is sorted by the number of protons.
+- **On a phone battery:** Li-ion means lithium that has given away its one lonely electron.
+- **At the hospital:** an isotope of cobalt kills cancer cells. An isotope of iodine shows how a gland works.
+- **In table salt:** the quiet end of a wild story.
+# In short
+- Nucleus: protons (+) and neutrons (0). Outside: electrons (−).
+- Atomic number = protons = electrons. Mass number = protons + neutrons.
+- Neutrons = big number − small number.
+- Seats: 2, 8, 8, then the next. From the inside.
+- The last shell decides how an atom behaves.
+- Isotopes: twins, one with more neutrons.
+
+Now take any element from the first twenty, and draw it for somebody: first the nucleus, then the seats.
+[end exercise]
+Q: Which particles are in the nucleus?
+a) protons and electrons
+b) neutrons and electrons
+c) protons and neutrons
+A: c
+Why: The electrons fly outside.
+
+Q: Aluminium has 13 protons and 14 neutrons. What is its mass number?
+A: 27
+Why: 13 + 14 = 27.
+
+Q: An atom has the mass number 31 and 16 neutrons. How many protons has it?
+A: 15
+Why: 31 − 16 = 15. It is phosphorus.
+
+Q: What is the electron configuration of magnesium (12 electrons)?
+a) 2, 8, 2
+b) 2, 10
+c) 8, 2, 2
+A: a
+Why: 2 + 8 + 2 = 12, from the inside.
+
+Q: Which atom has a full outer shell?
+a) 2, 8, 1
+b) 2, 8, 8
+c) 2, 6
+A: b
+Why: This is argon. It is as quiet as neon.
+
+Q: Two atoms have 8 protons each. One has 8 neutrons, the other 10. What are they?
+a) two different elements
+b) ions
+c) isotopes
+A: c
+Why: Same protons, different neutrons.
+
+Q: How many shells has potassium (19 electrons)?
+A: 4
+Why: 2, 8, 8, 1.
+
+Q: What is the charge of a neutron?
+A: 0
+Why: N for neutral, nothing.
+
+Q: Which two elements behave alike?
+a) lithium (2, 1) and sodium (2, 8, 1)
+b) sodium (2, 8, 1) and neon (2, 8)
+c) oxygen (2, 6) and carbon (2, 4)
+A: a
+Why: Both have one electron in the last shell.
+
+Q: An atom is 2, 8, 6. How many more electrons does it need for a full outer shell?
+A: 2
+Why: 8 − 6 = 2.
+
+Q: Of 10 atoms, 8 have mass 11 and 2 have mass 10. What is the average mass?
+A: 10.8
+Why: (8 × 11 + 2 × 10) ÷ 10 = 108 ÷ 10 = 10.8.
+
+Q: Which number never changes for one element?
+a) the number of neutrons
+b) the atomic number
+c) the mass number
+A: b
+Why: The protons make the element what it is.
 [/exercise]

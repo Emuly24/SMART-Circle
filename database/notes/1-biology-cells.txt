@@ -1,6 +1,6 @@
 Title: Cells: the building blocks of life
 Topic: Cells
-Summary: What is inside a cell, how plant and animal cells differ, how cells build a body, and how things move in and out.
+Summary: A walk into a room so small that you cannot see it. What a cell is, what is inside it, how plant and animal cells differ, how cells build a whole body, and how water and smells find their way in and out.
 Objectives:
 - Name the parts of a cell and say what each one does
 - Compare plant and animal cells
@@ -8,169 +8,249 @@ Objectives:
 - Put cell, tissue, organ and system in order
 - Explain diffusion and osmosis
 ===
-# 1. What is a cell?
-Every living thing is made of **cells**. A cell is the smallest part that is alive.
+# Why this matters to you
+You cut your finger with a knife. It hurts, it bleeds. Your mother ties a cloth around it. A week later you take the cloth off, and the cut is **closed**. Who did that? Nobody sewed it. No medicine filled the hole.
 
-Some living things have only **one** cell, like bacteria. Your body has many millions of millions of cells.
+Your **cells** did it. Thousands of tiny living workers came, made new workers, and closed the gap, while you were asleep.
 
-Most cells are too small to see. We use a **microscope**, which makes them look bigger.
+Or think of malaria. You feel weak and hot. At the clinic the nurse takes one drop of blood, puts it under a microscope and looks at your *cells*. In some of them sits a small ring: the parasite. Only now does the nurse know which medicine you need.
 
+Everything in biology happens inside cells: growing, healing, being ill, becoming well. If you understand the cell, the rest of biology becomes easy. If you do not, it stays a list of hard words.
+[picture: cells-cut | The cut closes, because cells make new cells. | Three drawings of a finger: on day 1 an open cut, on day 3 a smaller one with new cells growing in, on day 7 closed skin]
+# Before we start
+## What is this topic about?
+Stand far away from a house. You see one red wall. Go nearer. Now you see that the wall is made of **bricks**. From far away the wall looked like one thing. It was always many.
+
+> Imagine: now look at the back of your hand, and come nearer and nearer. First you see skin. Then small lines. Nearer, nearer, a hundred times nearer than your eye can go. Suddenly the skin is not smooth any more. It is made of small pieces, one beside the other, like bricks. Each one is a **cell**. And each of them is *alive*.
+
+That is the difference between a wall and you. A brick just lies there. A cell eats, breathes, works, grows, and makes new cells.
+
+## What you need from before
+- All living things feed, grow, breathe and have young ones.
+- Plants make their own food with light. Animals must eat.
+- You can divide with small numbers: 20 ÷ 0.05 = 400.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| cell | the smallest part that is alive |
+| microscope | an instrument that makes very small things look big |
+| membrane | a thin skin that lets some things through |
+| nucleus | the office of the cell; here are the plans |
+| tissue | many cells of one kind together |
+| organ | a part of the body with its own job, such as the heart |
+| diffusion | spreading from where there is much to where there is little |
+| osmosis | water goes through a membrane |
+
+## How we walk
+First we look at the cell from outside. Then we go in and visit each room. Then we meet cells with special jobs. Then we build a body from them. At the end we stand at the door and watch who goes in and out.
+# 1. So small, and alive
+How small is a cell? Take your ruler and look at **one millimetre**. In this tiny space about 20 to 50 cells can stand in a line!
+
+And how many have you got? So many that, if you counted one each second, day and night, you would need more than a million years.
+
+Some living things have only **one** cell. Bacteria are like that. One cell does everything alone. A person who lives alone must cook, wash and dig the garden. In your body, millions of cells share the work.
+
+## How do we see them?
+With a **microscope**. It makes things look bigger. How many times bigger? That is the **magnification**.
 = magnification = frac{size in the drawing}{real size}
 
-> Example: A cell is 0.05 mm long. In a drawing it is 20 mm long.
-= magnification = frac{20}{0.05} = 400 times
+> Example: A cell is 0.05 mm long. In the drawing it is 20 mm long.
+1. Write: drawing 20 mm, real 0.05 mm.
+2. Divide: 20 ÷ 0.05 = **400**.
+The cell in the drawing is 400 times bigger than the real one.
 
-> Key idea: A house is built from bricks. A body is built from cells. But cells are alive: they feed, grow and make new cells.
+> Think of: an ant. Make it 400 times bigger, and it is as big as a bus. That is what the microscope does for a cell.
+[picture: cells-microscope | The real cell is a dot that nobody can see. The microscope makes it 400 times bigger. | A microscope with an arrow from a tiny dot on the glass to a big round picture of a cell, marked 400 times]
+> Careful: Both sizes must have the same unit. If one is in cm and the other in mm, change one of them first.
 
-> Real life: A nurse looks at a drop of blood under a microscope to see if there are malaria parasites in the red blood cells.
+> Stop and think: a cell is 0.1 mm long. The drawing is 3 cm long. What is the magnification?
+Answer: First make the units equal: 3 cm = 30 mm. Then 30 ÷ 0.1 = 300 times.
 [exercise]
 Q: What is a cell?
 a) the smallest living part of the body
 b) a kind of food
 c) a small animal
 A: a
-Why: Cells are the building blocks of all living things.
+Why: All living things are made of cells, as a wall is made of bricks.
 
 Q: What do we use to see cells?
 a) a telescope
 b) a microscope
 c) a mirror
 A: b
-Why: A microscope makes very small things look bigger.
+Why: A telescope is for things that are far away, a microscope for very small ones.
 
 Q: A cell is 0.1 mm long and its drawing is 30 mm long. What is the magnification?
 A: 300
 Why: 30 ÷ 0.1 = 300 times.
+
+Q: How is a cell different from a brick?
+a) It is red
+b) It is bigger
+c) It is alive
+A: c
+Why: It feeds, works and makes new cells.
 [/exercise]
-# 2. Inside the cell
-| Part | What it does | Animal | Plant |
-| Cell membrane | lets some things in and out | yes | yes |
-| Cytoplasm | jelly where the work is done | yes | yes |
-| Nucleus | controls the cell and holds the genes | yes | yes |
-| Mitochondria | release energy from food | yes | yes |
-| Cell wall | stiff outside layer, keeps the shape | no | yes |
-| Chloroplasts | green, make food with light | no | green parts |
-| Large vacuole | a bag full of cell sap | no | yes |
+# 2. Inside the cell: a small village
+Now we go in. Do not learn a list. Think of a **village** with a fence around it, and ask for each part: *who does this work in the village?*
+[picture: cells-village | The cell is like a village: a gate, an office, a power house and a field. | A village inside a fence: gate marked membrane, office with plans marked nucleus, a maize mill marked mitochondria, the open yard marked cytoplasm]
+1. **Cell membrane: the fence with a gate.** A thin skin around the cell. The guard at the gate lets food and oxygen in, and waste out. Not everybody may pass.
+2. **Cytoplasm: the yard.** A kind of jelly. Here most of the work is done.
+3. **Nucleus: the chief's office.** Here lie the plans, the **genes**. It says what the cell must do.
+4. **Mitochondria: the maize mill.** Here food is broken up, and **energy** comes out. A muscle cell works hard, so it has very many of them.
 
-> Remember: A plant cell has three extra things: a cell **wall**, **chloroplasts** and a large **vacuole**.
+These four are in **every** animal cell and **every** plant cell.
 
-> Careful: Root cells are plant cells, but they have no chloroplasts. They are under the ground, where there is no light.
+## What only plants have
+A plant cannot run away, it has no bones, and nobody cooks for it. So its cells need three more things:
 
-> Real life: Plants have no bones. The stiff cell walls and the full vacuoles keep a young maize plant standing. When it lacks water, it wilts.
+5. **Cell wall: a brick wall outside the fence.** It is stiff. It holds the cell in shape.
+6. **Chloroplasts: the kitchen.** Small green grains that make food from light.
+7. **Large vacuole: the water tank.** A big bag full of sap. When it is full, it presses against the wall, and the cell is firm like a football with air.
 [picture: cells-plant-animal | The same parts, and three extra ones in the plant cell. | Left: a round animal cell with membrane, cytoplasm, nucleus and mitochondria. Right: a box-shaped plant cell that also has a cell wall, chloroplasts and a large vacuole]
+| Part | Work | Animal | Plant |
+| cell membrane | lets some things in and out | ✓ | ✓ |
+| cytoplasm | here the work is done | ✓ | ✓ |
+| nucleus | controls the cell | ✓ | ✓ |
+| mitochondria | give energy | ✓ | ✓ |
+| cell wall | keeps the shape | | ✓ |
+| chloroplasts | make food with light | | ✓ (green parts) |
+| large vacuole | holds sap, keeps the cell firm | | ✓ |
+
+> Remember: Plants have three more: **W**all, **C**hloroplasts, **V**acuole.
+
+> Careful: Membrane and wall are not the same. The membrane is thin, and *chooses* who may pass. The wall is thick and stiff, and lets nearly everything through.
+
+> Stop and think: a cell from a carrot root has a wall and a vacuole, but no chloroplasts. Is it a plant cell?
+Answer: Yes. The wall shows it. There are no chloroplasts because the root lives in the dark. A kitchen that needs light is useless there.
 [exercise]
 Q: Which part controls the cell?
 a) the cell wall
 b) the vacuole
 c) the nucleus
 A: c
-Why: The nucleus holds the genes, which are the instructions.
+Why: It is the office with the plans, the genes.
 
 Q: Which part is found in plant cells but not in animal cells?
 a) cell membrane
 b) cell wall
 c) cytoplasm
 A: b
-Why: Animal cells have only a soft membrane outside.
+Why: Animal cells have only the soft membrane.
 
 Q: What do mitochondria do?
 a) They release energy from food
 b) They make the cell green
 c) They store water
 A: a
-Why: Respiration happens there. It gives the cell its energy.
+Why: They are the power house of the cell.
+
+Q: Why do leaves look green?
+a) because of the cell wall
+b) because of the water
+c) because of the chloroplasts
+A: c
+Why: They hold a green substance that catches the light.
 [/exercise]
-# 3. Special cells for special work
-Not all cells look the same. Their shape fits their work. They are **specialised**.
+# 3. Cells with a special job
+In a village not everybody does the same. The builder has strong arms, the driver has good eyes. Cells, too, are built for their job. We call them **specialised**.
 
-| Cell | How it is different | Why this helps |
-| Red blood cell | no nucleus, a dip on both sides | more room and surface for oxygen |
-| Root hair cell | a long thin hair | takes in more water |
-| Sperm cell | a long tail | swims to the egg |
-| Nerve cell | very long and thin | carries messages far |
-| Palisade cell | many chloroplasts | catches much light |
-
-> Tip: In an exam, name the special feature **and** say how it helps.
-
-> Example: "A root hair cell has a long hair. This gives a large surface, so it takes in more water."
+Play this game: look at the **shape** first, and guess the job.
 [picture: cells-special | The shape of each cell fits its work. | Drawings of a red blood cell, a root hair cell, a sperm cell, a nerve cell and a palisade cell]
+- **Red blood cell.** Flat, with a dip on both sides, and *no nucleus*. Job: carry oxygen. It has thrown out its own office to have more room for the load!
+- **Root hair cell.** One long thin finger reaches into the soil. Job: drink water. The longer the finger, the more soil it touches.
+- **Sperm cell.** A long tail. Job: swim to the egg.
+- **Nerve cell.** Very long and thin, like an electric wire. Job: carry messages. From your back down to your toe there are single cells nearly one metre long!
+- **Palisade cell** (in the leaf). Tall, full of chloroplasts. Job: catch light.
+
+> Tip: In the exam there are two marks: one for the **special feature**, one for **how it helps**. Use the word "so". "It has a long hair, **so** it touches more soil and takes in more water."
+
+> Stop and think: a cell in the wall of your windpipe has many tiny hairs that move like grass in the wind. What could its job be?
+Answer: It sweeps. The small hairs carry dust and germs up and out of the lungs. Shape and job belong together.
 [exercise]
 Q: Why does a root hair cell have a long hair?
 a) to hold the plant up
 b) to take in more water
 c) to make food
 A: b
-Why: The hair gives a larger surface that touches the soil water.
+Why: The hair touches more soil, so more water comes in.
 
 Q: Why has a red blood cell no nucleus?
 a) to have more room for oxygen
 b) because it is dead
 c) to swim faster
 A: a
-Why: The space is filled with haemoglobin, which carries oxygen.
+Why: The room is filled with haemoglobin, which carries oxygen.
 
-Q: Which cell has a tail?
-a) a nerve cell
+Q: Which cell is very long and thin, like a wire?
+a) a red blood cell
 b) a palisade cell
-c) a sperm cell
+c) a nerve cell
 A: c
-Why: The tail pushes the sperm towards the egg.
+Why: It carries messages over long ways.
 [/exercise]
-# 4. From cell to body
-Cells work together in groups.
+# 4. From one cell to a whole person
+One learner alone is not a school. How does it grow?
 
-= cell -> tissue -> organ -> organ system -> organism
+One learner → one class → one form → the whole school.
 
-| Level | Meaning | Example |
-| Cell | one building block | muscle cell |
-| Tissue | many cells of the same kind | muscle |
-| Organ | different tissues that do one job | heart |
-| Organ system | organs that work together | heart and blood vessels |
-| Organism | the whole living thing | a person |
-
-> Example: In a plant: palisade cell, palisade tissue, leaf, shoot system, bean plant.
-
-> Real life: A school works in the same way. One learner, one class, one form and then the whole school.
+In the body it is the same:
 [picture: cells-levels | Small parts join to make bigger ones. | Five steps with arrows: one muscle cell, muscle tissue, the heart, the circulatory system and a person]
+1. **Cell:** one muscle cell.
+2. **Tissue:** many cells of the same kind: a piece of muscle.
+3. **Organ:** different tissues together, with **one job**: the heart. It has muscle, nerves and blood vessels, and its job is to pump.
+4. **Organ system:** organs that work together: heart and all the blood vessels.
+5. **Organism:** the whole living thing: you.
+
+It is the same with a bean plant: palisade cell → palisade tissue → leaf → shoot → the bean plant.
+
+> Imagine: a football match. One player is a cell. All defenders are a tissue: same kind, same work. The team has defenders, strikers and a goalkeeper, different kinds with one aim: it is an organ. Now you will never mix up tissue and organ again.
+
+> Stop and think: is blood a cell, a tissue or an organ?
+Answer: A tissue. It is made of many cells (floating in a liquid) that work together. An organ would have several *tissues*.
 [exercise]
-Q: Many cells of the same kind that work together are called ...
+Q: Many cells of the same kind that work together are called …
 a) an organ
 b) an organism
 c) a tissue
 A: c
-Why: A tissue is a group of similar cells.
+Why: Same kind, same work: a tissue.
 
 Q: What is the heart?
 a) an organ
 b) a tissue
 c) a cell
 A: a
-Why: It has different tissues (muscle, nerve, blood) that do one job together.
+Why: Different tissues do one job together.
 
-Q: Which order is right?
+Q: Which order is right, from small to big?
 a) organ, cell, tissue
 b) cell, tissue, organ
 c) tissue, cell, organ
 A: b
-Why: Small to big: cell, tissue, organ, system, organism.
+Why: Then come the organ system and the organism.
 [/exercise]
-# 5. In and out of the cell
-## Diffusion
-**Diffusion** is the movement of particles from where there are **many** to where there are **few**, until they are spread evenly.
+# 5. Spreading out: diffusion
+Somebody fries fish in the kitchen. You are in the bedroom with a book. After two minutes you lift your head: "Fish!" Nobody carried the smell to you. It **walked by itself**.
 
-> Example: Somebody fries fish in the kitchen. Soon you smell it in the next room. The particles of smell have spread through the air.
+> Imagine: the bell rings at the end of school. A minute ago all learners were in one classroom. Now they run out, in all directions, without any plan. After a while they are spread over the whole yard. Nobody ordered it. Where there are many, more go out than come in.
+[picture: cells-diffusion | From much to little, until it is the same everywhere. | Three boxes: in the first all dots are on the left, in the second many are on the left and some on the right, in the third they are spread evenly]
+> Key idea: **Diffusion** is the movement of particles from where there are **many** to where there are **few**, until they are spread evenly.
 
-Oxygen goes into your blood by diffusion. Carbon dioxide goes out in the same way.
+Try it at home: let one drop of coloured juice fall into a glass of still water. Do not stir. Look again after ten minutes.
 
-## Osmosis
-**Osmosis** is the movement of **water** through a membrane, from a **weak** solution to a **strong** one. The membrane has very small holes. Water passes, but sugar does not.
+**In your body** it happens with each breath. In the lungs there is much oxygen, in the blood there is little. So oxygen goes into the blood, all by itself. Carbon dioxide goes the other way.
 
-| Cell placed in | Animal cell | Plant cell |
-| pure water | takes in water and may burst | becomes firm (the wall holds it) |
-| strong salt water | shrinks | becomes soft, the plant wilts |
+Diffusion is faster
+- when it is **warm** (particles run faster),
+- when the **difference** is big,
+- when the way is **short**, through a thin wall.
 
-> Real life: Salt keeps fish and meat from going bad. The salt pulls water out of the germs by osmosis, and they die.
-[picture: cells-osmosis | Water moves to the side with more sugar. | A tube with a membrane in the middle; on the left many water dots and little sugar, on the right much sugar; arrows show water moving to the right]
+> Stop and think: why can you smell hot food from further away than cold food?
+Answer: When it is hot, the particles move faster and more of them leave the food. So they spread sooner.
 [exercise]
 Q: How does the smell of food reach the next room?
 a) by osmosis
@@ -179,60 +259,158 @@ c) by digestion
 A: b
 Why: The particles spread from where there are many to where there are few.
 
+Q: When does diffusion stop changing anything?
+a) when the particles are spread evenly
+b) when the door is open
+c) after exactly one hour
+A: a
+Why: Then as many go one way as the other.
+
+Q: Why is the wall between lungs and blood very thin?
+a) to save space
+b) so that germs can pass
+c) so that oxygen has only a short way
+A: c
+Why: Short way, fast diffusion.
+[/exercise]
+# 6. Water through the gate: osmosis
+Put dry beans into water in the evening. In the morning they are fat. Put a wilted leaf of cabbage into water: it becomes crisp. Water went **in**. But if you put salt on sliced cucumber, water comes **out**, and after a while it swims in it. What is going on?
+
+The secret is the membrane. It has very, very small holes. Water is small and passes. Sugar and salt do not.
+[picture: cells-osmosis | Water moves to the side with more sugar. | A tube with a membrane in the middle; on the left many water dots and little sugar, on the right much sugar; arrows show water moving to the right]
+> Think of: a party on the other side of a fence with small gaps. The adults (sugar) do not fit through the gaps. The children (water) do. Where it is strong and sweet, the children run to. So the water goes to the side where there is **more** sugar or salt.
+
+> Key idea: **Osmosis** is the movement of **water** through a membrane, from the **weak** solution to the **strong** one. (Weak = much water. So it is again: from much water to little water.)
+
+## What happens to the cell?
+[picture: cells-osmosis-cells | Water in, or water out. The wall saves the plant cell. | Four drawings: an animal cell in pure water bursts, a plant cell in pure water is firm, an animal cell in salt water is shrunk, a plant cell in salt water is limp]
+| The cell lies in | Animal cell | Plant cell |
+| pure water | water goes in; it gets fat and may **burst** | water goes in; it becomes **firm**, the wall holds it |
+| strong salt water | water goes out; it **shrinks** | water goes out; it goes **limp**, the plant wilts |
+
+> Careful: In osmosis only the **water** moves. Do not write "the sugar moves to the water".
+
+> Real life: Why does salted fish not go bad? Germs are cells too. The salt pulls the water out of them, and they die. Your great-grandmother used osmosis without knowing the word.
+
+> Stop and think: a farmer puts three times too much fertiliser on the field. The maize wilts, although the soil is wet. Why?
+Answer: The fertiliser makes the soil water strong, stronger than the water in the roots. So water goes **out** of the roots into the soil.
+[exercise]
 Q: What moves in osmosis?
 a) water
 b) sugar
 c) salt
 A: a
-Why: Osmosis is only about water going through a membrane.
+Why: Sugar and salt are too big for the small holes.
 
 Q: A red blood cell is put into pure water. What may happen?
 a) It shrinks
 b) Nothing
 c) It bursts
 A: c
-Why: Water goes in, and the cell has no wall to hold it.
+Why: Water goes in, and there is no wall to hold it.
+
+Q: Why does a plant cell not burst in pure water?
+a) It takes in no water
+b) Its stiff wall holds it
+c) It has no membrane
+A: b
+Why: The wall pushes back, and the cell becomes firm.
+
+Q: Salt is put on slices of cucumber. Where does the water go?
+a) out of the cells
+b) into the cells
+c) nowhere
+A: a
+Why: Outside it is stronger, so the water moves out.
 [/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| The cell wall chooses what may enter | the **membrane** does | the wall lets nearly everything through |
+| All plant cells have chloroplasts | only the **green** parts | in the root there is no light |
+| Only plants have cells | **all** living things | you too |
+| An organ is many cells of one kind | that is a **tissue** | an organ has several tissues |
+| In osmosis the sugar moves | the **water** moves | sugar is too big |
+| magnification = real ÷ drawing | **drawing ÷ real** | the number must be bigger than 1 |
+# Where you will meet it
+- **At the clinic:** a blood test counts your cells. The drip in the arm has just as much salt as your blood. With pure water the blood cells would burst!
+- **When you have diarrhoea:** sugar and salt in the right amount help the water to go back into the body. That is why ORS works.
+- **In the kitchen:** soaked beans, salted fish, crisp cabbage.
+- **In the garden:** a plant that hangs its leaves says: "My vacuoles are empty."
 # In short
-- Cells are the smallest living parts.
-- Both kinds have a membrane, cytoplasm, a nucleus and mitochondria.
-- Plant cells also have a wall, a large vacuole and often chloroplasts.
-- Cell, tissue, organ, system, organism.
+- The cell is the smallest part that is alive.
+- All cells of plants and animals: membrane, cytoplasm, nucleus, mitochondria.
+- Plants have more: wall, vacuole, and in green parts chloroplasts.
+- Shape fits the job. Use "so" in your answer.
+- Cell → tissue → organ → system → organism.
 - Diffusion: from many to few. Osmosis: water, through a membrane, from weak to strong.
+
+Now draw a plant cell from memory, name its parts, and tell somebody what each one would be in a village.
 [end exercise]
 Q: Which part makes food with the help of light?
 a) the nucleus
 b) the chloroplast
 c) the cell wall
 A: b
-Why: Chloroplasts are green because they have chlorophyll, which catches light.
+Why: It is the kitchen of the plant cell.
 
 Q: A cell has a wall, a large vacuole and no chloroplasts. Where could it come from?
 a) a root
 b) your skin
 c) a green leaf
 A: a
-Why: The wall shows that it is a plant cell. No chloroplasts means it gets no light.
+Why: The wall shows a plant. No chloroplasts means: it lives in the dark.
 
 Q: A cell is 0.02 mm long. The magnification is 500 times. How long is the drawing, in mm?
 A: 10 mm
-Why: drawing = real size × magnification = 0.02 × 500 = 10 mm.
+Why: 0.02 × 500 = 10 mm.
 
-Q: Fill in the gap. The cell ___ lets some things go in and out of the cell.
+Q: Fill in the gap. The cell ___ lets some things in and out of the cell.
 A: membrane
-Why: The membrane is the gate of the cell. The cell wall lets almost everything through.
+Why: It is the gate with the guard.
 
-Q: Why does a plant wilt when the soil is very salty?
-a) The salt is too heavy
-b) The leaves burn
-c) Water leaves the cells by osmosis
-A: c
-Why: The salt water outside is stronger, so water moves out and the cells become soft.
+Q: Which cell needs the most mitochondria?
+a) a cell in the skin of a leaf
+b) a muscle cell
+c) a cell in a hair
+A: b
+Why: It works hard and needs much energy.
 
 Q: The stomach has muscle, gland and nerve tissue. What is the stomach?
 a) a tissue
 b) an organ
 c) an organ system
 A: b
-Why: An organ is made of different tissues that do one job.
+Why: Several tissues with one job make an organ.
+
+Q: A bottle of perfume is opened in a corner of a room. Who smells it first?
+a) the person who is nearest
+b) everybody at the same moment
+c) nobody
+A: a
+Why: The particles spread out from the bottle, and the near nose is reached first.
+
+Q: Why does a plant wilt when the soil is very salty?
+a) The salt is too heavy
+b) The leaves burn
+c) Water leaves the cells by osmosis
+A: c
+Why: The salt water outside is stronger, so water moves out.
+
+Q: Which three parts has a leaf cell that your own cells do not have?
+a) nucleus, membrane, cytoplasm
+b) cell wall, chloroplasts, large vacuole
+c) mitochondria, nucleus, cell wall
+A: b
+Why: These are the three extra things of green plant cells.
+
+Q: A drawing shows a cell 40 mm long. The real cell is 0.08 mm long. What is the magnification?
+A: 500
+Why: 40 ÷ 0.08 = 500 times.
+
+Q: What is the difference between diffusion and osmosis?
+a) Osmosis is only about water going through a membrane
+b) Diffusion happens only in plants
+c) There is none
+A: a
+Why: Diffusion is any spreading, for example of smell or oxygen.
 [/exercise]

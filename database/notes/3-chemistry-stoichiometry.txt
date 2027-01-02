@@ -1,6 +1,6 @@
 Title: Stoichiometry: counting with moles
 Topic: Stoichiometry
-Summary: What a mole is, and how to find masses, gas volumes and concentrations from a balanced equation, one small step at a time.
+Summary: A frightening word for a simple idea: atoms are too small to count, so we weigh them in packets. What a mole is, how to change grams into moles and back, and how to use an equation like a recipe.
 Objectives:
 - Explain what a mole is
 - Change between mass, moles and number of particles
@@ -8,239 +8,390 @@ Objectives:
 - Find the volume of a gas at r.t.p. and the concentration of a solution
 - Find an empirical formula
 ===
+# Why this matters to you
+A mother wants to make ORS for her child with diarrhoea. Too little salt: it does not help. Too much salt: it is dangerous. She needs the **right amount**.
+
+It is the same everywhere. A factory that makes fertiliser must know how many tonnes of gas it needs for 100 tonnes of urea. If it takes too little, half of the other material is wasted. The nurse must put the right strength of medicine into the drip. A baker who doubles the flour must double the yeast too.
+
+"How much do I need? How much will I get?" This is the whole of stoichiometry (say: *stoy-kee-OM-e-tree*). The word is ugly. The idea is as simple as a recipe.
+
+Many learners lose marks here every year, not because it is hard, but because nobody told them **what a mole is**. So we begin there, and we take our time. At the end there is only *one* road for nearly all questions, and you will walk it many times.
+[picture: mole-ors | The right amount helps. Too little or too much does not. | Three glasses: too little salt with a sad face, the right amount with a smiling face, too much salt with a worried face]
+# Before we start
+## What is this topic about?
+> Imagine: you sell nails. A customer wants 5000 nails. Do you count them, one by one? No! You know that 100 nails weigh 200 g. So 5000 nails weigh 10 kg. You put nails on the scale until it shows 10 kg. Finished! You have **counted by weighing**.
+
+Atoms are much smaller than nails. Nobody can count them. But everybody can weigh. In this topic we count atoms with a scale.
+[picture: mole-nails | Counting by weighing: 100 nails are 200 g, so 10 kg are 5000 nails. | A scale with a heap of nails showing 10 kg, and beside it a small packet of 100 nails marked 200 g]
+## What you need from before
+- Formulas: H_2O means 2 H and 1 O.
+- The mass numbers in the periodic table: H 1, C 12, N 14, O 16, Na 23, Mg 24, Cl 35.5, Ca 40.
+- Balanced equations: the same number of each atom on both sides.
+- Dividing and multiplying, with a calculator if you like.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| mole (mol) | a very large packet of particles |
+| molar mass (M) | how many grams one mole weighs |
+| n | the number of moles |
+| ratio | so many of this for so many of that |
+| r.t.p. | room temperature and pressure: a normal day |
+| concentration (c) | how many moles in one litre |
+| empirical formula | the simplest ratio of the atoms |
 # 1. What is a mole?
-Atoms are too small to count one by one. So chemists count them in big groups.
-A group of 12 eggs is called a **dozen**. A group of 6.02 × 10^{23} particles is called a **mole**.
+A pair is 2. A dozen is 12. A ream of paper is 500 sheets. These are all **names for a number**. We use them because it is easier to say "three dozen eggs" than "thirty-six eggs".
 
-> Key idea: A mole is just a number, like a dozen. One mole of anything has 6.02 × 10^{23} particles.
-
-This number is called **Avogadro's number**. The short way to write mole is **mol**.
-
-## Molar mass
-The mass of one mole is called the **molar mass** (M). Its unit is g/mol.
-Add the relative atomic masses of all the atoms in the formula.
-
-> Example: Find the molar mass of water, H_2O. (H = 1, O = 16)
-= M = 2 × 1 + 16
-= M = 18 g/mol
-
-One mole of water has a mass of 18 g. That is about one big spoon of water.
-
-> Real life: A bakery counts bread by the crate, not by the slice. A fertiliser factory counts atoms by the mole.
+A **mole** is such a name too. Only the number is gigantic:
+= 1 mole = 6.02 × 10^{23} particles
+That is 602 000 000 000 000 000 000 000. This number is called Avogadro's number.
 [picture: mole-dozen | One dozen and one mole are both groups. Only the number is different. | A box of 12 eggs is one dozen; a beaker of 18 grams of water is one mole, 6.02 times 10 to the power 23 molecules]
+> Think of: if you had one mole of grains of rice, they would cover the whole of Africa, higher than a hill. But one mole of water is only one big *sip*. So small is a water molecule!
+
+## Why just this strange number?
+Because then something wonderful happens. Look up carbon: mass 12. One mole of carbon weighs just **12 grams**. Sodium: 23. One mole weighs **23 grams**. You need only look in the table and write *grams* behind it!
+
+So you never have to use the big number for weighing. The scale does it for you.
+
+## Molar mass: what does one mole of it weigh?
+Just add all the atoms in the formula.
+
+> Example: Water, H_2O.
+1. H: two of them: 2 × 1 = 2
+2. O: one: 16
+3. Together: 2 + 16 = **18**
+= M(H_2O) = 18 g/mol
+
+> Example: Calcium carbonate (chalk), CaCO_3.
+1. Ca: 40
+2. C: 12
+3. O: three of them: 3 × 16 = 48
+4. Together: **100** g/mol
+
+> Careful: In Ca(OH)_2 the small 2 stands behind a bracket. It counts for **everything** in the bracket: 2 O and 2 H. So 40 + 2 × 16 + 2 × 1 = 74.
+
+> Try it: find the molar mass of carbon dioxide, CO_2.
+Answer: 12 + 2 × 16 = 44 g/mol.
 [exercise]
 Q: What is a mole?
-a) the mass of one atom
-b) a group of 6.02 × 10^{23} particles
-c) a kind of balance
+a) a kind of atom
+b) a name for a certain large number of particles
+c) the same as a gram
 A: b
-Why: A mole is a number of particles, as a dozen is a number of eggs.
+Why: As a dozen is a name for 12.
 
-Q: Find the molar mass of carbon dioxide, CO_2, in g/mol. (C = 12, O = 16)
-A: 44 g/mol
-Why: 12 + 2 × 16 = 12 + 32 = 44 g/mol. There are two oxygen atoms.
+Q: What is the molar mass of CO_2 in g/mol? (C 12, O 16)
+A: 44
+Why: 12 + 2 × 16 = 44.
 
-Q: Find the molar mass of calcium carbonate, CaCO_3, in g/mol. (Ca = 40, C = 12, O = 16)
-A: 100 g/mol
-Why: 40 + 12 + 3 × 16 = 40 + 12 + 48 = 100 g/mol.
+Q: What is the molar mass of NaOH in g/mol? (Na 23, O 16, H 1)
+A: 40
+Why: 23 + 16 + 1 = 40.
+
+Q: What is the mass, in grams, of one mole of magnesium atoms? (Mg 24)
+A: 24 g
+Why: Take the number in the table and write grams behind it.
 [/exercise]
-# 2. From mass to moles
-Use this formula:
+# 2. From grams to moles, and back
+Back to the nail shop. One packet weighs 200 g. You have 600 g. How many packets? 600 ÷ 200 = 3. You did this without a formula!
+
+With moles it is **exactly** the same. One mole of water weighs 18 g. You have 36 g. How many moles? 36 ÷ 18 = 2.
 = n = frac{m}{M}
+*n* = number of moles, *m* = mass in grams that you have, *M* = mass of one mole.
 
-| Letter | Meaning | Unit |
-| n | number of moles | mol |
-| m | mass | g |
-| M | molar mass | g/mol |
-
-> Example: How many moles are in 36 g of water? (M = 18 g/mol)
-= n = frac{36}{18}
-= n = 2 mol
-
-To go back from moles to mass, multiply:
+And backwards: 3 packets of 200 g each? 3 × 200 = 600 g.
 = m = n × M
-
-> Example: What is the mass of 0.5 mol of CO_2? (M = 44 g/mol)
-= m = 0.5 × 44
-= m = 22 g
-
-> Careful: Use grams. If the mass is in kilograms, multiply by 1000 first.
 [picture: mole-map | The mole map. To reach moles you divide. To leave moles you multiply. | Three boxes around moles: mass, number of particles and volume of gas, with divide on the arrows to moles and multiply on the arrows away]
+> Remember: **To** the mole: di**v**ide. **From** the mole: multiply.
+
+> Example: How many moles are 20 g of NaOH?
+1. Molar mass: 23 + 16 + 1 = 40 g/mol
+2. Divide: 20 ÷ 40 = **0.5 mol**
+3. Does it make sense? 40 g would be one mole. 20 g is half of that. ✓
+
+> Example: What is the mass of 0.5 mol of CO_2?
+1. Molar mass: 44 g/mol
+2. Multiply: 0.5 × 44 = **22 g**
+
+> Example: How many molecules are in 2 mol of water?
+2 × 6.02 × 10^{23} = **1.204 × 10^{24}** molecules.
+
+> Careful: Small **m** and big **M** are not the same! *m* is what lies on your scale. *M* is what one mole weighs, and it comes from the table.
+
+> Try it: you have 10 g of chalk, CaCO_3 (M = 100). How many moles?
+Answer: 10 ÷ 100 = 0.1 mol.
 [exercise]
-Q: How many moles are in 88 g of CO_2? (M = 44 g/mol)
-A: 2 mol
-Why: n = m ÷ M = 88 ÷ 44 = 2 mol.
+Q: How many moles are in 54 g of water? (M = 18)
+A: 3 mol
+Why: 54 ÷ 18 = 3.
 
-Q: What is the mass of 3 mol of water? (M = 18 g/mol)
-A: 54 g
-Why: m = n × M = 3 × 18 = 54 g.
+Q: What is the mass, in grams, of 2 mol of NaOH? (M = 40)
+A: 80 g
+Why: 2 × 40 = 80.
 
-Q: To change mass into moles, what do you do?
-a) multiply the mass by the molar mass
-b) add the molar mass
-c) divide the mass by the molar mass
-A: c
-Why: n = m ÷ M. On the map, you divide to reach moles.
-[/exercise]
-# 3. What a balanced equation tells you
-Look at this equation:
-= 2H_2 + O_2 -> 2H_2O
+Q: You have 11 g of CO_2 (M = 44). How many moles?
+A: 0.25 mol
+Why: 11 ÷ 44 = 0.25.
 
-The big numbers in front count moles. Read it like a recipe:
-**2 moles** of hydrogen and **1 mole** of oxygen make **2 moles** of water.
-
-> Key idea: The numbers in front are the recipe. They give the mole ratio.
-
-## Finding the mass of a product
-Follow the same four steps every time.
-
-1. Write the balanced equation.
-2. Change the mass you know into moles.
-3. Use the ratio to get moles of what you want.
-4. Change those moles into mass.
-
-> Example: 48 g of magnesium burns in oxygen. What mass of magnesium oxide forms? (Mg = 24, O = 16)
-= 2Mg + O_2 -> 2MgO
-= n(Mg) = frac{48}{24} = 2 mol
-= 2 mol Mg gives 2 mol MgO
-= M(MgO) = 24 + 16 = 40 g/mol
-= m(MgO) = 2 × 40 = 80 g
-
-> Real life: Factories use these steps to buy the right mass of each chemical, so that nothing is wasted.
-[picture: mole-recipe | The equation is a recipe: 2 and 1 make 2. | Two hydrogen molecules and one oxygen molecule become two water molecules]
-[exercise]
-Q: In 2H_2 + O_2 -> 2H_2O, how many moles of oxygen react with 4 moles of hydrogen?
-A: 2 mol
-Why: The ratio H_2 : O_2 is 2 : 1. Half of 4 is 2.
-
-Q: N_2 + 3H_2 -> 2NH_3. How many moles of ammonia come from 2 moles of nitrogen?
-A: 4 mol
-Why: 1 mole of N_2 gives 2 moles of NH_3, so 2 moles give 4.
-
-Q: CaCO_3 -> CaO + CO_2. What mass of CaO, in grams, comes from 50 g of CaCO_3? (M of CaCO_3 = 100, M of CaO = 56)
-A: 28 g
-Why: n = 50 ÷ 100 = 0.5 mol. The ratio is 1 : 1, so 0.5 mol of CaO. Its mass is 0.5 × 56 = 28 g.
-[/exercise]
-# 4. Gases and solutions
-## Volume of a gas
-At room temperature and pressure (r.t.p.), one mole of **any** gas fills 24 dm^3.
-= n = frac{V}{24}
-
-> Example: What is the volume of 0.5 mol of CO_2 at r.t.p.?
-= V = 0.5 × 24
-= V = 12 dm^3
-
-> Careful: At s.t.p. (0 °C) the number is 22.4 dm^3. Use the one that the question gives.
-
-## Concentration of a solution
-Concentration tells you how many moles are in 1 dm^3 of solution.
-= c = frac{n}{V}
-
-The volume must be in dm^3. To change cm^3 into dm^3, divide by 1000.
-
-> Example: 0.2 mol of NaOH is dissolved to make 500 cm^3 of solution. Find the concentration.
-= V = frac{500}{1000} = 0.5 dm^3
-= c = frac{0.2}{0.5} = 0.4 mol/dm^3
-
-## Titration
-In a titration, one solution is dropped from a **burette** into another in a **flask**, until the indicator changes colour. Then the recipe is used to find the concentration that you do not know.
-
-> Example: 25 cm^3 of NaOH needs 20 cm^3 of 0.1 mol/dm^3 HCl. Find the concentration of the NaOH.
-= HCl + NaOH -> NaCl + H_2O
-= n(HCl) = 0.1 × 0.020 = 0.002 mol
-= n(NaOH) = 0.002 mol (ratio 1 : 1)
-= c(NaOH) = frac{0.002}{0.025} = 0.08 mol/dm^3
-[picture: titration-setup | A titration. Stop when the indicator just changes colour. | A burette with acid held by a clamp above a conical flask that holds alkali and an indicator on a white tile]
-[exercise]
-Q: What is the volume of 2 mol of oxygen at r.t.p., in dm^3? (1 mol fills 24 dm^3)
-A: 48 dm^3
-Why: V = n × 24 = 2 × 24 = 48 dm^3.
-
-Q: Change 250 cm^3 into dm^3.
-A: 0.25 dm^3
-Why: 250 ÷ 1000 = 0.25 dm^3.
-
-Q: 0.5 mol of salt is dissolved in 2 dm^3 of solution. What is the concentration in mol/dm^3?
-A: 0.25 mol/dm^3
-Why: c = n ÷ V = 0.5 ÷ 2 = 0.25 mol/dm^3.
-[/exercise]
-# 5. Empirical and molecular formula
-The **empirical formula** is the simplest ratio of atoms in a compound.
-The **molecular formula** gives the real number of atoms in one molecule.
-
-Ethane is C_2H_6. Its simplest ratio is CH_3. So its empirical formula is CH_3.
-
-> Example: A compound has 40% carbon, 6.7% hydrogen and 53.3% oxygen. Find its empirical formula. (C = 12, H = 1, O = 16)
-
-| Step | C | H | O |
-| Mass in 100 g | 40 | 6.7 | 53.3 |
-| Divide by atomic mass | 3.33 | 6.7 | 3.33 |
-| Divide by the smallest | 1 | 2 | 1 |
-
-The empirical formula is **CH_2O**.
-
-## From empirical to molecular formula
-Find how many times the empirical formula fits into the molar mass.
-
-> Example: The empirical formula is CH_2O and M = 180 g/mol.
-= mass of CH_2O = 12 + 2 + 16 = 30
-= frac{180}{30} = 6
-= molecular formula = C_6H_{12}O_6
-
-This is glucose, the sugar that plants make in photosynthesis.
-
-> Remember: Divide by the atomic mass, then divide by the smallest. Round only when the number is very close to a whole number.
-[exercise]
-Q: What is the empirical formula of C_6H_6?
-a) C_3H_3
-b) CH
-c) C_2H_2
-A: b
-Why: Divide both numbers by 6. The simplest ratio is 1 : 1.
-
-Q: A compound has 2 mol of carbon atoms and 8 mol of hydrogen atoms. What is its empirical formula?
-a) CH_4
-b) C_2H_8
-c) C_4H
+Q: To go from mass to moles, you …
+a) divide by the molar mass
+b) multiply by the molar mass
+c) multiply by 24
 A: a
-Why: Divide both by the smallest number, 2. That gives 1 and 4.
-
-Q: The empirical formula is CH_2 and the molar mass is 42 g/mol. How many times does CH_2 fit into the molecule? (C = 12, H = 1)
-A: 3
-Why: CH_2 has a mass of 14. 42 ÷ 14 = 3, so the molecular formula is C_3H_6.
+Why: How many packets? Divide by the weight of one packet.
 [/exercise]
-# In short
-- One mole is 6.02 × 10^{23} particles.
-- Mass to moles: n = frac{m}{M}
-- Gas at r.t.p.: n = frac{V}{24}
-- Solution: c = frac{n}{V}, with V in dm^3
-- The numbers in front of an equation give the mole ratio.
-- Always go through moles: mass, then moles, then ratio, then mass.
-[end exercise]
-Q: Find the molar mass of ammonia, NH_3, in g/mol. (N = 14, H = 1)
-A: 17 g/mol
-Why: 14 + 3 × 1 = 17 g/mol.
+# 3. The equation is a recipe
+> Imagine: a recipe for sandwiches says: **2 slices of bread + 1 egg → 1 sandwich**. You have 10 slices. How many eggs do you need? 5. How many sandwiches? 5. Did you *weigh* the bread? No, you **counted** the slices, and used the numbers of the recipe.
 
-Q: How many moles are in 20 g of NaOH? (M = 40 g/mol)
-A: 0.5 mol
-Why: n = 20 ÷ 40 = 0.5 mol.
+A chemical equation is such a recipe:
+= 2H_2 + O_2 -> 2H_2O
+[picture: mole-recipe | The equation is a recipe: 2 and 1 make 2. | Two hydrogen molecules and one oxygen molecule become two water molecules]
+It says: **2** moles of hydrogen and **1** mole of oxygen give **2** moles of water. The big numbers in front count **moles**. Never grams!
 
-Q: Which formula gives the concentration of a solution?
-a) c = n × V
-b) c = frac{V}{n}
-c) c = frac{n}{V}
+If you have 10 mol of H_2, you need 5 mol of O_2 and get 10 mol of H_2O. Just like sandwiches.
+
+## The road with three stations
+Questions always give you **grams** and want **grams**. But the recipe speaks only in **moles**. So you must go through the land of moles:
+[picture: mole-road | Grams, moles, moles, grams. There is no short cut. | Three steps: grams of what you have, divide by M, moles; recipe, moles of what you want; multiply by M, grams of what you want; a crossed-out direct arrow from grams to grams]
+1. Grams → moles (divide by M)
+2. Moles → moles (look at the recipe)
+3. Moles → grams (multiply by M)
+
+> Example: 48 g of magnesium burn. How much magnesium oxide do we get?
+= 2Mg + O_2 -> 2MgO
+1. Moles of Mg: 48 ÷ 24 = **2 mol**
+2. Recipe: 2 Mg give 2 MgO. So we get **2 mol** of MgO.
+3. Mass: M(MgO) = 24 + 16 = 40. So 2 × 40 = **80 g**
+4. Sense? More than 48 g, because oxygen has come in. ✓
+
+> Example: 50 g of chalk are heated. How much CO_2 goes away?
+= CaCO_3 -> CaO + CO_2
+1. Moles of CaCO_3: 50 ÷ 100 = **0.5 mol**
+2. Recipe: 1 to 1. So **0.5 mol** of CO_2.
+3. Mass: 0.5 × 44 = **22 g**
+
+> Careful: "2 g of hydrogen and 1 g of oxygen" is **wrong**. The recipe says moles. 2 mol of H_2 are 4 g, and 1 mol of O_2 is 32 g.
+
+## When one thing runs out first
+You have 10 slices of bread, but only 3 eggs. How many sandwiches? Three! The eggs are used up, and bread is left over. In chemistry the thing that runs out first is the **limiting reactant**. Always count with *that* one.
+
+> Try it: in 2H_2 + O_2 → 2H_2O you have 4 mol of H_2 and 1 mol of O_2. How much water do you get?
+Answer: For 4 mol of H_2 you would need 2 mol of O_2, but there is only 1. So oxygen runs out first. 1 mol of O_2 gives 2 mol of water, and 2 mol of hydrogen are left over.
+[exercise]
+Q: In 2H_2 + O_2 → 2H_2O, how many moles of O_2 do you need for 6 mol of H_2?
+A: 3 mol
+Why: Half as many: 6 ÷ 2 = 3.
+
+Q: 12 g of magnesium burn: 2Mg + O_2 → 2MgO. What mass of MgO forms, in grams? (Mg 24, O 16)
+A: 20 g
+Why: 12 ÷ 24 = 0.5 mol; also 0.5 mol of MgO; 0.5 × 40 = 20 g.
+
+Q: What do the big numbers in front of the formulas count?
+a) grams
+b) litres
+c) moles
 A: c
-Why: Concentration is moles for each dm^3, so divide moles by volume.
+Why: The recipe speaks only in moles.
 
-Q: Mg + 2HCl -> MgCl_2 + H_2. How many moles of HCl react with 3 moles of magnesium?
-A: 6 mol
-Why: 1 mole of Mg needs 2 moles of HCl. 3 × 2 = 6.
+Q: 2 slices and 1 egg make a sandwich. You have 12 slices and 4 eggs. How many sandwiches?
+A: 4
+Why: The eggs run out first: they are limiting.
+[/exercise]
+# 4. Gases: measure the room, not the weight
+It is hard to weigh a gas. But we can measure how much **room** it takes. And here nature is kind to us: at room temperature and pressure (r.t.p.) one mole of **any** gas takes the same room:
+= 1 mol of any gas = 24 dm^3
+1 dm^3 is the same as 1 litre. So 24 litres: a big bucket and a bit more.
 
-Q: CH_4 + 2O_2 -> CO_2 + 2H_2O. 16 g of methane burns (M = 16 g/mol). What volume of CO_2, in dm^3, forms at r.t.p.? (1 mol fills 24 dm^3)
-A: 24 dm^3
-Why: n = 16 ÷ 16 = 1 mol of CH_4. It gives 1 mol of CO_2, which fills 24 dm^3.
+> Think of: a church hall with 100 chairs. If 100 children sit there, the hall is full. If 100 big men sit there, the hall is full too. It does not matter how heavy they are. With gases it is the same: the particles are so far from each other that their size does not matter.
+[picture: mole-gas | One mole of any gas takes 24 dm³. The weight is different, the room is the same. | Three balloons of equal size: hydrogen 2 g, oxygen 32 g, carbon dioxide 44 g, each 24 dm³]
+= n = frac{V}{24}
+= V = n × 24
 
-Q: 20 cm^3 of 0.5 mol/dm^3 HCl reacts. How many moles of HCl is that?
-A: 0.01 mol
-Why: V = 20 ÷ 1000 = 0.020 dm^3. n = c × V = 0.5 × 0.020 = 0.01 mol.
+> Example: How much room do 0.5 mol of oxygen take?
+0.5 × 24 = **12 dm^3**
+
+> Example: From 10 g of chalk we get CO_2. How many litres?
+1. Moles of chalk: 10 ÷ 100 = 0.1 mol
+2. Recipe 1 : 1, so 0.1 mol of CO_2
+3. Volume: 0.1 × 24 = **2.4 dm^3**
+See? The same road. Only the last station is different.
+
+> Careful: This is only true for **gases**. One mole of water is 18 cm^3, and not 24 litres! And if the volume is in cm^3, divide by 24 000.
+
+> Try it: you have 6 dm^3 of hydrogen at r.t.p. How many moles?
+Answer: 6 ÷ 24 = 0.25 mol.
+[exercise]
+Q: What volume, in dm^3, do 2 mol of oxygen take at r.t.p.?
+A: 48 dm^3
+Why: 2 × 24 = 48.
+
+Q: How many moles of gas are in 12 dm^3 at r.t.p.?
+A: 0.5 mol
+Why: 12 ÷ 24 = 0.5.
+
+Q: Which takes the most room at r.t.p.?
+a) 1 mol of H_2
+b) 1 mol of CO_2
+c) both take the same
+A: c
+Why: One mole of any gas takes 24 dm^3.
+[/exercise]
+# 5. Solutions: how strong is it?
+Two cups of tea. In one there is one spoon of sugar, in the other five. Both are *sugar solutions*. But the second one is much **stronger**. How strong a solution is, we call **concentration**:
+= c = frac{n}{V}
+In words: how many moles are in one litre (dm^3)?
+[picture: mole-tea | More sugar in the same cup, or the same sugar in less water: stronger. | Two cups of the same size with one and five dots of sugar, and a big and a small cup with three dots each]
+> Example: 0.2 mol of NaOH are dissolved in 500 cm^3 of water.
+1. First change the volume! 500 ÷ 1000 = **0.5 dm^3**
+2. c = 0.2 ÷ 0.5 = **0.4 mol/dm^3**
+
+> Careful: The volume must be in **dm^3**. In the exam it is nearly always given in cm^3. Divide by 1000, each time. This is the most common mistake in the whole topic.
+
+## Titration: find out how strong
+You have alkali, and do not know how strong it is. Let acid, whose strength you know, drip into it, until it is just neutral. An **indicator** shows you the moment with its colour.
+[picture: titration-setup | A titration. Stop when the indicator just changes colour. | A burette with acid held by a clamp above a conical flask that holds alkali and an indicator on a white tile]
+> Example: 25 cm^3 of NaOH need 20 cm^3 of HCl with 0.1 mol/dm^3. How strong is the NaOH?
+= HCl + NaOH -> NaCl + H_2O
+1. Begin with the one of which you know **everything**: the acid. Volume 0.020 dm^3, so n = 0.1 × 0.020 = **0.002 mol**
+2. Recipe 1 : 1. So NaOH: **0.002 mol**
+3. Concentration: 0.002 ÷ 0.025 = **0.08 mol/dm^3**
+
+Again: to moles, recipe, out of moles. Do you see the road?
+
+> Try it: how many moles are in 250 cm^3 of a solution with 2 mol/dm^3?
+Answer: 250 cm^3 = 0.25 dm^3. n = c × V = 2 × 0.25 = 0.5 mol.
+[exercise]
+Q: 0.5 mol of salt are dissolved in 2 dm^3 of water. What is the concentration in mol/dm^3?
+A: 0.25 mol/dm^3
+Why: 0.5 ÷ 2 = 0.25.
+
+Q: How many dm^3 are 250 cm^3?
+A: 0.25 dm^3
+Why: 250 ÷ 1000 = 0.25.
+
+Q: How many moles are in 100 cm^3 of a solution with 0.5 mol/dm^3?
+A: 0.05 mol
+Why: 0.5 × 0.1 = 0.05.
+[/exercise]
+# 6. Which formula is it? The detective's work
+In a laboratory an unknown stuff is broken up. They find: 40% carbon, 6.7% hydrogen, 53.3% oxygen. What is it?
+
+> Imagine: somebody has thrown away sandwiches, and you find only the weight: so many grams of bread, so many of egg. How can you find the recipe? You ask: how many **slices** is that, and how many **eggs**? Then you see the ratio. With atoms: how many **moles** of each?
+
+> Example: Take 100 g of it. Then per cent are simply grams!
+1. Divide by the mass of each atom: C: 40 ÷ 12 = 3.33. H: 6.7 ÷ 1 = 6.7. O: 53.3 ÷ 16 = 3.33.
+2. Divide all by the **smallest** (3.33): C: 1. H: 2. O: 1.
+3. So the simplest formula is **CH_2O**.
+
+This is the **empirical formula**: the simplest ratio.
+
+But the real molecule can be twice, three times, six times as big. We need its molar mass. Here it is 180.
+1. CH_2O weighs 12 + 2 + 16 = 30.
+2. 180 ÷ 30 = 6. So it fits six times.
+3. The **molecular formula** is C_6H_{12}O_6: glucose! It was sugar.
+
+> Real life: Doctors test new medicines from plants in this way. They find out how much carbon, hydrogen, oxygen and nitrogen is in it, and so they get its formula. Only then can it be made in a factory, and not only from one rare tree.
+
+> Tip: Put it in a table: a column for each element, a row for each step. Then you cannot get lost.
+
+> Careful: If you get 1 and 1.5, do not round! Multiply all by 2: 2 and 3.
+
+> Stop and think: a gas has the empirical formula CH_2 and the molar mass 28. What is its molecular formula?
+Answer: CH_2 weighs 14. 28 ÷ 14 = 2. So C_2H_4. It is ethene.
+[exercise]
+Q: A compound has 2 mol of Fe atoms for 3 mol of O atoms. What is its empirical formula?
+a) FeO
+b) Fe_2O_3
+c) Fe_3O_2
+A: b
+Why: The ratio is 2 : 3.
+
+Q: The empirical formula is CH_2O and the molar mass is 60. By which number do you multiply the formula? (C 12, H 1, O 16)
+A: 2
+Why: CH_2O weighs 30, and 60 ÷ 30 = 2. So C_2H_4O_2, the acid in vinegar.
+
+Q: What is the first step to find an empirical formula from the masses?
+a) Divide each mass by the mass of that atom
+b) Add all the masses
+c) Divide by 24
+A: a
+Why: You need the moles of each element first.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| from grams straight to grams | always **through moles** | the recipe counts moles |
+| M(MgO) × 2, because of the 2 in front | M is always for **one** | the 2 comes in with the moles |
+| m and M mixed up | m: on the scale, M: in the table | write both down first |
+| cm^3 in c = n ÷ V | change to **dm^3** | divide by 1000 |
+| 24 dm^3 for a liquid | only for **gases** | liquids are packed tightly |
+| 1 : 1.5 rounded to 1 : 2 | multiply by 2: **2 : 3** | rounding gives another compound |
+# Where you will meet it
+- **At the clinic:** the strength of a drip is a concentration.
+- **On the farm:** "23 : 21 : 0" on the bag: how much of each element is in it.
+- **In the kitchen:** each recipe that you double.
+- **In the air bag of a car:** just enough solid to make the right volume of gas in a blink.
+# In short
+- A mole is a packet: 6.02 × 10^{23}. It weighs as many grams as the table says.
+- n = frac{m}{M} for mass, n = frac{V}{24} for gas, n = c × V for solutions.
+- To the mole: divide. From the mole: multiply.
+- The road: to moles, recipe, out of moles.
+- The one that runs out first decides.
+- Empirical: moles of each, divide by the smallest.
+
+Now take the sandwich recipe, and explain to somebody at home why three eggs are not enough for ten slices. Then say: "That was chemistry."
+[end exercise]
+Q: What is the molar mass of H_2SO_4 in g/mol? (H 1, S 32, O 16)
+A: 98
+Why: 2 + 32 + 4 × 16 = 98.
+
+Q: How many moles are in 9 g of water? (M = 18)
+A: 0.5 mol
+Why: 9 ÷ 18 = 0.5.
+
+Q: What is the mass, in grams, of 0.1 mol of CaCO_3? (M = 100)
+A: 10 g
+Why: 0.1 × 100 = 10.
+
+Q: Which has more molecules?
+a) 1 mol of water
+b) 1 mol of carbon dioxide
+c) both the same
+A: c
+Why: A mole is always the same number, as a dozen is always 12.
+
+Q: In N_2 + 3H_2 → 2NH_3, how many moles of NH_3 come from 6 mol of H_2?
+A: 4 mol
+Why: 3 give 2, so 6 give 4.
+
+Q: 200 g of CaCO_3 (M = 100) are heated: CaCO_3 → CaO + CO_2. What mass of CaO is left, in grams? (M = 56)
+A: 112 g
+Why: 200 ÷ 100 = 2 mol; 1 : 1, so 2 mol of CaO; 2 × 56 = 112 g.
+
+Q: What volume of gas, in dm^3 at r.t.p., are 0.25 mol?
+A: 6 dm^3
+Why: 0.25 × 24 = 6.
+
+Q: 0.1 mol of sugar are in 200 cm^3 of solution. What is the concentration in mol/dm^3?
+A: 0.5 mol/dm^3
+Why: 200 cm^3 = 0.2 dm^3, and 0.1 ÷ 0.2 = 0.5.
+
+Q: Which is the right road for a question from grams to grams?
+a) grams, moles, recipe, grams
+b) grams, recipe, grams, moles
+c) grams, grams
+A: a
+Why: The recipe speaks only in moles.
+
+Q: You have 4 mol of Mg and 1 mol of O_2: 2Mg + O_2 → 2MgO. Which one runs out first?
+a) magnesium
+b) oxygen
+c) both together
+A: b
+Why: 4 mol of Mg would need 2 mol of O_2.
+
+Q: 30 cm^3 of HCl (0.2 mol/dm^3) are just neutralised by NaOH, 1 : 1. How many moles of NaOH were there?
+A: 0.006 mol
+Why: 0.030 × 0.2 = 0.006, and the ratio is 1 : 1.
 [/exercise]

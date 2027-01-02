@@ -1,6 +1,6 @@
-Title: Separating mixtures
+Title: Separating mixtures: getting things apart again
 Topic: Separation of mixtures
-Summary: How to choose between filtering, evaporating, distilling and chromatography, with a labelled drawing of each.
+Summary: Clean water from a muddy river, salt from a salty lake, one black ink that hides three colours. How to look at a mixture, find the one difference between its parts, and use it to get them apart.
 Objectives:
 - Say what a mixture is
 - Separate a solid from a liquid by filtration or evaporation
@@ -8,229 +8,398 @@ Objectives:
 - Use paper chromatography to separate colours
 - Choose the right method for a mixture
 ===
-# 1. What is a mixture?
-A **mixture** has two or more substances that are **not joined** chemically. So they can be separated again.
+# Why this matters to you
+It is the rainy season. The water from the river is brown. Your small brother is thirsty. Do you let him drink it?
 
-Sand and water is a mixture. So is salt water. So is air.
+Of course not. But what can you do? If you know how to take mixtures apart, you know what will help and what will *not*. You will see that a cloth takes out the sand, but not the germs. You will see why water can look as clear as glass and still be full of salt.
 
-| Word | Meaning | Example |
-| Solute | the solid that dissolves | salt |
-| Solvent | the liquid that it dissolves in | water |
-| Solution | solute and solvent together | salt water |
-| Soluble | it dissolves | sugar |
-| Insoluble | it does not dissolve | sand |
+And you do this kind of work already, every day:
+- You pour tea through a strainer. The leaves stay, the tea goes through.
+- You toss groundnuts in a flat basket. The wind takes the shells.
+- You sieve flour.
+- You pick small stones out of the rice.
 
-> Key idea: To separate a mixture, find one way in which its parts are different: size, boiling point, or whether they dissolve.
+That is **chemistry**. In the salt factory, in the petrol refinery and in the hospital they do the same, only with other tools. The question is always: *how can I get out the one thing that I want?*
+[picture: sep-home | You separate mixtures at home every day. | Four small scenes: tea poured through a strainer, groundnuts tossed in a flat basket with shells flying away, flour in a sieve, a hand picking stones out of rice]
+# Before we start
+## What is this topic about?
+> Imagine: somebody has thrown nails, rice, salt and sand into one bucket, and says: "Get them apart before the evening." Would you pick them out one grain after the other? You would be old before it was done. But if you **think**, it takes a few minutes. Nails? A magnet! Salt? It melts away in water, the others do not. So you ask of each thing: *what can this one do that the others cannot?*
 
-> Real life: At home you separate mixtures every day. You sieve maize flour. You pour tea through a strainer.
+This one question is the whole topic. Everything else is only tools.
+
+## What you need from before
+- Everything is solid, liquid or gas.
+- Water **boils** at 100 °C and becomes vapour. When vapour gets cold, it becomes water again.
+- Some things dissolve in water, for example sugar. Some do not, for example sand.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| mixture | things together, but not joined |
+| dissolve | to spread in a liquid until you cannot see it any more |
+| solute | the thing that dissolves (salt) |
+| solvent | the liquid that it dissolves in (water) |
+| solution | both together (salt water) |
+| insoluble | it does not dissolve (sand) |
+| residue | what is left in the filter |
+| filtrate | what has gone through the filter |
+| condense | to become liquid again |
+# 1. Together, but not joined
+Put a spoon of beans and a spoon of maize into one cup and shake it. Now they are together. But the beans are still beans and the maize is still maize. You can pick them apart again. This is a **mixture**.
+
+Water is different. It is made of hydrogen and oxygen, but they are not only together: they are **joined**. You cannot pick hydrogen out of water with your fingers, or with a sieve. Water is a **compound**.
+[picture: sep-mixture-compound | In a mixture things lie side by side. In a compound they hold each other tightly. | Left: loose blue and red balls side by side, marked mixture. Right: groups of one blue and two red balls joined together, marked compound]
+> Think of: a football crowd and a married couple. In a crowd people stand near each other, and after the match each goes home alone. That is a mixture. A couple belongs together, and it is hard to part them. That is a compound.
+
+| | Mixture | Compound |
+| joined? | no | yes |
+| how much of each? | as you like | always the same |
+| can it be taken apart easily? | yes | no, only by a chemical reaction |
+| example | salt water, air, soil | water, salt |
+
+## When something "disappears"
+Stir a spoon of salt into a glass of water. After a while you see nothing. Is the salt gone? Taste it! It is still there. It has only split into pieces that are far too small to see, and they have spread everywhere between the water.
+
+The salt is the **solute**. The water is the **solvent**. Together they are a **solution**.
+
+> Tip: The sol**vent** is the one that there is more of. It is the host. The sol**ute** is the guest who comes into the house.
+
+> Careful: *Dissolve* is not *melt*. Ice melts: it needs heat, and nothing else. Sugar dissolves: it needs a liquid.
+
+> Stop and think: you stir sugar into tea. Name the solute, the solvent and the solution.
+Answer: The sugar is the solute, the (water of the) tea is the solvent, and the sweet tea is the solution.
 [exercise]
 Q: Which of these is a mixture?
 a) pure water
 b) salt water
 c) iron
 A: b
-Why: Salt water has salt and water, and they can be separated again.
+Why: Salt and water are together but not joined. You can get both back.
 
-Q: Sand does not dissolve in water. What is the word for that?
-a) insoluble
-b) solution
-c) soluble
+Q: In salt water, what is the salt?
+a) the solute
+b) the solvent
+c) the residue
 A: a
-Why: Insoluble means that it does not dissolve.
+Why: It is the thing that dissolves.
 
-Q: Sugar is stirred into tea until it disappears. What is the sugar?
-a) the solvent
-b) the mixture
-c) the solute
+Q: Sugar is stirred into water and cannot be seen any more. What has happened?
+a) It has melted
+b) It is gone for ever
+c) It has dissolved
 A: c
-Why: The solute is what dissolves. The solvent is the liquid.
+Why: It has split into tiny pieces. You can still taste it.
 [/exercise]
-# 2. Filtration
-Use **filtration** to separate an **insoluble solid** from a liquid, for example sand from water.
+# 2. Filtration: let the small ones through
+Now we have sand in water. Sand does not dissolve. How do we get them apart? We need a wall with **tiny holes**. Water goes through, sand does not. Such a wall is filter paper.
 
-What you do:
-1. Fold a filter paper and put it in a funnel.
-2. Pour the mixture into the paper slowly.
-3. The liquid goes through. The solid stays behind.
-
-- The solid in the paper is the **residue**.
-- The clear liquid below is the **filtrate**.
-
-**Why it works:** the paper has very small holes. Water goes through them. Grains of sand are too big.
-
-> Careful: Keep the mixture below the top of the paper, or some will run down the outside.
-
-> Real life: Clean water for a town first goes through thick beds of sand. They are a very big filter.
+> Imagine: a school gate that is open only as wide as a hand. Mice can walk in and out as they like. Goats cannot. Nobody has to stand there and decide. The **size** decides. A filter is such a gate.
 [picture: filtration | Filtration: the solid stays in the paper and the liquid goes through. | A funnel with filter paper over a beaker; sand is left in the paper as residue and clear water drips into the beaker as filtrate]
-[exercise]
-Q: Which mixture can be separated by filtration?
-a) salt and water
-b) sugar and water
-c) soil and water
-A: c
-Why: Soil does not dissolve, so it stays in the paper.
+**How you do it:**
+1. Fold the round paper twice, so that it becomes a cone.
+2. Put it in the funnel and wet it, so that it sticks.
+3. Pour the mixture in **slowly**. Never higher than the edge of the paper!
+4. Wait.
 
-Q: What is the liquid that goes through the filter paper called?
+What stays in the paper is the **residue** (here: sand). What comes through is the **filtrate** (here: water).
+
+> Remember: **Re**sidue **re**mains.
+
+No filter paper at home? A clean cloth, folded four times, does nearly the same. The smaller the holes, the better.
+
+> Careful: A filter does **not** take out salt. Dissolved salt is smaller than each hole. And it does **not** take out all germs. Filtered river water can look clear and still make you ill. Boil it, or use chlorine.
+
+> Stop and think: you filter salt water. What is in the paper, and what is in the beaker?
+Answer: In the paper there is nothing. In the beaker there is salt water, just as before. The salt has walked through the gate together with the water.
+[exercise]
+Q: What is the solid that stays in the filter paper called?
+a) the filtrate
+b) the solution
+c) the residue
+A: c
+Why: Residue remains.
+
+Q: Which mixture can you separate by filtration?
+a) sand and water
+b) salt and water
+c) sugar and water
+A: a
+Why: Sand does not dissolve, so it cannot go through the small holes.
+
+Q: Why must filtered river water still be boiled?
+a) to take out the sand
+b) to make it sweet
+c) because germs can go through the filter
+A: c
+Why: Germs are very small. Heat kills them.
+[/exercise]
+# 3. Evaporation: send the water away
+The salt has beaten the filter. So we need another difference. Think: what can water do, and salt cannot? **Water boils at 100 °C and flies away.** Salt would need more than 1400 °C for that. So heat them: the water leaves, and the salt stays behind.
+[picture: evaporation | Evaporation: the water leaves and the salt stays. | An evaporating dish with salt water on a gauze over a burner; water vapour rises and salt is left]
+You know it from your own body. After a hard match your sweat dries, and then there is a fine white powder on your skin. Lick it: salt! The water has gone, the salt has stayed.
+
+> Real life: At Lake Chilwa, and at the sea in Mozambique, people let salty water into flat, wide beds. The sun does all the work. After some days white salt lies there. Nobody pays for the fire.
+
+## Nice big crystals
+If you boil all the water away quickly, you get a fine powder, and some of it jumps out of the dish. If you want **crystals**, be patient:
+1. Heat only until **half** of the water is gone.
+2. Stop. Let it cool slowly, a day or two.
+3. Crystals grow. Filter them off and dry them between paper.
+
+> Think of: children who must find their places in a hall. If you shout "Sit down at once!", everybody drops down anywhere. If you give them time, they sit in straight rows. Slow cooling gives the particles time to form straight rows. That is a crystal.
+[picture: sep-crystals | Quick: a fine powder. Slow: large crystals. | Left: a dish over a strong flame with fine powder, marked quick. Right: a dish cooling with a clock beside it and large crystals, marked slow]
+> Careful: Never heat a dish until it is quite dry and then look in closely. Hot salt jumps into your eyes. Take the fire away while a little water is still left.
+
+## Sand *and* salt
+> Example: Sand and salt are mixed. How do you get both of them, clean and dry?
+1. **Add water** and stir. The salt dissolves, the sand does not.
+2. **Filter.** The sand stays in the paper. Wash it with a little clean water, and dry it.
+3. **Evaporate** the filtrate. The salt is left.
+Three steps, and you have both.
+
+> Stop and think: why does the first step help, although we *add* something?
+Answer: Because now there is a difference that we can use: the salt is in the water, and the sand is not. Before, both were only small dry grains.
+[exercise]
+Q: How can you get the salt out of salt water?
+a) by filtering
+b) by evaporating the water
+c) with a magnet
+A: b
+Why: The water leaves, the salt stays.
+
+Q: How do you get large crystals?
+a) by slow cooling
+b) by strong boiling
+c) by filtering twice
+A: a
+Why: The particles need time to find their places.
+
+Q: Sand and salt are mixed. What do you do first?
+a) heat the mixture
+b) filter it
+c) add water and stir
+A: c
+Why: The salt dissolves. Then you can filter off the sand.
+[/exercise]
+# 4. Distillation: catch the water again
+With evaporation we got the salt, but the water flew away. What if it is the **water** that we want? Then we must *catch* it.
+
+Look at the lid of a pot in which nsima water is boiling. On the inside hang drops. Lick one (when it is cold!). It is pure water, without any salt, even if the water in the pot is salty. The vapour went up, met the cold lid, and became water again.
+[picture: sep-potlid | The lid is cold. The vapour becomes water again. | A pot with a lid over a fire; vapour rises and drops hang on the inside of the lid; one drop falls into a cup]
+**Distillation** is nothing more: boil, cool, collect.
+= evaporation (liquid -> gas), then condensation (gas -> liquid)
+[picture: distillation | Simple distillation: boil, cool, collect. | A flask of salt water on a burner, a thermometer, a sloping condenser with cold water going in at the bottom and out at the top, and a beaker that collects pure water]
+Let us walk with one drop of water through the drawing:
+1. In the **flask** it gets hot. At 100 °C it becomes vapour and rises. The salt cannot come along.
+2. At the top it passes the **thermometer**. It shows 100 °C: yes, this is water.
+3. It goes into the **condenser**: a pipe inside a pipe. Around it flows cold water. Brr! It becomes liquid.
+4. It runs down and drops into the **beaker**. This is the **distillate**: pure water.
+
+> Careful: The cold water goes in at the **bottom** and out at the **top**. So the outer pipe is always full. This is asked very often!
+
+## Two liquids together
+Ethanol boils at 78 °C, water at 100 °C. Heat a mixture of them gently. Which one flies away first? The one with the **lower** boiling point: ethanol. This is **fractional distillation**. In the same way petrol, paraffin and diesel are taken out of crude oil.
+
+> Imagine: two children are in a cold river in the morning. You say: "Whoever is warm enough may go." One is warm at 78, the other only at 100. Who gets out first?
+
+> Stop and think: a thermometer stands at 78 °C and stays there. What is coming over now?
+Answer: Ethanol. As long as ethanol is boiling away, the temperature stays at its boiling point.
+[exercise]
+Q: What are the two steps in distillation, in the right order?
+a) evaporation, then condensation
+b) condensation, then evaporation
+c) filtration, then evaporation
+A: a
+Why: First it boils, then it is cooled and becomes liquid.
+
+Q: Where does the cold water enter the condenser?
+a) at the top
+b) in the middle
+c) at the bottom
+A: c
+Why: Then the condenser is always full of cold water.
+
+Q: Ethanol boils at 78 °C and water at 100 °C. Which comes over first?
+a) water
+b) ethanol
+c) both together
+A: b
+Why: The one with the lower boiling point leaves first.
+
+Q: At what temperature, in °C, does pure water boil at sea level?
+A: 100 °C
+Why: In the mountains it boils a little lower.
+[/exercise]
+# 5. Chromatography: the race of the colours
+Black ink is black. Or is it? Make a dot of a black felt pen on a strip of white paper, and hang the end of the strip in water. Wait five minutes. Blue! Yellow! Red! They were all hidden in the black.
+
+> Imagine: three runners start together on a muddy field. One has light shoes and runs far. One gets stuck in the mud quickly. One is between them. After ten minutes they are far apart, although they started at the same place. The **water** pulls them on, and the **paper** holds them back. Each colour has its own speed.
+[picture: chromatography | Chromatography: one black spot becomes three colours. | Paper in a beaker with a little solvent: at the start one black spot on a pencil line, later three separate spots at different heights]
+**How you do it:**
+1. Draw a line with a **pencil**, 2 cm from the lower edge.
+2. Put a **small** dot of ink on it. Let it dry.
+3. Hang the paper in a little water. The water must be **below** the line!
+4. Wait until the water is nearly at the top.
+
+> Careful: *Why pencil?* Ink would run along and spoil the race. *Why must the water be below the line?* Else the dot would be washed off into the water, and there would be no race at all.
+
+## Who is the thief?
+> Example: Somebody has written a false cheque. The police take a little of its ink, and ink from the pens of three people.
+[picture: sep-detective | Which pen wrote the cheque? Compare the spots. | A paper with four columns: the cheque with spots at heights one and three, pen A with one spot, pen B with spots at the same heights as the cheque, pen C with two other spots]
+Look at the spots. The cheque has two spots, and **pen B** has two at the same heights and in the same colours. So the ink can come from pen B.
+
+> Stop and think: an ink gives only **one** spot. What does that tell you?
+Answer: It is made of one colour only. It is a pure dye, not a mixture (at least with this solvent).
+[exercise]
+Q: Why is the start line drawn with a pencil?
+a) Pencil is cheaper
+b) Pencil does not move with the solvent
+c) Pencil makes the ink darker
+A: b
+Why: A line of ink would run up the paper too.
+
+Q: An ink gives three spots. How many colours does it have at least?
+A: 3
+Why: Each spot is one colour.
+
+Q: Where must the water stand at the start?
+a) below the spot
+b) above the spot
+c) exactly on the spot
+A: a
+Why: Else the ink is washed off into the water.
+[/exercise]
+# 6. Which tool for which mixture?
+In the exam they give you a mixture and ask: *how?* Do not guess. Ask your questions in this order:
+[picture: sep-choose | Ask one question after the other. | A chart: Can a magnet pull it, then magnet. Is there a solid that does not dissolve, then filter. Do you want the dissolved solid, then evaporate. Do you want the liquid, then distil. Is it colours, then chromatography]
+| Mixture | What is different? | Method |
+| iron nails and sand | iron is pulled by a magnet | **magnet** |
+| sand and water | sand does not dissolve | **filtration** |
+| salt from salt water | water boils away | **evaporation** |
+| water from salt water | water boils, and can be caught | **distillation** |
+| ethanol and water | boiling points | **fractional distillation** |
+| oil and water | oil floats, they do not mix | **separating funnel** |
+| colours in ink | speed on paper | **chromatography** |
+
+> Example: A bucket with iron nails, sand and salt.
+1. Magnet: takes the **nails**.
+2. Water, stir, filter: the **sand** stays.
+3. Evaporate: the **salt** is left.
+
+> Stop and think: paraffin has been spilt into a bucket of water. It floats on top. Would you filter it?
+Answer: No. Both are liquids, and both would go through. Let it stand, and then take off the paraffin from the top, or let the water out at the bottom: separating funnel.
+[exercise]
+Q: How would you separate iron filings from sulphur powder?
+a) by distillation
+b) by chromatography
+c) with a magnet
+A: c
+Why: Iron is pulled, sulphur is not.
+
+Q: A sailor wants drinking water from the sea. Which method?
+a) filtration
+b) distillation
+c) a magnet
+A: b
+Why: The water boils, is caught, and the salt stays behind.
+
+Q: Cooking oil and water are in one bottle. How do you separate them?
+a) with a separating funnel
+b) by evaporation
+c) with filter paper
+A: a
+Why: They do not mix. The water is below and can be let out.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| Filter salt water to get the salt | **evaporate** it | dissolved salt goes through the paper |
+| Filtered water is safe | boil it as well | germs go through |
+| Sugar melts in tea | it **dissolves** | melting needs only heat |
+| Filtrate is in the paper | the **residue** is; the filtrate went through | residue remains |
+| Cold water in at the top | in at the **bottom** | so the condenser is full |
+| Start line in ink | in **pencil** | ink runs along |
+# Where you will meet it
+- **Clean water:** the water board lets water stand, filters it through sand, and adds chlorine against germs. Three steps, each against something else.
+- **Petrol and paraffin:** both come out of one black oil, by distillation.
+- **Milk:** a machine turns it very fast, and the cream comes off.
+- **At the hospital:** a machine cleans the blood of people whose kidneys do not work. It too has a wall with tiny holes.
+- **Police:** ink, drugs and poison are found by chromatography.
+# In short
+- Mixture: together, not joined. It can be taken apart.
+- Ask: *what is different?* Size, boiling point, dissolving, magnet, speed on paper.
+- Filtration: residue remains, filtrate goes through.
+- Evaporation: you keep the solid. Distillation: you keep the liquid.
+- Chromatography: pencil line, small dot, water below the dot.
+
+Now go into the kitchen, find three mixtures, and tell somebody how you would take each of them apart.
+[end exercise]
+Q: Which is not a mixture?
+a) air
+b) soil
+c) distilled water
+A: c
+Why: It is only water: one pure compound.
+
+Q: Muddy water is poured through filter paper. What is the clear water below called?
 a) filtrate
 b) residue
 c) solute
 A: a
-Why: The filtrate goes through. The residue stays behind.
+Why: It has gone through the filter.
 
-Q: Why does salt water not become fresh when you filter it?
-a) The paper is too thick
-b) The dissolved salt also goes through the holes
-c) Salt is heavier than sand
-A: b
-Why: Dissolved particles are much smaller than the holes in the paper.
-[/exercise]
-# 3. Evaporation and crystals
-Use **evaporation** to get a **dissolved solid** back from a solution, for example salt from salt water.
-
-Heat the solution in an **evaporating dish**. The water turns into vapour and goes into the air. The salt is left in the dish.
-
-> Careful: Stop heating when a little water is left. The last drops make the salt jump out of the dish.
-
-To get bigger, better **crystals**, heat off only half of the water. Then let the rest cool slowly for a day or two.
-
-> Real life: In many hot countries, sea water is led into wide, shallow pools. The sun dries it, and people collect the salt.
-[picture: evaporation | Evaporation: the water leaves and the salt stays. | An evaporating dish with salt water on a gauze over a burner; water vapour rises and salt is left]
-[exercise]
-Q: What is left in the dish after salt water is evaporated?
-a) water
-b) salt
-c) nothing
-A: b
-Why: Only the water turns into vapour.
-
-Q: You want the salt from a mixture of sand, salt and water. What is the right order?
-a) filter, then evaporate
-b) evaporate, then filter
-c) only filter
-A: a
-Why: Filtering takes out the sand. Evaporating the filtrate gives the salt.
-
-Q: How do you get bigger crystals?
-a) boil the solution very fast
-b) add cold sand
-c) let the solution cool slowly
-A: c
-Why: Slow cooling gives the particles time to settle in order.
-[/exercise]
-# 4. Distillation
-With evaporation the water is lost. Use **simple distillation** when you want to keep the **liquid**, for example to get pure water from salt water.
-
-There are two steps:
-1. **Boil** the solution. Only the water turns into steam.
-2. **Cool** the steam in a **condenser**. It turns back into pure water.
-
-= evaporation (liquid -> gas), then condensation (gas -> liquid)
-
-Cold water goes into the condenser at the **bottom** and out at the **top**. So it stays full of cold water.
-
-**Fractional distillation** separates two liquids with different boiling points. Ethanol boils at 78 °C and water at 100 °C. So ethanol comes over first.
-
-> Real life: Distilled water has no salts in it. It is used in car batteries and for making medicines.
-[picture: distillation | Simple distillation: boil, cool, collect. | A flask of salt water on a burner, a thermometer, a sloping condenser with cold water going in at the bottom and out at the top, and a beaker that collects pure water]
-[exercise]
-Q: What happens in the condenser?
-a) Water boils
-b) Steam cools and becomes water
-c) Salt dissolves
-A: b
-Why: Cooling turns a gas into a liquid. That is condensation.
-
-Q: Ethanol boils at 78 °C and water at 100 °C. Which one comes over first?
-a) ethanol
-b) water
-c) both together
-A: a
-Why: The liquid with the lower boiling point turns into gas first.
-
-Q: At what temperature, in °C, does pure water boil at sea level?
-A: 100 °C
-Why: Pure water boils at 100 °C. The thermometer shows when pure steam comes over.
-[/exercise]
-# 5. Chromatography
-Use **paper chromatography** to separate **colours** in ink, dye or the juice of leaves.
-
-1. Draw a line in **pencil** near the bottom of the paper.
-2. Put a small spot of ink on the line.
-3. Stand the paper in a little solvent. The spot must be **above** the liquid.
-4. The solvent climbs up and carries the colours with it.
-
-Colours that dissolve well go far. Colours that hold on to the paper stay behind. So they separate.
-
-> Careful: Use pencil, not pen. The ink of a pen would also climb up.
-
-> Example: A black ink gives a blue, a red and a yellow spot. So that black is a mixture of three dyes.
-
-> Real life: Food inspectors use chromatography to find colours in sweets that are not allowed.
-[picture: chromatography | Chromatography: one black spot becomes three colours. | Paper in a beaker with a little solvent: at the start one black spot on a pencil line, later three separate spots at different heights]
-[exercise]
-Q: Why is the starting line drawn with a pencil?
-a) Pencil is easier to see
-b) Pencil does not dissolve in the solvent
-c) Pencil is cheaper
-A: b
-Why: Pen ink would dissolve and climb up too.
-
-Q: A green dye gives a blue spot and a yellow spot. How many dyes are in it?
-A: 2
-Why: Each spot is one dye.
-
-Q: Where must the spot be when you start?
-a) below the solvent
-b) at the top of the paper
-c) just above the solvent
-A: c
-Why: If the spot is in the solvent, the colour washes out into the beaker.
-[/exercise]
-# In short
-| You want to separate | Use |
-| a solid that does not dissolve, from a liquid | filtration |
-| a dissolved solid, and you do not need the liquid | evaporation |
-| pure liquid from a solution | simple distillation |
-| two liquids that mix | fractional distillation |
-| colours | chromatography |
-| iron from sand | a magnet |
-[end exercise]
 Q: Which method gives pure water from salt water?
 a) filtration
 b) distillation
-c) chromatography
+c) evaporation in an open dish
 A: b
-Why: The water boils, is cooled and is collected. The salt stays in the flask.
+Why: In an open dish the water is lost to the air.
 
-Q: What is the solid that stays in the filter paper called?
-a) residue
-b) filtrate
-c) solvent
-A: a
-Why: Residue means what is left.
-
-Q: How would you separate iron nails from sand?
-a) evaporate them
-b) filter them
-c) use a magnet
+Q: What is the work of the condenser?
+a) to heat the liquid
+b) to hold the salt
+c) to cool the vapour to a liquid
 A: c
-Why: Iron is pulled by a magnet and sand is not.
+Why: Cold water around the pipe takes the heat away.
 
-Q: Fill in the gap. In salt water, water is the ___.
-A: solvent
-Why: The solvent is the liquid that dissolves the solute.
-
-Q: Which change happens first in distillation?
-a) gas to liquid
-b) liquid to gas
-c) solid to liquid
+Q: Which order separates sand and salt?
+a) filter, add water, evaporate
+b) add water, filter, evaporate
+c) evaporate, filter, add water
 A: b
-Why: The solution boils first. Then the steam is cooled.
+Why: Dissolve the salt, take off the sand, send the water away.
 
-Q: Maize flour has been mixed with salt by mistake. How can you get the salt?
-a) add water, filter, then evaporate the filtrate
-b) use a magnet
-c) heat the flour
+Q: Fill in the gap. In sweet tea, the sugar is the ___.
+A: solute
+Why: It is the guest who dissolves in the solvent.
+
+Q: In chromatography, a dye moves further up the paper than another one. Why?
+a) The water carries it along more easily
+b) It is heavier
+c) It was put on first
 A: a
-Why: Salt dissolves and flour does not. Filtering takes out the flour, and evaporating gives the salt.
+Why: The paper holds it back less.
+
+Q: 50 g of salt water is evaporated, and 2 g of salt is left. How many grams of water have gone?
+A: 48 g
+Why: 50 − 2 = 48.
+
+Q: After a run there is white powder on your skin. Where does it come from?
+a) from dust
+b) from soap
+c) from sweat: the water has evaporated, the salt is left
+A: c
+Why: Evaporation, on your own skin.
+
+Q: Which difference do we use in fractional distillation?
+a) colour
+b) boiling point
+c) size of the grains
+A: b
+Why: The liquid with the lower boiling point comes over first.
+
+Q: A green leaf juice gives four spots on the paper. How many dyes are in it at least?
+A: 4
+Why: Each spot is at least one dye.
 [/exercise]
