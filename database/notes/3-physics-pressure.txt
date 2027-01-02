@@ -1,0 +1,472 @@
+Title: The same push, spread or sharp: pressure
+Topic: Pressure
+Summary: A knife, a camel's foot, a dam, a car jack and a drinking straw all follow one short formula. We calculate pressure in solids and liquids, lift a car with one hand, and find out that we live at the bottom of an ocean of air.
+Objectives:
+- Calculate pressure with P = F ÷ A, and explain everyday examples
+- Calculate the pressure in a liquid with P = h × ρ × g
+- Explain and calculate the hydraulic press
+- Describe how air pressure is measured and how it changes with height
+- Explain the siphon, the straw, the syringe and the pump
+===
+# Why this matters to you
+Three short stories.
+
+A lorry full of maize stands in the mud near Nkhotakota. The wheels spin and dig themselves in. The driver lays two **planks** under the wheels and drives out. The lorry has not become one kilogram lighter!
+
+A mechanic pushes a lever with one hand, and a **car** rises. Is he the strongest man in Malawi?
+
+A nurse draws up a **syringe**. The medicine climbs up into it, against its own weight, though nobody pushes it from below. Or is there somebody?
+
+All three are the same physics. It is about a force, and about the **area** on which it acts. Who knows it does not get stuck, can lift more than others, and knows why a dam wall is thick at the bottom. And at MSCE there is hardly a year without the hydraulic press.
+[picture: pres3-planks | The same lorry. On the planks the mud carries it. | Left a lorry whose wheels sink into mud; right the same lorry on long planks, hardly sinking in]
+# Before we start
+## What is this topic about?
+> Imagine: somebody steps on your foot by mistake. First a big man in rubber boots. It hurts a little. Then a slim lady in shoes with thin high heels. Ouch! She weighs only half as much. But her whole weight stands on a spot as small as a fingernail. **Pressure** asks not only *how strong?* but also *on how large an area?*
+
+## What you need from before
+- Force is measured in newtons (N). Weight = mass × 10 N/kg.
+- Area: length × width, in m^2. 1 m^2 = 10 000 cm^2.
+- Density ρ = mass ÷ volume. Water: 1 000 kg/m^3.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| pressure | the force on each square metre |
+| pascal (Pa) | 1 N on 1 m^2 |
+| hydraulic press | a liquid carries the push from a small to a large piston |
+| piston | a tight disc that slides in a cylinder |
+| atmospheric pressure | the push of the air around us, about 100 000 Pa |
+| barometer | measures the air pressure |
+| siphon | a bent tube that carries liquid over an edge |
+# 1. Force on an area
+= P = frac{F}{A}
+Pressure in **pascal** = force in **newtons** ÷ area in **square metres**.
+[picture: pres3-brick | The same brick, three sides, three pressures. | A brick of 30 newtons lying flat, on its long side and on its end, sinking deeper each time into sand]
+- Make the **area small**: large pressure: knife, needle, nail, axe, hoe.
+- Make the **area large**: small pressure: planks, tractor tyres, the strap of a school bag, the foot of a camel.
+
+> Example: A woman of 600 N stands on two thin heels, together 0.0002 m^2.
+1. F = 600 N, A = 0.0002 m^2
+2. P = 600 ÷ 0.0002 = **3 000 000 Pa**
+3. An elephant of 50 000 N on four feet, together 0.4 m^2: 50 000 ÷ 0.4 = **125 000 Pa**. So the heels press 24 times harder than the elephant!
+
+> Careful: Change cm^2 into m^2 **first**: divide by **10 000**. 50 cm^2 = 0.005 m^2.
+
+> Think of: a loaf of bread and a knife. With the back of the knife you only squash the loaf. With the edge you cut it. Your hand pushes equally hard both times. The edge puts the whole push onto a line as thin as a hair.
+
+> Stop and think: why does one sharpen a hoe?
+Answer: The edge gets thinner, so the **area** is smaller, and the same push gives a **larger pressure**. So it goes into the soil with less work.
+[exercise]
+Q: A box of 400 N stands on 2 m^2. What is the pressure, in Pa?
+A: 200 Pa
+Why: 400 ÷ 2.
+
+Q: A force of 90 N acts on 0.03 m^2. What is the pressure, in Pa?
+A: 3000 Pa
+Why: 90 ÷ 0.03.
+
+Q: How many m^2 are 500 cm^2?
+A: 0.05 m^2
+Why: 500 ÷ 10 000.
+
+Q: Why do tractors have wide tyres?
+a) They look strong
+b) The weight is spread, so the pressure on the soil is small
+c) They make the tractor lighter
+A: b
+Why: A large area gives a small pressure.
+[/exercise]
+# 2. Deeper and deeper: pressure in liquids
+Dive down in the lake. Two metres deep your ears hurt. Why? Above you there is a **tower of water**, and it rests on you. The deeper, the higher the tower.
+= P = h x ρ x g
+depth in m, times density in kg/m^3, times g = 10 N/kg.
+
+> Example: How large is the pressure of 2 m of water?
+P = 2 × 1 000 × 10 = **20 000 Pa**
+
+**Three things to remember:**
+1. Only **depth** and **density** count. Not the width, not the shape! In a narrow pipe of 5 m the pressure at the bottom is as large as in a lake of 5 m.
+2. At the same depth it pushes **equally in all directions**: down, sideways, and even up.
+3. Denser liquids press more: salt water more than fresh water.
+[picture: pres3-tower | Only the depth counts, and not how much water there is. | Three vessels of different shape, all filled to the same height; the arrows at the bottom are equally long]
+So a **dam** must be thicker at the bottom, and the **water tank** stands on a tower: the higher it is, the harder the water comes out of your tap.
+
+> Imagine: a pile of children who have fallen on each other after a goal. The one on top is laughing. The one at the bottom is groaning. Each lower one carries all those above. So it is with the layers of water.
+
+> Try it: a tank stands 15 m above the tap. What is the pressure of the water at the tap?
+Answer: 15 × 1 000 × 10 = **150 000 Pa**.
+[exercise]
+Q: What is the pressure of 4 m of water, in Pa? (1 000 kg/m^3, g = 10 N/kg)
+A: 40000 Pa
+Why: 4 × 1 000 × 10.
+
+Q: Cooking oil has a density of 800 kg/m^3. What is the pressure 0.5 m deep, in Pa?
+A: 4000 Pa
+Why: 0.5 × 800 × 10.
+
+Q: A narrow pipe and a wide pool are both 3 m deep. Where is the pressure at the bottom larger?
+a) in the pipe
+b) in the pool
+c) equal in both
+A: c
+Why: Only the depth and the density count.
+
+Q: Water presses on the wall with 60 000 Pa. How deep is it there, in m?
+A: 6 m
+Why: 60 000 ÷ (1 000 × 10).
+[/exercise]
+# 3. A car on one hand: the hydraulic press
+Liquids cannot be pressed together. If you push on one end, the push comes out at the other end, and the **pressure is the same everywhere**. Blaise Pascal found out what one can make of this.
+
+Take two cylinders, joined by a pipe and filled with oil: one narrow, one wide.
+= frac{F_1}{A_1} = frac{F_2}{A_2}
+[picture: pres3-press | The pressure is the same. On the larger area it makes the larger force. | A hydraulic press: a small piston of 0.01 m2 pushed by 50 N, a large one of 0.2 m2 that lifts a car; between them oil with the same pressure 5000 Pa everywhere]
+> Example: 50 N act on a small piston of 0.01 m^2. The large one has 0.2 m^2. What force comes out?
+1. Pressure in the oil: P = 50 ÷ 0.01 = **5 000 Pa**
+2. It is the same under the large one.
+3. F = P × A = 5 000 × 0.2 = **1 000 N**
+
+**Quicker:** the area is 20 times as large (0.2 ÷ 0.01), so the force is 20 times as large: 50 × 20 = 1 000 N.
+
+But nothing is for free! If the small one goes down by 20 cm, the large one rises by only **1 cm**. You win force, and pay with distance. So the mechanic has to pump many times.
+
+**Where?** car jacks, brakes of cars, tipping lorries, oil presses, the chair at the dentist's. In a **brake** your foot pushes one small piston, and through the pipes it pushes four larger ones at the four wheels, all equally hard and at the same moment.
+
+> Think of: a tube of toothpaste. Press it at the back with one finger, and paste comes out at the front. The push has travelled through the whole tube. If there were ten holes in it, it would come out of all ten, equally hard.
+
+> Stop and think: why must there be no **air** in the pipes of a brake?
+Answer: Air can be pressed together. The foot would only squeeze the air bubbles, and the push would not reach the wheels. The brake feels soft: **danger!**
+[exercise]
+Q: 20 N act on a small piston of 0.02 m^2. The large one has 0.5 m^2. What force does it give, in N?
+A: 500 N
+Why: Pressure 1 000 Pa, times 0.5.
+
+Q: The large piston has 50 times the area. 30 N push the small one. What force comes out, in N?
+A: 1500 N
+Why: 30 × 50.
+
+Q: What is the same under both pistons?
+a) the force
+b) the pressure
+c) the area
+A: b
+Why: The liquid hands the pressure on in all directions.
+
+Q: The large piston has 10 times the area. The small one goes down 40 cm. How far does the large one rise, in cm?
+A: 4 cm
+Why: 10 times the force, a tenth of the way.
+[/exercise]
+# 4. At the bottom of an ocean of air
+Air has weight. Above each square metre of ground there are about **10 tonnes** of air! It presses with about **100 000 Pa** (1 atmosphere). Why does it not crush us? Because the same pressure pushes back from **inside** us.
+
+**You can see it:** boil a little water in a thin tin until steam comes out, close it tightly, and pour cold water over it. Crack! The tin is crushed. The steam has become water, inside there is nearly nothing, and the air outside wins.
+
+**The mercury barometer:** a glass tube of 1 m, closed at one end, is filled with mercury, and turned over in a dish with mercury. It falls a little, and stops at **76 cm**. The air presses on the mercury in the dish, and carries the column. Above it there is a **vacuum**.
+[picture: pres3-baro | The air on the dish carries the 76 cm of mercury. | A mercury barometer: a closed tube in a dish; height 76 cm marked; vacuum above; arrows of the air press on the dish]
+With water the tube would have to be **10 m** high, for water is 13.6 times less dense.
+
+**The aneroid barometer** works without a liquid: an empty flat tin is pressed in more or less by the air, and a lever moves a pointer. It is easy to carry. In aeroplanes it shows the **height**.
+
+**Higher up, less air above you:** the pressure falls. At the lake about 95 000 Pa, on Mulanje about 70 000 Pa. So one breathes faster there, water boils at a lower temperature, and a closed bag of crisps swells up.
+[picture: pres3-mountain | The higher, the less air is above you. | A mountain from the lake to the top with three people; the air above them drawn as columns of different height; pressure 95, 85, 70 kilopascals]
+> Imagine: fish at the bottom of the lake. Do they know that they live in water? They have never known anything else. We are such fish, at the bottom of an ocean of air, and notice it only when the wind blows, or when our ears crack on the way down from the mountain.
+
+> Try it: mercury has a density of 13 600 kg/m^3. What is the pressure of 0.76 m of it?
+Answer: 0.76 × 13 600 × 10 = **103 360 Pa**, about 1 atmosphere.
+[exercise]
+Q: Which instrument measures the pressure of the air?
+a) a thermometer
+b) a balance
+c) a barometer
+A: c
+Why: With mercury or with an empty tin.
+
+Q: What happens to the air pressure on the way up Mount Mulanje?
+a) It falls
+b) It rises
+c) It stays the same
+A: a
+Why: There is less air above you.
+
+Q: What is above the mercury in a barometer tube?
+a) air
+b) nearly nothing, a vacuum
+c) water
+A: b
+Why: The mercury has fallen away from the closed end.
+[/exercise]
+# 5. Nobody sucks! Straw, syringe, pump and siphon
+We say, "I am **sucking** the juice up." But you cannot pull at juice. What you really do: you take **air out** of the straw. Now the pressure in it is smaller. Outside, the air presses on the juice in the cup, and **pushes** it up to you.
+- **Syringe:** pull the piston: more room, less pressure inside; the air pushes the medicine in.
+- **Lift pump** at the well: the same with a handle and valves. It can lift water by **10 m** at the most, for the air does not push any higher!
+- **Rubber sucker** on a tile: you press the air out, and the air from outside holds it.
+[picture: pres3-straw | You only take the air away. The air outside does the work. | A glass with a straw; long arrows of the air press on the juice, short ones in the straw; beside it a syringe in a bottle with the same arrows]
+**The siphon:** a tube full of water leads from a high bucket over the edge down into a lower one. The water flows, first **up** and then down, without a pump!
+
+Why? The longer, hanging end is heavier and runs out. In the bend the pressure falls, and the air pushes new water up into it. Three conditions: the tube must be **full** at the beginning, its outer end must hang **lower** than the water level, and no air may get in.
+[picture: pres3-siphon | The long end falls, and the air pushes more water after it. | Two buckets, one on a table and one on the floor; a tube full of water goes over the edge; the difference in height h is marked]
+> Careful: Never suck petrol through a tube with your mouth. Its vapour goes into the lungs, and that can be deadly. Use a small hand pump.
+
+## Slowly, once more: the straw, second by second
+**Before you drink:** in the straw stands air, and outside is air. Both press on the juice equally hard, 100 000 Pa. So it stands equally high inside and outside. Nobody wins.
+
+**You make your mouth larger** (your tongue goes down). The same air now has more room. So its pressure falls, perhaps to 97 000 Pa.
+
+**Now** the air outside presses with 100 000, and the air inside with only 97 000. The difference, 3 000 Pa, pushes the juice up. How high? h = P ÷ (ρ × g) = 3 000 ÷ (1 000 × 10) = **0.3 m**. So you can drink through a straw of 30 cm.
+
+And if the straw had a small **hole** above the juice? Then air comes in there, the pressure inside does not fall, and you can suck as long as you like: nothing comes. Try it with a pin!
+
+> Real life: In many villages a siphon empties a barrel for washing without anybody lifting it. And the chicken drinker, a bottle upside down in a dish, works with the air as well: water only comes out when the hens have drunk so much that air can get in.
+
+> Stop and think: an astronaut has a cup of juice on the moon, where there is no air. Would a straw work?
+Answer: **No.** Nothing presses on the juice from outside, so nothing pushes it up.
+[exercise]
+Q: How does a drinking straw work?
+a) The mouth pulls the juice
+b) The juice is lighter than air
+c) The air outside pushes the juice up
+A: c
+Why: The pressure inside the straw is smaller.
+
+Q: How high can a lift pump raise water at the most?
+a) about 1 m
+b) about 10 m
+c) about 100 m
+A: b
+Why: The air cannot push it any higher.
+
+Q: What does a siphon need to begin?
+a) The tube must be full of water
+b) a motor
+c) a hole in the tube
+A: a
+Why: And its outer end must be lower than the water level.
+[/exercise]
+# Practical: Measure the pressure under your own feet
+## What you want to find out
+How hard you press on the ground, on two feet, on one foot, and on your toes. And how the pressure in water grows with the depth.
+## Keep safe
+Stand near a wall when you balance. Wipe spilled water from the floor at once. Nobody is laughed at because of their weight: the numbers belong to the person who was measured.
+## What you need
+- paper with squares (1 cm), or plain paper on which you draw them; a pencil
+- a bathroom scale (or a sack scale at the shop)
+- a clear tube of 1 m bent like a U (manometer), a funnel with a thin rubber skin, a bucket of water, a ruler
+
+**No laboratory?** For the feet you need only paper, a pencil and your mass. Instead of the manometer take a tall plastic bottle with holes at 5, 10 and 15 cm below the water: how far does each jet squirt?
+## What you do
+1. Put your **bare foot** on the squared paper, and draw round it.
+2. Count the squares inside: whole ones, and those that are more than half. Each one is 1 cm^2.
+3. Find your mass, and work out your weight: × 10.
+4. Calculate the pressure on **one foot**, on **two feet**, and **on tiptoe** (draw round the toes only).
+5. Second part: push the funnel with the rubber skin 5, 10, 15 and 20 cm deep into the bucket. Each time read the **difference in height** of the two levels in the U-tube.
+6. At 10 cm turn the funnel: down, sideways, up.
+[picture: pres3-practical | Count the squares: that is the area. | A foot drawn on squared paper with some squares shaded; beside it a U-tube with a funnel in a bucket, the difference in height h marked]
+## What you write down
+| | Force (N) | Area (cm^2) | Area (m^2) | Pressure (Pa) |
+| two feet | 500 | 250 | 0.025 | 20 000 |
+| one foot | 500 | 125 | 0.0125 | 40 000 |
+| on tiptoe, one foot | 500 | 40 | 0.004 | 125 000 |
+
+| Depth (cm) | 5 | 10 | 15 | 20 |
+| Difference in height (cm) | 5 | 10 | 15 | 20 |
+## What it tells you
+- Half the area gives twice the pressure. On tiptoe on one foot you press as hard as an elephant!
+- Twice as deep: twice the pressure. The graph is a straight line through 0.
+- At the same depth the direction does not matter.
+## What can go wrong
+- Forgetting to change cm^2 into m^2: the result is wrong by 10 000 times.
+- Using the mass (50 kg) in place of the weight (500 N).
+- Air leaks out where the funnel joins the tube.
+- Measuring the depth from the bottom of the bucket instead of from the surface.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| P = F × A | P = F **÷** A | force shared over the area |
+| 50 cm^2 = 0.5 m^2 | **0.005** m^2 | divide by 10 000 |
+| F = 50 kg | F = **500 N** | weight, not mass |
+| a wider pool presses harder | only the **depth** counts | the tower above you |
+| in the press the force is the same | the **pressure** is the same | force grows with the area |
+| "I suck the water up" | the **air pushes** it | one cannot pull at a liquid |
+# Where you will meet it
+- **On the farm:** tractor tyres, sharp hoes, irrigation from a high tank.
+- **In the workshop:** jacks, brakes, oil presses.
+- **In Biology:** blood pressure, breathing (the chest gets larger, and the air pushes itself in).
+- **Next:** the gas laws: what happens when one presses a gas together.
+# In short
+- P = F ÷ A, in Pa = N/m^2. Small area: large pressure.
+- In liquids: P = h × ρ × g. Only depth and density count; equal in all directions.
+- Press: F ÷ A is the same at both pistons. More force, shorter way.
+- Air: about 100 000 Pa = 76 cm of mercury. It falls with the height.
+- Straw, syringe, pump, siphon: the air pushes.
+
+Now show somebody a glass full of water with a card on it, turned upside down over a basin, and explain who is holding the card.
+[end exercise]
+Q: What is the unit of pressure?
+a) newton
+b) pascal
+c) kilogram
+A: b
+Why: 1 Pa = 1 N on 1 m^2.
+
+Q: A nail is pushed with 20 N. Its tip has 0.0000002 m^2. Is the pressure larger or smaller than that of an elephant (125 000 Pa)?
+a) much larger
+b) smaller
+c) equal
+A: a
+Why: 20 ÷ 0.0000002 = 100 000 000 Pa.
+
+Q: 50 N act on 0.01 m^2 in a press. What force does a piston of 0.2 m^2 give, in N?
+A: 1000 N
+Why: 20 times the area.
+
+Q: What is the pressure of 2 m of water, in Pa? (1 000 kg/m^3, g = 10 N/kg)
+A: 20000 Pa
+Why: 2 × 1 000 × 10.
+
+Q: A cupboard of 800 N stands on four feet of 0.001 m^2 each. What is the pressure, in Pa?
+A: 200000 Pa
+Why: 800 ÷ 0.004.
+
+Q: Why is a sharp knife better than a blunt one?
+a) It is heavier
+b) Its area is larger
+c) Its edge has a smaller area, so the pressure is larger
+A: c
+Why: The same force on a thin line.
+
+Q: A piston of 0.02 m^2 is pushed with 100 N. The other one has 0.5 m^2. What force does it give, in N?
+A: 2500 N
+Why: 5 000 Pa × 0.5.
+
+Q: Why must a dam be thicker at the bottom?
+a) The pressure is larger there
+b) The water is colder there
+c) It looks better
+A: a
+Why: P grows with the depth.
+
+Q: Your weight is 450 N and both feet have 0.03 m^2. What pressure do you make, in Pa?
+A: 15000 Pa
+Why: 450 ÷ 0.03.
+
+Q: How high does normal air pressure hold mercury?
+a) 10 m
+b) 76 cm
+c) 1 cm
+A: b
+Why: Water would stand 10 m high.
+
+Q: A siphon stops. What could be the reason?
+a) The tube is too long outside
+b) The water is clean
+c) Air has got into the tube
+A: c
+Why: Then the column breaks.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. g = 10 N/kg.
+
+Q: A crate of 50 kg stands on 0.25 m^2. What is the pressure, in Pa?
+A: 2000 Pa
+Why: 500 N ÷ 0.25.
+
+Q: A pressure of 4 000 Pa acts on 0.2 m^2. What is the force, in N?
+A: 800 N
+Why: 4 000 × 0.2.
+
+Q: Who presses hardest on the sand?
+a) a child lying flat
+b) the same child standing on one leg
+c) the same child standing on two legs
+A: b
+Why: The smallest area.
+
+Q: How deep is a diver on whom fresh water presses with 250 000 Pa, in m?
+A: 25 m
+Why: 250 000 ÷ 10 000.
+
+Q: Sea water (1 030 kg/m^3), 10 m deep: what is its pressure, in Pa?
+A: 103000 Pa
+Why: 10 × 1 030 × 10.
+
+Q: In a brake the foot pushes with 60 N on 0.0003 m^2. A piston at the wheel has 0.0015 m^2. What is its force, in N?
+A: 300 N
+Why: Five times the area.
+
+Q: There are bubbles of air in a brake pipe. What happens?
+a) The brake is stronger
+b) The air is pressed together, and the brake is soft
+c) Nothing
+A: b
+Why: The push does not reach the wheels.
+
+Q: A tin with steam is closed and cooled. Why is it crushed?
+a) The cold pulls it in
+b) The water in it is heavy
+c) The air outside presses harder than what is left inside
+A: c
+Why: The steam has become a little water.
+
+Q: Why does an aneroid barometer suit an aeroplane?
+a) It has no liquid and shows the height
+b) It is heavy
+c) It needs 10 m of water
+A: a
+Why: The pressure falls with the height.
+
+Q: There is a small hole in the straw above the juice. What happens when one drinks?
+a) The juice comes faster
+b) Air comes in, and the juice does not rise
+c) The juice boils
+A: b
+Why: The pressure inside does not fall.
+
+Q: The outer end of a siphon hangs higher than the water level. What happens?
+a) It flows faster
+b) It flows for ever
+c) It does not flow
+A: c
+Why: The outer end must be lower.
+
+Q: The large piston of a jack rises 2 cm when the small one goes down 50 cm. How many times larger is the force?
+A: 25
+Why: 50 ÷ 2.
+[/quiz]
+[assignment]
+Instructions: Take g = 10 N/kg. Show formula, numbers, unit. Total: 40 marks.
+
+Q: A lorry of 12 000 kg stands on six tyres. Each one touches the road with 0.05 m^2. a) What is its weight? b) What pressure does it make? c) It is put on planks with 1.5 m^2 altogether. What is the pressure now? d) Explain what this means in mud. [10]
+A: a) 120 000 N (2). b) 6 × 0.05 = 0.3 m^2 (1); 120 000 ÷ 0.3 = 400 000 Pa (2). c) 120 000 ÷ 1.5 = 80 000 Pa (2). d) Five times less pressure, so the lorry sinks in less (3).
+
+Q: Draw a hydraulic press, and calculate: the small piston has 0.004 m^2 and is pushed with 100 N; the large one has 0.32 m^2. What is the pressure in the oil, and how heavy a car, in kg, can it lift? [10]
+Paper: blank
+A: Drawing with two pistons, pipe and oil (3). P = 100 ÷ 0.004 = 25 000 Pa (3). F = 25 000 × 0.32 = 8 000 N (3). Mass 800 kg (1).
+
+Q: A water tank stands on a tower. The water level is 12 m above the tap. a) What is the pressure at the tap? b) The opening has 0.0002 m^2. With what force must you hold it shut with your thumb? [6]
+A: a) 12 × 1 000 × 10 = 120 000 Pa (3). b) 120 000 × 0.0002 = 24 N (3).
+
+Q: Find **at home** three things that make the pressure large, and three that make it small. Say for each what the area does. [6]
+A: Large, for example knife, needle, nail, hoe: small area (3). Small, for example wide strap, planks, pillow, flat shoes: large area (3).
+
+Q: Explain step by step how a syringe fills with medicine. Use the words pressure, room and air. [8]
+A: The piston is pulled back (1), so there is more room in the syringe (2). The pressure inside falls (2). The air presses on the medicine in the bottle (1) and pushes it up through the needle, until the pressures are equal (2).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Take g = 10 N/kg. Total: 30 marks.
+
+Q: A funnel with a rubber skin was pushed into a liquid. A U-tube with water showed:
+
+| Depth (cm) | 5 | 10 | 15 | 20 | 25 |
+| Difference in height (cm) | 4 | 8 | 12 | 16 | 20 |
+
+a) Draw the graph. b) What does its shape tell? c) What would it show at 30 cm? d) The funnel is turned sideways at 10 cm. What does the U-tube show? Explain. e) Is the liquid denser or less dense than water? Explain. [17]
+Paper: grid
+A: a) Axes with units (2), scales (1), points (2), straight line through 0 (1). b) The pressure is directly proportional to the depth (2). c) 24 cm (2). d) 8 cm again (1), for at one depth the pressure is equal in all directions (2). e) Less dense (2): 10 cm of it press only like 8 cm of water (2).
+
+Q: Describe how you find the pressure that a brick makes when it lies flat and when it stands on its end. Name the instruments, the measurements and the calculation. [8]
+A: Spring balance for the weight (2). Ruler for length and width of both faces (2). Area in m^2 (1). Pressure = weight ÷ area for both (2). The smaller face gives the larger pressure (1).
+
+Q: A glass is filled with water to the edge, covered with a card and turned over. The card stays. a) What holds it? b) Why does it fall when a little air gets in? [5]
+A: a) The air presses on the card from below (1) with more force than the water presses down (2). b) The air that comes in presses down on the water as well, so the pressures are equal, and the weight of the water wins (2).
+[/practical questions]

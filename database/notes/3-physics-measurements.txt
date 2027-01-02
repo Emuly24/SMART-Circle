@@ -1,0 +1,462 @@
+Title: Measuring finely and honestly: callipers, micrometer and errors
+Topic: Measurements II
+Summary: A ruler is not fine enough for a wire or a hair. We learn to read vernier callipers and a micrometer step by step, to write very large and very small numbers easily, and to say honestly how sure we are of a result.
+Objectives:
+- Write numbers in standard form and change units
+- Read vernier callipers and a micrometer screw gauge
+- Find a zero error and correct it
+- Tell accuracy from precision, and random from systematic errors
+- Give an answer with the right number of significant figures
+===
+# Why this matters to you
+Your uncle repairs bicycles in Limbe. A customer needs a new steel ball for the bearing of a wheel. "How thick is it?" asks the shop. Your uncle holds a ruler to it: "About 6 millimetres." The shop has balls of 5.95 mm, 6.00 mm and 6.35 mm. He takes one, and after two days the wheel is grinding: the ball was half a millimetre too thick.
+
+A ruler ends at the millimetre. But the world does not end there. A hair is 0.07 mm thick, a page of your exercise book 0.1 mm, and the wire in a phone charger 0.2 mm. Nurses give medicine in **thousandths** of a gram. An engineer at the Nkula power station checks the axle of a turbine to a **hundredth** of a millimetre, because otherwise it would shake itself to pieces.
+
+And then there is the other question, which is even more important: **How sure are you?** Who can answer it honestly is trusted. In this lesson you get finer eyes, and an honest tongue.
+[picture: meas2-ball | The ruler says 6 mm to all three. Only one fits. | A ruler above three steel balls of 5.95, 6.00 and 6.35 mm; below them a bicycle wheel with a grinding bearing]
+# Before we start
+## What is this topic about?
+> Imagine: you want to know how tall your little brother is, and you have only a broom as a measure. "One broom and a bit." How much is the bit? You need something **finer**. So you make marks on the broom. Then finer marks between the marks. All instruments in this lesson do just this: they cut the last little bit into still smaller pieces.
+
+## What you need from before
+- 1 cm = 10 mm, and 1 m = 100 cm = 1000 mm.
+- The eye looks straight down on the mark (no **parallax**).
+- The mean: add, and divide by how many.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| standard form | a number from 1 to 10, times a power of ten |
+| main scale | the fixed scale with the large marks |
+| vernier scale | the small sliding scale for the last figure |
+| thimble | the part of the micrometer that one turns |
+| zero error | the instrument does not show 0 when it is closed |
+| accuracy | how close to the true value |
+| precision | how close the repeated results are to each other |
+| significant figures | the figures that carry meaning |
+# 1. Very large and very small numbers
+Light travels 300 000 000 metres in a second. A hair is 0.000 07 m thick. Who wants to count all these zeros? With one zero too many, everything is wrong by ten times!
+
+**Standard form** counts the zeros for you: one figure before the point, and then a **power of ten**.
+- 300 000 000 = 3 × 10^8: the point moved **8 places to the left**.
+- 0.00007 = 7 × 10^{-5}: the point moved **5 places to the right**.
+[picture: meas2-jump | Count the jumps of the point. Left: plus. Right: minus. | The number 45000 with the point jumping four places to the left to 4.5 times ten to the power 4; the number 0.0045 with the point jumping three places to the right to 4.5 times ten to the power minus 3]
+> Example: Write 0.000045 m in standard form.
+1. Put the point behind the first figure that is not zero: 4.5
+2. Count the jumps: 0.0 0 0 0 4.5: five jumps to the **right**.
+3. Right: minus. So **4.5 × 10^{-5} m**.
+
+**The little words** are only powers of ten in other clothes:
+| Word | Sign | Means |
+| mega | M | × 10^6 |
+| kilo | k | × 10^3 |
+| centi | c | × 10^{-2} |
+| milli | m | × 10^{-3} |
+| micro | µ | × 10^{-6} |
+So 2.5 × 10^{-3} m is simply 2.5 **milli**metres.
+
+> Careful: With areas and volumes the jump counts twice or three times. 1 m = 100 cm, but 1 m^2 = 100 × 100 = **10 000 cm^2**, and 1 m^3 = **1 000 000 cm^3**.
+
+> Try it: write 6 400 000 m (from the middle of the earth to us) in standard form.
+Answer: The point jumps 6 places to the left: **6.4 × 10^6 m**.
+[exercise]
+Q: 52 000 = 5.2 × 10 to which power?
+A: 4
+Why: The point jumps four places to the left.
+
+Q: 0.0008 = 8 × 10 to which power?
+A: -4
+Why: Four jumps to the right: minus.
+
+Q: How many millimetres are 2.5 × 10^{-3} m?
+A: 2.5 mm
+Why: Milli means × 10 to the power −3.
+
+Q: How many square centimetres are 2 m^2?
+a) 200
+b) 2 000
+c) 20 000
+A: c
+Why: 2 × 100 × 100.
+[/exercise]
+# 2. Vernier callipers: reading to 0.1 mm
+The callipers hold a thing between two **jaws**, like finger and thumb. They have a fixed **main scale** in cm and mm, and a small sliding **vernier scale** with 10 marks.
+
+What is the trick? The 10 marks of the vernier are together only **9 mm** long. So each space is 0.9 mm, a tenth of a millimetre shorter than on the main scale. If the jaws open by only 0.1 mm, the **first** mark of the vernier meets a mark above. At 0.2 mm it is the **second**. And so on. The mark that meets tells you the tenths!
+[picture: meas2-vernier | First the large one: 2.3 cm. Then the mark that meets: the sixth. | Vernier callipers holding a steel ball; the zero of the vernier stands just after 2.3 cm; the 6th vernier mark is in line with a mark above and is coloured red]
+**Two steps:**
+1. Look where the **zero** of the vernier stands. Read the last mark **before** it on the main scale: 2.3 cm.
+2. Look along the vernier: which mark is exactly **in line** with one above? The 6th: so 0.06 cm.
+3. Add: 2.3 + 0.06 = **2.36 cm** = 23.6 mm.
+
+> Think of: two lines of pupils who stand opposite each other. In the one line they stand 1 step apart, in the other a little closer. Only **one** pair stands exactly face to face. Find this pair, and you know the last figure.
+
+The callipers have three ways to measure:
+| Part | What for |
+| large jaws | outside: a ball, a rod |
+| small jaws | inside: the hole of a pipe |
+| thin tail | depth: a hole, a test tube |
+
+> Stop and think: the zero stands just after 4.1 cm, and the 3rd mark is in line. What do you read?
+Answer: 4.1 + 0.03 = **4.13 cm**.
+[exercise]
+Q: The main scale shows 1.7 cm and the 4th mark of the vernier is in line. What is the reading, in cm?
+A: 1.74 cm
+Why: 1.7 + 0.04.
+
+Q: The reading is 3.52 cm. Which mark of the vernier was in line?
+A: 2
+Why: The last figure comes from the vernier.
+
+Q: Which part measures the inside of a pipe?
+a) the large jaws
+b) the small jaws
+c) the tail
+A: b
+Why: They are put into the hole and opened.
+[/exercise]
+# 3. The micrometer screw gauge: reading to 0.01 mm
+For a wire even the callipers are too rough. The micrometer uses a **screw**. Turn it once round, and it goes forward by only **0.5 mm**. The edge of the **thimble** is divided into **50** parts. So one small part is 0.5 ÷ 50 = **0.01 mm**. Turning is easy to see, and the tiny step hides in it.
+[picture: meas2-micro | On the sleeve 4.5 mm. On the thimble 28. Together 4.78 mm. | A micrometer with a wire between its jaws; the sleeve shows 4 and a half millimetres; the 28 of the thimble is in line with the long line]
+**How to read:**
+1. On the **sleeve**: the last mark that one can see. Above the line stand whole millimetres, below it the halves. Here: 4.5 mm.
+2. On the **thimble**: the number that is in line with the long line: 28, so 0.28 mm.
+3. Add: 4.5 + 0.28 = **4.78 mm**.
+
+Turn the last bit only with the small **ratchet** at the end. It clicks: *tick, tick*. Then the wire is held, and not squeezed.
+
+> Imagine: a road that winds round a mountain. You walk a long way round, and have climbed only a little. The screw is such a road. A long way for your fingers, a tiny step for the jaw: that is why you can read so finely.
+
+**Which tool for which thing?**
+| Thing | Tool | Finest step |
+| a room | tape | 1 mm |
+| a tin, a ball | vernier callipers | 0.1 mm |
+| a wire, a sheet, a hair | micrometer | 0.01 mm |
+
+> Try it: the sleeve shows 2 mm, no half mark, and the thimble 35.
+Answer: 2 + 0.35 = **2.35 mm**.
+[exercise]
+Q: The sleeve shows 6.5 mm and the thimble 12. What is the reading, in mm?
+A: 6.62 mm
+Why: 6.5 + 0.12.
+
+Q: The sleeve shows 3 mm and the thimble 7. What is the reading, in mm?
+A: 3.07 mm
+Why: 7 parts are 0.07 mm.
+
+Q: Why does one use the ratchet?
+a) to measure faster
+b) so that the wire is not squeezed
+c) to clean the jaws
+A: b
+Why: It slips as soon as the wire is held.
+[/exercise]
+# 4. When the instrument lies: zero error and other errors
+Close the jaws with nothing between them. What should you read? **Zero.** If you read something else, the instrument has a **zero error**.
+- It shows **+0.03 mm** when empty: each reading is 0.03 too **large**. Take it away.
+- It shows **−0.02 mm**: each reading is too **small**. Add it.
+= true value = reading - zero error
+[picture: meas2-zero | Shut it first, and look: is there a zero? | Left a closed micrometer that shows 0.03; right a wire reads 0.58 and the sum 0.58 minus 0.03 is 0.55]
+> Think of: the kitchen scales with a dish on them. If you forget the dish, each sack of sugar is "heavier" than it is, and always by the same amount.
+
+There are two families of errors:
+| | Random | Systematic |
+| What happens | once too large, once too small | always to the same side |
+| Examples | a shaking hand, a slow thumb, wind | zero error, a stretched tape, a clock that runs slowly |
+| What helps | repeat, and take the mean | find it, correct it; repeating does **not** help |
+
+**Accuracy and precision** are not the same:
+- **accurate**: near the true value
+- **precise**: the results lie near each other
+[picture: meas2-target | Close together is precise. In the middle is accurate. Best is both. | Three targets with marks: far apart around the middle; close together but beside the middle; close together in the middle]
+An archer whose arrows all stick close together, but always left of the target, is precise, but not accurate. Somebody has to straighten the bow: a systematic error!
+
+**The size of an error** in percent tells more than the error alone: 1 mm on a 10 mm bolt is bad. 1 mm on a 100 m field is nothing.
+= percentage error = frac{error}{value} x 100%
+
+> Stop and think: a scale shows 0.2 g with nothing on it. A medicine weighs 5.7 g on it. What is the true mass?
+Answer: 5.7 − 0.2 = **5.5 g**.
+[exercise]
+Q: An empty micrometer shows 0.04 mm. A wire reads 0.96 mm. What is its true thickness, in mm?
+A: 0.92 mm
+Why: 0.96 − 0.04.
+
+Q: What helps against a random error?
+a) repeat and take the mean
+b) press harder
+c) measure only once
+A: a
+Why: Too large and too small cancel out.
+
+Q: Five results lie close together, but all are too large. They are …
+a) accurate but not precise
+b) neither of the two
+c) precise but not accurate
+A: c
+Why: They agree with each other, but not with the truth.
+
+Q: A rod of 50 mm is measured with an error of 1 mm. What is the percentage error?
+A: 2 %
+Why: 1 ÷ 50 × 100.
+[/exercise]
+# 5. How many figures may I write?
+A pupil divides 7.3 cm by 3 on the calculator and writes: 2.433333333 cm. Does the pupil really know the thickness to a millionth of a hair? No! The calculator talks too much.
+
+**Significant figures** are the figures that one really knows.
+- All figures from 1 to 9 count: 4.72 has **3**.
+- Zeros **between** them count: 5.06 has **3**.
+- Zeros at the **front** do not count: 0.0**52** has **2**. They only show where the point is.
+- Zeros at the **end behind the point** count: 0.0**520** has **3**. Somebody has measured that the last one is a 0!
+[picture: meas2-figures | Zeros in front only hold the place. The others have been measured. | The number 0.0520 with the front zeros grey and the figures 5, 2, 0 in green boxes numbered 1, 2, 3]
+**Rule:** the answer gets as many significant figures as the **weakest** of the numbers with which you calculated.
+
+> Example: The area of a plate of 4.2 cm by 3.15 cm.
+1. Calculator: 4.2 × 3.15 = 13.23
+2. 4.2 has 2 figures, 3.15 has 3. The weakest: **2**.
+3. Write: **13 cm^2**.
+
+> Imagine: a chain that pulls a lorry. It is only as strong as its weakest link. A result is such a chain.
+
+## Slowly, once more: the thickness of a sheet
+You have no micrometer. 50 sheets together are 5.5 mm thick, read on a ruler. One sheet: 5.5 ÷ 50 = **0.11 mm**.
+
+Look at what has happened. With a ruler that only shows millimetres, you have found a hundredth of a millimetre! For your reading error of perhaps half a millimetre has also been divided by 50. It is now only 0.01 mm. So: if a thing is too thin, take **many**, and share. This trick works for hairs, for seeds, for drops of water, and for swings of a pendulum.
+
+> Real life: At the clinic a baby is weighed on scales that hang from a beam. The nurse first hangs up the empty cloth and turns a little screw until the pointer stands at 0. Now you know why: the nurse is taking away the **zero error**. Otherwise the baby would gain 200 grams each month, on paper only.
+
+> Stop and think: a drop of water is too small for a measuring cylinder. How do you find its volume?
+Answer: Let **100 drops** fall into the cylinder, read for example 5 ml, and divide: 5 ÷ 100 = 0.05 ml for each drop.
+[exercise]
+Q: How many significant figures has 0.0307?
+A: 3
+Why: 3, 0 and 7. The zeros in front do not count.
+
+Q: 200 pages are 18 mm thick. How thick is one page, in mm?
+A: 0.09 mm
+Why: 18 ÷ 200.
+
+Q: 2.5 cm × 3.21 cm = 8.025 on the calculator. What should you write?
+a) 8.025 cm^2
+b) 8 cm^2 or 10 cm^2
+c) 8.0 cm^2
+A: c
+Why: The weakest number has two significant figures.
+[/exercise]
+# Practical: The density of a wire or a nail
+## What you want to find out
+How thick a piece of wire really is, and from which metal it could be made.
+## Keep safe
+Ends of wire are sharp: keep them away from eyes, and do not throw them about. Put the instruments back into their boxes; a micrometer that has fallen down shows wrong values for ever.
+## What you need
+- a straight piece of wire about 1 m long, or ten equal nails
+- a micrometer or vernier callipers, a metre ruler, a balance
+- paper and a pencil
+
+**No laboratory?** Wind the wire tightly round a pencil, 40 turns close beside each other, and measure the length of this row with a ruler. Divide by 40. That is the thickness. The mass you can have weighed at a shop, or use 100 nails on a kitchen scale and divide.
+## What you do
+1. Close the micrometer without the wire. Write down the **zero error**, with its sign.
+2. Measure the wire at **three places**, and at each place in **two directions**, one across the other (perhaps it is flat!).
+3. Turn the last bit with the ratchet only.
+4. Work out the mean, and correct it by the zero error: this is the thickness d.
+5. Measure the length L with the metre ruler, three times.
+6. Weigh the wire: mass m.
+7. Calculate the volume: V = 3.14 × (d ÷ 2)^2 × L. Use centimetres everywhere!
+8. Calculate the density: m ÷ V.
+[picture: meas2-practical | Three places, each time in two directions. | A wire with three marked places A, B and C; at each one two crossed arrows; beside it a pencil with 40 turns of wire along a ruler]
+## What you write down
+| Place | One way (mm) | Across (mm) |
+| A | 0.81 | 0.80 |
+| B | 0.82 | 0.81 |
+| C | 0.80 | 0.82 |
+Mean 0.81 mm; zero error +0.01 mm; so d = 0.80 mm = 0.080 cm. L = 100 cm, m = 4.5 g.
+## What it tells you
+V = 3.14 × 0.040 × 0.040 × 100 = 0.50 cm^3. Density = 4.5 ÷ 0.50 = **9.0 g/cm^3**. Copper has 8.9. So the wire is very probably copper.
+## What can go wrong
+- Forgetting the zero error.
+- Mixing mm and cm: the volume is then wrong by a hundred times.
+- Squeezing the wire with the thimble instead of the ratchet.
+- The thickness comes in **squared**. So a small error in d counts double. Be most careful there!
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| 0.0045 = 4.5 × 10^3 | 4.5 × 10^{-3} | a small number has a minus |
+| reading the main scale at the jaw | at the **zero of the vernier** | the jaw is further on |
+| 4.5 + 28 = 32.5 mm | 4.5 + **0.28** | one part is 0.01 mm |
+| repeating removes a zero error | correct it | it is always on the same side |
+| 2.43333 cm | 2.4 cm | the calculator talks too much |
+| 1 m^2 = 100 cm^2 | 10 000 cm^2 | both sides count |
+# Where you will meet it
+- **In workshops:** bearings, screws, pistons.
+- **In hospitals:** doses in milligrams and micrograms.
+- **In every practical** in Physics, Chemistry and Biology.
+- **Next:** scientific investigations, and later the length of light waves and the size of atoms.
+# In short
+- Standard form: one figure before the point, × 10 to a power. Left plus, right minus.
+- Callipers: main scale before the zero, plus the mark in line (0.1 mm).
+- Micrometer: sleeve + thimble (0.01 mm).
+- True value = reading − zero error.
+- Random: repeat. Systematic: correct. Accurate: true. Precise: close together.
+- Answer with as many figures as the weakest number.
+
+Now show somebody at home how you find the thickness of one page with nothing but a ruler.
+[end exercise]
+Q: The main scale of callipers shows 2.3 cm and the 6th mark is in line. What is the reading, in cm?
+A: 2.36 cm
+Why: 2.3 + 0.06.
+
+Q: The sleeve of a micrometer shows 4.5 mm and the thimble 28. What is the reading, in mm?
+A: 4.78 mm
+Why: 4.5 + 0.28.
+
+Q: 0.000045 = 4.5 × 10 to which power?
+A: -5
+Why: Five jumps to the right.
+
+Q: How many significant figures has 0.0520?
+A: 3
+Why: The last zero has been measured.
+
+Q: Which instrument measures the thickness of a hair?
+a) a metre ruler
+b) a micrometer screw gauge
+c) a tape
+A: b
+Why: It shows steps of 0.01 mm.
+
+Q: 50 sheets are 5.5 mm thick. How thick is one sheet, in mm?
+A: 0.11 mm
+Why: 5.5 ÷ 50.
+
+Q: A balance shows 0.2 g with nothing on it. What kind of error is this?
+a) a parallax error
+b) a random error
+c) a zero error
+A: c
+Why: It does not begin at 0.
+
+Q: Empty callipers show 0.02 cm. A rod reads 1.46 cm. What is its true thickness, in cm?
+A: 1.44 cm
+Why: 1.46 − 0.02.
+
+Q: 3.0 × 10^8 m/s is the same as …
+a) 300 000 km/s
+b) 3 000 km/s
+c) 30 000 m/s
+A: a
+Why: 300 000 000 m are 300 000 km.
+
+Q: How do you avoid parallax?
+a) Close one eye
+b) Look straight at the mark, at right angles
+c) Look from the left
+A: b
+Why: From the side the pointer seems to move.
+
+Q: One whole turn of a micrometer moves it 0.5 mm. The thimble has 50 parts. How large is one part, in mm?
+A: 0.01 mm
+Why: 0.5 ÷ 50.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Write units in your rough work.
+
+Q: 384 000 km is the way to the moon. Written as 3.84 × 10^n km, what is n?
+A: 5
+Why: Five jumps to the left.
+
+Q: How many cubic centimetres are in 1 m^3?
+a) 100
+b) 10 000
+c) 1 000 000
+A: c
+Why: 100 × 100 × 100.
+
+Q: Callipers: the zero of the vernier stands a little after 5.4 cm, and the 9th mark is in line. What is the reading, in cm?
+A: 5.49 cm
+Why: 5.4 + 0.09.
+
+Q: Micrometer: 1.5 mm on the sleeve and 40 on the thimble. What is the reading, in mm?
+A: 1.9 mm
+Why: 1.5 + 0.40 = 1.90.
+
+Q: An empty micrometer shows −0.02 mm. A sheet of metal reads 0.58 mm. What is its true thickness, in mm?
+A: 0.6 mm
+Why: 0.58 − (−0.02) = 0.60.
+
+Q: A tape has been stretched by use. What kind of error does it give?
+a) a random error
+b) a systematic error
+c) no error
+A: b
+Why: All lengths come out wrong to the same side.
+
+Q: Three thermometers in the same water show: A 20.1, 20.0, 20.1; B 18.5, 21.9, 19.8; C 23.0, 23.1, 23.0. The water has 20.0 °C. Which is precise but not accurate?
+a) A
+b) B
+c) C
+A: c
+Why: Its results agree, but they are 3 degrees too high.
+
+Q: How many significant figures has 40.06?
+A: 4
+Why: Zeros between other figures count.
+
+Q: A length of 250 mm is measured with an error of 5 mm. What is the percentage error?
+A: 2 %
+Why: 5 ÷ 250 × 100.
+
+Q: 20 swings last 36 s. How long is one swing, in s?
+A: 1.8 s
+Why: 36 ÷ 20.
+
+Q: Which part of the callipers measures how deep a hole is?
+a) the tail
+b) the large jaws
+c) the screw
+A: a
+Why: It comes out at the end when the jaws open.
+
+Q: Mass 12.4 g, volume 3.1 cm^3. The calculator shows 4. How should the density be written?
+a) 4.000 g/cm^3
+b) 4.0 g/cm^3
+c) 4 g
+A: b
+Why: The weakest number, 3.1, has two significant figures.
+[/quiz]
+[assignment]
+Instructions: Show every step, with units. Total: 40 marks.
+
+Q: Write in standard form: a) 7 200 000 m b) 0.00036 kg c) 0.05 mm in metres. Then write 6.1 × 10^{-4} as an ordinary number. [8]
+A: a) 7.2 × 10^6 m (2). b) 3.6 × 10^{-4} kg (2). c) 5 × 10^{-5} m (2). d) 0.00061 (2).
+
+Q: Draw a vernier scale and a main scale that show 1.25 cm. Mark the two places where you read. [8]
+Paper: blank
+A: Main scale with cm and mm (2). Vernier with 10 marks on 9 mm (2). Zero of the vernier between 1.2 and 1.3 cm (2). 5th mark in line and marked (2).
+
+Q: A micrometer shows +0.05 mm when it is closed. A wire gives 0.63, 0.65, 0.64, 0.64 mm. Find the mean, the true thickness, and the radius in cm. [7]
+A: Mean: 2.56 ÷ 4 = 0.64 mm (3). True: 0.64 − 0.05 = 0.59 mm (2). Radius: 0.295 mm = 0.0295 cm (2).
+
+Q: Find **at home** the thickness of one page, the mass of one bean and the volume of one drop of water. Describe how you did it, and give your results in a table. [9]
+A: For each: many at once, measured and divided (3 × 2 marks). Table with quantities and units (2). Sensible values, for example 0.1 mm, 0.3 to 0.5 g, 0.05 ml (1).
+
+Q: Explain with your own example the difference between a random and a systematic error, and say what one does against each. [8]
+A: Random: sometimes too large and sometimes too small, with an example (2); repeat and take the mean (2). Systematic: always to the same side, with an example (2); find the cause and correct it, for repeating does not help (2).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 30 marks.
+
+Q: A learner measures a metal rod:
+
+| Try | 1 | 2 | 3 | 4 |
+| Diameter (mm) | 8.02 | 8.04 | 9.04 | 8.03 |
+
+The empty instrument shows +0.03 mm. a) Which instrument was used? How do you know? b) Which value does not fit, and what should the learner do? c) Find the mean of the others. d) Correct it by the zero error. e) The rod is 10.0 cm long and weighs 13.6 g. Take its radius as 0.40 cm and π = 3.14. Find its volume and its density. f) The densities are: aluminium 2.7, iron 7.9, copper 8.9 g/cm^3. Which metal is it? [14]
+A: a) A micrometer (1), for it shows hundredths of a millimetre (1). b) 9.04 (1): measure again, and leave it out if it was a mistake (1). c) 24.09 ÷ 3 = 8.03 mm (2). d) 8.03 − 0.03 = 8.00 mm (2). e) V = 3.14 × 0.40 × 0.40 × 10.0 = 5.0 cm^3 (2); 13.6 ÷ 5.0 = 2.7 g/cm^3 (2). f) Aluminium (2).
+
+Q: Describe how you find the density of a small stone that has no regular shape. Name the instruments, the steps, one source of error and how to make it smaller. [10]
+A: Balance and measuring cylinder (2). Weigh the dry stone (1). Water into the cylinder and read the level at the bottom of the curve, eye level (2). Lower the stone on a thread, and read again (1). Difference is the volume (1). Density = mass ÷ volume (1). One error, for example air bubbles or parallax (1), and the help against it (1).
+
+Q: 30 turns of a wire lie close together on a pencil. The row is 2.1 cm long. a) How thick is the wire, in mm? b) Why does one take 30 turns and not one? c) What happens to the result if there are gaps between the turns? [6]
+A: a) 21 ÷ 30 = 0.7 mm (2). b) The reading error is shared by 30 turns (2). c) The wire seems to be thicker than it is (2).
+[/practical questions]

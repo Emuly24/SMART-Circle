@@ -1,0 +1,513 @@
+Title: The dance that never stops: kinetic theory of matter
+Topic: The kinetic theory of matter
+Summary: Nothing in the world stands still, not even a stone. With one single idea, tiny particles that never stop moving, we explain why smells travel, why a tyre is hard, why sweat cools you, and why ice water stays at 0 °C until the last piece has melted.
+Objectives:
+- State the main ideas of the kinetic theory
+- Explain Brownian motion and diffusion
+- Compare solids, liquids and gases by forces, distances and movement
+- Explain evaporation, cooling and the pressure of a gas
+- Explain latent heat with the energy of particles
+===
+# Why this matters to you
+You are sitting in the last row of the classroom. At the front somebody opens a bottle of perfume. Nobody has waved a hand, no window is open. After half a minute **you** smell it. How did the perfume find its way to you?
+
+On a hot day you come out of Lake Malawi. The sun is burning, and yet you **shiver**. Why?
+
+A bicycle tyre is full of nothing but air. How can "nothing" carry you, your bag and a sack of maize?
+
+Three questions that seem to have nothing to do with each other. And all three have the **same** answer, in one sentence: *Everything is made of tiny particles that never stop moving.* If you really understand this sentence, you do not need to learn a hundred things by heart. You can work them out. That is why physicists love this theory more than nearly any other.
+[picture: kin-perfume | Nobody carries the smell. It walks by itself. | A classroom with an open bottle at the front; small dots spread out to the last row where a learner raises the nose]
+# Before we start
+## What is this topic about?
+> Imagine: you are as small as a grain of dust's grandchild, a million times smaller than a grain of sand. You walk into a glass of water. It is not calm in there! It is like the bus station on the day before Christmas: everybody pushes, everybody is on the way, and nobody ever sits down. And if somebody heats the water, they all begin to run.
+
+*Kinetic* comes from a Greek word for **movement**. The theory says:
+1. All matter is made of very tiny **particles**.
+2. They are **always moving**.
+3. The **hotter**, the **faster** they move.
+4. Between them there are **forces** that pull them together; these are strong only when they are near each other.
+
+## What you need from before
+- The three states: solid, liquid, gas.
+- Melting, boiling, freezing, condensing.
+- Pressure = force on each square metre.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| particle | the tiny piece: an atom or a molecule |
+| Brownian motion | the zigzag dance of a speck that is hit by particles |
+| diffusion | particles spread by themselves from many to few |
+| intermolecular force | the pull between particles |
+| evaporation | fast particles leave the surface of a liquid |
+| latent heat | hidden heat, which changes the state and not the temperature |
+# 1. How do we know? Smoke in the light
+Nobody can see the particles of air. But one can see what they **do**. In 1827 Robert Brown, a botanist, looked at tiny grains of pollen in water through his microscope. They did not lie still. They trembled and danced in a **zigzag**, for hours and days! Were they alive? He tried it with dust of stone. It danced too.
+
+Today we do it with **smoke**: a little smoke in a small glass box, a lamp from the side, and a microscope. One sees bright points that jerk about in a zigzag.
+
+**Why?** Each speck of smoke is hit from all sides by fast, invisible particles of **air**. But never quite equally: now a few more from the left, and then from below. So it is pushed here and there.
+[picture: kin-brown | We do not see who pushes. But we see that somebody is pushing. | A large smoke speck with its zigzag path, and around it many small air particles with arrows that hit it]
+> Think of: a large ball in the middle of a crowd of children at a concert, seen from a hill. The children are too small to be seen from there. But you see the ball: it jerks to the left, forward, to the right. So you know: somebody is there, many, and they are moving.
+
+This **Brownian motion** is the best proof that there are particles and that they are always moving.
+
+> Stop and think: the box of smoke is warmed. What will you see?
+Answer: The specks dance **faster** and more wildly, for the particles of air are faster and hit harder.
+[exercise]
+Q: What does one see of the smoke under the microscope?
+a) the particles of air
+b) bright specks that move in a zigzag
+c) a straight stream
+A: b
+Why: The air particles themselves are far too small.
+
+Q: Why do the specks jerk about?
+a) Particles of air hit them unequally from all sides
+b) They are alive
+c) The lamp blows
+A: a
+Why: Now more pushes come from here and then from there.
+
+Q: What is the kinetic theory about?
+a) the history of the cinema
+b) the weight of smoke
+c) particles that are always moving
+A: c
+Why: Kinetic means that it has to do with movement.
+[/exercise]
+# 2. Spreading by themselves: diffusion
+Drop a little ink into a glass of still water, and do not stir. After an hour the whole water is coloured. Nobody has stirred! The particles of the water have pushed the particles of the ink about until they were everywhere.
+
+**Diffusion** is the spreading of particles from where there are **many** to where there are **few**, by their own movement.
+
+**How fast?**
+| Faster if … | Because … |
+| it is a gas and not a liquid | there is much empty space between the particles |
+| it is hot | the particles move faster |
+| the particles are light | light ones run faster at the same temperature |
+In solids it hardly happens at all.
+[picture: kin-diffusion | Nobody stirs, and yet in the end they are everywhere. | Three glasses: ink drop at the bottom; half spread; evenly coloured; below them the words start, one hour, one day]
+**The race of two gases.** In a long glass tube one puts cotton wool with **ammonia** at the left end, and cotton wool with **hydrogen chloride** at the right. Where the two gases meet, a **white ring** appears. Not in the middle, but nearer to the hydrogen chloride! So the ammonia has come further in the same time. Its particles are lighter (17 against 36.5).
+[picture: kin-ring | The lighter one runs further. So the ring is not in the middle. | A long glass tube with cotton wool at both ends, ammonia left and hydrogen chloride right; a white ring nearer to the right end]
+> Imagine: break time. At the beginning all learners stand at the door of the classroom. Nobody tells them where to go. After five minutes they are spread over the whole yard. Not because they wanted to be "equally spread", but because each one simply walked about.
+
+> Try it: why does one smell fried fish from further away when it is hot than when it is cold?
+Answer: Hot fish sends out **more** particles, and hot particles move **faster**. So they diffuse further in the same time.
+[exercise]
+Q: In which does ink spread fastest?
+a) cold water
+b) hot water
+c) ice
+A: b
+Why: The particles move faster.
+
+Q: Diffusion goes from …
+a) few particles to many
+b) cold to hot only
+c) many particles to few
+A: c
+Why: Until they are equally spread.
+
+Q: Which gas diffuses fastest at the same temperature?
+a) hydrogen, mass 2
+b) oxygen, mass 32
+c) carbon dioxide, mass 44
+A: a
+Why: The lightest particles run the fastest.
+[/exercise]
+# 3. Three states, one reason
+Why is ice hard, water wet and steam invisible, although all three are made of the **same** particles? It is a **tug-of-war**: the **forces** want to hold the particles together, and the **movement** wants to pull them apart.
+| | Solid | Liquid | Gas |
+| Who wins? | the forces | nobody quite | the movement |
+| Movement | shake on the spot | slide past each other | fly freely, fast, in all directions |
+| Distance | close, in order | close, without order | far apart (about 10 times further) |
+| Own shape? | yes | no | no |
+| Own volume? | yes | yes | no, it fills everything |
+| Can it be pressed together? | no | hardly | easily |
+[picture: kin-three | They shake, they slide, they fly. | Three boxes: particles in neat rows with small shaking lines; particles close together without order; few particles far apart with long arrows]
+Now you can **explain** and need not learn by heart. Why can one pour water and not a stone? Because its particles can slide past each other. Why does a gas fill the whole room? Because nothing holds its particles back. Why can one press air in a pump together? Because there is empty space between the particles.
+
+> Think of: learners in the same hall. **Exam:** each one on a fixed chair, only the feet are shaking: solid. **Break in the corridor:** close together, but one pushes past the other: liquid. **Football field:** each one runs where he or she likes, and has much room: gas.
+
+> Stop and think: why does a solid **expand** a little when it is heated, although no particle grows?
+Answer: The particles shake more widely, and each one needs a little more room. So the **distances** grow, and not the particles.
+[exercise]
+Q: In which state do the particles shake in fixed places?
+a) solid
+b) liquid
+c) gas
+A: a
+Why: The forces win.
+
+Q: Why can one press a gas together easily?
+a) Its particles are soft
+b) There is much empty space between its particles
+c) It has no particles
+A: b
+Why: In solids and liquids they already touch.
+
+Q: What changes when a solid is heated and expands?
+a) the number of particles
+b) the size of each particle
+c) the distances between the particles
+A: c
+Why: They shake more widely.
+[/exercise]
+# 4. Pressure and cold sweat
+**Why is a tyre hard?** In it billions of particles fly about, faster than a rifle bullet, and hit the walls. Each single hit is tiny. But there are so many of them that together they push steadily: this is the **pressure** of the gas.
+- **Hotter** in a closed tin: the particles are faster, they hit **harder** and **more often**: the pressure rises. So never throw a spray can into the fire!
+- **Less room:** the walls are nearer, they are hit more often: the pressure rises.
+- **More gas** pumped in: more hits: the pressure rises.
+[picture: kin-pressure | Each hit is tiny. All together carry a bus. | Two closed tins: in the cool one few slow particles with short arrows; in the hot one the same number with long arrows; the pressure gauge stands higher]
+> Think of: rain on an iron roof. One drop: "tick". A million drops: one steady roar, and you no longer hear any single one. So steady is the push of a gas.
+
+**Evaporation.** In a cup of water not all particles are equally fast. Some are slow, some are fast. At the **surface** a very fast one sometimes breaks away from the forces, and flies off. This happens at **every** temperature, and not only at 100 °C.
+
+And who stays behind? The **slower** ones. So the average movement in the cup falls: the water gets **colder**. This is why you shiver when you come out of the lake, and why sweat cools you: the water takes the energy for flying off from your skin.
+[picture: kin-evaporate | The fast ones leave. The slow ones stay. So it becomes colder. | A cup of water with particles; two fast ones with long red arrows leave the surface; the slow ones with short blue arrows stay]
+**Washing dries faster** when it is hot (more fast ones), when there is wind (it carries the vapour away), when it is spread out (more surface), and when the air is dry.
+
+| Evaporation | Boiling |
+| at every temperature | only at the boiling point |
+| only at the surface | in the whole liquid, with bubbles |
+| slow and quiet | fast and wild |
+
+> Imagine: a class. The five tallest leave the room. What happens to the **average** height? It falls, although nobody has shrunk! The same happens to the temperature when the fastest leave.
+
+> Real life: A clay pot with a wet cloth round it keeps drinking water cool even in Nsanje in October. The water in the cloth evaporates, and takes the heat out of the pot. No electricity, no ice, only the kinetic theory.
+
+> Try it: why does one put spirit on the skin and feel cold, colder than with water?
+Answer: The forces between its particles are weaker. So it evaporates **faster**, and takes the heat away from your skin faster.
+[exercise]
+Q: Why does a gas press on its container?
+a) Its particles hit the walls
+b) It is heavy
+c) The container pulls it
+A: a
+Why: Billions of tiny hits make a steady push.
+
+Q: Why does evaporation cool a liquid?
+a) Cold comes in from outside
+b) The fastest particles leave, and the slower ones stay
+c) The particles freeze
+A: b
+Why: The average movement falls.
+
+Q: What makes washing dry faster?
+a) rolling it up
+b) cold, still air
+c) wind and sun
+A: c
+Why: More fast particles, and the vapour is carried away.
+
+Q: A closed tin of air is heated. What happens to its particles?
+a) There are more of them
+b) They move faster and hit the walls harder
+c) They grow
+A: b
+Why: So the pressure rises.
+[/exercise]
+# 5. The hidden heat
+Put a pot with ice on the fire, and a thermometer in it. The ice melts and melts. The fire is burning the whole time. And the thermometer? It stands still at **0 °C**, until the last piece has melted! Where does the heat go?
+
+It does not make the particles **faster**. It is needed to **tear them out** of their fixed places, against the forces. Only when all are free does the temperature rise. This heat is called **latent**, and that means *hidden*.
+- ice → water: **latent heat of fusion**, 334 kJ for each kg
+- water → steam: **latent heat of vaporisation**, 2 260 kJ for each kg, nearly **seven times** as much!
+[picture: kin-curve | On the slopes the particles get faster. On the flat parts they break free. | A graph of temperature against time: ice warms up, flat part at 0 with melting, water warms up, flat part at 100 with boiling]
+= Q = m x L
+> Example: How much heat melts 2 kg of ice at 0 °C?
+1. m = 2 kg, L = 334 kJ/kg
+2. Q = 2 × 334 = **668 kJ**
+
+> Imagine: a children's party where everybody is holding hands. Somebody gives them sweets. At first they use the energy to dance more wildly. But then comes a moment when they use all of it to **tear loose** from the others. In this time nobody is dancing faster, and yet energy is being used.
+
+**Steam burns worse than boiling water.** Both have 100 °C. But when steam touches your skin and becomes water, it gives **all its hidden heat** back to you: 2 260 kJ for each kg. So keep your hand away from the lid!
+
+## Slowly, once more: one drop of sweat
+Let us follow one drop on your forehead. **First:** you are running, and your muscles get hot. Your skin lets out a drop. It is as warm as you are, 37 °C. **Second:** in the drop the particles push about, some slow, some fast. **Third:** at the surface a very fast one breaks loose. The forces of the others pull at it, but it is stronger. It flies off. **Fourth:** now the average in the drop has fallen: the drop is a little colder than your skin. **Fifth:** heat flows from the hot to the cold, so from your **skin** into the drop. **Sixth:** it makes other particles fast, and they fly off as well. So the drop gets smaller and smaller, and carries your heat away, until it is gone.
+
+And now you also understand why it is so hard to bear when the air is damp: it is already full of vapour. As many particles come back as fly off. The drop stays, and so does the heat.
+
+> Stop and think: a pot of potatoes is boiling gently. You make the fire twice as large. Do the potatoes get done faster?
+Answer: Hardly. The water stays at **100 °C**. The additional heat only makes **more steam**. You are wasting firewood!
+[exercise]
+Q: While ice melts, its temperature …
+a) rises
+b) stays the same
+c) falls
+A: b
+Why: The heat is used to tear the particles loose.
+
+Q: How much heat melts 3 kg of ice at 0 °C, in kJ? (L = 334 kJ/kg)
+A: 1002 kJ
+Why: 3 × 334.
+
+Q: How much heat turns 2 kg of water at 100 °C into steam, in kJ? (L = 2 260 kJ/kg)
+A: 4520 kJ
+Why: 2 × 2 260.
+
+Q: Why does steam at 100 °C burn worse than water at 100 °C?
+a) It is hotter
+b) It gives its latent heat as well
+c) It is heavier
+A: b
+Why: When it becomes water on the skin.
+[/exercise]
+# Practical: Watch diffusion, and feel evaporation
+## What you want to find out
+Does diffusion depend on the temperature? And which liquid cools best when it evaporates?
+## Keep safe
+Hot water burns: no hotter than one can just touch, about 60 °C, and a helper pours. Spirit burns with a flame that one hardly sees: **no fire in the room**. Do not breathe the vapour in on purpose.
+## What you need
+- three equal glasses, cold, lukewarm and hot water
+- tea leaves in a small bag, ink, or a crystal of potassium permanganate
+- three thermometers (or one), cotton wool, water, cooking oil and spirit
+- a clock
+
+**No laboratory?** Use clear plastic bottles, a drop of ink, or a pinch of strong tea. For the second part put one drop of water, oil and spirit on the back of your hand, and blow gently: your skin is the thermometer.
+## What you do
+1. Put equally much water into the three glasses, and let it come to **rest** for two minutes.
+2. Let one drop of ink sink in gently in each, at the same time. **Do not stir, and do not shake the table.**
+3. Note how long it takes until the colour is the same everywhere.
+4. Second part: wrap the bulbs of three thermometers in cotton wool. Wet one with water, one with spirit, one with oil, all from the same room.
+5. Read the temperature each minute for six minutes.
+6. Do it again while somebody fans with a book.
+[picture: kin-practical | Left: who is coloured first? Right: who gets coldest? | Three glasses with a drop of ink in cold, lukewarm and hot water; three thermometers with wet cotton wool marked water, spirit, oil]
+## What you write down
+| Water | 15 °C | 30 °C | 60 °C |
+| Time until the colour is even (min) | 55 | 30 | 9 |
+
+| Time (min) | 0 | 2 | 4 | 6 |
+| water (°C) | 26 | 24 | 23 | 22 |
+| spirit (°C) | 26 | 20 | 17 | 16 |
+| oil (°C) | 26 | 26 | 26 | 26 |
+## What it tells you
+- The hotter, the faster the diffusion: the particles move faster.
+- Spirit evaporates quickest and cools most. Oil hardly evaporates, and does not cool.
+- With wind all become colder faster (but not the oil!).
+## What can go wrong
+- The water was still moving: then the stream carries the ink, and not diffusion.
+- The drops were not equally large.
+- The liquids did not come from the same room, so they did not start at the same temperature.
+- A dry thermometer does **not** get colder when one fans it. Try it!
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| "The particles melt" | the **solid** melts, the particles stay the same | only their places change |
+| "The particles expand" | the **distances** grow | particles do not grow |
+| "Between the particles is air" | there is **nothing** | air is made of particles itself |
+| Brownian motion = one sees air particles | one sees **smoke specks** | the air is invisible |
+| ice at 0 °C gets warmer while melting | the temperature **stays** | latent heat |
+| evaporation only at 100 °C | at **every** temperature | the fastest can always leave |
+# Where you will meet it
+- **In Chemistry:** how fast reactions go, dissolving, smells.
+- **In Biology:** oxygen diffuses into the blood; sweat cools.
+- **In the kitchen:** lids, steam, clay pots, a pressure cooker.
+- **Next in Physics:** temperature, pressure, and the gas laws, which are kinetic theory with numbers.
+# In short
+- All matter is made of particles that always move; hotter means faster.
+- Brownian motion: smoke specks are hit unequally by air.
+- Diffusion: from many to few, by themselves; faster when hot, light, or a gas.
+- Solid: shake. Liquid: slide. Gas: fly.
+- Gas pressure: hits on the walls. Evaporation: the fastest leave, the rest is colder.
+- Latent heat: changes the state, not the temperature. Q = m × L.
+
+Now explain to somebody, without the word "particle theory", only with a crowd of children, why a wet shirt feels cold.
+[end exercise]
+Q: What is diffusion?
+a) the melting of ice
+b) the sinking of a stone
+c) the spreading of particles from many to few
+A: c
+Why: By their own movement.
+
+Q: What happens to the particles of a gas in a closed tin when it is heated?
+a) They become larger
+b) They move faster
+c) They stop
+A: b
+Why: Hotter means faster.
+
+Q: Which is the best proof that particles always move?
+a) Brownian motion
+b) the weight of a stone
+c) the colour of ink
+A: a
+Why: The specks never come to rest.
+
+Q: Which diffuses faster at the same temperature?
+a) carbon dioxide, mass 44
+b) ammonia, mass 17
+c) hydrogen chloride, mass 36.5
+A: b
+Why: The lighter, the faster.
+
+Q: In which state are the forces between the particles nearly of no importance?
+a) solid
+b) liquid
+c) gas
+A: c
+Why: They are too far apart.
+
+Q: How much heat melts 5 kg of ice at 0 °C, in kJ? (L = 334 kJ/kg)
+A: 1670 kJ
+Why: 5 × 334.
+
+Q: Where does evaporation happen?
+a) only at the surface
+b) in the whole liquid
+c) only at the bottom
+A: a
+Why: Only there can a particle fly off.
+
+Q: Water boils on a small fire. The fire is made larger. What happens to the temperature of the water?
+a) It doubles
+b) It stays at about 100 °C
+c) It falls
+A: b
+Why: The heat makes more steam.
+
+Q: Why does a tyre get harder in the sun?
+a) The rubber shrinks
+b) New air comes in
+c) The particles hit the walls harder and more often
+A: c
+Why: They are faster.
+
+Q: What lies between the particles of a gas?
+a) nothing
+b) air
+c) water
+A: a
+Why: Empty space.
+
+Q: In damp air sweat cools badly. Why?
+a) The skin is closed
+b) Water evaporates more slowly when the air is full of vapour
+c) Damp air is always hot
+A: b
+Why: Nearly as many particles come back as leave.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: Robert Brown saw that dust of stone dances as well as pollen. What did this show?
+a) Stones are alive
+b) The dance has nothing to do with life
+c) His microscope was broken
+A: b
+Why: Something from outside pushes the grains.
+
+Q: Smoke is cooled down. How do its specks move?
+a) more slowly
+b) faster
+c) in circles
+A: a
+Why: The particles of air are slower.
+
+Q: A white ring forms in a tube between ammonia and hydrogen chloride. Where?
+a) exactly in the middle
+b) nearer to the ammonia
+c) nearer to the hydrogen chloride
+A: c
+Why: The lighter ammonia has come further.
+
+Q: "The particles are close together but without order, and they slide past each other." What is it?
+a) a gas
+b) a liquid
+c) a solid
+A: b
+Why: For example water.
+
+Q: A pump pushes more air into a tyre. Why does the pressure rise?
+a) More particles hit the walls
+b) The air becomes lighter
+c) The tyre becomes cold
+A: a
+Why: More hits in each second.
+
+Q: Five learners of 1.50 m, 1.55 m, 1.60 m, 1.65 m and 1.90 m stand there. The tallest leaves. What does this show about evaporation?
+a) The number grows
+b) Everybody grows
+c) The average falls when the largest leaves
+A: c
+Why: So falls the temperature when the fastest leave.
+
+Q: How much heat is needed to turn 0.5 kg of water at 100 °C into steam, in kJ? (L = 2 260 kJ/kg)
+A: 1130 kJ
+Why: 0.5 × 2 260.
+
+Q: 1336 kJ melt ice at 0 °C. How many kg is it? (L = 334 kJ/kg)
+A: 4 kg
+Why: 1336 ÷ 334.
+
+Q: On a heating curve there is a flat part. What is happening there?
+a) The fire is out
+b) The state is changing
+c) The thermometer is broken
+A: b
+Why: The heat is hidden in the change.
+
+Q: Which of these cools the skin most?
+a) cooking oil
+b) dry air
+c) spirit
+A: c
+Why: It evaporates fastest.
+
+Q: Which sentence is right?
+a) When heated, iron particles shake more widely.
+b) When heated, iron particles become larger.
+c) When heated, iron gets more particles.
+A: a
+Why: So the whole piece expands.
+
+Q: Why does a smell hardly come through a shut glass window?
+a) Glass is hot
+b) In a solid nearly nothing diffuses
+c) Smell is heavy
+A: b
+Why: Its particles are close together and hold their places.
+[/quiz]
+[assignment]
+Instructions: Explain always with particles: what do they do? Total: 40 marks.
+
+Q: Smoke specks in air dance in a zigzag. Draw what happens, and explain it. What would you see if the air were pumped out? [8]
+Paper: blank
+A: Drawing: a speck with a zigzag path and particles of air that hit it from all sides (3). Explanation: fast invisible particles hit it unequally (3). Without air nothing would hit it, and the dance would stop; the speck would fall (2).
+
+Q: Compare solid, liquid and gas in a table: movement, distance, forces, shape, volume. [10]
+A: Each of the five rows right for all three states gives 2 marks: shake, slide, fly; close, close, far; strong, middle, nearly none; own shape, no, no; own volume, own volume, fills everything (10).
+
+Q: How much heat is needed to melt 1.5 kg of ice at 0 °C and then warm the water to 20 °C? (L = 334 kJ/kg; water needs 4.2 kJ for each kg and degree) [6]
+A: Melting: 1.5 × 334 = 501 kJ (2). Warming: 1.5 × 4.2 × 20 = 126 kJ (3). Together: 627 kJ (1).
+
+Q: Find **at home** four examples of evaporation or diffusion. For each write what you see and explain it with particles. [8]
+A: Four examples, for instance wet washing, smell of food, tea in hot water, a clay pot that cools (4). Right explanation for each (4).
+
+Q: Somebody says: "When a pot is boiling, one must put on much firewood so that the food gets done faster." Explain why this wastes wood, and what one should do instead. [8]
+A: At the boiling point the temperature stays at about 100 °C (2). The additional heat only makes more steam, as latent heat (2). Food gets done by the temperature, and not by the size of the fire (2). Small fire, and a lid that keeps the steam and its heat in (2).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 30 marks.
+
+Q: Three thermometers were wrapped in cotton wool with different liquids:
+
+| Time (min) | 0 | 2 | 4 | 6 | 8 |
+| Liquid A (°C) | 26 | 20 | 17 | 16 | 16 |
+| Liquid B (°C) | 26 | 24 | 23 | 22 | 22 |
+| Liquid C (°C) | 26 | 26 | 26 | 26 | 26 |
+
+a) Draw the three curves in one graph. b) Which liquid evaporates fastest? How do you know? c) Explain why A becomes colder. d) Which could be cooking oil? e) Name two things that had to be the same. [15]
+Paper: grid
+A: a) Axes with units (2), points (3), three curves with names (2). b) A (1), its temperature falls most (1). c) The fastest particles leave, the slower ones stay, the average movement falls (3). d) C (1). e) For example the amount of liquid, the starting temperature, the cotton wool, the same wind (2).
+
+Q: A lump of ice at −10 °C is heated steadily until it has become water at 30 °C. Sketch the graph of temperature against time, mark the melting, and explain the flat part. [8]
+Paper: blank
+A: Axes (1). Rising part from −10 to 0 °C (1), flat part at 0 °C marked melting (2), rising part to 30 °C (1). In the flat part the heat tears the particles out of their places and does not make them faster (3).
+
+Q: Plan an experiment that shows that diffusion is faster in hot water. Say what you change, measure, and keep the same. [7]
+A: Change: temperature of the water, at least three values (2). Measure: time until the colour is the same everywhere (1). Same: amount of water, kind of glass, size of the drop, no stirring (2). Water must be at rest before the drop goes in (1). Repeat and take the mean (1).
+[/practical questions]

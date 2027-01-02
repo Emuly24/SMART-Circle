@@ -1,0 +1,488 @@
+Title: How hot is hot? Thermometry
+Topic: Thermometry
+Summary: Your hand lies about heat. We build a thermometer that does not lie, with ice, steam and a ruler, learn three scales and how to change between them, and choose the right thermometer for a baby, for a freezer and for a furnace.
+Objectives:
+- Explain the difference between heat and temperature
+- Name properties that change with temperature, and say how they are used
+- Calibrate a thermometer with two fixed points, and use the formula
+- Change between degrees Celsius and kelvin
+- Describe and compare liquid-in-glass, clinical, thermocouple and other thermometers
+===
+# Why this matters to you
+A mother puts her hand on the forehead of her child. "It feels hot," she says. Another one puts her hand there, who has just washed plates in hot water. "Not at all," she says. Who is right? If the child has 37.5 °C, one can wait. If it has 40 °C, it must go to the clinic **now**, for it could be malaria. The hand cannot decide this. A thermometer can.
+
+A thermometer costs little, and saves lives every day. And it is everywhere: in the incubator for chicks (37.5 °C, and not 39!), in the refrigerator in which the vaccines lie (between 2 and 8 °C), in the kiln for bricks, in the engine of a minibus.
+
+But how does a thin glass tube **know** how hot it is? Who wrote the numbers on it? And could you make one yourself? Yes, you can, with ice, steam and a ruler. Today we do it.
+[picture: temp-hands | Two hands, two answers. The thermometer gives only one. | A child in bed with two hands on the forehead, one says hot, the other says not hot; beside it a thermometer shows 40]
+# Before we start
+## What is this topic about?
+> Imagine: three bowls: one with cold water, one with lukewarm, one with hot. You keep your left hand in the cold one and your right hand in the hot one for a minute. Then you put **both** into the lukewarm one. The left hand says, "How warm!" The right one says, "How cold!" It is the same water, and both hands are yours. So we need something that always gives the same answer: a **thermometer**.
+
+## What you need from before
+- Most things expand when they get hot.
+- The hotter, the faster the particles move.
+- Ice melts at 0 °C, and water boils at 100 °C (near the sea).
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| temperature | how hot; how fast the particles move on average |
+| heat | energy that flows from hot to cold |
+| thermometric property | something that changes evenly with the temperature |
+| lower fixed point | pure melting ice: 0 °C |
+| upper fixed point | steam above boiling water: 100 °C |
+| calibrate | to put a scale on an instrument |
+| absolute zero | the coldest that there can be: −273 °C = 0 K |
+| sensitive | shows even small changes |
+# 1. Heat is not temperature
+A spark from the fire has more than 1 000 °C, and falls on your arm: a small sting, no more. A bucket of water at 60 °C over your arm: a terrible burn. So what is "hotter", and what has "more heat"?
+| Temperature | Heat |
+| **how hot** something is | **how much energy** flows |
+| average movement of the particles | movement of **all** particles together |
+| unit: °C or K | unit: joule (J) |
+| thermometer | calculated: m × c × change in temperature |
+[picture: temp-spark | The spark is hotter. The bucket has more heat. | Left a small spark marked 1000 degrees with a tiny energy bar; right a bucket of water at 60 degrees with a large energy bar]
+Heat always flows by itself from **hot to cold**, until both have the same temperature. That is how a thermometer works: you put it under your arm, heat flows from you into it, until it is as warm as you. Then it stops rising, and only **then** may you read it.
+
+> Think of: money. **Temperature** is how much *each person* has on average. **Heat** is the money of *all* together. One rich person (the spark) has more in the pocket than each one in a village. But the whole village together (the bucket) can buy much more.
+
+> Stop and think: why must one wait two minutes before one reads the thermometer under the arm?
+Answer: Until so much heat has flowed that it has the **same temperature** as the body. Before that it shows too little.
+[exercise]
+Q: What does a thermometer measure?
+a) the amount of heat
+b) the temperature
+c) the weight of hot things
+A: b
+Why: How hot, and not how much energy.
+
+Q: In which direction does heat flow by itself?
+a) from cold to hot
+b) from large to small
+c) from hot to cold
+A: c
+Why: Until both are equally warm.
+
+Q: What is the unit of heat?
+a) joule
+b) degree
+c) kelvin
+A: a
+Why: Heat is energy.
+[/exercise]
+# 2. What can tell us the temperature?
+We look for something that changes **evenly** when it gets hotter, that one can **see or measure**, and that always does the **same**. Such a thing is called a **thermometric property**.
+| What changes | Thermometer |
+| a **liquid** expands and climbs in a thin tube | mercury or alcohol thermometer |
+| a **gas** expands, or its pressure rises | gas thermometer |
+| two **metals** joined together give a small **voltage** | thermocouple |
+| the **resistance** of a wire grows | resistance thermometer |
+| two metals in a strip **bend** | bimetal strip, for example in an iron |
+| a glowing thing changes its **colour** | pyrometer, in furnaces |
+[picture: temp-props | Four things that change with heat, and give us a thermometer. | Four panels: a liquid climbs in a thin tube; a balloon on a bottle swells; two wires joined with a voltmeter; a strip of two metals that bends]
+**Mercury or alcohol?** Two liquids have won:
+| | Mercury | Alcohol (coloured) |
+| freezes at | −39 °C | −115 °C |
+| boils at | 357 °C | 78 °C |
+| good | easy to see, conducts heat well, does not wet the glass | for great cold, cheap, harmless, expands more |
+| bad | **poisonous**, dear | boils already at 78 °C, must be coloured |
+And why not **water**? It wets the glass, freezes at 0 °C already, and between 0 and 4 °C it even **shrinks** when it gets warmer!
+
+> Imagine: you look for a guard for the gate. This person must always be awake, must say the same each time, and must speak clearly. Water sleeps (freezes), and is sometimes confused. Mercury is reliable, but has a poisonous tongue. Alcohol is friendly, but faints when it gets hot.
+
+> Try it: which liquid do you take for a thermometer in Siberia at −50 °C, and which for boiling oil at 180 °C?
+Answer: For −50 °C **alcohol** (mercury would be frozen). For 180 °C **mercury** (alcohol would have boiled long ago).
+[exercise]
+Q: Which property does an alcohol thermometer use?
+a) the colour of the alcohol
+b) the smell
+c) the liquid expands when it is heated
+A: c
+Why: So it climbs in the tube.
+
+Q: Why is water not used in thermometers?
+a) It is too dear
+b) It freezes at 0 °C and does not expand evenly
+c) It is poisonous
+A: b
+Why: Between 0 and 4 °C it even shrinks.
+
+Q: What does a thermocouple give when it is heated?
+a) a small voltage
+b) a light
+c) a sound
+A: a
+Why: Two different metals are joined.
+[/exercise]
+# 3. Who wrote the numbers? Calibrating
+You have a tube with liquid, and no marks. How do the numbers get on it? One needs two temperatures that are **the same everywhere in the world**:
+- **Lower fixed point:** pure **melting ice**: **0 °C**.
+- **Upper fixed point:** the **steam** just above boiling water, at normal air pressure: **100 °C**.
+
+Why the steam, and not the water? Salt or dirt in the water changes its boiling point, but the steam above it has always 100 °C.
+[picture: temp-fixed | First ice, then steam, then a hundred equal steps. | Left a thermometer in a funnel with melting ice, mark 0; right a thermometer in the steam above boiling water, mark 100; in the middle the distance divided into equal parts]
+Now you divide the way between the two marks into **100 equal parts**. Done!
+
+**The formula.** Measure with a ruler: call the length of the thread in ice **i**, in steam **s**, and now **n**:
+= temperature = frac{n - i}{s - i} x 100
+In words: *how far has it climbed, divided by the whole way, times 100.*
+
+> Example: An unmarked thermometer stands at 4 cm in ice and at 24 cm in steam. Now it stands at 14 cm. How hot is it?
+1. Whole way: 24 − 4 = 20 cm for 100 °C
+2. Climbed: 14 − 4 = 10 cm
+3. 10 ÷ 20 × 100 = **50 °C**
+
+**Check with your head:** 10 of 20 cm is half the way. Half of 100 is 50. Right!
+
+> Think of: a stairs with 100 steps between the kitchen (0) and the roof (100). If you know where you are standing on the ladder beside it, you also know the step. The formula only asks: which **part** of the way have you already climbed?
+
+It works in the same way for **resistance**, **pressure** or **voltage**: put them in place of the lengths.
+
+> Stop and think: a resistance thermometer has 20 Ω in ice and 30 Ω in steam. What does 23 Ω mean?
+Answer: (23 − 20) ÷ (30 − 20) × 100 = **30 °C**.
+[exercise]
+Q: In ice the thread stands at 2 cm and in steam at 27 cm. What is the temperature at 12 cm, in °C?
+A: 40 °C
+Why: 10 ÷ 25 × 100.
+
+Q: Where does one put the thermometer for the upper fixed point?
+a) in hot tea
+b) in the steam just above boiling water
+c) into the fire
+A: b
+Why: It always has 100 °C at normal pressure.
+
+Q: What is the lower fixed point?
+a) pure melting ice
+b) the coldest day of the year
+c) salt water
+A: a
+Why: 0 °C.
+
+Q: In ice 5 cm, in steam 25 cm. How many cm does the thread climb for each 10 °C?
+A: 2 cm
+Why: 20 cm for 100 °C.
+[/exercise]
+# 4. The coldest of the cold: the kelvin scale
+How cold can it get? Colder means: the particles move more slowly. And at some point they nearly **stand still**. Slower than that is not possible! This is **absolute zero**: **−273 °C**.
+
+Lord Kelvin had a good idea: let us begin to count **there**. Then there are no minus numbers any more.
+= K = °C + 273
+= °C = K - 273
+| | Celsius | Kelvin |
+| absolute zero | −273 | 0 |
+| ice melts | 0 | 273 |
+| a warm room | 27 | 300 |
+| your body | 37 | 310 |
+| water boils | 100 | 373 |
+[picture: temp-kelvin | The same steps, only another ground floor. | Two thermometers side by side: Celsius with −273, 0, 27, 100; kelvin with 0, 273, 300, 373; dashed lines join equal temperatures]
+One step is **equally large** on both scales. If it gets 10 °C warmer, it also gets 10 K warmer. One writes K **without** the little degree circle.
+
+> Imagine: a high building. Its cellar has 273 floors below the ground! People on the street call the street "0". The caretaker, who lives at the very bottom, counts from there: for him the street is floor 273. It is the same building, and the steps are the same. Only the counting begins somewhere else.
+
+The kelvin scale will be needed for the **gas laws**. There you **must** change into kelvin.
+
+> Try it: −23 °C in kelvin, and 400 K in °C.
+Answer: −23 + 273 = **250 K**. 400 − 273 = **127 °C**.
+[exercise]
+Q: What is 27 °C in kelvin?
+A: 300 K
+Why: 27 + 273.
+
+Q: What is 373 K in °C?
+A: 100 °C
+Why: 373 − 273.
+
+Q: What is −73 °C in kelvin?
+A: 200 K
+Why: −73 + 273.
+
+Q: The temperature rises from 20 °C to 50 °C. By how many kelvin is that?
+A: 30 K
+Why: The steps are equally large.
+[/exercise]
+# 5. The right thermometer for each job
+**The clinical thermometer** measures people. Look how cleverly it is built:
+- **only from 35 to 42 °C:** no living person needs more. So there is much room for each degree, and one can read **tenths**.
+- a **narrow bend** above the bulb: when it is taken out of the mouth, the thread **breaks** there, and stays at the highest point. One can read it in peace, and then shake it down.
+- **thin glass** round the bulb: the heat gets in fast.
+- a **very thin tube:** a little expansion, a long way: **sensitive**.
+[picture: temp-clinical | The bend holds the thread, until somebody shakes it down. | A clinical thermometer from 35 to 42 with labels: thin glass, narrow bend, thin tube, scale in tenths; the thread stands at 38.6]
+**Never** put it into boiling water for cleaning: it would burst! Use spirit or cold soapy water.
+
+Today many clinics use **electronic** ones, or one that looks at the forehead from some distance. They are safer, for there is no mercury in them.
+
+**The thermocouple:** two wires, for example of iron and copper, are joined at both ends. If one end is hot and the other one cold, a small **voltage** appears. The greater the difference, the larger it is.
+| Good for | Because |
+| very hot places, up to about 1 600 °C | the metals do not melt so soon |
+| quick changes | it is tiny and warms up at once |
+| recording far away | wires can be long |
+
+[picture: temp-couple | One joint hot, one joint cold: the difference makes a small voltage. | Two wires of iron and copper joined at both ends; one joint in a flame, the other in ice water; a voltmeter between them]
+**Maximum and minimum thermometer:** it shows the hottest and the coldest moment of a day; weather stations use it.
+
+**What makes a liquid thermometer more sensitive?** A **larger bulb** (more liquid expands) and a **thinner tube** (the same expansion climbs further).
+
+## Slowly, once more: why larger bulb and thinner tube?
+Take two thermometers, and warm both by one degree. In the **large** bulb there is much liquid. Each little part of it expands a tiny bit, and all the tiny bits together are more than in a small bulb. So more liquid is pushed up. Now it comes into the tube. If this is wide, like a road, the liquid spreads out and climbs only a little. If it is thin, like a thread, it has no room at the sides and must go **up**, a long way. A long way for one degree: that is easy to read. This is what *sensitive* means.
+
+But nothing is for free. A large bulb needs **longer** to get warm. So a thermometer is either very sensitive, or very quick, and the one who builds it has to choose.
+
+> Real life: At each health centre there is a small refrigerator for vaccines with a thermometer in it. Twice a day somebody writes the temperature into a list. If it has been below 2 °C or above 8 °C for some time, the vaccines do not protect any more, although they still look quite the same. This list decides whether the children in the whole area are safe.
+
+> Stop and think: which thermometer do you choose for a kiln for bricks at 1 000 °C?
+Answer: A **thermocouple**. In a mercury thermometer the glass would melt and the mercury would have boiled long before.
+[exercise]
+Q: Why does a clinical thermometer have a narrow bend?
+a) so that it looks nice
+b) so that the thread does not fall back
+c) so that it does not roll away
+A: b
+Why: So one can read it after one has taken it out.
+
+Q: What makes a thermometer more sensitive?
+a) a thick tube
+b) thick glass
+c) a large bulb and a thin tube
+A: c
+Why: One degree gives a long way.
+
+Q: Which range has a clinical thermometer?
+a) 35 to 42 °C
+b) 0 to 100 °C
+c) −10 to 110 °C
+A: a
+Why: No living person needs more.
+[/exercise]
+# Practical: Put the numbers on a thermometer
+## What you want to find out
+How a thermometer gets its scale, and whether yours tells the truth.
+## Keep safe
+Steam burns **worse** than boiling water. Hold the thermometer with a clamp, a peg or a cloth, and never with your bare hand. Glass thermometers break easily: do not stir with them. If one with mercury breaks, **do not touch it**, open the windows, and call the teacher.
+## What you need
+- an alcohol or mercury thermometer up to 110 °C, whose scale is covered with a strip of paper
+- clean ice (crushed), a funnel or a cup, a pot or a flask, a fire
+- a ruler, a pencil, a cup of lukewarm water
+
+**No laboratory?** Build your own: a small medicine bottle full of coloured water, and a clear drinking straw through a hole in the lid, sealed with chewing gum or candle wax. Mark the level in ice water, and in water as warm as your hand. It is a real thermometer, and very sensitive!
+## What you do
+1. Put the bulb into **crushed, melting** ice. Wait until the thread stands still. Mark it: **0**.
+2. Let it come slowly to room temperature (otherwise the glass cracks).
+3. Hang it in the **steam** just above boiling water, without touching the water. Wait. Mark it: **100**.
+4. Measure the two lengths with the ruler.
+5. Put it into the lukewarm water, and measure the length again.
+6. Work out the temperature with the formula.
+7. Take the strip of paper off, and compare.
+[picture: temp-practical | The bulb hangs in the steam, and not in the water. | A funnel with crushed ice and a thermometer; a flask with boiling water and a thermometer whose bulb hangs above the water; a ruler beside the thread]
+## What you write down
+| Where | Length of the thread (cm) |
+| melting ice | 3.0 |
+| steam | 23.0 |
+| lukewarm water | 11.4 |
+## What it tells you
+(11.4 − 3.0) ÷ (23.0 − 3.0) × 100 = 8.4 ÷ 20 × 100 = **42 °C**. If the covered scale shows the same, both are right.
+
+On the Zomba plateau, at about 1 800 m, water boils at only about 94 °C. So there your "100" would be wrong! That is why it says: at **normal air pressure**.
+## What can go wrong
+- Ice straight from the freezer may have −18 °C: it must already be **melting**.
+- The bulb touches the water or the bottom of the pot.
+- You read from above or below: parallax.
+- You do not wait until the thread stands still.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| heat = temperature | heat is energy, temperature is how hot | spark and bucket |
+| 14 ÷ 20 × 100 | **(14 − 4)** ÷ 20 × 100 | take the start away |
+| 300 °K | 300 **K** | no little circle |
+| K = °C − 273 | K = °C **+** 273 | kelvin is larger |
+| bulb in boiling water for 100 °C | in the **steam** | dirt changes the boiling point of water |
+| clinical thermometer into boiling water | spirit or cold water | it ends at 42 °C and bursts |
+# Where you will meet it
+- **At the clinic:** fever, vaccines, incubators.
+- **On the farm:** hatching eggs, drying tobacco, compost.
+- **In Chemistry:** melting and boiling points.
+- **Next:** the gas laws, always in kelvin.
+# In short
+- Temperature: how hot. Heat: how much energy flows.
+- A thermometer needs something that changes evenly: length, pressure, voltage, resistance.
+- Ice 0 °C, steam 100 °C, and 100 equal parts between them.
+- Temperature = climbed ÷ whole way × 100.
+- K = °C + 273. Absolute zero: 0 K.
+- Clinical: 35 to 42 °C, narrow bend. Thermocouple: very hot and quick.
+
+Now let somebody at home put their hands into cold and warm water as at the beginning, and explain why we need thermometers.
+[end exercise]
+Q: What is −23 °C in kelvin?
+A: 250 K
+Why: −23 + 273.
+
+Q: Ice: 4 cm. Steam: 24 cm. What is the temperature at 19 cm, in °C?
+A: 75 °C
+Why: 15 ÷ 20 × 100.
+
+Q: Which liquid is found in many thermometers?
+a) water
+b) milk
+c) alcohol
+A: c
+Why: Coloured, harmless, and good for cold.
+
+Q: What is absolute zero in °C?
+A: -273
+Why: There the particles nearly stand still.
+
+Q: Which thermometer measures 1 000 °C in a furnace?
+a) a clinical thermometer
+b) a thermocouple
+c) an alcohol thermometer
+A: b
+Why: It is made of metal wires.
+
+Q: Why may one not clean a clinical thermometer in boiling water?
+a) It would expand too much and burst
+b) It would get dirty
+c) It would freeze
+A: a
+Why: It ends at 42 °C.
+
+Q: A resistance thermometer has 50 Ω in ice and 70 Ω in steam. What is the temperature at 62 Ω, in °C?
+A: 60 °C
+Why: 12 ÷ 20 × 100.
+
+Q: What is 500 K in °C?
+A: 227 °C
+Why: 500 − 273.
+
+Q: Why does one use the steam for the upper fixed point?
+a) It is cleaner for the glass
+b) Its temperature does not depend on dirt in the water
+c) It is colder
+A: b
+Why: At normal pressure it has 100 °C.
+
+Q: Which has more heat energy?
+a) a spark at 1 000 °C
+b) a red-hot needle
+c) a full bath at 40 °C
+A: c
+Why: It has far more particles.
+
+Q: Which liquid would you choose for −80 °C?
+a) alcohol
+b) mercury
+c) water
+A: a
+Why: Mercury is already frozen at −39 °C.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: Your hand comes from cold water, and lukewarm water feels hot. What does this show?
+a) The water is boiling
+b) The hand compares, and cannot measure
+c) Cold is a kind of heat
+A: b
+Why: So one needs an instrument.
+
+Q: What happens to the particles of water when its temperature rises?
+a) On average they move faster
+b) They get more
+c) They get heavier
+A: a
+Why: Temperature is average movement.
+
+Q: The thread stands at 6 cm in ice and at 31 cm in steam. What is the temperature at 16 cm, in °C?
+A: 40 °C
+Why: 10 ÷ 25 × 100.
+
+Q: The same thermometer is at 80 °C. How long is its thread, in cm?
+A: 26 cm
+Why: 80 % of 25 cm is 20 cm, and 6 + 20 = 26.
+
+Q: A fridge has 4 °C. How much is that in kelvin?
+A: 277 K
+Why: 4 + 273.
+
+Q: The surface of the sun has about 5 773 K. How much is that in °C?
+A: 5500 °C
+Why: 5 773 − 273.
+
+Q: Which of these is not a thermometric property?
+a) the length of a mercury thread
+b) the resistance of a wire
+c) the price of a thermometer
+A: c
+Why: It does not change with the temperature.
+
+Q: Why does alcohol not serve for measuring boiling water?
+a) It freezes
+b) It boils already at 78 °C
+c) It is invisible for ever
+A: b
+Why: One takes mercury or an electronic thermometer.
+
+Q: A thermometer has a very thin tube. What is the advantage?
+a) One degree gives a long way
+b) It cannot break
+c) It works without liquid
+A: a
+Why: It is sensitive.
+
+Q: On a mountain water boils at 94 °C. What is the reason?
+a) The fire is weaker
+b) The water is cleaner
+c) The air pressure is lower
+A: c
+Why: So the fixed points need normal pressure.
+
+Q: A patient's thermometer shows 38.9 °C five minutes after it was taken out. Why has it not fallen?
+a) The air is as hot
+b) The thread broke at the narrow bend
+c) The glass is thick
+A: b
+Why: It waits until somebody shakes it down.
+
+Q: By how many °C does the temperature rise when it rises by 15 K?
+A: 15 °C
+Why: The steps are equally large.
+[/quiz]
+[assignment]
+Instructions: Show every step. Total: 40 marks.
+
+Q: Describe, with a drawing, how you put a scale on a thermometer without marks. [10]
+Paper: blank
+A: Pure melting ice, wait, mark 0 (3). Steam above boiling water at normal pressure, wait, mark 100 (3). Divide the distance into 100 equal parts (2). Drawing with the bulb in the ice and in the steam (2).
+
+Q: The thread of a thermometer is 3.5 cm long in ice and 28.5 cm in steam. a) What is the temperature at 13.5 cm? b) How long is the thread at 60 °C? c) And at −10 °C? [9]
+A: a) 10 ÷ 25 × 100 = 40 °C (3). b) 60 % of 25 cm = 15 cm; 3.5 + 15 = 18.5 cm (3). c) 2.5 cm less than in ice: 1.0 cm (3).
+
+Q: Change: a) 127 °C into K b) −40 °C into K c) 290 K into °C d) 77 K into °C. [4]
+A: a) 400 K (1). b) 233 K (1). c) 17 °C (1). d) −196 °C (1).
+
+Q: Compare the clinical and the laboratory thermometer in range, bend, accuracy and use. Say why each one cannot do the job of the other. [9]
+A: 35 to 42 °C against about −10 to 110 °C (2). Narrow bend against none (2). Tenths of a degree against whole degrees (2). Body against liquids in experiments (1). The clinical one would burst in hot water, and the thread of the other one falls as soon as one takes it out (2).
+
+Q: Find **at home or in your village** four places where the right temperature is important, for example for food, animals, plants or medicine. Say for each what happens when it is too hot or too cold. [8]
+A: Four sensible places, for example eggs under a hen, a fridge with vaccines, bread in the oven, a sick child, seedlings (4). For each a right consequence (4).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 30 marks.
+
+Q: A learner calibrates a thermometer without marks. Length of the thread: in melting ice 2.0 cm, in steam 22.0 cm.
+
+| Time (min) | 0 | 2 | 4 | 6 | 8 | 10 |
+| Length in a cup of cooling tea (cm) | 18.0 | 15.6 | 13.8 | 12.4 | 11.2 | 10.4 |
+
+a) How many cm stand for 1 °C? b) Find the temperature of the tea at 0, 4 and 10 minutes. c) Draw the graph of length against time. d) Why does the curve become flatter? e) What will the length be after some hours in a room of 25 °C? [17]
+Paper: grid
+A: a) 20 cm for 100 °C: 0.2 cm (2). b) 80 °C, 59 °C, 42 °C (6). c) Axes with units (2), points (2), smooth curve (1). d) The difference between the tea and the room gets smaller, so less heat flows (2). e) 2.0 + 25 × 0.2 = 7.0 cm (2).
+
+Q: You have a small bottle, coloured water, a clear straw and wax. a) Draw a thermometer made of these. b) How can one make it more sensitive? c) Name two reasons why it is not as good as a bought one. [8]
+Paper: blank
+A: a) Full bottle, tight lid, straw in the water, level marked (3). b) A larger bottle or a thinner straw (2). c) For example water does not expand evenly, it evaporates from the straw, it freezes at 0 °C, air pressure moves it (3).
+
+Q: A thermometer shows 2 °C in pure melting ice and 100 °C in steam. a) What kind of fault is this at the lower end? b) What should you do before you use it? [5]
+A: a) A zero error: it does not show 0 where it should (2). b) Mark the true points again and divide the distance into 100 equal parts, or correct each reading (3).
+[/practical questions]

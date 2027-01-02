@@ -1,0 +1,507 @@
+Title: Ask nature a fair question: scientific investigations
+Topic: Scientific Investigations
+Summary: "My grandmother's seeds grow better." Do they really? We learn to turn a claim into a question that nature can answer: what we change, what we measure, what we keep the same, how we draw the graph, and what we may honestly say at the end.
+Objectives:
+- Turn a problem into a question that can be tested, with a hypothesis
+- Tell independent, dependent and controlled variables apart
+- Plan a fair test and make a table of results
+- Draw a graph with a line of best fit and find its gradient
+- Draw a conclusion, and judge how good the investigation was
+===
+# Why this matters to you
+In the village everybody *knows* something. "If you plant at new moon, the maize grows higher." "This powder makes the torch batteries last twice as long." "The long way to school is faster because it is flat." Who is right? One can shout at each other until the evening. Or one can **test** it.
+
+Somebody who can test a claim cannot be cheated so easily: not by the seller of a miracle medicine, not by a wrong rumour on the phone, and not by one's own wishes. This is the strongest tool that science has. And it costs nothing but care.
+
+And the MSCE asks for it: in Paper 2 you get a practical, a table, a sheet of graph paper and the question "What do you conclude?" These marks do not need a good memory. They need a clear head and clean hands, and you can practise both.
+[picture: inv-shout | One can shout about it, or one can test it. | Left two people shout: new moon!, nonsense!; right two equal garden beds with labels A and B and a person with a notebook]
+# Before we start
+## What is this topic about?
+> Imagine: a judge in court. The judge does not say, "You have an honest face, so you are right." The judge asks for **evidence**, listens to both sides, and watches out that nobody gets an advantage. An investigation is a court case. The claim stands before the court. Nature is the witness. And you are the judge, who must be **fair**.
+
+## What you need from before
+- Measuring: units, reading scales, the mean.
+- Points in a graph: first across, then up.
+- Random errors become smaller if one repeats.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| hypothesis | a good guess that can be tested |
+| variable | something that can change: length, time, mass |
+| independent variable | the one that **I** change on purpose |
+| dependent variable | the one that I measure; it **depends** on the other |
+| controlled variable | the one that I keep the same |
+| fair test | only one thing is changed |
+| gradient | how steep the line is |
+| conclusion | what the results say about the question |
+# 1. From a claim to a question
+"This torch is better." Better how? Brighter? Longer? Cheaper? Nature cannot answer such a question. It needs a question in which something can be **changed** and something can be **measured**.
+
+| Claim | Question for nature |
+| This torch is better. | How many hours does each torch shine with two new batteries? |
+| Salt water boils differently. | How does the boiling temperature change with the mass of salt in 1 litre? |
+| A longer swing is slower. | How does the time of one swing depend on the length of the string? |
+
+Good questions often begin with: *How does … depend on …?*
+
+Then comes the **hypothesis**: a guess **with a reason**. "I think that a longer pendulum swings more slowly, **because** the bob has a longer way to go." It may turn out to be wrong! That is no shame. A wrong hypothesis that has been tested honestly is worth more than a right one that has only been shouted.
+[picture: inv-steps | Six stations, and if something is wrong, you go round once more. | A path with six stations: question, hypothesis, plan, measure, graph, conclusion; an arrow leads from the last back to the first]
+> Think of: a lost key. You do not search everywhere at once. You think: "I last had it at the well." This is your hypothesis. You go and look. If it is not there, you have still learned something: it is not at the well.
+
+> Stop and think: make a question out of this claim: *"Black tins get hot faster in the sun."*
+Answer: For example: **How does the temperature of water after 20 minutes in the sun depend on the colour of the tin?**
+[exercise]
+Q: Which question can be tested?
+a) Is football beautiful?
+b) How does the height of the bounce depend on the height of the fall?
+c) Why is the sky so friendly?
+A: b
+Why: One can change one height and measure the other.
+
+Q: What is a hypothesis?
+a) a proof
+b) a table of results
+c) a guess with a reason that can be tested
+A: c
+Why: The test will show if it is right.
+
+Q: The results show that the hypothesis was wrong. What do you do?
+a) write it down honestly
+b) change the results
+c) throw everything away
+A: a
+Why: One has learned something all the same.
+[/exercise]
+# 2. Three kinds of variables
+Take the pendulum. What could change the time of a swing? The **length** of the string. The **mass** of the bob. How **far** one pulls it out. Perhaps the wind.
+
+Only **one** of them may change, or you will not know in the end who did it.
+| Variable | Role | In our test |
+| independent | **I** change it | length of the string: 20, 40, 60, 80, 100 cm |
+| dependent | I **measure** it | time of 20 swings |
+| controlled | stays the **same** | same bob, same angle, no wind |
+[picture: inv-three | I change one. I measure one. I tie down all the others. | A pendulum with three coloured labels: length, I change it; time, I measure it; the bob and the angle with a lock, they stay the same]
+> Imagine: three people were in the kitchen, and the cake is gone. Who has eaten it? You cannot know. But if only **one** was in the kitchen, you know at once. A fair test lets only one into the kitchen.
+
+**An example that is not fair:** Maria puts beans with fertiliser at the window, and beans without it in the cupboard. The first ones grow better. Was it the fertiliser? Or the light? Nobody knows. She must put both at the window.
+
+Very often one needs a **control**: one that gets nothing. The beans without fertiliser show how much would have grown anyway.
+
+> Try it: you test whether a longer wire has more resistance. What do you change, what do you measure, and what stays the same?
+Answer: Change: the **length**. Measure: voltage and current, and so the **resistance**. Same: the **thickness, the metal and the temperature** of the wire.
+[exercise]
+Q: How does the amount of sugar that dissolves depend on the temperature of the water? What is the independent variable?
+a) the amount of sugar
+b) the temperature
+c) the amount of water
+A: b
+Why: This is what I change on purpose.
+
+Q: And what must be kept the same there?
+a) the amount of water
+b) the temperature
+c) nothing
+A: a
+Why: More water would dissolve more sugar.
+
+Q: Which variable do you measure and read off?
+a) the controlled one
+b) the independent one
+c) the dependent one
+A: c
+Why: It depends on what I have changed.
+[/exercise]
+# 3. Plan, measure, write down
+A plan is good if **another person** can do the test with it, without asking you.
+
+**Choose the values well:** at least **five** different ones, in equal steps, over a wide range. With two points you can always draw a line, and it proves nothing!
+
+**Repeat:** each measurement two or three times, and take the mean. For short times, measure **many at once**: 20 swings, and divide.
+
+**The table** is drawn **before** you begin:
+| Length (cm) | 20 swings, 1st (s) | 20 swings, 2nd (s) | Mean (s) | One swing (s) |
+| 20 | 18.0 | 17.8 | 17.9 | 0.90 |
+| 40 | 25.3 | 25.5 | 25.4 | 1.27 |
+| 60 | 31.1 | 30.9 | 31.0 | 1.55 |
+| 80 | 35.8 | 36.0 | 35.9 | 1.80 |
+| 100 | 40.2 | 40.0 | 40.1 | 2.01 |
+
+Rules for a good table:
+- what I **change** stands on the left, what I measure on the right
+- each column has a **name and a unit** in its head; then no units behind the numbers
+- all numbers of a column have the **same number of decimals**
+[picture: inv-odd | One does not fit. Do not hide it: measure again. | Four results 12.1, 12.3, 15.9, 12.2 as dots on a line; three lie close together, 15.9 lies far off in a red ring with a question mark]
+**What about the odd one out?** You measure 12.1, 12.3, **15.9** and 12.2. Do not simply rub out 15.9, and do not put it into the mean either. **Measure again.** If it was a mistake, leave it out, and **say so** in your report.
+
+> Think of: a witness who tells a different story from the three others. Perhaps this person is lying. But perhaps only this one saw the truth! So ask again before you send the person home.
+
+> Stop and think: why does one time 20 swings and not one?
+Answer: Your thumb is always a little late, perhaps 0.2 s. Over 20 swings this error is shared: only 0.01 s for each.
+[exercise]
+Q: Three times were measured: 2.1 s, 2.3 s and 2.2 s. What is the mean, in s?
+A: 2.2 s
+Why: 6.6 ÷ 3.
+
+Q: 20 swings last 30 s. How long does one take, in s?
+A: 1.5 s
+Why: 30 ÷ 20.
+
+Q: Where does the unit stand in a table?
+a) behind each number
+b) in the head of the column
+c) nowhere
+A: b
+Why: Then it is clear for the whole column.
+
+Q: At least how many different values should one choose for a graph?
+a) 1
+b) 2
+c) 5
+A: c
+Why: Two points always lie on a line, and prove nothing.
+[/exercise]
+# 4. The graph: results that one can see
+**Five steps to full marks:**
+1. **Axes:** what I changed goes **across** (x), what I measured goes **up** (y). Write name and unit on each.
+2. **Scale:** easy steps (1, 2, 5, 10), so large that the points fill **more than half** of the paper.
+3. **Points:** small neat crosses ✕, with a sharp pencil.
+4. **Line of best fit:** one smooth line **through the middle** of the points, as many above it as below. Do **not** join point to point!
+5. **Title.**
+[picture: inv-bestfit | Not from point to point, but through the middle. | Two graphs with the same five points: left a zigzag line, crossed out; right one straight line through the middle with two points above and two below, ticked]
+> Imagine: footprints of a goat along a path. The path is straight, though each foot steps a little to the left or to the right. Draw the **path**, and not each step.
+
+**What does the line say?**
+| Shape | It says |
+| straight line through (0, 0) | **directly proportional**: twice as much here, twice as much there |
+| straight line, not through 0 | it grows in equal steps, but begins somewhere else |
+| curve | no equal steps |
+| flat line | it does not depend on it at all |
+
+**The gradient** tells how steep the line is:
+= gradient = frac{how far up}{how far across}
+Take two points **on the line**, far apart, and draw a large triangle.
+[picture: inv-gradient | Large triangle, two points on the line: up, divided by across. | A graph of voltage against current with a straight line through zero; a large triangle from (0.1, 1.2) to (0.5, 6.0); up 4.8, across 0.4, gradient 12]
+> Example: A line of V against I goes through (0.1 A, 1.2 V) and (0.5 A, 6.0 V).
+1. Up: 6.0 − 1.2 = 4.8 V
+2. Across: 0.5 − 0.1 = 0.4 A
+3. Gradient: 4.8 ÷ 0.4 = **12** V/A, and that is 12 Ω: the resistance!
+
+The gradient often has a **meaning** and a **unit**: unit of y ÷ unit of x.
+
+> Try it: a distance-time graph goes through (0 s, 0 m) and (20 s, 30 m). What is the gradient, and what does it mean?
+Answer: 30 ÷ 20 = **1.5 m/s**: the speed.
+[exercise]
+Q: A straight line goes through (0, 0) and (4, 20). What is its gradient?
+A: 5
+Why: 20 ÷ 4.
+
+Q: A straight line goes through (2, 7) and (6, 15). What is its gradient?
+A: 2
+Why: (15 − 7) ÷ (6 − 2).
+
+Q: The points lie almost on a line. What do you draw?
+a) one straight line through the middle
+b) a zigzag from point to point
+c) nothing
+A: a
+Why: The small steps to the side are random errors.
+
+Q: The line is flat, whatever the mass of the bob is. What does this say?
+a) The mass makes the swing faster
+b) The time does not depend on the mass
+c) The test has failed
+A: b
+Why: Also "no" is an answer.
+[/exercise]
+# 5. What may I say at the end?
+**The conclusion** answers the question from the beginning, and nothing more:
+- *"The longer the pendulum, the longer one swing lasts. The results support the hypothesis."*
+
+Say it with **the more … the more …**, or with numbers: *four times the length, twice the time* (20 cm: 0.90 s; 80 cm: 1.80 s).
+
+**Do not say more than you know.** You tested lengths from 20 to 100 cm. What happens at 50 metres? You may **guess** (one calls it *extrapolation*, going beyond the points), but you must say that it is a guess. Between your points you may read off much more safely (*interpolation*).
+
+**The evaluation:** how good was it, and what would I do better?
+| Weak point | Better |
+| only one try | repeat three times |
+| my thumb was slow | more swings, or a light gate |
+| wind from the door | close the door |
+| only three lengths | seven lengths |
+
+A sentence such as "I worked carefully" brings no marks. Name a **real** weak point, and how to cure it.
+[picture: inv-beyond | Between the points: quite sure. Beyond them: only a guess. | A graph with five points and a solid line; between the points the word quite sure; beyond the last point a dashed line with the word guess]
+> Imagine: you know a path from your village to the river, for you have walked it. What lies behind the river, you can only guess from here. An honest guide says so, before somebody falls into a hole.
+
+## Slowly, once more: one whole test
+Aaron says: "Hot water for tea cools faster in a wide cup." **Question:** how does the temperature after 10 minutes depend on the width of the cup? **Hypothesis:** the wider, the colder, because more air touches the water. **Change:** the width, with five tins. **Measure:** the temperature after 10 minutes. **Same:** 200 ml of water, 90 °C at the start, same place, same kind of tin. **Repeat** it twice. **Graph:** width across, temperature up. **The line falls.** **Conclusion:** the wider the tin, the faster it cools; the hypothesis is supported, for widths from 5 to 15 cm. **Better next time:** put lids of paper on to see whether it is really the air above the water.
+
+> Real life: At Chitedze Research Station near Lilongwe new kinds of maize are tested in just this way: many small plots, the same soil, the same rain, only the seed is different, and each kind on several plots. Only then may a farmer buy the seed.
+
+> Stop and think: an advertisement says, "9 out of 10 people felt better after our tea." What do you ask?
+Answer: For example: How many people were there? Was there a **control group** that drank ordinary tea? Would they have felt better **anyway**?
+[exercise]
+Q: What does a conclusion do?
+a) It repeats the whole table
+b) It answers the question with the results
+c) It thanks the teacher
+A: b
+Why: It looks back to the question.
+
+Q: The tests went from 20 to 100 cm. A value for 70 cm is read from the line. How safe is it?
+a) quite safe, for it lies between the points
+b) impossible
+c) only a wild guess
+A: a
+Why: This is interpolation.
+
+Q: Which sentence is a good evaluation?
+a) It was fun.
+b) I worked very carefully.
+c) The wind moved the pendulum; next time I will close the door.
+A: c
+Why: A real weak point, and a cure.
+[/exercise]
+# Practical: What decides how fast a pendulum swings?
+## What you want to find out
+How the time of one swing depends on the length of the string, and whether the mass matters.
+## Keep safe
+Tie the string firmly, and keep faces out of the way of the bob. Use a stone that is not heavier than an egg.
+## What you need
+- a string of 1.2 m, three stones of different mass (or 1, 2, 3 equal metal nuts)
+- a metre ruler, a clock with seconds or a phone
+- a nail in a beam, a branch or a table edge
+
+**No laboratory?** You need none! String, a stone in a small plastic bag and a phone are enough. Without a clock, somebody counts calmly "one thousand and one, one thousand and two".
+## What you do
+1. Measure the length from the **nail to the middle of the stone**: 20 cm.
+2. Pull the stone a **hand's width** to the side, always the same, and let it go without pushing.
+3. Count: "**zero**" when it passes the middle, and then "one" after each **full** swing, there and back. Time 20 swings.
+4. Do it again, and take the mean.
+5. Repeat it with 40, 60, 80 and 100 cm.
+6. Now keep 60 cm, and change only the stone: light, middle, heavy.
+7. Draw a graph: length across, time for one swing up. Draw a smooth **curve**.
+[picture: inv-practical | From the nail to the middle of the stone. Count from zero. | A pendulum on a nail with the length marked to the middle of the stone; the swing there and back with an arrow; a clock; the count zero, one, two]
+## What you write down
+Use the table from section 3. For the second part:
+| Mass | light | middle | heavy |
+| One swing (s) | 1.55 | 1.56 | 1.55 |
+## What it tells you
+- The longer, the slower. For **four** times the length, one needs **twice** the time.
+- The mass does **not** matter! Most people guess wrongly here. That is why one tests.
+## What can go wrong
+- Counting "one" at the start: then you have only 19 swings.
+- Measuring the length to the knot and not to the middle of the stone.
+- Pulling it out too far: with large swings the time grows a little.
+- Changing length and stone at the same time.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| "I changed the time" | I changed the length and **measured** the time | independent is what I choose |
+| joining point to point | line of best fit | each point has a small error |
+| gradient = across ÷ up | **up ÷ across** | how steep is it? |
+| rubbing out an odd result | measure again, and report it | honesty |
+| two things changed | only one | otherwise nobody knows the cause |
+| "it proves for ever" | "the results support it" | another test may show more |
+# Where you will meet it
+- **In the practical paper** of all sciences.
+- **On the farm:** which seed, which fertiliser, which distance?
+- **In medicine:** each new medicine is tested against a control group.
+- **Every day:** rumours, advertisements, miracles.
+- **Next:** in each topic of Form 3 there is a practical that works like this.
+# In short
+- A good question: How does … depend on …?
+- I change one (independent), measure one (dependent), and keep the rest the same.
+- At least five values, repeat, table with units in the head.
+- Graph: changed across, measured up, large scale, line of best fit.
+- Gradient = up ÷ across, with a large triangle.
+- Conclusion: answer the question, and no more. Name a weak point and its cure.
+
+Now choose a claim that people in your home believe, and plan with somebody how one could test it fairly.
+[end exercise]
+Q: You want to know if a longer pendulum swings more slowly. What do you change?
+a) the time
+b) the length
+c) the stone
+A: b
+Why: The independent variable.
+
+Q: And what do you measure?
+a) the time of the swings
+b) the colour of the string
+c) the length only
+A: a
+Why: It depends on the length.
+
+Q: What goes on the x-axis?
+a) the odd result
+b) what was measured
+c) what was changed on purpose
+A: c
+Why: The independent variable goes across.
+
+Q: A graph of voltage against current goes through (0, 0) and (0.5 A, 6 V). What is its gradient, in Ω?
+A: 12 Ω
+Why: 6 ÷ 0.5.
+
+Q: A straight line through the origin means …
+a) directly proportional
+b) not connected
+c) a mistake
+A: a
+Why: Twice as much across gives twice as much up.
+
+Q: What is a fair test?
+a) Everybody may play
+b) Only one thing is changed
+c) Everything is changed once
+A: b
+Why: Then one knows the cause.
+
+Q: Results: 8.1, 8.3, 8.2. What is the mean?
+A: 8.2
+Why: 24.6 ÷ 3.
+
+Q: 20 swings last 32 s. How long is one, in s?
+A: 1.6 s
+Why: 32 ÷ 20.
+
+Q: What is a control in a test with fertiliser?
+a) a person who looks after it
+b) plants without fertiliser
+c) more fertiliser
+A: b
+Why: They show what would have grown anyway.
+
+Q: Which scale is easy to read for values up to 48?
+a) 7 in each large square
+b) 3.5 in each large square
+c) 10 in each large square
+A: c
+Why: Steps of 1, 2, 5 or 10 are easy.
+
+Q: A line goes through (1, 4) and (5, 24). What is its gradient?
+A: 5
+Why: 20 ÷ 4.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: "How does the stretch of a rubber band depend on the load?" What is the dependent variable?
+a) the load
+b) the stretch
+c) the rubber band
+A: b
+Why: It is measured.
+
+Q: In the same test, what should be kept the same?
+a) the band
+b) the load
+c) the stretch
+A: a
+Why: Another band stretches differently.
+
+Q: Ben compares seed A in the garden with seed B in a dry field. What is wrong?
+a) He needs three kinds of seed
+b) Nothing
+c) Soil and water are different too
+A: c
+Why: So nobody knows whether it was the seed.
+
+Q: A learner measures 20.1, 20.3, 26.0 and 20.2. Without the odd one, what is the mean?
+A: 20.2
+Why: 60.6 ÷ 3.
+
+Q: What belongs in the head of a column?
+a) only a number
+b) the name and the unit
+c) the name of the learner
+A: b
+Why: For example: length (cm).
+
+Q: A line passes through (0, 3) and (6, 15). What is its gradient?
+A: 2
+Why: 12 ÷ 6.
+
+Q: The same line begins at 3 on the y-axis. Is y directly proportional to x?
+a) Yes, because it is straight
+b) Yes, because it rises
+c) No, because it does not go through (0, 0)
+A: c
+Why: Both conditions are needed.
+
+Q: Distance goes up and time goes across. What does the gradient tell?
+a) the speed
+b) the mass
+c) the way home
+A: a
+Why: Metres divided by seconds.
+
+Q: Why does one use a large triangle for the gradient?
+a) It looks better
+b) A reading error then counts less
+c) The line becomes steeper
+A: b
+Why: A small error in a large length is a small part.
+
+Q: Points were measured from 10 to 50 g. What is a value for 200 g read from the longer line?
+a) as sure as the others
+b) a measurement
+c) only a guess
+A: c
+Why: It lies far beyond the points.
+
+Q: Four times the length of a pendulum gives how many times the time?
+A: 2
+Why: 20 cm takes 0.90 s and 80 cm takes 1.80 s.
+
+Q: Which ending is honest?
+a) The results support the hypothesis for lengths up to 1 m.
+b) I have proved it for all pendulums of the world.
+c) My teacher says so.
+A: a
+Why: One says only what has been tested.
+[/quiz]
+[assignment]
+Instructions: A sharp pencil and a ruler, please. Total: 40 marks.
+
+Q: Plan an investigation: does the height from which a ball falls change how high it bounces? Name the question, hypothesis, the three kinds of variables, the steps and the table. [10]
+A: Question and hypothesis with a reason (2). Independent: drop height, for example 20 to 100 cm (1). Dependent: height of the bounce (1). Same: ball, floor, let go without pushing (1). Steps with five heights, three tries each, eye at the level of the bounce (3). Table with names and units (2).
+
+Q: The stretch of a spring was measured:
+
+| Load (N) | 0 | 1 | 2 | 3 | 4 | 5 |
+| Stretch (cm) | 0 | 2.1 | 3.9 | 6.0 | 8.1 | 9.9 |
+
+Draw the graph with a line of best fit, find the gradient, and say what the graph tells. [10]
+Paper: grid
+A: Axes with names and units, load across (2). Good scales (1). Points (2). Straight line through the middle and through 0 (1). Gradient about 2 cm/N with a triangle (2). The stretch is directly proportional to the load (2).
+
+Q: Choose a claim that somebody makes **at home or in your village**, and plan a fair test for it in six sentences. [7]
+A: A claim that can be tested (1), turned into a question (1). What is changed (1), what is measured (1), two things that stay the same (1). Repetition or control (1). What one would conclude (1).
+
+Q: A seller says: "I gave my vitamin syrup to ten children who had a cold. After a week all were well!" Explain why this proves nothing, and how one could test it. [7]
+A: A cold mostly goes away by itself in a week (2). There was no control group (2). Two groups of the same kind, one with the syrup and one with something that tastes the same (2). Many children, and one counts the days until they are well (1).
+
+Q: Two learners test which cloth dries fastest. Alice hangs a wet cotton shirt in the sun, and Ben hangs a wet nylon shirt in the kitchen. a) Why is the test not fair? b) Name three things that they must keep the same. c) Which variable would they measure? [6]
+A: a) The place is different as well as the cloth, so nobody knows the cause (2). b) For example the place, the size of the cloth, the amount of water, the time of day (3). c) The time until it is dry (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 30 marks.
+
+Q: A learner times 20 swings of a pendulum:
+
+| Length (cm) | 20 | 40 | 60 | 80 | 100 |
+| 20 swings (s) | 18 | 25 | 31 | 36 | 40 |
+
+a) Work out the time of one swing for each length. b) Draw a graph of the time of one swing against the length. c) Read off the time for 50 cm. d) What is the relationship? e) Name two things that had to be kept the same. f) Why were 20 swings timed? [18]
+Paper: grid
+A: a) 0.90, 1.25, 1.55, 1.80, 2.00 s (5). b) Axes with units (2), scales (1), points (2), smooth curve (1). c) About 1.4 s (1). d) The longer the pendulum, the longer one swing, but not in equal steps (2). e) The mass of the bob and how far it was pulled out (2). f) The error of the thumb is shared by 20 (2).
+
+Q: You have five candles of different thickness. Plan how you would find out whether thick candles burn down more slowly. Name the variables, the steps and one safety rule. [7]
+A: Independent: thickness (1). Dependent: how many centimetres burn down in 20 minutes (1). Same: wax, wick, no draught (1). Steps: mark the height, light them, measure after 20 minutes, repeat (3). Safety, for example water or sand ready, hair tied back (1).
+
+Q: Two learners draw a graph from the same results. The first joins the points with a zigzag. The second draws one smooth line. Who is right? Explain, and say what is read off more safely with the second. [5]
+A: The second (1). Each point has small random errors, and the line goes through the middle of them (2). The gradient, and values between the points, can be read off (2).
+[/practical questions]
