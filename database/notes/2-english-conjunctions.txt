@@ -1,0 +1,447 @@
+Title: The joints of a sentence: conjunctions
+Topic: Conjunctions
+Summary: Without joints the body is a heap of bones, and without conjunctions a text is a heap of short sentences. We get to know the small words that add, set against, give reasons, set conditions and order the time, and learn to join any two sentences cleanly.
+Objectives:
+- Explain what a conjunction does
+- Join equal parts with and, but, or, so, nor, yet and for
+- Join a reason, a contrast, a purpose, a condition and a time with the right word
+- Use pairs such as both … and, either … or, not only … but also
+- Use unless, although and so that without mistakes
+- Use therefore and however with the right punctuation
+===
+# Why this matters to you
+Read this aloud: *I was late. The bus broke down. I ran. The gate was closed. I climbed over the wall. I tore my shirt.*
+
+It sounds like somebody hitting a tin. Tock. Tock. Tock. Now read this: *I was late **because** the bus had broken down. **Although** I ran, the gate was already closed, **so** I climbed over the wall **and** tore my shirt.*
+
+Now it is a story. You see not only what happened, but also **why**, and what belongs together. In a composition this makes the difference between 8 and 15 marks. In an argument it makes the difference between "shouting" and "convincing". And in life it may be an important difference whether somebody says to you, "I'll come **if** I get money" or "I'll come **when** I get money."
+[picture: conj-tin | Single sentences rattle. Joined ones walk. | Left six separate bones or planks lie on the ground; right the same pieces are joined with hinges into a walking figure with the words because, so, and]
+# Before we start
+## What is this topic about?
+> Imagine: your arm without an elbow. You would have a fine upper arm and a fine lower arm, but you could not bring the nsima to your mouth. The elbow is small, but it **joins**, and it decides in which direction you can bend. **Conjunctions** are the elbows of a sentence.
+
+*Con-junction* means "joining together". They join words (*bread **and** butter*), groups of words, and whole sentences.
+
+## What you need from before
+- A sentence needs a subject and a verb.
+- In Form 1 you met five hooks: and, but, so, because, when.
+[picture: sent-hooks | Choose the hook by what you want to show. | Five hooks with the words and: more; but: contrast; so: result; because: reason; when: time]
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| conjunction | a word that joins |
+| clause | a group of words with a subject and a verb |
+| main clause | can stand alone |
+| dependent clause | cannot stand alone, needs the other |
+| contrast | the one is against what one expects |
+| purpose | what one wants to reach |
+| condition | only if this is so |
+# 1. Joining equals: FANBOYS
+Seven small words join two partners of the **same rank**, like a yoke that lies on two oxen. You can remember them by the word **FANBOYS**:
+| | Word | It shows | Example |
+| F | for | reason (only in written style) | She stayed, **for** it was late. |
+| A | and | more | He sang **and** danced. |
+| N | nor | also not | She does not smoke, **nor** does she drink. |
+| B | but | against | He is small **but** strong. |
+| O | or | choice | Tea **or** coffee? |
+| Y | yet | but, surprisingly | It was cold, **yet** he wore no shirt. |
+| S | so | result | I was tired, **so** I slept. |
+[picture: conj-fanboys | Seven friends, each carries one letter and one job. | Seven figures in a row with the letters F A N B O Y S and below the words for, and, nor, but, or, yet, so]
+**Comma?** If a whole new sentence with its own subject follows: yes. *I was tired, so I slept.* If not: no. *He sang and danced.*
+
+**What you join must be alike:** ✗ *She likes singing and to dance.* ✓ *She likes **singing** and **dancing**.*
+
+> Think of: two oxen under one yoke. If one is an ox and the other a hen, the cart does not move. So always put the same kind beside the same kind: -ing with -ing, noun with noun.
+
+> Stop and think: and, but or so? *The road was flooded, ___ we turned back.*
+Answer: **so**: turning back is the **result**.
+**How strong is the joint?** *And* is the weakest of all. It only says: here comes something more. Small children tell everything with it: *We went to the lake and we swam and we ate and it rained and we went home.* It is not wrong, but it makes the listener sleepy, like a drum that always beats the same note. So whenever you have written *and* for the second time, stop, and ask what is really between the two. Is it a result? Then *so*. Is it a surprise? Then *but*. Did the one come after the other? Then *when* or *after*. In this way the grey *and* slowly turns into colours.
+[exercise]
+Q: Complete with "and" or "but": She is small ___ strong.
+A: but
+Why: One would not expect it: a contrast.
+
+Q: Complete with one word: You can have tea ___ coffee. Choose one.
+A: or
+Why: A choice.
+
+Q: Complete with one word: She was tired, ___ she went to bed early.
+A: so
+Why: The result.
+
+Q: Which sentence is right?
+a) He likes fishing and to swim.
+b) He likes to fishing and swim.
+c) He likes fishing and swimming.
+A: c
+Why: Like beside like.
+[/exercise]
+# 2. Why, and what for?
+**Reason: because, as, since.** They answer *Why?*
+- I am wet **because** it rained.
+- **As** it was dark, we took a lamp. **Since** you are here, help me!
+
+**Result: so, so … that, therefore.**
+- It rained, **so** I am wet. The bag was **so** heavy **that** I could not lift it.
+
+Reason and result are the two ends of the same rope:
+[picture: conj-cause | One rope, two ends: because pulls at the reason, so at the result. | Rain on the left and a wet person on the right; above an arrow from right to left with because; below an arrow from left to right with so]
+**Purpose: so that, in order to, to.** They answer *What for?*
+- Speak loudly **so that** everyone **can** hear you. (new subject: everyone)
+- He saves money **in order to** buy a bicycle. (same subject)
+
+After *so that* there mostly stands **can, could, will** or **would**.
+
+> Careful: Do not use *because* and *so* together. ✗ *Because it rained, so I got wet.* One elbow for each arm is enough!
+
+> Imagine: a child who asks "Why?" all day long. "Why is the pot hot?" *Because* there is fire under it. "Why do you put it there?" *So that* the water boils. *Because* looks back at the reason, and *so that* looks forward to the aim.
+
+> Try it: join with "so that": *Write clearly. The teacher must read it.*
+Answer: Write clearly **so that the teacher can read it**.
+## Slowly, once more: the same facts, three joints
+Two facts: *It was market day. The road was full.* Which is the reason? The market, of course. Now you may begin at either end:
+- from the **result**: *The road was full **because** it was market day.*
+- from the **reason**: *It was market day, **so** the road was full.*
+- with the reason first and because: ***Because** it was market day, the road was full.*
+
+Three sentences, one meaning. Choose by what you want to say last, for the last thing stays in the ear of the listener the longest. And now a trap: *It was market day because the road was full.* Is this right? No! The road does not make the market. If you are not sure, ask, "Why?" aloud, and see which fact answers.
+[exercise]
+Q: Complete with "because" or "so": The crop failed ___ there was no rain.
+A: because
+Why: The reason.
+
+Q: Which sentence shows a purpose?
+a) She drank because she was thirsty.
+b) She was thirsty, so she drank.
+c) She carries a bottle so that she can drink on the way.
+A: c
+Why: It tells what the bottle is for.
+
+Q: Which sentence is right?
+a) Because he was ill, he stayed at home.
+b) Because he was ill, so he stayed at home.
+c) He was ill, because he stayed at home.
+A: a
+Why: One joining word is enough, and the reason must be after because.
+[/exercise]
+# 3. Against all expectation: although, but, despite
+The sky is black. Everybody expects that people run home. But they play on! For such surprises we have **although**.
+- **Although** it was raining, we went on playing.
+- We went on playing **although** it was raining.
+
+*Though* and *even though* mean the same.
+[picture: conj-although | Everybody expects one thing, and the other happens. | Black rain clouds; an arrow to a house with the words one expects; children play football in the rain with the words although it was raining]
+**Two ways to say the same:**
+- Although he was ill, he went to work.
+- He was ill, **but** he went to work.
+
+Again: only **one** of them. ✗ *Although he was ill, but he went to work.* This is one of the most frequent mistakes in Malawi, for in Chichewa one may say *ngakhale … koma*.
+
+**Despite, in spite of** are not conjunctions. After them there is **no** sentence but a noun or -ing:
+- **Despite** the rain, we played. **In spite of** being ill, he worked.
+
+**While** and **whereas** put two things side by side: *My brother is tall, **whereas** I am short.*
+
+> Think of: a friend with a broken leg who climbs Mulanje. When you tell others, your voice goes up: "**Although** he had a broken leg…!" This raised voice is *although*.
+
+> Stop and think: make one sentence with although: *The shop is small. It has everything.*
+Answer: **Although the shop is small**, it has everything.
+## Slowly, once more: where does although go?
+Take two facts: *She is only twelve. She runs the whole shop.* Which of the two makes you expect something? That she is only twelve: one expects that she plays and does not run a shop. This fact gets *although*. The **surprise** stays free: *Although she is only twelve, **she runs the whole shop**.*
+
+If you put it at the wrong place, the sentence becomes strange: *Although she runs the whole shop, she is only twelve.* It sounds as if running a shop should make somebody older! So first find the fact that raises the expectation, and hang the *although* on it.
+[exercise]
+Q: Complete with "although" or "because": ___ it was raining, we went on playing.
+A: although
+Why: Against what one expects.
+
+Q: Which sentence is right?
+a) Although she is rich, but she is unhappy.
+b) Although she is rich, she is unhappy.
+c) But although she is rich, but unhappy.
+A: b
+Why: Only one joining word.
+
+Q: Complete with "although" or "despite": ___ the heat, they walked all day.
+A: despite
+Why: A noun follows and no sentence.
+[/exercise]
+# 4. Only if: conditions and times
+**If, unless, provided that, as long as**
+- **If** you hurry, you will catch the bus.
+- **Unless** you hurry, you will miss it. = **If** you do **not** hurry, you will miss it.
+
+*Unless* already has the *not* in its stomach. So never a second one: ✗ *Unless you don't hurry.*
+[picture: conj-unless | Unless = if not. The not is already inside. | A road with a fork and a bus: on the upper way you hurry, the person sits in the bus; on the lower way unless you hurry, the bus leaves; a box unless opened shows if and not]
+**Times:**
+| Word | It says | Example |
+| when | at this time | **When** the bell rang, we left. |
+| while | during the same time | He read **while** I cooked. |
+| before, after | earlier, later | Wash your hands **before** you eat. |
+| until | up to this moment | Wait here **until** I come back. |
+| as soon as | at once then | Phone me **as soon as** you arrive. |
+| since | from then on | I have not seen him **since** he left. |
+
+> Careful: After these time words and after *if* no *will*: ✗ *when I will come.* ✓ **When I come**, I will tell you.
+
+*If* or *when*? *If* it rains: **perhaps** it rains. *When* it rains: it **will** surely, and then…
+
+> Imagine: a gate with a guard. *If* says: "Show me your ticket, and you may go in." *Unless* says: "Nobody goes in, except with a ticket." It is the same rule, but one guard is smiling and the other is stretching out the arm.
+
+> Try it: say with unless: *If you do not water the plants, they will die.*
+Answer: **Unless you water** the plants, they will die.
+**Try the difference on your own skin.** Your father says, "You may go to the match **if** you finish the work." You know: work first, and then the match. Now he says, "You may go to the match **until** you finish the work." This is nonsense. And "You may not go **unless** you finish the work": the same rule as the first one, only with a sterner face. One small word, and the whole afternoon looks different. So in instructions, in contracts and in examination questions always put your finger on the joint first.
+[picture: conj-gate | If smiles, unless stretches out the arm: it is the same rule. | Two guards at a gate; the first says you may go in if you have a ticket, the second says you may not go in unless you have a ticket]
+[exercise]
+Q: Complete with one word: Wait here ___ I come back.
+A: until / till
+Why: Up to that moment.
+
+Q: ___ you hurry, you will miss the bus.
+a) If
+b) Because
+c) Unless
+A: c
+Why: Unless means if not.
+
+Q: Which sentence is right?
+a) When I will arrive, I will phone you.
+b) When I arrive, I will phone you.
+c) When I will arrive, I phone you.
+A: b
+Why: No will after when.
+[/exercise]
+# 5. Pairs, and the long words with a comma
+**Words that come in pairs.** One never goes without the other:
+| Pair | Example |
+| both … **and** | **Both** Ben **and** Mary came. |
+| either … **or** | **Either** you stay **or** you go. |
+| neither … **nor** | **Neither** Mary **nor** John came. |
+| not only … **but also** | She is **not only** clever **but also** kind. |
+| whether … **or** | I do not know **whether** to laugh **or** to cry. |
+[picture: conj-pairs | One shoe alone is of no use. | Five pairs of shoes; each pair has one word on the left shoe and one on the right: both and, either or, neither nor, not only but also, whether or]
+Put both halves before the **same kind** of word: *not only **clever** but also **kind***.
+
+And *neither … nor* already means no: ✗ *Neither Mary nor John did not come.*
+
+**However, therefore, moreover, for example** are not real conjunctions. They are like visitors: they come in, sit down, and need room on both sides, a **full stop or semicolon before** and a **comma after** them:
+- It rained. **However,** we played.
+- He had no money; **therefore,** he walked.
+
+✗ *It rained, however we played.* A comma alone is too weak here.
+
+> Think of: shoes. Nobody goes to church with one shoe. If you have written *either*, look for the second shoe: where is the *or*?
+
+## Slowly, once more: joining two sentences
+*He was ill. He went to work.* How do we join them?
+1. **What is between them?** More? Reason? Surprise? An ill person usually stays in bed. So: **surprise**.
+2. **Which words show surprise?** but, yet, although, however.
+3. **Choose one**, and build:
+- He was ill, **but** he went to work.
+- **Although** he was ill, he went to work.
+- He was ill. **However,** he went to work.
+4. **Read aloud:** is one joining word enough? Yes. Is the comma in its place? Yes.
+
+> Real life: Listen to a good preacher or to a lawyer on the radio. Count their *therefores*, *howevers* and *although*s. The sentences themselves are simple. It is the joints that carry you along.
+
+> Stop and think: what is missing? *Not only did the goats eat the maize, …*
+Answer: The second shoe: **but they also** ate the beans, for example.
+**A last look at the walking figure.** Take any text that you wrote last week. Read it with a red pen in your hand, and draw a circle round each joining word. How many different ones do you find? If it is only *and* and *but*, do not be sad; this is how everybody begins. Choose two places, and put in a better one: a *so that*, an *although*, a *while*. Two each time. After ten texts your writing will walk by itself.
+[exercise]
+Q: Complete with one word: Neither Mary ___ John came.
+A: nor
+Why: Neither goes with nor.
+
+Q: Complete with one word: She speaks both English ___ Yao.
+A: and
+Why: Both goes with and.
+
+Q: Which punctuation is right?
+a) I was hungry, therefore, I cooked.
+b) I was hungry. Therefore, I cooked.
+c) I was hungry therefore. I cooked.
+A: b
+Why: A full stop or a semicolon before it, and a comma after it.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| Although he is poor, but he is happy | Although he is poor, **he** is happy | only one joint |
+| Because it rained, so we stayed | Because it rained, **we** stayed | only one joint |
+| Unless you don't work | Unless you **work** | not is inside |
+| when I will come | when I **come** | no will after time words |
+| despite he was ill | **although** he was ill; despite **his illness** | sentence or noun |
+| he speaks as he is the chief | as **if** he **were** the chief | he is not |
+# Where you will meet it
+- **In compositions:** they bring order and marks.
+- **In debates:** *Although my friend is right that …, I believe … because …*
+- **In science:** *if … then*, *therefore*, *so that*.
+- **Next:** simple, compound and complex sentences; conditional sentences in Form 3.
+# In short
+- FANBOYS join equals. Like beside like.
+- Reason: because, as, since. Result: so, therefore. Purpose: so that + can.
+- Surprise: although or but, never both. Despite + noun.
+- Unless = if not. No will after if, when, until.
+- Pairs: both and, either or, neither nor, not only but also.
+
+Now take three short sentences about your day, join them with two different joints, and tell them to somebody.
+[end exercise]
+Q: Complete with one word: He is ill, ___ he cannot play today.
+A: so
+Why: The result.
+
+Q: Complete with "if" or "unless": You cannot pass ___ you study.
+A: unless
+Why: If you do not study, you cannot pass.
+
+Q: Which word gives a reason?
+a) although
+b) until
+c) because
+A: c
+Why: It answers the question why.
+
+Q: Complete with one word: Either you apologise ___ you leave.
+A: or
+Why: Either goes with or.
+
+Q: "He speaks as if he were the chief" means …
+a) He is the chief
+b) He is not the chief, but speaks like one
+c) He will be the chief
+A: b
+Why: As if … were: it is not real.
+
+Q: Complete with "while" or "until": Mother was cooking ___ we were fetching water.
+A: while
+Why: Two things at the same time.
+
+Q: Join: "I shouted. Nobody heard me."
+a) I shouted because nobody heard me.
+b) I shouted, so nobody heard me.
+c) I shouted, but nobody heard me.
+A: c
+Why: Against what one expects.
+
+Q: Complete with one word: She is not only a good singer ___ also a good dancer.
+A: but
+Why: Not only … but also.
+
+Q: Which sentence is right?
+a) Despite it was late, we worked.
+b) Although it was late, we worked.
+c) Although it was late, but we worked.
+A: b
+Why: A sentence follows although, and but is not needed.
+
+Q: Complete with one word: The tea was so hot ___ I burnt my tongue.
+A: that
+Why: So … that: result.
+
+Q: "I will buy it when I have money" means …
+a) I expect to have money some time
+b) I will never have money
+c) I have money now
+A: a
+Why: When: it will surely come. If: perhaps.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each.
+
+Q: What does the word FANBOYS help us to remember?
+a) seven verbs
+b) seven joining words for equal partners
+c) seven kinds of nouns
+A: b
+Why: for, and, nor, but, or, yet, so.
+
+Q: Complete with one word: He does not smoke, ___ does he drink.
+A: nor
+Why: Also not.
+
+Q: Which sentence joins like with like?
+a) She is clever and works.
+b) She is clever and kindness.
+c) She is clever and kind.
+A: c
+Why: Two adjectives.
+
+Q: Complete with "so that" or "because": Lock the door ___ nobody can come in.
+A: so that
+Why: The purpose, with can.
+
+Q: The fields are dry, and it has not rained. Which sentence puts reason and result rightly?
+a) It has not rained because the fields are dry.
+b) The fields are dry because it has not rained.
+c) The fields are dry so it has not rained.
+A: b
+Why: No rain is the reason.
+
+Q: Complete with "but" or "although": He was offered a job, ___ he refused it.
+A: but
+Why: In the middle, a surprise.
+
+Q: What is the same as "If it does not stop raining, we will stay"?
+a) Unless it stops raining, we will stay.
+b) Unless it does not stop raining, we will stay.
+c) If it stops raining, we will stay.
+A: a
+Why: Unless already has the not inside.
+
+Q: Complete with the right form of "come": We will eat as soon as Father ___ home.
+A: comes
+Why: No will after as soon as.
+
+Q: Complete with one word: They kept smiling ___ spite of the cold.
+A: in
+Why: In spite of, or despite.
+
+Q: Where is the mistake? "Neither the cook nor the guard did not hear anything."
+a) did not is one no too many
+b) nor should be or
+c) cook needs an s
+A: a
+Why: Neither … nor already says no: heard anything.
+
+Q: Complete with one word: I cannot decide whether to stay ___ to go.
+A: or
+Why: Whether goes with or.
+
+Q: Which sentence uses however rightly?
+a) She ran, however she was late.
+b) She ran however. She was late.
+c) She ran. However, she was late.
+A: c
+Why: Full stop before it and a comma after it.
+
+Q: "Tom is quiet, whereas his twin talks all day." What does whereas show?
+a) a time
+b) a difference
+c) a purpose
+A: b
+Why: Two things are put side by side.
+
+Q: Complete with "since" or "unless": ___ you already know the answer, tell us.
+A: since
+Why: Here it gives a reason, like as.
+[/quiz]
+[assignment]
+Instructions: Write neatly and watch the commas. Total: 40 marks.
+
+Q: Join each pair in two different ways: a) The bridge was broken. We crossed the river. b) She worked hard. She passed the examination. c) You must bring your card. You cannot borrow a book without it. [12]
+A: a) for example Although the bridge was broken, we crossed the river; The bridge was broken, but we crossed (4). b) She passed because she had worked hard; She worked hard, so she passed (4). c) Unless you bring your card, you cannot borrow a book; You cannot borrow a book if you do not bring your card (4).
+
+Q: The following text rattles like a tin. Write it again with at least five different conjunctions: "We woke up early. We wanted to go to the lake. The sky was dark. My father was worried. My mother laughed. We packed the food. We left. It rained. We had a good day." [10]
+A: Five different conjunctions, rightly used (5). The meaning stays and the sentences are right (3). Commas right (2).
+
+Q: Explain the difference between "if" and "when" with the example "I will help you if/when I come". [4]
+A: If: it is not sure whether I come (2). When: it is sure that I come, only the time is open (2).
+
+Q: Write six sentences about the work **in your home or field**: one each with because, so that, while, until, unless and although. [6]
+A: One mark for each sentence with a fitting meaning and right form (6).
+
+Q: Correct: "Although my uncle is old but he works. Unless he is not ill, he goes to the field every day. Despite he is tired, he sings. He is not only strong and also cheerful." [8]
+A: Although my uncle is old, he works (2). Unless he is ill (2). Although he is tired, or despite being tired (2). Not only strong but also cheerful (2).
+[/assignment]

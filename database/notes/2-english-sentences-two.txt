@@ -1,0 +1,476 @@
+Title: One, two together, mother and child: simple, compound and complex sentences
+Topic: Simple, compound and complex sentences
+Summary: With a few building blocks one can build a hut, a double house or a house with a roof over the veranda. It is the same with sentences. We learn to find clauses, to tell the three kinds apart, to join them cleanly, and to cure sentences that are too short or too long.
+Objectives:
+- Say what a clause is, and tell it from a phrase
+- Tell main clauses from dependent clauses
+- Recognise and build simple, compound and complex sentences
+- Join sentences with who, which, where and that
+- Find and correct fragments and run-on sentences
+- Mix the three kinds so that a text reads well
+===
+# Why this matters to you
+Here is a letter that somebody really wanted to send:
+
+*"I want the job I am strong I can also drive because my uncle has a lorry when I was fifteen he taught me and I am never late."*
+
+Can you hear how breathless it is? The reader does not know where to stop. Is he strong because of the lorry? Did the uncle teach him at fifteen, or was the uncle fifteen?
+
+Now the same person, one cup of tea later: *"I want the job. I am strong, and I can also drive. When I was fifteen, my uncle, who has a lorry, taught me. I am never late."*
+
+Nothing new has been added. Only the **building** is different: a short one, a double one, one with a roof, and again a short one. This person gets invited.
+[picture: sen2-letter | The same words: once a heap, once a house. | Left a heap of bricks with a confused reader; right a neat house made of the same bricks with a smiling reader]
+# Before we start
+## What is this topic about?
+> Imagine: people walking along a road. One walks **alone**: this is the simple sentence. Two **friends** walk hand in hand, each on their own feet: the compound sentence. A **mother with a baby** on her back: the complex sentence. The mother can walk alone. The baby cannot.
+[picture: sent-build | One alone, two friends, a mother with a baby. | Three pictures: one person walking; two people hand in hand with and between them; a mother with a baby on her back with the word when]
+
+## What you need from before
+- Every sentence needs a **subject** and a **verb**.
+- Conjunctions: FANBOYS for equals; because, although, when, if…
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| clause | a group of words with a subject **and** a verb |
+| phrase | a group of words without this pair |
+| main (independent) clause | can stand alone |
+| dependent clause | cannot stand alone |
+| fragment | a piece that is no whole sentence |
+| run-on sentence | sentences glued together without a joint |
+| relative clause | a clause with who, which, that, where |
+# 1. Clause or phrase? Find the heart
+The heart of each clause is a **pair**: somebody + does something.
+| Group of words | The pair | What is it? |
+| the old man by the road | no verb | phrase |
+| the old man **slept** | man + slept | **clause** |
+| under the mango tree | nothing | phrase |
+| when **the bell rang** | bell + rang | **clause** |
+| walking home from school | nobody is there | phrase |
+[picture: sen2-pair | A clause has a heart: who and does. A phrase has none. | Two bags: the bag phrase holds under the mango tree; the bag clause holds the man slept with a heart drawn round man and slept]
+A **simple sentence** has exactly **one** such pair:
+- *The baby slept.*
+- *The baby of my eldest sister slept quietly in the shade all afternoon.*
+
+The second one is long, and yet it is **simple**! For there is only one pair: baby + slept. *Simple* does not mean short. It means: **one heart**.
+
+Also two subjects or two verbs can share one heart: *Ben and Mary sang and danced.* Still simple.
+
+> Think of: a person. They may be as tall as a tree or as small as a child, they may wear three jackets and a hat: as long as only one heart is beating there, it is one person.
+
+> Stop and think: simple or not? *After the long walk through the hot valley, the tired visitors drank three cups of water.*
+Answer: **Simple.** Only one pair: visitors + drank. *After the long walk* has no verb.
+**How do you find the heart in a long sentence?** Use your finger. Look first for the **verb**: what happens here? Then ask: *who or what does it?* Draw a small heart round the two words. Then go on reading: does a new verb come, with a new somebody? Draw the next heart. At the end you count the hearts. One: simple. Two or more: go on to the next sections, where we look at how they are joined.
+
+Do not be deceived by words that end in -ing. *Walking home, she sang.* Here *walking* has no helper (*was walking*), so it is no heart of its own. There is only one: *she sang*.
+[picture: sen2-heart | Count the hearts, not the words. | A long sentence written along a road with one heart round the two words baby and slept; below a short one with two hearts: I came, you left]
+[exercise]
+Q: Which one is a clause?
+a) in the early morning
+b) the goats escaped
+c) a very tall tree
+A: b
+Why: Goats + escaped: a subject and a verb.
+
+Q: "The baby slept." What kind of sentence is it?
+a) compound
+b) simple
+c) complex
+A: b
+Why: One pair, one heart.
+
+Q: How many hearts has "My father and my uncle built a house"?
+a) one
+b) two
+c) three
+A: a
+Why: Both do the same thing together: one verb.
+[/exercise]
+# 2. Compound: two friends hand in hand
+Two sentences, each of which could stand alone, are joined with a **FANBOYS** word: *and, but, or, so, nor, yet, for*.
+- The baby slept, **and** the mother sang.
+- It was late, **but** we went on working.
+- Hurry up, **or** you will miss the bus.
+
+**The test:** cut it at the joining word. Can **both** halves stand alone? *The baby slept. The mother sang.* Yes! So it is compound.
+[picture: sen2-compound | Cut at the joint: both can stand alone. | Two figures hand in hand with the words the baby slept and the mother sang; between them the word and, and scissors]
+**Joints:** comma + FANBOYS, or a **semicolon**: *It was late; we went home.*
+
+But a **comma alone** cannot hold them: ✗ *It was late, we went home.* This is the most frequent mistake in essays.
+
+> Careful: *She sang and danced* is **not** compound. Cut it: *She sang. Danced.* The second half has no subject: it cannot stand.
+
+> Imagine: two people who carry a ladder together. If you take one of them away, the other still stands on their own feet. And the joining word is the ladder between them.
+
+> Try it: compound or simple? *We cleaned the fish and cooked it over the fire.*
+Answer: **Simple.** The second part has no subject of its own. With one it would be compound: *We cleaned the fish, and **Father** cooked it.*
+**What does each of the friends bring along?** With *and* they both pull in the same direction. With *but* they pull against each other. With *or* only one of them may come. With *so* the first pushes the second. Say these four aloud, and move your hands with them: *I knocked, **and** she opened. I knocked, **but** nobody opened. Open the door, **or** I will go home. Nobody opened, **so** I went home.* Your hands show you what the small word does, and next time you will take the right one without thinking long.
+[exercise]
+Q: "The baby slept and the mother sang." What kind of sentence is it?
+a) simple
+b) compound
+c) complex
+A: b
+Why: Both halves can stand alone.
+
+Q: Which sentence is joined rightly?
+a) I called, nobody answered.
+b) I called nobody answered.
+c) I called, but nobody answered.
+A: c
+Why: Comma and a joining word.
+
+Q: Complete with one word: It rained all night, ___ the river rose.
+A: so / and
+Why: The result.
+[/exercise]
+# 3. Complex: the mother and the child on her back
+One clause stands on its own feet: the **main** clause. The other is carried: the **dependent** clause. You recognise it by the cloth in which it is wrapped: a word such as
+*because, although, when, while, if, unless, until, after, before, so that, since.*
+- **When the bell rang**, we left the room.
+- We left the room **when the bell rang**.
+
+**The test:** say the dependent part alone to a friend: *"When the bell rang."* The friend waits: "Yes? And then?" It cannot stand alone.
+[picture: sen2-carry | The word when is the cloth that binds the child to the mother. | A mother with the words we left the room, and on her back a child with the words when the bell rang; beside it the child alone on the ground with and then?]
+**Comma?** If the child comes **first**: comma. If the mother comes first: none.
+- **If** you call, I will come. — I will come **if** you call.
+
+> Think of: a phone talk that breaks off: "I will give you K10,000 if…" Silence. Would you not run up the hill to hear the rest? Words like *if*, *because* and *when* always promise a second half.
+
+> Stop and think: which is the main clause in *Although she was tired, Maria finished her work*?
+Answer: **Maria finished her work.** It can stand alone. *Although she was tired* leaves us waiting.
+**Why carry a child at all?** One could say everything with simple sentences: *The bell rang. We left the room.* But then both have the same weight, and the reader must guess what they have to do with each other. Did we leave **because** it rang? **After** it rang? **Although** it rang? The little word on the cloth tells it. And it tells something more: what is **important** to you stands in the main clause, and what only explains it is carried. Compare: *Although he is poor, he is honest* and *Although he is honest, he is poor*. The first one praises him. The second one pities him. The words are the same. Only mother and child have changed places!
+[exercise]
+Q: What kind of sentence is "When the bell rang, we left the room"?
+a) simple
+b) compound
+c) complex
+A: c
+Why: One clause is carried by the other.
+
+Q: Which word starts a dependent clause?
+a) and
+b) because
+c) but
+A: b
+Why: Because she was ill: and then?
+
+Q: In "If you call, I will come", the main clause is …
+a) if you call
+b) you call
+c) I will come
+A: c
+Why: It can stand alone.
+
+Q: Which one has the comma at the right place?
+a) We ate, after the guests had left.
+b) After the guests had left, we ate.
+c) After the guests, had left we ate.
+A: b
+Why: The child comes first: comma after it.
+[/exercise]
+# 4. Who, which, where: the child in the arms
+Sometimes the dependent clause does not hang at the end, but sits in the **middle**, directly behind the word that it explains.
+
+Two sentences: *The girl won a prize. She lives next door.*
+One sentence: *The girl **who lives next door** won a prize.*
+
+| Word | for | Example |
+| **who** | people | the man **who** repaired my bicycle |
+| **which** | things, animals | the bus **which** goes to Dedza |
+| **that** | people and things | the book **that** I lost |
+| **where** | places | the house **where** I was born |
+| **whose** | belongs to | the boy **whose** father is a pilot |
+[picture: sen2-who | The explanation sits directly behind its noun. She makes room for who. | Two sentences as strips: the girl won a prize; she lives next door; scissors cut off she, and the strip who lives next door slides in behind the girl]
+**Three steps:**
+1. Find the word that is in **both** sentences: *the girl = she*.
+2. Throw out the second (*she*), and put **who** there.
+3. Push the whole thing **right behind** the noun.
+
+And do not leave the thrown-out word standing: ✗ *The girl who **she** lives next door…*
+
+**Right behind!** Look what happens otherwise: *The dog bit my uncle which had no tail.* Who has no tail? Poor uncle! ✓ *The dog **which had no tail** bit my uncle.*
+
+> Imagine: a name tag on a suitcase. It has to hang on **this** suitcase, and not on the next one. Otherwise your clothes travel to Karonga while you get off in Mangochi.
+
+> Try it: make one sentence: *The teacher is ill. He teaches us Physics.*
+Answer: The teacher **who teaches us Physics** is ill.
+## Slowly, once more: two sentences become one
+*The goat belongs to my uncle. It ate your beans.* Which word is in both? *The goat* and *It* are the same animal. So *It* must go. What comes in its place? For an animal: **which** or **that**. Now we have a loose piece: *which ate your beans*. Where does it go? Right behind its noun, *the goat*, and not at the end, for otherwise it would be my uncle who ate the beans!
+
+*The goat **which ate your beans** belongs to my uncle.*
+
+Read it once more without the piece: *The goat belongs to my uncle.* A whole sentence. So the mother stands, and the child sits safely in her arms.
+[exercise]
+Q: Complete with one word: The man ___ repaired my bicycle is kind.
+A: who / that
+Why: A person.
+
+Q: Complete with one word: This is the village ___ my mother was born.
+A: where
+Why: A place.
+
+Q: Which sentence is right?
+a) The cup which it is broken is mine.
+b) The cup which is broken is mine.
+c) The cup who is broken is mine.
+A: b
+Why: Which for things, and the word it goes out.
+[/exercise]
+# 5. Illnesses of sentences, and how to cure them
+**Illness 1: the fragment.** A piece without a heart, or a child without a mother.
+- ✗ *Because it was raining.* ✓ *We stayed at home because it was raining.*
+- ✗ *The woman with the red scarf.* ✓ *The woman with the red scarf **is my aunt**.*
+
+**Illness 2: the run-on.** Sentences glued together without a joint.
+- ✗ *I was hungry I ate.* ✗ *I was hungry, I ate.*
+
+Four medicines:
+| Medicine | Example |
+| full stop | I was hungry. I ate. |
+| comma + FANBOYS | I was hungry, so I ate. |
+| semicolon | I was hungry; I ate. |
+| dependent clause | Because I was hungry, I ate. |
+[picture: sen2-clinic | Two patients, four medicines. | Two sentences in hospital beds: a fragment with a leg missing, a run-on with a very long body; beside them four bottles: full stop, comma and so, semicolon, because]
+**Illness 3: only one kind.** Ten short ones rattle. Ten long ones make one tired. Healthy texts **mix**: long, long, short. The short one hits like a hammer: *We had walked for six hours through the heat, and nobody had spoken for a long time. Then we saw the lake.*
+
+> Think of: drums at a wedding. Always the same beat, and the guests fall asleep. Long, short, short, long: feet begin to move.
+
+## Slowly, once more: which kind is it? Three questions
+*After the rain had stopped, the children who had waited in the school ran out.*
+1. **How many pairs?** rain + had stopped; children + ran; who + had waited. Three: so not simple.
+2. **Is there a clause that cannot stand alone?** *After the rain had stopped*: yes. *Who had waited in the school*: yes. So **complex**.
+3. **Which is the main one?** What is left: *The children ran out.*
+
+If in question 2 every one can stand alone, and they hold hands with FANBOYS, it is **compound**.
+
+> Real life: The best radio reporters write for the ear. First a long sentence that paints the picture. Then a short one. People stop washing the dishes and listen.
+
+> Stop and think: cure this: *The road was muddy the lorry got stuck.*
+Answer: For example: The road was muddy, **so** the lorry got stuck. Or: **Because** the road was muddy, the lorry got stuck.
+**A last look at the patient from the beginning.** *"I want the job I am strong I can also drive because my uncle has a lorry when I was fifteen he taught me and I am never late."* Draw the hearts: I want, I am, I can drive, uncle has, I was, he taught, I am. Seven hearts and only two joints! No wonder that it has no breath. The doctor gave it two full stops, two commas with *and*, one *when* with its comma, and one *who*. Look at the result once more at the top of this lesson. You can now name every medicine that was used.
+[exercise]
+Q: Which one is not a full sentence?
+a) Stop!
+b) Birds sing.
+c) When the sun went down.
+A: c
+Why: A child without a mother. In "Stop!" the subject you is understood.
+
+Q: Which one is a run-on sentence?
+a) I knocked, and she opened.
+b) I knocked she opened.
+c) When I knocked, she opened.
+A: b
+Why: Two hearts without a joint.
+
+Q: Which medicine is right for "It was dark, we lit a lamp"?
+a) It was dark, so we lit a lamp.
+b) It was dark we lit, a lamp.
+c) Because it was dark, so we lit a lamp.
+A: a
+Why: Comma and one joining word.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| long = complex | count the **pairs** | a long one can be simple |
+| It rained, we stayed. | It rained**, so** we stayed. | a comma alone is too weak |
+| Because I was ill. | I stayed at home because I was ill. | needs a main clause |
+| The man who he came | The man **who came** | who takes the place of he |
+| She sang and danced = compound | simple | no second subject |
+| If you come I will cook | If you come**,** I will cook | dependent clause first: comma |
+# Where you will meet it
+- **In each composition:** the marker looks for variety.
+- **In reading:** long sentences in Biology or History become easy when you first find the main clause.
+- **In Form 3 and 4:** conditional sentences and relative clauses.
+- **At work:** letters, reports, messages that nobody misunderstands.
+# In short
+- Clause: a pair, subject and verb. Phrase: no pair.
+- Simple: one heart. Compound: two that stand alone, with FANBOYS. Complex: main clause + dependent clause.
+- Dependent first: comma.
+- Who, which, where: right behind the noun, and throw the other word out.
+- Fragment: give it a main clause. Run-on: full stop, FANBOYS, semicolon or because.
+
+Now choose a long sentence from any book, count its hearts with a friend, and find the mother among the children.
+[end exercise]
+Q: What does every clause have?
+a) a comma
+b) a subject and a verb
+c) ten words
+A: b
+Why: The heart.
+
+Q: "We were hungry, but there was no food." What kind is it?
+a) compound
+b) simple
+c) complex
+A: a
+Why: Two that can stand alone, joined with but.
+
+Q: "The boys in the last row are talking again." What kind is it?
+a) complex
+b) compound
+c) simple
+A: c
+Why: One pair: boys + are talking.
+
+Q: "She smiled because she had won." What kind is it?
+a) simple
+b) complex
+c) compound
+A: b
+Why: Because she had won cannot stand alone.
+
+Q: Complete with one word: The bus ___ goes to Dedza is late.
+A: which / that
+Why: A thing.
+
+Q: Complete with one word: ___ it was late, we went on working. (contrast)
+A: although / though
+Why: It makes a complex sentence.
+
+Q: Which one is a phrase?
+a) he laughed
+b) near the old bridge
+c) she runs
+A: b
+Why: No subject and no verb.
+
+Q: Which main clause is hidden in "Before we ate, Grandfather prayed"?
+a) before we ate
+b) we ate
+c) Grandfather prayed
+A: c
+Why: It can stand alone.
+
+Q: Join: "I have a friend. His mother is a judge."
+a) I have a friend whose mother is a judge.
+b) I have a friend who mother is a judge.
+c) I have a friend which mother is a judge.
+A: a
+Why: Whose shows belonging.
+
+Q: Which one is a fragment?
+a) Run!
+b) The tall girl near the window.
+c) Dogs bark.
+A: b
+Why: The verb is missing: what about her?
+
+Q: Complete with one word: Take an umbrella, ___ you will get wet.
+A: or
+Why: Otherwise this will happen.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each.
+
+Q: Which picture fits a complex sentence?
+a) a person walking alone
+b) two friends hand in hand
+c) a mother with a baby on her back
+A: c
+Why: One can walk alone and the other is carried.
+
+Q: "In the evening, after a long day in the field, my father reads the newspaper." What kind is it?
+a) simple
+b) compound
+c) complex
+A: a
+Why: After a long day has no verb. One pair: father + reads.
+
+Q: How many clauses are in "I know that she left because she was angry"?
+A: 3
+Why: I know; she left; she was angry.
+
+Q: Which word can join two main clauses after a comma?
+a) when
+b) yet
+c) until
+A: b
+Why: Yet belongs to FANBOYS.
+
+Q: Complete with one word: The nurse ___ helped us comes from Rumphi.
+A: who / that
+Why: A person.
+
+Q: Which sentence has a name tag on the wrong suitcase?
+a) The car that Ben sold was old.
+b) The man with the hat sells fish.
+c) I saw a snake on my way to church which was green.
+A: c
+Why: The church was not green. The snake was.
+
+Q: "He can read, and he can write." Cut it at "and". What do you find?
+a) Both halves can stand alone
+b) Only the first half can stand alone
+c) No half can stand alone
+A: a
+Why: So it is compound.
+
+Q: "He can read and write." What kind is it?
+a) compound
+b) simple
+c) complex
+A: b
+Why: The second verb has no subject of its own.
+
+Q: Which sentence needs a comma?
+a) I will wait until you come
+b) Until you come I will wait
+c) You come and I go
+A: b
+Why: The dependent clause stands first.
+
+Q: Complete with one word: I remember the day ___ we met. (time)
+A: when / that
+Why: When can also explain a noun of time.
+
+Q: "Because of the heavy rain." What is missing?
+a) nothing
+b) a comma
+c) a main clause
+A: c
+Why: What happened because of it?
+
+Q: Which cure is wrong for "I ran I was late"?
+a) I ran because I was late.
+b) I ran, I was late.
+c) I ran, for I was late.
+A: b
+Why: A comma alone is too weak.
+
+Q: Why do good writers put a short sentence after two long ones?
+a) They have no more paper
+b) It hits like a hammer and wakes the reader
+c) Long sentences are forbidden
+A: b
+Why: A change of rhythm.
+
+Q: Find the main clause: "The woman who sells flour at the corner knows everybody."
+a) The woman knows everybody
+b) who sells flour
+c) at the corner
+A: a
+Why: Lift the explanation out of the middle.
+[/quiz]
+[assignment]
+Instructions: Write neatly. Total: 40 marks.
+
+Q: Say for each whether it is simple, compound or complex, and underline each pair of subject and verb: a) The moon rose, and the frogs began to sing. b) My uncle from Lilongwe visits us every Christmas. c) I will lend you the book if you return it. d) The boy who found my purse is honest. [8]
+A: a) compound: moon rose, frogs began (2). b) simple: uncle visits (2). c) complex: I will lend, you return (2). d) complex: boy is, who found (2).
+
+Q: Make of each pair one compound and one complex sentence: a) The road was bad. The bus arrived on time. b) The dog barked. A stranger came to the gate. [8]
+A: a) The road was bad, but the bus arrived on time (2). Although the road was bad, … (2). b) A stranger came to the gate, and or so the dog barked (2). The dog barked when a stranger came … (2).
+
+Q: Draw your own picture for the three kinds of sentence (not people on a road). Explain it in three sentences. [6]
+Paper: blank
+A: A picture that fits all three, such as a hut, a double house and a house with a veranda (3). Explanation names one clause, two equal clauses, and main with dependent clause (3).
+
+Q: Describe an evening **at home** in ten sentences. Use at least three simple, three compound and two complex ones, and write S, C or X in front of each. [12]
+A: Ten sentences that make sense together (4). At least three simple, three compound and two complex, rightly marked (6). Commas right (2).
+
+Q: Cure this patient: "My brother he lives in Mzuzu he is a driver. Because he likes travelling. The car which he drives it is old, he never complains." [6]
+A: For example: My brother lives in Mzuzu. He is a driver because he likes travelling (3). The car which he drives is old, but he never complains (3).
+[/assignment]

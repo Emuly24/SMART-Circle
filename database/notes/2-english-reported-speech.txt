@@ -462,3 +462,105 @@ c) Tom told that we wait for him.
 A: a
 Why: A request: asked + person + to, and me becomes him.
 [/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each.
+
+Q: What is direct speech most like?
+a) the speech bubble in a cartoon
+b) the title of a book
+c) a list of things to buy
+A: a
+Why: Exactly these words came out of the mouth.
+
+Q: "We are hungry," they said. → They said that they ___ hungry.
+A: were
+Why: Are goes one step back.
+
+Q: "I live in Dedza," she said. → She said that she ___ in Dedza.
+A: lived
+Why: Live goes one step back.
+
+Q: "I have lost my shoe," the child said. → The child said that she had ___ her shoe.
+A: lost
+Why: Have lost becomes had lost.
+
+Q: Yesterday in Salima Ben said, "It is hot here." You are now in Lilongwe. What takes the place of "here"?
+a) this
+b) there
+c) then
+A: b
+Why: You are at another place now.
+
+Q: "I saw them a week ago." How does "a week ago" change?
+a) a week before
+b) next week
+c) this week
+A: a
+Why: Ago becomes before.
+
+Q: Complete with "said" or "told": The guard ___ us that the gate was closed.
+A: told
+Why: A person, us, stands right behind it.
+
+Q: "Go away!" she told him. → She told him ___ go away.
+A: to
+Why: An order: person + to + verb.
+
+Q: "Who is your teacher?" the visitor asked me. Which report is right?
+a) The visitor asked me who was your teacher.
+b) The visitor asked me that my teacher was who.
+c) The visitor asked me who my teacher was.
+A: c
+Why: Keep who, and then the normal order.
+
+Q: "Does it rain in June?" he asked. → He asked ___ it rained in June.
+A: if / whether
+Why: A yes or no question.
+
+Q: "Don't feed the dog!" Mother said to me. Which report is right?
+a) Mother told me to not feed the dog.
+b) Mother told me not to feed the dog.
+c) Mother told me don't feed the dog.
+A: b
+Why: Not stands before to.
+
+Q: Which sentence may keep the present? The teacher said that …
+a) she was tired
+b) ice melts at 0 °C
+c) the test would be easy
+A: b
+Why: It is always true.
+
+Q: "You may use my phone," Ruth told me. Which report is right?
+a) Ruth told me that I might use her phone.
+b) Ruth told me that you may use my phone.
+c) Ruth told me that she might use my phone.
+A: a
+Why: you becomes I, my becomes her, and may becomes might.
+
+Q: Father told me to close the gate. What were his words?
+a) "You closed the gate."
+b) "Close the gate."
+c) "Did you close the gate?"
+A: b
+Why: Told me to shows an order.
+[/quiz]
+[assignment]
+Instructions: Work in the order: who, verb, where, when. Total: 40 marks.
+
+Q: Change into reported speech: a) "We will help you tomorrow," they told me. b) "I bought this dress yesterday," she said. c) "Where do you keep the key?" Tom asked his aunt. d) "Please wait for me," Joyce said to us. [12]
+A: a) They told me that they would help me the next day (3). b) She said that she had bought that dress the day before (3). c) Tom asked his aunt where she kept the key (3). d) Joyce asked us to wait for her (3).
+
+Q: Change into direct speech, with all signs: a) The nurse told him to drink more water. b) Ben said that he had seen a snake there. c) The chief asked whether everybody was present. [6]
+A: a) "Drink more water," the nurse told him. (2) b) "I saw a snake here," said Ben. Or: I have seen (2). c) "Is everybody present?" asked the chief. (2)
+
+Q: Explain with a drawing why "I" and "tomorrow" cannot always stay as they are when you carry a message. [6]
+Paper: blank
+A: I means the one who speaks, and now another person is speaking (2). Tomorrow is counted from the day of speaking, and now it is another day (2). Fitting drawing (2).
+
+Q: Listen to a talk **at home** for five minutes. Write down three things that were said: one piece of news, one question and one order. Write each one in direct and in reported speech. [12]
+A: News: direct with the right signs and reported with that (4). Question: direct, and reported with a question word or if in the normal order (4). Order: direct, and reported with to or not to (4).
+
+Q: Correct: "He said me that he is ill. I asked him where did it hurt. He told that I should to call a doctor." [4]
+A: He told me that he was ill (2). I asked him where it hurt (1). He told me that I should call, or told me to call, a doctor (1).
+[/assignment]

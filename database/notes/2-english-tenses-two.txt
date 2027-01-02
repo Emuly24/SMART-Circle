@@ -1,0 +1,451 @@
+Title: Two new clocks: continuous and perfect tenses
+Topic: Continuous and perfect tenses
+Summary: "I ate" and "I have eaten" are not the same, and neither are "she cooked" and "she was cooking". We take a camera and a bridge, and learn step by step when an action is just going on, and when something from before still matters now.
+Objectives:
+- Form the present and past continuous, and use them for what is or was going on
+- Form the present perfect, and use it for what still matters now
+- Choose between since and for, and between the simple past and the present perfect
+- Use the past perfect for what happened before something else in the past
+- Use the present perfect continuous for what began earlier and is still going on
+===
+# Why this matters to you
+Aaron phones home. His mother asks, "Where is your sister?" He says, "She **went** to town." His mother thinks: that was some day, and now she is back. But Aaron means: she **has gone** to town, and she is there now. The supper gets cold, and everybody waits at the wrong door.
+
+Or at the clinic: "I **had** a fever" and "I **have had** a fever since Monday." With the first sentence the nurse sends you home: it is over. With the second she takes the thermometer.
+
+A form of a small word, *have*, *had*, *was*, tells the other person whether something is over, still going on, or still important. Whoever can do this tells stories in which one can **see** everything, gives reports that the police understand, and loses no marks at JCE in the section on tenses.
+[picture: cont-phone | Went or has gone? One word decides whether the family waits. | Aaron at the phone says: she went to town; beside it his mother thinks of the sister at home; below the words has gone with the sister in town now]
+# Before we start
+## What is this topic about?
+> Imagine: you have two tools in your bag. One is a **video camera**. With it you show something while it is moving: *She is cooking.* The smoke rises, the spoon goes round. This is the **continuous** tense. The other is a **bridge**. It joins yesterday with today: *She has cooked.* She did it before, and **now** there is food on the table. This is the **perfect** tense.
+
+In Form 1 you had three times: yesterday, every day, tomorrow. They stay. Now you get the camera and the bridge as well.
+
+## What you need from before
+- The forms of **be**: am, is, are, was, were.
+- The forms of **have**: have, has, had.
+- Regular verbs take -ed: *cook, cooked*. Some are wild: *write, wrote, written*.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| continuous | an action is going on at a moment |
+| perfect | it happened before and has to do with a later time |
+| -ing form | cooking, playing, writing |
+| third form (past participle) | cooked, eaten, written |
+| since | from a point in time until now |
+| for | how long |
+| state verb | a verb for a state, not an action: know, like, want |
+# 1. The camera: what is going on now
+**How to build it:** am / is / are + verb with **-ing**
+| | Saying | Saying no | Asking |
+| I | I **am** read**ing** | I am not reading | Am I reading? |
+| he, she, it | she **is** read**ing** | she is not reading | Is she reading? |
+| we, you, they | they **are** read**ing** | they are not reading | Are they reading? |
+
+**When?** In this very moment (*now, at the moment, Look! Listen!*) or in these days (*this term, this week*).
+- Be quiet, the baby **is sleeping**.
+- This term we **are learning** about tenses.
+
+**How is -ing spelled?** Four small rules:
+1. Most: just add it. *play, playing.*
+2. With a silent **e**: the e runs away. *write, writing.*
+3. Short vowel + one consonant: double it. *run, running; sit, sitting.*
+4. *-ie* becomes *-y*: *lie, lying; die, dying.*
+[picture: cont-camera | Every day: no camera needed. Now: the camera is running. | Left a calendar with Mother cooks every day; right a video camera pointed at a mother with a pot and steam: Mother is cooking now]
+> Think of: a photo and a film. *She cooks every day* is like a line in a timetable: nobody is moving. *She is cooking* is a film: you can smell the onions.
+
+**Some verbs do not like the camera.** They tell no action, but a **state** in the head or heart: *know, like, love, want, need, believe, understand, have (= own)*. Nobody can film "knowing". So:
+- ✗ I am knowing him. ✓ I **know** him.
+- ✗ She is wanting water. ✓ She **wants** water.
+
+> Stop and think: what is the difference between "He drinks tea" and "He is drinking tea"?
+Answer: The first tells what he **usually** does. In the second the cup is at his lips **now**.
+**Now, or only nowadays?** *I **am reading** a good book.* Can you say this while you are washing plates? Yes! The camera can also run over some days or weeks. The book lies open beside your bed, and you have not finished it. In the same way: *My uncle **is building** a house. We **are practising** for the match.* Perhaps at this minute your uncle is asleep. But the work is going on, and it will end some day. If it never ends, if it is always like this, you take the simple present again: *My uncle **builds** houses.* That is his job.
+[exercise]
+Q: Complete with the right form of "sleep": Do not shout, the baby is ___.
+A: sleeping
+Why: is + -ing, for it is going on now.
+
+Q: Which sentence is right?
+a) I am know the answer.
+b) I am knowing the answer.
+c) I know the answer.
+A: c
+Why: Know is a state verb and does not like the camera.
+
+Q: How is "run" spelled with -ing?
+a) runing
+b) running
+c) runeing
+A: b
+Why: Short vowel and one consonant: double it.
+[/exercise]
+# 2. The camera in the past: what was going on
+**How to build it:** was / were + verb with **-ing**
+- I **was cooking**. They **were playing**.
+
+This tense nearly always has a partner. A long action **was going on**, and then, suddenly, something short **happened**:
+- I **was cooking** when the lights **went** out.
+- While they **were playing**, it **began** to rain.
+
+The long one gets the camera (*was cooking*). The short one gets the simple past (*went*).
+[picture: cont-river | The long action flows like a river. The short one falls in like a stone. | A long blue band with the words I was cooking and a stone that falls into it with the words the lights went out]
+> Imagine: a river flows quietly along. This is the long action. Plop! A stone falls in. This is the short one. The river was there before the stone, and it flows on after it.
+
+**When** mostly stands before the stone: *when the phone rang.* **While** stands before the river: *while I was bathing.*
+
+And with two rivers side by side: *While Mother **was cooking**, Father **was repairing** the roof.*
+
+Now look how much one form changes:
+- When he came, we **ate**. (First he came, and then we began to eat.)
+- When he came, we **were eating**. (We had already begun. The food was on the table.)
+
+> Try it: put in the right forms: *While I ___ (walk) home, I ___ (see) a snake.*
+Answer: While I **was walking** home, I **saw** a snake. Walking is the river, and seeing is the stone.
+**A whole scene.** Read slowly, and look for the rivers and the stones:
+
+*It was Saturday evening. Mother **was frying** fish, my brother **was doing** his homework, and the hens **were looking** for a place to sleep. Suddenly the dog **barked**. Everybody **stopped**. Somebody **knocked** at the door.*
+
+First the rivers paint the picture: three things flow side by side, and nothing happens yet. Then the stones fall in, one, two, three, and the story begins. Good story tellers always do it like this: first paint, then throw.
+[exercise]
+Q: They ___ netball when the whistle blew.
+a) are playing
+b) were playing
+c) was playing
+A: b
+Why: The long action in the past, and they takes were.
+
+Q: Complete with the right form of "ring": I was bathing when the phone ___.
+A: rang
+Why: The short action that falls into the river: simple past.
+
+Q: Which word stands before the long action?
+a) while
+b) ago
+c) yesterday
+A: a
+Why: While I was bathing, while they were playing.
+[/exercise]
+# 3. The bridge: present perfect
+**How to build it:** have / has + **third form**
+- I **have washed** my hands. She **has written** a letter.
+
+What does it say? Something happened **before**, and it is important **now**. We look at the result.
+- I **have lost** my key. (Now I stand in front of the door.)
+- She **has swept** the yard. (Look how clean it is!)
+[picture: perf-bridge | It happened there, and it matters here. | A bridge from a small island named before to a large one named now; on the left a girl sweeps, on the right a clean yard; above the bridge has swept]
+Three uses, three groups of helping words:
+| Use | Helping words | Example |
+| just now, with a result | just, already, yet | I have **just** eaten. Have you finished **yet**? |
+| in my life up to now | ever, never, once | Have you **ever** seen a lion? I have **never** flown. |
+| it began earlier and is still true | since, for | We have lived here **since** 2019. |
+
+**Since or for?**
+- **since** + a **point**: since Monday, since 2019, since I was born.
+- **for** + a **length**: for an hour, for three days, for ages.
+[picture: perf-since-for | Since: a nail at the beginning. For: a ruler for the length. | A line from Monday to now; a nail at Monday with the word since; a ruler above the whole line with for five days]
+> Think of: a goat on a rope. **Since** is the peg in the ground: one point. **For** is the rope: how long it is.
+
+**Simple past or present perfect?** The great question! Ask: *Is a finished time given?*
+| Simple past: closed door | Present perfect: open door |
+| yesterday, last week, in 2020, ago, when? | today, this week, just, ever, never, yet, since, for |
+| I **saw** him **yesterday**. | I **have seen** him **today**. |
+
+> Careful: Never the perfect together with a finished time! ✗ I have seen him yesterday. ✓ I **saw** him yesterday.
+
+And two that are often mixed up:
+- He has **gone** to Zomba. (He is there now.)
+- He has **been** to Zomba. (He was there once, and is back.)
+
+> Stop and think: what will you say? You did your homework, and the exercise book is lying finished on the table. Your father asks.
+Answer: "I **have done** my homework." It happened before, and here is the result.
+[picture: perf-gone-been | Gone: the chair is empty. Been: back again, with something to tell. | Two panels: an empty chair and a bus driving away, She has gone to Zomba; a smiling person on the chair with a basket, She has been to Zomba]
+[exercise]
+Q: Complete with the right form of "eat": We have already ___.
+A: eaten
+Why: have + third form.
+
+Q: Complete with "since" or "for": She has been ill ___ Tuesday.
+A: since
+Why: Tuesday is a point.
+
+Q: Complete with "since" or "for": We have waited ___ two hours.
+A: for
+Why: Two hours is a length.
+
+Q: Which sentence is right?
+a) I have met him last week.
+b) I met him last week.
+c) I have meet him last week.
+A: b
+Why: Last week is over: a closed door, so the simple past.
+[/exercise]
+# 4. The earlier past: past perfect
+Sometimes you tell about yesterday and have to go back one step **further**.
+
+**How to build it:** had + **third form** (the same for everybody!)
+- When we came to the station, the bus **had left**.
+
+Two things happened, both in the past. Which was first? The bus left. So it gets **had**. Then we came: simple past.
+[picture: perf-two-steps | Two steps back: had. One step back: the simple past. | Three stepping stones: now, we came, the bus had left; the last one is the farthest away]
+Compare:
+- When we came, the bus **left**. (We saw it drive off!)
+- When we came, the bus **had left**. (We saw only dust.)
+
+Helping words: *after, before, already, by the time, because.*
+- **After** she **had washed** the plates, she **went** to bed.
+- He **was** hungry **because** he **had not eaten** since morning.
+
+> Imagine: a stack of plates. On top lies today. Under it yesterday. If you want the plate **under** yesterday, you have to lift one more: this is *had*.
+
+Not every story needs it. If you tell things in the order in which they happened, the simple past is enough: *She washed the plates and went to bed.* You need **had** when you jump **back**.
+
+> Try it: join with "because": *He did not get in. He forgot his ticket.*
+Answer: He did not get in **because he had forgotten** his ticket. The forgetting came first.
+**The same story, told in two orders.** In the order in which it happened, you need only the simple past: *Chisomo lost his money. He walked home. He arrived late.* But perhaps you want to begin with the end, because it is more exciting: *Chisomo arrived late. He **had walked** home because he **had lost** his money.* Now you jump back twice, and each jump backwards needs a *had*. The reader follows you like somebody who follows a lamp.
+[exercise]
+Q: Complete with the right form of "start": When we arrived, the film had already ___.
+A: started
+Why: had + third form.
+
+Q: "When I came in, they had eaten." What happened first?
+a) I came in
+b) They ate
+c) Both at the same time
+A: b
+Why: Had goes with the earlier action.
+
+Q: Which sentence is right?
+a) She was tired because she had walked far.
+b) She was tired because she has walked far.
+c) She was tired because she had walk far.
+A: a
+Why: The walking came before the being tired, in the past.
+[/exercise]
+# 5. Bridge and camera together
+What if something began earlier, and the camera is **still running**? Then we put both together.
+
+**How to build it:** have / has + **been** + verb with **-ing**
+- I **have been waiting** for two hours. (And I am still standing here!)
+- It **has been raining** since morning. (Listen: still.)
+[picture: perf-waiting | It began at two, and it is still going on at four. | A person waits at a bus stop; above a line from a clock at two to a clock at four with small waves all along it: I have been waiting for two hours]
+Compare:
+| I **have read** the book. | I **have been reading** the book. |
+| finished: you can have it | I am still at it, or I have just stopped |
+| result | how long, the activity |
+
+> Think of: two friends with wet hands. The one says, "I have washed the pots," and points to the shining pots. The other says, "I have been washing pots all afternoon," and points to the aching back.
+
+## Slowly, once more: how to choose in five questions
+1. Is it going on at this **moment**? → *is cooking*
+2. Was it **going on** when something else happened? → *was cooking*
+3. Did it happen before, and does the **result** matter now? → *has cooked*
+4. Did it happen **before** something else in the past? → *had cooked*
+5. Did it begin earlier, and is it **still** going on? → *has been cooking*
+
+And if none fits: is it a habit? *cooks*. Is it simply over, with a time? *cooked*.
+
+> Stop and think: your hands are full of soil, and somebody asks why. What do you say: *I have planted* or *I have been planting* maize?
+Answer: Best: "I **have been planting** maize." You talk about the **activity** that made your hands dirty.
+
+> Real life: When you phone a clinic or a helpline, they always ask the same: *What is the matter **now**? How long **have** you **had** it? What **were** you **doing** when it began? What **had** you **eaten** before?* One small talk, four tenses!
+**A day told with all the clocks.** *It is four o'clock. Alice **is sitting** under the tree. She **has** just **finished** her exercise. She **has been working** since two. While she **was writing**, a goat **came** and **ate** a page, because she **had left** her book on the ground.* Read it again slowly, and say at each thick word which clock it is. If you can explain why it says *had left* and not *left*, you have understood the whole lesson.
+[exercise]
+Q: Complete with one word: She has ___ cooking since noon.
+A: been
+Why: has + been + -ing.
+
+Q: Your friend is late and you are still at the gate. What do you say on the phone?
+a) I waited for an hour.
+b) I have been waiting for an hour.
+c) I wait for an hour.
+A: b
+Why: It began earlier and is still going on.
+
+Q: Which sentence shows that the work is finished?
+a) I have been painting the door.
+b) I was painting the door.
+c) I have painted the door.
+A: c
+Why: The result is there.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| I am knowing him | I **know** him | state verb: no camera |
+| She cooking now | She **is** cooking now | the helper is missing |
+| I have seen him yesterday | I **saw** him yesterday | closed time |
+| since two hours | **for** two hours | a length |
+| I have wrote | I have **written** | third form |
+| He is living here since 2019 | He **has been living** here since 2019 | bridge from then to now |
+# Where you will meet it
+- **In stories:** rivers and stones make them exciting.
+- **At the clinic and with the police:** what was going on, and what had happened before.
+- **In letters of application:** *I have worked in a shop for two years.*
+- **Next:** reported speech (am becomes was, did becomes had done) and the passive.
+# In short
+- Camera now: am/is/are + -ing. Camera then: was/were + -ing.
+- The river (long) gets -ing, and the stone (short) the simple past.
+- Bridge: have/has + third form. Result now, ever, never, since, for.
+- Finished time: simple past, never the perfect.
+- One step further back: had + third form. Still going on: have been + -ing.
+
+Now tell somebody three sentences about today: what you are doing, what you have done, and what you were doing when something surprised you.
+[end exercise]
+Q: Complete with the right form of "read": Quiet, please. Your father is ___ the newspaper.
+A: reading
+Why: It is going on now.
+
+Q: Complete with "since" or "for": I have lived in Mzuzu ___ 2019.
+A: since
+Why: A point in time.
+
+Q: Complete with the right form of "write": I have ___ three letters today.
+A: written
+Why: write, wrote, written.
+
+Q: "She has gone to town" means that …
+a) she is in town or on her way there
+b) she was there once and is back
+c) she will go tomorrow
+A: a
+Why: Gone: she is not here.
+
+Q: Complete with the right form of "leave": When we came, the bus had already ___.
+A: left
+Why: had + third form.
+
+Q: Which is the stone in: "We were sleeping when the dog barked"?
+a) we were sleeping
+b) the dog barked
+c) both
+A: b
+Why: It is the short action that falls into the long one.
+
+Q: Complete with one word: Have you ___ seen a hippo in your life?
+A: ever
+Why: At any time up to now.
+
+Q: Which spelling is right?
+a) writting
+b) writeing
+c) writing
+A: c
+Why: The silent e runs away.
+
+Q: Complete with one word: It has been raining ___ three days.
+A: for
+Why: How long.
+
+Q: Which sentence is right?
+a) Did you finish yet your work?
+b) Have you finished your work yet?
+c) Have you finish your work yet?
+A: b
+Why: have + third form, and yet at the end.
+
+Q: Complete with "was" or "were": The children ___ singing when the visitor arrived.
+A: were
+Why: Children is plural.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each.
+
+Q: Which sentence belongs to the camera and not to the timetable?
+a) Grandfather smokes a pipe.
+b) Grandfather is telling a story.
+c) Grandfather rises at five.
+A: b
+Why: It is going on now.
+
+Q: Complete with the right form of "swim": Look! The boys are ___ across the river.
+A: swimming
+Why: Double the m.
+
+Q: Complete with the right form of "fall": He was climbing the tree when he ___.
+A: fell
+Why: The short action: simple past of fall.
+
+Q: Which verb is not used with -ing here: "I ___ your letter now"?
+a) am understanding
+b) am reading
+c) am writing
+A: a
+Why: Understand is a state verb: I understand.
+
+Q: Complete with the right form of "break": Somebody has ___ the window.
+A: broken
+Why: break, broke, broken.
+
+Q: Mary went to the lake in May and came home again. What is right today?
+a) Mary has gone to the lake.
+b) Mary has been to the lake.
+c) Mary is being at the lake.
+A: b
+Why: She was there and is back.
+
+Q: Complete with "since" or "for": Nobody has seen the goat ___ sunrise.
+A: since
+Why: Sunrise is a point.
+
+Q: Which time word goes with the simple past only?
+a) already
+b) this week
+c) three days ago
+A: c
+Why: Ago closes the door.
+
+Q: "When the police came, the thief ran away." What does this say?
+a) The thief ran after the police had come
+b) The thief was gone long before
+c) The thief stayed
+A: a
+Why: Two things one after the other. With "had run" he would have been gone before.
+
+Q: Complete with one word: After they ___ eaten, they washed the plates.
+A: had
+Why: The earlier of the two.
+
+Q: Complete with the right form of "cook": While Father was fetching water, Mother was ___.
+A: cooking
+Why: Two long actions side by side.
+
+Q: Somebody is covered with flour and tired. What is the best explanation?
+a) I have been baking all day.
+b) I bake all day.
+c) I had baked all day.
+A: a
+Why: The activity has just stopped and one can still see it.
+
+Q: Which question is right?
+a) Since when do you have been here?
+b) How long have you been here?
+c) How long are you been here?
+A: b
+Why: have you been, and how long asks for the length.
+
+Q: Complete with one word: They have been ___ the road since January, and it is not finished. (build)
+A: building
+Why: have been + -ing.
+[/quiz]
+[assignment]
+Instructions: Write neatly, in full sentences. Underline every verb form of this topic. Total: 40 marks.
+
+Q: Put each verb into the right form, and say in a few words why: a) Listen! Somebody (knock). b) I (know) her since 2022. c) They (play) when the ball burst. d) We were late: the lesson (begin). [8]
+A: a) is knocking, now (2). b) have known, began earlier and still true, state verb (2). c) were playing, long action (2). d) had begun, before we came (2).
+
+Q: Explain the difference between the two sentences, and draw a small picture for each. a) When I came home, my sister cooked supper. b) When I came home, my sister had cooked supper. [6]
+Paper: blank
+A: a) First I came, then she began to cook (2). b) The cooking was over before I came, and the food was ready (2). Two fitting drawings (2).
+
+Q: Write eight sentences about something exciting that happened **at home or in your village**. Use the past continuous at least twice, the past perfect at least once, and the simple past. [12]
+A: Eight connected sentences (4). Past continuous rightly used twice (4), past perfect once (2), simple past right (2).
+
+Q: Ask somebody in your family three questions with "How long have you …?" and "Have you ever …?" Write the questions and the answers in full sentences. [6]
+A: Three rightly formed questions (3). Answers with the present perfect and with since or for where needed (3).
+
+Q: Correct the mistakes: "I am living here since five years. Yesterday I have met a girl. She was sit under a tree and she cryed, because she has lost her money." [8]
+A: I have been living or have lived (1) here for five years (1). Yesterday I met a girl (2). She was sitting (1) under a tree and crying, or and she was crying (1), because she had lost her money (2).
+[/assignment]

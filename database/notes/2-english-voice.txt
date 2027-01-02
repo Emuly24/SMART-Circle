@@ -1,0 +1,467 @@
+Title: Who did it, and to whom? Active and passive voice
+Topic: Active and passive voice
+Summary: "The dog chased the cat" and "The cat was chased by the dog" tell the same story with the lamp on another actor. We turn sentences round in four small steps, in five tenses, and learn when the passive is the better choice.
+Objectives:
+- Tell an active sentence from a passive one
+- Build the passive with be and the third form
+- Change sentences in the simple present, simple past, future, present perfect and present continuous
+- Use by, and say when it is better left out
+- Change passive sentences back into active ones
+===
+# Why this matters to you
+Two goats have been in the neighbour's garden, and the cabbages are gone. The neighbour stands at your door. Your little brother says: "**Our goats ate** your cabbages." You quickly say: "Oh dear, your cabbages **were eaten**!"
+
+Both are true. But your brother pointed at **your goats**. You pointed at the **cabbages**. This small trick is called the passive, and you meet it everywhere:
+- on a shop: *Fish **is sold** here.*
+- in the newspaper: *Two houses **were destroyed**.*
+- on a form: *This part **must be completed** by the headteacher.*
+- in your practical: *The water **was heated**.*
+
+If you can build it, you can write like an office, a newspaper and a science book. And at JCE the instruction "Change into the passive" comes again and again. It is four steps, always the same.
+[picture: voice-goats | The goats ate the cabbages. The cabbages were eaten. The same garden, another finger. | Left a boy points at two goats with the words the goats ate the cabbages; right a girl points at empty cabbage stumps with the words the cabbages were eaten]
+# Before we start
+## What is this topic about?
+> Imagine: you take a photo of two people who shake hands. If you focus on the left one, the right one becomes blurred. If you focus on the right one, the left one is blurred. The handshake stays the same. In English what is in focus stands **at the front**. Active: the doer is in focus. Passive: the one to whom it is done is in focus.
+
+## What you need from before
+- **Subject, verb, object:** *The dog (S) chased (V) the cat (O).*
+- **Forms of be:** am, is, are, was, were, be, been, being.
+- **The third form** of verbs: *make, made, **made**; eat, ate, **eaten**; steal, stole, **stolen**.*
+
+Without the third form nothing works here. Let us take the most important wild ones with us at once:
+| Verb | Third form | Verb | Third form |
+| write | written | build | built |
+| give | given | send | sent |
+| take | taken | sell | sold |
+| break | broken | find | found |
+| see | seen | teach | taught |
+| grow | grown | catch | caught |
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| active voice | the subject does the action |
+| passive voice | the action is done to the subject |
+| doer (agent) | who does it |
+| object | to whom or what it is done |
+| third form | past participle: eaten, sold, written |
+| by | the little word before the doer |
+# 1. Does it, or gets it?
+Ask one question about the **subject** (the one at the front): *Does it do something, or does it get something?*
+| Sentence | The subject … | Voice |
+| **The dog** chased the cat. | does: it runs | active |
+| **The cat** was chased by the dog. | gets: it is chased | passive |
+| **My aunt** makes baskets. | does | active |
+| **Baskets** are made by my aunt. | get | passive |
+[picture: voice-chase | The dog runs behind in both pictures. Only the order of the words is new. | A dog runs after a cat; above it The dog chased the cat with an arrow from dog to cat; below it The cat was chased by the dog]
+You can also see it at the verb. A passive **always** has two parts: a form of **be** + the **third form**. *Is made, was chased, will be sent.*
+
+> Careful: *was* alone does not make a passive. *The cat **was running*** is active, for running is not a third form. *The cat **was hungry*** is active too.
+
+> Think of: giving and receiving at a wedding. The one throws money, and the other catches it. Active is the hand that throws. Passive is the hand that receives.
+
+> Stop and think: active or passive? a) The gate was opening slowly. b) The gate was opened at six.
+Answer: a) **active**: was + -ing. b) **passive**: was + third form; somebody opened it.
+**What does "voice" mean here?** Nothing that you hear. It only says from which side you tell the story: from the side of the one who does it, or from the side of the one who gets it. Look at the cat under the cupboard. She tells her friends: "I **was chased**! I **was bitten**! I **was thrown out** of the kitchen!" All passive, for in her story she is the poor one in the middle. And the dog? He tells it like this: "I **chased** her, I **bit** her, I **threw** her out." All active. One night, one kitchen, two voices.
+[exercise]
+Q: Which one is passive?
+a) The boys have eaten the rice.
+b) The rice was eaten by the boys.
+c) The boys were eating rice.
+A: b
+Why: The rice gets something: was + eaten.
+
+Q: In "The letter was sent by Grace", who did it?
+a) the letter
+b) nobody
+c) Grace
+A: c
+Why: The doer stands after by.
+
+Q: Which two parts does every passive have?
+a) have and -ing
+b) a form of be and the third form
+c) do and the first form
+A: b
+Why: is made, was made, will be made.
+[/exercise]
+# 2. Turning it round in four steps
+*The dog chased the cat.*
+
+1. **Object to the front:** the cat …
+2. **Time?** chased is past. So *be* goes into the past: **was**
+3. **Third form** of the verb: **chased**
+4. **Doer to the end with by:** by the dog
+
+*The cat **was chased by** the dog.*
+[picture: passive-swap | The object moves to the front. | Two sentences with crossing arrows: "The girl wrote a letter" becomes "A letter was written by the girl"]
+Two things need care:
+
+**The number.** *Be* must fit the **new** subject: *My aunt sells **baskets**.* → **Baskets are** sold by my aunt. Not *is*, though aunt was singular!
+
+**The pronouns.** They change their clothes when they move: *He saw **them**.* → **They** were seen by **him**.
+| In front | Behind |
+| I | me |
+| he, she | him, her |
+| we, they | us, them |
+
+> Imagine: two people change seats on a bench. The one from the back sits down in front, the one from the front goes to the back and takes his bag *by* with him. And the verb puts on a new pair of shoes, called *be*.
+
+> Try it: *Our teacher marks the books.* Walk through the four steps.
+Answer: the books; *marks* is present, and books is plural: **are**; **marked**; by our teacher. **The books are marked by our teacher.**
+## Slowly, once more: with your hands
+Take three pieces of paper. On the first write *The girl*, on the second *wrote*, on the third *a letter*. Put them in a row on the table. This is the active sentence.
+
+Now take *a letter* in your right hand and *The girl* in your left, and let them **change places**. The row now says: *a letter … the girl*. It looks wrong, because the middle still says *wrote*, as if the letter had a pen in its hand. So turn the middle paper over, and write on the back: **was written**. And since the girl now stands at the back, give her a small ticket, so that everybody knows that she was the doer: **by**.
+
+*A letter **was written by** the girl.* Do it once more with *The goats / ate / the cabbages*. What do you write on the back of *ate*? *Cabbages* is plural, and *ate* is past: **were eaten**.
+[picture: voice-seats | They change places. The verb turns over, and the doer gets a ticket. | Three cards on a table: the girl, wrote, a letter; below them the cards in the new order: a letter, was written, by the girl, with two curved arrows]
+[exercise]
+Q: Complete: My aunt made this basket. → This basket was ___ by my aunt.
+A: made
+Why: The third form of make.
+
+Q: Complete with "is" or "are": They sell eggs here. → Eggs ___ sold here.
+A: are
+Why: Eggs is the new subject, and plural.
+
+Q: Complete: Somebody stole the goats. → The goats ___ stolen.
+A: were
+Why: Stole is past, and goats is plural.
+
+Q: What is right for "She helped him"?
+a) He was helped by her.
+b) Him was helped by she.
+c) He helped by her.
+A: a
+Why: him becomes he, and she becomes her.
+[/exercise]
+# 3. Five times, one pattern
+Only *be* changes with time. The third form stays as it is, like a passenger who sleeps in the bus while the driver looks at the clock.
+| Time | Active | Passive |
+| simple present | They **clean** the room. | The room **is cleaned**. |
+| simple past | They **cleaned** the room. | The room **was cleaned**. |
+| future | They **will clean** the room. | The room **will be cleaned**. |
+| present perfect | They **have cleaned** the room. | The room **has been cleaned**. |
+| present continuous | They **are cleaning** the room. | The room **is being cleaned**. |
+[picture: voice-times | One room, five times: only be changes, and cleaned stays. | A broom in a room in five small panels: is cleaned, was cleaned, will be cleaned, has been cleaned, is being cleaned; the word cleaned is the same green in all]
+**How do you find the right be?** Look what the **active** verb does, and let *be* do the same:
+- clean**s** → **is**. cleane**d** → **was**. **will** clean → **will be**. **has** cleaned → **has been**. **is** clean**ing** → **is being**.
+
+The same goes for *can, must, should, may*: they stay, and behind them stands **be**: *You must wash the cups.* → The cups **must be washed**.
+
+> Think of: a bus from Blantyre to Lilongwe. The driver, *be*, changes the gear at each hill: is, was, will be, has been. The passenger in the back seat, *cleaned*, always sits there in the same way.
+
+> Stop and think: *They will build a new school.* Passive, please.
+Answer: **A new school will be built.** Will stays, be comes, third form of build.
+**Try it on one sentence, and walk through the whole week.** *Somebody feeds the hens.* We begin with every day: *The hens **are fed**.* Yesterday: *The hens **were fed**.* Tomorrow: *The hens **will be fed**.* Already done today: *The hens **have been fed**.* Just now, look: *The hens **are being fed**.* Say it aloud like a poem. The word *fed* never changes. It sits there like a hen on her eggs, and only the little words in front of it run about.
+
+And why *are, were, have* and not *is, was, has*? Because *hens* are many. With *the cow* it would be: *is fed, was fed, will be fed, has been fed, is being fed.*
+[exercise]
+Q: Complete: They have sold the car. → The car has ___ sold.
+A: been
+Why: has + been + third form.
+
+Q: They are repairing the road. Passive?
+a) The road is repairing.
+b) The road is being repaired.
+c) The road was repaired.
+A: b
+Why: Present continuous: is being + third form.
+
+Q: Complete: You must lock the door. → The door must ___ locked.
+A: be
+Why: After must comes be.
+
+Q: The nurse will give the medicine. Passive?
+a) The medicine will be given by the nurse.
+b) The medicine will given by the nurse.
+c) The medicine is given by the nurse.
+A: a
+Why: will + be + given.
+[/exercise]
+# 4. When is the passive better, and when does "by" go?
+Three good reasons:
+1. **One does not know who it was:** *My shoes **were stolen**.*
+2. **Everybody knows, or nobody cares:** *The thief **was arrested**.* (By the police, of course.) *Maize **is grown** in every district.*
+3. **The thing is more important than the person:** *Penicillin **was discovered** in 1928.* *The mixture **was heated**.*
+
+In the first two you leave **by …** out. ✗ *My shoes were stolen by somebody.* This *by somebody* tells nothing, as if you put an empty plate on the table.
+
+Keep **by** if the doer is news: *The song was written **by our teacher**.* Ah!
+[picture: voice-reasons | Nobody knows, everybody knows, or the thing matters more. | Three panels: an empty place where shoes stood with a question mark; a police officer with a thief; a test tube over a flame]
+**By or with?** *By* = who did it. *With* = the tool: *The tree was cut **by** my uncle **with** an axe.*
+
+But do not use the passive everywhere! In a story the active is warmer and shorter: *Mother hugged me* is better than *I was hugged by Mother*.
+
+> Imagine: a football report: "The ball was passed by Banda and was kicked by Phiri, and the goal was missed by him." You fall asleep! "Banda passes, Phiri shoots, he misses!" Here one wants to see **people**, so: active.
+
+> Try it: by or no by? *English is spoken (by people) in many countries.*
+Answer: Without. Who else should speak it? *By people* tells nothing new.
+**A small test.** Put your hand over the end of the sentence, from *by* onwards. Do you miss something? *The roof was repaired by …* If you ask at once, "By whom?", because it is interesting, keep it. If you shrug your shoulders, leave it out. Your own curiosity is the best teacher here.
+**One more look at the neighbour's garden.** When you said, "Your cabbages were eaten," you told the truth, but not the whole truth. A good neighbour will ask: "By whom?" And then an honest person answers: "**By our goats.** We are sorry." The passive is a fine tool. But it must not become a curtain behind which one hides. When something has gone wrong through you, the best English is short and active: *I did it. I am sorry.*
+[exercise]
+Q: Which ending is better left out?
+a) The cup was won by Mzuzu.
+b) The bag was stolen by somebody.
+c) The book was written by a girl of twelve.
+A: b
+Why: By somebody tells nothing.
+
+Q: Complete with "by" or "with": The bread was cut ___ a sharp knife.
+A: with
+Why: The knife is the tool and not the doer.
+
+Q: Where does the passive fit best?
+a) in the report of an experiment
+b) in an exciting fight in a story
+c) in a love letter
+A: a
+Why: The thing matters there and not the person.
+[/exercise]
+# 5. The way back, and verbs that refuse
+**From passive to active** you go the same stairs down:
+
+*The song was written by our teacher.*
+1. **Doer to the front:** our teacher
+2. **Take be away**, and look at its time: *was*: past
+3. **Verb in this time:** wrote
+4. **Old subject to the end:** the song
+
+***Our teacher wrote** the song.*
+[picture: voice-back | Up with be, down without it. | A hill with two paths: the left path up is marked be comes, object to the front; the right path down is marked be goes, doer to the front]
+And if no doer is there? Then you take a **somebody** or **they** or **people**: *Fish is sold here.* → **They** sell fish here.
+
+**Verbs that refuse.** Only a verb with an **object** can become passive. Where nothing is there to come to the front, nothing can come:
+- *He sleeps. She arrived. They laughed. The sun rises.* → no passive!
+- ✗ *The accident **was happened** at noon.* ✓ *The accident **happened** at noon.* This mistake stands in many reports!
+
+> Think of: a chair game with one chair only. If nobody sits on the second seat (the object), nobody can move to the front.
+
+## Slowly, once more: a hard one
+*The heavy rain has destroyed two houses.*
+
+**Find the object.** Destroyed what? *Two houses.* They go to the front: **Two houses …**
+**Look at the time.** *Has destroyed*: present perfect. So *be* in the present perfect: *has been* or *have been*. Which one? Two houses: plural: **have been**.
+**Third form:** it is there already: **destroyed**.
+**Doer:** *the heavy rain*. Is it news? Yes: **by the heavy rain**.
+Together: **Two houses have been destroyed by the heavy rain.**
+
+Check: is there a form of *be*? Yes. A third form? Yes. Does be fit the new subject? Yes. Done.
+
+> Real life: On a medicine bottle: *To be taken after meals. To be kept away from children. Shake well.* The first two are passive: the medicine is in focus. The last one is active, for now **you** have to do something!
+
+> Stop and think: can you put *The baby cried all night* into the passive?
+Answer: **No.** *All night* is a time and no object. Nobody "is cried".
+[picture: voice-empty | No object, nobody to move to the front. | Two benches: on the first sit the cook, burnt and the rice, and the rice can move to the front; on the second sit the visitors and arrived, and the last seat is empty]
+[exercise]
+Q: Which sentence cannot become passive?
+a) The cook burnt the rice.
+b) The visitors arrived late.
+c) Tom lost the key.
+A: b
+Why: There is no object.
+
+Q: Change into the active: "The window was broken by Tom."
+a) Tom broke the window.
+b) Tom breaks the window.
+c) Tom was broken the window.
+A: a
+Why: Was shows the past: broke.
+
+Q: Which sentence is right?
+a) The accident was happened here.
+b) The accident is happened here.
+c) The accident happened here.
+A: c
+Why: Happen has no object and no passive.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| The cat chased by the dog | The cat **was** chased by the dog | be is missing |
+| Fish are sell here | Fish **is sold** here | third form |
+| The letter was wrote | The letter was **written** | third and not second form |
+| The cups was washed | The cups **were** washed | be fits the new subject |
+| It will built | It will **be** built | will + be |
+| The bus was arrived | The bus **arrived** | no object, no passive |
+# Where you will meet it
+- **On signs and forms:** *Smoking is not allowed.*
+- **In science:** method and results of practicals.
+- **In the news:** *A bridge will be built.*
+- **In reading:** if a sentence seems strange, ask: who really did it?
+- **In Form 3:** passive questions, and sentences with two objects.
+# In short
+- Active: the subject does it. Passive: the subject gets it.
+- Passive = be + third form. Be carries time and number.
+- Four steps: object to the front; be in the same time; third form; by + doer.
+- No by when nobody knows or everybody knows. With = tool.
+- No object, no passive: happen, arrive, sleep.
+
+Now look for three passive sentences on packets, signs or in a newspaper, and tell somebody who the hidden doer is.
+[end exercise]
+Q: Complete: The dog bit the boy. → The boy was ___ by the dog.
+A: bitten
+Why: bite, bit, bitten.
+
+Q: Which sentence is active?
+a) The bell was rung.
+b) The children rang the bell.
+c) The bell is rung at seven.
+A: b
+Why: The children do it.
+
+Q: Complete: They sell fish here. → Fish ___ sold here.
+A: is
+Why: Simple present, and fish cannot be counted here.
+
+Q: The passive of "Farmers grow maize in every district" is …
+a) Maize is grown in every district.
+b) Maize is growing in every district.
+c) Maize was grown in every district.
+A: a
+Why: Simple present: is + grown.
+
+Q: Complete: Somebody has taken my pen. → My pen has been ___.
+A: taken
+Why: take, took, taken.
+
+Q: Complete: The rain destroyed two houses. → Two houses ___ destroyed by the rain.
+A: were
+Why: Past, and plural.
+
+Q: They will build a new school. Passive?
+a) A new school will build.
+b) A new school will be built.
+c) A new school is built.
+A: b
+Why: will + be + third form.
+
+Q: Which one tells the tool?
+a) by my brother
+b) with a hammer
+c) by the teacher
+A: b
+Why: With shows what was used.
+
+Q: The active of "The cake is being eaten by the boys" is …
+a) The boys are eating the cake.
+b) The boys ate the cake.
+c) The boys eat the cake.
+A: a
+Why: Is being shows the present continuous.
+
+Q: Complete with one word: He was seen by ___. (I saw him.)
+A: me
+Why: After by stands me and not I.
+
+Q: Why is "The bus was arrived" wrong?
+a) Bus needs an
+b) Arrive has no object
+c) Was must be were
+A: b
+Why: Nobody can "arrive a bus".
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each.
+
+Q: In a passive sentence, what does the subject do?
+a) It does the action
+b) It receives the action
+c) It asks a question
+A: b
+Why: The cat is chased.
+
+Q: Complete: Mother cooks the supper. → The supper ___ cooked by Mother.
+A: is
+Why: Simple present and singular.
+
+Q: Complete: A snake frightened the girls. → The girls were ___ by a snake.
+A: frightened
+Why: A regular verb: -ed.
+
+Q: Which verb form is passive?
+a) was singing
+b) has sung
+c) was sung
+A: c
+Why: be + third form.
+
+Q: Complete: The police caught the thief. → The thief was ___.
+A: caught
+Why: catch, caught, caught.
+
+Q: They are painting the church. What is the passive?
+a) The church is being painted.
+b) The church is painting.
+c) The church has been painted.
+A: a
+Why: It is going on now.
+
+Q: Complete: We can solve this problem. → This problem can ___ solved.
+A: be
+Why: can + be + third form.
+
+Q: Which sentence needs "by …"?
+a) Rice is eaten in many countries.
+b) This hut was built by a boy of fourteen.
+c) The thief was arrested last night.
+A: b
+Why: The doer is real news.
+
+Q: Somebody has broken the plates. What is right?
+a) The plates has been broken.
+b) The plates have broken.
+c) The plates have been broken.
+A: c
+Why: Plates is plural, and been is needed.
+
+Q: What is the active of "The goats were bought by Mr. Phiri"?
+a) Mr. Phiri buys the goats.
+b) Mr. Phiri bought the goats.
+c) Mr. Phiri has bought the goats.
+A: b
+Why: Were shows the simple past.
+
+Q: Complete: She told us a story. → We were ___ a story.
+A: told
+Why: tell, told, told.
+
+Q: Which sentence has no passive?
+a) The old man sleeps.
+b) The hen lays an egg.
+c) The boy carries water.
+A: a
+Why: Nobody and nothing stands behind sleeps.
+
+Q: Who did it? "The mistake was found."
+a) the mistake
+b) the sentence does not say it
+c) a teacher
+A: b
+Why: The doer is hidden.
+
+Q: Complete with "by" or "with": The hole was dug ___ two strong women.
+A: by
+Why: They are the doers.
+[/quiz]
+[assignment]
+Instructions: Write whole sentences. Underline be and the third form. Total: 40 marks.
+
+Q: Change into the passive: a) Grace wrote this poem. b) They speak Yao in Mangochi. c) The wind has blown the roof away. d) The teacher is marking the tests. e) You must return the book on Monday. [10]
+A: a) This poem was written by Grace (2). b) Yao is spoken in Mangochi (2). c) The roof has been blown away by the wind (2). d) The tests are being marked by the teacher (2). e) The book must be returned on Monday (2).
+
+Q: Change into the active: a) The bridge was built by our grandfathers. b) The goats will be sold by my uncle. c) Milk is delivered here every morning. [6]
+A: a) Our grandfathers built the bridge (2). b) My uncle will sell the goats (2). c) They deliver, or somebody delivers, milk here every morning (2).
+
+Q: Describe in eight passive sentences how nsima, tea or another dish is made **in your home**. Begin: "First, water is boiled." [10]
+A: Eight sentences in the right order of work (4). Be and the third form right in them (6).
+
+Q: Explain with a drawing and in your own words when one uses the passive. Give two reasons, each with an example. [8]
+Paper: blank
+A: Reason one, for example the doer is not known, with an example (3). Reason two, for example the thing matters more, with an example (3). Drawing that shows what is in focus (2).
+
+Q: Correct the report: "An accident was happened yesterday. Two people was hurt. They were took to hospital. The driver has arrested. The bus will repaired." [6]
+A: An accident happened (1). Two people were hurt (1). They were taken (1). The driver has been arrested (2). The bus will be repaired (1).
+[/assignment]

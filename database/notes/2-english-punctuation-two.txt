@@ -1,0 +1,503 @@
+Title: The finer signs: punctuation for people who want to be understood
+Topic: Punctuation
+Summary: Full stop, comma and quotation mark you know already. Now come the finer tools: the pair of commas that one can lift out, the colon that opens a door, the semicolon between two friends, the hyphen, the dash and the brackets, and the difference between it's and its.
+Objectives:
+- Use a pair of commas round extra information
+- Tell sentences apart whose meaning changes with a comma
+- Use the colon and the semicolon
+- Use the hyphen, the dash and brackets
+- Use the apostrophe for short forms and for owners without mistakes
+- Write a talk with all its signs
+===
+# Why this matters to you
+A farmer wrote a last will before his death: *"My brother who lives in Lilongwe gets the field."* He had **one** brother? Then there should be commas. He had **three** brothers, and only the one in Lilongwe was meant? Then there should be none. The family quarrelled for two years over two small hooks.
+
+You have seen in Form 1 how a comma can save grandmother from the pot. Now we go a step further. The signs that we learn here are like **traffic signs** for the reader: slow down, turn off here, look out, something is coming, here you may leave out a piece. Whoever sets them well is read gladly and understood at once: in a letter of application, in a contract, in a composition.
+[picture: punc2-will | Two small hooks decide how many brothers there are. | Left one brother, with the sentence My brother, who lives in Lilongwe, gets the field; right three brothers and a ring round one, the same sentence without commas]
+# Before we start
+## What is this topic about?
+> Imagine: you read aloud to a grandmother who cannot see. She has only your **voice**. Where you pause, she pauses. Where your voice rises, she knows that it is a question. Punctuation is this voice on paper. Without it the words run into each other like spilled beans.
+
+## What you need from before
+- Full stop, question mark, exclamation mark.
+- The comma in lists and after an opening part: *When it rained, we ran.*
+- Quotation marks round spoken words.
+- Main clause and dependent clause.
+[picture: punc-comma | Four jobs for one small hook. | Four boxes: a shopping list with commas; a bridge between when the bell rang and we ran; a part with two handles lifted out; a person calling Come here, Peter]
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Sign | Name | What it says, simply |
+| , | comma | a short breath |
+| : | colon | look what is coming now |
+| ; | semicolon | a longer breath, we belong together |
+| - | hyphen | we are one word |
+| – | dash | stop! here comes something |
+| ( ) | brackets | a whisper, can be left out |
+| ' | apostrophe | a letter is missing, or: belongs to |
+# 1. Two commas like two handles
+Look at this sentence: *Limbani, **our captain**, scored.*
+
+Take hold of the two commas like the handles of a basket and **lift out** what stands between them. What remains? *Limbani scored.* A whole sentence! So *our captain* was only **extra**.
+
+**Rule:** extra information that one could leave out stands between **two** commas. Never only one! A basket with one handle tips over.
+- Mrs. Phiri, **who teaches Biology**, is ill.
+- The bus, **as usual**, was late.
+- Zomba, **the old capital**, lies at the foot of a mountain.
+[picture: punc2-handles | Take it by the two handles, and lift it out. The sentence still stands. | The sentence Limbani scored with a basket lifted out of the middle; the handles of the basket are two commas, in the basket the words our captain]
+**But if it is needed, no commas.** Ask: *Which one?*
+- *The girl **who sits near the door** is my cousin.* Which girl? Without this part nobody knows. So no commas.
+- *My mother**, who sits near the door,** is a nurse.* I have only one mother. Everybody knows which. So commas.
+
+> Think of: the name of a friend, and a photo of the friend. If you say "Mary Chirwa", you need no photo; it is a nice extra. If you say "a girl", you need the photo, or nobody will find her.
+
+> Stop and think: *My father who is a driver is in Tete.* Commas or not?
+Answer: **Commas**: My father, who is a driver, is in Tete. One has only one father, so this is extra.
+## Slowly, once more: lift and look
+*The old bridge, which my grandfather built, fell down last night.*
+
+Put one finger on the first comma, and another one on the second. Now cover everything between them with your hand, and read what you still see: *The old bridge fell down last night.* Is it a whole sentence? Yes. Does everybody still know which bridge? There is only one old bridge in the village, so yes. Then the two commas are right.
+
+Now the other one: *The bridge which my grandfather built is stronger than the new one.* Cover it: *The bridge is stronger than the new one.* Which bridge? Nobody knows any more! You have thrown away something that was needed. So put it back, and take the commas **out**.
+[picture: punc2-cover | Cover the middle with your hand. What is left must still make sense. | A hand lies over the middle of the sentence The old bridge fell down; the covered part says which my grandfather built]
+[exercise]
+Q: Which sentence uses commas well?
+a) Ruth, my best friend plays the drum.
+b) Ruth, my best friend, plays the drum.
+c) Ruth my best friend, plays the drum.
+A: b
+Why: Two handles.
+
+Q: "The boy who broke the cup ran away." Why are there no commas?
+a) The part in the middle tells which boy
+b) The sentence is too short
+c) Boys need no commas
+A: a
+Why: It is needed, and cannot be lifted out.
+
+Q: I have one sister. Which sentence is right?
+a) My sister who is ten likes maths.
+b) My sister, who is ten likes maths.
+c) My sister, who is ten, likes maths.
+A: c
+Why: It is extra, so two commas.
+[/exercise]
+# 2. The colon: a door opens
+The **colon** ( : ) says: "Now comes what I have promised." Before it stands a **whole sentence**. After it:
+- **a list:** *Bring three things: a pen, a ruler and a calculator.*
+- **an explanation:** *He had one big fault: he never listened.*
+- in a **play or interview**: *Nurse: How do you feel?*
+- in the **time**: 7:30 (also 7.30)
+[picture: punc2-colon | A colon is a door: behind it stands what you promised. | A person opens a door marked with a colon; on the left Bring three things, behind the door a pen, a ruler and a calculator]
+> Careful: No colon between the verb and its object! ✗ *Bring: a pen and a ruler.* ✓ *Bring a pen and a ruler.* Test: cover everything after the colon. Does a whole sentence stand before it?
+
+After a colon one goes on with a **small** letter (unless a name or spoken words follow).
+
+> Imagine: a drum roll in the circus. *Tadadadada…* Everybody looks at the curtain. And then: the lion! The colon is the drum roll. If no lion comes, people are disappointed.
+
+> Try it: put in the colon: *There are four seasons of work in the field ploughing planting weeding and harvest.*
+Answer: There are four seasons of work in the field**:** ploughing, planting, weeding and harvest.
+**Comma or colon?** Both can stand before a list, and learners often ask which one they should take. Look at what is in front. *I bought a pen, a ruler and a book*: here the list is a simple part of the sentence; you run through it without stopping, and commas are enough. *I bought three things: a pen, a ruler and a book*: here the sentence is already finished after *things*, and the listener waits, for you have made a promise. Three things? Which three? This little moment of waiting is the colon.
+[exercise]
+Q: Which one is right?
+a) She likes: tea, coffee and milk.
+b) She likes three drinks: tea, coffee and milk.
+c) She likes three: drinks tea, coffee and milk.
+A: b
+Why: A whole sentence stands before the colon.
+
+Q: What does a colon announce?
+a) the end of a story
+b) that a letter is missing
+c) a list or an explanation
+A: c
+Why: Now comes what was promised.
+
+Q: After a colon a list begins with …
+a) a small letter
+b) a capital letter in each word
+c) a number
+A: a
+Why: Except when a name begins it.
+[/exercise]
+# 3. The semicolon: two friends at one table
+A full stop separates. A comma is too weak to hold two whole sentences. Between them stands the **semicolon** ( ; ): *stronger than a comma, softer than a full stop.*
+- *It was late; we went home.*
+- *My brother likes fish; I prefer beans.*
+
+**Two conditions:** on both sides stands a **whole sentence**, and both **belong together**.
+
+It also stands before *however, therefore, moreover*: *He was ill**;** however, he came.*
+
+And it sorts a long list whose parts already have commas: *We visited Dedza, in the centre; Karonga, in the north; and Nsanje, in the south.*
+[picture: punc2-three | A wall, a low fence, a thread. | Three pairs of houses: between the first a high wall with a full stop; between the second a low fence with a gate and a semicolon; between the third a thin thread with a comma that breaks]
+> Think of: neighbours. A full stop is a **wall** between two houses: each for itself. A comma is a **thread**: it breaks if you hang two houses on it. A semicolon is a **low fence** with a small gate: two houses, but they greet each other.
+
+Do not use it in every line. Once or twice in a composition is like a little ginger in the tea.
+
+> Stop and think: which sign fits? *The river was full ___ the bridge had gone.*
+Answer: A **semicolon**: two whole sentences that belong together. (A full stop is possible too, and a comma is not.)
+**Try the strength of the joints yourself.** Write two sentences that belong together, for example *The fire went out* and *nobody had brought matches*. First put a full stop between them: both sound cold and alone. Then a comma: it breaks, and a teacher would take the red pen. Then a semicolon: *The fire went out; nobody had brought matches.* Do you hear it? The voice stops, but it does not go quite down. It says: wait, there is something more. This half-closed door is the whole secret of the semicolon.
+[exercise]
+Q: Which one is right?
+a) The sun set; the birds fell silent.
+b) The sun set, the birds fell silent.
+c) The sun; set the birds fell silent.
+A: a
+Why: Two whole sentences that belong together.
+
+Q: What must stand on both sides of a semicolon?
+a) a name
+b) a question
+c) a whole sentence
+A: c
+Why: It joins two equal partners.
+
+Q: Which sign holds two whole sentences together without a joining word?
+a) a comma
+b) a semicolon
+c) an apostrophe
+A: b
+Why: A comma is too weak.
+[/exercise]
+# 4. Small lines: hyphen and dash, and the whisper of brackets
+**The hyphen ( - ) joins.** It makes **one** word out of several:
+- *a **ten-year-old** girl, a **well-known** singer, **twenty-one**, **mother-in-law***
+
+Look: *a ten-year-old girl* has hyphens, for it stands **before** the noun as one word, and *year* has no -s. But: *The girl is ten years old.*
+
+A hyphen can change the meaning: *twenty-four hour shifts* (24 shifts of one hour?) and *twenty four-hour shifts* (20 shifts of 4 hours!).
+
+**The dash ( – ) separates.** It is longer and has a space on both sides. It makes a strong pause before something surprising:
+- *He opened the box – it was empty.*
+
+**Brackets ( ) whisper.** They add something small that one may skip:
+- *The river Shire (402 km) flows out of Lake Malawi.*
+[picture: punc2-lines | A hyphen holds hands. A dash stops the traffic. Brackets whisper. | Three panels: three figures ten, year, old holding hands; a person before an open empty box with a long dash; a person whispering behind a hand between brackets]
+If the brackets stand inside a sentence, the full stop comes **after** them (like here).
+
+Extra information can stand in three kinds of clothes:
+| Clothes | Sound | Example |
+| commas | normal voice | My uncle, a driver, came. |
+| dashes | loud | My uncle – a thief! – came. |
+| brackets | whisper | My uncle (a driver) came. |
+
+> Imagine: a person who tells a story by the fire. Mostly they speak normally: commas. Sometimes they lean forward, hold a hand before the mouth and whisper: brackets. And sometimes they stop in the middle, open their eyes wide … – and then it comes: the dash.
+
+> Try it: hyphens, please: *a five kilometre walk, my sister in law, a hard working farmer*
+Answer: a five**-**kilometre walk, my sister**-**in**-**law, a hard**-**working farmer.
+**Why does "year" lose its -s?** In *a ten-year-old girl* the three words have become **one** word that describes the girl, like *tall* or *clever*. And words that describe never have an -s in English: we do not say *talls girls*. So also: *a five-**kilometre** walk, a two-**hour** lesson, a three-**litre** bucket.* As soon as the words stand behind the noun, they are free again, and the -s comes back: *The walk is five **kilometres** long.*
+[exercise]
+Q: Which one is right?
+a) a six-years-old boy
+b) a six-year-old boy
+c) a six year's old boy
+A: b
+Why: Before the noun: hyphens and no -s.
+
+Q: What is the job of a hyphen?
+a) to join words into one
+b) to end a question
+c) to show a speaker
+A: a
+Why: well-known, ten-year-old.
+
+Q: Which signs whisper?
+a) dashes
+b) quotation marks
+c) brackets
+A: c
+Why: They hold something that one may skip.
+[/exercise]
+# 5. The apostrophe: missing, or mine?
+This small hanging mark has only **two** jobs.
+
+**Job 1: a letter is missing.** *do n**o**t → don't; I **a**m → I'm; you **a**re → you're; it **i**s → it's; he w**i**ll → he'll.* The mark stands exactly where the letter fell out.
+
+**Job 2: somebody owns something.** *Mary's book, the girls' room, the children's shoes.*
+| Owner | How | Example |
+| one | 's | the girl's pen |
+| many with -s | s' | the girls' pens |
+| many without -s | 's | the men's hats, the children's ball |
+
+**And never for plural!** ✗ *Tomatoe's for sale.* ✓ *Tomatoes.*
+[picture: punc2-its | Put it is in its place. If it fits, the mark stays. | A dog with a bowl: The dog ate its food, tested with it is and crossed out; the sun: It's hot, tested with it is and ticked]
+**The eternal twins: it's and its**
+- **it's** = it is, it has: *It's raining.*
+- **its** = belongs to it: *The dog wagged its tail.*
+
+Test: say **it is** in this place. Does it fit? Then *it's*. *The dog wagged it is tail?* No! So *its*.
+
+The same test for **you're / your** (you are), **they're / their** (they are), **who's / whose** (who is).
+
+> Careful: *His, hers, ours, yours, theirs* and *its* already mean "belongs to". They never need an apostrophe.
+
+> Real life: Walk along any trading centre and read the signs: *Egg's, Battery's charging, Mens barber*. From today on you will see them all. Be kind: smile, and write your own sign better.
+
+## Slowly, once more: a talk with all its signs
+We set the signs step by step: *can you help me asked tadala its my mothers bag*
+1. **Who speaks, and what exactly?** Tadala: *can you help me*, and afterwards: *its my mothers bag*.
+2. **Marks round the spoken words**, with a capital: "Can you help me" asked Tadala. "Its my mothers bag"
+3. **Which voice?** The first is a question: the question mark goes **inside**: "Can you help me?"
+4. **Apostrophes:** its = it is → **It's**. The bag of my mother → **mother's**.
+5. **End:** a full stop inside the marks.
+
+*"Can you help me?" asked Tadala. "It's my mother's bag."*
+
+Five short walks through the same line, and each time you look for only one thing. So nothing is forgotten, and your head stays cool.
+
+> Think of: checking a bicycle before a long ride. First the brakes. Then the chain. Then the tyres. Nobody checks everything at a single glance.
+
+> Stop and think: *The cow lost ___ calf. ___ sad.* Which one comes where: its, it's?
+Answer: The cow lost **its** calf. **It's** sad.
+**Where exactly does it hang?** Many learners write *do'nt* or *is'nt*. They know that a mark belongs there but they hang it up between the two words. Remember: it does not hang where the words **meet**. It hangs where a letter has **died**. *Do not*: the *o* of *not* dies, so the mark stands between *n* and *t*: **don't**. *Is not* becomes **isn't**. It is like a small cross at the roadside: it stands at the place of the accident, and not in the next village.
+[exercise]
+Q: "You're" is short for …
+a) your
+b) you were
+c) you are
+A: c
+Why: The a has fallen out.
+
+Q: Which one is right?
+a) The bird built its nest.
+b) The bird built it's nest.
+c) The bird built its' nest.
+A: a
+Why: "It is nest" does not fit.
+
+Q: The shoes of the children: …
+a) the childrens' shoes
+b) the children's shoes
+c) the childrens shoes
+A: b
+Why: Children is plural without -s: 's.
+
+Q: Which one is right?
+a) "Where are you?" she asked.
+b) "Where are you"? she asked.
+c) "Where are you," she asked?
+A: a
+Why: The question mark belongs to the spoken words.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| Ben, my brother is ill | Ben, my brother**,** is ill | two handles |
+| We need: salt and oil | We need salt and oil | no whole sentence before the colon |
+| It rained, we left | It rained**;** we left | a comma is too weak |
+| a two-weeks-old calf | a two-**week**-old calf | no -s before the noun |
+| it's tail | **its** tail | belongs to it |
+| Orange's for sale | **Oranges** for sale | plural has no apostrophe |
+# Where you will meet it
+- **In letters and contracts:** a comma can decide about a field.
+- **On signs and packets:** *Ingredients: maize, sugar, salt.*
+- **In other subjects:** *(see Figure 2)*, *a 5-volt battery*.
+- **In the exam:** "Put in the right signs", and marks in every composition.
+# In short
+- Extra information: two commas, like two handles. Needed information: none.
+- Colon: a whole sentence before it, and then a list or an explanation.
+- Semicolon: two whole sentences that belong together.
+- Hyphen joins, dash stops, brackets whisper.
+- Apostrophe: a letter is missing, or an owner. Never for plural. It's = it is.
+
+Now write a message of three lines without any sign, give it to a friend to set the signs, and then change round.
+[end exercise]
+Q: Which sentence is right?
+a) Mr. Banda, our headteacher, opened the meeting.
+b) Mr. Banda, our headteacher opened the meeting.
+c) Mr. Banda our headteacher, opened the meeting.
+A: a
+Why: Two handles round the extra part.
+
+Q: Which sign introduces a list after a whole sentence?
+a) hyphen
+b) colon
+c) apostrophe
+A: b
+Why: It opens the door.
+
+Q: Which one is right?
+a) She is a well known singer.
+b) She is a well-known singer.
+c) She is a well known-singer.
+A: b
+Why: Well and known are one word before the noun.
+
+Q: "Its" in "The tree lost its leaves" means …
+a) it is
+b) it has
+c) belonging to the tree
+A: c
+Why: No apostrophe.
+
+Q: Which sentence needs a semicolon in the gap?
+a) I was tired ___ I slept at once.
+b) I bought rice ___ salt and oil.
+c) When I came ___ he left.
+A: a
+Why: Two whole sentences without a joining word.
+
+Q: The bags of the teachers (many teachers):
+a) the teacher's bags
+b) the teachers' bags
+c) the teachers bags
+A: b
+Why: Many owners with -s: the mark after it.
+
+Q: Where does the full stop go? "He came late (about nine)"
+a) He came late (about nine.)
+b) He came late. (about nine)
+c) He came late (about nine).
+A: c
+Why: The brackets stand inside the sentence.
+
+Q: Which one is right?
+a) Banana's are cheap today.
+b) Bananas are cheap today.
+c) Bananas' are cheap today.
+A: b
+Why: Plural has no apostrophe.
+
+Q: "They're" stands for …
+a) they are
+b) their
+c) there
+A: a
+Why: The a has fallen out.
+
+Q: Which sign makes a strong pause before a surprise?
+a) hyphen
+b) comma
+c) dash
+A: c
+Why: He opened the box – it was empty.
+
+Q: Where do quotation marks go?
+a) round the whole sentence
+b) round the exact spoken words
+c) round the name of the speaker
+A: b
+Why: Only what comes out of the mouth.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each.
+
+Q: "My brothers, who live in Dedza, are tailors." What do the commas tell us?
+a) Only some of the brothers live in Dedza
+b) All my brothers live in Dedza
+c) The brothers are not tailors
+A: b
+Why: It is extra information about all of them.
+
+Q: Which part can be lifted out of "The goat, a brown one, jumped over the wall"?
+a) a brown one
+b) the goat
+c) over the wall
+A: a
+Why: It stands between two handles.
+
+Q: Which colon is right?
+a) The colours are: red and green.
+b) I saw: a lion.
+c) The flag has three colours: black, red and green.
+A: c
+Why: A whole sentence stands before it.
+
+Q: Which sentence shows a right semicolon?
+a) He plays; football well.
+b) The lamp went out; nobody moved.
+c) Because it was dark; we stayed.
+A: b
+Why: Two whole sentences that belong together.
+
+Q: Which sign would you put before "however" in "It was cold ___ however, we swam"?
+a) a semicolon
+b) a hyphen
+c) a colon
+A: a
+Why: Two sentences meet there.
+
+Q: The journey lasts three hours. Which form is right before the noun?
+a) a three-hours journey
+b) a three-hour journey
+c) a three hour's journey
+A: b
+Why: One word before the noun, without -s.
+
+Q: How would you write 21 in words?
+a) twenty one
+b) twentyone
+c) twenty-one
+A: c
+Why: With a hyphen.
+
+Q: Somebody is at the door. Which question is right?
+a) Whose knocking at the door?
+b) Who's knocking at the door?
+c) Whos' knocking at the door?
+A: b
+Why: Who is knocking.
+
+Q: Which word has the mark at the right place?
+a) does'nt
+b) doe'snt
+c) doesn't
+A: c
+Why: The o has fallen out between n and t.
+
+Q: Which sign is painted wrongly?
+a) Men's clothes
+b) Fresh egg's
+c) Children's shoes
+A: b
+Why: Eggs is only plural.
+
+Q: "The lake (the third largest in Africa) is deep." What could take the place of the brackets?
+a) two commas
+b) two hyphens
+c) one comma
+A: a
+Why: Extra information in a normal voice.
+
+Q: Which talk is written rightly?
+a) "Come in" she said, "and sit down."
+b) "Come in," she said, and sit down.
+c) "Come in," she said, "and sit down."
+A: c
+Why: The marks close before she said and open again.
+
+Q: What does the apostrophe show in "the horse's legs"?
+a) one horse owns the legs
+b) many horses own the legs
+c) a letter is missing
+A: a
+Why: One owner: mark before the s.
+
+Q: Where are your and you're both at their right places?
+a) Your late, and you're bag is open.
+b) You're late, and your bag is open.
+c) You're late, and you're bag is open.
+A: b
+Why: You are late; the bag belongs to you.
+[/quiz]
+[assignment]
+Instructions: Write neatly. The signs must be easy to see. Total: 40 marks.
+
+Q: Put in the signs and capital letters: a) can you help me asked tadala b) limbani our captain scored ran to us and laughed c) bring three things a pen a ruler and a rubber d) its late said father wheres your sister [12]
+A: a) "Can you help me?" asked Tadala. (3) b) Limbani, our captain, scored, ran to us and laughed. (3) c) Bring three things: a pen, a ruler and a rubber. (3) d) "It's late," said Father. "Where's your sister?" (3)
+
+Q: Explain the difference, and make a small drawing for each: "My uncle, who has a boat, is rich" and "My uncle who has a boat is rich". [6]
+Paper: blank
+A: With commas: I have one uncle, and the boat is extra (2). Without commas: I have several uncles, and the one with the boat is meant (2). Two fitting drawings (2).
+
+Q: Write a talk of ten lines that you have heard **at home, at the market or at the water**. Use at least three question marks, two short forms with an apostrophe, and one word for an owner. New speaker, new line. [12]
+A: Ten lines with a new line for each speaker (3). Quotation marks and commas right (4). Three question marks inside the marks (3). Two short forms and one owner right (2).
+
+Q: Look for signs or packets **in your village or town**. Copy two sentences or names with punctuation, and say whether it is right. If not, write it correctly. [4]
+A: Two examples copied exactly (2). Right judgement with the reason or correction (2).
+
+Q: Write one sentence each with a semicolon, a colon, a dash, brackets, a word with a hyphen, and its. [6]
+A: One mark for each sentence in which the sign or word is rightly used (6).
+[/assignment]
