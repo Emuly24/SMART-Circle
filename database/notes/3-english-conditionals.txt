@@ -513,6 +513,58 @@ c) zero
 A: c
 Why: It works every time. Both verbs are in the present.
 [/exercise]
+# 8. The times behind it: all tenses on one page
+The conditionals have borrowed their verbs from the **tenses**. So here, at the end, is the whole cupboard once more, in order. In the exam both are asked together.
+
+Each time answers two questions: **When?** (past, now, later) and **How do I look at it?** (simply as a fact; in the middle of it; as finished, with a result).
+| | Simple: a fact | Continuous: in the middle | Perfect: finished before |
+| **present** | I cook | I am cooking | I have cooked |
+| **past** | I cooked | I was cooking | I had cooked |
+| **future** | I will cook | I will be cooking | I will have cooked |
+[picture: cond-tenses | Three windows for when, three ways to look. | A table of nine small windows: rows past, present, future; columns fact, in the middle, finished; each with a pot that is standing, steaming or empty]
+**The signal words tell you which window:**
+| Signal | Tense | Example |
+| every day, always, usually, never | present simple | She **walks** to school. |
+| now, at the moment, Look! | present continuous | Look, it **is raining**! |
+| already, yet, just, ever, never, since, for (still going on) | present perfect | I **have** never **seen** the sea. |
+| yesterday, last week, in 2019, ago | past simple | He **left** an hour ago. |
+| while, when (something broke in) | past continuous | While I **was sleeping**, the phone rang. |
+| by the time, before, after (earlier of two pasts) | past perfect | By the time we came, the bus **had left**. |
+| tomorrow, next week | will, going to | We **will come** tomorrow. |
+
+**Two that are often confused.** *I **lost** my key yesterday* tells a story: it is past and closed. *I **have lost** my key* tells of **now**: I am standing in front of the door and cannot get in! So with *yesterday, last, ago, in 2019* never *have*: ✗ *I have seen him yesterday.*
+
+**Two pasts, one before the other.** The bus left at eight. We came at ten past eight. Both are past. Which was **earlier**? The bus. The earlier one takes *had*: *When we **came**, the bus **had** already **left**.*
+
+**And now you see the trick of the conditionals.** They take a tense from the cupboard and wear it **one size too old**: the past (*had, were*) for a dream about **now**; the past perfect (*had studied*) for something that can no longer be changed. The clothes are old, but the meaning is not. That is how English shows: this is not real.
+
+> Think of: photographs. *I cook*: a picture on the wall that always hangs there. *I am cooking*: a picture with steam, taken in the middle. *I have cooked*: a picture of a full table; one does not see the cooking, but one sees the result.
+
+> Stop and think: *He (live) in Zomba since 2020.* Which tense, and why not *lives*?
+Answer: *He **has lived** (or has been living) in Zomba since 2020.* It began in the past and reaches into now: the perfect is the bridge between the two.
+[exercise]
+Q: Complete with the right form of "rain": It ___ every day last week.
+A: rained
+Why: Last week is closed: past simple.
+
+Q: Complete with the right form of "see": I have never ___ an elephant.
+A: seen
+Why: After have, the third form.
+
+Q: While she ___, the baby woke up.
+a) cooked
+b) was cooking
+c) has cooked
+A: b
+Why: She was in the middle of it when something broke in.
+
+Q: When we reached the station, the train ___. We had to wait for the next one.
+a) has left
+b) leaves
+c) had left
+A: c
+Why: The earlier of two pasts.
+[/exercise]
 # Mistakes to watch for
 Read each pair aloud. Your ear will start to warn you.
 
@@ -624,3 +676,91 @@ c) never, because it is a dream
 A: b
 Why: The bottle is the switch and the money is the light. No switch, no light.
 [/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Is it real, a dream, or too late?
+
+Q: Complete with the right form of "melt": If you heat ice, it ___.
+A: melts
+Why: Always true: zero conditional.
+
+Q: Complete with the right form of "miss": If we do not hurry, we will ___ the bus.
+A: miss
+Why: After will the bare verb.
+
+Q: Complete with the right form of "have": If I ___ wings, I would fly to you.
+A: had
+Why: A dream about now: one step back.
+
+Q: Complete with the right form of "know": If I had ___ that, I would have stayed.
+A: known
+Why: Too late: had + third form.
+
+Q: Complete with one word: You will fail ___ you work harder.
+A: unless
+Why: Unless means if not.
+
+Q: If he had asked me, I ___ him.
+a) will help
+b) would have helped
+c) would help
+A: b
+Why: He did not ask; it is over.
+
+Q: "If she were here, she would laugh." Is she here?
+a) No
+b) Yes
+c) Yes, and she is laughing
+A: a
+Why: Were shows a dream.
+
+Q: "If he comes, I will tell him." What do we know?
+a) He will never come
+b) He came yesterday
+c) Perhaps he comes
+A: c
+Why: It can really happen.
+
+Q: Complete with the right form of "work": Listen! Father is ___ in the garden.
+A: working
+Why: Now: present continuous.
+
+Q: By the time the doctor came, the fever ___.
+a) goes
+b) had gone
+c) has gone
+A: b
+Why: The earlier of two pasts takes had.
+
+Q: Which sentence tells rightly about yesterday?
+a) I have met her yesterday.
+b) I met her yesterday.
+c) I had meet her yesterday.
+A: b
+Why: Yesterday is closed: past simple.
+
+Q: Choose the right dream sentence.
+a) If I would see him, I would call you.
+b) If I saw him, I will call you.
+c) If I saw him, I would call you.
+A: c
+Why: No would in the if-part.
+[/quiz]
+[assignment]
+Instructions: Write whole sentences. Total: 43 marks.
+
+Q: Put the verbs into the right form, and name the type (0, 1, 2 or 3): a) If you (mix) red and white, you get pink. b) If it rains, we (stay) at home. c) If I (be) a bird, I would fly to Likoma. d) If they had locked the door, the thief (not come) in. e) Plants die if they (get) no water. [10]
+A: a) mix, type 0. b) will stay, type 1. c) were, type 2. d) would not have come, type 3. e) get, type 0 (10: one for the form, one for the type).
+
+Q: Here is the truth. Write a conditional sentence about the other way: a) I have no phone, so I cannot call you. b) He did not study, so he failed. c) She is not tall, so she cannot reach the shelf. d) We left late, so we missed the bus. [8]
+A: If I had a phone, I could call you. If he had studied, he would not have failed. If she were tall, she could reach the shelf. If we had not left late, we would not have missed the bus (8, two each).
+
+Q: Put the verbs into the right tense: "Last Sunday we (visit) my aunt. While we (eat), a boy (run) in. 'Come quickly!' he (shout). 'Your cow (fall) into the well!' When we (arrive), two men (already pull) her out. She (be) well now, and she (give) five litres of milk every day." [9]
+A: visited, were eating, ran, shouted, has fallen, arrived, had already pulled, is, gives (9, one each).
+
+Q: Explain: a) the difference between "If I win" and "If I won"; b) why one says "I have lost my key" and not "I lost" when one is standing in front of the locked door; c) what "unless" means, with an example. [6]
+A: a) Possible; only a dream or very unlikely (2). b) The result counts now (2). c) If not; a right example (2).
+
+Q: Write about 90 words with the title "If I were the chief **of my village** for one week". Use at least four sentences of the second conditional, one of the first and one of the third. Underline the verbs. [10]
+Paper: lines
+A: Real ideas for one's own village in a good order (4), four right sentences of type 2 (4), one of type 1 and one of type 3 (2).
+[/assignment]

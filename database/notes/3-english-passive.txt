@@ -445,3 +445,91 @@ c) Aaron was given a bicycle.
 A: c
 Why: He received it: was given.
 [/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Ask: who does it, and when?
+
+Q: Complete: They are painting the clinic. → The clinic is ___ painted.
+A: being
+Why: Present continuous passive: is being + third form.
+
+Q: Complete: Ants ate the sugar. → The sugar was ___ by ants.
+A: eaten
+Why: Eat, ate, eaten.
+
+Q: Complete: We grow tea in Mulanje. → Tea ___ grown in Mulanje.
+A: is
+Why: Simple present, one thing.
+
+Q: Complete: Somebody has cut the tree down. → The tree has ___ cut down.
+A: been
+Why: Present perfect passive: has been.
+
+Q: Complete: They will open the new road in May. → The new road will ___ opened in May.
+A: be
+Why: After will the bare be.
+
+Q: In which sentence was something done to the cabbages?
+a) The goats have eaten the cabbages.
+b) The cabbages have been eaten.
+c) The cabbages have grown.
+A: b
+Why: Have been + third form, and the cabbages did nothing.
+
+Q: Which sentence cannot be made passive?
+a) The bus arrived late.
+b) The driver cleaned the bus.
+c) The police stopped the bus.
+A: a
+Why: Arrive has no object.
+
+Q: Which passive is right? "You must wash the fruit."
+a) The fruit must washed.
+b) The fruit must be washed.
+c) The fruit must been washed.
+A: b
+Why: Must + be + third form.
+
+Q: "My purse has been stolen." Why is this better than the active?
+a) The sentence is shorter
+b) The purse is alive
+c) Nobody knows who did it
+A: c
+Why: The doer is unknown.
+
+Q: Which active sentence belongs to "The letter was being written by Ada"?
+a) Ada wrote the letter.
+b) Ada was writing the letter.
+c) Ada has written the letter.
+A: b
+Why: Was being written comes from was writing.
+
+Q: Complete with "by" or "with": The soup was stirred ___ a wooden spoon.
+A: with
+Why: The spoon is the tool and not the doer.
+
+Q: Which passive question is right?
+a) When was the church built?
+b) When did the church built?
+c) When was built the church?
+A: a
+Why: Be stands before the subject.
+[/quiz]
+[assignment]
+Instructions: Write whole sentences. Total: 42 marks.
+
+Q: Put into the passive, and leave out the doer where it is not needed: a) Farmers plant maize in November. b) Somebody broke the window last night. c) The nurse is washing the wound. d) They have repaired the pump. e) The wind had blown the roof off. f) You must not feed the animals. [12]
+A: Maize is planted in November. The window was broken last night. The wound is being washed by the nurse. The pump has been repaired. The roof had been blown off by the wind. The animals must not be fed (12, two each).
+
+Q: Put into the active: a) The song was sung by the choir. b) I was bitten by a dog. c) The results will be announced tomorrow. d) Was the cake eaten by the children? [4]
+A: The choir sang the song. A dog bit me. They, or the teachers, will announce the results tomorrow. Did the children eat the cake? (4, one each)
+
+Q: "Joe gave Ada a flower." a) Write two passive sentences. b) What does each put into the light? c) Why is "A flower was given Ada" not good? [6]
+A: a) Ada was given a flower by Joe. A flower was given to Ada by Joe (2). b) The first Ada, the second the flower (2). c) The little word to is missing (2).
+
+Q: a) When is the passive better than the active? Give three cases with examples. b) A newspaper writes: "Mistakes were made." What is hidden here? [8]
+A: a) Doer unknown, doer clear or unimportant, the thing is the topic, reports of experiments (three cases, 3, with examples, 3). b) Who made the mistakes (1); the passive can hide who is responsible (1).
+
+Q: Describe in about 100 words how something is made or done **in your home or village** (nsima, bricks, a mat, smoked fish, beer for a feast). Use at least seven passive forms and words of order (first, then, after that). Underline the passives. [12]
+Paper: lines
+A: A real process with all steps in the right order (4), seven right passive forms (5), words of order (2), clear ending (1).
+[/assignment]

@@ -1,0 +1,475 @@
+Title: He said, she asked, they denied: reported speech, the hard cases
+Topic: Direct and reported speech
+Summary: You know that "I am" becomes "he was". Now we go on: when the tense does not step back, how long questions are reported, which verb says the most (promise, warn, refuse), how to turn reports back into living speech, and how to report a whole talk as a secretary or a journalist does.
+Objectives:
+- Repeat the three changes: tense, person, time and place
+- Report questions of both kinds without mistakes
+- Report orders, requests, warnings, advice and promises
+- Know when the tense need not step back
+- Turn reported speech back into direct speech with right punctuation
+- Report a whole conversation in good order
+===
+# Why this matters to you
+After a meeting three people tell what the chief said. The first: "He said you **must** all pay." The second: "He said **we might** have to pay." The third: "He **asked** whether we **could** pay." Three messengers, one sentence, and by evening half the village is angry.
+
+What had the chief really said? *"Could you perhaps pay something towards the bridge?"*
+
+Whoever passes on words carries something **breakable**. One wrong verb, and a request becomes an order.
+
+- **In life:** you are a messenger every day: between the clinic and your grandmother, between teacher and parents.
+- **In a job:** secretaries write *minutes*, journalists and police officers *reports*. All of them in reported speech.
+- **In the exam:** rewriting sentences in both directions, and the summary of a dialogue.
+[picture: rep3-messengers | One sentence, three messengers. Who carried it unbroken? | A chief with a speech bubble Could you perhaps pay something; three messengers with must, might and asked whether we could, the last with a tick]
+# Before we start
+## What is this topic about?
+> Imagine: a photograph and a painting of the same goat. The photograph (direct speech) shows each hair: *"I'm hungry!"* The painting (reported speech) is made later, by somebody else, from another place: *She said that she was hungry.* The goat is the same. But the painter stands **elsewhere** and paints **later**. Therefore the person, the place and the time change. Not because of a rule in a book, but because somebody else is speaking now.
+
+## What you need from before
+- The ladder of tenses: present → past → past perfect.
+- Quotation marks around the exact words.
+- Pronouns: I → he/she, we → they, you → me, him, them.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| direct speech | the exact words, between marks |
+| reported speech | the message in my own words |
+| reporting verb | said, told, asked, promised … |
+| backshift | the tense takes a step back |
+| minutes | the written report of a meeting |
+# 1. Three changes, quickly oiled
+**1. Tense: one step back.**
+| Direct | Reported |
+| am, is / work / works | was / worked |
+| is working | was working |
+| worked / has worked | had worked |
+| will / can / may / must | would / could / might / had to |
+| *would, could, should, might, had worked* | stay as they are |
+
+**2. Person: who is speaking now?** *"**I** love **my** brother," said Ada.* → *Ada said that **she** loved **her** brother.*
+
+**3. Time and place: where am I standing now?**
+| today – yesterday – tomorrow | that day – the day before – the next day |
+| now – here – this | then – there – that |
+| ago – last week – next week | before – the week before – the following week |
+[picture: reported-steps | One step back in time. | Four rows with arrows: am or is becomes was, work becomes worked, worked becomes had worked, will becomes would]
+**Said or told?** *say* without a person, *tell* **with** a person: *He **said** that … He **told me** that …* ✗ *He said me.* ✗ *He told that.*
+
+**And with the word *that*:** after *said* and *told* one may leave it out: *He said he was tired.* In the exam better write it.
+
+> Think of: moving house. The bed, the table, the pots all come along (the message). But the address changes, and so does the view from the window (person, place, time). Whoever takes the old address into the new house gets no letters: ✗ *He said that I am tired* means that **I** am tired!
+
+> Stop and think: *"We saw your cow here yesterday," they told me.* How many things change?
+Answer: *They told me that **they had seen my** cow **there the day before**.* Five: we, saw, your, here, yesterday.
+[exercise]
+Q: Complete: "I am leaving tomorrow," Ada said. → Ada said that she ___ leaving the next day.
+A: was
+Why: Am steps back to was.
+
+Q: Complete with "said" or "told": Mother ___ us that the milk was sour.
+A: told
+Why: A person follows: us.
+
+Q: "I lost my ring here." She said that she had lost her ring ___.
+a) here
+b) there
+c) this
+A: b
+Why: The speaker of the report stands somewhere else.
+[/exercise]
+# 2. When the tense stays where it is
+The step back is no law of nature. It **stays** in four cases:
+
+**1. The reporting verb is in the present:** *He **says** that he **is** ill. The radio **says** it **will** rain.*
+
+**2. It is always true:** *The teacher said that water **boils** at 100 °C. He told us that the earth **is** round.* (If you step back here, it is not wrong, only less good.)
+
+**3. It is still true now, and I want to show that:** *She told me this morning that she **lives** in Dedza.*
+
+**4. There is no further step:** *would, could, should, might, ought to, had better, had seen; if-sentences of the second and third kind.*
+*"If I were you, I would wait." → He said that if he were me, he would wait.*
+[picture: rep3-anchor | The boat goes back with the tide. Unless it is tied to something. | A boat drifting back in time with is becomes was; three boats tied to a post: he says, always true, no further step]
+**Must** has three faces:
+- duty: *"You must go."* → *He said that I **had to** go.*
+- forbidden: *"You must not go."* → *He said that I **must not / was not to** go.* ✗ *did not have to* (this means: it was not necessary!)
+- guess: *"She must be ill."* → *He said that she **must be** ill.*
+
+**In the exam?** When only a single sentence stands there, take the step back; only for an always-true fact leave the present. This is the safe way.
+
+> Imagine: a boat on the lake. As the evening wind blows, all boats drift a little way back towards the shore: *is → was*. But one lies tied to a rock: *the earth is round*. The wind may blow as it likes. Truth does not drift.
+
+> Try it: *"The sun rises in the east," the teacher said.* and *"The sun is hot today," he said.*
+Answer: The teacher said that the sun **rises** in the east. (always) He said that the sun **was** hot **that day**. (only that day)
+[exercise]
+Q: Complete: "Iron rusts in damp air," the teacher said. → The teacher said that iron ___ in damp air.
+A: rusts / rusted
+Why: It is always true, so the present is best; the past is accepted.
+
+Q: Complete: "I may be late." → He said that he ___ be late.
+A: might
+Why: May steps back to might.
+
+Q: "You must not touch it," she told me. She said that I …
+a) did not have to touch it
+b) was not to touch it
+c) had touched it
+A: b
+Why: It was forbidden, not merely unnecessary.
+[/exercise]
+# 3. Questions: two kinds, one trap
+**With a question word** (who, what, where, when, why, how): the word stays and joins.
+*"Where **do you live**?"* → *She asked me where **I lived**.*
+
+**Without** (answer yes or no): **if** or **whether**.
+*"**Is** it far?"* → *He asked **if / whether** it **was** far.*
+
+**The trap: the word order.** A reported question is **no longer a question**. So: subject **before** verb, no *do, does, did*, no question mark.
+✗ *He asked where **was the bus**.* ✓ *He asked where **the bus was**.*
+✗ *She asked what **did I want?*** ✓ *She asked what **I wanted**.*
+[picture: rep3-uturn | In the question the verb jumps in front. In the report it goes home again. | Cards where, is, the bus with crossing arrows to where, the bus, was]
+**How to do it slowly:** *"Why did you leave so early, Ada?" he asked.*
+1. Question word? *why* stays.
+2. Who is *you*? Ada → *she*.
+3. Make a **statement** of it in your head: *you left so early*.
+4. One step back: *she **had left** so early*.
+5. ***He asked Ada why she had left so early.*** Full stop!
+
+**When *who* is the subject** nothing needs to jump: *"Who broke it?" → She asked who **had broken** it.*
+
+**Other verbs of asking:** *wondered, wanted to know, inquired.* *He **wanted to know** whether …*
+
+**Politely in direct life too:** *Could you tell me where the toilet **is**?* (✗ *where is the toilet*). That is the same rule.
+
+> Think of: a child who in a game jumps in front of its mother and calls "Boo!": *is the bus …?* When the game is over (the report), it goes back behind her: *the bus is.*
+
+> Stop and think: *"Have you eaten?" Mother asked us.*
+Answer: Mother asked us **if (whether) we had eaten**.
+[exercise]
+Q: Complete with one word: "Do you like fish?" he asked. → He asked ___ I liked fish.
+A: if / whether
+Why: A yes-no question.
+
+Q: Which report is right? "Where is my hat?"
+a) He asked where was his hat.
+b) He asked where is his hat?
+c) He asked where his hat was.
+A: c
+Why: Subject before the verb, and a full stop.
+
+Q: Complete: "What did you buy?" she asked. → She asked what I had ___.
+A: bought
+Why: Past steps back to past perfect.
+[/exercise]
+# 4. Orders, requests, and verbs that say much
+**Order, request, advice, warning:** *verb + person + **(not) to** + bare verb.*
+| Direct | Reported |
+| "Sit down!" | He **told** them **to sit** down. |
+| "Please help me." | She **asked** me **to help** her. |
+| "Don't touch the wire!" | He **warned** us **not to touch** the wire. |
+| "You should rest." | The nurse **advised** me **to rest**. |
+| "Come in, please, and sit with us." | They **invited** us **to come** in. |
+✗ *He told us to not touch* → better ***not to*** *touch*. ✗ *He said me to sit.*
+
+[picture: reported-orders | Order, request, warning: each has its own verb. | Three people: a teacher says Sit down, told us to sit down; a girl says Please help me, asked me to help her; a man at a wire says Don't touch, warned us not to touch]
+**Verbs that already carry the message in them.** *Said* is grey. These have colour:
+| Pattern | Verbs |
+| + **to** do | promise, offer, refuse, agree, threaten |
+| + person + **to** do | tell, ask, order, beg, warn, advise, remind, invite, encourage |
+| + **that** | admit, explain, complain, claim, announce, deny, boast |
+| + **-ing** | suggest, deny, admit, apologise for |
+
+- *"I'll bring it back, I promise."* → *He **promised to bring** it back.*
+- *"No, I won't pay!"* → *She **refused to pay**.*
+- *"Let's go for a walk."* → *He **suggested going** for a walk.* / *… that they **should go** …* ✗ *suggested to go*
+- *"I didn't steal it!"* → *He **denied stealing** it.*
+- *"I'm sorry I'm late."* → *She **apologised for being** late.*
+[picture: rep3-verbs | One grey said, and eight that have colour. | Six small figures with bubbles and their verbs: promise, refuse, suggest, deny, warn, apologise]
+**Exclamations and greetings:** report the feeling. *"What a beautiful day!"* → *She **exclaimed** that it was a beautiful day.* *"Thank you!"* → *He thanked her.* *"Good morning!"* → *He greeted us.* *"Yes."* → *She agreed.*
+
+> Real life: In court or at a disciplinary hearing it matters greatly whether somebody *"said"*, *"claimed"* or *"admitted"*. ***Admitted*** means: it was true, and it was bad. ***Claimed*** means: I have my doubts. Whoever writes a report about other people must choose the fair verb. Mostly this is the grey *said*.
+
+> Try it: *"Don't forget your book, Limbani," said his sister.*
+Answer: Limbani's sister **reminded him to take** (or: **told him not to forget**) his book.
+[exercise]
+Q: Complete: "Please wait," the nurse said. → The nurse asked us ___ wait.
+A: to
+Why: Request: to + bare verb.
+
+Q: Which is right? "I won't do it," he said.
+a) He refused to do it.
+b) He refused doing it.
+c) He refused that he does it.
+A: a
+Why: Refuse + to.
+
+Q: Which is right? "Let's sing," she said.
+a) She suggested to sing.
+b) She suggested singing.
+c) She suggested us to sing.
+A: b
+Why: Suggest + -ing.
+[/exercise]
+# 5. The way back: from report to living speech
+Now **you** blow life into a grey report. Every step goes the other way.
+*He said that he liked the food.* → *"I like the food," he said.*
+
+**In five steps:** *She told Peter that she had lost his knife the day before.*
+1. What kind of speech? A piece of news: no question mark.
+2. Persons back: *she → I*, *his → your* (she is speaking **to** Peter).
+3. Tense one step **forward**: *had lost → lost*.
+4. Time: *the day before → yesterday*.
+5. Signs: ***"I lost your knife yesterday," she told Peter.***
+
+**The signs:** quotation marks around the spoken words; the comma or **?** or **!** stands **inside**; a new capital for the first spoken word; **a new line for each new speaker**.
+- *"Where is it?" she asked.* (small *she*!)
+- *She asked, "Where is it?"*
+- *"I think," he said, "that it is here."* (the sentence goes on: small *that*)
+[picture: rep3-back | Up the stairs again: each step forward in time. | A staircase with had lost at the bottom, lost, and at the top lose; a person climbing up with quotation marks in the hand]
+**And let people speak as people do.** A report says: *He asked whether she could give him some water.* Living: *"Could you give me some water, please?"* With *please*, with a short form (*I'm, don't*), perhaps with a sigh.
+
+> Think of: dried fish in water. The report is dry and light, good for the journey. Direct speech is the same fish, soft again, and one smells it. In a story you need both: report the unimportant, and let the important be **spoken**.
+
+> Stop and think: *He asked me where I was going.*
+Answer: **"Where are you going?" he asked me.** Question word, verb in front again, question mark **inside**, *he* small.
+[exercise]
+Q: "He said that he could swim." His exact words were:
+a) "He can swim."
+b) "I could swim."
+c) "I can swim."
+A: c
+Why: He becomes I, could goes forward to can.
+
+Q: Which one has the right signs?
+a) "Are you ill?" she asked.
+b) "Are you ill"? She asked.
+c) "Are you ill," she asked?
+A: a
+Why: The question mark belongs to the spoken words.
+
+Q: Complete the exact words: She said that she would help me. → "I ___ help you," she said.
+A: will / 'll
+Why: Would goes forward to will.
+[/exercise]
+# 6. A whole conversation
+For a **story** you report the interesting; for **minutes** everything that was decided. Three helps:
+- **Join:** *and added that …, but explained that …, then went on to ask whether …*
+- **Names:** *he said that he had seen him* (who whom?) → *Peter said that he had seen **the driver**.*
+- **Leave out** what is only noise: *well, oh, you know.*
+
+## Slowly, once more: at the repair shop
+Here is the talk:
+
+**Mrs. Gondwe:** "Good morning. Is my radio ready?"
+**Repairer:** "I'm sorry, madam. I haven't found the fault yet. Can you come back tomorrow?"
+**Mrs. Gondwe:** "You promised it for yesterday! I need it for the news."
+**Repairer:** "I'll lend you mine. Don't tell my wife!"
+
+**First sentence.** *Good morning* → only *greeted*. *Is my radio ready?* yes-no question → *asked whether her radio was ready*. **Mrs. Gondwe greeted the repairer and asked whether her radio was ready.**
+
+**Second.** *I'm sorry* → *apologised*. *I haven't found* → *had not found*. *yet* stays. *Can you come back tomorrow?* is in truth a **request**: *asked her to come back the next day*. **He apologised, explained that he had not found the fault yet, and asked her to come back the next day.**
+
+**Third.** What does she do here? She **complains** and **reminds**. *You promised it for yesterday* → *had promised it for the day before*. *I need it* → *needed it*. **Mrs. Gondwe complained that he had promised it for the day before, and said that she needed it for the news.**
+
+**Fourth.** *I'll lend you mine* → an offer: *offered to lend her his own*. *Don't tell my wife!* → *begged her not to tell his wife*. **The repairer then offered to lend her his own, but begged her not to tell his wife.**
+
+Four sentences instead of nine, all in good order; and did you notice? *Said* stands there only **once**. Each verb tells us what the words **did**.
+[picture: rep3-shop | Each sentence does something: greet, ask, apologise, complain, offer, beg. | A repair shop with a radio on the table, Mrs. Gondwe and the repairer, and a row of verbs: asked, apologised, complained, offered, begged]
+> Imagine: you are a commentator on the radio. The listeners see nothing. If you only say, "He has the ball, and he has the ball, and he has the ball," they switch off. You say: he **passes**, he **dribbles**, he **loses** it. *Said, said, said* is the same commentator.
+
+> Stop and think: a friend tells you: "Teacher said I am lazy." Who is lazy?
+Answer: In careful English: the friend **(I)**, who is speaking now. If it is meant that the teacher spoke about himself: *The teacher said that **he** was lazy.* Therefore the person is the most important of the three changes.
+[exercise]
+Q: "Can you carry this for me?" the old man said to the boy. Which report is best?
+a) The old man asked the boy to carry it for him.
+b) The old man asked the boy can he carry it.
+c) The old man said the boy to carry it.
+A: a
+Why: It is a request.
+
+Q: "It was me. I broke it," he said. Which verb tells it best?
+a) boasted
+b) admitted
+c) promised
+A: b
+Why: He says that he did something wrong.
+
+Q: How does one report "Good evening, everybody"?
+a) He said that good evening everybody.
+b) He asked whether the evening was good.
+c) He greeted everybody.
+A: c
+Why: One reports what the words do.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| ✗ He *said me* … | He **told me** … | person → tell |
+| ✗ asked where *is he* | asked where **he was** | statement order |
+| ✗ asked *that* I was ill | asked **if** I was ill | yes-no question |
+| ✗ said to *sit* down | **told** us **to** sit down | order |
+| ✗ suggested *to go* | suggested **going** | -ing |
+| ✗ She asked what I wanted*?* | … what I wanted**.** | no question any more |
+| ✗ He said that *I am* tired. (he is meant) | … **he was** tired | the person! |
+# Where you will meet it
+- **In the newspaper:** *The Minister announced that …, adding that …*
+- **In minutes of meetings:** *The treasurer reported that K45 000 had been spent.*
+- **At the police station and in court:** exact words or a fair report.
+- **When interpreting** between two languages: you do this live!
+- **In novels:** dialogue for what matters, report for the rest.
+# In short
+- Three changes: tense, person, time and place.
+- It stays: *he says*; always true; no further step.
+- Questions: question word or if; subject before verb; full stop.
+- Orders: told … (not) to. Choose verbs that say what the words do.
+- The way back: everything forward again, and the signs inside.
+- Tell a person, say something.
+
+Now listen to a short talk this evening, and report it to somebody in four sentences without using *said* more than once.
+[end exercise]
+Q: Complete: "I can't find my shoes." → He said that he ___ find his shoes.
+A: couldn't / could not
+Why: Can't steps back.
+
+Q: Complete with "said" or "told": Nobody ___ a word.
+A: said
+Why: No person follows.
+
+Q: Complete: "We have finished." → They said that they ___ finished.
+A: had
+Why: Have steps back to had.
+
+Q: Which report is right? "Why are you crying?"
+a) She asked him why was he crying.
+b) She asked him why he was crying.
+c) She asked him why he cried for.
+A: b
+Why: Subject before the verb.
+
+Q: Complete: "Don't run!" → He told us not ___ run.
+A: to
+Why: Not to + bare verb.
+
+Q: "I will come next week," she said. She said that she would come …
+a) next week
+b) last week
+c) the following week
+A: c
+Why: The report is made later.
+
+Q: The radio says that it ___ rain tonight.
+a) will
+b) would
+c) had
+A: a
+Why: The reporting verb is in the present.
+
+Q: "He asked me if I was ready." The exact question was:
+a) "Was I ready?"
+b) "Are you ready?"
+c) "You are ready."
+A: b
+Why: I becomes you; was goes forward to are.
+
+Q: Complete with one word: He apologised ___ breaking the cup.
+A: for
+Why: Apologise for + -ing.
+
+Q: Which verb fits? "I'll hit you if you do that again," he said. He … to hit me.
+a) offered
+b) threatened
+c) invited
+A: b
+Why: He announces something bad.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Ask: who, when, and what do the words do?
+
+Q: Complete: "I like your dress," Ada told me. → Ada told me that she ___ my dress.
+A: liked
+Why: One step back.
+
+Q: Complete: "We will win," they said. → They said that they ___ win.
+A: would
+Why: Will becomes would.
+
+Q: Complete with one word: "Did anybody call?" he asked. → He asked ___ anybody had called.
+A: if / whether
+Why: A yes-no question.
+
+Q: Complete: "I saw a hippo yesterday." → She said that she had seen a hippo the day ___.
+A: before
+Why: Yesterday becomes the day before.
+
+Q: Which report is right? "How much does it cost?"
+a) I asked how much does it cost.
+b) I asked how much did it cost.
+c) I asked how much it cost.
+A: c
+Why: No do, does, did in the report.
+
+Q: Which report is right? "You should see a doctor."
+a) She advised me to see a doctor.
+b) She refused to see a doctor.
+c) She advised to see me a doctor.
+A: a
+Why: Advise + person + to.
+
+Q: "I didn't take the money!" he said. Which verb fits?
+a) He admitted taking the money.
+b) He denied taking the money.
+c) He offered to take the money.
+A: b
+Why: Deny: say that it is not true.
+
+Q: The teacher said that the moon ___ round the earth. Which is best?
+a) will move
+b) had moved
+c) moves
+A: c
+Why: It is always true.
+
+Q: "Peter said that he was hungry." What did Peter say?
+a) "I am hungry."
+b) "He is hungry."
+c) "I had been hungry."
+A: a
+Why: He becomes I, was becomes am.
+
+Q: Which line has all signs right?
+a) "Come in" he said, "and sit down".
+b) "Come in," he said, "and sit down."
+c) "Come in, he said, and sit down."
+A: b
+Why: The marks hold only the spoken words, and comma and full stop stand inside.
+
+Q: Complete: "Could you help me?" she asked. → She asked me to help ___.
+A: her
+Why: Me was the speaker.
+
+Q: He said that I was late. Who was late?
+a) the one who is telling it now
+b) the one who spoke then
+c) nobody
+A: a
+Why: I is always the person who is speaking now.
+[/quiz]
+[assignment]
+Instructions: Write whole sentences with all signs. Total: 44 marks.
+
+Q: Put into reported speech: a) "I have sold my bicycle," said Yusuf. b) "Where did you find it?" the officer asked me. c) "Don't open the gate!" Father told us. d) "Are you coming tomorrow?" she asked him. e) "We must leave now," they said. f) "The sun gives us light," the teacher said. [12]
+A: Yusuf said that he had sold his bicycle. The officer asked me where I had found it. Father told us not to open the gate. She asked him if he was coming the next day. They said that they had to leave then, or at once. The teacher said that the sun gives us light (12, two each).
+
+Q: Put into direct speech with the right signs: a) She said that she was tired. b) He asked where the nearest clinic was. c) The teacher told us to open our books. d) They said that they had seen the thief the night before. [8]
+A: "I am tired," she said. "Where is the nearest clinic?" he asked. "Open your books!" the teacher told us. "We saw the thief last night," they said (8: one for the words, one for the signs).
+
+Q: Report with the verb in brackets, without "said": a) "I'll never lie again." (promise) b) "Let's share the bread." (suggest) c) "I am sorry that I shouted." (apologise) d) "No, I will not sign." (refuse) e) "Remember to lock the door, Ada." (remind) [5]
+A: He promised never to lie again. She suggested sharing the bread. He apologised for shouting. She refused to sign. He reminded Ada to lock the door (5, one each).
+
+Q: a) Explain why "He asked where was I going" is wrong. b) In which cases does the tense not step back? Give two with examples. c) What is the difference between "He claimed that he was ill" and "He admitted that he was ill"? [7]
+A: a) A reported question has the order of a statement: where I was going (2). b) After a verb in the present; for what is always true; with would, could (two with examples, 3). c) Claimed: the speaker doubts it (1); admitted: it is true, and he would rather have hidden it (1).
+
+Q: Write down a short conversation of 6 to 8 lines that you heard **at home, in the market or on the road**, as direct speech. Then report it in one paragraph with at least five different reporting verbs. [12]
+Paper: lines
+A: A believable talk with right signs and a new line for each speaker (4), a report in good order with right tenses and persons (4), five different fitting reporting verbs (3), names where he or she would be unclear (1).
+[/assignment]

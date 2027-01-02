@@ -1,0 +1,501 @@
+Title: The road signs of a text: punctuating a whole page
+Topic: Punctuation
+Summary: You know the single signs. Now we use them together, as a driver uses all the road signs on one journey. A whole letter without one sign lies before us, and at the end every capital, comma, colon and quotation mark is in its place, and we know why.
+Objectives:
+- Put in full stops and capitals where whole thoughts end
+- Use commas in six situations, and leave them out in three
+- Choose between full stop, semicolon, colon and dash
+- Write lists, letters, titles and dialogue with the right signs
+- Use apostrophes, hyphens and brackets without mistakes
+- Check a whole page in four walks
+===
+# Why this matters to you
+On a gate hung a board: **"NO SWIMMING ALLOWED"**. A boy read it like this: *"No. Swimming allowed!"* and jumped into the water. Three metres further on lay the crocodile because of which the board had been put up.
+
+On paper there is no voice, no hand, no frown. All that is left for you are some tiny marks: **. , ; : ? ! ' " " ( ) – -** They tell the reader: stop here, breathe here, now somebody is speaking, this is only a whisper.
+
+- **In life:** contracts, messages, prescriptions. *"Take two, hourly"* or *"Take two-hourly"*?
+- **In the exam:** one task is only about punctuation. And in the composition each missing full stop costs twice: once as a mistake, once because the examiner gets lost.
+- **For you:** it is the cheapest way to better marks. There are twelve signs, and not thousands.
+[picture: pun3-sign | One missing full stop, one crocodile. | A board No swimming allowed at a lake; a boy thinks No! Swimming allowed! and a crocodile looks out of the water]
+# Before we start
+## What is this topic about?
+> Imagine: a long road through the country, without a single sign. No *Stop*, no *Bend*, no *School*, no name of a village. You would get through somehow, but with fear, and twice you would have to turn back. So the reader drives through a text without signs. Every sign that you put up says: "I have thought of you."
+
+## What you need from before
+- A sentence has a subject and a verb and a whole thought.
+- Capital letters for names, days, months, languages.
+- Main clause and subordinate clause.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| punctuation | the signs in a text |
+| full stop | . at the end |
+| comma splice | the mistake of joining two sentences with a mere comma |
+| clause | subject + verb |
+| to punctuate | to put in the signs |
+# 1. First the big stops
+Before you think of commas, find the **ends**. Read aloud. Where does your voice fall and the thought close? There: **full stop**, then a **capital letter**.
+
+*the rain had stopped the children ran out their mother called them back* → *The rain had stopped. The children ran out. Their mother called them back.*
+
+**How do I find it without my voice?** Look for the subject and the verb. As soon as a **second** pair begins without a joining word, a new sentence begins: *the rain had stopped* | *the children ran out* | …
+
+**✗ The comma splice:** *The rain had stopped, the children ran out.* A comma is too weak to hold two sentences. Four ways to mend it:
+| With | Example |
+| full stop | The rain had stopped**. T**he children ran out. |
+| comma + and, but, so | The rain had stopped**, and** the children ran out. |
+| semicolon | The rain had stopped**;** the children ran out. |
+| subordinate clause | **When** the rain had stopped, the children ran out. |
+[picture: pun3-splice | A thread cannot hold two wagons. Four things can. | Two wagons joined by a thin thread marked with a comma that tears; below four strong couplings: full stop, and, semicolon, when]
+**? and !** replace the full stop; never both: ✗ *?.* A question mark only after a **real** question: *Where is he? I asked where he was**.*** And **one** exclamation mark is enough. Three are like somebody who shouts in your ear.
+
+**Capitals:** first word; *I*; names of people, places, days, months, languages, religions, God; important words in titles (*Things Fall Apart*). **Not:** seasons (*summer*), *mother* with *my* (*my mother*, but *Good morning, Mother*), school subjects (*biology*, but *English* because it is a language; in an official list they may be written with capitals).
+
+> Think of: couplings on a goods train. A thread between two heavy wagons tears on the first hill. This is the comma. An iron coupling (*and, because, ;*) holds. Or you let each wagon drive alone (full stop). All are good, only the thread is not.
+
+> Stop and think: where are the ends? *we reached the lake at noon it was hot nobody had brought water*
+Answer: *We reached the lake at noon**. I**t was hot**. N**obody had brought water**.*** Three pairs of subject and verb: we reached, it was, nobody had brought.
+[exercise]
+Q: Which sentence needs a question mark?
+a) She asked when the bus would leave
+b) When does the bus leave
+c) I know when the bus leaves
+A: b
+Why: The only real question.
+
+Q: Which is a comma splice?
+a) He fell, he broke his arm.
+b) He fell and broke his arm.
+c) When he fell, he broke his arm.
+A: a
+Why: Two sentences hang on one comma.
+
+Q: How many capital letters does "on monday we met mr phiri in zomba" need?
+A: 5
+Why: On, Monday, Mr, Phiri, Zomba.
+[/exercise]
+# 2. The comma: six times yes, three times no
+**Yes:**
+| | Where | Example |
+| 1 | in a list | beans, maize, and nuts |
+| 2 | after a subordinate clause or a long phrase in front | When he came**,** we ate. |
+| 3 | around extra news (two!) | Mrs. Banda**,** our neighbour**,** is ill. |
+| 4 | before *and, but, or, so* between two whole sentences | It was late**,** but we went on. |
+| 5 | with a name that one calls, and after *yes, no, well* | Come here**,** Joe. Yes**,** I can. |
+| 6 | between spoken words and *he said* | "I know**,**" he said. |
+
+**No:**
+- **never** between subject and verb: ✗ *The boys in the back row, are noisy.*
+- **not** before *that*: ✗ *He said, that he was ill.*
+- **not** with *who, which* when the clause says **which one**: *The man who sells fish is here.*
+[picture: pun3-six | Six jobs for one small hook. | Six small boxes: a list of three, a clause in front, two handles, a bridge with but, a call to Joe, a speech bubble]
+**The comma before *and* at the end of a list** may stand or be missing. But do it the same way throughout a text. It helps when things are mixed: *tea, bread and butter, and eggs*.
+
+**Look what one comma can do:**
+- *Let's eat, Grandmother!* – *Let's eat Grandmother!*
+- *The driver says the cyclist is drunk.* – *The driver, says the cyclist, is drunk.*
+
+> Imagine: the two commas around extra news are the two handles of a basket: *Mrs. Banda, **our neighbour**, is ill.* Take hold of both and lift it out: *Mrs. Banda is ill.* Still right. With only **one** handle the basket tips over: ✗ *Mrs. Banda, our neighbour is ill.* Suddenly Mrs. Banda is being spoken **to**!
+
+> Try it: put in the commas: *After the storm we looked for the goats the chickens and the dog.*
+Answer: *After the storm**,** we looked for the goats**,** the chickens**,** and the dog.* (After a short phrase in front and before *and* they may also be left out. Between goats and chickens: **must**.)
+[exercise]
+Q: Which sentence is right?
+a) The big dog next door, barked.
+b) The big dog, next door barked.
+c) The big dog next door barked.
+A: c
+Why: Nothing between subject and verb.
+
+Q: How many commas does this need? "My uncle who is a pilot lives in Lilongwe." (I have only one uncle.)
+A: 2
+Why: Extra news needs two handles.
+
+Q: Which sentence is right?
+a) If it rains, we shall stay.
+b) If it rains we, shall stay.
+c) If, it rains we shall stay.
+A: a
+Why: After the clause in front.
+[/exercise]
+# 3. Colon, semicolon, dash and brackets
+**Colon ( : ) = "namely", a door opens.** In front of it stands a **whole** sentence.
+- *We need three things**:** chalk, paper, and glue.* ✗ *We need: chalk, paper.*
+- *Only one thing was missing**:** water.*
+- Also: 10:30, *Dear Sir:* (American), a title with a subtitle.
+
+**Semicolon ( ; ) = nearly a full stop.** It joins two whole sentences that belong closely together.
+- *The sun was setting**;** nobody spoke.*
+- Before *however, therefore, otherwise*: *It was late**;** however**,** they went on.*
+- In lists with commas inside: *Ada from Dedza**,** a nurse**;** Joe from Salima**,** a fisherman**;** …*
+
+**Dash ( – ) = a pause before something surprising, or a loud insertion.** *He opened the box – it was empty.*
+
+**Brackets ( ) = a whisper.** One can leave it out: *The eland (the largest antelope) is shy.*
+
+**Three dots ( … ) = something is left out or unsaid.** *If I had known that …*
+[picture: punc2-three | A wall, a low fence, a thread. | Three pairs of houses: between the first a high wall with a full stop; between the second a low fence with a semicolon; between the third a thread with a comma]
+**How loud?** The same insertion three ways:
+- *My brother (who cannot swim) jumped in.* – whispered
+- *My brother, who cannot swim, jumped in.* – quite normal
+- *My brother – who cannot swim! – jumped in.* – with both hands in the air
+
+> Think of: neighbours. Between two houses there can be a high wall (**.**), a low fence over which one chats (**;**), or a wide open gate through which one sees the other house (**:**). Ask how close the two sentences are, and you know what to build.
+
+> Stop and think: *He had only one wish ___ to sleep.* Which sign, and why not a semicolon?
+Answer: A **colon**: behind it stands what has been promised. After a semicolon there would have to be a whole sentence, and *to sleep* is none.
+[exercise]
+Q: Which sentence is right?
+a) Bring: a pen, a ruler and paper.
+b) Bring the following: a pen, a ruler and paper.
+c) Bring the following a pen; a ruler; and paper.
+A: b
+Why: In front of the colon stands a whole sentence.
+
+Q: Which sign fits? "It was raining ___ however, nobody went home."
+a) ;
+b) ,
+c) :
+A: a
+Why: Two whole sentences; before however.
+
+Q: What do brackets do?
+a) They shout something important
+b) They join two sentences
+c) They hold extra news that one could leave out
+A: c
+Why: A whisper.
+[/exercise]
+# 4. Small marks: apostrophe, hyphen, and quotation marks
+**Apostrophe ( ' ) has two jobs, and never a third:**
+1. **Something is missing:** do not → don't; it is → it's; I have → I've.
+2. **It belongs to:** one: *the girl**'s** book*; several with s: *the girl**s'** books*; several without s: *the children**'s** books*.
+✗ **Never for the plural:** ✗ *tomato's for sale*. ✓ *tomatoes*.
+And *its, hers, yours, theirs* own without an apostrophe.
+
+[picture: punc-apostrophe | One owner: mark before the s. Many owners: after it. | Left one girl with two books and the girl's books; right three girls with books and the girls' books]
+**Hyphen ( - ) joins words:** *a ten-year-old boy, twenty-one, well-known, ex-president.* And at the end of a line it divides a word, between syllables: *gar-den*.
+
+**Quotation marks:** the exact words, and titles of short things (*the poem "Rain"*).
+Four shapes of dialogue:
+| 1 | "I am ready," he said. |
+| 2 | He said, "I am ready." |
+| 3 | "I am ready," he said, "but where is Ada?" |
+| 4 | "I am ready," he said. "Where is Ada?" |
+In 3 **one** sentence goes on: small *but*. In 4 a **new** sentence begins: full stop and capital.
+[picture: pun3-dialogue | The marks hold the mouth. Comma, full stop and question mark sit inside. | A speech bubble laid over a line; the quotation marks as two hands holding the words; the comma inside]
+**New speaker, new line.** The reader then sees who is speaking, even if *he said* is missing.
+
+> Real life: On thousands of boards stands *"PHONE'S REPAIRED"*, *"MANGO'S 50"*. The phones own nothing here, and nothing is missing. Each time you see such a board, ask the two questions: **Is something missing? Does something belong to it?** Twice no: away with the hook!
+
+> Try it: *the (girls) room*, where (a) one girl sleeps, (b) three girls sleep.
+Answer: (a) the **girl's** room; (b) the **girls'** room. First write the owner, then hang the hook **behind** the owner.
+[exercise]
+Q: Three women own a shop. Which is right?
+a) the womens' shop
+b) the women's shop
+c) the womans' shop
+A: b
+Why: The owners are women; the hook comes behind them.
+
+Q: Which one is right?
+a) "Where are you?" she asked.
+b) "Where are you"? she asked.
+c) "Where are you?" She asked.
+A: a
+Why: The question mark inside, she with a small letter.
+
+Q: Which board is right?
+a) Banana's for sale
+b) Bananas' for sale
+c) Bananas for sale
+A: c
+Why: Nothing is missing, and nothing belongs to them.
+[/exercise]
+# 5. Letters, titles, numbers
+**A formal letter** has fixed places for the signs:
+| Part | Example |
+| address, each line | P.O. Box 15, |
+| date | 2 January 2027 |
+| greeting | Dear Sir**,** |
+| heading | **APPLICATION FOR …** (no full stop) |
+| first line | starts with a capital: **I** am writing … |
+| ending | Yours faithfully**,** (small *f*!) |
+| name | Limbani Phiri |
+*Dear Sir* → *Yours **f**aithfully*. *Dear Mrs. Banda* → *Yours **s**incerely*.
+
+**Titles:** long works (books, newspapers) are underlined by hand or printed in italics; short ones (poems, songs, chapters) take quotation marks.
+
+**Numbers:** one to ten in words in a composition (*three goats*), larger ones in figures; at the beginning of a sentence always in words. Decimal **point**: 3.5 kg.
+
+**Short forms:** *e.g.* (for example), *i.e.* (that is), *etc.* (and so on), *Mr. / Mr*, *a.m., p.m.*
+[picture: pun3-letter | Each sign has its fixed seat. | A formal letter with circles round the comma after Dear Sir, the capital I, the small f in faithfully and the comma after it]
+**And on the phone?** To a friend you may write *cu 2morrow!!!* To the head teacher never. Whoever can do both, and knows when, is fully grown up in language.
+
+> Think of: laying a table for guests. The spoon always lies on the right. Nobody asks why each time. If it lies on the left, one can eat all the same, but everyone notices. So are the signs in a letter: small, and everyone notices.
+
+> Stop and think: what are the three mistakes in *Dear sir. i am writing … Yours Faithfully,*?
+Answer: *Dear **Sir,*** (capital, comma), ***I*** (capital), *Yours **f**aithfully* (small). Strictly that makes four.
+[exercise]
+Q: Which ending is written rightly?
+a) yours faithfully.
+b) Yours Faithfully,
+c) Yours faithfully,
+A: c
+Why: Only the first word has a capital, and a comma follows.
+
+Q: The letter begins "Dear Mrs. Banda,". How does it end?
+a) Yours sincerely,
+b) Yours faithfully,
+c) Goodbye for now!
+A: a
+Why: With a name: sincerely.
+
+Q: Which is the best beginning of a sentence?
+a) 12 pupils were absent.
+b) Twelve pupils were absent.
+c) twelve pupils were absent.
+A: b
+Why: At the beginning in words, and with a capital.
+[/exercise]
+# 6. A naked page, and four walks
+## Slowly, once more: dressing a letter
+Here it stands, without a single sign:
+
+*dear mercy thank you for your letter im sorry to hear that your mothers ill have you taken her to dr kalua hes the best doctor in dedza when i was sick last june he gave me three things tablets a mosquito net and good advice drink a lot he said and dont worry please write soon your friend ada*
+
+**First walk: the big stops.** I read aloud and draw a line where a thought ends: *dear mercy | thank you for your letter | im sorry to hear that your mothers ill | have you taken her to dr kalua | hes the best doctor in dedza | when i was sick last june he gave me three things tablets a mosquito net and good advice | drink a lot he said and dont worry | please write soon | your friend ada*. One of them is a question.
+
+**Second walk: capitals.** First words; *I*; *Mercy, Dr. Kalua, Dedza, June, Ada*.
+
+**Third walk: hooks and marks.** *I'm* (I am), *mother's* (mother is), *he's*, *don't*. Who is speaking? *drink a lot*, *and don't worry*: two halves of one sentence between marks.
+
+**Fourth walk: commas and colons.** After the greeting; after *When I was sick last June*; in the list; *three things* **:** opens a door.
+
+*Dear Mercy,*
+*Thank you for your letter. I'm sorry to hear that your mother's ill. Have you taken her to Dr. Kalua? He's the best doctor in Dedza. When I was sick last June, he gave me three things: tablets, a mosquito net, and good advice. "Drink a lot," he said, "and don't worry." Please write soon.*
+*Your friend,*
+*Ada*
+
+Read both once more, one after the other. The **words** are the same. But in the second, somebody is **speaking** to you.
+[picture: pun3-walks | Four walks over the same field. Each time you look for only one thing. | Four footpaths over one page: stops, capitals, hooks and marks, commas and colons]
+**Why four walks and not one?** Because the eye can look for only **one** thing at a time. Each walk takes a minute. Four minutes at the end of a composition: there is no better-paid work in the whole examination.
+
+> Imagine: a mother checks her child before school: first the shoes, then the buttons, then the hair, then the bag. Always in the same order, and nothing is forgotten. Do just so with your page.
+
+> Stop and think: in *your mothers ill*: could it not be the apostrophe of owning?
+Answer: No: *mother's ill* = mother **is** ill: something is missing. *Mother's illness* would be owning. The sentence decides.
+[exercise]
+Q: Which walk comes first?
+a) commas
+b) big stops
+c) hyphens
+A: b
+Why: Without ends nobody knows where the rest belongs.
+
+Q: "He gave me two things a net and a rope." What is missing after "things"?
+a) a colon
+b) a question mark
+c) an apostrophe
+A: a
+Why: A door opens: namely.
+
+Q: How many apostrophes does this need? "Ive lost Peters key and hes angry."
+A: 3
+Why: I've, Peter's, he's.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| ✗ It was late, we left. | It was late**, so** we left. | comma too weak |
+| ✗ He said**,** that he … | He said that he … | no comma before *that* |
+| ✗ *Tomatoe's* | tomatoes | no plural with a hook |
+| ✗ The dog lost *it's* bone. | **its** | "it is bone"? |
+| ✗ We need: salt. | We need salt. / We need one thing: salt. | whole sentence before it |
+| ✗ "Hello". she said. | "Hello**,**" she said. | comma, and inside |
+| ✗ Help!!!!! | Help! | one is enough |
+# Where you will meet it
+- **On boards and labels:** collect mistakes for a week; you will laugh.
+- **In Mathematics and Physics:** 1.5 is not 1,5 and not 15.
+- **In contracts:** a comma can decide about money.
+- **On computers:** one missing sign, and a program stands still.
+- **When reading aloud** in church or class: the signs are your notes.
+# In short
+- First the ends, then the capitals, then hooks and marks, then commas.
+- Comma: list, clause in front, two handles, before but, a call, speech. Never between subject and verb.
+- Colon opens a door; semicolon is a low fence; dash surprises; brackets whisper.
+- Apostrophe: missing or belonging, never plural.
+- New speaker, new line; signs inside the marks.
+
+Now write a message of five sentences without any sign, and let a friend dress it. Then compare. Where did they understand you wrongly?
+[end exercise]
+Q: Which one is right?
+a) My sisters name is Ada.
+b) My sister's name is Ada.
+c) My sisters' name is Ada. (one sister)
+A: b
+Why: One owner.
+
+Q: Which one is right?
+a) Yes I know her.
+b) Yes I, know her.
+c) Yes, I know her.
+A: c
+Why: Comma after yes.
+
+Q: How many commas must this have? "She sells tomatoes onions beans and okra."
+a) at least 2
+b) none
+c) 5
+A: a
+Why: After tomatoes and onions; before and it is free.
+
+Q: Which one is right?
+a) The goats are out; shut the gate.
+b) The goats are out, shut the gate.
+c) The goats are out shut the gate.
+A: a
+Why: Two sentences joined by a semicolon.
+
+Q: Which word needs a capital letter? "we learn biology, history, english and music."
+a) only English and the first word
+b) all subjects
+c) none
+A: a
+Why: English is a language.
+
+Q: Which one is right?
+a) He asked where I lived?
+b) He asked, where I lived.
+c) He asked where I lived.
+A: c
+Why: A report, no question.
+
+Q: "The old bridge which had been built in 1950 fell." (there is one bridge) How many commas are needed?
+A: 2
+Why: Extra news with two handles.
+
+Q: Which one is right?
+a) a three legged-stool
+b) a three-legged stool
+c) a three, legged stool
+A: b
+Why: Three and legged hold hands.
+
+Q: Which one is right?
+a) "Stop"! he shouted.
+b) "Stop! he shouted."
+c) "Stop!" he shouted.
+A: c
+Why: The sign belongs to the spoken word.
+
+Q: Which sign says "nearly a full stop, but we belong together"?
+a) the colon
+b) the semicolon
+c) the hyphen
+A: b
+Why: The low fence.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Say each sentence aloud in your head.
+
+Q: Which sentence about a market is right?
+a) Traders, from Salima sell fish.
+b) Traders from Salima, sell fish.
+c) Traders from Salima sell fish.
+A: c
+Why: No comma between subject and verb.
+
+Q: Two doctors share an office. It is …
+a) the doctor's office
+b) the doctors' office
+c) the doctors office
+A: b
+Why: The hook behind the owners: doctors.
+
+Q: Which sentence has a real question mark missing?
+a) He wonders who came
+b) Tell me who came
+c) Who came
+A: c
+Why: Only this one asks directly.
+
+Q: Which sign belongs in the gap? "There is only one answer ___ patience."
+a) :
+b) ;
+c) ,
+A: a
+Why: Namely: patience.
+
+Q: How many capital letters does "in july i visited lake malawi" need?
+A: 5
+Why: In, July, I, Lake, Malawi.
+
+Q: Which sentence speaks to Ada?
+a) Ada is coming.
+b) Ada, come here.
+c) Ada comes here.
+A: b
+Why: The comma after the name that one calls.
+
+Q: Which line is right?
+a) "I can swim," she said, "but not far."
+b) "I can swim," she said. "but not far."
+c) "I can swim" she said "But not far."
+A: a
+Why: One sentence goes on, so a small letter.
+
+Q: How do you mend "He was hungry, he ate nothing"?
+a) He was hungry he ate nothing.
+b) He, was hungry, he ate nothing.
+c) He was hungry, but he ate nothing.
+A: c
+Why: Comma and but together are strong enough.
+
+Q: Which sentence is right about the cat?
+a) Its hurt it's paw.
+b) It's hurt its paw.
+c) It's hurt it's paw.
+A: b
+Why: It has hurt the paw that belongs to it.
+
+Q: A letter begins "Dear Sir,". Which ending belongs to it?
+a) Yours faithfully,
+b) Yours sincerely,
+c) With love,
+A: a
+Why: No name: faithfully.
+
+Q: How many apostrophes are needed? "The boys shoes are wet and they wont dry." (several boys)
+A: 2
+Why: boys' and won't.
+
+Q: What does a dash do in "She opened the door – nobody was there"?
+a) It joins two words
+b) It makes a pause before the surprise
+c) It shows that letters are missing
+A: b
+Why: The reader holds their breath.
+[/quiz]
+[assignment]
+Instructions: Write the texts out neatly. Total: 43 marks.
+
+Q: Put in all signs and capital letters: "last saturday my friend joe and i went to mangochi what a hot day it was when we arrived we saw three things a boat a broken net and a very old man where are you going he asked were looking for work we said" [14]
+A: Last Saturday my friend Joe and I went to Mangochi. What a hot day it was! When we arrived, we saw three things: a boat, a broken net, and a very old man. "Where are you going?" he asked. "We're looking for work," we said. (14: capitals 4, ends 3, commas and colon 3, quotation marks with the signs inside 3, apostrophe 1).
+
+Q: Mend each sentence: a) The bus was full, we walked. b) My mothers sister is a nurse. c) The pupils in our class, are quiet. d) We need: a hoe and a rake. e) "Who is there"? she asked. f) He said, that he was ill. [6]
+A: a) full, so we walked (or a full stop, or a semicolon). b) mother's sister. c) No comma. d) We need a hoe and a rake. e) "Who is there?" she asked. f) No comma before that (6, one each).
+
+Q: Explain the difference in meaning: a) "Let's eat, Peter." "Let's eat Peter." b) "My son, who is a doctor, is here." "My son who is a doctor is here." c) "the boy's goats", "the boys' goats". [6]
+A: a) We speak to Peter; Peter would be the food (2). b) Only one son; several, this one is the doctor (2). c) One boy; several boys (2).
+
+Q: Write one sentence of your own for each sign: colon, semicolon, dash, brackets, hyphen. [5]
+A: Five sentences in which the sign is used rightly: a whole sentence before the colon; two whole sentences around the semicolon; a surprise after the dash; extra news in brackets; a joined adjective (5).
+
+Q: Write a formal letter of about 90 words to the chief or the head teacher about something that should be repaired **in your village or at your school**. Use a colon with a list, one pair of commas around extra news, and one sentence with a clause in front. Then make the four walks, and write at the bottom what you found in each. [12]
+Paper: lines
+A: Right form of the letter with its signs (3), a real and clear matter (3), the three signs asked for (3), ends and capitals right throughout (2), honest notes on the four walks (1).
+[/assignment]
