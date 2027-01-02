@@ -1,0 +1,428 @@
+Title: One hill, one valley: graphs of cubic functions
+Topic: Graphs of Cubic Functions
+Summary: The curve of a cubic climbs, turns, dives, turns again and climbs on for ever. We make the table without mistakes, draw the curve smoothly, read off roots and turning points, and solve hard equations just by laying a ruler across.
+Objectives:
+- Make a table of values for a cubic function
+- Draw the curve smoothly with a sensible scale
+- Know the shape from the sign of x^3
+- Read off roots, the cut with the y-axis and turning points
+- Solve equations with the curve and a straight line
+- Sketch a cubic from its factors
+===
+# Why this matters to you
+Do you remember the carton that was folded from a sheet by cutting squares from the corners? Cut small squares, and it becomes flat: little fits in. Cut large ones, and it becomes a narrow tower: again little. Somewhere in between lies the **best** carton. But where?
+
+Draw the volume as a curve, and you **see** it at once: the curve climbs to a hilltop, and then falls. Straight below the top you read off: about 3 cm.
+
+- **In life:** the best carton, the best price, the time at which a fever is highest.
+- **In the exam:** "Complete the table. Draw the graph. Use your graph to solve …": often 10 marks at a stroke. And each step gives marks by itself.
+- **For your eyes:** equations that no factorising can open give way before a pencil and a ruler.
+[picture: cubg-carton | The top of the hill shows the best carton. | A graph of the volume against x with its highest point at about 2.9, with three small cartons: flat, best, narrow tower]
+# Before we start
+## What is this topic about?
+> Imagine: a path through the hills. You come up out of a deep valley on the left, go over a hilltop, down into a hollow, and then up again, higher and higher. From far you can already tell three things: where the path crosses the level of the lake, where it is highest, and where lowest. A cubic graph is this path, and the x-axis is the lake.
+
+## What you need from before
+- (−2)^3 = −8 and (−2)^2 = +4: signs!
+- Coordinates, tables and smooth curves (graphs of quadratics).
+- Factorising a cubic.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| cubic function | the highest power is x^3 |
+| root | where the curve cuts the x-axis (y = 0) |
+| y-intercept | where it cuts the y-axis (x = 0) |
+| turning point | hilltop or bottom of a hollow |
+| maximum, minimum | highest, lowest point nearby |
+| scale | how much 1 cm stands for |
+| to sketch | the right shape and important points, without a table |
+# 1. The shape
+**The mother of all: y = x^3.**
+| x | −2 | −1 | 0 | 1 | 2 |
+| y | −8 | −1 | 0 | 1 | 8 |
+From deep down on the left to high up on the right, with a short rest at 0.
+[picture: cubg-shapes | Plus: from bottom left to top right. Minus: the other way round. | Three small graphs: y = x^3, a cubic with hill and valley, and one with -x^3 falling]
+**The sign of x^3 decides about the ends:**
+- **+x^3:** comes from **below** on the left, goes **up** on the right.
+- **−x^3:** comes from **above** on the left, goes **down** on the right.
+
+**Turning points:** two (a hill and a hollow) or none. Never three.
+**Roots:** one, two or three. At least **one** always: the curve must get from below to above, and so it has to cross the axis somewhere.
+
+**Cut with the y-axis:** put x = 0. Only the last number is left: y = x^3 + 4x − 7 cuts at **−7**.
+
+> Think of: an S that has been pulled at both ends. With many cubics you see the S clearly, with others it has been pulled so hard that only a small bend is left.
+
+> Stop and think: why do quadratics not always have a root, but cubics always?
+Answer: The bowl x^2 + 3 hangs in the air, both ends up. With a cubic one end is **below** and the other **above**; in between it must cross the axis.
+[exercise]
+Q: y = x^3 − 5x + 2 cuts the y-axis at which y?
+A: 2
+Why: x = 0.
+
+Q: y = −x^3 + 4x. Where does the curve go for large x?
+a) up
+b) it stays level
+c) down
+A: c
+Why: Minus before the cube.
+
+Q: How many turning points can a cubic have at most?
+A: 2
+Why: One hill, one hollow.
+[/exercise]
+# 2. The table: column by column
+**y = x^3 − 4x** for x from −3 to 3. One row for each part, and then add up:
+| x | −3 | −2 | −1 | 0 | 1 | 2 | 3 |
+| x^3 | −27 | −8 | −1 | 0 | 1 | 8 | 27 |
+| −4x | 12 | 8 | 4 | 0 | −4 | −8 | −12 |
+| **y** | **−15** | **0** | **3** | **0** | **−3** | **0** | **15** |
+[picture: cubg-table | First each part, then add down. | The table for y = x^3 - 4x with the column x = -3 marked: -27 + 12 = -15]
+**Why not all at once in the calculator?** You may. But the signs at negative x are the most frequent mistake, and in a table with rows you see it at once.
+
+**Calculator:** put negative numbers into **brackets**: (−3)^3. Without brackets −3^2 gives −9 instead of 9!
+
+**Does it look sensible?** The y-values should run smoothly: −15, 0, 3, 0, −3, 0, 15. If one number jumps (… 3, 0, **30**, 0 …), calculate this one again.
+
+> Example: y = x^3 − 3x^2 + 2, x = −1: (−1) − 3(1) + 2 = **−2**. Not −1 + 3 + 2! (−1)^2 is +1, times −3 is −3.
+
+> Imagine: a row of children in order of size. If among them one is suddenly twice as tall as the neighbours, you look twice. So it is with the table.
+
+> Try it: y = x^3 − 3x. Find y for x = −2, −1, 0, 1, 2.
+Answer: **−2, 2, 0, −2, 2**.
+
+[picture: cubg-jump | One cross jumps out of the row: calculate it again. | Six crosses lie on a smooth curve, one lies far above it with a question mark]
+[exercise]
+Q: y = x^3 − 4x + 1. What is y for x = −2?
+A: 1
+Why: −8 + 8 + 1.
+
+Q: y = x^3 + 2x^2 − 5. What is y for x = −3?
+A: -14
+Why: −27 + 18 − 5.
+
+Q: y = 2x^3 − x^2. What is y for x = −1?
+A: -3
+Why: −2 − 1.
+[/exercise]
+# 3. Drawing it
+**Scale:** look at the smallest and the largest value. y from −15 to 15: 1 cm for 5 units. x from −3 to 3: 2 cm for 1 unit. The two axes may have different scales.
+**Five steps:**
+1. Axes with arrows, x and y, and numbers at equal distances.
+2. Each point as a small **cross**.
+3. Turn the sheet so that your hand lies **inside** the bend.
+4. Draw **one** smooth line through all crosses, in one go, lightly; then go over it.
+5. No corners, no ruler, no thick double line. At the turning points round, not pointed.
+[picture: cubg-curve | Through all crosses, in one sweep. | The curve y = x^3 - 4x on a grid with crosses at the table points, smooth, with hilltop and hollow]
+**Between the points:** the hilltop need not lie exactly at a table point! For y = x^3 − 4x the table says 3 at x = −1. But at x = −1.2: −1.728 + 4.8 = **3.07**: a little higher. So let the curve rise a little over the cross, and ask for one more value if you are not sure.
+
+> Careful: joining points with a ruler costs most of the marks for the curve. Between 1 and 2 the curve does not go straight on, but bends.
+
+> Think of: a child on a slide. Nowhere a corner, everywhere a soft change from up to down. If your curve would hurt the child, rub it out.
+
+> Stop and think: your curve hits all crosses but one, which lies clearly beside it. What do you do?
+Answer: Not bend the curve, but **calculate this value again**. It is nearly always a sign mistake.
+
+**Before you begin to draw, three questions:** Is the **scale** written on both axes? Do the numbers on the axis stand at **equal** distances? Is zero really at the crossing? Then lay the sheet so that you can move your arm freely. First let the pencil "fly" over the crosses once or twice without touching the paper. Your arm learns the curve, and then you draw it for real.
+[exercise]
+Q: The y-values go from −18 to 20, and there are 20 cm of space. What is a good scale?
+a) 1 cm for 2 units
+b) 1 cm for 1 unit
+c) 1 cm for 20 units
+A: a
+Why: 38 units need 19 cm.
+
+Q: How does one join the crosses of a cubic?
+a) with a ruler
+b) with a smooth curve
+c) not at all
+A: b
+Why: It bends between the points too.
+
+Q: y = x^3 − 4x. What is y at x = 1.2? Give two decimal places.
+A: -3.07
+Why: 1.728 − 4.8.
+[/exercise]
+# 4. Reading it
+For y = x^3 − 4x:
+- **Roots** (curve cuts the x-axis): x = −2, 0, 2. These are the solutions of x^3 − 4x = 0. ✓ x(x − 2)(x + 2)
+- **Maximum:** about (−1.2, 3.1). **Minimum:** about (1.2, −3.1).
+- **y for x = 2.5:** from 2.5 up to the curve, across to the axis: about 5.6.
+- **For which x is y positive?** Where the curve lies **above** the axis: −2 < x < 0 and x > 2.
+- **Where does it climb?** x < −1.2 and x > 1.2.
+[picture: cubg-read | Roots on the lake, hilltop, hollow. | The curve y = x^3 - 4x with green roots at -2, 0, 2, a red maximum and a blue minimum]
+**Show how you read:** dashed lines from the axis to the curve. They are worth marks.
+
+**How exact?** In a drawing ±0.1 is good. Nobody expects −1.1547.
+
+> Real life: A nurse draws the temperature of a sick child every four hours. From single numbers one sees little. In the curve one sees: the top was at midnight, since then it has been falling. The medicine works. Maximum, falling, root: a doctor reads curves as you read letters.
+
+> Try it: the curve of y = x^3 − 9x. Find the roots without drawing.
+Answer: x(x^2 − 9) = x(x − 3)(x + 3): **−3, 0, 3**.
+
+**From the curve to the factors.** If you read the roots −2, 0 and 2, you can write down the function: y = (x + 2)(x − 0)(x − 2) = x(x^2 − 4) = x^3 − 4x ✓. So a graph is also a way of factorising: what you cannot find by trying, you read off, and then test by putting it in.
+[exercise]
+Q: Where the curve cuts the x-axis, what is y?
+A: 0
+Why: The axis is the line y = 0.
+
+Q: y = x^3 − 4x. For which x is y negative?
+a) x > 2
+b) −2 < x < 0
+c) 0 < x < 2
+A: c
+Why: There the curve lies below the axis (and for x < −2).
+
+Q: What is a maximum?
+a) the highest point nearby
+b) where the curve cuts the y-axis
+c) the last point of the table
+A: a
+Why: The hilltop.
+[/exercise]
+# 5. Solving equations with a ruler
+You have drawn **y = x^3 − 4x**. Now solve **x^3 − 4x = 2**.
+On the left stands y. So you ask: where is y = 2? Draw the level line **y = 2**. It cuts the curve three times: x ≈ **−1.7, −0.5, 2.2**.
+[picture: cubg-line | Lay the line across, and go down from each crossing. | The curve y = x^3 - 4x with the level line y = 2 and three dashed lines down to -1.7, -0.5 and 2.2]
+**If the equation looks different: make the curve appear!**
+> Example: Solve x^3 − 5x + 1 = 0 with the same curve y = x^3 − 4x.
+1. I want x^3 − 4x on the left. So: x^3 − 4x **− x + 1** = 0
+2. Everything else to the right: x^3 − 4x = **x − 1**
+3. Draw the line **y = x − 1**, and read off the crossings: x ≈ −2.3, 0.2, 2.1.
+
+**The recipe:** *given curve* = *what is left over*. What is left over is the line.
+
+> Example: The curve y = x^3 is drawn. Solve x^3 − 5x + 1 = 0. x^3 = **5x − 1**. So the line y = 5x − 1.
+
+**How many solutions?** As many as there are crossings. For x^3 − 4x = 10 the line lies above the hilltop: only **one**.
+
+> Imagine: the curve is a mountain path, the line a tightly stretched rope. Where rope and path meet, both are at the same height, so both sides of the equation are equal. That is all that "solving" means.
+
+> Stop and think: between which y-values does a level line cut y = x^3 − 4x three times?
+Answer: Between the hollow and the hilltop: between about **−3.1 and 3.1**.
+[exercise]
+Q: y = x^3 − 2x is drawn. Which line solves x^3 − 2x − 3 = 0?
+a) y = −3
+b) y = 3
+c) y = 3x
+A: b
+Why: x³ − 2x = 3.
+
+Q: y = x^3 − 2x is drawn. Which line solves x^3 − 3x + 1 = 0?
+a) y = x − 1
+b) y = 1 − x
+c) y = 3x − 1
+A: a
+Why: x³ − 2x = x − 1.
+
+Q: A level line lies above the hilltop of a curve with +x^3. How many solutions are there?
+A: 1
+Why: Only on the far right.
+[/exercise]
+# 6. Sketching from factors, and the whole question
+**y = (x − 1)(x + 2)(x − 4).** Without a table!
+1. **Roots:** what makes a bracket 0? **1, −2, 4**.
+2. **y-axis:** x = 0: (−1)(2)(−4) = **8**.
+3. **Ends:** x × x × x = +x^3: from below left to above right.
+4. Join smoothly: through −2 up, over 8, down through 1, hollow, up through 4.
+
+**A bracket twice:** y = (x − 1)^2(x + 3): at 1 the curve only **touches** the axis and turns round. Two roots.
+[picture: cubg-sketch | Roots, height at 0, ends: the sketch stands. | A sketch of y = (x - 1)(x + 2)(x - 4) with the roots -2, 1, 4 and the cut at 8; beside it one that touches the axis at 1]
+## Slowly, once more: the exam question
+**(a) Complete the table for y = x^3 − 3x^2 + 2, x from −1 to 3. (b) Draw the graph. (c) Use it to solve x^3 − 3x^2 + 2 = 0. (d) Solve x^3 − 3x^2 + x + 1 = 0 with a line.**
+
+(a) I go through it quietly, x by x.
+x = −1: −1 − 3 + 2 = **−2**. x = 0: **2**. x = 1: 1 − 3 + 2 = **0**. x = 2: 8 − 12 + 2 = **−2**. x = 3: 27 − 27 + 2 = **2**.
+
+| x | −1 | 0 | 1 | 2 | 3 |
+| y | −2 | 2 | 0 | −2 | 2 |
+
+Smooth? Up, down, down, up. Fits an S.
+
+(b) Smallest −2, largest 2: 2 cm for 1 unit on both axes. Crosses, sheet turned, one sweep. Hilltop at (0, 2), hollow at (2, −2).
+
+(c) "= 0": where does it cut the x-axis? At **1** exactly, and by reading at about **−0.7** and **2.7**.
+
+(d) Now careful. Given is the curve x^3 − 3x^2 + 2. The equation: x^3 − 3x^2 + x + 1 = 0. What must I change on the left, so that my curve stands there? It has +x + 1, I need +2. So: x^3 − 3x^2 **+ 2** = **−x + 1**. (Check: bring −x + 1 back: x^3 − 3x^2 + 2 + x − 1 = x^3 − 3x^2 + x + 1 ✓)
+
+The line y = 1 − x: through (0, 1) and (1, 0). Ruler. Crossings: x ≈ **−0.4, 1, 2.4**.
+
+Four parts, and in none of them anything impossible. The table takes patience, the curve a loose hand, the line one quiet rearrangement.
+
+> Think of: join-the-dots pictures in children's books. Only the dots, and you already guess: an elephant! With a cubic three roots, one height and two ends are enough, and you see the whole animal.
+
+> Stop and think: a sketch cuts the axis at −1, 2 and 5 and comes from **above** on the left. What could its equation be?
+Answer: y = **−**(x + 1)(x − 2)(x − 5). The minus turns it over.
+[exercise]
+Q: Where does y = (x − 3)(x + 1)(x + 5) cut the y-axis?
+A: -15
+Why: −3 × 1 × 5.
+
+Q: How many different roots has y = (x − 2)^2(x + 1)?
+A: 2
+Why: It touches at 2 and cuts at −1.
+
+Q: y = x^3 − 3x^2 + 2. What is the y-value of its hollow?
+A: -2
+Why: At x = 2.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| (−3)^3 = 27 | **−27** | three minuses |
+| −3^2 typed for (−3)^2 | brackets | otherwise −9 |
+| ruler between the points | smooth curve | it bends |
+| pointed hilltop | round | nobody slides over a corner |
+| bending the curve to a wrong cross | calculate again | sign mistake |
+| roots of (x − 1)(x + 2) are −1 and 2 | **1 and −2** | what makes 0 |
+| solving x³ − 4x = 2 at y = 0 | at **y = 2** | the right side is the line |
+# Where you will meet it
+- **With boxes and tins:** the best measure lies on the hilltop.
+- **In medicine:** fever curves, the amount of medicine in the blood.
+- **In the design of roads and letters:** soft bends are cubics.
+- **In later mathematics:** calculus finds hilltop and hollow exactly.
+# In short
+- +x³: from below left to above right. −x³: the other way.
+- Table row by row; brackets round negatives.
+- Crosses, turn the sheet, one sweep.
+- Roots at y = 0, hilltop, hollow.
+- Equation: curve = the rest; the rest is the line.
+- Sketch: roots, cut at x = 0, ends.
+
+Now draw y = x^3 − 3x on a piece of grid paper, cover the equation, and let somebody find the roots and the turning points. Then ask how many solutions x^3 − 3x = 1 has.
+[end exercise]
+Q: y = x^3 − 6x + 4. What is y for x = −3?
+A: -5
+Why: −27 + 18 + 4.
+
+Q: And for x = 2?
+A: 0
+Why: 8 − 12 + 4: a root!
+
+Q: Where does y = x^3 − 16x cut the positive x-axis?
+A: 4
+Why: x(x − 4)(x + 4).
+
+Q: What is the shape of y = −x^3 + 2?
+a) from above left to below right
+b) a bowl
+c) from below left to above right
+A: a
+Why: Minus before the cube.
+
+Q: How many roots must every cubic have at least?
+A: 1
+Why: It goes from below to above.
+
+Q: y = x^3 − 3x. What is y at its hilltop (x = −1)?
+A: 2
+Why: −1 + 3.
+
+Q: How many solutions has x^3 − 3x = 5?
+A: 1
+Why: 5 lies above the hilltop 2.
+
+Q: y = x^3 is drawn. Which line solves x^3 + 2x − 4 = 0?
+a) y = 2x − 4
+b) y = 4 − 2x
+c) y = 4
+A: b
+Why: x³ = 4 − 2x.
+
+Q: Where does y = (x + 2)(x − 3)(x − 5) cut the y-axis?
+A: 30
+Why: 2 × (−3) × (−5).
+
+Q: A curve touches the x-axis at 4 and cuts it at −1. Which equation fits?
+a) y = (x − 4)(x + 1)
+b) y = (x + 4)^2(x − 1)
+c) y = (x − 4)^2(x + 1)
+A: c
+Why: Touching: the bracket twice.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Put negative numbers into brackets.
+
+Q: y = x^3 − x^2 − 4x. What is y for x = −2?
+A: -4
+Why: −8 − 4 + 8.
+
+Q: y = 5 − x^3. What is y for x = −2?
+A: 13
+Why: 5 + 8.
+
+Q: y = 2x^3 − 7x + 3 cuts the y-axis at which y?
+A: 3
+Why: x = 0.
+
+Q: y = x(x − 5)(x + 3). What is the negative root?
+A: -3
+Why: x + 3 = 0.
+
+Q: Which end of y = −2x^3 + x is high?
+a) the right one
+b) the left one
+c) both
+A: b
+Why: For negative x, −2x³ is positive.
+
+Q: The table gives y = −6, 4, 2, 24, 0 for x = −2 to 2. What should one do?
+a) bend the curve up to 24
+b) leave out the whole graph
+c) calculate the value at x = 1 again
+A: c
+Why: One number jumps out of the row.
+
+Q: y = x^3 − 7x + 6 is zero at 1, 2 and …
+A: -3
+Why: 1 × 2 × (−3) = −6 and (x − 1)(x − 2)(x + 3).
+
+Q: The curve y = x^3 − 5x is drawn. Which line solves x^3 − 5x + 2 = 0?
+a) y = 2
+b) y = −2
+c) y = 2x
+A: b
+Why: x³ − 5x = −2.
+
+Q: The same curve, for x^3 − 6x = 1. Which line?
+a) y = x + 1
+b) y = 1
+c) y = 6x + 1
+A: a
+Why: x³ − 5x = x + 1.
+
+Q: A cubic has its hilltop at y = 8 and its hollow at y = −1. How many solutions has f(x) = 3?
+A: 3
+Why: 3 lies between hollow and hilltop.
+
+Q: And f(x) = 8?
+A: 2
+Why: The line touches the hilltop and cuts once more.
+
+Q: x is cut from the corners of a card, V = x(12 − 2x)^2. For which x is nothing left of the card?
+A: 6
+Why: 12 − 2x = 0.
+[/quiz]
+[assignment]
+Instructions: Use grid paper, a sharp pencil and a sensible scale. Total: 46 marks.
+
+Q: y = x^3 − 2x^2 − 5x + 6. a) Make a table for x from −3 to 4. b) Draw the graph. c) Read off the roots, and write y as a product. d) Estimate the turning points. [14]
+Paper: grid
+A: a) −24, 0, 8, 6, 0, −4, 0, 18 (4). b) Axes with a scale (1), crosses (2), smooth curve (2). c) −2, 1, 3 (2), (x + 2)(x − 1)(x − 3) (1). d) About (−0.8, 8.2) and (2.1, −4.1) (2).
+
+Q: Use your graph of y = x^3 − 2x^2 − 5x + 6 to solve a) x^3 − 2x^2 − 5x + 6 = 4, b) x^3 − 2x^2 − 6x + 4 = 0. [8]
+A: a) Line y = 4 (1), x about −1.7, 0.4 and 3.3 (3). b) Curve = x + 2 (2), line y = x + 2 drawn; x = −2, and about 0.6 and 3.4 (2).
+
+Q: Sketch without a table: a) y = (x + 3)(x − 1)(x − 2), b) y = −x(x − 4)^2. Mark every cut with the axes. [8]
+Paper: grid
+A: a) Roots −3, 1, 2 (1), y-axis at 6 (1), from below left to above right (1), smooth (1). b) Cuts at 0 (1), touches at 4 (1), from above left to below right (1), smooth (1).
+
+Q: y = x^3 + ax + b passes through (0, 4) and (2, 0). a) Find a and b. b) Find all roots. c) What is special at one of them? [7]
+A: a) b = 4 (1), 8 + 2a + 4 = 0 (1), a = −6 (1). b) (x − 2)(x^2 + 2x − 2) (1), x = −1 ± √3, so 0.73 and −2.73 (2), besides 2. c) They are three different roots; only x = 2 is a whole number (1).
+
+Q: Take a sheet of paper **at home**, 24 cm by 18 cm (or measure your own). a) Write the volume of the open carton for a cut of x cm. b) Make a table for x = 1 to 6. c) Draw the graph, and read off the best x. d) Build this carton. What could it be used for? [9]
+Paper: grid
+A: a) x(24 − 2x)(18 − 2x) (2). b) 352, 560, 648, 640, 560, 432 (3). c) Smooth curve with its hilltop at about 3.4 cm, about 655 cm³ (3). d) Built, with a use (1).
+[/assignment]

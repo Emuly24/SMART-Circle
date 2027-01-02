@@ -1,0 +1,405 @@
+Title: How likely is it? Probability
+Topic: Probability
+Summary: Will it rain? Will the seed grow? Nobody can look into the future, but one can measure how likely something is, with a number from 0 to 1. We begin with one die and go step by step to tables, tree diagrams and "without replacement", the favourite of every examiner.
+Objectives:
+- Give a probability as a number from 0 to 1
+- Count outcomes in a list, a table or a Venn diagram
+- Find the probability that something does not happen
+- Add probabilities of events that exclude each other
+- Multiply probabilities along a tree diagram
+- Tell "with" and "without replacement" apart
+===
+# Why this matters to you
+In the market somebody stands with three bottle tops. "Under one of them lies a bean! K500 to play, and if you guess right, you get K1,000!" Many play. It sounds good: one pays 500, and gets 1,000.
+
+But let us think quietly. Out of **three** games you win about **one**. Three games cost K1,500, and bring K1,000. So with every three games you lose K500, and the person with the bottle tops feeds a family on that. This is no bad luck. It was decided before the first game, with **numbers**.
+
+- **In life:** seeds on the packet ("85% germination"), the weather report, insurance, betting shops, medicine.
+- **In the exam:** "two pens are taken from a bag without replacement …": 5 sure marks with a tree diagram.
+- **For your protection:** whoever can calculate chances is much harder to cheat.
+[picture: prob-tops | One bean, three tops: you win once in three. | A person at a table with three bottle tops; below, three games cost 1500 and bring 1000]
+# Before we start
+## What is this topic about?
+> Imagine: a line from 0 to 1. At 0 stands "impossible": tomorrow the lake will be dry. At 1 stands "certain": after Monday comes Tuesday. Everything else in the world sits somewhere in between. Probability is nothing but the place on this line.
+
+## What you need from before
+- Cancelling fractions, adding and multiplying them: frac{2}{5} × frac{1}{4} = frac{2}{20} = frac{1}{10}.
+- Fraction, decimal and per cent: frac{1}{4} = 0.25 = 25%.
+- Venn diagrams: ∩ means "both", ∪ means "at least one of them".
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| experiment | something whose end one does not know: throwing a die |
+| outcome | one possible end: a 4 |
+| sample space S | **all** possible outcomes together |
+| event | the outcomes that interest me: "an even number" |
+| fair | every outcome has the same chance |
+| mutually exclusive | cannot happen together |
+| independent | the one does not influence the other |
+| with replacement | put back before taking again |
+# 1. Counting: wanted over all
+If all outcomes are equally likely:
+= P(event) = frac{number of wanted outcomes}{number of all outcomes}
+> Example: A fair die. P(a 4) = **frac{1}{6}**. P(even) = {2, 4, 6} = frac{3}{6} = **frac{1}{2}**. P(more than 4) = {5, 6} = frac{2}{6} = **frac{1}{3}**.
+
+> Example: A bag holds 5 red and 3 blue pens. P(red) = **frac{5}{8}**. (Not frac{5}{3}! Below stand **all**.)
+[picture: prob-line | From impossible to certain. | A line from 0 to 1 with impossible, a red pen out of eight, a coin, and certain marked]
+**The line:** 0 <= P <= 1. A probability of 1.3 or −0.2 does not exist. If you get such a thing, look for the mistake.
+
+**Not:** something happens, or it does not. Together this is certain:
+= P(not A) = 1 − P(A)
+> Example: P(rain) = 0.35. P(no rain) = 1 − 0.35 = **0.65**.
+
+**What does frac{1}{6} really mean?** Not "in each six throws exactly one 4". But: if you throw very often, about a sixth of all throws are fours. From 600 throws about 100. From six throws it may be none, or three.
+
+> Think of: a large pot of beans, mixed brown and white. Close your eyes and take one out. If a quarter of the beans are white, your chance for white is a quarter. The hand does not choose. The pot decides.
+
+> Stop and think: a coin has fallen on heads five times in a row. What is the chance for heads in the sixth throw?
+Answer: **frac{1}{2}**, as always. The coin has no memory. Betting shops earn their money with those who believe "now it must be tails!"
+
+**Three ways to get a probability:**
+1. **By counting,** if all outcomes are equally likely: dice, cards, pens in a bag.
+2. **By trying out** (*relative frequency*): out of 200 seeds 170 grew: 170 ÷ 200 = 0.85. The more you try, the more you can trust it.
+3. **By experience and judgement:** the weather, a football match.
+[exercise]
+Q: A die is thrown. What is P(a number less than 3)? As a fraction like 1/2: ___
+A: 1/3
+Why: {1, 2}: 2 of 6.
+
+Q: A box holds 7 green and 13 yellow sweets. What is P(green), as a decimal?
+A: 0.35
+Why: 7 of 20.
+
+Q: The chance that a bus is late is 0.2. What is the chance that it is not late?
+A: 0.8
+Why: 1 − 0.2.
+[/exercise]
+# 2. Listing everything: tables and lists
+With two things: do not guess, but **write down all outcomes**.
+**Two coins:** HH, HT, TH, TT: four outcomes. P(two heads) = frac{1}{4}. P(one of each) = frac{2}{4} = frac{1}{2}. (HT and TH are two different ends!)
+
+**Two dice:** 6 × 6 = **36** outcomes. A table helps:
+[picture: prob-dice | 36 boxes. Four of them make a 9. | A 6 by 6 table of the sums of two dice, with the four nines coloured]
+- Total 9: 3+6, 4+5, 5+4, 6+3: frac{4}{36} = **frac{1}{9}**
+- Total 7: six boxes, the whole slanting line: frac{6}{36} = **frac{1}{6}**: the most likely total
+- Total 12: only 6+6: **frac{1}{36}**
+
+**A Venn diagram** counts too. In a class of 40, 22 play football (F), 15 netball (N), 7 both.
+1. Both: 7. Only F: 15. Only N: 8. Neither: 40 − 30 = 10.
+2. P(both) = P(F ∩ N) = frac{7}{40}
+3. P(at least one) = P(F ∪ N) = frac{30}{40} = frac{3}{4}
+4. In general: **P(A ∪ B) = P(A) + P(B) − P(A ∩ B)**: 22 + 15 − 7 = 30 ✓. Those who do both were counted twice, so once less.
+[picture: prob-venn | Write the middle first. | A Venn diagram with 15, 7 and 8 and 10 outside]
+> Imagine: you call out: "All who play football, to the left! All who play netball, to the right!" Seven children run to and fro: they belong to both. If you count left and right, you have counted these seven two times.
+
+> Try it: two dice. What is the probability of a double (1+1, 2+2, …)?
+Answer: Six doubles out of 36: **frac{1}{6}**.
+[exercise]
+Q: How many outcomes are there when a coin and a die are thrown together?
+A: 12
+Why: 2 × 6.
+
+Q: Two dice are thrown. What is P(total 4)? As a fraction like 1/2: ___
+A: 1/12
+Why: 1+3, 2+2, 3+1: 3 of 36.
+
+Q: P(A) = 0.5, P(B) = 0.4, P(A ∩ B) = 0.2. What is P(A ∪ B)?
+A: 0.7
+Why: 0.5 + 0.4 − 0.2.
+[/exercise]
+# 3. "Or" and "and"
+**OR → add,** if the two cannot happen together (*mutually exclusive*).
+> Example: A bag: 4 red, 3 blue, 5 green. P(red **or** blue) = frac{4}{12} + frac{3}{12} = frac{7}{12}.
+
+**AND → multiply,** if the one does not influence the other (*independent*).
+> Example: A seed grows with the probability 0.8. P(two seeds **both** grow) = 0.8 × 0.8 = **0.64**.
+[picture: prob-orand | Or: more ways, more chance. And: both must come true, less chance. | Left two doors beside each other into a house, plus; right two doors one behind the other, times]
+**Why times?** From 100 farmers the first seed grows with 80. And of these 80 the second grows with 80%: 64. So 0.8 *of* 0.8. "Of" means times.
+
+**Check with your feeling:** with *or* it becomes **more** likely (the number grows). With *and* **less** likely (the number shrinks).
+
+**"At least one"**: the clever way round:
+= P(at least one) = 1 − P(none)
+> Example: The two seeds again. None grows: 0.2 × 0.2 = 0.04. At least one: 1 − 0.04 = **0.96**. This is why one puts two seeds into each hole!
+
+> Careful: three seeds: 1 − 0.2^3 = 0.992. Not 0.8 × 3 = 2.4! A chance above 1 does not exist.
+
+> Real life: The clinic tests blood twice. If one test misses an illness with the probability 0.05, then both miss it with only 0.05 × 0.05 = 0.0025, so once in 400 cases. This is why nurses test a second time, and do not do so to annoy you.
+
+> Stop and think: P(Alice passes) = 0.9, P(Aaron passes) = 0.8. What is the probability that both pass? And that at least one passes?
+Answer: Both: 0.9 × 0.8 = **0.72**. None: 0.1 × 0.2 = 0.02. At least one: **0.98**.
+[exercise]
+Q: P(A) = 0.3 and P(B) = 0.45, and they exclude each other. What is P(A or B)?
+A: 0.75
+Why: Add.
+
+Q: Two independent events have the probabilities 0.5 and 0.6. What is the chance of both?
+A: 0.3
+Why: Multiply.
+
+Q: The chance to hit is 0.7. What is the chance to hit at least once in two shots?
+A: 0.91
+Why: 1 − 0.3 × 0.3.
+[/exercise]
+# 4. The tree diagram
+If something happens **one after the other**, draw a tree.
+**With replacement:** a bag holds 3 blue and 5 red pens. One is taken, looked at, **put back**, then a second one.
+[picture: prob-tree-with | Put back: the second branches are like the first. | A tree: blue 3/8, red 5/8; each again blue 3/8 and red 5/8; products at the ends 9/64, 15/64, 15/64, 25/64]
+**Three rules for the tree:**
+1. On each fork: the branches together make **1**.
+2. **Along** the branches: multiply.
+3. The ends that you want: **add**.
+> Example: Both of the same colour? BB or RR: frac{9}{64} + frac{25}{64} = frac{34}{64} = **frac{17}{32}**.
+
+> Example: First blue, then red: frac{3}{8} × frac{5}{8} = **frac{15}{64}**. One of each, no matter in which order: BR + RB = frac{30}{64} = **frac{15}{32}**.
+
+**Check:** all ends together: 9 + 15 + 15 + 25 = 64, so frac{64}{64} = 1 ✓. This takes ten seconds and finds nearly every mistake.
+
+> Think of: 64 children walking along a forked path. At the first fork 24 go left, 40 right. At the next the 24 divide into 9 and 15, and the 40 into 15 and 25. At the ends you only have to count heads. The tree is this path.
+
+> Stop and think: P(win) = 0.6 in each of two games. Draw the tree in your head. What is the chance to win exactly one?
+Answer: Win-lose 0.6 × 0.4 = 0.24, lose-win 0.4 × 0.6 = 0.24. Together **0.48**.
+[exercise]
+Q: What does one do along the branches of a tree?
+a) add
+b) multiply
+c) subtract
+A: b
+Why: First this and then that.
+
+Q: One branch of a fork has 0.35. What does the other one have?
+A: 0.65
+Why: Together 1.
+
+Q: A bag holds 2 white and 3 black balls. One is taken, put back, and another taken. What is P(both white), as a decimal?
+A: 0.16
+Why: 0.4 × 0.4.
+[/exercise]
+# 5. Without replacement: the bag gets emptier
+Same bag, 3 blue and 5 red pens. But now the first is **not** put back. Then the second time there are only **7** pens, and one of the colour that was taken is missing!
+[picture: prob-tree-without | Not put back: 7 below, and one fewer above. | A tree: blue 3/8 then blue 2/7 and red 5/7; red 5/8 then blue 3/7 and red 4/7]
+> Example: P(both blue) = frac{3}{8} × frac{2}{7} = frac{6}{56} = **frac{3}{28}**.
+
+> Example: P(both red) = frac{5}{8} × frac{4}{7} = frac{20}{56} = **frac{5}{14}**.
+
+> Example: P(different colours) = frac{3}{8} × frac{5}{7} + frac{5}{8} × frac{3}{7} = frac{15}{56} + frac{15}{56} = frac{30}{56} = **frac{15}{28}**.
+
+Check: 6 + 20 + 30 = 56 ✓
+
+**Words that mean "without replacement":** *two are taken together*, *two pupils are chosen*, *she eats the first one*. Nobody can be chosen twice, and an eaten sweet does not come back.
+
+> Careful: do not cancel too early. With the same number below (56) you can add up at once. Cancel at the very end.
+
+> Imagine: a plate with 8 mandazi, 3 of them with sugar. You take one with sugar, and eat it. Now your brother reaches for the plate. Is his chance for one with sugar still 3 out of 8? He can see it: 2 out of 7.
+
+> Try it: in a class there are 12 girls and 8 boys. Two are chosen for a meeting. What is the chance that both are girls?
+Answer: frac{12}{20} × frac{11}{19} = frac{132}{380} = **frac{33}{95}** ≈ 0.35.
+[exercise]
+Q: A box holds 4 good and 2 bad bulbs. Two are taken without putting back. What is P(both good)? As a fraction like 1/2: ___
+A: 2/5
+Why: 4/6 × 3/5 = 12/30.
+
+Q: What stands below the second fraction if 9 balls were in the bag and one is not put back?
+A: 8
+Why: One fewer in all.
+
+Q: Which words mean "without replacement"?
+a) One card is drawn and returned
+b) A die is thrown twice
+c) Two players are chosen from a team
+A: c
+Why: Nobody can be chosen twice.
+[/exercise]
+# 6. Long questions, and honest games
+**Plan:** 1. What happens first, what then? 2. Put back or not? 3. Draw the tree, label every branch. 4. Mark the ends that are asked. 5. Multiply along, add up below each other. 6. Do all ends make 1?
+
+**Three steps:** P(three girls in a family of three children) = 0.5^3 = 0.125.
+
+**Different second branches:** it may also depend on what came before.
+[picture: prob-rain | The second branch depends on the first. | A tree: rain 0.3, then late 0.6; no rain 0.7, then late 0.1; the ends 0.18 and 0.07 marked]
+> Example: It rains with 0.3. If it rains, Mercy is late with 0.6; if not, with 0.1. P(late) = 0.3 × 0.6 + 0.7 × 0.1 = 0.18 + 0.07 = **0.25**.
+## Slowly, once more: an exam question
+**A bag contains 6 ripe and 4 unripe mangoes. Three are taken one after the other without replacement. Find the probability that at least one is unripe.**
+
+I take a deep breath. *Three times* and *at least one*. A tree with three stages has eight ends. Long! Is there a shorter way?
+
+"At least one unripe" means: one, or two, or all three. The **opposite** is a single thing: **none** unripe. So all three ripe. This I can do.
+
+First mango ripe: 6 of 10: frac{6}{10}.
+
+It is out. Left are 9 mangoes, 5 of them ripe. Second ripe: frac{5}{9}.
+
+Left are 8, 4 of them ripe. Third ripe: frac{4}{8}.
+
+All three, so *and*, so multiply: frac{6}{10} × frac{5}{9} × frac{4}{8} = frac{120}{720} = frac{1}{6}.
+
+And now the step which many forget: I do not want this one, but the **opposite**: 1 − frac{1}{6} = **frac{5}{6}**.
+
+Is that believable? Nearly half the mangoes are unripe, and I take three. It would be odd if *none* of them were unripe. So frac{5}{6} looks good.
+
+What did I learn? In "at least one" always smile, and go round the back.
+
+**An honest game?** At the bottle tops: in the long run you get back per game frac{1}{3} × 1,000 = K333. You pay 500. An honest game would have to pay out K1,500. Ask about each lottery and each bet: *How much comes back on average?* It is always less than you pay. Otherwise the betting shop would have to close.
+
+> Think of: somebody who wants to sell you a bridge with a smile. Probability is the friend who quietly pulls your sleeve and says: "Count first!"
+
+> Stop and think: why is P(at least one) nearly always easier by way of "none"?
+Answer: Because "at least one" has many ways, and "none" only **one** single path through the tree.
+[exercise]
+Q: A bag holds 5 red and 5 green beads. Two are taken without replacement. What is P(at least one red)? As a fraction like 1/2: ___
+A: 7/9
+Why: None red: 5/10 × 4/9 = 2/9.
+
+Q: A machine works on a day with 0.9. What is the chance that it works three days running?
+A: 0.729
+Why: 0.9 × 0.9 × 0.9.
+
+Q: A bet costs K200. With probability 0.1 one gets K1,500. How much comes back on average, in kwacha?
+A: 150
+Why: 0.1 × 1,500: K50 less than one pays.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| P(red) = 5/3 | 5/**8** | all below |
+| one of each with two coins: 1/3 | **1/2** | HT and TH |
+| second time still 3/8 without replacement | 2/7 or 3/7 | the bag is emptier |
+| adding along the branches | multiply | "and" |
+| at least one = exactly one | one, two, … | 1 − none |
+| after five heads tails "must" come | 1/2 | no memory |
+# Where you will meet it
+- **On the field:** how many seeds into a hole?
+- **In Biology:** genetics: three quarters tall, one quarter short.
+- **In the clinic:** how sure is a test?
+- **In the insurance office:** many pay a little, so that the few with bad luck get help.
+- **At the betting shop:** why it always wins.
+# In short
+- P = wanted ÷ all; from 0 to 1.
+- P(not A) = 1 − P(A).
+- Or (excluding each other): add. Both possible together: take off the middle.
+- And: multiply.
+- Tree: 1 at each fork, × along, + at the ends.
+- Without replacement: one fewer below, perhaps above too.
+- At least one = 1 − none.
+
+Now put 3 beans and 5 grains of maize into a cup. Draw two without looking, 30 times, and note how often both were beans. Compare with frac{3}{28} together with somebody.
+[end exercise]
+Q: A letter is chosen from the word MALAWI. What is P(A)? As a fraction like 1/2: ___
+A: 1/3
+Why: 2 of 6 letters.
+
+Q: P(the team wins) = 0.45 and P(draw) = 0.25. What is P(the team loses)?
+A: 0.3
+Why: All together 1.
+
+Q: Which number can be a probability?
+a) 1.2
+b) −0.5
+c) 0.03
+A: c
+Why: Between 0 and 1.
+
+Q: Two dice are thrown. What is P(total 11)? As a fraction like 1/2: ___
+A: 1/18
+Why: 5+6 and 6+5: 2 of 36.
+
+Q: In a class of 30, 18 like maths, 12 like biology and 5 like both. How many like neither?
+A: 5
+Why: 18 + 12 − 5 = 25.
+
+Q: A seed grows with the probability 0.9. What is the chance that two seeds both grow?
+A: 0.81
+Why: 0.9 × 0.9.
+
+Q: And that none of the two grows?
+A: 0.01
+Why: 0.1 × 0.1.
+
+Q: A bag holds 3 white and 7 black stones. Two are taken without replacement. What is P(both white)? As a fraction like 1/2: ___
+A: 1/15
+Why: 3/10 × 2/9 = 6/90.
+
+Q: With the same bag, what is P(one of each colour)? As a fraction like 1/2: ___
+A: 7/15
+Why: 2 × 21/90 = 42/90.
+
+Q: A coin is thrown three times. What is P(at least one head), as a decimal?
+A: 0.875
+Why: 1 − 0.125.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Write fractions like 3/8, in their lowest terms.
+
+Q: A die is thrown. What is P(a prime number)? As a fraction like 1/2: ___
+A: 1/2
+Why: 2, 3 and 5.
+
+Q: P(snake in the grass) = 0.04. What is P(no snake)?
+A: 0.96
+Why: 1 − 0.04.
+
+Q: How many outcomes are there when three coins are thrown?
+A: 8
+Why: 2 × 2 × 2.
+
+Q: Two dice are thrown. What is P(total 10 or more)? As a fraction like 1/2: ___
+A: 1/6
+Why: 3 + 2 + 1 = 6 of 36.
+
+Q: P(A) = 0.6, P(B) = 0.3 and P(A ∪ B) = 0.8. What is P(A ∩ B)?
+A: 0.1
+Why: 0.6 + 0.3 − 0.8.
+
+Q: Which two events exclude each other when one die is thrown?
+a) even; more than 3
+b) a 2; an odd number
+c) a 5; an odd number
+A: b
+Why: 2 is not odd.
+
+Q: The lamp burns with 0.95, the battery is full with 0.8. What is the chance that both are true?
+A: 0.76
+Why: Independent: multiply.
+
+Q: 4 of 10 tickets win. Two are bought. What is the probability that both win? As a fraction like 1/2: ___
+A: 2/15
+Why: 4/10 × 3/9 = 12/90.
+
+Q: And that at least one of them wins? As a fraction like 1/2: ___
+A: 2/3
+Why: 1 − 6/10 × 5/9 = 1 − 1/3.
+
+Q: A goat has twins with 0.3. In how many of 200 births does one expect twins?
+A: 60
+Why: 0.3 × 200.
+
+Q: On a tree the ends have the values 0.12, 0.28, 0.18 and one more. What is the last one?
+A: 0.42
+Why: All ends make 1.
+
+Q: A bag holds 6 red and 4 blue pegs. A peg is drawn and returned, then another. What is the chance that they have different colours? As a fraction like 1/2: ___
+A: 12/25
+Why: 2 × 0.6 × 0.4 = 0.48.
+[/quiz]
+[assignment]
+Instructions: Draw a table or a tree where it helps. Total: 44 marks.
+
+Q: Two fair dice are thrown, and the **difference** of the numbers is noted. a) Draw a 6 × 6 table of the differences. b) Find P(difference 0), P(difference 1) and P(difference more than 3). c) Which difference is the most likely? [9]
+A: a) Complete table (3). b) 6/36 = 1/6 (1), 10/36 = 5/18 (2), 4 + 2 = 6 of 36 = 1/6 (2). c) Difference 1 (1).
+
+Q: A bag contains 7 white and 5 black buttons. Two are taken at random without replacement. a) Draw the tree with all probabilities. b) Find the probability that both are white, and that they have different colours. [9]
+Paper: blank
+A: a) First branches 7/12 and 5/12 (1), second ones 6/11, 5/11, 7/11, 4/11 (3). b) 7/12 × 6/11 = 42/132 = 7/22 (2). 35/132 + 35/132 = 70/132 = 35/66 (3).
+
+Q: In a village 60% of the households have a phone, 45% a radio, and 30% both. A household is chosen at random. a) Draw a Venn diagram. b) Find the probability of: a phone or a radio, neither, only a radio. [8]
+Paper: blank
+A: a) 30 only phone, 30 both, 15 only radio, 25 neither (4). b) 0.60 + 0.45 − 0.30 = 0.75 (2), neither 0.25 (1), only radio 0.15 (1).
+
+Q: Maize seeds germinate with the probability 0.7. a) A farmer puts two seeds in each hole. What is the probability that at least one plant comes up? b) How many seeds per hole are needed for at least 97%? c) What speaks against putting in ten? [9]
+A: a) 1 − 0.3^2 (1) = 0.91 (2). b) Three: 1 − 0.027 (1) = 0.973 (1), so three seeds (1). c) Seed costs money (1), the plants compete for water, light and food (1), thinning makes work (1).
+
+Q: Put 4 beans and 6 stones (or other small things **from your home**) into a cup. a) Calculate the probability that two drawn without replacement are both beans. b) Do it 30 times and make a tally. c) Compare the two numbers, and explain the difference. d) What would you expect with 3,000 draws? [9]
+A: a) 4/10 × 3/9 = 2/15, about 0.13 (2). b) A tally of 30 draws (2), with the relative frequency (1). c) Few draws vary by chance (2). d) Very close to 0.13, about 400 times (2).
+[/assignment]

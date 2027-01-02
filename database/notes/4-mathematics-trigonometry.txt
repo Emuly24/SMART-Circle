@@ -1,0 +1,424 @@
+Title: Every triangle has a key: sine rule, cosine rule and more
+Topic: Advanced Trigonometry
+Summary: Up to now sin, cos and tan only worked with a right angle. Now we open every triangle: with the sine rule, the cosine rule and the area formula. We also go beyond 90 degrees, and measure hills, distances on the lake and slanting lines inside a box.
+Objectives:
+- Find sin, cos and tan of angles beyond 90°
+- Use the sine rule to find sides and angles
+- Use the cosine rule to find sides and angles
+- Find the area of a triangle from two sides and the angle between them
+- Solve problems with bearings and heights
+- Find the angle between lines in a solid
+===
+# Why this matters to you
+Across the river stands a tall mast. You would like to know how far away it is. But there is no bridge, and the crocodiles do not like visitors.
+
+You walk 100 m along your bank. At the beginning you point at the mast and measure the angle to the bank: 62°. At the end again: 74°. That is all. Without having got one foot wet you can now **calculate** how far it is to the mast: 138 m.
+
+In the triangle on the ground there is no right angle. So with "opposite over hypotenuse" you get no further. But there are two rules that open **every** triangle.
+
+- **In life:** surveyors, builders, sailors, and those who measure land; your phone finds its place by triangles to satellites.
+- **In the exam:** distance and bearing of a cyclist, the height of a hill, the angle inside a cube: 5 to 10 marks.
+[picture: trga-river | One side and two angles are enough. | A river from above with a mast on the far bank; on the near bank a base line of 100 m with the angles 62 and 74 degrees]
+# Before we start
+## What is this topic about?
+> Imagine: every triangle is a padlock. Right-angled ones open with SOH CAH TOA. For all others there are only **two** keys. And by looking at what is given, you know at once which one fits. Most of this topic is: choosing the right key. Turning it, the calculator does.
+
+## What you need from before
+- SOH CAH TOA, and the inverse key sin^{−1} on the calculator.
+- Side *a* lies **opposite** angle A, *b* opposite B, *c* opposite C.
+- Bearings: from north, clockwise, three figures.
+- Calculator in degrees (DEG). Test: sin 30 must give 0.5.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| sine rule | side ÷ sine of its angle is the same everywhere |
+| cosine rule | Pythagoras with a correction |
+| included angle | the angle **between** the two sides |
+| obtuse | between 90° and 180° |
+| quadrant | one of the four quarters of the full turn |
+| ambiguous | two answers are possible |
+| angle of elevation | how far you must lift your eyes from level |
+# 1. Beyond 90 degrees
+Take a circle with radius 1. A pointer turns from the right, anticlockwise. At each angle: **cos** is how far to the *right*, **sin** how far *up* the tip is. Past 90° the tip is on the left: cos becomes **negative**.
+[picture: trga-circle | Right is cos, up is sin. | A unit circle with a pointer at 150 degrees; the tip 0.5 up and 0.87 to the left]
+| Quarter | angles | positive is |
+| 1st | 0° to 90° | **A**ll |
+| 2nd | 90° to 180° | **S**in |
+| 3rd | 180° to 270° | **T**an |
+| 4th | 270° to 360° | **C**os |
+**To remember:** **A**dd **S**ugar **T**o **C**offee.
+
+**Going back to a small angle:** how far is it to the nearest horizontal line (180° or 360°)?
+- sin 150° = + sin 30° = **0.5**
+- cos 120° = − cos 60° = **−0.5**
+- tan 225° = + tan 45° = **1**
+For triangles two of these are enough: **sin(180° − A) = sin A** and **cos(180° − A) = −cos A**.
+
+**One equation, two answers:** sin x = 0.5 gives x = 30°, but 150° as well. The calculator names only the first one!
+
+**And always true:** sin^2 x + cos^2 x = 1. This is Pythagoras in the circle with radius 1. So if sin x = 0.6 and x is acute, then cos^2 x = 1 − 0.36 = 0.64, and cos x = 0.8.
+
+> Think of: a swing. At the front it is as high above the ground as at the back (the same sin), but once before you and once behind you (cos plus or minus).
+
+> Stop and think: why is cos of an obtuse angle negative, but sin not?
+Answer: The tip of the pointer is then on the **left** (cos < 0) but still **above** (sin > 0).
+[exercise]
+Q: sin 40° = 0.643. What is sin 140°?
+A: 0.643
+Why: 180 − 140 = 40, and sin is positive in the second quarter.
+
+Q: cos 60° = 0.5. What is cos 120°?
+A: -0.5
+Why: In the second quarter cos is negative.
+
+Q: sin x = 0.5 and x is obtuse. What is x, in degrees?
+A: 150
+Why: 180 − 30.
+[/exercise]
+# 2. The sine rule
+= frac{a}{sin A} = frac{b}{sin B} = frac{c}{sin C}
+In words: the longer side always lies opposite the larger angle, and the sine rule says exactly by how much.
+
+**It fits if you know a pair:** a side **and** the angle opposite. Then one more thing is enough.
+[picture: trga-sine | A side and its opposite angle: a pair. Then the sine rule. | A triangle with side a and angle A in red, side b and angle B in blue]
+> Example: a = 8 cm, A = 30°, B = 45°. Find b.
+1. frac{b}{sin 45°} = frac{8}{sin 30°}
+2. b = 8 × 0.7071 ÷ 0.5
+3. b = **11.3 cm** (longer than 8, as 45° > 30° ✓)
+
+**For an angle, turn it over:** frac{sin B}{b} = frac{sin A}{a}.
+> Example: a = 10, A = 70°, b = 6. Find B.
+1. sin B = 6 × sin 70° ÷ 10 = 6 × 0.9397 ÷ 10 = 0.5638
+2. B = **34.3°**
+
+**Where does it come from?** Drop the height h from C. In the left part h = b × sin A, in the right part h = a × sin B. So b sin A = a sin B. Divide by both sines, and there is the rule.
+
+**The mast.** Angles 62° and 74° at the ends of 100 m. The third angle: 180 − 62 − 74 = 44°, opposite the 100 m: a pair! The way from the first point (opposite 74°): 100 × sin 74° ÷ sin 44° = 96.13 ÷ 0.6947 = **138 m**.
+
+> Careful: for an angle there may be **two** answers, as sin is the same for 40° and 140°. Ask: is 180° − B possible as well? It is, if it still fits into 180° together with A **and** b is longer than a.
+
+> Imagine: a family at table. Each child (side) gets porridge in exact proportion to its appetite (the sine of its angle). If you know what **one** child eats and how hungry it is, you know the portions of all.
+
+> Try it: A = 50°, B = 60°, c = 12 cm. Find a.
+Answer: C = 70°. a = 12 × sin 50° ÷ sin 70° = 12 × 0.766 ÷ 0.9397 = **9.78 cm**.
+[exercise]
+Q: a = 6 cm, A = 30°, B = 90°. How long is b, in cm?
+A: 12 cm
+Why: 6 × 1 ÷ 0.5.
+
+Q: A = 30°, a = 5 cm, b = 8 cm. What is sin B?
+A: 0.8
+Why: 8 × 0.5 ÷ 5.
+
+Q: What must be given for the sine rule?
+a) three sides
+b) a side with its opposite angle, and one more thing
+c) two sides and the angle between them
+A: b
+Why: Without a pair it does not start.
+[/exercise]
+# 3. The cosine rule
+No pair? Then the second key:
+= a^2 = b^2 + c^2 − 2bc cos A
+Look closely: **b^2 + c^2** is Pythagoras. The rest is the correction, as A is not 90°. And if A = 90°, cos A is 0, and plain Pythagoras remains!
+[picture: trga-cosine | Two sides and the angle between them, or all three sides: the cosine rule. | Left a triangle with sides 5 and 8 and 60 degrees between them; right a triangle with the sides 5, 7, 8]
+**a) Two sides and the angle between them → the third side.**
+> Example: 5 cm and 8 cm with 60° between them.
+1. a^2 = 25 + 64 − 2 × 5 × 8 × cos 60°
+2. = 89 − 80 × 0.5 = 89 − 40 = 49
+3. a = **7 cm**
+
+**b) Three sides → an angle.** Turned round:
+= cos A = frac{b^2 + c^2 − a^2}{2bc}
+> Example: sides 5, 7 and 8. Find the angle opposite 7.
+1. cos A = (25 + 64 − 49) ÷ (2 × 5 × 8) = 40 ÷ 80 = 0.5
+2. A = **60°**
+
+If a negative number comes out, the angle is obtuse: cos A = −0.2 gives A = 101.5°. Here no doubt is possible, as cos knows the difference.
+
+> Careful: 89 − 80 × 0.5 is **not** 9 × 0.5. Multiply first, then subtract! This is the most common mistake in the whole topic.
+
+> Think of: two sticks joined by a hinge. If you open them wider, the distance between the ends gets larger. At 90° Pythagoras says how large. Less than 90°: something comes off. More than 90°: something is added (minus times a negative number). The last term of the rule is this hinge.
+
+> Stop and think: two sides 6 and 7, and 120° between them. How long is the third one?
+Answer: 36 + 49 − 2 × 6 × 7 × (−0.5) = 85 + 42 = 127. √127 = **11.3**. More than with 90° (9.2) ✓
+[exercise]
+Q: Two sides are 3 cm and 8 cm with 60° between them. How long is the third side, in cm?
+A: 7 cm
+Why: 9 + 64 − 24 = 49.
+
+Q: The sides are 7, 8 and 13. What is the cosine of the angle opposite 13?
+A: -0.5
+Why: (49 + 64 − 169) ÷ 112.
+
+Q: What is this angle, in degrees?
+A: 120
+Why: cos 120° = −0.5.
+[/exercise]
+# 4. Area without a height, and which key?
+= area = ½ × a × b × sin C
+Two sides and the angle **between** them. (The height is b × sin C: you have known this formula since Form 1, only in another coat.)
+> Example: 6 cm and 10 cm with 30° between them: ½ × 6 × 10 × 0.5 = **15 cm²**.
+
+[picture: trga-keys | What is given decides which key to take. | A tree of questions: right angle? yes, SOH CAH TOA; no: a pair? yes, sine rule; no, cosine rule]
+**The questions, always in this order:**
+1. Is there a right angle? → SOH CAH TOA, Pythagoras.
+2. Is there a **pair** (side and opposite angle)? → **sine rule**.
+3. No pair? → **cosine rule** (two sides with the angle between, or three sides).
+| given | key |
+| two angles and a side | sine rule |
+| two sides and an angle **not** between them | sine rule (perhaps two answers) |
+| two sides and the angle **between** them | cosine rule |
+| three sides | cosine rule |
+
+> Real life: The chief wants to know how large Mrs. Banda's three-cornered field is. Nobody can measure a height in the middle of the maize. But one can walk along two sides, 80 m and 120 m, and measure the angle at the corner: 75°. ½ × 80 × 120 × sin 75° = 4,636 m², nearly half a hectare. Without stepping on a single plant.
+
+> Try it: which key? a) Sides 9 and 11, angle between them 40°. b) A = 35°, B = 80°, a = 7. c) Sides 4, 5, 6.
+Answer: a) **cosine** rule, b) **sine** rule (a and A are a pair), c) **cosine** rule.
+[exercise]
+Q: Two sides are 8 cm and 5 cm with 30° between them. What is the area, in cm²?
+A: 10
+Why: ½ × 8 × 5 × 0.5.
+
+Q: Given are all three sides of a triangle, without a right angle. Which rule?
+a) the sine rule
+b) SOH CAH TOA
+c) the cosine rule
+A: c
+Why: There is no pair of side and angle.
+
+Q: A triangle has an area of 24 cm² and two sides of 8 cm and 12 cm. What is the sine of the angle between them?
+A: 0.5
+Why: ½ × 8 × 12 = 48.
+[/exercise]
+# 5. Journeys and hills
+**Bearings.** At each point draw a small north arrow. They are all parallel; so you find the angle **inside** the triangle.
+> Example: A cyclist rides 10 km due west from P to Q and then 6 km on a bearing of 030° to R. How far is R from P, and on which bearing from P?
+1. Draw. At Q: north arrow up, the way back to P goes to the east (090°). The way to R: 030°.
+2. Angle PQR = 90 − 30 = **60°**
+3. Two sides and the angle between: cosine rule. PR^2 = 100 + 36 − 2 × 10 × 6 × 0.5 = 76, PR = **8.7 km**
+4. Angle at P: sine rule: sin P = 6 × sin 60° ÷ 8.718 = 0.5960, P = 36.6°
+5. From P, west is 270°. R lies north of it: 270 + 36.6 = **306.6°, so 307°**
+[picture: trga-bearing | A north arrow at each point. Then the angle can be found. | P on the right, Q 10 km to the west, R 6 km from Q on a bearing of 030; the angle at Q 60 degrees]
+**Hills.** You cannot get to the foot under the top. So measure **twice**.
+> Example: From a boat the top of a hill is at 20°. After 500 m towards it: 35°. How high?
+1. The flat triangle: A (20°), B, top T. At B inside: 180 − 35 = 145°. At T: 180 − 20 − 145 = 15°.
+2. The pair: 500 m and 15°. BT = 500 × sin 20° ÷ sin 15° = 500 × 0.3420 ÷ 0.2588 = 661 m
+3. Right-angled triangle: height = 661 × sin 35° = **379 m**
+
+> Careful: do not round too early. Keep four figures on the way, and round only at the end.
+
+> Imagine: you are standing in front of a tree so close that you must lay your head right back. Ten steps back, and you look up gently. From the **difference** of the two looks your brain feels how high it is. Mathematics only writes this feeling down.
+
+> Stop and think: why is the angle at B inside the triangle 145° and not 35°?
+Answer: 35° is measured between the way **forwards** and the top. The triangle lies on the other side, towards A. Both together make a straight line: 180 − 35 = **145°**.
+
+[picture: trga-hill | Two looks, one height. | A hill with its top T; from A the angle 20 degrees, from B, 500 m nearer, 35 degrees; the height drawn as a dashed line]
+[exercise]
+Q: From Q, P is due east (090°) and R is on a bearing of 050°. What is angle PQR, in degrees?
+A: 40
+Why: 90 − 50.
+
+Q: From a point the top of a tower is at 40°. What is the inside angle at this point towards a point farther away on the same level line, in degrees?
+A: 140
+Why: 180 − 40.
+
+Q: The bearing of B from A is 070°. What is the bearing of A from B, in degrees?
+A: 250
+Why: Add 180.
+[/exercise]
+# 6. Lines inside a box
+In a solid there are many slanting lines. The trick: find the **right-angled triangle** in which your line lies, and draw it **flat** beside it.
+> Example: A box, 4 cm wide, 3 cm deep, 12 cm high. Find the longest line from a corner below to the opposite corner above, and its angle with the floor.
+1. Diagonal of the floor: sqrt(16 + 9) = **5 cm**
+2. This line, the height and the long line make a right-angled triangle: sqrt(25 + 144) = **13 cm**
+3. tan (angle) = 12 ÷ 5 = 2.4, so the angle is **67.4°**
+[picture: trga-box | Take the triangle out of the box and lay it flat. | A box with the floor diagonal 5 and the long diagonal 13; beside it the right-angled triangle 5, 12, 13]
+**The angle between a line and a plane:** think of the sun standing straight above. The line throws a **shadow** on the floor. The angle between the line and its shadow is the one you want.
+## Slowly, once more: a cube in the exam
+**ABCD is the top of a cube with sides of 6 cm, EFGH the floor, E below A, F below B, and so on. Find the angle between the lines AG and AC.**
+
+First I breathe in. Three dimensions on flat paper: everybody gets confused. So only what I need: the points **A, G and C**. I go over them in colour.
+
+A is on the top, C diagonally across from it on the top. G lies straight below C. So A, C and G make a triangle. Where is its right angle? CG goes straight down from the top, so **at C**: 90°.
+
+Now I draw this triangle **flat** in my book: AC level, CG straight down, AG slanting.
+
+What do I know? CG is an edge: **6**. AC is the diagonal of a square with the side 6: sqrt(36 + 36) = sqrt(72) = **8.485**.
+
+The angle at A, between AC and AG: opposite is CG = 6, beside it AC = 8.485. tan A = 6 ÷ 8.485 = 0.7071. So A = **35.3°**.
+
+Does this fit? Less than 45°, as the level side is longer than the height. ✓
+
+You see: the cube was only the wrapping. Inside lay a common Form 2 triangle. In *every* question about solids the same: three points, colour, right angle, draw flat.
+
+> Think of: a stick leaning in a cardboard box. Look at it from the side, and the box disappears: only stick, wall and floor are left, and that is a triangle.
+
+> Stop and think: how long is AG in this cube?
+Answer: sqrt(36 + 72) = sqrt(108) = **10.4 cm**. Or at once: sqrt(6^2 + 6^2 + 6^2).
+[exercise]
+Q: A box is 2 cm by 3 cm by 6 cm. How long is its longest diagonal, in cm?
+A: 7 cm
+Why: 4 + 9 + 36 = 49.
+
+Q: A pole leans against a wall: 8 m long, its foot 4 m from the wall. What is the angle with the floor, in degrees?
+A: 60
+Why: cos = 4 ÷ 8.
+
+Q: What is the angle between a line and the floor?
+a) the angle between the line and its shadow
+b) always 90°
+c) the angle at the top
+A: a
+Why: The shadow lies straight below the line.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| 89 − 80 × 0.5 = 4.5 | 89 − 40 = **49** | multiply first |
+| cos 120° = 0.5 | **−0.5** | tip on the left |
+| sine rule with three sides | cosine rule | no pair |
+| only the calculator's answer for sin x | also 180° − x | then test it |
+| calculator on RAD | DEG | test: sin 30 = 0.5 |
+| a beside A | a **opposite** A | otherwise no rule is right |
+| rounding at every step | only at the end | small mistakes grow |
+# Where you will meet it
+- **With fields and roads:** surveying without stepping into it.
+- **On the lake and in the air:** course, distance, wind.
+- **In Physics:** forces that pull in two directions.
+- **On the roof:** rafters that do not meet at 90°.
+- **In the phone:** place by satellites: only triangles.
+# In short
+- Beyond 90°: Add Sugar To Coffee. sin(180° − A) = sin A, cos(180° − A) = −cos A.
+- A pair? Sine rule. No pair? Cosine rule.
+- Area = ½ab sin C.
+- Bearings: north arrow at each point.
+- Solids: three points, right angle, draw flat.
+- sin^2 x + cos^2 x = 1.
+
+Now look for a tree or mast. Measure with a protractor, a straw and a thread with a stone the angle at two places ten metres apart, and work out the height together with somebody.
+[end exercise]
+Q: What is sin 90° ÷ sin 30°?
+A: 2
+Why: 1 ÷ 0.5.
+
+Q: a = 9 cm, A = 30°, and B = 90°. How long is b, in cm?
+A: 18 cm
+Why: 9 ÷ 0.5.
+
+Q: Two sides are 5 cm and 5 cm with 60° between them. How long is the third one, in cm?
+A: 5 cm
+Why: 25 + 25 − 25; the triangle is equilateral.
+
+Q: The sides are 3, 5 and 7. What is the cosine of the largest angle?
+A: -0.5
+Why: (9 + 25 − 49) ÷ 30.
+
+Q: Two sides of 10 cm and 12 cm enclose 30°. What is the area, in cm²?
+A: 30
+Why: ½ × 120 × 0.5.
+
+Q: cos x is negative and sin x is positive. In which range is x?
+a) 0° to 90°
+b) 90° to 180°
+c) 180° to 270°
+A: b
+Why: Left and above.
+
+Q: sin x = 0.8 and x is acute. What is cos x?
+A: 0.6
+Why: 1 − 0.64 = 0.36.
+
+Q: Given: A = 40°, B = 65°, a = 8 cm. Which rule gives b?
+a) the sine rule
+b) the cosine rule
+c) Pythagoras
+A: a
+Why: a and A are a pair.
+
+Q: tan x = 1 and x is between 180° and 270°. What is x, in degrees?
+A: 225
+Why: 180 + 45.
+
+Q: A cube has sides of 5 cm. How long is the diagonal of one face, in cm? Give one decimal place.
+A: 7.1 cm
+Why: √50.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Calculator in degrees. Round as asked.
+
+Q: cos 50° = 0.643. What is cos 130°?
+A: -0.643
+Why: Second quarter: minus.
+
+Q: sin x = 0.866 and x is obtuse. What is x, in degrees?
+A: 120
+Why: 180 − 60.
+
+Q: In triangle ABC a = 12 cm, A = 90° and B = 30°. How long is b, in cm?
+A: 6 cm
+Why: 12 × 0.5.
+
+Q: a = 7 cm, A = 40°, B = 70°. How long is b, in cm? Give one decimal place.
+A: 10.2 cm
+Why: 7 × 0.9397 ÷ 0.6428.
+
+Q: Two sides of 8 cm and 15 cm enclose 60°. How long is the third side, in cm?
+A: 13 cm
+Why: 64 + 225 − 120 = 169.
+
+Q: A triangle has the sides 6, 7 and 8 cm. What is the cosine of the angle opposite 6? Give two decimal places.
+A: 0.69
+Why: (49 + 64 − 36) ÷ 112 = 0.6875.
+
+Q: Two sides of 14 m and 20 m enclose 150°. What is the area, in m²?
+A: 70
+Why: ½ × 280 × 0.5.
+
+Q: Two sides and the angle between them are known, and the third side is asked. Which rule?
+a) the sine rule
+b) the cosine rule
+c) the area rule
+A: b
+Why: No pair of side and opposite angle.
+
+Q: A ship sails from A on a bearing of 120°. On which bearing does it sail straight back, in degrees?
+A: 300
+Why: 120 + 180.
+
+Q: A box is 6 cm by 8 cm, and 10 cm high. What angle does the longest diagonal make with the floor, in degrees?
+A: 45
+Why: The floor diagonal is 10, just as the height.
+
+Q: What becomes of the cosine rule when the angle is 90°?
+a) the sine rule
+b) Pythagoras
+c) nothing, it is then wrong
+A: b
+Why: cos 90° = 0.
+
+Q: The sine rule gives sin B = 0.5, and A = 20°, b > a. How many triangles are possible?
+A: 2
+Why: B = 30° or 150°, and both fit beside 20°.
+[/quiz]
+[assignment]
+Instructions: Make a drawing for each question, and say which rule you take. Total: 45 marks.
+
+Q: In triangle ABC a = 9 cm, b = 12 cm and angle C = 48°. Find a) side c, b) angle A, c) the area. [9]
+A: a) c^2 = 81 + 144 − 216 cos 48° (1) = 225 − 144.5 = 80.5 (1), c = 8.97 cm (1). b) sin A = 9 sin 48° ÷ 8.97 (1) = 0.7456 (1), A = 48.2° (1). c) ½ × 9 × 12 × sin 48° (1) = 54 × 0.7431 (1) = 40.1 cm² (1).
+
+Q: A cyclist rides 15 km due east from A to B, and then 10 km on a bearing of 140° to C. Find a) the distance AC, b) the bearing of C from A. [10]
+A: Drawing with north arrows (1). a) Angle ABC: back to A is 270°, 270 − 140 = 130° (2). AC^2 = 225 + 100 − 300 cos 130° (1) = 325 + 192.8 = 517.8 (1), AC = 22.8 km (1). b) sin A = 10 sin 130° ÷ 22.76 = 0.3366 (1), A = 19.7° (1). Bearing 90 + 19.7 = 109.7°, about 110° (2).
+
+Q: From a point on level ground the top of a mast is at 28°. After walking 40 m towards it, it is at 46°. Find the height of the mast. [7]
+A: Drawing (1). Inside angle 180 − 46 = 134° (1), angle at the top 18° (1). Slanting line 40 sin 28° ÷ sin 18° (1) = 60.8 m (1). Height 60.8 × sin 46° (1) = 43.7 m (1).
+
+Q: A cube has sides of 8 cm. a) How long is the diagonal of a face, and of the cube? b) What angle does the diagonal of the cube make with the floor? c) Prove from the sine rule, by dropping a height, that b sin A = a sin B. [10]
+A: a) √128 = 11.3 cm (2), √192 = 13.9 cm (2). b) tan = 8 ÷ 11.3 (1), 35.3° (1). c) Height h from C onto AB (1); h = b sin A (1); h = a sin B (1); so b sin A = a sin B (1).
+
+Q: Find a three-cornered piece of ground **in your village** (a field, a yard, the corner of a path). Measure two sides in steps and the angle between them with a protractor or a folded paper. a) Draw it to scale. b) Calculate the third side. c) Step it out: how large is the difference? d) Calculate the area. [9]
+Paper: blank
+A: a) Scale drawing with the three measured values (2). b) Cosine rule with the own numbers (3). c) Measured value and the difference with a reason (2). d) ½ab sin C with a unit (2).
+[/assignment]

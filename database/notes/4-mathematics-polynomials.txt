@@ -1,0 +1,455 @@
+Title: Long expressions, small secrets: polynomials
+Topic: Polynomials
+Summary: A polynomial such as x^3 − 6x^2 + 11x − 6 looks like a wall. We learn to read it, to divide it like in primary school, and to look behind the wall with one single number: the remainder theorem and the factor theorem.
+Objectives:
+- Name degree, coefficients and constant term of a polynomial
+- Add, subtract and multiply polynomials
+- Divide a polynomial by a linear one
+- Use the remainder theorem
+- Use the factor theorem to factorise a cubic completely
+- Find unknown coefficients, and solve cubic equations
+===
+# Why this matters to you
+A carton is folded from a sheet of 20 cm by 16 cm: at each corner a square of x cm is cut out, and then the edges are folded up. How much fits in? The volume is
+= V = x(20 − 2x)(16 − 2x) = 4x^3 − 72x^2 + 320x
+One line, and it knows the answer for **every** carton: for x = 2 comes out 384, for x = 3 comes out 420. Engineers, biscuit factories and phone makers describe nearly everything in this way: bends of a road, letters on the screen (each round letter on your phone is made of cubics!), the growth of a harvest.
+
+- **In the exam:** "Factorise completely 6m^3 − …", "find the remainder", "find k": 4 to 6 marks, and always the same road.
+- **For your head:** you learn to find out with **one** number what others only find with a long division.
+[picture: poly-carton | Cut, fold, and the volume is a polynomial. | A sheet with squares of x cut from the corners, an arrow, and an open carton of height x]
+# Before we start
+## What is this topic about?
+> Imagine: a long train. Each wagon carries a power of x: x^3, x^2, x, and at the end a plain number. In front of each wagon stands how many there are. To factorise means: to find out from which short trains this long one has been coupled together.
+
+## What you need from before
+- x^2 × x = x^3, and (−2)^3 = −8 but (−2)^2 = 4.
+- Multiplying out brackets and factorising quadratics.
+- Long division of numbers: 785 ÷ 5.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| polynomial | a sum of powers of x with whole, not negative exponents |
+| term | one wagon: −6x^2 |
+| coefficient | the number in front of it: −6 |
+| degree | the highest exponent |
+| constant term | the wagon without x |
+| quotient | what comes out when dividing |
+| remainder | what is left over |
+| factor | goes in without a remainder |
+| root (zero) | an x for which 0 comes out |
+# 1. Reading a polynomial
+**f(x) = 4x^3 − 2x^5 + 7.** First **tidy up**, highest power first: −2x^5 + 4x^3 + 7.
+- **Degree:** 5 (the highest exponent, not the first number!)
+- **Coefficients:** of x^5: −2; of x^3: 4; of x^2: **0** (the wagon is missing)
+- **Constant term:** 7
+[picture: poly-train | Each wagon has its power. An empty place counts 0. | A train with the wagons 2x^3, 0x^2, -5x and +7]
+| degree | name | looks like |
+| 1 | linear | 3x − 2 |
+| 2 | quadratic | x^2 − 5x + 6 |
+| 3 | cubic | x^3 + 2x − 1 |
+**No polynomials** are frac{1}{x}, sqrt(x), 2^x.
+
+**f(2)** means: put 2 in for each x.
+> Example: f(x) = x^3 − 2x^2 + 3x − 5. f(2) = 8 − 8 + 6 − 5 = **1**. And f(−1) = −1 − 2 − 3 − 5 = **−11**.
+
+> Careful with negative numbers: put them into brackets. (−1)^3 = −1, (−1)^2 = +1. So −2(−1)^2 = −2.
+
+**Adding and subtracting:** only equal wagons together.
+= (2x^3 − 5x + 1) − (x^3 + 4x^2 − 5x − 3) = x^3 − 4x^2 + 4
+The minus before the bracket turns **every** sign round.
+
+> Think of: a box machine. Above you throw in a number, below another one falls out. f is the name of the machine, f(2) is what comes out for 2. Sometimes 0 comes out. These numbers are the most interesting ones of all, as you will see.
+
+> Stop and think: what is the degree of (x^2 + 1)(x^3 − 2)?
+Answer: The highest powers meet: x^2 × x^3 = x^5. Degree **5**. When multiplying, degrees are added.
+
+[picture: func-mill | A number goes in above, another one falls out below. | A maize mill as a function machine with a number going in at the top and another coming out]
+**Multiplying two polynomials:** each wagon of the first meets each wagon of the second.
+> Example: (x − 3)(x^2 + 2x − 4).
+1. x meets all: x^3 + 2x^2 − 4x
+2. −3 meets all: −3x^2 − 6x + 12
+3. Collect: **x^3 − x^2 − 10x + 12**
+
+How many meetings were there? 2 × 3 = 6. Count them before you collect; then you know that none has been left out.
+[exercise]
+Q: What is the degree of 3x^2 − 7x^4 + x?
+A: 4
+Why: The highest exponent.
+
+Q: f(x) = x^3 − 4x + 2. What is f(3)?
+A: 17
+Why: 27 − 12 + 2.
+
+Q: f(x) = x^3 − 4x + 2. What is f(−2)?
+A: 2
+Why: −8 + 8 + 2.
+[/exercise]
+# 2. Dividing as in primary school
+**Divide x^3 − 2x^2 + 3x − 5 by x − 2.** Three words, again and again: **divide, multiply, subtract.**
+1. x^3 ÷ x = **x^2**. Times (x − 2): x^3 − 2x^2. Subtract: 0. Bring down 3x.
+2. 3x ÷ x = **3**. Times (x − 2): 3x − 6. Subtract: −5 − (−6) = **1**.
+3. Quotient **x^2 + 3**, remainder **1**.
+Check: (x − 2)(x^2 + 3) + 1 = x^3 − 2x^2 + 3x − 6 + 1 ✓
+[picture: poly-division | Divide, multiply, subtract, bring down. Like with numbers. | A long division of x^3 - 2x^2 + 3x - 5 by x - 2 with x^2 + 3 on top and remainder 1]
+> Example: Divide 2x^3 + 3x^2 − 8x + 3 by x − 1.
+1. 2x^3 ÷ x = **2x^2** → 2x^3 − 2x^2 → left: 5x^2
+2. 5x^2 ÷ x = **5x** → 5x^2 − 5x → left: −3x
+3. −3x ÷ x = **−3** → −3x + 3 → left: 0
+4. Quotient **2x^2 + 5x − 3**, remainder 0.
+
+**A wagon is missing?** Write it with a 0! x^3 + 1 becomes x^3 + 0x^2 + 0x + 1. Otherwise everything slips.
+
+**The great sentence:**
+= polynomial = divisor × quotient + remainder
+Just as 17 = 5 × 3 + 2.
+
+> Imagine: you share out maize among people who stand in a row. First the big sacks, then the small bags, then the cups. What you can no longer share out, is the remainder. Always the largest thing first!
+
+> Try it: divide x^3 − 7x + 6 by x − 2.
+Answer: With 0x^2: x^2, then +2x, then −3. Quotient **x^2 + 2x − 3**, remainder **0**.
+
+**How do I know when to stop?** As soon as what is left has a **lower degree** than the divisor. With a linear divisor this means: only a number is left. If an x is still there, one more round is needed.
+[exercise]
+Q: x^2 + 5x + 6 is divided by x + 2. What is the constant term of the quotient?
+A: 3
+Why: The quotient is x + 3.
+
+Q: x^2 + 5x + 8 is divided by x + 2. What is the remainder?
+A: 2
+Why: 8 − 6.
+
+Q: How does one write x^3 − 4 before dividing?
+a) x^3 − 4x
+b) x^3 + 0x^2 + 0x − 4
+c) x^3 + x^2 + x − 4
+A: b
+Why: The missing wagons count 0.
+[/exercise]
+# 3. The remainder theorem: one number instead of a page
+**If f(x) is divided by (x − a), the remainder is f(a).**
+Check with the first division: f(2) = 8 − 8 + 6 − 5 = **1**. Just what the long division gave!
+[picture: poly-peephole | One look through the keyhole is enough: put in the number that makes the divisor 0. | A thick door with a keyhole marked x = 2; behind it a glowing 1]
+**Why?** f(x) = (x − a) × quotient + R. Now put in x = a: the bracket becomes 0, the whole mountain before the R falls away. f(a) = R. ∎
+
+**Which number do I put in?** The one that makes the divisor **zero**:
+| divisor | put in |
+| x − 3 | 3 |
+| x + 2 | **−2** |
+| 2x − 1 | frac{1}{2} |
+> Example: Remainder of x^3 + 1 divided by x + 2? f(−2) = −8 + 1 = **−7**.
+
+> Example: x^3 + kx^2 − 4 leaves the remainder 8 when divided by x − 2. Find k.
+1. f(2) = 8 + 4k − 4 = 4 + 4k
+2. 4 + 4k = 8
+3. k = **1**
+
+> Careful: with (x + 2) one puts in **−2**, not 2. Say: "x + 2 = 0, so x = −2".
+
+> Real life: A parcel is not opened at customs. It goes through a scanner. One look, and one knows whether something is left in it. The remainder theorem is a scanner for polynomials: one does not take the thing apart, and still knows the remainder.
+
+> Stop and think: what is the remainder of x^{100} − 1 when divided by x − 1?
+Answer: f(1) = 1 − 1 = **0**. With long division one would sit there for a day.
+[exercise]
+Q: What is the remainder of x^3 − 5x + 4 divided by x − 3?
+A: 16
+Why: 27 − 15 + 4.
+
+Q: What is the remainder of x^2 + 3x + 7 divided by x + 1?
+A: 5
+Why: f(−1) = 1 − 3 + 7.
+
+Q: x^2 + kx + 1 leaves 11 when divided by x − 2. What is k?
+A: 3
+Why: 4 + 2k + 1 = 11.
+[/exercise]
+# 4. The factor theorem: when nothing is left
+**If f(a) = 0, then (x − a) is a factor.** And the other way round.
+If nothing is left over, the divisor went in exactly.
+> Example: Is x − 1 a factor of x^3 − 6x^2 + 11x − 6? f(1) = 1 − 6 + 11 − 6 = **0**. Yes!
+
+> Example: (x + 2) is a factor of x^3 + 3x^2 + kx − 12. Find k.
+1. f(−2) = −8 + 12 − 2k − 12 = −8 − 2k
+2. −8 − 2k = 0
+3. k = **−4**
+
+**Which numbers should I try?** Only the **divisors of the constant term**, with + and −. For −6: ±1, ±2, ±3, ±6. Begin with 1, then −1, 2, −2.
+
+Why just these? If (x − p)(x − q)(x − r) is multiplied out, −pqr stands at the end. So p, q and r are hidden in the last number.
+[picture: poly-keys | Only keys that divide the last number can fit. | A lock marked -6 and a bunch of keys 1, -1, 2, -2, 3, -3; the keys 1, 2, 3 in green]
+> Example: with 1: add up all the coefficients. 1 − 6 + 11 − 6 = 0. If the sum is 0, (x − 1) is always a factor. This test takes three seconds!
+
+> Think of: a bunch of keys in front of a lock. You do not try all keys in the world. On the lock it says "6", so you take only those which fit into 6.
+
+> Try it: which of x − 1, x + 1, x − 2 is a factor of x^3 − 4x^2 + x + 6?
+Answer: f(1) = 4 ✗. f(−1) = −1 − 4 − 1 + 6 = 0 ✓. f(2) = 8 − 16 + 2 + 6 = 0 ✓. So **x + 1 and x − 2**.
+
+**Why does it work backwards as well?** Suppose (x − 3) is a factor. Then f(x) = (x − 3) × something. Put in x = 3: 0 × something = 0. So f(3) **must** be 0. Factor and root are two names for the same discovery: *factor (x − 3)*, *root 3*, *the curve cuts the axis at 3*. Three languages, one fact.
+[exercise]
+Q: (x − 1) is a factor of x^3 + kx − 5. What is k?
+A: 4
+Why: 1 + k − 5 = 0.
+
+Q: Which number need not be tried for x^3 + 2x^2 − 5x − 6?
+a) −3
+b) 2
+c) 4
+A: c
+Why: 4 does not divide 6.
+
+Q: f(−5) = 0. Which is a factor of f(x)?
+a) x − 5
+b) x + 5
+c) 5x
+A: b
+Why: x = −5 makes x + 5 zero.
+[/exercise]
+# 5. Factorising completely
+**Factorise x^3 − 6x^2 + 11x − 6.** Three stations:
+1. **Find one key:** f(1) = 0, so (x − 1).
+2. **Divide:** quotient x^2 − 5x + 6.
+3. **Factorise the quadratic:** (x − 2)(x − 3).
+**So: (x − 1)(x − 2)(x − 3).** Check at the ends: x × x × x = x^3 ✓, (−1)(−2)(−3) = −6 ✓
+
+**Without long division (by comparing):** x^3 − 6x^2 + 11x − 6 = (x − 1)(x^2 + bx + 6). The beginning and the end are clear at once. Now count the x^2: b − 1 = −6, so b = −5. Done in one line!
+
+**If a number stands in front of x^3:** try fractions too, or find a whole root first.
+> Example: 2x^3 + 3x^2 − 8x + 3.
+1. Sum: 2 + 3 − 8 + 3 = 0, so (x − 1).
+2. Quotient: 2x^2 + 5x − 3
+3. (2x − 1)(x + 3)
+4. **(x − 1)(2x − 1)(x + 3)**
+[picture: poly-road | One key, one division, one quadratic. | Three stations: find a with f(a) = 0, divide, factorise the quadratic; below the finished product]
+**Solving an equation:** x^3 − 6x^2 + 11x − 6 = 0. A product is 0 if one of its factors is 0: **x = 1, 2 or 3**.
+
+**If the quadratic does not go any further** (x^2 + x + 1, discriminant −3): leave it. Then there is only **one** real root.
+
+> Imagine: an onion. The first layer needs a knife (the factor theorem). Under it a smaller onion appears (the quadratic), and that one you can peel with your fingers.
+
+> Stop and think: why does one never need the factor theorem twice for a cubic?
+Answer: After one division only a **quadratic** is left, and for that you have quicker tools: two numbers, or the formula.
+
+**Two special cubes** worth knowing by heart:
+= a^3 − b^3 = (a − b)(a^2 + ab + b^2)
+= a^3 + b^3 = (a + b)(a^2 − ab + b^2)
+> Example: x^3 − 27 = (x − 3)(x^2 + 3x + 9). Of course: f(3) = 27 − 27 = 0!
+
+**A common factor first!** x^3 − x^2 − 6x has no constant term. Every wagon has an x: x(x^2 − x − 6) = **x(x − 3)(x + 2)**. Whoever does not see the x in front, searches for keys for a long time and misses the easiest one: x = 0.
+[exercise]
+Q: x^3 − 2x^2 − 5x + 6 has the factors (x − 1), (x + 2) and …
+a) (x − 3)
+b) (x + 3)
+c) (x − 6)
+A: a
+Why: (−1) × 2 × (−3) = 6.
+
+Q: x^3 − 7x + 6 = 0 has the roots 1, 2 and …
+A: -3
+Why: (x − 1)(x − 2)(x + 3).
+
+Q: x^3 + 2x^2 − x − 2 = (x − 1)(x^2 + bx + 2). What is b?
+A: 3
+Why: b − 1 = 2.
+[/exercise]
+# 6. Two unknowns, and a full exam question
+> Example: x^3 + ax^2 + bx + 6 has the factor (x − 1) and leaves the remainder 12 when divided by (x + 1). Find a and b.
+1. f(1) = 0: 1 + a + b + 6 = 0 → a + b = −7
+2. f(−1) = 12: −1 + a − b + 6 = 12 → a − b = 7
+3. Add: 2a = 0, **a = 0**, **b = −7**
+Each sentence about a factor or a remainder is **one** equation. Two unknowns need two sentences.
+[picture: poly-two | Two sentences, two equations. | Two cards: factor x - 1 gives f(1) = 0, remainder 12 at x + 1 gives f(-1) = 12; an arrow to a and b]
+## Slowly, once more: factorise completely
+**Factorise completely 6m^3 + 7m^2 − 9m + 2.**
+
+It says m instead of x. Does not matter, it is only a name.
+
+I write f(m) = 6m^3 + 7m^2 − 9m + 2. The last number is 2. So try: 1, −1, 2, −2.
+
+f(1) = 6 + 7 − 9 + 2 = 6. No.
+
+f(−1) = −6 + 7 + 9 + 2 = 12. No. (Careful: −9 × (−1) = **+**9.)
+
+f(2) = 48 + 28 − 18 + 2 = 60. No.
+
+f(−2) = 6 × (−8) + 7 × 4 + 18 + 2 = −48 + 28 + 20 = **0**. Yes! So **(m + 2)** is a factor. Plus, because −2 + 2 = 0.
+
+Now the quotient. At the beginning 6m^2 (as m × 6m^2 = 6m^3), at the end 1 (as 2 × 1 = 2): (m + 2)(6m^2 + bm + 1).
+
+Count the m^2: b from m × bm, and 12 from 2 × 6m^2. Together 7. So b = **−5**.
+
+Quick check with the m: 1 + 2b = 1 − 10 = −9 ✓. Wonderful.
+
+Now 6m^2 − 5m + 1: two numbers with the product 6 and the sum −5: −2 and −3. 6m^2 − 2m − 3m + 1 = 2m(3m − 1) − 1(3m − 1) = (2m − 1)(3m − 1).
+
+**(m + 2)(2m − 1)(3m − 1)**
+
+Last look: 1 × 2 × 3 = 6 in front ✓, 2 × (−1) × (−1) = 2 at the end ✓.
+
+Three tries failed before one fitted. That is not a fault. It **is** the method. In the exam write the failed ones down too: they show the examiner your road.
+
+> Think of: a small child trying on shoes in the market. First pair: too small. Second: too wide. Fourth: fits! Nobody says the child has failed three times.
+
+> Stop and think: how can you test your finished answer in ten seconds?
+Answer: Put in a small number. m = 1: 6 + 7 − 9 + 2 = 6, and (3)(1)(2) = **6** ✓.
+[exercise]
+Q: f(x) = x^3 + px + q has the factor (x − 2) and f(0) = 4. What is q?
+A: 4
+Why: f(0) is the constant term.
+
+Q: And what is p?
+A: -6
+Why: 8 + 2p + 4 = 0.
+
+Q: 2x^3 + x^2 − 5x + 2 has the factor (x − 1). What is the quotient?
+a) 2x^2 − 3x + 2
+b) 2x^2 + 3x + 2
+c) 2x^2 + 3x − 2
+A: c
+Why: −1 × (−2) = 2 at the end, and 3 − 2 = 1 in the middle.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| x + 2 → put in 2 | put in **−2** | what makes it 0 |
+| (−2)^3 = 8 | −8 | three minuses |
+| dividing x^3 + 1 without 0x^2 + 0x | write the empty wagons | otherwise it slips |
+| f(a) = 0, so the factor is (x + a) | (x **−** a) | sign turns round |
+| stopping at (x − 1)(x^2 − 5x + 6) | go on to three brackets | "completely" |
+| degree of 4x^3 − 2x^5 is 3 | 5 | highest, not first |
+# Where you will meet it
+- **Next:** graphs of cubic functions: the roots are where the curve cuts the axis.
+- **In factories:** the best carton, the cheapest tin.
+- **On the screen:** round letters and moving pictures are cubics.
+- **With computers:** numbers are checked for mistakes by dividing polynomials: each barcode and each QR code does it.
+# In short
+- Tidy, highest power first, gaps with 0.
+- Divide, multiply, subtract, bring down.
+- Remainder when dividing by (x − a): f(a).
+- f(a) = 0: (x − a) is a factor. Try the divisors of the last number.
+- Cubic: one key, one division, one quadratic.
+- Check by putting in a small number.
+
+Now let somebody choose three small numbers in secret, for example 1, 2, −4. Multiply out (x − 1)(x − 2)(x + 4) for them, and then find the three numbers again in front of their eyes.
+[end exercise]
+Q: What is the coefficient of x^2 in 5x^3 − x^2 + 8?
+A: -1
+Why: −x^2 is −1 × x^2.
+
+Q: f(x) = 2x^3 − x + 4. What is f(−1)?
+A: 3
+Why: −2 + 1 + 4.
+
+Q: What is the remainder of 2x^3 − 3x + 1 divided by x − 2?
+A: 11
+Why: 16 − 6 + 1.
+
+Q: What is the remainder of x^3 + 2x^2 − x divided by x + 3?
+A: -6
+Why: −27 + 18 + 3.
+
+Q: (x − 2) is a factor of x^3 − 3x^2 + kx + 2. What is k?
+A: 1
+Why: 8 − 12 + 2k + 2 = 0.
+
+Q: Which is a factor of x^3 − 4x^2 + 5x − 2?
+a) x + 1
+b) x − 1
+c) x − 4
+A: b
+Why: 1 − 4 + 5 − 2 = 0.
+
+Q: x^3 − x^2 − 4x + 4 = 0 has the roots 1, 2 and …
+A: -2
+Why: (x − 1)(x − 2)(x + 2).
+
+Q: What is the degree of (x + 1)(x − 2)(x + 5)?
+A: 3
+Why: Three times x.
+
+Q: A polynomial is divided by x − 4; quotient x + 1, remainder 3. What is the constant term of the polynomial?
+A: -1
+Why: (−4) × 1 + 3.
+
+Q: Which number makes 3x − 2 zero?
+a) 2
+b) two thirds
+c) three halves
+A: b
+Why: 3x = 2.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Write f(…) down before you calculate.
+
+Q: What is the degree of 8 − x^6 + 3x^2?
+A: 6
+Why: The highest exponent.
+
+Q: f(x) = x^3 − x^2 + 2x − 7. What is f(2)?
+A: 1
+Why: 8 − 4 + 4 − 7.
+
+Q: What is the remainder of x^3 − 3x^2 + 4 divided by x + 1?
+A: 0
+Why: −1 − 3 + 4.
+
+Q: So what is x + 1 for this polynomial?
+a) a root
+b) a factor
+c) a remainder
+A: b
+Why: The remainder is 0.
+
+Q: What is the remainder of 4x^2 − 6x + 5 divided by 2x − 1?
+A: 3
+Why: f(½) = 1 − 3 + 5.
+
+Q: x^3 + 2x^2 + kx + 8 is divisible by x + 4. What is k?
+A: -6
+Why: −64 + 32 − 4k + 8 = 0.
+
+Q: x^3 − 2x^2 + kx − 3 leaves 5 when divided by x − 2. What is k?
+A: 4
+Why: 8 − 8 + 2k − 3 = 5.
+
+Q: The coefficients of a polynomial add up to 0. Which factor does it have?
+a) x
+b) x + 1
+c) x − 1
+A: c
+Why: f(1) is the sum of the coefficients.
+
+Q: x^3 + 6x^2 + 11x + 6 has the roots −1, −2 and …
+A: -3
+Why: 1 × 2 × 3 = 6.
+
+Q: (x − 3)(x^2 + 2x + 5) + 4: what is the remainder when dividing by x − 3?
+A: 4
+Why: Divisor × quotient + remainder.
+
+Q: In x^3 + x − 10 = (x − 2)(x^2 + bx + 5), what is b?
+A: 2
+Why: b − 2 = 0, as there is no x^2.
+
+Q: How many real roots has (x − 1)(x^2 + 4) = 0?
+A: 1
+Why: x^2 + 4 is never 0.
+[/quiz]
+[assignment]
+Instructions: Show every step, also the numbers which did not fit. Total: 43 marks.
+
+Q: a) Divide 2x^3 − 5x^2 + 4x + 3 by x − 2 with long division. b) Check the remainder with the remainder theorem. c) Write the polynomial as divisor × quotient + remainder. [8]
+A: a) 2x^2 (1), −x (1), +2 (1), remainder 7 (1). b) f(2) = 16 − 20 + 8 + 3 (1) = 7 (1). c) (x − 2)(2x^2 − x + 2) + 7 (2).
+
+Q: Factorise completely: a) x^3 − 3x^2 − 10x + 24. b) 3x^3 − 2x^2 − 7x − 2. [12]
+A: a) f(2) = 8 − 12 − 20 + 24 = 0 (2), quotient x^2 − x − 12 (2), (x − 2)(x − 4)(x + 3) (2). b) f(2) = 24 − 8 − 14 − 2 = 0 (2), quotient 3x^2 + 4x + 1 (2), (x − 2)(3x + 1)(x + 1) (2).
+
+Q: x^3 + ax^2 + bx − 8 has the factor (x − 2) and leaves the remainder −9 when divided by (x + 1). a) Find a and b. b) Solve the equation x^3 + ax^2 + bx − 8 = 0. [9]
+A: a) 8 + 4a + 2b − 8 = 0, so 2a + b = 0 (2). −1 + a − b − 8 = −9, so a − b = 0 (2). a = 0 and b = 0 (1). b) x^3 − 8 = 0 (1), (x − 2)(x^2 + 2x + 4) (1), discriminant −12, no more roots (1), only x = 2 (1).
+
+Q: Prove the remainder theorem: when f(x) is divided by (x − a), the remainder is f(a). Then explain in one sentence why the factor theorem follows from it. [5]
+A: f(x) = (x − a)q(x) + R (1). Put x = a (1): f(a) = 0 × q(a) + R (1) = R (1). If f(a) = 0 the remainder is 0, so (x − a) goes in exactly (1).
+
+Q: Take a sheet of paper or thin card **at home** and measure it. Cut a square of x cm from each corner. a) Write the volume of the open carton as a product and then as a polynomial. b) Calculate the volume for x = 1, 2, 3 and 4 cm. c) Build the best one of them, and measure it. Does it agree? [9]
+A: a) x(l − 2x)(w − 2x) with own numbers (2), multiplied out correctly (2). b) Four values from the polynomial (2), the largest named (1). c) Built and measured with the difference explained by the folding or cutting (2).
+[/assignment]

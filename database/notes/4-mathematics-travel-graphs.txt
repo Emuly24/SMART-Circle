@@ -1,0 +1,416 @@
+Title: A journey in one drawing: travel graphs
+Topic: Travel Graphs
+Summary: A whole journey fits into one drawing: where the traveller was, when they rested, when they hurried. We learn to read and draw distance-time graphs and speed-time graphs, to find speed and acceleration from the slope and distance from the area, and to see where two travellers meet.
+Objectives:
+- Read and draw a distance-time graph
+- Find speed from the slope, and the average speed of a whole journey
+- Read and draw a speed-time graph
+- Find acceleration from the slope and distance from the area
+- Find where and when two travellers meet
+- Never again mix up the two kinds of graph
+===
+# Why this matters to you
+Your aunt calls: "I left at 7 o'clock, and at 8 we had a puncture, and we stood for half an hour, and then the driver went very slowly …" After three sentences you no longer know where she is now.
+
+Now somebody draws it: a line that climbs, a flat piece, a line that climbs gently. With **one look** you see everything: how far, how fast, how long the break was, and when she will arrive.
+
+- **In life:** buses, races, water in a tank, airtime used in a day: whatever changes with time can be drawn in this way.
+- **In the exam:** "use the graph to calculate acceleration / total distance / average speed": sure marks, if you know which of the two graphs lies before you.
+- **In Physics:** the same graphs, the same questions. You learn it once and harvest twice.
+[picture: trav-aunt | Four sentences, one line. | On the left a bus with a flat tyre and a speech bubble; on the right a distance-time graph that climbs, lies flat and climbs gently]
+# Before we start
+## What is this topic about?
+> Imagine: while you walk, somebody runs beside you with a pencil that leaves a line behind. But the paper does not show the road with its bends. To the right runs the **time**, all by itself, always evenly. Upwards goes how **far** you are from home. If you stand, the pencil still runs on to the right, since time never stands.
+
+## What you need from before
+- speed = frac{distance}{time}
+- The slope (gradient) of a line: frac{up}{along}
+- The area of a rectangle, a triangle and a trapezium.
+- 15 minutes = 0.25 hours, 20 minutes = frac{1}{3} hour, 1.5 hours = 1 h 30 min.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| distance-time graph | how **far** away at each moment |
+| speed-time graph | how **fast** at each moment |
+| gradient | slope: up ÷ along |
+| constant speed | always equally fast |
+| acceleration | by how much the speed grows each second |
+| deceleration (retardation) | the speed gets smaller |
+| at rest | standing still |
+| average speed | whole distance ÷ whole time |
+# 1. Reading a distance-time graph
+To the right: time. Upwards: distance from home.
+| The line | The traveller |
+| climbs steeply | goes fast |
+| climbs gently | goes slowly |
+| lies flat | **stands** |
+| falls | is on the way **home** |
+| touches the time axis | is at home again |
+[picture: trav-lines | Steep is fast, flat is standing, falling is coming home. | A distance-time graph in four pieces with a runner, a walker, a resting person and a person going home]
+> Example: A minibus: 0 to 0.5 h from 0 to 40 km; 0.5 to 1 h flat; 1 to 2 h down to 0.
+1. First piece: 40 km in half an hour.
+2. Second: half an hour at rest, 40 km from home.
+3. Third: 40 km home in one hour. It went more **slowly** than on the way out.
+
+**What the graph does not show:** whether the road goes uphill or round bends. A climbing line is **not a hill**! A car on a completely flat road also draws a climbing line, as it is getting farther from home.
+
+> Think of: a goat on a rope that gets longer. The height of the line is the length of the rope: how far the goat is from the peg. Whether the goat walks over hill or valley, the rope does not say.
+
+> Stop and think: can the line of a distance-time graph go straight **up**, like a wall?
+Answer: No. That would mean: a great distance in no time at all, or being in two places at once. Just as impossible: a line that runs backwards to the left.
+[exercise]
+Q: On a distance-time graph the line lies flat at 30 km. What is the traveller doing?
+a) driving at 30 km/h
+b) standing still, 30 km from home
+c) standing at home
+A: b
+Why: Time goes on, the distance does not change.
+
+Q: Two lines start at 0. The blue one is steeper. Who is faster?
+a) red
+b) both the same
+c) blue
+A: c
+Why: More distance in the same time.
+
+Q: What does a falling line mean?
+a) coming back towards home
+b) braking
+c) going downhill
+A: a
+Why: The distance from home gets smaller.
+[/exercise]
+# 2. The slope is the speed
+= speed = gradient = frac{distance gained}{time taken}
+> Example: A line goes from (0 h, 0 km) to (1.5 h, 90 km). Speed = 90 ÷ 1.5 = **60 km/h**.
+
+> Example: A line goes from (1 h, 20 km) to (3 h, 110 km). Speed = (110 − 20) ÷ (3 − 1) = 90 ÷ 2 = **45 km/h**. Always the *difference* at the top and below!
+[picture: trav-slope | Up divided by along: the speed. | A line on a grid with a triangle under it: along 2 h, up 90 km, and 45 km/h beside it]
+**Average speed of a whole journey:**
+= average speed = frac{whole distance}{whole time, with all rests}
+For the minibus: 40 + 40 = 80 km, in 2 hours: **40 km/h**.
+
+> Careful: one may **not** simply take the middle of the speeds! Out with 80 km/h, back with 40 km/h: many say 60. But: 40 km at 80 km/h is 0.5 h, 40 km at 40 km/h is 1 h. 80 km in 1.5 h are **53.3 km/h**. The slow part lasts longer, so it counts for more.
+
+**Units.** If the graph is in metres and seconds, m/s comes out. From m/s to km/h: × 3.6. From km/h to m/s: ÷ 3.6. So 20 m/s = 72 km/h.
+
+> Real life: A boda-boda rider is proud: "On the good road I do 80!" But for 20 km to the clinic they needed 50 minutes. 20 ÷ (50/60) = **24 km/h** on average. If you want to know when to leave, ask for the average, not for the top speed.
+
+> Try it: a cyclist rides 12 km in 40 minutes, rests for 20 minutes, and rides another 18 km in 1 hour. Find the average speed.
+Answer: 12 + 18 = 30 km. 40 + 20 + 60 = 120 min = 2 h. 30 ÷ 2 = **15 km/h**.
+[exercise]
+Q: A line goes from (0 s, 0 m) to (8 s, 48 m). What is the speed, in m/s?
+A: 6 m/s
+Why: 48 ÷ 8.
+
+Q: A line goes from (2 h, 50 km) to (4 h, 170 km). What is the speed, in km/h?
+A: 60 km/h
+Why: 120 ÷ 2.
+
+Q: A bus travels 60 km in 1 h, rests 0.5 h and travels 30 km in 0.5 h. What is its average speed, in km/h?
+A: 45 km/h
+Why: 90 km in 2 h.
+[/exercise]
+# 3. Two travellers in one drawing
+Draw both in the same axes. Where the lines **cross**, both are at the same time at the same place: they meet.
+> Example: Towns A and B are 120 km apart. At 8:00 a car starts from A with 70 km/h, and another from B with 50 km/h towards it.
+1. Measure every distance from **A**. The first line begins at 0, the second at 120 and falls.
+2. After 1 hour: the first at 70 km, the second at 120 − 50 = 70 km. They meet at **9:00, 70 km from A**.
+[picture: trav-meet | Where the lines cross, the cars meet. | A distance-time graph: a blue line climbing from 0, a red line falling from 120, crossing at 1 hour and 70 km]
+**Calculated:** towards each other, the speeds add up: 120 ÷ (70 + 50) = 1 h.
+
+**Catching up:** in the same direction the speeds are subtracted.
+> Example: A walker leaves at 7:00 with 6 km/h. At 8:00 a cyclist follows with 18 km/h. At 8:00 the walker is 6 km ahead. The cyclist gains 18 − 6 = 12 km each hour. 6 ÷ 12 = 0.5 h. They meet at **8:30**, 9 km from the start.
+
+**How do I draw it?** 1. Axes with units, and a scale that fills the sheet. 2. Mark the start of each (perhaps not at 0!). 3. One more point for each, by calculation. 4. Ruler. 5. At the crossing straight down for the time, and across for the place.
+
+> Think of: two people who share one long corridor. The one comes in at the front, the other at the back. In the drawing their paths cross exactly once. Before and after, they only see each other from far.
+
+> Stop and think: in the catching-up drawing the walker's line starts at (7:00, 0). Where does that of the cyclist start?
+Answer: At (**8:00, 0**): one hour later, but at the same place. Its line is steeper and therefore reaches the first one.
+[exercise]
+Q: Two towns are 180 km apart. Cars start towards each other at 50 km/h and 40 km/h. After how many hours do they meet?
+A: 2
+Why: 180 ÷ 90.
+
+Q: How far from the town of the faster car do they meet, in km?
+A: 100 km
+Why: 50 × 2.
+
+Q: A bus is 30 km ahead and does 50 km/h. A car follows with 65 km/h. After how many hours does it catch up?
+A: 2
+Why: 30 ÷ 15.
+[/exercise]
+# 4. The other graph: speed-time
+Now it says **speed** on the upright axis. The same lines suddenly mean something else!
+| The line | distance-time | speed-time |
+| climbs | going away | getting **faster** |
+| flat | **standing** | constant speed |
+| falls | coming back | braking |
+| on the time axis | at home | **standing** |
+[picture: trav-compare | The same flat line: here standing, there driving evenly. | Two graphs side by side with the same flat line; under the one a parked car, under the other a moving car]
+**The slope is the acceleration:**
+= acceleration = frac{change of speed}{time taken}
+> Example: A car goes from 5 m/s to 25 m/s in 8 s: (25 − 5) ÷ 8 = **2.5 m/s²**. Each second 2.5 m/s are added.
+
+> Example: A lorry brakes from 18 m/s to rest in 6 s: (0 − 18) ÷ 6 = **−3 m/s²**. Minus means: getting slower. One says: a *deceleration* of 3 m/s².
+
+> Careful: **read the upright axis first!** Before you answer the first question, put your finger on it and say aloud: "Here it says *distance*" or "Here it says *speed*". Half of all mistakes in this topic come from not doing this.
+
+> Imagine: you sit in a minibus and look only at the **speedometer**. Its needle climbs, stays, falls. This is the speed-time graph. Your friend looks only at the **kilometre stones** at the roadside. This is the distance-time graph. The same journey, but two quite different reports.
+
+> Try it: a cyclist goes from rest to 6 m/s in 4 s. What is the acceleration? How fast are they after 3 s?
+Answer: 6 ÷ 4 = **1.5 m/s²**. After 3 s: 3 × 1.5 = **4.5 m/s**.
+[exercise]
+Q: On a speed-time graph the line lies flat at 20 m/s. What is the car doing?
+a) driving evenly at 20 m/s
+b) standing still
+c) getting faster
+A: a
+Why: The speed does not change.
+
+Q: A bus goes from 10 m/s to 22 m/s in 6 s. What is its acceleration, in m/s²?
+A: 2
+Why: 12 ÷ 6.
+
+Q: A car brakes from 24 m/s to 0 in 8 s. What is its deceleration, in m/s²?
+A: 3
+Why: 24 ÷ 8.
+[/exercise]
+# 5. The area is the distance
+At a constant 20 m/s for 30 s one covers 20 × 30 = 600 m. In the drawing this is a **rectangle** of height 20 and length 30. Its area *is* the distance!
+This is always true: **the area under a speed-time graph is the distance**, whatever the shape.
+> Example: A bus speeds up evenly from 0 to 20 m/s in 10 s, drives on for 30 s, and brakes to rest in 5 s.
+1. Triangle: ½ × 10 × 20 = 100
+2. Rectangle: 30 × 20 = 600
+3. Triangle: ½ × 5 × 20 = 50
+4. Together: **750 m**
+[picture: trav-area | Cut it into pieces: triangle, rectangle, triangle. | A speed-time graph as a trapezium with the pieces 100, 600 and 50 in three colours]
+**Faster with the trapezium:** ½ × (sum of the parallel sides) × height = ½ × (30 + 45) × 20 = **750** ✓. The lower side is the whole time (45 s), the upper one the time at constant speed (30 s).
+
+**Average speed:** 750 ÷ 45 = **16.7 m/s**.
+
+**Backwards:** if the distance is known, one can find a time or the top speed.
+> Example: A train goes from rest evenly to v m/s in 20 s, keeps it for 60 s, and stops in 20 s. It covers 1,600 m. Find v.
+1. Trapezium: ½ × (60 + 100) × v = 80v
+2. 80v = 1,600
+3. v = **20 m/s**
+
+> Think of: small tiles on a floor. Each tile is "1 metre per second, for 1 second", so exactly 1 metre. If you want to know how far you got, count the tiles under your line.
+
+> Stop and think: why may one not take the area under a *distance*-time graph?
+Answer: There each tile would be "1 kilometre × 1 hour", and that means nothing. In the distance-time graph you read the distance straight off the axis.
+[exercise]
+Q: A cyclist rides at 6 m/s for 20 s, then brakes evenly to rest in 10 s. How far do they ride, in m?
+A: 150 m
+Why: 120 + 30.
+
+Q: A car goes from rest to 30 m/s in 12 s. How far does it get in this time, in m?
+A: 180 m
+Why: Half of 12 × 30.
+
+Q: The area under a speed-time graph is 900 m and the time 60 s. What is the average speed, in m/s?
+A: 15 m/s
+Why: 900 ÷ 60.
+[/exercise]
+# 6. From the story to the drawing
+**Six steps for a clean drawing:**
+1. Which graph is asked for? Write the axes with units.
+2. Make a small table: time and distance (or speed) at each **corner** of the story.
+3. Choose a scale: 2 cm for 10 s, for instance. It should fill the sheet.
+4. Mark the corners as small crosses.
+5. Join them with a ruler.
+6. Read each piece aloud: does it tell the story?
+[picture: trav-draw | Corners first, then lines. | A small table of time and speed, and the speed-time graph with four crosses joined by straight lines]
+## Slowly, once more: an exam question
+**A minibus starts from rest and speeds up evenly to 15 m/s in 10 s. It keeps this speed for 40 s. Then it brakes evenly and stops after another 10 s. (a) Draw the speed-time graph. (b) Find the acceleration. (c) Find the whole distance. (d) Find the average speed.**
+
+First I underline the numbers and ask: what is given at the **corners**? *From rest*: at 0 s the speed is 0. *to 15 m/s in 10 s*: at 10 s it is 15. *keeps for 40 s*: now careful! "For 40 s" is a **length of time**, no clock time. So until 10 + 40 = **50 s**. *stops after another 10 s*: at **60 s** speed 0.
+
+| time in s | 0 | 10 | 50 | 60 |
+| speed in m/s | 0 | 15 | 15 | 0 |
+
+(a) Four crosses, three lines. A table mountain. And at once I ask: speed or distance? *Speed*. So flat means: driving evenly. ✓
+
+(b) Acceleration is the slope of the first piece: 15 ÷ 10 = **1.5 m/s²**.
+
+(c) Distance is the area. Trapezium: top 40, bottom 60: ½ × 100 × 15 = **750 m**.
+
+(d) 750 ÷ 60 = **12.5 m/s**. Is that sensible? It must be less than 15, as it began and ended slowly. ✓
+
+The most expensive mistake here would have been to put the third cross at 40 s. So build the table by **adding up**: 0, +10, +40, +10.
+
+> Imagine: you read a story to a child and draw it at the same time. At every "and then …" comes a corner. Between two "and then" nothing happens but one straight line.
+
+> Stop and think: what would this journey look like as a *distance*-time graph? Straight lines everywhere?
+Answer: No. In the first 10 s it gets faster: the curve bends **upwards**. Then a straight line for 40 s. In the end it bends flatter until it lies level. It never comes back to 0, as the minibus does not drive home.
+
+[picture: trav-both | The same journey, told twice. | The speed-time graph as a trapezium above, and below it the distance-time graph of the same journey, bending up, straight, and bending flat]
+[exercise]
+Q: A car speeds up for 8 s, drives evenly for 25 s and brakes for 7 s. At what time does it stop, in s?
+A: 40
+Why: 8 + 25 + 7: always add up.
+
+Q: At what time does the braking begin, in s?
+A: 33
+Why: 8 + 25.
+
+Q: Its top speed is 20 m/s. How far does it go in all, in m?
+A: 650 m
+Why: ½ × (25 + 40) × 20.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| flat always means standing | only in a **distance**-time graph | read the axis first |
+| a climbing line is a hill | getting farther away | no road is drawn |
+| average = middle of the speeds | whole distance ÷ whole time | rests count too |
+| "for 40 s" → mark at 40 s | add it to the time before | a length, not a clock time |
+| 15 min = 0.15 h | **0.25 h** | 15 ÷ 60 |
+| area under the distance graph | only under the **speed** graph | tiles of 1 m |
+# Where you will meet it
+- **Next door, in Physics:** motion, Newton's laws.
+- **On the road:** braking distance, time of arrival, how lorries are watched.
+- **In sport:** who was ahead at which time?
+- **With water and money:** a tank that fills, savings that grow: slope = how fast.
+- **Later:** slope and area are the two big ideas of calculus.
+# In short
+- First read the upright axis.
+- Distance-time: slope = speed, flat = standing.
+- Speed-time: slope = acceleration, **area = distance**, flat = constant speed.
+- Average: whole distance ÷ whole time with rests.
+- Crossing = meeting.
+- Table of corners, adding the times up.
+
+Now draw your way to school of this morning as a distance-time graph, with each stop. Show it to somebody and let them tell you the story.
+[end exercise]
+Q: A line goes from (0 h, 0 km) to (2.5 h, 200 km). What is the speed, in km/h?
+A: 80 km/h
+Why: 200 ÷ 2.5.
+
+Q: How many hours are 45 minutes?
+A: 0.75
+Why: 45 ÷ 60.
+
+Q: A walker covers 9 km in 2 h, rests 1 h, and comes home in 3 h. What is the average speed for the whole walk, in km/h?
+A: 3 km/h
+Why: 18 km in 6 h.
+
+Q: What does the slope of a speed-time graph show?
+a) the distance
+b) the acceleration
+c) the average speed
+A: b
+Why: Change of speed per second.
+
+Q: A train goes from 12 m/s to 30 m/s in 9 s. What is its acceleration, in m/s²?
+A: 2
+Why: 18 ÷ 9.
+
+Q: A car drives at 25 m/s for 40 s. How far does it get, in m?
+A: 1000 m
+Why: The area of the rectangle.
+
+Q: Two cyclists are 45 km apart and ride towards each other at 14 km/h and 16 km/h. After how many hours do they meet?
+A: 1.5
+Why: 45 ÷ 30.
+
+Q: On a speed-time graph a line lies on the time axis. What does it mean?
+a) constant speed
+b) braking
+c) standing still
+A: c
+Why: The speed is 0.
+
+Q: A lorry goes from rest to 16 m/s in 8 s and drives on for 12 s. How far does it get in all, in m?
+A: 256 m
+Why: 64 + 192.
+
+Q: How many m/s are 90 km/h?
+A: 25
+Why: 90 ÷ 3.6.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. First ask: does the upright axis show distance or speed?
+
+Q: A line on a distance-time graph climbs 36 km in 0.6 h. What is the speed, in km/h?
+A: 60 km/h
+Why: 36 ÷ 0.6.
+
+Q: Which part of a distance-time graph shows the fastest travelling?
+a) the steepest part
+b) the highest point
+c) the longest part
+A: a
+Why: Slope is speed.
+
+Q: How many hours are 20 minutes? Give two decimal places.
+A: 0.33
+Why: 20 ÷ 60.
+
+Q: A bus travels 100 km at 50 km/h and comes back at 100 km/h. What is its average speed, in km/h? Give one decimal place.
+A: 66.7 km/h
+Why: 200 km in 3 h.
+
+Q: A speed-time graph falls from 28 m/s to 0 in 7 s. What is the deceleration, in m/s²?
+A: 4
+Why: 28 ÷ 7.
+
+Q: How far does the vehicle get while braking like this, in m?
+A: 98 m
+Why: ½ × 7 × 28.
+
+Q: A speed-time graph is a trapezium with the parallel sides 50 s and 70 s and the height 12 m/s. What is the distance, in m?
+A: 720 m
+Why: ½ × 120 × 12.
+
+Q: And what is the average speed there, in m/s? Give one decimal place.
+A: 10.3 m/s
+Why: 720 ÷ 70.
+
+Q: A runner is 200 m ahead and does 4 m/s. Another follows at 6 m/s. After how many seconds do they catch up?
+A: 100
+Why: 200 ÷ 2.
+
+Q: Two lines on a distance-time graph cross at (3 h, 90 km). What does this mean?
+a) Both have the same speed then
+b) Both have travelled for the same number of hours
+c) Both are at the same place at the same time
+A: c
+Why: Crossing is meeting.
+
+Q: A car starts from rest with 3 m/s² . How fast is it after 7 s, in m/s?
+A: 21 m/s
+Why: 3 × 7.
+
+Q: The graph shows speed, and the line climbs more and more gently. What does this mean?
+a) the car is coming back
+b) it still gets faster, but by less and less
+c) it gets slower
+A: b
+Why: The speed grows, the acceleration gets smaller.
+[/quiz]
+[assignment]
+Instructions: Draw on grid paper with axes, units and scale. Total: 44 marks.
+
+Q: Mercy leaves home at 7:00 and cycles 24 km in 1.5 hours to the market. She stays 1 hour and cycles home in 2 hours. a) Draw the distance-time graph. b) Find her speed out and home. c) Find the average speed for the whole trip. d) When was she 12 km from home? [11]
+Paper: grid
+A: a) Axes with units (1), points (0, 0), (1.5, 24), (2.5, 24), (4.5, 0) (2), straight lines (1). b) 16 km/h (1) and 12 km/h (1). c) 48 ÷ 4.5 = 10.7 km/h (2). d) After 0.75 h, at 7:45 (1), and after 2.5 + 1 = 3.5 h, at 10:30 (2).
+
+Q: A car starts from rest and reaches 24 m/s in 12 s. It keeps this speed for 50 s and then brakes to rest in 8 s. a) Draw the speed-time graph. b) Find the acceleration and the deceleration. c) Find the distance and the average speed. [11]
+Paper: grid
+A: a) Axes (1), corners at 0, 12, 62 and 70 s (2), lines (1). b) 24 ÷ 12 = 2 m/s² (1); 24 ÷ 8 = 3 m/s² (1). c) ½ × (50 + 70) × 24 = 1440 m (3); 1440 ÷ 70 = 20.6 m/s (2).
+
+Q: Towns P and Q are 150 km apart. At 9:00 a lorry leaves P for Q at 40 km/h. At 9:45 a car leaves Q for P at 80 km/h. a) How far has the lorry got by 9:45? b) When and how far from P do they meet? c) Sketch both lines in one graph. [9]
+Paper: grid
+A: a) 0.75 × 40 = 30 km (2). b) 120 km left (1), 120 ÷ 120 = 1 h (1), so at 10:45 (1), 70 km from P (1). c) One line climbing from (0, 0), one falling from (0.75 h, 150 km) (2), crossing at (1.75, 70) (1).
+
+Q: A train goes from rest evenly to V m/s in 30 s, keeps this speed for T seconds, and stops in 20 s. The whole journey lasts 150 s and covers 2,500 m. Find T and V. [5]
+A: T = 150 − 50 = 100 s (1). Area ½ × (100 + 150) × V = 125V (2). 125V = 2,500 (1), V = 20 m/s (1).
+
+Q: Note one real journey **from your home** with times: at least three parts with one rest. Measure or estimate the distances (one big step is about one metre). a) Table. b) Distance-time graph. c) Speed of each part. d) Average speed. Which part surprised you? [8]
+Paper: grid
+A: a) At least four corners with real times and distances (2). b) Graph with units, scale and straight lines (2). c) Distance ÷ time for each part (2). d) Whole distance ÷ whole time with the rest (1), and a sentence of their own (1).
+[/assignment]

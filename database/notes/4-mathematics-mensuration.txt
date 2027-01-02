@@ -1,0 +1,413 @@
+Title: Points, balls and slices: mensuration
+Topic: Mensuration
+Summary: How much maize fits under a pointed roof, how much leather does a football need, how long is the crust of one slice of cake? We find arc and sector, then pyramid, cone and sphere, and put them together to whole grain stores.
+Objectives:
+- Find the length of an arc and the area of a sector and a segment
+- Find the volume and surface of a pyramid and a cone
+- Find the slant height with Pythagoras
+- Find the surface and volume of a sphere
+- Take composite solids to pieces
+- Use how lengths, areas and volumes grow
+===
+# Why this matters to you
+Mr. Mwase, Aaron's father, has a round grain store with a pointed roof: below a cylinder, above a cone. A trader asks: "How much maize have you got in there? I pay per cubic metre!" If Mr. Mwase guesses too low, he gives away money. If he guesses too high, he loses the trader's trust. With one tape measure and two formulas he knows it exactly: **6.9 m³**.
+
+- **In life:** heaps of sand, water tanks, tents, balls, ice-cream cones, pills.
+- **In the exam:** "Use π = frac{22}{7} …", "a cone is filled with water and …": mostly two or three formulas in one question.
+- **For your head:** from **one** idea, "a third of it", come pyramid and cone; from **one** ball come all others.
+[picture: mens-store | Take it to pieces: cylinder below, cone above. | A round grain store with a pointed roof, and beside it its two parts with the measures 1 m, 2 m and 0.6 m]
+# Before we start
+## What is this topic about?
+> Imagine: you have clay cups of the same width and the same height. One is straight like a tin, the other pointed like a funnel. How many funnels full of water fill the tin? Two? Two and a half? It is **exactly three**. Nobody has to believe it: one can pour it.
+
+## What you need from before
+- Circle: circumference 2πr, area πr^2.
+- Prism and cylinder: **base × height**.
+- Pythagoras; similar triangles.
+- π = 3.14, 3.142 or frac{22}{7}: take what the question says.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| arc | a piece of the edge of a circle |
+| sector | a slice of cake |
+| segment | what a straight cut takes off a circle |
+| apex | the tip |
+| slant height l | along the outside from the tip down to the edge |
+| perpendicular height h | from the tip straight down, inside |
+| sphere, hemisphere | ball, half a ball |
+| frustum | a cone whose tip has been cut off: a bucket |
+# 1. Slices of a circle
+The whole circle has 360°. A slice with the angle θ is frac{θ}{360} of it.
+= arc = frac{θ}{360} × 2πr
+= sector = frac{θ}{360} × πr^2
+[picture: mens-sector | A slice is a part of the whole: angle divided by 360. | A circle with a 90 degree slice pulled out; the arc in red, the area in yellow]
+> Example: r = 14 cm, θ = 90°, π = frac{22}{7}.
+1. Part: 90 ÷ 360 = frac{1}{4}
+2. Arc: frac{1}{4} × 2 × frac{22}{7} × 14 = frac{1}{4} × 88 = **22 cm**
+3. Area: frac{1}{4} × frac{22}{7} × 196 = frac{1}{4} × 616 = **154 cm²**
+
+**Round the whole slice** (perimeter of the sector): arc + two radii = 22 + 28 = **50 cm**. Do not forget the two straight sides!
+
+**The segment:** sector − triangle.
+> Example: r = 10 cm, θ = 60°, π = 3.142. Sector: frac{1}{6} × 314.2 = 52.4. Triangle: ½ × 10 × 10 × sin 60° = 43.3. Segment: **9.1 cm²**.
+
+**Backwards:** an arc of 11 cm with r = 21 cm: θ = 11 ÷ 132 × 360 = **30°**.
+
+> Think of: a round cake for 360 guests, each with one degree. A slice of 60° has 60 guests, so a sixth. Whether you look at the crust (arc) or the cream (area): it is always the same sixth.
+
+> Stop and think: two sectors have the same angle, but one radius is twice as large. How do arc and area differ?
+Answer: The arc is **twice** as long, the area **four** times as large (r is squared there).
+[exercise]
+Q: A sector has an angle of 120°. Which part of the circle is it? As a fraction like 1/2: ___
+A: 1/3
+Why: 120 ÷ 360.
+
+Q: r = 21 cm, θ = 60°, π = 22/7. How long is the arc, in cm?
+A: 22 cm
+Why: A sixth of 132.
+
+Q: What is the area of this sector, in cm²?
+A: 231
+Why: A sixth of 1386.
+[/exercise]
+# 2. Pyramids: a third of the box
+Put a pyramid into the box that fits exactly around it (the same base, the same height). It takes up exactly **a third**.
+= volume of a pyramid = frac{1}{3} × base area × height
+[picture: mens-third | Three pointed ones fill one straight one. | Three pyramids poured into one box of the same base and height]
+> Example: Square base 6 cm, height 5 cm: frac{1}{3} × 36 × 5 = **60 cm³**.
+
+**Surface:** base + the triangles at the side. For the triangles you need their own height: the **slant height**.
+> Example: Square base 6 cm, height h = 4 cm.
+1. From the centre to the middle of a side: 3 cm.
+2. Slant height: sqrt(3^2 + 4^2) = **5 cm**
+3. One triangle: ½ × 6 × 5 = 15. Four: 60.
+4. With the base: 60 + 36 = **96 cm²**
+
+> Careful: **two heights!** For the *volume* the upright one (h, inside). For the *side surface* the slanting one (l, outside). To remember: **v**olume, **v**ertical.
+
+> Imagine: a tent. How high it is inside, you feel with your head: that is h. How long the cloth is from the tip down to the peg, the tailor must know: that is l.
+
+> Try it: a pyramid has a rectangle of 8 cm by 5 cm as its base and is 9 cm high. Find the volume.
+Answer: frac{1}{3} × 40 × 9 = **120 cm³**.
+
+[picture: mens-pyramid | Inside h, outside l. With half the base they make a right angle. | A square pyramid with its upright height 4, half the base 3 and the slant height 5 in red]
+[exercise]
+Q: A pyramid has a base area of 50 cm² and a height of 12 cm. What is its volume, in cm³?
+A: 200
+Why: A third of 600.
+
+Q: A square pyramid has a base of 10 cm and a height of 12 cm. How long is its slant height, in cm?
+A: 13 cm
+Why: 5 and 12 give 13.
+
+Q: Which height belongs to the volume?
+a) the slanting one on the outside
+b) the edge from the tip to a corner
+c) the upright one inside
+A: c
+Why: Volume, vertical.
+[/exercise]
+# 3. Cones
+A cone is a pyramid with a round base.
+= volume = frac{1}{3}πr^2h
+= curved surface = πrl
+= whole surface = πrl + πr^2
+with l^2 = r^2 + h^2.
+> Example: r = 3 cm, h = 4 cm, π = 3.142.
+1. l = sqrt(9 + 16) = **5 cm**
+2. Volume: frac{1}{3} × 3.142 × 9 × 4 = **37.7 cm³**
+3. Curved surface: 3.142 × 3 × 5 = **47.1 cm²**
+4. With the base: 47.13 + 28.28 = **75.4 cm²**
+[picture: mens-cone | Cut it open, and the cone becomes a sector. | A cone with r, h and l; an arrow; a sector with the radius l and the arc 2 pi r]
+**Why πrl?** Cut a paper cone along l, and roll it flat: it becomes a **sector** with the radius l. Its arc was the edge of the base: 2πr. The full circle with radius l would have 2πl. So the part is frac{2πr}{2πl} = frac{r}{l}, and the area frac{r}{l} × πl^2 = **πrl**. ∎
+
+**From the sector to the cone:** a sector with radius 12 cm and angle 150° is rolled up. l = 12. r = frac{150}{360} × 12 = **5 cm**. The height: sqrt(144 − 25) = 10.9 cm.
+
+> Real life: Sand that is poured out always makes a cone. Traders measure the foot of the heap with a rope (the circumference) and the slant with a stick, and know how many barrows it is. C = 12.56 m gives r = 2 m; with h = 1.5 m it is frac{1}{3} × 3.14 × 4 × 1.5 = 6.28 m³.
+
+> Think of: a paper bag for groundnuts at the market. The seller takes a flat piece of paper, and with one turn of the hand a cone appears. Unroll it at home: you hold the sector in your hand.
+
+> Stop and think: a cone and a cylinder have the same radius and height. The cylinder holds 300 cm³. How much does the cone hold?
+Answer: A third: **100 cm³**.
+
+**Which height have I been given?** Read the word slowly. *Height*, *vertical height*, *depth*: that is h. *Slant height*, *length of the side*, "a cone is rolled from a sector of radius …": that is l. If you have the wrong one, Pythagoras changes it: l^2 = r^2 + h^2. Draw the small right-angled triangle r, h, l beside your cone each time. It costs ten seconds.
+[exercise]
+Q: r = 6 cm, h = 8 cm. What is the slant height, in cm?
+A: 10 cm
+Why: 36 + 64 = 100.
+
+Q: What is the curved surface of this cone, in cm²? Use π = 3.14.
+A: 188.4
+Why: 3.14 × 6 × 10.
+
+Q: r = 3 cm, h = 7 cm, π = 22/7. What is the volume of the cone, in cm³?
+A: 66
+Why: A third of 198.
+[/exercise]
+# 4. Balls
+= surface of a sphere = 4πr^2
+= volume of a sphere = frac{4}{3}πr^3
+> Example: r = 3 cm, π = 3.142. Surface: 4 × 3.142 × 9 = **113.1 cm²**. Volume: frac{4}{3} × 3.142 × 27 = **113.1 cm³**. (That both are the same number is chance: it happens only with r = 3.)
+[picture: mens-ball | The skin of the orange covers exactly four circles. | An orange, and its peel laid out on four circles of the same radius]
+**An experiment:** cut an orange in half, draw round it four times, then peel it and lay the small pieces into the circles. They fill exactly **four**.
+
+**Why frac{4}{3}?** Think of the ball as made of very many thin pyramids, all with their tip at the centre. Each has the height r. Together: frac{1}{3} × surface × r = frac{1}{3} × 4πr^2 × r = **frac{4}{3}πr^3**.
+
+**Half a ball:** volume frac{2}{3}πr^3. Surface: the round part 2πr^2; **with** the flat lid 3πr^2.
+
+**Backwards:** a ball holds 288π cm³. frac{4}{3}r^3 = 288, r^3 = 216, r = **6 cm**.
+
+> Careful: r^3 means r × r × r, not 3 × r. And if the **diameter** is given, halve it first!
+
+> Imagine: how do you pack as much as possible into as little skin as possible? Nature knows: drops, bubbles, eyes, oranges are round. No other shape needs so little surface for the same content.
+
+> Try it: a football has a diameter of 22 cm. How much leather does it need? (π = 3.14)
+Answer: r = 11. 4 × 3.14 × 121 = **1,520 cm²**.
+[exercise]
+Q: A sphere has r = 7 cm. What is its surface, in cm²? Use π = 22/7.
+A: 616
+Why: 4 × 22/7 × 49.
+
+Q: A sphere has r = 6 cm. What is its volume, in cm³? Use π = 3.14.
+A: 904.32
+Why: 4/3 × 3.14 × 216.
+
+Q: The volume of a sphere is 36π cm³. What is its radius, in cm?
+A: 3 cm
+Why: r³ = 27.
+[/exercise]
+# 5. Put together, and melted down
+**Composite solids:** take to pieces, calculate each, add or subtract.
+> Example: The grain store: cylinder r = 1 m, h = 2 m, above it a cone with h = 0.6 m. π = 3.14.
+1. Cylinder: 3.14 × 1 × 2 = 6.28
+2. Cone: frac{1}{3} × 3.14 × 1 × 0.6 = 0.628
+3. Together: **6.9 m³**
+
+**Surface:** only what you can **touch** from outside. Where cylinder and cone meet, there is no surface.
+
+**Melting and pouring:** the volume stays the same.
+> Example: A metal ball with r = 3 cm is melted and made into a wire (a long cylinder) with r = 0.1 cm. How long is it?
+1. frac{4}{3}π × 27 = π × 0.01 × h
+2. 36 = 0.01h
+3. h = 3,600 cm = **36 m**. The π falls away: do not put it in too early!
+
+**A bucket (frustum):** the large cone minus the small one that was cut off.
+> Example: Radii 10 cm above and 5 cm below, height 12 cm. Add the missing tip: as 5 is half of 10, the whole cone is twice as high: 24 cm.
+1. Large: frac{1}{3}π × 100 × 24 = 800π
+2. Small: frac{1}{3}π × 25 × 12 = 100π
+3. Bucket: 700π = **2,199 cm³** ≈ 2.2 litres
+[picture: mens-bucket | A bucket is a cone without its tip. | A bucket, below it dashed the missing tip; the large height 24, the small height 12]
+> Think of: a toy made of building blocks. You do not calculate the whole castle. You take it apart again into tower, roof and wall, and each block you have known for a long time.
+
+> Stop and think: a stone falls into a cylinder with r = 5 cm, and the water rises by 2 cm. How large is the stone?
+Answer: As large as the water that it lifts: 3.14 × 25 × 2 = **157 cm³**. This is how one measures things for which there is no formula.
+
+**Units, before you start!** Everything in the same one: all in cm, or all in m. 1 litre = 1,000 cm³; 1 m³ = 1,000 litres; 1 m² = 10,000 cm². A wire in metres with a thickness in millimetres has cost more marks than all formulas together.
+[exercise]
+Q: A cone of 90 cm³ stands on a cylinder with the same base and height. What is the volume of both together, in cm³?
+A: 360
+Why: The cylinder holds 270.
+
+Q: How many cones (r = 3 cm, h = 8 cm) can be filled from a cylinder with r = 6 cm and h = 8 cm?
+A: 12
+Why: 4 times the base, times 3.
+
+Q: When a ball is melted and made into a cube, what stays the same?
+a) the surface
+b) the volume
+c) the height
+A: b
+Why: No metal gets lost.
+[/exercise]
+# 6. Growing, and a whole exam question
+If all **lengths** become k times as large, then **areas** become k^2 times and **volumes** k^3 times as large.
+| lengths | areas | volumes |
+| × 2 | × 4 | × 8 |
+| × 3 | × 9 | × 27 |
+| × 10 | × 100 | × 1,000 |
+> Example: Two similar tins are 10 cm and 15 cm high. The small one holds 400 ml. k = 1.5; 1.5^3 = 3.375. The large one: **1,350 ml**.
+## Slowly, once more: the cone with water
+**A cone stands on its tip. Above it has a radius of 6 cm, and it is 12 cm deep. Water stands 8 cm high in it. How much water is that, and which part of the cone is full?**
+
+Draw it! A large triangle on its tip, and inside a small one up to the water. What strikes me: **both have the same shape**. Similar triangles.
+
+What is missing? The radius at the *water surface*. It is **not** 6, as 6 is the edge above. Many make a mistake here.
+
+Similar: radius ÷ height is the same everywhere. Above: 6 ÷ 12 = frac{1}{2}. So at the water: r = frac{1}{2} × 8 = **4 cm**.
+
+Now the water is itself a cone: frac{1}{3} × π × 16 × 8 = frac{128}{3}π = 42.67π. With 3.142: **134 cm³**.
+
+The whole cone: frac{1}{3} × π × 36 × 12 = 144π.
+
+Part: 42.67 ÷ 144 = 0.296. Only **30%**! Although the water stands two thirds of the way up.
+
+Checked with the growing: lengths frac{8}{12} = frac{2}{3}. Volumes (frac{2}{3})^3 = frac{8}{27} = 0.296 ✓. That was the short way.
+
+And something for life: whoever sells you "two thirds of a glass" in a pointed glass, sells you less than a third.
+[picture: mens-water | Two thirds of the height, less than a third of the content. | A cone on its tip with radius 6 and depth 12, water up to 8 with radius 4; the label 30 percent]
+> Imagine: an elephant as a mouse enlarged 50 times. It would weigh 50^3 = 125,000 times as much, but its legs would be only 50^2 = 2,500 times as thick in cross-section. They would break. This is why elephants have legs like pillars, and mice like straws.
+
+> Stop and think: a pizza with a diameter of 20 cm costs K4,000, one with 30 cm K8,000. Which is the better buy?
+Answer: Area: 1.5^2 = 2.25 times as much for twice the price. The **large** one.
+[exercise]
+Q: The radius of a ball is made three times as large. How many times as much does it hold?
+A: 27
+Why: 3³.
+
+Q: Two similar bottles are 12 cm and 24 cm high. The label of the small one has 30 cm². What area has the label of the large one, in cm²?
+A: 120
+Why: 2² × 30.
+
+Q: Water fills a cone (on its tip) up to half its height. Which part of the volume is this? As a fraction like 1/2: ___
+A: 1/8
+Why: (1/2)³.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| forgetting the third | pointed: × frac{1}{3} | three cones fill one cylinder |
+| πrh for the cone's side | πr**l** | slanting outside |
+| diameter as radius | halve it first | volume would be 8 times |
+| perimeter of a sector = arc | arc + 2r | two straight sides |
+| counting the inner circle as surface | only what one can touch | it is glued |
+| twice as high holds twice as much | similar: **8 times** | k³ |
+# Where you will meet it
+- **On the farm:** grain stores, heaps, tanks.
+- **In building:** roofs, sand, water towers.
+- **In medicine:** small pills dissolve faster: more surface for the same content.
+- **In Biology:** surface to volume: why small animals freeze quickly.
+- **In the shop:** which packet is really cheaper?
+# In short
+- Arc and sector: θ/360 of the whole.
+- Pyramid, cone: frac{1}{3} × base × height.
+- Cone's side: πrl, with l² = r² + h².
+- Sphere: 4πr² and frac{4}{3}πr³.
+- Put together: take to pieces. Melted: same volume.
+- Growing: k, k², k³.
+
+Now roll a cone out of paper and make a cylinder of the same width and height. Let somebody guess how many cones of sand it takes, and then pour.
+[end exercise]
+Q: r = 7 cm, θ = 180°, π = 22/7. How long is the arc, in cm?
+A: 22 cm
+Why: Half of 44.
+
+Q: A sector of a circle with r = 6 cm has the area 12π cm². What is its angle, in degrees?
+A: 120
+Why: 12 of 36.
+
+Q: A pyramid has a square base of 9 cm and a height of 10 cm. What is its volume, in cm³?
+A: 270
+Why: A third of 810.
+
+Q: A cone has r = 5 cm and h = 12 cm. What is its slant height, in cm?
+A: 13 cm
+Why: 25 + 144 = 169.
+
+Q: And its curved surface, in cm²? Use π = 3.14.
+A: 204.1
+Why: 3.14 × 5 × 13.
+
+Q: What is the surface of a sphere with r = 10 cm, in cm²? Use π = 3.14.
+A: 1256
+Why: 4 × 314.
+
+Q: Which formula gives the volume of half a ball?
+a) two thirds of π × r³
+b) four thirds of π × r³
+c) 2 × π × r²
+A: a
+Why: Half of four thirds.
+
+Q: A cone holds 50 ml. How much does a cylinder with the same base and height hold, in ml?
+A: 150
+Why: Three times.
+
+Q: Two balls have the radii 2 cm and 6 cm. How many small ones can be made from the large one when it is melted?
+A: 27
+Why: 3³.
+
+Q: What is measured with the slant height of a cone?
+a) the volume
+b) the base
+c) the curved surface
+A: c
+Why: π × r × l.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Use the value of π that is given.
+
+Q: An arc of 45° belongs to a circle with r = 28 cm. How long is it, in cm? (π = 22/7)
+A: 22 cm
+Why: An eighth of 176.
+
+Q: What is the perimeter of this sector, in cm?
+A: 78 cm
+Why: 22 + 28 + 28.
+
+Q: A pyramid of 400 cm³ is 12 cm high. What is its base area, in cm²?
+A: 100
+Why: 400 × 3 ÷ 12.
+
+Q: A tent is a cone with r = 1.5 m and h = 2 m. How long is its slant height, in m?
+A: 2.5 m
+Why: 2.25 + 4 = 6.25.
+
+Q: How much cloth does the side of the tent need, in m²? (π = 3.14, two decimal places)
+A: 11.78
+Why: 3.14 × 1.5 × 2.5 = 11.775.
+
+Q: The diameter of a ball is 12 cm. What is its volume, in cm³? (π = 3.14)
+A: 904.32
+Why: r = 6: 4/3 × 3.14 × 216.
+
+Q: A half ball with r = 3 cm is closed by a flat lid. What is its whole surface in multiples of π: how many π cm²?
+A: 27
+Why: 3 × 9.
+
+Q: A sector with the radius 10 cm and the angle 216° is rolled to a cone. What is the radius of its base, in cm?
+A: 6 cm
+Why: 0.6 × 10.
+
+Q: A ball with r = 3 cm is dropped into a full glass. How much water runs over, in multiples of π: how many π cm³?
+A: 36
+Why: 4/3 × 27.
+
+Q: The heights of two similar pots are 2 : 5. What is the ratio of their volumes?
+a) 4 : 25
+b) 8 : 125
+c) 2 : 5
+A: b
+Why: The third power.
+
+Q: Which needs the least skin for the same content?
+a) a cube
+b) a cone
+c) a ball
+A: c
+Why: Drops and bubbles are round.
+
+Q: A wire of 4 m has a cross-section of 0.5 cm². What is its volume, in cm³?
+A: 200
+Why: 400 cm × 0.5 cm².
+[/quiz]
+[assignment]
+Instructions: Write the formula, then the numbers, then the unit. Total: 45 marks.
+
+Q: A chord of a circle with r = 12 cm has an angle of 90° at the centre. Use π = 3.142. Find a) the arc, b) the sector, c) the area of the segment cut off. [7]
+A: a) ¼ × 2 × 3.142 × 12 (1) = 18.9 cm (1). b) ¼ × 3.142 × 144 (1) = 113.1 cm² (1). c) Triangle ½ × 12 × 12 = 72 cm² (2), 113.1 − 72 = 41.1 cm² (1).
+
+Q: A cone has r = 7 cm and h = 24 cm. Use π = 22/7. Find a) the slant height, b) the volume, c) the whole surface, d) the angle of the sector from which its side was rolled. [10]
+A: a) √(49 + 576) = 25 cm (2). b) ⅓ × 22/7 × 49 × 24 (1) = 1,232 cm³ (1). c) 22/7 × 7 × 25 = 550 (2), base 154 (1), together 704 cm² (1). d) 7/25 × 360 (1) = 100.8° (1).
+
+Q: A toy is half a ball with r = 6 cm with a cone of the same radius and h = 8 cm on top. Use π = 3.14. Find a) the volume, b) the whole surface outside. [10]
+A: a) ⅔ × 3.14 × 216 = 452.2 (2), ⅓ × 3.14 × 36 × 8 = 301.4 (2), together 753.6 cm³ (1). b) Half ball 2 × 3.14 × 36 = 226.1 (2), l = 10 (1), cone 3.14 × 6 × 10 = 188.4 (1), together 414.5 cm² (1). The circle between them does not count.
+
+Q: A water bowl is half a ball with a diameter of 42 cm. Use π = 22/7. a) How many litres does it hold? b) The water is poured into a cylinder with r = 14 cm. How high does it stand? [8]
+A: a) r = 21 (1), ⅔ × 22/7 × 9,261 (1) = 19,404 cm³ (1) = 19.4 litres (1). b) 22/7 × 196 = 616 cm² (2), 19,404 ÷ 616 (1) = 31.5 cm (1).
+
+Q: Find **at home or in your village** a thing with a round or pointed part: a heap of sand or maize, a pot, a roof, an orange. a) Sketch it and write in your measures (a rope round it gives 2πr). b) Calculate volume or surface. c) What would change if all measures were twice as large? d) Where could your measuring be wrong? [10]
+Paper: blank
+A: a) Sketch with real measures and units (2), radius from the rope by dividing by 2π (2). b) Right formula with the own numbers (3). c) Surface 4 times, volume 8 times (2). d) Not exactly round, soft heap or stretching rope (1).
+[/assignment]

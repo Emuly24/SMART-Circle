@@ -1,0 +1,433 @@
+Title: Where the line meets the curve: one linear and one quadratic equation
+Topic: Simultaneous Linear and Quadratic Equations
+Summary: Two straight lines meet once. But a straight line and a curve can meet twice, once or not at all. We find the meeting points by calculation in five sure steps and by drawing, and use them for fields, numbers and prices.
+Objectives:
+- Say how many answers a line and a curve can have
+- Make one letter the subject and put it into the other equation
+- Solve the quadratic equation and find both pairs
+- Handle equations with xy, x^2 + y^2 and fractions
+- Find when a line just touches a curve
+- Turn a story into two equations and solve it
+===
+# Why this matters to you
+Mr. Banda has **26 m** of fence and needs a rectangular garden of exactly **40 m²** for his seedlings. How long and how wide must it be?
+
+He tries: 10 m by 3 m: fence 26 ✓, but area only 30. 7 by 6: area 42. Too much. 9 by 4: 36. He could go on trying the whole afternoon.
+
+But in this story there are **two** sentences that must be true at the same time: *length + width = 13* and *length × width = 40*. One of them is a straight line, the other a curve. Where they meet is the answer: 8 by 5.
+
+- **In life:** fences, screens, prices and amounts: whenever a sum **and** a product are given.
+- **In the exam:** a question for up to 10 marks. It always runs in the same five steps.
+- **In nature:** where does a thrown stone hit a sloping roof? Line meets curve.
+[picture: linq-garden | Two conditions at once: 26 m of fence and 40 square metres. | A rectangular garden 8 by 5 with a fence; beside it the two sentences l + w = 13 and l x w = 40]
+# Before we start
+## What is this topic about?
+> Imagine: a straight path and a winding river. On the map you can see at once where they meet: perhaps twice, perhaps the path only touches the bank at one point, perhaps they never meet. But if you have no map, only the description of the path and the description of the river? Then you must **calculate** the bridges. This is what we learn.
+
+## What you need from before
+- Solving a quadratic equation: by factorising or with the formula.
+- (x + 1)^2 = x^2 + **2x** + 1. Never forget the middle!
+- Making a letter the subject: x + y = 7 → y = 7 − x.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| linear equation | only x and y without powers: a straight line |
+| quadratic equation | with x^2, y^2 or xy: a curve |
+| simultaneous | both true at the same time |
+| to substitute | to put something in for a letter |
+| discriminant | b^2 − 4ac: says how many answers there are |
+| tangent | a line that just touches |
+# 1. Two, one or none
+A line and a curve such as y = x^2 − 1:
+[picture: linq-three | Twice, once, never. | Three graphs of a parabola with a line: one cuts it at two points, one touches it, one passes below it]
+| How they lie | Answers | The quadratic equation has |
+| the line cuts the curve | **two** pairs (x, y) | two roots |
+| it just touches it | **one** pair | two equal roots |
+| it passes by | **none** | no real roots |
+
+**An answer is a pair.** Each x has its own y. With two meeting points you must write **two pairs**: *x = 2, y = 3 or x = −1, y = 0.* Whoever writes only x gets only half the marks.
+
+**What do the curves look like?**
+- y = x^2 + …: a **bowl** (parabola)
+- x^2 + y^2 = 25: a **circle** around the origin with radius 5
+- xy = 12: a **hyperbola**, two bows that never touch the axes
+
+> Think of: a ring lying on the table, and a knitting needle. Lay it across the ring: two crossings. Push it slowly to the edge: at the last moment only one. Further: none. The line has not changed; only its position.
+
+> Stop and think: how many answers can y = 3 and x^2 + y^2 = 25 have?
+Answer: **Two**: x^2 = 16, so x = 4 or x = −4. The line at height 3 cuts the circle twice.
+[exercise]
+Q: A straight line touches a parabola at one point. How many pairs are the answer?
+A: 1
+Why: One meeting point, one pair.
+
+Q: What does x^2 + y^2 = 36 look like?
+a) a straight line
+b) a circle of radius 6
+c) a bowl
+A: b
+Why: All points at a distance of 6 from the origin.
+
+Q: How many answers can a line and a circle have at most?
+A: 2
+Why: A needle can cross a ring only twice.
+[/exercise]
+# 2. The five steps
+**Solve y = x + 1 and y = x^2 − 1.**
+1. **Line first:** make a letter the subject of the **linear** equation. y = x + 1. Done already.
+2. **Put it into the curve:** x + 1 = x^2 − 1
+3. **Tidy to zero:** 0 = x^2 − x − 2
+4. **Solve:** (x − 2)(x + 1) = 0, so x = 2 or x = −1
+5. **Back to the line** for each y: x = 2 gives y = 3; x = −1 gives y = 0
+**So: (2, 3) and (−1, 0).** Check in the curve: 4 − 1 = 3 ✓, 1 − 1 = 0 ✓
+[picture: linq-steps | Line first, put in, to zero, solve, back to the line. | Five stepping stones with short words; on the last stone two pairs]
+**Why begin with the line?** Because there you can free a letter without a root. Whoever begins with the curve (x = sqrt(y + 1)) walks into the mud.
+
+**Why go back to the line and not into the curve?** It is quicker, and with a circle the curve would give you false extra points: from x = 3 and x^2 + y^2 = 25 you would get y = 4 **and** y = −4, but only one of them lies on the line.
+
+> Example: Solve y = x^2 and y = 2x + 3.
+1. x^2 = 2x + 3
+2. x^2 − 2x − 3 = 0
+3. (x − 3)(x + 1) = 0
+4. x = 3, y = 9 or x = −1, y = 1
+
+> Imagine: a teacher sends two pupils for x. Each comes back with a number, 2 and −1. Now each of them must go once more, **alone**, to the line, and fetch its own y. If you send them together, they mix up their partners.
+
+> Try it: solve y = x − 2 and y = x^2 − 4x + 2.
+Answer: x − 2 = x^2 − 4x + 2 → x^2 − 5x + 4 = 0 → (x − 1)(x − 4) = 0. **(1, −1) and (4, 2).**
+
+**When the quadratic does not factorise.** Solve y = x + 1 and y = x^2 − 2x. Then x^2 − 3x − 1 = 0. No two whole numbers fit, so take the formula:
+= x = frac{3 ± sqrt(9 + 4)}{2} = frac{3 ± 3.606}{2}
+So x = 3.30 or x = −0.30, and with the line y = 4.30 or y = 0.70. If the question says "to two decimal places", this is a friendly hint: *do not search long for factors, take the formula.*
+[exercise]
+Q: What is the larger x in y = x + 6 and y = x^2?
+A: 3
+Why: x^2 − x − 6 = (x − 3)(x + 2).
+
+Q: What is y for this x?
+A: 9
+Why: 3 + 6.
+
+Q: Which equation does one change first?
+a) the quadratic one
+b) the linear one
+c) both at once
+A: b
+Why: There a letter comes free without a root.
+[/exercise]
+# 3. With xy and with x^2 + y^2
+**Sum and product.** Solve x + y = 7 and xy = 12.
+1. y = 7 − x
+2. x(7 − x) = 12
+3. 7x − x^2 = 12 → x^2 − 7x + 12 = 0
+4. (x − 3)(x − 4) = 0
+5. x = 3, y = 4 or x = 4, y = 3
+
+**A circle.** Solve x^2 + y^2 = 25 and y = x + 1.
+1. Put in **with brackets:** x^2 + (x + 1)^2 = 25
+2. Multiply out: x^2 + x^2 + 2x + 1 = 25
+3. To zero: 2x^2 + 2x − 24 = 0, divide by 2: x^2 + x − 12 = 0
+4. (x + 4)(x − 3) = 0
+5. x = 3, y = 4 or x = −4, y = −3
+[picture: linq-circle | The line cuts the ring at (3, 4) and (-4, -3). | Axes with a circle of radius 5 and the line y = x + 1, and two marked points]
+> Careful: **(x + 1)^2 is not x^2 + 1.** This is the mistake number one in this topic. Write (x + 1)(x + 1) and multiply out if you are not sure.
+
+**With a number in front.** Solve 2x + y = 7 and x^2 + xy = 10.
+1. y = 7 − 2x (free the letter **without** a number in front!)
+2. x^2 + x(7 − 2x) = 10 → x^2 + 7x − 2x^2 = 10
+3. 0 = x^2 − 7x + 10 = (x − 2)(x − 5)
+4. x = 2, y = 3 or x = 5, y = −3
+
+**With a fraction.** Solve x + frac{6}{y} = 5 and x − y = 0. So x = y: x + frac{6}{x} = 5. Times x: x^2 + 6 = 5x → (x − 2)(x − 3) = 0. **(2, 2) and (3, 3).** First multiply by what stands below, then go on as always.
+
+> Think of: a guest who moves in for another one. Instead of *y* now *(x + 1)* sits in the chair. The whole guest with the whole luggage, so always in brackets. If y was squared, the **whole** bracket is squared.
+
+> Stop and think: why does one choose y and not x in 2x + y = 7?
+Answer: Because y stands alone. With x one would have to divide by 2 and drag fractions along: x = frac{7 − y}{2}.
+[exercise]
+Q: x + y = 9 and xy = 20. What is the larger x?
+A: 5
+Why: x^2 − 9x + 20 = (x − 4)(x − 5).
+
+Q: What is (x + 3)^2?
+a) x^2 + 9
+b) x^2 + 6x + 9
+c) x^2 + 3x + 9
+A: b
+Why: The middle: twice 3x.
+
+Q: x^2 + y^2 = 13 and y = x + 1. What is the positive x?
+A: 2
+Why: 2x^2 + 2x − 12 = 0, so (x + 3)(x − 2) = 0.
+[/exercise]
+# 4. Just touching
+When does the line y = 2x + c **touch** y = x^2?
+1. x^2 = 2x + c → x^2 − 2x − c = 0
+2. Touching means: only **one** root. So b^2 − 4ac = 0.
+3. (−2)^2 − 4 × 1 × (−c) = 0 → 4 + 4c = 0
+4. **c = −1**
+5. Where? x^2 − 2x + 1 = (x − 1)^2, so x = 1, y = 1.
+[picture: linq-touch | Push the line down slowly. At c = -1 it only just touches. | A parabola with three parallel lines: c = 3 cuts twice, c = -1 touches at (1, 1), c = -4 misses]
+**The discriminant b^2 − 4ac decides before you have solved anything:**
+| b^2 − 4ac | means |
+| positive | cuts twice |
+| 0 | touches |
+| negative | passes by |
+
+> Example: Does y = x − 5 meet y = x^2? x^2 − x + 5 = 0: 1 − 20 = −19. **No.** You need not go on.
+
+> Real life: A water pipe shall run straight and just past a round fish pond without cutting into it. Or a wall shall just be reached by the light of a lamp. Engineers write down exactly this: "the discriminant shall be 0".
+
+> Try it: for which k does y = k touch y = x^2 + 4x?
+Answer: x^2 + 4x − k = 0: 16 + 4k = 0, **k = −4**. This is the lowest point of the bowl.
+[exercise]
+Q: What is b^2 − 4ac for x^2 − 6x + 9 = 0?
+A: 0
+Why: 36 − 36: two equal roots.
+
+Q: b^2 − 4ac is −7. How many meeting points are there?
+A: 0
+Why: Negative: no real roots.
+
+Q: y = 4x + c touches y = x^2. What is c?
+A: -4
+Why: 16 + 4c = 0.
+[/exercise]
+# 5. Reading the answer from a drawing
+**Solve by drawing: y = x^2 − 2x − 3 and y = x + 1** for x from −2 to 5.
+| x | −2 | −1 | 0 | 1 | 2 | 3 | 4 | 5 |
+| x^2 − 2x − 3 | 5 | 0 | −3 | −4 | −3 | 0 | 5 | 12 |
+| x + 1 | −1 | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
+1. Draw the curve **smoothly**, by hand, without corners.
+2. Draw the line with a ruler. Three points are enough.
+3. Where do they cross? Go down to the x-axis and across to the y-axis.
+4. **(−1, 0) and (4, 5)**. In the table too you see it: there both rows are equal!
+[picture: linq-graph | Where both are equal, they cross. | A graph with the parabola y = x^2 - 2x - 3 and the line y = x + 1, crossing at (-1, 0) and (4, 5), with dashed lines to the axes]
+**Calculating or drawing?** Drawing shows the whole and how many answers there are. But 2.37 you can only read as "about 2.4". Calculating is exact. In the exam do what stands there: "graphically" means with a drawing.
+
+**One curve, many equations.** With the drawn y = x^2 − 2x − 3 you can also solve x^2 − 2x − 3 = 5: draw the line y = 5: x = −2 and x = 4. And x^2 − 2x − 3 = x + 1 you have already done. So one drawing answers many questions; only the line changes.
+
+> Imagine: two people telling their journey. The one: "I was there at three o'clock." The other: "I too!" In the table you look for the hour at which both were at the same place.
+
+> Stop and think: with the same curve you want to solve x^2 − 2x − 3 = 0. Which line do you need?
+Answer: **y = 0**, the x-axis. Read off: x = −1 and x = 3.
+
+[picture: para-read | The same curve alone: where it meets the x-axis, y = 0. | The parabola y = x^2 - 2x - 3 with its roots -1 and 3, its cut at -3 and its turning point (1, -4)]
+[exercise]
+Q: In the table above: for which positive x are both rows equal?
+A: 4
+Why: Both are 5 there.
+
+Q: Which line does one draw for x^2 − 2x − 3 = 2x?
+a) y = 2x
+b) y = 0
+c) y = x^2
+A: a
+Why: The right-hand side is the line.
+
+Q: How should the curve be drawn?
+a) with a ruler from point to point
+b) as a smooth curve by hand
+c) as single points only
+A: b
+Why: Between the points it goes on bending.
+[/exercise]
+# 6. From the story to the two pairs
+**Plan:** 1. What is asked? Give it letters. 2. First sentence → first equation. 3. Second sentence → second equation. 4. The five steps. 5. Does the answer **fit the story**? No garden is −5 m wide.
+[picture: linq-story | Two sentences, two equations, one answer that fits the story. | A road: story, two equations, five steps, a sieve that lets only the sensible answer through]
+> Example: The difference of two positive numbers is 3, and the sum of their squares is 65.
+1. x − y = 3 and x^2 + y^2 = 65
+2. x = y + 3: (y + 3)^2 + y^2 = 65 → 2y^2 + 6y − 56 = 0 → y^2 + 3y − 28 = 0
+3. (y + 7)(y − 4) = 0: y = 4 (positive!)
+4. x = 7. **The numbers are 7 and 4.**
+## Slowly, once more: Mr. Banda's garden
+**26 m of fence, 40 m² of garden.**
+
+*What do I not know?* Length and width. Let them be l and w.
+
+*First sentence: 26 m of fence.* The fence goes right round: l + w + l + w = 26. So 2(l + w) = 26, and simply **l + w = 13**. Halving at once makes all numbers smaller. Many write l + w = 26 here, and all is lost. So draw the garden and walk round it once with your finger.
+
+*Second sentence: 40 m².* Area: **lw = 40**.
+
+*Step 1, line first:* l = 13 − w.
+
+*Step 2, put in:* (13 − w)w = 40.
+
+*Step 3, to zero:* 13w − w^2 = 40. I bring everything to the side where w^2 becomes **positive**: w^2 − 13w + 40 = 0.
+
+*Step 4, solve:* two numbers with the product 40 and the sum 13: 5 and 8. (w − 5)(w − 8) = 0.
+
+*Step 5, back to the line:* w = 5 gives l = 8. w = 8 gives l = 5.
+
+Two answers? It is **the same garden**, once turned round. So: **8 m by 5 m.**
+
+*Check:* fence 8 + 5 + 8 + 5 = 26 ✓, area 8 × 5 = 40 ✓.
+
+Mr. Banda needed no whole afternoon, but seven lines. And if he had wanted 50 m²? w^2 − 13w + 50 = 0: 169 − 200 = −31. Negative: **such a garden does not exist** with this fence. That too one knows now, without having moved a single pole.
+
+> Think of: two clues for a lost goat. "It is on the straight path." "It is on the bank of the river." Each alone leaves a hundred places. Both together: two bridges. And the third clue, "it cannot swim", leaves one.
+
+> Stop and think: a trader buys x hoes for K36,000. Had each been K1,000 cheaper, they would have got 3 more. Which two equations?
+Answer: With p as the price of one hoe: **xp = 36,000** and **(x + 3)(p − 1,000) = 36,000**. (It gives x = 9, p = 4,000.)
+[exercise]
+Q: A rectangle has a perimeter of 30 cm and an area of 54 cm². What is the longer side, in cm?
+A: 9 cm
+Why: l + w = 15 and lw = 54: 9 and 6.
+
+Q: Two positive numbers have the sum 11 and the product 28. What is the smaller one?
+A: 4
+Why: 4 + 7 and 4 × 7.
+
+Q: An equation gives the width as 6 m or −9 m. What do you write?
+a) 6 m, as a width cannot be negative
+b) both
+c) −9 m
+A: a
+Why: The answer must fit the story.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| (x + 1)^2 = x^2 + 1 | x^2 + **2x** + 1 | the middle |
+| beginning with the curve | line first | no roots |
+| only x as an answer | pairs (x, y) | each x has its y |
+| back into the curve | back to the **line** | otherwise false points |
+| −x^2 + 7x = 12 and stuck | all to one side, x^2 positive | then factorise |
+| x = 3, 4; y = 3, 4 | (3, 4) **or** (4, 3) | keep partners together |
+# Where you will meet it
+- **Next:** cubic graphs with a line; linear programming.
+- **With fields and frames:** sum and product.
+- **In Physics:** when does one car catch the other that is speeding up?
+- **In trade:** price × amount.
+- **In nature:** ball and slope, light and mirror.
+# In short
+- Line first, put in, to zero, solve, back to the line.
+- Always brackets when putting in.
+- Write pairs.
+- b^2 − 4ac: positive two, zero touches, negative none.
+- Graph: where they cross, read off x and y.
+- Does the answer fit the story?
+
+Now set somebody a riddle: think of two numbers, and tell them only their sum and their product. Then show how you find any such pair in five steps.
+[end exercise]
+Q: y = x + 2 and y = x^2. What is the positive x?
+A: 2
+Why: x^2 − x − 2 = (x − 2)(x + 1).
+
+Q: And which y belongs to the negative x?
+A: 1
+Why: x = −1, y = −1 + 2.
+
+Q: x + y = 10 and xy = 21. What is the larger number?
+A: 7
+Why: 3 and 7.
+
+Q: x^2 + y^2 = 100 and y = x + 2. What is the positive x?
+A: 6
+Why: x^2 + 2x − 48 = (x + 8)(x − 6).
+
+Q: x − y = 1 and xy = 30. What is the positive x?
+A: 6
+Why: x(x − 1) = 30.
+
+Q: How many points do y = x^2 + 3 and y = 1 share?
+A: 0
+Why: The bowl begins at 3.
+
+Q: y = 6x + c touches y = x^2. What is c?
+A: -9
+Why: 36 + 4c = 0.
+
+Q: Which is the right way to put y = 2x − 1 into x^2 + y^2 = 10?
+a) x^2 + 2x − 1 = 10
+b) x^2 + (2x − 1)^2 = 10
+c) x^2 + 4x^2 − 1 = 10
+A: b
+Why: The whole guest in brackets, and then squared.
+
+Q: 2x + y = 8 and xy = 6. What is the larger x?
+A: 3
+Why: x(8 − 2x) = 6, so x^2 − 4x + 3 = 0.
+
+Q: The perimeter of a rectangle is 34 m, its area 60 m². What is the shorter side, in m?
+A: 5 m
+Why: l + w = 17, lw = 60: 12 and 5.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Work on paper, then fill in the number.
+
+Q: Solve y = x^2 and y = 5x − 6. What is the larger x?
+A: 3
+Why: x^2 − 5x + 6 = (x − 2)(x − 3).
+
+Q: Which y belongs to the smaller x there?
+A: 4
+Why: x = 2, y = 4.
+
+Q: x + y = 12 and xy = 35. What is the smaller number?
+A: 5
+Why: 5 and 7.
+
+Q: x^2 + y^2 = 50 and y = x. What is the positive x?
+A: 5
+Why: 2x^2 = 50.
+
+Q: y = x + 4 and xy = 21. What is the positive x?
+A: 3
+Why: x^2 + 4x − 21 = (x + 7)(x − 3).
+
+Q: The quadratic equation has b^2 − 4ac = 49. How many meeting points are there?
+A: 2
+Why: Positive: two roots.
+
+Q: y = 3 touches y = x^2 + k at the lowest point. What is k?
+A: 3
+Why: The lowest point of the bowl is at height k.
+
+Q: After finding x, where does one find y best?
+a) in the curve
+b) in the line
+c) in the discriminant
+A: b
+Why: There each x gives only one y.
+
+Q: What does one get for x^2 + (x − 2)^2 when it is multiplied out?
+a) 2x^2 + 4
+b) 2x^2 − 2x + 4
+c) 2x^2 − 4x + 4
+A: c
+Why: The middle is −4x.
+
+Q: A line and the curve xy = 8 meet at x = 2. What is y there?
+A: 4
+Why: 8 ÷ 2.
+
+Q: A photo has the area 48 cm² and is 2 cm longer than wide. How wide is it, in cm?
+A: 6 cm
+Why: w(w + 2) = 48.
+
+Q: Solve x + 12/y = 7 and x = y. What is the larger x?
+A: 4
+Why: x^2 − 7x + 12 = 0.
+[/quiz]
+[assignment]
+Instructions: Show all five steps, and check your answers. Total: 44 marks.
+
+Q: Solve: a) y = x − 3 and y = x^2 − 5x + 2. b) x^2 + y^2 = 34 and x + y = 8. [12]
+A: a) x − 3 = x^2 − 5x + 2 (1), x^2 − 6x + 5 = 0 (1), (x − 1)(x − 5) = 0 (1), x = 1, y = −2 (1), x = 5, y = 2 (1), check (1). b) y = 8 − x (1), x^2 + 64 − 16x + x^2 = 34 (1), x^2 − 8x + 15 = 0 (1), x = 3 or 5 (1), pairs (3, 5) and (5, 3) (2).
+
+Q: Solve 3x − y = 5 and x^2 + xy = 6. Give fractions where necessary. [8]
+A: y = 3x − 5 (1). x^2 + x(3x − 5) = 6 (1). 4x^2 − 5x − 6 = 0 (2). (4x + 3)(x − 2) = 0 (2). x = 2, y = 1 (1) or x = −3/4, y = −29/4 (1).
+
+Q: a) Draw y = x^2 − 4x + 3 for x from −1 to 5. b) On the same axes draw y = x − 1, and read off the answers of x^2 − 4x + 3 = x − 1. c) For which c does y = c touch the curve? [10]
+Paper: grid
+A: a) Table 8, 3, 0, −1, 0, 3, 8 (2), smooth curve with axes and scale (3). b) Line with a ruler (1), x = 1, y = 0 and x = 4, y = 3 (2). c) c = −1, the lowest point (2).
+
+Q: Solve simultaneously: x + x/y = 9 and x − y = 4. [6]
+A: x = y + 4 (1). Times y: xy + x = 9y (1), (y + 4)y + y + 4 = 9y (1), y^2 − 4y + 4 = 0 (1), (y − 2)^2 = 0, y = 2 (1), x = 6 (1). The line touches the curve.
+
+Q: Measure or estimate a rectangular garden, yard or room **at your home**: length and width. a) Write down only its perimeter and its area. b) Show how somebody else can find length and width from these two numbers. c) With the same perimeter, is an area twice as large possible? Show it with the discriminant. [8]
+A: a) Real measurements with perimeter and area (2). b) l + w and lw put together to a quadratic equation (2), solved with both sides found again (2). c) Discriminant with the double area, negative or not, with the right conclusion (2).
+[/assignment]

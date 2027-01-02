@@ -1,0 +1,427 @@
+Title: So far, and in this direction: vectors
+Topic: Vectors
+Summary: "Walk 3 steps right and 2 steps up": that is a vector. We draw them, add them, stretch them, find their length, and then use them as detectives: to prove that lines are parallel, or that three points lie in one line.
+Objectives:
+- Tell a vector from a scalar, and write a vector as a column
+- Add, subtract and multiply by a number
+- Find the magnitude of a vector
+- Use position vectors and find AB and the midpoint
+- Recognise parallel vectors and points in one line
+- Solve geometry problems with vectors, such as in MANEB papers
+===
+# Why this matters to you
+Somebody phones: "I am lost. I am 3 km from the school." Can you find them? No! 3 km to the north? To the east? A circle full of possible places. But if they say: "3 km **to the north-east**", you set out at once.
+
+For some things a number is enough: 5 kg of sugar, 20 minutes. Others need a number **and** a direction: a walk, a wind, a push. These are **vectors**. And they have a special way of adding up: 3 km and 4 km are not always 7 km. If you walk 3 km east and then 4 km north, you are only **5 km** from home!
+
+- **In life:** pilots against the wind, canoes in the current, four people pulling at one cow.
+- **On your phone:** each figure in a game moves by vectors.
+- **In the exam:** "Express RT in terms of **p** and **r**", "show that … is parallel …": 4 to 6 marks.
+[picture: vect-lost | 3 km: but in which direction? Only with the arrow does one find the place. | Left a school with a whole circle of possible places and a question mark; right the school with one arrow to the north-east]
+# Before we start
+## What is this topic about?
+> Imagine: a treasure map. "From the baobab 6 steps to the right and 3 up. From there 2 to the left and 4 up." Each instruction is an arrow. Put the arrows one behind the other, and at the last tip lies the treasure. And now the trick: with one single arrow you can go there **directly**. This one arrow is the sum of all the others.
+
+## What you need from before
+- Coordinates: (x, y), first along, then up.
+- Negative numbers; Pythagoras.
+- Parallel lines; midpoint.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| vector | size **and** direction |
+| scalar | only a size: mass, time, price |
+| component | how far along, how far up |
+| magnitude (modulus) | the length of the arrow |
+| resultant | the one arrow instead of several |
+| position vector | the arrow from the origin O to a point |
+| collinear | lying in one line |
+
+**How we write it.** In books vectors are printed bold: **a**; in your exercise book you draw a line under it: a̲. The vector from A to B is **AB** with a small arrow above. A column vector stands upright in the picture; in a line of text we write **(3, 2)**: first along, then up.
+# 1. The arrow and its two numbers
+**(3, 2)** means: 3 to the right, 2 up. **(−1, 4)**: 1 to the **left**, 4 up. **(2, −5)**: 2 right, 5 **down**.
+[picture: vect-column | Along first, then up. | On a grid an arrow with the steps 3 right and 2 up, and beside it the column with 3 over 2; a second arrow one left and four up]
+**Two vectors are equal** if they have the same size and direction. **Where** they begin does not matter. So you may push a vector about on the sheet, as long as you do not turn it.
+
+**The minus** turns the arrow round: if AB = (3, 2), then BA = **(−3, −2)**. There and back.
+
+**The zero vector** (0, 0): you stay where you are.
+
+| scalar | vector |
+| distance 5 km | displacement 5 km to the south |
+| speed 20 m/s | velocity 20 m/s to the west |
+| mass 50 kg | weight 500 N downwards |
+
+> Think of: a dance step. "Two to the right, one forward." The whole row does it at the same time. Each dancer stands at another place, and still all do the **same** step. This is an equal vector at many places.
+
+> Stop and think: is the temperature 30 °C a vector? And the wind "15 km/h from the east"?
+Answer: Temperature: **scalar**, it has no direction. Wind: **vector**: size and direction.
+[exercise]
+Q: From A(1, 2) to B(6, 5): what is the first number of AB?
+A: 5
+Why: 6 − 1.
+
+Q: AB = (4, −3). What is the second number of BA?
+A: 3
+Why: The way back: both signs change.
+
+Q: Which one is a vector?
+a) 3 kg of rice
+b) a force of 30 N upwards
+c) 45 minutes
+A: b
+Why: Size and direction.
+[/exercise]
+# 2. Adding, subtracting, stretching
+**Adding:** put tip to tail.
+= (3, 1) + (1, 4) = (4, 5)
+Along with along, up with up.
+[picture: vect-add | The second begins where the first ends. The direct way is the sum. | Arrow a = (3, 1), at its tip arrow b = (1, 4), and the red arrow a + b = (4, 5) from the beginning to the end]
+**Does the order matter?** No: a + b = b + a. Both ways together make a *parallelogram*, and the sum is its diagonal.
+
+**Subtracting:** a − b = a + (−b): turn b round and put it on.
+= (4, 1) − (1, 3) = (3, −2)
+
+**Multiplying by a number** stretches: 2(3, −1) = (6, −2): twice as long, same direction. −1 turns round. ½ halves.
+> Example: a = (3, −1), b = (2, 5). Find 2a + b and a − 3b.
+1. 2a + b = (6, −2) + (2, 5) = **(8, 3)**
+2. a − 3b = (3, −1) − (6, 15) = **(−3, −16)**
+
+> Example: Find x and y: x(2, 1) + y(1, −1) = (7, 2).
+1. Along: 2x + y = 7. Up: x − y = 2.
+2. Add: 3x = 9, **x = 3**, **y = 1**. One vector equation is two ordinary ones!
+
+> Real life: A canoe is rowed straight across the river with 3 km/h. The river carries it downstream with 4 km/h. Where does it go? (3, 4): slanting, and with 5 km/h. If you want to land exactly opposite, you must point the bow **upstream**. Every fisherman knows this, and adds vectors every morning without knowing it.
+
+> Try it: p = (−2, 3), q = (4, 1). Find 3p − 2q.
+Answer: (−6, 9) − (8, 2) = **(−14, 7)**.
+
+[picture: vect-canoe | Rowed across, carried down: the canoe goes slanting. | A river with a canoe; an arrow 3 across, an arrow 4 downstream, and the slanting sum of 5]
+[exercise]
+Q: a = (5, −2), b = (1, 6). What is the second number of a + b?
+A: 4
+Why: −2 + 6.
+
+Q: With the same a and b: what is the first number of 3a − b?
+A: 14
+Why: 15 − 1.
+
+Q: What does −2a do with the arrow a?
+a) twice as long and turned round
+b) half as long
+c) two steps to the left
+A: a
+Why: 2 stretches, minus turns.
+[/exercise]
+# 3. How long is the arrow?
+The two numbers are the short sides of a right-angled triangle. So Pythagoras:
+= |a| = sqrt(x^2 + y^2)
+[picture: vect-length | Pythagoras measures the arrow. | The arrow (6, 8) as the long side of a right-angled triangle with the sides 6 and 8 and the length 10]
+> Example: |(6, −8)| = sqrt(36 + 64) = sqrt(100) = **10**. The minus disappears when squaring: a length is never negative.
+
+> Example: A(2, 1), B(5, 5). How far is B from A? AB = (3, 4), |AB| = **5**.
+
+**A vector of length 1** (*unit vector*): divide by the length. (6, −8) ÷ 10 = (0.6, −0.8).
+
+> Careful: |a + b| is mostly **not** |a| + |b|. (3, 0) and (0, 4) have the lengths 3 and 4, the sum (3, 4) has 5. The direct way is shorter than the way round the corner. Only if both point in the same direction, the lengths add up.
+
+> Imagine: a goat and a person go from the house to the field. The person takes the path round the corner: 30 m and 40 m. The goat goes straight across: 50 m. Goats have always understood vectors.
+
+> Stop and think: (k, 12) has the length 13. What is k?
+Answer: k^2 + 144 = 169, k^2 = 25: **k = 5 or k = −5**. Two arrows, one to the right, one to the left.
+[exercise]
+Q: How long is the vector (9, 12)?
+A: 15
+Why: 81 + 144 = 225.
+
+Q: How long is (−5, 12)?
+A: 13
+Why: 25 + 144 = 169.
+
+Q: A(1, 1), B(7, 9). How far apart are they?
+A: 10
+Why: (6, 8).
+[/exercise]
+# 4. Position vectors: everything from the origin
+Each point has an arrow from the origin O: the *position vector*. A(2, 1) has **a** = (2, 1).
+**From A to B:**
+= AB = b − a (end minus beginning)
+Why? You may go from A to B by way of O: first back from A to O (−a), then from O to B (+b).
+[picture: vect-position | From A back to O, then on to B. | The origin with arrows a to A and b to B, and the red arrow AB = b - a]
+> Example: A(2, 1), B(5, 7): AB = (5 − 2, 7 − 1) = **(3, 6)**.
+
+**The midpoint M of AB:**
+= m = ½(a + b)
+> Example: A(2, 8), B(6, 4): M = ½(8, 12) = **(4, 6)**.
+
+**Going on:** P divides AB in the ratio 2 : 1, so AP = frac{2}{3}AB.
+> Example: A(1, 2), B(7, 11). AB = (6, 9). AP = frac{2}{3}(6, 9) = (4, 6). P = (1, 2) + (4, 6) = **(5, 8)**.
+
+> Careful: AB is **b − a**, not a − b. To remember: "I want to get **to** B, so b comes first."
+
+> Think of: a bus station in the middle of town. If you do not know a direct way from A to B, you go back to the station, and from there take the bus to B. This always works. In maths the station is called O.
+
+> Try it: ABCD is a parallelogram with A(1, 1), B(5, 2), C(7, 6). Find D.
+Answer: In a parallelogram AD = BC = (2, 4). D = (1, 1) + (2, 4) = **(3, 5)**.
+
+**Where does ½(a + b) come from?** Walk it: from O to A, then **half** of the way from A to B. That is a + ½(b − a) = a + ½b − ½a = ½a + ½b. So the midpoint is simply the *average* of both ends, along with along, up with up. The same walk with frac{2}{3} instead of ½ gives every other dividing point. You need not learn a new formula: **start + part of the way**.
+[exercise]
+Q: A is (3, 2) and B is (8, 1). What is the second number of AB?
+A: -1
+Why: 1 − 2.
+
+Q: a = (4, 10), b = (8, 2). What is the second coordinate of the midpoint?
+A: 6
+Why: (10 + 2) ÷ 2.
+
+Q: How does one write AB with the position vectors a and b?
+a) a + b
+b) a − b
+c) b − a
+A: c
+Why: End minus beginning.
+[/exercise]
+# 5. Parallel, and in one line
+**Two vectors are parallel if one is a multiple of the other.**
+> Example: (6, −9) = 3(2, −3): parallel. (4, 6) and (6, 8): 6 ÷ 4 = 1.5, 8 ÷ 6 = 1.33: **not** parallel.
+
+> Example: (6, k) is parallel to (2, 5): 6 = 3 × 2, so k = 3 × 5 = **15**.
+[picture: vect-parallel | Same direction, another length: parallel. With a common point: one line. | Left two parallel arrows, v and 3v; right three points A, B, C in one line]
+**Three points in one line (collinear):** show two things:
+1. AB is a multiple of BC (or of AC) → parallel.
+2. They have a **common point** (B). Two parallel roads that share a point are the same road.
+> Example: A(1, 2), B(3, 5), C(7, 11). AB = (2, 3), BC = (4, 6) = 2AB. Parallel, with common point B. So A, B and C are in one line, and BC is twice as long as AB.
+
+> Careful: "parallel" alone is not enough. In the exam write down the sentence about the common point. It is worth one mark!
+
+> Imagine: two minibuses which both go to the north on parallel roads never meet. But if at one moment both stand on the same crossroads, they are on the **same** road.
+
+> Stop and think: are P(0, 1), Q(2, 4), R(5, 8) in one line?
+Answer: PQ = (2, 3), QR = (3, 4). 3 ÷ 2 = 1.5 but 4 ÷ 3 = 1.33. **No.**
+[exercise]
+Q: (k, 8) is parallel to (3, 4). What is k?
+A: 6
+Why: Twice.
+
+Q: Which vector is parallel to (1, −2)?
+a) (2, −1)
+b) (−3, 6)
+c) (3, 6)
+A: b
+Why: −3 times.
+
+Q: AB = (1, 3) and BC = (4, 12). How many times as long as AB is BC?
+A: 4
+Why: BC = 4AB.
+[/exercise]
+# 6. Geometry with letters
+Now there are no numbers, only names: **a** and **b**. The great rule: **look for a detour!** To get from one point to another, go along lines whose vectors you know. Against the arrow: minus.
+> Example: Triangle OAB, OA = **a**, OB = **b**. P is the midpoint of OA, Q of OB. Show that PQ is parallel to AB.
+1. AB = AO + OB = **−a + b = b − a**
+2. PQ = PO + OQ = −½a + ½b = ½(b − a)
+3. So PQ = **½AB**: parallel, and half as long. ∎
+[picture: vect-midpoints | Halfway on both sides: parallel and half as long. | Triangle OAB with the midpoints P and Q; PQ and AB in red, marked half]
+## Slowly, once more: in terms of p and q
+**In triangle ABC, AB = p and BC = q. T lies on CA, with CT = frac{1}{4}CA. Find BT in terms of p and q.**
+
+Draw a large triangle. Put arrows on it: from A to B **p**, from B to C **q**. On the side CA near C the point T.
+
+What do I want? The way from B to T. Directly I do not know it. So a **detour**: from B to C, then from C to T.
+
+BT = BC + CT.
+
+BC I know: **q**.
+
+CT = frac{1}{4}CA. And CA? Again I do not know it directly. A detour: from C to B, from B to A. But both **against** the arrows! CB = −q, BA = −p. So CA = **−q − p**.
+
+CT = frac{1}{4}(−q − p) = −frac{1}{4}p − frac{1}{4}q.
+
+Put together: BT = q − frac{1}{4}p − frac{1}{4}q = **frac{3}{4}q − frac{1}{4}p**.
+
+A check with reason: T is near C. So BT must be nearly like BC = q. And it is: much q, little p. ✓
+
+There were only three small questions: *Which detour? With or against the arrow? How much of it?* With these three, every question of this kind is solved.
+
+> Think of: a one-way street. With the arrow you may drive through: plus. Against the arrow you have to pay: minus. But you get through everywhere.
+
+> Stop and think: in the same triangle, what is AC in terms of p and q?
+Answer: From A to B, from B to C: **p + q**. And that is just the opposite of CA = −p − q ✓
+
+**How much of a and how much of b?** Sometimes one point is reached by **two** detours. Then the numbers in front of **a** must agree, and those in front of **b** as well. If ha + 2b = 3a + kb, and a and b are not parallel, then h = 3 and k = 2. With this "comparing" one finds where two lines in a triangle cross.
+
+> Example: OX = h(a + b) as X lies on the diagonal, and OX = a + k(b − a) as X lies on AB. Compare: h = 1 − k and h = k. So k = ½ and h = ½: the diagonals of a parallelogram **halve** each other. ∎
+[exercise]
+Q: OA = a and OB = b, and M is the midpoint of AB. What is OM?
+a) ½(a + b)
+b) ½(b − a)
+c) a + b
+A: a
+Why: a + ½(b − a).
+
+Q: PQ = 3a − 6b and RS = a − 2b. How many times as long as RS is PQ?
+A: 3
+Why: 3(a − 2b).
+
+Q: XY = p, YZ = q. What is ZX?
+a) p + q
+b) q − p
+c) −p − q
+A: c
+Why: Back against both arrows.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| AB = a − b | **b − a** | end minus beginning |
+| |(6, −8)| = −2 or 14 | 10 | Pythagoras |
+| 2(3, −1) = (6, −1) | (6, **−2**) | both numbers |
+| parallel, so one line | name the **common point** too | otherwise two roads |
+| forgetting minus against the arrow | CB = −BC | there and back |
+| (3, 2) as 3 up, 2 along | along first | like coordinates |
+# Where you will meet it
+- **In Physics:** forces, velocity, electric fields.
+- **In the air and on the lake:** course and wind.
+- **In games and films:** every movement on the screen.
+- **In this book:** translation in geometry is a vector; the matrices before turn them.
+- **In building:** a bridge stands when all force arrows together make zero.
+# In short
+- Vector: size and direction; (along, up).
+- Add: tip to tail; number by number.
+- Length: √(x² + y²).
+- AB = b − a; midpoint ½(a + b).
+- Parallel: multiple. One line: multiple **and** common point.
+- Geometry: detour, minus against the arrow.
+
+Now write a small treasure map for somebody with four vectors from your door. Let them find the one vector that leads there directly, and then walk it.
+[end exercise]
+Q: a = (2, 7), b = (5, 3). What is the first number of b − a?
+A: 3
+Why: 5 − 2.
+
+Q: How long is (8, 15)?
+A: 17
+Why: 64 + 225 = 289.
+
+Q: u = (1, −4). What is the second number of −3u?
+A: 12
+Why: −3 × (−4).
+
+Q: A(−1, 3) and B(4, 15). How far apart are they?
+A: 13
+Why: (5, 12).
+
+Q: M is the midpoint of A(1, 5) and B(9, 1). What is its first coordinate?
+A: 5
+Why: 10 ÷ 2.
+
+Q: (9, k) is parallel to (3, −2). What is k?
+A: -6
+Why: Three times.
+
+Q: x(1, 2) + y(3, 1) = (9, 8). What is x?
+A: 3
+Why: x + 3y = 9 and 2x + y = 8.
+
+Q: Which one is a scalar?
+a) time
+b) force
+c) velocity
+A: a
+Why: Time has no direction to north or south.
+
+Q: AB = 2BC. What do A, B and C do?
+a) They form a right angle
+b) They lie in one line
+c) They are equally far apart
+A: b
+Why: Parallel with the common point B.
+
+Q: In triangle OAB, OA = a and OB = b. What is BA?
+a) a − b
+b) b − a
+c) a + b
+A: a
+Why: From B back to O, then to A.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. A vector is written (along, up).
+
+Q: v = (4, −3) and w = (−6, 1). What is the first number of v + w?
+A: -2
+Why: 4 − 6.
+
+Q: What is the second number of 2v − w, with the same v and w?
+A: -7
+Why: −6 − 1.
+
+Q: How long is v = (4, −3)?
+A: 5
+Why: 16 + 9 = 25.
+
+Q: P(2, 9) and Q(10, 3). How long is PQ?
+A: 10
+Why: (8, −6).
+
+Q: From R(3, 4) one moves by (−5, 2). What is the second coordinate of the new place?
+A: 6
+Why: 4 + 2.
+
+Q: A point divides AB with A(0, 0) and B(10, 5) so that AP = three fifths of AB. What is the first coordinate of P?
+A: 6
+Why: 0.6 × 10.
+
+Q: (2, m) has the length √29 and m is positive. What is m?
+A: 5
+Why: 4 + 25 = 29.
+
+Q: Which pair is parallel?
+a) (2, 3) and (3, 2)
+b) (4, −6) and (−2, 3)
+c) (1, 5) and (5, 1)
+A: b
+Why: −2 times.
+
+Q: Two people walk 5 km to the east and then 12 km to the north. How far from the start are they, in km?
+A: 13
+Why: 25 + 144 = 169.
+
+Q: What must one add to "AB is a multiple of AC" to show that A, B, C are in one line?
+a) that both are positive
+b) that they have the same length
+c) that A is a common point
+A: c
+Why: Otherwise they could be parallel roads.
+
+Q: ABCD is a parallelogram, AB = u, AD = v. What is the diagonal AC?
+a) u − v
+b) u + v
+c) ½(u + v)
+A: b
+Why: BC = AD = v.
+
+Q: k(2, 3) + (1, −4) = (7, 5). What is k?
+A: 3
+Why: 2k + 1 = 7 and 3k − 4 = 5.
+[/quiz]
+[assignment]
+Instructions: Draw every figure with arrows. Total: 43 marks.
+
+Q: a = (3, 4), b = (−2, 1), c = (5, 14). a) Find 2a − 3b and its magnitude, to one decimal place. b) Find the numbers x and y with xa + yb = c. [9]
+A: a) (6, 8) − (−6, 3) = (12, 5) (2), √169 = 13.0 (2). b) 3x − 2y = 5 (1), 4x + y = 14 (1); y = 14 − 4x, so 11x = 33 (1), x = 3 (1), y = 2 (1).
+
+Q: A(−2, 1), B(1, 3), C(7, 7). a) Show that the three points lie in one line. b) In which ratio does B divide AC? c) Find D so that ABDO is a parallelogram, with O the origin. [9]
+A: a) AB = (3, 2) (1), BC = (6, 4) = 2AB (2), common point B, so collinear (1). b) 1 : 2 (1). c) OD = AB (2) = (3, 2) (1), so D is (3, 2) (1).
+
+Q: In triangle OAB, OA = a and OB = b. P divides OA in the ratio 2 : 1 and Q divides OB in the ratio 2 : 1. a) Express AB and PQ in terms of a and b. b) What follows for PQ and AB? c) How large is the area of OPQ compared with OAB? [9]
+Paper: blank
+A: a) AB = b − a (1); OP = 2a/3, OQ = 2b/3 (2); PQ = 2(b − a)/3 (1). b) Parallel (1), and two thirds as long (1). c) The triangles are similar (1), the area is (2/3)² = 4/9 (2).
+
+Q: PQRS is a quadrilateral with PQ = p, QR = q and RS = r. K, L, M and N are the midpoints of PQ, QR, RS and SP. a) Express KL in terms of p and q. b) Express NM. c) Show that KLMN is a parallelogram. [7]
+A: a) KL = ½p + ½q (2). b) PS = p + q + r (1). NM = NS + SM = ½(p + q + r) − ½r (2) = ½p + ½q (1). c) KL = NM, equal and parallel, so a parallelogram (1).
+
+Q: Choose the door **of your home** as the origin. Measure in steps (along, up) to the kitchen, the toilet or pit latrine, and a tree. a) Draw the plan on grid paper. b) Write the three position vectors. c) Calculate the vector from the kitchen to the tree and its length. d) Step it out and compare. [9]
+Paper: grid
+A: a) Plan with scale and axes (2). b) Three right column vectors (2). c) End minus beginning (1), length with Pythagoras (2). d) Measured length with the difference explained (2).
+[/assignment]

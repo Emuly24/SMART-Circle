@@ -191,6 +191,8 @@ You do not learn two formulas. You learn one thought: **pairs**.
 [picture: prog-savings | Turn one staircase upside down on the other: a full rectangle. Half of it is the sum. | A staircase of coins that grows each week, and a second, turned staircase in outline that fills it up to a rectangle]
 > Stop and think: now you can check offer A: K1000, K1500, K2000 … for 20 days.
 Answer: Last day: 1000 + 19 × 500 = 10 500. Pairs: 10 × (1000 + 10 500) = K115 000. True!
+
+**The same formula in the exam's clothes:** S = frac{n}{2}(2a + (n − 1)d). It is only the pairs again, with the last term written as a + (n − 1)d. Take the short one, frac{n}{2}(first + last), whenever you know the last term, and the long one if you do not.
 [exercise]
 Q: What is 1 + 2 + 3 + … + 20?
 A: 210
@@ -413,3 +415,75 @@ Q: There are 20 seats in the first row, 22 in the second, 24 in the third. How m
 A: 510
 Why: Last row: 20 + 28 = 48. 7.5 pairs of 68 = 510.
 [/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. First ask: is it added or multiplied?
+
+Q: What is the 20th term of 3, 8, 13, …?
+A: 98
+Why: 3 + 19 × 5.
+
+Q: Which term of 7, 13, 19, … is 91?
+A: 15
+Why: 84 ÷ 6 = 14 steps.
+
+Q: The 4th term of an AP is 10 and the 9th is 35. What is d?
+A: 5
+Why: 25 ÷ 5 steps.
+
+Q: And what is its first term?
+A: -5
+Why: 10 − 3 × 5.
+
+Q: What is the sum of the first 20 terms of 1, 4, 7, …?
+A: 590
+Why: Last 58; 10 pairs of 59.
+
+Q: What is the 7th term of 5, 10, 20, …?
+A: 320
+Why: 5 × 2^6.
+
+Q: The 2nd term of a GP is 6 and the 5th is 162. What is r?
+A: 3
+Why: r³ = 27.
+
+Q: What is the sum of the first 5 terms of 2, 6, 18, …?
+A: 242
+Why: 2 × (243 − 1) ÷ 2.
+
+Q: What is the sum to infinity of 20, 4, 0.8, …?
+A: 25
+Why: 20 ÷ 0.8.
+
+Q: For which r does a GP have a sum to infinity?
+a) r = 2
+b) r = −1.5
+c) r = −0.4
+A: c
+Why: r must lie between −1 and 1.
+
+Q: x, 12, 18 are in arithmetic progression. What is x?
+A: 6
+Why: The step is 6.
+
+Q: 4, x, 36 are in geometric progression and x is positive. What is x?
+A: 12
+Why: x² = 144.
+[/quiz]
+[assignment]
+Instructions: Write a, d or r, and n, before you put in numbers. Total: 43 marks.
+
+Q: The 5th term of an AP is 23 and the 11th term is 53. Find a) d and the first term, b) the 30th term, c) the sum of the first 30 terms. [9]
+A: a) 6d = 30 (1), d = 5 (1), a = 23 − 20 = 3 (1). b) 3 + 29 × 5 (1) = 148 (1). c) 15 × (3 + 148) (2) = 2,265 (2).
+
+Q: The third and the ninth term of an AP are in the ratio 2 : 5, and the ninth is 24 larger than the third. Find the first term, d, and the sum of the first 12 terms. [9]
+A: 6d = 24 (1), d = 4 (1). 5(a + 8) = 2(a + 32) (2), 3a = 24 (1), a = 8 (1). S = 6 × (16 + 44) (2) = 360 (1).
+
+Q: A savings group lends K20,000. Each month 10% is added to what is owed. a) Which progression is it, and what is r? b) How much is owed after 5 months, if nothing is paid back? c) After how many months is it more than twice as much? [8]
+A: a) A GP (1), r = 1.1 (1). b) 20,000 × 1.1^5 (1) = 20,000 × 1.61051 (1) = K32,210 (1). c) 1.1^7 = 1.949, 1.1^8 = 2.144 (2), so after 8 months (1).
+
+Q: A ball falls from 4 m. After each bounce it reaches three quarters of the height before. a) How high does it get after the 3rd bounce? b) What whole distance does it travel, up and down, until it lies still? [8]
+A: a) 4 × 0.75^3 (1) = 1.69 m (1). b) First fall 4 m (1). Up again: 3 + 2.25 + …, sum 3 ÷ (1 − 0.75) = 12 (2), the same down: 12 (1). Together 4 + 24 (1) = 28 m (1).
+
+Q: Plan to save for something **your family** needs. Write its price. a) Plan A: begin with an amount, and add a fixed sum more each week. b) Plan B: begin with K10, and double each week. For both: after how many weeks is the price reached? Show it with the sum formulas, and say which plan is really possible, and why. [9]
+A: a) Own a and d (1), sum of the AP set equal to or above the price (2), number of weeks (1). b) 10(2^n − 1) at or above the price (2), number of weeks by trying (1). Plan B soon needs impossible sums in one week (1), so a plan like A is real, with a reason (1).
+[/assignment]

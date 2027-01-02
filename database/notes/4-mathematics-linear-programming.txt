@@ -402,3 +402,90 @@ c) x = y
 A: b
 Why: Always end with the plan in words.
 [/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Sketch the lines where it helps.
+
+Q: "The number of hens is at least three times the number of goats." Which is right? (h = hens, g = goats)
+a) g >= 3h
+b) h >= 3g
+c) h + g >= 3
+A: b
+Why: Test: 2 goats, 6 hens: 6 >= 6.
+
+Q: Where does 3x + 4y = 36 cross the x axis? Give x.
+A: 12
+Why: y = 0.
+
+Q: And where does it cross the y axis? Give y.
+A: 9
+Why: x = 0.
+
+Q: The lines x + y = 11 and 2x + y = 15 cross. What is y there?
+A: 7
+Why: x = 4.
+
+Q: Which point satisfies x + y <= 8 and y >= 2x?
+a) (2, 5)
+b) (4, 4)
+c) (3, 5)
+A: a
+Why: 7 <= 8 and 5 >= 4.
+
+Q: A line is drawn full. Which sign belongs to it?
+a) <
+b) >
+c) <=
+A: c
+Why: You may stand on the fence.
+
+Q: The corners are (0, 0), (9, 0), (6, 4) and (0, 7). What is the greatest value of P = 3x + 5y?
+A: 38
+Why: 27, 38 and 35.
+
+Q: At which corner is this? Give its x.
+A: 6
+Why: The corner (6, 4).
+
+Q: The corners are (1, 9), (3, 4) and (8, 1). What is the lowest cost with C = 200x + 300y?
+A: 1800
+Why: 2,900, 1,800 and 1,900.
+
+Q: A table brings K8,000 and a chair K3,000. Which objective is right? (t, c = numbers)
+a) P = 8000t + 3000c
+b) P = 11000tc
+c) P = 8000 + 3000
+A: a
+Why: Money of each times its number.
+
+Q: The best corner is (4.5, 3), but only whole buses exist. What must one do?
+a) round up at once
+b) answer 4.5 buses
+c) test whole points near it inside the region
+A: c
+Why: Rounding up may jump over the fence.
+
+Q: How many bags of 50 kg at most may a cart of 400 kg carry, if 3 people of 60 kg sit on it?
+A: 4
+Why: 220 kg are left: 4.4, so 4.
+[/quiz]
+[assignment]
+Instructions: Take the seven steps, and draw on grid paper. Total: 44 marks.
+
+Q: A baker has 30 kg of flour and 12 kg of sugar. A batch of scones takes 3 kg of flour and 1 kg of sugar, a batch of cakes 2 kg of flour and 2 kg of sugar. Write four inequalities for x batches of scones and y batches of cakes. Which of these plans are possible: (8, 3), (9, 1), (4, 5)? [8]
+A: 3x + 2y <= 30 (1), x + 2y <= 12 (1), x >= 0 and y >= 0 (2). (8, 3): flour 30 fits, sugar 14 does not, so no (1). (9, 1): 29 and 11, yes (1). (4, 5): 22 and 14, no (1). Each plan must fit all limits (1).
+
+Q: Scones bring K2,000 a batch and cakes K3,000 a batch. Draw the region for the baker of the question before, find its corners, and find the plan with the greatest profit. [12]
+Paper: grid
+A: Line 3x + 2y = 30 through (10, 0) and (0, 15) (2). Line x + 2y = 12 through (12, 0) and (0, 6) (2). Right region (2). Corners (0, 0), (10, 0), (9, 1.5), (0, 6) (2). Values 20,000; 22,500; 18,000 (2). Best (9, 1.5): 9 batches of scones and one and a half of cakes, K22,500 (2).
+
+Q: A person needs at least 24 units of iron and at least 18 units of vitamin A. A bowl of beans has 4 units of iron and 2 of vitamin A, a bowl of pumpkin leaves 3 of iron and 3 of vitamin A. Beans cost K400 and leaves K200 a bowl. a) Write the inequalities. b) Draw the region. c) Find the cheapest plan. [12]
+Paper: grid
+A: a) 4x + 3y >= 24, 2x + 3y >= 18, x >= 0, y >= 0 (3). b) Lines through (6, 0), (0, 8) and (9, 0), (0, 6) (2), region above both (2). c) Corners (0, 8), (3, 4), (9, 0) (2): K1,600, K2,000, K3,600 (2). Cheapest: 8 bowls of leaves for K1,600 (1).
+
+Q: Explain in your own words: a) why the best plan lies at a corner, b) what it means when two corners give the same greatest value. [4]
+A: a) Pushing the objective line outwards, the last point it touches in the region is a corner (2). b) The objective line is parallel to that side, so all points between the two corners are equally good (2).
+
+Q: Make a story **from your own home or village** with two things and two limits (land, money, hours, space). a) Write the inequalities and the objective with real numbers. b) Solve it with a drawing. c) Would your family do it in this way? What has the drawing not thought of? [8]
+Paper: grid
+A: a) Two sensible limits with real numbers and x, y at least 0 (2), objective (1). b) Lines, region and corners (2), best plan in words (1). c) A thought about something left out, such as risk, taste, rest or rain (2).
+[/assignment]

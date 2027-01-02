@@ -1,0 +1,458 @@
+Title: Numbers in boxes: matrices
+Topic: Matrices
+Summary: A shop, a football table, a timetable: everywhere numbers stand in rows and columns. We learn to add such boxes, to multiply them with the "row meets column" dance, to find the determinant and the inverse, and to solve two equations at one blow.
+Objectives:
+- Read a matrix and give its order
+- Add and subtract matrices and multiply them by a number
+- Multiply two matrices, and say when it is possible
+- Find the determinant and the inverse of a 2 × 2 matrix
+- Recognise a singular matrix
+- Solve two simultaneous equations with matrices
+===
+# Why this matters to you
+Mrs. Phiri has two small shops. In Shop 1 she sold 5 soaps and 3 packets of salt today, in Shop 2 she sold 2 soaps and 8 packets of salt. Tomorrow come new numbers, and the day after. She could write long sentences. But she draws a small **box**:
+
+| | Soap | Salt |
+| Shop 1 | 5 | 3 |
+| Shop 2 | 2 | 8 |
+
+Now one look is enough. And if a soap costs K500 and a packet of salt K300, then a single calculation gives the money of **both** shops. This box, without its labels, is a **matrix**.
+
+- **In life:** football tables, timetables, stock lists, the picture on your phone: millions of numbers in rows and columns.
+- **In the exam:** determinant, inverse, multiplying and "solve by the matrix method": clear steps, sure marks.
+- **Later:** computers, engineering and economics calculate with almost nothing else.
+[picture: matx-shops | Take away the labels, and a matrix remains. | On the left a table of soap and salt for two shops; an arrow; on the right the four numbers 5, 3, 2, 8 in large brackets]
+# Before we start
+## What is this topic about?
+> Imagine: a tray of eggs. Each egg has its fixed place: second row, third hollow. If you swap two eggs, it is no longer the same tray. A matrix is such a tray for numbers. What counts is not only **which** numbers there are, but also **where** they sit.
+
+## What you need from before
+- Adding, subtracting and multiplying with negative numbers: (−3) × 2 = −6, (−3) × (−2) = 6.
+- Solving two equations with two unknowns by elimination.
+- Fractions: dividing by 5 is the same as multiplying by frac{1}{5}.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| matrix (plural: matrices) | numbers in rows and columns in brackets |
+| element | one single number in it |
+| row | lies, like a bed: from left to right |
+| column | stands, like a pillar: from top to bottom |
+| order | rows × columns, such as 2 × 3 |
+| determinant | one number that belongs to a square matrix |
+| inverse | the matrix that undoes another one |
+| singular | without an inverse |
+
+**How we write it here.** In your exercise book a matrix has tall brackets, as in the pictures. In a line of text we write the rows one after the other: **A = (5 3 ; 2 8)**. The semicolon says: new row.
+# 1. Rows first, then columns
+The **order** of a matrix is *rows × columns*. Always rows first!
+- (5 3 ; 2 8) has 2 rows and 2 columns: order **2 × 2**, a *square* matrix.
+- (1 4 7 ; 2 0 5) has 2 rows, 3 columns: **2 × 3**.
+- (6 ; 1 ; 9) has 3 rows, 1 column: **3 × 1**, a *column matrix*.
+[picture: matx-order | Rows lie, columns stand. Rows first. | A 2 by 3 matrix; an arrow along a row with the word row, an arrow down a column with the word column; below 2 x 3]
+**To remember:** you go into a theatre: first you look for the **row**, then for the seat in the row. Or: **R**oman **C**atholic: **R**ow, **C**olumn.
+
+**An element has an address.** In A = (1 4 7 ; 2 0 5) the 7 lives in row 1, column 3. One writes a_13 = 7.
+
+**Equal matrices** have the same order and the same number at each place. So from (x 3 ; 2 y) = (6 3 ; 2 −1) you read at once: x = 6 and y = −1.
+
+**Two special ones:**
+- the **zero matrix** (0 0 ; 0 0): does what 0 does when adding;
+- the **identity matrix** I = (1 0 ; 0 1): does what 1 does when multiplying. Ones on the falling diagonal, noughts elsewhere.
+
+> Think of: an address in town. "Third street, house number 5" and "fifth street, house number 3" are two quite different doors. So never swap row and column.
+
+> Stop and think: what is the order of (3 1 ; 0 2 ; 7 4 ; 5 5), and what stands in row 3, column 1?
+Answer: 4 rows, 2 columns: **4 × 2**. In row 3, column 1 stands **7**.
+[exercise]
+Q: A matrix has 3 rows and 5 columns. What is its order?
+a) 5 × 3
+b) 3 × 5
+c) 15
+A: b
+Why: Rows first.
+
+Q: In (4 9 ; 6 2), what number stands in row 2, column 1?
+A: 6
+Why: Second row, first place.
+
+Q: (2x 5 ; 1 0) = (14 5 ; 1 0). What is x?
+A: 7
+Why: 2x = 14.
+[/exercise]
+# 2. Adding, subtracting, and a number in front
+**Adding:** place on place. Possible only if both have the **same order**.
+> Example: A = (1 2 ; 3 4), B = (5 0 ; 1 2).
+= A + B = (1+5 2+0 ; 3+1 4+2) = (6 2 ; 4 6)
+= A − B = (1−5 2−0 ; 3−1 4−2) = (−4 2 ; 2 2)
+[picture: matx-add | Each egg goes to the egg on the same place. | Two matrices laid one over the other; arrows from each place to the same place in the sum]
+**A number in front (a *scalar*)** multiplies **each** element.
+> Example: 3A = (3 6 ; 9 12).
+
+In Mrs. Phiri's words: A is Monday, B is Tuesday: A + B is both days together. 3A are three days that are all like Monday.
+
+> Example: Find 2A − B.
+1. 2A = (2 4 ; 6 8)
+2. minus B: (2−5 4−0 ; 6−1 8−2) = **(−3 4 ; 5 6)**
+
+> Careful: with *minus* and a negative number two signs meet. 4 − (−2) = 4 **+** 2 = 6. Write the bracket, and the mistake does not happen.
+
+> Imagine: two egg trays are put one on top of the other. The egg in row 2, place 1 comes to lie exactly on the egg in row 2, place 1. If one tray has 6 hollows and the other 30, they do not fit. Then there is no sum.
+
+> Try it: A = (4 −1 ; 0 3), B = (2 5 ; −3 1). Find A − B.
+Answer: (4−2 −1−5 ; 0−(−3) 3−1) = **(2 −6 ; 3 2)**.
+
+**Unknowns in the boxes.** (x 4 ; 3 y) + (2 1 ; 5 6) = (9 5 ; 8 4). Go place by place: x + 2 = 9, so **x = 7**; y + 6 = 4, so **y = −2**. One matrix equation is really four small equations, each in its own hollow of the tray.
+[exercise]
+Q: A = (3 1 ; 2 5) and B = (4 6 ; 0 1). What is the number in row 1, column 2 of A + B?
+A: 7
+Why: 1 + 6.
+
+Q: What is the number in row 2, column 2 of 4A, with the same A?
+A: 20
+Why: 4 × 5.
+
+Q: Which pair can be added?
+a) a 2 × 3 and a 3 × 2 matrix
+b) a 2 × 2 and a 2 × 3 matrix
+c) a 2 × 3 and a 2 × 3 matrix
+A: c
+Why: Only with the same order.
+[/exercise]
+# 3. Multiplying: the row meets the column
+Here matrices go their own way. One does **not** multiply place by place. One takes a **row** of the first and a **column** of the second, multiplies partner by partner, and adds up.
+
+Why so strange? Look at Mrs. Phiri again: Shop 1 sold 5 soaps at K500 and 3 salts at K300.
+= 5 × 500 + 3 × 300 = 3,400
+This is exactly "row (5 3) meets column (500 ; 300)". The rule is nothing but ordinary shopping!
+= (5 3 ; 2 8) × (500 ; 300) = (3,400 ; 3,400)
+*(Shop 2: 2 × 500 + 8 × 300 = 3,400. What a coincidence!)*
+[picture: matx-times | The row lies down, the column stands. They meet, partner by partner. | The row 1 2 highlighted in the first matrix, the column 5 1 in the second; below 1 x 5 + 2 x 1 = 7 in row 1, column 1]
+> Example: A = (1 2 ; 3 4), B = (5 0 ; 1 2). Find AB.
+1. Row 1, column 1: 1 × 5 + 2 × 1 = **7**
+2. Row 1, column 2: 1 × 0 + 2 × 2 = **4**
+3. Row 2, column 1: 3 × 5 + 4 × 1 = **19**
+4. Row 2, column 2: 3 × 0 + 4 × 2 = **8**
+5. AB = **(7 4 ; 19 8)**
+
+**When is it possible?** Write the two orders side by side:
+= (2 × **3**) × (**3** × 4) → (2 × 4)
+The **inner** numbers must be equal. The **outer** ones give the order of the answer.
+[picture: matx-domino | Inside they must match. Outside stands the answer. | Two dominoes 2 x 3 and 3 x 4 side by side; the inner threes joined in green; the outer 2 and 4 lead to 2 x 4]
+**AB is not BA!** With the same matrices:
+= BA = (5×1+0×3 5×2+0×4 ; 1×1+2×3 1×2+2×4) = (5 10 ; 7 10)
+Something quite different. Putting on the socks and then the shoes is not the same as the shoes and then the socks.
+
+**A^2** means A × A: not every element squared!
+
+**AI = IA = A.** The identity changes nothing, like × 1.
+
+> Think of: a row of dancers that meets a column of dancers. The first takes the hand of the first, the second that of the second. Each couple multiplies. Then all couples stand together: add up. If one is left without a partner, the dance does not take place.
+
+> Stop and think: A is 3 × 2, B is 2 × 5. Is AB possible? And BA?
+Answer: AB: inside 2 and 2 ✓, the answer is **3 × 5**. BA: 2 × **5** and **3** × 2: 5 ≠ 3, **not possible**.
+[exercise]
+Q: (2 3) × (4 ; 5): what number comes out?
+A: 23
+Why: 2 × 4 + 3 × 5.
+
+Q: A is 2 × 3 and B is 3 × 1. What is the order of AB?
+a) 3 × 3
+b) 2 × 1
+c) It is not possible
+A: b
+Why: The outer numbers.
+
+Q: A = (2 0 ; 1 3). What is the number in row 2, column 1 of A × A?
+A: 5
+Why: 1 × 2 + 3 × 1.
+[/exercise]
+# 4. The determinant: one number that decides
+For a 2 × 2 matrix A = (a b ; c d):
+= det A = ad − bc
+"Falling diagonal minus rising diagonal."
+[picture: matx-det | Down the hill minus up the hill. | A matrix 3 2 over 4 5; a blue line falls through 3 and 5, a red line rises through 4 and 2; below 15 - 8 = 7]
+> Example: (3 2 ; 4 5): 3 × 5 − 2 × 4 = 15 − 8 = **7**.
+
+> Example: (2 −3 ; 4 1): 2 × 1 − (−3) × 4 = 2 + 12 = **14**. Brackets around the minus!
+
+**Singular.** If the determinant is **0**, the matrix is called *singular*. It has **no inverse**.
+> Example: (x 3 ; 4 6) is singular. Find x.
+1. Determinant: 6x − 12
+2. Singular: 6x − 12 = 0
+3. x = **2**. Check: (2 3 ; 4 6): 12 − 12 = 0 ✓
+
+See what has happened in (2 3 ; 4 6): the second row is just **twice** the first. It says nothing new. This is the secret of every singular matrix: one row repeats the other.
+
+> Real life: Two witnesses in court. If the second only repeats the words of the first, one has really only one witness. In equations it is the same: 2x + 3y = 7 and 4x + 6y = 14 are one and the same message, told twice. From it nobody can find x **and** y. The determinant 0 warns you beforehand.
+
+> Try it: for which k is (k 2 ; 8 k) singular?
+Answer: k^2 − 16 = 0, so k = **4** or k = **−4**. Two answers!
+[exercise]
+Q: What is the determinant of (6 1 ; 4 3)?
+A: 14
+Why: 18 − 4.
+
+Q: What is the determinant of (2 5 ; −1 3)?
+A: 11
+Why: 6 − (−5).
+
+Q: (x 4 ; 3 2) is singular. What is x?
+A: 6
+Why: 2x − 12 = 0.
+[/exercise]
+# 5. The inverse: the way back
+With numbers: 5 × frac{1}{5} = 1. The inverse undoes. With matrices: **A × A^{−1} = I**.
+
+For A = (a b ; c d), in three moves:
+1. **Swap** a and d.
+2. **Change the signs** of b and c.
+3. **Divide** everything by the determinant.
+= A^{−1} = frac{1}{ad − bc} (d −b ; −c a)
+[picture: matx-inverse | Swap, change signs, divide. | Three steps: a and d change places with curved arrows; b and c get a minus; everything is divided by the determinant]
+> Example: A = (2 1 ; 5 3).
+1. Determinant: 6 − 5 = 1
+2. Swap 2 and 3, change the signs of 1 and 5: (3 −1 ; −5 2)
+3. Divide by 1: **A^{−1} = (3 −1 ; −5 2)**
+4. Check: row 1 of A with column 1: 2 × 3 + 1 × (−5) = 1 ✓; with column 2: 2 × (−1) + 1 × 2 = 0 ✓
+
+> Example: B = (4 2 ; 3 4). Determinant 16 − 6 = 10.
+= B^{−1} = frac{1}{10} (4 −2 ; −3 4) = (0.4 −0.2 ; −0.3 0.4)
+You may leave frac{1}{10} standing in front. That is even easier for further work.
+
+**And if the determinant is 0?** Then one would have to divide by 0. Not possible: **no inverse**.
+
+> Imagine: you have tied a parcel: paper, then string, then a knot. The inverse is unpacking: everything is undone. But if somebody has burnt the parcel (determinant 0), no unpacking in the world brings the content back.
+
+> Stop and think: why does one find the determinant first, before all else?
+Answer: If it is 0, one can stop at once: no inverse. And if not, one needs it anyway for dividing.
+
+**How can you remember the three moves?** Say: "The two on the falling diagonal **change seats**. The two on the other one **change their mood** (sign). Then everybody **shares** the bill (determinant)."
+
+And do not skip the check. It takes half a minute: multiply row 1 by column 1. If 1 does not come out, one of three things has happened: a sign forgotten, b and c swapped instead of a and d, or not divided.
+[exercise]
+Q: A = (5 2 ; 7 3). What is the determinant?
+A: 1
+Why: 15 − 14.
+
+Q: What is the inverse of (5 2 ; 7 3)?
+a) (3 2 ; 7 5)
+b) (−5 2 ; 7 −3)
+c) (3 −2 ; −7 5)
+A: c
+Why: Swap 5 and 3; minus before 2 and 7.
+
+Q: What does a matrix multiplied by its inverse give?
+a) the identity matrix
+b) the zero matrix
+c) the same matrix
+A: a
+Why: Like 5 × one fifth = 1.
+[/exercise]
+# 6. Solving two equations at one blow
+= 2x + y = 7
+= 5x + 3y = 18
+**Step 1. Into boxes.** The numbers in front of x and y into one matrix, the unknowns into a column, the answers into a column:
+= (2 1 ; 5 3) (x ; y) = (7 ; 18)
+**Step 2. Determinant:** 6 − 5 = 1. Not 0: there is exactly one answer.
+**Step 3. Inverse:** (3 −1 ; −5 2).
+**Step 4. Multiply both sides from the left** by the inverse. On the left only (x ; y) remains:
+= (x ; y) = (3 −1 ; −5 2) (7 ; 18)
+**Step 5. Row meets column:**
+= x = 3 × 7 − 1 × 18 = 3
+= y = −5 × 7 + 2 × 18 = 1
+**Step 6. Check:** 2 × 3 + 1 = 7 ✓, 5 × 3 + 3 × 1 = 18 ✓
+[picture: matx-solve | Six stations, always in the same order. | A road with six stops: boxes, determinant, inverse, multiply, row meets column, check]
+> Careful: the equations must be **tidy** first. From y = 2x − 5 make 2x − y = 5. In front of y then stands −1. If a letter is missing, its number is 0.
+## Slowly, once more: pens and books
+**Three pens and two books cost K2,100. One pen and four books cost K2,700. What does each cost?**
+
+First quietly: what do I want? The price of **one** pen and **one** book. So let p be the price of a pen, b of a book.
+
+*Three pens and two books:* 3p + 2b = 2,100. *One pen and four books:* 1p + 4b = 2,700. Do not forget the invisible 1!
+
+Into boxes: (3 2 ; 1 4) (p ; b) = (2,100 ; 2,700).
+
+Determinant: 3 × 4 − 2 × 1 = **10**. Not 0. Good, the two sentences say different things.
+
+Inverse: swap 3 and 4, minus before 2 and 1: frac{1}{10} (4 −2 ; −1 3).
+
+Row 1 meets the column: 4 × 2,100 − 2 × 2,700 = 8,400 − 5,400 = 3,000. Divided by 10: p = **300**.
+
+Row 2: −1 × 2,100 + 3 × 2,700 = −2,100 + 8,100 = 6,000. Divided by 10: b = **600**.
+
+Back to the shop: three pens K900 and two books K1,200: K2,100 ✓. One pen K300 and four books K2,400: K2,700 ✓.
+
+A pen costs K300, a book K600. Look at how calm this was: nowhere a clever idea, only station after station. That is the strength of matrices: the computer solves a **thousand** equations with a thousand unknowns in just the same way.
+
+> Think of: a padlock (A) on a box in which x and y are lying. The inverse is the key. You do not have to break the box open. You only need to cut the right key: swap, change signs, divide.
+
+> Stop and think: a pupil gets determinant 0 for two equations about prices. What does this tell them about the two shopping lists?
+Answer: The second list only repeats the first one (for example the double). From it one cannot find the two prices. They need another receipt.
+[exercise]
+Q: Write 4x − y = 10 and x + 2y = 7 with matrices. What number stands in row 1, column 2?
+A: -1
+Why: In front of y stands −1.
+
+Q: What is the determinant for these two equations?
+A: 9
+Why: 4 × 2 − (−1) × 1 = 9.
+
+Q: What is x in these two equations?
+A: 3
+Why: (2 × 10 + 1 × 7) ÷ 9 = 27 ÷ 9.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| order = columns × rows | **rows** × columns | row, then seat |
+| (1 2 ; 3 4) × (5 0 ; 1 2) = (5 0 ; 3 8) | (7 4 ; 19 8) | row meets column |
+| AB = BA | mostly different | socks and shoes |
+| det = ad + bc | ad **−** bc | falling minus rising |
+| inverse without dividing | divide by the determinant | otherwise no I comes out |
+| 3 − (−2) = 1 | 5 | write the bracket |
+| y = 3x − 1 directly into the boxes | 3x − y = 1 first | tidy up |
+# Where you will meet it
+- **In this book:** transformations: a reflection is (1 0 ; 0 −1).
+- **In the phone:** each photo is a matrix of colours; "brighter" adds a number to all.
+- **In the shop and factory:** amounts × prices.
+- **In maps and networks:** how many roads lead from town to town.
+- **In sport:** wins, draws, losses × points.
+# In short
+- Order: rows × columns.
+- Add: place on place, same order.
+- Multiply: row meets column; inside equal, outside the answer; AB ≠ BA.
+- det = ad − bc; 0 means singular: no inverse.
+- Inverse: swap, change signs, divide.
+- Equations: boxes, determinant, inverse, multiply, check.
+
+Now take the sales of a small shop near you for two days, set them in boxes, and show somebody how one calculation gives the money of both days.
+[end exercise]
+Q: What is the order of (1 0 2 7)?
+a) 4 × 1
+b) 1 × 4
+c) 4 × 4
+A: b
+Why: One row, four columns.
+
+Q: A = (2 5 ; 1 3), B = (1 1 ; 0 4). What is the number in row 1, column 2 of A − B?
+A: 4
+Why: 5 − 1.
+
+Q: With the same A and B: what is the number in row 1, column 2 of AB?
+A: 22
+Why: 2 × 1 + 5 × 4.
+
+Q: With the same A and B: what is the number in row 1, column 2 of BA?
+A: 8
+Why: 1 × 5 + 1 × 3.
+
+Q: What is the determinant of (7 2 ; 3 1)?
+A: 1
+Why: 7 − 6.
+
+Q: (k 6 ; 2 3) is singular. What is k?
+A: 4
+Why: 3k = 12.
+
+Q: Which matrix is the identity?
+a) (1 1 ; 1 1)
+b) (0 1 ; 1 0)
+c) (1 0 ; 0 1)
+A: c
+Why: Ones on the falling diagonal.
+
+Q: M = (4 1 ; 2 3). By what must one divide for the inverse?
+A: 10
+Why: The determinant: 12 − 2.
+
+Q: Solve 3x + y = 9 and 2x + y = 7 with matrices. What is x?
+A: 2
+Why: Determinant 1; x = 1 × 9 − 1 × 7.
+
+Q: And what is y?
+A: 3
+Why: 3 × 2 + 3 = 9.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Rows are written one after the other, with a semicolon between them.
+
+Q: How many elements has a 3 × 4 matrix?
+A: 12
+Why: 3 rows with 4 each.
+
+Q: P = (6 2 ; 1 8), Q = (3 7 ; 5 4). What is the number in row 2, column 1 of P + Q?
+A: 6
+Why: 1 + 5.
+
+Q: What is the number in row 1, column 1 of 2P − Q, with the same P and Q?
+A: 9
+Why: 12 − 3.
+
+Q: What is the number in row 1, column 1 of PQ?
+A: 28
+Why: 6 × 3 + 2 × 5.
+
+Q: Which product is possible?
+a) (2 × 3)(2 × 3)
+b) (3 × 2)(3 × 2)
+c) (3 × 2)(2 × 4)
+A: c
+Why: The inner numbers are both 2.
+
+Q: What is the determinant of (4 −2 ; 5 1)?
+A: 14
+Why: 4 + 10.
+
+Q: The determinant of a matrix is 0. What is true?
+a) It has no inverse
+b) All its elements are 0
+c) Its inverse is I
+A: a
+Why: One cannot divide by 0.
+
+Q: What is the inverse of (1 2 ; 3 7)?
+a) (7 2 ; 3 1)
+b) (7 −2 ; −3 1)
+c) (−1 2 ; 3 −7)
+A: b
+Why: Determinant 1; swap and change signs.
+
+Q: (x 2 ; 9 x) is singular and x is positive. What is x? Give two decimal places.
+A: 4.24
+Why: x^2 = 18.
+
+Q: Solve 5x + 2y = 16 and 2x + y = 7. What is y?
+A: 3
+Why: Determinant 1; y = −2 × 16 + 5 × 7.
+
+Q: And what is x in these equations?
+A: 2
+Why: 1 × 16 − 2 × 7.
+
+Q: (1 0 ; 0 1) × (8 3 ; 5 6) is …
+a) (8 0 ; 0 6)
+b) (8 3 ; 5 6)
+c) (9 3 ; 5 7)
+A: b
+Why: The identity changes nothing.
+[/quiz]
+[assignment]
+Instructions: Show every step. Total: 42 marks.
+
+Q: A = (3 −1 ; 2 4) and B = (1 5 ; −2 0). Find a) A + B, b) 3A − 2B, c) AB, d) BA. What do you notice? [10]
+A: a) (4 4 ; 0 4) (2). b) (9 −3 ; 6 12) − (2 10 ; −4 0) = (7 −13 ; 10 12) (3). c) (5 15 ; −6 10) (2). d) (13 19 ; −6 2) (2). AB and BA are not equal (1).
+
+Q: a) Find the determinant and the inverse of M = (4 3 ; 6 5). b) Show that M times its inverse is I. c) For which x is (x 8 ; 2 x) singular? [10]
+A: a) 20 − 18 = 2 (1); the inverse is one half of (5 −3 ; −6 4) (3). b) Row 1: (4 × 5 − 3 × 6) ÷ 2 = 1 and (−12 + 12) ÷ 2 = 0 (1); row 2: (30 − 30) ÷ 2 = 0 and (−18 + 20) ÷ 2 = 1 (1). c) x^2 − 16 = 0 (2), x = 4 or x = −4 (2).
+
+Q: Solve with the matrix method: 3x + 2y = 4 and 4x − y = 9. [7]
+A: (3 2 ; 4 −1)(x ; y) = (4 ; 9) (1). Determinant −3 − 8 = −11 (1). Inverse: −1/11 of (−1 −2 ; −4 3) (2). x = −(−4 − 18)/11 = 2 (1), y = −(−16 + 27)/11 = −1 (1). Check: 6 − 2 = 4 and 8 + 1 = 9 (1).
+
+Q: Two adults and three children pay K4,300 on a minibus; one adult and five children pay K4,600. a) Write this with matrices. b) Find both fares. [7]
+A: a) (2 3 ; 1 5)(a ; c) = (4,300 ; 4,600) (2). b) Determinant 7 (1). a = (5 × 4,300 − 3 × 4,600) ÷ 7 = 7,700 ÷ 7 = 1,100 (2). c = (−4,300 + 9,200) ÷ 7 = 4,900 ÷ 7 = 700 (1). Adult K1,100, child K700 (1).
+
+Q: Write down what two households or two stalls **in your village** sell or use of two things in one day. a) Put it into a 2 × 2 matrix. b) Put the real prices into a column matrix. c) Multiply, and explain what each number in the answer means. [8]
+A: a) Real numbers in the right places with labels for rows and columns (2). b) Prices as a 2 × 1 matrix (1). c) Row meets column with each step shown (3); each number is the money of one stall or household for both things together (2).
+[/assignment]

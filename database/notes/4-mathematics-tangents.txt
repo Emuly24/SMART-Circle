@@ -1,0 +1,436 @@
+Title: One single touch: tangents to the circle
+Topic: Tangents to the circle
+Summary: A wheel touches the road at one single point. From this one touch come three rules that the examiner loves: the right angle at the radius, the two equal tangents, and the alternate segment. We prove them, calculate with them, and construct a tangent with compasses.
+Objectives:
+- Say what a tangent is, and how many there are from a point
+- Use the right angle between tangent and radius, with Pythagoras
+- Prove and use that two tangents from a point are equally long
+- Use the alternate segment theorem
+- Use the rule of tangent and secant, PT^2 = PA × PB
+- Construct a tangent with ruler and compasses
+===
+# Why this matters to you
+Roll a bicycle wheel along the ground. At how many points does it touch the road? Only at **one**. Look at the spoke that leads down to this point. It stands exactly upright on the road, and this at every moment of the journey.
+
+Wash a wheel and spin it fast: the drops do not fly outwards from the centre, as many believe. They fly off **along the edge**, straight on: on a *tangent*. A mudguard is built where it is for just this reason.
+
+- **In life:** pulley belts, ramps, the edge of the world: when you look out over the lake to the horizon, your line of sight is a tangent to the earth.
+- **In the exam:** "AB is a tangent at D. Prove that …": about five to eleven marks, in nearly every paper, often together with a construction.
+- **For your thinking:** with three short rules you solve drawings that look like a spider's web.
+[picture: tang-wheel | One touch. And the spoke stands upright on it. | A bicycle wheel on a road, one spoke down to the touching point with a right angle; drops fly off straight along the edge]
+# Before we start
+## What is this topic about?
+> Imagine: a plate lies on the table, and you push a ruler slowly towards it. First nothing. Then, for one moment, it **touches** the plate: one point. A hair further, and it would lie over the plate, and cut the edge twice. This one moment between "not yet" and "too far" is the tangent.
+
+## What you need from before
+- Angles in a triangle: 180°; isosceles: two equal angles.
+- The angle at the centre is twice the angle at the edge; in a semicircle 90°.
+- Pythagoras: a^2 + b^2 = c^2, with c opposite the right angle.
+- Congruent triangles: SSS, SAS, ASA, RHS.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| tangent | a line that touches the circle at one point |
+| point of contact | where it touches |
+| secant | a line that cuts the circle twice |
+| chord | joins two points on the edge |
+| alternate segment | the piece of the circle on the **other** side of the chord |
+| external point | a point outside |
+| perpendicular | at a right angle |
+# 1. Touching: the tangent and the radius
+**Rule 1: The tangent is perpendicular to the radius at the point of contact.**
+[picture: tang-rule1 | Where it touches, there is always a right angle. | A circle with centre O, a radius OT to the point T, and a tangent through T with a right angle marked]
+Why? OT is the **shortest** way from O to the line: every other point of the line lies outside the circle, so farther away. And the shortest way to a line is always the perpendicular one. (Think of how you walk from your house to the road if you are in a hurry.)
+
+**How many tangents from a point?** Inside the circle: **none**. On the edge: **one**. Outside: **two**.
+
+**A right angle calls for Pythagoras.** If P is outside and PT a tangent, then triangle OTP has its right angle at **T**. So OP is the longest side.
+= OP^2 = OT^2 + PT^2
+> Example: The radius is 5 cm, PT = 12 cm. How far is P from O?
+1. Right angle at T.
+2. OP^2 = 25 + 144 = 169
+3. OP = **13 cm**
+
+> Example: OP = 17 cm, radius 8 cm. How long is the tangent?
+1. PT^2 = 289 − 64 = 225 (minus, as OP is the longest side)
+2. PT = **15 cm**
+
+> Careful: the right angle sits at the **point of contact**, not at P and not at O. Mark it first of all with the small square.
+
+> Think of: a flagpole and the ground. The ground is the tangent, the pole the radius. As long as it stands upright, 90° on both sides. So at a point of contact you always have **two** right angles: left and right.
+
+> Stop and think: PT is a tangent, angle TOP = 58°. How large is angle TPO?
+Answer: The angle at T is 90°. 180 − 90 − 58 = **32°**.
+[exercise]
+Q: PT is a tangent at T. OT = 6 cm, PT = 8 cm. How long is OP, in cm?
+A: 10 cm
+Why: 36 + 64 = 100.
+
+Q: OP = 25 cm, the radius is 7 cm. How long is the tangent from P, in cm?
+A: 24 cm
+Why: 625 − 49 = 576.
+
+Q: How many tangents to a circle can be drawn through a point on its edge?
+A: 1
+Why: Only one line touches there.
+[/exercise]
+# 2. Two tangents from one point
+**Rule 2: The two tangents from an external point are equally long.**
+= TA = TB
+[picture: tang-two | Like a hat on a ball: both brims are equally long. | A point T outside with two tangents to A and B, radii OA and OB with right angles, and the line OT in the middle]
+**This proof is asked again and again. Learn it well:**
+*To prove: TA = TB.* Draw OA, OB and OT. In the triangles OAT and OBT:
+1. OA = OB (radii)
+2. Angle OAT = angle OBT = 90° (tangent perpendicular to radius)
+3. OT = OT (common side)
+4. So the triangles are **congruent** (RHS).
+5. So **TA = TB** (matching sides). ∎
+
+And as present you get more: OT **halves** the angle at T and the angle at O.
+
+**Calculating with it:** OATB is a quadrilateral with two right angles. So the angle at O and the angle at T make **180°** together.
+> Example: Angle AOB = 130°. Then angle ATB = 180 − 130 = **50°**.
+
+And triangle TAB is **isosceles**:
+> Example: Angle ATB = 50°. Then angle TAB = (180 − 50) ÷ 2 = **65°**.
+
+**A circle inside a triangle** touches all three sides. From each corner go two equal tangents. If AB = 9, BC = 10, CA = 7 and x is the tangent from A, then (9 − x) + (7 − x) = 10, so x = **3**.
+
+> Imagine: you hold a ball in front of a paper cone, and push it in until it sticks. All around it touches the paper, everywhere at the same distance from the tip. The drawing with T, A and B is this cone, cut through the middle.
+
+> Try it: angle ATB = 64°. Find angle AOB and angle OAB.
+Answer: AOB = 180 − 64 = **116°**. OAB is isosceles: (180 − 116) ÷ 2 = **32°**. Check: 32 + TAB = 32 + 58 = 90 ✓
+[exercise]
+Q: TA and TB are tangents, TA = 11 cm. How long is TB, in cm?
+A: 11 cm
+Why: Two tangents from one point.
+
+Q: Angle ATB = 72°. What is angle AOB, in degrees?
+A: 108
+Why: 180 − 72.
+
+Q: By which rule are the triangles OAT and OBT congruent?
+a) SSS
+b) AAA
+c) RHS
+A: c
+Why: Right angle, hypotenuse OT, side OA.
+[/exercise]
+# 3. The alternate segment
+Now a chord starts from the point of contact.
+**Rule 3: The angle between tangent and chord equals the angle in the alternate segment.**
+"Alternate" means: on the **other** side of the chord.
+[picture: tang-alternate | The angle jumps over the chord and sits down in the far corner. | A circle with the tangent at D, chord DB, and point A on the far side; the angle between tangent and chord 64 degrees, the angle at A 64 degrees in the same colour]
+**How do I find the partner?** Three steps:
+1. Put a finger into the angle between **tangent** and **chord**.
+2. Jump **over** the chord to the other side.
+3. There sits a corner from which one sees this chord. It has the same angle.
+
+> Example: The angle between tangent and chord DB is 64°. Angle DAB = **64°**.
+
+**Why is it so?** Take x for the angle between tangent and chord.
+1. Radius to D: angle ODB = 90 − x (tangent perpendicular to radius)
+2. OD = OB, so angle OBD = 90 − x as well
+3. Angle DOB = 180 − 2(90 − x) = **2x**
+4. At the edge half of it: angle DAB = **x** ∎
+
+> Example: The tangent at D. On the left of D the angle to chord DA is 50°, on the right to chord DB 70°. Find all angles of triangle ABD.
+1. Angle ABD = 50° (alternate to the left one)
+2. Angle DAB = 70° (alternate to the right one)
+3. Angle ADB = 180 − 50 − 70 = **60°** ✓ (fits the straight line as well)
+
+> Real life: Surveyors who mark out a bend for a road use exactly this rule. The road first runs straight (tangent) and is then to bend (circle). They only need to measure an angle at the beginning of the bend, and know where each peg must stand, without ever having seen the centre of the circle. It may lie in the middle of a hill!
+
+> Stop and think: the angle between tangent and chord is 90°. What is this chord?
+Answer: The angle in the alternate segment is then 90° as well: a semicircle. So the chord is a **diameter**. Fits rule 1!
+[exercise]
+Q: The angle between a tangent and a chord is 47°. How large is the angle in the alternate segment, in degrees?
+A: 47
+Why: Rule 3.
+
+Q: The tangent at P makes 38° with chord PQ. What is the angle POQ at the centre, in degrees?
+A: 76
+Why: 2 × 38.
+
+Q: "Alternate segment" means …
+a) the smaller piece
+b) the piece on the other side of the chord
+c) the piece beside the tangent
+A: b
+Why: The angle jumps over the chord.
+[/exercise]
+# 4. Tangent and secant
+From P goes a tangent to T, and another line cuts the circle at A and then at B.
+**Rule 4:** = PT^2 = PA × PB
+[picture: tang-secant | Tangent squared = near piece times whole piece. | From P a tangent of 6 to T, and a secant that cuts at A after 4 and at B after 9]
+> Example: PT = 6 cm, PA = 4 cm. Find PB and AB.
+1. 36 = 4 × PB
+2. PB = **9 cm**
+3. The chord: AB = 9 − 4 = **5 cm**
+
+> Careful: PB is the **whole** way from P to B, not the chord AB.
+
+**Why?** The triangles PTA and PBT are similar: they share the angle at P, and angle PTA = angle PBT (alternate segment!). So PT : PB = PA : PT. Cross-multiplied: PT^2 = PA × PB. ∎
+
+**How far can I see?** The horizon is a tangent to the earth. From a hill of height h: *(distance)^2 ≈ h × 2r*. With h = 0.5 km and 2r = 12,800 km: 6,400, so the distance is **80 km**. From a hill of 500 m one sees 80 km!
+
+> Think of: two roads from P round a pond. The one only brushes the bank. The other leads straight through the water. Strangely enough, they know of each other: if you know how the one goes, you can calculate the other.
+
+> Try it: PA = 3 cm and the chord AB = 9 cm. How long is the tangent PT?
+Answer: PB = 3 + 9 = 12. PT^2 = 3 × 12 = 36. PT = **6 cm**.
+
+[picture: tang-horizon | The line of sight just brushes the round earth: a tangent. | A person on a hill by the lake; a straight line from the eye touches the curved water at the horizon]
+[exercise]
+Q: PT = 8 cm is a tangent, PA = 4 cm. How long is PB, in cm?
+A: 16 cm
+Why: 64 ÷ 4.
+
+Q: How long is then the chord AB, in cm?
+A: 12 cm
+Why: 16 − 4.
+
+Q: PA = 5 cm, AB = 15 cm. How long is the tangent from P, in cm?
+A: 10 cm
+Why: 5 × 20 = 100.
+[/exercise]
+# 5. Drawing a tangent with ruler and compasses
+**A. At a point A on the circle:**
+1. Draw the radius OA, and make it longer beyond A.
+2. Construct a perpendicular to it at A: with the compasses at A mark two points equally far on the line, left and right; then from each an arc above; join the crossing with A.
+3. This is the tangent: perpendicular to the radius (rule 1).
+
+**B. From a point P outside:**
+1. Join O and P.
+2. Construct the **perpendicular bisector** of OP. It meets OP at the midpoint M.
+3. Compasses at M, opening MO: draw a circle. It cuts the first one at A and B.
+4. PA and PB are the tangents.
+[picture: tang-construct | The helping circle on OP finds both points of contact. | A circle with centre O, point P outside, M in the middle of OP, a dashed circle through O and P which cuts the first at A and B; the tangents PA and PB]
+**Why does B work?** OP is a **diameter** of the helping circle. So angle OAP is an angle in a semicircle: **90°**. A tangent is what stands at 90° to the radius. ∎
+
+> Example (exam style): *Construct a circle with centre O and radius 4 cm, a tangent AB at A with AB = 8 cm, and the perpendicular bisector of OB, which meets AB at C. Measure OC.*
+1. Circle with 4 cm; radius OA; perpendicular at A; on it mark 8 cm: B.
+2. Join OB. From O and from B arcs with the same opening, above and below; join the crossings: the perpendicular bisector. It meets AB at C.
+3. Measured: OC = **5 cm**.
+4. Check by calculation: each point of the bisector is equally far from O and B, so OC = CB = x and AC = 8 − x. Pythagoras at A: 16 + (8 − x)^2 = x^2, so 80 − 16x = 0 and x = 5 ✓
+
+> Careful: leave all construction lines and arcs **standing**. Without arcs there are no marks, even if the answer is right.
+
+> Imagine: you want to lay a ladder against a round water tank so that it just touches it. You could try for a long time. Or you calculate like a builder: middle between you and the centre, one arc, done.
+
+> Stop and think: P is on the circle itself. What becomes of construction B?
+Answer: It is not needed: take A, a perpendicular at P. There is only **one** tangent.
+[exercise]
+Q: In construction B, where does one put the compasses for the helping circle?
+a) at P
+b) at the midpoint of OP
+c) at O
+A: b
+Why: So that OP becomes its diameter.
+
+Q: Why is the angle OAP in the helping circle 90°?
+a) It is an angle in a semicircle
+b) It is the angle at the centre
+c) Because PA = PB
+A: a
+Why: OP is its diameter.
+
+Q: A circle has a radius of 3 cm, AB = 4 cm is a tangent at A. How long is OB, in cm?
+A: 5 cm
+Why: 9 + 16 = 25.
+[/exercise]
+# 6. A drawing full of lines
+**What do I look for?**
+1. A tangent? → right angle at the radius.
+2. Two from one point? → equal, isosceles triangle.
+3. Tangent and chord? → alternate segment.
+4. A diameter? → 90° at the edge. Centre? → twice. Four points on the edge? → 180°.
+[picture: tang-look | Four questions to every drawing. | Four small circles: tangent with radius, two tangents, tangent with chord, diameter with right angle]
+## Slowly, once more: an exam proof
+**AOB is a diameter of a circle. CDE is a tangent at D. BC is perpendicular to the tangent, C lies on it. Show that angle DBC = angle ABD.**
+
+Draw first! A large circle, AB across, D somewhere on the edge, the tangent at D, and from B a line straight down onto the tangent: the foot is C.
+
+What do I want? Two angles at B shall be equal: DBC in the small triangle, ABD in the large one. I do not see it. So: what do I **know**?
+
+*AB is a diameter.* Door 1: angle ADB = **90°** (angle in a semicircle).
+
+*BC perpendicular to CD.* Door 2: angle DCB = **90°**. Now I have two right-angled triangles: ABD and DBC.
+
+*Tangent at D and chord DB.* Door 3: call angle CDB = x. Then angle DAB = **x** (alternate segment).
+
+Now calculate the third angle in each: in ABD: angle ABD = 90 − x. In DBC: angle DBC = 90 − x.
+
+**Equal.** ∎ And note how it is written: each line with its reason in brackets. Three doors, one small calculation, five marks.
+
+Did you see what the trick was? We gave one angle a **name** (x) and expressed everything through it. This works in nearly every "show that".
+
+> Think of: a detective. The detective does not ask the whole village, "Who was it?" They ask each witness only what that witness has seen. A diameter has always seen a right angle. A tangent with a chord has always seen the alternate segment. Question your witnesses in order.
+
+> Stop and think: in this drawing angle CDB = 55°. Find angle ABD and the angle BOD at the centre.
+Answer: ABD = 90 − 55 = **35°**. BOD = 2 × DAB = 2 × 55 = **110°**.
+[exercise]
+Q: TA and TB are tangents, angle ATB = 40°, and C lies on the larger arc AB. What is angle ACB, in degrees?
+A: 70
+Why: AOB = 140, half of it.
+
+Q: AB is a diameter. The tangent at B makes 35° with chord BC. What is angle BAC, in degrees?
+A: 35
+Why: Alternate segment.
+
+Q: And what is angle ABC, in degrees?
+A: 55
+Why: 90 − 35; the angle at C is 90.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| right angle at P | at the **point of contact** | radius meets tangent there |
+| OP^2 = PT^2 − OT^2 | OP^2 = PT^2 **+** OT^2 | OP is the longest side |
+| alternate angle on the same side | on the **other** side | it jumps over the chord |
+| PT^2 = PA × AB | PA × **PB** | the whole way from P |
+| ATB = AOB | together **180°** | quadrilateral with two right angles |
+| arcs rubbed out | leave them | they are the marks |
+# Where you will meet it
+- **On the workshop floor:** belts round two wheels, grinding, turning.
+- **In road building:** bends that begin gently.
+- **On the lake:** how far can one see to the horizon?
+- **In space:** if the earth let go of the moon, it would fly off on a tangent.
+- **In later mathematics:** the slope of a curve is the slope of its tangent.
+# In short
+- Tangent ⊥ radius: then Pythagoras.
+- Two tangents from a point: equal; angle at T + angle at O = 180°.
+- Tangent and chord: the alternate segment.
+- PT^2 = PA × PB.
+- From outside: helping circle on OP.
+- Give each angle its reason.
+
+Now lay a plate on paper, draw round it, and construct the two tangents from a point outside. Show somebody that both are equally long, and say why in five lines.
+[end exercise]
+Q: The radius is 9 cm, the tangent from P is 12 cm long. How far is P from the centre, in cm?
+A: 15 cm
+Why: 81 + 144 = 225.
+
+Q: OP = 10 cm, PT = 8 cm is a tangent. What is the radius, in cm?
+A: 6 cm
+Why: 100 − 64 = 36.
+
+Q: PT is a tangent and angle OPT = 27°. What is angle POT, in degrees?
+A: 63
+Why: 90 − 27.
+
+Q: TA and TB are tangents and angle TAB = 71°. What is angle ATB, in degrees?
+A: 38
+Why: 180 − 2 × 71.
+
+Q: The tangent at D makes 52° with chord DE. What is the angle DFE, if F lies on the other side of the chord, in degrees?
+A: 52
+Why: Alternate segment.
+
+Q: PT = 12 cm is a tangent, PA = 8 cm. How long is PB, in cm?
+A: 18 cm
+Why: 144 ÷ 8.
+
+Q: How many tangents can be drawn from a point outside a circle?
+A: 2
+Why: Like a hat on a ball.
+
+Q: What is the angle between a tangent and the diameter at the point of contact, in degrees?
+A: 90
+Why: The diameter contains the radius.
+
+Q: Which reason gives TA = TB?
+a) The triangles OAT and OBT are congruent
+b) T lies on the circle
+c) OT is a diameter
+A: a
+Why: RHS.
+
+Q: Angle AOB = 104° and TA, TB are tangents. What is angle ATB, in degrees?
+A: 76
+Why: 180 − 104.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Make a sketch and mark the right angles first.
+
+Q: A tangent from Q is 20 cm long and the radius is 15 cm. How far is Q from the centre, in cm?
+A: 25 cm
+Why: 400 + 225 = 625.
+
+Q: A point is 26 cm from the centre, the tangent is 24 cm long. What is the radius, in cm?
+A: 10 cm
+Why: 676 − 576 = 100.
+
+Q: Two tangents meet at an angle of 84°. What angle do the two radii make at the centre, in degrees?
+A: 96
+Why: Together 180.
+
+Q: In the same drawing, what is the angle between one tangent and the chord AB, in degrees?
+A: 48
+Why: (180 − 84) ÷ 2.
+
+Q: A tangent makes 29° with a chord. What is the angle at the centre on this chord, in degrees?
+A: 58
+Why: Twice the angle in the alternate segment.
+
+Q: From R a tangent of 10 cm and a secant whose first cut is 5 cm away. How long is the chord, in cm?
+A: 15 cm
+Why: 100 ÷ 5 = 20, minus 5.
+
+Q: Which line cuts a circle twice?
+a) a tangent
+b) a radius
+c) a secant
+A: c
+Why: Secant means cutting.
+
+Q: Where does the right angle lie in the triangle of centre, contact point and outside point?
+a) at the centre
+b) at the contact point
+c) at the outside point
+A: b
+Why: The tangent is perpendicular to the radius.
+
+Q: A circle touches the sides of a triangle with sides 8 cm, 9 cm and 11 cm. The tangent from the corner between 8 and 9 is x. What is x, in cm?
+A: 3 cm
+Why: (8 − x) + (9 − x) = 11.
+
+Q: For constructing tangents from P one draws a circle on OP as …
+a) radius
+b) diameter
+c) tangent
+A: b
+Why: Then the angle at the edge is 90.
+
+Q: TA and TB are tangents, and triangle TAB has three equal sides. What is angle AOB, in degrees?
+A: 120
+Why: ATB = 60.
+
+Q: A wheel is spun and a drop flies off. In which direction?
+a) straight away from the centre
+b) in a circle round the wheel
+c) along the tangent
+A: c
+Why: It goes straight on as it was moving.
+[/quiz]
+[assignment]
+Instructions: Draw every figure large, and give a reason for each step. Total: 43 marks.
+
+Q: a) Prove that the two tangents from a point outside a circle are equally long. b) PA and PB are tangents, PA = 12 cm and the radius is 5 cm. Find OP and the area of the quadrilateral OAPB. [9]
+A: a) OA = OB, radii (1). Angles at A and B 90°, tangent and radius (1). OP common (1). Congruent by RHS (1). So PA = PB (1). b) OP^2 = 144 + 25 = 169, OP = 13 cm (2). Two triangles of ½ × 12 × 5 = 30 cm², together 60 cm² (2).
+
+Q: The tangent at T makes 62° with chord TA and 48° with chord TB on the other side of T. a) Draw it. b) Find the three angles of triangle TAB with reasons. c) Find the angle AOB at the centre. [9]
+A: a) Clear drawing (2). b) Angle TBA = 62° (1) and angle TAB = 48° (1), alternate segment (1). Angle ATB = 180 − 62 − 48 = 70° (1), straight line or triangle (1). c) 2 × 70 = 140°, angle at the centre (2).
+
+Q: With ruler and compasses only, draw a circle of radius 3 cm with centre O, a point P with OP = 7 cm, and both tangents from P. Measure one tangent, and check it by calculation. [9]
+Paper: blank
+A: Circle and OP right (2). Perpendicular bisector of OP with arcs (2). Helping circle through O and P (1), contact points and both tangents (2). Measured about 6.3 cm (1); calculated √(49 − 9) = √40 ≈ 6.32 cm (1).
+
+Q: From P a tangent PT and a line through A and B are drawn to a circle. a) Show that the triangles PTA and PBT are similar. b) Conclude that PT^2 = PA × PB. c) PA = 4 cm and AB = 12 cm. Find PT. [8]
+A: a) Angle P is common (1). Angle PTA = angle PBT, alternate segment (2). Two equal angles, so similar (1). b) PT/PB = PA/PT, so PT^2 = PA × PB (2). c) PB = 16, PT^2 = 64, PT = 8 cm (2).
+
+Q: Take a round thing **from your home** (plate, basin, wheel). a) Draw round it and find its centre with two chords and their perpendicular bisectors. b) Choose a point outside and construct one tangent. c) Measure radius, tangent and distance, and check Pythagoras. How large is your error, and where does it come from? [8]
+Paper: blank
+A: a) Two chords with bisectors that cross at the centre (3). b) A right construction (2). c) Three measured lengths put into r^2 + t^2 = d^2 (2), a difference of a few millimetres from thick lines or a slipping compass named (1).
+[/assignment]
