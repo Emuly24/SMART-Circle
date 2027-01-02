@@ -1,253 +1,435 @@
 Title: Parts of speech: every word has a job
 Topic: Parts of speech
-Summary: The eight jobs that words do in a sentence, with simple tests to find each one and many examples.
+Summary: A sentence is like a team: each word has its own job. We meet the eight jobs one after the other, learn one simple question for each, and see why the same word can change its job.
 Objectives:
 - Name the eight parts of speech
 - Find nouns, pronouns, verbs and adjectives in a sentence
 - Use adverbs, prepositions, conjunctions and interjections
 - See that one word can do different jobs
 ===
-# 1. Nouns and pronouns
-In a football team every player has a job. In a sentence every word has a job too. There are **eight** jobs. We call them the **parts of speech**.
+# Why this matters to you
+Two learners apply for the same small job in a shop. One writes: *"I am a **carefully** person and I work **good**."* The other writes: *"I am a **careful** person and I work **well**."* The shop owner has only a minute for each letter. Who gets the job?
 
-## Nouns
-A **noun** is a name: of a person, a place, a thing or an idea.
+Both are equally honest and hard-working. But two words were in the wrong job, and it cost one of them the place.
 
+Parts of speech help you
+- to choose the right word: *careful* or *carefully*? *good* or *well*?
+- to use a **dictionary**: after each word stands a small *n.*, *v.*, *adj.*, and now you will know what it wants to tell you,
+- to understand everything that comes later: tenses, clauses, passive. Each of them begins with "take the verb…". If you cannot find the verb, you are lost.
+
+You have used all eight jobs since you were two years old. When you shouted "Oh! Big dog!", you used three of them. You only do not know their names yet.
+[picture: speech-shop | One letter is right, one is not. Two small words make the difference. | Two letters on a table: one says careful and well with a tick, the other says carefully and good with a cross; a shop owner looks at them]
+# Before we start
+## What is this topic about?
+> Imagine: a football team. Eleven players, but not all do the same. One stands in the goal. Some defend. Some shoot. If the goalkeeper runs to the front and nobody stands in the goal, the team loses, even if all are good players. A sentence is a team too. One word **names**, one word **acts**, one **describes**, one **joins**. If a word stands in the wrong place, the sentence loses.
+
+## What you need from before
+- A sentence begins with a capital letter and ends with a full stop.
+- You can read short sentences. More is not needed!
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+You need not learn them now. This is only the team list.
+| Job | What it does | Example |
+| noun | names | *river, Chisomo* |
+| pronoun | stands for a noun | *she, it* |
+| verb | tells what one does or is | *run, is* |
+| adjective | describes a noun | *tall* |
+| adverb | describes a verb | *quickly* |
+| preposition | tells where or when | *under* |
+| conjunction | joins | *and, but* |
+| interjection | a sudden shout | *Oh!* |
+
+## The secret: ask a question
+For each job there is one question. You ask the word, and the word answers. Never learn lists of words by heart. Learn the **questions**.
+# 1. Words that name: nouns
+Look around you and say what you see. *Table. Window. Friend. Dust.* All these are **nouns**.
+
+> Key idea: A **noun** is the name of a person, an animal, a place, a thing or an idea. **Test:** can you put *a*, *the* or *my* before it? *The* table. *My* friend. *The* idea. Yes: a noun!
+
+[picture: speech-nouns | Everything that has a name is a noun. | A village scene with labels: woman, goat, house, tree, sun, and a thought bubble with the word hope]
+There are different kinds:
 | Kind | Examples |
-| Common | girl, school, river |
-| Proper (capital letter) | Chisomo, Monday, Lilongwe |
-| Abstract (you cannot touch it) | love, courage, time |
-| Collective (a group) | team, family, herd |
+| **proper**: the name of one special person or place, with a **capital** letter | Chisomo, Zomba, Monday |
+| **common**: any one of its kind | girl, town, day |
+| **abstract**: you cannot touch it | love, hunger, hope |
+| **collective**: a whole group | team, family, herd |
 
-> Tip: Test: can you put **the**, **a** or **my** before it? *The river, a girl, my courage.* Then it is a noun.
+> Think of: a box in your mind. Can you put it in there and carry it? *Goat*, yes. *Hope*, no. But hope has a name, so it is a noun too: an abstract one.
 
-## Pronouns
-A **pronoun** stands in place of a noun, so that we do not repeat it.
-*I, you, he, she, it, we, they, me, him, her, us, them, who, this, mine*
+## Words that stand for a name: pronouns
+Listen to this: *"Grace took Grace's bag and Grace went to Grace's school."* Terrible! We say: *"Grace took **her** bag and **she** went to school."* The little words jump in for the name, like a **substitute** in football. They are **pronouns**.
 
-> Example: Chisomo lost the pen. **She** is looking for **it**.
-*She* = Chisomo. *It* = the pen.
+*I, you, he, she, it, we, they, me, him, her, us, them, mine, who, this.*
 
-> Real life: When you write to ask for a job, good nouns make you clear: not "I did things" but "I kept the **records** of the **shop**".
-[picture: speech-eight | The eight jobs of words. | Eight boxes with an example in each: noun river, pronoun she, verb run, adjective tall, adverb quickly, preposition under, conjunction and, interjection oh]
+Look which one you need. Before the verb, the one who does it: *I, he, she, we, they*. After the verb or after *to, with, for*, the one who gets it: *me, him, her, us, them*.
+- **She** helped **me**. – **I** helped **her**.
+- Not "Me and him went", but "**He and I** went". Take one away and listen: "Me went"? No! "I went."
+
+> Careful: It must be clear **who** is meant. *"Mary told Ruth that she was late."* Who was late? If it is not clear, use the name again.
+
+> Stop and think: find the nouns and the pronoun: "The farmer sold his goats because he needed money."
+Answer: Nouns: farmer, goats, money. Pronoun: he. (*His* belongs to the same family. It shows who owns the goats.)
 [exercise]
-Q: Which word is a noun? "The tall boy ran quickly."
-a) tall
-b) boy
-c) ran
+Q: Which word is a noun?
+a) quickly
+b) river
+c) under
 A: b
-Why: You can say "the boy" or "a boy". It names a person.
+Why: You can say "the river". It is the name of a thing.
 
-Q: Which word is an abstract noun?
-a) honesty
-b) table
-c) goat
+Q: Which noun is a proper noun?
+a) Blantyre
+b) city
+c) market
 A: a
-Why: You cannot see or touch honesty. It is an idea.
+Why: It is the name of one special city, with a capital letter.
 
-Q: Fill in the pronoun. My brother is ill. ___ is in bed.
-A: He
-Why: One brother, and the word does the action, so we use he.
-[/exercise]
-# 2. Verbs
-A **verb** tells what somebody **does** or **is**. Every full sentence needs a verb.
-
-| Kind | Examples |
-| Action | run, write, cook, think |
-| Being | am, is, are, was, were |
-| Helping | can, will, must, have, do |
-
-> Example: Grandmother **is** kind. She **cooks** every day. She **can sing**.
-
-> Tip: Test: can you change its time? *Today I walk. Yesterday I walked.* Then it is a verb.
-
-> Careful: A helping verb works together with a main verb: *She **has finished** her work.* Both words together are the verb.
-[exercise]
-Q: Which word is the verb? "The old dog sleeps under the table."
-a) old
-b) under
-c) sleeps
+Q: Which word can take the place of "Grace" in "Grace is here"?
+a) her
+b) they
+c) she
 A: c
-Why: It tells what the dog does. Yesterday it slept.
+Why: She is here. A pronoun for one girl who does something.
 
-Q: Which word is the verb? "My parents are farmers."
-a) are
-b) parents
-c) farmers
+Q: What kind of noun is "honesty"?
+a) abstract
+b) collective
+c) proper
 A: a
-Why: "Are" is a being verb. It does not show an action, but it is still a verb.
-
-Q: Which group of words has no verb?
-a) She laughed.
-b) The big red bus in the town
-c) Birds fly.
-A: b
-Why: Nothing happens, so it is not a full sentence yet. Add a verb: "The big red bus stopped in the town."
+Why: You cannot touch it.
 [/exercise]
-# 3. Adjectives and adverbs
-## Adjectives
-An **adjective** tells more about a **noun**. It answers: what kind? which one? how many?
-*a **tall** tree, **three** eggs, **clean** water, **this** book*
+# 2. The engine: verbs
+A bus has seats, windows and wheels. But without an engine it does not go anywhere. In the sentence the **verb** is the engine.
 
-## Adverbs
-An **adverb** tells more about a **verb**, an adjective or another adverb. It answers: how? when? where? how often?
-*She sings **beautifully**. He came **yesterday**. Look **here**. They **often** help.*
+*"The children … football."* Something is missing. *"The children **play** football."* Now it goes!
 
-Many adverbs are made from an adjective + **-ly**: *slow, slowly; happy, happily*.
+> Key idea: A **verb** tells what somebody **does** or **is**. **Test:** put it into yesterday! *play* → *played*. *go* → *went*. Only a verb can travel in time. (*Table* → *tabled*? No!)
 
-> Careful: **Good** is an adjective. **Well** is the adverb.
-- She is a **good** singer. (tells about *singer*)
-- She sings **well**. (tells about *sings*)
+[picture: speech-verb-engine | Without a verb the sentence does not move. | A bus whose engine is marked verb: play; the seats are marked The children and football]
+There are three kinds:
+1. **Doing:** *run, cook, write, think.*
+2. **Being:** *am, is, are, was, were, seem.* Nobody moves here! "She **is** tired."
+3. **Helping:** *can, will, must, have, do.* They stand before another verb: "She **can** swim." "He **has** eaten."
 
-> Careful: These adverbs have no -ly: *fast, hard, late*. He works **hard**. ("Hardly" means almost not.)
+> Careful: The engine can have **two or three parts**: "They **will have arrived**." All three together are the verb.
 
-> Remember: **Ad**jective: noun. **Adverb**: verb. The word *verb* hides in *ad**verb***.
-[picture: speech-adjective-adverb | Ask which word it points to. | The sentence "The careful driver drives carefully": an arrow from careful to driver, and an arrow from carefully to drives]
+> Example: Find the verb in "My brother was very ill last week."
+1. Which word changes if I say it for today? "My brother **is** very ill today."
+2. So the verb is **was**. It is a *being* verb.
+
+If you still are not sure, use the *today, yesterday, tomorrow* test. Say the sentence three times: "Today I **cook** nsima. Yesterday I **cooked** nsima. Tomorrow I **will cook** nsima." Listen: only one word has changed its clothes each time. *I* stayed the same. *Nsima* stayed the same. The word that changed is the engine.
+
+> Stop and think: find all the verbs: "She washed the plates and is drying them now."
+Answer: *washed* and *is drying*. Two engines, joined by *and*.
 [exercise]
-Q: Which word is the adjective? "We bought fresh fish yesterday."
-a) bought
-b) fresh
-c) yesterday
-A: b
-Why: It tells what kind of fish.
+Q: Which word is the verb in "The old man walks slowly"?
+a) walks
+b) slowly
+c) old
+A: a
+Why: Put it into yesterday: the old man walked.
 
-Q: Choose the right word. "He plays football very ___."
+Q: Which word is the verb in "We are hungry"?
+a) we
+b) are
+c) hungry
+A: b
+Why: A being verb. Yesterday: we were hungry.
+
+Q: Which sentence has no verb?
+a) Birds sing.
+b) The tall house on the hill
+c) He is late.
+A: b
+Why: Nobody does or is anything. The engine is missing.
+[/exercise]
+# 3. Words that paint: adjectives and adverbs
+*"A dog came."* What do you see? Nearly nothing. *"A **huge black** dog came **slowly**."* Now you can see it. These words paint the picture. But there are two kinds of paint.
+
+**Adjectives** paint a **noun**. They answer: *what kind? which? how many?*
+*a **red** car, **three** goats, **that** girl, a **happy** child*
+
+**Adverbs** paint a **verb**. They answer: *how? when? where? how often?*
+*runs **fast**, came **yesterday**, sits **here**, **often** sings*
+[picture: speech-adjective-adverb | Ask which word it points to. | The sentence "The careful driver drives carefully": an arrow from careful to driver, and an arrow from carefully to drives]
+Look at the picture. *Careful* points to *driver*: a noun. So it is an adjective. *Carefully* points to *drives*: a verb. So it is an adverb.
+
+> Imagine: two painters in one house. The first paints only **things**: tables, doors, people. The second paints only **movements**: how somebody walks, sings or eats. They never take each other's work.
+
+## Making an adverb
+Mostly you just add **-ly**: *quick* → *quickly*, *happy* → *happily*, *careful* → *carefully*.
+But some go their own way:
+| Adjective | Adverb |
+| good | **well** |
+| fast | **fast** |
+| hard | **hard** |
+| late | **late** |
+
+- She is a **good** singer. (paints *singer*)
+- She sings **well**. (paints *sings*)
+
+> Careful: *Hardly* does not mean "in a hard way". It means *almost not*. "He works **hard**" is praise. "He **hardly** works" means he is lazy! And *friendly* and *lovely* end in -ly, but are **adjectives**: a *friendly* dog.
+
+> Tip: After *is, are, feel, look, smell, taste* we use the **adjective**: "The soup smells **good**." It paints the soup, not how the soup uses its nose.
+
+> Stop and think: "He spoke (polite / politely) to the old woman." Which one, and why?
+Answer: *politely*. It paints the verb *spoke*: how did he speak?
+[exercise]
+Q: Choose the right word: "The nurse speaks ___."
+a) soft
+b) softly
+c) softness
+A: b
+Why: How does she speak? An adverb.
+
+Q: Which word is an adjective in "The clever boy answered quickly"?
+a) clever
+b) answered
+c) quickly
+A: a
+Why: What kind of boy? It paints a noun.
+
+Q: Choose the right word: "You cook very ___."
 a) good
 b) goodly
 c) well
 A: c
-Why: The word tells how he plays, so we need the adverb.
+Why: How do you cook? The adverb of good is well.
 
-Q: Make the adverb of "quiet". The baby is sleeping ___.
-A: quietly
-Why: Adjective + -ly tells how the baby sleeps.
+Q: "He hardly works." What does this mean?
+a) He works a lot
+b) He works almost not at all
+c) His work is difficult
+A: b
+Why: Hardly means almost not.
 [/exercise]
-# 4. Prepositions, conjunctions, interjections
-## Prepositions
-A **preposition** shows place, time or direction. It stands before a noun or pronoun.
-*in, on, under, behind, between, at, to, from, with, during*
+# 4. Small words, big work
+Now come three small jobs. They look like nothing. But take them out, and the sentence falls apart.
 
-| Time | Use | Example |
-| clock time | at | at seven o'clock |
-| days and dates | on | on Friday, on 6 July |
-| months, years, parts of the day | in | in May, in 2026, in the morning |
-
-## Conjunctions
-A **conjunction** joins words or sentences.
-*and, but, or, so, because, although, when, if*
-
-> Example: I was tired, **but** I finished my work, **because** the test was the next day.
-
-## Interjections
-An **interjection** shows a sudden feeling. It often has an exclamation mark.
-***Oh!** I forgot. **Wow!** You passed. **Ouch!***
-
-> Careful: Use interjections in stories and when you talk, not in letters for a job.
+## Prepositions: where and when
+A **preposition** stands before a noun and shows its place in space or time: *in, on, under, behind, next to, between, at, before, after, with, to.*
 [picture: speech-prepositions | A ball and a box show many prepositions. | Six small drawings of a ball and a box: in, on, under, behind, next to, between]
+> Think of: a mouse and a house. Where can the mouse be? *In* the house, *on* the house, *under* it, *behind* it. It can run *through* it or *around* it. Nearly each word that fits there is a preposition.
+
+Time words, from big to small:
+| | For | Example |
+| **in** | months, years, long times | in May, in 2027, in the morning |
+| **on** | days | on Monday, on 6 July |
+| **at** | the clock, points | at 7 o'clock, at noon, at night |
+[picture: speech-in-on-at | From big to small: in the month, on the day, at the hour. | Three boxes, each inside the other: in May, on Monday, at 7 o'clock]
+## Conjunctions: glue
+A **conjunction** joins words or sentences: *and, but, or, so, because, although, when, if.*
+- I was tired, **but** I finished my homework.
+- We stayed inside **because** it rained.
+
+> Imagine: two trailers standing one behind the other. They can be as fine as you like, but without the hook between them they do not travel together. The conjunction is the hook.
+
+## Interjections: a shout
+An **interjection** is a sudden feeling in one word: *Oh! Wow! Ouch! Hey! Sorry!* It stands alone, mostly with an exclamation mark. Use it when you tell a story, and **not** in a formal letter.
+
+One hook too many is as bad as none. Not "**Although** it rained, **but** we went", but "**Although** it rained, we went." Two trailers need only one hook.
+
+> Real life: In a formal letter small words can make you look careful or careless: "I saw your advertisement **in** the newspaper **on** Monday" is right. Look them over once more before you send anything.
+
+> Stop and think: put in the small words: "The meeting is ___ Friday ___ 9 o'clock, ___ please come early."
+Answer: *on* Friday, *at* 9 o'clock, *so* please come early. Two prepositions and a conjunction.
 [exercise]
-Q: Fill in the preposition. The exam begins ___ Monday.
-A: on
-Why: We use "on" with days and dates.
-
-Q: Which word is a conjunction? "She ran fast because it was late."
-a) because
-b) fast
-c) late
-A: a
-Why: It joins two parts and gives the reason.
-
-Q: What part of speech is "Ouch" in "Ouch! That hurts"?
-a) a verb
-b) a preposition
-c) an interjection
+Q: Which word is a preposition in "The cat slept under the table"?
+a) cat
+b) slept
+c) under
 A: c
-Why: It shows a sudden feeling.
+Why: It shows where: under the table.
+
+Q: Fill in the gap. We will meet ___ Monday.
+A: on
+Why: On for days.
+
+Q: Which word joins the two parts in "I called, but nobody came"?
+a) but
+b) called
+c) nobody
+A: a
+Why: It is the hook: a conjunction.
+
+Q: Which word is an interjection?
+a) because
+b) ouch
+c) behind
+A: b
+Why: A sudden shout when something hurts.
 [/exercise]
 # 5. One word, different jobs
-The same word can do different jobs. So always look at the **whole sentence**.
+Now comes the trick question of the exam. What is *water*? "A noun!" you say. Look:
+- The **water** is cold. → the name of a thing: **noun**
+- Please **water** the flowers. → somebody does something: **verb**
+- A **water** pipe is broken. → what kind of pipe: works like an **adjective**
 
-| Sentence | Job of the word |
-| I drink **water**. | noun (a thing) |
-| Please **water** the beans. | verb (an action) |
-| A **water** tank is near the house. | tells what kind of tank |
+The same five letters, three jobs!
 
-| Sentence | Job of the word |
-| The race was **fast**. | adjective (about *race*) |
-| She ran **fast**. | adverb (about *ran*) |
-| We **fast** before the feast. | verb |
+> Think of: your teacher. At school: a teacher. At home: a mother. In church: a singer. It is always the same person. The **place** decides which job they are doing. It is the same with words.
+[picture: speech-hats | The same word with three hats. The sentence decides. | The word water three times with three different hats: noun, the water is cold; verb, water the flowers; adjective, a water pipe]
+| Word | Noun | Verb |
+| book | I read a **book**. | We must **book** a seat. |
+| play | The **play** was funny. | They **play** well. |
+| light | Switch on the **light**. | **Light** the fire. |
+| hand | My **hand** hurts. | **Hand** me the pen. |
 
-> Key idea: Do not ask "What is this word?" Ask "**What is it doing here?**"
+And *fast*: "a **fast** car" (adjective), "he runs **fast**" (adverb), "they **fast** during Ramadan" (verb), "a long **fast**" (noun). Four jobs!
 
-> Example: "The **play** was good." You can say *the play*: noun. "The children **play** outside." They do it: verb.
+## Words have families too
+Many words have brothers and sisters. They look alike, but each has its own job:
+| Noun | Verb | Adjective | Adverb |
+| beauty | beautify | beautiful | beautifully |
+| success | succeed | successful | successfully |
+| danger | endanger | dangerous | dangerously |
+| care | care | careful | carefully |
+| strength | strengthen | strong | strongly |
+
+Look at the **tails** of the words. They often tell the job:
+- *-ness, -tion, -ment, -ity*: mostly nouns (*kindness, education, payment, ability*)
+- *-ful, -ous, -less, -able*: mostly adjectives (*helpful, famous, careless, washable*)
+- *-ly*: mostly adverbs
+
+> Example: Which word fits? "Her ___ made us all happy." (succeed / success / successful)
+1. Before the gap stands *her*. After *my, her, the* there comes a name: a **noun**.
+2. Which one is the noun? *success*.
+3. "Her **success** made us all happy." ✓
+
+When you learn a new word, write its whole family into your notebook. So you learn four words with the work of one.
+
+> Key idea: Never say what a word *is* before you have seen the **sentence**. Ask: what is it doing **here**?
+
+## The full test
+Take the sentence: *"Oh! The small girl sang beautifully in church, and everybody clapped."*
+1. *Oh* – a shout: interjection
+2. *small* – what kind of girl: adjective
+3. *girl, church* – names: nouns
+4. *sang, clapped* – yesterday-words: verbs
+5. *beautifully* – how did she sing: adverb
+6. *in* – where: preposition
+7. *and* – hook: conjunction
+8. *everybody* – stands for people: pronoun
+
+All eight in one sentence!
+[picture: speech-eight | The eight jobs of words. | Eight boxes with an example in each: noun river, pronoun she, verb run, adjective tall, adverb quickly, preposition under, conjunction and, interjection oh]
+> Try it: what job does *work* do here? (1) "I work in a garden." (2) "The work is hard."
+Answer: In (1) it is a verb: yesterday I worked. In (2) it is a noun: *the* work.
 [exercise]
-Q: What is "cook" in "My uncle is a cook at the hospital"?
-a) a verb
-b) a noun
+Q: In "Please water the garden", what is "water"?
+a) a noun
+b) a verb
 c) an adjective
 A: b
-Why: "A cook" is a person, so here it is a noun.
+Why: Somebody must do it.
 
-Q: What is "light" in "This bag is light"?
-a) an adjective
-b) a noun
-c) a verb
-A: a
-Why: It tells what kind of bag: not heavy.
-
-Q: In which sentence is "walk" a verb?
-a) We went for a walk.
-b) The walk was long.
-c) They walk to school.
-A: c
-Why: It tells what they do. In the others you find "a" or "the" before it.
-[/exercise]
-# In short
-| Part of speech | Job |
-| Noun | names |
-| Pronoun | stands for a noun |
-| Verb | shows doing or being |
-| Adjective | tells about a noun |
-| Adverb | tells about a verb |
-| Preposition | shows place or time |
-| Conjunction | joins |
-| Interjection | shows a feeling |
-[end exercise]
-Q: "They quickly crossed the river." What is "quickly"?
-a) an adjective
-b) an adverb
-c) a noun
-A: b
-Why: It tells how they crossed.
-
-Q: "The book is on the shelf." What is "on"?
-a) a preposition
-b) a conjunction
-c) a pronoun
-A: a
-Why: It shows the place of the book.
-
-Q: Which sentence has a proper noun?
-a) The teacher is late.
-b) A river is near.
-c) We met Thandiwe.
-A: c
-Why: Thandiwe is the name of one person, so it has a capital letter.
-
-Q: Fill in the conjunction that shows a reason. I stayed at home ___ I was ill.
-A: because / as / since
-Why: "Because" answers the question why.
-
-Q: Choose the right word. "She speaks English ___."
-a) fluent
-b) fluently
-c) fluency
-A: b
-Why: It tells how she speaks, so we need an adverb.
-
-Q: What is "plant" in "We plant trees every year"?
-a) a verb
-b) a noun
+Q: In "The play begins at six", what is "play"?
+a) a noun
+b) a verb
 c) an adverb
 A: a
-Why: It is what we do.
+Why: The play: it has "the" before it.
+
+Q: In "He runs fast", what is "fast"?
+a) an adjective
+b) a noun
+c) an adverb
+A: c
+Why: How does he run? It paints a verb.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| She sings good | She sings **well** | it paints the verb |
+| He drives careful | He drives **carefully** | how does he drive? |
+| The food tastes well | The food tastes **good** | it paints the food |
+| He works hardly | He works **hard** | hardly = almost not |
+| in Monday, at May | **on** Monday, **in** May | day: on, month: in |
+| i live in zomba | **I** live in **Zomba** | proper nouns and I with a capital |
+| "water is always a noun" | look at the **sentence** | words change jobs |
+# Where you will meet it
+- **In the dictionary:** *fast* adj., adv., v., n. Now you know which line to read.
+- **In letters for a job or a bursary:** careful and carefully.
+- **In stories:** good adjectives and strong verbs. Write *crept* or *raced* and not always *went*.
+- **In other languages:** Chichewa has nouns, verbs and conjunctions too. What you learn here helps you in both.
+# In short
+- Noun: a name. Put *the* before it.
+- Pronoun: the substitute.
+- Verb: the engine. Put it into yesterday.
+- Adjective paints a noun. Adverb paints a verb.
+- Preposition: where and when. In, on, at: from big to small.
+- Conjunction: the hook. Interjection: the shout.
+- The sentence decides the job.
+
+Now take one sentence from a newspaper or the Bible, and tell somebody the job of each word.
+[end exercise]
+Q: Which word is an adverb?
+a) slow
+b) slowness
+c) slowly
+A: c
+Why: It tells how somebody does something.
+
+Q: Which word is a pronoun in "They found the key behind the door"?
+a) key
+b) they
+c) behind
+A: b
+Why: It stands for the names of people.
+
+Q: Choose the right word: "The twins behaved ___ in church."
+a) well
+b) good
+c) nice
+A: a
+Why: How did they behave? An adverb.
+
+Q: Fill in the gap. School begins ___ 7:30 every morning.
+A: at
+Why: At for the clock.
+
+Q: Which word is a collective noun?
+a) happiness
+b) Lilongwe
+c) herd
+A: c
+Why: It names a whole group of cattle.
+
+Q: Which word is the adjective in "We drank cold water after the match"?
+a) drank
+b) cold
+c) after
+A: b
+Why: What kind of water? Cold.
+
+Q: Fill in the gap. I wanted to go, ___ I was ill.
+A: but
+Why: The second part is a surprise, so but is the right hook.
+
+Q: In "Hand me the cup", what is "hand"?
+a) a verb
+b) a noun
+c) a preposition
+A: a
+Why: It tells somebody to do something.
+
+Q: How many verbs are in "Mother cooked nsima and we ate it"?
+A: 2
+Why: Cooked and ate.
+
+Q: Which sentence is right?
+a) The flowers smell sweetly.
+b) The flowers smells sweet.
+c) The flowers smell sweet.
+A: c
+Why: After smell we use the adjective: it paints the flowers.
+
+Q: Which word is a conjunction?
+a) although
+b) between
+c) yesterday
+A: a
+Why: It joins two parts of a sentence.
 [/exercise]

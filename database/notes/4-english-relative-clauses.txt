@@ -1,6 +1,6 @@
 Title: Phrases and clauses
 Topic: Phrases and clauses
-Summary: The difference between a phrase and a clause, main and subordinate clauses, and how to join sentences with who, which, that, whose and where.
+Summary: How words grow into phrases, phrases into clauses and clauses into rich sentences. We learn to hear when a sentence is only half finished, to join two short ones with who, which and whose, and to put a comma where it changes the meaning.
 Objectives:
 - Tell a phrase from a clause
 - Tell a main clause from a subordinate clause
@@ -8,234 +8,429 @@ Objectives:
 - Join sentences with relative pronouns
 - Use commas with relative clauses
 ===
+# Why this matters to you
+Read this aloud:
+
+*"I have a friend. She lives in Zomba. She has a bakery. The bakery makes very good bread. I want to learn from her."*
+
+It is right. But it sounds like a small child, or like somebody who jumps from stone to stone. Now this:
+
+*"I have a friend in Zomba **who has a bakery that makes very good bread**, and I want to learn from her."*
+
+The same facts. But now they **flow**. In a composition the first one may get you 8 points, the second one 14. And in a letter for a bursary people see at once: this person can think in a clear way.
+
+There is a second reason. Long sentences in textbooks and in examinations frighten many learners. *"The farmer who sold the cow that had broken the fence which his brother built was angry."* Help! Who was angry? When you know how to take clauses apart, there is no sentence that can frighten you any more.
+[picture: clause-stones | Short sentences are stones. Clauses are the bridge. | Left: a person jumps from stone to stone over a river, each stone a short sentence. Right: a person walks over a bridge, marked who, which, because]
+# Before we start
+## What is this topic about?
+> Imagine: you build a house. First there are **bricks**: the words. Bricks together make a **wall**: a phrase. Walls together make a **room**, in which somebody can live: a clause. And several rooms make a **house**: a full, rich sentence. This topic shows you how to put rooms together, so that one can walk from one into the next.
+
+## What you need from before
+- The **verb**: the word that can go into yesterday (*walk, walked; is, was*).
+- The **subject**: who or what does it.
+- **Conjunctions**: the hooks (*because, when, if, although*).
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| phrase | some words together, without a subject *and* its verb |
+| clause | a group with a subject and its verb |
+| main clause | it can stand alone |
+| subordinate clause | it cannot stand alone; it leans on the main one |
+| relative pronoun | who, which, that, whose |
+| antecedent | the word to which *who* or *which* points back |
 # 1. Phrase or clause?
-A **phrase** is a group of words **without** a subject and its verb.
-- *in the morning*
-- *my old black bag*
-- *near the river*
+Somebody opens the door and says: *"In the morning."* And goes away. You wait. What is in the morning? Now somebody comes and says: *"She sings."* Short, but now you know something: somebody does something.
 
-A **clause** is a group of words **with a subject and a verb**.
-- *the rain stopped*
-- *because she was ill*
+> Key idea: A **clause** has a **subject and its verb**. A **phrase** has not.
 
-> Key idea: Look for a verb with its subject. If you find them, it is a clause.
+| Phrase | Clause |
+| in the morning | **the rain stopped** |
+| my old black bag | **she sings** |
+| near the river | because **he was ill** |
+| after the match | after **the match ended** |
 
-> Example: "**After the lesson**, we went home." *After the lesson* has no verb: a phrase.
-> "**After the lesson ended**, we went home." *the lesson ended* has a subject and a verb: a clause.
+Look at the last line. *After the match*: no verb. Phrase. *After the match **ended***: the match is the subject, *ended* is the verb. Clause!
 
-> Real life: A writer who can join clauses well does not write like a small child: "I have a dog. It is black. It barks." but "I have a black dog that barks."
+> Think of: a **goalkeeper test**. A team without a goalkeeper cannot play, be it ever so big. A group without a subject and its verb is only a phrase, be it ever so long: *"the very big old mango tree behind the church near the river"*. Twelve words, and nobody does anything. A phrase! *"Birds fly."* Two words. A clause!
 [picture: clause-train | Words make phrases, phrases and verbs make clauses, clauses make sentences. | Three rows: a phrase, in the morning; a clause, she walks; a sentence, She walks to school in the morning]
+## Three kinds of phrases
+- **Noun phrase**, it does the job of a noun: "**My old black bag** is torn."
+- **Adjective phrase**, it paints a noun: "The girl **with the red dress** is my sister."
+- **Adverb phrase**, it tells when, where, how: "We met **near the river**."
+
+> Example: Phrase or clause: "when the bell rang"?
+1. Is there a word that can go into another time? *rang* – *rings*. Yes, a verb.
+2. Who or what does it? *the bell*. A subject.
+3. **Clause.**
+
+> Careful: *Singing loudly* is a phrase. *Singing* looks like a verb, but it is only half of one: without *is* or *was* and a subject nobody does it.
+
+> Stop and think: phrase or clause? (1) before sunset (2) before the sun sets
+Answer: (1) a phrase, there is no verb. (2) a clause: the sun is the subject, sets is the verb.
 [exercise]
 Q: Which one is a phrase?
-a) when the bell rang
-b) under the big tree
-c) she smiled
-A: b
-Why: It has no subject with a verb.
-
-Q: Which one is a clause?
-a) because he was late
-b) with a loud noise
-c) two new books
+a) under the old bridge
+b) the bridge fell
+c) because it was old
 A: a
-Why: Subject: he. Verb: was.
+Why: There is no verb in it.
 
-Q: What must every clause have?
-a) a comma
-b) the word "because"
-c) a subject and a verb
+Q: What must each clause have?
+a) at least five words
+b) a comma
+c) a subject and its verb
 A: c
-Why: That is the difference between a clause and a phrase.
-[/exercise]
-# 2. Main and subordinate clauses
-A **main clause** can stand alone. It is a full sentence.
-- *We stayed inside.*
+Why: "Birds fly" has only two words, and it is a clause.
 
-A **subordinate clause** cannot stand alone. It needs a main clause.
-- *because it was raining* ... (and then?)
-
-Together: **We stayed inside** because it was raining.
-
-Words that begin subordinate clauses:
-*because, although, when, while, if, until, before, after, so that, who, which, that, where*
-
-> Tip: If the subordinate clause comes first, put a comma after it: **When the bell rang**, we stood up. If it comes last, usually no comma.
-
-> Careful: "Because I was tired." is not a full sentence. The reader waits for the rest.
-[exercise]
-Q: Which is the main clause? "Although she was ill, she came to school."
-a) although she was ill
-b) she came to school
-c) although she came
+Q: "Although she was tired" is …
+a) a phrase
+b) a clause
+c) a full sentence
 A: b
-Why: It can stand alone as a sentence.
+Why: She is the subject, was is the verb. But it does not stand alone.
+[/exercise]
+# 2. Can it stand alone?
+Now listen to these clauses. After each one, stop. Do you feel that something is missing?
+- *We stayed inside.* … Good. Finished.
+- *because it was raining* … And? *What* was because of it?
 
-Q: Which one is NOT a full sentence?
-a) He slept.
-b) We ate after we had worked.
-c) If you call me.
+The first one stands on its own feet: a **main clause**. The second leans like a ladder: if nothing is there to lean on, it falls. This is a **subordinate clause**.
+[picture: clause-ladder | The main clause stands alone. The subordinate clause needs something to lean on. | A strong wall marked We stayed inside, with a ladder leaning on it marked because it was raining; beside it a ladder that has fallen because there is no wall]
+> Key idea: A subordinate clause begins with a **hook word**: *because, when, if, although, since, until, while, after, before, that, who, which…* This hook makes it lean.
+
+Try it: take the full sentence *"He was ill."* It stands. Put a hook before it: *"**because** he was ill"*. Now it leans! You have added one word, and the sentence is not finished any more.
+
+> Careful: In many compositions one finds: *"I did not come to school. Because I was ill."* The second one is only a ladder without a wall. Write: *"I did not come to school **because** I was ill."*
+
+## Which comes first?
+Both are possible. If the subordinate clause comes **first**, put a **comma**:
+- **When the bell rang**, we ran out.
+- We ran out **when the bell rang**. (no comma)
+
+> Tip: The one that stands in front bows to the other. The comma is the bow.
+
+> Stop and think: which part is the main clause? "Although the road was bad, the bus arrived in time."
+Answer: *the bus arrived in time*. It can stand alone. *Although the road was bad* … and?
+[exercise]
+Q: Which clause can stand alone?
+a) when the sun rose
+b) the children woke up
+c) because they were cold
+A: b
+Why: It is a full thought, without a hook.
+
+Q: Which is the subordinate clause in "If you call me, I will come"?
+a) If you call me
+b) I will come
+c) come
+A: a
+Why: It begins with the hook if, and it leans.
+
+Q: Which sentence is correct?
+a) I was late. Because the bus broke down.
+b) I was late, because. The bus broke down.
+c) I was late because the bus broke down.
 A: c
-Why: It is only a subordinate clause. What happens if you call me?
-
-Q: Fill in the gap with a word that shows a surprise. ___ it was raining, they played football.
-A: Although / Though / Even though
-Why: Rain would normally stop the game, so we need although.
+Why: The ladder must lean on the wall in the same sentence.
 [/exercise]
 # 3. Three jobs of subordinate clauses
-| Kind | Does the job of | Question | Example |
-| Noun clause | a noun | what? | I know **what you want**. |
-| Adjective clause | an adjective | which one? | The girl **who sings** is my sister. |
-| Adverb clause | an adverb | when? why? where? | We left **when it got dark**. |
-
-> Tip: To test a noun clause, put the word **it** or **something** in its place: I know **it**. That works, so it is a noun clause.
-
-> Example: Find the kind.
-- "**That he lied** is clear." *It* is clear: **noun clause**.
-- "The house **that he built** is big." Which house?: **adjective clause**.
-- "He runs **because he is late**." Why?: **adverb clause**.
-
-> Remember: **Noun** = it. **Adjective** = which one. **Adverb** = when, where, why, how.
+A whole clause can do the job of **one single word**. You know these jobs: noun, adjective, adverb. So there are three kinds of subordinate clauses, and for each you have a question.
 [picture: clause-kinds | Ask a question to find the kind of clause. | Three boxes: noun clause, you can put it in its place; adjective clause, which one; adverb clause, when, where, why]
+**1. Noun clause.** Does it work like the name of a thing? Put **it** or **something** in its place!
+- I know **what you want**. → I know **it**. ✓
+- **That he lied** is clear. → **It** is clear. ✓
+
+**2. Adjective clause** (also called *relative clause*). Does it paint a noun? Ask: **which one?**
+- The house **that he built** is big. → Which house? That he built. ✓
+
+**3. Adverb clause.** Does it tell about the verb? Ask: **when? where? why? how? on which condition?**
+- He runs **because he is late**. → Why does he run? ✓
+- We left **when it got dark**. → When? ✓
+
+> Imagine: three chairs in an office. On them hang signs: NAME, PAINTER and TIME-PLACE-REASON. In the morning single words sit on them: *the plan, old, yesterday*. In the afternoon whole clauses come and sit on the same chairs. The chair tells you the job, not the person who sits on it.
+
+[picture: clause-chairs | The chair gives the job. A word can sit on it, or a whole clause. | Three chairs with signs name, painter, and time place reason; on them sit what you want, that he built, and when it got dark]
+> Careful: The hook word alone does **not** tell you the kind!
+> - "I know **where he lives**." → I know *it*: **noun** clause.
+> - "The town **where he lives** is small." → Which town? **Adjective** clause.
+> - "Plant it **where it gets sun**." → Where? **Adverb** clause.
+> Three times *where*, three jobs. Always ask the question.
+
+> Example: "The man who sold me the phone has disappeared." What kind is *who sold me the phone*?
+1. Put *it* in its place: "The man it has disappeared"? No.
+2. Which man? The one *who sold me the phone*. Yes!
+3. **Adjective clause.**
+
+> Stop and think: "Tell me why you are crying." What kind is *why you are crying*?
+Answer: A noun clause. Tell me **it**. (It does not say why somebody tells. It is the thing that I want to be told.)
 [exercise]
-Q: "I do not know where he lives." What kind of clause is "where he lives"?
+Q: "We stayed at home because it rained." What kind is "because it rained"?
 a) noun clause
 b) adjective clause
 c) adverb clause
-A: a
-Why: I do not know it. The clause does the job of a noun.
-
-Q: "The book that you lent me is good." What kind of clause is "that you lent me"?
-a) adverb clause
-b) noun clause
-c) adjective clause
 A: c
-Why: It tells which book.
+Why: Why did we stay? It tells the reason.
 
-Q: "We will eat when father comes." What kind of clause is "when father comes"?
+Q: "I believe that she is honest." What kind is "that she is honest"?
 a) noun clause
 b) adverb clause
 c) adjective clause
+A: a
+Why: I believe it.
+
+Q: "The boy who won the race is my cousin." What kind is "who won the race"?
+a) adverb clause
+b) adjective clause
+c) noun clause
 A: b
-Why: It answers the question when.
+Why: Which boy? It paints a noun.
 [/exercise]
-# 4. Joining with who, which, that, whose, where
-**Relative clauses** are adjective clauses. They begin with a relative pronoun.
+# 4. Joining: who, which, whose, where
+Now we build bridges ourselves. Two short sentences that speak of the **same** person or thing can become one:
 
-| Use | For | Example |
-| who | people (doer) | the nurse **who** helped us |
-| whom | people (object, formal) | the man **whom** we met |
-| which | things and animals | the bus **which** was late |
-| that | people or things | the book **that** I read |
-| whose | belonging | the boy **whose** father is a pilot |
-| where | places | the town **where** I was born |
+> Example: This is the girl. **She** won the prize.
+1. Which word comes **twice**? *the girl* and *she*. The same person.
+2. A person? Then take **who**.
+3. Put *who* in the place of *she*: *who won the prize*
+4. Put it **right behind** *the girl*: This is the girl **who won the prize**.
+[picture: clause-join | The second name goes away. Who takes its place. | Two trains: This is the girl, and She won the prize; the word she is crossed out and a hook marked who joins them]
+> Think of: a pair of pliers, a hammer and a saw. Each is good, but only for its own work. So first ask what the word behind you is: a person, a thing, a place? Then take the right tool from the box.
 
-## How to join two sentences
-> Example: This is the girl. She won the prize.
-1. Find the word that is repeated: *the girl = she*.
-2. Put *who* in place of *she*.
-3. Join: This is the girl **who won the prize**.
+| Hook | For | Example |
+| **who** | people | the nurse **who** helped me |
+| **which** | things, animals | the book **which** I read |
+| **that** | both | the bus **that** broke down |
+| **whose** | belongs to somebody | the boy **whose** father is ill |
+| **where** | places | the town **where** I was born |
+| **when** | times | the day **when** we met |
 
-> Careful: Take out the old pronoun.
-- Wrong: This is the girl who **she** won the prize.
-- Wrong: The book that I bought **it** is lost.
-- Right: The book that I bought is lost.
+## When the joined part stands in the middle
+> Example: The bus was full. **It** came at seven.
+1. Twice: *the bus* and *it*. A thing: *which* or *that*.
+2. *that came at seven*
+3. Right behind *the bus*, not at the end! The bus **that came at seven** was full.
 
-> Careful: **whose** shows belonging. **who's** is short for *who is*.
+> Careful: The old word must **go away**!
+> - ✗ This is the girl who **she** won the prize.
+> - ✗ The book that I bought **it** is lost.
+> - ✓ The book that I bought is lost.
+> *Who* and *that* are substitutes. When the substitute comes on, the other player must leave the field.
+
+## Whose
+> Example: I met a man. **His** house had burnt down.
+*His* shows that something belongs to him. So: **whose**. "I met a man **whose** house had burnt down."
+
+Do not mix it up with *who's* (= who is).
+
+> Stop and think: join these: "The woman is a doctor. She lives next door."
+Answer: The woman who lives next door is a doctor. (*Who lives next door* stands right behind *the woman*.)
 [exercise]
-Q: Fill in the gap. The woman ___ sells tomatoes is my aunt.
+Q: Fill in the gap. The teacher ___ taught me maths has retired.
 A: who / that
-Why: The woman is a person and she is the doer.
+Why: A person: who, and that is possible too.
 
-Q: Choose the right word. "I know a girl ___ brother plays for the national team."
+Q: Choose the right word: The girl ___ mother is a nurse came first.
 a) who
-b) whose
-c) which
-A: b
-Why: The brother belongs to the girl.
+b) which
+c) whose
+A: c
+Why: The mother belongs to the girl.
 
 Q: Which sentence is right?
-a) The pen that I lost it was new.
-b) The pen who I lost was new.
-c) The pen that I lost was new.
-A: c
-Why: A pen is a thing, and "it" must go.
-[/exercise]
-# 5. With or without commas?
-**No commas:** the clause tells **which one**. We need it.
-- The students **who work hard** pass. (not all students, only these)
-
-**Two commas:** the clause only gives **extra** news. We can take it out.
-- My mother, **who is a nurse**, works at night. (I have only one mother)
-
-Commas can change the meaning:
-- My brother who lives in Zomba is ill. (I have other brothers too)
-- My brother, who lives in Zomba, is ill. (I have one brother)
-
-> Careful: After a comma do not use **that**. Use who or which.
-
-> Tip: Test: cross out the clause. Is it still clear **who** or **which one**? Then use commas.
-[exercise]
-Q: Which sentence needs commas?
-a) The man who stole the goat was caught.
-b) Lake Malawi which is very deep has many kinds of fish.
-c) The shoes that I bought are too small.
+a) The phone that I lost it was new.
+b) The phone that I lost was new.
+c) The phone who I lost was new.
 A: b
-Why: There is only one Lake Malawi, so the clause is extra news.
+Why: The word it must go away. And a phone is a thing.
 
-Q: After a comma, which word must you NOT use?
-a) that
+Q: Choose the right word: This is the village ___ my grandfather was born.
+a) where
 b) which
 c) who
 A: a
-Why: "That" is only used when the clause tells which one.
-
-Q: "My sister, who lives in Blantyre, is a teacher." How many sisters do I have?
-A: 1
-Why: The commas show that the clause is only extra news. So there is one sister.
+Why: A place in which something happened.
 [/exercise]
-# In short
-- Phrase: no subject with a verb. Clause: has both.
-- A main clause stands alone. A subordinate clause does not.
-- Noun clause: it. Adjective clause: which one. Adverb clause: when, where, why.
-- who for people, which for things, whose for belonging, where for places.
-- Commas for extra news only.
-[end exercise]
-Q: "On the last day of term" is ...
-a) a clause
-b) a phrase
-c) a sentence
+# 5. The comma that changes everything
+Read these two aloud, and make a little pause at the commas:
+- (1) My brother **who lives in Zomba** is ill.
+- (2) My brother**,** who lives in Zomba**,** is ill.
+
+In (1) I have **several** brothers. Which one is ill? The one in Zomba. You **need** the clause to know whom I mean.
+In (2) I have **one** brother. And by the way: he lives in Zomba. It is **extra** news. You can take it out, and nothing is lost.
+
+> Imagine: the two commas are **two handles** on a box. If there are handles, you can lift the box out, and the sentence still stands: *"My brother is ill."* If there are no handles, it is built in. You cannot take it out without breaking something.
+[picture: clause-commas | Without commas: which one? With commas: extra news that you can lift out. | Left: three brothers, one circled, My brother who lives in Zomba. Right: one brother, and a box with two handles marked who lives in Zomba]
+| | Without commas | With commas |
+| job | says **which** one | gives **extra** news |
+| can you take it out? | no | yes |
+| hooks | who, which, that | who, which (**never** that) |
+| example | Students **who work hard** pass. | My mother**, who is a nurse,** works at night. |
+
+Think of the first example with commas: "Students, who work hard, pass." This would mean: *all* students work hard, and all pass. A nice dream!
+
+> Tip: Behind a **name** there are nearly always commas: "**Blantyre, which** is a big city, …" The name already says which one.
+
+> Real life: In contracts a comma can cost money. "Workers who arrive late will not be paid" means only those who are late. "Workers, who arrive late, will not be paid" means nobody gets any money!
+
+> Stop and think: commas or not? "The sun which is a star gives us light."
+Answer: With commas: The sun, which is a star, gives us light. There is only one sun, so it is extra news.
+[exercise]
+Q: Which sentence needs commas around the clause?
+a) The boy who broke the window ran away.
+b) Lake Malawi which is very deep has many kinds of fish.
+c) People who smoke get ill more often.
 A: b
-Why: There is no verb with a subject.
+Why: A name. The clause is only extra news.
 
-Q: Join: "That is the house. I grew up there." That is the house ___ I grew up.
-A: where
-Why: The word stands for a place.
+Q: "My sister, who lives in Mzuzu, is a teacher." How many sisters have I?
+a) one
+b) two or more
+c) none
+A: a
+Why: With commas it is extra news, so I do not need it to say which one.
 
-Q: "What she said surprised us." What kind of clause is "what she said"?
+Q: Which word can never stand after a comma in extra news?
+a) who
+b) which
+c) that
+A: c
+Why: That only says which one.
+[/exercise]
+# 6. Taking a monster apart
+Do you remember? *"The farmer who sold the cow that had broken the fence was angry."* Who was angry: the farmer, the cow or the fence?
+[picture: clause-monster | Lift out the boxes one after the other. What is left is the main clause. | The sentence in nested boxes: outer box The farmer … was angry; inside it who sold the cow; inside that that had broken the fence]
+> Imagine: a parcel. You open it, and there is a smaller parcel in it, and in that one a still smaller one. You do not throw it away in anger. You take out one after the other, and look at what is in your hand.
+
+1. Look for the hooks: *who*, *that*.
+2. Lift out the innermost one: [*that had broken the fence*]. Which cow? That one.
+3. Lift out the next: [*who sold the cow*]. Which farmer? That one.
+4. What is left? **The farmer was angry.** This is the main clause!
+
+Now you understand it, and you can do the same with any sentence in an examination.
+
+> Example: And now backwards. Make one sentence from: *I have a friend. She lives in Zomba. Her bread is famous.*
+1. *a friend* = *she* → who lives in Zomba
+2. *her* bread → whose bread is famous
+3. I have a friend **who lives in Zomba** and **whose bread is famous**.
+
+> Careful: Do not put five clauses into one sentence. Two are good, three are enough. A good writer mixes long and short. Short ones hit harder.
+
+> Stop and think: find the main clause: "The letter that came when you were out is on the table."
+Answer: *The letter is on the table.* Which letter? *That came.* When? *When you were out.*
+[exercise]
+Q: What is the main clause in "The woman who sells tomatoes knows your mother"?
+a) who sells tomatoes
+b) the woman sells tomatoes
+c) the woman knows your mother
+A: c
+Why: Lift out the box with who, and this is left.
+
+Q: How many clauses are in "I think that he left because he was tired"?
+A: 3
+Why: I think; that he left; because he was tired. Each has a subject and its verb.
+
+Q: Which is the best way to join "The dog barked. It had seen a snake"?
+a) The dog that it had seen a snake barked.
+b) The dog, which had seen a snake, barked.
+c) The dog barked who had seen a snake.
+A: b
+Why: Which stands right behind the dog, and it has gone.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| Because I was ill. (alone) | I stayed home because I was ill. | a ladder needs a wall |
+| the girl who she came | the girl **who came** | the substitute plays |
+| the book that I read it | the book that I **read** | the same mistake |
+| the boy which ran | the boy **who** ran | a person |
+| the man who his car broke | the man **whose** car broke | it belongs to him |
+| My mother, that is a nurse, | , **who** is a nurse, | no *that* after a comma |
+| a long phrase must be a clause | look for subject + verb | length does not count |
+# Where you will meet it
+- **In compositions:** one good *who* or *although* in each paragraph lifts your mark.
+- **In comprehension:** take the long sentence apart, and look for the main clause.
+- **In definitions:** "A botanist is a person **who** studies plants." "A barometer is an instrument **which** measures air pressure." All subjects want such sentences from you!
+- **In contracts and rules:** the comma.
+# In short
+- Phrase: no subject with its verb. Clause: has both.
+- Main clause stands. Subordinate clause leans, and begins with a hook.
+- Noun clause: *it*. Adjective clause: *which one?* Adverb clause: *when, where, why?*
+- who: people; which: things; that: both; whose: belongs; where: places.
+- The old word goes away.
+- Commas = handles: extra news.
+
+Now tell somebody three facts about your best friend in one good sentence, with *who* and *whose*.
+[end exercise]
+Q: Which one is a clause?
+a) behind the big market
+b) when the market opened
+c) the very busy market
+A: b
+Why: The market is the subject, opened is the verb.
+
+Q: Which is a main clause?
+a) she closed the door
+b) that she closed
+c) after she closed the door
+A: a
+Why: No hook, and it stands alone.
+
+Q: "Where he hid the money is a secret." What kind is "Where he hid the money"?
 a) adverb clause
 b) adjective clause
 c) noun clause
 A: c
-Why: It surprised us. The clause can be changed into it.
+Why: It is a secret.
+
+Q: "Call me when you arrive." What kind is "when you arrive"?
+a) adverb clause
+b) noun clause
+c) adjective clause
+A: a
+Why: It tells when to call.
+
+Q: Fill in the gap. A carpenter is a person ___ makes things from wood.
+A: who / that
+Why: A person. This is how we write definitions.
+
+Q: Choose the right word: The dog ___ leg was broken is better now.
+a) which
+b) whose
+c) who
+A: b
+Why: The leg belongs to the dog. Whose is for animals too.
 
 Q: Which sentence is right?
-a) The boy whose bag was stolen is crying.
-b) The boy who's bag was stolen is crying.
-c) The boy which bag was stolen is crying.
-A: a
-Why: Whose shows that the bag belongs to the boy.
-
-Q: Where does the comma go? "When the rain stopped we went out."
-a) after "when"
-b) after "stopped"
-c) after "went"
-A: b
-Why: The subordinate clause comes first and ends with "stopped".
-
-Q: Which one is a main clause?
-a) although he tried
-b) who came late
-c) the dog barked
+a) The man who he came was tall.
+b) The man which came was tall.
+c) The man who came was tall.
 A: c
-Why: It can stand alone.
+Why: Who is the substitute, so he must go.
+
+Q: Join: "The shop is closed. It sells shoes."
+a) The shop that sells shoes is closed.
+b) The shop is closed that sells shoes it.
+c) The shop who sells shoes is closed.
+A: a
+Why: The clause stands right behind the shop.
+
+Q: "The learners, who were tired, went home." What does it mean?
+a) Only some learners were tired
+b) All of them were tired and went home
+c) Nobody was tired
+A: b
+Why: With commas it is extra news about all of them.
+
+Q: Where does the comma go? "If it rains we will stay."
+a) after If
+b) after rains
+c) after will
+A: b
+Why: The subordinate clause comes first, and the comma is its bow.
+
+Q: How many clauses are in "The girl who sings is my friend"?
+A: 2
+Why: The girl is my friend; who sings.
 [/exercise]
