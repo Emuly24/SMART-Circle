@@ -1,6 +1,6 @@
 Title: Hooke's law: stretching springs
 Topic: Hooke's law
-Summary: How far a spring stretches for a given force, what the elastic limit is, and the energy stored in a spring.
+Summary: Hang one stone on a spring, and it gets a little longer. Hang two, and it gets twice as much longer. From this simple observation we make a scale, a graph and a formula, and learn where the limit is after which nothing comes back.
 Objectives:
 - State Hooke's law
 - Use F = k × e
@@ -8,179 +8,338 @@ Objectives:
 - Explain the elastic limit
 - Work out springs in series and in parallel, and the energy stored
 ===
-# 1. Force and extension
-Hang a load on a spring. It gets longer. Take the load away and it goes back. We say that the spring is **elastic**.
+# Why this matters to you
+At the market the trader hangs your beans on a **spring balance**. The pointer goes down: 2 kg. You pay. How does a piece of bent wire know how much beans there are? And can you trust it? An old spring that has once carried too much shows the wrong weight for ever, and you pay for beans that are not there.
 
-The **extension (e)** is how much **longer** the spring becomes.
+Springs are everywhere, and mostly hidden:
+- in the **minibus** under the seats, so that you do not feel each hole,
+- in your **pen**, in the **lock** of the door, in the **mouse trap**,
+- in the **mattress**,
+- in the **catapult** of your little brother (rubber instead of steel).
+
+Bridges and buildings are springs too! They bend a little when a lorry goes over them, and come back. The engineer must know how much. If they bend too far, they do not come back, and people die.
+
+All of it follows one short rule that somebody found 350 years ago with a few weights and a ruler. You can find it again, this afternoon, with a spring from a pen.
+[picture: hooke-market | The more beans, the longer the spring. | Two spring balances with pans of beans: 1 kilogram with a small stretch, 2 kilograms with double the stretch]
+# Before we start
+## What is this topic about?
+> Imagine: you sit alone on a mattress. It goes down a little. Your friend sits down beside you, just as heavy. It goes down twice as much. You both stand up, and it comes back. But if ten people **jump** on it, something cracks, and from then on there is a hole in the middle. This is the whole topic: *twice the force, twice the stretch, and a limit that one should not cross.*
+
+## What you need from before
+- **Force** is measured in **newton (N)**. The weight of 100 g is about 1 N (a small mango). 1 kg is about 10 N.
+- cm and m: 100 cm = 1 m. So 5 cm = 0.05 m.
+- Reading a graph.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| load | the force that pulls the spring |
+| natural length | the length without any load |
+| extension (e) | how much **longer** it has become |
+| proportional | double one, and the other doubles too |
+| spring constant (k) | how stiff the spring is |
+| elastic | it comes back |
+| elastic limit | the last point from which it comes back |
+# 1. How much longer?
+Hang a spring on a nail. Measure it: 10 cm. This is its **natural length**. Now hang on a stone, and measure again: 14 cm. How much longer is it?
 = extension = new length − natural length
-
-> Example: A spring is 10 cm long. With a load it is 14 cm long.
 = e = 14 − 10 = 4 cm
 
-> Careful: The extension is not the new length. It is only the part that was added.
+> Careful: This is where most marks are lost! The extension is **not** 14 cm. It is what has been **added**: 4 cm.
 
-**Hooke's law:** the extension of a spring is proportional to the force, as long as the elastic limit is not passed.
+[picture: hooke-extension | Only the red part is the extension: how much it has grown. | Two springs side by side: 10 centimetres without a load and 14 centimetres with a load; the extra 4 centimetres are marked in red as extension]
 
-So twice the force gives twice the extension.
+> Think of: your height last year and today. If somebody asks "How much have you grown?", you do not say "1 metre 60". You say "4 centimetres". The extension is how much the spring has *grown*.
 
-> Real life: The spring balance that a shopkeeper uses for meat works like this. The heavier the meat, the further the spring stretches, and a pointer shows the mass.
+Now the experiment. Hang on one weight after another, and write it down:
 [picture: hooke-spring | Twice the force gives twice the extension. | Three springs: no load; 1 newton stretches it 2 centimetres; 2 newtons stretch it 4 centimetres]
-[exercise]
-Q: A spring is 12 cm long. With a load it is 17 cm long. What is its extension, in cm?
-A: 5 cm
-Why: 17 − 12 = 5 cm.
+| Force | Length | Extension |
+| 0 N | 10 cm | 0 |
+| 1 N | 12 cm | **2 cm** |
+| 2 N | 14 cm | **4 cm** |
+| 3 N | 16 cm | **6 cm** |
+| 4 N | 18 cm | ? |
 
-Q: 2 N stretches a spring by 3 cm. How far does 4 N stretch it, in cm?
+What comes in the last line? You know it already: **8 cm**. You have just found the law, as Robert Hooke did in 1660.
+
+> Key idea: **Hooke's law:** the extension is **proportional** to the force, as long as the elastic limit is not passed. Twice the force, twice the extension. Three times, three times.
+
+## Do the experiment yourself
+This is asked again and again in the practical paper. You need a spring, a ruler, a stand or a nail, and some equal weights (small bags with 100 g of sand are good enough).
+1. Hang the spring up. Fix the ruler upright beside it, so that it cannot move.
+2. Bend a small piece of wire or paper into a **pointer** at the lower end of the spring. It shows you the exact place on the ruler.
+3. Read the pointer without a load. Write it down. This is your zero.
+4. Hang on **one** weight. Wait until the spring hangs still. Then read again, with your eye at the **same height** as the pointer.
+5. Add the next weight, and read again. Go on up to five or six.
+6. Now take the weights off, one by one, and read each time. If you get the same numbers on the way back, the spring has not been hurt.
+7. For each reading calculate the extension: reading − zero.
+
+Why so many weights, when two would be enough to see it? Because each reading is a little wrong: your eye, a hand that shakes, a spring that swings. With six points you see at once if one of them does not fit to the others, and you can measure that one again.
+
+> Stop and think: look at the *length* in the table: 12 and 14. Force doubled, but is 14 the double of 12? What is wrong?
+Answer: Nothing. The law speaks of the **extension**, not of the length. 2 and 4: doubled.
+[exercise]
+Q: A spring is 8 cm long. With a load it is 11 cm long. What is the extension in cm?
+A: 3 cm
+Why: 11 − 8 = 3.
+
+Q: 2 N stretch a spring by 3 cm. How far, in cm, do 4 N stretch it?
 A: 6 cm
-Why: The force is doubled, so the extension is doubled: 2 × 3 = 6 cm.
+Why: Twice the force, twice the extension.
 
-Q: What does elastic mean?
-a) It is made of rubber
-b) It goes back to its first shape
-c) It breaks easily
-A: b
-Why: An elastic thing returns to its shape when the force is removed.
-[/exercise]
-# 2. The spring constant
-= F = k × e
-
-| Letter | Meaning | Unit |
-| F | force | N |
-| k | spring constant (how stiff it is) | N/m or N/cm |
-| e | extension | m or cm |
-
-A **big k** means a stiff spring. A **small k** means a soft spring.
-
-> Example: A force of 6 N stretches a spring by 3 cm. Find k.
-= k = frac{F}{e} = frac{6}{3} = 2 N/cm
-
-To change into N/m, use metres: 3 cm = 0.03 m.
-= k = frac{6}{0.03} = 200 N/m
-
-> Example: How far does a 10 N load stretch the same spring?
-= e = frac{F}{k} = frac{10}{2} = 5 cm
-
-> Tip: A mass is not a force. Change it first: weight = mass × 10 N/kg. A 0.5 kg mass pulls with 5 N.
-[exercise]
-Q: A force of 8 N stretches a spring by 2 cm. What is k, in N/cm?
-A: 4 N/cm
-Why: k = F ÷ e = 8 ÷ 2 = 4 N/cm.
-
-Q: A spring has k = 50 N/m. What force, in newtons, stretches it by 0.2 m?
-A: 10 N
-Why: F = k × e = 50 × 0.2 = 10 N.
-
-Q: A 2 kg mass hangs on a spring with k = 400 N/m. What is the extension, in metres? (g = 10 N/kg)
-A: 0.05 m
-Why: F = 2 × 10 = 20 N. e = 20 ÷ 400 = 0.05 m, which is 5 cm.
-[/exercise]
-# 3. The graph and the elastic limit
-Draw force (up) against extension (across).
-
-- At first the line is **straight through zero**. Here Hooke's law is true. The slope is k.
-- Then the line **bends**. The spring has passed its **elastic limit**.
-
-After the elastic limit, the spring does **not** go back to its first length. It stays longer. This is **permanent stretching**.
-
-> Example: On a straight part, F goes from 0 to 12 N while e goes from 0 to 4 cm.
-= k = slope = frac{12}{4} = 3 N/cm
-
-> Real life: Pull the spring of a pen too far and it never fits again. You passed its elastic limit.
-[picture: hooke-graph | Straight first, then a bend at the elastic limit. | A graph of force against extension: a straight line through zero up to the elastic limit, then a curve]
-[exercise]
-Q: What does the slope of the straight part tell you?
+Q: What is proportional to the force?
 a) the length of the spring
-b) the mass of the load
-c) the spring constant k
+b) the natural length
+c) the extension
 A: c
-Why: Slope = force ÷ extension = k.
+Why: Only what has been added.
 
-Q: A spring is pulled past its elastic limit and let go. What happens?
-a) It stays longer than before
-b) It goes back to its first length
-c) It becomes shorter than before
-A: a
-Why: It has been stretched permanently.
-
-Q: The straight part passes through (5 cm, 20 N). What is k, in N/cm?
-A: 4 N/cm
-Why: 20 ÷ 5 = 4 N/cm.
+Q: 5 N stretch a spring by 10 cm. Its natural length is 20 cm. How long is it, in cm, with 5 N?
+A: 30 cm
+Why: 20 + 10 = 30.
 [/exercise]
-# 4. Two springs, and stored energy
-## One below the other (series)
-Each spring feels the **whole** force, so each one stretches fully. Two equal springs stretch **twice** as much as one.
+# 2. How stiff is it?
+The spring in a pen: you press it with a finger. The spring of a lorry: ten men cannot move it. So we need a number for *how stiff*: the **spring constant, k**. It tells how many newton you need for **each** centimetre (or metre).
+[picture: hooke-stiff | Small k: soft. Big k: stiff. | The same weight on two springs: a thin soft spring that stretches far, a thick stiff spring that hardly stretches]
+= F = k × e
+= k = frac{F}{e}
+= e = frac{F}{k}
 
-## Side by side (parallel)
-The springs **share** the force. Two equal springs stretch **half** as much as one.
+> Example: 6 N stretch a spring by 3 cm. Find k.
+1. F = 6 N, e = 3 cm
+2. k = 6 ÷ 3 = **2 N/cm**
+3. In words: for each cm you need 2 N.
 
-> Example: One spring has k = 3 N/cm and the load is 6 N.
-= one spring: e = frac{6}{3} = 2 cm
-= two in series: e = 2 + 2 = 4 cm
-= two in parallel: each has 3 N, so e = frac{3}{3} = 1 cm
+> Example: How far does the same spring stretch with 10 N?
+e = 10 ÷ 2 = **5 cm**
 
-## Energy in a stretched spring
-A stretched spring stores **elastic potential energy**.
-= E = frac{1}{2} × F × e
-= E = frac{1}{2} × k × e^2
+> Example: What force stretches it by 7 cm?
+F = 2 × 7 = **14 N**
 
-> Careful: For energy in joules, the extension must be in **metres**.
+## In N/m
+Engineers use metres. Then change the extension **first**:
+1. 3 cm = 0.03 m
+2. k = 6 ÷ 0.03 = **200 N/m**
+It is the same spring! 2 N for each cm are 200 N for 100 cm.
 
-> Example: A force of 20 N stretches a spring by 0.1 m.
-= E = frac{1}{2} × 20 × 0.1 = 1 J
+> Careful: N/cm to N/m: × 100. And if you are given a **mass**, first make a force of it: 500 g = 0.5 kg → 0.5 × 10 = **5 N**.
 
-> Real life: A minibus has strong springs in parallel, several for each side. They share the load and make a rough road feel softer.
-[picture: springs-two | In series the whole force pulls each spring. In parallel they share it. | Left: two springs one below the other, each feels 6 newtons. Right: two springs side by side, each feels 3 newtons]
+> Imagine: you ask the price of cloth. "20 for each centimetre" or "2000 for each metre": the same cloth, the same price. Only the piece of which you speak is bigger.
+
+> Try it: a mass of 200 g stretches a spring by 4 cm. Find k in N/cm.
+Answer: 200 g = 0.2 kg → 2 N. k = 2 ÷ 4 = 0.5 N/cm.
 [exercise]
-Q: One spring stretches 5 cm under a load. Two such springs in series carry the same load. What is the total extension, in cm?
-A: 10 cm
-Why: Each spring feels the whole load and stretches 5 cm: 5 + 5 = 10 cm.
+Q: 12 N stretch a spring by 4 cm. What is k in N/cm?
+A: 3 N/cm
+Why: 12 ÷ 4 = 3.
 
-Q: The two springs are now put side by side. What is the extension, in cm?
-A: 2.5 cm
-Why: Each spring has half of the load, so it stretches half as much: 5 ÷ 2 = 2.5 cm.
+Q: A spring has k = 50 N/m. What force, in N, stretches it by 0.2 m?
+A: 10 N
+Why: 50 × 0.2 = 10.
 
-Q: A force of 30 N stretches a spring by 0.2 m. How much energy is stored, in joules?
-A: 3 J
-Why: E = half × 30 × 0.2 = 3 J.
-[/exercise]
-# In short
-- Extension = new length − natural length.
-- Hooke's law: F = k × e, up to the elastic limit.
-- k is the slope of the force and extension graph.
-- Past the elastic limit, the spring stays stretched.
-- Series: more stretch. Parallel: less stretch.
-- Energy stored: E = frac{1}{2} F e, with e in metres.
-[end exercise]
-Q: A spring is 20 cm long and k = 2 N/cm. What is its length, in cm, with a load of 8 N?
-A: 24 cm
-Why: e = 8 ÷ 2 = 4 cm. The length is 20 + 4 = 24 cm.
+Q: A spring has k = 5 N/cm. What is the extension, in cm, with 20 N?
+A: 4 cm
+Why: 20 ÷ 5 = 4.
 
-Q: Spring A has k = 100 N/m and spring B has k = 300 N/m. Which is stiffer?
-a) spring A
-b) spring B
-c) they are the same
+Q: Which spring is stiffer?
+a) k = 2 N/cm
+b) k = 10 N/cm
+c) both the same
 A: b
-Why: A bigger k means that more force is needed for each metre.
+Why: It needs more force for each cm.
+[/exercise]
+# 3. The graph, and the point of no return
+Draw the force upwards and the extension to the right. You get a **straight line through zero**. That is the picture of "proportional".
+[picture: hooke-graph | Straight first, then a bend at the elastic limit. | A graph of force against extension: a straight line through zero up to the elastic limit, then a curve]
+Read it like a journey:
+1. **Straight line.** Here Hooke's law is true. The steeper, the stiffer. The slope is k.
+2. **The bend.** Here is the **elastic limit**.
+3. **After it.** The spring gets long very quickly. Take the load off: it does **not** come back to its old length. At last it breaks.
 
-Q: 3 N stretches a spring by 1.5 cm. What force, in newtons, stretches it by 4 cm?
-A: 8 N
-Why: k = 3 ÷ 1.5 = 2 N/cm. F = 2 × 4 = 8 N.
+> Example: A point on the straight line: 12 N and 4 cm. Find k.
+k = slope = 12 ÷ 4 = **3 N/cm**
 
-Q: When is Hooke's law not true?
-a) below the elastic limit
-b) for small loads
-c) past the elastic limit
-A: c
-Why: There the graph is no longer straight.
+> Think of: a good friend. You may tease him a little, and he comes back laughing. But there is a limit. Go past it, and something is broken that will not be as it was before. Springs have such a limit, and so have people.
+[picture: hooke-limit | Before the limit it comes back. After it, it stays long. | Two rows of three springs: first normal, stretched a little, back to normal; second normal, stretched too far, stays too long]
+- **Elastic:** it comes back (a rubber band, a good spring).
+- **Plastic:** it stays as you have bent it (clay, a spring pulled too far).
 
-Q: A spring has k = 200 N/m and is stretched by 0.1 m. How much energy is stored, in joules?
-A: 1 J
-Why: E = half × 200 × 0.1 × 0.1 = 1 J.
+> Real life: So each spring balance has a sign: "**max. 10 kg**". If the trader hangs a bag of 30 kg on it, the spring is ruined. Look at the pointer **before** anything is hung on it. Is it at zero? If not, do not buy there.
 
-Q: How do two equal springs side by side compare with one?
-a) They stretch half as much
-b) They stretch twice as much
-c) They stretch the same
+> Stop and think: an empty spring was 10 cm long at first. After a heavy load was taken off, it is 12 cm. What has happened?
+Answer: The elastic limit was passed. The spring has become longer for good by 2 cm.
+[exercise]
+Q: What does the graph look like as long as Hooke's law is true?
+a) a straight line through zero
+b) a curve
+c) a line that goes down
 A: a
-Why: Each one carries half of the load.
+Why: That is the picture of proportional.
+
+Q: What happens when the elastic limit has been passed?
+a) The spring becomes shorter
+b) The spring does not come back fully
+c) Nothing
+A: b
+Why: It stays stretched.
+
+Q: On the straight line there is a point: 20 N and 5 cm. What is k in N/cm?
+A: 4 N/cm
+Why: The slope: 20 ÷ 5 = 4.
+[/exercise]
+# 4. Two springs together
+**One below the other (series).** The weight pulls on the lower spring. But the lower spring pulls on the upper one just as hard. So **each** feels the **whole** force, and each stretches. Together: twice as far. Softer!
+
+**Side by side (parallel).** They **share** the weight. Each carries only half. So each stretches only half as far. Stiffer!
+[picture: springs-two | In series the whole force pulls each spring. In parallel they share it. | Left: two springs one below the other, each feels 6 newtons. Right: two springs side by side, each feels 3 newtons]
+> Imagine: you carry a full bucket. **Alone**, the whole weight hangs on your arm. Now a friend takes the handle **beside** you: each has half. That is parallel. But if you hang on a rope and your friend hangs on your feet, nothing gets easier for your arms! That is series.
+
+> Example: Two springs with k = 3 N/cm each. The load is 6 N.
+1. One alone: 6 ÷ 3 = **2 cm**
+2. Two in series: each has 6 N, each 2 cm. Together **4 cm**.
+3. Two in parallel: each has 3 N. 3 ÷ 3 = **1 cm**.
+
+For two equal springs:
+= series: k is half
+= parallel: k is double
+
+> Careful: With electrical resistors it was the other way round: series made *more* resistance. With springs, series makes them *softer*. Do not learn it by heart. Think of the bucket.
+
+> Stop and think: why does a minibus have four springs under it, and not one?
+Answer: They stand in parallel and share the load. Each carries about a quarter.
+[exercise]
+Q: One spring stretches 3 cm with a load. Two such springs in series with the same load stretch together …, in cm.
+A: 6 cm
+Why: Each feels the whole load: 3 + 3.
+
+Q: The same two springs side by side with the same load stretch …, in cm.
+A: 1.5 cm
+Why: Each has half the load: half of 3.
+
+Q: Two equal springs in parallel are … than one.
+a) softer
+b) the same
+c) stiffer
+A: c
+Why: They share the load.
+[/exercise]
+# 5. Energy that waits
+Pull a catapult, and let go. The stone flies. Where did its energy come from? From your arm. While you held it, it was stored in the rubber.
+
+How much is it? Energy is force × distance. But look: at the start it is easy, the force is 0. At the end it is F. So on average you pulled with **half** of F.
+= E = frac{1}{2} × F × e
+Since F = k × e, you can also write
+= E = frac{1}{2} × k × e^2
+It is the **area** under the straight line: a triangle. That is where the half comes from.
+[picture: hooke-energy | The energy is the area of the triangle under the line. | A force and extension graph with the triangle under the line shaded; 20 newtons and 0.1 metre; energy is half of 20 times 0.1 which is 1 joule; beside it a catapult]
+> Example: A spring is stretched by 10 cm with 20 N at the end.
+1. Extension in **metres**: 0.1 m
+2. E = ½ × 20 × 0.1 = **1 J**
+With one joule you can lift a mango by one metre.
+
+> Example: k = 200 N/m, e = 0.05 m.
+E = ½ × 200 × 0.05 × 0.05 = **0.25 J**
+
+> Careful: Here you **must** use metres, else it is not joules. And square e **only**, not k.
+
+> Stop and think: you pull the catapult twice as far. How much more energy is in it?
+Answer: **Four** times! Twice the way and twice the force at the end: 2 × 2. Be careful with such things.
+[exercise]
+Q: A spring is stretched 0.2 m, and the force at the end is 10 N. What energy is stored, in joules?
+A: 1 J
+Why: ½ × 10 × 0.2 = 1.
+
+Q: k = 100 N/m and e = 0.2 m. What energy is stored, in joules?
+A: 2 J
+Why: ½ × 100 × 0.04 = 2.
+
+Q: Where can you see the stored energy in the graph?
+a) in the area under the line
+b) in the length of the line
+c) at the point zero
+A: a
+Why: A triangle: half of base times height.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| extension = new length | new length **− natural length** | how much has it grown? |
+| a load of 500 g as 500 N | 0.5 kg × 10 = **5 N** | mass is not force |
+| cm in the energy formula | **metres** | joule = newton × metre |
+| k × e, then squared | square only **e** | ½ × k × e × e |
+| the law is always true | only **up to** the elastic limit | then it bends |
+| series is stiffer | series is **softer** | the bucket and the rope |
+# Where you will meet it
+- **At the market and at the clinic:** the baby hangs in a spring balance.
+- **On the road:** springs and shock absorbers.
+- **In sport:** trampoline, pole vault, the strings of a racket.
+- **In building:** each beam bends a little. It is calculated, and far from the limit.
+# In short
+- e = new length − natural length.
+- F = k × e, up to the elastic limit. k tells how stiff.
+- Graph: a straight line through zero; slope = k; after the bend it does not come back.
+- Series: softer. Parallel: stiffer.
+- E = frac{1}{2} F e = frac{1}{2} k e^2, in metres.
+
+Now take the spring out of an old pen or a rubber band, hang small bags of sand on it, and make your own table. Then build a balance from it, and show it to somebody.
+[end exercise]
+Q: A spring is 15 cm long without a load and 21 cm with 3 N. What is k in N/cm?
+A: 0.5 N/cm
+Why: e = 6 cm, and 3 ÷ 6 = 0.5.
+
+Q: How long is the same spring, in cm, with 4 N?
+A: 23 cm
+Why: e = 4 ÷ 0.5 = 8 cm, and 15 + 8 = 23.
+
+Q: What is the force, in N, of a load of 300 g? (10 N for each kg)
+A: 3 N
+Why: 0.3 × 10 = 3.
+
+Q: Change 4 N/cm into N/m.
+A: 400 N/m
+Why: × 100.
+
+Q: Which sentence is Hooke's law?
+a) The force is always bigger than the extension
+b) The length is proportional to the force
+c) The extension is proportional to the force up to the elastic limit
+A: c
+Why: Extension, not length, and only up to the limit.
+
+Q: The graph of spring A is steeper than that of spring B (force upwards). What is true?
+a) A is stiffer
+b) B is stiffer
+c) Both are equal
+A: a
+Why: The slope is k.
+
+Q: A piece of clay is pressed and stays flat. What do we call this?
+a) elastic
+b) plastic
+c) proportional
+A: b
+Why: It does not come back.
+
+Q: Two springs with k = 4 N/cm each hang side by side. What force, in N, stretches the pair by 2 cm?
+A: 16 N
+Why: Each needs 4 × 2 = 8 N, and there are two.
+
+Q: Two springs with k = 4 N/cm each hang one below the other with 8 N. How far do they stretch together, in cm?
+A: 4 cm
+Why: Each 8 ÷ 4 = 2 cm, together 4.
+
+Q: A spring is stretched twice as far as before (below the limit). The stored energy is …
+a) the same
+b) four times as big
+c) twice as big
+A: b
+Why: e is squared: 2 × 2.
+
+Q: A spring balance shows 1 kg with nothing on it. What is the best explanation?
+a) It was once overloaded
+b) It is new
+c) The air is heavy
+A: a
+Why: The elastic limit was passed, and it did not come back.
 [/exercise]

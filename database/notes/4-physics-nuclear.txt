@@ -1,6 +1,6 @@
 Title: Nuclear physics: inside the nucleus
 Topic: Radioactivity
-Summary: Alpha, beta and gamma radiation, decay equations, half-life, fission and fusion, and how to stay safe.
+Summary: What does the sun burn? What heals a tumour without a knife? We go into the middle of the atom: why some nuclei fall apart, what flies out, how half-life works, how splitting and joining give energy, and how to stay safe.
 Objectives:
 - Say what radioactivity is
 - Compare alpha, beta and gamma radiation
@@ -9,274 +9,405 @@ Objectives:
 - Explain fission and fusion
 - Name uses, dangers and safety rules
 ===
-# 1. What is radioactivity?
-The **nucleus** is the tiny centre of an atom. It has protons and neutrons.
+# Why this matters to you
+A man in the hospital has cancer. The doctors cannot cut it out. They point a machine at him that makes no noise, gives no light, and does not hurt. He feels nothing. But week after week the tumour gets smaller. What came out of that machine?
 
-Most nuclei are stable. They never change. Some nuclei are **unstable**. They break up by themselves and send out **radiation**. This is **radioactivity**, or **radioactive decay**.
+In the north of Malawi, at Kayelekera near Karonga, there is a mine for **uranium**. People who live there ask: "Is the dust dangerous? May we drink the water?" Who understands this topic can give a calm and true answer, without fear and without false promises.
 
-Two facts about decay:
-- It is **random**. Nobody can say which nucleus will break up next.
-- It is **spontaneous**. Heating, cooling or pressing does not change it.
+And there is the biggest question of all. The sun has been shining for nearly five thousand million years. If it were made of charcoal, it would have burnt out after some thousand years. **What is it burning?**
 
-## Writing a nucleus
-Write the mass number at the top and the atomic number at the bottom. Here we write them as ^{238}_{92}U.
+The answer to all three lies in a place so small that nobody has ever seen it: the **nucleus** in the middle of the atom.
+[picture: nuclear-why | One small place, three big things: healing, electricity, sunlight. | A nucleus in the middle with arrows to a hospital, a lamp and the sun]
+# Before we start
+## What is this topic about?
+> Imagine: a tower of stones, piled up by children. A small tower stands for years. But one that is very high, or crooked, will fall at some moment. Nobody pushes it. Nobody can say *when*. But fall it will, and then stones fly out. Some nuclei are such towers: too big, or badly mixed. When they "fall", something flies out. This is **radioactivity**.
+[picture: nuclear-tower | The steady one stands. The too big one throws something out. | Left: a small steady nucleus of few balls. Right: a big crowded nucleus with a small piece flying out]
+## What you need from before
+An atom has a tiny **nucleus** and electrons far around it. In the nucleus sit
+- **protons**: charge +1, mass 1
+- **neutrons**: no charge, mass 1
 
-- top: 238 = protons + neutrons
-- bottom: 92 = protons
-- neutrons: 238 − 92 = 146
+The electron outside: charge −1, mass nearly 0.
 
-> Key idea: Chemistry is about the electrons. Nuclear physics is about the nucleus.
+If an atom were as big as a football stadium, the nucleus would be a **pea** in the middle. But nearly all the mass is in this pea.
 
-> Real life: There is a little radiation around us all the time, from rocks, from the sky and even from food. It is called **background radiation**. It is usually very small.
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| radioactive | the nucleus falls apart by itself |
+| decay | the falling apart |
+| isotopes | atoms of the same element with more or fewer neutrons |
+| ionise | knock electrons out of other atoms |
+| half-life | the time until half is left |
+| activity | how many nuclei decay in one second |
+| fission | a big nucleus is split |
+| fusion | small nuclei join |
+# 1. What is in the nucleus?
+We write two small numbers in front of the sign of the element:
+= ^{238}_{92}U
+- **Below: 92** protons. This is the **atomic number**. It decides *which* element it is. 92 is always uranium.
+- **Above: 238** protons and neutrons together. This is the **mass number**.
+- Neutrons: above − below = 238 − 92 = **146**.
+
+[picture: nuclear-symbol | Above: all particles. Below: the protons. | The sign U with 238 above and 92 below, arrows to protons plus neutrons, and protons only]
+> Example: How many neutrons has ^{14}_{6}C?
+14 − 6 = **8**.
+
+Some carbon atoms have 6 neutrons, some have 8. All are carbon, because all have 6 protons. They are **isotopes**: brothers with the same surname and a different weight. Carbon-12 is steady for ever. Carbon-14 is not.
+
+## Why does it fall apart?
+All protons are positive, and they push each other away. A strong glue, the nuclear force, holds them together. But it works only between neighbours. In a very **big** nucleus, or one with the wrong mixture, the glue is not quite enough.
+
+Two words that you must know for the exam:
+- **Spontaneous:** by itself. Heat, cold, pressure or acid change nothing.
+- **Random:** nobody can say which nucleus is next.
+
+> Think of: maize in a pot on the fire. *Pop!* ... *pop, pop!* You cannot say which grain will jump next. But you know well that in a few minutes most of them will have popped. With nuclei it is the same, only that no fire is needed.
+
+> Stop and think: can you stop a radioactive stone from decaying by putting it in the fridge?
+Answer: No. It is spontaneous: temperature changes nothing. You can only keep it behind a thick wall.
 [exercise]
-Q: Which part of the atom breaks up in radioactive decay?
-a) the electron shells
-b) the nucleus
-c) the whole atom melts
-A: b
-Why: Radioactivity comes from an unstable nucleus.
+Q: How many neutrons are in the nucleus of radium with mass number 226 and atomic number 88?
+A: 138
+Why: 226 − 88 = 138.
 
-Q: Can you stop radioactive decay by cooling the substance?
-a) no
-b) yes, with ice
-c) yes, but only at night
+Q: What is the same in all isotopes of an element?
+a) the number of protons
+b) the number of neutrons
+c) the mass
 A: a
-Why: Decay is spontaneous. Nothing outside the nucleus changes it.
+Why: The protons decide which element it is.
 
-Q: How many neutrons are in ^{14}_{6}C?
-A: 8
-Why: 14 − 6 = 8 neutrons.
+Q: "Random" means that …
+a) the decay can be stopped
+b) heat makes it faster
+c) nobody can say which nucleus decays next
+A: c
+Why: As with the popping maize.
 [/exercise]
-# 2. Alpha, beta and gamma
+# 2. What flies out: alpha, beta, gamma
+Three different things can fly out. They have the names of the first three Greek letters.
+
+> Imagine: three people want to run through a crowded market.
+> - **Alpha** is a big man with a wide load. He bumps into everybody, does much damage, and after a few steps he is stuck.
+> - **Beta** is a quick boy. He bumps into some, and gets to the end of the row.
+> - **Gamma** is a ghost. He walks through people and walls and hardly touches anybody.
+
 | | Alpha (α) | Beta (β) | Gamma (γ) |
-| What is it? | 2 protons + 2 neutrons (a helium nucleus) | a fast electron | a wave, like light |
+| What is it? | 2 protons and 2 neutrons (a helium nucleus) | a fast electron | a wave, like very strong light |
 | Charge | +2 | −1 | 0 |
-| Range in air | a few cm | about 1 m | very far |
-| Stopped by | paper or skin | a few mm of aluminium | weakened by thick lead or concrete |
-| Ionising power | strong | medium | weak |
-
-**Ionising** means knocking electrons off atoms. This is what can hurt living cells.
-
-In an electric field, α bends towards the negative plate, β bends **more**, towards the positive plate, and γ goes straight on.
-
-> Example: A source sends radiation through paper but not through 5 mm of aluminium. It is **beta**.
-
-> Careful: Alpha cannot go through your skin. But it is very dangerous if you breathe it in or swallow it.
+| Mass | 4 | nearly 0 | 0 |
+| How far in air? | a few cm | about a metre | very far |
+| Stopped by | paper, skin | some mm of aluminium | thick lead or concrete only makes it weaker |
+| Ionises | very strongly | less | weakly |
 [picture: radiation-stop | What stops each kind of radiation. | Alpha is stopped by paper, beta by a few millimetres of aluminium, and gamma goes through both and is only made weaker by thick lead]
-[exercise]
-Q: Which radiation is stopped by a sheet of paper?
-a) gamma
-b) beta
-c) alpha
-A: c
-Why: Alpha particles are big and lose their energy quickly.
+## Between the plates
+Send all three between a positive and a negative plate. Opposites attract! Alpha (+) bends a little to the **negative** plate. Beta (−) bends strongly to the **positive** one, because it is so light. Gamma has no charge and goes **straight** on.
+[picture: nuclear-plates | Opposites attract. Gamma does not care. | A positive plate above and a negative plate below; beta bends strongly up, gamma goes straight, alpha bends slightly down]
+> Careful: Which is the most dangerous? **Outside** the body: gamma, because it goes right in. Alpha is stopped by your skin. But **inside**, if you breathe in the dust or eat it, alpha is by far the worst. Then it bumps into your living cells from nearby. That is why miners wear masks.
 
-Q: What is a beta particle?
+> Stop and think: a counter clicks near a stone. You hold paper between: still nearly as many clicks. You hold aluminium between: nearly no clicks. What comes from the stone?
+Answer: Beta. Alpha would have been stopped by the paper, and gamma would go through the aluminium.
+[exercise]
+Q: What is an alpha particle?
 a) a fast electron
-b) a helium nucleus
+b) two protons and two neutrons
 c) a wave
-A: a
-Why: It is an electron that comes out of the nucleus when a neutron turns into a proton.
-
-Q: Which radiation has no charge?
-a) alpha
-b) gamma
-c) beta
 A: b
-Why: Gamma is a wave, so electric and magnetic fields do not bend it.
-[/exercise]
-# 3. Decay equations
-In every nuclear equation, the **top numbers** must add up to the same on both sides. So must the **bottom numbers**.
+Why: The same as the nucleus of helium.
 
-## Alpha decay
-The nucleus loses 2 protons and 2 neutrons.
-**Top: down by 4. Bottom: down by 2.**
-= ^{238}_{92}U -> ^{234}_{90}Th + ^{4}_{2}He
-
-Check the top: 234 + 4 = 238. Check the bottom: 90 + 2 = 92.
-
-## Beta decay
-A neutron turns into a proton and an electron. The electron flies out.
-**Top: the same. Bottom: up by 1.**
-= ^{14}_{6}C -> ^{14}_{7}N + ^{0}_{-1}e
-
-Check the bottom: 7 + (−1) = 6.
-
-## Gamma
-Only energy leaves. **The numbers do not change.**
-
-> Example: ^{226}_{88}Ra gives out an alpha particle. What are the new numbers?
-= top = 226 − 4 = 222
-= bottom = 88 − 2 = 86
-Element 86 is radon, Rn.
-[exercise]
-Q: A nucleus gives out an alpha particle. How much does its mass number go down?
-A: 4
-Why: An alpha particle has 2 protons and 2 neutrons: 4 in all.
-
-Q: ^{234}_{90}Th gives out a beta particle. What is the new atomic number?
-A: 91
-Why: In beta decay a neutron becomes a proton, so the bottom number goes up by 1.
-
-Q: ^{210}_{84}Po gives out an alpha particle. What is the new mass number?
-A: 206
-Why: 210 − 4 = 206. The new nucleus is lead.
-[/exercise]
-# 4. Half-life
-The **half-life** is the time in which **half** of the unstable nuclei decay.
-
-Each half-life, divide what is left by 2.
-
-> Example: The half-life of iodine-131 is 8 days. You start with 80 g. How much is left after 24 days?
-= number of half-lives = frac{24}{8} = 3
-= 80 -> 40 -> 20 -> 10
-10 g is left.
-
-> Example: A sample falls from 400 counts a minute to 50 counts a minute in 15 hours. Find the half-life.
-= 400 -> 200 -> 100 -> 50 (3 half-lives)
-= half-life = frac{15}{3} = 5 hours
-
-> Tip: Write the numbers with arrows. Count the **arrows**, not the numbers.
-
-> Real life: Living things take in carbon-14. When they die, it slowly decays with a half-life of about 5700 years. Scientists measure what is left and find the age of old bones and wood.
-[picture: half-life-graph | Every 8 days, half of what was there is left. | A curve falling from 800 atoms at the start to 400 at 8 days, 200 at 16 days and 100 at 24 days]
-[exercise]
-Q: The half-life is 3 days. How many half-lives are there in 12 days?
-A: 4
-Why: 12 ÷ 3 = 4.
-
-Q: You start with 64 g and the half-life is 5 years. How much is left after 15 years, in grams?
-A: 8 g
-Why: 15 ÷ 5 = 3 half-lives. 64 to 32 to 16 to 8.
-
-Q: A count falls from 600 to 150 in 10 minutes. What is the half-life, in minutes?
-A: 5 minutes
-Why: 600 to 300 to 150 is 2 half-lives. 10 ÷ 2 = 5 minutes.
-[/exercise]
-# 5. Fission and fusion
-## Fission: splitting
-A slow neutron hits a uranium-235 nucleus. It **splits** into two smaller nuclei. Two or three neutrons and much energy come out.
-= ^{235}_{92}U + ^{1}_{0}n -> ^{141}_{56}Ba + ^{92}_{36}Kr + 3^{1}_{0}n
-
-These neutrons can split more nuclei. This is a **chain reaction**.
-
-In a **nuclear reactor** the chain is controlled:
-- the **moderator** (water or graphite) slows the neutrons
-- **control rods** (boron) take in extra neutrons
-- the **coolant** carries away the heat, which makes steam and turns a generator
-
-## Fusion: joining
-Two light nuclei **join** and make a bigger one. This needs a temperature of many millions of degrees.
-= ^{2}_{1}H + ^{3}_{1}H -> ^{4}_{2}He + ^{1}_{0}n
-
-> Real life: The sun shines because of fusion. Every meal you eat began with that sunlight.
-
-## Where does the energy come from?
-A little mass disappears and becomes energy.
-= E = m × c^2
-Here c is the speed of light, 3 × 10^8 m/s. So a very small mass gives a very large energy.
-[picture: fission-chain | A chain reaction: one split causes more. | A neutron hits uranium-235, which splits into two smaller nuclei and three neutrons; each neutron hits another uranium nucleus]
-[picture: fusion-sun | Fusion: the way the sun makes energy. | Hydrogen-2 and hydrogen-3 join, give out energy, and make helium-4 and a neutron]
-[exercise]
-Q: What is nuclear fission?
-a) two light nuclei join
-b) a heavy nucleus splits
-c) electrons leave an atom
-A: b
-Why: Fission means splitting. Fusion means joining.
-
-Q: What do the control rods do in a reactor?
-a) They take in extra neutrons
-b) They make more uranium
-c) They heat the water
-A: a
-Why: With fewer free neutrons, the chain reaction goes more slowly.
-
-Q: Which makes the sun shine?
-a) burning coal
-b) fission
-c) fusion
-A: c
-Why: In the sun, hydrogen nuclei join to make helium.
-[/exercise]
-# 6. Uses, dangers and safety
-| Use | How it helps |
-| Medicine | gamma rays kill cancer cells and germs on instruments |
-| Farming | radiation helps to breed better crops and keeps food fresh longer |
-| Factories | beta rays check the thickness of paper |
-| Energy | reactors make electricity |
-| History | carbon-14 gives the age of old things |
-
-**Dangers:** radiation can burn the skin, damage cells and cause cancer.
-
-**Three rules for safety:**
-1. **Time:** stay near the source for as short a time as you can.
-2. **Distance:** stay far away. Use long tongs, never your hands.
-3. **Shielding:** keep the source in a lead box.
-
-> Careful: If you ever see the yellow sign with three black blades, keep away and tell an adult.
-
-Waste from reactors stays dangerous for thousands of years. It must be kept safe deep under the ground.
-[exercise]
-Q: Which radiation is used to kill cancer cells deep inside the body?
-a) alpha
-b) gamma
-c) none of them
-A: b
-Why: Gamma goes through the body, so it can reach the cancer.
-
-Q: What is the best box for a radioactive source?
-a) a paper box
-b) a plastic bag
-c) a lead box
-A: c
-Why: Lead is very dense and stops or weakens all three kinds.
-
-Q: Why are long tongs used to hold a source?
-a) to keep it far from the body
-b) to keep it cool
-c) to make it decay faster
-A: a
-Why: Radiation gets weaker with distance.
-[/exercise]
-# In short
-- Unstable nuclei decay by themselves, at random.
-- Alpha: paper stops it. Beta: aluminium. Gamma: thick lead weakens it.
-- Alpha: top −4, bottom −2. Beta: top same, bottom +1.
-- Half-life: divide by 2 each time.
-- Fission splits. Fusion joins.
-- Time, distance, shielding.
-[end exercise]
-Q: Which radiation has the strongest ionising power?
+Q: Which radiation is only made weaker by thick lead?
 a) alpha
 b) beta
 c) gamma
+A: c
+Why: The ghost goes through nearly everything.
+
+Q: Which one goes straight on between two charged plates?
+a) gamma
+b) alpha
+c) beta
 A: a
-Why: Alpha particles are big, slow and have a charge of +2.
+Why: It has no charge.
 
-Q: ^{222}_{86}Rn gives out an alpha particle. What is the new atomic number?
-A: 84
-Why: 86 − 2 = 84.
-
-Q: The half-life is 6 hours. What fraction is left after 12 hours?
-a) a half
-b) a quarter
-c) nothing
+Q: Why is alpha dust in the lungs so dangerous?
+a) Alpha goes through the whole body
+b) Alpha ionises very strongly the cells that are near
+c) Alpha is very hot
 A: b
-Why: 12 hours is 2 half-lives. Half of a half is a quarter.
+Why: The big man bumps into everybody near him.
+[/exercise]
+# 3. Nuclear equations: two small sums
+When a nucleus throws something out, it becomes **another element**! For thousands of years people tried to make one metal into another. Nature does it all the time.
 
-Q: A sample has 160 g and a half-life of 2 days. How much is left after 10 days, in grams?
-A: 5 g
-Why: 10 ÷ 2 = 5 half-lives. 160, 80, 40, 20, 10, 5.
+You need only one rule: **above and below, left and right must be the same.**
 
-Q: ^{235}_{92}U + ^{1}_{0}n -> ^{144}_{56}Ba + ^{89}_{36}Kr + neutrons. How many neutrons come out?
-A: 3
-Why: Top on the left: 236. On the right: 144 + 89 = 233. So 236 − 233 = 3 neutrons.
+## Alpha: take away 4 and 2
+= ^{238}_{92}U -> ^{234}_{90}Th + ^{4}_{2}He
+- Above: 238 = 234 + 4 ✓
+- Below: 92 = 90 + 2 ✓
 
-Q: What does the moderator do in a reactor?
-a) It makes waste safe
-b) It stops all neutrons
+> Example: Radium-226 (88 protons) throws out an alpha. What is left?
+1. Above: 226 − 4 = **222**
+2. Below: 88 − 2 = **86**
+3. Look for number 86 in the periodic table: radon, Rn.
+
+## Beta: below + 1
+Here something strange happens. In the nucleus there are no electrons! But a **neutron** changes into a proton and an electron. The electron flies out, the proton stays. So there is one proton **more**, and the mass number stays the same.
+= ^{14}_{6}C -> ^{14}_{7}N + ^{0}_{-1}e
+- Above: 14 = 14 + 0 ✓
+- Below: 6 = 7 + (−1) ✓
+[picture: nuclear-beta | A neutron becomes a proton, and an electron flies out. | A grey neutron turns into a red proton with a plus, and a small blue electron with a minus flies away]
+## Gamma: nothing changes
+It is only energy. The numbers stay the same.
+
+> Think of: a shop's account book. What goes out on one side must be written down on the other. Nothing may get lost. If the two sums do not agree, look for the mistake.
+
+> Try it: polonium ^{210}_{84}Po gives out an alpha. Which two numbers has the new nucleus?
+Answer: Above: 210 − 4 = 206. Below: 84 − 2 = 82. It is lead, Pb.
+[exercise]
+Q: A nucleus with mass number 232 gives out an alpha particle. What is the new mass number?
+A: 228
+Why: 232 − 4 = 228.
+
+Q: A nucleus with atomic number 53 gives out a beta particle. What is the new atomic number?
+A: 54
+Why: A neutron has become a proton: one more.
+
+Q: What changes when a nucleus gives out only gamma?
+a) the mass number
+b) neither of the two numbers
+c) the atomic number
+A: b
+Why: Gamma has no mass and no charge.
+[/exercise]
+# 4. Half-life
+You cannot say when **one** nucleus decays. But with millions of them there is a very exact rule: after a certain time, **half** of them is gone. After the same time again, half of the rest. This time is called the **half-life**.
+
+> Imagine: you have a chapati, and each hour you eat half of what is there. After one hour a half is left. After two hours a quarter, then an eighth ... It becomes less and less, but it never goes quite to zero.
+[picture: nuclear-chapati | Each time, half of what is left. | Four plates: a whole chapati, a half, a quarter, an eighth, with arrows marked 1 half-life]
+| Substance | Half-life |
+| iodine-131 (medicine) | 8 days |
+| carbon-14 (age of bones) | 5730 years |
+| uranium-238 | 4500 million years |
+
+[picture: half-life-graph | Every 8 days, half of what was there is left. | A curve falling from 800 atoms at the start to 400 at 8 days, 200 at 16 days and 100 at 24 days]
+## The method: draw arrows
+> Example: There are 80 g of iodine-131 (half-life 8 days). How much is left after 24 days?
+1. How many half-lives? 24 ÷ 8 = **3**
+2. Draw three arrows: 80 → 40 → 20 → **10 g**
+
+> Example: The activity falls from 400 to 50 counts per minute in 15 hours. What is the half-life?
+1. Halve until you are there: 400 → 200 → 100 → 50
+2. Count the **arrows**: 3
+3. 3 half-lives = 15 hours, so one is 15 ÷ 3 = **5 hours**
+
+> Careful: After 2 half-lives **not** everything is gone! Half and half is not all, because the second time you take only half of the **rest**. A quarter is left. And count the arrows, not the numbers.
+
+> Real life: How old is a bone? Living things take in carbon-14 all the time. When they die, this stops, and it becomes less and less. If only a quarter is left, two half-lives have gone by: 2 × 5730 = 11 460 years. So we can know when people lived who never wrote anything down.
+
+> Stop and think: a medicine for the body should have a short half-life, for example six hours. Why not six years?
+Answer: It should show the doctor what they want to see, and then disappear. With six years it would harm the patient for a long time.
+[exercise]
+Q: 64 g of a substance have a half-life of 3 days. How many grams are left after 9 days?
+A: 8 g
+Why: 3 half-lives: 64 → 32 → 16 → 8.
+
+Q: The activity falls from 600 to 150 in 10 hours. What is the half-life, in hours?
+A: 5 hours
+Why: 600 → 300 → 150: two arrows, 10 ÷ 2 = 5.
+
+Q: What part is left after 2 half-lives?
+a) nothing
+b) a half
+c) a quarter
+A: c
+Why: Half of a half.
+[/exercise]
+# 5. Splitting and joining: fission and fusion
+## Fission: splitting
+Shoot a slow neutron into a nucleus of uranium-235. It begins to shake like a drop of water, and breaks into two. Much energy comes out, and also **three new neutrons**.
+= ^{235}_{92}U + ^{1}_{0}n -> ^{141}_{56}Ba + ^{92}_{36}Kr + 3^{1}_{0}n
+- Above: 235 + 1 = 141 + 92 + 3 = 236 ✓
+- Below: 92 = 56 + 36 ✓
+[picture: fission-chain | A chain reaction: one split causes more. | A neutron hits uranium-235, which splits into two smaller nuclei and three neutrons; each neutron hits another uranium nucleus]
+Each of the three hits the next nucleus. So 1, 3, 9, 27, 81 ... This is a **chain reaction**.
+
+> Think of: a rumour at school. One tells it to three. Each of them tells it to three more. By break everybody knows. If you want to keep it small, you must take care that of the three only **one** passes it on.
+
+If it is let run: a bomb. If it is kept small: a **power station**. In it there are
+- **control rods:** they swallow neutrons. Push them in, and it gets slower.
+- a **moderator** (water or graphite): it makes the neutrons slow, so that they hit better.
+- a **coolant:** it carries the heat away. The heat makes steam, the steam turns a turbine, and the turbine makes electricity.
+[picture: nuclear-station | Heat makes steam, steam turns the wheel, the wheel makes electricity. | A reactor with fuel and control rods, a pipe with steam to a turbine, a generator and a lamp]
+## Fusion: joining
+The sun does the opposite. It presses **small** nuclei together: hydrogen becomes helium, in several steps. On earth people try it with two heavy kinds of hydrogen:
+= ^{2}_{1}H + ^{3}_{1}H -> ^{4}_{2}He + ^{1}_{0}n
+[picture: fusion-sun | Fusion: the way the sun makes energy. | Hydrogen-2 and hydrogen-3 join, give out energy, and make helium-4 and a neutron]
+Both are positive and push each other away. Only at many **million** degrees are they fast enough to touch. That is why it is so hard to do on earth.
+
+## Where does the energy come from?
+Put everything on a (very exact) balance, before and after. Afterwards it is a tiny bit **lighter**! The missing mass has become energy. Einstein:
+= E = mc^2
+c is the speed of light, 300 000 000 m/s. And it is even squared. So very little mass gives a huge amount of energy: 1 kg of uranium-235 gives as much as about 2 to 3 thousand **tonnes** of coal.
+
+So this is what the sun "burns": each second it becomes four million tonnes lighter. Do not worry. There is enough for another five thousand million years.
+
+> Stop and think: what is the difference between fission and fusion in one short sentence?
+Answer: Fi**ss**ion **s**plits a big nucleus. F**u**sion **u**nites small ones.
+[exercise]
+Q: What do the control rods do?
+a) They swallow neutrons
+b) They make neutrons faster
+c) They produce steam
+A: a
+Why: Fewer neutrons, slower chain reaction.
+
+Q: Where does fusion happen all the time?
+a) in the uranium mine
+b) in a car battery
+c) in the sun
+A: c
+Why: Hydrogen becomes helium there.
+
+Q: One neutron splits a nucleus, and each of its 3 neutrons splits another one. How many nuclei are split in the next step after these 3?
+A: 9
+Why: 3 × 3 = 9.
+[/exercise]
+# 6. Useful and dangerous
+**Useful:**
+- **Hospital:** gamma kills cancer cells and germs on instruments. Iodine-131 shows whether the thyroid gland in the neck works.
+- **Factory:** beta goes through paper. If fewer arrive on the other side, the paper is too thick.
+- **Farm:** food that lasts longer; new kinds of seed.
+- **At home:** smoke detectors contain a little of an alpha source.
+- **The past:** the age of bones and rocks.
+
+**Dangerous:** radiation ionises. It hits the cells and can break the DNA. Much at once: burns, sickness, death. A little over years: a greater danger of cancer.
+
+Three words protect you:
+[picture: nuclear-safety | Short time, far away, something thick between. | Three pictures: a clock for a short time, a person far from a source, a thick wall between a person and a source]
+1. **Time:** as short as possible.
+2. **Distance:** as far as possible. Use tongs, never your fingers. Twice as far away: only a quarter of the gamma.
+3. **Shielding:** something thick between, such as lead.
+
+Never eat or drink near it. Never point a source at anybody. If you find a metal container with the yellow sign with three blades: do **not** touch it, go away, and tell the police.
+
+> Tip: There is a little radiation everywhere, from rocks, from the air, and from space. It is called **background radiation**. Our bodies can live with it. An X-ray at the hospital is a small dose too, and it is worth it when the doctor needs it.
+
+> Stop and think: an apple was put into gamma rays so that it lasts longer. Is the apple now radioactive?
+Answer: No. The rays have gone through and are gone, as light is gone when you switch off the lamp. You can eat it.
+[exercise]
+Q: Which three words protect you?
+a) water, soap, gloves
+b) time, distance, shielding
+c) heat, cold, pressure
+A: b
+Why: Short, far, thick.
+
+Q: Why does gamma kill cancer cells?
+a) It makes them cold
+b) It feeds them
+c) It ionises and breaks their DNA
+A: c
+Why: The same reason why it can harm healthy cells.
+
+Q: What do you do when you find a container with the yellow sign?
+a) Go away and tell the police
+b) Open it and look
+c) Take it to school
+A: a
+Why: Distance first. People have died who opened such things for the metal.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| after 2 half-lives all is gone | a **quarter** is left | half of the rest |
+| beta: atomic number − 1 | **+ 1** | a neutron becomes a proton |
+| beta comes from the shell | from the **nucleus** | the neutron makes it |
+| gamma is always the most dangerous | **inside** the body it is alpha | it bumps most |
+| fission joins | fission **splits** | fusion unites |
+| things hit by gamma become radioactive | they do **not** | the rays go through |
+# Where you will meet it
+- **In big hospitals:** rays against cancer. (X-rays are cousins of gamma. They come from a machine, not from a nucleus, and are gone when it is switched off.)
+- **Kayelekera:** uranium is mined, and the dust and the water must be watched.
+- **In the news:** nuclear power stations, and arguments about them. Now you can follow both sides.
+- **Each morning:** the sun rises. Fusion!
+# In short
+- Above: protons + neutrons. Below: protons.
+- Alpha: −4 and −2, stopped by paper. Beta: 0 and +1, stopped by aluminium. Gamma: 0 and 0, thick lead.
+- Half-life: halve and count the arrows.
+- Fission splits (power station), fusion unites (sun). Lost mass becomes energy: E = mc^2.
+- Time, distance, shielding.
+
+Now take 40 maize grains and mark each on one side. Throw them, take away all with the mark on top, and count the rest. Again and again: 40, about 20, about 10 ... Show somebody how you have made half-life with maize.
+[end exercise]
+Q: How many neutrons has a nucleus with mass number 60 and 27 protons?
+A: 33
+Why: 60 − 27 = 33.
+
+Q: Which radiation is stopped by a sheet of paper?
+a) beta
+b) gamma
+c) alpha
+A: c
+Why: It is big and bumps into everything.
+
+Q: Uranium-238 (92 protons) gives out an alpha. How many protons has the new nucleus?
+A: 90
+Why: 92 − 2 = 90.
+
+Q: What is a beta particle?
+a) a fast electron from the nucleus
+b) a proton
+c) a wave without mass
+A: a
+Why: It is made when a neutron becomes a proton.
+
+Q: A source has 1000 counts per second and a half-life of 2 days. What is the count after 6 days?
+A: 125
+Why: 1000 → 500 → 250 → 125.
+
+Q: 160 g become 10 g in 20 days. What is the half-life, in days?
+A: 5 days
+Why: 160 → 80 → 40 → 20 → 10: four arrows, 20 ÷ 4 = 5.
+
+Q: Which statement about decay is true?
+a) Heat makes it faster
+b) Nothing from outside changes it
+c) Acid stops it
+A: b
+Why: It is spontaneous.
+
+Q: What does the moderator in a reactor do?
+a) It swallows all neutrons
+b) It makes electricity
 c) It slows the neutrons down
 A: c
-Why: Slow neutrons are better at splitting uranium-235.
+Why: Slow neutrons split uranium-235 better.
+
+Q: What joins in the sun?
+a) small hydrogen nuclei
+b) big uranium nuclei
+c) electrons
+A: a
+Why: This is fusion.
+
+Q: Where does the energy of fission come from?
+a) from the heat of the air
+b) from a little mass that disappears
+c) from the electrons
+A: b
+Why: E = mc^2.
+
+Q: A bone has one eighth of its carbon-14 left (half-life 5730 years). How old is it, in years?
+A: 17190 years
+Why: An eighth is 3 half-lives: 3 × 5730 = 17 190.
+
+Q: Why do uranium miners wear masks?
+a) because of the heat
+b) to hide from gamma
+c) so that no dust with alpha sources gets into the lungs
+A: c
+Why: Inside the body alpha does the most harm.
 [/exercise]

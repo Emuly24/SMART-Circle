@@ -5,8 +5,8 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 /** A picture: height, then its pieces. */
 export const pic = (h, ...parts) => `<svg xmlns="http://www.w3.org/2000/svg" width="480" height="${h}" viewBox="0 0 480 ${h}" font-family="Inter" stroke-linecap="round" stroke-linejoin="round"><defs>${Object.entries(C).map(([n, c]) => `<marker id="a-${n}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="${c}"/></marker>`).join('')}</defs><rect width="480" height="${h}" fill="#fff"/>${parts.flat(9).join('')}</svg>`;
 const name = (c) => Object.keys(C).find((k) => C[k] === c) ?? 'ink';
-/** Words; \n starts a new line. o: s size, c colour, a start|middle|end, b bold, i italic */
-export const t = (x, y, text, o = {}) => String(text).split('\n').map((l, i) => `<text x="${x}" y="${y + i * (o.s ?? 17) * 1.22}" font-size="${o.s ?? 17}" fill="${o.c ?? C.ink}" text-anchor="${o.a ?? 'start'}"${o.b ? ' font-weight="700"' : ''}${o.i ? ' font-style="italic"' : ''}>${esc(l)}</text>`).join('');
+/** Words; \n starts a new line. Red words are always bold. o: s size, c colour, a start|middle|end, b bold, i italic */
+export const t = (x, y, text, o = {}) => String(text).split('\n').map((l, i) => `<text x="${x}" y="${y + i * (o.s ?? 17) * 1.22}" font-size="${o.s ?? 17}" fill="${o.c ?? C.ink}" text-anchor="${o.a ?? 'start'}"${o.b || o.c === C.red ? ' font-weight="700"' : ''}${o.i ? ' font-style="italic"' : ''}>${esc(l)}</text>`).join('');
 export const m = (x, y, text, o = {}) => t(x, y, text, { a: 'middle', ...o });
 export const line = (x1, y1, x2, y2, c = C.ink, w = 2.5, x = '') => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}" ${x}/>`;
 export const dash = (x1, y1, x2, y2, c = C.slate, w = 2) => line(x1, y1, x2, y2, c, w, 'stroke-dasharray="6 6"');

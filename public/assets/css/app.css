@@ -270,7 +270,8 @@ html:not(.js) .theme-menu { display: none; }
     background: var(--surface); border: 1.5px solid var(--field-border); border-radius: var(--radius-small);
 }
 .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--blue); outline: 3px solid var(--blue-tint); }
-.field__error { color: var(--red); font-size: .9rem; }
+/* Writing in red is always bold, on every page. */
+.field__error { color: var(--red); font-weight: 700; font-size: .9rem; }
 
 .alert { padding: 12px 16px; border-radius: var(--radius-small); margin: 16px 0; border-left: 4px solid; }
 .alert--success { background: var(--green-tint); border-color: var(--green); }
@@ -478,7 +479,7 @@ html:not(.js) .theme-menu { display: none; }
 .status--submitted { background: var(--blue-tint); color: var(--blue); }
 .status--shortlisted, .status--waitlisted { background: var(--amber-tint); color: var(--amber-text); }
 .status--admitted { background: var(--green-tint); color: var(--green-text); }
-.status--declined { background: var(--red-tint); color: var(--red); }
+.status--declined { background: var(--red-tint); color: var(--red); font-weight: 700; }
 .hero__links { margin-top: 12px; font-size: .95rem; }
 
 /* ---------- Tutor admissions ---------- */
@@ -925,7 +926,7 @@ details.card > summary, details.seats-card > summary { min-height: 44px; display
 .note-callout--tip { background: var(--green-tint); border-left-color: var(--green); }
 .note-callout--tip .note-callout__label { color: var(--green-text); }
 .note-callout--warn { background: var(--red-tint); border-left-color: var(--red); }
-.note-callout--warn .note-callout__label { color: var(--red); }
+.note-callout--warn .note-callout__label { color: var(--red); font-weight: 700; }
 .note-callout--imagine { background: var(--violet-tint); border-left-color: var(--violet); }
 .note-callout--imagine .note-callout__label { color: var(--violet-text); }
 .note-callout--word { background: var(--mist); border-left-color: var(--slate); }
@@ -1039,7 +1040,7 @@ details.card > summary, details.seats-card > summary { min-height: 44px; display
 .reply-form { margin-top: 12px; }
 .room-rules ul { padding-left: 1.2em; }
 .helpline { padding: 10px 12px; border-left: 4px solid var(--red); background: var(--red-tint); border-radius: var(--radius-small); color: var(--ink); }
-.helpline a { color: var(--red-dark); }
+.helpline a { color: var(--red-dark); font-weight: 700; }
 .contact-buttons { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 14px; }
 .student-list { list-style: none; padding: 0; margin: 16px 0; display: grid; gap: 12px; }
 .student-row { display: grid; gap: 8px; min-width: 0; }
@@ -1050,7 +1051,7 @@ details.card > summary, details.seats-card > summary { min-height: 44px; display
 .stat-row dd { margin: 0; font-weight: 700; }
 .flags { list-style: none; padding: 0; margin: 4px 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .flag { padding: 3px 10px; border-radius: 999px; background: var(--amber-tint); color: var(--amber-text); font-size: .85rem; font-weight: 600; }
-.flag--low, .flag--missed { background: var(--red-tint); color: var(--red-dark); }
+.flag--low, .flag--missed { background: var(--red-tint); color: var(--red-dark); font-weight: 700; }
 .timeline { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 6px; }
 .timeline li { overflow-wrap: anywhere; }
 .filters a[aria-current="page"] { font-weight: 700; color: var(--ink); text-decoration: none; }
@@ -1492,7 +1493,7 @@ details.card > summary, details.seats-card > summary { min-height: 44px; display
 .tombstone { color: var(--slate); font-style: italic; }
 .remove-message { margin-top: 6px; }
 .remove-message > summary { cursor: pointer; color: var(--slate); font-size: .86rem; min-height: 32px; display: inline-flex; align-items: center; }
-.remove-message[open] > summary { color: var(--red); }
+.remove-message[open] > summary { color: var(--red); font-weight: 700; }
 .remove-message .form { max-width: 420px; padding: 8px 0; }
 .moderation-entry { margin-bottom: 14px; }
 .moderation-entry__text { overflow-wrap: anywhere; border-left: 3px solid var(--line); padding-left: 12px; }

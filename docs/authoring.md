@@ -48,7 +48,8 @@ For the learner who finds the subject hard and has nobody to ask. Nothing is tak
 6. **In short**, then the end exercise, from easy to exam level.
 
 Short sentences. One idea in each. A word is explained the first time it is used. Numbers come from Malawian life. A picture stands exactly where
-the words get hard, and its caption says what to look at. `ReadyNotesTest` checks the parts that can be counted.
+the words get hard, and its caption says what to look at. Writing in red is always bold, in pictures
+(the drawing kit does it by itself), on pages and in the PDF. `ReadyNotesTest` checks the parts that can be counted.
 
 ## Exercises in notes: try, then go on
 

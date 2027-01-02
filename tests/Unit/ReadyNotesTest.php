@@ -46,7 +46,7 @@ final class ReadyNotesTest extends TestCase
         self::assertGreaterThanOrEqual(5, count($last['questions']));
         self::assertCount(1, array_filter($n['parts'], static fn (array $p): bool => ($p['final'] ?? false) === true));
 
-        $text = implode("\n", array_column(array_filter($n['parts'], static fn (array $p): bool => $p['type'] === 'text'), 'body'));
+        $text = implode("\n\n", array_column(array_filter($n['parts'], static fn (array $p): bool => $p['type'] === 'text'), 'body'));
         self::assertStringContainsString('> Real life:', $text);
         // Every numbered section has its exercise before the next one begins.
         $open = '';
@@ -66,10 +66,7 @@ final class ReadyNotesTest extends TestCase
                 $open = '';
             }
         }
-        // Sets still in the first, short style are rewritten one by one.
-        if ($titles[0] === 'Why this matters to you') {
-            $this->isWrittenForSlowLearners($text, $titles, $numbered, count(array_keys($types, 'picture', true)), $n['objectives'], count($last['questions']));
-        }
+        $this->isWrittenForSlowLearners($text, $titles, $numbered, count(array_keys($types, 'picture', true)), $n['objectives'], count($last['questions']));
         self::assertContains('picture', $types);
 
         $letters = [];

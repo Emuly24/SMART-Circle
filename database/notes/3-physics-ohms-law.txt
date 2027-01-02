@@ -1,6 +1,6 @@
 Title: Current, voltage and resistance: Ohm's law
 Topic: Electrical Resistance (Ohm's Law)
-Summary: What current, voltage and resistance mean, how V = IR links them, and how resistors work in series and in parallel.
+Summary: Nobody can see electricity, so we make a picture of it: water in pipes. With this picture we understand current, voltage and resistance, calculate with Ohm's law, connect meters in the right way, and see why too many plugs in one socket start a fire.
 Objectives:
 - Explain current, voltage and resistance in simple words
 - Use V = I × R
@@ -8,195 +8,356 @@ Objectives:
 - Say what changes the resistance of a wire
 - Find the total resistance in series and in parallel
 ===
-# 1. Three words to know
-Think of water in a pipe.
+# Why this matters to you
+You charge your phone. In the same house somebody plugs a cooker, an iron and a kettle into **one** extension lead. After ten minutes the wire is hot. After twenty minutes it smells. Each year houses burn down in this way.
 
-| Word | In the pipe | In the wire | Unit |
-| Current (I) | how much water flows | how much charge flows each second | ampere (A) |
-| Voltage (V) | the push of the pump | the push of the battery | volt (V) |
-| Resistance (R) | how narrow the pipe is | how hard it is for current to flow | ohm (Ω) |
+Why does a thin wire get hot and a thick one not? Why must you never touch a switch with wet hands? Why do *all* the lights on one string go out when one is broken, but in your house not?
 
-- A bigger push gives **more** current.
-- A bigger resistance gives **less** current.
+Who understands three small words can answer all these questions: **current, voltage, resistance**. And who can use one short formula can choose the right wire for a solar panel, repair a radio, and get safe marks in the MSCE. There is a question on Ohm's law nearly every year.
 
-> Key idea: Voltage pushes. Resistance slows. Current is what flows.
+The trouble is only: nobody can **see** electricity. So we will make a picture of it that you can see.
+[picture: ohm-overload | Too much current through a thin wire: it gets hot. | One extension lead with an iron, a cooker and a kettle plugged in; the wire glows red and smokes]
+# Before we start
+## What is this topic about?
+> Imagine: a water **tank** high up on a tower. From it a **pipe** leads down to your garden. The higher the tank, the harder the water is **pushed**. How much **flows** out in a minute? That depends on two things: how strong the push is, and how **narrow** the pipe is. Electricity is the same:
+> - the push is the **voltage**,
+> - the flow is the **current**,
+> - the narrowness is the **resistance**.
+[picture: ohm-water | Water shows what we cannot see: push, flow, narrowness. | A high water tank with a pipe down to a tap; the height is marked push = voltage, the flowing water flow = current, a narrow place in the pipe narrow = resistance]
+Keep this picture in your head for the whole topic. Whenever something is difficult, go back to the tank.
 
-## The circuit
-- The **ammeter** measures current. Put it **in line** (in series).
-- The **voltmeter** measures voltage. Put it **across** the resistor (in parallel).
+## What you need from before
+- A **circuit** is a closed way. If there is a gap anywhere, nothing flows.
+- In metal wires tiny **electrons** move.
+- You can multiply, divide, and work with simple fractions.
 
-> Real life: A phone charger pushes with 5 V. The mains supply in a house pushes with 230 V. That is why the mains can kill. Never touch a bare wire.
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | Letter | Unit | In the water picture |
+| current | **I** | ampere, **A** | how much flows |
+| voltage | **V** | volt, **V** | how hard it is pushed |
+| resistance | **R** | ohm, **Ω** | how narrow the way is |
+| ammeter | | | measures the current |
+| voltmeter | | | measures the voltage |
+| series | | | one after the other |
+| parallel | | | side by side |
+# 1. Push, flow, narrowness
+**Current (I)** is the flow of charge. One ampere means: about six million million million electrons go past you each second. It is measured in **amperes (A)**. A phone charger: about 1 or 2 A. An iron: about 5 A.
+
+**Voltage (V)** is the push. It comes from the battery or the socket. It is measured in **volts (V)**. A torch battery: 1.5 V. A car battery: 12 V. The socket in the wall: **230 V**. That can kill.
+
+**Resistance (R)** is how hard it is to get through. It is measured in **ohms (Ω)**. A short copper wire: nearly 0. The thin wire in a lamp: some hundred.
+
+> Think of: learners who want to leave the school hall. The head teacher behind them shouts: "Faster!" That is the push. How many come out in a minute is the flow. The door is the resistance. With a narrow door few come out, be the shouting ever so loud.
+
+- More push → **more** current.
+- More resistance → **less** current.
+
+## Measuring
 [picture: ohm-circuit | The ammeter is in line. The voltmeter is across the resistor. | A circuit with a battery, an ammeter in the loop, a resistor R and a voltmeter joined to its two ends]
+- The **ammeter** counts what flows *through*. So everything must go through it: put it **in line** (series).
+- The **voltmeter** compares the push *before* and *after* the resistor. So it touches on both sides: put it **across** (parallel).
+
+> Remember: to count people, you stand **in** the door (ammeter). To see the difference in height of two places, you look from **outside** (voltmeter).
+
+> Careful: Never put an ammeter straight across a battery. It has almost no resistance, so a huge current flows and destroys it.
+
+> Stop and think: a lamp has two wires. You cut **one** of them. Why does it go out at once, although the other is still whole?
+Answer: The way must be closed. With a gap anywhere, nothing flows anywhere in the circuit.
 [exercise]
-Q: What is the unit of resistance?
-a) volt
-b) ampere
-c) ohm
-A: c
-Why: Resistance is measured in ohms, Ω.
+Q: What is measured in amperes?
+a) voltage
+b) current
+c) resistance
+A: b
+Why: A for ampere: how much flows.
+
+Q: The resistance gets bigger and the voltage stays the same. What happens to the current?
+a) It gets smaller
+b) It gets bigger
+c) It stays the same
+A: a
+Why: A narrower door lets fewer through.
 
 Q: How do you connect a voltmeter?
-a) across the resistor
-b) in line with the resistor
-c) only to one end of the battery
-A: a
-Why: It compares the two ends of the resistor, so it is connected across it.
+a) in line with the lamp
+b) instead of the lamp
+c) across the lamp
+A: c
+Why: It compares the push on the two sides.
 
-Q: The resistance goes up and the battery stays the same. What happens to the current?
-a) It goes up
-b) It goes down
-c) It stays the same
-A: b
-Why: It is harder for charge to flow, so less flows each second.
+Q: What does the voltage do in a circuit?
+a) It pushes the charge
+b) It slows the charge
+c) It stores the charge in the wire
+A: a
+Why: It is the height of the tank.
 [/exercise]
 # 2. Ohm's law
-**Ohm's law:** the current in a metal wire is proportional to the voltage across it, if the temperature stays the same.
+Georg Ohm, a teacher in Germany, put a wire on one battery, then on two, then on three, and measured each time:
 
-So if you double the voltage, the current doubles.
+| Voltage | Current | V ÷ I |
+| 2 V | 0.5 A | 4 |
+| 4 V | 1.0 A | 4 |
+| 6 V | 1.5 A | 4 |
+
+Do you see it? Twice the push, twice the flow. And the last column is always the **same**. This number is the **resistance**: 4 Ω.
+
+> Key idea: **Ohm's law:** the current through a metal wire is proportional to the voltage, if the temperature stays the same.
 = V = I × R
-
-Use the triangle. Cover what you want to find, and read what is left.
-
-> Example: A current of 2 A flows in a 6 Ω resistor. Find the voltage.
-= V = I × R
-= V = 2 × 6 = 12 V
-
-> Example: A 12 V battery is joined to a 4 Ω lamp. Find the current.
-= I = frac{V}{R} = frac{12}{4} = 3 A
-
-> Example: 9 V pushes 0.5 A through a wire. Find its resistance.
-= R = frac{V}{I} = frac{9}{0.5} = 18 Ω
-
-> Careful: If the current is in milliamperes (mA), divide by 1000 to get amperes. 500 mA = 0.5 A.
 [picture: ohm-triangle | Cover the letter you want. | A triangle with V at the top and I and R below, beside the three forms of the formula]
+Cover the letter that you want with your thumb. What is left tells you what to do.
+
+> Example: A current of 2 A flows through 6 Ω. What is the voltage?
+1. I have I = 2 A, R = 6 Ω. I want V.
+2. Cover V. Left: I R side by side: multiply.
+3. V = 2 × 6 = **12 V**
+
+> Example: A 12 V battery and a 4 Ω lamp. What current flows?
+1. Cover I. Left: V over R: divide.
+2. I = 12 ÷ 4 = **3 A**
+
+> Example: With 9 V a current of 0.5 A flows. What is the resistance?
+R = V ÷ I = 9 ÷ 0.5 = **18 Ω**
+
+> Careful: Look at the units first! Small currents are given in **milliampere (mA)**. 1000 mA = 1 A. So 20 mA = 0.02 A. Who forgets this is wrong by a thousand times.
+
+> Real life: Your dry skin has about 100 000 Ω. At 230 V only 0.0023 A flows: a nasty tingle. **Wet** skin has perhaps 1000 Ω. Then 0.23 A flows, and a tenth of an ampere can stop your heart. So: never touch a switch or a plug with wet hands!
+
+> Try it: a phone charger gives 5 V. The phone takes 2 A. What is its resistance?
+Answer: R = 5 ÷ 2 = 2.5 Ω.
 [exercise]
-Q: A current of 3 A flows in a 5 Ω resistor. What is the voltage, in volts?
+Q: A current of 3 A flows through 5 Ω. What is the voltage, in volts?
 A: 15 V
-Why: V = I × R = 3 × 5 = 15 V.
+Why: 3 × 5 = 15.
 
-Q: 24 V is across an 8 Ω resistor. What is the current, in amperes?
-A: 3 A
-Why: I = V ÷ R = 24 ÷ 8 = 3 A.
+Q: A 12 V battery is joined to a 6 Ω lamp. What is the current, in amperes?
+A: 2 A
+Why: 12 ÷ 6 = 2.
 
-Q: A 6 V battery pushes 200 mA through a lamp. What is the resistance, in ohms?
-A: 30 Ω
-Why: 200 mA = 0.2 A. R = V ÷ I = 6 ÷ 0.2 = 30 Ω.
+Q: With 10 V a current of 0.5 A flows. What is the resistance, in ohms?
+A: 20 Ω
+Why: 10 ÷ 0.5 = 20.
+
+Q: How many amperes are 250 mA?
+A: 0.25 A
+Why: 250 ÷ 1000 = 0.25.
 [/exercise]
-# 3. Graphs, and what changes resistance
-Draw current against voltage.
+# 3. Pictures of the law, and what makes a wire resist
+Draw the numbers from Ohm's table: voltage to the right, current upwards. The points lie on a **straight line through zero**. A picture like this says: "I obey Ohm's law."
 
-- A metal wire at a steady temperature gives a **straight line through zero**. It obeys Ohm's law.
-- A lamp gives a **curve**. It gets very hot, and its resistance grows.
-
-## What makes the resistance of a wire bigger?
-| Change | Resistance |
-| a longer wire | bigger |
-| a thicker wire | **smaller** |
-| a hotter metal | bigger |
-| another material | copper is small, nichrome is big |
-
-> Example: A wire of 1 m has 3 Ω. The same wire, 4 m long, has 4 × 3 = 12 Ω.
-
-> Real life: The wire in an electric cooker is thin, long nichrome, so it has a big resistance and gets hot. The wires in the wall are thick copper, so they stay cool.
+Now do it with a **lamp**. At first the line goes up, and then it becomes flatter and flatter. Why? The thin wire in it gets white hot, and a hot wire resists more.
 [picture: ohm-graph | The wire gives a straight line. The lamp gives a curve. | A graph of current against voltage: a straight line for a wire at the same temperature and a flattening curve for a lamp]
+> Imagine: you want to run through a market. In the cool morning people stand still: easy. At noon everybody hops about and waves arms. You bump into somebody at each step. In a hot metal the particles shake like this, and the electrons bump into them more often.
+
+## Four things decide the resistance of a wire
+[picture: ohm-wires | Long and thin: hard. Short and thick: easy. | Four pairs of wires: short and long, thick and thin, cold and hot, copper and nichrome, with the one of more resistance marked]
+| | More resistance | Why? (think of a tunnel) |
+| **length** | longer | a longer tunnel, more bumping |
+| **thickness** | thinner | a narrower tunnel |
+| **temperature** | hotter | the walls shake |
+| **material** | iron, nichrome (copper: little) | some tunnels are rough |
+
+Double the length: double the resistance. Double the cross-section: **half** the resistance.
+
+> Real life: The wire to a cooker is thick, so it stays cool. The wire *in* the cooker is thin, long and of nichrome. It **should** get hot! And if the lead of your iron is rolled up and warm, unroll it. If it is hot, pull it out.
+
+> Stop and think: 2 m of a wire have 6 Ω. What have 5 m of the same wire?
+Answer: 1 m has 6 ÷ 2 = 3 Ω. So 5 m have 15 Ω.
 [exercise]
-Q: Which wire has the smallest resistance?
-a) long and thin
-b) short and thick
+Q: Which wire of copper has the least resistance?
+a) short and thick
+b) long and thin
 c) long and thick
-A: b
-Why: Charge has a short way to go and plenty of room.
-
-Q: Why does the graph for a lamp curve?
-a) The lamp gets hot and its resistance grows
-b) The battery gets heavier
-c) The glass is round
 A: a
-Why: In a hot metal the atoms shake more, so it is harder for charge to pass.
+Why: A short, wide tunnel.
 
-Q: A wire 2 m long has a resistance of 5 Ω. What is the resistance of 6 m of the same wire, in ohms?
-A: 15 Ω
-Why: 6 m is 3 times as long, so the resistance is 3 × 5 = 15 Ω.
+Q: Why does the graph of a lamp bend?
+a) The battery is empty
+b) The glass is round
+c) Its wire gets hot and resists more
+A: c
+Why: So the current grows less than the voltage.
+
+Q: 3 m of wire have a resistance of 12 Ω. What is the resistance, in ohms, of 1 m?
+A: 4 Ω
+Why: 12 ÷ 3 = 4.
 [/exercise]
-# 4. Series and parallel
-## In series
-One after the other, with only **one path**.
+# 4. One after the other: series
+Put two resistors into one line. Each electron must go through the first **and** the second.
+
+> Think of: one road with two toll gates. Every car must stop at both. So the trouble **adds up**. And the same cars that pass the first gate also pass the second.
 = R = R_1 + R_2
+In series:
+- The **current** is the same everywhere.
+- The **voltage** is shared. The bigger resistor takes the bigger part.
 
-The current is the **same** everywhere. The voltage is **shared**.
+> Example: 4 Ω and 6 Ω in series on 20 V.
+1. Together: 4 + 6 = **10 Ω**
+2. Current: 20 ÷ 10 = **2 A**, in both.
+3. Voltage at the first: 2 × 4 = **8 V**
+4. Voltage at the second: 2 × 6 = **12 V**
+5. Check: 8 + 12 = 20 ✓
 
-## In parallel
-Side by side, with **two or more paths**.
+If one lamp breaks, the way is open, and **all** go dark. So it was with the old strings of Christmas lights.
+
+> Stop and think: three lamps of 5 Ω each in series. What is the total?
+Answer: 5 + 5 + 5 = 15 Ω.
+[exercise]
+Q: 3 Ω and 9 Ω are in series. What is the total, in ohms?
+A: 12 Ω
+Why: 3 + 9 = 12.
+
+Q: They are joined to 24 V. What is the current, in amperes?
+A: 2 A
+Why: 24 ÷ 12 = 2.
+
+Q: What is the same for all parts in series?
+a) the voltage
+b) the current
+c) the resistance
+A: b
+Why: The same cars pass both gates.
+[/exercise]
+# 5. Side by side: parallel
+Now there are **two roads** next to each other. Each car takes one *or* the other.
+
+> Imagine: a bank with one counter and a long line of people. Now a second counter opens, even if it is a slow one. Does the line go faster or slower? Faster, of course! More ways mean **less** resistance. So in parallel the total is always **smaller than the smallest** one.
+[picture: resistors-series-parallel | The same two resistors, joined in two ways. | Top: 4 ohm and 6 ohm one after the other make 10 ohm. Bottom: side by side they make 2.4 ohm]
 = frac{1}{R} = frac{1}{R_1} + frac{1}{R_2}
-
-For only two resistors there is a shorter way:
+For **two** resistors there is a shorter way: product ÷ sum.
 = R = frac{R_1 × R_2}{R_1 + R_2}
 
-The voltage is the **same** across each. The current is **shared**.
+> Example: 4 Ω and 6 Ω in parallel.
+1. Product: 4 × 6 = 24
+2. Sum: 4 + 6 = 10
+3. R = 24 ÷ 10 = **2.4 Ω**
+4. Sense? Smaller than 4. ✓
 
-> Example: 4 Ω and 6 Ω in series:
-= R = 4 + 6 = 10 Ω
+In parallel:
+- The **voltage** is the same for each.
+- The **current** is shared. The easier road gets more.
 
-> Example: 4 Ω and 6 Ω in parallel:
-= R = frac{4 × 6}{4 + 6} = frac{24}{10} = 2.4 Ω
+> Example: The two are joined to 12 V.
+1. Through 4 Ω: 12 ÷ 4 = **3 A**
+2. Through 6 Ω: 12 ÷ 6 = **2 A**
+3. Together: **5 A**
+4. Check: 12 ÷ 2.4 = 5 ✓
 
-> Remember: The parallel answer is always **smaller than the smallest** resistor. Use this to check your work.
+> Tip: Two **equal** ones in parallel: half of one. Two of 10 Ω: 5 Ω. Three: a third.
+[picture: ohm-house | In the house all is in parallel: each thing has its own way and its own switch. | Two long wires with three branches: a lamp that is on, a broken lamp, a radio that is on]
+## Why your house is wired in parallel
+Each lamp has its own road. One is broken? The others go on. Each has its own switch. And each gets the full 230 V.
 
-> Real life: The lights in a house are in parallel. If one lamp breaks, the others still work.
-[picture: resistors-series-parallel | The same two resistors, joined in two ways. | Top: 4 ohm and 6 ohm one after the other make 10 ohm. Bottom: side by side they make 2.4 ohm]
+But now you understand the fire too! Each thing that you plug in opens **another road**. The total resistance goes **down**, so the current in the one wire from the wall goes **up** and up. The wire gets hot. That is why there is a **fuse**: a thin wire that melts first and opens the circuit. Never mend it with a thick wire or a nail!
+
+> Stop and think: an iron (5 A), a kettle (9 A) and a cooker (8 A) are plugged into one lead. It is made for 13 A. What happens?
+Answer: 5 + 9 + 8 = 22 A. Far too much. The lead gets hot, and if the fuse does not open, it can burn.
 [exercise]
-Q: 3 Ω and 7 Ω are in series. What is the total resistance, in ohms?
-A: 10 Ω
-Why: In series, add: 3 + 7 = 10 Ω.
-
-Q: 3 Ω and 6 Ω are in parallel. What is the total resistance, in ohms?
+Q: 3 Ω and 6 Ω are in parallel. What is the total, in ohms?
 A: 2 Ω
-Why: (3 × 6) ÷ (3 + 6) = 18 ÷ 9 = 2 Ω. It is smaller than 3 Ω, as it should be.
+Why: 3 × 6 ÷ (3 + 6) = 18 ÷ 9 = 2.
 
-Q: What is the same for two resistors in parallel?
-a) the current
-b) the resistance
-c) the voltage
-A: c
-Why: Both are joined to the same two points, so they have the same voltage.
-[/exercise]
-# In short
-- V = I × R
-- Ammeter in line, voltmeter across.
-- Longer, thinner or hotter wire: more resistance.
-- Series: add the resistances. The current is the same.
-- Parallel: use product ÷ sum for two. The voltage is the same.
-[end exercise]
-Q: What is the current, in amperes, when 20 V is across 10 Ω?
-A: 2 A
-Why: I = 20 ÷ 10 = 2 A.
+Q: Two resistors of 8 Ω are in parallel. What is the total, in ohms?
+A: 4 Ω
+Why: Two equal ones: half.
 
-Q: The voltage across a wire is doubled at the same temperature. What happens to the current?
-a) It doubles
-b) It halves
+Q: One lamp in a parallel circuit breaks. What do the others do?
+a) They go out
+b) They stay on
+c) They break too
+A: b
+Why: Each has its own road.
+
+Q: You plug more and more things into one socket. What happens to the current in its wire?
+a) It gets bigger
+b) It gets smaller
 c) It stays the same
 A: a
-Why: Ohm's law: current is proportional to voltage.
+Why: More roads, less total resistance, more current. The wire gets hot.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| "230 V flow through the wire" | **current** flows, voltage **pushes** | flow and push |
+| ammeter across the lamp | in **line** | it must count all |
+| R = I ÷ V | R = **V ÷ I** | use the triangle |
+| 20 mA put in as 20 | **0.02 A** | ÷ 1000 |
+| in parallel the resistances add up | product ÷ sum | the total is smaller than the smallest |
+| 1 ÷ R as the answer | turn it **over** at the end | 1/R = 1/2, so R = 2 |
+| the current is used up | it is the same **before and after** the lamp | only energy is given away |
+# Where you will meet it
+- **Solar panels at home:** use short, thick wires, else you lose a part in the wire.
+- **Phone chargers:** a cheap cable that is too thin charges slowly.
+- **Volume knob of a radio:** a resistor that you can change.
+- **ESCOM's long lines:** thick, and with very high voltage, so that little current is enough and little heat is lost.
+# In short
+- Voltage pushes, current flows, resistance holds back.
+- V = I × R. Cover what you want.
+- Ammeter in line, voltmeter across.
+- More resistance: longer, thinner, hotter.
+- Series: add. Same current, shared voltage.
+- Parallel: product ÷ sum. Same voltage, shared current.
 
-Q: 2 Ω, 3 Ω and 5 Ω are in series with a 20 V battery. What is the current, in amperes?
-A: 2 A
-Why: R = 2 + 3 + 5 = 10 Ω. I = 20 ÷ 10 = 2 A.
-
-Q: Two 8 Ω resistors are in parallel. What is the total resistance, in ohms?
-A: 4 Ω
-Why: (8 × 8) ÷ (8 + 8) = 64 ÷ 16 = 4 Ω. Two equal resistors give half of one.
-
-Q: Which material is best for the wires in a house?
-a) nichrome
-b) copper
-c) rubber
-A: b
-Why: Copper has a small resistance, so the wires stay cool and little energy is lost.
-
-Q: Why are the lamps in a house joined in parallel?
-a) to use less wire
-b) to make them share one voltage
-c) so that each one works by itself
+Now look at the plugs at home. Is there one lead with too many things in it? Explain with the bank counters why it is dangerous, and pull one out.
+[end exercise]
+Q: What is the unit of resistance?
+a) ampere
+b) volt
+c) ohm
 A: c
-Why: Each lamp has its own path and gets the full voltage.
+Why: Named after the teacher, Ω.
+
+Q: What voltage, in volts, pushes 0.5 A through 40 Ω?
+A: 20 V
+Why: 0.5 × 40 = 20.
+
+Q: A heater takes 10 A from 230 V. What is its resistance, in ohms?
+A: 23 Ω
+Why: 230 ÷ 10 = 23.
+
+Q: The voltage across a wire is doubled, and it stays cool. What does the current do?
+a) It doubles
+b) It is halved
+c) It stays the same
+A: a
+Why: Ohm's law: twice the push, twice the flow.
+
+Q: A current of 20 mA flows through 300 Ω. What is the voltage, in volts?
+A: 6 V
+Why: 0.02 A × 300 = 6.
+
+Q: Which graph shows a wire that obeys Ohm's law?
+a) a curve that gets flatter
+b) a straight line through zero
+c) a circle
+A: b
+Why: Current and voltage grow in the same way.
+
+Q: 2 Ω, 3 Ω and 5 Ω are in series. What is the total, in ohms?
+A: 10 Ω
+Why: Just add.
+
+Q: 10 Ω and 40 Ω are in parallel. What is the total, in ohms?
+A: 8 Ω
+Why: 400 ÷ 50 = 8. Smaller than 10 ✓
+
+Q: 5 Ω and 15 Ω are in series on 20 V. What is the voltage across the 15 Ω, in volts?
+A: 15 V
+Why: I = 20 ÷ 20 = 1 A, and 1 × 15 = 15.
+
+Q: Why do thin wires get hotter than thick ones with the same current?
+a) They are shorter
+b) They have more voltage in them
+c) They have more resistance
+A: c
+Why: A narrow tunnel means more bumping, and bumping makes heat.
+
+Q: What does a fuse do?
+a) It makes the current stronger
+b) It melts and opens the circuit when the current is too big
+c) It stores electricity
+A: b
+Why: It is the weakest place, on purpose.
 [/exercise]
