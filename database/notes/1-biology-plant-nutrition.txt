@@ -1,0 +1,567 @@
+Title: How a plant feeds: a cook without a mouth
+Topic: Nutrition in plants
+Summary: No plant eats soil. It cooks its food itself, out of air, water and light. We visit the kitchen in the leaf, learn what fertiliser really is, read hunger signs on maize leaves, meet plants that steal and plants that catch insects, and prove by experiment what a leaf has cooked.
+Objectives:
+- Write the word equation of photosynthesis and say what goes in and comes out
+- Explain how a leaf is built for its work
+- Test a leaf for starch and show that light is needed
+- Name the main minerals, their use and the signs when they are missing
+- Explain how plants such as witchweed, mistletoe and beans get food in other ways
+===
+# Why this matters to you
+Everything that you ate today was made by a leaf. Nsima? Maize made it. An egg? The hen ate maize. Beef? The cow ate grass. Trace any food back, and at the end stands a **green plant in the sunshine**. If all leaves on earth stopped working tomorrow, we would all be hungry in a few weeks.
+
+The leaves of your maize turn yellow. Too little rain? Too much? Or is it hungry for **nitrogen**? Whoever can read a leaf buys the right bag. Whoever cannot buys the wrong one, and loses the money *and* the harvest.
+
+And then there is a thief in the field, with pretty purple flowers. It costs Malawian farmers a great part of their maize every year. You will learn to know it.
+[picture: plantfood-chain | At the beginning there is always a leaf. | The sun shines on a maize plant; arrows lead to a hen and to a plate of nsima, and from both to a child]
+# Before we start
+## What is this topic about?
+> Imagine: a cook who never leaves the house. She has no market and no money. Through small windows in the roof she takes in **air**. Through long pipes from the cellar she gets **water**. Her fire is the **sun**. Out of these she cooks sugar, all day long. What is too much she puts into the store as starch. And the "smoke" from her kitchen? Oxygen, which we breathe. This cook is the leaf.
+
+First we look into the pot. Then we look at the spices from the soil, the minerals. And then at plants that do not cook but steal.
+
+## What you need from before
+- Plant cells have **chloroplasts** with the green stuff **chlorophyll**.
+- **Iodine** turns blue-black with starch.
+- A fair test has only one difference, and a control.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| photosynthesis | making food with light |
+| autotroph | one who makes its own food |
+| heterotroph | one who lives on others |
+| chlorophyll | the green stuff that catches the light |
+| stomata | tiny mouths in the leaf |
+| starch | stored food, like a full granary |
+| mineral | a salt from the soil |
+| deficiency | a lack of something |
+| parasite | lives on another and harms it |
+| fertiliser | food salts for the soil |
+# 1. The recipe
+= carbon dioxide + water -> glucose + oxygen
+Over the arrow: **light**. Under the arrow: **chlorophyll**.
+
+| | What | From where, or where to? |
+| **In** | carbon dioxide | from the air, through the stomata |
+| **In** | water | from the soil, through the roots |
+| **Helps** | light | from the sun |
+| **Helps** | chlorophyll | in the chloroplasts of the leaf |
+| **Out** | glucose (a sugar) | stays in the plant |
+| **Out** | oxygen | goes out into the air |
+[picture: plantfood-recipe | Air and water in. Sugar and oxygen out. The sun is the fire. | A maize plant with arrows: carbon dioxide from the air into the leaf, water from the roots up, light from the sun, oxygen out, sugar staying inside]
+> Key idea: **Photosynthesis** is the making of food by green plants out of **carbon dioxide and water**, with the energy of **light**, which is caught by **chlorophyll**.
+
+## What does the plant do with the sugar?
+1. It **burns** some of it, for energy (respiration).
+2. It **stores** some of it as starch: cassava root, maize grain, potato.
+3. It **builds** with it: cellulose for the walls, oil in the groundnut. With nitrogen from the soil it makes protein, as in beans.
+
+[picture: plantfood-sugar | The sugar of the leaf goes three ways: burn, store, build. | A leaf in the middle with sugar; three arrows lead to a flame for energy, a cassava root for the store, and a groundnut with a leaf for building]
+> Imagine: somebody earns money. A part is spent at once on food. A part goes to the bank. And with the rest they build a house. The sugar of the plant is its money, and the cassava root is its bank. We are the bank robbers!
+
+> Careful: "The plant gets its food from the soil." No! From the soil it gets only **water and minerals**. Food (sugar) is made in the leaf.
+
+> Stop and think: a tree weighs 1 tonne when it is dry. Out of what was most of this made?
+Answer: Out of air and water. The carbon in the wood came from carbon dioxide. Only a few kilograms, the minerals, came from the soil.
+[exercise]
+Q: Which two things does a plant need to make sugar?
+a) soil and manure
+b) carbon dioxide and water
+c) oxygen and starch
+A: b
+Why: Light and chlorophyll help, but are not used up as stuff.
+
+Q: Which gas does a leaf give off in sunlight?
+a) oxygen
+b) carbon dioxide
+c) nitrogen
+A: a
+Why: It is what is left over from photosynthesis.
+
+Q: As what does a plant store its sugar?
+a) as salt
+b) as oxygen
+c) as starch
+A: c
+Why: For example in cassava and maize.
+
+Q: What catches the light?
+a) the root
+b) the chlorophyll
+c) the water
+A: b
+Why: The green stuff in the chloroplasts.
+[/exercise]
+# 2. The kitchen: how a leaf is built
+| What you see | What it is good for |
+| **flat and wide** | catches much light |
+| **thin** | gases have only a short way |
+| **green**, more so on top | most chloroplasts are where the light is |
+| **veins** | pipes: water in, sugar out |
+| **stomata**, mostly below | tiny mouths for gases |
+| **waxy** skin | does not dry out |
+| leaves do not cover each other | each one gets light |
+[picture: plantfood-leaf | Every part has a job. | A leaf with labels: broad surface catches light, vein brings water and takes sugar away, stomata below let gases in and out, waxy skin keeps water in; a magnified stoma]
+## The stomata
+One stoma is a slit between two cells. By day it is open and lets carbon dioxide in. But water vapour gets out as well. So on a hot dry day it closes to save water, and then the kitchen stands still. Therefore maize hardly grows in a drought, even with the brightest sun.
+
+> Think of: a house with the door open in the hot dry months. Fresh air comes in, but dust and heat as well. Close it, and you are safe, but it gets stuffy. The leaf has to weigh this up every hour.
+
+> Real life: Plant maize too close, and the lower leaves stand in the shade. They eat more than they cook. This is why the adviser says, one seed every 25 cm, rows 75 cm apart. It is not about the soil alone, but about the light.
+
+> Stop and think: why do cactus plants have thorns in place of leaves?
+Answer: Leaves lose much water. In the desert water is more important. The green stem does the cooking.
+[exercise]
+Q: Through which small holes do gases get into the leaf?
+a) veins
+b) stomata
+c) chloroplasts
+A: b
+Why: Most of them are on the lower side.
+
+Q: Why are most leaves flat and wide?
+a) to catch much light
+b) to hold rain water
+c) to be light in weight
+A: a
+Why: The more light, the more sugar.
+
+Q: What do the veins do?
+a) They make the sugar
+b) They let gases in
+c) They bring water and take sugar away
+A: c
+Why: They are the pipes of the leaf.
+
+Q: Why does maize hardly grow in a drought, though the sun shines?
+a) The stomata close and no carbon dioxide gets in
+b) The sun is too bright
+c) The soil is too light
+A: a
+Why: It saves water, and the kitchen stands still.
+[/exercise]
+# 3. The proof: starch in the leaf
+Sugar becomes starch in the leaf. So: **starch there = it has cooked.** And iodine shows us starch: **blue-black**.
+
+Iodine does not get into a fresh green leaf, and the green hides the colour. So the leaf must be prepared:
+| Step | What | Why |
+| 1 | **boiling water**, 1 minute | kills the leaf, opens the cells |
+| 2 | **hot alcohol** (spirit) in a water bath | takes out the green |
+| 3 | **warm water** | makes it soft again |
+| 4 | **iodine** on a white tile | blue-black = starch |
+[picture: plantfood-test | Boil, take the green out, wash, iodine. | Four steps: a leaf in boiling water; a tube of spirit in hot water with the flame put out; a pale leaf in warm water; the leaf on a tile with iodine turning blue-black]
+> Careful: **Spirit burns!** Never over an open flame. Put out the fire first, and then set the tube with spirit into the *hot water*.
+
+## First empty the granary!
+Before the experiment we put the plant into the **dark for two days**. It uses up all its starch. This is called *destarching*. Otherwise we would find old starch and would not know when it was made.
+
+> Imagine: you want to know whether your brother cooked today. In the pot there is nsima. Is it from today or from yesterday? You would only know it if you had washed the pot in the evening. Destarching is washing the pot.
+
+> Stop and think: a leaf has green and white parts (a variegated leaf). After the iodine test only some parts are blue-black. Which ones, and what does this show?
+Answer: The parts that were green. In the white parts there is no chlorophyll, and so no starch was made. This proves that chlorophyll is needed.
+[exercise]
+Q: What does blue-black with iodine mean?
+a) There is sugar in it
+b) There is starch in it
+c) There is no water in it
+A: b
+Why: Iodine alone is yellow-brown.
+
+Q: What is the hot spirit for?
+a) It takes the green out of the leaf
+b) It makes starch
+c) It cools the leaf
+A: a
+Why: So that the colour of the iodine can be seen.
+
+Q: Why is the plant put into the dark first?
+a) so that it can rest
+b) so that it grows faster
+c) so that it uses up its old starch
+A: c
+Why: Only then does one know that starch found later is new.
+
+Q: Why is spirit heated in a water bath and not over the flame?
+a) It is quicker
+b) Spirit catches fire easily
+c) It smells better
+A: b
+Why: And the flame must be out.
+[/exercise]
+# 4. Spices from the soil: minerals
+Nobody lives on nsima alone. A plant needs little of its minerals, but without them it gets ill. They go into the root dissolved in **water**.
+| Mineral | What for | Sign when it is missing |
+| **Nitrogen** N | leaves, protein | **old** leaves yellow, beginning at the tip, like a V; small plant |
+| **Phosphorus** P | roots, flowers, seeds | **purple** edges, weak roots |
+| **Potassium** K | strong, healthy; fights illness | leaf **edges** brown as if burnt |
+| **Magnesium** Mg | it is inside chlorophyll | yellow **between** the veins |
+| **Calcium** Ca | cell walls | tips die |
+[picture: plantfood-hunger | The leaf tells you what is missing. | Four maize leaves: green healthy; nitrogen missing with a yellow V from the tip; phosphorus missing with purple edges; potassium missing with brown burnt edges]
+## From where?
+- **Manure and compost**: a little of everything, and they make the soil loose. Slow.
+- **Fertiliser from the bag**: much and fast. But expensive, and the rain washes it out.
+- **Beans, groundnuts, soya**: in little knots on their roots live bacteria that take **nitrogen from the air**. Free fertiliser!
+- **Crop rotation**: after maize plant groundnuts.
+
+> Example: On the bag it says 23:21:0+4S. How much nitrogen is in 50 kg?
+23% of 50 kg = 23 × 50 ÷ 100 = **11.5 kg**
+
+> Imagine: a builder has a mountain of bricks, but only a handful of cement. The wall gets only as high as the cement allows. More bricks do not help! If the maize lacks nitrogen, then more water, more light and more potassium do not help either. Always find out first **what** is missing.
+
+> Stop and think: why do the **old** leaves turn yellow first when nitrogen is missing?
+Answer: The plant takes the nitrogen out of its old leaves and sends it to the young ones, which have their life still before them. Parents do the same.
+[exercise]
+Q: Old leaves are yellow in a V from the tip. What is missing?
+a) nitrogen
+b) phosphorus
+c) potassium
+A: a
+Why: It is used for leaves and protein.
+
+Q: What does a plant need magnesium for?
+a) for its roots
+b) for chlorophyll
+c) for its flowers
+A: b
+Why: Without it, the leaf turns yellow between the veins.
+
+Q: How many kilograms of nitrogen are in 50 kg of a fertiliser with 46% nitrogen (urea)?
+A: 23 kg
+Why: 46 × 50 ÷ 100 = 23.
+
+Q: Why is it good to plant groundnuts after maize?
+a) They need no light
+b) They kill all weeds
+c) Bacteria on their roots bring nitrogen from the air into the soil
+A: c
+Why: So the next maize has more food.
+[/exercise]
+# 5. Thieves, robbers and friends
+Plants that cook for themselves are **autotrophs**. Some live differently:
+
+**Parasites** push roots into another plant and suck.
+- **Witchweed** (*Striga*, *kaufiti*): sits on the roots of maize. When you see its purple flowers, the harm has already been done under the ground. One plant makes tens of thousands of tiny seeds, which wait for years.
+- **Dodder**: yellow threads without leaves, over the hedge.
+- **Mistletoe**: a half-thief on trees. It takes water, but cooks with its own green leaves.
+
+**Living on dead things**: fungi. These are not plants at all.
+
+**Insect catchers**: on wet poor soils, such as on Mulanje, grows the sundew. It has sticky drops and digests flies. It cooks sugar itself. From the fly it only wants the **nitrogen**.
+
+**Friends**: the bean gives its bacteria sugar, and they give it nitrogen. Both gain. This is **symbiosis**.
+[picture: plantfood-thieves | A thief, a hunter and two friends. | Three pictures: witchweed with purple flowers joined to the root of a maize plant; a sundew with sticky drops and a fly; a bean root with round knots]
+## What helps against witchweed?
+1. Pull it out **before** it flowers, and burn it.
+2. Plant groundnuts, soya or cowpeas in between: they wake the seeds, but do not feed them.
+3. Manure: it likes poor soils.
+4. Use seed that can resist it.
+
+> Think of: a neighbour who secretly joins a wire to your electricity. Your lamps get dimmer, and you do not know why. You find the thief only if you dig up the cable. This is why one looks at the **roots** of weak maize.
+
+> Stop and think: the dodder is yellow. What does this colour tell you about how it lives?
+Answer: It has no chlorophyll, so it cannot cook. It must steal everything.
+[exercise]
+Q: What is a parasite?
+a) one that helps another
+b) one that lives on another and harms it
+c) one that makes its own food
+A: b
+Why: For example witchweed on maize.
+
+Q: Why does the sundew catch insects?
+a) It needs nitrogen, which is missing in its soil
+b) It cannot make sugar
+c) It plays
+A: a
+Why: It grows on wet, poor soils.
+
+Q: What do bean and bacteria do for each other?
+a) They harm each other
+b) Only the bacteria gain
+c) The bean gives sugar, the bacteria give nitrogen
+A: c
+Why: This is called symbiosis.
+
+Q: When should witchweed be pulled out?
+a) before it flowers
+b) after its seeds have fallen
+c) never
+A: a
+Why: Each plant makes tens of thousands of seeds.
+[/exercise]
+# Practical: Does a leaf need light to make starch?
+## What you want to find out
+Whether starch is made only where light falls on the leaf.
+
+## Keep safe
+- **Spirit burns.** All flames out before you open the bottle.
+- Hot water. Glasses on. Iodine stains.
+
+## What you need
+A potted plant (hibiscus, bean, sweet potato), two days in a dark cupboard, black paper or foil, two paper clips, beaker with boiling water, boiling tube, spirit, forceps, white tile, iodine.
+
+**No laboratory?** Cover a leaf of a hedge in the evening with a cloth bag for two days (destarching), and then put the strip of foil on it. Instead of the whole test, you can show the iodine on bread, rice, banana and onion: who has starch? Surgical spirit from the chemist's shop and a cup of hot water are enough for a small leaf.
+
+## What you do
+1. Plant in the dark for 2 days.
+2. Fix a strip of black paper across **one** leaf, above and below.
+3. Put it into the sun for 5 hours.
+4. Pick the leaf. Draw where the strip was. Take it off.
+5. Boiling water, 1 minute. **Put out the flame.**
+6. Leaf into the tube with spirit, tube into the hot water, until the leaf is pale.
+7. Dip it into warm water. Spread it on the tile.
+8. Drop iodine on it. Wait 2 minutes.
+[picture: plantfood-light | Only where the sun could reach did the leaf cook. | Left a leaf with a strip of black paper in the sun; right the same leaf after the test: blue-black with a yellow-brown strip in the middle]
+## What you write down
+| Part of the leaf | Light? | Colour with iodine | Starch? |
+| outside the strip | yes | | |
+| under the strip | no | | |
+
+## What it tells you
+Where there was light: blue-black, starch. Under the strip: yellow-brown, no starch. So light is **needed**. The uncovered part is the control, on the very same leaf.
+
+## What can go wrong
+- All is blue-black: the plant was not long enough in the dark, or light got under the strip.
+- Nothing is blue-black: too little sun, or not long enough.
+- The leaf breaks: it was not dipped into warm water after the spirit.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| plants eat soil | they make food from **air and water** | the soil gives only minerals |
+| plants breathe in carbon dioxide *instead of* oxygen | they respire too, **day and night** | photosynthesis is an extra |
+| fertiliser is food | it is the **spice** | the food is sugar |
+| iodine turns leaves green | starch turns it **blue-black** | otherwise yellow-brown |
+| spirit over the flame | in **hot water**, flame out | danger of fire |
+| yellow leaves = always too little water | perhaps **nitrogen** | look where and how |
+# Where you will meet it
+- **In the field:** right distance, weed early, read the leaves, rotate crops.
+- **At the market:** read the three numbers on the bag before you pay.
+- **With trees:** each tree takes carbon dioxide out of the air.
+- **Later:** in Form 3 we look into the leaf with a microscope and measure how fast it cooks.
+# In short
+- Carbon dioxide + water -> glucose + oxygen, with light and chlorophyll.
+- Leaf: flat, thin, green, veins, stomata.
+- Test: boil, spirit, wash, iodine. Blue-black = starch. Before it: dark.
+- N leaves, P roots and seeds, K health, Mg chlorophyll.
+- Witchweed steals, sundew hunts, beans have friends.
+
+Now go to a field or a hedge, look at ten leaves, and decide: healthy or hungry? Show somebody what you see.
+[end exercise]
+Q: What goes into a leaf for photosynthesis?
+a) oxygen and sugar
+b) carbon dioxide and water
+c) starch and light
+A: b
+Why: Sugar and oxygen come out.
+
+Q: Where does a maize plant get most of the stuff for its body?
+a) from air and water
+b) from the soil
+c) from worms
+A: a
+Why: The soil gives only a little: the minerals.
+
+Q: What is an autotroph?
+a) an animal that eats plants
+b) a parasite
+c) a living thing that makes its own food
+A: c
+Why: Auto means self.
+
+Q: Which part of the leaf brings water?
+a) the vein
+b) the stoma
+c) the waxy skin
+A: a
+Why: It comes from the root through the stem.
+
+Q: Which colour does iodine have on a leaf without starch?
+a) blue-black
+b) red
+c) yellow-brown
+A: c
+Why: It keeps its own colour.
+
+Q: The edges of a maize leaf look burnt. What is probably missing?
+a) nitrogen
+b) potassium
+c) magnesium
+A: b
+Why: With nitrogen it is yellow from the tip, like a V.
+
+Q: How many kilograms of phosphorus (as its oxide) are in 50 kg of 23:21:0?
+A: 10.5 kg
+Why: 21 × 50 ÷ 100 = 10.5.
+
+Q: Which one lives on the roots of maize and harms it?
+a) witchweed
+b) sundew
+c) moss
+A: a
+Why: It sucks water and food.
+
+Q: What happens to the leaf in the dark?
+a) It makes more starch
+b) It uses its starch up
+c) It makes oxygen
+A: b
+Why: It goes on respiring, but does not cook.
+
+Q: Half of a leaf was covered with foil. Which half is blue-black after the test?
+a) the covered half
+b) both
+c) the uncovered half
+A: c
+Why: Only there was light.
+
+Q: Complete: The green stuff in leaves is called ___.
+A: chlorophyll
+Why: It catches the light.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Think of the cook in the leaf.
+
+Q: Which is the right word equation?
+a) glucose + oxygen -> carbon dioxide + water
+b) carbon dioxide + water -> glucose + oxygen
+c) carbon dioxide + oxygen -> glucose + water
+A: b
+Why: With light and chlorophyll.
+
+Q: Where in the cell does photosynthesis happen?
+a) in the chloroplasts
+b) in the nucleus
+c) in the cell wall
+A: a
+Why: There is the chlorophyll.
+
+Q: Why is the upper side of a leaf mostly darker?
+a) It is dirtier
+b) It is older
+c) There are more chloroplasts there
+A: c
+Why: There is more light there.
+
+Q: What gets out through the stomata, though the plant would rather keep it?
+a) sugar
+b) water vapour
+c) starch
+A: b
+Why: So they close in a drought.
+
+Q: Which step comes right after boiling the leaf in water?
+a) warm spirit
+b) iodine
+c) drying in the sun
+A: a
+Why: It takes out the green.
+
+Q: What is the control in the experiment with the black strip?
+a) the spirit
+b) the covered part
+c) the uncovered part of the leaf
+A: c
+Why: It had everything as usual.
+
+Q: A variegated leaf is tested. Where does it stay yellow-brown?
+a) in the white parts
+b) in the green parts
+c) everywhere
+A: a
+Why: There is no chlorophyll there.
+
+Q: Which mineral is needed above all for roots and seeds?
+a) nitrogen
+b) phosphorus
+c) magnesium
+A: b
+Why: When it is missing, leaf edges turn purple.
+
+Q: What does a plant make proteins from, besides sugar?
+a) from starch only
+b) from light
+c) from nitrogen
+A: c
+Why: Therefore beans with their bacteria are so rich in protein.
+
+Q: 100 kg of fertiliser hold 23% nitrogen. How many 50 kg bags do you need for 46 kg of nitrogen?
+A: 4
+Why: One bag has 11.5 kg, and 46 ÷ 11.5 = 4.
+
+Q: The dodder has no green leaves. What is it?
+a) a parasite
+b) an autotroph
+c) an insect catcher
+A: a
+Why: It cannot make food itself.
+
+Q: Which one is a symbiosis?
+a) tick and cow
+b) bean and bacteria in its root knots
+c) witchweed and maize
+A: b
+Why: Both gain from it.
+
+Q: Why is urea wasted when it is spread just before heavy rain?
+a) It explodes
+b) It turns into sugar
+c) Water washes it out of the soil
+A: c
+Why: It dissolves easily and ends up in the river.
+
+Q: Complete: Plants store food as ___, which turns iodine blue-black.
+A: starch
+Why: In the cassava root and the maize grain.
+[/quiz]
+[assignment]
+Instructions: Use the right words of this topic. Total: 35 marks.
+
+Q: Draw a green plant in the sun. Show with arrows what goes in and what comes out. Write the word equation under it. [8]
+Paper: blank
+A: Arrows for carbon dioxide into the leaf, water into the root, light onto the leaf, oxygen out (4). Sugar or starch in the plant (1). Word equation right (2), with light and chlorophyll at the arrow (1).
+
+Q: Explain how each helps the leaf in its work: flat shape, thin, veins, stomata, green colour. [5]
+A: Flat: catches much light. Thin: short way for gases. Veins: bring water, take sugar away. Stomata: let gases in and out. Green: chlorophyll catches light (1 each).
+
+Q: Visit a field or garden **near your home**. Look at twenty plants. Write down how many are healthy and how many show signs of hunger or a pest. Describe or draw one sign, and say what might be missing. [8]
+A: Place and crop (1). Numbers that add up to twenty (2). One sign described or drawn exactly (2). A fitting cause from the table (2). What could be done (1).
+
+Q: A farmer has maize with yellow lower leaves and no money for fertiliser. Write down four pieces of advice with a reason for each. [8]
+A: For each: advice (1) and reason (1). For example: manure or compost: brings minerals; groundnuts in between or next year: nitrogen from the air; weed early: weeds eat with it; leave plant remains in the field: minerals come back; check the roots for witchweed.
+
+Q: "Plants breathe in carbon dioxide and breathe out oxygen, and we do it the other way round." Explain what is right and what is wrong in this sentence. [6]
+A: Right: in the light plants take in carbon dioxide (1) and give off oxygen (1). But this is photosynthesis and not breathing (1). Plants respire too (1), day and night (1), and for this they take in oxygen and give off carbon dioxide (1).
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Total: 26 marks.
+
+Q: A student tested four foods with iodine.
+
+| Food | Colour |
+| cassava | blue-black |
+| onion | yellow-brown |
+| maize flour | blue-black |
+| egg white | yellow-brown |
+
+Which foods contain starch? How do you know? [3]
+A: Cassava (1) and maize flour (1), because iodine turned blue-black (1).
+
+Q: Describe the steps for testing a green leaf for starch, in the right order, and give the reason for each step. [8]
+A: Boiling water (1): kills the leaf and opens the cells (1). Spirit in a hot water bath (1): takes out the chlorophyll (1). Warm water (1): makes the leaf soft (1). Iodine on a white tile (1): blue-black shows starch (1).
+
+Q: Name two safety rules for work with spirit. [2]
+A: Put out all flames first (1). Heat it only in hot water, never over a flame (1).
+
+Q: A leaf with a strip of foil was tested. Draw the result, and label where there is starch. [3]
+Paper: blank
+A: Leaf with a strip across it (1). Outside blue-black, starch (1). Under the strip yellow-brown, no starch (1).
+
+Q: Plan an experiment that shows that a plant needs **carbon dioxide**. You may use a clear plastic bag and a substance (soda lime) that takes carbon dioxide out of the air. Name your control. [6]
+A: Destarch the plant in the dark for two days (1). One plant or leaf in a closed bag with soda lime (1). The control: the same with a bag, but without soda lime (1). Both for some hours in the light (1). Test both for starch (1). Only the control turns blue-black (1).
+
+Q: In another test bubbles of a water plant were counted in one minute: lamp at 10 cm: 40; at 20 cm: 22; at 40 cm: 7. What gas is in the bubbles? What does the result show? Name one thing that must stay the same. [4]
+A: Oxygen (1). The nearer the lamp, that is the more light, the faster is photosynthesis (2). For example temperature, the same plant, amount of water (1).
+[/practical questions]

@@ -323,6 +323,44 @@ c) nowhere
 A: a
 Why: Outside it is stronger, so the water moves out.
 [/exercise]
+# Practical: Potato in salt water
+## What you want to find out
+In which direction water goes through the walls of living cells, when there is pure water outside, and when there is salty water outside (osmosis).
+
+## Keep safe
+- Cut on a board, away from your fingers.
+- The pieces of potato are not for eating afterwards.
+
+## What you need
+One large potato (or cassava, pawpaw), knife, ruler, balance, three glasses, water, salt, paper towel, a clock.
+
+**No laboratory?** Use the kitchen: three cups and a ruler. Without a balance measure only the length, and bend the strips: stiff or soft?
+
+## What you do
+1. Cut **nine** strips, each exactly 50 mm long and 10 mm thick, without skin.
+2. Glass A: pure water. Glass B: water with 1 level teaspoon of salt in 200 ml. Glass C: water with 4 teaspoons in 200 ml.
+3. Dry the strips lightly and weigh them in threes. Write it down.
+4. Put three strips into each glass. Wait for 1 to 2 hours.
+5. Take them out, dry them lightly, measure the length, weigh them, and bend them carefully.
+[picture: cells-potato | Pure water goes in, salty water pulls it out. | Three glasses with potato strips: in A the strip got longer and stiff, 53 mm; in B the same, 50 mm; in C shorter and limp, 46 mm]
+## What you write down
+| | A: pure water | B: a little salt | C: much salt |
+| Mass before (g) | | | |
+| Mass after (g) | | | |
+| Length before (mm) | 50 | 50 | 50 |
+| Length after (mm) | | | |
+| Stiff or soft? | | | |
+
+To compare, work out the change in percent:
+= change = (after − before) ÷ before × 100
+
+## What it tells you
+In A water went **into** the cells: longer, heavier, stiff. In C water went **out**: shorter, lighter, limp. Water always goes to the side where more is dissolved. In B hardly anything happens: there is about as much dissolved outside as inside.
+
+## What can go wrong
+- The strips were wet when they were weighed: always dry them in the same way.
+- There was skin on them: no water gets through it.
+- Strips of different thickness. *Better:* cut them all with the same guide, for example a piece of card.
 # Mistakes to watch for
 | ✗ Wrong | ✓ Right | Why |
 | The cell wall chooses what may enter | the **membrane** does | the wall lets nearly everything through |
@@ -414,3 +452,144 @@ c) There is none
 A: a
 Why: Diffusion is any spreading, for example of smell or oxygen.
 [/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Draw a small cell on paper when you are not sure.
+
+Q: Which living thing has only one cell?
+a) a bacterium
+b) a fly
+c) a maize plant
+A: a
+Why: This one cell does all the work alone.
+
+Q: Which part lets things into and out of the cell?
+a) the nucleus
+b) the cell membrane
+c) the vacuole
+A: b
+Why: It is the gate of the village.
+
+Q: Which three parts are only in plant cells?
+a) nucleus, membrane, cytoplasm
+b) mitochondria, nucleus, cell wall
+c) cell wall, chloroplasts, large vacuole
+A: c
+Why: The others are in both.
+
+Q: Where is energy set free in the cell?
+a) in the mitochondria
+b) in the cell wall
+c) in the vacuole
+A: a
+Why: They are the power houses.
+
+Q: What is the cell wall of plants made of?
+a) fat
+b) cellulose
+c) iron
+A: b
+Why: It is firm, and lets water through.
+
+Q: A muscle cell has very many mitochondria. Why?
+a) It stores water
+b) It is green
+c) It needs much energy
+A: c
+Why: Its shape and its parts fit its work.
+
+Q: Which cell has a long thin part that takes in water?
+a) a nerve cell
+b) a root hair cell
+c) a muscle cell
+A: b
+Why: This gives it a large surface.
+
+Q: What is diffusion?
+a) particles spread from where there are many to where there are few
+b) water is pumped up
+c) cells divide
+A: a
+Why: By themselves and without energy.
+
+Q: What is special about osmosis?
+a) Only salt moves
+b) It needs light
+c) Water moves through a membrane with very fine holes
+A: c
+Why: Sugar and salt are too large for it.
+
+Q: An animal cell lies in pure water. What may happen?
+a) It shrinks
+b) It bursts
+c) It gets a cell wall
+A: b
+Why: Water goes in, and no wall holds it.
+
+Q: Why do wilted vegetables get firm again in water?
+a) Water goes into their cells by osmosis
+b) They grow
+c) They get cold
+A: a
+Why: The vacuoles fill up and press against the walls.
+
+Q: A potato strip had 4.0 g, and after an hour in salt water 3.6 g. How many grams of water were lost?
+A: 0.4 g
+Why: 4.0 − 3.6 = 0.4.
+
+Q: How many percent of its 4.0 g did the strip lose?
+A: 10%
+Why: 0.4 ÷ 4.0 × 100 = 10.
+
+Q: Complete: Many cells of the same kind with the same job are called a ___.
+A: tissue
+Why: Several tissues make an organ.
+[/quiz]
+[assignment]
+Instructions: Draw with a sharp pencil. Total: 34 marks.
+
+Q: Draw a plant cell and an animal cell side by side. Label all parts that you know. [10]
+Paper: blank
+A: Animal cell with membrane, cytoplasm, nucleus (3). Plant cell with the same and wall, chloroplasts, large vacuole (4). Shapes right: round and with corners (1). Large and clear, no shading (2).
+
+Q: Make a table with five parts of the cell. Write the job of each, and compare it with something in **your own home or village**. [10]
+A: For each part: right job (1) and a fitting comparison (1), for example membrane = gate, nucleus = office of the headman, mitochondria = power house, vacuole = water tank, wall = brick wall.
+
+Q: Explain how the shape fits the work in two of these: red blood cell, nerve cell, root hair cell, sperm cell. [4]
+A: For each: a sign of its shape (1) and what it is good for (1).
+
+Q: Your aunt puts salt on cut cabbage, and after an hour there is water in the bowl. Explain to her where the water comes from. [4]
+A: The salt makes a strong solution outside (1). Water goes out of the cells (1) through the membrane (1). This is osmosis (1).
+
+Q: Put in order from small to large and give an example for each: organ, cell, organism, system, tissue. [6]
+A: Order cell, tissue, organ, system, organism (1). Fitting examples (5).
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Total: 24 marks.
+
+Q: A group put potato strips of 50 mm into five salt solutions for 2 hours.
+
+| Salt in 100 ml (g) | 0 | 1 | 2 | 3 | 4 |
+| Length after (mm) | 53 | 51 | 49 | 47 | 46 |
+
+Work out the change in length for each (with + or −). [2]
+A: +3, +1, −1, −3, −4 mm (2; 1 if one is wrong).
+
+Q: Draw a graph: salt across, change in length up and down. Join the points. [6]
+Paper: grid
+A: Axes right, with zero in the middle of the upright one (2). Units (1). Points right (2). Smooth line (1).
+
+Q: Read from the graph at which amount of salt the length does **not** change. What does this tell you about the inside of the cells? [3]
+A: At about 1.5 g in 100 ml (1). Outside and inside there is about equally much dissolved (1), so as much water goes in as out (1).
+
+Q: Explain with the word osmosis why the strip in pure water got longer. [3]
+A: Inside the cells more is dissolved than outside (1). By osmosis water goes in through the membrane (1). The cells swell and press against their walls (1).
+
+Q: Why must the strips be dried before weighing? Why without skin? [2]
+A: Water on the outside would be weighed too (1). The skin lets no water through (1).
+
+Q: The same test is done with a **boiled** potato. What do you expect, and why? [3]
+A: Hardly any change (1). Boiling destroys the membranes (1), so there is no osmosis any more (1).
+
+Q: Plan how you could find out with this method whether cassava or potato holds more dissolved sugar and salts. [5]
+A: Strips of the same size of both (1). In several solutions of different strength (1), for the same time (1). Find for both the strength at which nothing changes (1). The higher it is, the more is dissolved inside (1).
+[/practical questions]

@@ -1,0 +1,578 @@
+Title: One body, many helpers: how the human body is organised
+Topic: Organisation of the human body
+Summary: You run for the bus. Heart, lungs, legs, eyes and brain work together without your giving one order. We walk from the smallest cell to the whole person, meet ten teams that keep you alive, find where each organ lies, and measure on ourselves how the teams help each other.
+Objectives:
+- Put cell, tissue, organ, system and organism in order
+- Name the main tissues and say what they do
+- Show where the main organs lie in the body
+- Name the organ systems with their organs and jobs
+- Explain with an example how systems work together
+- Measure pulse and breathing, and explain the results
+===
+# Why this matters to you
+"I have a pain here," you say, and point. But what is *there*? On the lower right of the belly it may be the appendix, and then it has to be quick. Below the ribs on the right is the liver. Whoever knows the map of their own body can tell the nurse much more exactly what is wrong.
+
+You run for the minibus. Your heart beats like a drum, you gasp, you sweat, your legs burn. This is no trouble, it is a **masterpiece**: in a few seconds five teams have changed over to "run", and you did not have to give one order.
+
+And one day you may give blood, save somebody with your hands, work in a hospital, or carry a child in your own body. For all this you need this one map.
+[picture: body-run | Five teams at work, and nobody gave an order. | A person running to a minibus with labels: brain steers, heart pumps, lungs take in air, muscles pull, skin sweats]
+# Before we start
+## What is this topic about?
+> Imagine: a big secondary school. There is not only "the school". There are single people. Several teachers of one kind make a department. Departments together run the lessons. Then there are the kitchen, the office, the guards, the cleaners. If the kitchen stops, soon nobody can learn. Your body is such a school, with about **thirty-seven million million** workers, the cells.
+
+We start with one worker, and go up step by step to the whole school.
+
+## What you need from before
+- A **cell** is the smallest living part.
+- Cells have different shapes for different jobs.
+- Respiration sets energy free from food, with oxygen.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| tissue | many equal cells with the same job |
+| organ | a part made of several tissues |
+| organ system | several organs as a team |
+| organism | the whole living thing |
+| diaphragm | the flat muscle between chest and belly |
+| thorax | the chest |
+| abdomen | the belly |
+| pulse | the beat of the heart that you can feel |
+| gland | makes a juice, like spit or sweat |
+| joint | the place where two bones meet |
+# 1. Five steps, from small to large
+= cell -> tissue -> organ -> system -> organism
+| Step | What it is | Example |
+| **cell** | the smallest living part | one muscle cell |
+| **tissue** | many equal cells together | muscle tissue |
+| **organ** | several tissues with one job | the heart |
+| **system** | several organs with one big job | heart + blood + vessels |
+| **organism** | all systems together | you |
+[picture: body-levels | Five steps: each one is made of many of the step before. | A staircase with five steps: one cell, a tissue of many cells, a heart, a body with heart and vessels, a whole person]
+> Think of: a house. One brick is a cell. A wall of bricks is a tissue. A room with walls, door and window is an organ. All rooms with water, kitchen and bathroom together are a system. And the whole house with people in it: the organism.
+
+Let us walk these steps slowly with one example, the arm with which you lift a bucket:
+- One **muscle cell** alone is thinner than a hair. It can pull, but it would not even lift a grain of sand.
+- Thousands of them lie side by side and pull at the same moment: **muscle tissue**.
+- Together with a cover, nerves and blood vessels they make one **muscle**, the biceps: an organ.
+- All the muscles of the body together are the **muscular system**.
+- And the one who wants to lift the bucket and goes home with it is **you**, the organism.
+
+You see: on each step something new becomes possible that the step below could not do alone.
+
+## The four kinds of tissue
+1. **Skin tissue** (epithelium): covers outside and inside.
+2. **Muscle tissue**: gets short and pulls.
+3. **Nerve tissue**: sends messages.
+4. **Binding tissue**: holds together and carries: bone, fat, and blood too!
+
+The **heart** has all four: a lining, muscle, nerves, and binding tissue. So it is an organ.
+
+> Stop and think: what is blood: a cell, a tissue or an organ?
+Answer: A tissue, a liquid one. There are many cells in it (red, white) with jobs that belong together. It is not an organ because it has no fixed form of several tissues.
+[exercise]
+Q: Which order is right from small to large?
+a) cell, tissue, organ, system
+b) organ, cell, system, tissue
+c) tissue, cell, organ, system
+A: a
+Why: And at the end the whole organism.
+
+Q: What is a tissue?
+a) one single cell
+b) many equal cells with the same job
+c) several organs
+A: b
+Why: For example muscle tissue.
+
+Q: Which one is an organ?
+a) blood
+b) a nerve cell
+c) the stomach
+A: c
+Why: It is made of several tissues: lining, muscle, nerves.
+
+Q: Which tissue sends messages?
+a) nerve tissue
+b) skin tissue
+c) fat
+A: a
+Why: From the eye to the brain, from the brain to the hand.
+[/exercise]
+# 2. The map: where is what?
+Put your hands on the lower edge of your ribs. Just there inside, a flat muscle lies across: the **diaphragm**. It divides you into two rooms.
+
+**Upper room, chest (thorax):**
+- **Heart**: in the middle, its tip a little to the left. As big as your fist.
+- **Lungs**: left and right of it, light as sponges.
+
+**Lower room, belly (abdomen):**
+- **Liver**: on the **right** below the ribs, the heaviest organ inside, 1.5 kg.
+- **Stomach**: on the left below the ribs.
+- **Small intestine**: in the middle, 6 metres long, folded up.
+- **Large intestine**: like a frame around it.
+- **Kidneys**: two, at the **back**, on either side of the spine.
+- **Bladder**: quite low in front.
+[picture: body-map | Your own inside, seen from the front. Left and right are theirs, not yours. | A body outline with brain, lungs, heart, diaphragm, liver, stomach, intestines, kidneys and bladder, each with a label]
+> Careful: In drawings the person looks at **you**. So their left side is on your right, as when a friend stands in front of you. This is why the heart is a little to the *right* of the middle in the picture.
+
+> Imagine: a house with two floors, and a wooden ceiling between them, the diaphragm. Upstairs live the fresh air and the pump. Downstairs are the kitchen, the store and the waste pipe. When you breathe in, the ceiling goes down, and upstairs there is more room.
+
+> Real life: First aid: if somebody does not breathe and their heart stands still, you press in the **middle** of the chest, on the lower half of the breast bone, hard and fast, 100 to 120 times a minute. Call for help first. Ask the Red Cross for a course, it takes one afternoon.
+
+> Stop and think: a cyclist falls on the handlebar and has a pain under the ribs on the right. Which organ might be hurt?
+Answer: The liver. It can bleed inside without one seeing anything. Go to hospital at once.
+[exercise]
+Q: What separates the chest from the belly?
+a) the liver
+b) the diaphragm
+c) the spine
+A: b
+Why: A flat muscle with which we breathe.
+
+Q: On which side is the liver?
+a) on the left
+b) at the back
+c) on the right below the ribs
+A: c
+Why: The stomach lies on the left.
+
+Q: Where are the kidneys?
+a) at the back beside the spine
+b) in the chest
+c) below the bladder
+A: a
+Why: There are two of them, as big as a fist.
+
+Q: About how long is the small intestine?
+a) 60 cm
+b) 6 m
+c) 60 m
+A: b
+Why: It is folded up many times.
+[/exercise]
+# 3. Ten teams: the systems
+| System | Main organs | Its job |
+| **skeletal** | bones, joints | holds, protects, moves |
+| **muscular** | muscles | moves |
+| **digestive** | mouth, stomach, intestines, liver | makes food small and takes it in |
+| **breathing** | nose, windpipe, lungs | oxygen in, carbon dioxide out |
+| **circulatory** | heart, blood, vessels | carries everything to everywhere |
+| **excretory** | kidneys, bladder | cleans the blood |
+| **nervous** | brain, spinal cord, nerves, senses | fast messages |
+| **hormone** | glands | slow messages in the blood |
+| **reproductive** | ovaries and womb, or testes | children |
+| **skin** | skin, hair, nails | protects, cools, feels |
+[picture: body-systems | Six of the teams. Each one alone would be lost. | Six small body outlines: bones, muscles, heart with vessels, lungs, digestive tube, brain with nerves]
+> Tip: The **skin** is the largest organ of the body: about 2 square metres, as large as a door.
+
+## Two that are easily mixed up
+- **Digestive** system: what you ate. Its waste is faeces.
+- **Excretory** system: what was made in the blood. Its waste is urine.
+
+> Think of: a city. The circulatory system is the minibuses. The digestive system is the market. The breathing system brings fresh air, the kidneys are the water works, the nerves are the phones, the bones are the houses, and the skin is the city wall. If the minibuses go on strike, the finest market is no use: nothing reaches the houses.
+
+> Stop and think: which two systems work together when you lift a bucket?
+Answer: At least the muscular and the skeletal system: muscles pull at bones. The nerves give the order, and the blood brings the food.
+[exercise]
+Q: Which system breaks food down?
+a) the nervous system
+b) the digestive system
+c) the skeletal system
+A: b
+Why: Mouth, stomach, intestines, liver.
+
+Q: Which system carries oxygen to the cells?
+a) the circulatory system
+b) the excretory system
+c) the muscular system
+A: a
+Why: The heart pumps the blood round.
+
+Q: Which organs clean the blood and make urine?
+a) the lungs
+b) the stomach and liver
+c) the kidneys
+A: c
+Why: They are like a fine filter.
+
+Q: What is the largest organ of the body?
+a) the liver
+b) the skin
+c) the brain
+A: b
+Why: About 2 square metres.
+
+Q: Which system sends slow messages through the blood?
+a) the hormone system
+b) the nervous system
+c) the breathing system
+A: a
+Why: Nerves are fast, hormones slow, but they last longer.
+[/exercise]
+# 4. Bones and muscles: how you move
+You have **206** bones. They do four things: they **hold** you up, **protect** (the skull the brain, the ribs the heart), help you **move**, and inside them **blood** is made.
+
+Where two bones meet, there is a **joint**:
+- **hinge joint**: knee, elbow. Like a door, only one way.
+- **ball-and-socket joint**: shoulder, hip. All round.
+
+[picture: body-joints | The knee is a door, the shoulder turns all round. | Left a hinge joint between two bones with one curved arrow; right a ball in a socket with arrows all round]
+## Muscles can only pull
+A muscle can get **short** and pull. It can never push! So you always need **two**:
+| You want to | Biceps (in front) | Triceps (behind) |
+| bend the arm | gets short, thick | gets long |
+| stretch the arm | gets long | gets short |
+
+They are called **antagonists**: partners that pull in opposite ways.
+[picture: body-arm | One pulls, the other lets go. | Left a bent arm with a thick short biceps and a long triceps; right a straight arm with a long biceps and a short triceps; arrows show the pull]
+> Imagine: two children on both sides of a door that has no handle, each with a rope in the hand. If one pulls, the door opens. If it is to shut again, the *other* must pull. Nobody can push with a rope. So it is with your muscles.
+
+> Stop and think: put your left hand on your right upper arm and bend the arm. What do you feel? And when you press down on the table?
+Answer: When you bend it, the front muscle, the biceps, gets thick and hard. When you press down, the one behind, the triceps, gets hard.
+[exercise]
+Q: How many bones does a grown-up have?
+A: 206
+Why: Babies have more, some of them grow together later.
+
+Q: What kind of joint is the knee?
+a) ball-and-socket joint
+b) hinge joint
+c) no joint
+A: b
+Why: It opens and shuts like a door.
+
+Q: Why does one need two muscles for the elbow?
+a) Muscles can only pull, not push
+b) One is for the night
+c) One would be too heavy
+A: a
+Why: One bends, the other stretches.
+
+Q: What do the ribs protect?
+a) the kidneys only
+b) the brain
+c) the heart and lungs
+A: c
+Why: They are like a cage.
+[/exercise]
+# 5. Working together: the run to the bus
+You see the bus start. Now it goes click, click, click:
+1. **Eyes** see it, a message goes to the **brain**.
+2. The brain gives the order through **nerves**: "Run!"
+3. **Muscles** pull at the **bones**. They need far more energy.
+4. So they need more **oxygen** and sugar. You breathe faster and deeper (**lungs**).
+5. The **heart** beats faster, and brings it there.
+6. You get hot. The **skin** sweats and cools you.
+7. A **hormone** (adrenaline) gives an extra push.
+[picture: body-chain | One message starts a whole chain. | A chain of boxes with arrows: eye sees, brain orders, muscles pull, lungs breathe faster, heart beats faster, skin cools]
+Look at what would happen if only **one** link of the chain were missing. Without lungs the blood would have no oxygen. Without the heart the oxygen would stay in the chest. Without nerves the muscles would not know that they should run. And without the skin you would overheat after a few minutes. This is why an illness of one organ makes the whole person ill.
+
+## Numbers
+| | At rest | After running |
+| Pulse in one minute | about 70 | 140 and more |
+| Breaths in one minute | 15 to 20 | 40 |
+
+> Example: You count 18 beats in 15 seconds. How many are this in one minute?
+60 ÷ 15 = 4, so 18 × 4 = **72 beats**
+
+The quicker the pulse is back to normal after a run, the **fitter** you are.
+
+> Think of: a fire brigade. One call, and everything happens at the same time: one starts the engine, one unrolls the hose, one rings the bell. Afterwards all goes quiet again. In the body the call comes from the brain, and the quiet is the rest on the bus seat.
+
+> Stop and think: why do you go on breathing hard for a while although you are already sitting in the bus?
+Answer: The muscles have used up more oxygen than came in. Now the body pays its debts, and carries off the carbon dioxide.
+[exercise]
+Q: You count 20 beats in 15 seconds. What is the pulse in one minute?
+A: 80
+Why: 20 × 4 = 80.
+
+Q: Why does the heart beat faster when you run?
+a) The muscles need more oxygen and sugar
+b) It is frightened
+c) To make you cold
+A: a
+Why: The blood brings both.
+
+Q: Which organ cools you down?
+a) the liver
+b) the bone
+c) the skin
+A: c
+Why: Sweat evaporates and takes heat along.
+
+Q: Whose pulse goes back to normal faster after a run?
+a) the one who never moves
+b) the fit one
+c) the older one always
+A: b
+Why: A trained heart pumps more blood with each beat.
+[/exercise]
+# Practical: Pulse and breath at rest and after running
+## What you want to find out
+How running changes your pulse and breathing, and how long the body needs to get quiet again.
+
+## Keep safe
+- Whoever is ill, has asthma or a heart trouble does not run, but takes the time and writes.
+- Run on level ground and in the shade. Stop at once if you feel dizzy.
+
+## What you need
+A clock with seconds (phone), notebook, a partner.
+
+**No laboratory?** Here you are yourself the laboratory.
+
+## What you do
+1. Sit still for 3 minutes.
+2. Find the **pulse**: two fingers (not the thumb!) on the inside of the wrist, below the thumb. Count for 15 seconds, × 4.
+3. Count your breaths for 30 seconds, × 2. Breathe as usual.
+4. Run on the spot for **2 minutes**.
+5. Count pulse and breaths **at once**. And again after 1, 2, 3, 4 and 5 minutes.
+6. Draw a graph: time across, pulse up.
+[picture: body-pulse | Two fingers, never the thumb: it has a pulse of its own. | A hand with two fingers of the other hand laid on the wrist below the thumb; beside it a graph of the pulse: 70 at rest, 150 after running, falling back]
+## What you write down
+| | Rest | At once | 1 min | 2 min | 3 min | 4 min | 5 min |
+| Beats in 15 s | | | | | | | |
+| Pulse in 1 min | | | | | | | |
+| Breaths in 1 min | | | | | | | |
+
+## What it tells you
+Both go up, often to double, and come back in a few minutes. Breathing and circulation **work together**: the muscles ask for more oxygen, the lungs take it in, the heart brings it. The one who is fit comes back faster.
+
+## What can go wrong
+- You counted with the thumb: you counted two pulses at once.
+- Too long a break before counting: the pulse falls within seconds. *Better:* keep your fingers ready.
+- Somebody talks or laughs: then breathing changes.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| the heart is on the left | in the **middle**, its tip to the left | press there in first aid |
+| a muscle pushes | it only **pulls** | therefore two partners |
+| blood is an organ | a **tissue** | cells in a liquid |
+| faeces belong to the excretory system | to the **digestive** system | they were never in the blood |
+| the stomach is where the navel is | higher, left under the ribs | at the navel are intestines |
+| counting the pulse with the thumb | with **two fingers** | the thumb has a pulse itself |
+# Where you will meet it
+- **At the clinic:** say exactly where it hurts, since when, and how it feels.
+- **In sport:** warm up first, and measure your pulse once a week. You will see that training works.
+- **At work:** lift with a straight back and bent knees. The leg muscles are stronger than those of the back.
+- **Later:** each of these systems gets a topic of its own.
+# In short
+- Cell, tissue, organ, system, organism.
+- Chest: heart, lungs. Belly: liver on the right, stomach on the left, intestines, kidneys at the back.
+- Ten systems; no one works alone.
+- Muscles pull, never push. Two partners.
+- Pulse at rest about 70. Beats in 15 s × 4.
+
+Now show somebody on your own body, with your hand, where five organs lie, and what each one does.
+[end exercise]
+Q: What is the heart?
+a) a tissue
+b) an organ
+c) a system
+A: b
+Why: It is made of several tissues and has one job.
+
+Q: Which system do the brain and the spinal cord belong to?
+a) the nervous system
+b) the hormone system
+c) the skeletal system
+A: a
+Why: They send fast messages.
+
+Q: Which organ lies in the chest?
+a) the liver
+b) the kidney
+c) the lung
+A: c
+Why: Above the diaphragm.
+
+Q: Which organs bring oxygen into the blood?
+a) the lungs
+b) the kidneys
+c) the intestines
+A: a
+Why: There the blood gives off carbon dioxide at the same time.
+
+Q: What happens to the triceps when you bend your arm?
+a) It gets short
+b) It gets long
+c) It breaks
+A: b
+Why: The biceps pulls, and the partner lets go.
+
+Q: The shoulder can turn all round. What kind of joint is it?
+a) a hinge joint
+b) a fixed joint
+c) a ball-and-socket joint
+A: c
+Why: Like the hip.
+
+Q: You count 11 breaths in 30 seconds. How many are this in one minute?
+A: 22
+Why: 11 × 2 = 22.
+
+Q: The pulse goes from 72 to 156. By how many beats did it go up?
+A: 84
+Why: 156 − 72 = 84.
+
+Q: Where is most of the food taken into the blood?
+a) in the small intestine
+b) in the mouth
+c) in the stomach
+A: a
+Why: It is long and has a large surface.
+
+Q: Which one protects the brain?
+a) the ribs
+b) the skull
+c) the spine
+A: b
+Why: It is like a helmet of bone.
+
+Q: Complete: Several organs that do one big job together are called a ___.
+A: system
+Why: For example the digestive system.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Touch the place on your own body when you are not sure.
+
+Q: Which one is a tissue?
+a) the brain
+b) muscle
+c) an egg cell
+A: b
+Why: Many equal cells with the same job.
+
+Q: The stomach has lining, muscles and nerves. So it is …
+a) a cell
+b) a tissue
+c) an organ
+A: c
+Why: Several tissues, one job.
+
+Q: Which organ is the heaviest inside the body?
+a) the liver
+b) the heart
+c) the bladder
+A: a
+Why: About 1.5 kg.
+
+Q: What does the diaphragm do when you breathe in?
+a) It goes up
+b) It goes down and makes room
+c) It stands still
+A: b
+Why: The chest gets bigger and air streams in.
+
+Q: Somebody has a pain low in front and must pass water all the time. Which organ is it probably?
+a) the bladder
+b) the lung
+c) the stomach
+A: a
+Why: It lies low in front and collects urine.
+
+Q: Which two systems move you together?
+a) digestive and hormone
+b) excretory and nervous
+c) muscular and skeletal
+A: c
+Why: Muscles pull at bones.
+
+Q: What does the circulatory system **not** do?
+a) carry oxygen
+b) make food small
+c) carry waste away
+A: b
+Why: This is the job of digestion.
+
+Q: Where are new blood cells made?
+a) inside bones
+b) in the skin
+c) in the stomach
+A: a
+Why: In the red marrow.
+
+Q: What is the biceps to the triceps?
+a) a copy
+b) a joint
+c) an opposite partner
+A: c
+Why: They are antagonists.
+
+Q: Which message is the fastest?
+a) through nerves
+b) through hormones
+c) through sweat
+A: a
+Why: Up to 100 metres in one second.
+
+Q: You count 27 beats in 15 seconds after a run. What is the pulse in one minute?
+A: 108
+Why: 27 × 4 = 108.
+
+Q: At rest 16 breaths, after running 40. How many times as many is this?
+A: 2.5
+Why: 40 ÷ 16 = 2.5.
+
+Q: Why may one not count the pulse with the thumb?
+a) It is too thick
+b) It has a pulse of its own
+c) It is too warm
+A: b
+Why: One would count the wrong beats.
+
+Q: Complete: The place where two bones meet is called a ___.
+A: joint
+Why: For example the elbow and the knee.
+[/quiz]
+[assignment]
+Instructions: Draw with a pencil. Total: 35 marks.
+
+Q: Write the five steps of organisation in order, each with an example from the **digestive** system. [5]
+A: Cell (for example lining cell), tissue (muscle tissue of the stomach), organ (stomach), system (digestive system), organism (human being) (1 each).
+
+Q: Draw the outline of a body and put in: brain, heart, lungs, diaphragm, liver, stomach, kidneys, bladder. [9]
+Paper: blank
+A: Each organ in the right place (1 each, 8), the liver on the right of the person, the stomach on the left. Clear labels (1).
+
+Q: Describe a moment from **your own day** (carrying water, playing football, being frightened by a dog). Name four systems, and say what each one did. [8]
+A: A real moment. Four fitting systems (4), each with what it did (4).
+
+Q: Explain with a drawing how you bend and stretch your arm. Use the words biceps, triceps, pull and antagonists. [6]
+Paper: blank
+A: Two drawings or one with both positions (2). Bending: biceps short, triceps long (1). Stretching: the other way round (1). Muscles only pull (1). Antagonists used rightly (1).
+
+Q: Make a table with these six: lungs, kidneys, skin, intestines, brain, bones. Write the system and one job of each. Then say what would happen if the kidneys stopped working. [7]
+A: Each with the right system and job (1 each, 6). Waste would stay in the blood and poison the body (1).
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Total: 25 marks.
+
+Q: A student ran for 2 minutes. These are the results:
+
+| Time after the run (min) | rest | 0 | 1 | 2 | 3 | 4 | 5 |
+| Beats in 15 s | 18 | 36 | 30 | 25 | 21 | 19 | 18 |
+
+Work out the pulse in one minute for each time. [4]
+A: 72, 144, 120, 100, 84, 76, 72 (4; take away 1 for each mistake).
+
+Q: Draw a graph of the pulse against the time after the run. Show the pulse at rest as a dashed line. [6]
+Paper: grid
+A: Time across, pulse up (1), with units (1). Good scale (1). Points right (2). Curve and dashed line at 72 (1).
+
+Q: After how many minutes was the pulse back to normal? [1]
+A: After 5 minutes, back at 72 (1).
+
+Q: Explain why the pulse goes up when you run. Use the words muscles, oxygen, blood and energy. [4]
+A: The muscles need more energy (1). For this they need more oxygen and sugar (1). The blood carries them (1). So the heart has to pump faster (1).
+
+Q: Another student is back at rest after 2 minutes. What does this tell you about them? [1]
+A: They are fitter: the heart and lungs are trained (1).
+
+Q: Describe how you take the pulse correctly. [4]
+A: Sit quietly (1). Two fingers on the wrist below the thumb (1), not the thumb (1). Count for 15 seconds and multiply by 4 (1).
+
+Q: Plan an experiment to find out whether girls or boys of your class have the faster pulse at rest. How do you make it fair? [5]
+A: At least ten girls and ten boys (1). All sit quietly for the same time before (1). Count in the same way and for the same time (1). Same time of day, no running before (1). Work out the means and compare (1).
+[/practical questions]

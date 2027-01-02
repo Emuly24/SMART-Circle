@@ -1,0 +1,607 @@
+Title: Putting life in order: classification
+Topic: Classification of living things
+Summary: Is a bat a bird? Is a whale a fish? There are millions of kinds of living things, and biologists put them in order like a shopkeeper the shelves. We learn the five kingdoms, the groups of animals and plants, how the two-word names work, and how to use and make a key.
+Objectives:
+- Say why living things are classified
+- Name the five kingdoms with an example of each
+- Tell the five classes of vertebrates apart
+- Name the groups of arthropods and count their legs
+- Tell monocots from dicots
+- Write scientific names correctly and use a simple key
+===
+# Why this matters to you
+Something crawls over your foot in the dark. Spider or insect? Poisonous or harmless? You shine a light: **eight legs**, no wings, two parts to its body. At once you know it is a spider, and that no spray against insects will help much.
+
+Your uncle has found a plant in the maize with pretty purple flowers. Is it a friend or the **witchweed**, which sucks the maize dry? An adviser looks at it for ten seconds and knows its name. And with the **name** they know everything: how it lives, how it spreads, how to get rid of it.
+
+Order saves time, money and sometimes life. A shop in which soap, bread and nails lie in one heap is soon closed. Nature has about **two million** known kinds of living things. So we need very good shelves.
+[picture: class-shop | Without order nobody finds anything. | Left a wild heap of goods with a question mark; right the same goods sorted on shelves with a label on each]
+# Before we start
+## What is this topic about?
+> Imagine: you put the washing of a family of ten in order. First by person. Then shirts to shirts, trousers to trousers. Then big and small. In the end each piece has exactly **one** place, and everybody finds their own. Biologists do just the same with living things. They ask again and again: "Who is like whom?" And each time the heap gets smaller.
+
+We start with five huge heaps, the kingdoms. Then we look closer and closer, until only one single kind is left. And at the end you can find out the name of a thing that you have never seen before.
+
+## What you need from before
+- An **organism** is one living thing.
+- Plants make their own food, animals eat.
+- Cells: some organisms have only **one**.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| classification | sorting living things into groups |
+| kingdom | the biggest group |
+| species | one kind; its members can have young together that can have young again |
+| vertebrate | an animal **with** a backbone |
+| invertebrate | an animal **without** a backbone |
+| arthropod | jointed legs and a hard coat outside |
+| monocot | a plant with one seed leaf |
+| dicot | a plant with two seed leaves |
+| binomial name | the scientific name of two words |
+| key | questions that lead you to the name |
+# 1. Why and how do we sort?
+**Why?**
+- We find things again.
+- Who knows one of a group knows much about all: if it has feathers, it lays eggs.
+- People all over the world talk about the same thing.
+- We see who is **related** to whom.
+
+**How?** Not by what is easy to see, but by what is **important**: how the body is built, how the young come into the world, how it feeds. Colour and size are bad signs. A black goat and a white goat are both goats.
+
+> Think of: three things: a red tomato, a red bus and a green tomato. If you sort by **colour**, tomato and bus are brothers! If you sort by **what it is**, the two tomatoes belong together. A bat and a bird both fly, and this is the "colour". Inside they are quite different.
+
+From big to small there are seven steps: **K**ingdom, **P**hylum, **C**lass, **O**rder, **F**amily, **G**enus, **S**pecies.
+| Step | Human being | Like an address |
+| kingdom | animals | world |
+| phylum | chordates (with a backbone) | Africa |
+| class | mammals | Malawi |
+| order | primates | district |
+| family | Hominidae | village |
+| genus | *Homo* | house |
+| species | *Homo sapiens* | you |
+[picture: class-address | The farther down, the fewer live there, and the more alike they are. | A funnel of seven steps from kingdom at the wide top to species at the narrow bottom, next to it an address from the world to the house]
+> Stop and think: which two are nearer relatives: two animals of the same family, or two of the same class?
+Answer: Two of the same family. The family is the smaller group farther down. In one village people are more closely related than in one country.
+[exercise]
+Q: Why do biologists classify living things?
+a) to sell them
+b) so that one can find, name and understand them more easily
+c) to make them bigger
+A: b
+Why: Order saves time, and it shows who is related.
+
+Q: Which sign is best for sorting animals?
+a) how the body is built
+b) the colour
+c) the size
+A: a
+Why: Colour and size differ within one kind.
+
+Q: Which is the **smallest** group?
+a) class
+b) family
+c) species
+A: c
+Why: Only one kind is in it.
+
+Q: How many steps are there from kingdom to species, both counted?
+A: 7
+Why: Kingdom, phylum, class, order, family, genus, species.
+[/exercise]
+# 2. The five kingdoms
+| Kingdom | How you know them | Examples |
+| **Monera** (Prokaryotes) | one cell, **no real nucleus** | germs: cholera, TB |
+| **Protoctista** | mostly one cell, **with** a nucleus | amoeba, malaria parasite, algae |
+| **Fungi** | threads, no green, live on dead or living things | mushroom, mould, yeast |
+| **Plants** | many cells, green, make their own food | moss, fern, maize, mango |
+| **Animals** | many cells, eat, move | worm, bee, fish, you |
+[picture: class-kingdoms | Five big houses in which all life lives. | Five houses side by side named Monera, Protoctista, Fungi, Plants and Animals, each with a drawing of an example]
+> Careful: A mushroom is **not** a plant! It stands in the soil, yes. But it has no green and cannot make food. It has its own kingdom.
+
+And the **viruses**? They have no cell at all. They do not get a house in the village; they stand outside the fence.
+
+> Imagine: five villages in one district. In the first live the very smallest, and their huts have no inner room (no nucleus). In the second too there are mostly people who live alone, but each has an inner room. The third village lives on leftovers. The fourth has solar panels on each roof. And the fifth is always on the way to look for food.
+
+> Stop and think: bread gets green spots. "It is green, so it is a plant," says somebody. What is right?
+Answer: It is mould, a fungus. Its green is not chlorophyll. It eats the bread and does not make food itself.
+[exercise]
+Q: To which kingdom does the mushroom belong?
+a) plants
+b) animals
+c) fungi
+A: c
+Why: It has no chlorophyll and lives on dead things.
+
+Q: Which kingdom has cells without a real nucleus?
+a) Monera
+b) animals
+c) fungi
+A: a
+Why: Bacteria belong to it.
+
+Q: To which kingdom does the malaria parasite belong?
+a) Monera
+b) Protoctista
+c) animals
+A: b
+Why: It is one cell with a nucleus.
+
+Q: Why does a fungus need food from others?
+a) It has no chlorophyll
+b) It is too small
+c) It has no water
+A: a
+Why: It cannot use the light of the sun.
+[/exercise]
+# 3. Animals with a backbone
+Feel the middle of your back: a row of bones. Whoever has this is a **vertebrate**. There are five classes:
+| Class | Skin | Breathes with | Young | Blood | Malawi |
+| **Fish** | wet scales | gills | eggs in the water | cold | chambo, usipa |
+| **Amphibians** | wet, bare | gills as young, then lungs | eggs in the water | cold | frog, toad |
+| **Reptiles** | dry scales | lungs | eggs with a soft shell on land | cold | crocodile, gecko, snake |
+| **Birds** | feathers | lungs | eggs with a hard shell | **warm** | hen, fish eagle |
+| **Mammals** | hair | lungs | born alive, drink **milk** | **warm** | goat, elephant, bat, you |
+[picture: class-vertebrates | Look at the skin first. It tells you nearly everything. | Five cards: fish with wet scales, frog with bare wet skin, snake with dry scales, hen with feathers, goat with hair]
+**Cold-blooded** means that the body is as warm or cold as its surroundings. Therefore the gecko sits on the sunny wall in the morning. **Warm-blooded** means the body is always equally warm, in the cold of Dedza and in the heat of Nsanje. But this costs a lot of food.
+
+## The three tricky ones
+- **Bat**: flies, yes! But it has hair, is born alive, and drinks milk: **mammal**.
+- **Whale and dolphin**: swim. But they have lungs, and give milk: **mammals**.
+- **Ostrich, penguin**: cannot fly. But feathers and eggs: **birds**.
+
+[picture: class-tricky | Not how it moves counts, but hair, milk and feathers. | Three cards: a bat with hair and milk named mammal, a whale with lungs and milk named mammal, an ostrich with feathers and eggs named bird]
+> Think of: the door keeper of a dance hall. They do not ask, "How did you come, on foot or by bus?" They ask, "Show me your ticket." To fly or to swim is only how one comes. **Hair and milk** are the ticket of the mammals, and **feathers** that of the birds.
+
+> Stop and think: a tortoise has a hard shell, lays eggs on land and has dry scales on its legs. Which class?
+Answer: Reptiles. The shell is special, but dry scales and eggs on land decide.
+[exercise]
+Q: What is a bat?
+a) a bird
+b) an insect
+c) a mammal
+A: c
+Why: It has hair and feeds its young on milk.
+
+Q: Which class lives in the water as young and later mostly on land?
+a) amphibians
+b) reptiles
+c) fish
+A: a
+Why: The tadpole has gills, and the frog has lungs.
+
+Q: Which animal is warm-blooded?
+a) a crocodile
+b) a hen
+c) a chambo
+A: b
+Why: Birds and mammals are warm-blooded.
+
+Q: How many classes of vertebrates are there?
+A: 5
+Why: Fish, amphibians, reptiles, birds, mammals.
+[/exercise]
+# 4. Animals without a backbone
+More than nine out of ten kinds of animals have **no** backbone! The biggest group are the **arthropods**: jointed legs, and a hard coat outside. When they grow, they burst the old coat and slip out.
+| Group | Legs | Parts of the body | Examples |
+| **Insects** | **6** | 3 (head, chest, belly) | bee, mosquito, ant, grasshopper |
+| **Arachnids** | **8** | 2 | spider, tick, scorpion |
+| **Crustaceans** | 10 or more | 2 | crab, shrimp |
+| **Myriapods** | very many | many equal ones | millipede (*bongololo*), centipede |
+
+Others:
+| Group | How you know it | Examples |
+| **Annelids** | rings | earthworm, leech |
+| **Molluscs** | soft body, often with a shell | snail |
+| **Flatworms, roundworms** | flat or thread-like, many live in the gut | tapeworm, hookworm |
+[picture: class-arthropods | Count the legs: 6, 8, 10, or very many. | Four drawings with the number of legs: an insect with 6, a spider with 8, a crab with 10, a millipede with many]
+> Example: Under a stone there are 3 ants and 2 spiders. How many legs are these?
+1. Ants: 3 × 6 = 18
+2. Spiders: 2 × 8 = 16
+3. 18 + 16 = **34 legs**
+
+> Imagine: a knight in iron clothes. The iron protects him well, but he cannot get fat in it. When it gets too tight, he has to take it off and make a new one, and as long as the new one is soft, he hides. So does the grasshopper. The empty "ghost" on the grass stem is its old coat.
+
+> Stop and think: a tick sits on a cow. It has 8 legs. Is it an insect?
+Answer: No, an arachnid, a relative of the spiders. Insects have 6 legs.
+[exercise]
+Q: How many legs does an insect have?
+A: 6
+Why: Three pairs, all at the chest.
+
+Q: Which one is an arachnid?
+a) a scorpion
+b) a bee
+c) a crab
+A: a
+Why: 8 legs, two parts to its body.
+
+Q: Which one is an invertebrate?
+a) a frog
+b) a mouse
+c) an earthworm
+A: c
+Why: It has rings, but no bones at all.
+
+Q: How many legs do 4 spiders and 2 beetles have together?
+A: 44
+Why: 4 × 8 = 32 and 2 × 6 = 12.
+[/exercise]
+# 5. The plants
+| Group | How you know it | Examples |
+| **Mosses** | tiny, no real roots, love it wet | the green cushion on a wet wall |
+| **Ferns** | roots, large divided leaves, brown dots with spores below | ferns on Mulanje |
+| **Conifers** | needles, seeds in cones | pine on the Viphya |
+| **Flowering plants** | flowers, seeds in a **fruit** | maize, bean, mango |
+
+The flowering plants have two big families:
+| | **Monocots** | **Dicots** |
+| Seed leaves | **one** | **two** |
+| Leaf veins | side by side (parallel) | like a net |
+| Roots | many equal thin ones (fibrous) | one thick main root (tap root) |
+| Flower parts | in threes | in fours or fives |
+| Examples | maize, rice, grass, banana | bean, groundnut, mango, cotton |
+[picture: class-monodicot | Maize on the left, bean on the right: seed, leaf, root. | Left maize: seed with one leaf, long leaf with parallel veins, bunch of thin roots; right bean: seed with two halves, leaf with a net of veins, one thick root]
+> Real life: Soak a groundnut and a grain of maize overnight, and try to split them with your fingers. The groundnut falls into **two** halves: dicot. The maize does not: monocot. For this reason some weed killers kill only the broad dicot weeds and leave the maize alive. Whoever does not know the difference sprays his beans dead!
+
+> Stop and think: you find a plant with long narrow leaves and veins that run side by side. What kind of root do you expect?
+Answer: Many thin ones, a fibrous root, because it is a monocot. One sign tells you the others. This is the use of classification!
+[exercise]
+Q: Maize has one seed leaf and parallel veins. It is …
+a) a dicot
+b) a monocot
+c) a fern
+A: b
+Why: Mono means one.
+
+Q: Which plant has a tap root?
+a) bean
+b) grass
+c) rice
+A: a
+Why: It is a dicot.
+
+Q: Where are the seeds of a pine tree?
+a) in a fruit
+b) under the leaves as dots
+c) in cones
+A: c
+Why: Conifer means "one that carries cones".
+
+Q: How does a fern spread?
+a) by spores
+b) by cones
+c) by fruits
+A: a
+Why: They are in the brown dots on the lower side of the leaf.
+[/exercise]
+# 6. Two names, and a key
+## The name that all the world understands
+*Chimanga*, maize, corn: three names for one plant. So each species has **one** scientific name with **two** words, as Carl Linnaeus from Sweden thought out:
+- first word: the **genus**, **big** first letter: *Zea*
+- second word: the **species**, **small** letter: *mays*
+- written by hand: **underline** both, each alone. Printed: *slanting*.
+
+| Name | Who |
+| *Homo sapiens* | human being |
+| *Zea mays* | maize |
+| *Oreochromis karongae* | a chambo |
+| *Anopheles gambiae* | a malaria mosquito |
+
+> Think of: first name and family name, only the other way round: *Banda Maria*. All Bandas are one family (genus), but only one of them is Maria (species).
+
+## The key
+A **key** is a chain of questions with two answers. Each answer leads to the next question, or to the name.
+1. Does it have a backbone? **Yes:** go to 2. **No:** go to 4.
+2. Does it have feathers? **Yes: hen.** **No:** go to 3.
+3. Does it have hair? **Yes: goat.** **No: frog.**
+4. Does it have 6 legs? **Yes: bee.** **No: spider.**
+[picture: class-key | Two answers each time. At the end there is a name. | A tree of questions: backbone yes or no; feathers; hair; six legs; ending at hen, goat, frog, bee and spider]
+> Imagine: the game "Who am I?". Somebody thinks of a person, and you may only ask questions with yes or no. Would you begin with, "Is it my cousin Aaron?" No! You begin with, "Is it a woman?" and so cut the heap in half each time. A good key does the same.
+
+> Careful: Ask in the key only about what one can **see** and what is always so. "Is it big?" is bad: how big is big? "Is it nice?" is worse.
+
+> Stop and think: is *homo Sapiens* written correctly?
+Answer: No. The first word has a big letter and the second a small one: *Homo sapiens*.
+[exercise]
+Q: Which name is written correctly?
+a) *Zea mays*
+b) *zea Mays*
+c) *Zea Mays*
+A: a
+Why: Genus with a big letter, species with a small one.
+
+Q: What is the first word of a scientific name?
+a) the species
+b) the kingdom
+c) the genus
+A: c
+Why: In *Homo sapiens* it is *Homo*.
+
+Q: What is a key for?
+a) opening a laboratory
+b) finding out the name of an organism
+c) counting organisms
+A: b
+Why: By questions with two answers.
+
+Q: Which question is best for a key?
+a) Is it pretty?
+b) Is it rather big?
+c) Does it have wings?
+A: c
+Why: It is clear, and one can see it.
+[/exercise]
+# Practical: Be a sorter, and make your own key
+## What you want to find out
+To which groups the living things around your school belong, and how to make a key with which others find their names.
+
+## Keep safe
+- Do not touch scorpions, snakes, hairy caterpillars and plants with milky juice.
+- Let all animals go again. Wash your hands.
+
+## What you need
+Jar with holes in its lid, hand lens, notebook, pencil, ruler, a few leaves and flowers, this table.
+
+**No laboratory?** You only need the yard. Without a lens use a bottle full of water.
+
+## What you do
+1. Collect or look at **six** living things: for example ant, spider, snail, grass leaf, bean leaf, hen.
+2. For each one write down what you **see**: legs, wings, body parts, skin, veins.
+3. Write the kingdom and the smaller group.
+4. Now make a key. Think of a question that cuts the six into two heaps of three.
+5. For each heap one more question, until each stands alone.
+6. Give the key to somebody who has not seen your things. Do they find the right names?
+## What you write down
+| Name | What I see | Legs | Group |
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+| 4 | | | |
+| 5 | | | |
+| 6 | | | |
+
+## What it tells you
+For six things you need five questions. If your friend goes wrong somewhere, the question there was not clear. A key is good only when a **stranger** can use it.
+
+## What can go wrong
+- Legs counted wrong: feelers are not legs! They sit on the head.
+- A question does not divide anything, because the answer is the same for all.
+- Somebody puts a question with three answers. Always only two.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| bat = bird | **mammal** | hair and milk |
+| mushroom = plant | **fungus** | no chlorophyll |
+| spider = insect | **arachnid** | 8 legs |
+| sort by colour | sort by how the body is **built** | colour differs within one kind |
+| *Homo Sapiens* | *Homo sapiens* | second word small |
+| a frog is a reptile | an **amphibian** | wet skin, eggs in water |
+# Where you will meet it
+- **On the farm:** monocot or dicot decides which weed killer you may use.
+- **At the clinic:** is it a bacterium, a virus or a fungus? Only then does the nurse know the right medicine.
+- **With danger:** snakes with a name. "Brown and long" does not help the doctor.
+- **In the examination:** there is nearly always a key, or a picture with legs to count.
+# In short
+- Kingdom, phylum, class, order, family, genus, species.
+- Five kingdoms: Monera, Protoctista, Fungi, plants, animals.
+- Vertebrates: fish, amphibians, reptiles, birds, mammals.
+- Arthropods: insects 6 legs, arachnids 8, crustaceans 10 or more, myriapods many.
+- Monocot: one seed leaf, parallel veins. Dicot: two, net.
+- Name: *Genus species*.
+
+Now play "Who am I?" with an animal, and only with yes-or-no questions. How many do you need?
+[end exercise]
+Q: Which group is the biggest?
+a) genus
+b) kingdom
+c) class
+A: b
+Why: At the top of the seven steps.
+
+Q: To which kingdom does yeast belong?
+a) fungi
+b) plants
+c) Monera
+A: a
+Why: Yeast is a fungus of one cell.
+
+Q: Which animal is a reptile?
+a) a toad
+b) a dolphin
+c) a gecko
+A: c
+Why: Dry scales, and eggs on land.
+
+Q: A whale is a mammal. Which sign shows it?
+a) It swims
+b) It gives milk to its young
+c) It is big
+A: b
+Why: Milk is only given by mammals.
+
+Q: What is a tick?
+a) an arachnid
+b) an insect
+c) a crustacean
+A: a
+Why: It has 8 legs.
+
+Q: How many legs do 5 bees have?
+A: 30
+Why: 5 × 6 = 30.
+
+Q: Which plant is a dicot?
+a) banana
+b) sugar cane
+c) groundnut
+A: c
+Why: Its seed falls into two halves.
+
+Q: What kind of veins do the leaves of monocots have?
+a) like a net
+b) side by side
+c) none
+A: b
+Why: Look at a maize leaf.
+
+Q: The frog has a wet skin. What is this good for?
+a) It can also breathe through it
+b) It looks pretty
+c) It keeps the frog warm
+A: a
+Why: Oxygen goes through a thin wet skin.
+
+Q: Which question divides hen, goat, bee and spider into two heaps of two?
+a) Does it have feathers?
+b) Is it alive?
+c) Does it have a backbone?
+A: c
+Why: Hen and goat yes, bee and spider no.
+
+Q: Complete: An animal with a backbone is called a ___.
+A: vertebrate
+Why: Without one: invertebrate.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Count legs, look at the skin, look at the veins.
+
+Q: What is a species?
+a) all animals of one colour
+b) one kind, whose members can have fertile young together
+c) a group of families
+A: b
+Why: Fertile means that the young can have young too.
+
+Q: Which order is right from large to small?
+a) kingdom, class, family, species
+b) family, kingdom, species, class
+c) species, family, class, kingdom
+A: a
+Why: Like world, country, village, person.
+
+Q: A living thing has one cell **with** a nucleus. Which kingdom?
+a) Monera
+b) Fungi
+c) Protoctista
+A: c
+Why: Monera have no real nucleus.
+
+Q: Which of these has no cells at all?
+a) an amoeba
+b) a virus
+c) a bacterium
+A: b
+Why: So it belongs to none of the five kingdoms.
+
+Q: Which class has feathers?
+a) birds
+b) mammals
+c) reptiles
+A: a
+Why: No other class has them.
+
+Q: Which animals breathe with gills all their life?
+a) whales
+b) frogs
+c) fish
+A: c
+Why: Whales must come up for air.
+
+Q: Why does a gecko sit in the sun in the morning?
+a) It is cold-blooded and must warm up
+b) It eats light
+c) It is asleep
+A: a
+Why: Its body has the temperature of its surroundings.
+
+Q: An animal has 3 body parts, 6 legs and 2 wings. What is it?
+a) an arachnid
+b) an insect
+c) a bird
+A: b
+Why: Six legs decide.
+
+Q: 7 spiders sit in a jar. How many legs are there?
+A: 56
+Why: 7 × 8 = 56.
+
+Q: There are 50 legs in a jar: 3 spiders, and the rest are insects. How many insects are there?
+a) 4
+b) 5
+c) unknown, since 26 legs do not divide by 6 exactly
+A: c
+Why: 50 − 24 = 26, and 26 ÷ 6 is not a whole number. Somebody counted wrong!
+
+Q: Which plant has neither flowers nor seeds?
+a) mango
+b) pine
+c) moss
+A: c
+Why: It spreads by spores.
+
+Q: Cotton has two seed leaves. What do you expect of its leaf veins?
+a) like a net
+b) parallel
+c) no veins
+A: a
+Why: It is a dicot.
+
+Q: Which is right for the malaria mosquito?
+a) *anopheles Gambiae*
+b) *Anopheles gambiae*
+c) *ANOPHELES GAMBIAE*
+A: b
+Why: First letter of the genus big, the species small.
+
+Q: Complete: Animals with jointed legs and a hard coat outside are called ___.
+A: arthropods / arthropod
+Why: Insects, arachnids, crustaceans and myriapods.
+[/quiz]
+[assignment]
+Instructions: Write neatly. Scientific names must be underlined. Total: 36 marks.
+
+Q: Name the five kingdoms. For each give one example and one sign. [10]
+A: Monera, Protoctista, Fungi, plants, animals, each with a fitting example (1) and a right sign (1).
+
+Q: Copy the table of the five classes of vertebrates with skin, breathing and young. Then give a Malawian example for each which is **not** in the notes. [10]
+A: For each class: right skin, breathing and young (1), own right example (1). For example: mlamba (catfish), bullfrog, chameleon, guinea fowl, hare.
+
+Q: A monitor lizard, a dragonfly, a tilapia, an owl, a scorpion and a hare are in the book. Write a key with five questions that leads to all six. [6]
+A: Five questions with two answers each (3). All lead to the next question or a name (1). All six names can be reached (2). For example: backbone? feathers? hair? scales wet? 6 legs?
+
+Q: Look for two plants **near your home**: one monocot and one dicot. Draw a leaf of each with its veins, and write two differences. [6]
+Paper: blank
+A: Monocot with parallel veins (2), dicot with a net of veins (2). Two differences: veins, shape, root, seed leaves (2).
+
+Q: Your grandmother says: "A bat is a bird, it flies!" Explain to her politely, with two reasons, why it is not. [4]
+A: It has hair and no feathers (1). It is born alive and drinks milk (1). Flying alone does not decide, insects fly too (1). Polite and clear (1).
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Total: 24 marks.
+
+Q: You get five specimens: A grasshopper, B spider, C millipede, D crab, E snail. Copy the table and fill it in.
+
+| | Legs | Wings? | Group |
+| A | | | |
+| B | | | |
+| C | | | |
+| D | | | |
+| E | | | |
+ [10]
+A: A: 6, yes, insects. B: 8, no, arachnids. C: very many, no, myriapods. D: 10, no, crustaceans. E: none, no, molluscs. (For each: what is seen 1, group 1.)
+
+Q: Which four of them belong to the arthropods? Name two things that all four have in common. [3]
+A: A, B, C and D (1). Jointed legs (1) and a hard coat outside (1).
+
+Q: Make a key for A to D that uses only what can be seen. [4]
+A: Three questions (2), for example: more than 10 legs? wings? 8 legs? All four names are reached (2).
+
+Q: Specimen F is a maize leaf, G a leaf of a hibiscus. Write two differences that can be seen, and say which one is the monocot. [3]
+A: F has parallel veins, G a net (1). F is long and narrow, G broad (1). F is the monocot (1).
+
+Q: Draw specimen A or an insect that you know from the side. Label the head, chest, belly and one jointed leg. [4]
+Paper: blank
+A: Three body parts (1). Three pairs of legs, at the chest (1). Right labels (2; 1 for two).
+[/practical questions]
