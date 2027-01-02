@@ -1,0 +1,531 @@
+Title: Light: how we see, shadows and mirrors
+Topic: Light
+Summary: You cannot see light itself, and yet without it you see nothing. We find out how light travels, build a camera from a box, understand why the moon hides the sun, and learn the simple law of the mirror.
+Objectives:
+- Tell apart things that make light and things that only send it back
+- Show that light travels in straight lines
+- Explain shadows and the eclipses of the sun and the moon
+- Explain how a pinhole camera works
+- State and use the law of reflection
+- Describe the picture in a flat mirror
+===
+# Why this matters to you
+It is a dark night without a moon. Somebody in dark clothes walks at the side of the road. The driver sees this person only when it is too late. With a **white** cloth, or a strip that shines, the driver would have seen them ten times farther away. This small piece of physics saves lives on our roads each week.
+
+And there is more. The dentist sees behind your teeth with a small **mirror**. The driver sees with a mirror who comes from behind. The camera in your phone, the glasses of your teacher, the fibre that brings the internet: all of this is light that somebody has understood.
+
+Light is also the **fastest** thing in the world. In one second it goes more than seven times around the Earth!
+[picture: light-life | White can be seen from far away. Black can not. | A minibus at night with its lamps on; in the light a person with a white shirt is seen clearly and a person in black is hardly seen]
+# Before we start
+## What is this topic about?
+> Imagine: a room without any window, at night, the door closed, the lamp off. Open your eyes wide. What do you see? Nothing. Your eyes are well, and the table is still there. What is missing? Light! Now somebody lights a match, and at once the table is there again. So you do not see with your eyes alone. You need a **messenger** who comes from the table into your eye.
+
+This messenger is light. We ask: where does it come from? How does it travel? And what happens when something stands in its way?
+
+## What you need from before
+- Measuring angles with a protractor. A right angle has 90 degrees.
+- Using a ruler to draw straight lines.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| luminous | makes its own light: sun, fire |
+| ray | one line of light, drawn with an arrow |
+| beam | many rays together |
+| transparent | light goes through and you see clearly: glass |
+| translucent | light goes through, but you see nothing clearly: thin paper |
+| opaque | no light goes through: wood |
+| shadow | a dark place that light cannot reach |
+| reflection | light is thrown back |
+| normal | a helping line at a right angle to the mirror |
+| image | the picture that you see |
+# 1. Where light comes from, and how we see
+Some things **make** light: the sun, the stars, a fire, a lamp that is on, a firefly. We call them **luminous**.
+
+Most things make none: the table, the tree, your friend, the **moon**! They are **non-luminous**. We see them only because light from somewhere else falls on them and is thrown **into our eye**.
+[picture: light-seeing | From the lamp to the book, from the book into the eye. | Rays go from a lamp to a book, and from the book into an eye, with arrows showing the way]
+> Careful: Nothing comes **out** of your eye! The light comes **in**. So the arrows always point *to* the eye. In an examination a wrong arrow costs a mark.
+
+> Think of: a ball game with three players. The lamp throws the ball to the book. The book throws it on to your eye. If one of the three is missing, there is no game: no lamp, no book, or the eye is shut, and you see nothing.
+
+And the moon? It is only a huge dark stone. But the sun shines on it, and the moon throws the light on to us. Moonlight is sunlight that has gone a long way round.
+
+## Three kinds of stuff
+| Kind | Light … | For example |
+| **transparent** | goes through, you see clearly | clean glass, water, air |
+| **translucent** | goes through, all is a blur | thin paper, milky plastic |
+| **opaque** | does not go through | wood, stone, you |
+
+> Stop and think: at night there is no lamp on, and yet you can see your friend outside. Where may the light come from?
+Answer: From the moon, which throws on sunlight, or from the stars, or from a lamp in the village. Some light is there, or you would see nothing.
+[exercise]
+Q: Which one is luminous?
+a) the moon
+b) a burning candle
+c) a mirror
+A: b
+Why: It makes its own light. The other two only throw light back.
+
+Q: How do you see a tree by day?
+a) Light goes from your eye to the tree
+b) The tree makes light
+c) Sunlight falls on the tree and is thrown into your eye
+A: c
+Why: Sun, tree, eye: three players.
+
+Q: Thin paper lets light through, but you cannot read through it. It is …
+a) translucent
+b) transparent
+c) opaque
+A: a
+Why: Light comes through, but no clear picture.
+
+Q: Which one is opaque?
+a) clean water
+b) a wooden door
+c) a window
+A: b
+Why: No light goes through it.
+[/exercise]
+# 2. Light goes straight on
+Light cannot go round a corner. How do we know?
+
+> Imagine: a hole in the iron roof. The sun shines in, and dust dances in the air. You see a white line from the hole to the floor. Is it bent? Is it a wave? No, it is as straight as if somebody had drawn it with a ruler.
+
+## Test it with three cards
+Make a small hole into the middle of three cards. Put them up one behind the other, with a candle behind the last one. Look through the first. You see the flame **only** if all three holes are in **one straight line**. Move one card by a finger, and the flame has gone.
+[picture: light-cards | Only when the holes are in line does the light come through. | Above: candle, three cards with holes in one line and an eye that sees the flame; below: the middle card is moved and the light is stopped]
+> Key idea: Light travels in **straight lines**. So we draw it as a line with an arrow: a **ray**.
+
+## And how fast?
+In one second light goes **300 000 km**. Sound needs three seconds for only 1 km. So you see the lightning **at once**, and hear the thunder later.
+
+> Example: You see the lightning, and count 6 seconds until the thunder. How far away is the storm?
+1. Sound goes about 1 km in 3 seconds.
+2. 6 ÷ 3 = **2 km**
+
+> Real life: If you count less than 10, the storm is nearer than about 3 km. Go into a house or a car now, away from tall trees and off the football field. Each year lightning kills people in Malawi who stood under a tree.
+
+> Stop and think: why can you hear somebody behind the corner of a house, but not see them?
+Answer: Sound bends round the corner. Light goes straight on and hits the wall.
+[exercise]
+Q: How does light travel?
+a) in straight lines
+b) in circles
+c) round corners
+A: a
+Why: The test with the three cards shows it.
+
+Q: You see lightning and hear the thunder 9 seconds later. How many km away is it?
+A: 3 km
+Why: 9 ÷ 3 = 3, because sound needs about 3 seconds for 1 km.
+
+Q: Why do we see the lightning before we hear the thunder?
+a) The thunder happens later
+b) Our eyes are better than our ears
+c) Light is much faster than sound
+A: c
+Why: Both start at the same moment, but sound needs time.
+
+Q: What is a ray?
+a) a line with an arrow that shows the way of the light
+b) a kind of lamp
+c) a dark place
+A: a
+Why: We draw it with a ruler, because light goes straight.
+[/exercise]
+# 3. Shadows, and when the sun goes out
+Something opaque stands in the way of the light. Behind it there is a place that no ray can reach. This is the **shadow**.
+
+- Hand **near the lamp**: a **big** shadow. Hand near the wall: a small one.
+- **Small** lamp: a sharp, dark shadow.
+- **Large** lamp: a dark middle and a grey edge.
+
+The dark middle is called **umbra**: no light comes here. The grey edge is the **penumbra**: here only a part of the lamp can be seen.
+
+> Think of: your own shadow. In the morning it is a long thin giant to the west. At noon it hides under your feet. In the evening it is a giant again, now to the east. Our grandparents read the time from it. It was the first clock in the world.
+
+## Eclipse of the sun
+Sometimes the **moon** comes exactly **between** the sun and the Earth. Then the shadow of the moon falls on us. In the middle of the day it becomes dark, the hens go to sleep, and stars come out!
+= sun → **moon** → Earth
+
+## Eclipse of the moon
+At other times the **Earth** stands between the sun and the moon. Then our shadow falls on the moon, and it turns dark red. It happens only at full moon.
+= sun → **Earth** → moon
+[picture: light-eclipse | Who stands in the middle? This one throws the shadow. | Above: sun, moon, Earth in line, the shadow of the moon falls on the Earth; below: sun, Earth, moon in line, the moon is in the shadow of the Earth]
+> Careful: **Never** look at the sun, not even during an eclipse, not with sunglasses and not through smoky glass! It burns the back of the eye, without pain, and for ever. Look at its picture on paper instead: see the next section.
+
+> Stop and think: some people say that an eclipse is a bad sign. What can you tell them?
+Answer: It is only a shadow, like the shadow of your hand. Scientists can work out to the second when the next one comes, many years before.
+[exercise]
+Q: What do you need for a shadow?
+a) light and something opaque
+b) only darkness
+c) a mirror
+A: a
+Why: The opaque thing stops the rays.
+
+Q: In an eclipse of the sun, what is in the middle?
+a) the sun
+b) the Earth
+c) the moon
+A: c
+Why: The moon stands between the sun and us.
+
+Q: What is the dark middle of a shadow called?
+a) penumbra
+b) umbra
+c) normal
+A: b
+Why: The penumbra is the grey edge.
+
+Q: How do you make the shadow of your hand bigger?
+a) Hold it nearer to the lamp
+b) Hold it nearer to the wall
+c) Use a weaker lamp
+A: a
+Why: Then it stops more of the rays.
+[/exercise]
+# 4. A camera from a box
+You can build a camera without a lens, without electricity and without money. It is called a **pinhole camera**.
+
+One side of a box has a tiny hole. The side opposite is of thin paper. Point the hole at a bright window, pull a cloth over your head, and look at the paper: there is the window, in colour, and it is **upside down**!
+
+Why? Light goes straight on. The ray from the **top** of the tree goes through the hole and arrives at the **bottom**. The ray from the bottom arrives at the top. In the hole they **cross**.
+[picture: light-pinhole | In the hole the rays cross. So the tree stands on its head. | A tree outside, rays from its top and its foot cross in the hole of a box and make a small tree upside down on the paper]
+| If you … | the picture becomes … |
+| go nearer to the tree | bigger |
+| make the box longer | bigger, but weaker |
+| make the hole bigger | brighter, but **blurred** |
+
+> Imagine: each small piece of the tree sends one thin ray through a tiny hole, and makes one sharp dot. With a big hole it sends a whole bundle, and makes a fat spot. Many fat spots lie over each other, and the picture is blurred.
+
+How big is the picture? There is a simple rule:
+= frac{height of the picture}{height of the thing} = frac{length of the box}{distance to the thing}
+
+> Example: A tree of 6 m stands 12 m away. The box is 20 cm long. How high is the picture?
+1. All in cm: tree 600 cm, distance 1200 cm.
+2. 600 × 20 ÷ 1200 = **10 cm**
+
+> Stop and think: how can you use the box to watch an eclipse of the sun safely?
+Answer: Turn your **back** to the sun and let its light come through the hole onto the paper. You look only at the paper and see a small sun with a piece bitten out.
+[exercise]
+Q: How does the picture in a pinhole camera look?
+a) upright
+b) black and white
+c) upside down
+A: c
+Why: The rays cross in the hole.
+
+Q: What happens if the hole is made bigger?
+a) The picture becomes sharper
+b) The picture becomes brighter but blurred
+c) The picture disappears
+A: b
+Why: Each point now makes a spot in place of a dot.
+
+Q: A house of 4 m stands 10 m away. The box is 25 cm long. How high is the picture, in cm?
+A: 10 cm
+Why: 400 × 25 ÷ 1000 = 10.
+[/exercise]
+# 5. The law of the mirror
+Throw a ball straight at a wall: it comes straight back. Throw it at a slant: it goes on at the same slant to the other side. Light does just this at a mirror.
+
+To measure it, we draw a helping line at a right angle to the mirror, where the ray hits. It is called the **normal**.
+- The angle between the ray that **comes** and the normal: angle of **incidence**, *i*.
+- The angle between the ray that **goes** and the normal: angle of **reflection**, *r*.
+[picture: light-law | Coming in at 40 degrees, going out at 40 degrees. | A mirror with the normal drawn at a right angle; a ray comes in at 40 degrees on one side and goes out at 40 degrees on the other]
+> Key idea: **i = r.** The ray goes out at the same angle at which it came in.
+
+> Careful: Measure from the **normal**, and not from the mirror! If the ray makes 30 degrees with the *mirror*, then i = 90 − 30 = **60 degrees**.
+
+## The picture in a flat mirror
+Stand in front of a mirror. Where is your picture? Not *on* the glass. It seems to stand **behind** it!
+[picture: light-mirror | As far behind as you are in front, and the hands are changed. | A person in front of a mirror raises the right hand; the picture behind the mirror at the same distance raises the hand on the same side]
+1. It is as **big** as you.
+2. It is as far **behind** the mirror as you are in front.
+3. It is **upright**.
+4. Left and right are **changed**. Raise your right hand: it raises the left.
+5. It is **virtual**: you cannot catch it on paper.
+
+> Example: Maria stands 1.5 m in front of a mirror. How far is she from her picture?
+1. To the mirror 1.5 m, and behind it again 1.5 m.
+2. 1.5 + 1.5 = **3 m**
+
+On the ambulance the word is written the wrong way round. Now you know why: the driver in front reads it rightly in the mirror.
+
+## And a white wall?
+It throws back light too, but you cannot see yourself. The wall is **rough**. Each ray hits another small slope and flies to another side. This is **diffuse** reflection. And it is good so: otherwise you could see the board only from one place in the class.
+
+> Stop and think: you walk towards a mirror with 1 m each second. How fast do you come nearer to your picture?
+Answer: 2 m each second. You walk 1 m, and your picture also walks 1 m towards you.
+[exercise]
+Q: A ray hits a mirror at 35 degrees to the normal. At how many degrees does it leave?
+A: 35
+Why: i = r.
+
+Q: A ray makes an angle of 25 degrees with the **mirror**. How big is the angle of incidence, in degrees?
+A: 65
+Why: 90 − 25 = 65, measured from the normal.
+
+Q: You stand 2 m in front of a mirror. How many metres is it from you to your picture?
+A: 4 m
+Why: 2 m to the mirror and 2 m behind it.
+
+Q: What is changed in the picture of a flat mirror?
+a) above and below
+b) left and right
+c) big and small
+A: b
+Why: Your right hand becomes the left one.
+
+Q: Why can you not see yourself in a white wall?
+a) It takes in all light
+b) It is too thick
+c) It is rough and throws the rays to all sides
+A: c
+Why: This is called diffuse reflection.
+[/exercise]
+# Practical: Check the law of the mirror with four pins
+## What you want to find out
+Whether the angle of reflection is always as big as the angle of incidence.
+
+## Keep safe
+- The edges of a mirror cut. Cover them with tape.
+- Never throw sunlight with a mirror into anybody's eyes.
+- Put the pins into a cork when you are ready.
+
+## What you need
+A flat mirror with a holder, white paper, a soft board, four pins, a ruler, a protractor, a sharp pencil.
+
+**No laboratory?** A small pocket mirror leaned against a tin, cardboard as a soft board, four thorns or needles. Instead of pins you can also use a torch and a comb: the teeth of the comb make thin rays.
+
+## What you do
+1. Draw a line across the paper: the mirror. In the middle draw the **normal** at 90 degrees.
+2. With the protractor draw a line at **30 degrees to the normal**. This is the ray that comes in.
+3. Put the mirror with its **back** exactly on the line. (The silver is at the back.)
+4. Put two pins, P1 and P2, upright on the 30-degree line, 5 cm apart.
+5. Look from the other side into the mirror. Move your head until P1 and P2 in the mirror stand exactly **behind each other**.
+6. Put P3 and P4 so that they hide them both. Now all four seem to be in one line.
+7. Take the mirror away. Join P3 and P4 with a line to the mirror. Measure the angle r.
+8. Do the same with 20, 40, 50 and 60 degrees.
+[picture: light-practical | Four pins, and they all seem to stand in one line. | A plan from above: a mirror, the normal, the pins P1 and P2 on the left side, P3 and P4 on the right side, and an eye that looks along them]
+## What you write down
+| i (degrees) | 20 | 30 | 40 | 50 | 60 |
+| r (degrees) | | | | | |
+
+## What it tells you
+In each column the two numbers are equal, or nearly so. One or two degrees of difference come from thick pins and lines. So: **i = r**.
+
+## What can go wrong
+- The pins lean. *Better:* upright, and look at their **feet**.
+- The pins stand too close together. *Better:* 5 cm or more, then the line is more exact.
+- You measured from the mirror. *Better:* always from the normal.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| arrows from the eye to the tree | from the tree **to the eye** | the light comes in |
+| the moon is luminous | it only **throws back** sunlight | it is a dark stone |
+| angle measured from the mirror | from the **normal** | 90 − that angle |
+| the picture is on the glass | as far **behind** it as you are in front | so you see it there |
+| a bigger hole makes a better picture | brighter, but **blurred** | spots in place of dots |
+| sunglasses protect you in an eclipse | **never** look at the sun | it burns the eye without pain |
+# Where you will meet it
+- **On the road:** white clothes and reflectors at night. Look at both mirrors before you turn.
+- **At the hospital:** dentists and surgeons use mirrors to see where the eye cannot reach.
+- **In the house:** a white wall makes the room brighter, and you need less electricity. A bottle of water in the roof brings the sun in.
+- **In the field:** plants with too much shadow stay small. So think of where the trees stand.
+# In short
+- Luminous things make light, the others throw it into our eye.
+- Light travels in straight lines, 300 000 km in a second.
+- Shadow: umbra and penumbra. Sun eclipse: moon in the middle. Moon eclipse: Earth in the middle.
+- Pinhole camera: upside down, because the rays cross.
+- Mirror: i = r, measured from the normal.
+- The picture: same size, as far behind, left and right changed, virtual.
+
+Now build the camera from a shoe box with a child at home. Who sees first that the world stands on its head?
+[end exercise]
+Q: Which one is **not** luminous?
+a) a firefly
+b) the moon
+c) the sun
+A: b
+Why: It throws on the light of the sun.
+
+Q: Which arrow is right for "I see the cup"?
+a) lamp → cup → eye
+b) eye → cup → lamp
+c) cup → lamp → eye
+A: a
+Why: The light ends in the eye.
+
+Q: What does the test with the three cards show?
+a) Light is white
+b) Light is slow
+c) Light travels in straight lines
+A: c
+Why: The flame is seen only when the holes are in line.
+
+Q: You count 12 seconds between lightning and thunder. How many km away is the storm?
+A: 4 km
+Why: 12 ÷ 3 = 4.
+
+Q: When is your shadow shortest?
+a) in the morning
+b) at noon
+c) in the evening
+A: b
+Why: The sun stands high above you.
+
+Q: What is in the middle in an eclipse of the moon?
+a) the Earth
+b) the sun
+c) the moon
+A: a
+Why: The shadow of the Earth falls on the moon.
+
+Q: A boy of 1.6 m stands 4 m in front of a pinhole camera of 20 cm length. How high is his picture, in cm?
+A: 8 cm
+Why: 160 × 20 ÷ 400 = 8.
+
+Q: A ray makes 50 degrees with the mirror. What is the angle of reflection, in degrees?
+A: 40
+Why: i = 90 − 50 = 40, and r = i.
+
+Q: A chair stands 3 m from a mirror. How far behind the mirror is its picture, in m?
+A: 3 m
+Why: Just as far behind as in front.
+
+Q: What kind of picture does a flat mirror make?
+a) real and upside down
+b) virtual and upright
+c) smaller and upright
+A: b
+Why: And as big as the thing itself.
+
+Q: Complete: A stuff that lets no light through is called ___.
+A: opaque
+Why: For example wood and stone.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Make a small drawing on paper if it helps you.
+
+Q: Why can you see a white shirt better at night than a black one?
+a) White makes light
+b) White throws back more light
+c) Black is smaller
+A: b
+Why: More light from the lamp comes back into the eye.
+
+Q: Milky plastic lets light in, but you cannot see clearly through it. It is …
+a) opaque
+b) transparent
+c) translucent
+A: c
+Why: Light yes, clear picture no.
+
+Q: What must be true for the three cards, so that you see the flame?
+a) The holes are in a straight line
+b) The cards are white
+c) The cards touch each other
+A: a
+Why: Light does not go round corners.
+
+Q: What makes a shadow with a grey edge?
+a) a very small lamp
+b) a large lamp
+c) no lamp
+A: b
+Why: At the edge only a part of the large lamp can be seen.
+
+Q: It gets dark in the middle of the day, for a few minutes. What is in line?
+a) sun, moon, Earth
+b) sun, Earth, moon
+c) moon, sun, Earth
+A: a
+Why: The shadow of the moon falls on us.
+
+Q: The pinhole camera is moved nearer to a tree. The picture becomes …
+a) smaller
+b) bigger
+c) upright
+A: b
+Why: The rays from top and foot cross at a wider angle.
+
+Q: A pole of 5 m stands 20 m from a pinhole camera that is 30 cm long. How high is the picture, in cm?
+A: 7.5 cm
+Why: 500 × 30 ÷ 2000 = 7.5.
+
+Q: The angle between the coming ray and the leaving ray is 80 degrees. How big is the angle of incidence, in degrees?
+A: 40
+Why: Both are equal, so each is half of 80.
+
+Q: A ray hits the mirror along the normal. Where does it go?
+a) along the mirror
+b) through the mirror
+c) straight back
+A: c
+Why: i = 0, so r = 0.
+
+Q: You stand 2.5 m in front of a mirror and step back 1 m. How many metres are now between you and your picture?
+A: 7 m
+Why: 3.5 m to the mirror and 3.5 m behind it.
+
+Q: Which word looks right in a mirror if it is written the wrong way round on a car?
+a) none
+b) the word on the front of an ambulance
+c) the number plate
+A: b
+Why: Drivers in front read it in their mirror.
+
+Q: Complete: The helping line at a right angle to the mirror is called the ___.
+A: normal
+Why: Both angles are measured from it.
+[/quiz]
+[assignment]
+Instructions: Draw with a pencil and a ruler, and put an arrow on every ray. Total: 30 marks.
+
+Q: Explain with a drawing how you can read a book in the light of a lamp. Show the rays with arrows. [4]
+Paper: blank
+A: Lamp, book and eye are drawn (1). A straight ray from the lamp to the book (1), and from the book to the eye (1). Arrows point the right way, into the eye (1).
+
+Q: Name six things that you see in the evening **at home or outside**. Put them into two lists: luminous and non-luminous. [6]
+A: One mark for each thing in the right list. Luminous for example: fire, lamp, star, firefly, phone screen. Non-luminous: moon, wall, pot, person, mirror.
+
+Q: Draw the eclipse of the sun. Mark sun, moon, Earth, and the umbra. Say where people see the sun go dark completely. [5]
+Paper: blank
+A: The order sun, moon, Earth (1), in one line (1). Two rays drawn from the edges of the sun past the moon (1). The umbra is marked behind the moon (1). People in the umbra see it dark completely (1).
+
+Q: A tree stands 15 m in front of a pinhole camera of 30 cm length. Its picture is 12 cm high. How high is the tree? Show your work. [4]
+A: 15 m = 1500 cm (1). Height = 12 × 1500 ÷ 30 (1) = 600 cm (1) = 6 m (1).
+
+Q: Draw a flat mirror and a ray that hits it at 35 degrees to the normal. Draw the ray that leaves. Mark the normal, *i* and *r* with their sizes. [5]
+Paper: blank
+A: Mirror and normal at a right angle (1). Ray in at 35 degrees (1). Ray out on the other side at 35 degrees (1). i and r marked, from the normal (1). Arrows (1).
+
+Q: Write down the five things that you know about your picture in a flat mirror. Test two of them at home and say how you did it. [6]
+A: Same size, upright, as far behind as in front, left and right changed, virtual: four right are enough for 4 marks. Two tests that fit (2), for example raise the right hand; step back and watch the picture step back too; hold paper behind the mirror and nothing is on it.
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Total: 21 marks.
+
+Q: Do the practical with the four pins for i = 20, 30, 40, 50 and 60 degrees. Write your results in a table and hand in one of your drawings. [7]
+Paper: blank
+A: Table with both rows and the unit (1). Five results (2), each no more than 3 degrees away from i (2). On the drawing: mirror line, normal, pins marked with a cross, rays with arrows (2).
+
+Q: What do your results tell you? [2]
+A: The angle of reflection is equal to the angle of incidence (1). Small differences come from measuring (1).
+
+Q: Why should the pins P1 and P2 be far apart, and why do you look at their feet? [2]
+A: Far apart: the line through them is more exact (1). Feet: if a pin leans, its top is not in the right place (1).
+
+Q: One student measured i = 30 and r = 60. What did the student probably do wrong? How can it be put right? [3]
+A: One angle was measured from the mirror and not from the normal (1). 90 − 60 = 30 (1). Draw the normal and measure both angles from it (1).
+
+Q: Plan an experiment with a pinhole camera to find out how the distance to a candle changes the height of its picture. Say what you change, what you measure, what you keep the same, and what you expect. [5]
+A: Change: the distance between the candle and the hole (1). Measure: the height of the picture on the paper (1). The same: length of the box, size of the hole (1), the same candle (1). Expect: the farther away, the smaller the picture; double the distance, half the height (1).
+
+Q: Give two safety rules for work with mirrors and light. [2]
+A: For example: cover sharp edges; do not throw sunlight into eyes; never look at the sun; keep the candle away from paper (1 each).
+[/practical questions]

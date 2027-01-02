@@ -1,0 +1,543 @@
+Title: How heat travels: conduction, convection and radiation
+Topic: Heat transfer
+Summary: Heat is a traveller, and it has only three roads. We follow it through a spoon, through a pot of water and from the sun to your skin. Then you can build a stove that saves wood, and keep tea hot until the evening.
+Objectives:
+- Tell the difference between heat and temperature
+- Say from where to where heat always flows
+- Explain conduction, convection and radiation with the particles
+- Name good and bad conductors and say where each is used
+- Explain how a flask, a thatched roof and a clay stove work
+- Test which cup keeps tea hot the longest
+===
+# Why this matters to you
+You stir hot porridge with a metal spoon. After a minute you let it go: "Ouch!" With a wooden spoon you can stir all day. Both are in the same pot. Why does one burn you and the other not?
+
+Your classroom with the iron roof is an oven in October. Your grandmother's house with its grass roof is cool, and the same sun shines on both.
+
+And think of the kitchen. A family that cooks on three stones needs much wood. Most of the heat flies away at the sides! Who understands the roads of heat can close them. A clay stove needs about half of the wood. This is half of the walking, half of the smoke in the eyes of your mother, and more trees on the hill.
+[picture: heat-life | The same pot, the same sun, and yet so different. | A hand drops a hot metal spoon and holds a wooden one; a house with an iron roof and a house with a thick grass roof under the sun]
+# Before we start
+## What is this topic about?
+> Imagine: heat is a traveller who wants to leave a crowded hot town and go to a cool one. There are three ways to travel. By **passing things on** from hand to hand, like a row of people with buckets. By **going along with the bus**. Or by **flying**, without any road. These three ways are called *conduction*, *convection* and *radiation*. There is no fourth.
+
+This topic shows each road. After that we ask two questions: how can I **open** a road, so that the food cooks fast? And how can I **close** it, so that the tea stays hot?
+
+## What you need from before
+- Everything is made of particles. In hot things they move fast, in cold things slowly.
+- In a solid they stand in rows. In a liquid and a gas they move about.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| heat | energy that travels from hot to cold |
+| temperature | how hot something is, in °C |
+| conduction | heat goes from particle to particle, which stay in their places |
+| convection | hot liquid or gas moves itself and takes the heat along |
+| radiation | heat flies as rays, also through empty space |
+| conductor | lets heat through well |
+| insulator | lets heat through badly |
+| vacuum | empty space, without even air |
+# 1. Heat is not the same as temperature
+Put a cup of tea of 80 °C beside a full bath of water of 40 °C. Which one is **hotter**? The tea. Which one could warm the whole room? The bath! It has less temperature, but far more **heat** in it, because there is so much of it.
+
+- **Temperature** says **how hot**: how fast the particles are. Unit: °C. Instrument: thermometer.
+- **Heat** is the **energy** that travels. Unit: **joule** (J).
+
+> Think of: a spark from the fire falls on your arm. It is 1000 °C hot, and you hardly feel it. A cup of boiling water has only 100 °C, and it would take you to hospital. The spark is very hot, but there is so little of it.
+
+And now the most important rule of the whole topic:
+> Key idea: Heat always flows from the **hotter** to the **colder** thing. By itself it never goes the other way. It stops when both have the **same** temperature.
+
+So there is no "cold" that comes in! If you hold ice, it is not the cold that goes into your hand. It is the **heat** of your hand that goes into the ice.
+[picture: heat-flow | Always from hot to cold, until both are equal. | Two blocks that touch: 80 degrees and 20 degrees, a red arrow from hot to cold; then both are 50 degrees and no arrow]
+> Stop and think: a warm bottle of Fanta stands in a bucket of cold water. What does the heat do, and when does it stop?
+Answer: It flows from the bottle into the water. The bottle gets colder and the water a little warmer. It stops when both have the same temperature.
+[exercise]
+Q: What does a thermometer measure?
+a) heat
+b) temperature
+c) weight
+A: b
+Why: It shows how hot something is, and not how much heat is in it.
+
+Q: Where does heat flow by itself?
+a) from cold to hot
+b) always upwards
+c) from hot to cold
+A: c
+Why: Until both are equally hot.
+
+Q: You hold a piece of ice. What really happens?
+a) Heat flows from your hand into the ice
+b) Cold flows into your hand
+c) Nothing flows
+A: a
+Why: Your hand loses heat. This is what you feel as cold.
+
+Q: A nail of 30 °C lies in water of 30 °C. What does the heat do?
+a) It flows into the nail
+b) Nothing flows from one to the other
+c) It flows into the water
+A: b
+Why: Both are equally hot already.
+[/exercise]
+# 2. Conduction: from hand to hand
+Put one end of a nail into a flame. Soon you feel it at the other end. Nobody carried the hot end to you. So how did it come?
+
+> Imagine: a long row of people stands between the river and a burning house. Nobody runs. Each one passes the bucket to the next: from hand to hand to hand. The **people stay**, the **bucket travels**. So it is in the nail. The particles at the flame tremble wildly. They bump into their neighbours, these tremble too, and bump into the next. The particles stay in their places. Only the heat travels.
+
+> Key idea: **Conduction**: heat is passed on from particle to particle. The particles stay where they are. It happens mostly in **solids**.
+[picture: heat-conduction | The bucket travels, the people stay. The heat travels, the particles stay. | Above: a row of people passes a bucket; below: a rod over a flame with particles that tremble strongly at the hot end and weakly at the other]
+## Good and bad conductors
+| Good conductors | Bad conductors (insulators) |
+| copper, silver, aluminium, iron: **all metals** | wood, plastic, rubber, cloth |
+| | glass, clay, water (bad!) |
+| | **air**: the best insulator around us |
+
+Metals are so good because they have tiny *free* particles that run through the whole metal and take the heat along.
+
+We use both. The **pot** is of metal: the heat must get in. The **handle** is of wood: the heat must not get out to your hand.
+
+> Real life: A blanket does **not** make heat! It is only a trap for air. In wool, in feathers and in a thick grass roof there are thousands of small rooms with air that cannot move. And air is a bad conductor. So your own heat stays with you. Two thin shirts are warmer than one thick one, because there is air between them.
+
+> Stop and think: at six in the morning you touch the iron door and the wooden door. Both have been outside all night, so both are 15 °C. Why does the iron one feel colder?
+Answer: Iron takes the heat out of your hand quickly, wood only slowly. Your hand does not feel the temperature of the door. It feels how fast it loses heat.
+[exercise]
+Q: What do the particles do in conduction?
+a) They fly to the cold end
+b) They melt
+c) They stay in their places and pass the heat on
+A: c
+Why: Like people in a row who pass on a bucket.
+
+Q: Which one is the best conductor of heat?
+a) copper
+b) wood
+c) plastic
+A: a
+Why: All metals conduct well, and copper is one of the best.
+
+Q: Why does a pot have a handle of wood or plastic?
+a) It looks nicer
+b) These are bad conductors
+c) They are heavy
+A: b
+Why: So the heat does not reach your hand.
+
+Q: Why does a blanket keep you warm?
+a) It makes heat
+b) It lets cold air in
+c) It holds air, which conducts badly
+A: c
+Why: The heat is your own. The air only keeps it from going away.
+[/exercise]
+# 3. Convection: going along
+A pot of water stands on the fire. Only the bottom is hot. Water is a bad conductor. And yet after ten minutes **all** of it is hot. How?
+
+The water at the bottom gets warm. Its particles need more room, so it becomes **lighter** than the water around it (less dense). Light things rise! It goes up and takes its heat along. Cold water sinks down to take its place. It gets warm, rises … and so it goes round and round. This is a **convection current**.
+[picture: heat-convection | Warm goes up, cold comes down: round and round. | A pot of water over a fire with red arrows rising in the middle and blue arrows sinking at the sides]
+> Think of: a bus that goes round between the market and the village. At the market people get in, in the village they get out. The empty bus goes back and brings the next. In conduction the people stood still. Here they **travel themselves**.
+
+> Key idea: **Convection**: the hot liquid or gas **moves itself** and takes the heat with it. Hot goes up, cold goes down. Only in **liquids and gases**, never in solids.
+
+You meet it everywhere:
+- **Smoke** goes up, because hot air takes it along. This is why a kitchen needs a hole **high up** for the smoke, and one low down for fresh air.
+- **The wind at the lake.** By day the land gets hot faster than the water. The air above the land rises, and cool air comes in from the lake. Fishermen know it. At night it is the other way round.
+- **The freezing box** is at the top of the fridge, because cold air sinks.
+[picture: heat-lake | By day the wind comes from the lake. | The sun shines on hot land with rising air, and cool air flows from the lake to the land]
+> Stop and think: where must you heat a pot so that all the water gets hot: at the top or at the bottom? Why?
+Answer: At the bottom. Only then can the hot water rise. If you heat it at the top, the hot water stays on top, and below it remains cold.
+[exercise]
+Q: Where does convection happen?
+a) in liquids and gases
+b) only in metals
+c) in empty space
+A: a
+Why: The particles must be able to travel.
+
+Q: Why does warm air rise?
+a) It is pulled by the sun
+b) It is less dense than cold air
+c) It has no mass
+A: b
+Why: Its particles take up more room, so a litre of it is lighter.
+
+Q: Where should the hole for the smoke be in a kitchen?
+a) near the floor
+b) in the middle of the door
+c) high up in the wall or the roof
+A: c
+Why: The hot smoke goes up by itself.
+
+Q: From where does the wind come on a hot day at the lake?
+a) from the lake
+b) from the land
+c) from above
+A: a
+Why: Over the hot land the air rises, and cool air from the lake takes its place.
+[/exercise]
+# 4. Radiation: flying without a road
+Between the sun and you there are 150 million kilometres of **nothing**: no air, no particles. So no row of people with buckets, and no bus. And yet the sun burns on your skin. So there must be a third way.
+
+> Key idea: **Radiation**: heat flies as **rays**, like light. It needs **no particles**. It is the only way through empty space.
+
+You also feel it when you sit beside a fire. The hot air goes up, and air conducts badly. So what warms your face from the side? Radiation. Hold a book in front of your face, and it stops at once, for it goes in straight lines.
+
+## Black takes, white throws back
+Lay a black and a white cloth in the sun. After half an hour, touch both. The black one is much hotter.
+| Surface | Taking in | Giving out |
+| **black, dull** | very good | very good |
+| **white, shiny** | bad: it throws the rays back | bad |
+[picture: heat-radiation | Black drinks the rays. White throws them back. | Sun rays fall on a black shirt and are taken in, 45 degrees; they bounce off a white shirt, 33 degrees]
+So we wear white in the hot sun, paint tanks for fuel silver, and make the pipes of a solar water heater **black**.
+
+> Imagine: rays are like balls. A white shirt is a wall: the balls bounce off. A black shirt is a net: every ball stays in it.
+
+> Stop and think: you want to keep paraffin cool in a tank that stands in the sun. Which colour do you paint it?
+Answer: White or silver. It throws the rays of the sun back.
+[exercise]
+Q: How does the heat of the sun come to us?
+a) by conduction
+b) by radiation
+c) by convection
+A: b
+Why: Between the sun and the Earth there are no particles that could carry it.
+
+Q: Which shirt is coolest in the sun?
+a) a white one
+b) a black one
+c) a dark blue one
+A: a
+Why: White throws back most of the rays.
+
+Q: Which colour has the pipe of a solar water heater?
+a) white
+b) silver
+c) black
+A: c
+Why: Black takes in the most heat.
+
+Q: You sit beside the fire and hold a book in front of your face. Why does it get cool at once?
+a) The book is cold
+b) The rays go in straight lines and are stopped
+c) The fire gets smaller
+A: b
+Why: Rays cannot go round the corner.
+[/exercise]
+# 5. Opening and closing the roads
+Now you are an engineer. To keep something **hot** or **cold** you must close all three roads.
+
+## The flask
+[picture: heat-flask | Three roads, and all three are closed. | A cut open flask with a stopper, double walls with empty space between them and shiny surfaces; labels: vacuum, shiny, stopper]
+| Part | Closes the road of |
+| the **vacuum** between two walls | conduction and convection: no particles, no carrier |
+| the **shiny** silver walls | radiation: it is thrown back |
+| the **stopper** of plastic or cork | convection and evaporating at the top, and it conducts badly |
+
+It does not know whether the tea is hot or the water is cold. It simply lets no heat through: not out and not in.
+
+## The house
+An **iron** roof is thin and a good conductor: the heat comes straight through. A **grass** roof is thick and full of air. Do you have an iron roof? Paint it white on top, and put a ceiling under it: the air between them is your blanket. Openings high up let the hot air out.
+
+## The stove
+> Example: Three stones, or a clay stove? Let us follow the heat.
+1. Radiation: with three stones it shines to all sides. The **clay wall** throws it back to the pot.
+2. Convection: with three stones the wind blows the hot air away. The wall leads it up **along** the pot.
+3. Conduction: clay conducts badly, so the heat stays inside.
+4. The result: about **half** of the wood for the same nsima.
+
+And the **hay basket**: cook the beans for 20 minutes, then put the closed pot into a basket full of dry grass or old blankets. It goes on cooking for hours without fire. Try it!
+
+> Stop and think: what would you do if you had no flask and wanted to take hot tea to the field?
+Answer: Put it in a bottle with a good lid, and wrap it in a thick cloth or newspaper, which holds air. Shiny paper outside helps too.
+[exercise]
+Q: What is between the two walls of a flask?
+a) water
+b) almost nothing: a vacuum
+c) cotton
+A: b
+Why: Without particles there is neither conduction nor convection.
+
+Q: Why are the walls of a flask shiny?
+a) to throw back radiation
+b) to look clean
+c) to conduct better
+A: a
+Why: Like a mirror for heat rays.
+
+Q: Why is a house with a thick grass roof cool by day?
+a) Grass is always cold
+b) Grass lets the rain in
+c) The grass holds much air, which conducts badly
+A: c
+Why: So the heat of the sun hardly gets through.
+
+Q: Will a flask keep cold water cold?
+a) No, it makes heat
+b) Yes, because heat cannot get in
+c) Only at night
+A: b
+Why: It closes the roads in both directions.
+[/exercise]
+# Practical: Which cup keeps tea hot?
+## What you want to find out
+Which cover is the best insulator: cloth, newspaper, shiny foil, or nothing at all.
+
+## Keep safe
+- Hot water of 80 °C burns badly. Pour it standing, over the table, with a cloth round the handle.
+- Wipe up spilt water at once.
+
+## What you need
+Four equal tins or cups with lids, hot water, a thermometer, a measuring cylinder, a clock, cloth, newspaper, aluminium foil, string.
+
+**No laboratory?** Four equal jam jars or tins, lids of cardboard, an old shirt, a newspaper, and the shiny inside of a biscuit packet. Without a thermometer: after 30 minutes feel them with the back of your hand, and put them in order.
+
+## What you do
+1. Leave cup A without a cover. Wrap B in cloth, C in newspaper, D in foil. All covers equally thick.
+2. Pour the same amount of hot water into each, for example 200 ml. Put on the lids at once.
+3. Put the thermometer through a small hole in the lid. Read the temperature: this is 0 minutes.
+4. Read all four **every 5 minutes** for 30 minutes.
+5. Keep them all in the same place, out of the wind.
+[picture: heat-practical | The same water, the same time. Only the coat is different. | Four equal tins with lids and thermometers: without cover, with cloth, with newspaper and with shiny foil]
+## What you write down
+| Time (min) | A: nothing (°C) | B: cloth (°C) | C: newspaper (°C) | D: foil (°C) |
+| 0 | | | | |
+| 5 | | | | |
+| … | | | | |
+| 30 | | | | |
+
+Work out for each: temperature at the start − temperature at the end. Then draw a graph with four lines.
+
+## What it tells you
+The one that lost the **fewest** degrees has the best cover. Usually it is the thick one with the most air in it. All of them cool fast at first and then more and more slowly, because there is less and less difference to the room.
+
+## What can go wrong
+- They did not start equally hot. *Better:* compare how many degrees each **lost**.
+- One has no lid. Then most of the heat gets out at the top. *Better:* the same lid for all.
+- The covers are not equally thick. Then you do not know whether the stuff or the thickness helped.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| "Close the door, the cold comes in" | the **heat goes out** | heat flows, cold does not |
+| a blanket makes heat | it only **keeps** yours | the air in it conducts badly |
+| metal is colder than wood in the same room | both are equally warm | metal takes your heat faster |
+| heat always goes up | hot **air** and **water** go up | conduction and radiation go to all sides |
+| convection in an iron rod | only **conduction** | the particles cannot travel |
+| black is only hot in the sun | it also **cools** faster | it takes in well and gives out well |
+# Where you will meet it
+- **In the kitchen:** lid on, clay stove, hay basket.
+- **For babies:** a newborn loses heat fast. Skin to skin with the mother, a cap on the head, and dry cloths.
+- **On the farm:** grass on the ground (mulch) keeps the soil cool. Chicks need a warm corner.
+- **In technology:** the phone gets hot and has a metal plate inside that leads the heat away. Never charge it under a pillow: the heat cannot get out!
+# In short
+- Heat flows from hot to cold, until both are equal.
+- Conduction: passed on, the particles stay. Solids, best in metals.
+- Convection: the hot stuff travels itself. Liquids and gases.
+- Radiation: rays, also through empty space. Black takes in, shiny throws back.
+- Air that cannot move is the best blanket.
+- A flask closes all three roads.
+
+Now look at the cooking place at home. Show somebody where the heat escapes, and by which road.
+[end exercise]
+Q: What is the unit of heat?
+a) newton
+b) joule
+c) degree Celsius
+A: b
+Why: Heat is energy. °C is for the temperature.
+
+Q: A spoon of 25 °C is put into soup of 70 °C. What happens first?
+a) Heat flows into the spoon
+b) Heat flows into the soup
+c) Cold flows into the soup
+A: a
+Why: From hot to cold.
+
+Q: Which way of travelling needs no particles?
+a) conduction
+b) convection
+c) radiation
+A: c
+Why: So the sun can warm us.
+
+Q: Why does water in a pot get hot everywhere?
+a) The hot water rises and the cold water sinks
+b) Water is the best conductor
+c) The pot shakes
+A: a
+Why: This is a convection current.
+
+Q: Which row has only bad conductors?
+a) iron, wood, air
+b) wool, air, plastic
+c) copper, clay, rubber
+A: b
+Why: Iron and copper are metals, and these conduct well.
+
+Q: Why does ice stay longer if it is wrapped in a blanket?
+a) The blanket makes cold
+b) The blanket takes the cold away
+c) The blanket lets little heat in from outside
+A: c
+Why: An insulator works in both directions.
+
+Q: Tea cools from 82 °C to 61 °C. By how many degrees has it cooled?
+A: 21
+Why: 82 − 61 = 21.
+
+Q: At night, at the lake, the land is colder than the water. Where does the wind go?
+a) from the land to the lake
+b) from the lake to the land
+c) there is no wind
+A: a
+Why: Now the air rises over the warm water, and cool air from the land takes its place.
+
+Q: Why is a saucepan often shiny outside and black at the bottom?
+a) It was not washed
+b) The black bottom takes in the heat, the shiny sides give out little
+c) Black is cheaper
+A: b
+Why: So both roads are used in the best way.
+
+Q: Why are two thin shirts warmer than one thick one?
+a) There is a layer of air between them
+b) They are heavier
+c) They let more light in
+A: a
+Why: Air that cannot move is a very bad conductor.
+
+Q: Complete: A stuff that lets heat through badly is called an ___.
+A: insulator
+Why: For example wood, wool and air.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. First ask yourself each time: which of the three roads is it?
+
+Q: A bath of 40 °C and a cup of 90 °C. What is true?
+a) The cup has the higher temperature
+b) The bath has the higher temperature
+c) Both have the same heat
+A: a
+Why: But the bath has more heat in it, because there is so much water.
+
+Q: One end of an iron rod lies in the fire. After a while the other end is hot too. This is …
+a) radiation
+b) convection
+c) conduction
+A: c
+Why: The heat is passed on through a solid.
+
+Q: In which of these can there be **no** convection?
+a) in water
+b) in a stone
+c) in air
+A: b
+Why: The particles of a solid cannot travel.
+
+Q: Hot water at the bottom of a pot rises because …
+a) it is less dense than the cold water
+b) the fire pushes it
+c) it is heavier
+A: a
+Why: Warm particles need more room.
+
+Q: Two tins stand in the sun, one painted black and one white. Which gets hot first?
+a) the white one
+b) both at the same time
+c) the black one
+A: c
+Why: Black takes in the rays best.
+
+Q: The two tins are now filled with hot water and stand in the shade. Which one cools faster?
+a) the black one
+b) the white one
+c) neither cools
+A: a
+Why: What takes in well also gives out well.
+
+Q: Which part of a flask stops radiation?
+a) the stopper
+b) the shiny walls
+c) the outer plastic
+A: b
+Why: They throw the rays back.
+
+Q: Cup A cooled from 80 °C to 52 °C, cup B from 78 °C to 60 °C. Which has the better cover?
+a) cup A
+b) both the same
+c) cup B
+A: c
+Why: A lost 28 degrees, B only 18.
+
+Q: Why does a tile floor feel colder than a mat in the same room?
+a) The tile has a lower temperature
+b) The tile takes the heat from your foot faster
+c) The mat makes heat
+A: b
+Why: Both are equally warm, but tile conducts better.
+
+Q: Which one saves the most heat while cooking?
+a) a lid on the pot
+b) a bigger flame
+c) stirring all the time
+A: a
+Why: It stops convection and evaporating at the top.
+
+Q: Which feature keeps a house with an iron roof cooler?
+a) a black roof
+b) no windows
+c) a ceiling with air above it
+A: c
+Why: The air between roof and ceiling insulates.
+
+Q: Complete: Heat comes from the sun to the Earth by ___.
+A: radiation
+Why: There are no particles on the way.
+[/quiz]
+[assignment]
+Instructions: Use the words *conduction*, *convection* and *radiation*. Total: 28 marks.
+
+Q: Explain the three ways in which heat travels. Say for each what the particles do, and give an example from home. [9]
+A: For each way: the right name with what happens (2) and an example (1). Conduction: particles stay and pass the heat on; spoon in the porridge. Convection: the warm liquid or gas rises and takes the heat along; water in a pot, smoke. Radiation: rays, no particles needed; sun, side of the fire.
+
+Q: Draw a pot of water on a fire. Show with arrows how the water moves, and mark where it is hottest and where it sinks. [4]
+Paper: blank
+A: Fire under the pot (1). Arrows going up over the fire (1) and down at the sides (1), in closed rings; hottest at the bottom over the fire (1).
+
+Q: Look at the **cooking place at home**. Describe two ways in which heat is lost there, and for each what your family could do about it. [6]
+A: For each way: where the heat is lost (1), by which road (1), and a change that fits (1). For example: wind blows the hot air away, convection: a wall of clay or bricks; steam from the open pot: a lid; the fire shines to all sides, radiation: a stove with walls.
+
+Q: A flask keeps tea hot. Explain how each of these helps: (a) the vacuum, (b) the shiny walls, (c) the stopper. [5]
+A: (a) No particles (1), so no conduction and no convection (1). (b) They throw the rays back (1). (c) It stops the hot air and steam from rising out (1) and is a bad conductor (1).
+
+Q: At six in the morning an iron hoe feels colder than its wooden handle. A friend says: "Iron is always colder than wood." Explain to your friend why this is wrong. [4]
+A: Both were outside all night and have the same temperature (1). Iron is a good conductor and wood a bad one (1). Iron takes the heat out of the hand faster (1). The hand feels how fast it loses heat and not the temperature (1).
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Total: 24 marks.
+
+Q: A group tested two covers. Draw a graph with **both** lines on the same axes: time along the bottom, temperature upwards.
+
+| Time (min) | 0 | 5 | 10 | 15 | 20 | 25 | 30 |
+| No cover (°C) | 80 | 69 | 60 | 53 | 47 | 43 | 40 |
+| Cloth (°C) | 80 | 75 | 70 | 66 | 62 | 59 | 56 |
+ [7]
+Paper: grid
+A: Axes named with units (1). Even scales that use more than half of the paper (1). Points of each line right (2 + 2; take away 1 for two wrong points). Two smooth curves, each with its name (1).
+
+Q: How many degrees did each cup lose in 30 minutes? Which cover is the better insulator? [3]
+A: Without cover 80 − 40 = 40 degrees (1). With cloth 80 − 56 = 24 degrees (1). The cloth is better than no cover (1).
+
+Q: Compare how many degrees the cup without cover lost in the **first** and in the **last** 5 minutes. Explain the difference. [3]
+A: First 11 degrees, last 3 degrees (1). At the beginning the difference between the tea and the room is big (1), and the bigger the difference, the faster the heat flows (1).
+
+Q: Name **three** things that must be the same for both cups, and say why. [4]
+A: Any three: amount of water, temperature at the start, size and stuff of the cup, lid, place, time (3). Otherwise one does not know whether the cover made the difference (1).
+
+Q: Describe an experiment to find out which of four rods (copper, iron, glass, wood) conducts heat best. You have wax, drawing pins, a burner and a clock. [5]
+A: Rods of the same length and thickness (1). A pin is fixed with the same amount of wax at the same distance from the end of each (1). Heat the other ends equally, at the same time (1). Measure the time until each pin falls (1). The pin that falls first is on the best conductor (1).
+
+Q: Give two safety rules for work with hot water. [2]
+A: For example: stand while you pour; use a cloth or tongs; wipe up spilt water; keep the cups away from the edge of the table (1 each).
+[/practical questions]
