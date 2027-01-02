@@ -1,0 +1,548 @@
+Title: Solid, liquid, gas: one stuff in three dresses
+Topic: States of matter
+Summary: Ice, water and steam are the same stuff! We shrink until we can see the tiny particles, watch how they stand, slide and fly, and then understand why washing dries, why sweat cools, and why a bottle left in the sun goes hard.
+Objectives:
+- Name the three states of matter and say how each one behaves
+- Explain the three states with the picture of the particles
+- Name the changes from one state to another
+- Explain why the temperature stands still while ice melts or water boils
+- Tell the difference between evaporating and boiling
+- Explain diffusion and say why it is faster when warm
+===
+# Why this matters to you
+In the morning there is dew on the grass. At ten o'clock it is gone. Where did it go? You hang up wet clothes, and some hours later they are dry, although nobody took the water away. Mother melts cooking fat in the pan, and next morning it is hard again. Somebody fries onions, and you can smell it three houses away.
+
+None of this is magic. Behind it all there is one simple idea: everything is made of **tiny particles that never stop moving**.
+
+With this idea you will know how to dry maize so that it does not rot, how to keep water cool without a fridge, and why a gas bottle must never lie in the sun. It is one of the most useful ideas in all of science.
+[picture: states-life | Water is everywhere, and it always looks different. | Dew on grass under the sun, washing on a line with vapour rising, a pot with steam, and a glass with ice cubes]
+# Before we start
+## What is this topic about?
+> Imagine: one person, three dresses. In the morning the school uniform, neat and stiff. In the afternoon loose clothes for playing. At night, running free with the wind in the shirt. It is always the same person. So it is with water: as **ice** it stands stiff, as **water** it runs, as **steam** it flies away. But it is always the same stuff.
+
+The three dresses are called the **states of matter**: **solid**, **liquid** and **gas**. This topic asks: what is different *inside*?
+
+## What you need from before
+- Matter is everything that has mass and takes up room.
+- Temperature is measured in degrees Celsius (°C) with a thermometer.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| state | solid, liquid or gas |
+| particle | the tiny piece of which everything is made |
+| melt | solid becomes liquid |
+| freeze | liquid becomes solid |
+| evaporate | liquid becomes gas |
+| condense | gas becomes liquid |
+| sublime | solid becomes gas at once |
+| melting point | the temperature at which it melts |
+| boiling point | the temperature at which it boils |
+| diffusion | particles spread and mix by themselves |
+# 1. The three states
+Put three things in front of you: a **stone**, a **cup of water**, and a **blown-up balloon**. Now try this out:
+1. Put each into another cup. Does it change its **shape**?
+2. Try to **press** it together. Does it get smaller?
+3. Does it **run** or fly away?
+
+| | Solid (stone) | Liquid (water) | Gas (air) |
+| Own shape? | yes | no, like the cup | no, fills everything |
+| Own volume? | yes | yes | no, spreads out |
+| Can it be pressed together? | no | almost not | yes, easily |
+| Can it run? | no | yes | yes |
+[picture: states-three | The stone keeps its shape, the water takes that of the glass, the air fills everything. | Three glasses: one with a stone, one with water that has a level surface, one filled everywhere with dots of gas under a lid]
+> Think of: a syringe without a needle. Full of **air**, with your finger on the hole: you can push it half in. It feels like a spring. Full of **water**: push as hard as you like, nothing moves. Try it!
+
+> Careful: **Sand** runs out of the hand and takes the shape of the cup. Is it a liquid? No! Look at *one* grain: it keeps its shape. Sand is many small solids. So are sugar, salt and flour.
+
+> Stop and think: is honey a solid or a liquid? Say why.
+Answer: A liquid, only a very slow one. In the cup it takes the shape of the cup, and its surface becomes level.
+[exercise]
+Q: Which one has its own shape?
+a) milk
+b) a brick
+c) air
+A: b
+Why: It looks the same in every box. Milk and air take the shape of the thing they are in.
+
+Q: Which one can be pressed together easily?
+a) a gas
+b) a liquid
+c) a solid
+A: a
+Why: So you can pump much air into a tyre.
+
+Q: Paraffin is poured from a tall can into a wide bowl. What stays the same?
+a) its shape
+b) its height
+c) its volume
+A: c
+Why: A liquid changes its shape, but there is just as much of it.
+
+Q: Is salt a solid or a liquid?
+a) a liquid, because it can be poured
+b) a solid, because each grain keeps its shape
+c) a gas
+A: b
+Why: Always look at one grain.
+[/exercise]
+# 2. We shrink: the tiny particles
+> Imagine: you drink a magic drink and become smaller and smaller: as small as an ant, as a grain of dust, and a thousand times smaller again. Now you stand in front of a piece of ice. What looked smooth is now made of balls, billions of them, in neat rows, shoulder to shoulder. And all of them are trembling! That is how everything looks inside.
+
+These balls are called **particles**. They are so small that in one drop of water there are more of them than there are people in the world. They do three things:
+- they are **always moving**,
+- they **pull** at each other,
+- the **warmer** they are, the **faster** they move.
+
+Now the three states are easy. Think of your school:
+| State | In school | The particles |
+| **Solid** | in assembly: in rows, arms linked, each in its place | close together, in order; they only **tremble** |
+| **Liquid** | in the corridor in the break: close, but pushing past each other | close together, without order; they **slide** |
+| **Gas** | after the last bell: all run home in all directions | far apart; they **fly** and bump into things |
+[picture: states-particles | Inside: in rows, all mixed, or flying free. | Three boxes of round particles: solid in neat rows, liquid close but in disorder, gas few and far apart with arrows]
+This explains everything from the first section:
+- A solid keeps its shape, **because** each particle has its place.
+- A liquid runs, **because** the particles can slide past each other.
+- A liquid cannot be pressed together, **because** there is no room between the particles.
+- A gas can be pressed together, **because** there is much empty room.
+
+> Careful: The particles themselves do **not** melt, and they do not get bigger. In ice, in water and in steam they are quite the same. Only how they stand and move is different.
+
+> Stop and think: why can you smell it at once when somebody opens a bottle of perfume, but not when it is closed?
+Answer: The particles of the perfume fly out through the air until they reach your nose. The glass holds them back.
+[exercise]
+Q: How do the particles in a solid move?
+a) They fly freely
+b) They tremble in their places
+c) They do not move at all
+A: b
+Why: Even in the coldest ice they still tremble.
+
+Q: In which state are the particles far apart?
+a) gas
+b) solid
+c) liquid
+A: a
+Why: So there is room to press a gas together.
+
+Q: What happens to the particles when a thing gets warmer?
+a) They get bigger
+b) They disappear
+c) They move faster
+A: c
+Why: Warm means: fast. Cold means: slow.
+
+Q: Why can water run, but a stone cannot?
+a) In water the particles can slide past each other
+b) Water has no particles
+c) The particles of water are round and those of the stone are not
+A: a
+Why: In the stone each particle stays in its place.
+[/exercise]
+# 3. Changing the dress
+Heat makes the particles faster. At last they leave their places. Cooling makes them slower, and they come back.
+[picture: states-changes | Up with heat, down with cooling. | Three steps solid, liquid, gas; red arrows going up named melting and evaporating, blue arrows going down named condensing and freezing, and a long arrow sublimation from solid to gas]
+| Change | Name | For example |
+| solid → liquid | **melting** | butter in the pan, ice in the hand |
+| liquid → solid | **freezing** | fat goes hard overnight |
+| liquid → gas | **evaporating**, boiling | washing dries |
+| gas → liquid | **condensing** | drops under the lid, dew, your breath on a mirror |
+| solid → gas | **sublimation** | mothballs get smaller and smaller |
+
+## Each stuff has its own temperature
+- **Melting point** of ice: **0 °C**. At the same temperature water freezes.
+- **Boiling point** of water: **100 °C** at the lake or the sea. High up on the mountain it is less: in Mzuzu about 95 °C. So beans take longer there!
+
+| Stuff | Melts at | Boils at | At 25 °C it is … |
+| oxygen | −218 °C | −183 °C | a gas |
+| water | 0 °C | 100 °C | a liquid |
+| candle wax | about 60 °C | over 300 °C | a solid |
+| iron | 1538 °C | 2862 °C | a solid |
+
+How do you find out the state? Three questions:
+1. Colder than the melting point? → **solid**
+2. Between the two? → **liquid**
+3. Hotter than the boiling point? → **gas**
+
+[picture: states-line | Find the temperature on the line, and read the dress. | A line with the melting point and the boiling point marked; left of them solid, between them liquid, to the right gas]
+> Example: A stuff melts at −39 °C and boils at 357 °C. What is it at 25 °C?
+25 is above −39 and below 357. So it is a **liquid**. (It is mercury, the only metal that is liquid in the room.)
+
+> Stop and think: cooking fat melts at 35 °C. What is it in Lilongwe in June at 12 °C, and in the lower Shire in October at 40 °C?
+Answer: At 12 °C solid, because this is colder than 35. At 40 °C liquid.
+[exercise]
+Q: What is the change from gas to liquid called?
+a) evaporating
+b) condensing
+c) melting
+A: b
+Why: The steam becomes small drops on the cold lid.
+
+Q: At how many °C does ice melt?
+A: 0
+Why: This is also where water freezes.
+
+Q: A stuff melts at 80 °C and boils at 218 °C. What is it at 100 °C?
+a) solid
+b) gas
+c) liquid
+A: c
+Why: 100 lies between 80 and 218.
+
+Q: A mothball gets smaller and smaller and never gets wet. What is this?
+a) sublimation
+b) freezing
+c) condensing
+A: a
+Why: It goes from solid to gas at once.
+[/exercise]
+# 4. The secret of the flat line
+Now something strange. Put ice into a pot, and a thermometer into it. Light the fire, and write down the temperature each minute. It should go up and up, should it not?
+
+It does not! At 0 °C it **stands still**, until the last piece of ice has gone. Then it climbs. And at 100 °C it stands still again, as long as the water boils.
+[picture: states-graph | On the two flat lines the heat goes into changing the state. | A graph of temperature against time: rising ice, flat at 0 degrees with the word melting, rising water, flat at 100 degrees with the word boiling]
+But the fire goes on burning! Where does its heat go?
+
+> Think of: a class that stands in rows, arms linked. The teacher calls: "Run!" First they must **let go** of each other. This costs strength, and during this time nobody has yet run faster. So with the particles: the heat is used to **free** them from each other, and not to make them faster. Temperature is only a measure of how fast they are. So it stands still.
+
+This heat that we cannot see on the thermometer is called **latent heat**. *Latent* means hidden.
+
+> Real life: Does a strong fire cook beans faster than a small one, if the water is already boiling? No! Boiling water is 100 °C, and no fire makes it hotter in an open pot. It only boils away sooner. So when it boils: take away half of the wood. The beans will be ready just as soon, and you save wood.
+
+> Stop and think: why is steam of 100 °C worse for your skin than water of 100 °C?
+Answer: On your skin the steam becomes water, and gives out all its hidden heat. Only after this comes the heat of the hot water.
+[exercise]
+Q: What does the temperature do while ice is melting?
+a) It goes up quickly
+b) It goes down
+c) It stays the same
+A: c
+Why: The heat is used to free the particles.
+
+Q: Water is boiling in an open pot. You make the fire twice as big. How hot is the water?
+a) 200 °C
+b) still about 100 °C
+c) 150 °C
+A: b
+Why: It boils away faster, but it does not get hotter.
+
+Q: What is latent heat?
+a) the hidden heat that changes the state
+b) the heat of the sun
+c) the heat of a fever
+A: a
+Why: The thermometer does not show it.
+[/exercise]
+# 5. Evaporating, boiling and spreading
+## Evaporating is not the same as boiling
+The puddle on the road dries, although it is never 100 °C hot. How can that be?
+
+> Imagine: a crowd in front of a low wall. Most are too slow to jump over it. But a few are very fast, and hop! they are out. So at the **surface** of the water: the fastest particles always get away, even at 20 °C.
+
+| | Evaporating | Boiling |
+| Where? | only at the **surface** | everywhere, with **bubbles** |
+| When? | at every temperature | only at the boiling point |
+| How fast? | slow and quiet | fast |
+
+It goes **faster** when it is: **warmer**, **windier**, **spread out** wider, and when the air is **dry**. Every washerwoman knows all four!
+
+And when the fastest go, the slow ones stay behind. Slow means cold. So evaporating **cools**. This is why you sweat, and why water in a clay pot is cool: a little of it always comes through the clay and evaporates outside.
+
+## Diffusion: mixing without stirring
+Put a drop of ink or a little red drink powder into a glass of still water. Do not stir. Wait. After an hour all of it is coloured. The particles have mixed by themselves, because they never stand still. This is **diffusion**.
+[picture: states-diffusion | Nobody stirred. The particles did it all by themselves. | Three glasses of water: with one drop of colour at the start, with a cloud of colour after ten minutes, and evenly coloured after an hour]
+- In **gases** it is fast: you smell the onions after a few seconds.
+- In **liquids** it is slow.
+- In **solids** almost nothing happens.
+- When **warm** it is faster, because the particles are faster. So tea needs hot water.
+
+> Stop and think: two glasses, one with cold and one with hot water. Into both comes a tea bag. Which one turns brown first, and why?
+Answer: The hot one. The particles move faster there and spread sooner.
+[exercise]
+Q: Where does evaporating happen?
+a) at the surface
+b) at the bottom
+c) everywhere with bubbles
+A: a
+Why: There the fastest particles get away. Bubbles everywhere means boiling.
+
+Q: Which washing dries fastest?
+a) folded, in the shade
+b) in a bucket
+c) spread out in sun and wind
+A: c
+Why: Warm, windy and wide: all three help.
+
+Q: What is the name for particles spreading by themselves?
+a) freezing
+b) diffusion
+c) gravity
+A: b
+Why: It works without stirring, because they never stand still.
+
+Q: Why does sweat cool you?
+a) Sweat is cold water
+b) It closes the skin
+c) When it evaporates, the fastest particles leave and the slow ones stay
+A: c
+Why: What stays behind is cooler.
+[/exercise]
+# Practical: The temperature of melting ice and boiling water
+## What you want to find out
+How the temperature changes from ice to boiling water, and whether there are really two flat lines in the graph.
+
+## Keep safe
+- Hot water and steam: stand, do not sit in front of it. Use a cloth or tongs.
+- The thermometer is made of glass. It must not touch the bottom, and never stir with it.
+
+## What you need
+Crushed ice, a beaker, a thermometer (−10 to 110 °C), a tripod, gauze, a burner, a stand with a clamp, a stop-watch.
+
+**No laboratory?** Ice from a shop or a fridge, a small pot, a small steady charcoal fire, the clock of a phone. Without a thermometer you can still watch: note the time when the last ice has gone, when the first small bubbles come and when it boils fully.
+
+## What you do
+1. Half fill the beaker with crushed ice. Put the thermometer into the **middle** of it.
+2. Read the temperature: this is for 0 minutes.
+3. Light a **small** flame.
+4. Stir gently with a stick or a glass rod, and read **every minute**.
+5. Write beside each number what you **see**: ice, ice and water, water, small bubbles, big bubbles.
+6. Go on until it has boiled for 4 minutes. Put the flame out.
+[picture: states-practical | The thermometer hangs in the middle and does not touch the bottom. | A beaker with ice and water on a tripod over a flame, a thermometer held by a clamp in the middle, and a clock]
+## What you write down
+| Time (min) | Temperature (°C) | What I see |
+| 0 | | |
+| 1 | | |
+| 2 | | |
+| … | | |
+
+Then draw the graph: time along the bottom, temperature upwards.
+
+## What it tells you
+The line is flat near 0 °C until all the ice has gone, then it climbs, then it is flat again near 100 °C (in the highlands 95 to 97 °C). On the flat parts the heat is used to change the state.
+
+## What can go wrong
+- The flame is too big, so the flat line for the ice is too short to see. *Better:* a small flame.
+- The thermometer touches the bottom and shows too much. *Better:* hang it in the middle.
+- Big lumps of ice: some places are already warm. *Better:* crush the ice, and stir.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| sand is a liquid | a **solid** | look at one grain |
+| the particles melt | they stay the same | only how they move changes |
+| in a solid the particles stand still | they **tremble** | they never stop |
+| the white cloud over the pot is steam | it is small **drops** | steam itself cannot be seen: look at the clear gap right above the spout |
+| boiling water gets hotter and hotter | it stays at **100 °C** | the heat frees the particles |
+| washing must be 100 °C to dry | it dries at **every** temperature | evaporating at the surface |
+# Where you will meet it
+- **On the farm:** maize dries in a thin layer, in wind and sun. Wet maize in a closed bag rots.
+- **At home:** keep the water in a clay pot in the shade, where there is wind.
+- **For safety:** a gas bottle or a spray can in the sun or the fire: the particles hit the wall harder and harder, until it bursts. Keep it in the shade!
+- **In the sky:** water evaporates from the lake, condenses to clouds, and falls as rain. The same three dresses!
+# In short
+- Solid: own shape, own volume. Liquid: own volume. Gas: neither.
+- Particles: tremble in rows, slide, or fly.
+- Melting, freezing, evaporating, condensing, sublimation.
+- While the state changes, the temperature stands still.
+- Evaporating: surface, any temperature, cools. Boiling: everywhere, one temperature.
+- Diffusion: mixing without stirring, faster when warm.
+
+Now put a drop of ink into a glass of water, and do not stir. Show it to somebody at home and explain what they see.
+[end exercise]
+Q: Which one is a gas at 25 °C?
+a) oxygen
+b) wax
+c) iron
+A: a
+Why: We breathe it.
+
+Q: In which state do the particles slide past each other, close together?
+a) solid
+b) gas
+c) liquid
+A: c
+Why: So a liquid runs, but cannot be pressed together.
+
+Q: Drops of water form on the outside of a cold bottle. What happened?
+a) The bottle leaks
+b) Water from the air condensed
+c) The glass melted
+A: b
+Why: The gas in the air became liquid on the cold glass.
+
+Q: Which change needs cooling?
+a) freezing
+b) melting
+c) evaporating
+A: a
+Why: The particles must become slower.
+
+Q: At how many °C does water boil at the level of the sea?
+A: 100
+Why: High on a mountain it is a few degrees less.
+
+Q: A stuff melts at −7 °C and boils at 59 °C. What is it at 70 °C?
+a) solid
+b) gas
+c) liquid
+A: b
+Why: 70 is hotter than its boiling point.
+
+Q: Ice and water are in a cup together and the cup stands in the sun. What does the thermometer show?
+a) 10 °C
+b) 100 °C
+c) 0 °C until the ice has gone
+A: c
+Why: The heat is used for the melting.
+
+Q: Why can a tyre be pumped up so full?
+a) Air has much empty room between its particles
+b) Air has no mass
+c) Rubber is a liquid
+A: a
+Why: So they can be pushed closer together.
+
+Q: What makes water evaporate more slowly?
+a) wind
+b) cold air
+c) a wide bowl
+A: b
+Why: When it is cold, few particles are fast enough.
+
+Q: In which is diffusion fastest?
+a) in a solid
+b) in a liquid
+c) in a gas
+A: c
+Why: There is much room, and the particles are fast.
+
+Q: Complete: The change from solid to liquid is called ___.
+A: melting
+Why: For example ice in a warm hand.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Think of the particles each time.
+
+Q: Which row is right for a liquid?
+a) own shape, own volume
+b) no own shape, own volume
+c) no own shape, no own volume
+A: b
+Why: It takes the shape of the cup, but there is as much of it as before.
+
+Q: Which picture fits a gas?
+a) balls in neat rows
+b) balls close together in disorder
+c) few balls far apart, flying
+A: c
+Why: So it fills every room.
+
+Q: Butter in a hot pan is …
+a) melting
+b) condensing
+c) freezing
+A: a
+Why: Solid becomes liquid.
+
+Q: Your breath makes a cold mirror misty. What is this?
+a) sublimation
+b) condensing
+c) boiling
+A: b
+Why: The water in your breath turns from gas into small drops.
+
+Q: A stuff melts at 1085 °C and boils at 2562 °C. What is it at 25 °C?
+a) a solid
+b) a liquid
+c) a gas
+A: a
+Why: 25 °C is far below its melting point. It is copper.
+
+Q: The thermometer shows 100 °C for 10 minutes although the fire burns. Why?
+a) The thermometer is broken
+b) The fire has become cold
+c) The heat is used to change water into steam
+A: c
+Why: Hidden heat: it frees the particles.
+
+Q: What is different in boiling and evaporating?
+a) Boiling happens at every temperature
+b) Boiling makes bubbles in the whole liquid
+c) Evaporating needs a fire
+A: b
+Why: Evaporating is quiet and only at the surface.
+
+Q: Why is water in a clay pot cooler than in a plastic bucket?
+a) Water comes through the clay and evaporates
+b) Clay is always cold
+c) Plastic makes heat
+A: a
+Why: Evaporating takes heat away.
+
+Q: What happens to the particles of water when it is cooled?
+a) They become smaller
+b) They move more slowly
+c) They become ice-coloured
+A: b
+Why: The particles themselves stay the same.
+
+Q: Ammonia has a strong smell. A bottle is opened at the front of the class. Who smells it last?
+a) the first row
+b) all at the same time
+c) the last row
+A: c
+Why: The particles need time to spread through the air.
+
+Q: At how many °C does pure water freeze?
+A: 0
+Why: The same temperature at which ice melts.
+
+Q: Complete: A mothball changes from solid to gas at once. This is called ___.
+A: sublimation / subliming
+Why: The liquid is left out.
+[/quiz]
+[assignment]
+Instructions: Use the word *particles* in your explanations. Total: 28 marks.
+
+Q: Draw three boxes and show the particles in a solid, a liquid and a gas. Write under each how the particles move. [6]
+Paper: blank
+A: Solid: touching, in rows (1), tremble (1). Liquid: touching, without order (1), slide past each other (1). Gas: few and far apart (1), fly in all directions (1). All balls should have the same size.
+
+Q: Explain with particles: (a) why a stone keeps its shape, (b) why air can be pressed together, (c) why water can be poured. [6]
+A: (a) The particles pull strongly at each other (1) and each stays in its place (1). (b) There is much empty room between them (1), so they can be pushed closer (1). (c) They are close (1) but can slide past each other (1).
+
+Q: Look for water at home for one day. Write down **one** example that you have really seen for each: evaporating, condensing, and water staying liquid. Say where and when. [6]
+A: For each example: the change is right (1) and place and time are given (1). For example: wet floor dried at 2 o'clock; drops under the lid of the nsima pot at 12; water in the bucket.
+
+Q: A family wants its washing to dry fast in the rainy season. Give **four** pieces of advice, each with its reason. [4]
+A: Half a mark each for advice and reason. Spread it out: more surface. Hang it in the wind: the wind takes away the wet air. In the sun or near warmth: faster particles. Wring it well: less water to evaporate. Not in a closed wet room: dry air takes up more.
+
+Q: A stuff melts at 17 °C and boils at 118 °C. In which state is it at (a) 10 °C, (b) 60 °C, (c) 130 °C? Say how you know. [6]
+A: (a) solid (1), colder than 17 (1). (b) liquid (1), between the two (1). (c) gas (1), hotter than 118 (1).
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Total: 22 marks.
+
+Q: A group heated ice and wrote down this table. Draw the graph: time along the bottom, temperature upwards.
+
+| Time (min) | 0 | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 |
+| Temperature (°C) | −6 | 0 | 0 | 0 | 24 | 48 | 72 | 96 | 97 | 97 |
+ [6]
+Paper: grid
+A: Axes named with units (1). Even scales that use more than half of the paper, with room below 0 (1). All points right (2; 1 if up to two are wrong). Line follows the points: flat at 0, rising, flat at 97 (2).
+
+Q: Between which minutes was there ice and water together? How do you know? [2]
+A: From 2 to 6 minutes (1), because the temperature stays at 0 °C there (1).
+
+Q: At what temperature did the water boil? Give a reason why it is not exactly 100 °C. [2]
+A: 97 °C (1). The place lies high above the sea, or the thermometer shows a little too little (1).
+
+Q: Explain with particles what the heat does between 2 and 6 minutes. [3]
+A: The particles of the ice leave their places (1). The heat is used to pull them free of each other (1) and not to make them faster, so the temperature stays (1).
+
+Q: Write down **three** things that you must do so that the readings are right, with a reason for each. [6]
+A: Two marks for each, one for the thing and one for the reason: thermometer in the middle, not on the bottom, because the bottom is hotter; stir gently, so that it is equally warm everywhere; small flame, so that the change is slow enough; eye at the height of the scale, because of parallax; crushed ice, so that it touches the thermometer.
+
+Q: Plan an experiment to find out whether wind makes water evaporate faster. Say what you change, what you measure and what you keep the same. [3]
+A: Change: one dish in the wind or in front of a fan, one in a still place (1). Measure: how much water is left after the same time (1). The same: amount of water, size of the dish, temperature (1).
+[/practical questions]

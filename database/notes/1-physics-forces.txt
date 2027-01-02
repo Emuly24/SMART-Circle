@@ -1,0 +1,539 @@
+Title: Forces: the pushes and pulls all around you
+Topic: Forces
+Summary: Every time something starts, stops, turns or bends, a force is at work. We meet the kinds of force one by one, learn the difference between mass and weight that confuses so many people, and measure forces with a home-made spring balance.
+Objectives:
+- Say what a force is and what it can do
+- Name the kinds of force and find them in daily life
+- Draw a force as an arrow
+- Explain the difference between mass and weight
+- Work out a weight from a mass
+- Say when friction helps us and when it harms us
+===
+# Why this matters to you
+A minibus brakes hard. You fly forward, although nobody pushed you. Why? A full sack of maize is hard to lift, but on a wheelbarrow a child can move it. Why? You walk over wet clay and suddenly you lie on your back. What was missing under your feet?
+
+The answer to all three is one word: **force**.
+
+Who understands forces can carry more with less pain, knows why to hold on in a minibus, and why worn tyres kill people in the rainy season. Builders use it, so that roofs do not fall in. Every footballer uses it, with every kick.
+[picture: force-life | Push, pull, lift, kick: four times a force. | A person pushes a wheelbarrow, one pulls a bucket from a well, a foot kicks a ball, and a mango falls from a tree]
+# Before we start
+## What is this topic about?
+> Imagine: a ball lies on the grass. You wait one minute. You wait an hour. It lies there still! It will not go anywhere by itself. Then a foot comes: bang! and it flies. Something was **done** to the ball. This "something" is a force.
+
+Nothing in the world starts moving by itself, and nothing stops by itself. There is always something that **pushes** or **pulls**. Sometimes you can see it, like the foot. Sometimes you cannot, like the thing that pulls down the mango. We will learn to find it also then.
+
+## What you need from before
+- How to read a scale. (Topic: Measurements)
+- The units gram and kilogram. 1000 g = 1 kg.
+- Multiplying by 10.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| force | a push or a pull |
+| newton (N) | the unit of force |
+| gravity | the pull of the Earth on everything |
+| weight | the force with which the Earth pulls a thing |
+| mass | how much stuff is in a thing |
+| friction | the force that hinders things when they rub |
+| tension | the pull in a rope that is stretched |
+| upthrust | the push of water from below |
+| spring balance | an instrument that measures force |
+# 1. What a force is, and what it can do
+> Key idea: A **force** is a **push** or a **pull**. Its unit is the **newton**, written N.
+
+How much is one newton? Hold a middle-sized tomato on your hand. What you feel is about 1 N. A full 1-litre bottle of water presses with about 10 N.
+
+The unit has its name from Isaac Newton. He saw an apple fall and asked: *why down*, and not up or to the side?
+
+A force cannot be seen. But we see what it **does**. Five things:
+| A force can … | For example |
+| **start** something | you kick a ball that lies still |
+| **stop** something | the goalkeeper catches it |
+| make it **faster or slower** | pedalling, braking |
+| make it **turn to another side** | a header into the corner of the goal |
+| change its **shape** | you press clay, you stretch rubber |
+[picture: force-does | Five things that a force can do. | Five small scenes: a foot starts a ball, hands stop a ball, a cyclist goes faster, a ball changes direction at a head, and a hand flattens clay]
+> Think of: a detective. He does not see the thief, only the broken door. So he knows: somebody was here! You are the detective of forces. Did something start, stop, change its speed, turn or change its shape? Then a force was here.
+
+> Stop and think: you sit on a sponge. Which of the five things does your force do?
+Answer: It changes the shape of the sponge: it becomes flat. When you get up, the sponge goes back.
+[exercise]
+Q: What is a force?
+a) a push or a pull
+b) a kind of energy in food
+c) how heavy a bag is in kilograms
+A: a
+Why: Every force is either a push or a pull.
+
+Q: What is the unit of force?
+a) kilogram
+b) metre
+c) newton
+A: c
+Why: Named after Isaac Newton. Its sign is N.
+
+Q: A goalkeeper catches the ball. What did the force do?
+a) It started the ball
+b) It stopped the ball
+c) It changed the colour
+A: b
+Why: Without the hands the ball would go on into the goal.
+
+Q: A potter presses a lump of clay into a pot. What does the force change?
+a) the shape
+b) the mass
+c) the smell
+A: a
+Why: There is as much clay as before, but it looks different.
+[/exercise]
+# 2. The family of forces
+There are two families. In the first, things must **touch** each other. In the second, the force works **from far away**.
+
+## Forces that need touching
+- **Push and pull** by muscles: you open a door.
+- **Friction**: the rubbing of two things. It always works **against** the movement.
+- **Tension**: the pull in a stretched rope, for example the rope of a well.
+- **Upthrust**: water pushes up what is in it. So a canoe floats.
+- **Air resistance**: the air holds back what moves through it. You feel it on a bicycle.
+- **Normal force**: the table pushes up against the book, or the book would fall through.
+
+## Forces that work from far away
+- **Gravity**: the Earth pulls everything down to itself.
+- **Magnetic force**: a magnet pulls a nail, before they touch.
+- **Electric force**: rub a plastic comb in dry hair; it pulls small pieces of paper.
+[picture: force-family | Left: they must touch. Right: they work from far away. | Left side with a rubbing block, a rope with a bucket and a canoe on water; right side with a falling mango, a magnet with nails and a comb with pieces of paper]
+> Imagine: a mango on its tree. All day the Earth pulls at it, without a rope and without a hand. The stalk pulls upwards and holds it. One day the stalk is ripe and weak. It breaks. Now only the Earth still pulls. Plop!
+
+> Stop and think: a bucket hangs still in the well. Which two forces act on it, and why does it not move?
+Answer: Gravity pulls it down, the tension of the rope pulls it up. Both are equally strong, so neither wins.
+[exercise]
+Q: Which force makes a mango fall?
+a) friction
+b) gravity
+c) tension
+A: b
+Why: The Earth pulls everything to itself.
+
+Q: Which force works without touching?
+a) the magnetic force
+b) friction
+c) upthrust
+A: a
+Why: A magnet pulls a nail through the air, even through paper.
+
+Q: What do we call the pull in a stretched rope?
+a) upthrust
+b) resistance
+c) tension
+A: c
+Why: A rope can only pull. It can never push.
+
+Q: Why does a canoe float?
+a) Because wood has no weight
+b) Because the water pushes it up
+c) Because the wind holds it
+A: b
+Why: The upthrust is as strong as the weight.
+[/exercise]
+# 3. A force as an arrow
+"Push with 50 N!" Fine, but **to which side**? To the left the wardrobe goes to the wall, to the right it goes down the stairs. For a force you must know two things: how **strong** and to **where**. So we draw it as an **arrow**.
+
+- The **length** says how strong. For example 1 cm for 10 N.
+- The **point** says to where.
+- The **beginning** sits where the force acts.
+[picture: force-arrows | The longer arrow wins: the box moves to the right. | A box pulled to the left with 20 newtons and to the right with 50 newtons; the longer arrow is on the right; below it one arrow of 30 newtons]
+## When two forces pull
+> Think of: tug of war at the school feast. Ten pull to the left, ten to the right. Everybody sweats, and the rope does not move a hand. Both sides are equally strong: the forces are **balanced**. Now two children on the left let go. At once the rope moves to the right.
+
+- **Same side:** add. 20 N and 30 N to the right make 50 N to the right.
+- **Opposite sides:** take away. 50 N to the right and 20 N to the left leave **30 N to the right**.
+- **Equal and opposite:** 0 N are left. What lies still goes on lying still.
+
+> Example: Two boys push a stuck minibus with 300 N and 250 N. The mud holds it with 500 N. Does it move?
+1. Together: 300 + 250 = 550 N forward
+2. Against it: 500 N
+3. 550 − 500 = **50 N forward**. Yes, it begins to move, slowly.
+
+> Stop and think: Alice pulls a goat with 80 N to the left. The goat pulls with 110 N to the right. Who wins, and with how much?
+Answer: 110 − 80 = 30 N to the right. The goat wins.
+[exercise]
+Q: 40 N and 25 N act to the same side. How big is the force together, in N?
+A: 65 N
+Why: The same side: add.
+
+Q: 70 N pull to the right, 45 N to the left. How many newtons are left over?
+A: 25 N
+Why: 70 − 45 = 25, to the right.
+
+Q: What does a longer arrow mean?
+a) a stronger force
+b) a longer time
+c) a heavier thing
+A: a
+Why: The length shows how strong it is.
+
+Q: A box lies still although two people pull at it. What do you know?
+a) They are not really pulling
+b) The box has no weight
+c) The forces are balanced
+A: c
+Why: Equal and opposite: nothing is left over.
+[/exercise]
+# 4. Mass and weight are not the same!
+In the market we say: "This bag *weighs* 50 kilograms." In physics this is wrong. Here are two different things:
+- **Mass** is **how much stuff** is in the bag. In **kg**. Measured with a **beam balance**.
+- **Weight** is the **force** with which the Earth **pulls** at the bag. In **N**. Measured with a **spring balance**.
+
+> Imagine: you take a bag of sugar of 1 kg with you to the Moon. On the way you eat none of it. On the Moon there are just as many grains in it: the mass is still 1 kg. But lift it! It feels as light as a small cup. Because the Moon pulls with only a sixth of the strength. The **weight** has changed, the **mass** has not.
+[picture: force-moon | The same bag. The same mass. Another weight. | A person with a bag on the Earth, 1 kilogram and 10 newtons, and on the Moon, 1 kilogram and 1.6 newtons]
+[picture: force-two-balances | Left you compare stuff with stuff. Right you feel the pull. | A beam balance with a bag and a mass of 1 kilogram, and a spring balance with a hanging bag showing 10 newtons]
+The Earth pulls at each kilogram with about **10 N**. This number has the letter **g**.
+= weight = mass × g
+= W = m × g
+
+> Example: What is the weight of a bag of maize of 50 kg?
+W = 50 × 10 = **500 N**
+
+> Example: A goat has a weight of 300 N. What is its mass?
+1. This time we go backwards: divide.
+2. m = 300 ÷ 10 = **30 kg**
+
+> Example: What is the weight of a phone of 200 g?
+1. First to kg! 200 ÷ 1000 = 0.2 kg
+2. W = 0.2 × 10 = **2 N**
+
+> Careful: Most marks are lost by forgetting to change grams to kilograms. First look at the unit, then calculate.
+
+| | Mass | Weight |
+| What is it? | how much stuff | a force |
+| Unit | kg | N |
+| Instrument | beam balance | spring balance |
+| On the Moon | the same | a sixth |
+| Has it a direction? | no | yes, down |
+
+> Stop and think: what is your own mass? So what is your weight on the Earth? And on the Moon, where g is 1.6?
+Answer: With 45 kg, for example: on the Earth 45 × 10 = 450 N, on the Moon 45 × 1.6 = 72 N. You could jump over a house wall there!
+[exercise]
+Q: What is the weight of a stone of 7 kg, in N? (g = 10 N/kg)
+A: 70 N
+Why: 7 × 10 = 70.
+
+Q: A hen has a weight of 25 N. What is its mass in kg?
+A: 2.5 kg
+Why: 25 ÷ 10 = 2.5.
+
+Q: What is the weight of 500 g of beans, in N?
+A: 5 N
+Why: 500 g = 0.5 kg, and 0.5 × 10 = 5.
+
+Q: What changes when you travel to the Moon?
+a) your mass
+b) your weight
+c) both
+A: b
+Why: You are made of just as much stuff, but the Moon pulls less.
+
+Q: Which instrument measures weight?
+a) a spring balance
+b) a ruler
+c) a clock
+A: a
+Why: The stronger the pull, the longer the spring.
+[/exercise]
+# 5. Friction: friend and enemy
+Push a brick over the table. You feel something hold it back: **friction**. Even smooth things look like mountains under the microscope, and these little mountains hook into each other.
+
+What makes friction bigger?
+- a **rougher** surface: sand more than glass,
+- a stronger **pressing together**: a full sack more than an empty one.
+[picture: force-friction | Under the magnifying glass even smooth wood has mountains. | A brick pulled over a table; a large magnifying glass shows two rough surfaces that hook into each other]
+> Imagine: one day without friction. You want to get out of bed, and you slide along the floor to the wall. The door handle slips from your fingers. No nail holds in the wall, no knot in the rope. The food slides off the spoon. You cannot even walk, for walking means pushing the ground away behind you!
+
+| Friction helps | Friction harms |
+| shoes grip the ground | shoes wear out |
+| brakes stop the bicycle | the chain is hard to move |
+| a match lights | engines get hot and lose fuel |
+| knots and nails hold | dragging a sack costs strength |
+
+Do you want **more** friction? Rough soles, tyres with a deep pattern, sand on a slippery way, a rough handle on the hoe.
+Do you want **less**? **Oil** or grease, **wheels**, **ball bearings**, smooth surfaces.
+
+> Real life: On a wet road there is a thin skin of water between the tyre and the tar. New tyres have channels that carry the water away. Worn tyres are smooth: they swim on the water, and the brake does nothing. Look at the tyres **before** you get in.
+
+And in the minibus? You move with the bus. When it brakes, the force of the brakes acts on the *bus*, and not on you. You simply go on. Only the seat belt or your hands on the rail give you the force that stops you.
+
+> Stop and think: a heavy box must go over a rough floor. Say two ways to make it easier.
+Answer: For example: put round sticks or pipes under it as rollers, put a smooth cloth or a little soap under it, or take out half of the things to make it lighter.
+[exercise]
+Q: To which side does friction act?
+a) always down
+b) with the movement
+c) against the movement
+A: c
+Why: It wants to stop things from sliding.
+
+Q: What makes friction smaller?
+a) oil
+b) sand
+c) a deep pattern on the sole
+A: a
+Why: Oil lies between the surfaces, so that they hardly touch.
+
+Q: Why are worn tyres dangerous on a wet road?
+a) They are too heavy
+b) They hold the road badly
+c) They make the bus faster
+A: b
+Why: There is too little friction, so the brakes cannot stop the bus.
+
+Q: When is friction useful?
+a) when an engine gets hot
+b) when a chain wears out
+c) when you walk
+A: c
+Why: Your foot pushes the ground backwards, and the friction pushes you forward.
+[/exercise]
+# Practical: Build a spring balance and measure friction
+## What you want to find out
+First: how much a rubber band or a spring gets longer for each newton. Then, with your own instrument: on which surface the friction is biggest.
+
+## Keep safe
+- Do not stretch the rubber too far. It can snap into your eye.
+- Keep your feet away from under the hanging masses.
+
+## What you need
+A spring, a stand, masses of 100 g, a ruler, a wooden block with a hook, a spring balance, and surfaces: table, sandpaper, cloth.
+
+**No laboratory?** A strong rubber band in place of the spring, a nail in the wall, a small plastic bottle as a weight (100 ml of water have 100 g, so 1 N), a strip of cardboard as a scale, a brick or a book with a string.
+
+## What you do
+**A. Make the scale**
+1. Hang up the rubber band in front of the cardboard. Hang the empty bottle on it. Mark the lower end: this is **0**.
+2. Pour in 100 ml of water. Mark again: **1 N**.
+3. Go on to 5 N, with 100 ml each time. Measure the distance of each mark from 0 in cm.
+
+**B. Measure friction**
+1. Tie the string of the brick to the rubber band.
+2. Pull **slowly and level** over the table, so that the brick moves evenly. Read the force.
+3. Three times on each surface: smooth table, cloth, sand or a rough mat.
+4. Put a second brick on top, and do it again on the table.
+[picture: force-practical | First make the scale, then measure the friction with it. | Left: a rubber band on a nail with a water bottle and a cardboard scale from 0 to 5 newtons; right: a brick pulled over a table with the band]
+## What you write down
+| Force (N) | 0 | 1 | 2 | 3 | 4 | 5 |
+| Longer by (cm) | 0 | | | | | |
+
+| Surface | Try 1 (N) | Try 2 (N) | Try 3 (N) | Mean (N) |
+| smooth table | | | | |
+| cloth | | | | |
+| sand | | | | |
+| table, two bricks | | | | |
+
+## What it tells you
+- The more newtons, the longer the band. With a good spring each newton adds the same length.
+- The rougher the surface, the bigger the friction.
+- Two bricks press twice as strongly, and the friction is about twice as big.
+
+## What can go wrong
+- You pull with a jerk. To start the brick needs more force than to keep it going. *Better:* read while it moves evenly.
+- You pull upwards at a slant. Then you carry part of the brick. *Better:* level with the table.
+- The mark 0 was made without the empty bottle. *Better:* the bottle hangs on it from the beginning.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| "I weigh 45 kg" (in physics) | my **mass** is 45 kg, my **weight** is 450 N | weight is a force |
+| W = 200 × 10 for 200 **g** | first 0.2 kg, then × 10 | g is for each kilogram |
+| mass is smaller on the Moon | only the **weight** is | the stuff stays |
+| a thing at rest has no forces on it | they are **balanced** | the table pushes up, the Earth pulls down |
+| friction is always bad | without it you could not walk | it is friend and enemy |
+| 50 N and 20 N against each other = 70 N | **30 N** | opposite: take away |
+# Where you will meet it
+- **On the road:** hold on, seat belts, good tyres, more distance in the rain.
+- **On the farm:** the wheelbarrow saves strength, because wheels roll and do not rub. Oil on the axle helps more than strong arms.
+- **At the well:** the rope goes over a wheel, so it does not rub on the edge.
+- **In medicine:** a slipped tile, a wet floor: old people fall. A dry floor and a rough mat prevent broken bones.
+# In short
+- A force is a push or a pull. Unit: newton (N).
+- It starts, stops, speeds up or slows down, turns, or changes the shape.
+- Touching: friction, tension, upthrust. From far: gravity, magnetic, electric.
+- Same side: add. Opposite sides: take away.
+- Mass in kg: how much stuff. Weight in N: W = m × 10.
+- Friction works against the movement. Rough and heavy: more. Oil and wheels: less.
+
+Now look around the kitchen. Show somebody three forces that you can find, and say for each: push or pull?
+[end exercise]
+Q: Which of these is a pull?
+a) kicking a ball
+b) lifting a bucket with a rope
+c) pressing a button
+A: b
+Why: The rope pulls. The other two are pushes.
+
+Q: What are the two things you must know about a force?
+a) colour and size
+b) time and place
+c) how strong, and to which side
+A: c
+Why: So we draw it as an arrow.
+
+Q: What is the weight of 12 kg of fish, in N?
+A: 120 N
+Why: 12 × 10 = 120.
+
+Q: What is the mass of a bag with a weight of 250 N, in kg?
+A: 25 kg
+Why: 250 ÷ 10 = 25.
+
+Q: What is the weight of 350 g of sugar, in N?
+A: 3.5 N
+Why: 0.35 kg × 10 = 3.5.
+
+Q: The mass of a stone is 6 kg on the Earth. What is it on the Moon, in kg?
+A: 6 kg
+Why: The mass never changes. Only the weight would.
+
+Q: Three people pull a car with 200 N, 250 N and 150 N to the same side. How big is the force together, in N?
+A: 600 N
+Why: 200 + 250 + 150 = 600.
+
+Q: A cyclist pedals with 90 N. Air and friction hold back with 90 N. What is true?
+a) The forces are balanced
+b) The bicycle stops at once
+c) The cyclist goes faster and faster
+A: a
+Why: Nothing is left over, so the speed stays as it is.
+
+Q: Which force acts on a comb and small pieces of paper?
+a) tension
+b) upthrust
+c) electric force
+A: c
+Why: The comb was rubbed, and now it pulls without touching.
+
+Q: Why do we put oil on a bicycle chain?
+a) to make friction smaller
+b) to make it heavier
+c) to make friction bigger
+A: a
+Why: Then it moves easily and lives longer.
+
+Q: Complete: The force that the water gives a boat from below is called ___.
+A: upthrust
+Why: It pushes up as strongly as the weight pulls down.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Take g = 10 N/kg. Write numbers with their unit.
+
+Q: What happens when you squeeze an empty plastic bottle?
+a) The force starts a movement
+b) The force changes its shape
+c) No force is acting
+A: b
+Why: It is flat afterwards.
+
+Q: Which one is a force that needs touching?
+a) gravity
+b) the magnetic force
+c) friction
+A: c
+Why: Two surfaces must rub on each other.
+
+Q: What is the weight of a child of 32 kg, in N?
+A: 320 N
+Why: 32 × 10 = 320.
+
+Q: What is the weight of a tin of 800 g, in N?
+A: 8 N
+Why: 0.8 kg × 10 = 8.
+
+Q: A calf has a weight of 650 N. What is its mass in kg?
+A: 65 kg
+Why: 650 ÷ 10 = 65.
+
+Q: On the Moon g is 1.6 N/kg. What is the weight of a bag of 5 kg there, in N?
+A: 8 N
+Why: 5 × 1.6 = 8.
+
+Q: 120 N pull a cart to the left, 75 N to the right. How many newtons are left over?
+A: 45 N
+Why: 120 − 75 = 45, to the left.
+
+Q: A lamp hangs still from the ceiling by a wire. What is true?
+a) The tension is as big as the weight
+b) There is no force on it
+c) The weight is bigger than the tension
+A: a
+Why: It does not move, so the forces are balanced.
+
+Q: Which is the best way to get **more** friction?
+a) put oil between the surfaces
+b) make the surface smooth
+c) press the surfaces together harder
+A: c
+Why: Oil and smooth surfaces make it smaller.
+
+Q: A bus stops suddenly, and a passenger flies forward. Why?
+a) The seat pushed the passenger
+b) The passenger goes on moving, because nothing stops them
+c) The air pulled the passenger
+A: b
+Why: The brakes stop the bus. The person needs a belt or a rail.
+
+Q: What does a spring balance measure?
+a) force
+b) time
+c) volume
+A: a
+Why: It shows newtons: the stronger the pull, the longer the spring.
+
+Q: Complete: The pull of the Earth on everything is called ___.
+A: gravity
+Why: It acts from far away, without touching.
+[/quiz]
+[assignment]
+Instructions: Show each step. Take g = 10 N/kg. Total: 28 marks.
+
+Q: Name the five things that a force can do. Give for each an example from **your** day today. [5]
+A: Start, stop, make faster or slower, change direction, change shape (half a mark each), each with an example that fits (half a mark each).
+
+Q: Explain the difference between mass and weight. Say for both: what it is, its unit and its instrument. [6]
+A: Mass: how much stuff (1), kilogram (1), beam balance (1). Weight: the force with which the Earth pulls (1), newton (1), spring balance (1).
+
+Q: Work out the missing numbers: (a) the weight of 15 kg, (b) the weight of 450 g, (c) the mass of a cow with a weight of 4200 N. [5]
+A: (a) 15 × 10 = 150 N (1). (b) 0.45 kg (1), 0.45 × 10 = 4.5 N (1). (c) 4200 ÷ 10 (1) = 420 kg (1).
+
+Q: A box is pulled with 60 N to the right. Friction holds it back with 25 N. Draw the box with the two forces as arrows, 1 cm for 10 N. Write beside it how many newtons are left over and to which side. [5]
+Paper: grid
+A: Arrow to the right 6 cm long (1), arrow to the left 2.5 cm long (1), both with points and numbers and beginning at the box (1). 60 − 25 = 35 N (1) to the right (1).
+
+Q: Find three places **at home or on the farm** where friction helps and three where it harms. For one of those where it harms, say how you could make it smaller. [7]
+A: One mark for each good example (6). For example helps: shoes, brakes, the handle of the hoe, matches. Harms: axle of the wheelbarrow, chain, soles, dragging a sack. A way that fits: oil, wheels, a smooth surface (1).
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Do the practical first. Total: 22 marks.
+
+Q: A student hangs masses on a spring and measures how much longer it gets. Copy the table and complete the row "force".
+
+| Mass (g) | 0 | 100 | 200 | 300 | 400 | 500 |
+| Force (N) | 0 | | | | | |
+| Longer by (cm) | 0 | 1.5 | 3.1 | 4.5 | 6.0 | 7.5 |
+ [3]
+A: 1, 2, 3, 4 and 5 N. All right: 3. One or two wrong: 2. Only the way is right (grams to kilograms, times 10): 1.
+
+Q: Draw a graph of these results: force along the bottom, "longer by" upwards. [5]
+Paper: grid
+A: Axes named with units (1). Scales that are even and use more than half of the paper (1). Points at the right places (2). One straight line through 0 with the points close to it (1).
+
+Q: Read from your graph: how much longer does the spring get with 2.5 N? And which force makes it 5.2 cm longer? [3]
+A: About 3.8 cm, accept 3.6 to 3.9 (1). About 3.5 N, accept 3.4 to 3.6 (1). The lines drawn on the graph show how it was read (1).
+
+Q: Describe how you find out with a spring balance on which of three surfaces the friction is biggest. Name two things that you keep the same. [6]
+A: Hook the balance to a block (1). Pull it level (1) and evenly (1). Read the force while it moves; several tries, mean (1). The same: the block or its mass, and the side of the block that lies on the surface, or the speed (2).
+
+Q: Why must you read the force while the block is moving evenly, and not when it starts? [2]
+A: To start needs more force than to keep it going (1). When it moves evenly, the pull is just as big as the friction (1).
+
+Q: Your results for friction are: table 2.1 N, cloth 3.4 N, sand 5.0 N. Write the conclusion, and say where a farmer could use it. [3]
+A: The rougher the surface, the bigger the friction (1), shown with the numbers (1). For example: sand on a muddy way, rough soles, or a smooth way for dragging loads (1).
+[/practical questions]
