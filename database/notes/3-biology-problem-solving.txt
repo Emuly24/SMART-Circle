@@ -1,0 +1,495 @@
+Title: Do not guess, find out: solving problems like a scientist
+Topic: Problem solving
+Summary: Hens die, maize turns yellow, a phone does not charge. We learn a road of seven steps from the first question to a conclusion that one can trust, and how to read results without fooling ourselves.
+Objectives:
+- Turn a problem into a question that can be tested
+- Write a hypothesis and a prediction
+- Name the variables and plan a fair test with a control
+- Work out means and percentage changes, and draw the right graph
+- Tell an observation from an inference, and results from a conclusion
+- Judge whether the evidence is strong enough
+===
+# Why this matters to you
+Seven of your mother's hens have died this week. The neighbour says: "Somebody has bewitched you." The uncle says: "It is the new maize bran." The boy from the shop says: "Buy this powder, 3 000 kwacha, it helps against everything."
+
+Three people, three answers, and each of them is **completely sure**. Who is right? If you believe the wrong one, you lose your money and the rest of the hens too.
+
+There is a fourth way. You look closely: which hens died? What had they eaten? Were they vaccinated against Newcastle disease? You compare. You test **one** thing at a time. And then you **know** it, instead of believing it.
+
+This way is called the scientific method. It needs no laboratory and no white coat. It needs only a clear head, a notebook, and the courage to say: "I might be wrong. Let us find out."
+[picture: prob-hens | Three people are sure. Who has looked? | Two dead hens; three people with speech bubbles: witchcraft, bran, powder; a fourth one with a notebook and a question mark]
+# Before we start
+## What is this topic about?
+> Imagine: you have lost your key. Do you run about the whole village and look under every stone? No. You stop and think: "When did I last have it? At the well. So it is **probably** between the well and the house." Then you look there. Is it there: good. Is it not there: you think of the next place. This is exactly how a scientist works: a clever guess, a test, and if it was wrong, the next guess.
+
+## What you need from before
+- Observing with all your senses, and measuring with units.
+- Working out a mean and a percentage.
+- From Form 1: a fair test changes only **one** thing.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| hypothesis | an explanation that can be **tested** |
+| prediction | what you expect to see if the hypothesis is right |
+| variable | something that can change in an experiment |
+| control | the group for comparison, in which you change nothing |
+| evidence | facts that speak for or against an idea |
+| inference | what you work out from what you see |
+| conclusion | the answer that the results give to your question |
+# 1. The road with seven steps
+1. **Observe.** What exactly is happening? Where, when, how many?
+2. **Ask** a question that one can answer by measuring.
+3. **Hypothesis:** the best explanation so far.
+4. **Predict:** "If this is right, then I shall see …"
+5. **Test:** a fair experiment.
+6. **Results:** table, mean, graph.
+7. **Conclude:** is the hypothesis supported or not? If not: back to step 3.
+[picture: prob-road | Seven steps. And from the last one a road leads back. | A winding road with seven signs: see, ask, explain, predict, test, count, conclude; from the last an arrow goes back to the third]
+**What is a good question?**
+| ✗ Cannot be tested | ✓ Can be tested |
+| Are beans nice? | Do beans grow taller with manure than without? |
+| Why is life unfair? | Do children who sleep under a net get malaria less often? |
+| Are goats better than sheep? | Do goats gain more weight in a month than sheep with the same food? |
+A good question contains **what you change** and **what you measure**.
+
+> Stop and think: make a question that can be tested out of "My beans look bad".
+Answer: For example: "Do beans that are watered **every day** grow taller in three weeks than beans that are watered **every third day**?" You change the watering, and measure the height.
+[exercise]
+Q: What comes directly after the question?
+a) the conclusion
+b) the hypothesis
+c) the graph
+A: b
+Why: First an explanation that one can test.
+
+Q: Which question can be tested?
+a) Is red a beautiful colour?
+b) Is it good to be kind?
+c) Do tomato plants in the shade bear fewer fruits?
+A: c
+Why: One can count fruits.
+
+Q: The results do not support the hypothesis. What do you do?
+a) You change the numbers
+b) You think of a new hypothesis and test again
+c) You give up
+A: b
+Why: A wrong guess has taught you something too.
+[/exercise]
+# 2. Hypothesis and prediction
+A hypothesis is **not** a question and **not** a wild guess. It is a sentence with a reason that could turn out to be **wrong**.
+
+**A recipe:** "**If** I change …, **then** … will happen, **because** …"
+> Example: If beans are watered in the evening, then they will grow taller than beans that get the same water at noon, because less water evaporates in the evening.
+
+- *What you change:* the time of watering.
+- *What you measure:* the height.
+- *The reason:* evaporation.
+
+**It must be possible to be wrong.** "An invisible spirit eats my maize, and nobody can ever notice it" can never be tested. It may be believed, but it is not a hypothesis. "**Rats** eat my maize" can be tested: spread ash on the floor and look for footprints in the morning.
+[picture: prob-ash | A good hypothesis can be caught: footprints in the ash. | A maize store with ash on the floor and small footprints leading to the cobs; a hand with a magnifying glass]
+> Think of: a goalkeeper who says before the match: "We shall win, or lose, or draw." He is always right, and has told you nothing. A good hypothesis sticks its neck out: "We shall win by **two** goals." Now one can see whether it is true.
+
+> Real life: In 1854 people in London were dying of cholera. All said that bad air was to blame. A doctor called John Snow had another hypothesis: it was the **water**. He drew a map with a mark for every dead person, and the marks crowded round **one** pump. The handle of the pump was taken off. Afterwards it was known where to look. In Malawi we boil or chlorinate water in the rainy season because of this idea.
+
+> Try it: the maize beside a house wall is yellow and short; in the open field it is green. Write a hypothesis with "if, then, because".
+Answer: For example: **If** the maize gets more light, **then** it will become greener and taller, **because** light is needed to make chlorophyll and food. (Less water or poorer soil at the wall are good hypotheses too.)
+[exercise]
+Q: What makes a sentence a hypothesis?
+a) It is always true
+b) It comes from a book
+c) It can be tested and could be wrong
+A: c
+Why: Otherwise an experiment would be useless.
+
+Q: "If I am right, the plants near the wall will become green when I move them into the sun." What is this?
+a) a prediction
+b) a conclusion
+c) a result
+A: a
+Why: It says what one will see.
+
+Q: Which one can be tested?
+a) My neighbour has bad luck
+b) Rats eat the maize at night
+c) The moon loves the sea
+A: b
+Why: One can look for footprints.
+[/exercise]
+# 3. The fair test
+Two children run a race. One starts ten metres ahead and wins. Is that one faster? Nobody knows. The race was not **fair**.
+
+In an experiment there are three kinds of *variables*:
+| Variable | Meaning | In the experiment with beans |
+| **independent** | the **one** thing that I change | time of watering |
+| **dependent** | what I **measure** | height in cm |
+| **controlled** | everything that stays the **same** | kind of bean, soil, amount of water, pot, light |
+[picture: prob-fair | Only one thing may be different. | Two rows of pots: same pots, same soil, same seeds, same amount of water; above one row a sun at noon, above the other an evening sun; a ruler at each]
+**The control** is the group in which nothing is changed. It shows what would have happened anyway. *Without a control* you can say nothing. "I took the powder, and after a week my cold was gone!" Without the powder it would have been gone too, after seven days.
+
+**Several instead of one:** one single bean may be weak by chance. Take **ten** in each group, and work out the mean.
+
+## Slowly, once more: the case of the hens
+Seven of twelve hens are dead. Let us go along the road together.
+
+**Observe:** You write down: all the dead ones were **young**. The five that live are old. They ate the same bran. **Think:** bran is out, then! For the old ones ate it too, and they are well. **Ask:** what have the old ones that the young ones have not? You ask your mother: "The old ones were vaccinated last year, when the woman from the veterinary office was here." **Hypothesis:** the young ones died of *Newcastle disease*, because they were not vaccinated. **Predict:** if this is right, then new chicks that are vaccinated will stay alive more often than chicks that are not.
+
+**Test?** Here you stop for a moment. May one leave ten chicks without protection just to see them die? No! One may not harm animals or people only to be right. But you can **look for** evidence that is there already: ask ten families in the village who vaccinated and how many hens died. **Results:** with the vaccine 3 of 60 died, without it 41 of 58. **Conclude:** the evidence speaks strongly for the vaccine. The bran is innocent, and so is the neighbour.
+
+Nobody has shouted, nobody has been accused, and you know what to do tomorrow.
+[picture: prob-case | Compare what the living ones have and the dead ones had not. | A table with two columns: old hens alive, bran tick, vaccine tick; young hens dead, bran tick, vaccine cross; the vaccine row is circled]
+> Imagine: a pair of scales. On the left lies the group with the change, and on the right the control. If you put **two** different things on the left at once (new fertiliser **and** more water) and it goes down, you will never know which of the two was heavy.
+
+> Stop and think: Alice gives her tomatoes manure and puts them in the sun. Maria gives hers no manure and leaves them in the shade. Alice's grow better. Alice says: "Manure helps!" What do you say?
+Answer: **Two** things were different: manure **and** light. It may have been the sun. The test was not fair. Both must stand in the same light.
+[exercise]
+Q: You test how fertiliser changes the harvest. What is the dependent variable?
+a) the amount of fertiliser
+b) the kind of soil
+c) the harvest in kilograms
+A: c
+Why: It is measured at the end.
+
+Q: What is the control here?
+a) a plot without fertiliser
+b) the plot with most fertiliser
+c) the farmer
+A: a
+Why: It shows what would grow anyway.
+
+Q: How many things may be different between the two groups?
+A: 1
+Why: Otherwise you do not know what it was.
+[/exercise]
+# 4. Results: count, work out, draw
+Bare numbers lie in a heap. You have to tidy them up.
+
+**Table:** headings with units. Each measurement gets its place.
+| Plant | With manure (cm) | Without (cm) |
+| 1 | 12 | 8 |
+| 2 | 14 | 9 |
+| 3 | 10 | 7 |
+| mean | **12** | **8** |
+**Mean** = sum ÷ number: (12 + 14 + 10) ÷ 3 = 12.
+
+**Percentage change** = difference ÷ start × 100:
+= (12 - 8) / 8 x 100 = 50 %
+**50 %** taller. This says more than "4 cm more".
+
+**Which graph?**
+- **Bar chart:** for things with names (kinds of maize, villages).
+- **Line graph:** for two measured numbers (time and height).
+- **Pie chart:** for parts of a whole.
+The thing that I **change** goes along the bottom, and what I **measure** goes up.
+[picture: prob-graphs | Names: bars. Numbers along both sides: a line. Parts of a whole: a pie. | Three small graphs: bars with A B C, a rising line with time, a pie with three pieces]
+**An odd one out:** 12, 13, 11, **31**, 12. Look at the 31 again. Was it misread (13?)? Measure once more. Do not simply rub it out: write beside it what you think.
+
+> Think of: a photograph of your whole class. If somebody asks "How tall are you all?", you do not read out forty numbers. You say "On average 1.55 m, the smallest 1.40 m, the tallest 1.78 m". Three numbers, and everybody has a picture. That is what the mean and the range are for.
+
+> Try it: five plants without fertiliser weigh 20 g each on average, five with fertiliser 26 g. By what percentage is it more?
+Answer: (26 − 20) ÷ 20 × 100 = **30 %**.
+[exercise]
+Q: What is the mean of 6, 8, 7 and 11?
+A: 8
+Why: 32 ÷ 4.
+
+Q: Four kinds of maize are compared. Which graph fits?
+a) a line graph
+b) a bar chart
+c) no graph
+A: b
+Why: The kinds have names, not numbers in an order.
+
+Q: A harvest goes up from 40 bags to 50. By how many per cent?
+A: 25 %
+Why: 10 ÷ 40 × 100.
+
+Q: What stands along the bottom of the graph?
+a) what is measured
+b) the name of the learner
+c) what is changed
+A: c
+Why: The independent variable.
+[/exercise]
+# 5. Thinking straight at the end
+**Observation or inference?**
+| I see (observation) | I think (inference) |
+| The leaves are yellow | The plant lacks nitrogen |
+| The cow is not eating | The cow is ill |
+| Limewater turns milky | It is carbon dioxide |
+The same observation can have **several** explanations. Yellow leaves: nitrogen, too much water, or a virus.
+
+**Together is not the same as because.** In the hot season more ice lollies are sold, and more people drown. Do lollies make people drown? No! Behind both there is a third thing: the **heat**. People buy lollies and go swimming.
+[picture: prob-cause | Two go up together. But behind both stands a third. | A sun in the middle with two arrows: to an ice lolly and to a swimmer in the lake; the arrow between lolly and swimmer is crossed out]
+**When may I trust a result?**
+1. Was there a **control**?
+2. Were there **enough** plants, animals or people?
+3. Did it come out the same when it was **repeated**?
+4. Who paid for it? (The seller of the powder says that the powder is good …)
+
+**A good conclusion** answers the question, names the numbers, and is careful: "Beans watered in the evening grew 12 cm, those watered at noon 8 cm. The hypothesis is **supported**." Not "proved for ever": the next experiment may show something new.
+
+> Imagine: a judge in court. One witness says "I think it was he". A second one saw his red shirt. A third found his shoe at the spot. One alone is not enough. But when three that do not know each other point the same way, the judge can decide. Evidence **adds up**.
+
+> Stop and think: "My grandfather smoked and lived to be 90. So smoking does no harm." What is wrong with this?
+Answer: It is **one** single person, and there is no control. Who knows, without smoking he might have lived to be 100. When thousands are compared, smokers die about **10 years** earlier on average.
+[exercise]
+Q: "The leaf is wilting because it has too little water." Which part is the inference?
+a) The leaf is wilting
+b) It has too little water
+c) neither
+A: b
+Why: The wilting is seen, the reason is thought.
+
+Q: Your results are the opposite of what the book says. What do you do first?
+a) check the method and repeat it
+b) copy the numbers from the book
+c) throw the results away
+A: a
+Why: Honest numbers are worth more than nice ones.
+
+Q: Which sentence is a good conclusion?
+a) It worked
+b) Science is right
+c) Maize with manure weighed 50 % more than without, so the hypothesis is supported
+A: c
+Why: It answers the question with numbers.
+[/exercise]
+# Practical: Evening water or noon water?
+## What you want to find out
+Whether bean seedlings grow better when they are watered in the evening or at noon.
+## Keep safe
+Wash your hands after working with soil. Do not use seeds that have been treated with a poison (often red or green).
+## What you need
+- 20 bean seeds of the same kind and size, 20 equal cups or tins with holes, soil from one place
+- a measuring cup, a ruler, labels, a notebook
+
+**No laboratory?** You do not need one. Cut plastic bottles in half for pots. A bottle top is a measure: about 5 ml. If you have no ruler, mark centimetres on a straight stick.
+## What you do
+1. Write your hypothesis down **before** you start.
+2. Fill all the cups with the same amount of the same soil. One seed in each, 2 cm deep.
+3. Ten get the label E (evening), ten get N (noon).
+4. Put them **side by side** in the same place in the sun.
+5. E gets 30 ml at six in the evening, N gets 30 ml at twelve. Always the same amount.
+6. From the first leaf on, measure the height every second day, from the soil to the tip.
+7. After three weeks: work out the means, and draw a line graph with two lines.
+[picture: prob-practical | Same cups, same soil, same place, same amount. Only the time is different. | Two groups of cups with labels E and N next to each other, a ruler at a seedling, a measuring cup with 30 ml, a clock with 12 and one with 6]
+## What you write down
+| Day | 8 | 10 | 12 | 14 | 16 | 18 | 20 |
+| Mean height E (cm) | 2 | 4 | 7 | 10 | 13 | 16 | 18 |
+| Mean height N (cm) | 2 | 4 | 6 | 8 | 10 | 12 | 13 |
+## What it tells you
+- If the line of E lies clearly above that of N, your hypothesis is supported.
+- At noon much of the water evaporates before the root gets it.
+- If both are the same, that is a result **too**. Perhaps 30 ml was enough in both cases.
+## What can go wrong
+- One seed does not come up: note it, and divide by the number that are **left**.
+- One group stands nearer to the wall: shade! Change the places every two days.
+- Somebody forgets to water. Put up a list with a tick for each day.
+- A goat. Put a fence round it.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| "Does manure help?" is a hypothesis | that is a **question** | a hypothesis is a statement |
+| change water and light at once | only **one** thing | otherwise you do not know which it was |
+| one plant in each group | **ten** or more | chance |
+| "The plant lacks nitrogen" as an observation | **yellow leaves** | the lack is an inference |
+| the experiment failed because the hypothesis was wrong | it has **answered** the question | wrong guesses help too |
+| it is proved for ever | it is **supported** | new evidence may come |
+# Where you will meet it
+- **On the farm:** which seed, which fertiliser, which time?
+- **In the clinic:** every new medicine is tested against a control group.
+- **With repairs:** change **one** part, and try again.
+- **With news on the phone:** who says so, and how do they know?
+# In short
+- Observe → ask → hypothesis → predict → test → results → conclude.
+- A hypothesis can be tested and could be wrong.
+- Change one thing, measure one thing, keep the rest the same.
+- Control, many repeats, mean.
+- Seen is not thought. Together is not because.
+- Honest results are better than beautiful ones.
+
+Now take one sentence that "everybody knows" in your village, and tell a friend how you would test it.
+[end exercise]
+Q: What is the first step when you solve a problem?
+a) draw a graph
+b) observe closely
+c) write a conclusion
+A: b
+Why: First you must know what is happening.
+
+Q: Which of these is a hypothesis?
+a) Do goats like salt?
+b) Salt is white
+c) If goats get salt, they drink more, because salt makes them thirsty
+A: c
+Why: If, then, because.
+
+Q: In a test of soap, one changes the kind of soap. What is this variable called?
+a) independent
+b) dependent
+c) controlled
+A: a
+Why: It is the one that one changes.
+
+Q: Three pots grow 10, 12 and 14 cm. What is the mean, in cm?
+A: 12 cm
+Why: 36 ÷ 3.
+
+Q: Ten plants without manure weigh 50 g, with manure 80 g. What is the change, in %?
+A: 60 %
+Why: 30 ÷ 50 × 100.
+
+Q: What is a control for?
+a) for comparing
+b) for being in charge
+c) for saving seeds
+A: a
+Why: It shows what happens without the change.
+
+Q: Which graph shows how the height changes from day to day?
+a) a pie chart
+b) a bar chart with names
+c) a line graph
+A: c
+Why: Time and height are both numbers.
+
+Q: "The water smells bad." What is this?
+a) an inference
+b) an observation
+c) a hypothesis
+A: b
+Why: The nose notices it.
+
+Q: In a village with many storks many babies are born. What does that show?
+a) Storks bring babies
+b) Babies bring storks
+c) Nothing about the cause: a third thing may be behind both
+A: c
+Why: Large villages have many roofs for storks and many families.
+
+Q: Why does one repeat an experiment?
+a) to see whether the result comes out the same again
+b) because it was fun
+c) to use up the seeds
+A: a
+Why: Then one can rely on it.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: A learner wants to know whether warm milk turns sour faster than cool milk. What is the dependent variable?
+a) the temperature
+b) the time until it is sour
+c) the amount of milk
+A: b
+Why: This is measured.
+
+Q: In the same experiment, what has to stay the same?
+a) the kind and amount of milk
+b) the temperature
+c) the result
+A: a
+Why: Otherwise it is not fair.
+
+Q: Which hypothesis cannot be tested?
+a) Hens lay more eggs with more light
+b) Salt makes water boil later
+c) There are ghosts that nobody can ever notice
+A: c
+Why: No result could speak against it.
+
+Q: Eight maize plants: 150, 160, 155, 145, 150, 160, 140, 140 cm. What is the mean, in cm?
+A: 150 cm
+Why: 1 200 ÷ 8.
+
+Q: Without net 24 of 80 children got malaria, with net 8 of 80. How many fewer is that in every 100 children?
+A: 20
+Why: 30 % against 10 %.
+
+Q: One of the measurements is 52 while all the others lie near 25. What is best?
+a) rub it out
+b) measure it again and note it
+c) change it to 25
+A: b
+Why: It may be a mistake in reading, or something new.
+
+Q: A seller says: "Twenty people took my powder, and all are well again after two weeks." What is missing?
+a) a control group without the powder
+b) a nicer bottle
+c) a lower price
+A: a
+Why: Most colds go away by themselves.
+
+Q: How should one write an honest conclusion?
+a) It is proved for all time
+b) I do not know
+c) The results support the hypothesis
+A: c
+Why: With the numbers beside it.
+
+Q: "Plants in the dark turn pale." Which hypothesis explains this?
+a) Plants are afraid
+b) Light is needed to make chlorophyll
+c) Dark soil is poor
+A: b
+Why: It can be tested with and without light.
+
+Q: A scientist finds that the group with the new medicine gets well in 4 days, and the control in 8. By how many per cent is it quicker?
+A: 50 %
+Why: 4 ÷ 8 × 100.
+
+Q: Why must one not make people ill to test an idea?
+a) It takes too long
+b) It costs money
+c) Nobody may be harmed for an experiment
+A: c
+Why: One looks for evidence that is there already.
+
+Q: More umbrellas are seen on days with more road accidents. What is the most likely reason?
+a) Rain causes both
+b) Umbrellas cause accidents
+c) Accidents make people buy umbrellas
+A: a
+Why: A third thing stands behind both.
+[/quiz]
+[assignment]
+Instructions: Write in full sentences. Total: 40 marks.
+
+Q: Nsima left over goes bad sooner in a warm place than in a cool one, people say. Write a question, a hypothesis with its reason, a prediction, the three kinds of variables, and a plan with at least five steps. [12]
+A: Question with what is changed and measured (1). If, then, because: germs grow faster in the warm (2). Prediction (1). Independent: temperature; dependent: time until mould or smell; controlled: amount, cover, same nsima (3). Plan: equal pieces, several in each place, covered, look daily at the same time, write down (5).
+
+Q: The table shows the height of beans in cm: with ash 14, 16, 15, 15; without ash 11, 9, 10, 10. Work out both means and the percentage change, draw a suitable graph, and write a conclusion. [10]
+Paper: grid
+A: Means 15 cm and 10 cm (2). 5 ÷ 10 × 100 = 50 % (2). Bar chart with axes, units and right heights (4). With ash the beans were 50 % taller, so ash seems to help (2).
+
+Q: Say for each whether it is an observation or an inference, and give a second explanation for each inference: a) The goat limps. b) The goat has broken its leg. c) The soil is dry. d) Nobody has watered. [6]
+A: a) Observation (1). b) Inference (1), perhaps there is a thorn in the hoof (1). c) Observation (1). d) Inference (1), perhaps it was very hot or the soil is sandy (1).
+
+Q: Three friends are sure: "Red seeds grow better than white ones." They planted one red seed at the river and one white seed on the hill. Name three faults, and say how to do it better. [6]
+A: Different places with different water and soil (2), only one seed of each (1), no repeat or measurement named (1). Ten of each in the same place with the same care, and measure the height (2).
+
+Q: Choose a real problem **in your home or your village** (hens, maize, firewood, mosquitoes, a borehole). Write it as a question that can be tested, and plan how you would collect evidence without harming anybody. [6]
+A: A clear question with one change and one thing to measure (2). A sensible plan: two groups, equal conditions, enough cases, table (3). Nobody is harmed or blamed (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 34 marks.
+
+Q: Seeds were kept at different temperatures, 20 seeds each. After five days the seedlings were counted:
+
+| Temperature (°C) | 5 | 15 | 25 | 35 | 45 |
+| Seedlings out of 20 | 0 | 8 | 18 | 16 | 1 |
+
+a) What is the independent and what the dependent variable? b) Give the results as percentages. c) Draw a graph. d) Write a conclusion. e) How could one find the best temperature more exactly? [16]
+Paper: grid
+A: a) Temperature (1), number of seedlings (1). b) 0, 40, 90, 80, 5 % (5). c) Axes with units (2), points and curve (3). d) Most seeds germinate at about 25 to 30 °C, hardly any in the cold or great heat (2). e) Smaller steps between 20 and 35 °C, more seeds, repeat (2).
+
+Q: Plan an experiment to find out which of three kinds of cloth dries fastest. Name the variables, draw the apparatus, and draw an empty table for the results. [12]
+Paper: blank
+A: Independent: kind of cloth (1), dependent: time until dry or loss of mass (1), controlled: size, amount of water, place, wind (2). Drawing with three equal pieces on a line (3). Table with headings and units and room for three repeats (3). Mean and comparison (2).
+
+Q: A group writes: "We gave one plant cola and one plant water. The cola plant died. Cola kills all plants." Name three weaknesses, and write a better conclusion. [6]
+A: Only one plant each (1), no repeat (1), other things such as light or the amount not named (1), "all plants" goes too far (1). Better: in our test the plant with cola died; one should repeat it with ten plants of several kinds (2).
+[/practical questions]

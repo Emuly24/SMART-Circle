@@ -1,0 +1,509 @@
+Title: Nine metres of pipe: the human digestive system
+Topic: Human Digestive System
+Summary: A mouthful of nsima with beans goes on a journey of a day and a half. At each station somebody else works on it, until it is small enough to slip into your blood. We travel along, from the teeth to the last stop.
+Objectives:
+- Name the organs of the digestive system in order, and say what each does
+- Tell mechanical from chemical digestion
+- Name the enzymes, where they work, and what they make
+- Explain the work of the liver, the bile and the pancreas
+- Explain how the small intestine is suited to absorption
+- Explain assimilation, and name common troubles and how to avoid them
+===
+# Why this matters to you
+At half past six in the morning you eat a plate of porridge. At nine you can think clearly, run, and even quarrel with your neighbour. Where did the strength come from? The porridge was still in your belly. **You** needed it in your head and your legs.
+
+Something happened in between. A lump of cooked maize has turned into something so tiny that it fits through the wall of your gut, swims in your blood, and arrives in your brain.
+
+When this does not work, one notices it at once. A child with diarrhoea can dry out within a day. An uncle clutches his stomach every night: an ulcer. A friend cannot drink milk without cramps. An elderly neighbour has not been to the toilet for five days.
+
+These are all troubles at **one** of the stations on the same road. Who knows the road knows where to look, and what to do.
+[picture: dig-life | Morning porridge, and at nine the strength is in your head and legs. | Left a child eating porridge from a bowl, in the middle a clock from half past six to nine, right the same child running with a book]
+# Before we start
+## What is this topic about?
+> Imagine: a factory in reverse. In an ordinary factory one puts small parts together until there is a bicycle. In this one a whole bicycle comes in at the top, and it is taken apart: wheels off, spokes out, until only single screws are left. These screws fit through the small holes in the wall, and outside new things are built from them: **you**. Food is the bicycle. Glucose, amino acids and fatty acids are the screws.
+
+## What you need from before
+- Nutrients: starch, protein, fat, vitamins, minerals, water.
+- An *enzyme* is a tool made of protein that takes something apart without being used up.
+- Diffusion: from where there is much to where there is little.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| ingestion | taking food into the mouth |
+| digestion | breaking food into tiny, soluble parts |
+| absorption | digested food goes into the blood |
+| assimilation | cells **use** the food |
+| egestion | what was not digested leaves the body |
+| peristalsis | waves of muscle push the food on |
+| villi | tiny fingers in the small intestine |
+| emulsify | break fat into tiny drops |
+# 1. The road: stations in order
+[picture: digestive-system | Follow the food from the mouth to the anus. | A simple body outline with mouth, oesophagus, liver, stomach, pancreas, small intestine, large intestine and anus, each named]
+| Station | How long the food stays | What happens |
+| mouth | 20 seconds | chewing, saliva |
+| gullet (oesophagus), 25 cm | 6 seconds | peristalsis |
+| stomach | 2–4 hours | acid, pepsin, kneading |
+| small intestine, about 6 m | 3–5 hours | digestion ends, **absorption** |
+| large intestine, 1.5 m | 12–36 hours | water is taken back |
+| rectum and anus | – | egestion |
+The **liver**, the **gall bladder** and the **pancreas** help, but food never passes **through** them. They send their juices in through thin pipes.
+
+**Two kinds of digestion:**
+- **Mechanical:** making it smaller. Teeth, kneading, bile. It is still the same substance.
+- **Chemical:** making something **else** of it. Enzymes cut starch into sugar.
+
+**Why chew well?** Cut one yam into 100 small cubes: now there is much more surface for the enzymes to work on. A gulped piece stays in the stomach like a stone.
+
+**And the gullet?** It is no slide! Rings of muscle close **behind** the ball of food and push it on: peristalsis. So you can even swallow when standing on your head. A small lid, the *epiglottis*, closes the windpipe at the same moment. Who talks and laughs while eating can choke.
+[picture: nutrition-peristalsis | The pipe squeezes behind the food and pushes it on, as you push toothpaste. | Three drawings of a pipe with a ball of food: the ring of muscle closes behind the ball, and the ball moves down step by step]
+> Think of: a goods train from Nsanje to the north. It is not unloaded all at once. At each station something is done, and it goes on only when that station has finished. If one station is on strike, everything piles up in front of it.
+
+> Stop and think: put in order: large intestine, stomach, mouth, small intestine, gullet.
+Answer: **Mouth, gullet, stomach, small intestine, large intestine.**
+[exercise]
+Q: Through which organ does no food pass?
+a) the stomach
+b) the liver
+c) the gullet
+A: b
+Why: It only sends bile.
+
+Q: What is chewing?
+a) chemical digestion
+b) absorption
+c) mechanical digestion
+A: c
+Why: The pieces get smaller, but it stays the same substance.
+
+Q: What pushes the food along the gullet?
+a) peristalsis
+b) only its weight
+c) the epiglottis
+A: a
+Why: Waves of muscle.
+[/exercise]
+# 2. The tools: enzymes
+Each enzyme can do only **one** thing, as a key fits only one lock. Names often end in **-ase**.
+| Where | Juice | Enzyme | Cuts | Into |
+| mouth | saliva, slightly alkaline | **amylase** | starch | maltose |
+| stomach | gastric juice, **acid** pH 2 | **pepsin** | protein | peptides |
+| small intestine | from the pancreas, alkaline | **amylase** | starch | maltose |
+| | | **trypsin** | protein | peptides |
+| | | **lipase** | fat | fatty acids + glycerol |
+| small intestine wall | its own juice | maltase, sucrase, lactase | double sugars | **glucose** and others |
+| | | peptidases | peptides | **amino acids** |
+[picture: dig-enzymes | Three foods, three pairs of scissors, three kinds of small parts. | Three rows: a chain of beads cut by amylase into sugar; a chain of different shapes cut by protease into amino acids; a fat comb with three tails cut by lipase into glycerol and three fatty acids]
+**In the end there are only:** *glucose* (from starch and sugar), *amino acids* (from protein), *fatty acids and glycerol* (from fat). Vitamins, minerals and water are small enough and need no scissors. *Fibre* cannot be cut by us: it goes all the way through, and keeps the gut moving.
+
+**What enzymes like:** 37 °C and the right pH. Pepsin works **only** in acid, trypsin only in alkaline juice. In strong fever and in boiling water enzymes are destroyed.
+
+> Try it: chew a piece of plain bread or cooked maize for two minutes without swallowing. It becomes sweet. Why?
+Answer: The **amylase** in the saliva cuts starch into **maltose**, a sugar. Starch itself does not taste sweet.
+[exercise]
+Q: What does lipase make out of fat?
+a) glucose
+b) fatty acids and glycerol
+c) amino acids
+A: b
+Why: Three tails and the comb.
+
+Q: In which juice does pepsin work?
+a) in acid
+b) in alkaline juice
+c) in saliva
+A: a
+Why: In the stomach at pH 2.
+
+Q: What is left of protein when digestion is finished?
+a) starch
+b) bile
+c) amino acids
+A: c
+Why: These are its building blocks.
+
+Q: Which part of food do we not digest?
+a) starch
+b) fibre
+c) fat
+A: b
+Why: It keeps the gut moving.
+[/exercise]
+# 3. Stomach, liver, pancreas
+**The stomach** is a strong bag of muscle. It kneads the food to a pulp (*chyme*). Its acid does two things: it kills most **germs**, and it makes pepsin work.
+
+But why does the stomach not digest **itself**? It is made of protein too! A layer of slime, *mucus*, covers its wall. Where this layer has a hole, acid eats into the wall: an **ulcer**. Most often a bacterium (*Helicobacter pylori*) is to blame, and then antibiotics heal it. Painkillers on an empty stomach, smoking and alcohol make it worse.
+
+**The liver** makes *bile*, greenish yellow. It is kept in the *gall bladder*, and comes when fat arrives. Bile is **not** an enzyme. It
+1. breaks big drops of fat into tiny ones (*emulsifies*), so that lipase has more surface,
+2. makes the acid pulp from the stomach **alkaline**.
+[picture: dig-bile | One big drop or a hundred small ones: the scissors can get at far more. | Left a big yellow fat drop with two pairs of scissors; an arrow marked bile; right many small drops, each with scissors]
+**The pancreas** sends three enzymes at once: amylase, trypsin, lipase. It also makes the hormone *insulin* for the blood.
+
+> Imagine: a greasy pot in cold water. The fat swims on top as a lid, and nobody gets through. Now washing-up liquid comes in. The fat breaks up into a thousand tiny drops and is everywhere in the water. Nothing has been eaten away: it is still fat. But now everyone can get at it. Bile is the washing-up liquid of your gut.
+
+> Stop and think: a woman's gall bladder has been taken out because of stones. Which food will she find hard to digest?
+Answer: **Fatty** food. The liver still makes bile, but it drips slowly the whole day. When a large plate of fried food comes, there is not enough at once. So: small portions with little fat.
+[exercise]
+Q: Where is bile made?
+a) in the gall bladder
+b) in the stomach
+c) in the liver
+A: c
+Why: In the gall bladder it is only stored.
+
+Q: What does bile do with fat?
+a) It breaks it into tiny drops
+b) It turns it into glucose
+c) It burns it
+A: a
+Why: Mechanical work, not chemical.
+
+Q: What protects the wall of the stomach from its own acid?
+a) bile
+b) mucus
+c) fibre
+A: b
+Why: A layer of slime.
+[/exercise]
+# 4. Into the blood: absorption and assimilation
+At last everything is small enough. Now it has to go **through the wall**. The small intestine is perfect for this:
+1. It is **long**: about 6 m.
+2. Its wall has folds, on them millions of **villi**, on these again tinier *microvilli*. Spread out it would be as large as a small classroom floor (30 m^2).
+3. The wall of a villus is only **one cell** thick.
+4. In each there are many **capillaries**, which carry the food away at once. So the gradient stays steep.
+5. In the middle runs a *lacteal* for fats.
+[picture: nutrition-villus | One villus: thin wall, much blood. | A finger-shaped villus with a wall one cell thick, a net of capillaries inside and food particles going from the gut into the blood]
+Glucose and amino acids go into the **blood**, and first of all to the **liver**, through the *hepatic portal vein*. Fatty acids and glycerol go into the **lacteal**.
+
+**Assimilation: what becomes of it?**
+| Part | Use | Too much? |
+| glucose | energy in every cell | stored as glycogen in liver and muscles, then as fat |
+| amino acids | growth, repair, enzymes | the liver makes **urea** of it, out with the urine |
+| fatty acids, glycerol | store of energy, warmth, cell skin | fat under the skin |
+
+## Slowly, once more: nsima with beans and a little oil
+Put your finger on your mouth, and travel along.
+
+**Mouth.** Teeth grind. Amylase begins with the **starch** of the nsima. It is already a little sweeter. Nothing happens to the beans and the oil. Swallow! **Gullet.** A wave pushes it down in six seconds. **Stomach.** Acid! The amylase stops working at once. But now **pepsin** wakes up and takes the protein of the **beans** in hand. Three hours of kneading. The oil still swims on top. **Small intestine, first bend.** Two juices shoot in. Green **bile** breaks up the **oil** and makes the pulp alkaline. The **pancreas** sends amylase (rest of the starch), trypsin (rest of the protein) and lipase (the oil). **Further on.** On the villi the last scissors sit: maltose becomes glucose, peptides become amino acids. **Through the wall.** Glucose and amino acids jump into the blood, the fat goes into the lacteal. **Large intestine.** The skin of the beans is left: fibre, and a lot of water. The water is taken **back**. And the rest? You know that.
+
+*Only now* has the meal really arrived in you. Until then it was, strictly speaking, still **outside**: in a long pipe that goes through you.
+
+> Imagine: a market hall with only one smooth wall. Ten sellers find room along it. Now build in folds, side alleys and niches: ten thousand sellers, in the same hall. The villi are the alleys. That is how a whole classroom floor fits into your belly.
+
+> Real life: In *coeliac disease* or after many infections with diarrhoea the villi are worn flat. The child eats enough and still gets thinner and thinner: the food runs past. So clean water and a latrine are as important for growth as food itself. At the under-five clinic it shows in the weight card as a flat line.
+
+> Try it: after a meal the blood from the gut first goes to the liver and not straight to the heart. What is that good for?
+Answer: The liver **checks** it: it stores too much glucose, takes poisons out, and breaks down amino acids that are not needed. So the blood for the body stays even.
+[exercise]
+Q: Where is most of the food taken into the blood?
+a) in the stomach
+b) in the large intestine
+c) in the small intestine
+A: c
+Why: It has villi and is long.
+
+Q: How thick is the wall of a villus, in cells?
+A: 1
+Why: So the way is very short.
+
+Q: What is assimilation?
+a) Cells use the digested food
+b) Food is chewed
+c) Water is taken back
+A: a
+Why: For energy, growth and repair.
+
+Q: What does the liver make from too many amino acids?
+a) bile only
+b) urea
+c) starch
+A: b
+Why: The kidneys throw it out.
+[/exercise]
+# 5. When the road is blocked, or too fast
+| Trouble | What happens | What helps |
+| **diarrhoea** | pulp rushes through, no water is taken back | **ORS**, zinc for children, go on eating; clean water |
+| **constipation** | too slow, too much water taken out, hard | fibre (beans, fruit, whole flour), water, moving |
+| **ulcer** | hole in the mucus | clinic: test and antibiotics |
+| **heartburn** | acid comes up into the gullet | small meals, do not lie down afterwards |
+| **appendicitis** | pain low on the right, fever | **hospital at once**, no pepper enema, no laxative |
+| **worms** | they eat along with you | albendazole, latrine, shoes, washed vegetables |
+| **lactose intolerance** | lactase is missing, cramps after milk | sour milk instead of fresh |
+[picture: dig-trouble | Too fast, too slow, a hole, or unwanted guests. | Four pictures: a pipe with water rushing through, a pipe with hard lumps, a stomach with a hole, a pipe with a worm]
+**ORS at home:** 1 litre of boiled, cooled water + **6 level** teaspoons of sugar + **half** a level teaspoon of salt. Stir, and give a small cup after every loose stool. Why sugar? It pulls salt and water through the wall with it.
+
+> Think of: a river. If it flows too fast, it tears everything along, and nobody can draw water from it. If it stands still, it silts up. Your gut is healthiest when it flows calmly. Fibre and water see to that.
+
+> Stop and think: the grandmother says: "With diarrhoea do not give the child anything to drink, or it will run even more." What do you say?
+Answer: **No, drink more!** The child does not die of the diarrhoea, but of the **loss of water** and salts. It runs just as much with and without, but with ORS the child stays alive.
+[exercise]
+Q: What is the main work of the large intestine?
+a) digesting fat
+b) taking back water
+c) making bile
+A: b
+Why: So the stool becomes firm.
+
+Q: How many level teaspoons of sugar go into 1 litre of ORS?
+A: 6
+Why: And half a teaspoon of salt.
+
+Q: What helps against constipation?
+a) fibre, water and moving
+b) much meat
+c) lying down
+A: a
+Why: Fibre keeps the gut moving.
+[/exercise]
+# Practical: Saliva at work
+## What you want to find out
+Whether saliva breaks down starch, and what heat and acid do to it.
+## Keep safe
+Everyone uses only their **own** saliva. Wash all tubes with soap and hot water. Goggles with acid and with Benedict's solution. Heat in a water bath.
+## What you need
+- starch solution (1 teaspoon of maize flour boiled in a glass of water, cooled)
+- 4 test tubes, a dropper, a white tile or plate, iodine solution
+- Benedict's solution, dilute hydrochloric acid or vinegar, water of 37 °C, boiling water
+
+**No laboratory?** Iodine tincture thinned 1 : 10 and a white plate are enough for the main part. Water at 37 °C feels neither warm nor cold at your wrist. Use bottle tops as tubes.
+## What you do
+1. Rinse your mouth. Chew nothing, and collect some saliva in a clean cup.
+2. Tube A: starch + **saliva**. B: starch + **water**. C: starch + **boiled** saliva. D: starch + saliva + **vinegar**.
+3. Put all four into water at 37 °C. Start the clock.
+4. Put drops of iodine on the plate in rows. Every minute put one drop from each tube on a fresh drop of iodine. Look at the colour.
+5. Stop after 10 minutes, or when A no longer turns black.
+6. Heat the rest of A and of B with Benedict's solution.
+[picture: dig-practical | Only in A does the black disappear. | Four tubes A to D in a warm bath; a plate with four rows of drops: row A from black to brown, rows B, C and D all black]
+## What you write down
+| Tube | After 1 min | After 5 min | After 10 min | Benedict's |
+| A saliva | black | brownish | **brown** | **orange-red** |
+| B water | black | black | black | blue |
+| C boiled saliva | black | black | black | – |
+| D saliva and vinegar | black | black | black | – |
+## What it tells you
+- A: the starch has gone, and sugar has come: **amylase** has cut it.
+- B: starch does not fall apart by itself. This is the control.
+- C: boiling destroys the enzyme.
+- D: it does not work in acid. So amylase stops in the stomach.
+## What can go wrong
+- Too much starch: A never gets finished. Thin it.
+- The water gets cold. Pour in some warm water.
+- The same dropper for all: then saliva gets into B.
+- You ate something sweet before: then Benedict's is red at once.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| bile is an enzyme | it only **breaks up** fat into drops | the substance stays the same |
+| most food is absorbed in the stomach | in the **small intestine** | there are the villi |
+| digestion = absorption | first cutting, **then** taking in | two steps |
+| egestion = excretion | egestion: never was in the cells | excretion: waste made **by** cells |
+| pepsin works in the mouth | in the **stomach** | it needs acid |
+| food passes through the liver | only blood and juices do | it lies beside the road |
+# Where you will meet it
+- **In your plate:** why beans and whole flour are good for the gut.
+- **At the clinic:** ORS, worm tablets, weight card.
+- **With medicines:** some must be taken with food, some without.
+- **Next:** how the oxygen comes that burns the glucose.
+# In short
+- Mouth → gullet → stomach → small intestine → large intestine → anus.
+- Amylase: starch. Pepsin, trypsin: protein. Lipase: fat.
+- Liver: bile, emulsifies. Pancreas: three enzymes. Stomach: acid.
+- Villi: large, thin, much blood. Glucose and amino acids to the liver.
+- Large intestine: water. ORS: 6 sugar, half salt, 1 litre.
+
+Now tell somebody at supper, bite by bite, at which station their food will be in one hour, in four hours and tomorrow morning.
+[end exercise]
+Q: Which enzyme is in saliva?
+a) amylase
+b) pepsin
+c) lipase
+A: a
+Why: It begins with starch.
+
+Q: Which organ makes three digestive enzymes and insulin?
+a) the liver
+b) the pancreas
+c) the stomach
+A: b
+Why: Amylase, trypsin, lipase.
+
+Q: What is the acid of the stomach good for besides helping pepsin?
+a) It digests fat
+b) It makes bile
+c) It kills germs
+A: c
+Why: Few survive pH 2.
+
+Q: How long is the small intestine about, in metres?
+A: 6
+Why: The large one is only 1.5 m.
+
+Q: Which part closes the windpipe when you swallow?
+a) the epiglottis
+b) the tongue
+c) the gall bladder
+A: a
+Why: A small lid.
+
+Q: Where do digested fats go first?
+a) into the lacteal
+b) into the lungs
+c) into the saliva
+A: a
+Why: In the middle of the villus.
+
+Q: What is the glucose that is not needed at once stored as in the liver?
+a) urea
+b) fibre
+c) glycogen
+A: c
+Why: A store for a few hours.
+
+Q: What is egestion?
+a) food is taken in
+b) undigested rest leaves the body
+c) urea is thrown out
+A: b
+Why: It never was in the cells.
+
+Q: Why does chewing help the enzymes?
+a) The food gets hotter
+b) It makes the food acid
+c) There is more surface for them to work on
+A: c
+Why: Many small pieces.
+
+Q: A meal is 3 hours in the stomach, 4 hours in the small and 24 hours in the large intestine. How many hours is that?
+A: 31
+Why: 3 + 4 + 24.
+
+Q: A child has diarrhoea. What comes first?
+a) ORS
+b) a pepper enema
+c) nothing to drink
+A: a
+Why: Loss of water is what kills.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: In which order does an amylase, a pepsin and a lipase meet the food?
+a) pepsin, lipase, amylase
+b) amylase, pepsin, lipase
+c) lipase, amylase, pepsin
+A: b
+Why: Mouth, stomach, small intestine.
+
+Q: What are the end products of starch digestion?
+a) amino acids
+b) fatty acids
+c) glucose
+A: c
+Why: Through maltose.
+
+Q: Which vessel carries food from the gut to the liver?
+a) the hepatic portal vein
+b) the aorta
+c) the lacteal
+A: a
+Why: So the liver can check the blood first.
+
+Q: Saliva was boiled and added to starch. Iodine still turns black. Why?
+a) Boiling makes starch
+b) The enzyme was destroyed
+c) Iodine was too old
+A: b
+Why: It is a protein.
+
+Q: What would happen if the villi were flat?
+a) Food would go faster into the blood
+b) The stomach would become alkaline
+c) Much less food would be absorbed
+A: c
+Why: The surface would be much smaller.
+
+Q: How does the pulp become alkaline after the stomach?
+a) through bile and the juice of the pancreas
+b) through water only
+c) through saliva
+A: a
+Why: So that trypsin and lipase can work.
+
+Q: 200 g of beans contain 44 g of protein. What per cent is that?
+A: 22 %
+Why: 44 ÷ 200 × 100.
+
+Q: Who cannot drink fresh milk without cramps probably lacks …
+a) bile
+b) lactase
+c) pepsin
+A: b
+Why: The milk sugar is not cut, and bacteria make gas of it.
+
+Q: What is a sign of appendicitis?
+a) itching feet
+b) a cough
+c) pain low on the right side with fever
+A: c
+Why: It is an emergency.
+
+Q: Why do we need fibre although we cannot digest it?
+a) It keeps the gut moving and prevents constipation
+b) It gives energy
+c) It kills worms
+A: a
+Why: It fills the gut so that the muscles have something to push.
+
+Q: Which process turns big drops of fat into small ones?
+a) assimilation
+b) emulsification
+c) peristalsis
+A: b
+Why: Bile does it.
+
+Q: The pH in the stomach is 2, in the mouth 7. Where is amylase at its best?
+a) in the stomach
+b) in both alike
+c) in the mouth
+A: c
+Why: In the acid it stops.
+[/quiz]
+[assignment]
+Instructions: Total: 40 marks.
+
+Q: Draw the digestive system and label ten parts. Mark with colours where starch, where protein and where fat are digested. [13]
+Paper: blank
+A: Right order and position (3). Ten right labels (5). Starch: mouth, small intestine (2). Protein: stomach, small intestine (2). Fat: small intestine (1).
+
+Q: Describe what happens to a boiled egg (protein and fat) from the mouth until it is used in a muscle. [9]
+A: Chewed (1). Stomach: pepsin and acid begin with protein (2). Small intestine: bile breaks up fat, trypsin and lipase (2), peptidases: amino acids (1). Through the villi into blood and lacteal (2). In the muscle amino acids build new protein (1).
+
+Q: Name five features of the small intestine, and say how each helps absorption. [10]
+A: Long: much time and surface (2). Folds and villi: large surface (2). Wall one cell thick: short way (2). Many capillaries: carry food off, steep gradient (2). Lacteal for fats, or microvilli (2).
+
+Q: Explain the difference between a) digestion and absorption, b) egestion and excretion, c) mechanical and chemical digestion. [3]
+A: a) Breaking up, and taking into the blood (1). b) Undigested rest, and waste made by cells (1). c) Smaller pieces of the same, and a new substance (1).
+
+Q: Write down what **your own family** ate yesterday. Say for two meals which nutrients were in them, which enzymes worked on them, and what you would change for a healthier gut, with a reason. [5]
+A: Two meals with their nutrients (2), fitting enzymes (2), one sensible change such as more fruit or whole flour for fibre, with reason (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 35 marks.
+
+Q: Starch and amylase were kept at different temperatures. The time until iodine no longer turned black was:
+
+| Temperature (°C) | 10 | 20 | 30 | 37 | 50 | 70 |
+| Time (min) | 24 | 12 | 6 | 4 | 10 | never |
+
+a) Draw a graph from 10 to 50 °C. b) At which temperature is the enzyme fastest? c) Explain the results at 10 °C and at 70 °C. d) Why was each tube first warmed alone for five minutes, before mixing? e) Name two other things that change the speed. [16]
+Paper: grid
+A: a) Axes with units (2), points (2), curve (2). b) At about 37 °C (1). c) In the cold particles move slowly, the enzyme is slow but not destroyed (2). At 70 °C it is destroyed (2). d) So that both have the right temperature from the start (2). e) pH, amount of enzyme or of starch (3).
+
+Q: A model gut: a bag of thin membrane is filled with starch and glucose solution and hung in water. After 30 minutes the water is tested. a) Which test is positive, and with which colour? b) Which one is negative? c) Explain. d) What do bag, water and contents stand for? [11]
+A: a) Benedict's heated, orange-red (2). b) Iodine stays brown (2). c) Glucose is small enough to go through the membrane, starch is too large (3). d) Wall of the gut, blood, digested and undigested food (4).
+
+Q: Describe how you would show that bile (or washing-up liquid as a model) breaks up oil. Include a control. [8]
+A: Two tubes with the same water and oil (2), a few drops of washing-up liquid into one (1), shake both equally (1). With it: milky, small drops, stays so (2). Without: separates again into two layers, the control (2).
+[/practical questions]

@@ -8,7 +8,13 @@ import { join } from 'node:path';
 
 const require = createRequire(import.meta.url);
 const here = new URL('./note-pictures/', import.meta.url);
-const all = Object.assign({}, ...await Promise.all(readdirSync(here).filter((f) => !['kit.mjs', 'things.mjs'].includes(f)).map(async (f) => (await import(new URL(f, here))).default)));
+const all = {};
+for (const f of readdirSync(here).filter((f) => !['kit.mjs', 'things.mjs'].includes(f))) {
+    for (const [name, picture] of Object.entries((await import(new URL(f, here))).default)) {
+        if (name in all) throw new Error(`Two pictures are called ${name} (one is in ${f}). Every name must be used once.`);
+        all[name] = picture;
+    }
+}
 const want = process.argv.slice(2);
 const names = want.length ? want : Object.keys(all);
 const tmp = mkdtempSync(join(tmpdir(), 'pictures-'));

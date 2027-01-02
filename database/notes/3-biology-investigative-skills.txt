@@ -1,0 +1,510 @@
+Title: Hands and eyes of a biologist: investigative skills
+Topic: Investigative skills and techniques
+Summary: Counting grass without going mad, testing food, measuring, drawing and working out magnification. The techniques that every practical paper asks for, one after the other, in baby steps.
+Objectives:
+- Choose the right instrument, and read it correctly
+- Make tables and graphs as they are wanted in an examination
+- Make a biological drawing and work out its magnification
+- Carry out the food tests and the tests for gases, and name the colours
+- Estimate numbers in a field with quadrats
+- Judge how reliable results are, and work safely
+===
+# Why this matters to you
+At the end of Form 4 you sit in the practical paper. In front of you lie a leaf, a ruler, three bottles and a question paper. Nobody tells you how it is done. Your neighbour on the left sweats. The one on the right measures with the worn-off end of the ruler and is wrong by half a centimetre. And you? You have done it twenty times already. You stay calm.
+
+But it is about more than marks. The woman at the health centre who looks for malaria parasites in a drop of blood counts exactly: so many in so many fields. If she is careless, a child gets the wrong medicine. The agricultural officer who estimates locusts cannot count millions of them. He counts ten small squares, and from this he **knows** how many there are in the whole district.
+
+They all had to learn with their hands what you learn now.
+[picture: inv-life | In the examination, in the laboratory, in the field: the same skills. | Three pictures: a learner with leaf and ruler at a desk, a person at a microscope, a person with a square frame in a field with insects]
+# Before we start
+## What is this topic about?
+> Imagine: two cooks with the same recipe. One measures "a little" salt and "some" water. Sometimes it is wonderful, sometimes nobody can eat it. The other one takes a spoon and a cup, and writes it down. Hers tastes the same **every** time, and her daughter can cook it too. In biology we cook like the second one.
+
+## What you need from before
+- Units: 1 cm = 10 mm, 1 litre = 1 000 cm^3.
+- A fair test with a control (last topic).
+- The parts of the microscope.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| reagent | a chemical with which one tests |
+| sample | a small part that stands for the whole |
+| quadrat | a square frame for counting |
+| magnification | how many times larger the drawing is |
+| bias | something that pushes results to one side |
+| reliable | comes out the same when it is repeated |
+| accurate | close to the true value |
+# 1. Measuring: the right instrument
+| What | Instrument | Reading |
+| length of a leaf | ruler, in mm | begin at **0**, not at the edge |
+| mass of a seed | balance | put it on 0 first; weigh 100 and divide |
+| 10 cm^3 of water | **measuring cylinder** (not a beaker!) | at the **bottom** of the curve, at eye level |
+| a few drops | dropper or syringe | |
+| temperature | thermometer | leave it **in** while you read |
+| time | stop-watch, phone | |
+| small animals | pooter, tweezers, net | |
+[picture: inv-measure | At eye level, at the bottom of the curve, and from zero on. | A measuring cylinder with a curved surface and an eye at the same height, one eye too high crossed out; below a leaf on a ruler that begins at 0]
+**A trick for tiny things:** one grain of rice is too light for your balance. Weigh **100** grains: 2.5 g. So one weighs 0.025 g.
+
+**Accurate or reliable?** Your clock is always five minutes fast: *reliable*, but not *accurate*. Shots that all hit the same spot beside the target: reliable, not accurate. What you want is **both**.
+
+> Think of: a tape measure made of rubber. Each time you pull it, you get a different number. That is not reliable. And a steel one from which somebody has cut off the first 2 cm gives the same number each time, but it is always 2 cm too much. That is not accurate. Check your tools **before** you trust them!
+
+> Stop and think: a leaf lies on a ruler from 3.0 cm to 11.5 cm. How long is it?
+Answer: 11.5 − 3.0 = **8.5 cm**. It need not begin at 0, if you subtract.
+[exercise]
+Q: With what does one best measure 25 cm^3 of water?
+a) a beaker
+b) a measuring cylinder
+c) a cup
+A: b
+Why: It has fine marks.
+
+Q: 200 seeds weigh 50 g. How much does one seed weigh, in g?
+A: 0.25 g
+Why: 50 ÷ 200.
+
+Q: Where does one read water in a cylinder?
+a) at the bottom of the curve, at eye level
+b) at the top of the curve
+c) from above
+A: a
+Why: The water climbs up a little at the glass.
+[/exercise]
+# 2. Tables, graphs, drawings
+**A table for full marks:**
+1. Draw the lines **before** the experiment.
+2. First column: what you **change**. Then: what you **measure**.
+3. Headings **with units**: "Time (min)". No units in the cells.
+4. All numbers with the **same** number of decimal places.
+
+**A line graph for full marks: S-A-P-L**
+- **S**cale: fills more than half the paper, steps of 1, 2, 5 or 10.
+- **A**xes: with name and unit. What you changed goes along the bottom.
+- **P**oints: small crosses with a sharp pencil.
+- **L**ine: smooth curve or straight line, and a title on top.
+
+**A biological drawing** is not art. It shows what **is** there:
+[picture: inv-drawing | Left gives full marks. Right gives none. | Left a leaf drawn large with clear single lines, label lines with a ruler, magnification; right a small, hairy, shaded leaf with arrows that cross]
+| ✓ Do | ✗ Do not |
+| sharp pencil, **one** clear line | hairy, sketchy lines |
+| at least half the page | as small as a stamp |
+| only outlines | shade or colour |
+| label lines with a **ruler**, no arrow heads, not crossing | arrows all over |
+| title and **magnification** | nothing written |
+
+**Magnification** = length of the drawing ÷ real length (in the **same** unit!)
+> Example: An insect is 1.5 cm long, and your drawing is 6 cm long.
+1. Same unit? Both cm ✓
+2. 6 ÷ 1.5 = **4**
+3. Write: **× 4**. (No unit!)
+
+> Careful: if the real size is 5 **mm** and the drawing 10 **cm**, first change it: 10 cm = 100 mm. 100 ÷ 5 = × 20. Who forgets this writes × 2.
+
+> Imagine: a policeman draws a thief for the newspaper. He does not draw him prettier than he is, nor with the hat he himself likes. He draws the scar, for by that people will recognise him. A biological drawing is such a "wanted" poster of a leaf.
+
+> Try it: your drawing of a cell is 8 cm wide, the cell in reality 0.04 mm. What is the magnification?
+Answer: 8 cm = 80 mm. 80 ÷ 0.04 = **× 2 000**.
+[exercise]
+Q: Which heading is right for a table?
+a) min
+b) Time
+c) Time (min)
+A: c
+Why: Name and unit.
+
+Q: A drawing of a seed is 9 cm long, the seed 1.5 cm. What is the magnification?
+A: 6
+Why: 9 ÷ 1.5.
+
+Q: What does not belong in a biological drawing?
+a) a title
+b) shading
+c) the magnification
+A: b
+Why: Only clear outlines.
+[/exercise]
+# 3. Tests with colours
+Learn these seven by heart. They come nearly every year.
+| Looking for | Reagent | How | Yes | No |
+| **starch** | iodine solution | drops on it, cold | **blue-black** | stays brown |
+| **glucose** | Benedict's | heat in a water bath, 5 min | green → orange → **brick-red** | stays blue |
+| **protein** | Biuret | shake, cold | **violet** | stays blue |
+| **fat** | paper, or ethanol and water | rub, hold against light | see-through spot; **milky** | nothing |
+| **vitamin C** | DCPIP (blue) | drop by drop | blue becomes **colourless** | stays blue |
+| **carbon dioxide** | limewater | lead it through | **milky** | clear |
+| **oxygen** | glowing splint | hold it in | **bursts into flame** | goes on glowing |
+[picture: inv-colours | Before and after: learn the colours in pairs. | Five pairs of tubes: iodine brown to blue-black, Benedict blue to brick red, Biuret blue to violet, ethanol clear to milky, limewater clear to milky]
+**Testing a leaf for starch** needs four steps, each with its reason:
+1. Into **boiling water** for 1 minute: kills the cells and opens them.
+2. Into hot **ethanol** (in a water bath, flame **out**!): takes out the green, so that one can see colours.
+3. Into warm **water**: makes the brittle leaf soft again.
+4. **Iodine:** blue-black where there is starch.
+
+[picture: inv-leaf | Kill, take out the green, make soft, test. | Four steps: leaf in boiling water, leaf in ethanol in a water bath, leaf in warm water, iodine on the leaf]
+**Order of writing:** test, **colour before**, colour after, conclusion. "The brown iodine solution turned blue-black, so starch is present."
+
+> Think of: each food has a secret handshake. Starch shakes hands only with iodine. Protein only with Biuret. If you give the wrong hand, nothing happens, and you think nobody is there. So you need not "try something", but must know **whom** you ask with **what**.
+
+> Real life: At the antenatal clinic a pregnant woman has her urine tested with a strip. It has small fields for protein and glucose: the same reactions as here, dried on to plastic. Protein can be a sign of dangerously high blood pressure. Two minutes of test can save two lives. So go along with your sister, and ask the nurse what the colours mean.
+
+> Stop and think: a liquid stays blue with Benedict's solution and turns blue-black with iodine. What is in it?
+Answer: **Starch, but no glucose.** (Water in which nsima flour was boiled, for example.)
+[exercise]
+Q: Which colour does iodine solution have before the test?
+a) brown-yellow
+b) blue-black
+c) colourless
+A: a
+Why: It turns blue-black only with starch.
+
+Q: Which test needs heat?
+a) Biuret
+b) iodine
+c) Benedict's
+A: c
+Why: In the water bath, 5 minutes.
+
+Q: Why is the leaf put into ethanol?
+a) to make it soft
+b) to take out the green colour
+c) to feed it
+A: b
+Why: Otherwise one would not see the blue-black.
+
+Q: Violet with Biuret means …
+a) protein
+b) fat
+c) starch
+A: a
+Why: For example egg or beans.
+[/exercise]
+# 4. Counting what cannot be counted
+How many blackjack plants stand in the school field? Nobody counts them all. You take **samples**.
+
+**The quadrat:** a square frame of 1 m × 1 m, or 0.5 m × 0.5 m.
+1. Measure the whole area: say 50 m × 40 m = 2 000 m^2.
+2. Throw the frame **by chance**: not where it looks nice! Best of all with numbers out of a hat as steps.
+3. Count in the frame. What lies more than half inside counts.
+4. Repeat **10 times**. Work out the mean.
+5. Mean for 1 m^2 × whole area.
+> Example: Ten frames of 1 m^2 hold 3, 5, 0, 4, 6, 2, 4, 5, 1, 0 plants.
+1. Sum 30, mean 30 ÷ 10 = **3** on each m^2
+2. 3 × 2 000 = **6 000 plants**
+[picture: inv-quadrat | Count little by chance, and work out the whole. | A field from above with five square frames in random places, plants as dots, in one frame three dots are counted; beside it a hat with numbers]
+## Slowly, once more: why "by chance"?
+You stand with the frame at the edge of the field. Be honest: where would you throw it? **First temptation:** there where there are many plants, so that there is something to count. Then your mean is too **high**. **Second temptation:** there where there are no thorns. Then the thorny plants are missing. **Third temptation:** always near the path, because it is hot. But at the path people trample on the plants, so your mean is too **low**.
+
+Each time *you* have chosen, and not chance. Such a push to one side is called *bias*. You need not even be dishonest. It happens by itself.
+
+**The way out:** let the hat decide. Write the numbers 1 to 40 on slips. Draw two: 12 and 31. Walk 12 steps along the field and 31 into it. Put the frame down **there**, even if there is a puddle. Is there nothing in it? Then write **0**. A zero is a result as well. Who leaves it out is cheating the field.
+
+For animals that run away: **catch, mark, release, catch again**. Catch 20 grasshoppers, put a dot of paint on them, let them go. Next day you catch 30, and 5 of them have a dot. So every sixth one is marked: 20 × 30 ÷ 5 = **120** grasshoppers.
+
+> Imagine: a big pot of soup. To know whether it is salty enough you need not drink the whole pot. **One** spoon is enough, if you have **stirred** first. Chance is the stirring.
+
+> Try it: in 5 frames of 0.25 m^2 there are altogether 15 plants. How many is that on one square metre?
+Answer: 5 × 0.25 = 1.25 m^2 altogether. 15 ÷ 1.25 = **12 plants on each m^2**.
+[exercise]
+Q: Ten quadrats of 1 m^2 contain 45 plants. What is the mean for one quadrat?
+A: 4.5
+Why: 45 ÷ 10.
+
+Q: In a field of 800 m^2 there are on average 4 plants on each m^2. How many is that altogether?
+A: 3200
+Why: 4 × 800.
+
+Q: Why is the frame put down by chance?
+a) It is more fun
+b) So that the learner does not push the result to one side
+c) So that it goes faster
+A: b
+Why: It avoids bias.
+
+Q: A frame has no plant in it. What does one write?
+a) one throws again
+b) nothing
+c) 0
+A: c
+Why: The zero counts in the mean.
+[/exercise]
+# 5. Safe and honest
+**Safety**, always with the reason:
+- Goggles: splashes in the eyes.
+- Never heat ethanol over a flame: it catches fire. Water bath, flame out.
+- Point test tubes **away** from people.
+- Wash hands after animals, soil and germs. No eating in the laboratory.
+- Broken glass: brush, not fingers.
+- Acid on the skin: **much water**, at once, ten minutes.
+- Put living animals back where you found them.
+[picture: inv-safe | Each rule has saved somebody already. | Six small pictures: goggles, a tube pointing away from a person, a flame crossed out next to an ethanol bottle, hands under a tap, a brush with broken glass, a hand under running water]
+**Being honest about mistakes.** At the end of every report there is a sentence about what could be better. "Human error" gives **no** mark. Be exact: "The leaf had curled, so the length may be 2 mm too small. Next time I will press it flat under glass."
+
+> Imagine: a friend asks you for the way, and you are not quite sure. You could say "straight on!" in a firm voice, and he gets lost. Or you say: "I think straight on, but ask again at the mill." The second answer is worth more. In Biology it is the same with results.
+
+> Stop and think: a learner heats ethanol with a leaf in it directly over a burner, "because it is faster". What do you do first?
+Answer: **Turn off the burner**, and only then explain: ethanol boils at 78 °C, and its vapour catches fire at once. Hot water from a kettle, no flame.
+[exercise]
+Q: Where should the mouth of a test tube point while it is heated?
+a) away from all people
+b) towards the teacher
+c) towards yourself, to see better
+A: a
+Why: It can suddenly spurt.
+
+Q: Acid has got on to your hand. What do you do first?
+a) You rub it off with paper
+b) You wash it with much water
+c) You wait
+A: b
+Why: At once and for ten minutes.
+
+Q: Which sentence shows best what could be improved?
+a) human error
+b) everything was perfect
+c) The timer was started too late, so each time is about 2 s too short
+A: c
+Why: It says what, how much and why.
+[/exercise]
+# Practical: Food detective and field counter
+## What you want to find out
+A: Which foods contain starch, glucose, protein and fat? B: How many plants of one kind grow on the school field?
+## Keep safe
+Goggles. Water bath instead of a flame. Biuret burns the skin: rinse at once. In the field: shoes, and look out for snakes and thorns.
+## What you need
+- iodine, Benedict's and Biuret solution, test tubes, hot water, brown paper
+- flour, ripe banana, boiled egg or bean flour, groundnuts, milk
+- four sticks and string for a frame of 1 m, a tape measure, paper slips in a hat
+
+**No laboratory?** Iodine tincture from the pharmacy, diluted with water 1 : 10, tests for starch. A piece of brown sugar paper shows fat. Urine strips from the health centre show glucose and protein, also in food mixed with water. The frame costs nothing: bamboo or four straight sticks.
+## What you do
+**Part A:**
+1. Crush a little of each food with water.
+2. Divide it into three tubes. One gets iodine (cold), one gets Benedict's (5 min in hot water), one gets Biuret (shake).
+3. Rub a dry piece on brown paper. Wait until water has dried, and hold it against the light.
+4. Test **water** in the same way: the control.
+
+**Part B:**
+5. Measure the field. Draw two numbers from the hat, and walk that many steps along and across.
+6. Put the frame down, count, write. Ten times.
+7. Mean × area.
+[picture: inv-foodtest | Four tests for each food, and always one tube with plain water. | A rack with tubes: brown-black, brick red, violet, blue control; brown paper with a see-through spot; beside it a frame of sticks with string]
+## What you write down
+| Food | Iodine | Benedict's | Biuret | Paper |
+| flour | blue-black | blue | faint violet | no spot |
+| banana | blue-black | **orange** | blue | no spot |
+| egg | brown | blue | **violet** | spot |
+| groundnut | brown | blue | violet | **big spot** |
+| water | brown | blue | blue | dries away |
+## What it tells you
+- Flour: starch. Ripe banana: starch **and** glucose. Egg: protein and some fat. Groundnut: much fat and protein.
+- Plain water changes nothing: so the colours come from the **food**.
+## What can go wrong
+- The wet spot of water on paper is taken for fat: let it dry first.
+- The same spoon for all: everything seems to contain everything.
+- Benedict's without heating stays blue for ever.
+- Frames only at the edge: bias.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| magnification × 4 cm | **× 4** | it has no unit |
+| iodine turns to blue-black, was "nothing" before | from **brown** to blue-black | the colour before counts too |
+| read from above | at **eye level** | otherwise it is wrong |
+| measure water in a beaker | **measuring cylinder** | a beaker is a cooking pot |
+| leave out the zeros | count them **in** | otherwise the mean is too high |
+| arrows with heads for labels | plain lines with a ruler | and they must not cross |
+# Where you will meet it
+- **In the practical paper:** tests, drawings, tables, graphs.
+- **In the clinic:** counting parasites, test strips.
+- **In farming:** estimating pests and the harvest before it is cut.
+- **In nature protection:** how many elephants are there in Liwonde?
+# In short
+- Eye level, zero, unit.
+- S-A-P-L for graphs. Clear lines for drawings.
+- Magnification = drawing ÷ reality, same unit, no unit at the end.
+- Iodine: starch. Benedict's + heat: glucose. Biuret: protein. Paper: fat.
+- Quadrat: by chance, ten times, mean × area.
+- Name mistakes exactly.
+
+Now take a leaf, draw it twice as large as it is, and let a friend check it with the list of do's and don'ts.
+[end exercise]
+Q: What is a quadrat used for?
+a) estimating the number of plants
+b) measuring temperature
+c) testing for starch
+A: a
+Why: One counts in a small square.
+
+Q: The real length is 2 cm, the drawing 10 cm. What is the magnification?
+A: 5
+Why: 10 ÷ 2.
+
+Q: Which reagent shows protein?
+a) iodine
+b) Biuret
+c) limewater
+A: b
+Why: It turns violet.
+
+Q: What does a see-through spot on paper show?
+a) glucose
+b) starch
+c) fat
+A: c
+Why: Water would dry away.
+
+Q: 50 beans weigh 15 g. What is the mass of one bean, in g?
+A: 0.3 g
+Why: 15 ÷ 50.
+
+Q: Which step comes first when a leaf is tested for starch?
+a) iodine
+b) boiling water
+c) ethanol
+A: b
+Why: It kills and opens the cells.
+
+Q: A balance always shows 2 g too much. Its results are …
+a) accurate but not reliable
+b) neither
+c) reliable but not accurate
+A: c
+Why: Always the same mistake.
+
+Q: 20 animals are marked. Later 40 are caught, and 4 of them are marked. How many are there about?
+A: 200
+Why: 20 × 40 ÷ 4.
+
+Q: What belongs to every axis of a graph?
+a) its name and its unit
+b) a picture
+c) the date
+A: a
+Why: Otherwise the numbers mean nothing.
+
+Q: Limewater turns milky. Which gas was it?
+a) oxygen
+b) nitrogen
+c) carbon dioxide
+A: c
+Why: It is the test for it.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: A drawing is 12 cm long, the insect 4 mm. What is the magnification?
+A: 30
+Why: 120 mm ÷ 4 mm.
+
+Q: Which colour comes with Benedict's solution if there is a little glucose?
+a) violet
+b) green
+c) black
+A: b
+Why: Green, yellow, orange, red: the more, the redder.
+
+Q: Ten quadrats of 0.25 m^2 hold 50 plants altogether. How many are on one m^2?
+A: 20
+Why: 50 ÷ 2.5.
+
+Q: Why does one test plain water as well?
+a) as a control
+b) because one is thirsty
+c) to clean the tubes
+A: a
+Why: It shows that the colour comes from the food.
+
+Q: Which drawing line is right?
+a) many soft strokes
+b) a thick felt pen
+c) one thin, clear pencil line
+A: c
+Why: One can see exactly where the edge is.
+
+Q: A leaf without green after ethanol is brittle. What makes it soft again?
+a) iodine
+b) warm water
+c) a flame
+A: b
+Why: Step three of four.
+
+Q: What is the best step size on an axis?
+a) 2 units for each square
+b) 3.7 units for each square
+c) whatever the numbers are
+A: a
+Why: One can read between the lines easily.
+
+Q: Five learners measure the same leaf: 8.1, 8.0, 8.2, 8.1, 8.1 cm. What can one say?
+a) The results are biased
+b) The leaf is growing
+c) The results are reliable
+A: c
+Why: They lie close together.
+
+Q: How many cm^3 are left in a cylinder of 100 cm^3 if 37.5 cm^3 are poured out?
+A: 62.5 cm^3
+Why: 100 − 37.5.
+
+Q: A glowing splint bursts into flame. What does that show?
+a) carbon dioxide
+b) oxygen
+c) hydrogen
+A: b
+Why: Oxygen helps burning.
+
+Q: DCPIP becomes colourless with lemon juice. What is in it?
+a) vitamin C
+b) fat
+c) protein
+A: a
+Why: The less juice is needed, the more vitamin C it has.
+
+Q: Which animal cannot be counted with a quadrat?
+a) snails
+b) ants at their nest
+c) grasshoppers that jump away
+A: c
+Why: For them one uses catching and marking.
+[/quiz]
+[assignment]
+Instructions: Use a sharp pencil and a ruler. Total: 40 marks.
+
+Q: Pick a leaf, and draw it at least 10 cm long. Label five parts (such as blade, midrib, side veins, stalk, edge), measure leaf and drawing, and work out the magnification. [10]
+Paper: blank
+A: Large, clear outlines without shading (3). Five right labels with straight lines (4). Both lengths with units (1), magnification worked out, without a unit (2).
+
+Q: Somebody gives you four white powders: glucose, starch, dried egg white and salt. Draw up a plan of how to find each. Name reagent, method and colour before and after. [10]
+A: Iodine: brown to blue-black, starch (3). Benedict's heated: blue to brick-red, glucose (3). Biuret: blue to violet, egg white (3). What changes nothing is salt (1).
+
+Q: A field is 60 m long and 25 m wide. In ten quadrats of 1 m^2 there are 2, 0, 5, 3, 1, 4, 2, 0, 3, 0 plants. a) Find the mean. b) Estimate the number in the field. c) How would the answer change if somebody leaves out the zeros? [8]
+A: a) 20 ÷ 10 = 2 (2). b) 60 × 25 = 1 500 m^2, × 2 = 3 000 plants (3). c) 20 ÷ 7 = 2.9, about 4 300: far too many (3).
+
+Q: Name five safety rules for the test of a leaf for starch or for other tests, and give for each the danger that it avoids. [6]
+A: For example: no flame near ethanol, it catches fire (2). Goggles against splashes, tube away from people, hold hot things with a peg, wash hands (4).
+
+Q: Count something **at your home or in your village** by samples: weeds in a garden, ants' nests, bean plants or holes in the road. Describe how you chose the places, show your table, and work out the whole. [6]
+A: A clear description of the place and its area (1), places chosen by chance (2), a table with at least five samples (2), mean × area (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 36 marks.
+
+Q: You are given solutions K, L and M. Their results were:
+
+| | Iodine | Benedict's, heated | Biuret |
+| K | blue-black | blue | blue |
+| L | brown | brick-red | violet |
+| M | brown | blue | blue |
+
+a) What is in each solution? b) Write a complete sentence for the iodine test of K with colours before and after. c) Which solution could be milk? d) What is the use of M? e) Why must Benedict's be heated in a water bath, not over a flame? [14]
+A: a) K starch (2), L glucose-like sugar and protein (3), M none of them (1). b) The brown iodine solution turned blue-black, so starch is present (3). c) L (1). d) It may be water, the control (2). e) The heat is even and nothing spurts out of the tube (2).
+
+Q: A learner's graph has these faults: no units, steps of 0, 3, 10, 12, points joined by a thick crayon, time on the upright axis. Say for each how it should be, and draw the right graph for: time 0, 2, 4, 6, 8 min; temperature 80, 62, 50, 43, 38 °C. [12]
+Paper: grid
+A: Names with units, even steps, thin pencil curve, time along the bottom (4). Axes right (2), scale fills the paper (2), points (2), smooth curve and title (2).
+
+Q: Describe how you estimate how many grasshoppers live on a field by catching and marking. 25 were marked; next day 40 were caught, and 10 of these had a mark. Work it out, and name two things that could make the result wrong. [10]
+A: Catch with a net, count, mark with a small harmless dot, release (3). Next day catch again and count the marked ones (1). 25 × 40 ÷ 10 = 100 (3). Marks rub off, animals fly in or away, they did not mix, they are caught more easily (3).
+[/practical questions]

@@ -282,7 +282,7 @@ Take hydrogen peroxide of 3% only (from the pharmacy). Stronger one burns the sk
 4. Light a splint, and blow it out so that it still glows red.
 5. Take the card off, and hold the splint in the glass, **above** the foam, without touching it.
 6. Note what happens. Repeat with each glass.
-[picture: gas-practical | Hold the glowing splint above the foam, not in it. | Three glasses: nothing, no bubbles; yeast, much foam with a splint bursting into flame; potato, some bubbles]
+[picture: gas-splint | Hold the glowing splint above the foam, not in it. | Three glasses: nothing, no bubbles; yeast, much foam with a splint bursting into flame; potato, some bubbles]
 ## What you write down
 | Glass | Bubbles | Glowing splint |
 | 1: nothing added | none | goes on glowing, then goes out |

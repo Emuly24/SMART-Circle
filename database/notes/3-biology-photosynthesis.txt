@@ -306,6 +306,38 @@ c) in the nucleus
 A: a
 Why: The chlorophyll is in the chloroplasts. In the mitochondria respiration happens.
 [/exercise]
+# Practical: No light, no starch?
+## What you want to find out
+Whether a leaf can make starch only where light reaches it.
+## Keep safe
+Ethanol catches fire easily: **turn off every flame** before you open the bottle, and heat it only in a beaker of hot water. Iodine stains skin and clothes. Goggles.
+## What you need
+- a plant in a pot with soft, thin leaves (beans, geranium, sweet potato)
+- black paper or aluminium foil, two paper clips
+- boiling water, ethanol, a small and a large beaker, tweezers, a white tile, iodine solution
+
+**No laboratory?** Surgical spirit from the pharmacy will do as ethanol, and iodine tincture diluted 1 : 10 as iodine solution. Carbon paper or the foil of a biscuit packet covers the leaf. Put the cup with the spirit into a bowl of hot water from a flask, **outdoors**, with no fire near.
+## What you do
+1. Put the plant into a dark cupboard for 48 hours. It uses up its starch.
+2. Fix a strip of black paper over the middle of one leaf, on **both** sides.
+3. Put it into bright light for 6 hours.
+4. Pick the leaf. Draw it, and mark where the strip was. Take the strip off.
+5. Boiling water, 1 minute. **Flame out!**
+6. Hot ethanol in the water bath until the leaf is pale.
+7. Rinse in warm water, spread it on the tile, and put drops of iodine on it. Wait 2 minutes.
+[picture: inv-leaf | The same four steps as always: kill, take out the green, make soft, test. | Four steps: leaf in boiling water, leaf in ethanol in a water bath, leaf in warm water, iodine on the leaf]
+## What you write down
+| Part of the leaf | Light? | Colour with iodine | Starch? |
+| edges, uncovered | yes | blue-black | yes |
+| middle, covered | no | brown-yellow | no |
+## What it tells you
+- Starch was made only where there was light. So light is **needed** for photosynthesis.
+- Both parts belong to **one** leaf: same water, same air, same age. Only the light was different. So the test is fair, and the uncovered part is the control.
+## What can go wrong
+- The plant was not in the dark long enough: old starch makes everything blue-black.
+- The strip lay loosely: light crept in from the side.
+- The leaf did not become pale: renew the ethanol.
+- Too little time: thick leaves need longer in the ethanol.
 # Mistakes to watch for
 | ✗ Wrong | ✓ Right | Why |
 | Plants get their food from the soil | they **make** it; the soil gives water and minerals | think of van Helmont's tree |
@@ -396,3 +428,117 @@ c) two different plants in two different gardens
 A: b
 Why: Only one thing is different: the light.
 [/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: Which two things does a plant take in to make food?
+a) oxygen and sugar
+b) carbon dioxide and water
+c) starch and nitrogen
+A: b
+Why: With light energy it makes glucose from them.
+
+Q: How many molecules of water are needed for one molecule of glucose in the balanced equation?
+A: 6
+Why: 6CO_2 + 6H_2O → C_6H_{12}O_6 + 6O_2.
+
+Q: Which layer of the leaf has large air spaces?
+a) the waxy layer
+b) the palisade layer
+c) the spongy layer
+A: c
+Why: Carbon dioxide spreads out in them.
+
+Q: Why are most stomata on the underside of a leaf?
+a) Less water is lost there, in the shade
+b) There is more light there
+c) Insects like it
+A: a
+Why: The upper side gets hot in the sun.
+
+Q: A leaf is green at the edge and white in the middle. Where does iodine turn it blue-black?
+a) in the white middle
+b) at the green edge
+c) everywhere
+A: b
+Why: Only there is chlorophyll.
+
+Q: A water weed gives 24 bubbles in a minute at 10 cm from a lamp and 6 at 20 cm. How many times more is that?
+A: 4
+Why: 24 ÷ 6. At twice the distance only a quarter of the light arrives.
+
+Q: It is light, warm and there is enough CO_2, but the soil is dry. What happens?
+a) The plant works faster
+b) Nothing changes
+c) The stomata close, and photosynthesis slows down
+A: c
+Why: To save water the plant shuts the door, and no CO_2 comes in.
+
+Q: Which mineral does a plant need to make chlorophyll?
+a) magnesium
+b) iodine
+c) calcium only
+A: a
+Why: Without it the leaves turn yellow between the veins.
+
+Q: Why does a gardener sometimes burn a small lamp in a greenhouse?
+a) It looks nice
+b) It gives carbon dioxide and warmth
+c) It gives oxygen
+A: b
+Why: Both can be limiting.
+
+Q: At night a plant …
+a) only takes in carbon dioxide
+b) does nothing at all
+c) respires and gives out carbon dioxide
+A: c
+Why: It breathes day and night.
+
+Q: What becomes of most of the glucose in a maize plant in the end?
+a) starch in the grains, and cellulose
+b) water
+c) chlorophyll only
+A: a
+Why: The plant stores and builds with it.
+
+Q: The starch test was done without keeping the plant in the dark first. Why is the result worth nothing?
+a) The iodine is used up
+b) The starch may have been made before
+c) The leaf is too green
+A: b
+Why: One cannot tell when it was made.
+[/quiz]
+[assignment]
+Instructions: Total: 40 marks.
+
+Q: Write the equation of photosynthesis in words and with symbols. Say where each of the two raw materials comes in, and name four things the plant makes out of glucose. [9]
+A: Carbon dioxide + water → glucose + oxygen, with light and chlorophyll (2). 6CO_2 + 6H_2O → C_6H_{12}O_6 + 6O_2 (2). CO_2 through the stomata, water through the root hairs and xylem (2). Energy from respiration, starch, cellulose, oil, protein with nitrates, three at least (3).
+
+Q: Draw a leaf cut across as it is seen with a microscope. Label seven parts, and write beside three of them how they help photosynthesis. [11]
+Paper: blank
+A: Layers in the right order (3). Labels: waxy layer, upper skin, palisade cells, spongy cells, air space, vein, stoma, guard cells, 7 right (4). Palisade: many chloroplasts near the light; air spaces let CO_2 spread; vein brings water (4).
+
+Q: The number of bubbles from a water weed in one minute was: light 1: 4, light 2: 8, light 3: 12, light 4: 14, light 5: 14. Draw the graph, and explain each part of it. What could one do to get more than 14? [10]
+Paper: grid
+A: Graph with axes and points (4). At first light is the limit: twice the light, twice the bubbles (2). Then it is flat: something else is missing, CO_2 or warmth (2). Add some sodium hydrogencarbonate or warm the water to 30 °C (2).
+
+Q: Explain why a plant in a closed glass jar in the light can live for weeks, but a mouse alone dies, and what happens if both are put in together. [5]
+A: The plant makes oxygen and sugar in the light and uses its own CO_2 again (2). The mouse uses up oxygen and has no food (1). Together in the light: plant gives oxygen, mouse gives CO_2, so both live longer (2).
+
+Q: Look at a maize or bean field **near your home**. Name three things that may be limiting photosynthesis there, how you can tell, and what the farmer can do that costs little. [5]
+A: For example too close together, so shade: wider spacing. Yellow leaves: lack of nitrogen: manure or beans between. Rolled leaves: lack of water: mulch. Weeds: hoe early (5).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 34 marks.
+
+Q: A learner tested a leaf that was partly covered for starch. a) Put these steps into the right order and give the reason for each: ethanol, iodine, boiling water, warm water. b) Draw the leaf after the test. c) Why was it kept in the dark for two days? d) Name the control. [15]
+Paper: blank
+A: a) Boiling water: kills and opens the cells (2). Ethanol: takes out the chlorophyll (2). Warm water: softens it (2). Iodine: shows starch (2). b) Blue-black edges, brown strip, labels (3). c) To use up the old starch (2). d) The uncovered part (2).
+
+Q: Describe how you use a water weed, a lamp and a ruler to find out how light changes photosynthesis. Say what you count, what stays the same, and why the lamp may be a problem. [11]
+A: Weed in water with hydrogencarbonate under a funnel or with the cut end up (2). Lamp at 10, 20, 30, 40 cm (2), wait 3 minutes each time (1), count bubbles in one minute, three times (2). The same weed, temperature, water (2). The lamp also warms the water: put a glass of water between (2).
+
+Q: The gas from a water weed is collected in a tube. a) How do you show that it is oxygen? b) In the dark hardly any gas comes, but limewater in the water turns cloudy. Explain. [8]
+A: a) A glowing splint (1) bursts into flame (2). b) No photosynthesis without light (2), but the weed goes on respiring (2) and gives out carbon dioxide (1).
+[/practical questions]

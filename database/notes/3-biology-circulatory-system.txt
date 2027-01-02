@@ -287,6 +287,41 @@ c) An artery of the heart is closed
 A: c
 Why: A part of the heart muscle gets no oxygen and dies.
 [/exercise]
+# Practical: A goat's heart in your hands
+## What you want to find out
+How a real heart is built: its four rooms, its valves, its thick and thin walls.
+## Keep safe
+Use only a **fresh** heart from a butcher, from an animal that was inspected and slaughtered for food. Cut **away** from your fingers, on a board. Afterwards wash hands, knife and table with soap and hot water. Nobody has to cut who does not want to: those can draw.
+## What you need
+- the heart of a goat, sheep, pig or cow, with the large vessels still on it if possible
+- a sharp knife, a board, a bowl, water, a pencil or a drinking straw
+- paper, a pencil, a ruler, soap
+
+**No laboratory?** This practical needs only a kitchen table. Ask the butcher the day before **not** to cut off the vessels. Is there no heart? Use four balloons or plastic bottles with flaps of plastic as valves, and push coloured water through.
+## What you do
+1. Look at it from outside. The pointed end is below. Feel: one side is firm (left), the other soft (right).
+2. Find the small arteries on its surface: the **coronary** arteries. Draw them.
+3. Push the straw into the vessels from above. Where does it come out? Write it down.
+4. Cut it open lengthwise, from top to bottom, through both ventricles.
+5. Find: septum, two atria, two ventricles, the flaps of the valves, and the white strings that hold them.
+6. **Measure** the thickness of the left and the right wall with a ruler.
+7. Pour water from above into an opened ventricle, and watch how the flaps close.
+8. Draw it, label it, and write down the magnification.
+[picture: circ-practical | Left the wall is thick, right it is thin. Measure both. | An opened heart lying on a board with a ruler across the left wall, labels left ventricle, right ventricle, septum, valve with strings; beside it a knife and a straw]
+## What you write down
+| Part | What I saw | Measured |
+| left ventricle wall | thick, firm | 14 mm |
+| right ventricle wall | thin, soft | 5 mm |
+| atria | thin as skin | 2 mm |
+| valves | white flaps with strings | |
+## What it tells you
+- The left wall is nearly three times as thick: it pushes blood through the **whole body**, the right one only to the lungs.
+- The strings keep the flaps from turning inside out, like the ropes of a sail.
+- The heart has its own small arteries. If one is blocked, a heart attack follows.
+## What can go wrong
+- Left and right are mixed up: it is **the animal's** left, not yours. The thick wall is always the left one.
+- The butcher has cut the heart open already: then the valves are hard to find.
+- Cut across instead of lengthwise: one sees the ventricles but no atria.
 # Mistakes to watch for
 | ✗ Wrong | ✓ Right | Why |
 | arteries carry fresh blood | arteries carry blood **away** | the pulmonary artery carries used blood |
@@ -380,3 +415,123 @@ c) a vein
 A: c
 Why: From an artery it would come in jumps and be bright red.
 [/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: Which of these is not in the plasma?
+a) sugar
+b) the red colour of the blood
+c) urea
+A: b
+Why: Haemoglobin is inside the red cells.
+
+Q: A person has 5 litres of blood. About 55 % of it is plasma. How many litres is that?
+A: 2.75
+Why: 5 × 0.55.
+
+Q: Which cells become more when there is an infection?
+a) white blood cells
+b) red blood cells
+c) nerve cells
+A: a
+Why: They fight the germs.
+
+Q: Which vessel has valves along its length?
+a) artery
+b) capillary
+c) vein
+A: c
+Why: There the pressure is low, and blood could flow back.
+
+Q: Which artery carries blood with little oxygen?
+a) the aorta
+b) the pulmonary artery
+c) the coronary artery
+A: b
+Why: It goes from the heart to the lungs.
+
+Q: Put in order: blood comes from the body into the …
+a) right atrium, right ventricle, lungs
+b) left atrium, left ventricle, lungs
+c) right ventricle, right atrium, aorta
+A: a
+Why: First the right side, then the lungs.
+
+Q: The heart pushes out 70 cm^3 with each beat and beats 80 times a minute. How many litres is that in a minute?
+A: 5.6
+Why: 5 600 cm^3.
+
+Q: What closes when the heart makes its "lub"?
+a) the veins
+b) the capillaries
+c) the valves between atria and ventricles
+A: c
+Why: And "dub" comes from the valves of the large arteries.
+
+Q: Why must a person with group B not be given blood of group A?
+a) The blood is too thick
+b) Their antibodies would clump the cells
+c) Group A is stronger
+A: b
+Why: The clumps block the small vessels.
+
+Q: Which habit protects the coronary arteries?
+a) walking quickly every day
+b) smoking a little
+c) much salt and fat
+A: a
+Why: It keeps them open and the heart strong.
+
+Q: Where does oxygen leave the blood?
+a) in the arteries
+b) in the left ventricle
+c) in the capillaries
+A: c
+Why: Their walls are one cell thick.
+
+Q: What is high blood pressure often called "the quiet killer" for?
+a) One usually feels nothing until something happens
+b) It makes one sleep
+c) It comes only at night
+A: a
+Why: So let it be measured at the clinic.
+[/quiz]
+[assignment]
+Instructions: Total: 40 marks.
+
+Q: Draw the heart with its four rooms, four large vessels and the valves. Colour blood with much oxygen red and with little oxygen blue. Put arrows for the way of the blood. [12]
+Paper: blank
+A: Four rooms named, left and right the right way round (4). Vena cava, pulmonary artery, pulmonary vein, aorta (4). Valves (1). Right side blue, left side red (2). Arrows (1).
+
+Q: Follow one red blood cell from a muscle in the leg until it comes back there. Name at least ten stations. [8]
+A: Capillary of the leg, vein, vena cava, right atrium, right ventricle, pulmonary artery, lung capillary, pulmonary vein, left atrium, left ventricle, aorta, leg artery: ten or more in the right order (8).
+
+Q: Compare artery, vein and capillary in a table: wall, space, pressure, valves, direction, oxygen. Name one vessel that breaks the rule about oxygen. [9]
+A: Artery thick, narrow, high, none, away from the heart, mostly much (2). Vein thin, wide, low, yes, towards the heart, mostly little (2). Capillary one cell, very narrow, low, none, between both, gives it off (3). Pulmonary artery or vein (2).
+
+Q: A man of 50 smokes, eats much fried food and sits all day. Explain what may happen in his coronary arteries, how he would feel a heart attack, and what you would do. [6]
+A: Fat settles in the walls, they become narrow, a clot blocks them (2). Pressure and pain in the chest, left arm, sweat, short of breath (2). Let him sit, call help, to the hospital at once (2).
+
+Q: Measure the pulse of five people **in your family or neighbourhood** sitting, and after walking quickly for three minutes. Make a table, work out the mean of both, and explain the difference. [5]
+Paper: lines
+A: Table with five people and two columns in beats per minute (2). Both means (1). The muscles need more oxygen and sugar, and carbon dioxide has to go, so the heart beats faster (2).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 34 marks.
+
+Q: You are given a goat's heart cut lengthwise (or its drawing). a) Draw it and label six parts. b) Measure the thickness of the left and right ventricle wall. c) Work out how many times thicker the left one is. d) Explain the difference. e) What would happen if a string of a valve tears? [17]
+Paper: blank
+A: a) Clear drawing (3), six right labels (6). b) Both values with units, for example 14 mm and 5 mm (2). c) 14 ÷ 5 = 2.8 (2). d) The left one pumps into the whole body, the right one only to the lungs (2). e) The flap turns over, blood flows back, less reaches the body (2).
+
+Q: The pulse of a runner was measured:
+
+| Time (min) | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| Pulse | 65 | 65 | 120 | 145 | 150 | 110 | 85 | 72 | 66 |
+
+a) Draw the graph. b) When did the run begin, and when did it end? c) How long did it take until the pulse was normal again? d) How would the graph of an untrained person look? [11]
+Paper: grid
+A: a) Axes (2), points (2), line (1). b) It began after minute 1 and ended at about minute 4 (2). c) About 4 minutes (2). d) Starts higher, rises higher, and comes down more slowly (2).
+
+Q: Describe how you show on your own arm that veins have valves. Name what you do and what you see. [6]
+A: Tie the upper arm lightly or let it hang until veins stand out (1). Press a finger on a vein and stroke the blood upwards with another one (2). The vein stays empty up to the next small knot, the valve (2), as blood cannot flow back (1).
+[/practical questions]

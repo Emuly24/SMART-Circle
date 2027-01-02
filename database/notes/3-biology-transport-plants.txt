@@ -1,0 +1,487 @@
+Title: A pump without a heart: how water climbs up a tree
+Topic: Transport in plants
+Summary: A mango tree lifts hundreds of litres of water up to its crown, without a pump and without a sound. We follow one drop from the soil to the leaf, and the sugar on its way down.
+Objectives:
+- Name xylem and phloem, say what each carries, and find them in root, stem and leaf
+- Explain how root hairs take in water by osmosis and minerals by active transport
+- Explain transpiration, and how it pulls water up
+- Say how light, warmth, wind and humidity change transpiration
+- Explain translocation with the ringing of a tree
+- Measure the loss of water with a balance and a potometer
+===
+# Why this matters to you
+In October, when everything is dry and grey, the mango tree stands there green and full of fruit. Where does it get the water? From deep below, perhaps ten metres. And it lifts it up another fifteen metres, to the topmost leaf. Try that with a bucket! A large tree lifts **several hundred litres a day**. It has no heart, no pump, no diesel, and you hear nothing at all.
+
+Next to it lie the tomato seedlings that you planted out yesterday at noon. They hang their heads. In the evening your mother says: "Why did you do it in the midday sun? In the **evening** you plant!" She is right. But why?
+
+And then there is the boy who cut a ring of bark off a tree, all the way round, because he wanted to make a beehive. Three months later the tree was dead, although it still had all its roots and all its leaves.
+
+Three riddles. At the end of these notes you can solve all three.
+[picture: tp-life | A green mango tree in October, hanging seedlings, a tree with a ring: three riddles. | A large tree with fruits and roots that reach deep to blue water; small drooping seedlings in the sun; a trunk with a ring of bark missing]
+# Before we start
+## What is this topic about?
+> Imagine: a tall house with many floors and two lifts. In the one lift water and salt go only **up**, day and night, and nobody is at the switch: it is pulled from the roof. In the other, sugar goes from the kitchen to every floor, also to the cellar. The first lift is called *xylem*, the second *phloem*. The kitchen is the leaf, and the cellar is the root.
+
+## What you need from before
+- **Osmosis:** water moves through a fine membrane to where there is less water (and more sugar or salt).
+- Photosynthesis makes sugar in the leaf.
+- Stomata are small openings; guard cells open and close them.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| xylem | dead, hollow pipes for water and minerals |
+| phloem | living tubes for sugar |
+| root hair | a long thin part of a root cell, for taking in water |
+| transpiration | water vapour leaves through the leaves |
+| translocation | carrying sugar in the phloem |
+| active transport | moving against the gradient, with energy |
+| wilting | leaves hang because the cells lack water |
+| turgid | plump, pressed full of water |
+# 1. Two sets of pipes
+| | **Xylem** | **Phloem** |
+| carries | water and minerals | sugar (sucrose), amino acids |
+| direction | only **up** | up **and** down |
+| cells | **dead**, no end walls, like a hose | **living**, with sieve plates |
+| walls | thick, hard (lignin): also hold up the plant | thin |
+| power | pulled by the leaves, for free | needs energy |
+Both always lie **together** in a *vascular bundle*. But not in the same place everywhere:
+- **Root:** in the **middle**, xylem like a star (x). So the root can be pulled without tearing.
+- **Stem** (bean): in a **ring** near the edge. So it can bend without breaking. Xylem inside, phloem **outside**.
+- **Leaf:** in the veins. Xylem above, phloem below.
+[picture: tp-sections | Root: star in the middle. Stem: a ring of bundles. Blue is xylem, orange is phloem. | Three cut sections: a root with a blue star in the centre and orange between its arms; a stem with six bundles in a ring, blue inside and orange outside; a leaf vein with blue above and orange below]
+> Remember: **Ph**loem carries "**ph**ood" (food). Xylem carries the other thing: water.
+
+**See it yourself:** put a stalk of Chinese cabbage or a white flower into water with red ink or beetroot juice. After some hours the veins are red. Cut it across: red dots, nicely in a row. That is the xylem.
+
+[picture: tp-dye | After a few hours the red ink shows where the pipes are. | A white flower in a glass of red ink with red veins; beside it the stalk cut across with a ring of red dots]
+> Think of: a bamboo hut. The thick poles carry the roof **and** could be used as water pipes, because they are hollow. Exactly so the xylem has two jobs at once: pipe and pole. Wood is nothing else than very much old xylem.
+
+> Stop and think: an axe takes off only the **bark** of a tree. Which pipe has been cut, xylem or phloem?
+Answer: The **phloem**. It lies outside, in the inner bark. The xylem is the wood.
+[exercise]
+Q: What does xylem carry?
+a) sugar
+b) water and minerals
+c) oxygen
+A: b
+Why: From the root upwards.
+
+Q: Where do xylem and phloem lie in a root?
+a) in a ring at the edge
+b) nowhere
+c) in the middle
+A: c
+Why: So the root stands a strong pull.
+
+Q: Which pipe consists of living cells?
+a) phloem
+b) xylem
+c) both
+A: a
+Why: Xylem cells are dead and hollow.
+[/exercise]
+# 2. In through the root hairs
+Just behind the tip of each root there are thousands of fine *root hairs*. Each is a part of **one** cell: long, thin, with a thin wall. Together they have a huge surface, and they push themselves between the crumbs of soil.
+
+**Water comes by osmosis.** In the cell sap there are sugar and salts, in the soil water only little. So water moves **in**, from cell to cell, until it reaches the xylem. It costs nothing.
+
+**Minerals come by active transport.** In the soil there are very few nitrates, in the root many already. By themselves they would rather go **out**. So the cell has to carry them in against the gradient, and this costs **energy**, from respiration. For this the root needs **oxygen**.
+[picture: tp-roothair | Water walks in by itself. Minerals have to be carried. | A root hair cell between crumbs of soil with blue water arrows going in on their own, and a brown mineral that is carried through the wall by a carrier with an energy flash]
+That is why plants go yellow when the field stands under water for days: no air, no energy, no nitrates. The plant **drowns**, although it is surrounded by what it needs.
+
+And too much fertiliser? Then there is **more** salt outside than inside. The water goes the wrong way, **out** of the root. The plant "burns" and wilts in wet soil.
+
+> Imagine: a football stadium. Water is like the crowd: when the gate opens, people pour in by themselves, to where there is room. Minerals are like a few guests of honour, whom everybody wants to have, although it is full already inside. They have to be brought in by helpers through the crowd, one after the other, and the helpers want to be paid.
+
+> Try it: Maria puts three handfuls of fertiliser right beside each maize plant, "because much helps much". Next day they hang. What happened?
+Answer: The soil water became very **salty**. By osmosis water went out of the root hairs. Remedy: water it well at once, so that the salt is thinned. Next time: one **bottle top** per plant, a hand's width away.
+[exercise]
+Q: By which process does water enter a root hair?
+a) osmosis
+b) active transport
+c) burning
+A: a
+Why: It moves to where there is less water.
+
+Q: Why does a root need oxygen?
+a) to make light
+b) for respiration, which gives energy to take in minerals
+c) to dry out
+A: b
+Why: Active transport costs energy.
+
+Q: How are root hairs suited to their job?
+a) They are thick and waxy
+b) They are green
+c) They are many, long and thin: a large surface
+A: c
+Why: So much water gets in.
+[/exercise]
+# 3. Pulled up from above
+Now comes the trick. Water evaporates from the damp cells in the leaf and goes out through the **stomata** as vapour: *transpiration*. What is missing is drawn from the xylem. And since water particles **hold on to each other**, each one that leaves pulls the next one along. And that one the next. Down to the root.
+[picture: tp-pull | One goes out at the top, and the whole chain moves up. | A tree with a long chain of blue drops holding hands from the root through the trunk to the leaf; at the top one drop leaves as vapour into the sun]
+So the **sun** drives the pump. The warmer, the faster.
+
+**What transpiration is good for:**
+1. It pulls water and **minerals** up.
+2. It **cools** the leaf, like sweat on your skin.
+3. It brings water for photosynthesis.
+
+**The price:** of 100 litres that the root takes in, about **99** go off into the air. Only 1 stays. The stomata have to be open, for CO_2 must come in. And where CO_2 comes in, water goes out.
+
+## Slowly, once more: the journey of a drop
+Let us call her Madzi. She lies between two crumbs of soil, 2 metres deep.
+
+**First:** a root hair touches her. Inside it is saltier. Madzi slips through the wall, by herself. **Second:** the next cell is a little saltier still. Further, and further in, until she falls into a long hollow pipe: **xylem**. **Third:** she is not alone. Above her hangs a drop, and above that one another. All hold on to each other. Why does she not fall down? Because the chain hangs from the top. **Fourth:** there is a tug! Far above, the sun has just warmed a leaf, and a drop has flown off as vapour. Each one moves up one place. Tug. Tug. Tug. One metre in an hour, or even ten. **Fifth:** the pipe gets narrower: a vein. Madzi moves into a green cell. It is wet and warm there. **Sixth:** she evaporates into the air space, drifts to the open stoma, and is **outside**. In the evening she hangs as a cloud over Mulanje.
+
+Nobody has pushed her. She was **pulled**, by the sun, on a chain of water.
+
+> Think of: a long row of children who hold hands and go through a narrow door. The first one steps outside and walks on. Nobody has to push from behind: the whole row follows. But if two let go of each other, it stops: an **air bubble** in the xylem. That is why one cuts flowers **under water** before putting them into a vase.
+
+> Stop and think: why does the chain not simply tear when the tree is 20 metres high?
+Answer: Water particles pull on each other strongly (**cohesion**), and they also cling to the walls of the very narrow pipe. In a wide pipe the chain would tear.
+[exercise]
+Q: Through which openings does most of the water leave?
+a) through the bark
+b) through the root hairs
+c) through the stomata
+A: c
+Why: As water vapour.
+
+Q: What is the pump of the tree driven by?
+a) the sun
+b) a heart
+c) the wind in the roots
+A: a
+Why: Its warmth makes water evaporate.
+
+Q: Of 200 litres of water about 99 % go into the air. How many litres stay in the plant?
+A: 2
+Why: 1 % of 200.
+[/exercise]
+# 4. Fast and slow transpiration
+| Weather | Transpiration | Why |
+| bright light | **more** | stomata are open |
+| warm | **more** | water evaporates faster |
+| wind | **more** | blows the damp air away |
+| damp air | **less** | the air is nearly full already |
+| night | very little | stomata are closed |
+It is the same as with washing on the line: sun, warmth, wind and dry air. You know it already!
+[picture: tp-weather | Leaves dry like washing: sun, wind, warmth and dry air. | Left a washing line in sun and wind with much vapour; right a washing line in fog with little vapour; under each a leaf with many and few arrows]
+**When more goes out than comes in:** the cells become limp, the leaves hang: *wilting*. This is a protection too, because hanging leaves get less sun, and the stomata close. In the evening the plant gets up again. If it does not, it is serious.
+
+**How plants in dry places save water:**
+- waxy, thick leaves (sisal), hairs, rolled leaves (maize at noon!)
+- few stomata, sunk into pits
+- leaves dropped in the dry season (baobab), thorns instead of leaves (cactus)
+- deep roots
+
+> Real life: Now the riddle of the tomatoes. When seedlings are pulled out, most root hairs **tear off**. For two or three days they can hardly drink. At noon they lose much water, and nothing comes. In the **evening** it is cool, the stomata close, and they have a whole night to make new root hairs. So: plant in the evening, take a ball of soil along, pick off some of the large leaves, give water and shade. Your mother has never heard of root hairs, and was still right.
+
+> Stop and think: two pots are weighed. One stands in the wind, the other in a calm corner. Which one is lighter in the evening?
+Answer: The one in the **wind**. It carries the damp air away from the stomata, so more water follows.
+[exercise]
+Q: A pot weighs 850 g at 8 o'clock and 790 g at 12. How many grams of water does it lose in an hour?
+A: 15 g
+Why: 60 g in 4 hours.
+
+Q: In which weather does a plant lose the least water?
+a) hot and windy
+b) bright and dry
+c) cool and foggy
+A: c
+Why: The air is full of water already.
+
+Q: Why does maize roll up its leaves at noon?
+a) to lose less water
+b) to catch rain
+c) because it sleeps
+A: a
+Why: Inside the roll the air stays damp.
+[/exercise]
+# 5. Sugar goes everywhere
+The leaf makes sugar. But the root sits in the dark and is hungry, and so are the fruit, the flower and the young shoot. *Translocation* brings it to them, in the **phloem**.
+
+From the **source** (leaf) to the **sink** (root, fruit, seed, tuber). In which direction? To wherever it is needed: up into the mango, down into the cassava.
+[picture: tp-ring | Above the ring sugar piles up. Below it the root starves. | Left a trunk with a ring of bark cut away and a bulge above it; arrows: blue up through the wood, orange stopped at the ring; right the same tree later, without leaves]
+**The ring around the tree:** the boy has cut off the bark and with it the **phloem**. The xylem inside is whole. What happens?
+1. Water goes on rising. The leaves stay green for weeks. Nobody notices anything.
+2. Sugar comes down as far as the ring, and no further. **Above** it the trunk swells.
+3. The root gets no sugar. It lives on its stores.
+4. When they are used up, the root hairs die. No more water comes.
+5. The whole tree dies.
+
+**Who steals from the phloem?** *Aphids* stick their fine mouth right into a phloem tube and drink sugar. They also carry viruses from plant to plant, for example the rosette disease of groundnuts.
+
+> Imagine: a town with a bakery on the hill (leaf) and a power station in the valley (root). The power station sends electricity up, the bakery sends bread down. If you block the bread road, the lights go on shining for a while. But the workers in the valley get hungry, and one day it is dark up on the hill too, and the bakery stands still.
+
+> Try it: why do farmers take off some of the small fruits of a tree?
+Answer: There is only so much sugar. With fewer **sinks** each fruit that stays gets more: fewer, but **larger** ones.
+[exercise]
+Q: What is translocation?
+a) water vapour going out
+b) the transport of sugar in the phloem
+c) roots growing
+A: b
+Why: From source to sink.
+
+Q: Where does the bark swell after ringing?
+a) above the ring
+b) below the ring
+c) in the root
+A: a
+Why: Sugar coming from the leaves piles up there.
+
+Q: What do aphids suck?
+a) water from the xylem
+b) chlorophyll
+c) sugar sap from the phloem
+A: c
+Why: So their droppings are sticky and sweet.
+[/exercise]
+# Practical: How much does a branch drink?
+## What you want to find out
+How wind and light change the speed at which a leafy branch takes in water.
+## Keep safe
+Cut **away** from your fingers. A glass tube can break: push it into the cork with a wet cloth round your hand. Wipe up water from the floor.
+## What you need
+- a fresh leafy branch, a bucket of water, a sharp knife
+- a thin glass tube with a rubber hose (a *potometer*), a ruler, a watch
+- a fan or a piece of cardboard, a plastic bag, Vaseline
+
+**No laboratory?** A clear drinking straw or a piece of a drip tube from the clinic (new, never used) serves as the thin tube. Seal it with chewing gum or wax. Simpler still: stand four equal branches in four bottles, with a spoon of oil on top of the water so that none evaporates there, and mark the level. After one day measure how far it has fallen.
+## What you do
+1. Cut the branch **under water**, at a slant. Put it into the hose, also under water.
+2. Seal every joint with Vaseline.
+3. Lift the end of the tube out for a second: **one** air bubble gets in. Put it back.
+4. Wait 5 minutes. Then measure how far the bubble moves in 5 minutes.
+5. Repeat: in calm shade, in the sun, in the wind, with a plastic bag over the leaves.
+6. Each time three measurements, and a pause of 5 minutes in between.
+[picture: tp-practical | The bubble shows how fast the branch drinks. | A leafy branch in a rubber hose joined to a thin horizontal tube with a bubble above a ruler, the end in a beaker of water; arrows for wind and sun]
+## What you write down
+| Condition | 1st (mm) | 2nd | 3rd | Mean in 5 min |
+| calm, shade | 12 | 13 | 11 | **12** |
+| sun | 25 | 27 | 26 | **26** |
+| wind and sun | 41 | 39 | 40 | **40** |
+| plastic bag | 4 | 3 | 5 | **4** |
+## What it tells you
+- Sun and wind make the branch drink faster, since more evaporates.
+- In the bag the air soon becomes damp, and transpiration nearly stops.
+- Strictly speaking you measure the water **taken in**, not that given off. Nearly all of it is the same, as only 1 % stays.
+## What can go wrong
+- The bubble does not move: there is air in the joint, or the branch was cut in the air.
+- Large and small branches are compared: always use the **same** one.
+- No pause after changing: the plant needs time.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| xylem carries food | water and minerals | phloem carries food |
+| the root pumps the water up | the **leaves pull** | transpiration |
+| minerals come in by osmosis | by **active transport** | osmosis is only for water |
+| transpiration = sweating of liquid drops | water **vapour** | you cannot see it |
+| sugar moves only down | to where it is **needed** | also up into fruits |
+| after ringing the tree dries out from above at once | the **root** starves first | the xylem is whole |
+# Where you will meet it
+- **In the garden:** planting out in the evening, mulch, shade.
+- **On the farm:** spraying weed killers that travel in the phloem down to the root.
+- **With the weather:** forests give off so much water that clouds form from it.
+- **Next:** how animals and we ourselves carry, digest and breathe.
+# In short
+- Xylem: water, up, dead, hard. Phloem: sugar, to all sides, living.
+- Water in by osmosis, minerals by active transport (needs oxygen).
+- Transpiration pulls a chain of water up: the sun is the pump.
+- Light, warmth, wind: more. Damp air, night: less.
+- Ringing cuts the phloem: the root starves, then the tree dies.
+
+Now tie a clear plastic bag round a leafy branch in the morning, and show somebody at noon where the drops inside come from.
+[end exercise]
+Q: Which pipe is cut when a ring of bark is taken off?
+a) xylem
+b) phloem
+c) both
+A: b
+Why: It lies in the inner bark.
+
+Q: What moves into the root hair by osmosis?
+a) nitrate
+b) sugar
+c) water
+A: c
+Why: Osmosis is the movement of water.
+
+Q: What is the loss of water vapour from leaves called?
+a) transpiration
+b) translocation
+c) respiration
+A: a
+Why: Through the stomata.
+
+Q: A bubble moves 30 mm in 5 minutes. How many mm is that in one minute?
+A: 6 mm
+Why: 30 ÷ 5.
+
+Q: In a stem of a bean the xylem lies …
+a) outside the phloem
+b) inside, towards the middle
+c) only in the bark
+A: b
+Why: The phloem is outside.
+
+Q: Why does a plant wilt in very salty soil although it is wet?
+a) Salt is hot
+b) The stomata fall off
+c) Water leaves the roots by osmosis
+A: c
+Why: It goes to where there is more salt.
+
+Q: Which plant part is a sink for sugar?
+a) a cassava tuber
+b) a green leaf in the sun
+c) the soil
+A: a
+Why: There sugar is stored as starch.
+
+Q: Why are flowers cut under water?
+a) It is cooler
+b) So that no air gets into the xylem
+c) So that they smell
+A: b
+Why: A bubble breaks the chain.
+
+Q: A tree takes in 300 litres and keeps 1 %. How many litres is that?
+A: 3
+Why: 300 ÷ 100.
+
+Q: Which leaf loses most water?
+a) a waxy leaf in the shade
+b) a leaf in a plastic bag
+c) a large thin leaf in sun and wind
+A: c
+Why: Everything helps evaporation there.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: A white flower stands in red ink. Which part becomes red first?
+a) the xylem
+b) the phloem
+c) the stomata
+A: a
+Why: It carries the water up.
+
+Q: Which word means "holding on to each other" of water particles?
+a) diffusion
+b) cohesion
+c) digestion
+A: b
+Why: That is why the chain does not tear.
+
+Q: What gives xylem walls their strength?
+a) sugar
+b) starch
+c) lignin
+A: c
+Why: It makes wood hard.
+
+Q: In flooded soil maize turns yellow. What is the reason?
+a) The roots get no oxygen and cannot take in nitrates
+b) There is too much light
+c) The leaves drink too much
+A: a
+Why: No respiration, no energy for active transport.
+
+Q: A pot plant loses 90 g in 6 hours in calm air and 180 g in the wind. How many g more is that in one hour?
+A: 15 g
+Why: 30 − 15.
+
+Q: What is on the underside of most leaves and controls the loss of water?
+a) root hairs
+b) guard cells with stomata
+c) bark
+A: b
+Why: They open and close.
+
+Q: Which plant is suited to dry places?
+a) one with large thin leaves
+b) water lily
+c) one with thorns and a thick waxy stem
+A: c
+Why: It loses little and stores much.
+
+Q: Where is most sugar made and sent off?
+a) in the leaves
+b) in the flowers
+c) in the xylem
+A: a
+Why: They are the source.
+
+Q: What happens if a weed killer is sprayed on a leaf that moves in the phloem?
+a) It stays on the leaf
+b) It gets down to the root and kills that too
+c) It goes into the air
+A: b
+Why: So it also kills weeds with deep roots.
+
+Q: Why is a branch for the potometer sealed with Vaseline?
+a) so that it shines
+b) so that it stays warm
+c) so that no air gets in and no water leaks
+A: c
+Why: Otherwise the bubble does not show what the branch drinks.
+
+Q: A seedling is planted out with a ball of soil. What is this good for?
+a) The root hairs stay whole
+b) It looks better
+c) It makes it heavier
+A: a
+Why: So it can drink at once.
+
+Q: In the night the trunk of a tree becomes a tiny bit thicker. Why?
+a) It grows only at night
+b) Sugar turns into wood
+c) Less is pulled from above, and the cells fill with water
+A: c
+Why: Transpiration nearly stops, but the root goes on drinking.
+[/quiz]
+[assignment]
+Instructions: Total: 40 marks.
+
+Q: Draw cross sections of a root and a stem of a bean. Show and label xylem and phloem, and explain why they lie in different places. [10]
+Paper: blank
+A: Root with xylem star in the middle and phloem between (3). Stem with a ring of bundles, xylem inside, phloem outside (3). Labels (2). Root has to stand pulling, stem has to stand bending (2).
+
+Q: Describe the way of a water particle from the soil into the air. Name every process and every part it passes. [10]
+A: Root hair by osmosis (2), from cell to cell (1), xylem of root and stem (2), held by cohesion and pulled by transpiration (2), vein of the leaf, leaf cell, evaporates into the air space (2), out through a stoma (1).
+
+Q: Compare xylem and phloem in a table with five rows, and explain why a tree with a ring cut out of its bark dies only after months. [9]
+A: Carries, direction, living or dead, walls, energy: five right rows (5). Water still rises, leaves stay green (1). The root gets no sugar and uses its stores (2), then no water comes (1).
+
+Q: Explain four measures by which a farmer can protect young plants from wilting after planting out. [6]
+A: For example: in the evening, as it is cool and stomata close; a ball of soil, as root hairs stay whole; take off some leaves, so less is lost; shade, mulch or water (6).
+
+Q: Choose three plants **around your home**, of which at least one grows in a dry place. Describe their leaves, stem or roots, and say how each one saves water or gets it. [5]
+A: For example: sisal with thick waxy leaves (1), mango with deep roots (1), baobab drops its leaves and stores water in the trunk (2), cassava sheds leaves (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 35 marks.
+
+Q: Four equal leaves were treated with Vaseline and hung on a string. Their mass was measured in g:
+
+| Leaf | Vaseline on | Start | After 24 h |
+| A | nothing | 5.0 | 2.8 |
+| B | upper side | 5.0 | 3.1 |
+| C | lower side | 5.0 | 4.5 |
+| D | both sides | 5.0 | 4.9 |
+
+a) Work out the loss of each leaf, also in per cent. b) Which side loses more? c) What does that say about the stomata? d) What is leaf A for? e) Name three conditions that must be the same. [16]
+A: a) 2.2, 1.9, 0.5, 0.1 g (2); 44, 38, 10, 2 % (4). b) The lower side (1), as C hardly loses anything (1). c) Most of them are on the underside (2). d) It is the control (2). e) Kind and size of leaf, place, temperature, wind, time (4).
+
+Q: Draw a potometer that is ready for use and label it. Name three precautions. [10]
+Paper: blank
+A: Leafy branch, tight joint, thin tube with bubble, ruler, beaker with water (5). Cut under water, seal with Vaseline, only one bubble, wait before reading, three of them with reasons (5).
+
+Q: You get a stalk that stood in red ink, and a razor blade. a) Describe what you do and what you see when you cut it across. b) Which tissue is red? c) The red moved 12 cm in 40 minutes. How many cm is that in one hour? [9]
+A: a) Cut it thin and across, away from the fingers (1), look with a lens (1): red dots in a ring (2). b) Xylem (2). c) 12 ÷ 40 × 60 = 18 cm (3).
+[/practical questions]
