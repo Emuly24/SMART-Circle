@@ -76,6 +76,25 @@ final class ReadyNotesController
         return Response::redirect('/studio/notes/ready');
     }
 
+    /** A draft of the quiz, the assignment or the practical questions, among the assessments. */
+    public function draft(Request $request): Response
+    {
+        $key = $request->param('key');
+        $set = $this->ready->find($key);
+        if ($set === null || !$this->context->canTeach($set['subject'])) {
+            throw new HttpException(404);
+        }
+        $r = $this->ready->draft($key, $request->input('work'), (int) $this->context->userId());
+        if ($r['id'] === null) {
+            $this->session->flash('error', $r['error']);
+
+            return Response::redirect('/studio/notes/ready/' . $key);
+        }
+        $this->session->flash('success', 'This is a draft that only tutors see. Change what you like, set the dates, then publish it.');
+
+        return Response::redirect('/studio/assessments/' . $r['id']);
+    }
+
     /** The new version of one set (key), or of all that have one. */
     public function renew(Request $request): Response
     {

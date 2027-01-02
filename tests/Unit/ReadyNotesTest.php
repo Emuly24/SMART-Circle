@@ -68,6 +68,7 @@ final class ReadyNotesTest extends TestCase
         }
         $this->isWrittenForSlowLearners($text, $titles, $numbered, count(array_keys($types, 'picture', true)), $n['objectives'], count($last['questions']));
         self::assertContains('picture', $types);
+        $this->hasGoodWork($n, $text, (int) $m[1], $m[2]);
 
         $letters = [];
         foreach ($n['parts'] as $p) {
@@ -93,6 +94,53 @@ final class ReadyNotesTest extends TestCase
             }
         }
         self::assertGreaterThan(1, count(array_unique($letters)), 'the right letter must change');
+    }
+
+    /** The headings of every practical guide, in this order. */
+    private const PRACTICAL = ['What you want to find out', 'Keep safe', 'What you need', 'What you do', 'What you write down', 'What it tells you', 'What can go wrong'];
+
+    /**
+     * docs/authoring.md, "Work for marks" and "Practicals".
+     * @param array<string, mixed> $n
+     */
+    private function hasGoodWork(array $n, string $text, int $form, string $subject): void
+    {
+        preg_match_all('/^# Practical: [^\n]+$(.*?)(?=^# |\z)/ms', $text, $practicals);
+        foreach ($practicals[1] as $p) {
+            preg_match_all('/^## (.+)$/m', $p, $h);
+            self::assertSame(self::PRACTICAL, $h[1], 'the parts of a practical guide');
+            self::assertStringContainsString('**No laboratory?**', $p, 'every school can do it');
+        }
+        if ($n['work'] === []) {
+            self::assertSame([], $practicals[0], 'a practical comes with questions for marks');
+
+            return; // not written yet: tools/notes-coverage.php lists these
+        }
+        self::assertArrayHasKey('quiz', $n['work']);
+        self::assertArrayHasKey('assignment', $n['work']);
+        self::assertSame($practicals[0] !== [], isset($n['work']['practical questions']));
+        foreach ($n['work'] as $name => $w) {
+            self::assertNotSame('', $w['instructions'], $name);
+            self::assertSame(count($w['questions']), count(array_unique(array_column($w['questions'], 'prompt'))), $name);
+            foreach ($w['questions'] as $q) {
+                self::assertSame([], QuestionForm::validate(['form' => $form, 'subject' => $subject] + $q)['errors'], $q['prompt']);
+                if ($name === 'quiz') {
+                    self::assertContains($q['type'], ['mcq', 'numeric', 'grammar_fill'], 'marked at once: ' . $q['prompt']);
+                    self::assertNotSame('', trim((string) $q['explain']), 'says why: ' . $q['prompt']);
+                } elseif (in_array($q['type'], ['short_text', 'drawing'], true)) {
+                    self::assertGreaterThan(20, mb_strlen($q['model_answer']), 'how to mark it: ' . $q['prompt']);
+                }
+            }
+        }
+        self::assertGreaterThanOrEqual(10, count($n['work']['quiz']['questions']));
+        self::assertGreaterThanOrEqual(5, count($n['work']['assignment']['questions']));
+        self::assertGreaterThanOrEqual(20, array_sum(array_column($n['work']['assignment']['questions'], 'marks')));
+        if ($practicals[0] !== []) {
+            self::assertGreaterThanOrEqual(3, count($n['work']['practical questions']['questions']));
+            self::assertGreaterThanOrEqual(15, array_sum(array_column($n['work']['practical questions']['questions'], 'marks')));
+        }
+        $inNotes = array_merge(...array_map(static fn (array $p): array => array_column($p['questions'] ?? [], 'prompt'), $n['parts']));
+        self::assertSame([], array_values(array_intersect($inNotes, array_column($n['work']['quiz']['questions'], 'prompt'))), 'the quiz asks other questions than the notes');
     }
 
     /**

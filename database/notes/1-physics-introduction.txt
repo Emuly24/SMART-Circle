@@ -1,0 +1,563 @@
+Title: What is physics? And how to stay safe in the laboratory
+Topic: Introduction to physics and laboratory safety
+Summary: Why does a pot have a wooden handle? Why does a bus throw you forward? Physics asks such questions and tests the answers. We learn what physics is, how a scientist thinks, and how nobody gets hurt in the laboratory.
+Objectives:
+- Say what physics is and name its main parts
+- Give examples of physics at home, on the farm and at work
+- Follow the steps that a scientist follows
+- Keep the safety rules and read the warning signs
+- Do the right thing in an accident
+===
+# Why this matters to you
+Look at this morning. You woke up because of a **sound**. You lit the fire, and the **heat** went into the pot. You held the pot at its *wooden* handle, and not at the metal. On the way to school you pushed the **pedals** of a bicycle, or you ran downhill and could hardly stop. In class you **see** the board, because light comes from it into your eye.
+
+You have not opened a book yet. And still you have already used physics at least five times!
+
+There are people who use it all day, and who are paid for it:
+- the **electrician** who brings power into a house,
+- the **mechanic** who hears from the sound of an engine what is broken,
+- the **nurse** who reads a thermometer, and the one who takes the X-ray,
+- the **builder** who makes a roof that stays up in the storm,
+- the **pilot**, and the person who repairs phones at the market.
+
+And one more thing. Physics teaches you to ask: "Is that **true**? How can we **test** it?" Who has learned this is not easily cheated in life.
+[picture: intro-morning | One morning, five times physics. | A sun, a fire with a pot, a bicycle, a phone that rings and an eye, with the words light, heat, motion, sound and seeing]
+# Before we start
+## What is this topic about?
+> Imagine: a small child of three. It asks all day: "Why is the sky blue? Why does the stone fall? Where does the sun go at night?" Grown-ups get tired of it. But this child does just what a physicist does! Physicists are people who never stopped asking. Only, they have learned one thing more: how to *find out* the answer.
+
+This topic has two parts. First: what physics is, and how it finds things out. Then: how to work in a laboratory so that everybody goes home with ten fingers and two eyes.
+
+## What you need from before
+Nothing at all! This is the very first topic. You need only your eyes, your ears, and your questions.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| science | finding out how things work by looking and testing |
+| physics | the science of matter and energy |
+| matter | all that has mass and takes up room: stone, water, air |
+| energy | what is needed to make something happen |
+| laboratory | a room for experiments |
+| hypothesis | a clever guess that you can test |
+| experiment | a test, done with care |
+| observation | what you see, hear, feel or measure |
+| conclusion | what the test has told you |
+| hazard | something that could hurt you |
+# 1. What is physics?
+Everything around you is made of **stuff**: the table, the water, the air, you. And all the time something **happens**: things move, get warm, shine, make a noise. Stuff is called **matter**. What makes things happen is called **energy**.
+
+> Key idea: **Physics** is the study of **matter** and **energy**, and of how they act on each other.
+
+> Think of: a football match. The ball, the grass and the players are the *matter*. The kick, the run and the shout of the crowd come from *energy*. If you only had a ball and nobody to kick it, there would be no match. Physics looks at both together.
+
+Physics is a big house. It has several rooms, and in the next four years you will walk through all of them:
+[picture: intro-house | The rooms of the house of physics. | A house with six rooms: mechanics with a bicycle, heat with a fire, light with a bulb, sound with a radio, electricity and magnetism with a battery, the atom with a nucleus]
+| Room | What it asks | At home |
+| **Mechanics** | why do things move, stand or fall? | bicycle, wheelbarrow, borehole pump |
+| **Heat** | how does warmth travel? | pot, blanket, thatched roof |
+| **Light** | how do we see? | mirror, glasses, camera |
+| **Sound** | how do we hear? | drum, radio, phone |
+| **Electricity and magnetism** | what flows in the wire? | torch, solar panel, loudspeaker |
+| **The atom** (nuclear physics) | what is inside the smallest piece? | X-ray, power station |
+
+## Physics and its sisters
+- **Chemistry** asks: what is it made of, and how does one stuff become another? (Wood becomes ash.)
+- **Biology** asks: how do living things live?
+- **Physics** asks: how does it move, and what makes it happen?
+
+They help each other. The doctor needs all three.
+
+> Stop and think: a radio is playing. Which rooms of the house do you meet in it?
+Answer: Electricity (the battery and the wires), magnetism (the loudspeaker), and sound. Perhaps also light, if a small lamp is on.
+[exercise]
+Q: What does physics study?
+a) matter and energy
+b) only living things
+c) how to cook
+A: a
+Why: Stuff, and what makes something happen with it.
+
+Q: Which of these is matter?
+a) a sound
+b) the air in a tyre
+c) the light of the sun
+A: b
+Why: Air has mass and takes up room. Sound and light are energy on its way.
+
+Q: A mirror and a camera belong to which part of physics?
+a) heat
+b) sound
+c) light
+A: c
+Why: Both work with light.
+
+Q: Why does a pot have a wooden handle?
+a) Wood is prettier
+b) Wood lets heat through badly
+c) Wood is heavier
+A: b
+Why: So your hand does not burn. This is physics in the kitchen.
+[/exercise]
+# 2. How does a scientist find out?
+Mrs Banda says: "Water boils faster with a lid on the pot." Mr Phiri says: "Nonsense, it makes no difference." They could quarrel all day. Or they could **test** it, and know after twenty minutes.
+
+Scientists go step by step:
+1. **Ask.** Does a lid make the water boil faster?
+2. **Guess.** "I think that it does, because the heat cannot get out." This is the **hypothesis**.
+3. **Test.** Two pots on two equal fires. One with a lid, one without.
+4. **Write down** what you see: with a lid 9 minutes, without a lid 13 minutes.
+5. **Think.** What do the numbers say?
+6. **Conclude.** Yes, the lid helps.
+7. **Tell others**, and do it again. Is it still so?
+[picture: intro-method | The steps go round: each answer brings a new question. | Six boxes in a ring: ask, guess, test, write down, think, conclude, with arrows from one to the next]
+> Remember: **A**sk, **G**uess, **T**est, **W**rite, **T**hink, **C**onclude. If your guess was wrong, this is not bad at all. Now you know more than before!
+
+## A fair test
+Look again at the pots. What if the pot with the lid had **less** water in it? Then it would win anyway, and we would have learned nothing.
+
+> Imagine: two children run a race. One starts 20 metres ahead. Who is faster? You cannot say. The race was not **fair**. So with a test: **only one thing may be different.** All the others must be the same.
+
+With our pots:
+- **We change:** the lid.
+- **We measure:** the time until the water boils.
+- **We keep the same:** the amount of water, the size of the pots, the fire, the water at the start.
+
+[picture: intro-fairtest | Only the lid is different. All the rest is the same. | Two equal pots with the same water on two equal fires, one with a lid and one without, each with a clock]
+Things that can change are called **variables**. Keep this word: it comes in every practical examination.
+
+> Stop and think: Alice wants to know whether beans grow better with goat manure. She plants ten beans with manure in the sun, and ten without manure under a tree. What is wrong?
+Answer: Two things are different: the manure **and** the sun. She will not know which of them helped. Both groups must stand in the sun.
+[exercise]
+Q: What is a hypothesis?
+a) a sure fact
+b) an instrument
+c) a clever guess that can be tested
+A: c
+Why: First the guess, then the test.
+
+Q: In a fair test, how many things may be different at a time?
+A: 1
+Why: Only then do you know what made the difference.
+
+Q: Maria tests which cloth dries fastest. What must be the same for all cloths?
+a) the kind of cloth
+b) the size of the cloths and the place where they hang
+c) the time until they are dry
+A: b
+Why: The kind is what she changes. The time is what she measures. All else must be the same.
+
+Q: What do you do when the result is not what you had guessed?
+a) Write down what you really saw
+b) Change the numbers
+c) Throw it away
+A: a
+Why: An honest result is always worth something. Invented numbers are worth nothing.
+[/exercise]
+# 3. The laboratory and its dangers
+A laboratory is a **kitchen for questions**. In a kitchen there are fire, hot water, knives and glass. Your mother works there every day and does not get hurt. Why? Because she knows the dangers and has good habits. That is all. Be not afraid, but be awake.
+
+What could hurt you in a physics laboratory?
+| Hazard | What could happen | What you do |
+| fire, hot things | burns | stand back, use tongs or a cloth |
+| broken glass | cuts | never touch with bare hands |
+| electricity | a shock, even death | dry hands, switch off first |
+| wet floor | you slip | wipe it up at once |
+| heavy weights | they fall on your foot | not near the edge of the table |
+| strong light, the sun, a laser | it harms the eye for ever | never look into it |
+| liquids | poison, fire, hurt eyes | never taste, read the label |
+[picture: intro-hazards | Can you find the five dangers on this table? | A laboratory table with a broken glass on the floor, a wire near water, a weight at the edge of the table, a bag on the floor in the way, and a flame near a book]
+## The rules
+1. Go in only when the **teacher** is there.
+2. No running, no pushing, no eating, no drinking.
+3. Bags under the table. The way must be free.
+4. Long hair tied back. Loose sleeves rolled up. Shoes on.
+5. First **read** all steps. Then begin.
+6. Do not touch what you do not know. Ask.
+7. Never taste or smell closely.
+8. **Dry hands** for everything electrical.
+9. Tell the teacher about **every** accident, even a small one.
+10. At the end: gas off, switches off, all clean, hands washed.
+
+> Think of: the rules on the road. Nobody made them to annoy you. Each one was written after somebody was hurt. "Look right, look left" has saved more people than any medicine. So it is with the rules of the laboratory.
+
+> Stop and think: why must you not eat in a laboratory, even if your hands look clean?
+Answer: There may be something on the table or on your fingers that you cannot see. With the food it goes into your body.
+[exercise]
+Q: What must your hands be when you work with electricity?
+a) wet
+b) dry
+c) warm
+A: b
+Why: Water lets the current through.
+
+Q: Where do you put a heavy weight?
+a) near the edge of the table
+b) on top of a glass
+c) in the middle of the table
+A: c
+Why: So it cannot fall on a foot.
+
+Q: You do not know a liquid in a bottle. What do you do?
+a) Read the label and ask the teacher
+b) Taste a little
+c) Smell it from close
+A: a
+Why: Many poisons look like water.
+
+Q: Why are bags put under the table?
+a) They look bad
+b) So that nobody falls over them
+c) So that they stay warm
+A: b
+Why: Somebody with a hot beaker in the hand must not trip.
+[/exercise]
+# 4. The signs that warn you
+Not everybody reads English. A lorry may bring a bottle from Germany or from China. So people all over the world have agreed on **pictures**. You need no words for them.
+[picture: intro-signs | Learn these signs. They look the same in every country. | Six warning signs: a flame for catches fire, a skull for poison, a hand and liquid for burns the skin, a lightning for electricity, three blades for radiation, an exclamation mark for be careful]
+| Sign | It means | So you … |
+| flame | catches fire easily | keep it away from fire |
+| skull | poison | never taste, wash your hands |
+| liquid on a hand | eats into skin and metal | gloves, and much water if it touches you |
+| lightning | high voltage | do not touch, do not climb |
+| three blades | radiation | keep away |
+| ! | irritates, take care | read the label |
+
+> Real life: You find the **lightning** on the poles and boxes of ESCOM, and the **flame** on every petrol tanker. Farmers find the **skull** on the bottles for spraying cotton and tobacco. Each year children die because somebody filled such poison into an old Fanta bottle. Never do that! Poison stays in its own bottle, with its label, high up and locked away.
+
+> Stop and think: a bottle has two signs, the flame and the skull. What two things must you not do with it?
+Answer: Not bring it near fire, and not taste it or breathe it in.
+[exercise]
+Q: What does a sign with a skull mean?
+a) It catches fire
+b) It is poison
+c) It is very old
+A: b
+Why: It can kill when it gets into the body.
+
+Q: Which sign is on a petrol tanker?
+a) a flame
+b) three blades
+c) a hand
+A: a
+Why: Petrol catches fire very easily.
+
+Q: A ball has rolled behind a fence with the lightning sign. What do you do?
+a) Climb over quickly
+b) Use a long metal stick
+c) Leave it and call a grown-up
+A: c
+Why: High voltage can jump, and metal leads it to you. No ball is worth a life.
+[/exercise]
+# 5. When something happens
+Even with care something may go wrong. Then the first ten seconds matter. So learn it **now**, while your head is cool.
+
+> Key idea: First yourself **safe**, then **call** for help, then **help**. Two hurt people are worse than one.
+
+## Burns
+Cold, clean, running water, for **20 minutes**. Nothing else! No butter, no toothpaste, no soil, no cooking oil. They keep the heat in and bring germs. Do not open blisters.
+
+## Cuts
+Press a clean cloth on it, and hold the arm high. Is there glass in it? Do not pull it out. Go to the clinic.
+
+## An electric shock
+Aaron holds a wire and cannot let go. What do you do? If you touch him, the current goes through **you** too! So:
+1. **Switch off** at the wall or the main switch.
+2. If you cannot reach it: push the wire away with something **dry** that is not metal: a wooden broom, standing on a dry plastic thing.
+3. Only then touch him. Call for help.
+[picture: intro-shock | Never touch him first. Switch off, or push the wire away with dry wood. | A person holds a live wire; a helper stands on a dry crate and pushes the wire away with a wooden broom; the switch on the wall is marked first: switch off]
+## Fire
+> Think of: a fire as a stool with **three legs**: something that burns, air, and heat. Take away one leg, and it falls over. A lid on the burning pan takes away the *air*. Water takes away the *heat*. Turning off the gas takes away *what burns*.
+
+- **Wood, paper, cloth:** water.
+- **Oil, paraffin, petrol:** never water! Cover it: sand, a lid, a wet blanket.
+- **Electrical things:** first switch off. Never water, because water leads the current to you.
+- **Clothes on a person:** stop, lie down, roll. Wrap them in a blanket.
+[picture: intro-fire | Take away one leg, and the stool falls over. | A stool with three legs named something that burns, air and heat, with a flame on top; beside it a stool that has lost the leg air and has fallen]
+> Stop and think: cooking oil in a pan has caught fire. What do you do, and which leg of the stool do you take away?
+Answer: Put a lid on it and turn off the heat. The lid takes away the air. Water would make the burning oil splash over the whole kitchen.
+[exercise]
+Q: What do you put on a burn first?
+a) cold running water
+b) butter
+c) toothpaste
+A: a
+Why: It takes the heat out of the skin. Do it for 20 minutes.
+
+Q: A friend is stuck to a live wire. What is the first thing to do?
+a) Pull the friend away with your hands
+b) Pour water
+c) Switch off the current
+A: c
+Why: If you touch your friend, you are in the circuit too.
+
+Q: What do you use on burning petrol?
+a) water
+b) sand
+c) paper
+A: b
+Why: Sand takes away the air. Petrol would swim on the water and burn on.
+
+Q: How many things does a fire need?
+A: 3
+Why: Something that burns, air and heat. Take one away, and it goes out.
+[/exercise]
+# Practical: Does a lid make water boil faster?
+## What you want to find out
+Whether water in a covered pot boils in a shorter time than water in an open pot. With this you practise every step of a scientific test.
+
+## Keep safe
+- Do it with a grown-up or your teacher.
+- Long sleeves rolled up, and no small children near the fire.
+- Steam burns worse than water! Lift the lid **away** from your face, with a cloth.
+
+## What you need
+Two equal beakers, a tripod and a burner for each, a lid or a glass plate, a measuring cylinder, a stop-watch, a thermometer.
+
+**No laboratory?** Two equal small pots, or one pot that you use twice, a plate as a lid, a cup to measure the water, the clock of a phone, and a charcoal stove.
+
+## What you do
+1. Write your guess first: "I think that …, because …"
+2. Measure the same amount of cold water into both pots, for example 2 cups.
+3. Feel or measure: is the water equally cold in both?
+4. Put the lid on one pot only.
+5. Put both on equal fires at the same moment, and start the clock. With one stove: first one pot, let it cool, then again with fresh cold water.
+6. Write down the time when big bubbles come up everywhere.
+7. Do the whole thing **three times**, and take the mean.
+
+## What you write down
+| Try | With a lid: time (min) | Without a lid: time (min) |
+| 1 | | |
+| 2 | | |
+| 3 | | |
+| mean | | |
+
+To find the mean, add the three times and divide by 3. With 9, 10 and 8 minutes: 27 ÷ 3 = **9 minutes**.
+
+## What it tells you
+If the time with the lid is clearly shorter in all three tries, your conclusion is: "A lid makes the water boil faster." The reason: the hot steam cannot carry the heat away. So a lid saves charcoal, money and trees!
+
+## What can go wrong
+- One fire is stronger. *Better:* change the pots round in the second try.
+- You lift the lid all the time to look. Then the heat gets out. *Better:* listen, and watch the steam at the edge.
+- The amounts of water are different. *Better:* measure them, do not guess.
+[picture: intro-practical | The same water, the same fire. Only one has a lid. | Two pots on two charcoal stoves, each with 2 cups of water, one covered with a plate; a phone shows the time; a hand with a cloth]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| "Physics is only for clever people" | everybody uses it each day | you did it this morning |
+| a hypothesis is a fact | it is a **guess** that you test | the test decides |
+| changing two things in one test | only **one** | else you do not know which one did it |
+| changing numbers so that they fit | write what you **saw** | honest results teach you something |
+| butter on a burn | cold **water**, 20 minutes | butter keeps the heat in |
+| pulling somebody from a live wire | first **switch off** | else there are two victims |
+| water on burning oil | a **lid** | water makes it splash |
+# Where you will meet it
+- **In the kitchen:** lids, handles, and what to do when oil burns.
+- **On the farm:** the skull on the spray bottle. Gloves, and the wind from behind.
+- **On the road:** the flame on the tanker. When one has turned over, do **not** run there to collect fuel. People have died in Malawi and in many other countries when it caught fire.
+- **In your head:** somebody sells a "miracle medicine"? Ask: "Was it tested? Was the test fair?"
+# In short
+- Physics studies matter and energy.
+- Rooms: mechanics, heat, light, sound, electricity and magnetism, the atom.
+- Ask, guess, test, write, think, conclude. Only one thing may be different.
+- Safe first: teacher there, dry hands, free way, no eating.
+- Signs: flame, skull, hand, lightning, three blades, "!".
+- Burn: cold water. Shock: switch off. Oil fire: a lid.
+
+Now walk through your kitchen at home with somebody small. Find three dangers together, and make each one safe.
+[end exercise]
+Q: Which two things does physics study?
+a) plants and animals
+b) matter and energy
+c) countries and rivers
+A: b
+Why: Plants and animals belong to biology.
+
+Q: A nurse reads a thermometer. Which part of physics is this?
+a) heat
+b) sound
+c) light
+A: a
+Why: A thermometer shows how hot something is.
+
+Q: What comes straight after the guess?
+a) the conclusion
+b) telling others
+c) the test
+A: c
+Why: Ask, guess, test.
+
+Q: Yohane tests whether salt makes water boil later. What does he change?
+a) the amount of salt
+b) the size of the pot
+c) the strength of the fire
+A: a
+Why: All else must stay the same.
+
+Q: In the same test, what does he measure?
+a) the colour of the pot
+b) the time until the water boils
+c) the price of the salt
+A: b
+Why: This tells him whether the salt made a difference.
+
+Q: Which habit is dangerous in a laboratory?
+a) reading all steps first
+b) tying back long hair
+c) drinking from a beaker
+A: c
+Why: You never know what was in it.
+
+Q: The lightning sign warns you of …
+a) bad weather
+b) high voltage
+c) a loud noise
+A: b
+Why: It stands on poles and boxes with electricity.
+
+Q: A pot of cooking oil burns. What do you use?
+a) a lid
+b) a bucket of water
+c) a fan
+A: a
+Why: It takes away the air.
+
+Q: Three tries gave 12, 10 and 11 minutes. What is the mean, in minutes?
+A: 11 minutes
+Why: 12 + 10 + 11 = 33, and 33 ÷ 3 = 11.
+
+Q: For how many minutes do you cool a burn with water?
+A: 20 minutes
+Why: The heat is still deep in the skin when the outside already feels cool.
+
+Q: Why do we do a test more than once?
+a) to fill the time
+b) because one result could be an accident
+c) because the teacher likes it
+A: b
+Why: If it comes out the same again and again, you can trust it.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Work alone and read each question twice. You see your marks when you have finished.
+
+Q: Which sentence about physics is true?
+a) It is the study of matter and energy
+b) It is the study of living things
+c) It is the study of old times
+A: a
+Why: Living things belong to biology, old times to history.
+
+Q: A drum is beaten at a wedding. Which part of physics explains what you hear?
+a) light
+b) heat
+c) sound
+A: c
+Why: The skin of the drum shakes the air.
+
+Q: Which of these is not matter?
+a) water
+b) heat
+c) smoke
+A: b
+Why: Heat is energy. Water and smoke have mass and take up room.
+
+Q: "I think that a black cloth gets warmer in the sun than a white one." What is this sentence?
+a) an observation
+b) a hypothesis
+c) a conclusion
+A: b
+Why: It is a guess that can be tested.
+
+Q: You test the black and the white cloth. What must be different?
+a) the size
+b) the time in the sun
+c) the colour
+A: c
+Why: Only the colour. All else must be the same.
+
+Q: The thermometer shows 41 °C under the black cloth and 35 °C under the white one. By how many degrees is the black one warmer?
+A: 6
+Why: 41 − 35 = 6.
+
+Q: What is a hazard?
+a) something that could hurt you
+b) a kind of instrument
+c) a result
+A: a
+Why: For example a wet floor or a hot plate.
+
+Q: Which sign would you expect on a bottle of rat poison?
+a) a flame
+b) a skull
+c) three blades
+A: b
+Why: The skull means poison.
+
+Q: Glass has broken on the floor. What is right?
+a) Pick it up quickly with your fingers
+b) Push it under the table with your foot
+c) Keep others away, tell the teacher, sweep it up with a brush
+A: c
+Why: Nobody gets cut, and the teacher knows.
+
+Q: Three tries gave 20 s, 22 s and 24 s. What is the mean, in seconds?
+A: 22
+Why: 20 + 22 + 24 = 66, and 66 ÷ 3 = 22.
+
+Q: Clothes of a person are on fire. What does this person do?
+a) Run to the river
+b) Stop, lie down and roll
+c) Stand still and wave
+A: b
+Why: Running brings more air to the fire. Rolling takes the air away.
+
+Q: Complete: A lid on a burning pan takes away the ___ that the fire needs.
+A: air / oxygen
+Why: Without air nothing burns.
+[/quiz]
+[assignment]
+Instructions: Answer in full sentences. You may use your notes, but write with your own words. Marks are shown after each question. Total: 25 marks.
+
+Q: Explain in your own words what physics is. Use the words *matter* and *energy*, and give one example of each. [4]
+A: Physics studies matter and energy and how they act on each other (2; 1 if only one of them is named). Matter: any thing with mass, such as water, a stone, air (1). Energy: for example heat, light, movement, sound (1).
+
+Q: Look around your home. Name **four** things that work with physics, and say for each which part of physics it belongs to. [4]
+A: One mark for each thing with the right part. For example: torch – electricity or light; drum or radio – sound; cooking pot – heat; wheelbarrow or bicycle – mechanics; mirror – light.
+
+Q: Angella says: "Clothes dry faster in the wind." Plan a fair test for her. Say (a) what she changes, (b) what she measures, (c) three things that she must keep the same. [5]
+A: (a) whether there is wind: one cloth in the wind, one in a place without wind (1). (b) the time until the cloth is dry (1). (c) any three: size of the cloth, kind of cloth, amount of water in it, both in the sun or both in the shade, same time of day (3).
+
+Q: Write **five** safety rules for a laboratory, and give the reason for each. [5]
+A: Half a mark for a rule and half a mark for a reason that fits. For example: dry hands with electricity, because water leads the current; no eating, because poison may be on the hands; bags under the table, so that nobody falls; tell the teacher about every accident, so that help comes in time; tie back long hair, so that it does not catch fire.
+
+Q: Your small brother holds a broken wire and cannot let go. Write down, step by step, what you do and what you must **not** do. [4]
+A: Do not touch him with the hands (1). Switch off at the wall or the main switch (1). If this is not possible, push the wire away with something dry that is not metal, such as a wooden stick (1). Then call for help and look after him (1).
+
+Q: Draw the warning signs for *poison* and for *catches fire easily*. Under each, write one thing from your village or town that should carry it. [3]
+Paper: blank
+A: Skull and crossed bones (1/2) and a flame (1/2), clear enough to recognise. One right example for each: for example spray for cotton or rat poison (1); petrol, paraffin or gas (1).
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Do the practical "Does a lid make water boil faster?" first, then answer. Total: 20 marks.
+
+Q: Write the aim of the experiment and your hypothesis. [2]
+A: Aim: to find out whether a lid makes water boil in a shorter time (1). Hypothesis: a sentence that can be tested, such as "Water with a lid boils faster, because less heat gets out" (1).
+
+Q: Name the variable that you changed, the variable that you measured, and **two** variables that you kept the same. [4]
+A: Changed: lid or no lid (1). Measured: the time until the water boils (1). The same: any two of amount of water, size and kind of pot, strength of the fire, temperature of the water at the start (2).
+
+Q: Draw a table for your results, with headings and units, for three tries. Fill in your times and work out the mean of each column. [5]
+Paper: lines
+A: Headings for try, with lid, without lid (1); the unit min or s in the headings and not in every box (1); three times in each column (1); both means worked out rightly from the student's own numbers (2).
+
+Q: Another group got these times **with** a lid: 9, 9 and 15 minutes. Which one looks wrong? Give a possible reason, and say what the group should do. [3]
+A: 15 minutes does not fit to the others (1). A reason: the lid was lifted, the fire was weak, or there was more water (1). Do this try again and do not simply leave it out or change it (1).
+
+Q: Write a conclusion for your experiment and explain it. [3]
+A: The water with a lid boils faster (1), shown by the means of the student (1), because the lid keeps the hot steam in, so that less heat is lost (1).
+
+Q: Give **one** danger in this experiment and how you protected yourself. Then say how a family can use the result. [3]
+A: For example hot steam: lift the lid away from the face with a cloth; or fire: sleeves rolled up (2). Cook with a lid: it saves time, firewood or charcoal, and money (1).
+[/practical questions]

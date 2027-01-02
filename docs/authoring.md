@@ -51,6 +51,25 @@ Short sentences. One idea in each. A word is explained the first time it is used
 the words get hard, and its caption says what to look at. Writing in red is always bold, in pictures
 (the drawing kit does it by itself), on pages and in the PDF. `ReadyNotesTest` checks the parts that can be counted.
 
+### Work for marks
+
+After the end exercise a set holds work that is **not** in the notes: `[quiz]` (marked at once), `[assignment]` and, if there is a practical,
+`[practical questions]`. Each begins with `Instructions:`. On the page of the set, **Make a draft of it** puts a copy among Exams & quizzes: change it, set
+the dates, publish it. It opens only to students whose school has taught the topic. Press it again for another class.
+
+- The quiz asks other questions than the notes, 10 or more, each with a `Why:`.
+- The assignment has 5 or more questions and 20 marks or more, with the marks at the end of each: `[4]`. The answer after `A:` tells how to mark it, one
+  point for each mark: `(1)`. `Paper: blank`, `grid` or `lines` on its own line lets the student draw. At least one question asks for something from
+  the student's own home, farm or village.
+
+### Practicals
+
+A section `# Practical: …` is a guide that a student can follow alone. It always has these parts: **What you want to find out, Keep safe, What you need** (with a line
+`**No laboratory?**` that names things from home), **What you do, What you write down** (a table), **What it tells you, What can go wrong**. Its
+questions for marks are like those of the examination: plan it, read the instrument, fill in the table, draw the graph, conclude, name the mistake.
+
+`php tools/notes-coverage.php` lists the topics that still wait for notes or for work for marks.
+
 ## Exercises in notes: try, then go on
 
 The next part opens only when **every** question has a try. A wrong answer is a try; an empty one, "?" or "I don't know" is not. What

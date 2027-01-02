@@ -978,6 +978,7 @@ details.card > summary, details.seats-card > summary { min-height: 44px; display
 .exercise-review li:first-child { border-top: 0; }
 .exercise-review li p { margin: 4px 0; }
 .ready-answer { font-weight: 700; color: var(--green-text); }
+div.ready-answer { font-weight: 400; padding-left: 12px; border-left: 3px solid var(--green); }
 .feedback-fields { display: grid; gap: 10px; margin-top: 10px; }
 .recheck { border-left: 4px solid var(--slate); padding: 8px 12px; margin: 8px 0; background: var(--mist); border-radius: var(--radius-small); }
 .recheck--open { border-left-color: var(--amber); }

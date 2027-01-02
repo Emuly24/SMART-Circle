@@ -37,7 +37,7 @@ final class ReadyNotes
 
     /**
      * Every set, with the notes made from it (if any) and its topic in this site's list.
-     * @return list<array<string, mixed>> key, form, subject, title, topic, topic_id, summary, sections, pictures, exercises, questions, note_id, newer
+     * @return list<array<string, mixed>> key, form, subject, title, topic, topic_id, summary, sections, pictures, exercises, questions, note_id, newer, work, practicals
      */
     public function all(): array
     {
@@ -57,6 +57,7 @@ final class ReadyNotes
             $out[] = ['key' => $key, 'form' => (int) $m[1], 'subject' => $m[2], 'title' => $n['title'], 'topic' => $n['topic'], 'summary' => $n['summary'],
                 'topic_id' => self::topicId($topics[$m[1] . $m[2]], $n['topic']), 'sections' => $count('text'), 'pictures' => $count('picture'), 'exercises' => $count('exercise'),
                 'questions' => array_sum(array_map(static fn (array $p): int => count($p['questions'] ?? []), $n['parts'])), 'note_id' => $made[$key] ?? null,
+                'work' => array_column($n['work'], 'name'), 'practicals' => preg_match_all('/^# Practical: /m', $text),
                 'newer' => self::newer($text, $made[$key] ?? null, $versions)];
         }
 
@@ -197,6 +198,39 @@ final class ReadyNotes
         }
 
         return $out;
+    }
+
+    /**
+     * Makes a draft of the quiz, the assignment or the practical questions of a set, for the tutor to change and open. It can be made
+     * again for another class: each draft has questions of its own.
+     * @return array{error: string, id: ?int}
+     */
+    public function draft(string $key, string $which, int $userId): array
+    {
+        $set = $this->find($key);
+        $w = $set['work'][$which] ?? null;
+        if ($set === null || $w === null) {
+            return ['error' => 'This work was not found.', 'id' => null];
+        }
+        $topic = self::topicId($this->topics->forFormSubject($set['form'], $set['subject'], true), $set['topic']);
+        if ($topic === null) { // without its topic the honesty rule could not keep it closed
+            return ['error' => 'It needs the topic “' . $set['topic'] . '” in Form ' . $set['form'] . '. Add it under Topics, then try again.', 'id' => null];
+        }
+        $clean = [];
+        foreach ($w['questions'] as $q) {
+            $v = QuestionForm::validate($q + ['form' => $set['form'], 'subject' => $set['subject'], 'topic_id' => $topic]);
+            if ($v['errors'] !== []) {
+                return ['error' => 'A question of “' . $set['title'] . '” could not be read.', 'id' => null];
+            }
+            $clean[] = $v['clean'];
+        }
+        $id = $this->assessments->create(['kind' => $w['kind'], 'title' => $w['name'] . ': ' . $set['topic'], 'form' => $set['form'], 'subject' => $set['subject'],
+            'instructions' => $w['instructions'] ?: null, 'opens_at' => null, 'closes_at' => null, 'duration_min' => null], $userId);
+        foreach ($clean as $q) {
+            $this->assessments->addQuestion($id, $this->questions->create($q, $userId));
+        }
+
+        return ['error' => '', 'id' => $id];
     }
 
     /** Puts the text, pictures and exercises of a set into notes that are empty. @param array<string, mixed> $set @return string error */

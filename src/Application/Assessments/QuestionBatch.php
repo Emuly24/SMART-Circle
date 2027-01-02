@@ -12,7 +12,7 @@ namespace SmartCircle\Application\Assessments;
  *   - a gap "___" in the question: fill in the gap; several right answers are separated by " / "
  *   - anything else: written answer, with the text after A: as the model answer
  * "[3]" or "(3 marks)" at the end of the question gives the marks. "Why:" after the answer is an explanation that
- * students see when their work is marked.
+ * students see when their work is marked. "Paper: blank", "grid" or "lines" on its own line: the answer is drawn.
  */
 final class QuestionBatch
 {
@@ -33,6 +33,8 @@ final class QuestionBatch
             } elseif ($raw !== [] && preg_match('/^\s*(?:A|Ans|Answer)\s*:\s*(.*)$/iu', $line, $m) === 1) {
                 $part = 'a';
                 $raw[array_key_last($raw)]['a'][] = $m[1];
+            } elseif ($raw !== [] && preg_match('/^\s*Paper\s*:\s*(blank|grid|lines)\s*$/i', $line, $m) === 1) {
+                $raw[array_key_last($raw)]['paper'] = strtolower($m[1]);
             } elseif ($raw !== [] && $part !== 'q' && preg_match('/^\s*Why\s*:\s*(.*)$/iu', $line, $m) === 1) {
                 $part = 'w';
                 $raw[array_key_last($raw)]['w'][] = $m[1];
@@ -43,7 +45,7 @@ final class QuestionBatch
             }
         }
 
-        return array_map(static fn (array $r): array => self::question($r['q'], trim(implode("\n", $r['a']))) + ['explain' => trim(implode("\n", $r['w']))], array_slice($raw, 0, self::MAX + 1));
+        return array_map(static fn (array $r): array => (isset($r['paper']) ? ['type' => 'drawing', 'paper' => $r['paper']] : []) + self::question($r['q'], trim(implode("\n", $r['a']))) + ['explain' => trim(implode("\n", $r['w']))], array_slice($raw, 0, self::MAX + 1));
     }
 
     /** @param list<string> $lines @return array<string, mixed> */

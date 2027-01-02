@@ -36,7 +36,8 @@ $newer = count(array_filter($sets, static fn (array $s): bool => $s['newer']));
                     <a class="lesson-card" href="<?= $s['note_id'] !== null && !$s['newer'] ? '/studio/notes/' . e($s['note_id']) : '/studio/notes/ready/' . e($s['key']) ?>">
                         <span class="lesson-card__meta"><span class="badge badge--<?= e($s['subject']) ?>"><?= e($names[$s['subject']]) ?></span></span>
                         <span class="lesson-card__title"><?= e($s['title']) ?></span>
-                        <span class="lesson-card__info"><?= e($s['sections']) ?> sections, <?= e($s['pictures']) ?> picture<?= $s['pictures'] === 1 ? '' : 's' ?>, <?= e($s['questions']) ?> questions</span>
+                        <span class="lesson-card__info"><?= e($s['sections']) ?> sections, <?= e($s['pictures']) ?> picture<?= $s['pictures'] === 1 ? '' : 's' ?>, <?= e($s['questions']) ?> questions<?= $s['practicals'] > 0 ? ', ' . e($s['practicals']) . ' practical' . ($s['practicals'] === 1 ? '' : 's') : '' ?></span>
+                        <?php if ($s['work'] !== []): ?><span class="lesson-card__info">For marks: <?= e(mb_strtolower(implode(', ', $s['work']))) ?></span><?php endif; ?>
                         <span class="chip <?= $s['note_id'] !== null ? 'chip--lesson' : '' ?>"><?= $s['newer'] ? 'New version' : ($s['note_id'] !== null ? 'Added' : ($s['topic_id'] === null ? 'Needs the topic “' . e($s['topic']) . '”' : 'Read it')) ?></span>
                     </a>
                 <?php endforeach; ?>

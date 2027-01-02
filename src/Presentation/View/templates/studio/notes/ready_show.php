@@ -6,8 +6,6 @@
  * @var bool $mayAdd
  * @var \SmartCircle\Presentation\Http\Csrf $csrf
  */
-use SmartCircle\Application\Assessments\AssessmentService;
-use SmartCircle\Application\Assessments\QuestionForm;
 use SmartCircle\Presentation\View\NoteMarkup;
 ?>
 <section class="section section--tight">
@@ -32,16 +30,25 @@ use SmartCircle\Presentation\View\NoteMarkup;
             <?php else: ?>
                 <div class="card checkpoint checkpoint--active">
                     <p class="checkpoint__title"><?= $p['final'] ? '🏁 End exercise' : '✏️ Exercise' ?> <span class="muted">(only for admitted students)</span></p>
-                    <ol>
-                        <?php foreach ($p['questions'] as $q): $clean = QuestionForm::validate($q + ['form' => $set['form'], 'subject' => $set['subject']])['clean']; ?>
-                            <li><div class="note-prose"><?= NoteMarkup::render($q['prompt']) ?></div>
-                                <?php if ($clean['type'] === 'mcq'): ?><p><?= implode(' · ', array_map([NoteMarkup::class, 'inline'], $clean['data']['options'])) ?></p><?php endif; ?>
-                                <p class="ready-answer">✓ <?= NoteMarkup::inline(AssessmentService::rightAnswer($clean)) ?></p>
-                                <?php if ($q['explain'] !== ''): ?><div class="muted"><?= NoteMarkup::render($q['explain']) ?></div><?php endif; ?></li>
-                        <?php endforeach; ?>
-                    </ol>
+                    <?= $view->partial('ready_questions', ['questions' => $p['questions'], 'set' => $set]) ?>
                 </div>
             <?php endif; ?>
+        <?php endforeach; ?>
+        <?php if ($set['work'] !== []): ?>
+            <h2 id="work">For marks</h2>
+            <p>These are not part of the notes, and students do not see them here. Make a draft, change what you like, set the dates and publish it. It opens only to students whose school has taught the topic. You can make one again for another class.</p>
+        <?php endif; ?>
+        <?php foreach ($set['work'] as $key => $w): ?>
+            <div class="card">
+                <h3><?= e($w['name']) ?> <span class="muted"><?= e(count($w['questions'])) ?> questions, <?= e(array_sum(array_column($w['questions'], 'marks'))) ?> marks</span></h3>
+                <?php if ($w['instructions'] !== ''): ?><div class="note-prose"><?= NoteMarkup::render($w['instructions']) ?></div><?php endif; ?>
+                <?php if ($mayAdd): ?>
+                    <form method="post" action="/studio/notes/ready/<?= e($set['key']) ?>/draft"><?= $csrf->field() ?><input type="hidden" name="work" value="<?= e($key) ?>"><button type="submit" class="btn btn--small">Make a draft of it</button></form>
+                <?php endif; ?>
+                <details><summary>Questions, answers and how to mark them</summary>
+                    <?= $view->partial('ready_questions', ['questions' => $w['questions'], 'set' => $set]) ?>
+                </details>
+            </div>
         <?php endforeach; ?>
     </div>
 </section>

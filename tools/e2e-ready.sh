@@ -122,5 +122,27 @@ check "  with every answer students gave"  "$TRIED" "$(sql "SELECT COUNT(*) FROM
 check "  the exercises are new"            "Your turn" "$(curl -s -b "$R1" "$BASE/notes/$NOTE")"
 refute "  and nothing is left to change"   "to the new version" "$(curl -s -b "$TJ" "$BASE$L")"
 
+echo "Work for marks: a draft of it, as often as the tutor needs one"
+K=1-physics-measurements
+P=$(curl -s -b "$TJ" "$BASE$L/$K")
+check "the set shows its work"             "Practical questions" "$P"
+check "  with how to mark it"              "How" "$P"
+check "  and not in the notes themselves"  "0" "$(sql "SELECT COUNT(*) FROM notes n JOIN note_blocks b ON b.note_id=n.id WHERE n.ready_key='$K' AND b.body LIKE '%[quiz]%'")"
+check "students can not make a draft"      "403" "$(post "$R1" "/notes/$NOTE" "$L/$K/draft" --data-urlencode "work=quiz")"
+OUT=$(post "$TJ" "$L/$K" "$L/$K/draft" --data-urlencode "work=quiz"); DQ=${OUT##*/}
+check "a draft of the quiz"                "/studio/assessments/" "$OUT"
+check "  waits as a draft, marked at once" "draft weekly_check 1 physics" "$(sql "SELECT status, kind, form, subject FROM assessments WHERE id=$DQ")"
+check "  every question has the topic"     "14 1" "$(sql "SELECT COUNT(*), COUNT(DISTINCT t.title) FROM assessment_questions aq JOIN questions q ON q.id=aq.question_id JOIN topics t ON t.id=q.topic_id AND t.title='Measurements I' WHERE aq.assessment_id=$DQ")"
+check "  the tutor can open it"            "200" "$(code -b "$TJ" "$BASE/studio/assessments/$DQ")"
+for w in assignment "practical questions"; do
+    OUT=$(post "$TJ" "$L/$K" "$L/$K/draft" --data-urlencode "work=$w")
+    check "a draft of the $w"              "draft assignment" "$(sql "SELECT status, kind FROM assessments WHERE id=${OUT##*/}")"
+done
+check "  some answers are drawn"           "1" "$(sql "SELECT COUNT(*)>0 FROM questions WHERE type='drawing' AND prompt LIKE 'Draw a graph: length of the string%'")"
+check "unknown work: refused"              "$L/$K" "$(post "$TJ" "$L/$K" "$L/$K/draft" --data-urlencode "work=exam")"
+check "  says so"                          "was not found" "$(curl -s -b "$TJ" "$BASE$L/$K")"
+check "no token, no draft"                 "403" "$(code -b "$TJ" -X POST "$BASE$L/$K/draft")"
+sql "DELETE FROM assessments WHERE title LIKE '%: Measurements I'"
+
 sql "DELETE FROM users WHERE phone LIKE '+26599850000%'; DELETE FROM notes WHERE ready_key IS NOT NULL OR title LIKE 'The short old notes%'; DELETE FROM schools WHERE name LIKE 'E2E Ready%'"
 echo; echo "Passed: $PASS, failed: $FAIL"; [[ "$FAIL" == 0 ]]

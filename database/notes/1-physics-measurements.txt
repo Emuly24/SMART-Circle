@@ -1,0 +1,560 @@
+Title: Measuring: length, mass, time and volume
+Topic: Measurements I
+Summary: "Two hands long" – but whose hands? We find out why the whole world uses the same units, learn to read a ruler, a balance, a clock and a measuring cylinder without mistakes, and measure the thickness of a page with a school ruler.
+Objectives:
+- Say what measuring means and why we need the same units
+- Name the units and instruments for length, mass, time and volume
+- Change from one unit to another
+- Read an instrument in the right way
+- Measure very small things and things without a simple shape
+- Say how sure you are of a result
+===
+# Why this matters to you
+The tailor says: "Bring me two metres of cloth." You bring one and a half, and the dress is too short. The nurse says: "5 **millilitres** of this syrup for the child." Somebody gives 5 *spoons*, and the child is in hospital. The builder cuts a door 2 cm too wide. It will never close.
+
+At the market you buy sugar. The trader puts it on the balance. Does the pointer stand at zero **before** the sugar is on it? If not, you pay for air each week. Over a year this is a bag of sugar!
+
+Who can measure cannot be cheated, does not waste cloth, wood and cement, and gives the right dose. And there is no work where you do not need it: nurse, farmer, cook, tailor, driver, shopkeeper. In physics it is the **first** thing of all. Without measuring, physics would be only talking.
+[picture: measure-life | Each of them measures, all day long. | A tailor with a tape, a balance with a bag at the market, a clock, and a small medicine cup with 5 ml]
+# Before we start
+## What is this topic about?
+> Imagine: you and your little sister want to measure the same table, each with your own hand. You find 8 hands. She finds 11. Who is right? Both! And nobody is helped. The carpenter to whom you phone "8 hands" has again another hand. So we need a "hand" that is the same for everybody, everywhere, every day. Such a hand is called a **unit**.
+
+To measure is nothing but this: to ask **how many times** the unit fits into the thing.
+
+A result always has two parts: a **number** and a **unit**. "The table is 120" says nothing. 120 what? "120 cm" says everything.
+[picture: measure-hands | The same table, two different numbers. So hands are no good unit. | A table measured with big hands, 8 hands, and with small hands, 11 hands]
+## What you need from before
+- Counting, and multiplying and dividing by 10, 100 and 1000.
+- Decimals, such as 2.5.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| quantity | something that can be measured: length, mass, time |
+| unit | the agreed size with which we compare: metre, gram |
+| SI units | the units that the whole world has agreed on |
+| instrument | the tool for measuring |
+| scale | the line with marks and numbers on it |
+| parallax | the mistake that comes when you look from the side |
+| zero error | the instrument does not stand at 0 when it should |
+| estimate | a good guess before you measure |
+| mean | the sum divided by how many |
+# 1. Quantities and their units
+Four quantities are enough for the beginning:
+| Quantity | It asks | SI unit | Sign | Instruments |
+| **length** | how long, how far? | metre | m | ruler, tape, callipers |
+| **mass** | how much stuff? | kilogram | kg | balance |
+| **time** | how long does it take? | second | s | clock, stop-watch |
+| **volume** | how much room? | cubic metre | m^3 | measuring cylinder |
+
+*SI* comes from French and means "international system". A second in Mzuzu is exactly as long as a second in Japan.
+
+> Think of: money. At the border you must change kwacha into other money, and you lose each time. With units it once was the same: each town had its own pound and its own foot. Today nearly the whole world has the **same** units. You can order a screw of 5 mm from India, and it fits.
+
+## Big and small: the little words in front
+A metre is fine for a room. But for the way to Lilongwe? Or for an ant? So we put a small word in front:
+| In front | Means | Example |
+| **kilo** (k) | 1000 | 1 km = 1000 m, 1 kg = 1000 g |
+| **centi** (c) | a hundredth | 1 m = 100 cm |
+| **milli** (m) | a thousandth | 1 m = 1000 mm, 1 g = 1000 mg |
+
+[picture: measure-stairs | Down the stairs: multiply. Up the stairs: divide. | Stairs with km at the top, then m, cm and mm; going down the steps are times 1000, times 100 and times 10]
+> Key idea: To a **smaller** unit: **multiply** (you need more of them). To a **bigger** unit: **divide**.
+
+> Example: How many cm are 2.5 m?
+1. cm are smaller, so I need more of them: multiply.
+2. 1 m = 100 cm
+3. 2.5 × 100 = **250 cm**
+
+> Example: How many kg are 750 g?
+1. kg are bigger, so I need fewer: divide.
+2. 750 ÷ 1000 = **0.75 kg**
+
+> Example: How many seconds are 3 minutes and 20 seconds?
+1. 3 × 60 = 180 s
+2. 180 + 20 = **200 s**
+
+> Careful: With time it is **60** and not 100! 1 minute = 60 s, 1 hour = 60 min = 3600 s. So 1.5 hours are 90 minutes and not 150.
+
+> Stop and think: the road to school is 3200 m. How many km are that? Does your answer make sense?
+Answer: To the bigger unit: divide. 3200 ÷ 1000 = 3.2 km. Yes: about 40 minutes on foot.
+[exercise]
+Q: What is the SI unit of mass?
+a) gram
+b) kilogram
+c) litre
+A: b
+Why: The kilogram, although it already has "kilo" in front.
+
+Q: How many metres are 4.5 km?
+A: 4500 m
+Why: 4.5 × 1000 = 4500.
+
+Q: How many kilograms are 250 g?
+A: 0.25 kg
+Why: 250 ÷ 1000 = 0.25.
+
+Q: How many seconds are 2.5 minutes?
+A: 150 s
+Why: 2.5 × 60 = 150.
+
+Q: What is missing in the result "The rope is 12 long"?
+a) the instrument
+b) the name
+c) the unit
+A: c
+Why: 12 cm or 12 m? That is a big difference.
+[/exercise]
+# 2. Length: read it right
+You have a ruler in your bag. Do you use it rightly? Most people make one of three mistakes.
+
+**1. Begin at 0.** Not at the edge of the ruler, and not at 1! On many rulers the 0 is a little away from the edge, because edges get worn.
+
+**2. Look from straight above.** If you look from the side, you read a wrong number. This mistake is called **parallax**.
+[picture: measure-parallax | Only the eye straight above reads the true number. | A pencil on a ruler seen by three eyes: from the left too much, from straight above 7 cm, from the right too little]
+> Imagine: the clock in the church. Your friend sits on the left side, you sit on the right. At the same moment one reads "9 minutes past", the other "11 minutes past". The pointer stands a little in front of the numbers. Only the one who sits in the middle is right.
+
+**3. Read all the small marks.** Between 7 and 8 there are ten small steps. Each is 0.1 cm = 1 mm. Four steps after 7: **7.4 cm**.
+
+## The right tool for each thing
+| To measure | Use | It shows steps of |
+| a field, a room | tape measure | 1 cm or 1 mm |
+| a book | ruler | 1 mm |
+| the thickness of a coin, a pipe | vernier callipers | 0.1 mm |
+| a hair, a wire | micrometer screw gauge | 0.01 mm |
+| a tree trunk (all around) | tape or a string | 1 mm |
+
+Something curved? Lay a **string** along it. Then stretch the string on a ruler.
+
+## The trick for very thin things
+How thick is one page of this book? Your ruler cannot show it. Page and mark are of the same size. But **many** pages together it can!
+
+> Example: 200 pages (that is 100 **sheets**) are 10 mm thick. How thick is one sheet?
+1. Measure many together: 10 mm
+2. Divide by how many: 10 ÷ 100 = **0.1 mm**
+
+> Think of: one grain of rice on the market balance. The pointer does not move. But weigh a thousand grains, divide by 1000, and you know the mass of one.
+
+> Stop and think: a coil of 20 turns of wire, side by side, is 3.0 cm wide. How thick is the wire, in mm?
+Answer: 3.0 cm = 30 mm. 30 ÷ 20 = 1.5 mm.
+[exercise]
+Q: From where must the eye look at the scale?
+a) from the left
+b) straight at the mark, at a right angle
+c) from far away
+A: b
+Why: Else you get the parallax mistake.
+
+Q: A pencil begins at the mark 2 cm and ends at 9.5 cm. How long is it, in cm?
+A: 7.5 cm
+Why: 9.5 − 2 = 7.5.
+
+Q: 50 sheets of paper are 6 mm thick. How thick is one sheet, in mm?
+A: 0.12 mm
+Why: 6 ÷ 50 = 0.12.
+
+Q: Which instrument is best for the thickness of a coin?
+a) vernier callipers
+b) tape measure
+c) clock
+A: a
+Why: It shows tenths of a millimetre.
+[/exercise]
+# 3. Mass and time
+## Mass
+**Mass** is how much stuff is in a thing. We find it with a **balance**.
+
+On the **beam balance** you put the thing on one side, and known masses on the other, until both are level. Like two children on a see-saw: if it is level, they have the same mass.
+[picture: measure-balance | Level: both sides have the same mass. 500 + 200 + 50 = 750 g. | A beam balance with a bag of sugar on the left and masses of 500, 200 and 50 grams on the right]
+Before you weigh:
+1. The balance stands on a level table, out of the wind.
+2. **Nothing on it: does it show 0?** If not, turn the small screw, or remember the mistake.
+3. Put the thing on gently, in the middle.
+4. Wait until the pointer is still.
+
+If it shows 3 g with nothing on it, this is a **zero error**. Then each result is 3 g too big, and you take 3 g away.
+
+> Example: An empty balance shows 20 g. With beans it shows 520 g. What is the mass of the beans?
+520 − 20 = **500 g**
+
+> Real life: Look at the market balance **before** the tomatoes are on it. A friendly question: "Could you set it to zero, please?" An honest trader will gladly do it.
+
+## Time
+For a race you take a **stop-watch** or the clock in a phone. But your thumb is slow! Between seeing and pressing there go about 0.3 seconds. In a race of 12 s this is not much. But if a thing lasts only 1 s, a third of it is wrong.
+
+Use the same trick as with the pages: measure **many**, and divide.
+
+> Example: A stone on a string swings to and fro. 20 swings take 30 s. How long does one swing take?
+30 ÷ 20 = **1.5 s**
+Your slow thumb of 0.3 s is now divided by 20 too. What is left of the mistake? Nearly nothing.
+
+> Stop and think: why not stop the time of only one swing? It would be much quicker.
+Answer: The mistake of the thumb would be as big as a fifth of the result. With 20 swings it is shared out among 20.
+[exercise]
+Q: An empty balance shows 5 g. With a mango it shows 255 g. What is the mass of the mango, in g?
+A: 250 g
+Why: 255 − 5 = 250.
+
+Q: What is a zero error?
+a) the instrument does not show 0 when it should
+b) the result is 0
+c) somebody forgot the unit
+A: a
+Why: So look at it before you begin.
+
+Q: 10 swings take 18 s. How long does one take, in seconds?
+A: 1.8 s
+Why: 18 ÷ 10 = 1.8.
+
+Q: On one side of a level balance lies a stone, on the other 100 g, 50 g and 20 g. What is the mass of the stone, in g?
+A: 170 g
+Why: 100 + 50 + 20 = 170.
+[/exercise]
+# 4. Volume: how much room?
+## A box
+> Imagine: a small empty box, and sugar cubes of 1 cm on each side. How many fit in? If it is 5 cm long and 4 cm wide, 20 cubes lie on the floor. If it is 3 cm high, there are three such layers: 60 cubes. So the box has 60 **cubic centimetres**, 60 cm^3.
+[picture: measure-cubes | 5 × 4 = 20 cubes in a layer, and 3 layers: 60 cubes. | A box of 5 by 4 by 3 centimetres built from small cubes]
+= V = length × width × height
+
+## Liquids
+Water has no shape of its own. Pour it into a **measuring cylinder** and read. Liquids have names of their own:
+| | |
+| 1 millilitre (ml) | = 1 cm^3, a cube like a sugar cube |
+| 1 litre (l) | = 1000 ml = 1000 cm^3, a big bottle |
+| 1 m^3 | = 1000 litres, five big drums |
+
+How to read it:
+1. Put it on a **level** table. Do not hold it in your hand.
+2. Bring your **eye** down to the height of the water.
+3. Water climbs up a little at the glass. This curve is the **meniscus**. Read its **lowest** point.
+4. Count what one small step means! Between 40 and 50 there are five steps? Then each is 10 ÷ 5 = **2 ml**, not 1.
+[picture: measure-cylinder | One step is 2 ml. The lowest point of the curve stands at 46. | A measuring cylinder with marks at 40 and 50 and five steps between, the curved surface of the water at 46, an eye at the same height]
+> Careful: "How much is one small step?" Ask this with **every** scale: cylinder, thermometer, speedometer, ammeter. Here most marks are lost in the practical examination.
+= one step = frac{difference of two numbers}{steps between them}
+
+## A stone
+No ruler can measure it. But in water it makes room for itself. The water rises by just its volume.
+
+> Example: The water stands at 50 ml. With the stone in it, at 72 ml.
+72 − 50 = **22 cm^3**
+
+> Stop and think: how can you find the volume of a mango that does not fit into the measuring cylinder?
+Answer: Fill a pot with water right to the edge, and put it into a bowl. Let the mango in gently, and push it under. Water runs over into the bowl. Measure this water: it is as much as the mango.
+[picture: measure-overflow | What runs over is as much as the mango. | A pot full to the edge with a mango pushed under water; water runs over into a bowl; then the water is poured into a measuring cylinder]
+[exercise]
+Q: A box is 10 cm long, 5 cm wide and 2 cm high. What is its volume in cm^3?
+A: 100 cm^3
+Why: 10 × 5 × 2 = 100.
+
+Q: How many ml are 1.5 litres?
+A: 1500 ml
+Why: 1.5 × 1000 = 1500.
+
+Q: Between 20 ml and 30 ml there are five equal steps. How many ml is one step?
+A: 2 ml
+Why: 10 ÷ 5 = 2.
+
+Q: A cylinder holds 35 ml of water. A stone is let in, and the water rises to 49 ml. What is the volume of the stone in cm^3?
+A: 14 cm^3
+Why: 49 − 35 = 14, and 1 ml = 1 cm^3.
+
+Q: Where do you read the water?
+a) at the edge of the glass, where it is high
+b) in the middle between high and low
+c) at the lowest point of the curve
+A: c
+Why: And with the eye at the same height.
+[/exercise]
+# 5. How sure are you?
+No measurement is perfect. Measure the same desk three times, and you get 120.1, 120.3 and 120.2 cm. Did you do something wrong? No! That is quite normal.
+
+What does a careful person do?
+1. **Guess first.** "The desk is about 1 metre." If you then read 12 cm, you know at once that something is wrong.
+2. **Measure several times.**
+3. Is one result far away from the others? **Measure this one again.**
+4. Take the **mean**: add all, divide by how many.
+
+> Example: 120.1, 120.3 and 120.2 cm.
+1. Sum: 360.6
+2. 360.6 ÷ 3 = **120.2 cm**
+
+> Think of: throwing stones at a tree. One goes a little to the left, one a little to the right. But the *middle* of all your throws is very near to the tree. This is why the mean is better than a single try.
+
+Two kinds of mistake:
+| | By chance | Always the same |
+| How | once too much, once too little | always too much, or always too little |
+| Example | a slow thumb, a hand that shakes | the balance starts at 3 g, the ruler is worn |
+| What helps | many tries, the mean | repair it, or take the mistake away |
+
+And be honest with the number of digits. With a school ruler you can read 7.4 cm. To write 7.4386 cm would be a lie: nobody can see that on a ruler!
+
+> Stop and think: a balance always shows 3 g too much. Does it help to weigh ten times and take the mean?
+Answer: No. All ten are 3 g too big, and so is the mean. Here you must set it to zero, or take away 3 g.
+[exercise]
+Q: Three tries gave 8.1 cm, 8.3 cm and 8.2 cm. What is the mean, in cm?
+A: 8.2 cm
+Why: 24.6 ÷ 3 = 8.2.
+
+Q: Four results are 25 s, 26 s, 41 s and 25 s. What do you do with the 41 s?
+a) Write 26 s in its place
+b) Measure again
+c) Nothing, all results are right
+A: b
+Why: Something went wrong. Find it out, but never invent a number.
+
+Q: Which mistake gets smaller if you take the mean of many tries?
+a) a slow thumb
+b) a balance that starts at 5 g
+c) a ruler that is too short
+A: a
+Why: It is once too early and once too late. The other two are always the same.
+[/exercise]
+# Practical: How thick is a page, and how long is one swing?
+## What you want to find out
+Two things that are too small for your instruments: the thickness of one sheet of paper, and the time of one swing of a pendulum. Both with the same trick: **measure many, then divide.**
+
+## Keep safe
+- The stone must be tied well, and nobody stands in its way.
+- Swing it gently. No helicopter!
+
+## What you need
+A book, a ruler, a string of about 1 m, a small mass (50 g), a stand with a clamp, a stop-watch.
+
+**No laboratory?** A stone or a big nut on a thread, tied to the branch of a tree or to a nail in the door frame, and the stop-watch of a phone.
+
+## What you do
+**A. The sheet**
+1. Take 100 sheets together. Careful: one sheet has **two** pages, so go to page 200. Leave the cover out.
+2. Press them together firmly. Measure the thickness in mm, with your eye straight above.
+3. Do this at three different places of the book.
+4. Take the mean, and divide by 100.
+
+**B. The swing**
+1. Hang up the mass so that it is 50 cm from the nail to the **middle** of the stone.
+2. Pull it a little to the side, about one hand, and let go. Do not push.
+3. Let it swing a few times first. Then count: "3, 2, 1, **0**" and start the clock at 0, when it is on the left side.
+4. One swing is **there and back**. Stop at 20.
+5. Three times. Mean. Divide by 20.
+6. Do it again with a string of 100 cm.
+[picture: measure-pendulum | One swing is there and back: from A to B and back to A. | A pendulum tied to a branch, hanging from a string of 50 cm measured to the middle of the stone, with the places A and B and a stop-watch]
+## What you write down
+| | Try 1 | Try 2 | Try 3 | Mean | One |
+| 100 sheets (mm) | | | | | ÷ 100 = |
+| 20 swings, 50 cm (s) | | | | | ÷ 20 = |
+| 20 swings, 100 cm (s) | | | | | ÷ 20 = |
+
+## What it tells you
+- A sheet is about **0.1 mm** thick.
+- With 50 cm one swing takes about **1.4 s**, with 100 cm about **2.0 s**. So a longer string swings more slowly. But it is *not* twice as slow, although the string is twice as long!
+- Try a heavier stone. Nothing changes! The mass does not matter. This surprised even Galileo.
+
+## What can go wrong
+- You begin to count with "1" when you start the clock. Then you have only 19 swings. *Better:* begin with **0**.
+- You count pages in place of sheets: then the result is half of the right one.
+- You measure the string only to the top of the stone. *Better:* to its middle.
+- You pull it very far to the side. Then it swings in another way. *Better:* a small swing.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| "The table is 120" | 120 **cm** | a number without a unit says nothing |
+| beginning at the edge or at 1 | at **0** | or take away the number where you began |
+| reading from the side | eye **straight** in front | parallax |
+| 1.5 h = 150 min | **90 min** | 60 minutes in an hour |
+| to a bigger unit: multiply | **divide** | you need fewer of them |
+| one step is always 1 | **work it out** | look at two numbers and count the steps |
+| mass of the beans = what the balance shows | take away what it showed **before** | zero error |
+# Where you will meet it
+- **At the clinic:** syrup in ml, tablets in mg, a baby in kg. 1 teaspoon is 5 ml.
+- **On the farm:** 75 cm between the ridges, 50 kg in a bag of fertiliser.
+- **In building:** "Measure twice, cut once."
+- **In sport:** the winner of the 100 metres is often ahead by only 0.01 s.
+# In short
+- A result = number + unit.
+- Length in m, mass in kg, time in s, volume in m^3 (or cm^3, litres).
+- To a smaller unit × , to a bigger unit ÷.
+- Zero first. Eye straight. One step = difference ÷ steps.
+- Too small? Measure many, divide.
+- Several tries, then the mean.
+
+Now measure your own hand, your step and your height. These three you always have with you! Show somebody how to measure a room with steps.
+[end exercise]
+Q: What is the SI unit of time?
+a) minute
+b) second
+c) hour
+A: b
+Why: The second, s.
+
+Q: How many mm are 3.2 cm?
+A: 32 mm
+Why: To a smaller unit: 3.2 × 10 = 32.
+
+Q: How many km are 850 m?
+A: 0.85 km
+Why: 850 ÷ 1000 = 0.85.
+
+Q: How many seconds are in one hour?
+A: 3600 s
+Why: 60 × 60 = 3600.
+
+Q: With which instrument do you find the mass of a stone?
+a) with a ruler
+b) with a stop-watch
+c) with a balance
+A: c
+Why: Mass is measured with a balance.
+
+Q: A nail begins at 1.0 cm on the ruler and ends at 6.3 cm. How long is it, in cm?
+A: 5.3 cm
+Why: 6.3 − 1.0 = 5.3.
+
+Q: Between 100 ml and 200 ml there are ten steps. The water stands at the third mark after 100. How many ml are in it?
+A: 130 ml
+Why: One step is 100 ÷ 10 = 10 ml, so 100 + 3 × 10.
+
+Q: 30 equal nails have a mass of 150 g. What is the mass of one, in g?
+A: 5 g
+Why: 150 ÷ 30 = 5.
+
+Q: Why do we measure 20 swings and not only one?
+a) The stone is faster then
+b) The mistake of the thumb is shared out among 20
+c) It looks better
+A: b
+Why: The bigger the time, the smaller the part of the mistake.
+
+Q: A tank is 2 m long, 1 m wide and 1.5 m high. What is its volume in m^3?
+A: 3 m^3
+Why: 2 × 1 × 1.5 = 3. That is 3000 litres.
+
+Q: What is parallax?
+a) a mistake from looking at the scale from the side
+b) a broken ruler
+c) a unit of length
+A: a
+Why: Move your eye, and the number seems to change.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Write numbers with their unit. You may use paper to work things out.
+
+Q: Which of these is a quantity?
+a) metre
+b) length
+c) ruler
+A: b
+Why: Metre is a unit, ruler is an instrument.
+
+Q: How many grams are 2.4 kg?
+A: 2400 g
+Why: 2.4 × 1000 = 2400.
+
+Q: How many metres are 65 cm?
+A: 0.65 m
+Why: 65 ÷ 100 = 0.65.
+
+Q: A film lasts 1 hour and 45 minutes. How many minutes are that?
+A: 105 min
+Why: 60 + 45 = 105.
+
+Q: Which instrument shows the thickness of a hair best?
+a) tape measure
+b) micrometer screw gauge
+c) ruler
+A: b
+Why: It shows hundredths of a millimetre.
+
+Q: A coil of 25 turns of wire, side by side, is 50 mm wide. How thick is the wire, in mm?
+A: 2 mm
+Why: 50 ÷ 25 = 2.
+
+Q: A balance shows 4 g with nothing on it, and 96 g with a key. What is the mass of the key, in g?
+A: 92 g
+Why: 96 − 4 = 92.
+
+Q: Between 0 and 50 ml a cylinder has ten steps. How many ml is one step?
+A: 5 ml
+Why: 50 ÷ 10 = 5.
+
+Q: The water stands at 62 ml. When three equal glass balls are put in, it stands at 80 ml. What is the volume of one ball in cm^3?
+A: 6 cm^3
+Why: 80 − 62 = 18, and 18 ÷ 3 = 6.
+
+Q: You read the water in a cylinder from above. What is wrong?
+a) Nothing
+b) The water gets warm
+c) Your eye is not at the height of the surface
+A: c
+Why: This gives the parallax mistake.
+
+Q: A box is 20 cm by 10 cm by 5 cm. How many litres fit in?
+A: 1
+Why: 20 × 10 × 5 = 1000 cm^3, and this is 1 litre.
+
+Q: Results: 14.2 s, 14.6 s, 14.4 s. What is the mean, in seconds?
+A: 14.4 s
+Why: 43.2 ÷ 3 = 14.4.
+
+Q: A ruler shows steps of 1 mm. Which result is honest?
+a) 7.4 cm
+b) 7.43862 cm
+c) about 7 or 8 cm
+A: a
+Why: More digits than the ruler can show are invented. Fewer waste what it can show.
+
+Q: Complete: To measure something curved, lay a ___ along it and then stretch it on a ruler.
+A: string / thread / rope
+Why: It follows the curve, and afterwards you can pull it straight.
+[/quiz]
+[assignment]
+Instructions: Show each step of your work, not only the answer. Total: 30 marks.
+
+Q: Why must everybody use the same units? Explain it with an example from your own village or town. [3]
+A: Else the numbers of two people cannot be compared (1). A fitting example, such as hands, steps or cups of different size (1), and what goes wrong with it: wrong length, unfair price, wrong dose (1).
+
+Q: Change: (a) 3.75 m to cm, (b) 480 g to kg, (c) 2 h 15 min to seconds, (d) 0.6 litres to ml. Show how you did it. [8]
+A: (a) 3.75 × 100 = 375 cm (2). (b) 480 ÷ 1000 = 0.48 kg (2). (c) 2 × 3600 + 15 × 60 = 7200 + 900 = 8100 s (2). (d) 0.6 × 1000 = 600 ml (2). One mark for the way, one for the result with its unit.
+
+Q: Draw a measuring cylinder with marks from 0 to 50 ml, where one step is 2 ml. Draw the water at 34 ml with its curved surface, and show where the eye must be. [4]
+Paper: grid
+A: Numbers and five steps between each ten (1). The lowest point of the curve is at the second mark after 30 (1). The curve goes up at the glass (1). The eye is at the same height, with a level line (1).
+
+Q: Describe how you find the thickness of **one** page of a book with only a ruler. Say also how you make the result as good as possible. [5]
+A: Take many sheets, for example 100 (1). Press them together and measure them in mm (1). Divide by the number of sheets, not of pages (1). Measure at several places and take the mean (1). Eye straight above the mark, begin at 0 (1).
+
+Q: Measure your **bed** or your **mat** at home: length and width, three times each. Write the results in a table with units. Work out the means and then the area. [6]
+A: A table with headings and units (1). Three results for the length (1) and three for the width (1). Both means right (1). Area = length × width with the student's own numbers (1) and the unit cm^2 or m^2 (1).
+
+Q: A trader's balance shows 0.2 kg when it is empty. You buy "2 kg" of beans at K2400 a kilogram. How much beans do you really get, and how much money do you lose? [4]
+A: Really 2 − 0.2 = 1.8 kg (1). You pay 2 × 2400 = K4800 (1). The beans are worth 1.8 × 2400 = K4320 (1). You lose K480 (1).
+[/assignment]
+[practical questions]
+Instructions: Do the practical with the pendulum first. Then answer, as in a practical examination. Total: 24 marks.
+
+Q: Copy this table and fill in your own results for 20 swings. Work out the last two columns.
+
+| Length (cm) | Try 1 (s) | Try 2 (s) | Mean (s) | One swing (s) |
+| 25 | | | | |
+| 50 | | | | |
+| 75 | | | | |
+| 100 | | | | |
+ [6]
+A: All results are filled in, with the same number of digits (2). Means right (2). Divided by 20 (2). Good results for one swing are near 1.0 s, 1.4 s, 1.7 s and 2.0 s; accept 0.1 s more or less.
+
+Q: Draw a graph: length of the string along the bottom, time of one swing upwards. [5]
+Paper: grid
+A: Both axes named with units (1). Scales that use more than half of the paper (1). Four points at the right places (2). A smooth curve through the points, not a zigzag from point to point (1).
+
+Q: What happens to the time of one swing when the string gets longer? Is the time doubled when the length is doubled? Use your numbers. [3]
+A: It gets longer (1). No (1): for example from 50 cm to 100 cm it goes from about 1.4 s to 2.0 s, and not to 2.8 s (1).
+
+Q: Why did you time 20 swings and not one? [2]
+A: The mistake in starting and stopping the clock (1) is shared out among 20 swings and becomes very small (1).
+
+Q: Explain two things that you did so that the results were as good as possible, and one thing that was kept the same. [3]
+A: Any two: several tries and the mean; counting from 0; a small swing; length measured to the middle of the stone; some swings before starting the clock (2). The same: the mass, or how far it was pulled to the side (1).
+
+Q: Plan an experiment to find out whether the **mass** of the stone changes the time of a swing. Say what you change, what you measure and what you keep the same, and write down how you will decide. [5]
+A: Change: the mass, at least three different ones (1). Measure: the time of 20 swings (1). Keep the same: the length of the string, to the middle of the stone (1), and how far it is pulled (1). Decide: if the times differ by no more than the tries with one and the same stone, the mass makes no difference (1).
+[/practical questions]
