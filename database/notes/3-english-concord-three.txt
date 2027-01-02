@@ -1,0 +1,415 @@
+Title: The editor's eye: concord in long sentences
+Topic: Concord: subject-verb agreement
+Summary: In short sentences everybody gets the verb right. In long ones, with five words between the subject and the verb, even newspapers stumble. We learn to find the true subject in any sentence, to decide the hard cases, and to correct a whole text like an editor.
+Objectives:
+- Find the true subject in a long sentence
+- Use the right verb with each, either, neither, none and one of
+- Decide with and, or, nor, as well as, together with
+- Handle amounts, fractions, groups and nouns that deceive
+- Make the verb agree after who, there is and in turned-round sentences
+- Correct the concord in a whole text
+===
+# Why this matters to you
+Yankho has written a good report about the school garden. She is proud of it. The head teacher reads aloud in front of everybody: "The **tomatoes** in the garden behind the classrooms **was** eaten by goats." Some laugh. They do not laugh about the goats.
+
+Her idea was good, her words were good. One tiny word has thrown a shadow on everything. This is unfair, but it is so: people judge a text by such small things: an examiner, an office, a newspaper reader.
+
+- **In the exam:** correcting sentences, filling gaps, and above all the **composition**: each concord mistake there costs.
+- **In life:** whoever can correct texts is asked for: by the chief, the church, the cooperative.
+- **For you:** it is not a matter of talent. There are about ten cases. You will know them today.
+[picture: con3-report | The goats ate the tomatoes. The verb ate the marks. | A goat beside tomato plants, and a sheet of paper with The tomatoes was eaten, was circled in red, and were written above]
+# Before we start
+## What is this topic about?
+> Imagine: a mother walks through a crowded market with her child on a long cloth. Between them push porters, goats, a bicycle. From outside you can hardly see who belongs to whom. But the cloth is there. When the mother goes left, the child goes left. The **subject** is the mother, the **verb** is the child. Your task: in the crowd of words, find the cloth.
+
+## What you need from before
+- He, she, it: the verb takes **-s**: *she runs*. I, you, we, they: no -s.
+- *is, has, was, does* for one; *are, have, were, do* for many.
+- A phrase with *of, in, with* is not the subject.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| concord, agreement | subject and verb match |
+| head word | the one word in the subject that decides |
+| singular, plural | one, more than one |
+| collective noun | one word for a group: team, family |
+| inversion | the verb stands before the subject |
+# 1. Cross out the crowd
+**Three steps for every long sentence:**
+1. Find the **verb** that changes (is/are, has/have, runs/run).
+2. Ask: **who or what** …?
+3. Cross out everything between them that begins with *of, in, on, with, behind, from, near, who, which* …
+
+> Example: *The **box** of old books under the tables (is/are) heavy.*
+What is heavy? The box. ~ Cross out *of old books under the tables*. → *The box **is** heavy.*
+
+> Example: *The **women** who sell fish at the market (come/comes) from Nkhotakota.*
+Who comes from there? The women. → *The women **come** …*
+[picture: con2-head | Cross out the crowd. One word remains. | A long sentence in which the words between subject and verb are crossed out; one head word remains beside the verb]
+The danger is always the **last noun before the verb**. It stands nearest and shouts loudest: *tables! are!* Do not listen to it.
+
+**Two subjects that are whole groups of words:** *What he said **was** true. Growing tomatoes **needs** patience. To forgive **is** not easy.* One action = one thing = **singular**. ✗ *Growing tomatoes need patience.*
+
+> Think of: a phone call in a noisy minibus. All are talking, music is playing, the man beside you is laughing. But you listen to only **one** voice, that of your sister in the phone. So listen in the sentence only to the head word.
+
+> Stop and think: *The price of the shoes in these shops (has/have) gone up.*
+Answer: What has gone up? The **price**. → **has**. Shoes and shops are only the crowd.
+[exercise]
+Q: Complete with "is" or "are": The keys to the store ___ on the nail.
+A: are
+Why: The keys; "the store" is only the crowd.
+
+Q: Complete with "was" or "were": The colour of the walls ___ green.
+A: was
+Why: The colour.
+
+Q: Complete with "need" or "needs": Raising chickens ___ much care.
+A: needs
+Why: Raising is one action.
+[/exercise]
+# 2. Each, either, none: words that count one by one
+**Always singular:** *each, every, everybody, everyone, everything, somebody, anybody, nobody, no one, either (of), neither (of), one of.*
+- *Each of the girls **has** a hoe.*
+- *Everybody **was** tired.*
+- *Neither of the answers **is** right.*
+- *One of my brothers **lives** in Dedza.*
+
+**Always plural:** *both, many, few, several.* *Both of them **are** here.*
+
+**It depends:** *all, some, most, half, none, a lot of, the rest, 60% of, two thirds of.* Look at the noun **behind** *of*:
+| Uncountable or one | Many |
+| *Most of the **water** **is** dirty.* | *Most of the **wells** **are** dry.* |
+| *Half of the **field** **was** burnt.* | *Half of the **fields** **were** burnt.* |
+| *60% of the **maize** **has** been sold.* | *60% of the **pupils** **have** passed.* |
+[picture: con3-half | The same half. Look at what stands behind "of". | On the left half a field burnt with the word was; on the right ten little fields with five burnt and the word were]
+Here the rule of part 1 is turned round, and this confuses people. Why? Because *half* has no number of its own. It is like a glass: it takes the colour of what is poured into it.
+
+**A number of – the number of:** *A number of pupils **are** ill* (= many). *The number of pupils **is** 45* (= the figure).
+
+> Imagine: a teacher gives out books, one into each hand. "Each", he murmurs, "each", "each". He never holds two at once. So *each* is always one, even if there are sixty pupils in the room.
+
+> Try it: *Two thirds of the land (is/are) hilly. Two thirds of the houses (is/are) new.*
+Answer: land → **is**; houses → **are**.
+
+**And none?** In older books *none* is always singular: *None of them **has** come.* Today one hears the plural just as often: *None of them **have** come.* Both are accepted. With something that cannot be counted there is only one way: *None of the milk **is** left.* In the examination the singular is the safe shoe: nobody can take a mark away for it.
+[exercise]
+Q: Complete with "has" or "have": Each of the players ___ a number.
+A: has
+Why: Each is always one.
+
+Q: Complete with "is" or "are": Some of the rice ___ still wet.
+A: is
+Why: Rice cannot be counted.
+
+Q: Complete with "is" or "are": A number of houses ___ without a roof.
+A: are
+Why: A number of means many.
+[/exercise]
+# 3. Two subjects, one verb
+**And = plus:** *Mercy **and** John **are** here.* Two.
+But one thing with *and*: *Bread and butter **is** my breakfast.* And one person with two jobs: *My teacher and friend **is** ill* (one *my*!). *My teacher and **my** friend **are** ill* (two).
+
+**As well as, together with, along with, in addition to, like, with, including:** they do **not** count. *The chief, **together with** his sons, **is** coming.* They only walk along.
+[picture: con2-with | And: two carry. Together with: one carries and the others only walk along. | On the left two people carry a log together; on the right one carries it alone and the others only walk beside]
+**Or, either … or, neither … nor, not only … but also:** the **nearer** one decides.
+- *Either the boys or their **father** **is** coming.*
+- *Either the father or the **boys** **are** coming.*
+- *Neither the goats nor the **cow** **was** sold.*
+
+[picture: conc-nearest | With or and nor the nearest one decides. | Two sentences with arrows: either the teacher or the pupils are; either the pupils or the teacher is; the arrow goes from the nearest noun to the verb]
+It sounds best if you put the plural second.
+
+> Think of: weighing at the market. *And* puts both bags on the scale. *Together with* leaves the second bag standing beside the scale: one sees it, but the needle does not move. And *or* weighs only the last bag that was put on.
+
+> Stop and think: *The doctor, as well as the nurses, (work/works) on Sundays.*
+Answer: Take the part between the commas out with two fingers. *The doctor … **works**.*
+[exercise]
+Q: Complete with "was" or "were": The driver, along with forty passengers, ___ saved.
+A: was
+Why: Only the driver counts.
+
+Q: Complete with "has" or "have": Neither the teacher nor the pupils ___ seen the letter.
+A: have
+Why: The pupils stand nearer.
+
+Q: Complete with "is" or "are": My uncle and guardian ___ a tailor.
+A: is
+Why: One person with two names; only one "my".
+[/exercise]
+# 4. Words that deceive, and amounts
+**Looks like many, is one:** *news, mathematics, physics, athletics, measles, politics; the United States; "Things Fall Apart" (one book).* → *The news **is** good.*
+
+**Looks like one, is many:** *people, police, cattle, children.* → *The police **are** coming.*
+
+**Two legs, two blades:** *trousers, scissors, glasses, shorts* **are**. But *a **pair** of trousers **is***.
+
+**Never with -s and always one:** *information, advice, furniture, luggage, equipment, homework, work, money.* → *The furniture **is** new.* ✗ *furnitures*, ✗ *advices*.
+
+**Amounts as one whole:** money, distance, time, weight: **singular**.
+- *Five thousand kwacha **is** too much.*
+- *Ten kilometres **was** too far.*
+- *Three weeks **is** a long time.*
+But if you mean the single pieces: *Three weeks **have** passed. Five coins **are** missing.*
+
+**Groups:** *family, team, class, committee, government.* One block: *The team **has** won.* The single people do different things: *The team **are** putting on their shoes.* In the exam the singular is nearly always safe; but then stay with **it**, not *they*.
+[picture: con3-masks | Take off the mask, and ask: one or many? | Four figures with masks: news says many but is one; police says one but is many; scissors are two; a pair is one]
+> Real life: On many noticeboards one reads: "All **informations are** available at the office." Each passer-by who knows English smiles. Two letters too many, and a good office looks careless. If you see such a thing at your school, offer a friendly correction: with a new sheet, and not with a red pen.
+
+> Try it: *The police (has/have) found the cattle, but the news (has/have) not reached the owner.*
+Answer: police **have**; news **has**.
+
+**Names of countries, books, firms and dishes are one thing,** even if they look like many. *The United States **is** far away. "Animal Farm" **is** a short book. Rice and beans **is** my favourite dish.* You do not think of fifty single states or of each bean. You see one thing with one name on it. Ask yourself: could I point at it with **one** finger? Then it is singular.
+[exercise]
+Q: Complete with "is" or "are": The news from home ___ good.
+A: is
+Why: News is one, in spite of its s.
+
+Q: Complete with "is" or "are": Your trousers ___ torn.
+A: are
+Why: Two legs.
+
+Q: Complete with "is" or "are": Two hours ___ enough for this paper.
+A: is
+Why: One stretch of time.
+[/exercise]
+# 5. When the verb comes first, and a whole text
+**There is, there are; here; where:** look **behind** the verb.
+- *There **are** three eggs. There **is** an egg and some milk* (the first thing decides in speech).
+- *Where **are** my shoes? Here **come** the children.*
+- *On the hill **stand** two churches.* (= Two churches stand on the hill.) 
+- *Among them **was** a small girl.*
+
+**Who, which, that** have no number. They take it from the word **before** them:
+- *the boy who **sings**; the boys who **sing***
+- *one of the **girls** who **sing*** (girls sing, and she is one of them)
+- *the only one of the girls who **sings*** (only one)
+- *It is I who **am** wrong.* (formal)
+[picture: con3-before | In front stands the verb. The true subject sits behind. | A bus with the words On the hill stand at the front and two churches at the back; an arrow from churches to stand]
+**Stay with one number to the end:** *Everybody must bring **his or her** book* (or today often *their*). *The committee **has** given **its** report.*
+
+## Slowly, once more: correcting a text like an editor
+Here is a text with seven mistakes. Cover the solution with your hand.
+
+*"One of our teachers **are** leaving. Everybody in the two classes **were** sad. There **is** many gifts on the table. The headmaster, as well as the prefects, **have** made a speech. Neither the songs nor the food **were** bad. The furniture **were** moved outside. Some of the girls who sings in the choir was crying."*
+
+**First walk: only underline the verbs.** are, were, is, have, were, were, sings, was. Do not think yet.
+
+**Second walk: ask each one "who?"**
+- *are*: one (of our teachers) → **is**
+- *were*: everybody → **was**
+- *is*: many gifts, behind the verb → **are**
+- *have*: the headmaster; the prefects only walk along → **has**
+- *were*: food stands nearer → **was**
+- *were*: furniture, uncountable → **was**
+- *sings*: who = the girls → **sing**; *was*: some of the girls → **were**
+
+**Third walk: read it aloud, slowly,** only subject and verb: "One is. Everybody was. Gifts are. Headmaster has. Food was. Furniture was. Girls sing, some were." It sounds right. Finished.
+
+Did you count? It was eight and not seven! An editor does not trust anybody, not even the one who sets the task.
+
+> Imagine: you are a ticket inspector on a bus. You do not look at people's shoes, hats or songs. You go from verb to verb and say only: "Your subject, please." Whoever can show none or the wrong one must get off.
+
+> Stop and think: in which order should one check a composition: ideas, concord and spelling all at once, or one after the other?
+Answer: **One after the other.** The eye that looks for ideas does not see the verb. One walk only for the verbs takes two minutes, and often brings back three marks.
+[exercise]
+Q: Complete with "is" or "are": There ___ a pot and two plates on the mat; only the pot is clean.
+A: is
+Why: The first thing behind the verb is one pot.
+
+Q: Complete with "stand" or "stands": Beside the river ___ an old mill.
+A: stands
+Why: An old mill stands there.
+
+Q: Complete with "works" or "work": He is one of the men who ___ at the mill.
+A: work
+Why: Who stands for the men.
+[/exercise]
+# 6. Questions, negatives and five rare birds
+**In questions the verb is torn in two,** and the front half must agree: ***Does** the price of these shoes **include** the laces?* What includes? The price: **does**. ***Have** the results of the exam **come**?* The results: **have**. The subject sits *between* the two halves like meat between two slices of bread.
+
+After *do, does, did, can, will, must* the second half is **bare**: ✗ *Does she **likes** it?* ✓ *Does she **like** it?* There is only one **s** to give away, and *does* has already taken it.
+
+**Helpers such as can, must, should, may never change:** *He **must** go. They **must** go.* So if you are really in doubt in a composition, you can sometimes escape with one of them: *Each of the boys **should** bring a hoe.*
+
+**Five rare birds that examiners like:**
+| Bird | Verb | Example |
+| **many a** + one noun | singular | *Many a farmer **has** lost his crop.* |
+| **more than one** + noun | singular | *More than one pupil **was** late.* |
+| **the** + adjective (people) | plural | *The poor **need** help. The sick **are** resting.* |
+| **a kind / type of** | singular | *This kind of beans **grows** fast.* |
+| **every … and every …** | singular | *Every boy and every girl **has** a cup.* |
+[picture: con3-sandwich | The subject is the filling between two slices. | A sandwich: the upper slice Does, the filling the price of these shoes, the lower slice include]
+*Many a farmer* sounds strange, doesn't it? It means "many farmers", but it lets them come in one by one: one farmer, another farmer, yet another. *A farmer **has***. And *more than one* really is two or more, but the word beside the verb is *one pupil*, and English listens to it.
+
+**A sentence is not a subject:** *The reason for his tears **was** the broken cups.* Not *were*! The verb looks **forward to nobody**; it looks back to *the reason*. If it sounds ugly, turn it round: *The broken cups **were** the reason for his tears.*
+
+> Think of: a pair of oxen. One is called Subject, the other Verb. In a statement they walk one behind the other. In a question the farmer has spanned a cart between them: *Does … include*. The cart is long, but the two still pull on the same rope.
+
+> Try it: *(Do/Does) each of the villages near the lake (have/has) a clinic?*
+Answer: **Does** each … **have** …? *Each* is one, and after *does* the verb is bare.
+[exercise]
+Q: Complete with "do" or "does": ___ the owner of these goats live here?
+A: Does
+Why: The owner: he or she.
+
+Q: Complete with "has" or "have": Many a traveller ___ got lost in this forest.
+A: has
+Why: Many a takes the singular.
+
+Q: Complete with "need" or "needs": The blind ___ a clear path.
+A: need
+Why: The blind means blind people.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| ✗ The list of names *are* long. | The list … **is** | head word: list |
+| ✗ One of my *friend* *is* … | One of my **friends is** | one out of many |
+| ✗ Everybody *have* … | Everybody **has** | each one by itself |
+| ✗ The *informations are* … | The **information is** | uncountable |
+| ✗ The man with his dogs *are* … | The man … **is** | dogs only walk along |
+| ✗ There *is* many people. | There **are** many people. | look behind |
+| ✗ The police *is* … | The police **are** | many |
+# Where you will meet it
+- **On signs and notices:** and now you will see every mistake.
+- **In the newspaper:** long sentences about ministers and figures.
+- **In Mathematics and Science:** *Two thirds of the gas has escaped.*
+- **In other languages:** in Chichewa too the verb agrees with the noun: *mwana **a**kuseka, ana **a**kuseka, galu **a**kuuwa, chipatso **chi**gwa.* You have been able to do this since you were three!
+- **As a job:** editor, secretary, journalist, teacher.
+# In short
+- Find the verb, ask who, cross out the crowd.
+- Each, every, either, neither, one of: singular.
+- Half, most, %, some: look behind *of*.
+- And adds. With and as well as do not. Or, nor: the nearer one.
+- News is, police are, a pair is, five thousand kwacha is.
+- There, here, on the hill: look behind the verb.
+
+Now take one page of your own writing and do the ticket inspector's walk. Show somebody one mistake that you have found yourself. That is not a shame; it is the work of an editor.
+[end exercise]
+Q: Complete with "has" or "have": The leaves of the big tree ___ fallen.
+A: have
+Why: The leaves.
+
+Q: Complete with "is" or "are": Mathematics ___ my best subject.
+A: is
+Why: One subject, in spite of the s.
+
+Q: Complete with "was" or "were": Both of the windows ___ open.
+A: were
+Why: Both is always two.
+
+Q: Complete with "has" or "have": Ninety percent of the milk ___ been sold.
+A: has
+Why: Milk cannot be counted.
+
+Q: Which sentence is right?
+a) Neither of the roads are safe.
+b) Neither of the roads is safe.
+c) Neither of the road is safe.
+A: b
+Why: Neither is one; the noun after of is plural.
+
+Q: Complete with "come" or "comes": Here ___ the bus at last!
+A: comes
+Why: The bus comes here.
+
+Q: Complete with "is" or "are": My cousin and my neighbour ___ nurses.
+A: are
+Why: Two "my", two people.
+
+Q: Which sentence is right?
+a) The cattle has eaten the maize.
+b) The cattles have eaten the maize.
+c) The cattle have eaten the maize.
+A: c
+Why: Cattle is plural without an s.
+
+Q: Complete with "was" or "were": The number of visitors ___ small.
+A: was
+Why: The number is one figure.
+
+Q: Complete with "want" or "wants": Either Jane or her sisters ___ to come.
+A: want
+Why: Her sisters stand nearer.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Ask each time: who or what?
+
+Q: Complete with "is" or "are": The smell of the flowers ___ strong.
+A: is
+Why: The smell.
+
+Q: Complete with "was" or "were": Everyone in the villages near the lake ___ warned.
+A: was
+Why: Everyone is singular.
+
+Q: Complete with "has" or "have": Most of the chairs ___ been broken.
+A: have
+Why: Chairs can be counted.
+
+Q: Complete with "is" or "are": The mother, with her three children, ___ waiting outside.
+A: is
+Why: The children only accompany her.
+
+Q: Complete with "has" or "have": The police ___ closed the road.
+A: have
+Why: Police is always plural.
+
+Q: Complete with "is" or "are": This pair of scissors ___ blunt.
+A: is
+Why: One pair.
+
+Q: Complete with "seem" or "seems": Twenty thousand kwacha ___ a fair price.
+A: seems
+Why: One amount.
+
+Q: Complete with "grow" or "grows": Behind our house ___ two mango trees.
+A: grow
+Why: Two mango trees grow there.
+
+Q: Somebody in a group is absent. Which sentence says it rightly?
+a) One of the boy is absent.
+b) One of the boys are absent.
+c) One of the boys is absent.
+A: c
+Why: Plural after of, singular verb.
+
+Q: Which sentence uses "advice" rightly?
+a) He gave me two advices.
+b) He gave me two pieces of advice.
+c) He gave me an advice.
+A: b
+Why: Advice cannot be counted.
+
+Q: Complete with "has" or "have": She is the only one of the nurses who ___ a bicycle.
+A: has
+Why: Only one of them.
+
+Q: Choose the right sentence with neither … nor.
+a) Neither the cups nor the plate was broken.
+b) Neither the cups nor the plate were broken.
+c) Neither the plate nor the cups was broken.
+A: a
+Why: The plate stands nearer, and it is one.
+[/quiz]
+[assignment]
+Instructions: Write whole sentences. Total: 42 marks.
+
+Q: Copy the sentences, underline the head word of the subject, and choose the right verb: a) The bags of maize in the store (is, are) wet. b) The roof of the two houses (leak, leaks). c) The girl who won the prizes (live, lives) here. d) Keeping bees (bring, brings) honey and money. e) The cost of books (has, have) risen. [10]
+A: a) bags, are. b) roof, leaks. c) girl, lives. d) keeping, brings. e) cost, has (10: one for the head word and one for the verb).
+
+Q: Correct the text. There are eight mistakes: "A group of visitors from the south have arrived, and one of them are a doctor. There is two nurses with him. Each of the patients were given medicine. The news have travelled fast, and a number of people is now waiting. Neither the chairs nor the bench are free. The doctor says that ten hours are not enough." [10]
+A: has arrived; one of them is; there are two nurses; each was given; the news has travelled; a number of people are; the bench is free; ten hours is not enough (8, one each). Clean copy of the whole text (2).
+
+Q: Explain with your own examples the difference between: a) "a number of" and "the number of"; b) "my teacher and friend" and "my teacher and my friend"; c) "and" and "together with". [9]
+A: a) Many, plural; the figure, singular. b) One person, singular; two people, plural. c) Adds both, plural; only the first counts, singular (6, one for each half). Three fitting examples with the right verb (3).
+
+Q: Write one sentence each with: most of the (countable and uncountable), either … or, cattle, and a sentence that begins with "On the table". [5]
+A: Five sentences with the right verb, for example: Most of the water is clean. Most of the cups are clean. Either the boys or the girl is right. The cattle are thirsty. On the table lie two books (5).
+
+Q: Write a report of about 100 words on an event **at your school or in your village** (a match, a meeting, a harvest day). Use: each of, the number of, as well as, there were, and one of. Then do the walk from verb to verb, and underline every verb that changes. [8]
+Paper: lines
+A: A clear report of a real event in a good order (3), the five expressions used rightly (3), concord right throughout, with the verbs underlined (2).
+[/assignment]

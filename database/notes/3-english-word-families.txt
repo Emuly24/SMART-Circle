@@ -1,0 +1,485 @@
+Title: Word families: one root, many jobs
+Topic: Parts of speech
+Summary: Decide, decision, decisive, decisively: one family, four members, each with its own job. Whoever knows the endings does not learn one new word but four. We learn to see which job is free in the sentence, and to send the right member of the family.
+Objectives:
+- Tell the job of a word by its place in the sentence
+- Make nouns from verbs and adjectives with the right ending
+- Make adjectives and adverbs, and choose between them
+- Make verbs with en-, -en, -ise and -ify
+- Turn the meaning round with un-, in-, im-, dis- and mis-
+- Use the same word as noun, verb or adjective
+===
+# Why this matters to you
+Two people apply for work at a clinic. Both are friendly, both can read and write. One writes: "I am a *responsible* person and work *carefully*." The other: "I am a *responsibility* person and work *careful*." The nurse in charge puts one letter on the left and one on the right. You know which one is invited.
+
+The second person knew the right **words**. But they sent the wrong **member of the family** to work.
+
+- **In the exam:** "Write the correct form of the word in brackets" is asked each year, and gives easy marks to those who know the endings.
+- **When reading:** you meet *strengthen* and have never seen it. But you know *strong*. So you understand it.
+- **When writing:** whoever knows one word gets three more as a present.
+[picture: wfam-letter | One letter is invited. Look at the endings. | Two letters: the left one with a responsible person and a green tick, the right one with a responsibility person and a red mark]
+# Before we start
+## What is this topic about?
+> Imagine: the Phiri family. The father is a builder, the mother a nurse, the daughter a singer, the son a footballer. All are called Phiri, and one sees that they belong together. But if your wall has fallen down, you do not call the singer. You call the **builder**. So it is with words: *decide, decision, decisive, decisively* are one family. The sentence has an empty place, and calls for exactly one of them.
+
+## What you need from before
+- **Noun** names, **verb** does, **adjective** describes a noun, **adverb** describes a verb.
+- **Pronoun** stands for a noun; **preposition** shows place or time; **conjunction** joins; **interjection** calls out (Wow!).
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| root | the heart of the word that stays: *help* in *unhelpful* |
+| ending (suffix) | what is put on behind: -ful, -ness |
+| prefix | what is put on in front: un-, dis- |
+| abstract noun | a name for what one cannot touch: honesty |
+| job (word class) | noun, verb, adjective, adverb … |
+# 1. Which place is free?
+Before you look at the word, look at the **empty place**. Who stands beside it?
+
+| The place | What fits | Example |
+| after *a, an, the, my, this, some* (and alone) | **noun** | my **decision** |
+| between *the* and a noun | **adjective** | the **dangerous** road |
+| after *is, seem, become, look, feel* | **adjective** | She looks **happy** |
+| after *to, can, will, must, did* | **verb** (bare) | to **decide** |
+| beside a doing verb: how? | **adverb** | He spoke **clearly** |
+| before an adjective | **adverb** | **really** good |
+| after a preposition (of, for, with) | **noun** | for your **kindness** |
+[picture: wfam-chairs | The chair stands there first. Then the right one comes and sits on it. | A row of four chairs with labels the noun chair, adjective chair, verb chair, adverb chair; the words decision, decisive, decide, decisively walk towards them]
+> Example: *They made a wise ___.* (decide)
+1. Before the gap: *a wise*. An article and an adjective.
+2. What can come after them? A **noun**.
+3. The noun of *decide* is **decision**.
+4. Read the whole sentence: *They made a wise decision.* ✓
+
+> Think of: an empty chair at a wedding with a card: "For the bride's uncle". It does not matter how nice the aunt is. The card decides. In a sentence the small words *the, to, is, very* are the cards.
+
+> Stop and think: *She sings (beautiful).* and *Her song is (beautiful).* Which chair is free in each?
+Answer: In the first, how does she sing? The adverb chair: **beautifully**. In the second, after *is*: adjective: **beautiful**.
+[exercise]
+Q: After "the" and before a noun there is a place for …
+a) a verb
+b) an adverb
+c) an adjective
+A: c
+Why: It describes the noun.
+
+Q: "You must ___ now." Which word fits?
+a) decision
+b) decide
+c) decisive
+A: b
+Why: After must comes a bare verb.
+
+Q: "Thank you for your ___." Which one fits?
+a) help
+b) helpful
+c) helpfully
+A: a
+Why: After your comes a noun.
+[/exercise]
+# 2. Making nouns
+**From verbs:**
+| Ending | Examples |
+| **-tion, -sion** | educate → education; decide → deci**sion**; invite → invitation |
+| **-ment** | develop → development; agree → agreement; pay → payment |
+| **-er, -or** (the person) | teach → teacher; visit → visitor; sail → sailor |
+| **-ance, -ence** | attend → attendance; differ → difference |
+| **-al** | arrive → arrival; refuse → refusal |
+| **-ure** | fail → failure; press → pressure |
+
+**From adjectives:**
+| Ending | Examples |
+| **-ness** | kind → kindness; happy → happi**ness**; dark → darkness |
+| **-ity** | able → ability; responsible → responsibility; possible → possibility |
+| **-th** | strong → strength; long → length; wide → width; true → truth |
+| **-y** | honest → honesty; difficult → difficulty |
+| **-ce** | patient → patience; important → importance |
+
+**And some change completely:** *die → death; choose → choice; sell → sale; fly → flight; grow → growth; believe → belief; lose → loss; know → knowledge; proud → pride; hot → heat; high → height; poor → poverty; free → freedom.*
+[picture: wfam-tree | One root, and each branch bears another ending. | A tree with the root word act; branches with action, actor, active, actively, activity, react]
+**Kinds of nouns, quickly again:** *common* (river), *proper* (Shire), *collective* (herd), **abstract** (honesty, fear, childhood). Most nouns that we make with endings are abstract: one cannot put *kindness* into a basket.
+
+> Real life: Listen to the news for ten minutes, and count the words with *-tion* and *-ment*: *government, information, production, election, development.* Educated English is full of them. In your own writing, use one where it is shorter. But do not build houses out of them only: "The boys decided" is stronger than "A decision was made by the boys."
+
+> Try it: make nouns: *appear, weak, lose, poor.*
+Answer: appear**ance**, weak**ness**, **loss**, **poverty**.
+
+**Spelling when the ending arrives.** Three things can happen at the joint. *The e goes:* arrive → arrival, educate → education, true → truth. *The y becomes i:* happy → happiness, lazy → laziness, apply → application. *Nothing happens:* agree → agreement, kind → kindness. So before you write, look at the last letter. If it is an **e** and the ending begins with a vowel, let it go. If it is a **y** with a consonant before it, change it to **i**. This one glance saves more marks than ten lists.
+[exercise]
+Q: Complete with the noun of "arrive": We waited for the ___ of the bus.
+A: arrival
+Why: The ending -al.
+
+Q: Complete with the noun of "strong": The ___ of the rope saved him.
+A: strength
+Why: Strong, strength, like long, length.
+
+Q: Complete with the noun of "choose": You have no other ___.
+A: choice
+Why: It changes inside.
+[/exercise]
+# 3. Making adjectives and adverbs
+**Adjectives:**
+| Ending | Meaning | Examples |
+| **-ful** | full of | careful, peaceful, useful |
+| **-less** | without | careless, homeless, useless |
+| **-ous** | having | dangerous, famous, poisonous |
+| **-able, -ible** | one can | washable, eatable, visible |
+| **-y** | having much of | rainy, dusty, hungry |
+| **-al** | belonging to | natural, national, medical |
+| **-ive** | doing | active, attractive, decisive |
+| **-ish** | like, a little | childish, reddish |
+| **-ic** | | historic, energetic |
+
+Look at **-ful** and **-less**: *a careful driver* arrives. *A careless driver* lands in the ditch. Three letters!
+[picture: wfam-careful | -ful: full of it. -less: without it. | Two buses: one careful on the road, the other careless in a ditch]
+**-ed or -ing?** *The film was bor**ing**, so I was bor**ed**.* The thing that **gives** the feeling: **-ing**. The one who **has** it: **-ed**. "I am boring" would mean: others fall asleep when I talk!
+[picture: wfam-ed-ing | The film is boring: it gives. I am bored: I have it. | A screen with a dull film and the word boring, an arrow to a yawning pupil with the word bored]
+
+**Adverbs:** usually adjective + **-ly**.
+- *slow → slowly; happy → happi**ly**; gentle → gently; full → fully; basic → basic**ally***
+- **No change:** *fast, hard, early, late, straight.*
+- *good → **well***.
+- Careful: **hardly** does not mean "in a hard way" but *almost not*. *He works hard* (praise!). *He hardly works* (oh dear!). Likewise *late* and *lately* (= in the last days).
+
+**-ly but adjective:** *friendly, lovely, lonely, daily, silly.* ✗ *He spoke friendly.* ✓ *He spoke in a friendly way.*
+
+> Think of: pepper and salt. They stand side by side, look alike, and both make food better. But whoever puts salt into the tea has chosen wrongly. *Quick* and *quickly* are like them: one for things, the other for actions.
+
+> Stop and think: "I am interesting in football." What has this person said?
+Answer: That football finds **them** exciting! What was meant is: I am **interested** in football. The one who has the feeling: -ed.
+[exercise]
+Q: Complete with the adjective of "danger": It is ___ to swim among crocodiles.
+A: dangerous
+Why: The ending -ous.
+
+Q: Complete with the right form of "easy": She solved the sum ___.
+A: easily
+Why: How did she solve it? Adverb; y becomes i.
+
+Q: The lesson was ___, and nobody slept.
+a) interested
+b) interesting
+c) interest
+A: b
+Why: The lesson gave the feeling.
+[/exercise]
+# 4. Making verbs, and turning the meaning round
+**Verbs:**
+| Way | Examples |
+| **-en** | strength → strengthen; wide → widen; short → shorten; weak → weaken; length → lengthen |
+| **en-** | large → enlarge; rich → enrich; able → enable; courage → encourage |
+| **-ise (-ize)** | modern → modernise; memory → memorise; apology → apologise |
+| **-ify** | simple → simplify; pure → purify; beauty → beautify |
+| **-ate** | active → activate |
+
+**Prefixes that say no:**
+| Prefix | Examples |
+| **un-** | unhappy, unable, unlock |
+| **in-** | incorrect, invisible |
+| **im-** (before m, p) | impossible, impatient, immature |
+| **il-** (before l) | illegal, illiterate |
+| **ir-** (before r) | irregular, irresponsible |
+| **dis-** | dishonest, disagree, disappear |
+| **mis-** (wrongly) | misunderstand, mislead, misspell |
+| **non-** | non-smoker |
+
+Other useful ones: **re-** again (rewrite), **pre-** before (prepay), **over-** too much (overload), **under-** too little (underfed), **ex-** former (ex-president).
+[picture: wfam-prefix | The prefix turns the sign round. | A road sign with possible; im- is hung in front and the arrow turns round; below happy and unhappy faces, honest and dishonest]
+**Why *im*possible and not *in*possible?** Say it aloud: *in-possible*. Your lips already close for the p, and the n becomes an m by itself. The spelling only follows the mouth. Just so il-legal, ir-regular.
+
+**Spelling:** the prefix never eats a letter. dis + appear = disappear (one s). dis + satisfied = di**ss**atisfied. un + necessary = u**nn**ecessary. mis + spell = mi**ss**pell.
+
+> Imagine: a light switch at the door. The lamp, the wire, the bulb: all stay the same. But one small movement in front, and it is the opposite. *un-, in-, dis-* are this switch. Before you translate a long word, look at whether the switch is on or off.
+
+> Try it: what does *unforgettable* mean? Take it apart.
+Answer: **un** (not) + **forget** + **able** (one can): something that one *cannot* forget. You have read a word with five syllables without a dictionary!
+[exercise]
+Q: Complete with the verb of "wide": They will ___ the road next year.
+A: widen
+Why: To make wider.
+
+Q: Which prefix belongs before "patient"?
+a) im-
+b) un-
+c) dis-
+A: a
+Why: Before p, in- becomes im-.
+
+Q: Which word is spelt rightly?
+a) dissappear
+b) disapear
+c) disappear
+A: c
+Why: dis + appear.
+[/exercise]
+# 5. The same word, several jobs
+Some words do not change their clothes at all. Only the sentence shows what they are doing.
+| Word | Noun | Verb | Adjective or other |
+| **light** | the light is on | light the fire | a light basket |
+| **water** | a cup of water | water the beds | – |
+| **round** | a round of football | the bus rounded the corner | a round table; **preposition:** round the sun |
+| **fast** | a fast of two days | they fast on Friday | a fast runner; **adverb:** she runs fast |
+| **back** | my back hurts | back the car | the back door; **adverb:** come back |
+[picture: speech-hats | The same word with three hats. The sentence decides. | One word wearing three different hats in three sentences: as a noun, a verb and an adjective]
+**How do I find it out?** Ask the sentence:
+1. Can I put *the* before it? → noun. 2. Can I put it into the past? → verb. 3. Does it describe a noun? → adjective. 4. Does it say how, when or where something is done? → adverb. 5. Does a noun follow that it ties on? → preposition. 6. Does it join two sentences? → conjunction.
+
+*Before* three times: *before the rain* (preposition: a noun follows) – *before it rained* (conjunction: a sentence follows) – *I have seen it before* (adverb: nothing follows).
+## Slowly, once more: one gap, five steps
+Here is an exam sentence: **The nurse spoke to the ___ child very ___. (fright, gentle)**
+
+*Step 1. Do not write yet. Read to the end.* A nurse, a child, somebody is afraid.
+
+*Step 2. The first gap.* On its left: *the*. On its right: *child*, a noun. Between them is the adjective chair.
+
+*Step 3. Which members has the family "fright"?* fright (noun), frighten (verb), frightening and frightened (adjectives), frighteningly. Two adjectives! Does the child *give* the fear or *have* it? It has it: **frightened**.
+
+*Step 4. The second gap.* Before it *very*, and it belongs to *spoke*. How did she speak? Adverb: gentle → **gently** (the e goes).
+
+*Step 5. Read everything aloud.* "The nurse spoke to the frightened child very gently." It sounds round. Finished. If it had sounded like a stone in the shoe, you would go back to step 2.
+
+Two marks, in less than a minute. Not because you knew the words by heart, but because you asked who was sitting next to the gap.
+
+> Imagine: you are the coach of a team with eleven shirts hanging there. The goalkeeper's shirt is free. You do not ask "Who is my best player?" but "Who can keep goal?" So ask with each gap not "Which word do I like?" but "Which job is free?"
+
+> Stop and think: "Please *book* a seat for me. I have left my *book* at home." Which job has *book* each time?
+Answer: First a **verb** (please do something), then a **noun** (my book).
+
+**In scientific words** the sound moves: *to re**cord*** (verb) and *a **re**cord* (noun), *to in**crease*** and *an **in**crease*, *to pro**duce*** and ***pro**duce* (vegetables). Say them aloud: the verb is strong at the end, the noun at the beginning. Nobody sees it on paper, but everybody hears it when you read aloud.
+[exercise]
+Q: "They water the garden each evening." What is "water"?
+a) a noun
+b) a verb
+c) an adjective
+A: b
+Why: It is what they do.
+
+Q: "We arrived before the rain." What is "before"?
+a) a conjunction
+b) an adverb
+c) a preposition
+A: c
+Why: Only a noun follows, not a sentence.
+
+Q: "We arrived before it rained." What is "before"?
+a) a conjunction
+b) an adjective
+c) a noun
+A: a
+Why: It joins two sentences.
+[/exercise]
+# 6. The small workers, and words that have married
+Nouns, verbs, adjectives and adverbs get a new member now and then: *to google, a selfie.* The small workers never do. There are few of them, but nothing holds without them.
+| Worker | Job | Examples |
+| **pronoun** | stands for a noun | he, them, mine, who, nobody |
+| **determiner** | stands before a noun and points or counts | the, a, this, my, some, each, three |
+| **preposition** | ties a noun on | in, of, with, round |
+| **conjunction** | joins words or sentences | and, because, although |
+| **interjection** | a cry | oh! wow! ouch! |
+
+**Pronoun or determiner?** Look at whether a noun follows. ***This** pot is mine* (determiner: *pot* follows). ***This** is my pot* (pronoun: it stands alone). Likewise *Some people came* and *Some came*; *each child* and *each of them*.
+
+**Words that have married: compound nouns.** Two words make a new one: *tooth + brush → toothbrush; rain + coat → raincoat; bus stop; mother-in-law; water pump.* The **last** one says what it is, the first one says which kind. A *bus stop* is a stop, not a bus. A *milk bottle* is a bottle; *bottle milk* is milk.
+[picture: wfam-compound | The last one says what it is. The first one says which kind. | A tooth plus a brush gives a toothbrush; below a milk bottle and a house boat and a boat house]
+So *houseboat* and *boathouse* are two quite different things: in the first you sleep on the water, in the second your boat sleeps on land.
+
+**The plural** goes to the real noun: *toothbrush**es**, bus stop**s**, mother**s**-in-law, passer**s**-by.* And the first word stays without s: *a **tooth**brush* (although it is for all teeth), *a ten-**kilometre** walk, a five-**year**-old boy.* ✗ *a five-years-old boy.*
+
+**Adjectives marry too:** *home-made bread, a hard-working girl, a well-known singer, a three-legged stool.* Before the noun they hold hands with a hyphen.
+
+> Real life: In the sciences there are whole chains: *blood pressure machine, rain water harvesting tank.* Begin **at the back**: It is a *tank*. What for? *Harvesting*. Of what? *Rain water.* Read backwards, and no technical word frightens you any more.
+
+> Think of: names of people in the village: "Banda of the mill" and "the mill of Banda". In the first we speak of a man, in the second of a building. English leaves the *of* out and turns the two round: *mill Banda, Banda mill.* So the order is everything.
+
+> Try it: what is the difference between *a race horse* and *a horse race*?
+Answer: The first is a **horse** (it runs in races). The second is a **race** (horses run in it). The last word decides.
+[exercise]
+Q: "This is mine." What is "this"?
+a) a determiner
+b) a pronoun
+c) a preposition
+A: b
+Why: No noun follows; it stands alone.
+
+Q: What is a "garden chair"?
+a) a garden with chairs
+b) a person who works in a garden
+c) a chair for the garden
+A: c
+Why: The last word says what it is.
+
+Q: Complete with the right form of "year": She is a six-___-old girl.
+A: year
+Why: In front of a noun it stays without s.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| ✗ He is very *intelligence*. | He is very **intelligent**. | after *is*: adjective |
+| ✗ I am *boring* in this class. | I am **bored**. | I have the feeling |
+| ✗ She sings *good*. | She sings **well**. | how? adverb |
+| ✗ He works *hardly*. | He works **hard**. | hardly = almost not |
+| ✗ the *long* of the river | the **length** | noun after *the* |
+| ✗ *unpossible*, *dishappy* | **impossible**, **unhappy** | learn the pairs |
+| ✗ *strenght* | **strength** | …gth |
+# Where you will meet it
+- **On signs:** *No entrance, Beware: poisonous, Non-smoking.*
+- **In Biology and Chemistry:** *fertilise, fertile, fertility; purify, impure.*
+- **In letters of application:** *responsible, experience, ability.*
+- **In songs and sermons:** *kindness, forgiveness, freedom.*
+- **In the dictionary:** n., v., adj., adv. behind each word.
+# In short
+- First look at the place, then choose the member of the family.
+- Nouns: -tion, -ment, -ness, -ity, -th. Adjectives: -ful, -less, -ous, -able. Verbs: -en, en-, -ise, -ify. Adverbs: -ly.
+- -ing gives the feeling, -ed has it.
+- un-, in-, im-, il-, ir-, dis-, mis- turn round.
+- hard and hardly are strangers.
+
+Now take the word *care*. Tell somebody at home all the members of its family you can find. Seven are possible!
+[end exercise]
+Q: Complete with the noun of "kind": I shall never forget your ___.
+A: kindness
+Why: Adjective + ness.
+
+Q: Complete with the verb of "strong": Exercise will ___ your legs.
+A: strengthen
+Why: Strength + en.
+
+Q: Complete with the noun of "fail": Do not be afraid of ___.
+A: failure
+Why: The ending -ure.
+
+Q: Complete with the right form of "care": The ___ boy left the gate open, and the goats ran away.
+A: careless
+Why: Without care.
+
+Q: "She drives carefully." What is "carefully"?
+a) an adjective
+b) a noun
+c) an adverb
+A: c
+Why: It says how she drives.
+
+Q: Which word is an abstract noun?
+a) honesty
+b) basket
+c) Zomba
+A: a
+Why: One cannot touch it.
+
+Q: We were all ___ when we heard the result.
+a) surprising
+b) surprised
+c) surprise
+A: b
+Why: We had the feeling.
+
+Q: Which is the opposite of "legal"?
+a) unlegal
+b) dislegal
+c) illegal
+A: c
+Why: Before l, in- becomes il-.
+
+Q: Complete with the noun of "know": ___ is power.
+A: knowledge
+Why: It changes a little.
+
+Q: "Ouch! That hurt." What is "ouch"?
+a) a conjunction
+b) an interjection
+c) a preposition
+A: b
+Why: A cry.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. First look at the place, then at the word.
+
+Q: Complete with the noun of "develop": The ___ of our village needs everybody.
+A: development
+Why: The ending -ment.
+
+Q: Complete with the noun of "true": Please tell me the ___.
+A: truth
+Why: The ending -th; the e goes.
+
+Q: Complete with the adjective of "poison": Do not touch it, the snake is ___.
+A: poisonous
+Why: The ending -ous.
+
+Q: Complete with the adverb of "angry": "Get out!" he shouted ___.
+A: angrily
+Why: y becomes i, and then -ly.
+
+Q: Complete with the verb of "simple": Let me ___ the question for you.
+A: simplify
+Why: To make simple.
+
+Q: Complete with the person from "visit": A ___ from Mzuzu is waiting outside.
+A: visitor
+Why: Here the ending is -or.
+
+Q: She hardly eats anything. What does this mean?
+a) She eats with strong teeth
+b) She eats almost nothing
+c) She eats very much
+A: b
+Why: Hardly means almost not.
+
+Q: "He is a hard worker." What is "hard"?
+a) an adjective
+b) an adverb
+c) a verb
+A: a
+Why: It describes the worker.
+
+Q: Which word means "to understand wrongly"?
+a) disunderstand
+b) ununderstand
+c) misunderstand
+A: c
+Why: mis- means wrongly.
+
+Q: The news was ___, so everybody cried.
+a) shocked
+b) shocking
+c) shock
+A: b
+Why: The news gave the feeling.
+
+Q: Which row has only nouns?
+a) poor, proud, free
+b) poorly, proudly, freely
+c) poverty, pride, freedom
+A: c
+Why: Each could stand after "the" alone.
+
+Q: Which spelling of un + necessary is right?
+a) unnecessary
+b) unecessary
+c) unneccessary
+A: a
+Why: un + necessary.
+[/quiz]
+[assignment]
+Instructions: Write clearly. Total: 40 marks.
+
+Q: Make a table with four columns (noun, verb, adjective, adverb) and fill in the families of: success, decide, strong, beauty, hope. [10]
+A: success, succeed, successful, successfully. decision, decide, decisive, decisively. strength, strengthen, strong, strongly. beauty, beautify, beautiful, beautifully. hope, hope, hopeful or hopeless, hopefully (10: two for each family).
+
+Q: Put the words in brackets into the right form, and write the whole text: "Last Friday the (govern) opened a new bridge. It was a (joy) day. The old one had been (danger), and many people had (near) fallen into the water. The chief spoke (brief), and thanked the (work) for their (patient). 'This bridge will (strong) our trade,' he said." [8]
+A: government, joyful, dangerous, nearly, briefly, workers, patience, strengthen (8, one for each, in the right place and spelt rightly).
+
+Q: Explain the difference in meaning: a) He works hard. He hardly works. b) The teacher was bored. The teacher was boring. c) She is careful. She is careless. [6]
+A: a) He works much (1); he does almost nothing (1). b) The teacher had no interest (1); the pupils found the teacher dull (1). c) She pays attention (1); she does not (1).
+
+Q: Write one sentence for each job of these words: "light" as noun, verb and adjective; "fast" as adjective and adverb; "before" as preposition and conjunction. [7]
+A: Seven right sentences, for example: The light is on. Light the lamp. My bag is light. He is a fast runner. He runs fast. Come before noon. Wash your hands before you eat (7, one each).
+
+Q: Write a letter of about 90 words to apply for a holiday job **at a shop or clinic in your own area**. Use at least six words with the endings of this topic (-ful, -ly, -ness, -tion, -ity, -able, -ment), and underline them. [9]
+Paper: lines
+A: Right form of a letter with greeting and ending (2), content that fits a real place (2), six underlined words with the right ending and job (3), clear and correct sentences (2).
+[/assignment]
