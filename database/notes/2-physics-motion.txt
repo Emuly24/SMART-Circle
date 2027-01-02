@@ -1,0 +1,489 @@
+Title: How fast, how far, and how soon: motion
+Topic: Motion
+Summary: Speed, velocity and acceleration are three ways of talking about the same journey. We measure them with a tape and a watch, turn km/h into m/s, and learn to read the two graphs that tell a whole journey in one line.
+Objectives:
+- Tell distance from displacement, and speed from velocity
+- Calculate speed, distance and time
+- Change km/h into m/s and back
+- Explain and calculate acceleration
+- Draw and read distance-time and speed-time graphs
+- Measure an average speed in an experiment
+===
+# Why this matters to you
+A child stands at the edge of the road. A minibus is coming, 50 metres away. "I can make it," thinks the child. Can it?
+
+The minibus drives at 90 km/h. This sounds like a number for policemen. But turned into metres it means: **25 metres in every second**. So the minibus is here in **two seconds**. Say aloud, "Twenty-one, twenty-two." Now it is here. The child needs four seconds to cross.
+
+You see: whoever can change one number into another, sees the danger. Every year hundreds of people die on Malawi's roads, and many of them because somebody misjudged a speed, as a driver or on foot.
+
+Motion is in everything: the bus that is late, the ball in the net, the rain that falls, the blood that flows. This topic gives you the words and the sums for all of it.
+[picture: motion-road | 90 km/h is 25 metres in every second. Count: one, two, and it is here. | A child at the edge of a road; a minibus 50 metres away; marks at 25 metres with one second and two seconds]
+# Before we start
+## What is this topic about?
+> Imagine: you film a friend on a bicycle, and you have a long tape measure lying beside the road. Later you look at the film second by second. After 1 second: 4 metres. After 2 seconds: 8 metres. After 3 seconds: 12 metres. Without having been there, somebody can say from these numbers how your friend rode: quietly, and always equally fast. Physics makes just such films, but it writes them as numbers and lines.
+
+We need only two things for all of it: a **length** and a **time**. First we ask *how far*. Then *how fast*. Then *how does the speed itself change*. And at the end we draw the whole journey as one line.
+
+## What you need from before
+- Metres, kilometres, seconds, minutes, hours.
+- Dividing and multiplying.
+- Putting points on graph paper.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| distance | how long the way was |
+| displacement | how far you are from the start, and in which direction |
+| speed | distance in each second (or hour) |
+| velocity | speed with a direction |
+| acceleration | how much the speed changes in each second |
+| uniform | always the same |
+| at rest | standing still |
+# 1. How far? Distance and displacement
+Tiyamike goes to the shop. It lies 300 m to the east. On the way home they stop after 200 m at a friend's house.
+
+How far did Tiyamike **walk**? 300 m + 200 m = **500 m**. This is the **distance**: the whole way, every step counts.
+
+How far is Tiyamike now from home? Only **100 m, to the east**. This is the **displacement**: a straight arrow from the start to the end, with a direction.
+[picture: motion-shop | The feet say 500 m. The arrow says 100 m east. | A house, a friend's house 100 m to the east and a shop at 300 m; the way there 300 m and back 200 m as a line; a short arrow from the house to the friend's house]
+> Think of: a dog on a walk with you. You walk 1 km in a straight line. The dog runs to and fro, left and right, perhaps 4 km in all. Its distance is four times yours. But at the end you are both standing at the same gate: the displacement is the same.
+
+| | Distance | Displacement |
+| What? | the length of the whole way | straight from start to end |
+| Direction? | no | **yes** |
+| After a full round | the length of the round | **zero!** |
+
+> Stop and think: a runner runs once round a field of 400 m and stops where they started. What are the distance and the displacement?
+Answer: Distance 400 m. Displacement **0 m**, for they are where they were before. (Their legs do not agree, but so it is.)
+[exercise]
+Q: You walk 6 m to the north and 2 m back. What distance did you walk, in m?
+A: 8
+Why: Every step counts: 6 + 2.
+
+Q: How large is your displacement now, in m to the north?
+A: 4
+Why: 6 to the north and 2 back: 4 m from the start.
+
+Q: What does displacement have that distance does not have?
+a) a unit
+b) a direction
+c) a number
+A: b
+Why: 4 m to the north.
+[/exercise]
+# 2. How fast? Speed and velocity
+> Key idea: **Speed** is the distance covered in each unit of time.
+
+= speed = frac{distance}{time}
+
+If somebody goes 12 m in 3 s, then how many in **one** second? Share out the 12 metres among the three seconds: 12 ÷ 3 = 4. So 4 metres in each second: **4 m/s**. Read the line as "in each": 4 metres *in each* second.
+[picture: motion-triangle | Cover what you want, and read what is left. | A triangle with d on top, and s and t below; beside it: s = d over t, d = s times t, t = d over s]
+> Example: A minibus goes from Lilongwe to Salima, 100 km, in 1 hour 15 minutes. What is its average speed?
+1. First the time. 15 minutes are a quarter of an hour: 0.25 h. So **1.25 h**. (Not 1.15!)
+2. Formula: speed = distance ÷ time
+= speed = frac{100 km}{1.25 h} = 80 km/h
+
+Did it drive at 80 all the time? No! It stopped, it waited, it overtook. 80 km/h is the **average speed**: as if it had always driven equally fast.
+
+To change minutes into hours, divide by 60: 45 min = 45 ÷ 60 = 0.75 h.
+
+## Turned round
+- How far? distance = speed × time. *A bus at 20 m/s for 120 s: 20 × 120 = 2 400 m.*
+- How long? time = distance ÷ speed. *150 km at 60 km/h: 150 ÷ 60 = 2.5 h.*
+
+## From km/h to m/s
+What does 90 km/h mean? 90 km are 90 000 m. One hour has 3 600 s.
+= frac{90 000 m}{3 600 s} = 25 m/s
+
+In short: **÷ 3.6** from km/h to m/s, and **× 3.6** back.
+[picture: motion-convert | Down: divide by 3.6. Up: multiply by 3.6. | Two boxes, km/h and m/s, with an arrow to the right marked divided by 3.6 and an arrow back marked times 3.6; below 36 km/h is 10 m/s, 72 km/h is 20 m/s, 90 km/h is 25 m/s]
+## Velocity: speed with an arrow
+"20 m/s" is a speed. "20 m/s **to the north**" is a **velocity**. If a car goes round a bend and the needle stays at 60, its speed is the same, but its velocity changes, because the direction changes.
+
+> Imagine: two minibuses on the same road, both at 80 km/h. Their speeds are the same. But one goes to Zomba, and the other to Lilongwe. If you get into the wrong one, you will understand what velocity is!
+
+> Stop and think: how fast is a person who walks 3 km in 45 minutes?
+Answer: 45 min = 0.75 h. 3 ÷ 0.75 = **4 km/h**. This is a normal walk. Keep it as a measure in your head.
+[exercise]
+Q: A girl runs 100 m in 16 s. How fast is she, in m/s?
+A: 6.25
+Why: 100 ÷ 16.
+
+Q: A lorry drives 2 hours at 65 km/h. How far does it go, in km?
+A: 130
+Why: Distance = speed × time.
+
+Q: How many hours are 30 minutes, written as a decimal?
+A: 0.5
+Why: 30 ÷ 60.
+
+Q: What is 54 km/h in m/s?
+A: 15
+Why: 54 ÷ 3.6.
+
+Q: Which one is a velocity?
+a) 12 m/s to the west
+b) 12 m/s
+c) 12 m
+A: a
+Why: It has a direction.
+[/exercise]
+# 3. Faster and slower: acceleration
+A bus starts at the bus stop. After 1 second it goes at 2 m/s. After 2 seconds at 4 m/s. After 3 seconds at 6 m/s. What is growing here? The **speed** itself! And by how much in each second? By 2 m/s. We say: its acceleration is **2 metres per second, in each second**: 2 m/s².
+[picture: motion-bus | Each second it gets 2 m/s faster. | A bus at four moments: 0 s with 0 m/s, 1 s with 2 m/s, 2 s with 4 m/s, 3 s with 6 m/s; the gaps between them grow]
+> Key idea: **Acceleration** is the change of velocity in each second.
+
+= a = frac{v - u}{t}
+- **u** is the velocity at the beginning, **v** the one at the end, **t** the time.
+
+> Think of: money in a savings box. Speed is how much you have in it. Acceleration is how much you put in every day. You can have much money and put in nothing (fast, but no acceleration). You can also have nothing yet, and put in a lot (standing, but just starting).
+
+> Example: A runner speeds up from 2 m/s to 8 m/s in 3 s.
+1. u = 2 m/s, v = 8 m/s, t = 3 s.
+2. How much faster? 8 − 2 = 6 m/s.
+3. In each second:
+= a = frac{6}{3} = 2 m/s^2
+
+**And when it gets slower?** Then v is smaller than u, and the answer is negative. We call it **deceleration** (or retardation). A car at 24 m/s stops in 6 s:
+= a = frac{0 - 24}{6} = -4 m/s^2
+
+It loses 4 m/s in each second.
+
+> Careful: The unit is m/s², not m/s. It is "metres per second, per second". Two times *per*, so two times s.
+
+> Imagine: you stand in a minibus without holding on. It drives quietly at 80: you feel nothing, you could drink tea. Then the driver steps on the brake, and you fly forwards. So your body does not feel **speed**. It feels **acceleration**. This is why there are seat belts.
+
+> Stop and think: a car drives for 10 s with the steady speed of 30 m/s. How large is its acceleration?
+Answer: **Zero.** It is fast, but its speed does not change. Nothing is put into the box.
+[exercise]
+Q: A bicycle gets from 0 to 6 m/s in 4 s. What is its acceleration, in m/s²?
+A: 1.5
+Why: (6 − 0) ÷ 4.
+
+Q: A car accelerates with 3 m/s² for 5 s from rest. How fast is it then, in m/s?
+A: 15
+Why: It gains 3 m/s in each of the five seconds.
+
+Q: What does a = −2 m/s² mean for a bus that is driving forwards?
+a) It drives backwards
+b) It loses 2 m/s in each second
+c) It has stopped
+A: b
+Why: The minus shows that it gets slower.
+
+Q: When do you feel a push in a car?
+a) at a steady speed on a straight road
+b) never
+c) when its speed changes
+A: c
+Why: The body feels acceleration.
+[/exercise]
+# 4. The journey in one line: distance-time graphs
+Put **time** on the bottom line, and **distance** on the line that goes up. Each moment is a point. Join them, and you can read the whole journey.
+
+| The line … | The thing … |
+| is flat | **stands still** (time goes on, the distance does not) |
+| rises straight | moves at a steady speed |
+| is steeper | is faster |
+| bends upwards | gets faster |
+| comes back down | returns |
+[picture: motion-dt | Flat means: standing still. Steeper means: faster. | A distance-time graph in three parts: rising from 0 to 60 m in 20 s, flat until 50 s, steeply back to 0 at 60 s; names walks, stands, runs back]
+> Example: Look at the picture. A girl walks to the well, fetches water, and …
+1. From 0 to 20 s: she gets 60 m far. Speed: 60 ÷ 20 = **3 m/s**.
+2. From 20 to 50 s: the line is flat. She **stands** for 30 s.
+3. From 50 to 60 s: back to 0. 60 m in 10 s: **6 m/s**. She ran home! (Perhaps there was a dog.)
+
+> Key idea: In a distance-time graph the **gradient** (how steep the line is) is the **speed**.
+
+> Think of: walking up a hill with the graph as the hill. On the flat part your feet do not gain any height. The steeper it is, the more height in each step.
+
+> Stop and think: two lines start at the same point. The line of Joy reaches 100 m after 20 s, and that of Ben after 25 s. Whose line is steeper?
+Answer: Joy's. 100 ÷ 20 = 5 m/s. Ben: 100 ÷ 25 = 4 m/s.
+[exercise]
+Q: What does a flat line in a distance-time graph mean?
+a) a steady speed
+b) the thing stands still
+c) it gets faster
+A: b
+Why: The distance does not change.
+
+Q: A straight line goes from (0 s, 0 m) to (8 s, 40 m). What is the speed, in m/s?
+A: 5
+Why: 40 ÷ 8.
+
+Q: The line comes back down to zero. What did the walker do?
+a) walked downhill
+b) got tired
+c) went back to the start
+A: c
+Why: The distance from the start is zero again. The graph is no picture of the land.
+[/exercise]
+# 5. The second picture: speed-time graphs
+Now we put the **speed** on the line that goes up. The same lines now mean something **different**! So always read first what stands on the axis.
+
+| The line … | The thing … |
+| is flat | has a **steady speed** |
+| lies on zero | stands still |
+| rises | accelerates |
+| falls | brakes |
+[picture: motion-vt | The area under the line is the distance. | A speed-time graph: rising from 0 to 12 m/s in 4 s, flat until 10 s, falling to 0 at 12 s; the area below is shaded in three parts: triangle 24 m, rectangle 72 m, triangle 12 m]
+Two things can be read from it:
+- the **gradient** is the **acceleration**
+- the **area under the line** is the **distance**
+
+Why the area? At a steady speed of 12 m/s for 6 s the way is 12 × 6 = 72 m. And height times width is just the area of this rectangle!
+
+> Example: The bus in the picture.
+1. Acceleration at the start: 12 ÷ 4 = **3 m/s²**.
+2. Distance, part by part: triangle ½ × 4 × 12 = 24 m; rectangle 6 × 12 = 72 m; triangle ½ × 2 × 12 = 12 m.
+3. Together:
+= 24 + 72 + 12 = 108 m
+
+> Real life: A driver sees a goat. First there is a time in which nothing happens: the foot is still on its way to the brake (about 1 second, the flat part). At 25 m/s this is already 25 m! Only then does the line fall. Somebody who is looking at a phone, or who has been drinking, has a longer flat part. In the graph you see it as a longer rectangle. On the road it is a dead goat, or a dead child.
+
+> Try it: draw the speed-time graph of a stone that gets faster by 10 m/s in each second for 3 s. How far does it fall?
+Answer: A straight line from (0, 0) to (3 s, 30 m/s). The area is a triangle: ½ × 3 × 30 = **45 m**.
+[exercise]
+Q: What does a flat line (above zero) in a speed-time graph mean?
+a) a steady speed
+b) standing still
+c) going back
+A: a
+Why: The speed does not change.
+
+Q: A line rises from 5 m/s to 20 m/s in 5 s. What is the acceleration, in m/s²?
+A: 3
+Why: (20 − 5) ÷ 5.
+
+Q: A car drives at a steady 15 m/s for 8 s. What is the area under the line, in m?
+A: 120
+Why: 15 × 8, and this is the distance.
+
+Q: What is the area under a speed-time graph?
+a) the acceleration
+b) the time
+c) the distance
+A: c
+Why: Speed times time is distance.
+[/exercise]
+# Practical: How fast do you walk, and how fast do you run?
+## What you want to find out
+Your average speed when walking and when running, and whether you run equally fast over the whole way.
+## Keep safe
+Choose a flat place without holes, stones or cars. Warm up first. Nobody runs on a road.
+## What you need
+- a tape measure (or a string on which you have marked 10 m)
+- four sticks or stones as marks
+- a stopwatch
+- paper and pencil, and two or three friends
+
+**No laboratory?** You need none. Every phone has a stopwatch. Without any watch, count "twenty-one, twenty-two …" evenly: each is about one second. Without a tape, lay a metre stick (or a stick cut to one metre at school) end to end.
+## What you do
+1. Measure 40 m in a straight line. Put marks at 0, 10, 20, 30 and 40 m.
+2. Walk quietly from 0 to 40 m. A friend starts the watch when you **pass** the 0 mark, and stops it when you pass the 40 mark.
+3. Do this three times and take the average of the times.
+4. Now run. This time a friend stands at each mark with a watch. All start their watches when the starter drops their arm. Each stops when you pass their own mark.
+5. Write down all the times.
+[picture: motion-practical | Each timekeeper stops the watch when the runner passes. | A straight track with marks at 0, 10, 20, 30 and 40 m; a runner near 10; friends with watches at the marks; a starter with a raised arm at 0]
+## What you write down
+| Distance (m) | 0 | 10 | 20 | 30 | 40 |
+| Time, running (s) | 0 | 2.4 | 4.1 | 5.7 | 7.3 |
+
+(These are the numbers of another group. Yours will be different.) Walking: 31 s, 29 s, 30 s, average 30 s.
+## What it tells you
+- Walking: 40 ÷ 30 = 1.3 m/s.
+- Running, the whole way: 40 ÷ 7.3 = 5.5 m/s.
+- But look at the parts: the first 10 m took 2.4 s (4.2 m/s), the last 10 m only 1.6 s (6.3 m/s). So at the start the runner was still **accelerating**. If you draw a distance-time graph, the line first bends upwards, and then becomes straight.
+## What can go wrong
+- **Reaction time:** the thumb comes about 0.2 s late. Over a long way this matters less. So measure 40 m, and not 2 m.
+- Starting the watch when you begin to move, and not when you pass the mark.
+- Measuring only once. Repeat, and take the average.
+- The tape lies crooked, so the way is longer than you think.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| 1 h 15 min = 1.15 h | **1.25 h** | 15 ÷ 60 = 0.25 |
+| 90 km/h = 90 m/s | **25 m/s** | ÷ 3.6 |
+| a = 2 m/s | 2 m/**s²** | per second, per second |
+| flat line = stands still, always | look at the axis first | in a speed-time graph it means steady |
+| average speed = (fast + slow) ÷ 2 | whole distance ÷ whole time | the slow part lasts longer |
+| fast = large acceleration | acceleration is **change** of speed | a steady 100 km/h has none |
+# Where you will meet it
+- **On the road:** speed limits, braking distances, arrival times.
+- **In sport:** lap times and sprints.
+- **In biology:** how fast a nerve sends its message, how fast blood flows.
+- **Later:** equations of motion, forces (F = ma) and energy (½mv²).
+# In short
+- Distance: the whole way. Displacement: straight from start to end, with a direction.
+- Speed = distance ÷ time. Velocity = speed with a direction.
+- km/h ÷ 3.6 = m/s.
+- Acceleration = (v − u) ÷ t, in m/s².
+- Distance-time: gradient is speed. Flat = stands still.
+- Speed-time: gradient is acceleration, area is distance. Flat = steady.
+
+Now measure how long you need to your school or to the well, estimate the distance, and tell somebody your average speed.
+[end exercise]
+Q: A bus covers 180 km in 2.5 h. What is its average speed, in km/h?
+A: 72
+Why: 180 ÷ 2.5.
+
+Q: How long does a walker need for 6 km at 4 km/h, in h?
+A: 1.5
+Why: Time = distance ÷ speed.
+
+Q: What is 20 m/s in km/h?
+A: 72
+Why: 20 × 3.6.
+
+Q: You run three times round a field of 200 m and stop at the start. What is the displacement, in m?
+A: 0
+Why: You are where you began. The distance is 600 m.
+
+Q: A motorcycle brakes from 18 m/s to 6 m/s in 4 s. How much speed does it lose in each second, in m/s²?
+A: 3
+Why: (18 − 6) ÷ 4.
+
+Q: Which unit belongs to acceleration?
+a) m/s
+b) m/s²
+c) km
+A: b
+Why: The speed changes by some m/s in each second.
+
+Q: In which graph is the gradient the speed?
+a) speed-time
+b) in both
+c) distance-time
+A: c
+Why: Distance divided by time.
+
+Q: A speed-time graph falls to zero in a straight line. What is the car doing?
+a) braking evenly until it stands
+b) going downhill
+c) driving back
+A: a
+Why: The speed gets smaller by the same amount each second.
+
+Q: A speed-time graph is a triangle: from 0 to 10 m/s in 6 s. What is the distance, in m?
+A: 30
+Why: ½ × 6 × 10.
+
+Q: A cyclist rides 10 km in 30 min and then 10 km in 1 h 30 min. What is the average speed of the whole ride, in km/h?
+A: 10
+Why: 20 km in 2 h.
+
+Q: Two cars both drive at 60 km/h, one to the north and one to the south. What is different?
+a) their speeds
+b) their velocities
+c) nothing
+A: b
+Why: Velocity has a direction.
+[/exercise]
+[quiz]
+Instructions: 13 questions, 1 mark each. Write the formula first. Use g only if it is given.
+
+Q: A goat walks 30 m east and then 30 m west. What is the distance it walked, in m?
+A: 60
+Why: Every step counts.
+
+Q: What is the displacement of this goat, in m?
+A: 0
+Why: It is back at the start.
+
+Q: An athlete runs 800 m in 160 s. What is the average speed, in m/s?
+A: 5
+Why: 800 ÷ 160.
+
+Q: A boat travels at 12 km/h for 2 h 30 min. How far does it go, in km?
+A: 30
+Why: 12 × 2.5.
+
+Q: Change 108 km/h into m/s.
+A: 30
+Why: 108 ÷ 3.6.
+
+Q: What does a speed of 7 m/s mean?
+a) It needs 7 seconds for each metre
+b) It covers 7 metres in each second
+c) It gets faster by 7 metres
+A: b
+Why: The line is read as "in each".
+
+Q: A car goes from 10 m/s to 25 m/s in 5 s. What is its acceleration, in m/s²?
+A: 3
+Why: 15 ÷ 5.
+
+Q: Which of these has an acceleration that is not zero?
+a) a parked lorry
+b) a train at a steady 50 km/h on a straight line
+c) a ball that has just been dropped
+A: c
+Why: It gets faster and faster.
+
+Q: In a distance-time graph line A is steeper than line B. Which is true?
+a) A is faster than B
+b) B is faster than A
+c) A started later
+A: a
+Why: The gradient is the speed.
+
+Q: Which graph shows a car at a steady speed?
+a) a distance-time graph with a flat line
+b) a speed-time graph with a rising line
+c) a speed-time graph with a flat line above zero
+A: c
+Why: The speed stays the same.
+
+Q: A speed-time graph is flat at 8 m/s for 15 s. How far did the thing go, in m?
+A: 120
+Why: The area: 8 × 15.
+
+Q: A driver needs 0.8 s before the foot is on the brake. The car goes at 20 m/s. How far does it go in this time, in m?
+A: 16
+Why: 20 × 0.8.
+
+Q: In an experiment you time a runner over 50 m and not over 5 m. Why?
+a) so that the runner gets tired
+b) because the error of the thumb then matters less
+c) because 5 m cannot be measured
+A: b
+Why: 0.2 s is little in 8 s, and much in 1 s.
+[/quiz]
+[assignment]
+Instructions: Show all your working, with units. Draw the graphs on graph paper. Total: 42 marks.
+
+Q: Explain with one example each the difference between a) distance and displacement, b) speed and velocity. [6]
+A: a) Distance is the length of the whole way (1); displacement is the straight line from start to end with direction (1); example (1). b) Speed is the distance in each second (1); velocity also has a direction (1); example (1).
+
+Q: A minibus leaves Blantyre at 06:30 and arrives in Lilongwe, 310 km away, at 11:30. It stops for 1 hour on the way. Find a) the average speed for the whole journey, b) the average speed while it was moving, c) the second answer in m/s. [7]
+A: a) Time 5 h (1), 310 ÷ 5 (1) = 62 km/h (1). b) 4 h (1), 310 ÷ 4 = 77.5 km/h (1). c) 77.5 ÷ 3.6 (1) = 21.5 m/s (1).
+
+Q: A bicycle starts from rest and reaches 8 m/s in 5 s. It keeps this speed for 10 s and then stops in 4 s. a) Draw the speed-time graph. b) Find the acceleration. c) Find the deceleration. d) Find the whole distance. [13]
+Paper: grid
+A: a) Axes with names and units (2), points (0,0), (5,8), (15,8), (19,0) (2), straight lines (1). b) 8 ÷ 5 (1) = 1.6 m/s² (1). c) 8 ÷ 4 (1) = 2 m/s² (1). d) ½ × 5 × 8 = 20 m (1), 10 × 8 = 80 m (1), ½ × 4 × 8 = 16 m (1), together 116 m (1).
+
+Q: Measure the way **from your home** to a place you often go to, for example by counting steps of a known length, and the time you need. Give your average speed in m/s and km/h, and say what could make your result inexact. [9]
+A: A step measured and steps counted (2), distance calculated (1), time in seconds (1), speed in m/s (2), in km/h (1), two sensible reasons, such as steps of different length, stops, the clock (2).
+
+Q: A road sign near a school says 30 km/h. Explain with numbers why this is safer than 60 km/h, if a driver needs 1 second before braking. [7]
+A: 30 km/h = 8.3 m/s (1), so 8.3 m in the first second (1). 60 km/h = 16.7 m/s (1), so 16.7 m (1). Braking comes on top and is also longer (1). So at 30 the car can already stand where at 60 it has only begun to brake (2).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 27 marks.
+
+Q: A group measures the time of a trolley on a slope:
+
+| Distance (cm) | 0 | 20 | 45 | 80 | 125 |
+| Time (s) | 0 | 1.0 | 1.5 | 2.0 | 2.5 |
+
+a) Draw a graph of distance against time. b) Describe its shape. c) What does the shape tell you about the speed? d) Find the average speed for the whole way. [11]
+Paper: grid
+A: a) Time across, distance up, with units (2), sensible scales (1), five points right (2), smooth curve (1). b) It bends upwards, steeper and steeper (1). c) The trolley gets faster: it accelerates (2). d) 125 ÷ 2.5 (1) = 50 cm/s (1).
+
+Q: Describe how you would find the average speed of a learner on a bicycle over 50 m. Name the apparatus, what you measure, how often, and how you calculate. [8]
+A: Tape and stopwatch (1). Mark 50 m on a flat, safe track (1). Rider gets moving before the first mark (1). Start the watch when the front wheel passes the first mark, stop it at the second (2). Repeat three times and take the average (1). Speed = 50 ÷ average time (1). Result in m/s (1).
+
+Q: Three learners time the same run: 8.1 s, 8.3 s and 11.9 s. a) Which time looks wrong, and what could have happened? b) What should they do with it? c) Calculate the average of the good times. d) Name two ways to make the timing better. [8]
+A: a) 11.9 s (1), for example the watch was stopped late (1). b) Leave it out and repeat the measurement (2). c) (8.1 + 8.3) ÷ 2 = 8.2 s (2). d) A longer distance, practice with the signal, several timekeepers, a video (2).
+[/practical questions]

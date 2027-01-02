@@ -1,0 +1,545 @@
+Title: Sparks, combs and lightning: static electricity
+Topic: Static electricity
+Summary: The comb pulls at your hair, the nylon shirt crackles in the dark, and over Mulanje the sky flashes: all three are the same thing. We charge things by rubbing, find the rule of pushing and pulling, and learn how to behave when lightning comes.
+Objectives:
+- Explain with electrons how things become charged by rubbing
+- State the law of charges
+- Explain why a charged thing attracts one that is not charged
+- Describe an electroscope and what it shows
+- Explain lightning, and protect yourself and a house
+- Name uses and dangers of static electricity
+===
+# Why this matters to you
+Malawi is one of the countries on earth where lightning strikes most often. Every rainy season people die of it: a farmer in the open field, children under a mango tree, a family in a grass-roofed house. Often people say, "Somebody sent the lightning." And then they look for somebody guilty in the village, and a second tragedy begins.
+
+But nobody can send lightning. It is a spark, the same as the one that crackles when you pull off a nylon shirt. Only a million times as large. You can make it yourself at the table, very small and quite harmless, with a pen and a few bits of paper.
+
+Whoever understands it, knows **where** it strikes and **why**, and where one is safe. This topic can save your life, and it can save an old neighbour from a false accusation.
+[picture: static-same | A spark is a spark: small at home, huge in the sky. | Left a comb near small pieces of paper; in the middle a shirt with small sparks; right a cloud with lightning above a tree; an equals sign between them]
+# Before we start
+## What is this topic about?
+> Imagine: a class of boys and girls, all in pairs. Nobody notices anything, for everything is balanced. Now a bell rings, and some girls run over to the next class. Here there are now too many boys, and there too many girls. Both classes are restless, and everybody wants to go back. As soon as somebody opens the door between them, they all rush across, with a loud noise.
+
+It is just like this in every thing round you. It is full of tiny **plus** and **minus** pieces, in equal numbers, and therefore you notice nothing. When you rub, some minus pieces run over. The rush back is the spark.
+
+## What you need from before
+- All things are made of atoms.
+- In the middle of an atom there are **protons (+)**. Round them fly **electrons (−)**.
+- A push and a pull are forces.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| charge | plus or minus electricity |
+| static | standing still |
+| electron | tiny minus piece that can move |
+| neutral | as much plus as minus |
+| repel | push away |
+| attract | pull closer |
+| insulator | does not let charge run: plastic |
+| conductor | lets charge run: metal |
+| to earth | to let the charge run into the ground |
+# 1. Charging by rubbing
+Rub a plastic pen hard on your dry hair or on a jersey. Hold it over tiny pieces of paper. They jump up!
+[picture: static-rub | The electrons run over. Nobody makes them, and nobody destroys them. | Before: a pen and a cloth, each with three plus and three minus; after: the pen has three plus and five minus, the cloth three plus and one minus; an arrow shows two electrons moving]
+What has happened?
+1. Before rubbing both are **neutral**: each has as many plus as minus.
+2. When they rub, some **electrons** are wiped off the hair and stay on the pen.
+3. Now the pen has too many electrons: it is **negative**.
+4. The hair has too few: it is **positive**.
+
+> Key idea: When things are rubbed, only **electrons** move. Whoever gets them becomes negative. Whoever loses them becomes positive.
+
+Why not the protons? They sit fast in the middle of the atom. To get them out one would need a power like that of the sun.
+
+| Rubbed | Becomes negative | Becomes positive |
+| plastic (polythene) with wool | plastic | wool |
+| glass with silk | silk | glass |
+| comb with hair | comb | hair |
+
+> Think of: walking through grass with seeds that cling. You walk through, and some seeds stick to your trousers. The grass has lost them, and you have got them. Nobody has made new seeds. And the roots of the grass (the protons) stayed in the ground.
+
+> Careful: Never write "positive charges moved to the glass". Glass becomes positive because it has **lost** electrons.
+
+It works only with **insulators** such as plastic, glass, hair and nylon. With a spoon of metal the charge runs off at once through your hand. And it works best on **dry** days: damp air leads the charge away.
+
+> Stop and think: a balloon is rubbed on a jersey and becomes negative. What is the charge of the jersey, and how do you know?
+Answer: **Positive**, and just as strong. The electrons that the balloon has too many of are missing in the jersey.
+[exercise]
+Q: What moves when a ruler is rubbed with a cloth?
+a) protons
+b) electrons
+c) whole atoms
+A: b
+Why: They fly on the outside and are easily wiped off.
+
+Q: A glass rod becomes positive when it is rubbed. What has it done?
+a) lost electrons
+b) got protons
+c) got electrons
+A: a
+Why: Now there is more plus than minus.
+
+Q: A neutral thing has 50 protons. How many electrons does it have?
+A: 50
+Why: Neutral means as many plus as minus.
+
+Q: Why can you not charge a metal spoon in your hand by rubbing?
+a) Metal has no electrons
+b) Metal is too heavy
+c) The charge runs off through the metal and your hand
+A: c
+Why: Metal is a conductor.
+[/exercise]
+# 2. The law of charges
+Hang a rubbed pen on a thread. Bring a second pen near it, rubbed in the same way. The first pen turns **away**! Now bring the cloth near. The pen turns **towards** it.
+
+> Key idea: **Like charges repel. Unlike charges attract.**
+
+| + and + | push each other away |
+| − and − | push each other away |
+| + and − | pull each other together |
+[picture: static-law | The same: away! Different: come! | Three pairs of balls on threads: plus and plus swing apart, minus and minus swing apart, plus and minus swing together]
+The nearer they are, the stronger the force. And the more charge there is, the stronger it is too.
+
+> Imagine: two people who both always want to talk. They cannot bear each other for long. One who talks and one who listens: these two look for each other. So with charges, too: the same kind flees, and the other kind comes.
+
+> Example: Your hair stands on end when you pull off a nylon jersey on a dry day. Why?
+1. The jersey has taken electrons from the hair.
+2. Now each hair is positive.
+3. Like charges repel: each hair wants to get away from all the others.
+4. The furthest they can get is upwards and outwards. So they stand!
+
+> Stop and think: ball A repels ball B. Ball B is negative. What is ball A?
+Answer: **Negative.** Only the same kind repels.
+[exercise]
+Q: Two balloons are rubbed with the same cloth and hang side by side. What do they do?
+a) They attract each other
+b) They repel each other
+c) Nothing
+A: b
+Why: Both have the same charge.
+
+Q: A negative rod attracts a charged ball. What is the charge of the ball?
+a) positive
+b) negative
+c) One cannot know
+A: a
+Why: It is charged, and it is attracted: so it is the other kind.
+
+Q: What happens to the force if the two charges are brought closer together?
+a) It gets smaller
+b) It stays the same
+c) It gets larger
+A: c
+Why: The nearer, the stronger.
+[/exercise]
+# 3. Why does the paper jump, though it is neutral?
+The paper has not been rubbed. It is neutral. Nevertheless the pen pulls it! How can that be?
+[picture: static-induce | The minus in the paper moves back a little. The plus stays nearer to the pen, and is pulled more strongly. | A negative pen above a piece of paper; in the paper the plus signs are at the top near the pen, and the minus signs at the bottom]
+Step by step:
+1. The pen is negative.
+2. It pushes the electrons in the paper a little way **back**, downwards.
+3. So the upper side of the paper is now slightly positive.
+4. The plus is **nearer** to the pen than the minus. And nearer means stronger.
+5. So the pull wins over the push: the paper jumps up.
+
+This is called **induction**: making a charge come forward without touching.
+
+> Key idea: A charged thing attracts a neutral thing. So **attraction** alone does not prove that something is charged. Only **repulsion** proves it.
+
+> Think of: a school yard. A teacher whom everybody is afraid of comes to the fence. The fearful ones go back a few steps, and the brave ones stay at the front. Nobody has left the yard. But the front now looks quite different from before.
+
+Therefore dust clings to a television screen, and cling film clings to the plate.
+
+> Stop and think: a ball of foil is attracted by a negative rod. Is the ball positive?
+Answer: Perhaps. Or it is neutral! Attraction is no proof. Test it with a positive rod: if it repels, the ball is positive.
+[exercise]
+Q: What is the only safe proof that a thing is charged?
+a) It is attracted
+b) It is heavy
+c) It is repelled by a charged thing
+A: c
+Why: Neutral things are attracted as well.
+
+Q: A negative comb comes near to neutral paper. What happens inside the paper?
+a) Electrons move a little away from the comb
+b) Protons move towards the comb
+c) The paper gets new electrons
+A: a
+Why: Like charges repel, and only electrons can move.
+
+Q: Why does dust stick to a plastic chair that has just been wiped dry?
+a) The chair is wet
+b) Wiping has charged it, and it attracts the neutral dust
+c) Dust is magnetic
+A: b
+Why: The same as with the pen and the paper.
+[/exercise]
+# 4. The electroscope: seeing what cannot be seen
+Charge is invisible. An **electroscope** makes it visible. It has a metal plate at the top, a metal rod, and at the bottom two thin leaves of foil in a jar that is protected from the wind.
+[picture: static-electroscope | No charge: the leaves hang. Charge: they spread. | Two jars: left neutral, the two leaves hang down together; right a charged rod touches the plate, minus signs on both leaves, which stand apart]
+1. You touch the plate with a charged pen.
+2. The charge runs down through the metal into **both** leaves.
+3. Both have the same charge: they repel each other.
+4. The leaves **spread**. The more charge, the wider.
+5. Touch the plate with your finger: the charge runs through you into the ground, and the leaves fall. You have **earthed** it.
+
+> Example: An electroscope is negative, and its leaves are open. You bring a rod near it, and they open **wider**. What is the rod?
+1. Wider means: more charge in the leaves.
+2. The rod has pushed even more electrons down.
+3. Who pushes electrons away? Another negative: the rod is **negative**.
+
+**Earthing** means: making a path into the ground. The earth is so large that it can take any charge, just as the lake takes a bucket of water.
+
+> Real life: A lorry with petrol rubs along the air and the road for hours, and becomes charged. One little spark while it is being emptied, and everything burns. So it drags a chain or a strip on the ground, and before emptying it is joined to the earth with a cable. On the filling station you see this with your own eyes.
+
+> Stop and think: why is the foil hanging inside a jar, and not outside?
+Answer: The leaves are so light that every breath would move them. Then you would not know: charge or wind?
+[exercise]
+Q: Why do the leaves of a charged electroscope spread?
+a) The jar gets warm
+b) Both have the same charge
+c) One is positive and one negative
+A: b
+Why: Like charges repel.
+
+Q: You touch the plate of a charged electroscope with your finger. What happens?
+a) The leaves spread further
+b) The jar breaks
+c) The leaves fall together
+A: c
+Why: The charge runs through you to earth.
+
+Q: What is earthing?
+a) giving charge a path to the ground
+b) putting a thing under the earth
+c) rubbing with sand
+A: a
+Why: The earth takes up any charge.
+[/exercise]
+# 5. Lightning
+In a thundercloud, drops of water and grains of ice are thrown up and down by strong winds. They rub and knock against one another. So the cloud is charged: mostly **positive at the top, negative at the bottom**.
+
+Its negative underside pushes the electrons in the ground away. The ground below becomes **positive** (induction, as with the paper!), above all at high points: trees, houses, people in an open field.
+
+When there is too much charge, the air cannot hold it back any longer. It breaks through: **lightning**, a giant spark, five times as hot as the surface of the sun. The air bursts apart: **thunder**.
+[picture: static-cloud | Minus below, plus on the ground, and the shortest way between them. | A cloud with plus signs at the top and minus signs at the bottom; the ground with plus signs, most of them at the top of a tree; a lightning flash from the cloud to the tree]
+> Real life: How far away is it? Light is there at once. Sound needs about **3 seconds for 1 km**. Count from the flash to the thunder and divide by 3. Nine seconds: 3 km. If you count less than 10 to 15, go inside **now**.
+
+## The lightning conductor
+A thick strip of copper runs from a point **above** the roof down the outer wall to a metal plate deep in the wet ground. Lightning takes the easiest way: through the copper, and not through the house.
+[picture: static-conductor | A safe road for the lightning, past the house. | A house with a spike above the roof, a thick copper strip down the wall and a plate in the ground; a flash hits the spike and arrows go down into the ground]
+## What you do
+| ✓ Safe | ✗ Dangerous |
+| in a large house, away from windows and walls | under a **single tree** |
+| in a car or bus with a metal roof | in the open field with a hoe on your shoulder |
+| crouching low in a hollow, feet together | in or on the water |
+| phone not on the charging cable | at a wire fence, at metal pipes |
+
+If somebody has been struck: you may touch them at once, for **no** charge is left in them. Call for help. If they do not breathe, begin with pressing on the chest and breathing for them. Many can be saved!
+
+> Imagine: water on a hill looking for its way down. It does not "want" to hit anybody. It simply takes the easiest way. So does lightning. Whoever stands in its easiest way, as the highest point, is hit. This has nothing to do with guilt, and nothing to do with witchcraft.
+
+## Useful, too
+Static electricity also works for us: in **photocopiers** (black powder clings to charged places), when **spraying paint** (the drops repel one another and cling to the metal), and in **chimneys** (charged plates catch the dust).
+
+> Try it: you see a flash, and 6 seconds later you hear the thunder. How far is it, and what do you do?
+Answer: 6 ÷ 3 = **2 km**. This is near. Go into a large house or a car at once, and wait until 30 minutes after the last thunder.
+[exercise]
+Q: What is lightning?
+a) burning gas
+b) a giant spark of static electricity
+c) light from the moon
+A: b
+Why: Charge breaks through the air.
+
+Q: You count 12 seconds from flash to thunder. How far away is it, in km?
+A: 4
+Why: 12 ÷ 3.
+
+Q: Where is the worst place in a thunderstorm?
+a) under a single tall tree
+b) in a car
+c) in a large house
+A: a
+Why: Lightning looks for high points, and jumps from the trunk to you.
+
+Q: What does a lightning conductor do?
+a) It keeps clouds away
+b) It stores the lightning
+c) It gives the charge an easy way into the ground
+A: c
+Why: Through thick copper, and not through the house.
+[/exercise]
+# Practical: Testing charges
+## What you want to find out
+Which things can be charged by rubbing, and whether two charged things attract or repel each other.
+## Keep safe
+This is harmless: the charges are tiny. But **never** play with sockets, wires or batteries of cars in order to "make more". And no experiments of any kind during a thunderstorm.
+## What you need
+- two plastic pens or rulers, a plastic comb, a glass bottle, a metal spoon, a piece of wood
+- a dry woollen jersey or cloth, and a piece of nylon or a plastic bag
+- thread, and very small pieces of paper
+
+**No laboratory?** You have everything at home. Choose a dry, sunny day, and hold the things in the sun for a few minutes first: damp things lose their charge.
+## What you do
+1. Put the small pieces of paper on the table.
+2. Hold the pen over them **without** rubbing. Note what happens.
+3. Rub it 20 times on the jersey, and hold it 1 cm above the paper. Count the pieces that jump.
+4. Do the same with the comb, the bottle, the spoon and the wood.
+5. Hang a rubbed pen on a thread so that it hangs level. Bring the second rubbed pen near one end. What does it do?
+6. Now bring the jersey near.
+[picture: static-practical | The hanging pen shows you: push or pull. | Left a hand with a pen over pieces of paper that jump; right a pen hanging level on a thread, a second pen near its end, and a curved arrow away from it]
+## What you write down
+| Thing | Pieces before rubbing | Pieces after rubbing |
+| plastic pen | 0 | 14 |
+| comb | 0 | 17 |
+| glass bottle | 0 | 5 |
+| metal spoon | 0 | 0 |
+| wood | 0 | 0 |
+
+Pen near hanging pen: turns away. Jersey near hanging pen: turns towards it.
+## What it tells you
+- Plastic and glass are insulators and hold the charge. From metal it runs away through your hand.
+- Two pens rubbed in the same way have the same charge: they **repel**.
+- The jersey has the opposite charge: it **attracts**.
+## What can go wrong
+- It is damp, or your hands are wet: nothing happens. Dry everything in the sun.
+- The pieces of paper are too large.
+- You touch the rubbed place with your fingers, and take its charge away.
+- Wind moves the hanging pen. Close the door.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| Protons moved | **Electrons** moved | protons sit fast |
+| Rubbing makes charge | Rubbing **separates** it | nobody has made any |
+| It is attracted, so it is charged | only **repulsion** proves it | neutral things are attracted |
+| Lightning is sent by people | It is a **spark** | charge in the clouds |
+| One must not touch a struck person | You **may**, and should help | no charge is left |
+| Under the tree I stay dry | Under the tree you are in **danger** | high points |
+# Where you will meet it
+- **Every rainy season:** now you know where to go.
+- **At the filling station** and with the petrol lorry.
+- **In the copy shop:** every copy is static electricity.
+- **Later:** when charges do not stand still, but **flow**, we call it a current. That is the next topic.
+# In short
+- Rubbing moves electrons. Got some: negative. Lost some: positive.
+- Like charges repel, unlike charges attract.
+- A charged thing also attracts neutral things. Repulsion is the proof.
+- Electroscope: the leaves spread when there is charge.
+- Lightning: a giant spark to the highest point. Go into a large house or a car.
+- Seconds ÷ 3 = kilometres.
+
+Now show somebody the trick with the pen and the paper, and explain to them where one is safe in a thunderstorm.
+[end exercise]
+Q: Which pair repels?
+a) + and −
+b) − and −
+c) − and neutral
+A: b
+Why: Like charges.
+
+Q: A comb becomes negative in the hair. What has it got?
+a) electrons
+b) protons
+c) heat
+A: a
+Why: From the hair.
+
+Q: Which one holds a static charge best?
+a) iron
+b) copper
+c) plastic
+A: c
+Why: An insulator.
+
+Q: Why do small pieces of paper jump to a charged ruler though they are neutral?
+a) The ruler is sticky
+b) The charges in the paper shift a little
+c) The paper was rubbed
+A: b
+Why: The opposite charge is nearer, and is pulled more strongly.
+
+Q: What does an electroscope show?
+a) whether something is charged
+b) how warm something is
+c) how heavy something is
+A: a
+Why: Its leaves spread.
+
+Q: How do you take the charge from an electroscope?
+a) by blowing
+b) by shaking it
+c) by touching the plate with a finger
+A: c
+Why: You earth it.
+
+Q: Why does a petrol lorry have a strip that drags on the ground?
+a) for braking
+b) to lead charge into the ground
+c) to make a noise
+A: b
+Why: So that no spark can jump.
+
+Q: From flash to thunder you count 15 s. How far is the storm, in km?
+A: 5
+Why: 15 ÷ 3.
+
+Q: Which side of a thundercloud is mostly negative?
+a) the underside
+b) the top
+c) neither
+A: a
+Why: So it pulls the plus on the ground towards it.
+
+Q: In which place are you safest in a storm?
+a) on a hill
+b) in a bus
+c) in a boat on the lake
+A: b
+Why: The metal leads the charge round you.
+
+Q: A thing has 20 protons and 23 electrons. What is its charge?
+a) positive
+b) neutral
+c) negative
+A: c
+Why: There are three electrons too many.
+[/exercise]
+[quiz]
+Instructions: 13 questions, 1 mark each.
+
+Q: What does "static" mean?
+a) very strong
+b) at rest
+c) dangerous
+A: b
+Why: The charge stands still.
+
+Q: Wool is rubbed on polythene, and the polythene becomes negative. What is true of the wool?
+a) It has lost electrons and is positive
+b) It has got electrons and is negative
+c) It stays neutral
+A: a
+Why: What one has got, the other has lost.
+
+Q: A neutral ball loses 7 electrons. What charge does it have now?
+a) negative
+b) none
+c) positive
+A: c
+Why: There are 7 protons too many.
+
+Q: Ball X attracts ball Y. What can you say for certain?
+a) Both are charged
+b) At least one of them is charged
+c) Both are positive
+A: b
+Why: The other one could be neutral.
+
+Q: Ball X repels ball Y. What can you say for certain?
+a) They have the same kind of charge
+b) Only one of them is charged
+c) Both are neutral
+A: a
+Why: Only like charges repel.
+
+Q: Why do experiments with static electricity work badly in the rainy season?
+a) There are no electrons
+b) It is too cold
+c) Damp air leads the charge away
+A: c
+Why: Water lets charge run.
+
+Q: What is the metal rod in an electroscope for?
+a) It holds the jar
+b) It leads the charge down to the leaves
+c) It makes charge
+A: b
+Why: Metal is a conductor.
+
+Q: A charged rod comes near a charged electroscope, and the leaves fall together a little. The rod has …
+a) the opposite charge
+b) the same charge
+c) no charge and no effect
+A: a
+Why: It pulls charge away from the leaves, upwards.
+
+Q: What is thunder?
+a) clouds that knock together
+b) rain on the roof
+c) air that bursts apart because it suddenly gets very hot
+A: c
+Why: The flash heats it in a moment.
+
+Q: Why does one see the flash before one hears the thunder?
+a) The thunder begins later
+b) Light is much faster than sound
+c) Ears are slower than eyes
+A: b
+Why: Both begin at the same time.
+
+Q: Of what is a good lightning conductor made?
+a) thick copper
+b) dry wood
+c) plastic
+A: a
+Why: It must lead a very large current without melting.
+
+Q: Somebody has been struck by lightning and is not breathing. What is right?
+a) not to touch them for an hour
+b) to pour water over them
+c) to help at once with pressing on the chest and breathing
+A: c
+Why: No charge is left in them, and minutes count.
+
+Q: Which machine uses static electricity?
+a) a bicycle pump
+b) a photocopier
+c) a clay stove
+A: b
+Why: Powder clings to the charged places.
+[/quiz]
+[assignment]
+Instructions: Use the words electron, positive, negative and neutral rightly. Total: 40 marks.
+
+Q: Explain step by step how a plastic ruler becomes charged when it is rubbed with a woollen cloth. Add a drawing with plus and minus signs, before and after. [8]
+Paper: blank
+A: Both are neutral before (1). Rubbing moves electrons (1) from the wool to the ruler (1). Ruler negative (1), wool positive (1). Protons do not move (1). Drawing with equal numbers before (1) and an excess on each side after (1).
+
+Q: You are given a ball on a thread and a rod that you know to be negative. Explain how you find out whether the ball is positive, negative or neutral. What else do you need? [7]
+A: Bring the rod near (1). Repelled: negative (2). Attracted: positive or neutral (2). Then bring a positive rod, such as rubbed glass (1): if it repels, the ball is positive, if it attracts, the ball is neutral (1).
+
+Q: Describe how lightning comes about, from the charging of the cloud to the thunder. [7]
+A: Drops and ice rub and knock against one another in the wind (1). The cloud becomes positive at the top and negative at the bottom (2). By induction the ground becomes positive (1), above all high points (1). The charge breaks through the air as a flash (1). Hot air bursts apart: thunder (1).
+
+Q: Look at **your home** and the way to your school. Write safety rules for a thunderstorm for your family: at least five rules, each with its reason. [10]
+A: Five sensible rules (5) with right reasons (5), for example: Do not stand under the mango tree, because lightning strikes high points.
+
+Q: In a village an old woman is accused of having sent lightning. What would you say at the meeting? Use what you have learned. [8]
+A: Lightning comes from charge in clouds (2). It strikes the easiest way, high points (2). Nobody can make or send it (1). Example of a small spark that everybody can make (1). What really protects: conductor, house, no single trees (1). Friendly and clear (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 24 marks.
+
+Q: A learner rubs five things with a dry cloth and holds each over small pieces of paper:
+
+| Thing | Pieces picked up |
+| plastic comb | 16 |
+| glass rod | 6 |
+| copper pipe | 0 |
+| plastic ruler, rubbed with a **wet** cloth | 0 |
+| plastic ruler, rubbed with a dry cloth | 13 |
+
+a) Which things were charged? b) Why did the copper pipe pick up nothing? c) What do the two results for the ruler show? d) Name two things that must be kept the same so that the test is fair. [9]
+A: a) Comb, glass rod and ruler rubbed dry (2). b) Copper is a conductor (1), and the charge ran through the hand to the ground (1). c) Water leads the charge away (1), so things must be dry (2). d) Two of: number of rubs, the same cloth, the same distance, pieces of the same size (2).
+
+Q: Describe an experiment which shows that like charges repel and unlike charges attract. Name the apparatus, the steps and what you see. [9]
+A: Two polythene rods, one glass rod, cloths, thread and stand (2). Rub one polythene rod and hang it level (1). Rub the second and bring it near (1): the hanging rod turns away (1), both have the same charge (1). Rub the glass rod and bring it near (1): the hanging rod turns towards it (1), they have unlike charges (1).
+
+Q: Draw a charged electroscope with its parts named, and explain why the leaves are apart. [6]
+Paper: blank
+A: Drawing with plate, rod, leaves and jar (4). The charge runs to both leaves, so they have the same kind (1) and repel each other (1).
+[/practical questions]

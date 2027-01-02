@@ -1,0 +1,491 @@
+Title: Lifting more than you can: simple machines
+Topic: Simple machines
+Summary: A lever, a slope, a wheel with a rope: with these one person can lift a lorry. We find out how machines make a small force large, what we have to pay for it, and how good a machine really is.
+Objectives:
+- Say what a machine is, and name the kinds of simple machines
+- Find pivot, load and effort in the three classes of levers
+- Calculate mechanical advantage, velocity ratio and efficiency
+- Explain and use pulleys, the inclined plane, and the wheel and axle
+- Explain why no machine is perfect
+===
+# Why this matters to you
+A lorry is stuck in the mud near Nsanje. Ten men push: nothing. Then an old man comes with a long tree trunk and a stone. He pushes the trunk under the lorry, lays it over the stone and hangs on to the other end. The lorry **rises**. One old man against ten strong ones!
+
+He has not got more strength. He has got a **machine**.
+
+Every day you use machines without thinking about it: the wheelbarrow, the well rope, scissors, a bottle opener, the ramp to the lorry, the bicycle, even your own arm. Whoever knows how they work, carries less, hurts their back less, and earns more.
+
+In this topic you learn to calculate how strong a machine makes you, before you even build it.
+[picture: mach-lorry | Not more strength. A longer arm. | A long beam over a stone lifts the back of a lorry; an old man pulls down at the far end; the short side is 0.5 m, the long side 3 m]
+# Before we start
+## What is this topic about?
+> Imagine: you have to carry 20 bricks up to a roof. All at once? Impossible. But one at a time, twenty times up and down: this any child can do. At the end all 20 are at the top. You have used **little force over a long way**, instead of much force over a short way. All machines make just this deal. They sell you force, and you pay with distance.
+
+First we give the three forces of a machine their names. Then we look at the lever, and then at pulleys and slopes. At the end we ask: how much of our work really arrives?
+
+## What you need from before
+- Force in newtons (N); 10 kg weigh 100 N.
+- Work = force × distance.
+- Efficiency = useful ÷ put in × 100%.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| effort (E) | the force that you put in |
+| load (L) | the force that is to be overcome |
+| pivot (fulcrum) | the point round which a lever turns |
+| mechanical advantage (MA) | how many times stronger the machine makes you |
+| velocity ratio (VR) | how many times further you have to pull |
+| efficiency | how much of your work is useful |
+| friction | rubbing that holds things back |
+# 1. What does a machine do?
+> Key idea: A **machine** makes work **easier**. It changes the size or the direction of a force. It does **not** make energy.
+
+Two numbers describe each machine.
+
+**1. Mechanical advantage (MA):** how many times larger is the load than your effort?
+= MA = frac{load}{effort}
+
+**2. Velocity ratio (VR):** how many times further does your hand move than the load?
+= VR = frac{distance moved by effort}{distance moved by load}
+
+Both are **only numbers**, without a unit: newtons divided by newtons, metres divided by metres.
+[picture: mach-deal | Less force, more way: this is the deal. | Two bars for a load of 300 N raised by 1 m: without a machine 300 N over 1 m; with a machine 100 N over 3 m; both areas are equal]
+> Example: With a lever somebody lifts a load of 300 N with an effort of 100 N. The hand goes down by 60 cm, and the load goes up by 15 cm.
+1. MA = 300 ÷ 100 = **3**: three times stronger.
+2. VR = 60 ÷ 15 = **4**: four times as far.
+
+You would expect: "Four times as far, so four times as strong." But only three came out. Where is the rest? This is what the fifth section is about.
+
+> Think of: changing money. You give one note of K1 000 and get ten of K100. More notes, but not more money. A machine changes one large force over a short way into a small force over a long way. The "money", the work, does not get more. And the changer keeps a small part for themselves: friction.
+
+> Stop and think: a machine has MA = 5. What effort do you need for a load of 800 N?
+Answer: Effort = load ÷ MA = 800 ÷ 5 = **160 N**.
+[exercise]
+Q: A load of 450 N is lifted with an effort of 150 N. What is the mechanical advantage?
+A: 3
+Why: 450 ÷ 150. No unit.
+
+Q: The effort moves 2 m, and the load moves 0.4 m. What is the velocity ratio?
+A: 5
+Why: 2 ÷ 0.4.
+
+Q: What can a machine **not** do?
+a) make a force larger
+b) change the direction of a force
+c) make energy out of nothing
+A: c
+Why: Energy is conserved.
+[/exercise]
+# 2. The lever: pivot, load, effort
+A **lever** is a stiff bar that turns round a point, the **pivot**. For balance:
+= effort x its arm = load x its arm
+
+The **arm** is the distance to the pivot. So the longer your side, the less force you need.
+
+> Example: A beam: 0.5 m from the stone to the lorry, 3 m from the stone to your hands. The lorry presses with 2 400 N. What effort do you need?
+1. E × 3 = 2 400 × 0.5
+2. E × 3 = 1 200
+3. E = **400 N**. About the weight of a child of 40 kg!
+
+## Three classes: who is in the middle?
+| Class | In the middle | Examples |
+| **1st** | **P**ivot | scissors, seesaw, crowbar, pliers, balance |
+| **2nd** | **L**oad | wheelbarrow, bottle opener, nutcracker |
+| **3rd** | **E**ffort | tweezers, fishing rod, your forearm, hoe |
+
+Remember the word **PLE**: 1 Pivot, 2 Load, 3 Effort in the middle.
+[picture: mach-classes | Ask each time: who is in the middle? | Three bars: 1st class pivot in the middle with load left and effort right; 2nd class wheelbarrow, pivot at the wheel, load in the middle, effort at the handles; 3rd class forearm, pivot at the elbow, effort in the middle, load in the hand]
+In the **second** class the effort is always further from the pivot than the load: so MA is larger than 1. In the **third** class it is the other way round: you need **more** force than the load weighs! What is this good for? You gain **way and speed**. Your hand with the stone flies far, while the muscle only shortens by a few centimetres.
+
+> Imagine: a seesaw with your little sister and a fat uncle. If both sit at the ends, she is up in the air. But if the uncle moves close to the middle, she can lift him, and laughs. She has not got stronger. She has got the longer arm.
+
+> Stop and think: why do you push a hard nut close to the joint of the nutcracker, and not to the front?
+Answer: Near the pivot the arm of the load is short. So your hands at the far end are much stronger. (The same with scissors and thick cardboard.)
+[exercise]
+Q: Where is the load in a wheelbarrow?
+a) between the pivot and the effort
+b) at the pivot
+c) behind the hands
+A: a
+Why: Wheel, load, hands: second class.
+
+Q: A lever: the load of 600 N is 0.2 m from the pivot, and the effort is 1.2 m from it. What effort is needed, in N?
+A: 100
+Why: 600 × 0.2 = 120; 120 ÷ 1.2.
+
+Q: To which class do scissors belong?
+a) the second
+b) the third
+c) the first
+A: c
+Why: The pivot is in the middle.
+
+Q: What does one gain with a lever of the third class?
+a) force
+b) way and speed
+c) energy
+A: b
+Why: The muscle moves a little, and the hand moves far.
+[/exercise]
+# 3. Pulleys: a wheel and a rope
+**One fixed pulley** at the top. You pull **down**, and the bucket goes up. The force is as large as before (MA = 1). But pulling down is easier than pulling up: your own weight helps.
+
+**One movable pulley.** It hangs in the rope together with the load. Now **two** pieces of rope carry the load. Each carries half. So you need only half the force, but you have to pull in twice as much rope.
+[picture: mach-pulleys | Count the ropes that carry the load. | Three pulley systems: fixed, 1 rope, VR 1; movable, 2 ropes, VR 2; block and tackle, 4 ropes, VR 4; loads hanging below]
+> Key idea: For pulleys: **VR = the number of ropes that carry the load.** (The rope in your hand counts only if it pulls upwards.)
+
+Several pulleys together are called a **block and tackle**. With four ropes, VR = 4: a load of 1 000 N needs, without friction, only 250 N.
+
+> Example: A block and tackle with VR = 4 lifts an engine of 1 200 N with an effort of 400 N.
+1. MA = 1 200 ÷ 400 = **3**
+2. To lift the engine by 0.5 m, you pull in 0.5 × 4 = **2 m** of rope.
+
+> Think of: four friends who carry a bed. Each carries only a quarter. The pieces of rope are the friends. So count how many of them have hold of the load.
+
+> Stop and think: at the top of a flagpole there is a small wheel. What is it for, if MA is only 1?
+Answer: It **turns the direction** of the force. You stand on the ground and pull down, and the flag goes up. Otherwise you would have to climb up each morning!
+[exercise]
+Q: What is the use of a single fixed pulley?
+a) It halves the force
+b) It changes the direction of the force
+c) It makes the load lighter
+A: b
+Why: MA is 1, but one can pull downwards.
+
+Q: Six pieces of rope carry the load. What is the velocity ratio?
+A: 6
+Why: Count the ropes.
+
+Q: The velocity ratio is 5. How much rope must you pull in to lift the load by 2 m, in m?
+A: 10
+Why: 5 × 2.
+[/exercise]
+# 4. The slope, the screw, the wheel
+## The inclined plane
+Two men want to load a drum of 1 500 N onto a lorry 1 m high. Lifting? Dangerous. They lay two boards 5 m long against it and **roll** it up.
+= VR = frac{length of slope}{height} = frac{5}{1} = 5
+
+Without friction 300 N would be enough. The longer and flatter the slope, the easier (and the longer the way). So roads go up mountains **in bends**: a road straight up would be too steep for every lorry.
+[picture: mach-slope | The flatter, the easier, and the longer. | A drum is rolled up a slope 5 m long onto a lorry 1 m high; beside it a mountain with a road in bends]
+**Relatives of the slope:**
+- the **wedge**: axe, knife, hoe: a slope that is driven in
+- the **screw**: a slope wound round a stick. Draw a slope on paper, cut it out and roll it round a pencil: there is your screw! The car jack works like this.
+
+## Wheel and axle
+A large wheel is fixed to a thin axle, as on the winch of a well. You turn the large one, and the rope winds round the thin one.
+= VR = frac{radius of wheel}{radius of axle}
+
+Winch with a handle of 40 cm and an axle of 8 cm: VR = 40 ÷ 8 = **5**. Also: steering wheel, door handle, tap, screwdriver.
+
+[picture: mach-winch | A large circle for your hand, a small one for the rope. | A well winch seen from the side: a handle going round in a large circle with radius 40 cm, an axle with radius 8 cm, and a rope with a bucket hanging from the axle]
+## Gears
+Toothed wheels that fit into one another. Is the driven one larger, it turns more slowly, but with more force.
+= VR = frac{teeth of driven wheel}{teeth of driving wheel}
+
+On a bicycle you choose for the hill a **small** wheel in front and a **large** one behind: pedalling is easy, but you get on slowly.
+
+> Imagine: a screw as a mountain path. An ant walks up it round and round. It hardly notices that it is climbing, for the path is so flat. But after twenty rounds it is at the top. You turn the handle of the car jack twenty times, and hardly notice that you are lifting a car.
+
+> Stop and think: why has a tap a handle, and not only the thin stick?
+Answer: The handle is the large wheel, and the stick is the axle. With the larger radius you need less force. (Try to turn a tap without its handle!)
+[exercise]
+Q: A ramp is 6 m long and 1.5 m high. What is its velocity ratio?
+A: 4
+Why: 6 ÷ 1.5.
+
+Q: A winch has a handle of 30 cm and an axle with a radius of 5 cm. What is its velocity ratio?
+A: 6
+Why: 30 ÷ 5.
+
+Q: Why do roads go up mountains in bends?
+a) The view is better
+b) It is shorter
+c) The slope is flatter, so less force is needed
+A: c
+Why: One pays with a longer way.
+
+Q: What is a screw, really?
+a) a slope wound round a stick
+b) a lever
+c) a pulley
+A: a
+Why: Roll a paper triangle round a pencil.
+[/exercise]
+# 5. How good is a machine? Efficiency
+If no work got lost, MA would be just as large as VR. But pulleys rub, ropes are stiff, and the lower pulley has to be lifted as well. So MA is **always smaller** than VR.
+= efficiency = frac{MA}{VR} x 100%
+
+This is the same as: useful work ÷ work put in × 100%.
+
+> Example: A pulley system has VR = 4. It lifts 600 N by 2 m with an effort of 200 N.
+1. MA = 600 ÷ 200 = 3
+2. Efficiency = 3 ÷ 4 × 100% = **75%**
+3. Check it with the work: useful 600 × 2 = 1 200 J. Put in: 200 N × 8 m = 1 600 J. 1 200 ÷ 1 600 = 75% ✓
+
+The missing 400 J? Heat in the wheels and the rope, and the lifting of the lower pulley.
+[picture: mach-work | 1 600 J in, 1 200 J useful, 400 J heat. | An arrow 1 600 J that divides into a broad one, useful 1 200 J, and a narrow one, heat 400 J]
+**How does one make it better?** Oil and grease; ball bearings; smooth surfaces; rollers under the load; light pulleys.
+
+Sometimes friction is **wanted**: the car jack must not run back by itself, and a screw must hold in the wood. Without friction they would be useless.
+
+> Real life: The body is full of levers. Lift a heavy bucket with a bent back, and your back is a lever with a tiny arm for the muscle and a huge one for the load: the muscles must pull with 10 times the weight of the bucket. So bend your **knees**, hold the load **close** to the body, and stand up. Nurses, builders and mothers need this every day.
+
+> Try it: a machine has VR = 5 and an efficiency of 80%. What effort do you need for 2 000 N?
+Answer: MA = 80% of 5 = 4. Effort = 2 000 ÷ 4 = **500 N**.
+[exercise]
+Q: A machine has MA = 3 and VR = 5. What is its efficiency, in percent?
+A: 60
+Why: 3 ÷ 5 × 100.
+
+Q: Why is MA smaller than VR?
+a) The load is too heavy
+b) Friction and moving parts take some of the work
+c) The rope is too long
+A: b
+Why: Some work becomes heat.
+
+Q: How does one raise the efficiency of a pulley?
+a) by taking a heavier load
+b) by making the rope longer
+c) by oiling its axle
+A: c
+Why: There is less friction.
+[/exercise]
+# Practical: How good is your ramp?
+## What you want to find out
+How MA, VR and the efficiency of an inclined plane change when it is made steeper.
+## Keep safe
+Keep your feet away from under the load. Put something soft where it could fall.
+## What you need
+- a smooth board about 1 m long, and books or bricks to raise it
+- a load: a small bag or a block of wood with a hook
+- a spring balance (newton meter), a ruler
+
+**No laboratory?** Make a balance yourself: hang a strong rubber band on a nail on a board, and mark how long it gets with 100 g, 200 g, 300 g (100 ml of water weigh 1 N). Pull the load with it, and read how long it is.
+## What you do
+1. Hang the load on the balance and note its weight L.
+2. Measure the length of the board s.
+3. Raise one end by h = 20 cm.
+4. Pull the load **slowly and evenly**, in line with the board. Read the effort E while it is moving.
+5. Repeat three times, and take the average.
+6. Do the same with h = 40 cm and 60 cm.
+[picture: mach-practical | Pull in line with the board, slowly and evenly. | A board 100 cm long leans on bricks 20 cm high; a block with a hook is pulled upwards along the board with a spring balance; s and h are marked]
+## What you write down
+Load L = 10 N, length s = 100 cm.
+
+| h (cm) | E (N) | MA = L ÷ E | VR = s ÷ h | Efficiency (%) |
+| 20 | 4.0 | 2.5 | 5 | 50 |
+| 40 | 5.6 | 1.8 | 2.5 | 72 |
+| 60 | 7.1 | 1.4 | 1.7 | 82 |
+## What it tells you
+- The steeper the ramp, the more force one needs: MA falls.
+- But the efficiency **rises**! On a flat ramp the load presses hard on the board and rubs over a long way. On a steep one it rubs less.
+- So a flat ramp makes it **easy** for you, but it wastes more work.
+## What can go wrong
+- Pulling in jerks: the balance jumps. Pull evenly.
+- Reading before the load moves: starting needs more force than moving on.
+- Pulling upwards instead of along the board.
+- h is measured at the wrong place, not at the end of the board.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| MA = 3 N | MA = **3** | no unit |
+| MA = effort ÷ load | **load ÷ effort** | how many times stronger |
+| The machine gives us energy | it changes force against way | conservation |
+| counting the rope in the hand that pulls down | count only the ropes that **carry** the load | VR |
+| efficiency = VR ÷ MA | **MA ÷ VR** | never above 100% |
+| wheelbarrow = first class | **second** class | the load is in the middle |
+# Where you will meet it
+- **On every building site:** ramps, pulleys, wheelbarrows, crowbars.
+- **In agriculture:** hoe, treadle pump, plough, winch at the well.
+- **In biology:** bones are levers, joints are pivots, muscles are the effort.
+- **Later:** moments, work and energy, engines.
+# In short
+- A machine makes work easier, and never makes energy.
+- MA = load ÷ effort. VR = way of effort ÷ way of load. No units.
+- Lever: effort × arm = load × arm. Who is in the middle? 1 pivot, 2 load, 3 effort.
+- Pulleys: VR = number of carrying ropes. Slope: length ÷ height. Wheel and axle: R ÷ r.
+- Efficiency = MA ÷ VR × 100%. Oil helps.
+
+Now look for five levers at home, and show somebody where the pivot, the load and the effort are in each.
+[end exercise]
+Q: What is a simple machine for?
+a) It makes work easier
+b) It makes things lighter
+c) It makes energy
+A: a
+Why: For example a small force becomes a large one.
+
+Q: A crowbar lifts a stone of 900 N with 150 N. What is its mechanical advantage?
+A: 6
+Why: 900 ÷ 150.
+
+Q: The hand moves 80 cm, and the load 10 cm. What is the velocity ratio?
+A: 8
+Why: 80 ÷ 10.
+
+Q: Which one is a lever of the second class?
+a) a seesaw
+b) a fishing rod
+c) a bottle opener
+A: c
+Why: The load (the cap) is in the middle.
+
+Q: Where is the pivot of a pair of scissors?
+a) at the tips
+b) at the screw in the middle
+c) at the handles
+A: b
+Why: Round it both halves turn.
+
+Q: On a seesaw a child of 300 N sits 2 m from the middle. How far from it must an adult of 600 N sit, in m?
+A: 1
+Why: 300 × 2 = 600 × 1.
+
+Q: A block and tackle has four carrying ropes and lifts 800 N with 250 N. What is its mechanical advantage?
+A: 3.2
+Why: 800 ÷ 250.
+
+Q: What is the efficiency of this block and tackle, in percent?
+A: 80
+Why: 3.2 ÷ 4 × 100.
+
+Q: A ramp is 8 m long and 2 m high. What is its velocity ratio?
+A: 4
+Why: 8 ÷ 2.
+
+Q: Which gears make riding up a hill easy?
+a) a large wheel in front and a small one behind
+b) a small wheel in front and a large one behind
+c) two equal wheels
+A: b
+Why: The back wheel turns more slowly, but with more force.
+
+Q: An engineer says that a machine has MA = 6 and VR = 5. What do you think?
+a) It is a good machine
+b) It needs oil
+c) There is a mistake, for MA cannot be larger than VR
+A: c
+Why: The efficiency would be 120%.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Write the formula first.
+
+Q: What does one pay with when a machine saves force?
+a) with money
+b) with a longer way
+c) with mass
+A: b
+Why: This is the deal of every machine.
+
+Q: A machine with MA = 4 lifts a load of 1 000 N. What is the effort, in N?
+A: 250
+Why: 1 000 ÷ 4.
+
+Q: What is the unit of the velocity ratio?
+a) newton
+b) metre
+c) it has none
+A: c
+Why: Metres divided by metres.
+
+Q: In which class of lever is the effort in the middle?
+a) in the first
+b) in the second
+c) in the third
+A: c
+Why: PLE: pivot, load, effort.
+
+Q: A load of 500 N is 0.4 m from the pivot. The effort is 100 N. How far from the pivot must it be, in m?
+A: 2
+Why: 500 × 0.4 = 200; 200 ÷ 100.
+
+Q: To which class does a pair of tweezers belong?
+a) the third
+b) the second
+c) the first
+A: a
+Why: You press in the middle.
+
+Q: Why does one hold a hammer at the end of its handle?
+a) It looks better
+b) The long arm gives the head more way and speed
+c) It makes the hammer lighter
+A: b
+Why: A long arm, a fast head.
+
+Q: How many ropes must carry the load so that the velocity ratio is 3?
+A: 3
+Why: VR is the number of carrying ropes.
+
+Q: With a pulley system of VR = 2 somebody pulls in 6 m of rope. How far does the load rise, in m?
+A: 3
+Why: 6 ÷ 2.
+
+Q: A box of 400 N is pushed up a ramp 5 m long and 1 m high with 100 N. What is the efficiency, in percent?
+A: 80
+Why: MA = 4, VR = 5.
+
+Q: What does one turn on a well winch?
+a) the thin axle
+b) the large handle
+c) the bucket
+A: b
+Why: The large radius makes it easy.
+
+Q: A driving wheel has 15 teeth, and the driven one 45. What is the velocity ratio?
+A: 3
+Why: 45 ÷ 15.
+
+Q: Where is friction useful?
+a) in a car jack that must not run back
+b) in the axle of a pulley
+c) in the hub of a bicycle
+A: a
+Why: Without it the car would sink down.
+
+Q: How should you lift a heavy bucket?
+a) with straight legs and a bent back
+b) far away from the body
+c) with bent knees and close to the body
+A: c
+Why: Then the arm of the load is short, and your back is safe.
+[/quiz]
+[assignment]
+Instructions: Show your working. Use a ruler for drawings. Total: 44 marks.
+
+Q: Draw a lever of each class with an example from daily life, and mark pivot, load and effort. [12]
+Paper: blank
+A: For each class: a right example (1), drawing (1), all three points rightly marked (2).
+
+Q: A crowbar is 1.8 m long. The pivot is 0.3 m from the end with the stone. The stone presses with 1 500 N. Find a) the arm of the effort, b) the effort, c) the mechanical advantage. [7]
+A: a) 1.8 − 0.3 = 1.5 m (1). b) E × 1.5 = 1 500 × 0.3 (2), E = 300 N (2). c) 1 500 ÷ 300 (1) = 5 (1).
+
+Q: A pulley system with VR = 5 lifts 1 200 N by 3 m. The effort is 300 N. Find a) MA, b) the length of rope that is pulled in, c) the work put in, d) the useful work, e) the efficiency. f) Where has the rest gone? [12]
+A: a) 4 (2). b) 15 m (2). c) 300 × 15 = 4 500 J (2). d) 1 200 × 3 = 3 600 J (2). e) 3 600 ÷ 4 500 × 100 = 80% (2). f) Heat through friction, lifting of the lower pulley (2).
+
+Q: Write down five simple machines that you find **at home**, on the farm or at the well. Say of which kind each is, and how it makes work easier. [10]
+A: For each machine: right kind (1), right explanation (1), for example axe: a wedge, it turns the blow into a large force to the sides.
+
+Q: "A machine with an efficiency of 100% cannot be built." Explain why. [3]
+A: In every machine parts rub against one another (1), and work becomes heat (1), and its own parts have to be moved as well (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 26 marks.
+
+Q: A group hangs weights on a metre rule that is balanced at the 50 cm mark. On the left hangs 2 N at different places, and on the right 1 N is moved until it balances:
+
+| 2 N at a distance of (cm) | 5 | 10 | 15 | 20 |
+| 1 N at a distance of (cm) | 10 | 20 | 30 | 40 |
+
+a) Multiply force and distance for both sides, for each column. b) What do you notice? c) Where must 4 N hang on the left to balance 1 N at 40 cm? d) Why must the rule be balanced before one begins? [10]
+A: a) Left 10, 20, 30, 40; right 10, 20, 30, 40 (4). b) Both sides are equal: effort × arm = load × arm (2). c) 40 ÷ 4 = 10 cm (2). d) Otherwise its own weight helps one side (2).
+
+Q: Describe an experiment to find the velocity ratio and the efficiency of a pulley system. Name the apparatus, what you measure and how you calculate. [10]
+A: Pulleys, string, load, spring balance, ruler (2). Weigh the load (1). Pull slowly and read the effort (1). Measure how far the load rises and how far the hand moves (2). MA = L ÷ E (1). VR = way of effort ÷ way of load (1). Efficiency = MA ÷ VR × 100 (1). Repeat and take the average (1).
+
+Q: On a ramp a group finds: h = 25 cm, s = 100 cm, L = 12 N, E = 5 N. Calculate MA, VR and the efficiency. Name one way to make the efficiency better. [6]
+A: MA = 2.4 (1), VR = 4 (1), 2.4 ÷ 4 × 100 (1) = 60% (1). Put rollers or wheels under the load, or make the board smoother (2).
+[/practical questions]

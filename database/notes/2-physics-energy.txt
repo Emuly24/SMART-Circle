@@ -1,0 +1,509 @@
+Title: Nothing comes from nothing: energy, work and power
+Topic: Energy
+Summary: Energy is never made and never lost. It only changes its clothes. We follow it from the sun into the maize, into your legs and into the bicycle, calculate work, kinetic and potential energy and power, and look at where Malawi's energy comes from.
+Objectives:
+- Name the forms of energy and follow their changes
+- State the law of conservation of energy
+- Calculate work and power
+- Calculate kinetic and potential energy
+- Calculate efficiency, and say where the rest has gone
+- Compare renewable and non-renewable sources
+===
+# Why this matters to you
+In the evening the lamp goes out. "No power." In the next house the light is still burning: a small panel stands on the roof. All day long it has caught sunlight, and now it gives it back.
+
+A woman cooks on three stones. She has walked two hours for the wood. Nine tenths of its heat fly past the pot. Her neighbour cooks the same nsima on a clay stove with a **third** of the wood. She is not richer. Somebody in her family understood this topic.
+
+Food, firewood, petrol, batteries, rain behind a dam: it is always the same thing that we buy, carry, burn and pay for. Its name is **energy**. Whoever can follow it, sees where it is being wasted, and saves money, time and forests.
+[picture: energy-two-stoves | The same pot, the same meal. Where does the heat go? | Left a pot on three stones, a large fire, many arrows of heat go past the pot, three bundles of wood; right a pot on a clay stove, one arrow goes past, one bundle of wood]
+# Before we start
+## What is this topic about?
+> Imagine: money. You have a note of K5 000. You change it into coins. You buy tomatoes with them. The tomatoes become a meal. The money is not "gone"; it has become something else, and somebody has it. Energy is the money of nature. Everything that happens must be paid for with it. It changes from one form into another, and if you count carefully, **not a single coin is missing**.
+
+We first get to know the faces of energy. Then we learn to count it. At the end we ask how much of it really arrives where we want to have it.
+
+## What you need from before
+- A force is a push or a pull, in newtons (N). A mass of 1 kg weighs about 10 N.
+- Speed in m/s.
+- Squares: 5² = 5 × 5 = 25.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| energy | the ability to do work |
+| work | force times distance |
+| power | work done in each second |
+| kinetic | of movement |
+| potential | stored by height or by stretching |
+| efficiency | how much of it is useful, in percent |
+| renewable | comes again by itself |
+# 1. The many faces of energy
+> Key idea: **Energy** is the ability to do work. Its unit is the **joule (J)**.
+
+One joule is very little: you need it to lift a small mango by one metre. So we often use the kilojoule: 1 kJ = 1 000 J.
+
+| Form | Where? |
+| **chemical** | food, wood, petrol, batteries |
+| **kinetic** | everything that moves: wind, a ball, a river |
+| **potential** (of height) | water behind a dam, a mango on the tree |
+| **potential** (elastic) | a stretched catapult, a spring |
+| **heat** | fire, hot water |
+| **light** | sun, lamp |
+| **sound** | drum, voice |
+| **electrical** | in the wires |
+| **nuclear** | inside atoms, in the sun |
+
+And now the interesting thing: these forms **change into one another**. We write it as a chain:
+- lamp: *electrical → light + heat*
+- drum: *kinetic (hand) → sound*
+- charcoal stove: *chemical → heat + light*
+- solar lamp: *light → electrical → chemical (battery)*, and at night *chemical → electrical → light*
+[picture: energy-chain | From the sun into your legs. | Five pictures in a row with arrows: sun, light; maize, chemical; plate of nsima, chemical; person on a bicycle, kinetic; and heat going off]
+> Think of: where does the energy in your legs come from? From nsima. And the energy in nsima? From the maize. And the maize? It caught sunlight with its leaves. So when you ride a bicycle, you are riding on the sun of last February.
+
+## The great law
+> Key idea: **Conservation of energy:** energy cannot be created or destroyed. It only changes from one form into another.
+
+"But the ball does stop rolling!" Yes. Its kinetic energy has become heat and sound: the ground and the ball are a tiny bit warmer now. Nobody can use this heat again. Therefore we say "lost", and mean "no longer useful".
+
+> Stop and think: a mango falls from the tree and lies on the ground. Follow its energy.
+Answer: On the branch: potential. Falling: potential becomes kinetic. At the bottom: kinetic becomes sound ("thud") and a little heat in the ground and in the squashed mango.
+[exercise]
+Q: Which energy is in a battery?
+a) kinetic
+b) chemical
+c) sound
+A: b
+Why: A reaction inside it sets the current going.
+
+Q: A stretched catapult is let go, and the stone flies. Which change is this?
+a) kinetic to potential
+b) chemical to light
+c) elastic potential to kinetic
+A: c
+Why: From the stretched rubber into the movement of the stone.
+
+Q: Which change does a radio make?
+a) electrical to sound
+b) sound to electrical
+c) heat to light
+A: a
+Why: Out of the wires, into your ears.
+
+Q: What does the law of conservation say?
+a) Energy gets less every day
+b) One must save energy
+c) Energy only changes its form
+A: c
+Why: It is never made and never destroyed.
+[/exercise]
+# 2. Work: paying with energy
+In physics, **work** has a narrow meaning. Somebody is working when a **force moves** something.
+= work = force x distance
+= W = F x d
+
+Newton times metre gives joule: 1 N moved over 1 m is 1 J.
+[picture: energy-work | Force and movement: work. Force without movement: no work. | Left a person pushes a box with 50 N over 4 m, 200 J; right a person pushes against a wall that does not move, 0 J]
+> Example: A boy pushes a box with a force of 50 N over 4 m.
+= W = 50 N x 4 m = 200 J
+
+> Imagine: you stand for one hour with a full bucket on your head, waiting. Your neck hurts! And yet physics says: work on the bucket = 0. It has not moved upwards by a single centimetre. The work is done inside your muscles, which get warm. Unfair? Perhaps. But so is the definition: no movement, no work.
+
+**Lifting.** To lift something you need a force as large as its weight: mass × 10. So lifting 20 kg by 1.5 m:
+1. Force = 20 × 10 = 200 N
+2. Work = 200 × 1.5 = **300 J**
+
+> Careful: Kilograms are no force. First × 10 (this is g, 10 N/kg), and only then × the height.
+
+> Stop and think: a woman lifts a bucket of 15 kg from the ground onto her head, 1.6 m high. How much work is this?
+Answer: Force 15 × 10 = 150 N. Work 150 × 1.6 = **240 J**. (And then she walks three kilometres with it …)
+[exercise]
+Q: A force of 30 N pulls a cart over 12 m. How much work is this, in J?
+A: 360
+Why: 30 × 12.
+
+Q: A learner pushes with 400 N against a parked lorry, and it does not move. How much work is done on the lorry, in J?
+A: 0
+Why: No movement, no work.
+
+Q: How much work is needed to lift a bag of 50 kg by 1 m, in J? (g = 10 N/kg)
+A: 500
+Why: 50 × 10 = 500 N, times 1 m.
+[/exercise]
+# 3. Stored in height, stored in speed
+## Potential energy
+The work you do when lifting is not gone. It is **in** the thing. If you let it fall, it gives it back.
+= PE = m x g x h
+
+mass (kg) × 10 × height (m).
+
+> Example: A mango of 0.3 kg hangs 5 m high: PE = 0.3 × 10 × 5 = **15 J**.
+
+## Kinetic energy
+Everything that moves has energy. How much?
+= KE = frac{1}{2} x m x v^2
+
+Look at the small ². The speed counts **twice**! If you drive twice as fast, you have not 2 times, but **4 times** the energy. At three times the speed it is 9 times.
+[picture: energy-ke | Twice as fast: four times the energy. | Three cars with bars: 30 km/h one block, 60 km/h four blocks, 90 km/h nine blocks]
+> Example: A ball of 0.4 kg flies at 10 m/s.
+1. First square the speed: 10² = 100.
+2. Then all the rest: ½ × 0.4 × 100 = **20 J**.
+
+> Careful: Square **only** the speed, not 0.4 × 10. First v², then the rest.
+
+> Real life: This is why speed kills. A car at 100 km/h has four times as much energy as one at 50. All of it must go somewhere when it crashes: into bent iron, and into people.
+
+## From one into the other
+Something falls: PE becomes KE. Without air the two are equal at the end. So the 15 J of the mango on the tree are 15 J of movement just above the ground.
+[picture: energy-swing | High: all potential. Low: all kinetic. Together always the same. | A child on a swing at three places: at the left top PE 100 J, KE 0; at the bottom PE 0, KE 100 J; on the way PE 50, KE 50]
+> Think of: a child on a swing. At the top it stands still for a moment: everything is in the height. At the bottom it rushes through: everything is in the speed. Up and down the same hundred joules run from one pocket into the other. And why does it stop at some time? The air and the ropes take a few coins each time, and turn them into heat.
+
+> Stop and think: a stone of 2 kg falls from 20 m. What kinetic energy does it have just before it hits the ground? (g = 10 N/kg)
+Answer: PE at the top = 2 × 10 × 20 = 400 J. All of it becomes KE: **400 J**. (½ × 2 × v² = 400, so v² = 400 and v = 20 m/s: as fast as a car at 72 km/h!)
+[exercise]
+Q: A goat of 30 kg stands on a rock that is 4 m high. What is its potential energy, in J? (g = 10 N/kg)
+A: 1200
+Why: 30 × 10 × 4.
+
+Q: A child of 40 kg runs at 5 m/s. What is the kinetic energy, in J?
+A: 500
+Why: 5² = 25; ½ × 40 × 25.
+
+Q: A bus drives three times as fast as before. Its kinetic energy is …
+a) 3 times as large
+b) 6 times as large
+c) 9 times as large
+A: c
+Why: 3² = 9.
+
+Q: Where on a swing is the kinetic energy largest?
+a) at the lowest point
+b) at the highest point
+c) everywhere the same
+A: a
+Why: There it is fastest.
+[/exercise]
+# 4. Power: how quickly?
+Two girls carry the same bag up the same stairs. One needs 10 s, the other 30 s. They did the same **work**. But the first one did it faster: she has more **power**.
+= power = frac{work}{time}
+= P = frac{W}{t}
+
+The unit is the **watt (W)**: 1 W is 1 joule in each second. 1 000 W = 1 kilowatt (kW).
+[picture: energy-power | The same work, in less time: more power. | Two girls carry the same bag up the same stairs; clock 10 s and 120 W, clock 30 s and 40 W]
+| Who or what | Power |
+| phone charger | 5 W |
+| LED lamp | 10 W |
+| you, climbing stairs | 200 W |
+| hot plate | 1 500 W |
+| minibus | 75 000 W |
+
+> Example: The bag weighs 300 N, and the stairs are 4 m high.
+1. Work = 300 × 4 = 1 200 J
+2. First girl: 1 200 ÷ 10 = **120 W**. Second girl: 1 200 ÷ 30 = **40 W**.
+
+Turned round: energy = power × time. A lamp of 10 W takes 10 J **each second**. In one hour (3 600 s) 36 000 J.
+
+> Imagine: water from a tank. Work is how much water has flowed out. Power is how thick the jet is. With a thin jet you also fill the bucket, but it takes longer.
+
+> Stop and think: a machine has a power of 500 W. What work does it do in 1 minute?
+Answer: 1 minute = 60 s. 500 × 60 = **30 000 J** (30 kJ).
+[exercise]
+Q: A girl does 1 800 J of work in 60 s. What is her power, in W?
+A: 30
+Why: 1 800 ÷ 60.
+
+Q: A pump of 250 W runs for 40 s. How much work does it do, in J?
+A: 10000
+Why: 250 × 40.
+
+Q: Two motors lift the same load to the same height. Motor A needs half the time. What is true?
+a) A does more work
+b) A has twice the power
+c) B has more power
+A: b
+Why: The work is the same, and the time is half.
+[/exercise]
+# 5. How much arrives? Efficiency, and our sources
+You put 100 J of electrical energy into an old lamp. 5 J come out as light, and 95 J as heat. Nothing is lost, but only 5 J are **useful**.
+= efficiency = frac{useful energy out}{energy put in} x 100%
+[picture: energy-sankey | Broad in, narrow out: the rest is heat. | Two arrows that divide: old lamp 100 J into 5 J light and 95 J heat; LED lamp 100 J into 40 J light and 60 J heat]
+> Example: A lamp takes 50 J and gives 10 J of light. Efficiency = 10 ÷ 50 × 100% = **20%**. The other 40 J have become heat.
+
+**No machine reaches 100%.** Some energy always becomes heat through rubbing. Whoever sells you a machine that gives more than you put in, is a cheat.
+
+| Thing | Efficiency |
+| three-stone fire | about 10% |
+| clay stove | about 30% |
+| petrol engine | about 25% |
+| LED lamp | about 40% |
+| electric motor | about 90% |
+
+## Where do we get it from?
+| | Renewable | Non-renewable |
+| Means | comes again by itself | is used up one day |
+| Examples | sun, wind, water, biogas, hot springs | coal, oil, gas, uranium |
+| Good | no smoke, free once it is built | ready day and night |
+| Bad | the sun does not shine at night, dams dry up | smoke, makes the earth warmer, dear to import |
+
+And **wood**? It grows again, but only if we **plant** as much as we cut. In Malawi most families cook with wood or charcoal, and more is cut than grows. So here it is renewable only on paper.
+
+Malawi gets most of its electricity from water of the **Shire River**: potential energy of the water → kinetic energy → turbine → generator → electrical energy. When the lake is low, the lights go out. Now you know why.
+[picture: energy-hydro | Height becomes speed, speed turns the wheel, and the wheel makes the current. | A dam with high water, a pipe down to a turbine, a generator, and a wire to a house with a lamp; names potential, kinetic, electrical]
+> Try it: which energy source would be best for a clinic in a village far from the power line? Give one reason for and one against.
+Answer: For example solar panels: for it, much sun and no fuel to be carried. Against it, batteries for the night cost much. Others are possible. What counts are the reasons.
+[exercise]
+Q: A motor takes 200 J and does 150 J of useful work. What is its efficiency, in percent?
+A: 75
+Why: 150 ÷ 200 × 100.
+
+Q: What mostly happens to the energy that is not useful?
+a) It disappears
+b) It becomes heat
+c) It becomes mass
+A: b
+Why: The law of conservation: nothing disappears.
+
+Q: Which one is renewable?
+a) diesel
+b) coal
+c) wind
+A: c
+Why: It comes again by itself.
+
+Q: Which energy does the water behind a dam have?
+a) potential
+b) sound
+c) nuclear
+A: a
+Why: Because of its height.
+[/exercise]
+# Practical: How much energy does a bouncing ball keep?
+## What you want to find out
+How much of its energy a ball keeps when it bounces, and whether this depends on the ground.
+## Keep safe
+Work away from windows, stairs and fires. Stand firmly if you have to reach high.
+## What you need
+- a ball (tennis ball, rubber ball, or a ball of plastic bags)
+- a metre rule or a stick with marks at every 10 cm
+- a hard floor, and a second ground such as sand or grass
+
+**No laboratory?** Mark a stick at every 10 cm with your school ruler and hold it against a wall. Every ball that bounces will do.
+## What you do
+1. Stand the rule upright on the floor, with zero at the bottom.
+2. Hold the ball so that its **lower side** is at 100 cm.
+3. Let it fall. Do not throw it.
+4. A friend holds their eyes at the height where the ball turns, and reads how high the lower side comes.
+5. Repeat three times, and take the average.
+6. Do the same from 80, 60 and 40 cm, and then from 100 cm onto sand.
+[picture: energy-bounce | Read at eye level, and always at the lower side of the ball. | A rule stands against a wall; a ball at 100 cm is let go; a friend with the eye at 60 cm reads how high it bounces]
+## What you write down
+| Height of fall (cm) | Bounce 1, 2, 3 (cm) | Average (cm) | Kept (%) |
+| 100 | 59, 61, 60 | 60 | 60 |
+| 80 | 48, 47, 49 | 48 | 60 |
+| 60 | 36, 37, 35 | 36 | 60 |
+| 100, on sand | 5, 6, 4 | 5 | 5 |
+## What it tells you
+Potential energy is m × g × h. Mass and g stay the same, so the **heights** show the energies directly. 60 cm out of 100 cm means: 60% of the energy is still there, and 40% have become heat and sound. On this floor the ball always keeps about the same **part**, whatever the height. Sand swallows nearly everything: the grains rub against one another.
+## What can go wrong
+- The eye is too high or too low: you read wrongly. The eye must be at the height of the ball.
+- The ball is thrown and not dropped.
+- One reads at the top side of the ball at one time, and at the lower side at another time.
+- The floor is not even, and the ball jumps to the side.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| The energy is used up | It has **changed** its form | conservation |
+| W = 20 kg × 1.5 m = 30 J | **200 N** × 1.5 m = 300 J | first × 10 |
+| KE = ½ × (m × v)² | ½ × m × **v²** | square only the speed |
+| twice as fast, twice the energy | **four times** | v² |
+| holding a bag is work | no movement, **no work** | W = F × d |
+| power = energy | power = energy **in each second** | P = W ÷ t |
+| efficiency 120% | never above **100%** | nobody gets something for nothing |
+# Where you will meet it
+- **In the kitchen:** stoves, lids, soaked beans. Everything that saves heat saves wood.
+- **On the electricity bill:** you pay for energy, not for power.
+- **In biology:** food chains and respiration are energy chains.
+- **Later:** machines, electrical energy, heat.
+# In short
+- Energy: the ability to do work, in joules. It only changes its form.
+- Work = force × distance. Lifting: first mass × 10.
+- PE = mgh. KE = ½mv². What is lost in height comes back as speed.
+- Power = work ÷ time, in watts.
+- Efficiency = useful ÷ put in × 100%. The rest is heat.
+- Sun, wind, water come again. Coal and oil do not.
+
+Now find a place at home where energy is being wasted, and tell somebody what you would change about it.
+[end exercise]
+Q: What is the unit of energy?
+a) watt
+b) joule
+c) newton
+A: b
+Why: Watt is power, newton is force.
+
+Q: A force of 80 N moves a box by 2.5 m. How much work is this, in J?
+A: 200
+Why: 80 × 2.5.
+
+Q: Which energy change happens in a torch?
+a) light to chemical to electrical
+b) electrical to chemical to light
+c) chemical to electrical to light
+A: c
+Why: Battery, wire, lamp.
+
+Q: A hen of 2 kg sits on a branch 3 m high. What is its potential energy, in J? (g = 10 N/kg)
+A: 60
+Why: 2 × 10 × 3.
+
+Q: A stone of 0.5 kg flies at 8 m/s. What is its kinetic energy, in J?
+A: 16
+Why: 8² = 64; ½ × 0.5 × 64.
+
+Q: A mango falls, and loses 12 J of potential energy. How much kinetic energy does it gain, without air, in J?
+A: 12
+Why: From one pocket into the other.
+
+Q: A motor does 9 000 J in 30 s. What is its power, in W?
+A: 300
+Why: 9 000 ÷ 30.
+
+Q: A stove takes 2 000 J from the wood, and 500 J go into the pot. What is the efficiency, in percent?
+A: 25
+Why: 500 ÷ 2 000 × 100.
+
+Q: Which source will run out one day?
+a) sunlight
+b) wind
+c) oil
+A: c
+Why: It took millions of years to form.
+
+Q: Why does a ball not bounce as high as it was before?
+a) Some energy has become heat and sound
+b) It has lost mass
+c) The energy has disappeared
+A: a
+Why: It is still there, but no longer in the ball's movement.
+
+Q: A woman sits on a chair with a bag of 10 kg on her knees for 20 minutes. What work does she do on the bag, in J?
+A: 0
+Why: The bag does not move.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Take g = 10 N/kg.
+
+Q: What is energy?
+a) a force
+b) the ability to do work
+c) a kind of light
+A: b
+Why: Everything that happens must be paid for with it.
+
+Q: Which chain is right for a solar panel that charges a battery?
+a) light, electrical, chemical
+b) chemical, electrical, light
+c) heat, kinetic, sound
+A: a
+Why: The panel makes current, and the battery stores it.
+
+Q: How much work is done when a load of 120 N is lifted by 2 m, in J?
+A: 240
+Why: The force is given already: 120 × 2.
+
+Q: How much work is done when 12 kg are lifted by 2 m, in J?
+A: 240
+Why: 12 × 10 = 120 N, and then × 2.
+
+Q: A lorry of 5 000 kg drives at 10 m/s. What is its kinetic energy, in J?
+A: 250000
+Why: ½ × 5 000 × 100.
+
+Q: A car slows down to half its speed. Its kinetic energy is now …
+a) half of what it was
+b) zero
+c) a quarter of what it was
+A: c
+Why: ½ × ½ = ¼, for the speed counts twice.
+
+Q: A child of 25 kg climbs 6 m up a tree. By how much does the potential energy grow, in J?
+A: 1500
+Why: 25 × 10 × 6.
+
+Q: A child on a swing has 300 J of potential energy at the top. What is the kinetic energy at the lowest point, if nothing is lost, in J?
+A: 300
+Why: All of it has changed.
+
+Q: What does 60 W mean?
+a) 60 joules in each second
+b) 60 joules in each hour
+c) 60 newtons
+A: a
+Why: Watt is joule per second.
+
+Q: A boy of 500 N runs up stairs 3 m high in 5 s. What is his power, in W?
+A: 300
+Why: 500 × 3 = 1 500 J, and ÷ 5.
+
+Q: A lamp gives 30 J of light from 120 J. What is its efficiency, in percent?
+A: 25
+Why: 30 ÷ 120 × 100.
+
+Q: Somebody offers an engine with 110% efficiency. What do you say?
+a) It is very good
+b) It cannot be true
+c) It needs petrol
+A: b
+Why: More cannot come out than goes in.
+
+Q: What drives the turbines at the Shire River?
+a) burning coal
+b) wind
+c) falling water
+A: c
+Why: Potential energy becomes kinetic energy.
+
+Q: When is firewood really renewable?
+a) always
+b) when as many trees are planted as are cut
+c) never
+A: b
+Why: Otherwise the forest gets smaller every year.
+[/quiz]
+[assignment]
+Instructions: Show your working, with units. Take g = 10 N/kg. Total: 41 marks.
+
+Q: Write the energy changes for a) a charcoal stove, b) a person who beats a drum, c) a hydroelectric power station, d) a car that brakes. [8]
+A: a) chemical to heat and light (2). b) chemical (food) to kinetic to sound (2). c) potential to kinetic to electrical (2). d) kinetic to heat in the brakes (2).
+
+Q: A bucket with 20 kg of water is pulled up from a well 9 m deep in 15 s. Find a) the force, b) the work, c) the power. d) The person really uses 2 400 J. What is the efficiency? [8]
+A: a) 20 × 10 = 200 N (1). b) 200 × 9 (1) = 1 800 J (1). c) 1 800 ÷ 15 (1) = 120 W (1). d) 1 800 ÷ 2 400 (1) × 100 (1) = 75% (1).
+
+Q: A coconut of 1.5 kg falls from a height of 12 m. a) What is its potential energy at the top? b) What is its kinetic energy just before it hits the ground? c) How fast is it then? Leave the air out. d) Where is the energy afterwards? [9]
+A: a) 1.5 × 10 × 12 (1) = 180 J (1). b) 180 J (1), because PE becomes KE (1). c) ½ × 1.5 × v² = 180 (1), v² = 240 (1), v = 15.5 m/s (1). d) heat and sound in ground and nut (2).
+
+Q: Go through **your home** from morning to evening. Name four things that use energy. For each give the source, the change, and one way to save some of it. [12]
+A: For each of the four things: source (1), change (1), a sensible way to save (1).
+
+Q: A friend says, "We do not need to save energy, because energy is never destroyed." Answer your friend. [4]
+A: The law is right (1), but the energy ends as spread-out heat which nobody can use again (2). Fuels such as oil and wood are used up, so we need to save them (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Take g = 10 N/kg. Total: 26 marks.
+
+Q: A group drops a ball and measures how high it bounces:
+
+| Height of fall (cm) | 40 | 80 | 120 | 160 |
+| Height of bounce (cm) | 22 | 44 | 66 | 88 |
+
+a) Draw a graph of bounce against fall. b) What kind of line is it? c) From the graph, find the bounce for a fall of 100 cm. d) What part of its energy does the ball keep, in percent? [12]
+Paper: grid
+A: a) Axes with names and units (2), scales (1), four points (2), straight line through the origin (1). b) A straight line through zero: the bounce is proportional to the fall (2). c) 55 cm, shown on the graph (2). d) 22 ÷ 40 × 100 (1) = 55% (1).
+
+Q: Describe an experiment to find your own power when you climb stairs. Say what you measure, with what, and how you calculate. [8]
+A: Weigh yourself and × 10 for the weight in N (2). Measure the height of one step and × number of steps (2). Time the climb with a stopwatch (1). Repeat and take the average (1). Work = weight × height (1). Power = work ÷ time (1).
+
+Q: Two learners heat the same amount of water, one on an open fire, one on a clay stove, and burn 500 g of wood each. a) Name two things they must keep the same. b) The water on the open fire gets warmer by 18 °C, on the stove by 54 °C. What does this show? c) Where has the rest of the energy gone? [6]
+A: a) Two of: amount of water, the same pot, the same wood, the same starting temperature, lid (2). b) The stove passes three times as much heat to the water (2). c) Into the air, the stones and the smoke (2).
+[/practical questions]

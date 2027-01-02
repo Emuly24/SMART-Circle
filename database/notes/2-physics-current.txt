@@ -1,0 +1,507 @@
+Title: Electrons on the move: current electricity
+Topic: Current electricity
+Summary: A current is a flow of charge, voltage is the push and resistance is the narrow place. With water in pipes as our picture we build circuits, use the ammeter and the voltmeter, calculate with V = IR, and see why your house is wired in parallel.
+Objectives:
+- Say what current, voltage and resistance are, with their units
+- Draw circuits with the right symbols
+- Connect an ammeter and a voltmeter rightly
+- Calculate with V = IR
+- Compare series and parallel circuits
+- Explain fuses and the dangers of electricity at home
+===
+# Why this matters to you
+A young man connects a lamp in his shop himself. He takes a thin wire, because it is cheap. On the same socket he also hangs a fridge, a kettle and two phone chargers. In the night the wire begins to glow. In the morning there is no shop any more.
+
+Next door lives an electrician. They charge K15 000 for two hours of work, and are booked out for weeks. What do they know that the young man did not know? Nearly everything stands on the following pages: how much current flows, why wires get hot, what a fuse does, and how one joins lamps together so that the others go on burning when one breaks.
+
+Whoever has understood it, can repair a torch, wire a solar lamp, and sees danger **before** it burns. And perhaps it becomes your profession.
+[picture: current-socket | Too much on one thin wire. | A socket with many plugs: fridge, kettle, two phones; the thin wire behind it is red and smoking]
+# Before we start
+## What is this topic about?
+> Imagine: a closed ring of pipe, quite full of water. At one place there is a pump. It pushes, and at once the water moves **everywhere** in the ring. At one place the pipe is narrow: there the water has to squeeze through, and it turns a small wheel on its way. If you cut the pipe at any place, everything stands still. Keep this picture for the whole topic:
+
+| In the water ring | In the circuit |
+| water | charge (electrons) |
+| pump | battery |
+| how much water flows past in a second | **current** |
+| how hard the pump pushes | **voltage** |
+| narrow place | **resistance** |
+| tap | switch |
+[picture: current-water | The pump pushes, the water flows, the narrow place holds it back. | Left a closed ring of pipe with a pump, a tap and a narrow place with a small wheel; right a circuit with a battery, a switch and a lamp]
+## What you need from before
+- Charges: electrons are negative. Metal lets them run.
+- Dividing and multiplying, also with decimals.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| circuit | a closed way for the current |
+| current (I) | charge that flows past in each second; ampere (A) |
+| voltage (V) | the push; volt (V) |
+| resistance (R) | how hard it is to get through; ohm (Ω) |
+| series | one after the other |
+| parallel | side by side |
+| fuse | thin wire that melts when there is too much current |
+| component | each part in a circuit |
+# 1. Without a ring no flow
+A lamp lights only if the way is **closed**: out of the battery, through the lamp, and **back** again. If there is a gap anywhere, nothing flows at all.
+
+> Key idea: An electric **current** is a flow of charge round a closed circuit.
+
+**Conductors** let it through: copper, iron, all metals, pencil lead, salty water, and **your body**. **Insulators** do not: plastic, rubber, dry wood, glass, air. So wires are copper on the inside and plastic on the outside.
+
+Nobody draws lamps and batteries as pictures. We use **symbols** that everybody in the world understands:
+[picture: current-symbols | The alphabet of electricity. | Symbols with names: cell, battery, lamp, open switch, closed switch, resistor, ammeter, voltmeter, fuse]
+- The **long** thin line of the cell is plus, and the short thick one is minus.
+- We draw the current from **plus to minus** (this was agreed upon before anybody knew about electrons). The electrons themselves run the other way round, from minus to plus.
+
+> Think of: a chain on a bicycle. Each link pushes the next. As soon as you press the pedal, the back wheel turns. The link from the pedal need not first travel to the back. So the lamp lights **at once** when you press the switch, though each single electron creeps more slowly than a snail.
+
+> Stop and think: you hold a lamp to the plus of a battery with one single wire. Why does it not light?
+Answer: There is no way **back** to the battery. The ring is open. It needs a second wire from the lamp to the minus.
+[exercise]
+Q: What does a circuit need so that a current flows?
+a) only a battery
+b) a closed way and a battery
+c) a very long wire
+A: b
+Why: Out and back again.
+
+Q: Which one is an insulator?
+a) rubber
+b) iron
+c) salty water
+A: a
+Why: It does not let charge run.
+
+Q: What does the circle with a cross stand for?
+a) a switch
+b) a cell
+c) a lamp
+A: c
+Why: It is the symbol for a lamp.
+[/exercise]
+# 2. Current: how much flows past?
+Sit down at the edge of the ring and count what flows past in each second. This is the **current**, letter **I**, unit **ampere (A)**.
+= I = frac{charge}{time} = frac{Q}{t}
+
+Charge is measured in coulombs (C). 1 A is 1 coulomb in each second.
+
+| Thing | Current |
+| LED lamp | 0.05 A |
+| torch | 0.3 A |
+| phone charger | 2 A |
+| kettle | 9 A |
+| dangerous for your heart | 0.05 A |
+
+Look at the last line. As little as a small lamp needs is enough to stop a heart!
+
+## The ammeter: in the middle of the way
+To count cars one has to stand **at** the road. So the **ammeter** is put **into** the ring, in **series**: cut the circuit at one place and join the two ends through the meter. It has nearly no resistance itself, so that it does not disturb anything.
+
+> Key idea: In a single ring the current is **the same everywhere**. It is not "used up" in the lamp.
+[picture: current-same | 0.3 A before the lamp, 0.3 A after it. Nothing is used up. | A circuit with a cell and a lamp and two ammeters, before and after the lamp, both showing 0.3 A]
+> Imagine: a river with a mill. The water turns the wheel. Is there less water behind the mill? No, just as much! It has only lost height, which means energy. In the same way the current gives energy to the lamp, and no charge gets lost.
+
+> Example: 12 C flow through a lamp in 40 s. How large is the current?
+= I = frac{12}{40} = 0.3 A
+
+> Stop and think: a circuit has a lamp. In front of it the ammeter shows 0.5 A. What does it show if you put it behind the lamp?
+Answer: **0.5 A**. In one ring it is the same everywhere.
+[exercise]
+Q: What is the unit of current?
+a) volt
+b) ampere
+c) ohm
+A: b
+Why: Ampere, short A.
+
+Q: A charge of 30 C flows past in 10 s. What is the current, in A?
+A: 3
+Why: 30 ÷ 10.
+
+Q: How is an ammeter connected?
+a) in series, in the way of the current
+b) in parallel, round the lamp
+c) anywhere outside the circuit
+A: a
+Why: What one wants to count must flow through it.
+[/exercise]
+# 3. Voltage: how hard is the push?
+The battery pushes the charge round the ring. How strong this push is, is told by the **voltage**, letter **V**, unit **volt (V)**.
+
+| Source | Voltage |
+| one torch cell | 1.5 V |
+| phone battery | 3.7 V |
+| car battery, solar system | 12 V |
+| socket in Malawi | **230 V: deadly** |
+| power line over land | 132 000 V |
+
+Two cells one behind the other push together: 1.5 + 1.5 = **3 V**. But plus must lie against minus. If one of them is the wrong way round, they push against each other, and the torch stays dark.
+
+## The voltmeter: round the outside
+Voltage is a **difference** between two places, like a difference in height. So the **voltmeter** has to touch two places: **before and behind** the lamp. It is connected in **parallel**, outside the ring. It has a very large resistance, so that next to nothing flows through it.
+[picture: current-meters | A inside the ring. V across the lamp. | A circuit with a cell, a switch and a lamp; the ammeter A in the ring; the voltmeter V with two wires to both sides of the lamp]
+> Think of: a waterfall. Voltage is its **height**, and current is **how much water** comes down. A thin jet from a great height, a broad stream over a small step: both can turn a wheel. To measure the height, you need two points: one at the top and one at the bottom.
+
+> Careful: Current flows **through** something. Voltage is **across** something. So never write "the voltage flows".
+
+> Stop and think: a torch needs 4.5 V. How many cells of 1.5 V must go in?
+Answer: 4.5 ÷ 1.5 = **3**, all in the same direction.
+[exercise]
+Q: How is a voltmeter connected to a lamp?
+a) in series with it
+b) in parallel to it
+c) in the place of the lamp
+A: b
+Why: It compares the two sides of the lamp.
+
+Q: Four cells of 1.5 V lie one behind the other. What is the total voltage, in V?
+A: 6
+Why: 4 × 1.5.
+
+Q: What is the voltage at a socket in Malawi, in V?
+A: 230
+Why: This can kill. Never touch bare wires.
+[/exercise]
+# 4. Resistance and V = IR
+A narrow pipe lets less water through than a wide one, though the pump pushes equally hard. This holding back is called **resistance**, letter **R**, unit **ohm (Ω)**.
+= V = I x R
+
+= I = frac{V}{R}
+
+= R = frac{V}{I}
+[picture: current-triangle | Cover what you want. | A triangle with V on top, and I and R below; three small copies with one letter covered: V = I times R, I = V over R, R = V over I]
+Read it with the picture in your head:
+- a harder push (V) → more current
+- a narrower place (R) → less current
+
+> Example 1: A current of 0.5 A flows through a lamp of 12 Ω. What is the voltage across it?
+= V = I x R = 0.5 x 12 = 6 V
+
+> Example 2: A lamp takes 0.25 A from a 12 V battery. What is its resistance?
+= R = frac{V}{I} = frac{12}{0.25} = 48 Ω
+
+> Example 3: What current flows through 30 Ω at 6 V?
+= I = frac{V}{R} = frac{6}{30} = 0.2 A
+
+When does a wire have much resistance? If it is **long**, if it is **thin**, if it is made of a poor conductor, and (with metals) if it is **hot**. In a wire with much resistance the energy becomes **heat**. In the kettle we want this. In the wall we do not!
+
+> Imagine: a school corridor at the end of the lessons. A long and narrow corridor, people rubbing against one another, and it gets warm in there. In a short, wide one everybody runs through easily. Electrons in a wire feel the same.
+
+> Stop and think: a lamp at 6 V has a current of 0.3 A. You take a battery of 12 V. What happens to the current, if R stays the same?
+Answer: R = 6 ÷ 0.3 = 20 Ω. Then I = 12 ÷ 20 = **0.6 A**. Twice the push, twice the flow. (And the lamp will probably burn out.)
+[exercise]
+Q: What voltage drives 2 A through 5 Ω, in V?
+A: 10
+Why: 2 × 5.
+
+Q: A heater takes 4 A at 12 V. What is its resistance, in Ω?
+A: 3
+Why: 12 ÷ 4.
+
+Q: A lamp of 60 Ω is joined to 12 V. What current flows, in A?
+A: 0.2
+Why: 12 ÷ 60.
+
+Q: Which wire has the largest resistance?
+a) short and thick
+b) long and thick
+c) long and thin
+A: c
+Why: A long way through a narrow place.
+[/exercise]
+# 5. One after the other, or side by side?
+[picture: current-series-parallel | One road, or two roads. | Left two lamps in series in one ring; right two lamps in parallel, each in a branch of its own; names: one way, two ways]
+| | Series | Parallel |
+| Way | only one | each lamp has its own |
+| Current | the same everywhere | **divides**, and the parts add up |
+| Voltage | **divides**, and the parts add up | the same (full) for each |
+| One lamp breaks | **all** go out | the others go on burning |
+| Brightness of two | weak | each bright |
+| Total resistance | R_1 + R_2 | **smaller** than each alone |
+
+**Series:** the current has to go through both narrow places.
+= R = R_1 + R_2 = 4 + 6 = 10 Ω
+
+**Parallel:** a second road is open. More gets through altogether, so the resistance becomes smaller.
+= frac{1}{R} = frac{1}{R_1} + frac{1}{R_2}
+
+> Example: 6 Ω and 3 Ω in parallel.
+1. 1/R = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2
+2. Turn it over: R = **2 Ω**. Smaller than the smaller one ✓
+
+> Think of: the gate at a football stadium. Two gates one behind the other (series): everybody must go through both, and it takes longer. Two gates side by side (parallel): twice as many get in. So side by side means **less** resistance.
+
+## At home: everything in parallel
+Each lamp gets the full 230 V, and can be switched on and off alone. But: each appliance adds **its** current, and all of them together flow through the one wire to the socket. Kettle 9 A + iron 6 A + fridge 2 A = 17 A. Too much for a thin wire: it glows.
+
+**The fuse** is a wire that is thin **on purpose**. If the current gets too large, it melts first, and breaks the circuit before the house burns. So never replace it with a nail or foil! Modern houses have a **switch** instead (circuit breaker) that jumps out.
+[picture: current-fuse | The fuse dies so that the house lives. | Three pictures: normal current, the thin wire in the fuse is whole; too much current, it melts; with a nail in its place, the house wire burns]
+> Real life: The rules of the electrician. **1.** Main switch off before you touch anything. **2.** Never with wet hands or bare feet on a wet floor. **3.** Repair a damaged wire, do not "watch" it. **4.** If somebody is hanging on a live wire, do **not** touch them! First the switch off, or push the wire away with dry wood or plastic. Then help. **5.** A wire that has fallen from a pole: stay 10 m away, and call ESCOM.
+
+> Try it: two lamps of 12 Ω are joined to 12 V. Find the current from the battery, first in series and then in parallel.
+Answer: Series: R = 24 Ω, I = 12 ÷ 24 = **0.5 A**. Parallel: each gets 12 V, so 1 A each, together **2 A**. So they shine brighter, and the battery is empty sooner.
+[exercise]
+Q: Three resistors of 2 Ω, 3 Ω and 5 Ω are in series. What is the total resistance, in Ω?
+A: 10
+Why: In series one adds.
+
+Q: Two resistors of 8 Ω are in parallel. What is the total resistance, in Ω?
+A: 4
+Why: 1/8 + 1/8 = 2/8, turned over 4. With two equal ones it is half.
+
+Q: One of three lamps in series breaks. What do the other two do?
+a) They get brighter
+b) They go on as before
+c) They go out
+A: c
+Why: The only way is broken.
+
+Q: What is a fuse for?
+a) It saves current
+b) It breaks the circuit when the current is too large
+c) It makes the voltage higher
+A: b
+Why: It melts before the wires burn.
+[/exercise]
+# Practical: Voltage and current of a resistor
+## What you want to find out
+How the current through a resistor changes when the voltage grows, and how large its resistance is.
+## Keep safe
+Only cells of 1.5 V. **Never** the socket! Open the switch after each reading, or the wire gets hot. Never join the two ends of a battery with a bare wire.
+## What you need
+- four cells of 1.5 V in a holder, a switch
+- a resistor (about 10 Ω) or a piece of thin resistance wire
+- an ammeter (0 to 1 A), a voltmeter (0 to 10 V), wires
+
+**No laboratory?** Take the cells from a torch, strips of foil as wires (held with tape) and a torch bulb in place of the resistor. Without meters you can still compare the brightness with 1, 2 and 3 cells. (Not more than the bulb is made for.) Ask at your school for a multimeter.
+## What you do
+1. Build the ring: one cell, switch, ammeter, resistor. The **plus** of the ammeter looks towards the plus of the cell.
+2. Only at the end put the voltmeter **across** the resistor.
+3. Let somebody check it. Close the switch, read **both** meters, open the switch.
+4. Do the same with two, three and four cells.
+5. Draw a graph: current across, voltage up.
+[picture: current-practical | The ring first, the voltmeter last. | A circuit drawing with cells, switch, ammeter in series and resistor, the voltmeter across the resistor; beside it a graph with a straight line through zero]
+## What you write down
+| Cells | V (V) | I (A) | V ÷ I (Ω) |
+| 1 | 1.5 | 0.15 | 10 |
+| 2 | 3.0 | 0.30 | 10 |
+| 3 | 4.5 | 0.45 | 10 |
+| 4 | 6.0 | 0.60 | 10 |
+## What it tells you
+- Twice the voltage gives twice the current. The graph is a **straight line through zero**.
+- V ÷ I is always the same: this is the resistance, here **10 Ω**. It is also the gradient of the graph.
+- With a lamp the line **bends**: its wire gets hot, and so its resistance grows.
+## What can go wrong
+- The needle goes backwards: plus and minus are the wrong way round.
+- The ammeter is connected **across** the lamp: it can burn out at once!
+- A loose contact: the needle trembles.
+- The switch stays closed: wire and cells get warm, and the readings creep.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| The lamp uses up current | It uses **energy**; the current stays the same | the mill in the river |
+| The voltage flows through the lamp | The **current** flows, the voltage is **across** it | push and flow |
+| Ammeter in parallel | Ammeter in **series** | it must count what flows |
+| Parallel: 6 + 3 = 9 Ω | **2 Ω** | one more road, less resistance |
+| forgetting to turn 1/R over | R = 2, and not 1/2 | last step! |
+| a nail in place of a fuse | the **right** fuse | or the house burns |
+# Where you will meet it
+- **At home:** sockets, fuses, prepaid meters.
+- **In every torch and solar lamp:** now you can look for the fault, place by place along the ring.
+- **In biology:** nerves work with tiny voltages.
+- **Later:** electrical power (P = VI), the cost of energy, magnets from current.
+# In short
+- Current flows only in a closed ring. I in ampere, ammeter in series.
+- Voltage is the push. V in volt, voltmeter in parallel.
+- Resistance holds it back. V = IR.
+- Series: one way, the same current, R adds up, one breaks and all go out.
+- Parallel: several ways, the same voltage, less R, each burns alone.
+- Fuse: melts first. 230 V kills.
+
+Now look at home for where the fuse or the main switch is, and show everybody in the family how to switch the power off in an emergency.
+[end exercise]
+Q: Which instrument measures voltage?
+a) an ammeter
+b) a voltmeter
+c) a thermometer
+A: b
+Why: It is put across the thing.
+
+Q: A charge of 90 C flows in 60 s. What is the current, in A?
+A: 1.5
+Why: 90 ÷ 60.
+
+Q: A current of 0.4 A flows through 15 Ω. What is the voltage, in V?
+A: 6
+Why: 0.4 × 15.
+
+Q: What current does a 9 V battery drive through 45 Ω, in A?
+A: 0.2
+Why: 9 ÷ 45.
+
+Q: In a series circuit the current behind the lamp is …
+a) smaller than in front of it
+b) larger than in front of it
+c) the same as in front of it
+A: c
+Why: It is not used up.
+
+Q: Two lamps in parallel are joined to 12 V. What is the voltage across each, in V?
+A: 12
+Why: Each has the full voltage.
+
+Q: What is the total resistance of 12 Ω and 4 Ω in series, in Ω?
+A: 16
+Why: One adds.
+
+Q: What is the total resistance of 12 Ω and 4 Ω in parallel, in Ω?
+A: 3
+Why: 1/12 + 3/12 = 4/12, turned over 3.
+
+Q: Why are houses wired in parallel?
+a) Each appliance gets the full voltage and its own switch
+b) It needs less wire
+c) The current is the same everywhere
+A: a
+Why: If one lamp breaks, the others go on.
+
+Q: Somebody hangs on a live wire. What do you do first?
+a) pull them away with your hands
+b) switch off the power or push the wire away with dry wood
+c) pour water on the wire
+A: b
+Why: Otherwise you hang on it as well.
+
+Q: A torch stays dark. Which fault is possible?
+a) The ring is closed
+b) The lamp is new
+c) One cell lies the wrong way round
+A: c
+Why: The cells then push against each other.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Write down V = IR first.
+
+Q: What is an electric current?
+a) a flow of charge
+b) a kind of light
+c) a force between magnets
+A: a
+Why: In metals the electrons flow.
+
+Q: Which material would you take for the handle of a screwdriver for electricians?
+a) copper
+b) aluminium
+c) plastic
+A: c
+Why: An insulator protects the hand.
+
+Q: What does a long thin line beside a short thick line stand for?
+a) a lamp
+b) a cell
+c) a fuse
+A: b
+Why: The long one is plus.
+
+Q: In which direction do we draw the current?
+a) from plus to minus
+b) from minus to plus
+c) in no direction
+A: a
+Why: So it was agreed. The electrons run the other way.
+
+Q: A lamp lets 0.2 A flow for 50 s. How much charge is this, in C?
+A: 10
+Why: Q = I × t.
+
+Q: Three ammeters are in one ring. The first shows 0.7 A. What does the third show, in A?
+A: 0.7
+Why: The same everywhere.
+
+Q: A resistor has 24 V across it and 3 A through it. What is its resistance, in Ω?
+A: 8
+Why: 24 ÷ 3.
+
+Q: The voltage across a resistor is made three times as large. What happens to the current?
+a) It stays the same
+b) It gets three times as large
+c) It gets three times as small
+A: b
+Why: A harder push, more flow.
+
+Q: A copper wire is replaced by a longer one of the same thickness. What happens to the resistance?
+a) It gets larger
+b) It gets smaller
+c) It stays the same
+A: a
+Why: A longer way through the crowd.
+
+Q: Two lamps of 10 Ω are in series with a 6 V battery. What is the current, in A?
+A: 0.3
+Why: R = 20 Ω; 6 ÷ 20.
+
+Q: The same two lamps are now in parallel. What is the current from the battery, in A?
+A: 1.2
+Why: 0.6 A through each, together 1.2 A.
+
+Q: The more lamps are added in parallel, the more …
+a) the total resistance grows
+b) the voltage at each lamp falls to zero
+c) the current from the battery grows
+A: c
+Why: Every branch takes its own current.
+
+Q: A kettle needs 9 A. Which fuse fits?
+a) 3 A
+b) 13 A
+c) 1 A
+A: b
+Why: A little above the normal current. The others would melt at once.
+
+Q: What is the danger of a nail in place of a fuse?
+a) The lamps get dark
+b) The nail does not melt, and the wires in the wall can burn
+c) The bill gets smaller
+A: b
+Why: Nothing breaks the circuit any more.
+[/quiz]
+[assignment]
+Instructions: Draw all circuits with a ruler and with symbols. Total: 44 marks.
+
+Q: Copy and complete with the picture of the water ring: what are the battery, the current, the voltage, the resistance and the switch? Explain each in one sentence. [10]
+A: Battery: pump (2). Current: how much water flows past in a second (2). Voltage: how hard the pump pushes (2). Resistance: the narrow place (2). Switch: the tap (2).
+
+Q: Draw a circuit with a battery, a switch, an ammeter, and a lamp, and a voltmeter that measures the voltage across the lamp. [6]
+Paper: blank
+A: Right symbols (3), closed ring with ammeter in series (1), voltmeter in parallel to the lamp (1), neat and with a ruler (1).
+
+Q: Two resistors of 6 Ω and 12 Ω are joined to a 12 V battery. Find for a) series and b) parallel: the total resistance and the current from the battery. c) Find the voltage across the 6 Ω resistor in series. [10]
+A: a) 18 Ω (1), 12 ÷ 18 (1) = 0.67 A (1). b) 1/6 + 1/12 = 3/12 (1), so 4 Ω (1), 12 ÷ 4 (1) = 3 A (1). c) 0.67 × 6 (2) = 4 V (1).
+
+Q: Walk through **your home** or a shop nearby, and look only, without touching. List what uses electricity (or what runs on cells or solar power), and write down three dangers or good solutions that you see, with the reason. [10]
+A: List with at least four things (4). Three observations (3), each with a right reason (3), such as: too many plugs on one socket, for the currents add up.
+
+Q: A friend's torch does not work. Describe how you would look for the fault step by step. [8]
+A: Check whether the cells lie rightly (2), try new cells (1), look at the contacts for rust and clean them (2), test the bulb in another torch (1), check the switch and the strip of metal (1), so follow the ring until the gap is found (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 28 marks.
+
+Q: A group measures the voltage across a wire and the current through it:
+
+| V (V) | 0 | 1.0 | 2.0 | 3.0 | 4.0 |
+| I (A) | 0 | 0.20 | 0.40 | 0.60 | 0.80 |
+
+a) Draw the circuit they used. b) Draw a graph of V against I. c) Find the gradient. d) What does the gradient tell you? e) Why did they open the switch after each reading? [16]
+Paper: grid
+A: a) Cells, switch, ammeter in series, wire, voltmeter in parallel (4). b) Axes with units (2), scales (1), points (2), straight line through zero (1). c) 4.0 ÷ 0.80 (1) = 5 (1). d) It is the resistance of the wire: 5 Ω (2). e) So that the wire does not get hot (1), for then its resistance would change (1).
+
+Q: You are given three equal lamps, a battery, a switch and wires. Describe how you show that lamps in parallel burn brighter than lamps in series, and what you do so that the comparison is fair. [7]
+A: Build the lamps in series and note the brightness (2). Build them in parallel with the same battery and note it (2). Result: parallel is brighter, because each has the full voltage (2). The same lamps and the same battery (1).
+
+Q: An ammeter shows nothing though the switch is closed. Name five things that you check. [5]
+A: One mark each, for example: loose wires, cells empty, cells the wrong way round, lamp burnt out, rust at the contacts, meter damaged.
+[/practical questions]

@@ -272,6 +272,41 @@ c) green
 A: a
 Why: Violet most, red least.
 [/exercise]
+# Practical: The way of light through a glass block
+## What you want to find out
+How a ray of light bends when it goes into glass and out again, and how large the refractive index of the glass is.
+## Keep safe
+Glass edges cut: take the block with both hands, and do not use one that is chipped. Put pins back into the box at once. Never look along a mirror or a lens into the sun.
+## What you need
+- a rectangular glass (or clear plastic) block
+- white paper on a soft board, four pins
+- a ruler, a protractor, a sharp pencil
+
+**No laboratory?** Take a flat, clear bottle or a clear box with straight sides, filled to the brim with water. Then you find the index of water (about 1.33). Thorns or thin sticks will do for pins, and a piece of cardboard for the board.
+## What you do
+1. Lay the block on the paper, and draw round it with the pencil.
+2. Take the block away. Draw a **normal** (at 90°) on the upper long side.
+3. Draw a line that meets this point at 30° to the normal: the coming ray. Put two pins, P1 and P2, upright on it, at least 5 cm apart.
+4. Put the block back exactly.
+5. Look from the other side through the glass, with your eye at the height of the paper. Move your head until P1 is hidden **behind** P2.
+6. Put in P3 so that it hides the other two, and then P4 so that it hides all three.
+7. Take everything away. Join P3 and P4: this is the ray that leaves. Join the point where it goes in with the point where it comes out: this is its way in the glass.
+8. Measure i and r, both **from the normal**. Repeat with 45° and 60°.
+[picture: refraction-pins | All four pins must stand one behind the other for your eye. | A glass block seen from above; pins P1 and P2 above it on a slanting ray; pins P3 and P4 below it; an eye below looks along the line; angles i and r at the normal]
+## What you write down
+| i | r | sin i | sin r | sin i ÷ sin r |
+| 30° | 19° | 0.50 | 0.33 | 1.5 |
+| 45° | 28° | 0.71 | 0.47 | 1.5 |
+| 60° | 35° | 0.87 | 0.57 | 1.5 |
+## What it tells you
+- r is always smaller than i: going into glass, the light bends **towards** the normal.
+- The last column is always nearly the same number. This is the **refractive index** of glass, about **1.5**.
+- The ray that leaves runs **parallel** to the one that came in, only moved a little to the side.
+## What can go wrong
+- The angles are measured from the glass and not from the normal.
+- The pins stand crooked or too close together: then the line is inexact.
+- The block has been pushed a little to the side. Draw round it again, and check.
+- One looks at the **heads** of the pins and not at their feet.
 # Mistakes to watch for
 | ✗ Wrong | ✓ Right | Why |
 | angles from the surface | from the **normal** | 90° − that angle |
@@ -359,3 +394,116 @@ c) It goes along the surface
 A: b
 Why: 60° is more than 49°, and it comes from the slower medium.
 [/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Draw a small sketch whenever a ray goes from one material into another.
+
+Q: What is the normal?
+a) a line along the surface
+b) a helping line at 90° to the surface
+c) the ray that comes out
+A: b
+Why: All angles are measured from it.
+
+Q: What happens to light when it goes from air into glass?
+a) It gets slower
+b) It gets faster
+c) Its speed stays the same
+A: a
+Why: And this is why it bends.
+
+Q: A ray goes from glass into air at an angle. How does it bend?
+a) towards the normal
+b) not at all
+c) away from the normal
+A: c
+Why: It gets faster.
+
+Q: A ray meets glass at 25° to the normal. What could the angle in the glass be?
+a) 40°
+b) 16°
+c) 25°
+A: b
+Why: It must be smaller than 25°.
+
+Q: Light has a speed of 300 000 km/s in air and 125 000 km/s in diamond. What is the refractive index of diamond?
+A: 2.4
+Why: 300 000 ÷ 125 000.
+
+Q: A well is 6 m deep to the bottom, all full of water, and looks 4.5 m deep. What is n? Give two decimals.
+A: 1.33
+Why: Real depth ÷ apparent depth = 6 ÷ 4.5.
+
+Q: A glass block of n = 1.5 lies on a letter. It is 9 cm thick. How far below the top does the letter seem to be, in cm?
+A: 6
+Why: 9 ÷ 1.5.
+
+Q: In glass with n = 1.5 a ray has sin r = 0.4. What is sin i in the air?
+A: 0.6
+Why: sin i = n × sin r.
+
+Q: What is the critical angle?
+a) the angle in the denser material at which the ray just runs along the surface
+b) every angle above 45°
+c) the angle of a rainbow
+A: a
+Why: Beyond it no light gets out any more.
+
+Q: Which two things are needed for total internal reflection?
+a) a mirror and a lamp
+b) light in the denser material, and an angle larger than the critical angle
+c) light in air, and a small angle
+A: b
+Why: From air into water it never happens.
+
+Q: Where is total internal reflection used?
+a) in a window pane
+b) in a shadow
+c) in an optical fibre
+A: c
+Why: The light jumps from wall to wall and cannot get out.
+
+Q: In the pin experiment, why should P1 and P2 be at least 5 cm apart?
+a) so that they do not fall over
+b) so that the line through them is more exact
+c) so that the glass does not break
+A: b
+Why: A small error at a pin then turns the line less.
+[/quiz]
+[assignment]
+Instructions: Use a ruler and a protractor for your drawings. Total: 40 marks.
+
+Q: Draw a ray that enters a rectangular glass block at 50° to the normal and goes through it. Draw both normals, and mark i, r and the ray that leaves. Explain in words what happens at each side. [10]
+Paper: blank
+A: Block and both normals (2), i = 50° marked from the normal (1), r smaller than i (1), ray out parallel to the ray in (2), arrows (1). In: slower, towards the normal (1). Out: faster, away from the normal (1). Moved to the side (1).
+
+Q: Explain with a drawing why a stick that stands in water seems to be bent. [7]
+Paper: blank
+A: Light from the lower end goes to the surface (1), bends away from the normal as it leaves the water (2), and comes into the eye (1). The eye thinks that light is straight (1), and sees the end higher up (1). Drawing (1).
+
+Q: A swimming pool is 2 m deep (n = 1.33). a) How deep does it look? b) What danger comes from this? c) What would you write on a sign beside the pool? [6]
+A: a) 2 ÷ 1.33 (1) = 1.5 m (1). b) Somebody who cannot swim jumps in because it looks shallow (2). c) A clear sign with the true depth and a warning (2).
+
+Q: Explain how light stays inside an optical fibre though the fibre is curved, and name two uses. [7]
+A: The light is in the denser material (1). It hits the wall at more than the critical angle (2), so it is totally reflected (1) again and again (1). Telephone and internet, looking into the body (2).
+
+Q: Look for three things **at home** or on your way in which light is refracted, for example a glass of water, spectacles, a drop on a leaf. Say what you see, and explain it. [10]
+A: Three things (3), what one sees (3), explanation with the change of speed and the bending (4).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 25 marks.
+
+Q: With a glass block a group measures:
+
+| i (degrees) | 20 | 30 | 40 | 50 | 60 |
+| r (degrees) | 13 | 19 | 25 | 31 | 35 |
+
+a) Calculate sin i and sin r to two decimals. b) Draw a graph of sin i against sin r. c) Find its gradient. d) What is this number called? [14]
+Paper: grid
+A: a) sin i: 0.34, 0.50, 0.64, 0.77, 0.87; sin r: 0.22, 0.33, 0.42, 0.52, 0.57 (5). b) Axes (1), scales (1), points (2), straight line through the origin (1). c) Triangle drawn on the line (1), about 1.5 (2). d) The refractive index of the glass (1).
+
+Q: Describe how you find the refractive index of water by looking at a coin at the bottom of a tall glass. Use a second coin outside the glass. [7]
+A: Put a coin into the glass and fill it with water (1). Measure the real depth (1). Look straight down, and move a second coin up and down beside the glass (1) until both seem equally deep (1). Measure its depth from the surface: the apparent depth (1). n = real ÷ apparent (1). Repeat, average (1).
+
+Q: Name two mistakes which are often made in the pin experiment, and say how each changes the result. [4]
+A: For example: angle measured from the glass instead of from the normal (1), so i and r are wrong (1); block moved (1), so the way in the glass is drawn wrongly (1).
+[/practical questions]
