@@ -92,6 +92,7 @@ How do we know that an atom is sodium and not oxygen? We count its **protons**. 
 The second number says how **heavy** the atom is. What weighs something? Only protons and neutrons. So we count both together: **mass number**.
 [picture: atom-symbol | How to read the symbol of an atom. | The symbol Na with 23 at the top left, named mass number, and 11 at the bottom left, named atomic number]
 > Think of: a family of 23 people in one house. 11 of them are women. How many men are there? You take 23 − 11 = 12. You did not even need to think. It is the same here: 23 heavy particles, 11 of them protons. The rest are neutrons.
+
 = neutrons = mass number − atomic number
 
 > Example: Sodium has the mass number 23 and the atomic number 11. What is in it?

@@ -215,7 +215,11 @@ final class BookletPdf
     private function children(DOMElement $e): void
     {
         $text = [];
+        $drawn = [];
         foreach ($e->childNodes as $c) {
+            if (in_array($c, $drawn, true)) {
+                continue;
+            }
             if ($c instanceof DOMText || ($c instanceof DOMElement && self::isInline($c))) {
                 $text[] = $c;
                 continue;
@@ -223,10 +227,27 @@ final class BookletPdf
             $this->loose($text);
             $text = [];
             if ($c instanceof DOMElement) {
-                $this->block($c);
+                $drawn = self::withHeading($c);
+                count($drawn) > 1 ? $this->together(fn () => array_map($this->block(...), $drawn)) : $this->block($c);
             }
         }
         $this->loose($text);
+    }
+
+    /**
+     * A heading, the smaller headings right under it, and the box, picture or table they announce: these move to the next page as one.
+     * Anything else stands alone.
+     * @return list<DOMElement>
+     */
+    private static function withHeading(DOMElement $e): array
+    {
+        $all = [];
+        for ($n = $e; $n !== null && in_array($n->tagName, ['h2', 'h3', 'h4'], true); $n = $n->nextElementSibling) {
+            $all[] = $n;
+        }
+        $whole = $n !== null && (in_array($n->tagName, ['aside', 'figure', 'table'], true) || self::is($n, 'note-calc') || self::is($n, 'note-table-wrap'));
+
+        return $all !== [] && $whole ? [...$all, $n] : [$e];
     }
 
     /** Words that stand directly in a box or a list, without a paragraph of their own. @param list<DOMNode> $nodes */
@@ -253,7 +274,7 @@ final class BookletPdf
         match (true) {
             in_array($tag, ['h2', 'h3', 'h4'], true) => $this->heading($e),
             $tag === 'ul' || $tag === 'ol' => self::is($e, 'bk-toc') ? $this->contents($e) : $this->items($e),
-            $tag === 'table' => $this->table($e),
+            $tag === 'table' => $e->getElementsByTagName('tr')->length <= 12 ? $this->together(fn () => $this->table($e)) : $this->table($e),
             $tag === 'hr' => $this->rule(),
             $tag === 'svg' => null, // placed by the box it stands in
             $tag === 'img' => $this->picture($e, 60, false),
@@ -280,7 +301,8 @@ final class BookletPdf
         $style = self::TEXT[$e->tagName];
         $lines = count($this->lines([$e], $style, $this->right - $this->left));
         $under = in_array($e->nextElementSibling?->tagName, ['h3', 'h4'], true); // a smaller heading comes along
-        if (!$this->room(max($this->gap, $style[3]) + $lines * $style[1] * $style[5] + ($under ? 110 : 64))) {
+        $ahead = max($under ? 110 : 64, $this->pictureAhead($e));
+        if (!$this->room(max($this->gap, $style[3]) + $lines * $style[1] * $style[5] + $ahead) && $this->y > self::TOP + 0.1) {
             $this->newPage(); // never alone at the foot of a page
         }
         $this->space($style[3]);
@@ -294,6 +316,28 @@ final class BookletPdf
             $this->pdf->line($this->page, $this->left, $this->y + 2, $this->left + 42, $this->y + 2, 3, self::color('green'));
             $this->y += 4;
         }
+    }
+
+    /** The height of the picture that comes straight after this heading, also when it stands in the next part of the page; 0 if none does. */
+    private function pictureAhead(DOMElement $e): float
+    {
+        for ($at = $e; $at instanceof DOMElement && $at->nextElementSibling === null; $at = $at->parentNode) {
+        }
+        $n = $at instanceof DOMElement ? $at->nextElementSibling : null;
+        while ($n !== null && in_array($n->tagName, ['div', 'section'], true)) {
+            $n = $n->firstElementChild;
+        }
+        $img = $n?->tagName === 'figure' ? $n->getElementsByTagName('img')->item(0) : null;
+        $path = $img !== null ? ($this->file)($img->getAttribute('src')) : null;
+        $image = $path !== null && is_file($path) ? PdfImage::read($path) : null;
+
+        return $image === null ? 0.0 : $image['height'] * $this->scale($image, 300) + 40;
+    }
+
+    /** 96 dots to the inch at most, so that no picture is blown up. @param array<string, mixed> $image */
+    private function scale(array $image, float $most): float
+    {
+        return min(($this->right - $this->left) / $image['width'], $most / $image['height'], 0.75);
     }
 
     private function rule(): void
@@ -355,6 +399,13 @@ final class BookletPdf
     /** The list of contents, with dots that lead to page numbers known only at the end. */
     private function contents(DOMElement $list): void
     {
+        $tall = 0.0;
+        foreach ($list->getElementsByTagName('li') as $li) {
+            $tall += self::is($li, 'bk-toc__2') ? 17.0 : 22.0;
+        }
+        // A list that is only a little too long for its page is set closer instead of leaving a line or two alone on the next one.
+        $fit = (self::BOTTOM - $this->y) / max($tall, 1);
+        $fit = $fit < 0.72 ? 1.0 : min(1.0, $fit);
         foreach ($list->getElementsByTagName('li') as $li) {
             $a = $li->getElementsByTagName('a')->item(0);
             if ($a === null) {
@@ -362,7 +413,7 @@ final class BookletPdf
             }
             $second = self::is($li, 'bk-toc__2');
             $indent = $second ? 18 : 0;
-            $style = [$second ? 'regular' : 'bold', $second ? 10.4 : 11, 'ink', $second ? 2 : 6, 2, 1.4];
+            $style = [$second ? 'regular' : 'bold', ($second ? 10.4 : 11) * max(0.86, $fit), 'ink', ($second ? 2 : 6) * $fit ** 2, 2 * $fit ** 2, max(1.18, 1.4 * $fit)];
             $lines = $this->lines(self::nodes($a->childNodes), $style, $this->right - $this->left - $indent - 50);
             $this->space($style[3]);
             if (!$this->room(count($lines) * $style[1] * $style[5])) {
@@ -407,7 +458,7 @@ final class BookletPdf
             return;
         }
         $wide = $this->right - $this->left;
-        $scale = min($wide / $image['width'], $most / $image['height'], 0.75); // 96 dots to the inch at most: never blown up
+        $scale = $this->scale($image, $most);
         [$w, $h] = [$image['width'] * $scale, $image['height'] * $scale];
         if (!$this->room($h)) {
             $this->newPage();

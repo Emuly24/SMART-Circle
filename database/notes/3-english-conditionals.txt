@@ -30,6 +30,7 @@ Here is what you get when you can do it well:
 It is about sentences in which **one thing depends on another thing**.
 
 > Think of: a light and its switch. You press the switch, and the light comes on. No press, no light. The light **depends on** the switch.
+
 A conditional sentence works in the same way. One part is the switch. The other part is the light.
 [picture: cond-switch | The if-part is the switch. The other part is the light. | A hand presses a switch marked If you press it, a wire leads to a bulb that shines, marked the light comes on]
 ## What you will be able to do

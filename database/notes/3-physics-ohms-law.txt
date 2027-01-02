@@ -189,6 +189,7 @@ Why: 12 ÷ 3 = 4.
 Put two resistors into one line. Each electron must go through the first **and** the second.
 
 > Think of: one road with two toll gates. Every car must stop at both. So the trouble **adds up**. And the same cars that pass the first gate also pass the second.
+
 = R = R_1 + R_2
 In series:
 - The **current** is the same everywhere.

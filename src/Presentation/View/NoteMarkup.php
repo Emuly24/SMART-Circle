@@ -154,10 +154,10 @@ final class NoteMarkup
             . ($t['note'] !== '' ? '<p class="note-table__note">' . self::inline($t['note']) . '</p>' : '') . '</div>';
     }
 
-    /** An equation line: inline patterns, plus * as a times sign (no bold/italic there). */
+    /** An equation line: inline patterns, plus a single * as a times sign; **bold** stays bold. */
     public static function math(string $text): string
     {
-        return self::inline(str_replace('*', '×', $text));
+        return self::inline((string) preg_replace('/\*\*(?=\S)([^*]+?)(?<=\S)\*\*(*SKIP)(*F)|\*/', '×', $text));
     }
 
     /** Links, then the other inline patterns on ESCAPED text. */

@@ -91,4 +91,10 @@ final class NoteMarkupTest extends TestCase
         self::assertStringContainsString('## Indicator colours', $expanded);
         self::assertStringContainsString('| Litmus | red | purple | blue |', $expanded);
     }
+
+    public function testAFormulaLineKeepsBoldAndStillReadsAStarAsTimes(): void
+    {
+        self::assertSame('9.8 × 2 × 3 = <strong>58.8</strong>', NoteMarkup::math('9.8 * 2 * 3 = **58.8**'));
+        self::assertSame('If I <strong>had slept</strong>, I <strong>would not be</strong> tired.', NoteMarkup::math('If I **had slept**, I **would not be** tired.'));
+    }
 }
