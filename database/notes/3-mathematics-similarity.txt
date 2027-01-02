@@ -1,0 +1,386 @@
+Title: The same shape in another size: similarity
+Topic: Similarity
+Summary: With the shadow of a stick you can measure a tree without climbing it. We learn when two shapes are similar, how to find missing sides, and why areas grow with the square and volumes with the cube of the scale factor.
+Objectives:
+- Say when two shapes, and when two triangles, are similar
+- Find matching sides and the scale factor
+- Work out missing lengths
+- Show that two triangles are similar, with reasons
+- Use the ratio of areas
+- Use the ratio of volumes, also for mass and capacity
+===
+# Why this matters to you
+In front of the school stands a tall blue gum tree. The headteacher wants to know whether it would reach the roof if it fell in a storm. Who climbs up with a tape measure? Nobody!
+
+You take a stick, 1 metre long, put it upright in the sun, and measure its shadow: 1.5 m. Then the shadow of the tree: 18 m. You write down two numbers and say: "12 metres." And everybody asks: how did you do that?
+
+The sun has done it with you. It makes two triangles with the **same shape**: a small one with the stick, a large one with the tree. Who knows the small one knows the large one.
+
+- **In life:** maps, building plans, photos, model cars, how much paint a larger tin needs.
+- **In the exam:** a triangle with a line parallel to one side, and a question with two tins or bottles. Both are easy marks for the one who knows *square* and *cube*.
+[picture: sim-tree | The sun draws two triangles of the same shape. | A stick of 1 m with a shadow of 1.5 m and a tree with a shadow of 18 m, both with the same slanting sunbeam, and a question mark at the tree]
+# Before we start
+## What is this topic about?
+> Imagine: a photo of you on a phone. You draw it larger with two fingers. Your face becomes larger, but it is still **you**: the nose is as long in comparison with the mouth as before. Now somebody pulls the photo only to the side. Now you have a wide face, like a pumpkin. This is no longer similar! Similar means: everything grows by the **same** number of times.
+
+## What you need from before
+- Ratios: 4 : 6 = 2 : 3.
+- The angles of a triangle make 180°.
+- Angles at parallel lines: corresponding angles are equal.
+- Enlargement with a scale factor.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| similar | the same shape, perhaps another size |
+| congruent | the same shape **and** the same size |
+| corresponding sides | the sides that belong together |
+| scale factor k | how many times as long |
+| ratio | comparing by dividing |
+# 1. When are two shapes similar?
+Two things must be true:
+1. all matching **angles** are equal, and
+2. all matching **sides** have the same **ratio**.
+
+For **triangles** it is easier: one of them is enough! If two angles are equal, the third is too, and then the sides fit by themselves.
+| For triangles one of these is enough | Short |
+| two angles equal | AA |
+| all three sides in the same ratio | SSS |
+| two sides in the same ratio and the angle **between** them equal | SAS |
+
+**For quadrilaterals it is not enough.** A square and a long rectangle both have four right angles. But nobody would mix them up.
+[picture: sim-photo | Larger on all sides: similar. Pulled to one side: no longer. | Three photos of a face: the small original, one twice as large with a tick, one pulled wide with a cross]
+> Example: Triangle 1 has the sides 3, 4, 5, triangle 2 has 6, 8, 10. frac{6}{3} = 2, frac{8}{4} = 2, frac{10}{5} = 2. All equal: **similar**, k = 2.
+
+**Always similar:** all squares, all circles, all equilateral triangles. They cannot have another shape.
+
+> Stop and think: one triangle has the angles 50° and 60°, the other 60° and 70°. Are they similar?
+Answer: The third angles: 180 − 110 = 70, and 180 − 130 = 50. Both have 50°, 60°, 70°: **yes**.
+[exercise]
+Q: Which shapes are always similar?
+a) two rectangles
+b) two isosceles triangles
+c) two circles
+A: c
+Why: A circle has only one shape.
+
+Q: The sides of a triangle are 2, 5, 6, of another 6, 15, 18. What is the scale factor?
+A: 3
+Why: Each side is 3 times as long.
+
+Q: What is enough to show that two triangles are similar?
+a) two equal angles
+b) one equal side
+c) the same area
+A: a
+Why: Then the third angle is equal as well.
+[/exercise]
+# 2. Finding missing sides
+> Example: Sides of 4 cm and 6 cm belong together. Another side of the smaller triangle is 10 cm. How long is its partner?
+1. k = frac{6}{4} = **1.5**
+2. 10 × 1.5 = **15 cm**
+
+**From small to large: times k. From large to small: divided by k.** Before you write the answer, ask: must it become larger or smaller?
+
+**The tree:** stick 1 m, shadow 1.5 m. Tree ?, shadow 18 m. k = 18 ÷ 1.5 = 12. So the tree: 1 × 12 = **12 m**.
+
+**Who belongs to whom?** This is the real difficulty. The names help: in "triangle ABC is similar to triangle PQR" the **order** counts. A belongs to P, B to Q, C to R. So AB belongs to PQ, BC to QR.
+[picture: sim-match | Same angle, opposite sides belong together. | Two similar triangles, one of them turned; equal angles in the same colour, and the sides opposite them in the same colour, 4 and 6, 10 and 15]
+No names? Then look at the angles: sides that lie **opposite equal angles** belong together. And a trick: draw the second triangle once more, turned in such a way that both look the same.
+
+> Think of: two school uniforms for two brothers, sewn from the same pattern. If the sleeve of the large one is 1.5 times as long, so is the collar, and the back, and the pocket. One measurement tells you all the others.
+
+> Try it: a triangle has the sides 6, 8 and 12. The shortest side of a similar one is 9. How long are its other sides?
+Answer: k = 9 ÷ 6 = 1.5. 8 × 1.5 = **12** and 12 × 1.5 = **18**.
+
+**With two fractions.** Instead of k you may write an equation: what belongs together stands one above the other. frac{x}{10} = frac{6}{4}. The **x above**, then it is quick: x = 10 × frac{6}{4} = 15. Both ways are the same. Take the one you feel safe with, but write in both cases *large above, small below*, on both sides. If you mix it on one side, the answer is wrong, and you notice it only if you ask: "Should it really become smaller?"
+[exercise]
+Q: Sides of 5 and 15 belong together. Another side of the small triangle is 7. How long is its partner?
+A: 21
+Why: k = 3.
+
+Q: Sides of 8 and 20 belong together. Another side of the large triangle is 30. How long is its partner?
+A: 12
+Why: 30 ÷ 2.5.
+
+Q: A girl 1.6 m tall has a shadow of 2 m. A mast has a shadow of 10 m. How tall is the mast, in m?
+A: 8 m
+Why: 1.6 × 5.
+[/exercise]
+# 3. Triangles inside each other, and bow ties
+**The tent:** in the triangle ABC the line DE runs **parallel** to BC.
+[picture: sim-nested | The small triangle sits in the corner of the large one. | Triangle ABC with DE parallel to BC; AD 4, DB 2, DE 6; beside it both triangles drawn apart]
+Then the angles at D and B are equal (corresponding angles), also at E and C. So ADE is similar to ABC.
+> Example: AD = 4, DB = 2, DE = 6. Find BC.
+1. Careful! The partner of AD is the **whole** side AB = 4 + 2 = **6**, not DB.
+2. k = frac{6}{4} = 1.5
+3. BC = 6 × 1.5 = **9**
+
+**The bow tie:** AB is parallel to CD, and AD and BC cross at X. The angles at X are equal (opposite angles), the ones at A and D as well (alternate angles). So XAB is similar to XDC.
+> Example: AB = 5, CD = 10, XA = 3. Then k = 2 and XD = **6**.
+
+**How one writes it down in the exam** ("Show that … are similar"):
+1. angle A = angle A (common)
+2. angle ADE = angle ABC (corresponding angles, DE ∥ BC)
+3. So the triangles ADE and ABC are similar (AA).
+
+Three lines, three marks. Each with a **reason in brackets**.
+
+> Imagine: a small child standing in the tent of its father, in the corner at the top. Child and father have the same shape. But if you ask "How tall is the father?", you must measure him from head to **foot**, not only the piece that sticks out below the child.
+
+> Stop and think: AD = 3, AB = 12, and DE = 4. How long is BC?
+Answer: k = 12 ÷ 3 = 4. BC = **16**. (Here the whole side was already given.)
+
+**The advice that saves most marks:** draw the two triangles **apart**. Take the small one out of the large one, and put it beside. Write the letters at the corners and the numbers at the sides, for the large one the *whole* sides. Suddenly the task is as simple as in part 2. It costs one minute and a little paper.
+
+> Imagine: two fried eggs lying on top of each other on a plate. You cannot see where one ends and the other begins. Take a fork and push one to the side. Now everybody can count: two.
+[exercise]
+Q: DE is parallel to BC. AD = 6, DB = 3, DE = 8. How long is BC?
+A: 12
+Why: AB = 9, k = 1.5.
+
+Q: In a bow tie AB = 4, CD = 12 and XB = 5. How long is its partner XC?
+A: 15
+Why: k = 3.
+
+Q: Why is angle ADE = angle ABC?
+a) They are opposite angles
+b) They are corresponding angles at parallel lines
+c) They add up to 180°
+A: b
+Why: DE is parallel to BC.
+[/exercise]
+# 4. Areas: k times k
+Take a square of 1 cm, and make its sides **3** times as long. How many small squares fit in? Not 3, but 3 × 3 = **9**!
+= ratio of the areas = k^2
+[picture: sim-area | Three times as long, nine times as much. | A small square beside a square with sides three times as long, divided into nine small ones]
+> Example: The scale factor is 4, the small area 5 cm². Large area: 5 × 4^2 = 5 × 16 = **80 cm²**.
+
+**Backwards, with the root:**
+> Example: Two similar areas are 12 cm² and 48 cm². The height of the small one is 6 cm. How high is the large one?
+1. k^2 = 48 ÷ 12 = 4
+2. k = sqrt(4) = **2** (do not forget the root!)
+3. Height: 6 × 2 = **12 cm**
+
+**On maps:** scale 1 : 50 000. So 1 cm is 50 000 cm = 0.5 km. And 1 **cm²** is 0.5 × 0.5 = 0.25 km², not 0.5.
+
+> Real life: Two similar fields. One is twice as long **and** twice as wide as the other. The fence costs twice as much, for it is a length. But the seed and the fertilizer cost **four** times as much, for they go on the area. Many a farmer has bought twice the seed, and then stood with half of the field empty.
+
+> Try it: a photo of 10 cm by 15 cm is enlarged with k = 2. How many times as much paper is needed?
+Answer: 2 × 2 = **4 times** (150 cm² and 600 cm²).
+
+**It holds for every shape,** not only for squares. A circle with three times the radius: π × (3r)^2 = 9πr^2. A triangle with three times the base and three times the height: half of 3b × 3h = 9 times as much. A leaf, a hand, the map of Malawi: cover it with tiny squares, and each of them becomes 9 times as large. So the whole does too.
+[picture: sim-leaf | It works for every shape, also for a leaf. | A small leaf on squares and the same leaf with sides three times as long; one small square marked and the nine-fold square]
+[exercise]
+Q: k = 5, the small area is 2 cm². What is the large one, in cm²?
+A: 50 cm²
+Why: 2 × 25.
+
+Q: Similar areas of 9 cm² and 81 cm². What is the scale factor?
+A: 3
+Why: The root of 9.
+
+Q: On a map of 1 cm to 2 km a forest has 3 cm². How large is it really, in km²?
+A: 12
+Why: 3 × 2 × 2.
+[/exercise]
+# 5. Volumes: k times k times k
+Now a cube. Every edge **2** times as long. How many small cubes fit in? 2 wide, 2 deep, 2 high: **8**.
+= ratio of the volumes = k^3
+[picture: sim-volume | Twice as long, four times the paint, eight times the water. | A small cube and a cube with double edges made of eight small ones; below it times 2, times 4, times 8 with a ruler, a brush and a bucket]
+> Example: Two similar tins. Heights 1 : 2. The small one holds 300 cm³. The large one: 300 × 2^3 = **2 400 cm³**.
+
+**Backwards, with the cube root:**
+> Example: Volumes 8 cm³ and 125 cm³. k^3 = frac{125}{8}, so k = frac{5}{2} = 2.5. An edge of 2 cm becomes **5 cm**.
+
+**Mass and capacity** follow the volume (if it is the same material): also k^3.
+
+| What | Times | Examples |
+| length | k | height, radius, edge, fence |
+| area | k^2 | paint, cloth, paper, seed |
+| volume | k^3 | water, sand, mass, capacity |
+
+## Slowly, once more: from area to volume
+**Two similar pots have outside areas of 160 cm² and 360 cm². The small one holds 0.8 litres. How much does the large one hold?**
+
+Your first thought: 360 ÷ 160 = 2.25, times 0.8 is 1.8. Finished! *Stop.* 2.25 is the factor for **areas**. Water is a **volume**. You have put on the wrong shoe.
+
+There is only one way from area to volume, and it leads through the **length**. Imagine three floors in a house: on the ground floor lives k, on the first floor k^2, on the second k^3. There is no door from the first floor directly to the second! You must go **down** first, and then up again.
+
+*Down:* k^2 = 2.25, so k = sqrt(2.25) = **1.5**. *Up:* k^3 = 1.5 × 1.5 × 1.5 = **3.375**. *Now* the water: 0.8 × 3.375 = **2.7 litres**.
+
+Look at that: 2.7 instead of 1.8. The pot is only one and a half times as high, and holds more than three times as much.
+
+[picture: sim-floors | No door from area to volume. Always go down to the length first. | A house with three floors: below k length, in the middle k squared area, on top k cubed volume; arrows with root and cube lead over the ground floor]
+> Think of: why do small animals freeze so easily? A mouse has much skin for its little body; an elephant has little skin for its enormous one. If an animal becomes 10 times as long, it has 100 times the skin, but 1 000 times the body that makes warmth. This is why elephants need big ears to cool down. The rule k, k^2, k^3 has built the animals.
+
+> Stop and think: a small bottle costs K400. A similar one, twice as high, costs K1 600. Which is the better buy?
+Answer: The large one holds 2^3 = **8 times** as much, but costs only 4 times as much. So the **large** one.
+[exercise]
+Q: k = 3, the small volume is 10 cm³. What is the large one, in cm³?
+A: 270 cm³
+Why: 10 × 27.
+
+Q: Similar statues weigh 2 kg and 128 kg. What is the scale factor?
+A: 4
+Why: 64 = 4^3.
+
+Q: The ratio of two similar areas is 1 : 9. What is the larger number in the ratio of their volumes 1 : ?
+A: 27
+Why: k = 3, k^3 = 27.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| k = DB ÷ AD | k = **AB** ÷ AD | the whole side |
+| area × k | area × **k^2** | two directions |
+| area factor used for volume | root first, then cube | through the ground floor |
+| all rectangles are similar | only if the sides fit | equal angles are not enough |
+| sides matched as they lie | matched by the angles | one may be turned |
+| adding: 4 → 6 is "+2", so 10 → 12 | × 1.5: **15** | similar is times, not plus |
+# Where you will meet it
+- **Next:** trigonometry lives on similar triangles.
+- **In building:** plans and models.
+- **In Geography:** maps and areas.
+- **In Biology:** why size changes the life of an animal.
+- **In the shop:** small or large packet?
+# In short
+- Similar: the same angles, all sides times the same k.
+- Triangles: two angles are enough.
+- Small → large × k; large → small ÷ k.
+- Lengths k, areas k^2, volumes k^3.
+- From area to volume: root, then cube.
+
+Now go out in the sun with somebody, a stick and a tape (or your steps), and measure the height of a tree or a house. Let them guess first.
+[end exercise]
+Q: Sides 6 and 9 belong together. Another side of the small one is 8. How long is its partner?
+A: 12
+Why: k = 1.5.
+
+Q: A triangle has the angles 40° and 75°, a similar one 40° and which larger angle, in degrees?
+A: 75
+Why: The third is 65 in both.
+
+Q: DE is parallel to BC, AD = 5, AB = 15, DE = 4. How long is BC?
+A: 12
+Why: k = 3.
+
+Q: A stick of 2 m has a shadow of 3 m. A house has a shadow of 9 m. How high is the house, in m?
+A: 6 m
+Why: k = 3.
+
+Q: k = 6. An area of 2 cm² becomes how many cm²?
+A: 72 cm²
+Why: 2 × 36.
+
+Q: k = 2. A mass of 5 kg becomes how many kg?
+A: 40 kg
+Why: 5 × 8.
+
+Q: Two similar areas are 25 cm² and 49 cm². The ratio of their sides is …
+a) 25 : 49
+b) 5 : 7
+c) 125 : 343
+A: b
+Why: The roots.
+
+Q: Which of them grows with k^2?
+a) the paint for a tin
+b) the height of a tin
+c) the water in a tin
+A: a
+Why: Paint covers an area.
+
+Q: Volumes of 27 cm³ and 64 cm³. An edge of the small one is 6 cm. How long is it in the large one, in cm?
+A: 8 cm
+Why: k = 4/3.
+
+Q: Congruent shapes are …
+a) never similar
+b) similar with k = 2
+c) similar with k = 1
+A: c
+Why: The same size.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Make a sketch.
+
+Q: Two triangles have the sides 4, 6, 7 and 10, 15, 17.5. What is the scale factor?
+A: 2.5
+Why: 10 ÷ 4.
+
+Q: Triangle ABC is similar to triangle XYZ. Which side belongs to BC?
+a) XY
+b) YZ
+c) XZ
+A: b
+Why: The order of the letters.
+
+Q: A 1.5 m post has a shadow of 2.5 m, and a tower has one of 30 m. How high is the tower, in m?
+A: 18 m
+Why: 1.5 × 12.
+
+Q: DE is parallel to BC. AD = 8, DB = 4, BC = 15. How long is DE?
+A: 10
+Why: k = 1.5, 15 ÷ 1.5.
+
+Q: In a bow tie with parallel sides of 6 and 9 the piece XA = 4. How long is its partner?
+A: 6
+Why: k = 1.5.
+
+Q: A plan has the scale 1 : 100. A floor on the plan has 24 cm². How many m² is it really?
+A: 24
+Why: 1 cm² is 1 m².
+
+Q: Two similar plates have radii of 8 cm and 12 cm. The small one needs 40 ml of paint. How many ml does the large one need?
+A: 90
+Why: 1.5^2 = 2.25.
+
+Q: The sides of a field are doubled. The seed needed becomes …
+a) twice as much
+b) eight times as much
+c) four times as much
+A: c
+Why: Area.
+
+Q: Two similar cones are 6 cm and 9 cm high. The small one holds 80 cm³. What does the large one hold, in cm³?
+A: 270 cm³
+Why: 1.5^3 = 3.375.
+
+Q: The volumes of two balls are in the ratio 1 : 125. What is the ratio of their surfaces?
+a) 1 : 25
+b) 1 : 5
+c) 1 : 125
+A: a
+Why: k = 5, k^2 = 25.
+
+Q: Similar jugs have bases of 50 cm² and 200 cm². The small one holds 0.5 litres. How many litres does the large one hold?
+A: 4
+Why: k = 2, k^3 = 8.
+
+Q: Which pair is certainly NOT similar?
+a) two squares
+b) a triangle with 90° and one with angles of 60° only
+c) two right-angled triangles with 30° each
+A: b
+Why: Their angles are different.
+[/quiz]
+[assignment]
+Instructions: Draw every figure and write the reasons in brackets. Total: 44 marks.
+
+Q: In triangle PQR, S lies on PQ and T on PR, with ST parallel to QR. PS = 6 cm, SQ = 3 cm, ST = 8 cm, PR = 12 cm. a) Show that the triangles PST and PQR are similar. b) Find QR, PT and TR. [10]
+A: a) Angle P common (1). PST = PQR, corresponding angles (1). Similar, AA (1). b) PQ = 9 (1), k = 1.5 (1). QR = 12 cm (2). PT = 12/1.5 = 8 cm (2). TR = 4 cm (1).
+
+Q: Two similar water tanks are 1.2 m and 1.8 m high. a) The small one needs 4 tins of paint. How many does the large one need? b) The small one holds 1 600 litres. How much does the large one hold? [7]
+A: k = 1.5 (1). a) k² = 2.25 (1), 9 tins (2). b) k³ = 3.375 (1), 5 400 litres (2).
+
+Q: Two similar loaves weigh 400 g and 1 350 g. The small one is 16 cm long. a) How long is the large one? b) The crust of the small one has 500 cm². What is that of the large one? [8]
+A: k³ = 1350/400 = 3.375 (2), k = 1.5 (2). a) 24 cm (2). b) 500 × 2.25 = 1 125 cm² (2).
+
+Q: A map has the scale 1 : 25 000. a) Two villages are 8 cm apart. How many km is that? b) A dambo has an area of 6 cm² on the map. How many km² is it really? [7]
+A: a) 8 × 25 000 = 200 000 cm (1) = 2 km (2). b) 1 cm is 0.25 km (1), 1 cm² is 0.0625 km² (1), so 0.375 km² (2).
+
+Q: Measure the height of a tree or a building **in your village** with the shadow of a stick, at two different times of the day. Make a drawing, write down all measurements, work out the height both times, and say why both results should be equal. [12]
+A: Drawing with both triangles (2). Stick, its shadow and the long shadow at two times, in m (4). Two right sums (3). Nearly equal (1): at the same moment the sunbeams are parallel, so the triangles are similar each time (2).
+[/assignment]

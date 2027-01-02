@@ -1,0 +1,438 @@
+Title: Turning a formula round: change of subject
+Topic: Change of Subject of a Formula
+Summary: A formula tells you one thing, but often you need another one out of it. We learn to unwrap a formula step by step, like a parcel, until the letter you want stands alone.
+Objectives:
+- Explain what the subject of a formula is
+- Change the subject when there are only plus, minus, times and divide
+- Deal with squares and roots
+- Deal with brackets and fractions
+- Collect the letter when it stands in two places
+- Put numbers into the new formula and check it
+===
+# Why this matters to you
+The bicycle taxi costs K500 to get on, and K300 for each kilometre. So the cost is C = 300d + 500. You can work out the price of every journey. Fine.
+
+But tonight the question is a different one. You have K2 900 in your pocket, and it is raining. **How far can you get?** Now you know C, and want d. The formula is standing the wrong way round for you.
+
+You could try: 5 km? 2 000. 7 km? 2 600. 8 km? 2 900! Found, by trying. But a driver is asked this twenty times a day. It is better to turn the formula round **once**, and then have the answer for everybody: d = (C − 500) ÷ 300.
+
+- **In life:** how many bags can I buy for my money? How long until I am there?
+- **In the exam:** "Make t the subject of the formula" gives 2 to 4 marks. And in Physics and Chemistry you need it in nearly **every** sum.
+[picture: subj-taxi | The same formula, asked from the other side. | A student with K2 900 in the rain beside a bicycle taxi; a board with C equals 300 d plus 500, and a thought bubble asking how far]
+# Before we start
+## What is this topic about?
+> Imagine: a parcel. Inside is a mango (this is the letter you want). Your aunt first wrapped it in newspaper, then put it in a box, and last of all tied a string around it. How do you get to the mango? First the string, then the box, then the paper. So: **in the opposite order**, and each time **the opposite** of what she did. This is the whole topic.
+
+## What you need from before
+- Opposites: + and −, × and ÷, square and square root.
+- Solving 3x + 5 = 20.
+- Brackets: 2(a + b) = 2a + 2b.
+- Taking out a common factor: ax + bx = x(a + b).
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| formula | a rule written with letters |
+| subject | the letter that stands **alone** on one side: in A = lb it is A |
+| to make l the subject | to change it until it says l = … |
+| inverse operation | the opposite step |
+| coefficient | the number in front of a letter |
+# 1. The idea: unwrap
+A formula is like a pair of scales: what you do on the left, you do on the right too.
+
+**First with numbers, then with letters.** Look at them side by side:
+| Numbers | Letters | Step |
+| 3x + 5 = 20 | ax + b = y | |
+| 3x = 15 | ax = y − b | minus the lonely one |
+| x = 5 | x = frac{y − b}{a} | divided by the one in front |
+
+With letters you cannot work anything out. You just leave it: "y − b". That feels unfinished, but it **is** finished.
+
+**How do I know the order?** Ask: what was done to x, one after the other? Here: *times a*, then *plus b*. Backwards: *minus b*, then *divided by a*.
+[picture: subj-parcel | Wrapped last, unwrapped first. | Three steps of a mango being wrapped: paper times a, box plus b; and below it backwards: minus b, divided by a, the mango]
+> Example: Make t the subject of v = u + at.
+1. What was done to t? times a, plus u.
+2. Minus u: v − u = at
+3. Divided by a: **t = frac{v − u}{a}**
+
+> Careful: divide the **whole** side! Not v − frac{u}{a}, but frac{v − u}{a}. Draw the fraction line under everything.
+
+> Stop and think: make b the subject of P = 2a + b.
+Answer: Minus 2a: **b = P − 2a**.
+
+> Think of: a friend who walked from school to the market and then turned left to the church. To walk back he first goes from the church to the market, and only then to the school. Nobody can go back in the same order as he came. It is the same with steps in a formula.
+[exercise]
+Q: Make x the subject of y = x − c.
+a) x = y − c
+b) x = y + c
+c) x = c − y
+A: b
+Why: The opposite of −c is +c.
+
+Q: Make m the subject of F = ma.
+a) m = F ÷ a
+b) m = Fa
+c) m = F − a
+A: a
+Why: The opposite of times a.
+
+Q: What is the subject of the formula D = m ÷ V?
+a) m
+b) V
+c) D
+A: c
+Why: It stands alone.
+[/exercise]
+# 2. Fractions and brackets
+**If there is a denominator: get rid of it first** by multiplying.
+> Example: Make h the subject of A = frac{bh}{2}.
+1. Times 2: 2A = bh
+2. Divided by b: **h = frac{2A}{b}**
+
+> Example: Make F the subject of C = frac{5(F − 32)}{9}. (Celsius and Fahrenheit)
+1. Times 9: 9C = 5(F − 32)
+2. Divided by 5: frac{9C}{5} = F − 32
+3. Plus 32: **F = frac{9C}{5} + 32**
+4. Test: C = 25 gives 45 + 32 = 77 ✓
+
+**Brackets: two ways.** For A = 2(l + b), l wanted:
+- divide first: frac{A}{2} = l + b, so l = frac{A}{2} − b
+- or open first: A = 2l + 2b, so l = frac{A − 2b}{2}
+
+Both are right, and both are the same. (Put in A = 20, b = 4: 10 − 4 = 6, and 12 ÷ 2 = 6.) So do not be afraid if the book has another form than you.
+
+[picture: subj-bracket | A bracket is a closed room. First what stands in front of the door, then what is inside. | A house with l plus b inside and a 2 in front of the door; the 2 is sent away first]
+**If the letter you want is below:** multiply by it, and it comes up.
+> Example: Make V the subject of D = frac{m}{V}.
+1. Times V: DV = m
+2. Divided by D: **V = frac{m}{D}**
+
+> Imagine: a friend sitting in a cellar, and you want to talk to him. You do not shout down. You first let him come up the stairs: multiply by V. Only then the conversation begins.
+
+> Try it: make r the subject of I = frac{Prt}{100}.
+Answer: Times 100: 100I = Prt. Divided by Pt: **r = frac{100I}{Pt}**.
+
+**The chain trick.** If you are not sure of the order, write the formula as a chain of little machines. For C = frac{5(F − 32)}{9} the F walks through: *minus 32*, *times 5*, *divided by 9*, and comes out as C. Now let C walk back through the same street: *times 9*, *divided by 5*, *plus 32*, and F stands at the end. Every formula in which the letter occurs only once is such a street. You need not be clever. You only need to walk back.
+[picture: subj-chain | There and back through the same street. | A row of three machines minus 32, times 5, divided by 9 from F to C; below it the way back: times 9, divided by 5, plus 32]
+[exercise]
+Q: Make a the subject of m = (a + b) ÷ 2.
+a) a = 2m + b
+b) a = m ÷ 2 − b
+c) a = 2m − b
+A: c
+Why: Times 2, then minus b.
+
+Q: R = V ÷ I. Make I the subject.
+a) I = V ÷ R
+b) I = RV
+c) I = R ÷ V
+A: a
+Why: IR = V, then divided by R.
+
+Q: C = 5(F − 32) ÷ 9. What is F when C = 100?
+A: 212
+Why: 900 ÷ 5 + 32.
+[/exercise]
+# 3. Squares and roots
+**The opposite of squaring is the root. The opposite of the root is squaring.**
+> Example: Make r the subject of A = πr^2.
+1. What was done to r? squared, times π. So first divide by π: frac{A}{π} = r^2
+2. Then the root: **r = sqrt(frac{A}{π})**
+
+Is a length wanted, one takes only the positive root.
+
+> Example: Make v the subject of E = frac{1}{2}mv^2.
+1. Times 2: 2E = mv^2
+2. Divided by m: frac{2E}{m} = v^2
+3. Root: **v = sqrt(frac{2E}{m})**
+[picture: subj-root | First make the square stand alone. Only then take the root. | The steps for A equals pi r squared: divided by pi, then a root sign like a roof over the whole fraction]
+**The letter is under a root:** first let the root stand alone, then square **both** sides.
+> Example: Make l the subject of T = 2πsqrt(frac{l}{g}).
+1. Divided by 2π: frac{T}{2π} = sqrt(frac{l}{g})
+2. Square: frac{T^2}{4π^2} = frac{l}{g} (the 2 and the π are squared as well!)
+3. Times g: **l = frac{gT^2}{4π^2}**
+
+> Careful: the root of a sum is not the sum of the roots. From c^2 = a^2 + b^2 follows c = sqrt(a^2 + b^2), **not** a + b.
+
+> Think of: shoes and socks once more. Squaring was the sock (put on first, directly on r), times π the shoe. Nobody can pull off the sock while the shoe is on. So π goes first, then the root.
+
+> Stop and think: make a the subject of c^2 = a^2 + b^2.
+Answer: a^2 = c^2 − b^2, so **a = sqrt(c^2 − b^2)**.
+[exercise]
+Q: Make s the subject of A = s^2.
+a) s = A^2
+b) s = A ÷ 2
+c) s = sqrt(A)
+A: c
+Why: The root is the opposite of squaring.
+
+Q: V = πr^2h. What is the first step to get r?
+a) divide by πh
+b) take the root
+c) divide by r
+A: a
+Why: First r^2 must stand alone.
+
+Q: y = sqrt(x + 3). What is x when y = 5?
+A: 22
+Why: x = y^2 − 3 = 25 − 3.
+[/exercise]
+# 4. The letter stands in two places
+> Example: Make x the subject of ax + b = cx.
+
+You cannot unwrap here, as x sits in two parcels. So:
+1. **Collect:** all terms with x on one side, the rest on the other: b = cx − ax
+2. **Take x out:** b = x(c − a)
+3. **Divide** by the bracket: **x = frac{b}{c − a}**
+[picture: subj-collect | Collect, take out, divide. | Hens with an x on both sides of a fence are brought to one side, put into one basket labelled x times c minus a, and the basket is divided]
+> Example: Make x the subject of y = frac{x + 3}{x − 1}.
+1. Away with the fraction: y(x − 1) = x + 3
+2. Open: xy − y = x + 3
+3. Collect: xy − x = y + 3
+4. Take out: x(y − 1) = y + 3
+5. Divide: **x = frac{y + 3}{y − 1}**
+
+**With fractions added together:** make b the subject of frac{1}{a} + frac{1}{b} = frac{1}{f}.
+1. Alone: frac{1}{b} = frac{1}{f} − frac{1}{a}
+2. One fraction: frac{1}{b} = frac{a − f}{af}
+3. **Turn both over: b = frac{af}{a − f}**
+
+Turning over is only allowed when there is **one** fraction on each side! frac{1}{2} + frac{1}{2} = 1, but 2 + 2 is not 1.
+
+> Imagine: your hens have run away into two gardens. You cannot count them while they are on both sides of the fence. First you drive all into **one** garden. Then into **one** basket (the bracket). Then you can carry them.
+
+> Try it: make x the subject of 5x − p = qx + 2.
+Answer: 5x − qx = p + 2, x(5 − q) = p + 2, **x = frac{p + 2}{5 − q}**.
+
+**How do I notice that I must take out a factor?** When you have collected, and there are two terms with your letter next to each other: cx − ax. Say it aloud: "c of them minus a of them." How many are there then? (c − a) of them. It is as with mangoes: 7 mangoes − 4 mangoes = (7 − 4) mangoes. Only that here nobody has told you the numbers, so the bracket stays standing.
+[exercise]
+Q: ax − bx can be written as …
+a) x(a − b)
+b) ab − x
+c) x^2(a − b)
+A: a
+Why: x is taken out.
+
+Q: Make x the subject of mx = nx + k.
+a) x = k ÷ (m + n)
+b) x = k ÷ (m − n)
+c) x = (k + n) ÷ m
+A: b
+Why: mx − nx = k.
+
+Q: 1 ÷ a + 1 ÷ b = 1 ÷ f. What is b when a = 6 and f = 2?
+A: 3
+Why: 12 ÷ 4.
+[/exercise]
+# 5. Using it, and checking it
+**The number test.** Put small numbers into the old formula, and then see whether the new one gives them back.
+> Example: v = u + at. Take u = 2, a = 3, t = 4: v = 14. New: t = frac{14 − 2}{3} = 4 ✓
+
+It takes half a minute and finds nearly every mistake. Never take 0, 1 or the same number twice: with these wrong formulas look right.
+
+> Real life: A nurse gives a child a medicine: dose = 15 mg for each kg. D = 15m. One tablet contains 250 mg. How heavy must a child be for a whole tablet? m = D ÷ 15 = 16.7 kg. She has turned a formula round in her head. On her wall hangs a table in which somebody has done it for her. It is a good thing that this person had checked it with a number.
+[picture: subj-check | Put numbers in, and see whether they come back. | A loop: u 2, a 3, t 4 go into the old formula and give v 14; 14 goes into the new formula and gives t 4 with a tick]
+## Slowly, once more: a hard one, with all the thoughts
+**Make h the subject of A = 2πr^2 + 2πrh.** (The outside of a tin.)
+
+You look at it and your stomach says: too many letters. So first **hunt for h**. Put a ring round it. How often does it occur? *Once.* Good: then it is a parcel, not a collection of hens. (r occurs twice, but nobody has asked for r!)
+
+What was done to h? It was multiplied by 2πr, and then 2πr^2 was added. So backwards: take away 2πr^2. I write: A − 2πr^2 = 2πrh. Now divide by 2πr, by the **whole** of it: h = frac{A − 2πr^2}{2πr}.
+
+May I cancel the 2πr now? Only if it is a factor of **everything** above. A has none. So no! I leave it as it is. **Done.**
+
+Number test, with π simply left standing: r = 1, h = 5: A = 2π + 10π = 12π. Back: frac{12π − 2π}{2π} = 5 ✓.
+
+[picture: subj-tin | One ring round the letter you want. How often is it there? | A tin with radius r and height h; the formula A equals 2 pi r squared plus 2 pi r h with a red ring round the h]
+> Think of: a market full of people in which you look for your little brother. You do not look at everybody. You look only for his red cap. So look only for the letter you want. All the other letters are just people.
+
+> Stop and think: how do you know at the end that you are really finished?
+Answer: The letter stands **alone** on one side, it does **not** occur on the other side, and the number test fits.
+[exercise]
+Q: s = d ÷ t. How many hours does one need for 150 km at 60 km/h?
+A: 2.5
+Why: t = d ÷ s.
+
+Q: V = lbh, V = 240, l = 10, b = 6. What is h?
+A: 4
+Why: 240 ÷ 60.
+
+Q: A friend writes x = (y − 2x) ÷ 3. What is wrong?
+a) Nothing
+b) x still stands on the right as well
+c) One may not divide by 3
+A: b
+Why: The subject must not occur on the other side.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| x = y − frac{b}{a} | x = frac{y − b}{a} | divide everything |
+| A = πr^2, so r = frac{sqrt(A)}{π} | r = sqrt(frac{A}{π}) | π first, then the root |
+| sqrt(a^2 + b^2) = a + b | stays a root | never split a sum |
+| frac{1}{b} = frac{1}{f} − frac{1}{a}, so b = f − a | one fraction first | then turn over |
+| x = frac{b + ax}{c} | collect the x | x is on both sides |
+| V = frac{D}{m} from D = frac{m}{V} | V = frac{m}{D} | bring V up first |
+# Where you will meet it
+- **In Physics:** v = u + at, V = IR, P = frac{F}{A}: every day.
+- **In Chemistry:** n = frac{m}{M}, so m = nM.
+- **Next in Maths:** inverse of a function, variation.
+- **At work:** price, time, quantity, dose.
+# In short
+- Subject = the letter that stands alone.
+- Ask what was done to it. Go back: last thing first, each time the opposite.
+- Fractions away first; root only when the square stands alone.
+- In two places: collect, take out, divide.
+- Test with numbers.
+
+Now ask somebody for a price with a fixed part (taxi, mill), write the formula, turn it round, and tell them what they can get for K5 000.
+[end exercise]
+Q: Make c the subject of y = mx + c.
+a) c = y + mx
+b) c = mx − y
+c) c = y − mx
+A: c
+Why: Minus mx.
+
+Q: Make h the subject of V = Ah ÷ 3.
+a) h = V ÷ 3A
+b) h = 3V ÷ A
+c) h = 3A ÷ V
+A: b
+Why: Times 3, divided by A.
+
+Q: v = u + at with v = 30, u = 6, a = 4. What is t?
+A: 6
+Why: 24 ÷ 4.
+
+Q: E = mc^2. Make c the subject.
+a) c = sqrt(E ÷ m)
+b) c = sqrt(E) ÷ m
+c) c = E ÷ 2m
+A: a
+Why: First divide, then the root.
+
+Q: A = 4πr^2 and A = 36π. What is r?
+A: 3
+Why: r^2 = 9.
+
+Q: y = 3(x − 2). Make x the subject.
+a) x = y ÷ 3 − 2
+b) x = 3y + 2
+c) x = y ÷ 3 + 2
+A: c
+Why: Divided by 3, then plus 2.
+
+Q: P = 2(l + b), P = 34, b = 7. What is l?
+A: 10
+Why: 17 − 7.
+
+Q: Make x the subject of ax = b − cx.
+a) x = b ÷ (a + c)
+b) x = b ÷ (a − c)
+c) x = (b − c) ÷ a
+A: a
+Why: ax + cx = b.
+
+Q: y = sqrt(2x). What is x when y = 6?
+A: 18
+Why: 36 ÷ 2.
+
+Q: What does one do first if the letter is below the line?
+a) take the root
+b) multiply by the denominator
+c) take away the numerator
+A: b
+Why: So it comes up.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Test with small numbers.
+
+Q: Make a the subject of S = a + 3d.
+a) a = S − 3d
+b) a = S + 3d
+c) a = S ÷ 3d
+A: a
+Why: Minus 3d.
+
+Q: Make d the subject of the same formula.
+a) d = S − a − 3
+b) d = (S − a) ÷ 3
+c) d = S − a ÷ 3
+A: b
+Why: The whole difference is divided.
+
+Q: F = 9C ÷ 5 + 32. What is C when F = 59?
+A: 15
+Why: 27 × 5 ÷ 9.
+
+Q: V = πr^2h. Make h the subject.
+a) h = V − πr^2
+b) h = πr^2 ÷ V
+c) h = V ÷ (πr^2)
+A: c
+Why: Divided by πr^2.
+
+Q: v^2 = u^2 + 2as with v = 10, u = 6, a = 4. What is s?
+A: 8
+Why: 64 ÷ 8.
+
+Q: Make u the subject of v^2 = u^2 + 2as.
+a) u = v − sqrt(2as)
+b) u = sqrt(v^2 − 2as)
+c) u = v^2 − 2as
+A: b
+Why: u^2 stands alone first, then the root of everything.
+
+Q: T = 5 × sqrt(x) + 1. What is x when T = 21?
+A: 16
+Why: sqrt(x) = 4.
+
+Q: Make x the subject of x ÷ a + b = c.
+a) x = a(c − b)
+b) x = ac − b
+c) x = (c − b) ÷ a
+A: a
+Why: Minus b, then times a.
+
+Q: Make x the subject of px + q = rx + s.
+a) x = (s + q) ÷ (p + r)
+b) x = (s − q) ÷ (r − p)
+c) x = (s − q) ÷ (p − r)
+A: c
+Why: px − rx = s − q.
+
+Q: y = (x + 1) ÷ (x − 2). What is x when y = 4?
+A: 3
+Why: 4x − 8 = x + 1.
+
+Q: 1 ÷ R = 1 ÷ 4 + 1 ÷ 12. What is R?
+A: 3
+Why: 4 ÷ 12 = 1 ÷ 3.
+
+Q: How does one test a new formula best?
+a) with x = 0
+b) by reading it again
+c) with small different numbers in both formulas
+A: c
+Why: 0 and 1 hide mistakes.
+[/quiz]
+[assignment]
+Instructions: Write one step on each line and say what you do. Total: 46 marks.
+
+Q: Make the letter in the bracket the subject: a) y = 4x − 7 (x) b) I = frac{PRT}{100} (T) c) A = frac{1}{2}(a + b)h (b) d) s = ut + frac{1}{2}at^2 (a). [11]
+A: a) (y + 7)/4 (2). b) 100I/(PR) (2). c) 2A = (a + b)h (1), 2A/h = a + b (1), b = 2A/h − a (1). d) s − ut = ½at² (1), 2(s − ut) = at² (1), a = 2(s − ut)/t² (2).
+
+Q: Make x the subject: a) y = sqrt(x − 5) b) k = frac{m}{x^2} c) a = b + sqrt(3x). [9]
+A: a) y² = x − 5 (1), x = y² + 5 (1). b) kx² = m (1), x² = m/k (1), x = sqrt(m/k) (1). c) a − b = sqrt(3x) (1), (a − b)² = 3x (2), x = (a − b)²/3 (1).
+
+Q: Make x the subject and test with numbers: a) 7x − a = bx + 3 b) y = frac{2x + 1}{x − 4}. [10]
+A: a) 7x − bx = a + 3 (1), x(7 − b) = a + 3 (1), x = (a + 3)/(7 − b) (1). b) xy − 4y = 2x + 1 (1), xy − 2x = 4y + 1 (1), x(y − 2) = 4y + 1 (1), x = (4y + 1)/(y − 2) (1). A test for each, such as x = 5, y = 11 (3).
+
+Q: A friend makes r the subject of V = πr^2h and writes: "r^2 = V − πh, so r = sqrt(V) − πh." a) Name both mistakes. b) Write it out rightly. c) Use your formula for V = 72π and h = 8. [6]
+A: a) He took πh away instead of dividing (1), and took the root of only one part (1). b) r² = V/(πh) (1), r = sqrt(V/(πh)) (1). c) r² = 9 (1), r = 3 (1).
+
+Q: Find a real formula **at home or in your village** with a fixed part and a part for each (taxi, mill, hiring, phone). Write what each letter means, work out one price, turn the formula round, and answer a question with the new one. [10]
+A: A real case with letters explained (3), formula (1), one right price (1), formula turned round with steps (3), a question such as "how far for K4 000?" answered rightly (2).
+[/assignment]

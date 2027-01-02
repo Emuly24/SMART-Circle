@@ -1,0 +1,409 @@
+Title: How often doubled? Exponential and logarithmic equations
+Topic: Exponential and Logarithmic Equations
+Summary: In some equations the unknown sits at the top, in the small number. We learn to bring both sides to the same base, and then meet the logarithm: the answer to the question "to the power of what?"
+Objectives:
+- Use the laws of indices without thinking twice
+- Solve exponential equations by writing both sides with the same base
+- Say in words what a logarithm is, and change between both ways of writing
+- Use the three laws of logarithms
+- Solve equations with logarithms and check the answers
+- Solve exponential equations that hide a quadratic
+===
+# Why this matters to you
+On Monday you tell **one** friend a secret. On Tuesday these two know it. Each tells one more person: on Wednesday 4. Then 8, 16, 32 … When will all the 1 000 people in the village know it?
+
+You count: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1 024. After **10 days**! Not after 500. So quickly does a thing grow that doubles each time. So be careful with secrets.
+
+Written as an equation: 2^x = 1 000. The x is not standing on the ground, as you are used to; it is sitting **upstairs**. Nobody can get it down with plus, minus, times or divide. For this one needs a new tool.
+
+- **In life:** germs in warm food, money with interest, how fast a rumour or an illness spreads, how loud a sound is, how sour a juice is (pH!).
+- **In the exam:** "Solve 2^{x+1} = 16" and "log 4 + log 25" come nearly every year and are quickly earned marks.
+[picture: log-secret | Each tells one more. After ten days the whole village knows. | Persons in rows of 1, 2, 4 and 8 joined by lines, with the days beside them, and a big 1 024 at day 10]
+# Before we start
+## What is this topic about?
+> Imagine: a staircase where each step is twice as high up as the last: 1, 2, 4, 8, 16, 32. An ordinary question is: "I climb 5 steps. How high am I?" 32. That is a **power**. The new question is the other way round: "I am at height 32. How many steps did I climb?" 5. That is a **logarithm**. Nothing else. A difficult name for a simple question.
+
+## What you need from before
+- 2^5 means 2 × 2 × 2 × 2 × 2 = 32. The 2 is the **base**, the 5 the **index**.
+- a^m × a^n = a^{m+n}; a^m ÷ a^n = a^{m−n}; (a^m)^n = a^{mn}
+- a^0 = 1; a^{−n} = frac{1}{a^n}; a^{1/2} = sqrt(a)
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| base | the number that is multiplied by itself |
+| index, exponent | how often |
+| exponential equation | the unknown is in the index |
+| logarithm | the index one is looking for |
+| log_2 8 | "to what power must I raise 2 to get 8?" |
+| common logarithm | to the base 10; often only "log" |
+# 1. Same base, same index
+**If the bases are equal, the indices must be equal as well.**
+= if a^x = a^y, then x = y
+(a must be positive and not 1.)
+> Example: Solve 3^x = 81.
+1. Write 81 as a power of 3: 3 × 3 × 3 × 3 = 3^4
+2. 3^x = 3^4
+3. **x = 4**
+
+You need to know these families by face:
+| Base | Its children |
+| 2 | 4, 8, 16, 32, 64, 128 |
+| 3 | 9, 27, 81, 243 |
+| 5 | 25, 125, 625 |
+| 10 | 100, 1 000, 10 000 |
+[picture: log-families | Who belongs to whom? | Four family trees: 2 with 4, 8, 16, 32, 64; 3 with 9, 27, 81, 243; 5 with 25, 125, 625; 10 with 100, 1 000]
+> Example: Solve 2^{x+1} = 16.
+1. 16 = 2^4
+2. x + 1 = 4
+3. **x = 3**. Test: 2^4 = 16 ✓
+
+> Example with negative: 5^x = frac{1}{25}. That is 5^{−2}, so **x = −2**.
+
+> Example with 1: 7^{x−3} = 1. 1 = 7^0, so x − 3 = 0, **x = 3**.
+
+> Think of: two lifts in two houses that are built exactly alike. If both show the same height, both must be on the same floor. So you need not look at the height any more, only at the floor numbers. But if the houses are built differently (different bases), this does not hold.
+
+> Stop and think: solve 5^{x−1} = 125.
+Answer: 125 = 5^3. x − 1 = 3, so **x = 4**.
+
+**How do I find the index quickly?** Divide again and again by the base, and count. For 243 with the base 3: 243 → 81 → 27 → 9 → 3 → 1. Five arrows, so 3^5. If you do not land exactly on 1, the number does not belong to this family. Try 100 with the base 2: 100 → 50 → 25 → 12.5. Stop! 100 is no child of 2.
+[exercise]
+Q: Solve 2^x = 64. What is x?
+A: 6
+Why: 2^6 = 64.
+
+Q: Solve 3^{x+2} = 27. What is x?
+A: 1
+Why: x + 2 = 3.
+
+Q: Solve 10^x = 0.01. What is x?
+A: -2
+Why: 0.01 = 1/100.
+[/exercise]
+# 2. Different bases: look for the grandmother
+4^x = 8. 4 and 8 do not have the same base. But they are relatives: both come from **2**.
+> Example: Solve 4^x = 8.
+1. 4 = 2^2 and 8 = 2^3
+2. (2^2)^x = 2^3, so 2^{2x} = 2^3
+3. 2x = 3, **x = 1.5**
+
+> Example: Solve 9^{x+1} = 27^x.
+1. Grandmother 3: (3^2)^{x+1} = (3^3)^x
+2. 3^{2x+2} = 3^{3x} (mind the bracket: 2 times the **whole** x + 1)
+3. 2x + 2 = 3x
+4. **x = 2**. Test: 9^3 = 729, 27^2 = 729 ✓
+[picture: log-grandma | 4 and 8 are cousins. Ask for their grandmother. | A family picture: grandmother 2, her children 4 and 8 with 2 squared and 2 cubed; below 4 to the x equals 8 becomes 2 to the 2x equals 2 cubed]
+**Several powers of the same base:** first put them together.
+> Example: 2^x × 2^{x+3} = 32. Left: 2^{2x+3}. Right: 2^5. 2x + 3 = 5, **x = 1**.
+
+> Imagine: two cousins who quarrel because each speaks a different language. Their grandmother speaks a language that both understand. Translate both into grandmother's language, and the quarrel is over. For 4, 8, 16, 32 she speaks "2". For 9, 27, 81 she speaks "3". For 25 and 125 "5".
+
+> Try it: solve 8^x = 16.
+Answer: 2^{3x} = 2^4, 3x = 4, **x = frac{4}{3}**.
+
+**Roots and fractions are relatives too.** sqrt(2) is 2^{1/2}, and frac{1}{8} is 2^{−3}. So even this strange equation can be solved: 4^x = frac{1}{8}. Grandmother 2: 2^{2x} = 2^{−3}, 2x = −3, **x = −1.5**. And 9^x = sqrt(3)? 3^{2x} = 3^{1/2}, so x = frac{1}{4}. Do not be frightened by the clothes. Ask each number only: "Whose grandchild are you?"
+
+Always finish with the test: put your x back into the first line. 4 to the power of 1.5 means the square root of 4, three times multiplied: 2 × 2 × 2 = 8. It fits, so you can go on with a quiet heart.
+[exercise]
+Q: Solve 25^x = 125. What is x?
+A: 1.5
+Why: 2x = 3.
+
+Q: Solve 4^x = 2^{x+5}. What is x?
+A: 5
+Why: 2x = x + 5.
+
+Q: What is the common base of 27 and 81?
+A: 3
+Why: 3^3 and 3^4.
+[/exercise]
+# 3. What is a logarithm?
+Read log_2 8 in this way: "**2 to the power of what gives 8?**" Three! So log_2 8 = 3.
+
+**Two ways of saying the same thing:**
+= 2^3 = 8     is the same as     log_2 8 = 3
+The base stays the base. The index comes **out** and stands alone. This is the good thing about the logarithm: it brings the x down from upstairs.
+[picture: log-two-ways | The base stays below. The index comes out. | 2 to the power 3 equals 8 and below it log to the base 2 of 8 equals 3, with coloured arrows that show where each number goes]
+| Power | Logarithm |
+| 5^2 = 25 | log_5 25 = 2 |
+| 10^3 = 1 000 | log_{10} 1 000 = 3 |
+| 7^0 = 1 | log_7 1 = **0** |
+| 6^1 = 6 | log_6 6 = **1** |
+| 2^{−3} = frac{1}{8} | log_2 frac{1}{8} = −3 |
+
+**The two most important:** the log of 1 is always **0**, the log of the base itself is always **1**.
+
+**What is not possible:** the log of 0 or of a negative number. 2 to the power of *what* would be −8? Nothing. However small the index, 2^x always stays positive.
+
+> Example: log_7 x = 2. What is x? Turn it back into a power: 7^2 = x, **x = 49**.
+
+> Example: log_x 64 = 3. Then x^3 = 64, **x = 4**.
+
+> Think of: a lost-and-found office. "Power" puts things on the shelves: base 2, shelf 5, in goes 32. "Logarithm" is the search slip: "I have a 32, base 2. On which shelf does it lie?" 5.
+
+> Stop and think: what is log_3 81, and what is log_{10} 0.1?
+Answer: 3^4 = 81: **4**. 10^{−1} = 0.1: **−1**.
+
+**Practise changing, until it goes by itself.** Put your finger on the base and say the sentence aloud: "**2** to the power of **3** gives **8**." Then: "The log of **8** to the base **2** is **3**." Three numbers, two sentences. Make five such pairs of your own with small numbers, and let a friend cover one of the three numbers with a thumb. You find the one that is covered. If the 8 is covered, you calculate a power. If the 3 is covered, a logarithm. If the 2 is covered, a root! So all three belong to one family.
+[picture: log-thumb | Cover one of three numbers. Which question is it now? | The sentence 2 to the power 3 equals 8 three times, each time with a thumb on another number: power, logarithm, root]
+[exercise]
+Q: What is log_2 32, with the base 2?
+A: 5
+Why: 2^5 = 32.
+
+Q: log_5 x = 3, with the base 5. What is x?
+A: 125
+Why: 5^3.
+
+Q: What is the log of 1, whatever the base?
+A: 0
+Why: Any base to the power of 0 is 1.
+[/exercise]
+# 4. The three laws
+Logarithms are indices. So they follow the laws of indices:
+| Law | Why |
+| log a + log b = log (a × b) | when multiplying, indices are added |
+| log a − log b = log (a ÷ b) | when dividing, indices are taken away |
+| n × log a = log (a^n) | a power of a power: multiply |
+
+All must have the **same base**.
+> Example: log_{10} 4 + log_{10} 25
+1. = log_{10} (4 × 25) = log_{10} 100
+2. = **2**
+
+Neither log 4 nor log 25 is a nice number. But together they are. This is why these questions are so popular.
+
+> Example: log_2 40 − log_2 5 = log_2 8 = **3**.
+
+> Example: 2 log_6 3 + log_6 4 = log_6 (3^2) + log_6 4 = log_6 (9 × 4) = log_6 36 = **2**.
+[picture: log-laws | Plus becomes times. Minus becomes divided by. The number in front climbs up. | Three cards: log a plus log b arrow log ab; log a minus log b arrow log a over b; n log a arrow log a to the n with the n climbing a ladder]
+> Careful: log a + log b is **not** log (a + b). Test it: log_{10} 10 + log_{10} 10 = 2, but log_{10} 20 is about 1.3.
+
+> Real life: Before there were calculators, people multiplied large numbers with a book full of logarithms. To multiply 347 by 892, they looked up both logs, **added** them, and looked up backwards. Your grandfather may still have such a little table book, "four-figure tables", from his school days. Ask him. Adding is easier than multiplying, and that saved engineers and sailors years of their lives.
+
+> Try it: work out log_6 4 + log_6 9.
+Answer: log_6 36 = **2**.
+
+**Why does this work?** Take log_2 8 = 3 and log_2 4 = 2. The 8 is three twos multiplied, the 4 is two twos. Multiply 8 × 4, and you have **five** twos in a row: 32. So log_2 32 = 5 = 3 + 2. A logarithm only counts how many twos there are. And whoever pushes two rows together must add the numbers.
+
+**Breaking a log apart** is asked too. If log 2 = 0.30 and log 3 = 0.48 (base 10), then log 12 = log (2 × 2 × 3) = 0.30 + 0.30 + 0.48 = **1.08**. And log 5? 5 = 10 ÷ 2, so 1 − 0.30 = **0.70**. Two numbers are enough to find many others.
+[exercise]
+Q: What is log 8 + log 125 to the base 10?
+A: 3
+Why: log 1 000.
+
+Q: What is log 54 − log 2 to the base 3?
+A: 3
+Why: log 27.
+
+Q: 3 × log 2 is the same as …
+a) log 6
+b) log 5
+c) log 8
+A: c
+Why: 2^3 = 8.
+[/exercise]
+# 5. Equations with logarithms, and a hidden quadratic
+**Plan for log equations:**
+1. Make **one** log on each side (with the laws).
+2. Either compare what stands inside, or turn into a power.
+3. **Check:** nothing inside a log may be 0 or negative.
+> Example: log_2 x + log_2 (x − 2) = 3
+1. log_2 [x(x − 2)] = 3
+2. x(x − 2) = 2^3 = 8
+3. x^2 − 2x − 8 = 0, (x − 4)(x + 2) = 0
+4. x = 4 or x = −2
+5. Check: log_2 (−2) does not exist. So only **x = 4**.
+
+**The hidden quadratic.** 2^{2x} is (2^x)^2. So:
+> Example: 2^{2x} − 5 × 2^x + 4 = 0
+1. Call 2^x for a moment **y**: y^2 − 5y + 4 = 0
+2. (y − 1)(y − 4) = 0, so y = 1 or y = 4
+3. Back! 2^x = 1 gives **x = 0**; 2^x = 4 gives **x = 2**
+[picture: log-mask | 2 to the x puts on a mask. Behind it is an old friend. | A figure labelled 2 to the x holding up a mask with a y; beside it y squared minus 5y plus 4 equals 0]
+**If no common base can be found,** as in 2^x = 1 000 or 3^x = 20, take the log (base 10) of both sides:
+1. log 2^x = log 1 000
+2. x × log 2 = 3
+3. x = 3 ÷ 0.3010 = **9.97**
+
+So after 10 days the whole village knows your secret ✓.
+[picture: log-germs | Food left in the warm: doubled every 20 minutes. | A plate with few dots at 0 h, more at 1 h and full of dots at 2 h; the numbers 1, 8 and 64 and a thermometer]
+## Slowly, once more: the germs in the pot
+In a pot with leftover relish there are 50 germs at noon. In the warm they double every 20 minutes. When are there 6 400?
+
+**Step 1, say it in words.** After one step 50 × 2, after two steps 50 × 2 × 2, after x steps 50 × 2^x. **Step 2, the equation.** 50 × 2^x = 6 400. Stop! Many now write 100^x. **Wrong**: the 50 stands outside, only the 2 has the x on its head. **Step 3, free the power.** Divide both sides by 50: 2^x = 128. **Step 4, same base.** 128 = 2^7. So x = **7**. **Step 5, go back to the question.** 7 *what*? Seven steps, of 20 minutes each: 140 minutes. That is **2 hours and 20 minutes**: at 14:20.
+
+And at 17:00? 15 steps: 50 × 2^15 = 1 638 400 germs. That is why one cooks leftovers through again, or does not leave them standing in the warm.
+
+> Imagine: paper that you fold in the middle again and again. Each time it is twice as thick. After 10 folds it would be about 10 cm thick, after 20 folds about 100 metres, after 42 it would reach to the moon. Try how many times you can do it: hardly anybody gets beyond 7!
+
+> Stop and think: why do we throw away x = −2 in the example, although the sum is right?
+Answer: Because log_2 (−2) has **no meaning**. The quadratic equation does not know that it came from a logarithm. You do.
+
+**A number standing alone?** Dress it as a logarithm. In log_2 x = 3 + log_2 5 the lonely 3 disturbs. But 3 = log_2 8. So log_2 x = log_2 8 + log_2 5 = log_2 40, and **x = 40**. Every number can be dressed like this: 1 = log_a a, 2 = log_a (a^2).
+[exercise]
+Q: Solve log x + log 5 = log 35. What is x?
+A: 7
+Why: 5x = 35.
+
+Q: If y = 3^x, what is 3^{2x}?
+a) 2y
+b) y^2
+c) y + 2
+A: b
+Why: (3^x)^2.
+
+Q: 3^x = y and y^2 − 10y + 9 = 0. What is the larger x?
+A: 2
+Why: y = 9 gives 3^2; y = 1 gives 0.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| 9^{x+1} = 3^{2x+1} | 3^{2x+**2**} | 2 times the whole bracket |
+| log 4 + log 25 = log 29 | log **100** | plus becomes times |
+| 2^x = 8, so x = 4 | x = **3** | not 8 ÷ 2 |
+| log 1 = 1 | log 1 = **0** | a^0 = 1 |
+| 50 × 2^x = 100^x | divide by 50 first | only 2 has the index |
+| keep x = −2 | check, and throw it away | no log of a negative number |
+# Where you will meet it
+- **In Form 4:** compound growth, geometric progressions.
+- **In Chemistry:** the pH is a logarithm: pH 4 is ten times as sour as pH 5.
+- **In Biology:** how germs and populations grow.
+- **With money:** after how many years has it doubled?
+- **In Geography:** the strength of earthquakes.
+# In short
+- Same base → same index.
+- Different bases: look for the grandmother.
+- log_a b = "a to the power of what gives b?" log 1 = 0, log_a a = 1.
+- Plus → times, minus → divided, number in front → index.
+- Call 2^x for a moment y. Check at the end.
+
+Now take a sheet of paper and a friend. Fold it, count the layers each time (2, 4, 8 …), and ask: "After how many folds are there 64?" You have just taken a logarithm.
+[end exercise]
+Q: Solve 5^x = 625. What is x?
+A: 4
+Why: 25 × 25.
+
+Q: Solve 2^{3x} = 64. What is x?
+A: 2
+Why: 3x = 6.
+
+Q: Solve 16^x = 8. What is x?
+A: 0.75
+Why: 4x = 3.
+
+Q: Solve 6^{x−5} = 1. What is x?
+A: 5
+Why: 1 = 6^0.
+
+Q: What is log 10 000 to the base 10?
+A: 4
+Why: 10^4.
+
+Q: 3^4 = 81 written as a logarithm is …
+a) log_4 81 = 3
+b) log_3 4 = 81
+c) log_3 81 = 4
+A: c
+Why: The base stays, the index comes out.
+
+Q: log to the base x of 49 is 2. What is x?
+A: 7
+Why: x^2 = 49.
+
+Q: What is log 20 + log 5 to the base 10?
+A: 2
+Why: log 100.
+
+Q: log 12 − log 3 is …
+a) log 4
+b) log 9
+c) log 36
+A: a
+Why: Minus becomes divided by.
+
+Q: Which has no value?
+a) log_2 1
+b) log_2 (−4)
+c) log_2 0.5
+A: b
+Why: A power of 2 is never negative.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. No calculator.
+
+Q: Solve 3^{2x−1} = 27. What is x?
+A: 2
+Why: 2x − 1 = 3.
+
+Q: Solve 2^x = 1 ÷ 16. What is x?
+A: -4
+Why: 16 = 2^4.
+
+Q: Solve 27^x = 9^{x+1}. What is x?
+A: 2
+Why: 3x = 2x + 2.
+
+Q: Solve 5^x × 5^{x+2} = 5^{10}. What is x?
+A: 4
+Why: 2x + 2 = 10.
+
+Q: What is the log of 64 to the base 4?
+A: 3
+Why: 4 × 4 × 4.
+
+Q: log_9 x = 0.5. What is x?
+A: 3
+Why: The square root of 9.
+
+Q: 2 log 5 + log 4 to the base 10 is …
+A: 2
+Why: log (25 × 4).
+
+Q: Which is the same as log a − 3 log b?
+a) log (a − 3b)
+b) log (a ÷ b^3)
+c) log a ÷ log 3b
+A: b
+Why: 3 log b = log b^3.
+
+Q: Solve log (x + 1) = log 3 + log 4, all to the same base. What is x?
+A: 11
+Why: x + 1 = 12.
+
+Q: Solve 4^x − 6 × 2^x + 8 = 0. What is the larger x?
+A: 2
+Why: y = 2^x is 2 or 4.
+
+Q: Germs double every hour. There are 3 at the start. After how many hours are there 96?
+A: 5
+Why: 2^x = 32.
+
+Q: log x + log (x − 3) = 1 to the base 10. Which answer must be thrown away?
+a) x = −2
+b) x = 5
+c) neither
+A: a
+Why: There is no log of −2. (x^2 − 3x − 10 = 0.)
+[/quiz]
+[assignment]
+Instructions: No calculator except in question 5. Show every step. Total: 42 marks.
+
+Q: Solve: a) 2^{x−3} = 32 b) 9^x = 243 c) 8^{x−1} = 4^{x+2} d) 3^x × 27 = frac{1}{9}. [10]
+A: a) x − 3 = 5, x = 8 (2). b) 2x = 5, x = 2.5 (2). c) 3x − 3 = 2x + 4 (2), x = 7 (1). d) x + 3 = −2 (2), x = −5 (1).
+
+Q: Work out: a) log_2 128 b) log_5 0.2 c) log_6 12 + log_6 18 d) log_3 45 − log_3 5 e) frac{log 16}{log 2}, both to the same base. [9]
+A: a) 7 (1). b) −1 (1). c) log 216 (1) = 3 (1). d) log 9 (1) = 2 (1). e) log 16 = 4 log 2 (2), so 4 (1).
+
+Q: Solve and check: a) log_3 (2x − 1) = 2 b) log_2 x + log_2 (x + 2) = 3. [9]
+A: a) 2x − 1 = 9 (1), x = 5 (1), check (1). b) x(x + 2) = 8 (2), x² + 2x − 8 = 0, (x + 4)(x − 2) = 0 (2), x = 2 (1), −4 is thrown away as its log does not exist (1).
+
+Q: Solve 3^{2x} − 12 × 3^x + 27 = 0. [6]
+A: y = 3^x: y² − 12y + 27 = 0 (2). (y − 3)(y − 9) = 0 (1). y = 3 gives x = 1 (1), y = 9 gives x = 2 (1). Substitution written down clearly (1).
+
+Q: Put one dry bean on the first square of a sheet **at home**, two on the second, four on the third, and go on as far as you can. a) Write a table of square and beans. b) Give a formula for square n. c) On which square would there be more than 1 000 beans? Show how you find it. d) Where in life does something grow like this? [8]
+A: a) Table 1, 2, 4, 8, 16 … (2). b) 2^(n − 1) (2). c) 2^10 = 1 024, so n − 1 = 10, square 11 (2). d) A right example with a reason, such as germs, rumours, interest (2).
+[/assignment]

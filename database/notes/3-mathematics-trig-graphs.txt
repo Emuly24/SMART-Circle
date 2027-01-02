@@ -1,0 +1,378 @@
+Title: The wave: graphs of sine and cosine
+Topic: Trigonometry (Sine and Cosine graphs)
+Summary: Sine and cosine are more than keys on a calculator. Follow a chair on a big wheel and you draw a wave. We learn to draw it, to read solutions from it, and to see what the numbers in y = 3 sin 2x do to it.
+Objectives:
+- Use sine and cosine for angles larger than 90°
+- Draw the graphs of y = sin x and y = cos x from 0° to 360°
+- Name amplitude and period
+- Draw graphs such as y = 2 sin x, y = sin 2x and y = cos x + 1
+- Solve equations such as sin x = 0.5 with the graph
+- Read the crossing points of two graphs
+===
+# Why this matters to you
+Watch the sun during the year: in December the days are long in Malawi, then they grow shorter until June, and then longer again. Every year the same. Watch a swing under a mango tree: forwards, back, forwards, back. Watch the lake: wave after wave. Listen to a guitar string, and your ear feels hundreds of small waves every second.
+
+Everything that **comes again and again** has the same shape, when you draw it: a soft, endless wave. And this wave has a name that you already know: **sine**.
+
+- **In life:** the electricity from the socket is a sine wave (50 waves each second!), and so are sound, light, radio, the heartbeat on the screen in hospital (nearly).
+- **In the exam:** "Draw the graph of y = sin x for 0° ≤ x ≤ 360° and use it to solve sin x = 0.4": up to 8 marks.
+[picture: wave-life | What comes again and again draws a wave. | A swing, a wave on the lake and a guitar string, and below them one long sine wave]
+# Before we start
+## What is this topic about?
+> Imagine: a big wheel at a fair. You sit in a chair at the height of the middle, on the right-hand side. The wheel begins to turn, against the clock. You go up, up, slower, are at the very top, come down, pass the middle, go down below, slower, are at the lowest point, and come up again. A friend writes down your **height above or below the middle** the whole time. The line she draws is the sine curve.
+
+## What you need from before
+- sin = opposite ÷ hypotenuse, cos = adjacent ÷ hypotenuse.
+- sin 30° = 0.5, sin 90° = 1, cos 60° = 0.5, cos 0° = 1.
+- Drawing a graph from a table.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| amplitude | how far the wave goes up from the middle |
+| period | after how many degrees everything begins again |
+| maximum | the highest value |
+| minimum | the lowest value |
+| cycle | one whole wave |
+| quadrant | a quarter of the turn |
+# 1. From the wheel to the wave
+Take a wheel with a radius of **1**. Turn by the angle x. Then
+- your **height** is sin x,
+- your distance to the **right** of the middle is cos x.
+
+In this way sine and cosine have a value for **every** angle, not only for those in a right-angled triangle.
+| x | 0° | 30° | 60° | 90° | 120° | 150° | 180° |
+| sin x | 0 | 0.5 | 0.87 | **1** | 0.87 | 0.5 | 0 |
+| x | 180° | 210° | 240° | 270° | 300° | 330° | 360° |
+| sin x | 0 | −0.5 | −0.87 | **−1** | −0.87 | −0.5 | 0 |
+[picture: wave-wheel | The height of the chair, drawn beside the wheel, becomes the sine curve. | On the left a wheel of radius 1 with chairs at 0, 30, 60, 90 degrees and so on; dashed lines lead across to the points of a sine curve on the right]
+**When is it positive?** When you are **above** the middle: from 0° to 180°. Below it, from 180° to 360°, sin x is negative.
+
+**A help for large angles:** sin 150° = sin 30°, as both chairs are at the same height. In general **sin (180° − x) = sin x**. And for cosine: **cos (360° − x) = cos x**.
+
+> Stop and think: why can sin x never be 1.5?
+Answer: The wheel has a radius of 1. Nobody in a chair can be higher than the top of the wheel. So **−1 ≤ sin x ≤ 1**.
+[exercise]
+Q: What is sin 270°?
+A: -1
+Why: The chair is at the very bottom.
+
+Q: sin 130° is the same as …
+a) sin 40°
+b) sin 230°
+c) sin 50°
+A: c
+Why: 180 − 130.
+
+Q: For which angles is sin x negative?
+a) between 180° and 360°
+b) between 90° and 180°
+c) between 0° and 90°
+A: a
+Why: Below the middle.
+[/exercise]
+# 2. Drawing y = sin x
+1. Draw the x-axis from 0° to 360°. Scale: 2 cm for 60° (so 1 cm for 30°). y-axis from −1 to 1, for example 4 cm for 1.
+2. Plot the points from the table, every 30°.
+3. Join them in a **soft curve**, never with a ruler. At the top it is round like a hill, not pointed like a roof.
+
+**The five most important points:** (0°, 0), (90°, 1), (180°, 0), (270°, −1), (360°, 0). Middle, top, middle, bottom, middle. If you only need a **sketch**, these five are enough.
+[picture: wave-sine | Middle, top, middle, bottom, middle. | The graph of sin x from 0 to 360 degrees with the five points marked in red and labelled]
+**Amplitude:** 1 (from the middle up). **Period:** 360°. After that all begins again: sin 390° = sin 30°.
+
+> Think of: a path over a hill and through a valley. You set out from the road at 0°. At 90° you stand on the top and enjoy the view. At 180° you cross the road again. At 270° you drink water from the stream in the valley. At 360° you are back on the road, and the next hill is already there.
+
+> Try it: between which two values of x does sin x **fall**?
+Answer: From the top to the bottom: between **90° and 270°**.
+
+**One thing many forget: how far apart are the points?** From 0° to 30° the curve climbs a whole half (0 → 0.5). From 60° to 90° it climbs only a little (0.87 → 1). So it is steep at the middle line and flat at the top. On the big wheel you feel it: at the side you go up quickly, and at the very top the chair seems to stand still for a moment. Your curve must show this. If yours looks like the teeth of a saw, look at the points at 60° and 120° once more.
+[picture: wave-shape | Steep at the middle, flat at the top. No teeth of a saw. | Left a soft sine hill with a tick; right a pointed zigzag with a cross]
+[exercise]
+Q: Where does y = sin x have its highest point between 0° and 360°? Give x in degrees.
+A: 90
+Why: There the chair is at the top.
+
+Q: How often does y = sin x cut the x-axis from 0° to 360°, with both ends?
+A: 3
+Why: At 0°, 180° and 360°.
+
+Q: What does one never use to join the points?
+a) a pencil
+b) a ruler
+c) a free hand
+A: b
+Why: The curve is soft.
+[/exercise]
+# 3. Cosine: the same wave, a quarter earlier
+Now your friend writes down how far to the **right** you are. At the start you are quite far right: 1. So the cosine begins at the **top**.
+| x | 0° | 60° | 90° | 120° | 180° | 240° | 270° | 300° | 360° |
+| cos x | **1** | 0.5 | 0 | −0.5 | **−1** | −0.5 | 0 | 0.5 | **1** |
+
+Its five points: (0°, 1), (90°, 0), (180°, −1), (270°, 0), (360°, 1). Top, middle, bottom, middle, top.
+[picture: wave-both | Twins. Cosine only got up a quarter earlier. | Sine in blue and cosine in red in one graph; the crossings at 45 and 225 degrees marked]
+The curve has exactly the same form as the sine curve, only moved by 90° to the left. Amplitude 1, period 360°.
+
+**Where do the two meet?** Where sin x = cos x: at **45°** (both 0.71) and at **225°** (both −0.71).
+
+> Imagine: twin sisters who walk the same way to school over the same hills. One gets up a quarter of an hour earlier. When she is already on top of the hill, the other is just leaving the house. From far away they look exactly the same. Only when you see both at once do you notice who is ahead.
+
+> Stop and think: how can you tell in one second whether a graph shows sine or cosine?
+Answer: Look at x = 0°. Does it begin in the **middle** (0), it is sine. Does it begin at the **top** (1), it is cosine.
+
+**The four quarters, and the signs.** Going round the wheel you pass through four quarters. In the first (0° to 90°) you are right **and** up: both positive. In the second (to 180°) up, but left: only sine positive. In the third (to 270°) left and down: both negative. In the fourth (to 360°) right again, but below: only cosine positive. Draw a cross on your page, and write this in. It replaces a whole table.
+[picture: wave-quarters | Up or down for sine, right or left for cosine. | A circle divided into four quarters with the signs of sine and cosine in each: plus plus, plus minus, minus minus, minus plus]
+[exercise]
+Q: What is cos 180°?
+A: -1
+Why: Quite far to the left.
+
+Q: At which x between 0° and 90° do sine and cosine cross, in degrees?
+A: 45
+Why: There both are about 0.71.
+
+Q: y = cos x begins at x = 0° with which y?
+A: 1
+Why: cos 0° = 1.
+[/exercise]
+# 4. Stretch, squeeze, lift
+What do the numbers in **y = a sin bx + c** do?
+
+**a stretches upwards.** y = 3 sin x goes up to 3 and down to −3. The **amplitude** is 3. Where it cuts the axis stays the same.
+
+**b squeezes from the side.** y = sin 2x makes **two** whole waves in 360°. The **period** is 360° ÷ 2 = 180°.
+= period = 360° ÷ b
+
+**c lifts the whole.** y = sin x + 2 swings around the line y = 2, between 1 and 3.
+[picture: wave-change | Number in front: higher. Number at the x: quicker. Number behind: lifted. | Three small graphs, each with the thin sine curve and the changed one: 2 sin x, sin 2x and sin x plus 1]
+> Example: y = 2 cos 3x. Amplitude **2**, period 360 ÷ 3 = **120°**. It begins at the top, at 2.
+
+> Example: y = 4 sin x − 1. The highest value: 4 − 1 = **3**, the lowest −4 − 1 = **−5**.
+
+**How to draw y = sin 2x:** make a table with an extra line.
+| x | 0° | 45° | 90° | 135° | 180° |
+| 2x | 0° | 90° | 180° | 270° | 360° |
+| sin 2x | 0 | 1 | 0 | −1 | 0 |
+
+**Minus in front:** y = −sin x is turned upside down: first the valley, then the hill.
+
+> Think of: a radio. The button for loudness is **a**: higher waves, the same note. The button for the pitch is **b**: more waves in the same time, a higher note. And **c**? This is when somebody puts the radio on a shelf: everything stays as it was, only higher up.
+
+> Try it: give amplitude and period of y = 5 sin 4x.
+Answer: Amplitude **5**, period 360 ÷ 4 = **90°**.
+
+**Backwards: from the picture to the equation.** You see a wave. It begins at the middle line and goes up. Its top is at 3, its bottom at −3, and a whole cycle is finished after 180°. Three questions: Where does it begin? In the middle, so **sine**. How high? 3, so **a = 3**. How long is a cycle? 180°, so b = 360 ÷ 180 = **2**. The equation: **y = 3 sin 2x**.
+[exercise]
+Q: What is the amplitude of y = 7 cos x?
+A: 7
+Why: The number in front.
+
+Q: What is the period of y = sin 3x, in degrees?
+A: 120
+Why: 360 ÷ 3.
+
+Q: What is the largest value of y = 2 sin x + 5?
+A: 7
+Why: 2 + 5.
+[/exercise]
+# 5. Solving with the graph
+> Example: Solve sin x = 0.5 for 0° ≤ x ≤ 360°.
+1. Draw y = sin x.
+2. Draw the straight line y = 0.5 across it.
+3. They cross in **two** places. Go straight down to the axis: **x = 30° and x = 150°**.
+[picture: wave-solve | One line across, two answers. | The sine curve with the line y equals 0.5; two dashed lines go down to 30 and 150 degrees]
+The calculator says only **30°**! It does not know that there is a second one. You do:
+- for **sine**: second answer = **180° − first**
+- for **cosine**: second answer = **360° − first**
+
+> Example: cos x = 0.5: calculator 60°, second 360 − 60 = **300°**.
+
+> Example: 2 sin x = −1. First sin x = −0.5. Calculator: −30°. This is not between 0° and 360°. The chair is 30° **below** the middle: at 180 + 30 = **210°** and 360 − 30 = **330°**.
+
+**Two graphs:** the solutions of sin x = cos x are the x-values where both curves cross. The solutions of sin x = frac{x}{180}: draw the curve and the straight line, and read.
+
+**How many solutions?** Move a ruler up and down over the curve. Inside (between −1 and 1) it meets the curve twice; at the very top or bottom once; above it, never. So sin x = 1.2 has **no** solution.
+
+> Real life: The harbour master of a town by the sea keeps a graph on the wall: the water rises and falls like a sine curve, about twice a day. A ship needs 5 metres of water. The harbour master draws a line at 5 m, and reads from when until when the ship may come in. This is exactly "solving sin x = …" with the graph. In the same way an engineer at the power station reads when the lake is high enough.
+
+## Slowly, once more: from the question to the reading
+**"Using a scale of 2 cm to 60° and 2 cm to 1 unit, draw y = 2 sin x for 0° ≤ x ≤ 360°. Use your graph to solve 2 sin x = 1.4."**
+
+*The axes first.* 360 ÷ 60 = 6, times 2 cm: 12 cm wide. y goes from −2 to 2: 4 units, 8 cm high. I turn my page so that it fits. I write the numbers **below the line**, and "x" and "y" at the arrows. (1 mark, before I have worked anything out!)
+
+*The table.* sin 30° = 0.5, times 2: 1. sin 60° = 0.87, times 2: 1.7. sin 90° = 1, times 2: 2. Then I see that it comes back the same way: 1.7, 1, 0. And then the same with minus. So I had to work out only **three** values!
+
+*The points.* Small neat crosses. Does one lie strangely beside the others? Then I have made a mistake in the table, and look again. The curve is my helper.
+
+*The curve.* I turn the sheet so that my hand lies **inside** the bend. In one go, not hairy.
+
+*The reading.* The line y = 1.4. It crosses at about 44° and 136°. Check: 44 + 136 = 180 ✓. Anything between 42° and 46° gets the mark.
+
+> Imagine: your pencil as a small car on a mountain road. It takes the bends softly. Where it jerks or turns a sharp corner, the road is broken, and there is probably a wrong point.
+
+> Stop and think: how many solutions does cos x = −1 have between 0° and 360°?
+Answer: Only **one**: 180°. The line touches the curve at its lowest point.
+[exercise]
+Q: sin x = 0.5. One answer is 30°. What is the other one, in degrees?
+A: 150
+Why: 180 − 30.
+
+Q: cos x = 0.9 has the answer 26° and which second one, in degrees?
+A: 334
+Why: 360 − 26.
+
+Q: How many solutions has sin x = 2?
+A: 0
+Why: The curve never goes higher than 1.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| points joined with a ruler | a soft curve | no corners |
+| only x = 30° | also **150°** | the line meets it twice |
+| period of sin 2x: 720° | **180°** | 360 **÷** 2 |
+| amplitude = from top to bottom | from the **middle** to the top | half of it |
+| cos begins at 0 | cos begins at **1** | cos 0° = 1 |
+| calculator in RAD | must show **DEG** | sin 30 must give 0.5 |
+# Where you will meet it
+- **In Physics:** waves, sound, alternating current.
+- **In Geography:** length of the days, tides of the sea.
+- **In medicine:** lines on the screens for heart and brain.
+- **In music:** every note is a wave; a higher note has a smaller period.
+# In short
+- sin x = height on the wheel, cos x = distance to the right.
+- sin: 0, 1, 0, −1, 0. cos: 1, 0, −1, 0, 1.
+- a: amplitude; period = 360° ÷ b; c: lifted.
+- Second answer: sin 180° − x, cos 360° − x.
+
+Now tie a stone to a string, let it swing, and say "middle, out, middle, out, middle" with it. Show somebody with your finger in the air which curve belongs to it.
+[end exercise]
+Q: What is sin 90°?
+A: 1
+Why: At the top.
+
+Q: After how many degrees does y = cos x repeat?
+A: 360
+Why: One whole turn.
+
+Q: What is the smallest value of y = 4 sin x?
+A: -4
+Why: 4 × (−1).
+
+Q: What is the period of y = cos 6x, in degrees?
+A: 60
+Why: 360 ÷ 6.
+
+Q: sin x = 0.8 has the answer 53° and which second one, in degrees?
+A: 127
+Why: 180 − 53.
+
+Q: Which graph begins at the point (0°, 1)?
+a) y = sin x
+b) y = cos x
+c) y = sin 2x
+A: b
+Why: cos 0° = 1.
+
+Q: sin 200° is …
+a) positive
+b) zero
+c) negative
+A: c
+Why: Below the middle.
+
+Q: How many whole waves does y = sin 5x make from 0° to 360°?
+A: 5
+Why: The number at the x.
+
+Q: y = cos x − 3. What is its largest value?
+A: -2
+Why: 1 − 3.
+
+Q: Which equation has no solution?
+a) cos x = 1.1
+b) sin x = −0.2
+c) sin x = 1
+A: a
+Why: cos x is never more than 1.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. A small sketch helps.
+
+Q: What is cos 90°?
+A: 0
+Why: Neither right nor left.
+
+Q: Which of these is the same as sin 35°?
+a) sin 145°
+b) sin 215°
+c) cos 35°
+A: a
+Why: 180 − 35.
+
+Q: At which x is y = sin x at its lowest between 0° and 360°?
+A: 270
+Why: The chair is at the bottom.
+
+Q: What is the amplitude of y = 3 cos 2x?
+A: 3
+Why: The number in front.
+
+Q: What is the period of the same curve, in degrees?
+A: 180
+Why: 360 ÷ 2.
+
+Q: A wave lies between −1 and 5. What is its amplitude?
+A: 3
+Why: Half of 6.
+
+Q: This wave swings around the line y = …
+A: 2
+Why: Half-way between −1 and 5.
+
+Q: cos x = −0.5 has the answer 120° and which second one, in degrees?
+A: 240
+Why: 360 − 120.
+
+Q: At which x between 180° and 270° is sin x = cos x, in degrees?
+A: 225
+Why: 180 + 45.
+
+Q: y = −sin x begins at 0 and then goes first …
+a) up
+b) straight on
+c) down
+A: c
+Why: It is upside down.
+
+Q: How many solutions has 2 cos x = 1 from 0° to 360°?
+A: 2
+Why: 60° and 300°.
+
+Q: Which curve has amplitude 2 and period 90°?
+a) y = 4 sin 2x
+b) y = 2 sin 4x
+c) y = 2 sin 90x
+A: b
+Why: 360 ÷ 4 = 90.
+[/quiz]
+[assignment]
+Instructions: Use graph paper, a sharp pencil and a calculator in DEG. Total: 45 marks.
+
+Q: Make a table for y = sin x and y = cos x from 0° to 360° in steps of 30°, to 2 decimal places. Draw both graphs on the same axes. Scale: 2 cm to 60°, 4 cm to 1 unit. [13]
+Paper: grid
+A: Table for sine (3) and cosine (3). Axes with scale and names (2). Points right (2). Two soft curves (2), labelled (1).
+
+Q: Use your graph to find, for 0° ≤ x ≤ 360°, a) the solutions of sin x = 0.7 b) the solutions of cos x = −0.4 c) where sin x = cos x d) for which x sin x is larger than cos x. [9]
+A: a) About 44° and 136° (2). b) About 114° and 246° (2). c) 45° and 225° (2). d) Between 45° and 225° (2). Lines shown in the graph (1).
+
+Q: For each of these write the amplitude, the period, the highest and the lowest value: a) y = 5 sin x b) y = 2 cos 3x c) y = sin 2x + 4. [9]
+A: a) 5, 360°, 5, −5 (3). b) 2, 120°, 2, −2 (3). c) 1, 180°, 5, 3 (3).
+
+Q: Sketch y = 3 sin 2x for 0° ≤ x ≤ 360°, mark where it cuts the axis and its highest and lowest points, and say how many solutions 3 sin 2x = 2 has. [7]
+Paper: blank
+A: Two whole waves (2), between 3 and −3 (1). Zeros 0, 90, 180, 270, 360 (1). Tops at 45° and 225° (1), bottoms at 135° and 315° (1). 4 solutions (1).
+
+Q: Find something **at home or in your village** that comes again and again (a swing, a bucket on a rope, a shadow, a pump handle). Describe its highest, lowest and middle position, measure the time for one cycle, and sketch its graph. [7]
+A: A right example (1), three positions described (2), time of a cycle measured, best over several cycles (2), a wave with the time on the axis (2).
+[/assignment]
