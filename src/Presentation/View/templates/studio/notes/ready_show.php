@@ -18,6 +18,9 @@ use SmartCircle\Presentation\View\NoteMarkup;
         <p class="lead"><?= e($set['summary']) ?></p>
         <?php if ($set['note_id'] !== null): ?>
             <p><a class="btn btn--small" href="/studio/notes/<?= e($set['note_id']) ?>">Added: open your notes</a></p>
+            <?php if ($set['newer'] && $mayAdd): ?>
+                <form method="post" action="/studio/notes/ready/renew"><?= $csrf->field() ?><input type="hidden" name="key" value="<?= e($set['key']) ?>"><p>This is a newer version than the one you added. Your old text is kept as a draft.</p><button type="submit" class="btn btn--green">Change to the new version</button></form>
+            <?php endif; ?>
         <?php elseif ($mayAdd): ?>
             <form method="post" action="/studio/notes/ready"><?= $csrf->field() ?><input type="hidden" name="key" value="<?= e($set['key']) ?>"><button type="submit" class="btn btn--green">Add and open to everyone</button></form>
         <?php endif; ?>

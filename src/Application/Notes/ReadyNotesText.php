@@ -11,6 +11,7 @@ use SmartCircle\Application\Assessments\QuestionBatch;
  *
  *   Title: / Topic: / Summary: / Objectives: (one on each line)
  *   ===
+ *   [objectives]           the objectives, as a list
  *   # A section            one text part; every line that starts with "# " begins a new one
  *   [picture: name | caption | what it shows]
  *   [exercise] ... [/exercise]      questions as in "Add many at once"
@@ -35,6 +36,8 @@ final class ReadyNotesText
                 $meta[$key] = trim($meta[$key] . "\n" . $line);
             }
         }
+        $objectives = array_values(array_filter(array_map(static fn (string $l): string => ltrim(trim($l), '- '), explode("\n", $meta['objectives']))));
+        $body = (string) preg_replace_callback('/^\[objectives\]$/m', static fn (): string => implode("\n", array_map(static fn (string $o): string => '- ' . $o, $objectives)), $body);
         $parts = [];
         $buffer = [];
         $exercise = null;
@@ -70,6 +73,6 @@ final class ReadyNotesText
         $flush();
 
         return ['title' => trim($meta['title']), 'topic' => trim($meta['topic']), 'summary' => trim((string) preg_replace('/\s+/', ' ', $meta['summary'])),
-            'objectives' => array_values(array_filter(array_map(static fn (string $l): string => ltrim(trim($l), '- '), explode("\n", $meta['objectives'])))), 'parts' => $parts];
+            'objectives' => $objectives, 'parts' => $parts];
     }
 }

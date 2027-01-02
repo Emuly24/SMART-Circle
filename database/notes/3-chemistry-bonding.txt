@@ -1,32 +1,93 @@
 Title: Chemical bonding: how atoms hold together
 Topic: Chemical bonding and properties of matter
-Summary: Ionic, covalent and metallic bonds with simple drawings, and how the bond explains melting points and conduction.
+Summary: Why atoms do not like to be alone. We build ionic, covalent and metallic bonds one electron at a time, with everyday pictures, and then use them to explain why salt is hard to melt, why water is soft and why wires carry current.
 Objectives:
 - Say why atoms form bonds
 - Draw and explain an ionic bond
 - Draw and explain a covalent bond
-- Explain why ionic, covalent and metallic substances behave differently
+- Explain a metallic bond
+- Use the bonds to explain melting points and conduction
 - Compare diamond and graphite
 ===
+# Why this matters to you
+Go into the kitchen in your mind and look at three things.
+
+- **Salt.** You can throw it on a fire, and it does not melt.
+- **Sugar.** In a hot pan it melts quickly and becomes brown.
+- **A spoon.** You can bend it, but it does not break. Leave it in hot tea, and soon the handle is hot too.
+
+Three white or shiny solids. Why do they behave so differently? You cannot see the answer with your eyes. It lies in the way their tiny atoms **hold on to each other**. This holding is called **bonding**.
+
+Why should you care?
+
+- A wrong cable in a house can kill. You will know why **copper** carries current and **plastic** does not.
+- A farmer dissolves fertiliser in water. You will know why many salts dissolve, and sand never does.
+- In the MSCE Chemistry paper, bonding helps you to answer questions on electricity, on equations, and on the properties of matter.
+[picture: bond-kitchen | Three things in one kitchen. Their atoms hold on in three different ways. | Salt in a pan that stays solid, sugar in a pan that melts to brown, and a metal spoon in a cup of hot tea]
+# Before we start
+## What is this topic about?
+> Imagine: a box full of small magnets. You shake it. They do not stay alone: they jump together and hold on. To pull them apart, you must work.
+
+Atoms are like that. Very few atoms live alone. Most of them hold on to others. **A bond is the pull that holds two atoms together.**
+
+## What you need from before
+We repeat three small things.
+
+1. An **atom** has a **nucleus** in the middle, with **protons** (+). Around it move **electrons** (−). An atom has as many electrons as protons, so it has no charge.
+2. The electrons move in **shells**, like people who sit around a fire in rings.
+3. **Opposite charges pull each other.** Plus and minus come together. Plus and plus push apart.
+
+How many electrons fit in each shell (for the first 20 elements)?
+
+| Shell | Seats |
+| first (nearest) | 2 |
+| second | 8 |
+| third | 8, then the fourth begins |
+
+> Example: Sodium has 11 electrons. Seat them from the inside: 2, then 8, then **1** is left. We write **2, 8, 1**.
+[picture: shells-sodium | Sodium: two seats taken inside, eight in the middle, one lonely electron outside. | A sodium atom with 11 protons and 12 neutrons in the nucleus and shells holding 2, 8 and 1 electrons]
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| outer shell | the last ring of electrons, the one that touches the world |
+| noble gas | helium, neon, argon: their outer shell is full |
+| ion | an atom that has lost or gained electrons, so it has a charge |
+| molecule | a small group of atoms that share electrons |
+| lattice | a pattern that goes on and on, like bricks in a wall |
+| metal, non-metal | metals: iron, copper, sodium. Non-metals: oxygen, chlorine, carbon |
+
+## The road
+First *why* atoms hold on. Then the three ways: **give**, **share**, and **everybody puts in one pot**. Then we go back to the kitchen and explain everything.
 # 1. Why do atoms bond?
-Electrons move around an atom in **shells**. The outer shell is the important one.
+> Imagine: an egg tray with eight places. With eight eggs it is full, and nothing moves. With seven eggs, one place is empty: you would like one more. With only one egg in the whole tray, it is easier to give that one egg away than to find seven.
+[picture: bond-tray | Full is calm. One place empty wants one more. One egg alone is easier to give away. | Three trays with eight places: one full, marked neon, one with seven eggs, marked chlorine, needs 1, and one with a single egg, marked sodium, gives 1]
+The **outer shell** of an atom is that tray.
 
-The **noble gases** (helium, neon, argon) have a full outer shell. They are stable, so they hardly react.
-Other atoms want a full outer shell too. They get it by making **bonds**.
+- **Neon** is 2, 8. The tray is full. Neon is calm and reacts with nobody. It is a **noble gas**.
+- **Chlorine** is 2, 8, **7**. It needs one more.
+- **Sodium** is 2, 8, **1**. It is easier to give that one away. Then the full 8 below becomes its outer shell.
 
-| Shell | Most electrons it holds (first 20 elements) |
-| First | 2 |
-| Second | 8 |
-| Third | 8 |
+> Key idea: Atoms bond because then each has a **full outer shell**, like a noble gas. A full shell is stable: calm.
 
-An atom can do one of these things:
-- **lose** electrons (metals)
-- **gain** electrons (non-metals)
-- **share** electrons (non-metal with non-metal)
+There are three ways to a full shell:
 
-> Key idea: Atoms bond to get a full outer shell, like a noble gas.
+1. **Give** electrons away. Metals do this: they have few electrons outside.
+2. **Take** electrons. Non-metals do this: they have nearly a full shell.
+3. **Share** electrons. Two non-metals do this, because both want to take and nobody wants to give.
 
-> Example: Sodium is 2, 8, 1. It loses 1 electron and becomes 2, 8. Chlorine is 2, 8, 7. It needs 1 more to become 2, 8, 8.
+How many must an atom give or take? Count.
+
+| Atom | Shells | Easiest way to a full shell |
+| lithium | 2, 1 | gives 1 |
+| magnesium | 2, 8, 2 | gives 2 |
+| oxygen | 2, 6 | takes 2 (8 − 6) |
+| nitrogen | 2, 5 | takes 3 (8 − 5) |
+| argon | 2, 8, 8 | nothing: it is full |
+
+> Stop and think: fluorine has 9 electrons. Seat them in the shells. What will fluorine do?
+Answer: 2, 7. It needs 8 − 7 = 1 more, so it takes or shares one electron.
 [exercise]
 Q: Why do atoms form bonds?
 a) to get a full outer shell
@@ -37,200 +98,387 @@ Why: A full outer shell is stable, like in the noble gases.
 
 Q: Oxygen has the electrons 2, 6. How many more does it need for a full outer shell?
 A: 2
-Why: The second shell holds 8. 8 − 6 = 2.
+Why: The second shell has 8 seats. 8 − 6 = 2.
 
 Q: Which element hardly reacts because its outer shell is full?
 a) sodium
 b) oxygen
 c) neon
 A: c
-Why: Neon is a noble gas: 2, 8. Its outer shell is full.
+Why: Neon is 2, 8. Every seat is taken.
+
+Q: Calcium is 2, 8, 8, 2. What is the easiest way for it to get a full outer shell?
+a) take 6 electrons
+b) give away 2 electrons
+c) share 8 electrons
+A: b
+Why: It is easier to give 2 than to find 6. Then the full shell of 8 is the outer one.
 [/exercise]
-# 2. Ionic bonds: giving and taking
-An **ionic bond** forms between a **metal** and a **non-metal**.
+# 2. Ionic bonds: one gives, one takes
+> Imagine: Aaron has one orange too many in his full bag. Maria has a tray with exactly one empty place. He gives it to her, and both are happy.
 
-The metal **gives** electrons. It becomes a **positive ion**.
-The non-metal **takes** electrons. It becomes a **negative ion**.
-Opposite charges attract, and this pull is the ionic bond.
+Sodium is Aaron. Chlorine is Maria.
 
-> Example: Sodium chloride (table salt)
-= Na (2, 8, 1) -> Na^+ (2, 8) + e^{-}
-= Cl (2, 8, 7) + e^{-} -> Cl^{-} (2, 8, 8)
+**Step 1.** Before: sodium 2, 8, 1. Chlorine 2, 8, 7.
+**Step 2.** Sodium **gives** its one outer electron. Chlorine **takes** it.
+**Step 3.** After: sodium 2, 8 (full). Chlorine 2, 8, 8 (full).
 
-> Example: Magnesium oxide. Magnesium (2, 8, 2) gives 2 electrons. Oxygen (2, 6) takes 2. The ions are Mg^{2+} and O^{2-}.
+## But now something new happens: they get a charge
+Count for sodium. In the nucleus there are still **11** protons (+). But only **10** electrons (−) are left. One plus is too many: sodium is now **Na^+**.
 
-## The giant lattice
-Millions of ions pack together in a regular pattern called a **giant ionic lattice**. Each positive ion has negative ions around it.
+Count for chlorine. **17** protons (+), but now **18** electrons (−). One minus is too many: **Cl^{-}**.
 
-> Real life: Look at salt through a hand lens. The little cubes have that shape because the ions are packed in straight rows.
-[picture: ionic-nacl | Sodium gives its outer electron to chlorine. Now both have a full outer shell. | Dot and cross drawing: one electron moves from sodium 2,8,1 to chlorine 2,8,7, making a sodium ion and a chloride ion in brackets]
+> New word: an atom with a charge is called an **ion**. Who *gives* electrons becomes **positive**. Who *takes* electrons becomes **negative**.
+
+> Careful: This feels upside down: give, and become *plus*? Yes, because what you give away is *minus*. If you throw away a debt, you are richer.
+
+Plus and minus pull each other, strongly. **This pull is the ionic bond.**
+[picture: ionic-nacl | Follow the arrow: one electron moves from sodium to chlorine. Below, both are full, and both have a charge. | Dot and cross drawing: one electron moves from sodium 2,8,1 to chlorine 2,8,7, making a sodium ion and a chloride ion in brackets]
+In the drawing, **dots** are the electrons of sodium and **crosses** those of chlorine. Electrons are all the same. We draw them differently only to see where each came from.
+
+> Example: Magnesium and oxygen.
+1. Magnesium is 2, 8, 2. It gives 2. It becomes Mg^{2+}.
+2. Oxygen is 2, 6. It takes 2. It becomes O^{2-}.
+3. One gives two, one takes two: one of each. The formula is **MgO**.
+
+> Example: Magnesium and **chlorine**.
+1. Magnesium gives 2. But chlorine has only **one** empty place!
+2. So magnesium needs **two** chlorine atoms, one electron for each.
+3. The formula is **MgCl_2**.
+
+## Not a pair, but a great wall
+In one grain of salt there are billions of ions. Each Na^+ pulls *every* Cl^{-} around it, on all sides. So they pack together in straight rows, up, down and to the sides. This is a **giant ionic lattice**.
+[picture: bond-lattice | Plus beside minus beside plus: a wall without end. | A cube of small balls in rows, sodium plus and chloride minus taking turns in every direction]
+> Real life: Look at salt through a hand lens, or hold some grains in the sun. You see small **cubes**. The grains have corners because the ions stand in straight rows.
+
+> Stop and think: potassium is 2, 8, 8, 1 and oxygen is 2, 6. What is the formula?
+Answer: Oxygen needs 2, but each potassium gives only 1. So two potassium atoms are needed: K_2O.
 [exercise]
 Q: What happens to electrons in an ionic bond?
 a) They are shared
 b) They move from a metal to a non-metal
 c) They disappear
 A: b
-Why: The metal gives electrons and the non-metal takes them.
+Why: The metal gives and the non-metal takes.
 
 Q: What is the charge on a calcium ion? Calcium is 2, 8, 8, 2.
 a) 1+
 b) 2−
 c) 2+
 A: c
-Why: Calcium loses its 2 outer electrons. It then has 2 more protons than electrons, so the charge is 2+.
+Why: It gives away 2 electrons, so it has 2 protons too many.
 
 Q: Which pair makes an ionic bond?
 a) potassium and chlorine
 b) carbon and hydrogen
 c) oxygen and oxygen
 A: a
-Why: Potassium is a metal and chlorine is a non-metal.
-[/exercise]
-# 3. Covalent bonds: sharing
-A **covalent bond** forms between **non-metals**. The atoms **share** a pair of electrons. Each atom gives one electron to the pair.
+Why: Potassium is a metal and gives. Chlorine is a non-metal and takes.
 
-| Molecule | Shared pairs | Kind of bond |
+Q: How many chlorine atoms does one calcium atom (2, 8, 8, 2) need?
+A: 2
+Why: Calcium gives 2 electrons and each chlorine has room for only 1. So the formula is CaCl_2.
+[/exercise]
+# 3. Covalent bonds: two share
+Now two **non-metals** meet: both need electrons, nobody wants to give. What can they do?
+
+> Imagine: two friends walk home in the rain. There is only one umbrella between them, so they walk close together and **share** it. Both stay dry. But they must stay side by side: whoever walks away gets wet.
+[picture: bond-umbrella | Both are dry, as long as they stay together. | Two people walk close together in the rain under one umbrella]
+That is a **covalent bond**: two atoms **share a pair of electrons**. Each puts in one. Each may count both. And they must stay together.
+
+## The smallest example: hydrogen
+Hydrogen has 1 electron. Its only shell has 2 seats.
+
+- Each hydrogen puts in its 1 electron.
+- Now there are 2 between them. Both count 2. Both are full.
+
+We write **H_2**, and draw the shared pair as a short line: H–H.
+
+## Water, step by step
+1. Oxygen is 2, **6**. It needs 2 more.
+2. One hydrogen can share only 1. So oxygen needs **two** hydrogen atoms.
+3. With each of them it shares one pair.
+4. Count around the oxygen: 6 of its own + 2 from hydrogen = **8**. Full! Each hydrogen counts 2. Full!
+
+That is why water is H_2O, and not HO.
+[picture: covalent-water | Count around the oxygen: eight. Count around each hydrogen: two. Everybody is full. | Dot and cross drawing of water: the oxygen shell overlaps two hydrogen shells, each overlap holding one dot and one cross]
+## More than one pair
+Sometimes one pair is not enough.
+
+- Oxygen needs 2 more. Two oxygen atoms share **two** pairs: a **double bond**, O=O.
+- Nitrogen (2, 5) needs 3 more. Two nitrogen atoms share **three** pairs: a **triple bond**.
+
+| Molecule | Pairs in all | Kind of bond |
 | H_2 | 1 | single |
-| H_2O | 2 (one for each H) | single |
-| CO_2 | 4 (two for each O) | double |
+| H_2O | 2 (one with each H) | single |
+| CH_4 | 4 (one with each H) | single |
 | O_2 | 2 | double |
+| CO_2 | 4 (two with each O) | double |
 | N_2 | 3 | triple |
 
-> Example: Water. Oxygen needs 2 electrons. Each hydrogen needs 1. So oxygen shares one pair with each of two hydrogen atoms.
+> Tip: **Give or share?** Metal with non-metal: give and take, *ionic*. Non-metal with non-metal: share, *covalent*.
 
-> Remember: Ionic = give and take. Covalent = share.
-
-> Real life: The water you drink, the oxygen you breathe and the sugar in your tea are all made with covalent bonds.
-[picture: covalent-water | In water, oxygen shares one pair of electrons with each hydrogen. | Dot and cross drawing of water: the oxygen shell overlaps two hydrogen shells, each overlap holding one dot and one cross]
+> Stop and think: ammonia is made of nitrogen (2, 5) and hydrogen. What is the formula?
+Answer: Nitrogen needs 3 more, and each hydrogen shares 1. So three hydrogen atoms: NH_3.
 [exercise]
 Q: What is a covalent bond?
 a) a shared pair of electrons
 b) a pull between ions
 c) a shared proton
 A: a
-Why: Two atoms share two electrons, one from each.
+Why: Each atom puts in one electron, and both count the pair.
 
 Q: How many shared pairs are there in a nitrogen molecule, N_2?
 A: 3
-Why: Nitrogen is 2, 5. Each atom needs 3 more electrons, so they share 3 pairs: a triple bond.
+Why: Nitrogen is 2, 5. Each atom needs 3 more, so they share 3 pairs: a triple bond.
 
 Q: Which substance has covalent bonds?
 a) sodium chloride
 b) magnesium oxide
 c) methane, CH_4
 A: c
-Why: Carbon and hydrogen are both non-metals, so they share electrons.
+Why: Carbon and hydrogen are both non-metals, so they share.
+
+Q: Carbon is 2, 4. How many hydrogen atoms does one carbon atom need to be full?
+A: 4
+Why: 8 − 4 = 4. Each hydrogen shares one electron, so the formula is CH_4.
 [/exercise]
-# 4. Metallic bonds
-In a metal, the outer electrons leave their atoms. They move freely between the positive ions. We call them a **sea of electrons**.
+# 4. Metallic bonds: one big pot
+What about a piece of copper, where there are only metal atoms? All want to give, and nobody wants to take!
 
-The **metallic bond** is the pull between the positive ions and the sea of free electrons.
+> Imagine: a village where every family puts its maize into **one big store**. Nobody says "this cob is mine". Everybody lives from the store, and the store holds the village together.
 
-This explains what metals do:
-- They **conduct electricity**, because the free electrons move.
-- They **conduct heat**, because the free electrons carry energy.
-- They can be **hammered into shape**, because the layers of ions slide over each other without breaking.
+In a metal, each atom lets go of its outer electrons. The electrons are now **free** and move between all the atoms. We call them a **sea of electrons**. The atoms have lost electrons, so they are positive ions.
 
-> Real life: A blacksmith can beat a piece of iron into a hoe. Try that with a block of salt and it breaks.
-[picture: metallic-sea | Positive ions in a sea of free electrons. | Rows of positive metal ions with small negative electrons moving between them]
+> New word: the **metallic bond** is the pull between the positive metal ions and the sea of free electrons.
+[picture: metallic-sea | The plus ions stand in rows. The electrons belong to nobody and run between them. | Rows of positive metal ions with small negative electrons moving between them]
+This one picture explains everything that metals do:
+
+1. **They carry electricity.** Electricity is moving charge. The free electrons can move.
+2. **They carry heat.** The free electrons run through the metal and bring energy along. That is why the spoon in the tea gets hot.
+3. **They bend and do not break.** Hit a metal with a hammer, and one row of ions slides over the next. The sea of electrons flows along and still holds them.
+[picture: bond-hammer | In a metal the rows slide and still hold. In salt, plus comes to lie over plus, and the crystal breaks. | Left: a hammer hits rows of metal ions, the top row slides, the metal bends. Right: a hammer hits a salt lattice, like charges meet and it cracks]
+And salt? When you hit salt, one row slides too. But now **plus stands over plus** and minus over minus. They push each other away, and the crystal breaks.
+
+> Real life: A blacksmith beats hot iron into a hoe. Nobody can beat a block of salt into a hoe. Now you know why.
+
+> Stop and think: why are electric wires made of copper, but covered with plastic?
+Answer: Copper has free electrons that carry the current. In plastic all electrons are fixed in covalent bonds, so no current can get to your hand.
 [exercise]
 Q: What carries the current in a metal?
 a) protons
 b) free electrons
 c) whole atoms
 A: b
-Why: The outer electrons are free to move through the metal.
+Why: The outer electrons are free to move through the whole metal.
 
 Q: Why can metals be hammered into shape?
-a) Their layers of ions slide over each other
+a) Their rows of ions slide, and the electrons still hold them
 b) Their ions melt in the hand
 c) They have no bonds
 A: a
-Why: The sea of electrons still holds the ions together after they slide.
+Why: The sea of electrons flows along with the sliding rows.
+
+Q: Why does a crystal of salt break when you hit it?
+a) It has free electrons
+b) It is made of water
+c) Ions with the same charge come side by side and push apart
+A: c
+Why: After the slide, plus lies over plus and minus over minus.
 [/exercise]
-# 5. Bonds explain properties
-| | Giant ionic | Simple covalent | Giant covalent |
-| Example | NaCl | H_2O, CO_2 | diamond, sand (SiO_2) |
-| Melting point | high | low | very high |
-| Conducts when solid? | no | no | no (graphite does) |
-| Conducts when melted? | yes | no | no |
-| Often dissolves in water? | yes | some do | no |
+# 5. Back to the kitchen: bonds explain what things do
+Now we use the bonds. Two questions come in nearly every exam: *Why does it melt so high or so low?* and *Why does it conduct, or not?*
 
-**Why do ionic compounds melt at high temperatures?** The pull between the ions is strong, so much heat is needed.
+## Question 1: melting
+To melt something you must pull its pieces apart. **Strong pull: much heat. Weak pull: little heat.**
 
-**Why do simple covalent substances melt at low temperatures?** The bonds *inside* each molecule are strong. But the pull *between* the molecules is weak, so they come apart easily.
+**Salt (giant ionic).** Every ion is held on all sides, strongly. You need 801 °C. A cooking fire is not enough.
 
-> Careful: When water boils, the H_2O molecules do not break. They only move away from each other.
+**Water, sugar, wax (simple covalent).** Here we must be careful.
 
-## Diamond and graphite
-Both are pure carbon. The atoms are joined in different ways. Different forms of one element are called **allotropes**.
+> Imagine: many families at a market. Inside each family, parents and children hold hands **tightly**. But one family does not hold on to the next: families walk apart easily.
+[picture: bond-families | Inside a family the hands hold tightly. Between families there is hardly any pull. | Three small groups of people, holding hands inside each group; dashed thin lines between the groups marked weak pull]
+Molecules are such families. *Inside* each molecule the bonds are strong. *Between* the molecules the pull is weak. When ice melts or water boils, only the families walk apart. No hand is let go.
 
-| | Diamond | Graphite |
-| Bonds for each carbon | 4 | 3 |
-| Shape | a hard 3D net | flat layers that slide |
-| Conducts electricity? | no | yes, it has free electrons |
-| Used for | cutting and drilling | pencils, electrodes |
-[picture: diamond-graphite | The same atoms, joined in two ways. | Left: diamond, each carbon joined to four others in a solid net. Right: graphite, flat layers of hexagons with weak forces between the layers]
+> Careful: When water boils, H_2O does **not** break into hydrogen and oxygen. The steam over your pot is still H_2O.
+
+**Diamond, sand (giant covalent).** Here every atom shares with the next, and the next, without end. To melt it you must break *strong* bonds everywhere. Diamond stays solid above 3500 °C.
+
+## Question 2: electricity
+Ask one thing: **is there something with a charge that can move?**
+
+| Substance | Something with a charge? | Can it move? | Conducts? |
+| copper | free electrons | yes | yes |
+| solid salt | ions | no, they are fixed in the wall | **no** |
+| melted salt, salt water | ions | yes, now they are free | **yes** |
+| sugar, water, wax | no ions, no free electrons | nothing to move | no |
+[picture: bond-conduct | The ions are in both. Only when they can move does the lamp shine. | Left: two rods in solid salt, the ions stand in rows and the lamp is off. Right: two rods in salt water, the ions swim and the lamp shines]
+> Stop and think: a white solid melts at 801 °C. Solid, it does not conduct. Melted, it does. Which bond?
+Answer: Ionic. High melting point, and it conducts only when the ions can move.
+
+Put all of it into one table:
+
+| | Giant ionic | Simple covalent | Giant covalent | Metal |
+| Example | NaCl | H_2O, sugar, CO_2 | diamond, sand | copper, iron |
+| Melts | high | low | very high | mostly high |
+| Conducts solid | no | no | no (graphite does) | yes |
+| Conducts melted | yes | no | no | yes |
+| In water | many dissolve | some dissolve | no | no |
 [exercise]
 Q: Why does sodium chloride have a high melting point?
 a) Its molecules are very big
 b) The pull between its ions is strong
 c) It has free electrons
 A: b
-Why: Much energy is needed to pull the ions apart.
-
-Q: Why does graphite conduct electricity?
-a) It has free electrons
-b) It is a metal
-c) It is black
-A: a
-Why: Each carbon uses only 3 of its 4 outer electrons in bonds. The fourth is free to move.
-
-Q: A white solid melts at 801 °C. It conducts electricity only when melted or dissolved. What kind of bond does it have?
-a) metallic
-b) covalent
-c) ionic
-A: c
-Why: A high melting point, and conducting only when the ions can move, are signs of an ionic compound.
-[/exercise]
-# In short
-- Atoms bond to get a full outer shell.
-- Ionic: a metal gives electrons to a non-metal. Ions attract.
-- Covalent: non-metals share pairs of electrons.
-- Metallic: positive ions in a sea of free electrons.
-- Ionic solids melt at high temperatures and conduct only when melted or dissolved.
-- Diamond and graphite are allotropes of carbon.
-[end exercise]
-Q: Magnesium is 2, 8, 2. What ion does it form?
-a) Mg^{2-}
-b) Mg^{2+}
-c) Mg^+
-A: b
-Why: It loses 2 electrons to get a full outer shell, so its charge is 2+.
-
-Q: Which bond is found in copper wire?
-a) metallic
-b) ionic
-c) covalent
-A: a
-Why: Copper is a metal.
-
-Q: How many shared pairs of electrons are there in one methane molecule, CH_4?
-A: 4
-Why: Carbon shares one pair with each of the 4 hydrogen atoms.
+Why: Every ion is held on all sides. Much heat is needed to pull them apart.
 
 Q: Carbon dioxide is a gas at room temperature. What is the reason?
 a) Its covalent bonds are weak
 b) It is made of ions
 c) The pull between its molecules is weak
 A: c
-Why: The bonds inside each molecule are strong. Only the pull between molecules is weak.
+Why: Inside the molecule the bonds are strong. But the families do not hold on to each other.
+
+Q: What happens when water boils?
+a) The molecules move apart, but stay whole
+b) The bonds between H and O break
+c) The water becomes ions
+A: a
+Why: Steam is still H_2O.
+
+Q: Why does solid salt not conduct electricity?
+a) It has no charges
+b) Its ions cannot move
+c) It is white
+A: b
+Why: The ions are fixed in the lattice. Melt or dissolve the salt, and they can move.
+[/exercise]
+# 6. Diamond and graphite: same atoms, other bonds
+The black point of your pencil and the hardest stone in the world are made of the **same** atoms: carbon. Only the *way they are joined* is different.
+
+- In **diamond** each carbon holds **four** others, in all directions. It is one huge net. Nothing can slide. So it is very hard.
+- In **graphite** each carbon holds only **three** others, in flat layers, like sheets of paper on a pile. Between the layers the pull is weak. So the layers slide.
+
+> Try it: rub a pencil on paper. The black line is layers of carbon that slid off the point.
+Answer: With a diamond this would not work. It would cut the paper, because nothing slides.
+[picture: diamond-graphite | Left a net that cannot move. Right, sheets that slide. | Left: diamond, each carbon joined to four others in a solid net. Right: graphite, flat layers of hexagons with weak forces between the layers]
+And electricity? Carbon has 4 outer electrons. In diamond all 4 are busy. In graphite only 3 are busy, and the **fourth is free**. So graphite conducts, though it is not a metal.
+
+| | Diamond | Graphite |
+| Bonds for each carbon | 4 | 3 |
+| Shape | a net in all directions | flat layers |
+| Hard? | the hardest | soft, slippery |
+| Conducts? | no | yes, one free electron each |
+| Used for | cutting and drilling | pencils, electrodes, oil for locks |
+
+> New word: different forms of the same element are called **allotropes**.
+[exercise]
+Q: Why does graphite conduct electricity?
+a) Each carbon has one free electron
+b) It is a metal
+c) It is black
+A: a
+Why: Only 3 of the 4 outer electrons are in bonds. The fourth is free to move.
+
+Q: Why is diamond so hard?
+a) It has weak layers
+b) Every carbon is held by four others in a net
+c) It is made of ions
+A: b
+Why: There are strong bonds in all directions, so nothing can slide.
 
 Q: Fill in the gap. Different forms of the same element are called ___.
-A: allotropes
+A: allotropes / allotrope
 Why: Diamond and graphite are allotropes of carbon.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| Sodium gives an electron, so it is Na^{-}. | It is Na^+. | it gave away a minus |
+| Water boils because its bonds break. | The **molecules** move apart. | bonds inside stay whole |
+| Salt conducts electricity. | Only **melted or dissolved**. | solid: the ions cannot move |
+| Covalent bonds are weak. | They are strong. Weak is the pull **between** molecules. | think of the families |
+| MgCl | MgCl_2 | count who needs how many |
+| Salt is made of NaCl molecules. | It is a **lattice** of ions. | nobody belongs to only one other |
+# Where you will meet it
+- **In the kitchen:** salt stays solid in the pan, sugar melts, the metal pot carries heat to the food.
+- **On the farm:** many fertilisers are ionic, so they dissolve and the roots can drink them.
+- **With electricity:** copper inside, plastic outside. Never touch a socket with wet hands: water with dissolved salts conducts.
+- **In the clinic:** ORS and drips hold ions (Na^+, K^+, Cl^{-}) that your nerves and muscles need.
+- **In work:** a welder, an electrician and a jeweller use these properties every day.
+# In short
+- Atoms bond to get a full outer shell.
+- **Ionic:** a metal gives electrons, a non-metal takes them. Plus and minus pull. High melting point; conducts only melted or dissolved.
+- **Covalent:** non-metals share pairs. Strong inside, weak between molecules.
+- **Metallic:** plus ions in a sea of free electrons. Conducts, bends.
+- Diamond: 4 bonds, a net. Graphite: 3 bonds, layers and a free electron.
+
+Now take salt, a spoon and a pencil to a friend, and explain each of them with its bonds.
+[end exercise]
+Q: Magnesium is 2, 8, 2. What ion does it form?
+a) Mg^{2-}
+b) Mg^{2+}
+c) Mg^+
+A: b
+Why: It gives 2 electrons (minus), so it has 2 plus too many.
+
+Q: Which bond is found in copper wire?
+a) metallic
+b) ionic
+c) covalent
+A: a
+Why: Copper is a metal: plus ions in a sea of free electrons.
+
+Q: How many shared pairs are there in one methane molecule, CH_4?
+A: 4
+Why: Carbon shares one pair with each of the 4 hydrogen atoms.
 
 Q: Potassium (2, 8, 8, 1) reacts with fluorine (2, 7). How many electrons does each potassium atom give?
 A: 1
-Why: Potassium has 1 outer electron and fluorine needs 1.
+Why: It has 1 outer electron, and fluorine has exactly 1 empty place.
+
+Q: Which formula is right for aluminium (2, 8, 3) and chlorine (2, 8, 7)?
+a) AlCl
+b) Al_3Cl
+c) AlCl_3
+A: c
+Why: Aluminium gives 3 electrons. Each chlorine takes 1, so three are needed.
+
+Q: What is an ion?
+a) an atom with a charge
+b) two atoms that share electrons
+c) the middle of an atom
+A: a
+Why: It has lost or gained electrons, so plus and minus are no longer equal.
+
+Q: Substance X melts at 80 °C and never conducts. What kind is it?
+a) giant ionic
+b) simple covalent
+c) metal
+A: b
+Why: A low melting point means a weak pull between molecules, and there is nothing with a charge to move.
+
+Q: Why does sea water conduct electricity?
+a) It holds dissolved ions that can move
+b) It has free electrons like a metal
+c) Water molecules break
+A: a
+Why: Salt dissolves into Na^+ and Cl^{-}, and now they can swim.
+
+Q: An oxide ion is O^{2-}. Oxygen has 8 protons. How many electrons does the ion have?
+A: 10
+Why: 8 electrons at first, and 2 taken: 8 + 2 = 10.
+
+Q: Which one is a giant covalent substance?
+a) ice
+b) sugar
+c) sand, SiO_2
+A: c
+Why: In sand every atom shares with the next without end. Ice and sugar are made of small molecules.
+
+Q: Why is graphite used to make a stiff lock turn easily?
+a) Its layers slide over each other
+b) It is a liquid
+c) It is very hard
+A: a
+Why: The pull between the layers is weak, so they slip like sheets of paper.
 [/exercise]

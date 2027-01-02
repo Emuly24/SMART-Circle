@@ -88,7 +88,7 @@ $date = static fn (string $d): string => date('j F Y', (int) strtotime($d));
     <section class="bk-page" data-page="text">
         <?php foreach ($blocks as $b): $bid = (int) $b['id']; ?>
             <?php if ($b['type'] === 'text'): ?>
-                <div class="note-prose"><?= NoteMarkup::render((string) $b['body'], 's' . $bid) ?></div>
+                <div class="note-prose"><?= NoteMarkup::openAnswers(NoteMarkup::render((string) $b['body'], 's' . $bid)) ?></div>
             <?php else: ?>
                 <?= $view->partial('note_figure', ['b' => $b, 'src' => $imageBase . $bid, 'eager' => true]) ?>
             <?php endif; ?>

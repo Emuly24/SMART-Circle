@@ -22,11 +22,11 @@ use SmartCircle\Support\Pdf\PdfSvg;
 final class BookletPdf
 {
     /** Change it when the same HTML should give another PDF: it makes all kept files new. */
-    public const VERSION = '2';
+    public const VERSION = '3';
     /** The brand's colours (the light theme of app.css; a unit test compares them). */
     public const COLORS = [
         'blue' => '1D4E89', 'blue-tint' => 'E8EEF6', 'green' => '1F9D6B', 'green-text' => '157A52', 'green-tint' => 'E6F5EE',
-        'amber' => 'F2A900', 'amber-tint' => 'FEF6E0', 'amber-text' => '7A5200', 'red' => 'B42318', 'red-tint' => 'FDECEA',
+        'amber' => 'F2A900', 'amber-tint' => 'FEF6E0', 'amber-text' => '7A5200', 'red' => 'B42318', 'red-tint' => 'FDECEA', 'violet' => '7B3FA0', 'violet-tint' => 'F3ECF8',
         'ink' => '14213D', 'slate' => '5B6577', 'mist' => 'F4F6FA', 'line' => 'E3E8EF', 'field-border' => 'C4CDD9', 'white' => 'FFFFFF',
         'subject-mathematics' => 'C2410C', 'subject-physics' => '1D4E89', 'subject-chemistry' => '7B3FA0', 'subject-biology' => '157A52',
         'subject-agriculture' => '6B5B0B', 'subject-english' => 'BE185D',
@@ -39,7 +39,8 @@ final class BookletPdf
         'figcaption' => ['italic', 9.4, 'slate', 5, 0, 1.4], 'caption' => ['bold', 11, 'blue', 4, 5, 1.35], 'note-table__note' => ['regular', 9, 'slate', 5, 4, 1.4], 'muted' => ['regular', 10, 'slate', 0, 6, 1.45],
     ];
     private const CENTERED = ['bk-dedication', 'note-eq', 'figcaption', 'bk-thanks'];
-    private const BOXES = ['life' => ['amber-tint', 'amber', 'amber-text'], 'key' => ['blue-tint', 'blue', 'blue'], 'tip' => ['green-tint', 'green', 'green-text'], 'warn' => ['red-tint', 'red', 'red']];
+    private const BOXES = ['life' => ['amber-tint', 'amber', 'amber-text'], 'key' => ['blue-tint', 'blue', 'blue'], 'tip' => ['green-tint', 'green', 'green-text'], 'warn' => ['red-tint', 'red', 'red'],
+        'imagine' => ['violet-tint', 'violet', 'violet'], 'think' => ['mist', 'amber', 'amber-text'], 'word' => ['mist', 'slate', 'ink']];
     private const PICTURES = ['bk-pale-blue' => 'D7E2EF', 'bk-pale-green' => 'D2ECDF', 'bk-pale-line' => 'C4CDD9', 'bk-amber-fill' => 'F2A900', 'bk-ink-fill' => '14213D'];
 
     private const TOP = 62.0;
@@ -257,7 +258,7 @@ final class BookletPdf
             $tag === 'svg' => null, // placed by the box it stands in
             $tag === 'img' => $this->picture($e, 60, false),
             $tag === 'figure' => $this->together(fn () => $this->figure($e)),
-            $tag === 'aside' => $this->box($e, self::BOXES[self::is($e, 'note-callout--key') ? 'key' : (self::is($e, 'note-callout--tip') ? 'tip' : (self::is($e, 'note-callout--warn') ? 'warn' : 'life'))], $e->getAttribute('class')),
+            $tag === 'aside' => $this->box($e, self::BOXES[preg_match('/note-callout--(\w+)/', $e->getAttribute('class'), $m) === 1 ? $m[1] : 'life'] ?? self::BOXES['life'], $e->getAttribute('class')),
             self::is($e, 'note-calc') => $this->box($e, ['blue-tint', 'blue', 'blue']),
             self::is($e, 'bk-invite') => $this->invite($e),
             self::is($e, 'bk-approval') => $this->box($e, ['green-tint', 'green', 'green-text']),

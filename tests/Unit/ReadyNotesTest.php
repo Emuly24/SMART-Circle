@@ -8,6 +8,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use SmartCircle\Application\Assessments\Attempt;
 use SmartCircle\Application\Assessments\QuestionForm;
+use SmartCircle\Application\Notes\NoteParser;
 use SmartCircle\Application\Notes\ReadyNotesText;
 use SmartCircle\Presentation\View\NoteMarkup;
 use SmartCircle\Support\Subjects;
@@ -47,15 +48,27 @@ final class ReadyNotesTest extends TestCase
 
         $text = implode("\n", array_column(array_filter($n['parts'], static fn (array $p): bool => $p['type'] === 'text'), 'body'));
         self::assertStringContainsString('> Real life:', $text);
-        // Every section has its exercise before the next one begins; only the summary goes straight to the end.
-        $open = false;
+        // Every numbered section has its exercise before the next one begins.
+        $open = '';
+        $numbered = 0;
+        $titles = [];
         foreach ($n['parts'] as $p) {
             if ($p['type'] === 'text' && str_starts_with($p['body'], '# ')) {
-                self::assertFalse($open, 'no exercise before: ' . strtok($p['body'], "\n"));
-                $open = true;
+                $title = substr((string) strtok($p['body'], "\n"), 2);
+                self::assertSame('', $open, 'no exercise before: ' . $title);
+                $titles[] = $title;
+                if (preg_match('/^(\d+)\. /', $title, $k) === 1) {
+                    self::assertSame(++$numbered, (int) $k[1], $title);
+                    $open = $title;
+                }
             } elseif ($p['type'] === 'exercise') {
-                $open = false;
+                self::assertGreaterThanOrEqual(3, count($p['questions']));
+                $open = '';
             }
+        }
+        // Sets still in the first, short style are rewritten one by one.
+        if ($titles[0] === 'Why this matters to you') {
+            $this->isWrittenForSlowLearners($text, $titles, $numbered, count(array_keys($types, 'picture', true)), $n['objectives'], count($last['questions']));
         }
         self::assertContains('picture', $types);
 
@@ -83,6 +96,39 @@ final class ReadyNotesTest extends TestCase
             }
         }
         self::assertGreaterThan(1, count(array_unique($letters)), 'the right letter must change');
+    }
+
+    /**
+     * docs/authoring.md, "How ready-made notes are written": why first, then the base, small steps, pictures, and the learner thinks along.
+     * @param list<string> $titles
+     * @param list<string> $objectives
+     */
+    private function isWrittenForSlowLearners(string $text, array $titles, int $numbered, int $pictures, array $objectives, int $last): void
+    {
+        self::assertSame(['Why this matters to you', 'Before we start', '1.'], [$titles[0], $titles[1], substr($titles[2], 0, 2)]);
+        self::assertSame(['Mistakes to watch for', 'Where you will meet it', 'In short'], array_slice($titles, -3));
+        self::assertGreaterThanOrEqual(4, $numbered);
+        self::assertStringContainsString("\n## Words you will meet\n", $text);
+        foreach ($objectives as $o) {
+            self::assertStringContainsString("\n- $o", $text, 'the objectives stand in the notes');
+        }
+        $boxes = ['imagine' => 0, 'think' => 0];
+        foreach (NoteParser::parse($text) as $b) {
+            if ($b['t'] === 'box') {
+                $boxes[$b['variant']] = ($boxes[$b['variant']] ?? 0) + 1;
+                if ($b['variant'] === 'think') {
+                    self::assertNotSame([], NoteParser::answer($b['blocks'])[1], 'needs an Answer: line');
+                }
+            }
+            if ($b['t'] === 'para') {
+                self::assertStringNotContainsString('Answer:', implode(' ', $b['lines']), 'an answer outside its box');
+            }
+        }
+        self::assertGreaterThanOrEqual(5, $boxes['imagine'], 'Imagine and Think of');
+        self::assertGreaterThanOrEqual(4, $boxes['think'], 'Stop and think');
+        self::assertGreaterThanOrEqual(8, $pictures);
+        self::assertGreaterThanOrEqual(10, $last, 'the end exercise');
+        self::assertGreaterThan(2200, str_word_count(strip_tags($text)), 'explained, not summed up');
     }
 
     /** @return list<string> form|subject|title in small letters */

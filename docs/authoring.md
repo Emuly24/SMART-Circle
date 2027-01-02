@@ -13,6 +13,8 @@ For the tutor, volunteer tutors and partner teachers, and for developers who tou
 - `#` and `##` headings make the list **In these notes** that students tap to jump.
 - A box (`> Real life: …`) goes on until an **empty line**. Numbering goes on after a paragraph; a heading or `---`
   lets it start at 1 again.
+- More boxes: **Imagine** and **Think of** (a picture in the mind before the rule), **New word**, and **Stop and think**, where the line after `Answer:`
+  stays closed until the student taps it. On paper and on the lesson board it stands open.
 - Say **what each picture shows** in a few words. Students who cannot see it, or whose connection is slow, read that.
 - Links: `[words](note:12)`, `(lesson:3)`, `(topic:7)`, `(table:gasTests)` or a full `https://` address. The **🔗 Link**
   button types them. A link never opens anything early: the honesty rule decides when the reader arrives.
@@ -28,6 +30,25 @@ line all in bold becomes a heading. Left out: colours, fonts, text boxes, drawin
 **Notes & slides → Ready-made notes** offers sets that come with the site: at least one for each subject in each form. Open one to read
 it with its exercises and answers, then add it, or add all with one button. They become ordinary notes: everyone reads the text and
 pictures in the free library; admitted students also get the exercises. Changing or deleting yours never touches the file it came from.
+
+When a better version comes with an update of the site, the page says so. **Change to the new version** keeps the same page and links, leaves it as
+open as it was, and puts the old text, with what students answered, into a draft called "(old version)".
+
+### How ready-made notes are written
+
+For the learner who finds the subject hard and has nobody to ask. Nothing is taken as known, nothing is only summed up.
+
+1. **Why this matters to you** comes first: scenes from the student's own day, before any rule.
+2. **Before we start**: what the topic is in one plain paragraph, what is needed from before (explained again), the objectives (`[objectives]`),
+   the words they will meet, and the road from section to section.
+3. **Numbered sections**, one small step each. In each: something to see in the mind (`> Imagine:`, `> Think of:`), the idea in everyday words, the
+   picture, the new word, one example with *every* step and its reason, a `> Stop and think:` with its answer, the mistake that waits there, then the exercise.
+4. **Mistakes to watch for**: wrong, right, and why people fall into it.
+5. **Where you will meet it**: home, farm, clinic, shop, work.
+6. **In short**, then the end exercise, from easy to exam level.
+
+Short sentences. One idea in each. A word is explained the first time it is used. Numbers come from Malawian life. A picture stands exactly where
+the words get hard, and its caption says what to look at. `ReadyNotesTest` checks the parts that can be counted.
 
 ## Exercises in notes: try, then go on
 
@@ -60,11 +81,11 @@ Every set of notes is also a booklet: **Download PDF** and **Print** on its page
   the colours, and that everything can be read in grey. Raise `BookletPdf::VERSION` when the PDF code changes.
   Fonts are cut down by `tools/build-fonts.py`. Files are kept in `storage/cache/booklets`, listed in `generated_booklets`.
 - **Ready-made notes** are `database/notes/{form}-{subject}-{words}.txt`, read by `ReadyNotesText` and added by `ReadyNotes`. The head has
-  `Title:`, `Topic:` (exactly as in the topic list), `Summary:` and `Objectives:` (one a line), then `===`. Every line that starts with
+  `Title:`, `Topic:` (exactly as in the topic list), `Summary:` and `Objectives:` (one a line), then `===`. `[objectives]` in the text puts them there. Every line that starts with
   `# ` begins a section; `[picture: name | caption | what it shows]` takes `database/notes/pictures/name.png`; `[exercise]` … `[/exercise]` and
   `[end exercise]` … `[/exercise]` hold questions as in "Add many at once". Only kinds that are marked at once, each with a `Why:`.
   `ReadyNotesTest` checks all of this for every file. Pictures are drawn by `tools/build-note-pictures.mjs` from `tools/note-pictures/`.
-  `notes.ready_key` remembers which set a note came from, so nothing is added twice.
+  `notes.ready_key` remembers which set a note came from, so nothing is added twice, and `notes.ready_version` which text, so that a changed file is offered again.
 - What counts as a try is decided in `Application/Assessments/Attempt`.
 - Notes are stored as the text the writer typed, never as HTML. Never add a second parser or renderer.
 - `note_blocks.sort_order` is the position. A new order is one POST to `/studio/notes/{id}/order` with every part's id;

@@ -37,11 +37,12 @@ final class ReadyNotes
 
     /**
      * Every set, with the notes made from it (if any) and its topic in this site's list.
-     * @return list<array<string, mixed>> key, form, subject, title, topic, topic_id, summary, sections, pictures, exercises, questions, note_id
+     * @return list<array<string, mixed>> key, form, subject, title, topic, topic_id, summary, sections, pictures, exercises, questions, note_id, newer
      */
     public function all(): array
     {
         $made = $this->notes->readyKeys();
+        $versions = $this->notes->readyVersions();
         $topics = [];
         $out = [];
         foreach (glob($this->dir . '/*.txt') ?: [] as $file) {
@@ -49,12 +50,14 @@ final class ReadyNotes
             if (preg_match(self::KEY, $key, $m) !== 1) {
                 continue;
             }
-            $n = ReadyNotesText::parse((string) file_get_contents($file));
+            $text = (string) file_get_contents($file);
+            $n = ReadyNotesText::parse($text);
             $topics[$m[1] . $m[2]] ??= $this->topics->forFormSubject((int) $m[1], $m[2], true);
             $count = static fn (string $type): int => count(array_filter($n['parts'], static fn (array $p): bool => $p['type'] === $type));
             $out[] = ['key' => $key, 'form' => (int) $m[1], 'subject' => $m[2], 'title' => $n['title'], 'topic' => $n['topic'], 'summary' => $n['summary'],
                 'topic_id' => self::topicId($topics[$m[1] . $m[2]], $n['topic']), 'sections' => $count('text'), 'pictures' => $count('picture'), 'exercises' => $count('exercise'),
-                'questions' => array_sum(array_map(static fn (array $p): int => count($p['questions'] ?? []), $n['parts'])), 'note_id' => $made[$key] ?? null];
+                'questions' => array_sum(array_map(static fn (array $p): int => count($p['questions'] ?? []), $n['parts'])), 'note_id' => $made[$key] ?? null,
+                'newer' => self::newer($text, $made[$key] ?? null, $versions)];
         }
 
         return $out;
@@ -68,7 +71,22 @@ final class ReadyNotes
             return null;
         }
 
-        return ['key' => $key, 'form' => (int) $m[1], 'subject' => $m[2], 'note_id' => $this->notes->readyKeys()[$key] ?? null] + ReadyNotesText::parse((string) file_get_contents($file));
+        $text = (string) file_get_contents($file);
+        $note = $this->notes->readyKeys()[$key] ?? null;
+
+        return ['key' => $key, 'form' => (int) $m[1], 'subject' => $m[2], 'note_id' => $note, 'version' => self::version($text), 'newer' => self::newer($text, $note, $this->notes->readyVersions())]
+            + ReadyNotesText::parse($text);
+    }
+
+    private static function version(string $text): string
+    {
+        return substr(sha1(str_replace("\r\n", "\n", $text)), 0, 8);
+    }
+
+    /** Was it added from an older text than the one the site has now? @param array<int, string>|null $versions */
+    private static function newer(string $text, ?int $noteId, ?array $versions): bool
+    {
+        return $noteId !== null && $versions !== null && ($versions[$noteId] ?? '') !== self::version($text);
     }
 
     public function picture(string $name): ?string
@@ -112,39 +130,116 @@ final class ReadyNotes
         if ($id === null) {
             return ['error' => (string) reset($saved['errors']), 'id' => null];
         }
+        $error = $this->fill($id, $set, $topic, $userId);
+        if ($error !== '') {
+            return $this->undo($id, $error);
+        }
+        $this->booklets->save($id, ['summary' => $set['summary'], 'objectives' => implode("\n", $set['objectives']), 'authors' => self::AUTHORS], $userId);
+        $this->notes->setReadyKey($id, $key, $set['version']); // last: half-made notes are not taken for finished ones
+
+        return ['error' => '', 'id' => $id];
+    }
+
+    /**
+     * Puts the new version of a set in the place of the one that was added: same page, same links, as open as it was.
+     * The old text, with the exercises students have answered, goes into a draft; nothing is lost.
+     * @return string error
+     */
+    public function renew(string $key, int $userId): string
+    {
+        $set = $this->find($key);
+        $note = $set === null || $set['note_id'] === null ? null : $this->service->find((int) $set['note_id']);
+        if ($set === null || $note === null) {
+            return 'These notes were not found.';
+        }
+        if (!$set['newer']) {
+            return '';
+        }
+        $id = (int) $note['id'];
+        $fields = ['kind' => 'notes', 'title' => $set['title'], 'form' => $set['form'], 'subject' => $set['subject'], 'topic_id' => (int) $note['topic_id'], 'summary' => $set['summary']];
+        $old = $this->service->save(null, ['title' => mb_substr((string) $note['title'], 0, 180) . ' (old version)', 'summary' => (string) $note['summary']] + $fields, $userId);
+        if ($old['id'] === null) {
+            return (string) reset($old['errors']);
+        }
+        $this->notes->moveBlocks($id, $old['id']);
+        $error = $this->fill($id, $set, (int) $note['topic_id'], $userId);
+        if ($error !== '') {
+            $this->clear($id);
+            $this->notes->moveBlocks($old['id'], $id);
+            $this->service->delete($old['id']);
+
+            return $error;
+        }
+        $this->service->save($id, $fields, $userId);
+        $this->booklets->save($id, ['summary' => $set['summary'], 'objectives' => implode("\n", $set['objectives']), 'authors' => self::AUTHORS], $userId);
+        $this->service->unpublish($old['id']);
+        $this->notes->setReadyKey($id, $key, $set['version']);
+
+        return $note['status'] === 'published' ? $this->service->publish($id, false) : '';
+    }
+
+    /**
+     * Several sets, as many as fit in the time of one page.
+     * @param list<string> $keys
+     * @return array{done: int, left: int, errors: list<string>}
+     */
+    public function renewAll(array $keys, int $userId, float $seconds = 12.0): array
+    {
+        $until = microtime(true) + $seconds;
+        $out = ['done' => 0, 'left' => 0, 'errors' => []];
+        foreach ($keys as $key) {
+            if (microtime(true) > $until) {
+                $out['left']++;
+                continue;
+            }
+            $error = $this->renew($key, $userId);
+            $error === '' ? $out['done']++ : $out['errors'][] = $error;
+        }
+
+        return $out;
+    }
+
+    /** Puts the text, pictures and exercises of a set into notes that are empty. @param array<string, mixed> $set @return string error */
+    private function fill(int $id, array $set, int $topic, int $userId): string
+    {
         foreach ($set['parts'] as $p) {
             if ($p['type'] === 'text') {
                 $this->service->addText($id, $p['body']);
             } elseif ($p['type'] === 'picture') {
                 $file = $this->picture((string) $p['name']);
                 if ($file === null || !$this->service->addImageData($id, (string) file_get_contents($file), 'png', $p['body'], (string) $p['alt'])) {
-                    return $this->undo($id, 'A picture of “' . $set['title'] . '” could not be stored. Is there space left on the server?');
+                    return 'A picture of “' . $set['title'] . '” could not be stored. Is there space left on the server?';
                 }
             } else {
                 $exercise = $this->service->addCheckpoint($id, (bool) $p['final'], $userId);
                 foreach ($p['questions'] as $q) {
                     $v = QuestionForm::validate($q + ['form' => $set['form'], 'subject' => $set['subject'], 'topic_id' => $topic]);
                     if ($v['errors'] !== []) {
-                        return $this->undo($id, 'A question of “' . $set['title'] . '” could not be read.');
+                        return 'A question of “' . $set['title'] . '” could not be read.';
                     }
                     $this->assessments->addQuestion($exercise, $this->questions->create($v['clean'], $userId));
                 }
             }
         }
-        $this->booklets->save($id, ['summary' => $set['summary'], 'objectives' => implode("\n", $set['objectives']), 'authors' => self::AUTHORS], $userId);
-        $this->notes->setReadyKey($id, $key); // last: half-made notes are not taken for finished ones
 
-        return ['error' => '', 'id' => $id];
+        return '';
     }
 
-    /** @return array{error: string, id: null} */
-    private function undo(int $noteId, string $error): array
+    /** Takes out everything fill() made. */
+    private function clear(int $noteId): void
     {
         foreach ($this->notes->blocks($noteId) as $b) {
             foreach ($b['assessment_id'] !== null ? $this->assessments->questions((int) $b['assessment_id']) : [] as $q) {
                 $this->questions->delete((int) $q['id']);
             }
+            $this->service->deleteBlock($noteId, (int) $b['id']);
         }
+    }
+
+    /** @return array{error: string, id: null} */
+    private function undo(int $noteId, string $error): array
+    {
+        $this->clear($noteId);
         $this->service->delete($noteId);
 
         return ['error' => $error, 'id' => null];

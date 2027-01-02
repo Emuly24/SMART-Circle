@@ -76,6 +76,25 @@ final class ReadyNotesController
         return Response::redirect('/studio/notes/ready');
     }
 
+    /** The new version of one set (key), or of all that have one. */
+    public function renew(Request $request): Response
+    {
+        $old = array_column(array_filter($this->mine(), static fn (array $s): bool => $s['newer']), 'key');
+        $one = $request->input('key');
+        $r = $this->ready->renewAll($one === '' ? $old : array_values(array_intersect($old, [$one])), (int) $this->context->userId());
+        if ($r['done'] > 0) {
+            $this->session->flash('success', ($r['done'] === 1 ? 'The new version is in place.' : $r['done'] . ' sets have their new version.') . ' The old text is kept as a draft, called “(old version)”.');
+        }
+        if ($r['left'] > 0) {
+            $this->session->flash('info', $r['left'] . ' more are waiting, because one page may not work for too long. Press the button again.');
+        }
+        foreach (array_slice($r['errors'], 0, 5) as $error) {
+            $this->session->flash('error', $error);
+        }
+
+        return Response::redirect('/studio/notes/ready');
+    }
+
     /** @return list<array<string, mixed>> */
     private function mine(): array
     {

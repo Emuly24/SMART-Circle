@@ -1,300 +1,679 @@
-Title: Excretion: getting rid of waste
+Title: Excretion: how your body takes out its rubbish
 Topic: Excretion
-Summary: The wastes our body makes, the work of the lungs, skin, liver and kidneys, how a nephron makes urine, and how to protect the kidneys.
+Summary: The wastes your body makes and the organs that remove them, followed step by step: the liver, the skin, the kidneys, how one drop of urine is made, how the body controls its water, and how to protect your kidneys.
 Objectives:
 - Say what excretion is and how it differs from egestion
-- Name the excretory organs and what they remove
-- Explain how a nephron makes urine
-- Explain how the body controls its water
-- Describe kidney failure and how to prevent it
+- Name the excretory organs and the waste each one removes
+- Explain how the liver makes urea
+- Name the parts of the urinary system, a kidney and a nephron
+- Explain the three steps that make urine
+- Explain how ADH and aldosterone control water and salt
+- Compare dialysis with a kidney transplant
+- Describe excretion in plants and in other animals
 ===
+# Why this matters to you
+Think of three things that happened this week.
+
+- You ran to school on a hot day, and your skin was wet and tasted of **salt**.
+- You drank very little on Saturday, and your urine was **dark yellow**. On Sunday you drank a lot, and it was almost clear.
+- You held your breath under water, and after half a minute your body **shouted**: breathe!
+
+You did not plan any of it. Your body did it alone, day and night, to get rid of things that would poison it.
+
+Here is why you should understand it:
+
+- **It can save a life.** In Malawi, bilharzia, high blood pressure and diabetes damage the kidneys of many people, and they often notice it too late. You will know the early signs.
+- **Every clinic uses it.** A nurse who dips a paper strip into urine is reading a message from the kidneys. After these notes you can read it too.
+- **It is a favourite in the MSCE Biology paper.** The nephron and ADH come again and again.
+[picture: exc-day | Your body takes out its rubbish all day long. You see only the signs. | Three scenes: a runner with drops of sweat, two cups of urine, one dark and one pale, and a person breathing out a cloud]
+# Before we start
+## What is this topic about?
+> Imagine: a home with six people. Every day they cook, sweep and wash. Every day there are peels, ash and dirty water. One day without cleaning is no problem. But what does the house look like after one month, if nobody ever carries anything out? It stinks. People get ill. In the end nobody can live there.
+
+Your body is such a home. It is busy all the time, and its work makes rubbish. **Excretion is how the body carries its own rubbish out.**
+[picture: exc-house | A home that never carries out its rubbish makes people ill. So does a body. | Left: a clean house with a person carrying out a bucket. Right: the same house with a heap of rubbish and a sick person]
+## What you need from before
+Three ideas from Forms 1 to 3. We repeat them now, so that nobody is left behind.
+
+- **Cell:** your body is built from tiny living rooms called cells. All the work of life happens in them.
+- **Respiration:** cells burn sugar with oxygen to get energy. It gives carbon dioxide and water.
+- **Diffusion and osmosis:** small things spread from where there is *much* to where there is *little*. When *water* does this through a thin skin, we call it osmosis.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+Read them once. We will explain each one again in its place.
+
+| Word | What it means, simply |
+| metabolism | all the chemical work inside your cells |
+| metabolic waste | the rubbish that this work makes |
+| toxic | poisonous |
+| urea | waste made from extra protein |
+| nephron | one of the tiny filters inside a kidney |
+| filtrate | the liquid that has gone through a filter |
+| reabsorb | take back into the blood |
+| hormone | a message that travels in the blood |
+| osmoregulation | keeping the water and salt in the blood steady |
+
+## The road
+First we look at the rubbish itself. Then we visit the organs: liver, skin, kidneys. Then we go *inside* a kidney and follow one drop of blood until it becomes urine. At the end we see who controls it all, and what happens when it fails.
 # 1. What is excretion?
-Our cells work all the time. This work makes **waste**. Some of it is poisonous, so it must leave the body.
+Your cells work like small kitchens. Cooking gives food, but also peels and smoke. In the same way the work of the cells gives energy, but also **waste**.
 
-**Excretion** is the removal of waste that was **made by the cells**.
+> New word: **Metabolism** is all the chemical work in your cells. **Metabolic waste** is the rubbish it leaves.
 
-| Waste | Made by | Leaves through |
-| carbon dioxide | respiration | lungs |
-| urea | the liver, from extra amino acids | kidneys, and a little through the skin |
-| extra water and salts | food, drink, respiration | kidneys, skin, lungs |
-| bile colours | old red blood cells, in the liver | with the faeces |
+Now the definition will be easy:
 
-> Careful: Faeces are mostly food that was never digested. It was never inside the cells. So passing faeces is **egestion**, not excretion.
+> Key idea: **Excretion** is the removal of metabolic waste from the body: waste that was made by the body's **own cells**.
 
-> Key idea: Excretion: waste from **cells**. Egestion: food that was **not digested**.
-
-> Real life: A charcoal burner in a closed room makes gases that people cannot get rid of quickly enough. That can kill. Always open the windows.
+## Which wastes are there?
+| Waste | Where it comes from | Where it leaves |
+| carbon dioxide | cells burning sugar (respiration) | lungs |
+| urea | extra protein, changed in the liver | kidneys, a little in sweat |
+| extra water | food, drink and respiration | kidneys, skin, lungs |
+| extra salts | food | kidneys, skin |
+| bile pigments | old red blood cells, broken down in the liver | with the faeces |
+| what is left of medicines | tablets that have done their work | mostly kidneys |
 [picture: excretion-organs | Four organs remove waste. | A body outline with the lungs, liver, kidneys and skin named, and what each one removes]
+## The question everybody gets wrong: are faeces excretion?
+Most students say yes. The answer is **no**. Let us see why.
+
+> Imagine: a long pipe that goes through a house, in at the front wall and out at the back wall. You roll a stone through the pipe. Was the stone ever *in the rooms* of the house? No. It only passed through the pipe.
+
+Your gut is that pipe. It begins at the mouth and ends at the anus. Food that is not digested, such as the skin of maize, rolls through the pipe and comes out. It was **never inside your cells**. So your cells did not make it.
+
+- Waste **made by the cells** leaves: this is **excretion**.
+- Food that was **never digested** leaves: this is **egestion**.
+[picture: exc-pipe | Egestion goes through the pipe. Excretion comes out of the rooms. | A house with a pipe through it: maize skin goes in at one end and out at the other, marked egestion; from the rooms an arrow carries urea and carbon dioxide out, marked excretion]
+> Stop and think: faeces have a brown colour. The colour comes from bile pigments, made in the liver from old blood cells. So is the *colour* egested or excreted?
+Answer: Excreted! The pigments were made by the body. So faeces are mostly egestion, with a little excretion mixed in. If you can explain that, you have understood this section.
+
+> Real life: A charcoal burner in a closed room kills people in Malawi nearly every cold season. It fills the room with carbon monoxide, a gas that takes the place of oxygen in the blood. The body cannot get rid of it quickly enough. Never sleep beside burning charcoal.
 [exercise]
 Q: What is excretion?
-a) eating and digesting food
-b) removing waste made by the cells
-c) passing faeces
+a) taking food into the body
+b) removing waste that the body's own cells made
+c) passing out food that was not digested
 A: b
-Why: The waste comes from work inside the cells.
+Why: The key words are "made by the cells". Undigested food never was inside a cell.
+
+Q: Which of these is egestion, not excretion?
+a) passing out faeces
+b) breathing out carbon dioxide
+c) sweating
+A: a
+Why: Faeces are mostly food that went through the gut without being digested, like the stone in the pipe.
 
 Q: Which organ removes carbon dioxide?
 a) the skin
 b) the kidneys
 c) the lungs
 A: c
-Why: You breathe it out.
+Why: The blood carries it from the cells to the lungs, and you breathe it out.
 
-Q: Where is urea made?
-a) in the liver
-b) in the kidneys
-c) in the bladder
-A: a
-Why: The liver makes urea from extra amino acids. The kidneys only remove it.
-[/exercise]
-# 2. The liver and the skin
-## The liver
-We cannot store protein. The liver breaks down extra amino acids. The part with nitrogen becomes poisonous **ammonia**, and the liver quickly turns it into **urea**, which is less poisonous. This is called **deamination**.
-= extra amino acids -> ammonia -> urea
-
-The liver also breaks down alcohol and other poisons.
-
-## The skin
-**Sweat glands** take water, salts and a little urea from the blood. Sweat comes out through the pores.
-
-Sweat has a second job: it **cools** the body. Water takes heat from the skin when it evaporates.
-
-| When it is hot | When it is cold |
-| you sweat more | you sweat little |
-| blood vessels near the skin get wider | they get narrower |
-| more heat leaves the body | less heat leaves the body |
-| hairs lie flat | hairs stand up |
-
-> Real life: After a football match on a hot day you lose much water and salt. Drink clean water. If somebody has diarrhoea, give them oral rehydration salts (ORS).
-[picture: skin-section | The skin cut through. | Skin with the outer layer, a hair, a sweat gland with its tube to a pore, blood vessels, a nerve ending and the fat layer below]
-[exercise]
-Q: What does deamination make in the end?
-a) sweat
-b) urea
-c) glucose only
+Q: Why must waste leave the body?
+a) because it is heavy
+b) because too much of it is toxic and harms the cells
+c) because it is needed by other people
 A: b
-Why: Ammonia from the amino acids is turned into urea.
+Why: Like rubbish in a house: a little is no problem, but when it piles up, it makes you ill.
+[/exercise]
+# 2. The liver: where urea is made
+You will read in many places that "the kidney gets rid of urea". That is true. But the kidney does **not make** it. So where does it come from? We must visit the liver, the big dark red organ under your right ribs.
+
+## The problem with protein
+> Imagine: you eat a big plate of beans and fish. They are full of protein. Your gut cuts the protein into small pieces called **amino acids**. Your body uses them to build muscle and to heal wounds. But you ate more than you need. What now?
+
+You can store extra money in a bank and extra maize in a nkhokwe. Your body can store extra sugar and extra fat. But it has **no store for protein**. So the extra amino acids must be taken apart.
+
+Each amino acid has two parts: a part that is good **fuel**, and a part with **nitrogen** (the amino group, NH_2) that cannot be burnt.
+
+## What the liver does, step by step
+1. The liver **cuts off** the nitrogen part. This is called **deamination** (*de* = take away, *amin* = the amino group).
+2. The nitrogen part becomes **ammonia**, NH_3. This is the sharp smell in a pit latrine or a dirty chicken house. Ammonia is very toxic.
+3. At once the liver joins the ammonia with carbon dioxide and makes **urea**, which is much less toxic.
+4. The urea goes into the blood and travels to the kidneys.
+5. The good part is used as fuel, or stored.
+= extra amino acids -> ammonia -> urea
+[picture: exc-liver | The liver cuts the amino acid, and makes the poison safer. | A plate of beans and fish leads to an amino acid of two parts; scissors cut it; the fuel part goes to energy, the nitrogen part becomes ammonia, then urea, which goes to the kidney]
+> Think of: a person who finds a sharp piece of glass in the yard. They do not carry it in the bare hand to the pit. They wrap it in old cloth first. Urea is ammonia that has been wrapped, so that the blood can carry it safely.
+
+The liver has more cleaning jobs: it breaks down alcohol, old hormones, medicines and old red blood cells.
+
+> Stop and think: Aaron eats only nsima for a week. The next week he eats much fish and many beans. In which week does his urine hold more urea?
+Answer: In the week with fish and beans. More protein means more extra amino acids, so the liver makes more urea.
+[exercise]
+Q: In which organ is urea made?
+a) in the kidney
+b) in the bladder
+c) in the liver
+A: c
+Why: The liver makes it. The kidney only takes it out of the blood.
+
+Q: What happens in deamination?
+a) The nitrogen part is cut off extra amino acids
+b) Glucose is burnt for energy
+c) Urine is stored
+A: a
+Why: De means take away, and amin is the amino group, the part with nitrogen.
+
+Q: Why does the liver change ammonia into urea?
+a) Urea tastes better
+b) Ammonia is much more toxic than urea
+c) Urea gives us energy
+A: b
+Why: The blood could not carry ammonia safely. Urea is like glass wrapped in cloth.
+
+Q: Why can we not simply keep extra amino acids for next week?
+a) They are too big for the blood
+b) The body has no store for protein
+c) They turn into salt
+A: b
+Why: The body can store sugar and fat, but not protein or amino acids.
+[/exercise]
+# 3. The skin: sweat that cleans and cools
+Put your tongue on your arm after football. It tastes of salt. You have just tasted excretion.
+
+Deep in your skin there are thousands of thin, rolled-up tubes, the **sweat glands**. Blood flows around each of them. The gland takes **water, salts and a little urea** out of the blood. This liquid, sweat, climbs up the tube and comes out through a small hole, the **pore**.
+[picture: skin-section | The skin cut through. Find the sweat gland and follow its tube up to the pore. | Skin with the outer layer, a hair, a sweat gland with its tube to a pore, blood vessels, a nerve ending and the fat layer below]
+## Sweat has a second job: it cools you
+> Imagine: you wash your face and stand in the wind. It feels cold, even if the water was warm. Why? To dry up, water needs **heat**. It takes that heat from your skin.
+
+Sweat does the same. When it evaporates, it carries heat away.
+
+| When you are hot | When you are cold |
+| you sweat more | you sweat very little |
+| the blood vessels near the skin get **wider** | they get **narrower** |
+| more warm blood comes to the skin, and heat leaves | the warm blood stays deep inside |
+| the hairs lie flat | the hairs stand up |
+
+> Careful: The blood vessels do not move up and down in the skin. They only get wider or narrower.
+
+> Stop and think: on a cold June morning in Dedza you go to the toilet more often than on a hot October day in Chikwawa, even if you drink the same. Why?
+Answer: In the cold you hardly sweat, so less water leaves through the skin. The extra water must leave by the other door: the kidneys.
+
+> Real life: With diarrhoea or hard work in the sun, the body loses water **and** salt. Water alone is not enough. That is why the clinic gives ORS: it is water, salt and sugar together.
+[exercise]
+Q: Which of these does sweat contain?
+a) water, salts and a little urea
+b) glucose and protein
+c) blood cells
+A: a
+Why: The sweat gland takes water, salts and a little urea from the blood.
 
 Q: How does sweat cool the body?
-a) It takes heat away when it evaporates
-b) It is as cold as ice
+a) It is colder than the air
+b) It takes heat from the skin when it evaporates
 c) It closes the pores
-A: a
-Why: Evaporation needs heat, and it takes it from the skin.
+A: b
+Why: Water needs heat to evaporate. It takes this heat from your skin.
 
-Q: What happens to the blood vessels in the skin when it is hot?
-a) They get narrower
+Q: What happens to the blood vessels near the skin when you are cold?
+a) They get wider
 b) They disappear
-c) They get wider
+c) They get narrower
 A: c
-Why: More blood flows near the surface, so more heat leaves.
+Why: Then less warm blood comes near the cold air, and the heat stays inside.
 [/exercise]
-# 3. The kidneys
-You have **two kidneys**, one on each side of the backbone, above the waist. They look like large beans.
+# 4. The kidneys and their pipes
+Put your hands on your hips and move your thumbs up along your back, to just below the lowest ribs. There, one on each side of the backbone, lie your two **kidneys**. Each is as big as your fist and has the shape of a bean.
 
-| Part | Work |
-| Renal artery | brings blood with urea to the kidney |
-| Kidney | cleans the blood and makes urine |
-| Renal vein | takes clean blood away |
-| Ureter | carries urine to the bladder |
-| Bladder | stores urine |
-| Urethra | carries urine out of the body |
+Let us follow the road in and out.
 
-Inside each kidney there are two zones: the **cortex** (outside) and the **medulla** (inside). In the middle is a space, the **pelvis**, that collects the urine.
+1. Dirty blood, with urea in it, comes in through the **renal artery**. (*Renal* means "of the kidney".)
+2. The kidney cleans the blood.
+3. Clean blood goes out through the **renal vein**, back to the heart.
+4. What was taken out is now **urine**. It runs down a thin tube, the **ureter**.
+5. It waits in a stretchy bag, the **bladder**.
+6. When you go to the toilet, it leaves through the **urethra**.
+[picture: urinary-system | Follow the numbers in your mind: artery in, vein out, ureter down, bladder, urethra. | Left: two kidneys joined by ureters to the bladder and the urethra, with the renal artery and vein. Right: one kidney cut open with cortex, medulla and pelvis]
+> Careful: Two words look almost the same. The uret**er** goes from the kidney to the bladd**er**. The ureth**ra** goes from the bladder **out**.
 
-> Careful: Two words look alike. The **ureter** goes from the kidney to the bladder. The **urethra** goes from the bladder out of the body.
+## Cut a kidney open
+Buy a goat kidney at the market and cut it along its length, like a bean. You will see three zones:
 
-> Example: The kidneys clean all your blood many times each day. About 180 dm^3 of liquid is filtered, but only about 1.5 dm^3 leaves as urine.
-[picture: urinary-system | The urinary system, and a kidney cut open. | Left: two kidneys joined by ureters to the bladder and the urethra, with the renal artery and vein. Right: one kidney cut open with cortex, medulla and pelvis]
+- the **cortex**: the outer part. *Here the blood is filtered.*
+- the **medulla**: the inner part, with dark triangles called pyramids. *Here water is taken back.*
+- the **pelvis**: the white space in the middle. *Here the urine is collected*, before it runs into the ureter.
+
+> Tip: **C**ortex is the **c**over, **m**edulla is in the **m**iddle.
+
+> Stop and think: a doctor takes blood from the renal artery and from the renal vein. Which blood has more urea? Which has more oxygen?
+Answer: The artery has more of both. The kidney takes the urea out, and its cells use some of the oxygen.
 [exercise]
-Q: Which tube carries urine from the kidney to the bladder?
+Q: Which tube carries urine from a kidney to the bladder?
 a) the urethra
 b) the ureter
 c) the renal vein
 A: b
-Why: Ureter: kidney to bladder. Urethra: bladder to the outside.
+Why: Ureter: kidney to bladder. The urethra leads from the bladder out of the body.
 
-Q: Which vessel brings blood to the kidney?
+Q: Which vessel brings blood into the kidney?
 a) the renal artery
 b) the renal vein
-c) the aorta of the lungs
+c) the ureter
 A: a
-Why: Arteries carry blood away from the heart to the organs. Renal means of the kidney.
+Why: Arteries bring blood to an organ. Renal means "of the kidney".
 
-Q: Which vessel has more urea in its blood?
-a) the renal vein
-b) they are the same
-c) the renal artery
+Q: Which blood has the least urea?
+a) blood in the renal artery
+b) blood that leaves the liver
+c) blood in the renal vein
 A: c
-Why: The kidney takes the urea out, so the blood that leaves has less.
+Why: The renal vein carries blood that the kidney has just cleaned.
+
+Q: What is the work of the bladder?
+a) It makes urine
+b) It stores urine until you go to the toilet
+c) It cleans the blood
+A: b
+Why: The bladder is only a bag. The urine is made in the kidneys.
 [/exercise]
-# 4. How a nephron makes urine
-Each kidney has about one million tiny filters. Each one is a **nephron**.
+# 5. Inside: the nephron
+Now we make ourselves as small as a grain of dust and go into the kidney. We find about **one million** tiny tubes, packed close together. Each tube is a **nephron**. Each nephron makes urine, drop by drop. If you understand one, you understand them all.
 
-**Step 1. Filtering** (ultrafiltration)
-Blood comes into a knot of capillaries, the **glomerulus**, with high pressure. Small things are pushed out into the **Bowman's capsule**: water, glucose, salts and urea.
-Blood cells and proteins are too big. They stay in the blood.
+> New word: a **nephron** is one tiny filter with its long, winding tube. It is the working unit of the kidney.
 
-**Step 2. Taking back** (selective reabsorption)
-The liquid flows along the tube. The body takes back what it needs:
-- **all** the glucose
-- **most** of the water
-- **some** of the salts
+## Walk along it
+Use your finger on the picture and go from part to part.
+[picture: nephron | One nephron. Put your finger on the start and follow the tube to the end. | Blood enters the glomerulus in the Bowman's capsule; the tube winds down in a loop and up again beside capillaries that take back glucose, water and salts; the collecting duct carries urine away]
+1. **Glomerulus:** a ball of very thin blood vessels. It looks like a small knot of wool.
+2. **Bowman's capsule:** a cup that holds the ball, like a hand around an egg.
+3. **First coiled tube** (proximal convoluted tubule, **PCT**): the first bends after the cup. *Proximal* means near.
+4. **Loop of Henle:** a long U that dives into the medulla and comes back.
+5. **Second coiled tube** (distal convoluted tubule, **DCT**): more bends. *Distal* means far.
+6. **Collecting duct:** a wider pipe. Many nephrons empty into it. It leads to the pelvis.
 
-**Step 3. What is left is urine**
-Urea, extra water and extra salts go down the **collecting duct** to the pelvis and the ureter.
+Beside the tube runs a net of thin blood vessels. Remember it: this net will take the good things back.
 
-| | In the blood | Filtered | In urine |
-| Blood cells, protein | yes | no | no |
-| Glucose | yes | yes | no |
-| Urea | yes | yes | yes, much |
-| Water | yes | yes | yes |
+> Tip: a sentence for the order: "**G**ood **B**oys and girls **P**lay **H**ard, **D**rink and **C**lean." Glomerulus, Bowman's capsule, PCT, Henle, DCT, Collecting duct.
 
-> Key idea: First throw out everything small. Then take back what is good.
-
-> Example: You clean a school bag. You tip everything out, then put the books and pens back. The rubbish is left.
-
-> Real life: A nurse tests urine with a paper strip. Glucose in the urine can be a sign of diabetes. Protein or blood can be a sign of a sick kidney.
-[picture: nephron | One nephron: filter, take back, pass out. | Blood enters the glomerulus in the Bowman's capsule; the tube winds down in a loop and up again beside capillaries that take back glucose, water and salts; the collecting duct carries urine away]
+> Stop and think: where are the glomerulus and the cup: in the cortex or in the medulla? And the loop?
+Answer: The glomerulus and the cup are in the cortex, the outer zone. The loop goes down into the medulla.
 [exercise]
-Q: What happens in the glomerulus?
-a) Small molecules are filtered out of the blood
-b) Urine is stored
-c) Glucose is made
+Q: Fill in the gap. The tiny filtering tubes in a kidney are called ___.
+A: nephrons / nephron
+Why: Each kidney has about a million of them, and each one makes a little urine.
+
+Q: What is the glomerulus?
+a) a bag for urine
+b) a ball of thin blood vessels inside the cup
+c) a U-shaped tube
+A: b
+Why: It is the knot of capillaries that sits in the Bowman's capsule.
+
+Q: In which order does the liquid flow?
+a) capsule, PCT, loop of Henle, DCT, collecting duct
+b) capsule, loop of Henle, PCT, collecting duct, DCT
+c) collecting duct, DCT, PCT, loop of Henle, capsule
 A: a
-Why: High pressure pushes water, glucose, salts and urea into the capsule.
+Why: Near bends first (proximal), then the loop, then the far bends (distal), then the collecting pipe.
+[/exercise]
+# 6. How one drop of urine is made
+Here is the heart of the topic. Before the hard words, a picture from your own day.
+
+> Imagine: your school bag is full of rubbish: old papers, peels and broken pens lie between your books. What is the fastest way to clean it? You turn it over and **tip everything out**. Then you **pick up** the books and the good pens and put them back. What stays on the floor is rubbish.
+
+The kidney does exactly this, in three steps.
+[picture: exc-bag | Tip everything out. Take back what is good. Throw away the rest. | Three drawings: a bag tipped over, a hand that puts books back, and a heap of rubbish that stays]
+## Step 1. Tip out: ultrafiltration
+Where? In the **glomerulus** and the cup.
+
+The pipe that brings blood into the ball is **wide**. The pipe that leads out is **narrow**.
+
+> Think of: a hosepipe. Press the end with your thumb. What happens behind your thumb? The pressure grows, and water shoots out of every small hole.
+
+In the glomerulus the narrow exit is the thumb. The pressure is so high that liquid is **pushed out** through the thin walls into the cup.
+[picture: exc-pressure | Wide in, narrow out: the blood is squeezed, and small things are pushed through the wall. | A wide vessel brings blood into the ball, a narrow one leads out; big cells and protein stay in, small dots of water, glucose, salt and urea pass into the cup]
+What goes through the wall? It works like a **sieve** for flour. Only small things pass.
+
+| Small: goes through into the cup | Big: stays in the blood |
+| water | red and white blood cells |
+| glucose | platelets |
+| amino acids | proteins |
+| salts | |
+| urea | |
+
+The liquid in the cup is called the **filtrate**. Notice: it holds rubbish (urea), but also good things (glucose!). We must not lose them.
+
+## Step 2. Take back: selective reabsorption
+The filtrate flows through the long tube. The net of blood vessels beside it takes back what the body needs. It is **selective**: it *chooses*.
+
+- In the **first coiled tube**: **all** the glucose, **all** the amino acids, and most of the water and salts. Pulling them back costs energy. This is active transport.
+- In the **loop of Henle**: more water and salts.
+- In the **second coiled tube and the collecting duct**: as much water as the body needs *today*. A hormone decides. We meet it in the next section.
+
+> Careful: Some books say "no urea goes back". In truth nearly half of it slips back with the water. But much of it stays in the tube, and the blood passes through the kidneys so often that it is cleaned again and again.
+
+## Step 3. Last cleaning: tubular secretion
+A few things missed the sieve. So the cells of the second coiled tube push them **out of the blood into the tube**: extra acid (H^+), extra potassium (K^+), ammonia, and medicines such as penicillin.
+
+What is left at the end of the tube is **urine**: water, urea and extra salts.
+
+## Read the proof in numbers
+Here is how much is found in 100 cm^3 of each liquid.
+
+| In 100 cm^3 | Blood plasma | Filtrate (in the cup) | Urine |
+| protein | 8 g | 0 g | 0 g |
+| glucose | 0.1 g | 0.1 g | 0 g |
+| urea | 0.03 g | 0.03 g | 2 g |
+| salts | 0.7 g | 0.7 g | 1.5 g |
+
+Read one row at a time and ask: *what happened?*
+
+1. **Protein:** 8, then 0. It never passed the sieve. It is too big.
+2. **Glucose:** 0.1, then 0.1, then 0. It passed the sieve, and then all of it was taken back.
+3. **Urea:** 0.03, then 0.03, then 2. It passed, and then became strong, because so much **water** was taken back around it.
+
+> Example: How many times stronger is urea in the urine than in the filtrate?
+1. Write what you compare: 2 g and 0.03 g.
+2. Divide the big by the small.
+= 2 ÷ 0.03 = 66.7
+3. So it is about **67 times** stronger.
+
+> Real life: The nurse dips a paper strip into urine. **Glucose** in it can be a sign of diabetes: there was so much sugar in the blood that the tube could not take all of it back. **Protein** can be a sign that the sieve has torn. Now you know why.
+
+> Stop and think: both kidneys together filter about 180 litres in a day. You pass only about 1.5 litres of urine. Where is the rest?
+Answer: It was taken back into the blood: 180 − 1.5 = 178.5 litres. Without step 2 all the liquid of your blood would be gone in less than an hour.
+[exercise]
+Q: What pushes the liquid out of the glomerulus?
+a) high blood pressure, because the exit is narrower than the entrance
+b) the heart of the kidney
+c) the urine in the bladder
+A: a
+Why: Wide in, narrow out. Like a thumb on a hosepipe, the narrow exit makes the pressure high.
+
+Q: Why is there no protein in the filtrate?
+a) Protein is taken back at once
+b) Protein is burnt in the cup
+c) Protein molecules are too big for the sieve
+A: c
+Why: Only small molecules pass. Proteins and blood cells stay in the blood.
 
 Q: How much of the glucose does a healthy kidney take back?
 a) none
-b) half of it
-c) all of it
-A: c
-Why: The body needs glucose for energy, so none should be in the urine.
-
-Q: Why is there no protein in healthy urine?
-a) We do not eat protein
-b) Its molecules are too big to be filtered
-c) It is turned into salt
+b) all of it
+c) about half
 A: b
-Why: The holes in the filter are too small for proteins and blood cells.
+Why: Glucose is fuel, and the body cannot waste it. So healthy urine has none.
+
+Q: The kidneys filter 180 dm^3 a day and 1.5 dm^3 leaves as urine. How much goes back into the blood, in dm^3?
+A: 178.5 dm^3
+Why: 180 − 1.5 = 178.5. Nearly everything is taken back.
+
+Q: Why is urea much stronger in urine than in the filtrate?
+a) The kidney makes more urea
+b) Most of the water was taken back, so less water holds the urea
+c) Urea is heavier than water
+A: b
+Why: Think of salt water on a fire: when water goes, what is left gets stronger.
 [/exercise]
-# 5. Controlling water
-The body must keep the amount of water in the blood nearly the same. This is part of **homeostasis**. A hormone helps: **ADH**, from the pituitary gland below the brain.
+# 7. Who controls the water?
+On some days you drink three litres, on other days half a litre. But the water in your blood must stay almost the same. If the blood gets **too strong**, water leaves your cells by osmosis and they shrink, like an old mango. If it gets **too weak**, water rushes in and they can burst.
 
-**Too little water in the blood** (hot day, no drink):
-1. The brain notices it.
-2. More ADH goes into the blood.
-3. The kidney takes back **more** water.
-4. You make **little, dark yellow** urine.
+> New word: **Osmoregulation** is keeping the water and salt in the blood steady.
 
-**Too much water in the blood** (you drank a lot):
-1. Less ADH goes into the blood.
-2. The kidney takes back **less** water.
-3. You make **much, pale** urine.
+## The boss and the messenger
+> Imagine: a school with a water tank. The head teacher (the **brain**) watches the level. When it falls, a messenger runs to the caretaker (the **kidney**) and says: "Save water!"
 
-> Tip: **ADH** = **A**dd water back to the blood.
+The messenger in your body is a hormone called **ADH** (antidiuretic hormone). It comes from the **pituitary gland**, a pea-sized gland under the brain. Its message is always the same: **"Take more water back."**
 
-> Real life: Look at the colour of your urine. Pale yellow is good. Dark yellow means: drink more clean water.
-[picture: adh-control | ADH keeps the water in the blood steady. | Two paths: too little water leads to more ADH, more water taken back and little dark urine; too much water leads to less ADH, less water taken back and much pale urine]
+**A hot day, and you have not drunk anything:**
+1. The blood gets too strong.
+2. The brain notices it.
+3. The pituitary sends **more** ADH.
+4. The walls of the collecting duct let more water through, back into the blood.
+5. You make **little, dark** urine. And you feel thirsty.
+
+**You have drunk a whole bottle of water:**
+1. The blood gets weaker.
+2. The brain notices it.
+3. The pituitary sends **less** ADH.
+4. The walls let little water through. It stays in the tube.
+5. You make **much, pale** urine.
+[picture: adh-control | Follow one side first, then the other. They are opposites. | Two paths: too little water leads to more ADH, more water taken back and little dark urine; too much water leads to less ADH, less water taken back and much pale urine]
+> Tip: read **ADH** as "**A**dd **D**rinking water **H**ere", back into the blood. More ADH, less urine.
+
+## Aldosterone: the messenger for salt
+On top of each kidney sits a small cap, the **adrenal gland**. When there is too little **salt** (sodium) in the blood, or the blood pressure falls, it sends **aldosterone**. Its message: **"Take more salt back."** Water follows the salt by osmosis, so the amount of blood grows, and the pressure comes back up.
+
+| Messenger | Sent from | Says | What follows |
+| ADH | pituitary gland | take back more water | little, dark urine |
+| aldosterone | adrenal glands | take back more salt | water follows, blood pressure rises |
+
+> Stop and think: alcohol stops ADH. What happens to a person who drinks much beer?
+Answer: Less ADH, so the kidney takes less water back. The person passes a lot of urine and wakes up thirsty, with a dry mouth and a headache.
 [exercise]
-Q: You work in the hot sun and drink nothing. What is your urine like?
+Q: You work in the sun and drink nothing. What is your urine like?
 a) little and dark
 b) much and pale
-c) red
+c) much and dark
 A: a
-Why: More ADH makes the kidney take back more water.
+Why: More ADH is sent, so more water goes back into the blood, and little is left for urine.
 
 Q: Where does ADH come from?
 a) the kidney
 b) the pituitary gland
 c) the bladder
 A: b
-Why: The pituitary gland is below the brain. It sends ADH into the blood.
+Why: The pituitary is a small gland under the brain. ADH travels in the blood to the kidney.
 
-Q: You drink one litre of water at once. What happens to ADH?
+Q: You drink one litre of water quickly. What happens to ADH?
 a) It goes up
-b) It turns into urea
+b) It stays the same
 c) It goes down
 A: c
-Why: There is enough water, so the kidney should take back less.
-[/exercise]
-# 6. When the kidneys fail
-If both kidneys stop, urea builds up and the person becomes very ill. There are two treatments:
+Why: There is enough water. The message "save water" is not needed.
 
-- **Dialysis:** a machine cleans the blood, usually three times a week for some hours. Blood flows past a thin membrane. Urea and extra salts pass through it into a special liquid by **diffusion**.
-- **Kidney transplant:** the person gets a healthy kidney from somebody else. One healthy kidney is enough to live. Medicine must stop the body from rejecting it.
-
-## Look after your kidneys
-- Drink enough clean water.
-- Eat little salt.
-- Treat high blood pressure and diabetes early.
-- Treat **bilharzia**. Blood in the urine is a warning sign. Go to the clinic.
-- Do not take painkillers for a long time without advice.
-
-> Real life: Bilharzia comes from water with infected snails. Avoid standing in slow, weedy water, and use a toilet, never the lake or river.
-[exercise]
-Q: What does a dialysis machine do?
-a) It makes new kidneys
-b) It removes urea from the blood
-c) It adds urea to the blood
+Q: What does aldosterone tell the kidney to do?
+a) make urea
+b) take more salt back
+c) stop working
 A: b
-Why: It does the work of the kidney with a thin membrane.
+Why: It saves sodium. Water follows the salt, and the blood pressure rises.
+[/exercise]
+# 8. When the kidneys fail
+One healthy kidney is enough to live. But when **both** fail, the rubbish stays in the house. Urea and water pile up. The feet and the face swell, the person is tired and feels sick, and without help they die.
 
-Q: How does urea leave the blood in dialysis?
-a) by diffusion
+There are two ways to help.
+
+## Dialysis: a kidney outside the body
+> Imagine: a tea bag in hot water. The tea goes out through the thin paper. The leaves stay in. Nobody pushes it. It simply spreads from much to little.
+
+In a dialysis machine the blood flows through tubes with a very thin wall. Around the tubes runs a clean liquid **without urea**.
+
+1. Blood goes from the arm into the machine.
+2. Urea and extra salt spread through the thin wall into the liquid. This is **diffusion**: from much to little.
+3. Blood cells and protein are too big. They stay.
+4. The clean blood goes back into the arm.
+[picture: exc-dialysis | Urea moves from much to little, through the thin wall. Cells are too big and stay. | An arm joined to a machine; blood flows in a tube with a thin wall, urea dots cross into the clean liquid, big cells stay, clean blood returns]
+> Stop and think: the liquid in the machine has the **same** amount of glucose as healthy blood. Why?
+Answer: If there is the same amount on both sides, glucose does not spread out. The person keeps the sugar they need.
+
+## A kidney transplant
+Doctors put a healthy kidney from another person, often a brother or sister, into the patient.
+
+| | Dialysis | Transplant |
+| Good | no operation, no donor needed | nearly a normal life, no machine |
+| Hard | 3 to 5 hours, about three times a week, for life | a matching donor is hard to find |
+| Hard | far to travel, strict food and drink | the body may attack the new kidney, so medicine is needed every day |
+
+> Careful: A transplant is not always for ever. Many new kidneys work for ten years or more, but some fail earlier.
+
+## Look after the two you have
+- Drink enough clean water. Your urine should be pale yellow.
+- Eat little salt.
+- Have your blood pressure and sugar tested, and treat them early.
+- **Bilharzia:** blood in the urine is a warning. Go to the clinic. Treatment is simple. Do not stand in slow, weedy water, and never use the lake or a river as a toilet.
+- Do not take painkillers for weeks without advice.
+[exercise]
+Q: How does urea leave the blood in a dialysis machine?
+a) by diffusion, through a thin wall
 b) by digestion
 c) by sweating
 A: a
-Why: There is much urea in the blood and none in the liquid, so it moves across.
+Why: There is much urea in the blood and none in the liquid, so it spreads across, like tea from a tea bag.
 
-Q: Somebody has blood in the urine. What should they do?
+Q: Which is a disadvantage of a kidney transplant?
+a) The patient must use a machine three times a week
+b) The patient must take medicine so that the body does not attack the new kidney
+c) The patient can never drink water again
+A: b
+Why: The body sees the new kidney as a stranger. Medicine keeps the defence quiet.
+
+Q: Somebody sees blood in the urine. What should they do?
 a) drink less water
 b) wait for a month
 c) go to the clinic
 A: c
-Why: It can be a sign of bilharzia or a sick kidney. Both can be treated.
+Why: It can be bilharzia or a sick kidney, and both are easier to treat early.
 [/exercise]
-# In short
-- Excretion removes waste made by cells.
-- Lungs: CO_2. Skin: sweat. Liver: makes urea. Kidneys: urine.
-- Nephron: filter, take back, pass out.
-- Healthy urine has no glucose, protein or blood.
-- ADH: more ADH, less urine.
-- Dialysis and transplant help when kidneys fail.
-[end exercise]
-Q: Which of these is egestion and not excretion?
-a) sweating
-b) passing faeces
-c) breathing out carbon dioxide
+# 9. Other living things
+## Animals: the same problem, other answers
+All animals must get rid of nitrogen. *How* they do it depends on **how much water they have**.
+
+| Animal | Waste | Why |
+| Freshwater fish | ammonia | there is water everywhere, so the poison is washed away at once |
+| People, goats, cattle | urea | less toxic, needs some water |
+| Birds, insects, lizards | uric acid | a white paste that needs almost **no** water |
+
+Look at the droppings of a chicken. The white part is uric acid: that is its "urine". A bird must be light to fly, and an insect must not dry out.
+[picture: exc-animals | The less water an animal has, the drier its waste. | A fish in water with ammonia, a goat with urea, a hen with white uric acid, with a drop scale from much water to little]
+**Fish and salt.** Chambo in Lake Malawi live in fresh water. Water always enters them by osmosis. So they drink almost nothing and pass much weak urine. Fish in the **sea** lose water to the salty sea all the time. So they drink sea water, push the salt out through the gills, and pass very little urine.
+
+## Plants
+Plants have no kidneys. They make little waste, and they use much of it again: oxygen from photosynthesis is used in respiration, and the carbon dioxide from respiration is used in photosynthesis. The rest leaves in simple ways.
+
+- **Gases** go out through the small holes in the leaf (stomata) and in the bark (lenticels).
+- **Extra water** leaves as vapour (transpiration), or as drops at the edge of the leaf in the early morning (guttation).
+- **Other waste** is stored in old leaves, bark and dead wood. When the leaf falls, the rubbish falls with it.
+[picture: exc-plant | A plant puts its rubbish into old leaves, and drops them. | A tree with arrows for oxygen, carbon dioxide and water vapour from the leaves, a falling brown leaf that holds stored waste, and a lenticel in the bark]
+> Think of: a family that puts all its rubbish into an old box, and then carries the whole box out. The box is the old leaf.
+
+> Stop and think: why do insects make uric acid and not urea?
+Answer: Urea must be dissolved in water to leave the body. Uric acid leaves as a paste, so a small insect in a dry place loses almost no water.
+[exercise]
+Q: What is the white part of a chicken's droppings?
+a) egg shell
+b) uric acid
+c) salt from food
 A: b
-Why: Faeces are mostly undigested food, not waste made by cells.
+Why: Birds pass their nitrogen waste as uric acid, which needs almost no water.
+
+Q: Why can a chambo in the lake pass its waste as ammonia?
+a) Ammonia is not toxic for anybody
+b) There is much water around it that washes the poison away
+c) It has no liver
+A: b
+Why: Ammonia is very toxic, but in so much water it is thin and gone at once.
+
+Q: How does a tree get rid of waste that it has stored?
+a) Its old leaves and bark fall off
+b) It sends it to its kidneys
+c) It sweats it out at night
+A: a
+Why: The waste is packed into old leaves, bark and dead wood, and leaves with them.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| Faeces are excretion. | Passing faeces is **egestion**. | the food was never inside the cells |
+| The kidney makes urea. | The **liver** makes it. The kidney removes it. | deamination happens in the liver |
+| The urethra joins kidney and bladder. | The **ureter** does. | ureter: to the bladder; urethra: out |
+| Glucose is too big for the filter. | It **is** filtered, then all is taken back. | only protein and cells are too big |
+| ADH makes more urine. | ADH makes **less** urine. | it takes water back |
+| Sweat cools because it is cold. | It cools because it **evaporates**. | evaporating takes heat from the skin |
+# Where you will meet it
+- **At the clinic:** urine strips, ORS, blood pressure, treatment for bilharzia.
+- **On the farm:** urine holds nitrogen. Urea is also the name of a fertiliser. Old, mixed animal urine and manure feed the maize.
+- **In the chicken house:** the sharp smell is ammonia. Open it to the wind, or the hens get sick.
+- **In sport:** drink before you are thirsty, and watch the colour of your urine.
+- **In work:** nurses, laboratory technicians, clinical officers and dialysis technicians use this topic every day.
+# In short
+- Excretion removes waste made by the cells. Egestion removes undigested food.
+- Lungs: carbon dioxide. Skin: sweat. Liver: makes urea. Kidneys: urine.
+- Nephron: **tip out** (ultrafiltration), **take back** (selective reabsorption), **last cleaning** (secretion).
+- Healthy urine has no glucose, no protein and no blood.
+- More ADH, less urine. Aldosterone saves salt, and water follows.
+- Dialysis and transplant help when both kidneys fail.
+
+Close your book now. Tell the story of one drop of blood that comes into the kidney, aloud, to a friend or to the wall. Where you stop, there you must read again.
+[end exercise]
+Q: Which of these is excretion?
+a) spitting out a seed
+b) passing undigested maize skin
+c) breathing out carbon dioxide
+A: c
+Why: Carbon dioxide is made by the cells in respiration. The other two never were in the cells.
+
+Q: What does the liver do with extra amino acids?
+a) It stores them as protein
+b) It cuts off the nitrogen part and makes urea
+c) It sends them to the bladder
+A: b
+Why: There is no store for protein. Deamination gives ammonia, and the liver turns it into urea.
+
+Q: Fill in the gap. The tube from the bladder to the outside is called the ___.
+A: urethra
+Why: The ureter ends at the bladder. The urethra leads out.
+
+Q: Which part of the nephron is a ball of thin blood vessels?
+a) the glomerulus
+b) the loop of Henle
+c) the collecting duct
+A: a
+Why: The glomerulus sits in the Bowman's capsule. Here the blood is filtered.
 
 Q: Which substance is filtered and then all taken back?
-a) glucose
-b) urea
-c) protein
-A: a
-Why: Glucose is small, so it is filtered. The body needs it, so it takes all of it back.
+a) urea
+b) protein
+c) glucose
+A: c
+Why: Glucose is small, so it passes the sieve. The body needs it, so the first coiled tube takes all of it back.
 
-Q: Fill in the gap. The tiny filters in the kidney are called ___.
-A: nephrons / nephron
-Why: Each kidney has about a million of them.
-
-Q: The kidneys filter 180 dm^3 in a day and 1.5 dm^3 leaves as urine. How much goes back into the blood, in dm^3?
-A: 178.5 dm^3
-Why: 180 − 1.5 = 178.5 dm^3. Almost everything is taken back.
+Q: Why is the vessel out of the glomerulus narrower than the vessel into it?
+a) to keep the blood warm
+b) to make the pressure high, so that liquid is pushed out
+c) to stop the blood
+A: b
+Why: The narrow exit works like a thumb on a hosepipe.
 
 Q: A test finds glucose in the urine. Which illness should the doctor think of?
 a) malaria
-b) scurvy
-c) diabetes
-A: c
-Why: In diabetes there is so much glucose in the blood that the kidney cannot take all of it back.
+b) diabetes
+c) scurvy
+A: b
+Why: In diabetes there is so much glucose in the blood that the tube cannot take all of it back.
 
-Q: On a cold day you sweat little. What happens to your urine?
-a) You make more urine
-b) You make less urine
-c) It turns dark
+Q: On a hot day you lose 2.5 dm^3 of water in all. 1.2 dm^3 is sweat, 0.5 dm^3 leaves with the breath and 0.1 dm^3 with the faeces. How much is urine, in dm^3?
+A: 0.7 dm^3
+Why: Add what you know: 1.2 + 0.5 + 0.1 = 1.8. Then 2.5 − 1.8 = 0.7 dm^3.
+
+Q: What happens when much ADH is in the blood?
+a) The kidney takes back more water and the urine is dark
+b) The kidney takes back less water and the urine is pale
+c) The liver makes more urea
 A: a
-Why: Less water leaves through the skin, so more must leave through the kidneys.
+Why: ADH says: take more water back. Little water is left for the urine, so it is strong and dark.
+
+Q: Why does the clean liquid in a dialysis machine have no urea in it?
+a) because urea is expensive
+b) so that urea spreads out of the blood into it
+c) so that the patient gets more urea
+A: b
+Why: Diffusion goes from much to little. With no urea outside, it keeps moving out of the blood.
+
+Q: Which animal loses the least water with its nitrogen waste?
+a) a fish in the lake
+b) a goat
+c) a hen
+A: c
+Why: Birds make uric acid, a paste that needs almost no water.
+
+Q: Which sign should send you to the clinic at once?
+a) pale yellow urine
+b) blood in the urine
+c) more urine on a cold day
+A: b
+Why: Blood in the urine can mean bilharzia or a sick kidney.
 [/exercise]

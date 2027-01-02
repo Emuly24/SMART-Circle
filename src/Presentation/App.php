@@ -915,6 +915,7 @@ final class App
         $r->post('/studio/notes/import', $studioNotes->import(...), [$csrf, $teacher, $onboarded, $guard()]);
         $r->get('/studio/notes/ready', $readyNotes->index(...), [$teacher, $onboarded, $guard()]);
         $r->post('/studio/notes/ready', $readyNotes->publish(...), [$csrf, new RequireRole($this->context, $this->returnTo, ['tutor', 'team']), $onboarded, $guard()]);
+        $r->post('/studio/notes/ready/renew', $readyNotes->renew(...), [$csrf, new RequireRole($this->context, $this->returnTo, ['tutor', 'team']), $onboarded, $guard()]);
         $r->get('/studio/notes/ready/pictures/{name}', $readyNotes->picture(...), [$teacher, $onboarded, $guard()]);
         $r->get('/studio/notes/ready/{key}', $readyNotes->show(...), [$teacher, $onboarded, $guard()]);
         $r->get('/studio/notes/guide', $studioNotes->guide(...), [new RequireRole($this->context, $this->returnTo, ['tutor', 'team', 'partner'])]);

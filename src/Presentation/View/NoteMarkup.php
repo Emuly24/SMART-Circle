@@ -120,12 +120,23 @@ final class NoteMarkup
     private static function box(array $b): string
     {
         $label = $b['label'] === '' ? '' : '<span class="note-callout__label">' . self::inline($b['label']) . '</span> ';
-        $blocks = $b['blocks'];
+        [$blocks, $answer] = $b['variant'] === 'think' ? NoteParser::answer($b['blocks']) : [$b['blocks'], []];
         $first = ($blocks[0]['t'] ?? '') === 'para' ? self::lines(array_shift($blocks)['lines']) : '';
         $body = $blocks === [] ? $label . $first
             : ($label . $first === '' ? '' : '<p>' . trim($label . $first) . '</p>') . implode('', array_map([self::class, 'block'], $blocks));
 
+        if ($answer !== []) {
+            $body = (str_starts_with($body, '<') && $blocks !== [] ? $body : '<p>' . trim($label . $first) . '</p>')
+                . '<details class="note-answer"><summary>Show the answer</summary><div>' . self::blocks($answer) . '</div></details>';
+        }
+
         return '<aside class="note-callout note-callout--' . $b['variant'] . '">' . $body . '</aside>';
+    }
+
+    /** On paper and on the lesson board nobody can tap, so the answers stand open. */
+    public static function openAnswers(string $html): string
+    {
+        return str_replace(['<details class="note-answer"><summary>Show the answer</summary><div>', '</div></details></aside>'], ['<div class="note-answer"><p><strong>Answer</strong></p>', '</div></aside>'], $html);
     }
 
     /** @param array<string, mixed> $t */

@@ -18,6 +18,7 @@ use SmartCircle\Support\ReferenceTables;
  * Rules worth knowing:
  *   - A box ("> Real life: ...") goes on until a blank line, whether or not the next lines start with ">".
  *     A line with only ">" is an empty line inside the box. (A heading also ends it: headings start a new part.)
+ *   - In a "Stop and think" box, what follows a line that starts with "Answer:" stays closed until it is asked for (answer()).
  *   - Numbering goes on after a paragraph, picture, table or box, even when the writer types 1 again. A typed
  *     number other than 1 is always kept. A heading or a "---" line starts again at 1.
  *   - Lists inside lists: indent them, or simply use the next kind (1. then a) then i) then -).
@@ -29,6 +30,9 @@ final class NoteParser
         'real life' => 'life', 'in real life' => 'life', 'where it is used' => 'life', "where it's used" => 'life', 'reality' => 'life',
         'why it matters' => 'life', 'did you know' => 'life', 'remember' => 'key', 'key idea' => 'key',
         'key point' => 'key', 'note' => 'key', 'tip' => 'tip', 'example' => 'tip', 'careful' => 'warn', 'warning' => 'warn',
+        'imagine' => 'imagine', 'think of' => 'imagine', 'picture this' => 'imagine',
+        'stop and think' => 'think', 'try it' => 'think',
+        'new word' => 'word', 'new words' => 'word', 'key word' => 'word', 'key words' => 'word',
     ];
     /** Which list goes inside which when nothing is indented. */
     private const RANK = ['1' => 0, 'A' => 1, 'a' => 1, 'I' => 2, 'i' => 2, 'ul' => 3];
@@ -184,6 +188,30 @@ final class NoteParser
         return ['t' => 'box', 'variant' => $variant, 'label' => $label, 'blocks' => self::blocks($lines, $depth + 1)];
     }
 
+    /**
+     * The blocks of a "Stop and think" box: the question, and what follows "Answer:".
+     * @param list<array<string, mixed>> $blocks
+     * @return array{0: list<array<string, mixed>>, 1: list<array<string, mixed>>}
+     */
+    public static function answer(array $blocks): array
+    {
+        foreach ($blocks as $i => $b) {
+            foreach ($b['t'] === 'para' ? $b['lines'] : [] as $k => $line) {
+                if (preg_match('/^\s*Answer:\s*(.*)$/u', $line, $m) !== 1) {
+                    continue;
+                }
+                $para = static fn (array $lines): array => $lines === [] ? [] : [['t' => 'para', 'lines' => $lines]];
+
+                return [
+                    [...array_slice($blocks, 0, $i), ...$para(array_slice($b['lines'], 0, $k))],
+                    [...$para([...($m[1] === '' ? [] : [$m[1]]), ...array_slice($b['lines'], $k + 1)]), ...array_slice($blocks, $i + 1)],
+                ];
+            }
+        }
+
+        return [$blocks, []];
+    }
+
     /** @param list<string> $rows @return list<array<string, mixed>> */
     private static function table(array $rows): array
     {
@@ -202,7 +230,7 @@ final class NoteParser
         $roots = [];
         /** @var list<object> $stack open lists, outermost first: kind, start, indent, next, items */
         $stack = [];
-        foreach ($lines as $l) {
+        foreach ($lines as $at => $l) {
             while (count($stack) > 1 && end($stack)->indent > $l['indent']) {
                 array_pop($stack);
             }
@@ -221,8 +249,8 @@ final class NoteParser
                 $inside = $inside || ($top !== null && $top->kind !== $kind);
             }
             if ($top === null || ($inside && count($stack) < self::MAX_DEPTH)) {
-                if ($top === null && $kind === '1' && $number === 1 && $counter > 0) {
-                    $number = $counter + 1; // numbering goes on after a paragraph
+                if ($top === null && $kind === '1' && $number === 1 && $counter > 0 && !self::startsAgain($lines, $at)) {
+                    $number = $counter + 1; // 1. 1. 1. goes on after a paragraph
                 }
                 $list = (object) ['kind' => $kind, 'start' => $number, 'indent' => $l['indent'], 'next' => $number, 'items' => []];
                 if ($top === null) {
@@ -242,6 +270,18 @@ final class NoteParser
         }
 
         return array_map(static fn (object $r): array => self::listBlock($r, $depth), $roots);
+    }
+
+    /** A list typed 1. 2. 3. is a new list, even after another one. @param list<array{indent: int, mark: string, lines: list<string>}> $lines */
+    private static function startsAgain(array $lines, int $at): bool
+    {
+        foreach (array_slice($lines, $at + 1) as $l) {
+            if ($l['indent'] <= $lines[$at]['indent'] && preg_match('/\d+/', $l['mark'], $m) === 1) {
+                return $m[0] === '2';
+            }
+        }
+
+        return false;
     }
 
     /** @return array<string, mixed> */

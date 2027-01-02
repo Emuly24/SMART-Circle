@@ -93,9 +93,35 @@ final class NoteRepository
         }
     }
 
-    public function setReadyKey(int $id, string $key): void
+    /** @return array<int, string>|null note id => version of the file, where it is known; null until the database is updated */
+    public function readyVersions(): ?array
+    {
+        try {
+            return array_map('strval', array_column($this->db->all('SELECT id, ready_version FROM notes WHERE ready_version IS NOT NULL'), 'ready_version', 'id'));
+        } catch (\PDOException $e) {
+            return $e->getCode() === '42S22' ? null : throw $e;
+        }
+    }
+
+    public function setReadyKey(int $id, string $key, string $version): void
     {
         $this->db->run('UPDATE notes SET ready_key = ? WHERE id = ?', [$key, $id]);
+        try {
+            $this->db->run('UPDATE notes SET ready_version = ? WHERE id = ?', [$version, $id]);
+        } catch (\PDOException $e) {
+            if ($e->getCode() !== '42S22') {
+                throw $e;
+            }
+        }
+    }
+
+    /** Gives all parts of one set of notes, with their exercises, to another. */
+    public function moveBlocks(int $from, int $to): void
+    {
+        $this->db->transaction(function (Database $db) use ($from, $to): void {
+            $db->run('UPDATE note_blocks SET note_id = ? WHERE note_id = ?', [$to, $from]);
+            $db->run('UPDATE assessments SET note_id = ? WHERE note_id = ?', [$to, $from]);
+        });
     }
 
     /** @return array<int, int> note id => exercises this student has handed in */

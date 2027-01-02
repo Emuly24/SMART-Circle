@@ -1,212 +1,505 @@
-Title: Conditional sentences: mixed types, unless, wish and more
+Title: Conditional sentences 2: mixed types, unless, wish, and sentences without if
 Topic: Tenses and conditionals
-Summary: A quick look back at the four types, then mixed conditionals, unless and provided that, wish and if only, and sentences without if.
+Summary: We first repeat the four types slowly. Then we learn, one small step at a time, to mix two times in one sentence, to use unless, provided that and in case, to say what we wish, and to begin with had, were and should.
 Objectives:
-- Choose between the four types without help
-- Use mixed conditionals
-- Use unless, provided that, as long as and in case
-- Use wish and if only
-- Begin with had, were and should in place of if
+- Choose between the four types of conditional sentences
+- Join a cause in the past with a result now
+- Join what is always so with a result in the past
+- Use unless, provided that, as long as, otherwise and in case
+- Use wish and if only for now and for the past
+- Begin a formal sentence with had, were or should
 ===
-# 1. The four types again
-| Type | Form | Example |
-| Zero | present, present | If you **heat** iron, it **expands**. |
-| First | present, will | If he **comes**, I **will tell** him. |
-| Second | past, would | If he **came**, I **would tell** him. |
-| Third | had + pp, would have + pp | If he **had come**, I **would have told** him. |
+# Why this matters to you
+It is Monday, first lesson. Your eyes keep closing. Last night you played on your brother's phone until one o'clock. The teacher asks: "What is wrong with you today?"
 
-(pp = past participle: told, gone, written)
+You want to answer honestly. Look at what your answer must do:
 
-**How to choose: two questions**
-1. Is it about the **past**? Yes: third.
-2. If not, is it **always true** (zero), **possible** (first) or **not real** (second)?
+- it must speak about **last night** (what you did *not* do: sleep),
+- and it must speak about **now** (you are tired).
 
-> Example: In the same story:
-- Monday: "If our team **wins** on Saturday, we **will dance**." (possible)
-- Sunday, after they lost: "If our team **had won**, we **would have danced**." (too late)
+Two different times, in **one** sentence:
 
-> Careful: Never *will* or *would* in the if-clause.
+= If I **had slept** last night, I **would not be** tired now.
+
+Many students cannot build this sentence, because they learnt "the four types" like four closed boxes. Real life does not stay in one box. A mistake of yesterday hurts today. A choice of Form 1 decides your life after Form 4.
+
+Where you will need what is in these notes:
+
+- **In the MSCE English paper**, where you must rewrite: "Begin with *Had* …", "Use *unless*", "Use *wish*".
+- **In a job letter:** "Should you need more information, please call me."
+- **Before you sign anything:** "You pay no extra money *provided that* you pay before the 5th." One word decides if you lose money.
+[picture: cond4-night | Yesterday night is the cause. This morning is the result. | Left: a boy with a bright phone at one o'clock at night. Right: the same boy asleep over a book in class the next morning]
+# Before we start
+## What is this topic about?
+A **conditional sentence** joins two things: a **condition** (the *if* part) and its **result**.
+
+> Think of: a light in a house. The condition is the finger on the switch. The result is the light. No finger, no light.
+
+In *If you press it, the light comes on*:
+
+- **if-part:** If you press it
+- **main part:** the light comes on
+
+In Form 3 you learnt the four simple types. Here we go further. But we do not run: section 1 repeats the four types from the beginning.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply | Example |
+| condition | what must happen first | if it rains |
+| result | what happens because of it | we stay in |
+| base verb | the verb with nothing added | go, eat, be |
+| past form (V2) | the form for yesterday | went, ate, was/were |
+| past participle (V3) | the form after *have* or *had* | gone, eaten, been |
+| mixed | two different times in one sentence | if I had slept, I would be fresh |
+| formal | the careful English of letters and offices | Should you need help … |
+
+> Remember: *go, went, gone. Eat, ate, eaten. Be, was/were, been.* The third word of each is the past participle. We need it all the time here.
+
+## How to walk through these notes
+Take one section a day. Read the picture first. When you see **Stop and think**, cover the answer, say yours aloud, and only then look.
+# 1. The four types, slowly
+## Ask two questions
+Every conditional sentence can be found with only two questions.
+
+**Question 1: Is it about the past, which nobody can change any more?**
+Yes: **third** type. Stop here.
+
+**Question 2: If not, how real is it?**
+- It is *always* true: **zero** type.
+- It is *possible*: **first** type.
+- It is *not real*, only a dream: **second** type.
 [picture: conditional-choose | Two questions lead to the right type. | A chart: is it about the past, yes third; no, always true zero, possible first, not real second]
+## One football match, four sentences
+> Imagine: the team of your school plays on Saturday. Follow the week.
+
+1. **Any day.** "If a team **scores** more goals, it **wins**." This is always true. **Zero:** present + present.
+2. **Friday.** "If we **win** tomorrow, we **will dance**." It is possible. **First:** present + *will*.
+3. **A dream on the way home.** "If I **were** Messi, I **would score** five goals." You are not Messi. **Second:** past + *would*.
+4. **Sunday. They lost.** "If we **had trained** more, we **would have won**." Too late now. **Third:** *had* + V3, *would have* + V3.
+[picture: conditional-timeline | Each type has its place. Third looks back, second dreams now, first looks forward. | A time line: third over the past, too late; second over now, not real; first over the future, possible; and zero under all of it, always]
+| Type | If-part | Main part |
+| zero | present | present |
+| first | present | will + base verb |
+| second | past (V2) | would + base verb |
+| third | had + V3 | would have + V3 |
+
+## The one wall you may not climb
+**Never put *will* or *would* in the if-part.**
+
+- ✗ If it **will** rain, we will stay.
+- ✓ If it **rains**, we will stay.
+- ✗ If I **would** have money, I would help you.
+- ✓ If I **had** money, I would help you.
+
+> Stop and think: "I do not have a bicycle, so I walk." Say this with *if*.
+Answer: If I **had** a bicycle, I **would not walk**. It is now, and it is not real: second type.
 [exercise]
-Q: Complete. If I had seen you, I ___ hello.
-a) would say
-b) will say
-c) would have said
-A: c
-Why: Had seen is about the past: would have + past participle.
-
-Q: Complete. If she ___ here now, she would know what to do.
-A: were / was
-Why: It is not real now: if + past. "Were" is best in formal English.
-
 Q: Complete. If you leave meat in the sun, it ___ bad.
 a) goes
 b) would go
 c) had gone
 A: a
-Why: It is always true: zero conditional.
-[/exercise]
-# 2. Mixed conditionals
-Sometimes the condition and the result are at **different times**. Then we mix the second and the third type.
+Why: It is always true, every day, for everybody: zero type, present + present.
 
-## Past condition, result now
-= If + had + past participle, would + verb (now)
-- If I **had slept** last night, I **would not be** tired now.
-- If she **had finished** school, she **would have** a better job today.
-
-## Condition that is always so, result in the past
-= If + past, would have + past participle
-- If he **were** more careful, he **would not have broken** the phone yesterday.
-- If I **spoke** French, I **would have understood** the visitor.
-
-> Tip: Look for time words: *now, today* in the main clause show a result now. *Yesterday, last year* show a result in the past.
-
-> Key idea: Ask for each part alone: **when?** Then choose the form for that part.
-[picture: conditional-mixed | The cause was in the past. The result is now. | A time line: last night, I did not sleep; an arrow to now, I am tired; below it the sentence, If I had slept, I would not be tired now]
-[exercise]
-Q: Complete. If we had saved money last year, we ___ a bicycle now.
-a) would have
-b) would have had
-c) will have
-A: a
-Why: The result is now, so we use would + verb. Here the verb is "have".
-
-Q: Complete. If I were not afraid of water, I ___ swum with you yesterday.
-a) would
-b) will have
-c) would have
+Q: Complete. If I had seen you, I ___ hello.
+a) would say
+b) will say
+c) would have said
 A: c
-Why: The fear is always there. The result was yesterday: would have + past participle.
+Why: "Had seen" looks back at the past. So the main part needs would have + V3.
+
+Q: Complete. If she ___ here now, she would know what to do. (be)
+A: were / was
+Why: She is not here, so it is a dream about now: if + past. "Were" is best in formal English.
+
+Q: Which sentence is right?
+a) If it will rain, the match will stop.
+b) If it rains, the match will stop.
+c) If it would rain, the match will stop.
+A: b
+Why: No will and no would in the if-part.
+[/exercise]
+# 2. Yesterday's cause, today's result
+Now go back to the tired student. We build the sentence in baby steps.
+
+**Step 1. Write the two facts.** Plain sentences, no *if*.
+- Last night I did **not** sleep.
+- So now I **am** tired.
+
+**Step 2. Ask each fact: when?**
+- did not sleep: **past**
+- am tired: **now**
+
+**Step 3. Flip each fact.** No becomes yes, yes becomes no.
+- I **slept**.
+- I am **not** tired.
+
+**Step 4. Give each part the clothes of its own time.**
+- The past wears the clothes of the third type: If I **had slept** …
+- Now wears the clothes of the second type: … I **would not be** tired.
+
+= If I **had slept** last night, I **would not be** tired now.
+[picture: cond4-two-clocks | Each half of the sentence has its own clock. | Two boxes side by side: the first with a clock marked last night and the words had plus V3, the second with a clock marked now and the words would plus base verb]
+> Key idea: Cause in the past, result now: **If + had + V3, would + base verb**. Ask each half *alone*: when?
+
+> Think of: a person who travels from hot Nsanje to cold Dedza. They do not wear the same clothes in both places. The two halves of your sentence are in two places too. Dress each one for its own weather.
+
+Let us do it again with another life.
+
+> Example: Fact: "Alice did not finish school. So she has no good job today."
+1. When? *did not finish*: past. *has no job*: now.
+2. Flip: she finished. She has a job.
+3. Dress: If she **had finished** school, she **would have** a good job today.
+
+> Careful: Look at *would have* here. It is not the third type! *Have* is the normal verb: to have a job. Compare:
+- She **would have** a job. (now: would + base verb *have*)
+- She **would have had** a job. (past: would have + V3 *had*)
+
+> Stop and think: "We did not plant early. So we have no maize now." Build the sentence.
+Answer: If we **had planted** early, we **would have** maize now.
+[exercise]
+Q: Complete. If I had eaten breakfast, I ___ hungry now.
+a) would not be
+b) would not have been
+c) will not be
+A: a
+Why: The cause is this morning, the result is now. Now wears would + base verb.
+
+Q: Complete. If we had saved money last year, we ___ a bicycle now.
+a) would have had
+b) would have
+c) will have
+A: b
+Why: The result is now: would + have. "Have" is the normal verb here: to have a bicycle.
 
 Q: "If she had taken the job, she would be in Mzuzu now." Where is she now?
 a) in Mzuzu
 b) not in Mzuzu
-c) on her way to the job
+c) on her way to Mzuzu
 A: b
-Why: She did not take the job, so the result is not real.
+Why: Flip it back: she did not take the job, so she is not in Mzuzu.
+
+Q: Complete. If you had taken your medicine, you ___ be better today.
+A: would / might / could
+Why: Past cause, result today: would + base verb. "Might" and "could" are possible too.
 [/exercise]
-# 3. Unless, provided that, as long as, in case
-| Word | Meaning | Example |
-| unless | if ... not | You will fail **unless** you study. |
-| provided (that) | only if | You can go **provided that** you come back by six. |
-| as long as | only if | You may use my phone **as long as** you are careful. |
-| in case | because it might happen | Take an umbrella **in case** it rains. |
-| even if | it makes no difference | I will come **even if** it rains. |
+# 3. What is always so, and a result in the past
+Now we turn it round. Sometimes the cause is not one event. It is how a person **is**, always. And the result happened **yesterday**.
 
-> Example: Change *if ... not* into *unless*:
-- If you do **not** hurry, we will miss the bus.
-- **Unless** you hurry, we will miss the bus.
+> Imagine: Aaron is not a careful person. Yesterday he dropped the phone, and the glass broke. Today he is *still* not careful. The cause is true today too, tomorrow too.
 
-> Careful: *Unless* is already negative. Do not add *not*.
-- Wrong: Unless you **don't** hurry ...
-- Right: Unless you hurry ...
+1. Facts: Aaron **is** not careful (always). He **broke** the phone (yesterday).
+2. Flip: he is careful. He did not break it.
+3. Dress: always, now: **second** type clothes: If he **were** careful … Yesterday: **third** type clothes: … he **would not have broken** the phone.
 
-> Careful: *If* and *in case* are different.
-- I will buy bread **if** he comes. (no visitor, no bread)
-- I will buy bread **in case** he comes. (I buy it now, to be ready)
+= If he **were** careful, he **would not have broken** the phone yesterday.
 
-> Real life: Read the rules of a loan: "You pay no extra money **provided that** you pay before the 5th." Know such words before you sign.
+> Key idea: Always so, result in the past: **If + past, would have + V3**.
+
+Put the two mixes side by side. They are each other's mirror.
+
+| | If-part | Main part | Example |
+| past, then now | had + V3 | would + base | If I **had learnt** French, I **would speak** it now. |
+| always, then past | past | would have + V3 | If I **spoke** French, I **would have understood** the visitor yesterday. |
+[picture: conditional-mixed | The cause was in the past. The result is now. | A time line: last night, I did not sleep; an arrow to now, I am tired; below it the sentence, If I had slept, I would not be tired now]
+> Tip: Small time words show you the way. In the main part, *now, today, still* ask for **would + base**. *Yesterday, last year, then* ask for **would have + V3**.
+
+> Careful: Mix only when the times are really different. If both parts are in the past, use the plain third type: If I had slept, I would have **passed the test yesterday**.
+
+> Stop and think: "I am afraid of water. So I did not swim with you last Sunday."
+Answer: If I **were not** afraid of water, I **would have swum** with you last Sunday.
+[exercise]
+Q: Complete. If I were not afraid of dogs, I ___ into the yard yesterday.
+a) would go
+b) would have gone
+c) will have gone
+A: b
+Why: The fear is there always. The result was yesterday: would have + V3.
+
+Q: Complete. If he ___ taller, they would have chosen him last week. (be)
+A: were / was
+Why: How tall he is did not change: it is always so. So the if-part takes the past form.
+
+Q: Which sentence has both parts in the past?
+a) If we had left early, we would be there now.
+b) If I were rich, I would have bought it last year.
+c) If we had left early, we would have caught the bus.
+A: c
+Why: Had + V3 and would have + V3: this is the plain third type, not a mix.
+
+Q: "If Maria spoke Chitumbuka, she would have understood him." What is true?
+a) Maria does not speak Chitumbuka, and she did not understand him
+b) Maria spoke Chitumbuka long ago
+c) Maria will learn Chitumbuka
+A: a
+Why: Flip both parts back to find the truth.
+[/exercise]
+# 4. Unless, provided that, as long as, otherwise
+*If* has brothers and sisters. Each of them does its own small job.
+
+## unless = if … not
+> Imagine: a guard at the gate of a stadium. He says: "**No** ticket, **no** entry." In one sentence: "You cannot go in **unless** you have a ticket."
+[picture: cond4-unless | Closed, unless. The gate has one key. | A guard stands at a closed gate and says: you cannot go in unless you have a ticket; a ticket is drawn beside him]
+Read *unless* as "**if not**", and the meaning is clear: you cannot go in, **if** you do **not** have a ticket.
+
+How to change a sentence, step by step:
+1. If you do **not** hurry, we will miss the bus.
+2. Take away *if* and *not*. Put *unless*.
+3. **Unless** you hurry, we will miss the bus.
+
+> Careful: *Unless* already holds a "not". Two are too many.
+- ✗ Unless you **don't** hurry …
+- ✓ Unless you hurry …
+
+And after *unless*, just as after *if*: no *will*.
+
+## provided that, as long as, only if
+These say: **yes, but only with this one condition.**
+
+- You can go out **provided that** you are back by six.
+- You may use my phone **as long as** you are careful.
+- I will lend you the money **only if** you pay me back in May.
+
+> Real life: A loan paper says: "You pay no extra money **provided that** you pay before the 5th." What happens on the 6th? You pay extra. Now you read such papers with open eyes.
+
+## otherwise, or else
+They mean: **if you do not.** They stand at the *result*, not at the condition.
+
+- Run! **Otherwise** you will be late. (= If you do not run, you will be late.)
+
+| Word | Say it to yourself as | Example |
+| unless | if … not | You will fail unless you study. |
+| provided that | only if | You can go provided that you ask. |
+| as long as | only if | Stay as long as you help. |
+| otherwise | if not, then | Study. Otherwise you will fail. |
+| even if | it makes no difference | I will come even if it rains. |
+
+> Stop and think: a mother says: "You cannot watch TV unless the dishes are clean." The dishes are dirty. TV, or no TV?
+Answer: No TV. If the dishes are *not* clean, you cannot watch.
 [exercise]
 Q: Complete. You cannot enter ___ you have a ticket.
 a) if
 b) unless
-c) in case
+c) otherwise
 A: b
-Why: You cannot enter if you do not have a ticket.
+Why: You cannot enter if you do not have a ticket. If … not = unless.
 
 Q: Which sentence means the same as "If you don't water the plants, they will die"?
 a) Unless you water the plants, they will die.
 b) Unless you don't water the plants, they will die.
 c) As long as you water the plants, they will die.
 A: a
-Why: Unless = if not. So "don't" goes away.
+Why: Unless takes the place of if and not together. So "don't" goes away.
 
-Q: Complete. Take some food with you ___ you get hungry.
-a) unless
-b) provided that
-c) in case
+Q: "You can borrow the book provided that you return it." What does it mean?
+a) You can keep the book
+b) Nobody can borrow the book
+c) You can borrow it only if you return it
 A: c
-Why: You take it now because you might get hungry later.
+Why: Provided that means: yes, but only with this condition.
+
+Q: Complete. Take your medicine every day, ___ you will not get well.
+A: otherwise / or else / or
+Why: It means: if you do not take it, you will not get well.
 [/exercise]
-# 4. Wish and if only
-We use **wish** when we want something to be different from what it is. **If only** is the same, but stronger.
+# 5. In case, and time words
+## if or in case?
+These two look alike, but the **order** is different.
 
-| About | Form | Example | The truth |
-| now | wish + past | I wish I **had** a brother. | I have no brother. |
-| now, with be | wish + were | I wish I **were** taller. | I am not tall. |
-| the past | wish + had + pp | I wish I **had listened**. | I did not listen. |
-| what others do | wish + would | I wish you **would stop** shouting. | You are shouting. |
+> Imagine: it is morning. The sky is a little grey. You take an umbrella **now**. Will it rain? You do not know. You take it to be ready.
+[picture: cond4-in-case | If: first the rain, then the umbrella. In case: first the umbrella, then perhaps the rain. | Two rows: with if, a rain cloud comes first and then an umbrella opens; with in case, a person takes the umbrella first and a cloud with a question mark follows]
+- I will open my umbrella **if** it rains. *First* the rain, *then* the umbrella.
+- I will take my umbrella **in case** it rains. *First* the umbrella. The rain comes perhaps, perhaps not.
 
-> Key idea: The tense goes **one step back**, just as in the second and third conditionals.
+> Key idea: *If*: I wait, then I act. *In case*: I act **now**, to be ready.
 
-> Example: *If only I **had** money!* (now) *If only we **had left** earlier!* (past)
+## when, until, before, as soon as
+These talk about the **future**, but the verb after them stays in the **present**, exactly as after *if*.
 
-> Careful: For things that can really happen, use **hope**, not wish: I **hope** you pass the exam.
+- ✗ I will call you when I **will arrive**.
+- ✓ I will call you when I **arrive**.
+- ✓ Wait here **until** the bus **comes**.
+- ✓ **As soon as** the rain **stops**, we will go.
+
+And *if* is not *when*:
+- **If** he comes … (perhaps he does not)
+- **When** he comes … (he comes, that is sure)
+
+> Stop and think: a friend says: "When I become president, I will build schools." What is strange about it?
+Answer: *When* means it is sure. For most of us, *if* would be more honest!
+[exercise]
+Q: Complete. Take some food with you ___ you get hungry on the way.
+a) unless
+b) in case
+c) until
+A: b
+Why: You take it now to be ready. Perhaps you get hungry, perhaps not.
+
+Q: Complete. I will tell her as soon as she ___.
+a) will come
+b) would come
+c) comes
+A: c
+Why: After as soon as, when and until the verb stays in the present.
+
+Q: "I will buy bread if he comes." He does not come. Is there bread?
+a) no
+b) yes
+c) yes, old bread
+A: a
+Why: With "if" you wait first. No visitor, no bread. With "in case" the bread would already be there.
+[/exercise]
+# 6. Wish and if only
+> Imagine: a small window in your head. Through it you see life as you would like it to be. In the window you have a brother, you are tall, you passed the test. The word **wish** opens that window.
+[picture: conditional-dream | One looks at what can be. The other looks through the window of dreams. | Two people think: if I pass, I will go to college, which is possible; if I had a car, I would drive, a dream, because there is no car now]
+What is in the window is **not real**. So, just as in the second and third type, the verb takes **one step back in time**.
+
+| The truth | The step back | The wish |
+| I **have** no brother. (now) | have goes back to had | I wish I **had** a brother. |
+| I **am** not tall. (now) | am goes back to were | I wish I **were** tall. |
+| I **can't** swim. (now) | can goes back to could | I wish I **could** swim. |
+| I **did not listen**. (past) | goes back to had + V3 | I wish I **had listened**. |
+[picture: cond4-wish-steps | The truth stands on one step. The wish takes one step back. | A staircase going back in time: have goes down to had for a wish about now; did not listen goes down to had listened for a wish about the past]
+Say it slowly in three steps:
+1. What is the truth? *I don't know the answer.*
+2. Is it now or past? *Now.*
+3. Flip it, and take one step back: *I wish I **knew** the answer.*
+
+**If only** is the same, but it comes from deeper in the heart:
+- If only I **had** money! (now)
+- If only we **had left** earlier! (past)
+
+## When another person makes you angry
+For what *others* do and could change, use **would**:
+- I wish you **would stop** shouting.
+- I wish it **would rain**.
+
+> Careful: You do not use *would* about yourself. ✗ I wish I would be tall. ✓ I wish I **were** tall.
+
+## wish or hope?
+**Hope** is for what can really happen. Your friend writes an exam tomorrow. What do you say?
+- ✗ I wish you pass.
+- ✓ I **hope** you pass.
+
+> Stop and think: you spent all your money yesterday. Today you are sorry. Make a wish.
+Answer: I wish I **had not spent** all my money. It is about yesterday: had + V3.
 [exercise]
 Q: Complete. I do not know the answer. I wish I ___ it.
 a) know
 b) knew
 c) had known
 A: b
-Why: It is about now, so wish + past.
+Why: The truth is about now: I do not know. One step back: knew.
 
 Q: Complete. We lost the match. If only we had ___ harder! (train)
 A: trained
-Why: It is about the past: had + past participle.
+Why: The training was in the past. So: had + V3.
 
-Q: Your friend writes an exam tomorrow. What do you say?
-a) I wish you pass.
-b) I wish you passed.
-c) I hope you pass.
-A: c
+Q: Your friend goes to hospital tomorrow. What do you say?
+a) I hope you get well soon.
+b) I wish you got well soon.
+c) I wish you get well soon.
+A: a
 Why: It can really happen, so use hope.
+
+Q: Complete. I have a headache. I wish I ___ stayed up so late.
+a) did not
+b) have not
+c) had not
+A: c
+Why: It is about last night: wish + had not + V3.
 [/exercise]
-# 5. Without "if"
-In formal English we can leave out *if* and begin with **had, were** or **should**. The verb comes before the subject.
+# 7. Sentences without if
+In letters, speeches and exams you will meet sentences with a condition, but without the word *if*.
+
+> Think of: a door with a guard called *If*. When the guard goes home, somebody else must stand at the door. The **verb** jumps to the front and takes the place.
+[picture: cond4-front | If goes home. Had jumps to the front. | Two rows of word cards: If, I, had, known; below it Had, I, known, with a curved arrow that carries the card had to the front and the card if falling away]
+Only **three** words can jump like this: **had, were, should**.
 
 | With if | Without if |
-| If I **had known**, I would have come. | **Had I known**, I would have come. |
-| If I **were** you, I would accept. | **Were I** you, I would accept. |
-| If you **should** need help, call us. | **Should you need** help, call us. |
+| If I **had** known, I would have come. | **Had** I known, I would have come. |
+| If I **were** you, I would accept. | **Were** I you, I would accept. |
+| If you **should** need help, call us. | **Should** you need help, call us. |
 
-Two more ways:
-- **Without** your help, we would have failed. (= if you had not helped us)
-- Work hard, **or else** you will fail. (= if you do not work hard)
+**How to do it, step by step:**
+1. If we **had** asked, they would have helped us.
+2. Take away *If*: we had asked …
+3. Move *had* to the front: **Had we asked**, they would have helped us.
+4. Do not touch the main part.
 
-> Careful: For the negative say *Had I **not** known*, never *Hadn't I known*.
+> Careful: *Not* does not jump with the verb.
+- ✗ **Hadn't I** known …
+- ✓ Had I **not** known …
 
-> Real life: At the end of a formal letter you often read: "**Should you need** more information, please write to me."
+> Real life: The end of many letters: "**Should you have** any questions, please call this number." It is only a polite "if you have".
 
-> Tip: In an exam you are often told: "Rewrite the sentence. Begin with *Had* ..." Keep the meaning and change only the beginning.
+One more short way: **without** and **but for**.
+- **Without** your help, we would have failed. (= If you had not helped us …)
+
+> Stop and think: begin with *Were*: "If she were older, she could vote."
+Answer: **Were** she older, she could vote.
 [exercise]
 Q: "If they had asked, we would have helped." Begin with "Had". Which one is right?
-a) Had they asked, we would have helped.
+a) Had they ask, we would help.
 b) Had asked they, we would have helped.
-c) Had they ask, we would help.
-A: a
-Why: Had + subject + past participle. The main clause stays the same.
+c) Had they asked, we would have helped.
+A: c
+Why: Had + person + V3. The main part stays as it was.
 
-Q: Complete the formal sentence. ___ you have any questions, please ask the office.
+Q: Complete the formal sentence. ___ you need more information, please write to us.
 A: Should / If
-Why: "Should you have" means "if you have". It is formal and polite.
+Why: "Should you need" means "if you need". It is polite and formal.
 
-Q: "Without the map, we would have got lost." What does it mean?
+Q: Which sentence is right?
+a) Hadn't I seen it, I would not have believed it.
+b) Had I not seen it, I would not have believed it.
+c) Had not I seen it, I will not believe it.
+A: b
+Why: Not stays behind the person: Had I not seen it.
+
+Q: "Without the map, we would have got lost." What is true?
 a) We had no map and got lost
 b) We had a map and did not get lost
 c) We will buy a map
 A: b
-Why: = If we had not had the map, we would have got lost. But we had it.
+Why: It means: if we had not had the map, we would have got lost. But we had it.
 [/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| If I **would have** known … | If I **had** known … | no would in the if-part |
+| If I had slept, I **would have been** tired **now**. | … I **would not be** tired **now**. | now needs would + base verb |
+| Unless you **don't** come … | Unless you **come** … | unless already means if not |
+| I wish I **have** a phone. | I wish I **had** a phone. | one step back |
+| I wish you **pass** tomorrow. | I **hope** you pass tomorrow. | it can really happen |
+| When he **will come** … | When he **comes** … | present after when |
+| **Hadn't I** known … | Had I **not** known … | not stays behind |
+
+Before you hand in your paper, ask four questions:
+- When is the if-part? When is the main part?
+- Is there a *will* or *would* in the if-part? Take it out.
+- Is there a second *not* after *unless*? Take it out.
+- Is it a dream? Did I take one step back?
+# Where you will meet it
+- **At home:** "If you had told me, I would not be angry now."
+- **On the farm:** "If we had used the manure, the maize would be green today."
+- **At the clinic:** "Come back at once if the fever returns. Take these tablets with you in case you need them."
+- **At a shop:** "No money back unless you show the paper."
+- **In a job letter:** "Should you wish to meet me, I am free on any day."
 # In short
-- First ask **when**, then ask **how real**.
-- Mixed: each part takes the form of its own time.
+- Ask each half alone: **when** is it, and **how real** is it?
+- Past cause, result now: If + had + V3, would + base verb.
+- Always so, result in the past: If + past, would have + V3.
 - unless = if not. provided that, as long as = only if. in case = to be ready.
-- wish + past (now), wish + had + pp (past), hope for real chances.
-- Had I known, Were I you, Should you need: formal, without *if*.
+- wish: one step back. hope: for what can really happen.
+- Had I known. Were I you. Should you need.
+
+Now close the notes and say three true things about your own life with "If I had …, I would … now."
 [end exercise]
 Q: Complete. If you had warned me, I would not ___ fallen.
 A: have
-Why: Third conditional: would not have + past participle.
+Why: Both parts are in the past: would not have + V3.
 
 Q: Complete. She will not come ___ you invite her.
 a) in case
@@ -215,31 +508,64 @@ c) unless
 A: c
 Why: She will not come if you do not invite her.
 
-Q: Complete. If he had eaten breakfast, he ___ hungry now.
-a) would not be
-b) would not have been
-c) will not be
+Q: Complete. If Aaron had charged the phone last night, it ___ now.
+a) would work
+b) would have worked
+c) will work
 A: a
-Why: Mixed: the condition was in the past, and the result is now.
+Why: Cause last night, result now: would + base verb.
 
-Q: Complete. I have a headache. I wish I ___ stayed up so late.
-a) did not
-b) had not
-c) have not
+Q: Complete. If I were a good singer, I ___ joined the choir last year.
+a) would
+b) would have
+c) will have
 A: b
-Why: It is about last night: wish + had + past participle.
+Why: It is always so that I am not a good singer. The result was last year: would have + V3.
+
+Q: Complete. I can't drive. I wish I ___ drive.
+A: could
+Why: Can goes one step back: could.
 
 Q: Which sentence is right?
 a) Had she studied, she would have passed.
 b) Had she studied, she will pass.
 c) Hadn't she studied, she passed.
 A: a
-Why: Had + subject + past participle, then would have + past participle.
+Why: Had + person + V3, and then would have + V3.
 
-Q: "You can borrow the book provided that you return it." What does it mean?
-a) You can keep the book
-b) Nobody can borrow the book
-c) You can borrow it only if you return it
+Q: "I took a jacket in case it got cold." What do we know?
+a) It got cold
+b) It was warm all day
+c) The speaker wanted to be ready; we do not know if it got cold
 A: c
-Why: Provided that means only if.
+Why: In case means: I act now to be ready.
+
+Q: Complete. Wait here until I ___ back.
+a) will come
+b) come
+c) would come
+A: b
+Why: After until the verb stays in the present, even for the future.
+
+Q: "If you do not pay today, they will cut the water." Which one means the same?
+a) Unless you pay today, they will cut the water.
+b) Provided that you pay today, they will cut the water.
+c) Unless you do not pay today, they will cut the water.
+A: a
+Why: If … not = unless. And no second not.
+
+Q: Complete. ___ I you, I would say sorry.
+A: Were
+Why: It is "If I were you" without if. Were jumps to the front.
+
+Q: "If only I had listened to my mother!" What is true?
+a) I am listening to my mother now
+b) I did not listen to my mother
+c) I will listen to my mother
+A: b
+Why: If only + had + V3 is a wish about the past. Flip it back to find the truth.
+
+Q: Your sister writes an exam tomorrow. Complete: I ___ it goes well.
+A: hope
+Why: It can really happen, so use hope, not wish.
 [/exercise]

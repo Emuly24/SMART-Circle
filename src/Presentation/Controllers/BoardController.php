@@ -79,7 +79,7 @@ final class BoardController
             $html = '';
             foreach ($s['blocks'] as $b) {
                 $html .= $b['type'] === 'text'
-                    ? NoteMarkup::render((string) $b['body'])
+                    ? NoteMarkup::openAnswers(NoteMarkup::render((string) $b['body']))
                     : $this->view->partial('note_figure', ['b' => $b, 'src' => '/studio/notes/' . $note['id'] . '/images/' . $b['id'], 'eager' => true]);
             }
             $parts[] = ['title' => $s['title'], 'html' => $html, 'block' => (int) $s['blocks'][array_search('text', array_column($s['blocks'], 'type'), true) ?: 0]['id']];
@@ -89,7 +89,7 @@ final class BoardController
         foreach (NoteSlides::of($blocks, (string) $note['title']) as $s) {
             if (isset($section[$s['block']])) {
                 $slides[] = ['part' => $section[$s['block']], 'title' => NoteSections::plain((string) $s['title']), 'block' => $s['block'],
-                    'html' => $this->view->partial('slide', ['s' => $s, 'src' => '/studio/notes/' . $note['id'] . '/images/'])];
+                    'html' => NoteMarkup::openAnswers($this->view->partial('slide', ['s' => $s, 'src' => '/studio/notes/' . $note['id'] . '/images/']))];
             }
         }
 

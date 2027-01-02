@@ -39,7 +39,31 @@ final class NoteParserTest extends TestCase
         self::assertStringEndsWith('<hr class="note-rule"><ol><li>b</li></ol>', self::html("1. a\n---\n1. b"), 'and so does a line');
     }
 
-    public function testListsInsideLists(): void
+public function testAListTypedOneTwoThreeStartsAgain(): void
+    {
+        $blocks = NoteParser::parse("1. a\n2. b\n\nThe other way:\n1. c\n2. d\n\nMore:\n1. e\n1. f");
+
+        self::assertSame([1, 1, 3], array_column(array_values(array_filter($blocks, static fn (array $b): bool => $b['t'] === 'list')), 'start'));
+    }
+
+    public function testBoxesThatMakeTheLearnerThink(): void
+    {
+        $blocks = NoteParser::parse("> Imagine: a full bag.\n\n> Stop and think: what is 2 + 2?\nCount.\nAnswer: It is **4**.\nTwo and two.\n\n> New word: **Urea** is waste.");
+
+        self::assertSame(['imagine', 'think', 'word'], array_column($blocks, 'variant'));
+        [$question, $answer] = NoteParser::answer($blocks[1]['blocks']);
+        self::assertStringContainsString('Count.', (string) json_encode($question));
+        self::assertStringNotContainsString('It is', (string) json_encode($question));
+        self::assertStringContainsString('It is **4**.', (string) json_encode($answer));
+        self::assertSame([[['t' => 'para', 'lines' => ['x']]], []], NoteParser::answer([['t' => 'para', 'lines' => ['x']]]));
+
+        $html = NoteMarkup::render("> Stop and think: what is 2 + 2?\nAnswer: It is **4**.");
+        self::assertStringContainsString('<details class="note-answer"><summary>Show the answer</summary>', $html);
+        self::assertStringNotContainsString('<details', NoteMarkup::openAnswers($html));
+        self::assertStringContainsString('<strong>4</strong>', NoteMarkup::openAnswers($html));
+    }
+
+        public function testListsInsideLists(): void
     {
         $exam = self::html("1. Define:\na) mass\nb) weight\ni) on Earth\nii) on the Moon\n2. Explain.\n   Give two reasons.");
         self::assertSame('<ol><li>Define:<ol type="a" class="note-ol-a"><li>mass</li><li>weight<ol type="i" class="note-ol-i"><li>on Earth</li><li>on the Moon</li></ol></li></ol></li>'

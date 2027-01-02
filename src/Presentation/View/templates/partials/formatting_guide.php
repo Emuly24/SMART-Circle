@@ -23,6 +23,9 @@ $guide = [
         ['Remember (blue). Also “Key idea:”', "> Remember: density is mass ÷ volume."],
         ['Example (green). Also “Tip:”. A line with only > is an empty line inside the box', "> Example: a stone has mass 50 g.\n= ρ = frac{m}{V} = frac{50}{20}\n>\n> So the answer is 2.5 g/cm^3."],
         ['Careful (red)', "> Careful: never taste chemicals."],
+        ['Imagine (violet). Also “Think of:”. A picture in the mind before the rule', "> Imagine: you carry an empty bucket, then the same bucket full of water.\nThe size did not change. What did?"],
+        ['A new word, said simply', "> New word: **density** is how much mass is packed into each cubic centimetre."],
+        ['Stop and think (also “Try it:”). What follows “Answer:” stays closed until the student asks for it', "> Stop and think: does a big thing always sink?\nAnswer: No. A big log floats and a small stone sinks."],
     ],
     'Mathematics and science' => [
         ['Calculation steps, one on each line', "= v = u + at\n= v = 0 + 9.8 * 2\n= v = 19.6 m/s"],

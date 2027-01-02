@@ -8,7 +8,7 @@ import { join } from 'node:path';
 
 const require = createRequire(import.meta.url);
 const here = new URL('./note-pictures/', import.meta.url);
-const all = Object.assign({}, ...await Promise.all(readdirSync(here).filter((f) => f !== 'kit.mjs').map(async (f) => (await import(new URL(f, here))).default)));
+const all = Object.assign({}, ...await Promise.all(readdirSync(here).filter((f) => !['kit.mjs', 'things.mjs'].includes(f)).map(async (f) => (await import(new URL(f, here))).default)));
 const want = process.argv.slice(2);
 const names = want.length ? want : Object.keys(all);
 const tmp = mkdtempSync(join(tmpdir(), 'pictures-'));
@@ -16,6 +16,17 @@ const browser = await require('playwright').chromium.launch();
 const page = await browser.newPage({ deviceScaleFactor: 2.25, viewport: { width: 480, height: 800 } });
 for (const n of names) {
     await page.setContent(`<style>*{margin:0}svg{display:block}</style>${all[n]}`);
+    // Words may not leave the picture or lie on each other.
+    const wrong = await page.evaluate(() => {
+        const svg = document.querySelector('svg').getBoundingClientRect(), out = [];
+        const words = [...document.querySelectorAll('text')].map((e) => ({ w: e.textContent, r: e.getBoundingClientRect() })).filter((t) => /[\p{L}\d]/u.test(t.w));
+        words.forEach((a, i) => {
+            if (a.r.left < 1 || a.r.right > svg.width - 1 || a.r.top < -2 || a.r.bottom > svg.height + 1) out.push(`cut off: ${a.w}`);
+            for (const b of words.slice(i + 1)) if (Math.min(a.r.right, b.r.right) - Math.max(a.r.left, b.r.left) > 2 && Math.min(a.r.bottom, b.r.bottom) - Math.max(a.r.top, b.r.top) > 7) out.push(`overlap: ${a.w} / ${b.w}`);
+        });
+        return out;
+    });
+    if (wrong.length) { console.log(`${n}: ${wrong.join('; ')}`); process.exitCode = 1; }
     writeFileSync(join(tmp, `${n}.png`), await page.locator('svg').screenshot());
 }
 await browser.close();

@@ -69,6 +69,9 @@
 .booklet .note-callout--key::before { background-image: url("../img/box-key.svg"); }
 .booklet .note-callout--tip::before { background-image: url("../img/box-tip.svg"); }
 .booklet .note-callout--warn::before { background-image: url("../img/box-warn.svg"); }
+.booklet .note-callout--imagine::before { background-image: url("../img/box-imagine.svg"); }
+.booklet .note-callout--think::before { background-image: url("../img/box-think.svg"); }
+.booklet .note-callout--word::before { background-image: url("../img/box-word.svg"); }
 .booklet .note-calc, .booklet .note-figure, .booklet tr { break-inside: avoid; }
 .booklet .note-figure { margin: 14px auto; text-align: center; }
 .booklet .note-figure__frame { border: 0; box-shadow: none; padding: 0; }

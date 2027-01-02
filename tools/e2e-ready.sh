@@ -107,5 +107,20 @@ P=$(curl -s -b "$R1" "$BASE/notes/$NOTE")
 check "to the end"                         "You have finished these notes" "$P"
 check "  end exercise done"                "End exercise done" "$P"
 
-sql "DELETE FROM users WHERE phone LIKE '+26599850000%'; DELETE FROM notes WHERE ready_key IS NOT NULL; DELETE FROM schools WHERE name LIKE 'E2E Ready%'"
+echo "A newer version of a set"
+refute "nothing is newer yet"              "to the new version" "$(curl -s -b "$TJ" "$BASE$L")"
+sql "UPDATE notes SET ready_version='old00000', title='The short old notes' WHERE id=$NOTE"
+TRIED=$(sql "SELECT COUNT(*) FROM submissions WHERE user_id=$R1ID")
+check "the tutor is told"                  "to the new version" "$(curl -s -b "$TJ" "$BASE$L")"
+check "  also in the set"                  "$L/renew" "$(curl -s -b "$TJ" "$BASE$L/4-biology-excretion")"
+check "no token, no change"                "403" "$(code -b "$TJ" -X POST "$BASE$L/renew")"
+check "students can not"                   "403" "$(post "$R1" "/notes/$NOTE" "$L/renew")"
+check "one button"                         "303" "$(post "$TJ" "$L" "$L/renew")"
+check "  the same page, the new text"      "1 published 1" "$(sql "SELECT title<>'The short old notes' AND ready_version<>'old00000', status, in_library FROM notes WHERE id=$NOTE")"
+check "  the old text is kept as a draft"  "draft 0" "$(sql "SELECT status, in_library FROM notes WHERE title LIKE 'The short old notes%' AND ready_key IS NULL")"
+check "  with every answer students gave"  "$TRIED" "$(sql "SELECT COUNT(*) FROM submissions WHERE user_id=$R1ID")"
+check "  the exercises are new"            "Your turn" "$(curl -s -b "$R1" "$BASE/notes/$NOTE")"
+refute "  and nothing is left to change"   "to the new version" "$(curl -s -b "$TJ" "$BASE$L")"
+
+sql "DELETE FROM users WHERE phone LIKE '+26599850000%'; DELETE FROM notes WHERE ready_key IS NOT NULL OR title LIKE 'The short old notes%'; DELETE FROM schools WHERE name LIKE 'E2E Ready%'"
 echo; echo "Passed: $PASS, failed: $FAIL"; [[ "$FAIL" == 0 ]]
