@@ -1,0 +1,523 @@
+Title: The blanket and the umbrella: greenhouse gases and the ozone layer
+Topic: Greenhouse Gases and the Ozone Layer
+Summary: The air carries a blanket that keeps us warm and an umbrella that shields us from the sun's harsh rays. We learn which gases make each, how people have harmed both, why they are two different problems, and what a family in Malawi can do.
+Objectives:
+- Explain the greenhouse effect step by step
+- Name the greenhouse gases and where they come from
+- Describe what global warming does
+- Explain what the ozone layer is and how CFCs destroy it
+- Tell global warming and ozone damage apart
+- Name things that a family, a school and a country can do
+===
+# Why this matters to you
+Ask your grandmother when the rains came when she was young. She will say: "In November. You could rely on it." And today? Sometimes in December, sometimes in floods, sometimes hardly at all. In March 2023 Cyclone Freddy brought as much rain to the south of Malawi in a few days as otherwise falls in months. Whole hillsides slid down, and more than a thousand people died or were never found.
+
+One storm alone proves nothing. But the whole Earth is getting warmer, and warm air carries more water: heavy rain gets heavier. Behind it are **gases** that nobody sees or smells.
+
+With the other problem, the hole in the *ozone layer*, there is good news: people have understood it, have acted together, and it is healing! This too should be told.
+- Exam papers love the question "What is the difference?", and most learners mix the two up. You will not.
+[picture: gree-rain | The rains have become a guessing game. | On the left a grandmother with a good maize field and gentle rain; on the right a dry field and a flooded house]
+# Before we start
+## What is this topic about?
+> Imagine: you sleep outdoors. Over you lies a **blanket**: it lets your own warmth out only slowly. Over that somebody holds an **umbrella** against the burning sun. Blanket: *greenhouse gases*. Umbrella: *ozone layer*. Somebody piles more and more blankets on you: you sweat. And somebody has made holes in the umbrella: you get burnt. Two different things, two different culprits!
+
+## What you need from before
+- Air: 78% nitrogen, 21% oxygen, about 0.04% carbon dioxide.
+- Burning a fuel gives CO_2. Plants take up CO_2.
+- Light: visible, infrared (heat), ultraviolet (UV).
+- Catalyst: helps, and is not used up.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| greenhouse gas | lets light in, holds heat back |
+| greenhouse effect | the blanket: keeps the Earth warm |
+| global warming | the blanket is getting too thick |
+| climate | the weather over 30 years |
+| ozone, O₃ | oxygen with three atoms |
+| ozone layer | region 15 to 35 km up with much ozone |
+| CFCs | gases of chlorine, fluorine and carbon, from old fridges and sprays |
+| UV | rays of the sun that damage skin and eyes |
+# 1. The blanket: how the greenhouse effect works
+1. **Sunlight** comes through the air to the ground, as if the air were not there.
+2. The ground gets warm.
+3. Warm ground sends out **heat rays (infrared)**.
+4. Greenhouse gases **catch** a part of this heat, and send some of it back down.
+5. So it stays warmer than it would be without them.
+[picture: gree-blanket | Light comes in, heat does not all get out. | The sun sends light to the ground; red heat arrows rise; some go out to space, some are turned back by a layer of gas]
+> Key idea: **The greenhouse effect itself is good.** Without it the Earth would be about −18 °C on average, a ball of ice. With it about +15 °C. What is bad is the **extra** that people add.
+
+Nitrogen and oxygen do *not* hold back heat. This is done by gases that make up far less than one per cent. A small cause, a large effect: like a pinch of chilli in the pot.
+
+> Think of: a car in the sun with its windows shut. Light goes in through the glass. The seats get hot. But the heat does not find its way out. When you open the door, it hits you like an oven. Never leave a child or an animal in such a car!
+
+> Stop and think: why are clear nights in June in Dedza much colder than cloudy ones?
+Answer: Clouds (water vapour and drops) act as a **blanket**. On a clear night the heat of the ground escapes to space.
+[exercise]
+Q: What do greenhouse gases do?
+a) They make sunlight stronger
+b) They cool the air
+c) They hold back heat from the ground
+A: c
+Why: They catch infrared rays.
+
+Q: What would the Earth be without any greenhouse effect?
+a) a desert of heat
+b) icy, about −18 °C
+c) just as now
+A: b
+Why: The natural blanket keeps us alive.
+
+Q: Which gas is NOT a greenhouse gas?
+a) nitrogen
+b) methane
+c) carbon dioxide
+A: a
+Why: It lets heat rays through.
+[/exercise]
+# 2. Who is in the blanket?
+| gas | comes from | strength for the same mass |
+| **carbon dioxide**, CO_2 | burning coal, oil, gas, wood; cutting down forests; cement | 1 |
+| **methane**, CH_4 | cows and goats, rice fields, rubbish dumps, leaking gas | about 28 |
+| **nitrous oxide**, N_2O | too much nitrogen fertiliser | about 270 |
+| **CFCs** and similar | old fridges, sprays | thousands |
+| **water vapour**, H_2O | the sea and lakes | much, but rain takes it out again |
+
+Why is CO_2 still culprit no. 1? It is not strong, but there is **so much** of it, about 40 thousand million tonnes a year, and it stays for hundreds of years.
+
+**The balance sheet of carbon:** plants take in CO_2, breathing and rotting give it back. For thousands of years this was even. Then people began to dig out coal and oil, carbon that had lain under the ground for millions of years, and burnt it in two centuries.
+= 1800: 280 ppm;  today: more than 420 ppm
+(ppm: parts per million. 420 ppm = 0.042%.)
+[picture: gree-sources | Chimney, car, cow, field, fire: who adds to the blanket? | A factory chimney, a car, a cow, a fertiliser sack and a burning tree, each with its gas]
+**Is firewood bad?** A tree that is burnt gives back just the CO_2 it took in. If a **new one is planted**, it comes out even. If not, one more blanket stays. In Malawi most of the forest lost goes into charcoal and new fields.
+
+> Imagine: a basin. From the tap (breathing, burning, rotting) water runs in, through the plug-hole (plants, sea) it runs out. For ages both were equal. Now somebody has opened the tap a little, and has also put a cloth over half the hole. It rises slowly, but it rises.
+
+> Stop and think: why does cutting down trees have a double effect?
+Answer: Burning or rotting trees **give off** CO₂, and afterwards they are missing to **take it in**.
+[exercise]
+Q: Which greenhouse gas do cows burp out?
+a) ozone
+b) methane
+c) oxygen
+A: b
+Why: From microbes in their stomach.
+
+Q: Where does most of the extra CO₂ come from?
+a) burning fossil fuels
+b) people breathing
+c) volcanoes
+A: a
+Why: Coal, oil and gas.
+
+Q: CO₂ rose from 280 to 420 ppm. By how many per cent is that, compared with 280?
+A: 50%
+Why: 140 ÷ 280 = 0.5.
+[/exercise]
+# 3. What happens when the blanket gets too thick
+The Earth has warmed by about **1.1 to 1.3 °C** since 1850. That sounds little. But think of your own body: 37 °C is healthy, 39 °C is a fever.
+- **More heat waves**; maize suffers above about 32 °C while it flowers.
+- **Rain that cannot be relied on:** long dry spells, then floods.
+- **Ice melts, the sea rises:** it also becomes wider because warm water takes more room.
+- **Diseases wander:** mosquitoes live higher up in the hills.
+- **The lake warms:** the water mixes less, and the fish find less food.
+- **Poor countries are hit hardest**, though they gave off the least. A person in Malawi gives off about 0.1 tonne of CO_2 a year from fossil fuels, one in the USA about 14.
+[picture: gree-fever | One or two degrees are a fever, also for the Earth. | The Earth with a thermometer and around it small pictures: dry maize, flood, mosquito, melting ice]
+**Weather or climate?** One cold day is *weather*. The average of 30 years is *climate*. So nobody can say "It is cold today, so there is no warming".
+
+> Think of: a dog on a lead that walks beside its owner up a hill. The dog runs up and down, left and right: weather. But the owner walks slowly, steadily uphill: climate. If you only look at the dog, you do not notice that it is going up.
+
+> Stop and think: if all the ice floating in the sea melts, the sea hardly rises. If ice on land melts, it does. Why?
+Answer: Floating ice already **pushes aside** its own weight of water. Ice from the land is **new** water for the sea.
+[exercise]
+Q: What is climate?
+a) the weather today
+b) the weather averaged over about 30 years
+c) the rain of one month
+A: b
+Why: One cold day proves nothing.
+
+Q: Why does the sea rise?
+a) Ships press on it
+b) More fish live in it
+c) Ice on land melts and warm water expands
+A: c
+Why: Two causes at the same time.
+
+Q: A person gives off 0.1 tonnes of CO₂ a year, another one 14 tonnes. How many times as much is this?
+A: 140
+Why: 14 ÷ 0.1.
+[/exercise]
+# 4. The umbrella: ozone
+Normal oxygen is O_2. **Ozone is O_3.** High up, at 15 to 35 km, it forms and breaks up by itself all the time:
+1. UV splits oxygen: O_2 → 2O
+2. O + O_2 → O_3
+3. UV splits ozone: O_3 → O_2 + O
+In steps 1 and 3 **UV is used up**. So it does not reach the ground. That is the whole secret of the umbrella.
+[picture: gree-umbrella | UV is swallowed up there, before it reaches us. | The sun with purple rays that are stopped by a layer of O₃ molecules; below people are unharmed]
+**What too much UV does:** sunburn, skin cancer, cataracts (a cloudy lens in the eye), weaker plants, damage to the tiny plants in the water on which fish live. For people with albinism this is especially dangerous: a hat, long sleeves, sunscreen and shade save lives.
+
+**Good up there, bad down here:** near the ground ozone forms from car fumes and sunlight. It attacks the lungs. So: *good as an umbrella, bad as a neighbour*.
+
+> Real life: The ozone layer is thin. If one brought all the ozone down to the ground and pressed it together, it would be a layer of only about 3 mm, as thick as two coins. This is what stands between you and the hardest rays of the sun.
+
+> Imagine: a goalkeeper in front of the goal. Each ball (UV) that they catch knocks them over for a moment (O₃ breaks up). They get up again at once (O + O₂). As long as they are there, nothing goes in. But somebody keeps pulling goalkeepers off the field …
+
+> Stop and think: why can one not simply fill up the ozone layer with ozone from the cities?
+Answer: It is far too **little**, it breaks up on the way, and nobody could carry it 20 km up. One must stop *destroying* it, then it mends itself.
+[exercise]
+Q: What is the formula of ozone?
+a) O₂
+b) CO₂
+c) O₃
+A: c
+Why: Three oxygen atoms.
+
+Q: From what does the ozone layer protect us?
+a) ultraviolet rays
+b) heat
+c) rain
+A: a
+Why: They are used up in splitting O₃ and O₂.
+
+Q: Where does ozone harm us?
+a) at 25 km height
+b) near the ground, in the air we breathe
+c) nowhere
+A: b
+Why: It attacks the lungs.
+[/exercise]
+# 5. Who made the hole, and how it is healing
+**CFCs** (chlorofluorocarbons, such as CCl_2F_2) were thought to be perfect: not poisonous, do not burn, react with nothing. They were in fridges, sprays and foam. But *because* they react with nothing, they live long enough to rise to the ozone layer. There UV splits them, and a free **chlorine atom** comes out:
+= Cl + O_3 → ClO + O_2
+= ClO + O → Cl + O_2
+Look at the end of the second line: the chlorine is **there again**! It is a *catalyst*. One single atom can destroy up to **100,000** ozone molecules.
+[picture: gree-chlorine | The chlorine is free again and goes on. | A circle: Cl takes an O from O₃, becomes ClO, gives the O away and is Cl again]
+**The hole:** in 1985 researchers found that each spring over Antarctica more than half of the ozone was missing.
+
+**The cure:** in 1987 countries signed the **Montreal Protocol**. All of them, Malawi too, stopped making CFCs. Today the layer is slowly recovering, and by about 2066 the hole should be closed. It is the best example that people can solve a problem of the whole Earth together.
+
+**And today's fridges?** They use HFCs: without chlorine, so good for the ozone, but strong greenhouse gases. So these too are being replaced, for instance by isobutane.
+
+> Think of: a goat in the vegetable garden. You do not only lose *one* cabbage. It eats the first, then the second, and is as hungry as before. Only when somebody takes it out does the garden recover. The chlorine atom is this goat.
+
+> Stop and think: an old fridge is thrown on the dump, and somebody cuts the pipe to sell the copper. What happens?
+Answer: The cooling gas **escapes**, and may destroy ozone for decades. The gas must be sucked out first by a trained technician.
+[exercise]
+Q: Which atom from CFCs destroys ozone?
+a) chlorine
+b) carbon
+c) fluorine
+A: a
+Why: It works as a catalyst.
+
+Q: Why can one chlorine atom destroy so many ozone molecules?
+a) It is very heavy
+b) It is not used up
+c) It is radioactive
+A: b
+Why: It is free again after each round.
+
+Q: What did countries agree on in Montreal in 1987?
+a) to plant trees
+b) to stop burning coal
+c) to stop making CFCs
+A: c
+Why: And it works: the layer is recovering.
+[/exercise]
+# 6. Two problems, what to do, and a whole question
+| | global warming | ozone damage |
+| picture | blanket too **thick** | umbrella with a **hole** |
+| culprit | CO_2, CH_4, N_2O | CFCs (chlorine) |
+| rays | **infrared** (heat) held back | **ultraviolet** let through |
+| where | lower air | 15 to 35 km up |
+| harm | droughts, floods, sea level | skin cancer, cataracts, plants |
+| today | getting worse | recovering |
+The one link: CFCs are *also* greenhouse gases.
+
+**What one can do:**
+- **Family:** clay stove (half the wood), cook with a lid, soak beans, plant trees, compost and do not burn waste, bicycle and shared transport, solar lamp in place of a generator.
+- **Village:** community forest, biogas out of dung, trees on fields (*Faidherbia*).
+- **Country:** water, sun and wind power, protecting forests.
+- **Adapting:** maize varieties that bear drought, early warnings, building away from rivers.
+[picture: gree-help | Small things, done by many. | A clay stove, a tree seedling, a solar lamp, a bicycle and a compost heap]
+## Slowly, once more: an exam question
+**A learner writes: "Smoke from cars makes a hole in the ozone layer. Through the hole more sun comes in, and so the Earth is getting warmer." (a) Find the mistakes. (b) Write it correctly. (c) A clay stove saves 2.5 kg of wood a day. 1 kg of wood gives about 1.8 kg of CO₂. How much CO₂ does a family save in a year? (d) And 200 families?**
+
+(a) I go through it sentence by sentence.
+- *Cars make a hole in the ozone layer*: wrong. That was the **CFCs**. Cars give off CO₂.
+- *Through the hole more sun comes in and warms*: wrong. More **UV** comes in; this burns the skin, but hardly warms. The warming comes from heat that **cannot get out**.
+
+(b) "Cars give off carbon dioxide. This greenhouse gas holds back heat that the ground sends out, and so the Earth is getting warmer. The ozone layer was damaged by CFCs; through it more ultraviolet rays reach us."
+
+(c) 2.5 × 1.8 = 4.5 kg a day. × 365 = 1,642.5 kg, about **1.6 tonnes**.
+
+(d) 1.6425 × 200 = **328.5 tonnes**. And besides 2.5 × 365 × 200 = 182,500 kg of wood that still stands in the forest!
+
+In each such question go back to blanket and umbrella. *Cannot get out*: blanket. *Comes in*: umbrella. Then you will never mix it up.
+
+> Imagine: a boat with a leak on the lake. One person bales out with a cup and says: "What is the use, it is so little!" The second one starts too, the third … With thirty cups the boat is dry. And the largest buckets must be taken by those who sit where most water comes in.
+
+> Stop and think: planting a tree or saving a tree, which helps the climate more *this year*?
+Answer: **Saving** a big one. It holds hundreds of kilograms of carbon now; the seedling needs 20 years to get there. Best of all: both.
+[exercise]
+Q: What holds back heat?
+a) the ozone layer alone
+b) the hole in the ozone layer
+c) greenhouse gases
+A: c
+Why: The blanket.
+
+Q: Which rays come through a hole in the ozone layer?
+a) ultraviolet
+b) radio waves
+c) infrared only
+A: a
+Why: The umbrella has a hole.
+
+Q: A stove saves 2 kg of wood a day. 1 kg of wood gives 1.8 kg of CO₂. How many kg of CO₂ are saved in 10 days?
+A: 36 kg
+Why: 2 × 1.8 × 10.
+[/exercise]
+# Practical: A greenhouse in a jar
+With two jars and two thermometers you can watch the blanket at work.
+## What you want to find out
+Does air under a cover get warmer in the sun than open air? And does air with more carbon dioxide get warmer than ordinary air?
+## Keep safe
+- Do not look into the sun.
+- Jars in the sun get hot, and glass breaks: carry with both hands.
+- Vinegar and baking soda foam: leave the lid open while they react.
+## What you need
+- 3 equal large glass jars, 3 thermometers, dark soil, clear plastic or lids, tape
+- baking soda and vinegar for carbon dioxide; a clock
+
+**No laboratory?** Cut three clear bottles of the same kind, or use them whole with the lid on. If you have only one thermometer, measure them one after the other, quickly, in the same order each time. In place of a thermometer one can lay equal pieces of butter or candle wax inside and compare which one melts first.
+## What you do
+1. Put the same amount of dry dark soil into each jar (2 cm).
+2. Hang a thermometer in each, in the shade of a small strip of paper.
+3. Jar A stays **open**. Close jar B with clear plastic.
+4. Jar C: make carbon dioxide in a cup from 1 spoon of baking soda and some vinegar. The gas is heavier than air: pour the *gas* (not the liquid!) into the jar, then close it.
+5. Put all three side by side in the full sun. Read at once, and every 5 minutes for 30 minutes.
+6. Then put them in the shade, and read for another 15 minutes.
+[picture: gree-jars | Open, covered, covered with carbon dioxide. | Three jars with dark soil and thermometers in the sun, one open and two with lids]
+## What you write down
+| time in min | A open, °C | B closed, °C | C closed with CO₂, °C |
+| 0 | 27 | 27 | 27 |
+| 10 | 31 | 36 | 37 |
+| 20 | 33 | 42 | 43 |
+| 30 | 34 | 45 | 47 |
+
+(Example numbers.) Draw three curves on one pair of axes.
+## What it tells you
+- Light goes in, the soil gets warm, and the heat does not get out so easily: B and C are warmer than A.
+- C is often a little warmer, and cools more slowly in the shade.
+- Honest to say: in a jar most of the effect comes from the **lid**, which keeps warm air from rising. In the real atmosphere there is no lid: there the gases catch the heat *rays*. A model is never quite the same as the thing itself.
+## What can go wrong
+- **Sun shining on the thermometer bulb:** it measures itself, not the air. Shade it.
+- **Jars not equal in size, soil or place:** change only one thing.
+- **Clouds** come: begin again, or write it down.
+- **The difference between B and C is small:** repeat, and take the mean, before you say anything.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| the greenhouse effect is bad | without it −18 °C; the *extra* is bad | the blanket is needed |
+| ozone hole warms the Earth | it lets in UV | blanket ≠ umbrella |
+| cars destroy ozone | CFCs do | cars: CO₂ |
+| oxygen and nitrogen hold heat | CO₂, CH₄, N₂O, H₂O do | tiny shares, large effect |
+| cold day = no warming | weather ≠ climate | 30 years |
+| ozone is always good | good high up, bad near the ground | lungs |
+| CFCs are used up | the chlorine is free again | catalyst |
+# Where you will meet it
+- **In the field:** the start of the rains, new maize varieties.
+- **In the news:** climate conferences, cyclones.
+- **On the fridge:** "CFC free".
+- **At the clinic:** eyes and skin.
+- **At work:** solar technician, forester, weather service.
+# In short
+- Blanket: CO₂, CH₄, N₂O, water vapour hold back heat.
+- Natural: good. Extra: warming.
+- Umbrella: O₃ at 15 to 35 km swallows UV.
+- CFCs: chlorine, a catalyst, destroys ozone. Montreal 1987: healing.
+- *Cannot get out*: blanket. *Comes in*: umbrella.
+- Save wood and fuel, plant, protect, adapt.
+
+Now ask an old person how the rains have changed, tell them about the blanket and the umbrella, and plant or protect one tree together.
+[end exercise]
+Q: Which one is a greenhouse gas?
+a) oxygen
+b) argon
+c) carbon dioxide
+A: c
+Why: It catches infrared rays.
+
+Q: Which rays does the warm ground send out?
+a) infrared
+b) ultraviolet
+c) X-rays
+A: a
+Why: Heat rays.
+
+Q: Which greenhouse gas comes from too much nitrogen fertiliser?
+a) methane
+b) nitrous oxide
+c) ozone
+A: b
+Why: N₂O.
+
+Q: 1 kg of methane works like about 28 kg of CO₂. To how many kg of CO₂ are 5 kg of methane equal?
+A: 140 kg
+Why: 5 × 28.
+
+Q: What were CFCs used for?
+a) fridges and spray cans
+b) fertiliser
+c) petrol
+A: a
+Why: They did not burn and were not poisonous.
+
+Q: At what height is the ozone layer?
+a) 1 to 2 km
+b) 300 km
+c) 15 to 35 km
+A: c
+Why: In the stratosphere.
+
+Q: What does too much UV cause?
+a) malaria
+b) skin cancer and cataracts
+c) cholera
+A: b
+Why: It damages skin and eyes.
+
+Q: How many oxygen atoms are in 4 molecules of ozone?
+A: 12
+Why: 4 × 3.
+
+Q: Why is it a double loss when a forest is burnt?
+a) CO₂ is given off, and no tree takes it up any more
+b) The ozone layer burns too
+c) Trees give off methane
+A: a
+Why: More in, less out.
+
+Q: Which sentence is right?
+a) The hole in the ozone layer causes the warming
+b) CO₂ destroys the ozone layer
+c) Warming and ozone damage are two different problems
+A: c
+Why: Blanket and umbrella.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Blanket or umbrella? Ask yourself this each time.
+
+Q: What goes easily through greenhouse gases?
+a) heat rays from the ground
+b) nothing at all
+c) visible light from the sun
+A: c
+Why: So the ground gets warm.
+
+Q: Which gas is the main cause of the extra warming?
+a) carbon dioxide
+b) ozone
+c) hydrogen
+A: a
+Why: There is so much of it, and it stays long.
+
+Q: How much warmer does the natural greenhouse effect make the Earth, from −18 °C to 15 °C? In °C.
+A: 33
+Why: 15 − (−18).
+
+Q: Which activity takes CO₂ OUT of the air?
+a) burning charcoal
+b) growing trees
+c) making cement
+A: b
+Why: Photosynthesis.
+
+Q: A rubbish dump gives off a greenhouse gas when food rots without air. Which one?
+a) CFC
+b) oxygen
+c) methane
+A: c
+Why: It can be used as biogas.
+
+Q: What happens to UV when it meets ozone?
+a) It is used up in splitting the O₃
+b) It becomes stronger
+c) It is thrown back as rain
+A: a
+Why: So it does not reach us.
+
+Q: Cl + O₃ → ClO + O₂ and ClO + O → … + O₂. What is missing?
+a) Cl₂
+b) Cl
+c) O₃
+A: b
+Why: The chlorine is free again.
+
+Q: Which agreement protects the ozone layer?
+a) the Montreal Protocol
+b) the Olympic Charter
+c) the Geneva Convention
+A: a
+Why: From 1987.
+
+Q: Why are HFCs in new fridges not ideal either?
+a) They destroy ozone
+b) They are radioactive
+c) They are strong greenhouse gases
+A: c
+Why: Good for the umbrella, bad for the blanket.
+
+Q: A tree takes up 20 kg of CO₂ a year. How many kg do 50 trees take up in 2 years?
+A: 2000
+Why: 20 × 50 × 2.
+
+Q: It is unusually cold on one day in July. What does this say about global warming?
+a) It has stopped
+b) Nothing: this is weather, not climate
+c) It is a lie
+A: b
+Why: Climate is the average of 30 years.
+
+Q: Who should take special care against UV?
+a) people with albinism
+b) people who wear glasses only
+c) nobody in Africa
+A: a
+Why: Their skin has hardly any protecting pigment.
+[/quiz]
+[assignment]
+Instructions: Use the words infrared, ultraviolet, absorb and catalyst where they fit. Total: 45 marks.
+
+Q: Explain the greenhouse effect in five steps with a labelled drawing. Say why it is necessary, and when it becomes a problem. [11]
+Paper: blank
+A: Light through the air (1), ground warms (1), sends out infrared (1), gases absorb it (1) and send part of it back (1). Drawing with sun, ground, gas layer and arrows (3). Without it about −18 °C (1). A problem when people add more gases (1), so that too much heat stays (1).
+
+Q: Make a table with three greenhouse gases besides water vapour: formula, two sources of each, and one way to give off less of it. [12]
+A: CO₂: burning fuels, clearing forests; save wood, plant trees (4). CH₄: cattle, dumps, rice; biogas, compost (4). N₂O: nitrogen fertiliser, burning of fields; right amount, manure and legumes (4).
+
+Q: a) Describe with equations how a chlorine atom destroys ozone. b) Why is it called a catalyst? c) What has been done about it, and with what success? [9]
+A: a) UV sets Cl free from CFCs (1); Cl + O₃ → ClO + O₂ (2); ClO + O → Cl + O₂ (2). b) It comes out unchanged and goes on (1). c) Montreal Protocol 1987 (1), CFCs banned (1), the layer is recovering (1).
+
+Q: Put into a table the differences between global warming and damage to the ozone layer: culprit, kind of rays, place, harm. [8]
+A: Culprit: CO₂, CH₄ against CFCs (2). Rays: infrared held back against ultraviolet let through (2). Place: lower air against 15 to 35 km (2). Harm: drought, floods against skin cancer, cataracts (2).
+
+Q: Ask two older people in **your family or village** how rains, heat and the lake or rivers have changed since they were young. a) Write down three answers with the age of the person. b) Which of them fit global warming, and which could have another cause, such as cut forests? c) Write one thing your family will do from now on. [5]
+A: a) Three true answers (2). b) A thoughtful comparison, such as late rains fitting warming, dry streams perhaps also from cleared hills (2). c) A concrete step (1).
+[/assignment]
+[practical questions]
+Instructions: Answer as in the practical paper. Total: 32 marks.
+
+Q: Jar A (open) and jar B (closed) stand in the sun. A: 0 min 26; 10: 30; 20: 32; 30: 33 °C. B: 26; 36; 43; 47 °C. a) Draw both curves on one pair of axes. b) How much warmer has each become? c) Explain the difference. d) Name two things that must be the same in both. e) Name one way in which the jar is *not* like the atmosphere. [16]
+Paper: grid
+A: a) Axes with units (2), scale (1), points (4), two labelled curves (1). b) A by 7 °C, B by 21 °C (2). c) Light goes in and warms the soil (1), in B the heat cannot escape so easily (1). d) Soil, jar, place, time: two (2). e) The lid holds the warm air; the atmosphere has no lid, there gases absorb heat rays (2).
+
+Q: You want to show that air with more carbon dioxide warms more strongly. a) How do you make the gas, and how do you get it into the jar? b) With what do you prove that it is really in it? c) The difference after one trial is only 1 °C. What do you do before you draw a conclusion? [9]
+A: a) Baking soda and vinegar (1), the gas is heavier than air (1), pour it over without the liquid (1). b) Lime water turns milky (1), or a burning match goes out (1). c) Repeat several times (1), swap the thermometers (1), take the mean (1), look whether the difference is larger than the error in reading (1).
+
+Q: A learner claims: "My sunscreen keeps out UV." Plan a simple test with newspaper that turns yellow in the sun. [7]
+A: Two or three equal pieces of newspaper under clear plastic film (1), one film with sunscreen, one without, one covered with card (2), lay them in the sun for some days, side by side (1), compare the yellowing (1). Less yellow under sunscreen: it holds UV back (1). Same sun, same time, same paper (1).
+[/practical questions]

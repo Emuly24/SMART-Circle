@@ -1,0 +1,522 @@
+Title: Hard water, soft water, clean water
+Topic: Water
+Summary: In one village the soap foams at once, in the next it makes grey flakes. Why? We find the two ions behind it, learn to take them out, follow dirty river water through a waterworks, and make safe drinking water at home.
+Objectives:
+- Explain what makes water hard
+- Tell temporary from permanent hardness
+- Describe and explain ways to soften water
+- Name the good and the bad sides of hard water
+- Put the steps of a waterworks in order and give reasons
+- Compare the hardness of water samples with soap
+===
+# Why this matters to you
+Wash day. At your aunt's house by the lake a little soap is enough, and the basin is full of foam. At home, with water from the borehole, you rub and rub: no foam, but a grey, sticky film on the water, on the clothes, on your skin. Half a bar of soap is gone.
+
+It is not the soap's fault. In the water there is something dissolved that **eats soap**. You cannot see it, and it does not harm you. But it costs money each week.
+
+Much more serious is something else that cannot be seen: **germs**. Water that looks clear can bring cholera, typhoid and diarrhoea. This topic shows
+- how to **save soap** and firewood;
+- how a city turns brown river water into safe drinking water;
+- how you can do the same at home with a pot and a bottle.
+[picture: watr-wash | Soft water foams. Hard water makes flakes. | Two basins with soap: one full of foam, the other with grey flakes and little foam]
+# Before we start
+## What is this topic about?
+> Imagine: soap as a helpful boy with two hands. With one hand he holds the dirt, with the other the water, and so he carries the dirt away. Now come calcium people into the water, who grab *both* hands of each boy and sit down with him on the bottom. Only when all of them have got hold of somebody does the next boy have his hands free to work. This is hard water: first you feed the calcium, then you wash.
+
+## What you need from before
+- Ions: Ca^{2+}, Mg^{2+}, HCO_3^−, SO_4^{2−}, Cl^−, CO_3^{2−}.
+- What dissolves and what does not: calcium carbonate does not.
+- Filtering and distilling.
+- Limestone: CaCO_3.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| hard water | does not foam easily with soap |
+| scum | the grey flakes of calcium and soap |
+| scale | the white crust in kettles |
+| temporary hardness | goes away by boiling |
+| permanent hardness | does not go away by boiling |
+| ion exchange | swapping Ca²⁺ for Na⁺ |
+| sedimentation | letting the dirt sink |
+| chlorination | killing germs with chlorine |
+# 1. Who makes the water hard?
+> Key idea: **Hard water contains dissolved calcium ions (Ca^{2+}) or magnesium ions (Mg^{2+}).**
+Soap is the sodium salt of a long acid, sodium stearate. It meets calcium:
+= 2C_{17}H_{35}COONa + Ca^{2+} → (C_{17}H_{35}COO)_2Ca + 2Na^+
+Calcium stearate does *not* dissolve: this is the grey **scum**. Only when all the calcium is used up does it begin to foam.
+[picture: watr-scum | Calcium grabs two soaps and sinks. | Two soap particles with long tails held by one Ca²⁺ ion, sinking as scum]
+**How does calcium get into the water?** Rain falls through the air, and takes up carbon dioxide: weak carbonic acid. It trickles through limestone rock:
+= CaCO_3 + H_2O + CO_2 → Ca(HCO_3)_2
+Limestone does not dissolve in pure water, but it does in this. So the water brings **calcium hydrogencarbonate** with it. In gypsum rock it dissolves **calcium sulphate** directly.
+
+So: *rain water is soft* (it has never met a rock), lake and river water mostly fairly soft, borehole water often hard.
+
+**Detergents** (washing powder, such as the packets in the shop) are not soap. Their calcium salts *do* dissolve, so they foam in hard water too.
+
+> Think of: a child who walks home through a flour mill. They went in clean, and come out white. The rain went in clean at the top of the hill, and comes out of the spring with what it walked through.
+
+> Stop and think: two boreholes, one drilled in granite, one in limestone. Which water will foam better with soap?
+Answer: That from the **granite**: it gives hardly any calcium off.
+[exercise]
+Q: Which ions make water hard?
+a) Na⁺ and K⁺
+b) Cl⁻ and OH⁻
+c) Ca²⁺ and Mg²⁺
+A: c
+Why: They form scum with soap.
+
+Q: Which water is the softest?
+a) rain water
+b) borehole water in limestone
+c) sea water
+A: a
+Why: It has never touched a rock.
+
+Q: What is scum?
+a) dirt from the clothes
+b) calcium stearate that does not dissolve
+c) soap foam
+A: b
+Why: Calcium and soap together.
+[/exercise]
+# 2. Temporary or permanent?
+**Temporary hardness** comes from **hydrogencarbonates**: Ca(HCO_3)_2, Mg(HCO_3)_2. It goes away by **boiling**:
+= Ca(HCO_3)_2 → CaCO_3 + H_2O + CO_2
+The calcium falls out as solid, white carbonate: **scale**. That is the crust in the kettle. It is the way of the cave backwards: there it was dissolved, here it comes back.
+
+**Permanent hardness** comes from **sulphates and chlorides**: CaSO_4, MgSO_4, CaCl_2. Boiling changes nothing, as they do not break up.
+[picture: watr-two | Boil: the one falls out, the other stays. | Two pots on fires: in one white crust falls to the bottom, in the other the ions stay dissolved]
+**How to tell which one you have:**
+1. Take two equal samples. Boil the one, let it cool, and filter.
+2. Add soap solution to both, and count the drops until foam stays.
+3. After boiling as few drops as for rain water: only temporary. As many as before: only permanent. In between: both.
+
+> Example: before 20 drops, after boiling 8, distilled water 2. Temporary: 20 − 8 = **12** drops. Permanent: 8 − 2 = **6** drops.
+
+> Imagine: two guests who have sat down in your house. The one gets up and leaves as soon as it gets hot. The other one fans himself and stays. For him you need other means.
+
+> Stop and think: in which house is there a thick white crust in the kettle: with temporary or with permanent hardness?
+Answer: **Temporary**. Only hydrogencarbonates fall out as scale when they are boiled.
+[exercise]
+Q: Which salt causes permanent hardness?
+a) calcium hydrogencarbonate
+b) calcium sulphate
+c) sodium chloride
+A: b
+Why: It does not break up on boiling.
+
+Q: What is the white crust in a kettle?
+a) calcium carbonate
+b) salt
+c) soap
+A: a
+Why: Scale from the hydrogencarbonate.
+
+Q: 15 drops before boiling, 15 after boiling. Which hardness is it?
+a) temporary
+b) none
+c) permanent
+A: c
+Why: Boiling has changed nothing.
+[/exercise]
+# 3. Five ways to soften
+| way | what happens | temporary | permanent |
+| **boiling** | CaCO_3 falls out | ✓ | ✗ |
+| **lime**, Ca(OH)_2, exact amount | CaCO_3 falls out | ✓ | ✗ |
+| **washing soda**, Na_2CO_3 | Ca^{2+} + CO_3^{2−} → CaCO_3 | ✓ | ✓ |
+| **ion exchange** | 2Na^+ for one Ca^{2+} | ✓ | ✓ |
+| **distilling** | only the water goes over | ✓ | ✓ |
+
+**Washing soda** is cheap, and good for laundry, but not for drinking. In the village one uses water from **ash** in the same way: ash holds potassium carbonate.
+
+**Ion exchange:** a tube full of small beads, on which sodium ions sit. The hard water flows through. Calcium holds on better: it takes the seat, and two Na^+ get up and swim on.
+= Ca^{2+} + Na_2R → 2Na^+ + CaR
+When all seats are taken, one rinses with **strong salt water**: so much Na^+ that it pushes the calcium off again. (R: the bead.)
+[picture: watr-exchange | One calcium sits down, two sodiums get up. | A column with beads; Ca²⁺ ions enter above, Na⁺ ions leave below]
+> Real life: Many families by themselves do the right thing: they collect rain water from the roof for washing. It is soft, free, and comes to the house. One must only let the first rain of the season run off, as it washes dust and bird droppings from the roof.
+
+> Think of: a minibus with seats for two. A large man gets in who needs a whole bench. Two slim ones must get off. The bus is just as full as before, but other people are walking along the road. Water softened like this is not *purer*, only *softer*: now it has sodium in it.
+
+> Stop and think: why does sodium not make the water hard?
+Answer: Sodium stearate **dissolves**: it is the soap itself!
+[exercise]
+Q: Which method removes both kinds of hardness?
+a) washing soda
+b) boiling
+c) filtering through cloth
+A: a
+Why: The carbonate takes the calcium out in each case.
+
+Q: How many Na⁺ ions leave the bead for one Ca²⁺?
+A: 2
+Why: So that the charges are equal.
+
+Q: With what is an ion exchanger made fresh again?
+a) with soap
+b) with lime
+c) with strong salt water
+A: c
+Why: Much sodium pushes the calcium off.
+[/exercise]
+# 4. Is hard water bad?
+| ✗ bad | ✓ good |
+| wastes soap | calcium for bones and teeth |
+| scum on clothes and skin | tastes better than soft |
+| scale in kettles and boilers: more fuel, pipes get blocked | a thin coat of scale protects lead and iron pipes |
+| clothes get hard and grey | needed for the shells of snails, and in brewing |
+[picture: watr-pipe | Scale closes the pipe, little by little. | Three cross sections of a pipe with a thicker and thicker white crust]
+**Scale and firewood:** a layer of scale conducts heat badly. 3 mm of it can cost about a fifth more fuel. **Cure:** vinegar or lemon juice. The acid dissolves the carbonate:
+= CaCO_3 + 2H^+ → Ca^{2+} + H_2O + CO_2
+Let it stand for an hour, rinse well, done.
+
+> Careful: hard water does **not** mean dirty water. Hard water can be perfectly clean and healthy, and soft water can be full of cholera germs. These are two quite different questions!
+
+> Imagine: an artery in an old person in which fat has settled for years. At first nothing is noticed. Then less and less flows through. So it is with the hot-water pipe in a hospital with hard water.
+
+> Stop and think: a clinic has hard water. For which two purposes should it soften the water, and for which one rather not?
+Answer: For the **boiler** and for **washing**. For **drinking** it may stay hard: calcium is good for the patients.
+[exercise]
+Q: What is a good side of hard water?
+a) It saves soap
+b) It gives calcium for bones
+c) It kills germs
+A: b
+Why: Bones and teeth need it.
+
+Q: How does one remove scale from a kettle?
+a) with oil
+b) with soap
+c) with vinegar
+A: c
+Why: Acid dissolves calcium carbonate.
+
+Q: Hard water is always …
+a) rich in calcium or magnesium
+b) dirty
+c) poisonous
+A: a
+Why: It says nothing about germs.
+[/exercise]
+# 5. From the river to the tap
+| step | what happens | why |
+| 1. **Screening** | a grid | holds back leaves, fish, bags |
+| 2. **Coagulation** | alum is stirred in | Al^{3+} makes fine mud stick together to flocs |
+| 3. **Sedimentation** | stands still in large tanks | the flocs sink |
+| 4. **Filtration** | through sand and gravel | takes out the rest, and many germs |
+| 5. **Chlorination** | a little chlorine | **kills germs**, also on the way in the pipe |
+| 6. **Storage** | covered tank, high up | pressure for the taps, no new dirt |
+Often a little lime is added, so that the water is not sour and does not eat the pipes.
+[picture: watr-works | Screen – alum – settle – filter – chlorine – tank. | Six small stations in a row from a river to a tap]
+**Fine mud does not sink by itself.** The particles are all negatively charged, and push each other away. Alum brings Al^{3+}: this takes away the charge, they clump together, and sink.
+
+**At home, without a waterworks:**
+1. Let it stand overnight, and pour off the clear water.
+2. Filter through a folded clean cloth or a sand filter.
+3. Kill the germs: **boil**, one full minute of bubbling; or **chlorine** drops ("WaterGuard"), as it says on the bottle, wait 30 minutes; or **sun**: clear bottles, 6 hours of full sun (two days if cloudy).
+4. Keep it in a clean, covered vessel with a tap or a ladle.
+
+> Think of: an entrance with six guards. The first only sends away the really large ones. The second ties the small ones together into bundles. The third waits until they sit down. The fourth looks into each crack. And only the fifth is able to stop the invisible ones. If you leave him out, you have beautifully clear water that makes you ill.
+
+> Stop and think: why does one not put in the chlorine at the *beginning*?
+Answer: The mud would use it up, and germs hide inside the flocs. In **clear** water a little is enough.
+[exercise]
+Q: What does the alum do?
+a) It makes fine mud clump together
+b) It kills the germs
+c) It makes the water sweet
+A: a
+Why: Then it sinks.
+
+Q: Which step kills the germs?
+a) screening
+b) sedimentation
+c) chlorination
+A: c
+Why: The others only take out dirt.
+
+Q: For how many hours should water in clear bottles stand in full sun?
+A: 6 h
+Why: The ultraviolet rays and the heat kill germs.
+[/exercise]
+# 6. Dirty water, and a whole question
+**What pollutes water?** Latrines too near the well (at least 30 m away, and lower down), fertiliser from fields (algae grow, rot and use up the oxygen: *eutrophication*), pesticides, factory waste, oil, rubbish.
+
+**Testing for water:** white copper sulphate becomes blue; blue cobalt chloride paper becomes pink. This only shows that water is *there*. Is it *pure*? Then it boils at exactly 100 °C, and leaves nothing behind in the dish.
+[picture: watr-well | The latrine far away and lower down. | A well on a slope with a latrine 30 metres away below it]
+## Slowly, once more: an exam question
+**Three samples of 50 cm³ are shaken with soap solution until the foam stays. Distilled: 1 cm³. Sample A: 9 cm³ before boiling, 1 cm³ after. Sample B: 10 cm³ before, 6 cm³ after. (a) What was the distilled water for? (b) Which kind of hardness has A? (c) And B? Work out the share. (d) Write the equation for what happened in A while boiling. (e) How would you soften B for a laundry?**
+
+(a) It is the **control**: even water without calcium needs 1 cm³ until foam forms. This I must take off everywhere.
+
+(b) After boiling A behaves exactly like distilled water. So *all* of it has gone: **only temporary**.
+
+(c) Before: 10 − 1 = 9. After: 6 − 1 = 5. Gone: 4. So temporary 4 parts, permanent 5 parts. **Both**; permanent is 5 ÷ 9, about 56%. Here most people forget to take off the 1.
+
+(d) Ca(HCO₃)₂ → CaCO₃ + H₂O + CO₂. Check: C 2 = 1 + 1 ✓, O 6 = 3 + 1 + 2 ✓.
+
+(e) Boiling is not enough, since 5 parts would stay, and it costs much fuel. **Washing soda**: Na₂CO₃ + CaSO₄ → CaCO₃ + Na₂SO₄. It takes out both.
+
+> Imagine: a clear glass of water on the table. You hold it against the light: nothing. And yet there may be calcium in it (harmless), or germs (deadly). The eye is a bad judge. So chemists ask with soap, with heat, and with the evaporating dish.
+
+> Stop and think: a family has a shallow well 10 m below its latrine on a slope. The water is clear and tastes good. What do you advise?
+Answer: Do not drink it untreated: germs seep **downhill** to the well. Boil or chlorinate at once, and in the long run dig a new latrine at least 30 m away and lower down.
+[exercise]
+Q: White copper sulphate turns blue. What does it show?
+a) The water is pure
+b) The liquid contains water
+c) The water is hard
+A: b
+Why: It says nothing about purity.
+
+Q: At least how many metres should a latrine be from a well?
+A: 30
+Why: And lower down the slope.
+
+Q: Soap needed: 8 cm³ before boiling, 1 cm³ after; distilled water 1 cm³. What kind of hardness?
+a) only temporary
+b) only permanent
+c) both
+A: a
+Why: Everything above the control has gone.
+[/exercise]
+# Practical: How hard is our water?
+With soap solution and a dropper you can compare the water of the whole village.
+## What you want to find out
+Which water is the hardest, and is its hardness temporary or permanent?
+## Keep safe
+- Boiling water scalds. Let it cool before you pour it.
+- Do not drink samples.
+- Soap solution in the eye: rinse with clean water.
+## What you need
+- samples: rain, tap, borehole, lake, and distilled water
+- soap solution (grated **soap**, not washing powder, in rain water or alcohol), burette or dropper, 5 conical flasks with stoppers, measuring cylinder, burner, funnel, filter paper
+
+**No laboratory?** Use clear bottles of equal size with lids, a syringe or dropper, a pot and a cloth. Soap solution: one teaspoon of grated bar soap in a cup of warm rain water. Rain water from a clean roof is the control in place of distilled water.
+## What you do
+1. Put 50 cm³ of each sample into a flask, and label it.
+2. Add 1 cm³ of soap solution. Close. Shake hard for 5 seconds.
+3. Does the foam stay for 30 seconds? If not: another 1 cm³, and shake again.
+4. Write down the total volume. Repeat, and take the mean.
+5. Boil 100 cm³ of each sample for 5 minutes, let it cool, filter.
+6. Repeat steps 1 to 4 with the boiled water.
+[picture: watr-test | The harder the water, the more soap until foam stays. | Four bottles with foam on top and bars under them: distilled 1, rain 1, tap 4, borehole 12 cubic centimetres of soap]
+## What you write down
+| sample | soap before, cm³ | soap after boiling, cm³ | kind of hardness |
+| distilled | 1 | 1 | none |
+| rain | 1 | 1 | none |
+| tap | 4 | 2 | both, little |
+| borehole | 12 | 5 | both |
+
+(Example numbers.)
+## What it tells you
+- The more soap is needed, the harder the water.
+- Before minus after = temporary. After minus distilled = permanent.
+- Scum shows calcium or magnesium.
+## What can go wrong
+- **Washing powder in place of soap:** foams in hard water as well, so there is no difference.
+- **Not the same volume or shaking:** not comparable. Count aloud while shaking.
+- **Boiled sample not filtered or not cooled:** scale dissolves a little, and hot water foams differently.
+- **Too large steps:** near the end add only half a cm³.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| hard water is dirty | it has Ca²⁺ or Mg²⁺ | says nothing about germs |
+| boiling removes all hardness | only temporary | sulphates stay |
+| forgetting the control | take off the value of distilled water | foam needs some soap too |
+| filtering kills germs | it does not; chlorine or boiling does | germs are tiny |
+| alum kills germs | it clumps mud | then it sinks |
+| scum = scale | scum: with soap; scale: on heating | two solids |
+| blue copper sulphate = pure water | only: water is there | boiling point tells |
+# Where you will meet it
+- **On wash day:** soap, ash, rain water.
+- **In the kettle:** scale, and vinegar against it.
+- **At the clinic:** boilers, and water for the machines.
+- **At the waterworks** in Blantyre or Lilongwe: you could work there.
+- **In caves:** stalactites are scale that grew for thousands of years.
+# In short
+- Hard: Ca²⁺ or Mg²⁺. With soap: scum.
+- Temporary: hydrogencarbonates, boil. Permanent: sulphates, chlorides.
+- Both: washing soda, ion exchange, distilling.
+- Good: bones, taste. Bad: soap, scale.
+- Works: screen, alum, settle, filter, chlorine, store.
+- At home: settle, filter, boil or chlorine, cover.
+
+Now wash your hands once in rain water and once in borehole or tap water with the same soap, and explain the difference to somebody with the boy and his two hands.
+[end exercise]
+Q: What does hard water do with soap?
+a) It foams at once
+b) It turns blue
+c) It makes scum
+A: c
+Why: Calcium stearate does not dissolve.
+
+Q: Which salt causes temporary hardness?
+a) calcium hydrogencarbonate
+b) calcium chloride
+c) sodium carbonate
+A: a
+Why: It breaks up when boiled.
+
+Q: What does rain take up from the air, so that it can dissolve limestone?
+a) oxygen
+b) carbon dioxide
+c) nitrogen
+A: b
+Why: It becomes a weak acid.
+
+Q: Which method works for temporary hardness only?
+a) ion exchange
+b) distilling
+c) boiling
+A: c
+Why: Sulphates are not changed by it.
+
+Q: Soap needed: before 14 cm³, after boiling 6 cm³, distilled 2 cm³. How many cm³ stand for the permanent hardness?
+A: 4
+Why: 6 − 2.
+
+Q: And how many for the temporary one?
+A: 8
+Why: 14 − 6.
+
+Q: What is the right order in the waterworks?
+a) chlorine – screen – filter
+b) screen – alum and settling – filter – chlorine
+c) filter – screen – alum
+A: b
+Why: First the coarse, last the invisible.
+
+Q: What holds back fine dirt in the waterworks?
+a) layers of sand and gravel
+b) the storage tank
+c) the pump
+A: a
+Why: Filtration.
+
+Q: Why does a detergent foam in hard water?
+a) It contains no water
+b) It is hotter
+c) Its calcium salt dissolves
+A: c
+Why: So there is no scum.
+
+Q: Which water boils at exactly 100 °C and leaves nothing behind?
+a) pure water
+b) borehole water
+c) sea water
+A: a
+Why: No dissolved substances.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Ask yourself: is this about calcium, or about germs?
+
+Q: Which rock makes ground water hard?
+a) granite
+b) limestone
+c) sandstone without lime
+A: b
+Why: Calcium carbonate.
+
+Q: What is the formula of the solid that settles in a kettle?
+a) CaCO₃
+b) CaCl₂
+c) Ca(HCO₃)₂
+A: a
+Why: Calcium carbonate does not dissolve.
+
+Q: Water from a gypsum area is boiled. What happens to its hardness?
+a) It goes completely
+b) It doubles
+c) It stays
+A: c
+Why: Calcium sulphate: permanent.
+
+Q: 40 Ca²⁺ ions are held back in an ion exchanger. How many Na⁺ ions go into the water?
+A: 80
+Why: Two for each one.
+
+Q: What does washing soda add to the water, so that calcium falls out?
+a) chloride ions
+b) carbonate ions
+c) hydrogen ions
+A: b
+Why: Ca²⁺ + CO₃²⁻ → CaCO₃.
+
+Q: Why does one put vinegar into a kettle with scale?
+a) The acid dissolves the carbonate
+b) It smells good
+c) It makes the water soft for ever
+A: a
+Why: Salt, water and carbon dioxide are made.
+
+Q: Why must fine mud be treated with alum?
+a) It is poisonous
+b) It is too heavy
+c) The particles push each other away and do not sink
+A: c
+Why: All are negatively charged.
+
+Q: Clear spring water is …
+a) always safe to drink
+b) perhaps full of germs, though one sees nothing
+c) always soft
+A: b
+Why: Germs cannot be seen.
+
+Q: For how many minutes should chlorine drops work before one drinks?
+A: 30
+Why: The germs need time to die.
+
+Q: Which water is best for a car battery or a steam iron?
+a) distilled water
+b) borehole water
+c) chlorinated water
+A: a
+Why: No ions, no scale.
+
+Q: What causes algae to grow too much in a lake?
+a) chlorine
+b) cold
+c) fertiliser washed in from the fields
+A: c
+Why: Later they rot and use up the oxygen.
+
+Q: A family uses 3 bars of soap a month with hard water and 2 with rain water. How many bars does it save in a year?
+A: 12
+Why: One each month.
+[/quiz]
+[assignment]
+Instructions: Write equations where you can. Total: 45 marks.
+
+Q: a) Explain how rain becomes hard water under the ground, with an equation. b) What happens when soap is put into it? c) Why is this not so with a detergent? [9]
+A: a) Rain takes up CO₂ (1), flows through limestone (1): CaCO₃ + H₂O + CO₂ → Ca(HCO₃)₂ (2). b) Calcium ions join with the soap (1) to scum, which does not dissolve (1), foam only when all calcium is used up (1). c) Calcium salts of detergents dissolve (1), so no scum (1).
+
+Q: a) Compare temporary and permanent hardness: salts, boiling, one way of removing each. b) Write the equations for boiling temporarily hard water and for washing soda with calcium sulphate. [10]
+A: a) Hydrogencarbonates, goes by boiling (2); sulphates or chlorides, stays (2); boiling or lime (1); soda, ion exchange or distilling (1). b) Ca(HCO₃)₂ → CaCO₃ + H₂O + CO₂ (2). Na₂CO₃ + CaSO₄ → CaCO₃ + Na₂SO₄ (2).
+
+Q: Draw a waterworks with at least five steps in the right order. Write under each what it takes out or does. [11]
+Paper: blank
+A: Screen: leaves; alum: clumps mud; settling tank: flocs sink; sand filter: fine dirt; chlorine: kills germs; covered tank: store: any five with their job (10). Right order (1).
+
+Q: A boiler in a hospital uses 200 kg of firewood a day. With scale it needs 20% more. a) How much more wood is this in a day and in 30 days? b) One kg costs K150. What does the scale cost in 30 days? c) Suggest a solution and explain it. [8]
+A: a) 40 kg (1), 1,200 kg (1). b) 1,200 × 150 (1) = K180,000 (1). c) Ion exchanger or soda before the boiler (1): takes calcium out (1); or removing scale with a weak acid (1), as it dissolves carbonate (1).
+
+Q: Find out about the water of **your own home or village**. a) Where does it come from, and is it hard? How did you find out? b) Is it safe? What could bring germs into it? c) Write three rules for your family for safe water. [7]
+A: a) Source (1), test with soap against rain water (1). b) True judgement with one danger, such as a latrine nearby or open buckets (2). c) Three sensible rules, such as boil or chlorinate, keep covered, use a ladle (3).
+[/assignment]
+[practical questions]
+Instructions: Answer as in the practical paper. Total: 34 marks.
+
+Q: Soap solution needed for 50 cm³: distilled 1.0; P 1.0; Q 7.5 before and 1.0 after boiling; R 9.0 before and 9.0 after; S 11.0 before and 4.0 after. a) Draw a bar chart (before and after). b) Which sample could be rain water? c) Name the kind of hardness of Q, R and S. d) Work out the temporary and permanent share of S. [15]
+Paper: grid
+A: a) Axes with units (2), scale (1), bars (3). b) P (1). c) Q temporary (1), R permanent (1), S both (1). d) Total 10.0 (1), temporary 7.0 (2), permanent 3.0 (2).
+
+Q: a) Describe how you find out which of two borehole samples is harder. b) Name four things that must stay the same. c) Why must you use soap and not washing powder? [11]
+A: a) Equal volumes into two flasks (1), add soap solution in small steps and shake (1), until foam stays for 30 s (1), note the volume, repeat (1), the one that needs more is harder (1). b) Volume, soap solution, shaking time, temperature (4). c) Washing powder foams in hard water too (1), so it would show no difference (1).
+
+Q: Draw a simple sand filter in a cut plastic bottle and label the layers. Say what it can do, what it cannot do, and which step must still follow before drinking. [8]
+Paper: blank
+A: Cloth, sand, gravel in a bottle turned upside down, vessel under it: drawing (1), labels (3). Takes out mud and makes water clear (1), does not take out all germs (1) or dissolved salts (1). Then boil or chlorinate (1).
+[/practical questions]

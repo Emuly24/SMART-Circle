@@ -1,0 +1,537 @@
+Title: Nothing just disappears: managing waste
+Topic: Waste Management
+Summary: There is no "away" when we throw something away. We sort waste into kinds, learn the best order of what to do with it, build a compost heap, see how dung becomes cooking gas, and plan how a school can become clean.
+Objectives:
+- Sort waste into biodegradable, recyclable and dangerous
+- Put the ways of dealing with waste into the best order and justify it
+- Explain what burning, dumping and burying do to air, soil and water
+- Make compost and explain the chemistry in it
+- Explain how biogas is made and used
+- Plan a waste system for a school or a home
+===
+# Why this matters to you
+After the market in the evening: banana peels, plastic bags, maize cobs, bottles, a dead battery. In the night the wind carries the bags into the ditch. With the first rains the ditch is blocked, and the water runs into the houses. In the standing water mosquitoes breed. Two weeks later the clinic is full.
+
+Nobody wanted this. Each one only threw away *one* bag.
+
+And at the same time in this heap lies **money**: from the peels would come compost for a whole garden, the bottles and tins can be sold, and a goat's dung could cook the supper.
+- **Health:** cholera, malaria and worms follow rubbish.
+- **Income:** in many towns people live on collecting and recycling.
+- **The exam:** "Suggest how your school can manage its waste" is a regular question.
+[picture: wast-drain | One bag is nothing. A thousand bags are a flood. | A ditch blocked by bags and bottles with water running towards a house]
+# Before we start
+## What is this topic about?
+> Imagine: the Earth is a house without a dustbin. Whatever you put out of the door only lands in another room: in the air, in the water, in the soil, and in the end on your own plate. "Away" does not exist. Atoms are never destroyed in a chemical reaction: they only change their place and their partners.
+
+## What you need from before
+- Burning needs oxygen, and gives new substances.
+- Polymers: most plastics do not rot.
+- Greenhouse gases: CO_2 and methane.
+- Per cent.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| biodegradable | microbes can take it apart |
+| recycle | make new things out of the old material |
+| compost | dark, crumbly plant food out of rotted waste |
+| aerobic / anaerobic | with air / without air |
+| biogas | mostly methane, out of dung without air |
+| leachate | the brown water that seeps out of a dump |
+| incinerator | an oven for waste at very high temperature |
+| heavy metals | lead, mercury, cadmium: poison the body slowly |
+# 1. What is waste, and which kinds are there?
+| kind | examples | what happens to it |
+| **biodegradable** | peels, leaves, paper, dung, cotton | rots in weeks or months |
+| **not biodegradable, but recyclable** | tins, glass, many plastics | stays for centuries, can be melted |
+| **dangerous** | batteries, medicines, syringes, old phones, pesticide bottles | poisons or infects |
+| **waste water** | from washing, latrines, factories | carries germs and chemicals |
+[picture: wast-kinds | Sort first: rots – can be melted – is dangerous. | Three groups: banana peel, leaf and paper; tin, bottle and plastic; battery, syringe and pesticide bottle]
+**How long until it has gone?**
+| thing | about |
+| banana peel | 3 to 10 weeks |
+| newspaper | 2 to 6 months |
+| tin | 50 years |
+| aluminium can | 200 years |
+| plastic bag | up to several hundred years |
+| glass | practically never |
+
+> Key idea: **Mixed waste is rubbish. Sorted waste is raw material.** The moment of sorting decides, and it costs only a hand movement, at the source.
+
+> Think of: a sack in which somebody has mixed beans, maize, sand and nails. Worthless! Yet each thing by itself was good. Whoever keeps them apart from the start has no work with it at all.
+
+> Stop and think: a maize cob and a plastic bag lie side by side in the field. What will you find after one rainy season?
+Answer: The cob has **rotted** and fed the soil. The bag is there, perhaps torn into smaller pieces, but all of it is still there.
+[exercise]
+Q: Which waste is biodegradable?
+a) a glass bottle
+b) a tin
+c) cabbage leaves
+A: c
+Why: Microbes live on them.
+
+Q: To which group does a used battery belong?
+a) dangerous waste
+b) compost
+c) paper
+A: a
+Why: It contains poisonous metals.
+
+Q: When is it easiest to sort waste?
+a) at the dump
+b) at once, where it arises
+c) after burning
+A: b
+Why: Only one movement of the hand.
+[/exercise]
+# 2. The best order: five steps down
+1. **Refuse and reduce:** do not let it arise. Basket in place of a bag.
+2. **Reuse:** bottle for oil, tyre as a flower pot, tin as a mug.
+3. **Recycle:** melt metal, glass, plastic; compost.
+4. **Recover energy:** biogas, or burning in a proper plant.
+5. **Dispose:** bury safely. The last way out.
+[picture: wast-ladder | The higher up, the better. | A staircase with five steps: reduce, reuse, recycle, energy, bury]
+**Why in this order?** Each step down costs more energy, and loses more of the material.
+> Example: aluminium. Out of ore by electrolysis: 100% energy. Out of old cans: only **5%**. Ten cans collected save about as much energy as it takes to run a television for a day or more. But a can that was never bought saves everything.
+
+> Careful: *recycling* and *reusing* are not the same. Reuse: the thing stays as it is (bottle washed and filled again). Recycle: it is taken apart into material, and something new comes out of it (bottle melted).
+
+> Real life: The glass bottles of soft drinks in Malawi were a model for a long time: deposit paid, bottle brought back, washed, filled again, up to 30 times. It works without any law, because the bottle is worth money. Where there is a deposit, nothing lies in the ditch.
+
+> Imagine: a roof that leaks. You can put out buckets, wipe the floor, hang up the wet blankets. Or you can mend the hole. Reducing mends the hole. All the rest is wiping.
+
+> Stop and think: which step is it? a) a school prints on both sides of the paper; b) a father makes a toy car out of a tin; c) a woman weaves mats out of melted plastic threads.
+Answer: a) **reduce**, b) **reuse**, c) **recycle**.
+[exercise]
+Q: Which step comes first?
+a) recycle
+b) bury
+c) reduce
+A: c
+Why: What does not arise does no harm.
+
+Q: A washed jam jar is used for salt. What is this?
+a) reuse
+b) recycling
+c) disposal
+A: a
+Why: The thing stays as it is.
+
+Q: Aluminium from old cans needs only 5% of the energy. How many per cent are saved?
+A: 95%
+Why: 100 − 5.
+[/exercise]
+# 3. What goes wrong: burning, dumping, pouring away
+**Burning in the yard.** At low temperature it burns badly:
+- soot and **carbon monoxide** (CO): blocks the blood;
+- PVC gives **hydrogen chloride** and **dioxins**: cancer;
+- batteries: heavy metals in the smoke and ash, and they may explode.
+A proper **incinerator** works above 850 °C with filters. Clinics have one for syringes and bandages.
+
+**Dumping in the open.** Flies, rats, dogs, smell. Rain washes through it: **leachate** seeps into the ground water. Without air the food inside makes methane, which burns and warms the climate.
+
+**Burying rightly** (*sanitary landfill*): a layer of clay or plastic film at the bottom, drains for the leachate, soil on top each day, pipes for the gas. The pit in the yard: **at least 30 m from the well, lower down**, above the ground water, fenced in, and covered with soil.
+[picture: wast-burn | Smoke into the lungs, poison into the well. | A yard with burning plastic and black smoke near children, and a pit with a battery seeping into a well]
+| metal | from | does |
+| lead | old batteries, old paint | harms children's brains |
+| mercury | thermometers, energy-saving lamps, gold digging | nerves, kidneys |
+| cadmium | rechargeable batteries | kidneys, bones |
+They do **not** break up: atoms stay atoms. From water to algae, to fish, to people it becomes more and more concentrated.
+
+> Think of: a drop of ink in a glass of water. It spreads, becomes paler, and at last you cannot see it. Has it gone? Pour the water on a white plate and let it dry: there it is again. So it is with poison in the well.
+
+> Stop and think: why is the smoke from burning *leaves* also not healthy, though there is no plastic in it?
+Answer: They burn badly: **soot and carbon monoxide** harm the lungs. And good compost goes up in smoke.
+[exercise]
+Q: Why must batteries not go into the pit?
+a) They are too heavy
+b) They rot too fast
+c) Poisonous metals get into the ground water
+A: c
+Why: Lead, cadmium, mercury.
+
+Q: Where may a rubbish pit lie?
+a) at least 30 m from the well and lower down
+b) right above the well
+c) next to the kitchen
+A: a
+Why: Water flows downhill.
+
+Q: Which poisonous gas comes from burning without enough air?
+a) oxygen
+b) carbon monoxide
+c) nitrogen
+A: b
+Why: It blocks the blood.
+[/exercise]
+# 4. Compost: waste becomes food
+In a good heap work thousands of millions of bacteria and fungi, **with air**:
+= C_6H_{12}O_6 + 6O_2 → 6CO_2 + 6H_2O + heat
+Inside it gets 50 to 65 °C: this kills weed seeds and most germs.
+
+**The recipe:**
+- **brown** (dry leaves, maize stalks, paper): carbon, about 3 parts
+- **green** (peels, fresh grass, dung): nitrogen, about 1 part
+- **water:** like a squeezed-out cloth, not wetter
+- **air:** turn it every one to two weeks
+- a shovel of old soil or compost: brings the microbes along
+Ready after about 2 to 4 months: dark, crumbly, smells of forest.
+[picture: wast-compost | Brown, green, brown, green, and a stick in the middle for air. | A compost heap in layers of brown and green with a stick in the middle and a thermometer]
+**What must not go in:** meat and fat (rats), plastic, glass, batteries, ill plants, dog and human droppings.
+
+**What is wrong if …**
+| sign | cause | cure |
+| it stinks of bad eggs | too wet, no air | turn, add brown |
+| it smells of ammonia | too much green | add brown |
+| it stays cold | too dry, too small, too little green | water, 1 m high, dung |
+
+> Imagine: a fire in slow motion. The leaves burn without a flame, at 60 °C in place of 600, and it takes weeks in place of minutes. In place of ash, something remains on which maize grows. And as with a fire: without air it goes out.
+
+> Stop and think: why should the heap be about 1 m high, and not only 20 cm?
+Answer: A small heap **loses its heat** too fast. Only a large one gets hot enough inside to kill germs and seeds.
+[exercise]
+Q: What do the microbes in a compost heap need?
+a) air, water and food
+b) darkness and salt
+c) only cold
+A: a
+Why: So turn it and keep it damp.
+
+Q: What belongs in the compost?
+a) plastic
+b) meat
+c) maize stalks and peels
+A: c
+Why: Brown and green.
+
+Q: The heap stinks. What do you do?
+a) pour on water
+b) turn it and add dry leaves
+c) close it airtight
+A: b
+Why: It lacks air.
+[/exercise]
+# 5. Biogas: dung cooks the supper
+**Without air** other bacteria work. They turn dung, peels and waste water into **biogas**: about 60% methane and 40% carbon dioxide.
+= C_6H_{12}O_6 → 3CH_4 + 3CO_2
+The methane burns with a blue, clean flame:
+= CH_4 + 2O_2 → CO_2 + 2H_2O
+[picture: wast-biogas | In goes dung and water, out come gas and fertiliser. | A cow, an inlet, an underground tank with gas on top, a pipe to a cooker and an outlet for slurry to a garden]
+**How it works:** mix dung 1 : 1 with water → closed tank, 30 to 40 days → gas collects at the top → pipe to the cooker. What comes out (**slurry**) is excellent fertiliser.
+
+> Example: one cow gives about 10 kg of dung a day, and this about 0.4 m³ of gas. A family needs about 1.6 m³ for cooking: **4 cows**.
+
+**Gains:** no firewood, no smoke in the kitchen, fertiliser, less methane in the air (burnt to CO_2, which is a much weaker greenhouse gas).
+
+**Careful:** biogas and air can **explode**. No flame at the tank, test the pipe with soap water, keep the kitchen aired. And nobody ever climbs into a tank: the gas suffocates.
+
+> Think of: the stomach of a cow. Dark, warm, without air, full of grass and microbes: and out comes methane. A biogas tank is a stomach of bricks.
+
+> Stop and think: why does a biogas tank stop working when air gets in?
+Answer: The methane bacteria are **anaerobic**: oxygen kills them. Then the others take over, and only CO₂ and heat come out.
+[exercise]
+Q: Which gas in biogas burns?
+a) carbon dioxide
+b) methane
+c) nitrogen
+A: b
+Why: About 60% of it.
+
+Q: 5 cows each give 0.4 m³ of biogas a day. How many m³ is that?
+A: 2 m³
+Why: 5 × 0.4.
+
+Q: What can one do with the slurry that is left over?
+a) drink it
+b) burn it
+c) put it on the field as fertiliser
+A: c
+Why: Nitrogen, phosphorus and potassium are still in it.
+[/exercise]
+# 6. A plan for the school, and a whole question
+**Four questions for each plan:** How much? Which kinds? Where to with each? Who sees to it?
+
+**Three bins are enough:**
+| bin | in goes | then |
+| **green** | peels, leaves, leftovers | compost for the school garden |
+| **blue** | bottles, tins, paper, clean plastic | reuse, sell to dealers |
+| **red** | batteries, lamps, sharp things | locked up; hand over to the council or the clinic |
+[picture: wast-bins | Three colours that each child understands. | Three bins: green with a leaf, blue with a bottle, red with a battery]
+And what belongs to it: a picture on each bin, a team that changes each week, and the harvest from the garden as a reward for all to see.
+
+## Slowly, once more: an exam question
+**A school with 400 learners throws away 50 g for each learner a day. 55% is food and leaves, 25% paper, 15% plastic, 5% the rest. (a) How many kg a day? (b) How much can become compost in a term of 65 days? (c) Compost weighs only 40% of what went in. How much comes out? (d) Now everything is burnt in the yard. Name two harms, and suggest what should happen to each kind.**
+
+(a) 400 × 50 g = 20,000 g = **20 kg**. (Grams into kilograms: ÷ 1,000. I do this at once, so that the numbers stay small.)
+
+(b) 55% of 20 kg = 0.55 × 20 = 11 kg a day. × 65 = **715 kg**.
+
+(c) 0.40 × 715 = **286 kg** of compost. (Where has the rest gone? As CO₂ and water vapour into the air. Atoms do not vanish!)
+
+(d) Harms, *each with its consequence*: burning plastic gives poisonous gases, *which harm the lungs of learners and neighbours*; the plant food in the leaves is lost *to the garden*. Plan: food and leaves → compost; paper → use the back, then sell or compost; plastic → collect and sell, fewer bags allowed; rest (batteries, glass) → locked box, to the council.
+
+Look at how the points are earned: not "burning is bad", but *what comes out, and what it does to whom*.
+
+> Imagine: a school without a single bag on the ground, and behind the kitchen a garden with tomatoes as red as paint. Each visitor asks: "How did you do this?" It started with three bins and a picture on each.
+
+> Stop and think: why do many bin projects fail after three months, and what helps?
+Answer: Nobody feels **responsible**, and the bins are not emptied. What helps: a fixed team, fixed days, and a gain that all can see (garden, money from the bottles).
+[exercise]
+Q: 300 learners each throw away 40 g a day. How many kg is this?
+A: 12 kg
+Why: 12,000 g.
+
+Q: Into which bin do dead batteries go?
+a) the compost
+b) the one for paper
+c) a locked one for dangerous waste
+A: c
+Why: Not into the soil and not into the fire.
+
+Q: 60% of 12 kg can become compost. How many kg is that?
+A: 7.2
+Why: 0.6 × 12.
+[/exercise]
+# Practical: Build and watch a compost heap
+This experiment lasts some weeks, and at the end you have something that is worth money.
+## What you want to find out
+Does waste rot faster with air and water? And how does the temperature in the heap change?
+## Keep safe
+- Gloves or a spade: broken glass and snakes may be in leaves.
+- Wash your hands with soap afterwards.
+- Do not breathe in the dust of mouldy waste: dampen it first, and stand with the wind at your back.
+## What you need
+- dry leaves, maize stalks (chopped), peels, dung, old soil, water, a fork or hoe
+- 3 buckets with holes in the bottom, 1 long thermometer, a balance
+
+**No laboratory?** Three old basins or sacks are enough. In place of a thermometer push a thick wooden stick into the middle, pull it out after 10 minutes, and feel it: cold, warm, hot. Weigh by comparing with a known bag of sugar.
+## What you do
+1. Mix brown and green 3 : 1, and weigh three equal portions into buckets.
+2. **A:** dampen, turn every 3 days. **B:** keep dry, turn every 3 days. **C:** dampen, press down hard, cover airtight, do not turn.
+3. Measure the temperature in the middle each day, always at the same time.
+4. After 2, 4, 6 and 8 weeks: weigh, look, smell.
+5. Outdoors besides build a large heap, 1 m in each direction, in layers. Compare its temperature.
+[picture: wast-buckets | Damp and turned, dry, pressed and closed. | Three buckets A, B and C with leaves, a drop and a fork on A, no water on B, a lid on C]
+## What you write down
+| week | A: mass kg, temp °C, smell | B | C |
+| 0 | 5.0, 25, fresh | 5.0, 25 | 5.0, 25 |
+| 2 | 4.0, 42, earthy | 4.9, 27 | 4.7, 29, bad |
+| 4 | 3.1, 36, earthy | 4.9, 26 | 4.4, 28, bad |
+| 8 | 2.2, 27, like forest | 4.8, 26 | 4.0, 27, bad |
+
+(Example numbers.) Draw mass against weeks for all three.
+## What it tells you
+- A loses most mass, and gets warmest: water **and** air let the microbes work.
+- B hardly changes: without water no life.
+- C rots without air, slowly and with a bad smell.
+- The large heap gets much hotter than the bucket: it keeps its heat.
+## What can go wrong
+- **Water runs through and takes food with it:** add just enough that it is like a squeezed-out cloth.
+- **Ants or termites move in:** it is too dry.
+- **Mass goes up:** it was weighed with more water. Weigh before watering.
+- **Nothing gets warm:** too little green. Add dung.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| burnt = gone | gas, soot and ash stay | atoms do not vanish |
+| recycle = reuse | material anew / thing as it is | bottle melted or washed |
+| recycling is the best step | reducing is | nothing to make, nothing to move |
+| bury batteries | collect them separately | ground water |
+| biogas needs air | only **without** air | anaerobic |
+| compost needs no air | it does: turn it | aerobic |
+| "burning is bad" in the exam | what comes out, and what it does | then you get the mark |
+# Where you will meet it
+- **At home:** pit, compost, basket in place of bags.
+- **At the market:** dealers in bottles and scrap metal.
+- **In the field:** compost in place of dear fertiliser.
+- **At the clinic:** incinerator and yellow boxes for needles.
+- **As a job:** mats and bricks out of plastic, biogas builder, waste collector.
+# In short
+- "Away" does not exist.
+- Sort: rots – recyclable – dangerous.
+- Reduce → reuse → recycle → energy → bury.
+- Do not burn plastic; batteries separately; pit 30 m from the well.
+- Compost: brown and green 3 : 1, damp, **with** air.
+- Biogas: dung and water, **without** air: methane and slurry.
+
+Now sort the rubbish of one day at home into three heaps, and show your family what would be left for the pit.
+[end exercise]
+Q: What does biodegradable mean?
+a) It can be melted
+b) It burns well
+c) Microbes can take it apart
+A: c
+Why: Then it goes back into the soil.
+
+Q: What is the right order?
+a) recycle – reduce – reuse
+b) reduce – reuse – recycle
+c) reuse – bury – reduce
+A: b
+Why: The best first.
+
+Q: Which waste does one sell to a scrap dealer?
+a) aluminium cans
+b) banana peels
+c) ash
+A: a
+Why: It can be melted again and again.
+
+Q: What is leachate?
+a) the gas from a dump
+b) the lid of a landfill
+c) dirty water that seeps out of a dump
+A: c
+Why: It can poison wells.
+
+Q: Why does a compost heap get warm?
+a) The sun shines into it
+b) The microbes set energy free
+c) Chemicals are added
+A: b
+Why: They breathe, just like us.
+
+Q: A school throws away 15 kg of waste a day. 40% is plastic and paper. How many kg is that?
+A: 6
+Why: 0.4 × 15.
+
+Q: Which conditions does a biogas tank need?
+a) warm, damp, no air
+b) cold and dry
+c) much air and light
+A: a
+Why: Methane bacteria are anaerobic.
+
+Q: Which waste belongs in a clinic's incinerator?
+a) leaves
+b) food leftovers
+c) used syringes and bandages
+A: c
+Why: They can infect people.
+
+Q: A family saves 2 plastic bags a day with a basket. How many is this in a year of 365 days?
+A: 730
+Why: 2 × 365.
+
+Q: What is the danger when many bags lie in a ditch?
+a) The water gets too soft
+b) The drain blocks, and water floods houses
+c) The fish grow too fast
+A: b
+Why: And mosquitoes breed in it.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Ask each time: where do the atoms go?
+
+Q: Which thing stays the longest in the soil?
+a) a cotton shirt
+b) a newspaper
+c) a glass bottle
+A: c
+Why: Practically for ever.
+
+Q: A shop gives K50 for each bottle that is brought back. What is this good for?
+a) The bottle is used again and does not lie about
+b) The glass becomes lighter
+c) The drink gets sweeter
+A: a
+Why: What is worth something is not thrown away.
+
+Q: Old tins are melted into a new pot. What is this?
+a) reuse
+b) reduce
+c) recycling
+A: c
+Why: The material becomes a new thing.
+
+Q: Which metal harms the brain of small children?
+a) iron
+b) lead
+c) calcium
+A: b
+Why: From batteries and old paint.
+
+Q: Why does mercury become more and more concentrated from algae to fish to people?
+a) It is not broken down, and each one eats many of the smaller ones
+b) Fish make it themselves
+c) It grows
+A: a
+Why: It collects in the body.
+
+Q: A heap has 3 parts of brown and 1 part of green. There are 60 kg altogether. How many kg are green?
+A: 15
+Why: 60 ÷ 4.
+
+Q: The compost smells of ammonia. What is missing?
+a) more dung
+b) more plastic
+c) dry, brown material
+A: c
+Why: There is too much nitrogen.
+
+Q: What does one test the pipe of a biogas plant with?
+a) a match
+b) soap water
+c) oil
+A: b
+Why: Bubbles show the leak. Never a flame!
+
+Q: 8 kg of waste are composted, and 40% of the mass is left. How many kg of compost is this?
+A: 3.2
+Why: 0.4 × 8.
+
+Q: Where does the lost mass go?
+a) into the air as carbon dioxide and water vapour
+b) It is destroyed
+c) into the thermometer
+A: a
+Why: No atom vanishes.
+
+Q: What should be at the bottom of a proper landfill?
+a) a well
+b) clay or film that lets nothing through
+c) sand that drains fast
+A: b
+Why: So that leachate does not reach the ground water.
+
+Q: Why is burning methane from a dump better than letting it escape?
+a) CO₂ is a much weaker greenhouse gas
+b) Methane is too heavy
+c) Burning makes oxygen
+A: a
+Why: For the same mass methane is about 28 times as strong.
+[/quiz]
+[assignment]
+Instructions: Name each time the substance, and what it does to whom. Total: 44 marks.
+
+Q: a) Sort into three groups: egg shell, bulb, newspaper, tin, syringe, mango stone, plastic bottle, phone battery, cow dung. b) Say for each group what should happen to it. [12]
+A: a) Rots: egg shell, newspaper, mango stone, cow dung (4). Recyclable: tin, plastic bottle (2). Dangerous: bulb, syringe, battery (3). b) Compost or biogas (1), reuse or sell for recycling (1), collect separately and hand over to the council or clinic (1).
+
+Q: Explain the order "reduce, reuse, recycle" with plastic bottles as an example. Why is recycling not the first step? [7]
+A: Reduce: carry your own bottle, do not buy new ones (1). Reuse: wash it and fill it with oil (1). Recycle: shred and melt it into something new (1). Recycling needs energy and transport (2), and the plastic gets worse or some is lost each time (1); what is never made costs nothing (1).
+
+Q: A family burns its waste, including plastic and batteries, in the yard beside the well. a) Name three substances that arise, and the harm of each. b) Write them a friendly plan in four steps. [10]
+A: a) Carbon monoxide: blocks the blood (2). Hydrogen chloride or dioxins: lungs, cancer (2). Heavy metals such as lead: into ash and well, brain and kidneys (2). b) Sort (1), compost the peels (1), sell tins and bottles (1), keep batteries apart and dig a pit 30 m away and lower down (1).
+
+Q: a) Draw a biogas plant and label five parts. b) Write the equation for burning methane. c) A family needs 1.6 m³ a day, and a cow's dung gives 0.4 m³. How many cows does it need? [9]
+Paper: blank
+A: a) Inlet, tank, gas space, pipe to the cooker, outlet for slurry (5), drawing (1). b) CH₄ + 2O₂ → CO₂ + 2H₂O (2). c) 1.6 ÷ 0.4 = 4 cows (1).
+
+Q: Weigh or count the waste of **your own home** for three days. a) Make a table with the three groups. b) What share could be composted? c) Agree with your family on one change, and write down after a week how it went. [6]
+A: a) Honest table for three days (2). b) Right percentage from their own numbers (2). c) A concrete change, such as a pit for peels (1), and an honest report (1).
+[/assignment]
+[practical questions]
+Instructions: Answer as in the practical paper. Total: 33 marks.
+
+Q: Temperature in a compost heap: day 0: 25; 2: 41; 4: 56; 6: 62; 8: 58; 10: 49; 12: 40; turned on day 12; 14: 52; 16: 45 °C. a) Draw the graph. b) When was it hottest? c) Why does it rise at first and then fall? d) Why does it rise again after turning? e) Why is it good that it goes above 55 °C? [15]
+Paper: grid
+A: a) Axes with units (2), scale (1), points (3), curve (1). b) Day 6, 62 °C (1). c) Microbes multiply and set heat free (2); then air and easy food are used up (2). d) Turning brings in fresh oxygen (1) and new food from outside to inside (1). e) It kills germs and weed seeds (1).
+
+Q: Plan an experiment that shows that compost needs air. a) Describe the set-up with two buckets. b) What stays the same? c) What do you measure and expect after four weeks? [10]
+A: a) The same mixture in both (1), one with holes and turned (1), the other pressed down and closed airtight (1). b) Mass, mixture, water, place (3). c) Measure mass and temperature, note the smell (2); with air: lighter, crumbly, earthy (1); without: hardly changed, stinks (1).
+
+Q: You collect the waste of your classroom for one week: 3.2 kg of paper, 1.8 kg of food, 0.6 kg of plastic, 0.4 kg of other things. a) Draw a pie chart (work out the angles). b) What share can become compost if paper goes in too? [8]
+Paper: blank
+A: a) Total 6.0 kg (1). Angles: 192°, 108°, 36°, 24° (4), drawn and labelled (1). b) 5.0 ÷ 6.0 (1) = about 83% (1).
+[/practical questions]

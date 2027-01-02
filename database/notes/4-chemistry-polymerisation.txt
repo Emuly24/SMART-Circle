@@ -1,0 +1,523 @@
+Title: Endless chains: polymers and plastics
+Topic: Polymerisation
+Summary: A plastic bag, a rubber tyre, maize starch and your hair have one thing in common: giant chains made of small links. We learn how the links are hooked together, draw the repeating piece, compare plastics, and ask what to do with the waste.
+Objectives:
+- Explain monomer, polymer and polymerisation
+- Describe addition and condensation polymerisation
+- Draw the repeating unit from the monomer, and back
+- Name natural and man-made polymers and their uses
+- Tell thermoplastics from thermosetting plastics
+- Judge the good and the bad sides of plastics
+===
+# Why this matters to you
+Count what you have touched today: toothbrush, bucket, basin, shopping bag, biro, flip-flops, phone cover, water pipe. All plastic. And what you have eaten: nsima (starch), beans (protein). Your hair, your skin, your shirt of cotton. *All* of these are **polymers**.
+
+Most things round you, and a large part of yourself, are made on one plan: take a small piece, and hang thousands of it one behind the other.
+- **Water** comes through PVC pipes to the tap.
+- **The same plastic** lies in the ditch for 400 years, blocks the drain when the rains come, and kills goats that eat it.
+- **Nature** makes polymers as well. But it knows how to take them apart again.
+Whoever understands the chain understands why plastic is so useful, and why it is such a burden.
+[picture: poly-around | All of these are long chains. | A bucket, a plastic bag, a flip-flop, a maize cob and a shirt]
+# Before we start
+## What is this topic about?
+> Imagine: a whole school stands in the yard. Each learner stretches out both arms. At a whistle each one takes the hand of the next, and the next, until a chain of two thousand runs round the school. Nobody has changed much, and yet the chain can do things that no single one can: you could fence in a football field with it. The learner is the **monomer**, the chain the **polymer**, and the whistle starts the **polymerisation**.
+
+## What you need from before
+- Alkenes have a double bond, C=C: one half of it opens easily.
+- Carbon has four bonds.
+- Alkanoic acid –COOH, alkanol –OH.
+- Molar mass: C 12, H 1, O 16, Cl 35.5.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| monomer | the small link (mono = one) |
+| polymer | the long chain (poly = many) |
+| repeating unit | the piece that comes again and again |
+| addition polymerisation | double bonds open, nothing is lost |
+| condensation polymerisation | at each link a small molecule, often water, is lost |
+| thermoplastic | becomes soft in heat, can be shaped again |
+| thermosetting | sets hard once and for all |
+| biodegradable | can be taken apart by living things |
+# 1. Hand in hand: addition
+**Ethene**, CH_2=CH_2, is a gas. Its double bond is like two hands that hold each other. Under high pressure, with heat and a catalyst, one of them lets go. Now each molecule has a free hand on either side, and takes hold of its neighbours:
+= n CH_2=CH_2 → –(CH_2–CH_2)–_n
+Out of the gas comes a solid: **poly(ethene)**, "polythene". n may be 1,000 or 50,000.
+[picture: poly-hands | The double bond opens, and each one takes its neighbour's hand. | Three ethene molecules with double bonds, and below a chain with single bonds]
+**What to remember for addition:**
+- The monomer must have a **C=C**.
+- There is only **one** product, nothing is lost.
+- In the polymer there is **no** double bond left. So it does *not* make bromine water colourless. And it hardly reacts with anything: good for a bucket, bad for the rubbish pit.
+
+> Example: how many ethene molecules (M = 28) are in a chain with M = 28,000? 28,000 ÷ 28 = **1,000**.
+
+> Careful: the name keeps the "-ene", poly(ethene), although there is no double bond in it any more. It tells where the chain comes from.
+
+> Think of: paper clips. In the box each one lies for itself. Open each one a little and hook it into the next, and you have a chain that reaches to the door. The clip did not lose anything.
+
+> Stop and think: why can ethane, CH₃–CH₃, not form a polymer in this way?
+Answer: It has **no double bond**. All hands are already holding something.
+[exercise]
+Q: What must a monomer have for addition polymerisation?
+a) an OH group
+b) a double bond between carbons
+c) a metal
+A: b
+Why: It opens and gives two free hands.
+
+Q: A chain of poly(ethene) has a mass of 56,000. One ethene has 28. How many units are in it?
+A: 2000
+Why: 56,000 ÷ 28.
+
+Q: What is lost in addition polymerisation?
+a) water
+b) hydrogen
+c) nothing
+A: c
+Why: The polymer is the only product.
+[/exercise]
+# 2. Drawing the repeating unit
+One recipe for all of them:
+1. Draw the monomer like a letter **H**: the two double-bonded carbons side by side, four things on them, above and below.
+2. Make the double bond a **single** one.
+3. Draw a bond to the left and to the right, **through brackets**.
+4. Write a small **n** after them.
+[picture: poly-unit | Double becomes single, and two arms reach out through the brackets. | Left the monomer with C=C and the letter X, right the repeating unit in brackets with n]
+| monomer | on the carbon hangs | polymer | use |
+| ethene | H | poly(ethene), PE | bags, buckets, bottles |
+| propene | CH_3 | poly(propene), PP | ropes, chairs, sacks |
+| chloroethene (vinyl chloride) | Cl | PVC | water pipes, cable covers, gumboots |
+| phenylethene (styrene) | C_6H_5 | polystyrene | cups, packing |
+| tetrafluoroethene | F on all four | PTFE ("Teflon") | non-stick pans |
+
+**Backwards:** given is the polymer. Take out one unit, put back the double bond, remove the two arms: the monomer.
+
+> Example: –(CH_2–CHCl)–_n → CH_2=CHCl.
+
+> Imagine: wallpaper, or the border on a chitenje. If you want to describe it to somebody on the phone, you do not count all the flowers. You say: "One flower, one leaf, and so on for ever." This is the repeating unit, and the n is the "and so on".
+
+> Try it: draw the repeating unit of poly(propene). Where does the CH₃ sit?
+Answer: –(CH₂–CH(CH₃))–ₙ. It hangs **to the side**, not in the chain. Between the brackets stand only two chain carbons.
+[exercise]
+Q: What is the monomer of PVC?
+a) ethene
+b) chloroethene
+c) propene
+A: b
+Why: CH₂=CHCl.
+
+Q: How many carbon atoms lie in the main chain of one repeating unit of poly(propene)?
+A: 2
+Why: The third one hangs at the side.
+
+Q: What does the small n mean?
+a) a very large number of units
+b) neutrons
+c) nitrogen
+A: a
+Why: The unit repeats n times.
+[/exercise]
+# 3. Giving away water: condensation
+Other monomers have **two reactive ends**. When two of them join, a small molecule leaves, mostly **water**.
+= HOOC–▢–COOH + HO–◯–OH → –▢–COO–◯– + H_2O
+- **Polyester** (shirts, PET bottles): an acid with two –COOH and an alkanol with two –OH. Link: ester, –COO–.
+- **Nylon** (fishing nets, ropes, stockings): an acid with two –COOH and an amine with two –NH_2. Link: amide, –CONH–.
+[picture: poly-water | At each joint one molecule of water leaves. | Squares and circles joined to a chain, with a water drop leaving at each joint]
+**Comparing:**
+| | addition | condensation |
+| monomer | one kind, with C=C | often two kinds, with two active ends |
+| lost | nothing | water or HCl |
+| products | one | two |
+| examples | PE, PP, PVC | nylon, polyester, starch, protein |
+
+> Real life: The nets of the fishers on Lake Malawi were once made of plant fibres, and rotted. Today they are of nylon, and last for years. This feeds families. But a lost net goes on catching fish for years, and nobody eats them.
+
+> Think of: two people who want to shake hands, but each carries a cup. First both must put the cup down. At each handshake two cups are left on the ground. So at each joint an H and an OH are put down: water.
+
+> Stop and think: 5 monomers join into one chain by condensation. How many water molecules are lost?
+Answer: **4**: there is always one joint fewer than there are links.
+[exercise]
+Q: What is lost when nylon is made from a diacid and a diamine?
+a) oxygen
+b) carbon dioxide
+c) water
+A: c
+Why: H from the amine, OH from the acid.
+
+Q: Which polymer is made by condensation?
+a) polyester
+b) poly(ethene)
+c) PVC
+A: a
+Why: Acid and alkanol, with water lost.
+
+Q: 10 monomers join into one chain. How many joints are there?
+A: 9
+Why: One fewer than links.
+[/exercise]
+# 4. Nature did it first
+| polymer | monomer | where |
+| **starch** | glucose | maize, cassava, potatoes |
+| **cellulose** | glucose, joined the other way round | wood, cotton, grass |
+| **protein** | amino acids (20 kinds) | beans, meat, hair, enzymes |
+| **rubber** | isoprene (2-methylbuta-1,3-diene) | sap of the rubber tree |
+| **DNA** | nucleotides | in each cell |
+Starch and proteins are made by **condensation**. So your body can take them apart again by *putting water back in*: **hydrolysis**. This is digestion!
+= starch + water → glucose (enzyme or acid)
+[picture: poly-nature | Glucose, glucose, glucose: starch. Different amino acids: protein. | A chain of equal hexagons for starch and a chain of differently coloured beads for protein]
+**Rubber** straight from the tree becomes sticky in the heat and brittle in the cold. In the 1830s Charles Goodyear heated it with **sulphur**: bridges of sulphur tie the chains together. This is **vulcanising**. Now it springs back, and is hard-wearing enough for tyres.
+
+> Think of: a plate of cooked spaghetti. You can pull out one after the other: raw rubber. Now tie them to each other here and there with thread. Pull: the whole plate stretches, but it all comes back. That is vulcanised rubber. Tie *very many* knots, and it becomes as hard as a board.
+
+> Stop and think: cows can live on grass, we cannot, though cellulose and starch are both made of glucose. Why?
+Answer: The links in cellulose are turned the **other way round**. Our enzymes do not fit. In the cow's stomach live microbes that have the right enzyme.
+[exercise]
+Q: What are the monomers of starch?
+a) glucose molecules
+b) amino acids
+c) ethene molecules
+A: a
+Why: Many in a row.
+
+Q: What makes rubber springy and hard-wearing?
+a) water
+b) salt
+c) sulphur bridges between the chains
+A: c
+Why: Vulcanising.
+
+Q: What is hydrolysis?
+a) making a chain longer
+b) breaking a chain with water
+c) burning a polymer
+A: b
+Why: The opposite of condensation.
+[/exercise]
+# 5. Melts again, or never again
+**Thermoplastics:** the chains only lie *beside* each other. In heat they slide: soft. In the cold: hard again. As often as you like. PE, PP, PVC, polystyrene, PET, nylon. → can be **recycled**.
+
+**Thermosetting plastics:** in the first heating strong **bonds across** form between the chains, a net in all directions. Never soft again; in great heat they char. Bakelite (pot handles, plugs, switches), melamine (plates), hard glue. → cannot be melted again.
+[picture: poly-thermo | Side by side: they slide. Tied across: they hold. | Left wavy lines side by side, right the same lines with cross links]
+**Choosing the right one:**
+| thing | what it must do | plastic |
+| handle of a pan | not melt | bakelite (thermosetting) |
+| water pipe | stiff, no rust | PVC |
+| bag | thin, tough | PE |
+| rope | strong, does not rot | nylon, PP |
+| electric plug | not melt, not conduct | bakelite |
+
+**Shape and properties:** in LDPE the chains are *branched* and lie loose: soft, for bags. In HDPE they are *straight* and close: stiff, for buckets and jerrycans. (You know this from isomers!)
+
+> Imagine: butter and an egg. Butter melts in the pan, becomes firm again in the cold, melts again. Thermoplastic! An egg becomes hard in the pan, and no cold and no heat will ever make it runny again. Thermosetting!
+
+> Stop and think: a market woman wants to melt old plugs and light switches together with buckets, to make new basins. What will you tell her?
+Answer: The buckets yes (only the same kind together, and **outdoors**, as the fumes are poisonous). The plugs never melt: they are **thermosetting**.
+[exercise]
+Q: Which plastic can be melted and shaped again?
+a) bakelite
+b) melamine
+c) poly(ethene)
+A: c
+Why: A thermoplastic.
+
+Q: Why does a thermosetting plastic not get soft?
+a) Strong bonds tie the chains together
+b) It is full of water
+c) It is a metal
+A: a
+Why: A net in all directions.
+
+Q: Which plastic suits the handle of a pot?
+a) poly(ethene)
+b) bakelite
+c) polystyrene
+A: b
+Why: It stays hard in the heat.
+[/exercise]
+# 6. Blessing and burden, and a whole question
+**Good:** light, cheap, watertight, does not rust, does not conduct, any shape and colour.
+
+**Bad:** it does *not rot*. Microbes have no enzyme for it. Burning it gives soot, carbon monoxide, and with PVC even **hydrogen chloride** and dioxins: poisonous. Animals choke on bags, drains are blocked, tiny crumbs (microplastics) get into the lake and the fish. And it is made from crude oil, which will run out.
+
+**What one can do:** use less – use again – recycle (sort!) – replace (basket, cloth bag, biodegradable plastic out of maize starch).
+[picture: poly-time | How long until it is gone? | Bars of time: banana peel a few weeks, paper a few months, plastic bag several hundred years]
+## Slowly, once more: an exam question
+**The piece –CH₂–CH(C₆H₅)–CH₂–CH(C₆H₅)– belongs to a polymer. (a) Draw the repeating unit. (b) Draw and name the monomer. (c) Which kind of polymerisation is it? Give a reason. (d) The chain has M = 208,000. The monomer has 104. How many units? (e) Would you burn it in the yard? Justify.**
+
+(a) I look for the smallest piece that comes again: CH₂–CH(C₆H₅). In brackets, with arms and n: **–(CH₂–CH(C₆H₅))–ₙ**.
+
+(b) Backwards: arms off, double bond in: **CH₂=CH–C₆H₅**, phenylethene (styrene).
+
+(c) **Addition.** In the chain stand only carbons, no –COO– and no –CONH–. And the monomer has a C=C. (My quick test: if I see O or N *in the chain itself*, it is condensation.)
+
+(d) 208,000 ÷ 104 = **2,000**.
+
+(e) **No.** It burns with much soot, and gives carbon monoxide and other poisonous fumes that the whole family breathes in. Better: use again, or collect for recycling, as it is a thermoplastic.
+
+Whoever looks at a polymer always asks the same three questions: What repeats? What was there before? Was something lost?
+
+> Think of: a strong lock without a key. Nature has for each of its own chains a key, an enzyme: it has practised for millions of years. Plastic is only about a hundred years old. Nobody has made a key for this lock yet, or only very slow ones.
+
+> Stop and think: why is "biodegradable" good for a shopping bag, but bad for a water pipe?
+Answer: The bag should **vanish** after use. The pipe must last in wet soil for fifty years.
+[exercise]
+Q: Which gas comes from burning PVC and is dangerous?
+a) oxygen
+b) hydrogen chloride
+c) hydrogen
+A: b
+Why: The Cl is in the chain.
+
+Q: Why does poly(ethene) not rot?
+a) It is too cold
+b) It is poisonous for worms
+c) Microbes have no enzyme that breaks its chain
+A: c
+Why: So it stays for hundreds of years.
+
+Q: A chain has O and CO in the chain itself: –COO–. How was it made?
+a) by condensation
+b) by addition
+c) by cracking
+A: a
+Why: An ester link.
+[/exercise]
+# Practical: Make a plastic from milk, and test real ones
+Milk contains the protein casein, a natural polymer. With vinegar one can get it out, and shape buttons from it, as people did a hundred years ago.
+## What you want to find out
+Can one make a plastic from milk? And how can one tell everyday plastics apart?
+## Keep safe
+- Hot milk scalds. Hold the pot with a cloth.
+- **Do not burn plastic.** All tests here work without a flame.
+- Do not eat the casein afterwards.
+## What you need
+- 200 cm³ of milk, 2 tablespoons of vinegar, pot, sieve or cloth, spoon, food colour
+- pieces of a bag, bucket, pipe, bottle and polystyrene cup; water, salt, cooking oil, a nail
+
+**No laboratory?** This *is* kitchen chemistry. Milk that has just turned sour also works. In place of a sieve take an old clean piece of cloth, and in place of a mould a bottle top.
+## What you do
+1. Warm the milk until it steams (about 50 °C). Do not boil.
+2. Stir in the vinegar. White lumps form.
+3. Pour it through the cloth. Press out the water.
+4. Knead the lump, colour it, press it into bottle tops, make two holes for a button.
+5. Let it dry for two days in the shade.
+6. **Testing plastics:** drop a piece of each into water, then into water with much salt. Does it float? Scratch it with the nail. Bend it.
+[picture: poly-button | Warm, vinegar, sieve, shape. | Four steps: a pot of milk on a fire, vinegar poured in, a cloth over a bowl, and a round button with two holes]
+## What you write down
+| plastic | floats in water? | in strong salt water? | bends? |
+| bag, bucket (PE) | yes | yes | yes |
+| rope, chair (PP) | yes | yes | yes |
+| pipe (PVC) | no | no | stiff |
+| bottle (PET) | no | no | a little |
+| cup, solid (polystyrene) | no | yes | breaks |
+## What it tells you
+- The acid lets the protein chains curl up and stick together: casein plastic.
+- It is a thermosetting-like natural plastic, and it **rots** if it is buried. Try it!
+- PE and PP are lighter than water (density below 1 g/cm³), PVC and PET heavier. Recycling works sort plastics in exactly this way: in water basins.
+## What can go wrong
+- **Milk boiled:** lumps become crumbly and do not hold together.
+- **Water not pressed out:** the button cracks when it dries, or it goes mouldy.
+- **Air bubble on the piece:** it floats though it should sink. Rub it with a wet finger.
+- **Foamed polystyrene** floats because of the air in it: take a solid piece.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| double bond in the repeating unit | single bond | it has opened |
+| arms end at the bracket | they go **through** it | the chain goes on |
+| CH₃ of propene in the chain | at the side | only 2 C in the chain |
+| condensation loses nothing | water or HCl | two products |
+| all plastics can be melted again | only thermoplastics | cross links |
+| polymers are all man-made | starch, protein, rubber | nature did it first |
+| burn plastic, then it is gone | poisonous fumes | collect it |
+# Where you will meet it
+- **On your plate:** starch and protein.
+- **On your body:** hair, skin, cotton, nylon.
+- **At the tap:** PVC pipes.
+- **On the lake:** nets, and also microplastics.
+- **On the road:** vulcanised tyres.
+# In short
+- Monomer: link. Polymer: chain. n: and so on.
+- Addition: C=C opens, nothing lost.
+- Condensation: two active ends, water lost.
+- Unit: single bond, arms through the brackets, n.
+- Thermoplastic: melts again. Thermosetting: never again.
+- Use less, use again, recycle; do not burn.
+
+Now count the plastic things in one room, choose the one that is thrown away the soonest, and show somebody what could be used in place of it.
+[end exercise]
+Q: What is a monomer?
+a) a small molecule that joins into a chain
+b) a broken polymer
+c) a catalyst
+A: a
+Why: Mono = one.
+
+Q: What is the polymer of chloroethene called for short?
+a) PE
+b) PTFE
+c) PVC
+A: c
+Why: Poly(vinyl chloride).
+
+Q: Ethene has a molar mass of 28. What is the mass of a chain with 500 units?
+A: 14000
+Why: 28 × 500.
+
+Q: In which polymerisation is water given off?
+a) addition
+b) condensation
+c) in every one
+A: b
+Why: H and OH leave at each joint.
+
+Q: What are the building blocks of proteins?
+a) amino acids
+b) fatty acids
+c) sugars
+A: a
+Why: About 20 kinds.
+
+Q: Which one is a natural polymer?
+a) nylon
+b) polystyrene
+c) cellulose
+A: c
+Why: In wood and cotton.
+
+Q: Does poly(ethene) make bromine water colourless?
+a) yes, at once
+b) no, it has no double bond left
+c) only in the dark
+A: b
+Why: All double bonds have opened.
+
+Q: Which one is thermosetting?
+a) bakelite
+b) PVC
+c) PET
+A: a
+Why: Plugs and pot handles.
+
+Q: How many water molecules are lost when 100 glucose units join into one chain?
+A: 99
+Why: One fewer than units.
+
+Q: What is the best first step against plastic waste?
+a) burn it
+b) bury it
+c) use less of it
+A: c
+Why: What is not made need not be thrown away.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Always ask: what repeats, what was there before, was something lost?
+
+Q: What happens to the double bond in addition polymerisation?
+a) It becomes a triple bond
+b) It opens and becomes a single bond
+c) It stays as it is
+A: b
+Why: This gives two free hands.
+
+Q: Which molecule can NOT form an addition polymer?
+a) propane
+b) propene
+c) styrene
+A: a
+Why: No C=C.
+
+Q: What is the molar mass of chloroethene, C_2H_3Cl? (C 12, H 1, Cl 35.5)
+A: 62.5
+Why: 24 + 3 + 35.5.
+
+Q: How many units are in a PVC chain of mass 125,000?
+A: 2000
+Why: 125,000 ÷ 62.5.
+
+Q: Which polymer covers non-stick pans?
+a) PVC
+b) starch
+c) PTFE
+A: c
+Why: Made from tetrafluoroethene.
+
+Q: Which link is in a polyester?
+a) –COO–
+b) –CONH–
+c) –C=C–
+A: a
+Why: An ester.
+
+Q: What is a fishing net mostly made of today?
+a) cotton
+b) nylon
+c) bakelite
+A: b
+Why: Strong, and it does not rot.
+
+Q: Why can we digest starch?
+a) Our enzymes break its links with water
+b) It is already sugar
+c) It melts in the stomach
+A: a
+Why: Hydrolysis.
+
+Q: LDPE is softer than HDPE, because its chains …
+a) are shorter than ethene
+b) contain sulphur
+c) are branched and lie loose
+A: c
+Why: Little contact between them.
+
+Q: What is raw rubber heated with to make tyres?
+a) sulphur
+b) chlorine
+c) salt
+A: a
+Why: Bridges between the chains.
+
+Q: How many carbon atoms in all are in one repeating unit of poly(propene)?
+A: 3
+Why: Two in the chain, one at the side.
+
+Q: A piece of plastic chars in heat but does not melt. What is it?
+a) a thermoplastic
+b) a thermosetting plastic
+c) raw rubber
+A: b
+Why: Cross links hold it.
+[/quiz]
+[assignment]
+Instructions: Draw the units with all the bonds. Total: 45 marks.
+
+Q: a) Explain monomer, polymer and polymerisation with an example of your own from everyday life. b) Compare addition and condensation polymerisation in four points. [10]
+A: a) Small molecule (1), long chain (1), the joining (1), fitting picture such as a chain of beads (1). b) C=C or two active ends (2); nothing or a small molecule lost (2); one or two products (1); examples of each (1).
+
+Q: Draw the repeating unit of the polymer from each monomer: a) ethene, b) propene, c) chloroethene, d) tetrafluoroethene. Write one use for each. [12]
+Paper: blank
+A: Each time: single bond, right things on the carbons, arms through the brackets, n (2 each: 8). Uses: bags; ropes; pipes; non-stick pans (4).
+
+Q: Two polymers: A: –CH₂–CHCl–CH₂–CHCl–, B: –CO–▢–CO–O–◯–O–CO–▢–. a) Which was made by addition, and which by condensation? Give reasons. b) Draw the monomer of A. c) Which kinds of monomers does B have? [9]
+Paper: blank
+A: a) A addition (1): only carbon in the chain (1). B condensation (1): ester links in the chain (1). b) CH₂=CHCl (2). c) A diacid, HOOC–▢–COOH (2), and a dialkanol, HO–◯–OH (1).
+
+Q: a) Explain with drawings of the chains the difference between thermoplastic and thermosetting plastics. b) Say for each of these which kind it must be, and why: pot handle, water bottle, electric plug. [8]
+Paper: blank
+A: a) Chains side by side that slide (1), chains with cross links (1), drawings (2), melts again or not (1). b) Handle: thermosetting, heat (1). Bottle: thermoplastic, is blown into shape and can be recycled (1). Plug: thermosetting, may get hot (1).
+
+Q: Collect the plastic waste of **your home** for one week. a) Make a table: thing, number, kind of plastic if you can find it, what happens to it now. b) Make a plan with two things your family could do differently, and work out how many pieces that would save in a year. [6]
+A: a) Honest table with at least four things (3). b) Two sensible steps, such as a basket for bags, or refilling bottles (2), right sum, such as 5 bags × 52 = 260 (1).
+[/assignment]
+[practical questions]
+Instructions: Answer as in the practical paper. Total: 32 marks.
+
+Q: Describe how to make a button from milk. a) List the steps in order. b) What is the job of the vinegar? c) Which natural polymer forms the plastic, and what are its monomers? d) Name one advantage and one drawback compared with a poly(ethene) button. [13]
+A: a) Warm the milk without boiling (1), add vinegar and stir (1), sieve (1), press out the water (1), shape (1), dry (1). b) The acid makes the protein lump together (2). c) Casein, a protein (1), of amino acids (1). d) Rots, from renewable material (1); becomes soft in water or goes mouldy (1), is brittle (1).
+
+Q: Four pieces of plastic are tested: W floats in water; X sinks in water, floats in strong salt water; Y sinks in both; Z floats in water. One is a bag, one a pipe, one a solid polystyrene cup, one a rope of poly(propene). a) Which could be which? b) Which two cannot be told apart by this, and what would you look at? c) How does a recycling works use this? [11]
+A: a) X polystyrene (1), Y pipe of PVC (1), W and Z bag and rope (2). b) Bag and rope, PE and PP (1): both are lighter than water (1); compare stiffness, or the recycling number on it (2). c) Shredded plastic goes into a water basin (1), PE and PP are skimmed off the top (1), PVC and PET are taken from the bottom (1).
+
+Q: Plan an experiment over three months that shows which bags rot: poly(ethene), paper and cotton. Say what you keep the same, what you measure, and what you expect. [8]
+A: Cut equal pieces (1), weigh them (1), bury them at the same depth in the same damp soil (2), dig them up each month, clean, dry and weigh (2). Expected: paper nearly gone, cotton full of holes, poly(ethene) unchanged (2).
+[/practical questions]

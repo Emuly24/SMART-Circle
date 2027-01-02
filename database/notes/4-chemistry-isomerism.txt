@@ -1,0 +1,526 @@
+Title: Same bricks, another house: isomerism
+Topic: Isomerism
+Summary: Four carbon atoms and ten hydrogen atoms can be joined in two ways, and the result is two different substances. We build molecules from beans and sticks, find all isomers by a safe method, name them, and see why their shape changes how they behave.
+Objectives:
+- Say what isomers are
+- Draw all chain isomers of a small alkane in a fixed order
+- Name isomers by the longest chain
+- Tell chain, position and functional group isomers apart
+- Explain cis and trans forms
+- Explain why branched molecules boil at a lower temperature
+===
+# Why this matters to you
+Take the letters **E, A, T**. You can make *eat*, *tea*, *ate*. The same three letters, and each time something else! Nobody would mix up "I drink tea" with "I drink ate".
+
+Nature does the same with atoms. Two bottles. In each one only molecules with 2 carbons, 6 hydrogens and 1 oxygen: C_2H_6O. One is **ethanol**, a liquid that is in beer and in hand sanitiser. The other is **dimethyl ether**, a *gas* in spray cans. The same atoms, the same number. Only **joined in another order**.
+This is why it concerns you:
+- **Medicine:** some tablets help in one shape and do harm in the other.
+- **Petrol:** branched molecules burn smoothly, straight ones make the engine knock.
+- **Cooking fat:** "trans fat" on the packet means the unhealthy twin.
+- **In the exam:** "Draw all the isomers of C₅H₁₂" comes again and again, and there is a sure way to get full marks.
+[picture: isom-letters | The same letters, another word. | Three letter tiles E, A, T laid as EAT, TEA and ATE]
+# Before we start
+## What is this topic about?
+> Imagine: a box with four red bricks and ten small white ones. Two children each get such a box. The one builds a long, low wall. The other builds a small cross. Both used up *all* the bricks. If you count them, there is no difference. If you look at them, there is. Such twins are called **isomers**.
+
+## What you need from before
+- Carbon always has **4** bonds, hydrogen **1**, oxygen **2**.
+- Alkanes: C_nH_{2n+2}. Alkenes: a double bond, C_nH_{2n}.
+- Names: meth- 1, eth- 2, prop- 3, but- 4, pent- 5, hex- 6.
+- Alkanols have –OH.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| molecular formula | only counts the atoms: C₄H₁₀ |
+| structural formula | shows who is joined to whom |
+| isomers | same molecular formula, different structure |
+| branch | a side arm of the chain |
+| methyl group | –CH₃ as a side arm |
+| functional group | the part that decides how the substance reacts, such as –OH |
+| cis / trans | on the same side / on opposite sides of a double bond |
+# 1. What isomers are
+> New word: **Isomers** are compounds with the **same molecular formula** but **different structural formulae**.
+Both halves are needed for the marks.
+
+The smallest example among the alkanes is C_4H_{10}:
+- **butane**: CH_3–CH_2–CH_2–CH_3, a chain of four
+- **2-methylpropane**: a chain of three, and a CH_3 on the one in the middle
+Count: both have 4 C and 10 H ✓.
+[picture: isom-butane | Both have 4 carbons and 10 hydrogens. | Two structures: a straight chain of four carbons and a chain of three with one branch]
+**Methane, ethane and propane have no isomers.** With one, two or three carbons there is only one way to join them. Try it with three beans!
+
+**What is *not* an isomer?** Here many lose marks:
+- **The same molecule, drawn bent.** A chain that goes round a corner is still a chain. Lay your finger on the first carbon and walk: if you can touch *all* of them without lifting it, and without going back, it is the straight one.
+- **The same molecule, turned round.** Branch on carbon 2 from the left = branch on carbon 2 from the right.
+
+> Think of: a snake. Stretched out, curled up, round a stone: always the same snake. You would only get another animal if you cut off its tail and sewed it on in the middle.
+
+> Stop and think: are CH₃–CH₂–CH₃ and CH₃–CH₂–CH₂–CH₃ isomers?
+Answer: **No.** C₃H₈ and C₄H₁₀: the number of atoms is different. They are neighbours in the same family (*homologous series*), not isomers.
+[exercise]
+Q: What is the same in two isomers?
+a) the boiling point
+b) the name
+c) the molecular formula
+A: c
+Why: The same number of each atom.
+
+Q: How many bonds has each carbon atom?
+A: 4
+Why: Always, in every isomer.
+
+Q: Which alkane is the smallest that has isomers?
+a) butane
+b) propane
+c) ethane
+A: a
+Why: Four carbons are needed for a branch.
+[/exercise]
+# 2. Finding them all: the shrinking chain
+How do you know that you have not forgotten one? By working in a **fixed order**.
+1. Draw the longest chain: all carbons in a row.
+2. Make the chain **one shorter**. Put the left-over carbon on as a branch, at each possible place, but *not at the ends* (that would be the long chain again).
+3. Make it two shorter. Place both of the left-over ones.
+4. Stop when nothing new comes out.
+5. At the end fill up with H, until each C has four bonds. Count the H.
+
+> Example: C_5H_{12}.
+- Chain of 5: **pentane**
+- Chain of 4, one left over: on C2 (C3 is the same from the other side): **2-methylbutane**
+- Chain of 3, two left over: both on C2: **2,2-dimethylpropane**
+- Chain of 2: not possible. So there are **3**.
+[picture: isom-pentane | Chain of 5, of 4, of 3: then nothing new comes. | Three carbon skeletons: five in a row; four in a row with one branch; three in a row with two branches on the middle one]
+How quickly the number grows:
+| formula | isomers |
+| C_4H_{10} | 2 |
+| C_5H_{12} | 3 |
+| C_6H_{14} | 5 |
+| C_7H_{16} | 9 |
+| C_{10}H_{22} | 75 |
+
+> Imagine: a train with five wagons. First all five in a row. Then you take off the last wagon and put it on the roof of another one. Then two on the roof. So you go through all the possibilities, and never have to ask yourself: did I forget one?
+
+> Try it: find the five isomers of C₆H₁₄ with this method, only the carbon skeletons.
+Answer: Chain 6: hexane. Chain 5: branch on C2, or on C3. Chain 4: two branches, both on C2, or one on C2 and one on C3. Together **5**.
+[exercise]
+Q: How many isomers has C_5H_{12}?
+A: 3
+Why: Chains of 5, 4 and 3.
+
+Q: What do you draw first?
+a) the longest chain
+b) a ring
+c) the branches
+A: a
+Why: Then make it shorter, step by step.
+
+Q: Why must the left-over carbon not be put at the end of the chain?
+a) It would fall off
+b) It would give the longer chain again
+c) Carbon has only two bonds
+A: b
+Why: Nothing new comes out.
+[/exercise]
+# 3. Giving them names
+1. Find the **longest chain**, also round corners. It gives the last part of the name.
+2. Number it from the end that is **nearer to the branch**.
+3. Name the branch: –CH_3 methyl, –C_2H_5 ethyl.
+4. Write: place – branch – chain. Two equal branches: *di*, and **both** numbers.
+
+> Example: a chain of 4, CH_3 on the third carbon from the left. From the right it is the second. So: **2-methylbutane**, not "3-methylbutane".
+
+> Example: a chain of 3, two CH_3 on the middle one: **2,2-dimethylpropane**. Two commas? No: a comma between numbers, a hyphen between number and word.
+[picture: isom-number | Number from the side where the branch comes sooner. | A chain of four carbons with a branch, numbered from both ends; the numbering that gives 2 has a tick, the other a cross]
+**Short ways of writing:** CH_3CH(CH_3)CH_2CH_3: what stands in brackets hangs on the carbon before it.
+
+> Careful: the longest chain is not always the one that lies straight on the paper! Try with your finger from each end to each other end.
+
+> Think of: explaining the way to your house. "On the main road, second path on the left, there stands a small hut." The main road is the longest chain, the number tells which path, the hut is the methyl group. And nobody would count from the far end of the road.
+
+> Stop and think: a friend calls a molecule "2-ethylpropane". What is wrong?
+Answer: Whoever puts an ethyl group on the second of three carbons gets a longer chain round the corner: 4. The right name is **2-methylbutane**.
+[exercise]
+Q: What is the name of CH_3–CH(CH_3)–CH_3?
+a) butane
+b) 2-methylpropane
+c) 2-methylbutane
+A: b
+Why: Longest chain 3, branch on the second one.
+
+Q: From which end does one number the chain?
+a) always from the left
+b) from the heavier end
+c) from the end nearer to the branch
+A: c
+Why: So that the number is as small as possible.
+
+Q: How many carbon atoms has 2,2-dimethylpropane?
+A: 5
+Why: 3 in the chain and 2 branches.
+[/exercise]
+# 4. Three kinds of structural isomers
+| kind | what differs | example |
+| **chain** | the skeleton | butane and 2-methylpropane |
+| **position** | the *place* of the group | propan-1-ol and propan-2-ol |
+| **functional group** | the *kind* of group | ethanol and dimethyl ether |
+
+**Position:** C_3H_8O, with an –OH:
+- at the end: CH_3–CH_2–CH_2–OH: **propan-1-ol**
+- in the middle: CH_3–CH(OH)–CH_3: **propan-2-ol**
+For C_4H_8 the double bond can move: but-1-ene, but-2-ene.
+
+**Functional group:** C_2H_6O:
+- CH_3–CH_2–**OH**: ethanol, an alkanol. Liquid, boils at 78 °C, reacts with sodium.
+- CH_3–**O**–CH_3: dimethyl ether. Gas, boils at −24 °C, does not react with sodium.
+More such pairs: alkanoic acid and ester: C_2H_4O_2 is ethanoic acid (vinegar) *and* methyl methanoate. Alkene and ring: C_3H_6 is propene *and* cyclopropane.
+[picture: isom-kinds | Same atoms, but the O sits elsewhere. | Ethanol with O at the end and an H on it, and dimethyl ether with O in the middle between two carbons]
+> Real life: Propan-2-ol ("isopropyl alcohol") is what the nurse wipes your arm with before an injection. Ethanol is in hand sanitiser. Never drink either of them from the clinic: propan-2-ol and impure alcohols poison people.
+
+> Imagine: a family with a dog. *Chain*: the family builds its house in another shape. *Position*: the dog sleeps in another room. *Functional group*: in place of the dog there is a goat. In each case the same number of heads, but the last one you notice the most, when somebody knocks on the door.
+
+> Stop and think: why does ethanol boil at 78 °C, but the ether already at −24 °C, though both are equally heavy?
+Answer: Ethanol has an –OH. Its molecules hold on to each other by **hydrogen bonds**. The ether has no H on its O, and cannot.
+[exercise]
+Q: Propan-1-ol and propan-2-ol are … isomers.
+a) position
+b) functional group
+c) cis-trans
+A: a
+Why: The OH sits in another place.
+
+Q: Which pair are functional group isomers?
+a) butane and 2-methylpropane
+b) methane and ethane
+c) ethanol and dimethyl ether
+A: c
+Why: Alkanol and ether.
+
+Q: Which substance has the same formula as propene, C_3H_6?
+a) propane
+b) cyclopropane
+c) propan-1-ol
+A: b
+Why: A ring of three carbons.
+[/exercise]
+# 5. Cis and trans: the door that cannot turn
+Round a single bond both ends can turn freely, like a wheel on its axle. A **double bond** is stiff. So it makes a difference on which side something hangs.
+
+But-2-ene: CH_3–CH=CH–CH_3
+- both CH_3 on the **same** side: ***cis***-but-2-ene
+- on **opposite** sides: ***trans***-but-2-ene
+[picture: isom-cis | Same side, opposite sides: and no turning round. | Two drawings of but-2-ene with a double bond: both CH₃ groups below, and one above one below]
+This is called **geometrical** isomerism. Two conditions:
+1. There is a **double bond** C=C.
+2. On **each** of the two carbons hang **two different** things.
+
+But-1-ene, CH_2=CH–CH_2–CH_3, does not fulfil the second: two H on the first carbon. So no cis and trans.
+
+**In food:** the oil in groundnuts and sunflower is *cis*: bent, liquid. When oil is hardened with hydrogen in a factory, some of it turns over into *trans*. Trans fat harms the heart and blood vessels.
+
+> Think of: two people joined back to back. If they are tied together with *one* rope, they can turn. If you nail two boards across them, they cannot. Whether they wave on the same side or on opposite sides is now fixed for ever.
+
+> Stop and think: does 1,2-dichloroethene, CHCl=CHCl, have cis and trans forms? And what about CH₂=CCl₂?
+Answer: The first **yes**: H and Cl on each carbon. The second **no**: the left carbon carries two equal H.
+[exercise]
+Q: Why can a double bond have cis and trans forms?
+a) It is very short
+b) It conducts
+c) It cannot be turned
+A: c
+Why: So the sides are fixed.
+
+Q: What does "trans" mean?
+a) on opposite sides
+b) on the same side
+c) without hydrogen
+A: a
+Why: Trans = across.
+
+Q: Which one has cis and trans forms?
+a) but-1-ene
+b) but-2-ene
+c) ethene
+A: b
+Why: H and CH₃ on both carbons of the double bond.
+[/exercise]
+# 6. What the shape does, and a whole question
+The molecules of an alkane hold on to each other by weak **van der Waals forces**. The more they touch, the stronger.
+- **Straight** chains lie close together like pencils in a box: much contact, *higher* boiling point.
+- **Branched** ones are like balls or thorn bushes: little contact, *lower* boiling point.
+| isomer of C₅H₁₂ | boils at |
+| pentane | 36 °C |
+| 2-methylbutane | 28 °C |
+| 2,2-dimethylpropane | 10 °C |
+[picture: isom-pack | Pencils lie close, balls hardly touch. | Left long straight rods lying side by side, right round balls with gaps between them]
+**In the engine:** branched ones burn evenly. 2,2,4-trimethylpentane has been given the octane number 100, straight heptane 0. So "octane 95" on the pump means: behaves as if it held 95% of the branched one.
+
+## Slowly, once more: an exam question
+**(a) Define isomerism. (b) Draw and name all the alkanols with the formula C₄H₁₀O that have an unbranched chain. (c) Draw one with a branch and name it. (d) Which isomer of C₄H₁₀O is not an alkanol? (e) Describe a test that tells them apart.**
+
+(a) *The existence of two or more compounds with the same molecular formula but different structural formulae.* Both halves ✓.
+
+(b) Unbranched: C–C–C–C. Where can the OH sit? At C1 or C2. C3 is C2 from the other side, C4 is C1. So two: **butan-1-ol** CH₃CH₂CH₂CH₂OH and **butan-2-ol** CH₃CH(OH)CH₂CH₃. I count the H: 3 + 2 + 2 + 2 + 1 = 10 ✓.
+
+(c) Chain of 3, CH₃ in the middle, OH at the end: CH₃CH(CH₃)CH₂OH: **2-methylpropan-1-ol**. (The OH could also be in the middle: 2-methylpropan-2-ol. One is enough.)
+
+(d) Put the O **between** two carbons: CH₃CH₂–O–CH₂CH₃, an *ether*.
+
+(e) A small piece of **sodium**: with the alkanol hydrogen bubbles, with the ether nothing.
+
+The safety lies in counting: after each drawing 4 C, 10 H, 1 O, and four bonds on each carbon. It takes ten seconds, and saves half of all lost marks.
+
+> Imagine: firewood. Straight sticks can be tied into a tight bundle, and it takes strength to pull one out. Crooked branches with forks lie loose, and one falls out by itself. To boil means: to pull out one molecule after the other.
+
+> Stop and think: gas cylinders for cooking hold butane and 2-methylpropane. Which one gives gas more easily on a cold morning in Dedza?
+Answer: **2-Methylpropane**. It is branched, and boils at −12 °C; butane only at 0 °C.
+[exercise]
+Q: Which isomer of C₅H₁₂ has the highest boiling point?
+a) pentane
+b) 2-methylbutane
+c) 2,2-dimethylpropane
+A: a
+Why: Straight molecules touch each other most.
+
+Q: How many unbranched alkanols have the formula C_4H_{10}O?
+A: 2
+Why: OH on C1 or on C2.
+
+Q: Which test tells an alkanol from an ether?
+a) lime water
+b) a magnet
+c) sodium gives hydrogen only with the alkanol
+A: c
+Why: Only the OH reacts.
+[/exercise]
+# Practical: Build isomers from beans and sticks
+You cannot see molecules. But you can build them, turn them round in your hand, and find out whether two are really different.
+## What you want to find out
+How many different molecules can be built from 5 carbons and 12 hydrogens, and which are only the same one turned round?
+## Keep safe
+- Toothpicks are pointed: do not run with them, and keep them away from small children.
+- Do not eat the beans afterwards. Collect them, so that nobody slips on them.
+## What you need
+- a molecular model kit: black balls with 4 holes (C), white with 1 (H), red with 2 (O), short sticks
+
+**No laboratory?** Soak big beans overnight: they are the carbon atoms. Small balls of clay or maize grains that were soaked are the hydrogen. Toothpicks, or straight thorns or pieces of grass stalk, are the bonds. The models hold for a day.
+## What you do
+1. Build butane: 4 C in a row. Fill each free place with H. Count: 10.
+2. Turn it, bend it, lay it round a corner. Is it still the same molecule?
+3. Now take one C off the end, and put it on the second C (swap with an H). Can you turn this model so that it looks like the first? No: an isomer.
+4. Do the same for C_5H_{12}. Put all models that are different side by side.
+5. Build but-2-ene with two sticks for the double bond. Try to turn one end.
+6. Build C_2H_6O in two ways.
+[picture: isom-beans | Beans, maize grains and toothpicks: butane in your hand. | A molecule model of four brown beans in a row joined by sticks, with ten small yellow grains round them]
+## What you write down
+| formula | model no. | drawing of the skeleton | name | H counted |
+| C_4H_{10} | 1 | C–C–C–C | butane | 10 |
+| C_4H_{10} | 2 | C–C(C)–C | 2-methylpropane | 10 |
+| C_5H_{12} | 1 to 3 | … | … | 12 |
+## What it tells you
+- Two models are the *same* if one can be made into the other by turning alone.
+- They are *isomers* if one must break a bond to do it.
+- C_5H_{12} has exactly three.
+- Double bonds cannot be turned: cis and trans stay different.
+## What can go wrong
+- **Carbon with 3 or 5 sticks:** check each bean for four.
+- **Two of the three pentanes are really the same:** lay them side by side and turn.
+- **Models break:** use thicker beans, and short sticks.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| "same formula" alone | same *molecular* formula, different *structure* | both halves |
+| bent chain = new isomer | the same molecule | finger test |
+| 3-methylbutane | **2**-methylbutane | number from the nearer end |
+| C with 5 bonds | always 4 | count each one |
+| but-1-ene has cis and trans | no | two H on the first C |
+| branched = higher boiling point | **lower** | less contact |
+| members of one family = isomers | no | another number of atoms |
+# Where you will meet it
+- **At the clinic:** shape of medicines.
+- **At the pump:** octane number.
+- **On the margarine:** "no trans fat".
+- **In the kitchen:** glucose and fructose are both C_6H_{12}O_6, yet fruit sugar is sweeter.
+- **In the eye:** light turns a molecule from cis to trans: this is how you see!
+# In short
+- Isomers: same molecular formula, different structure.
+- Find them: longest chain, then shorter and shorter.
+- Name: longest chain, number from the nearer end.
+- Chain, position, functional group; cis and trans.
+- Branched: lower boiling point.
+- After each drawing: count C, H, O and the four bonds.
+
+Now lay the letters of a word with three or four letters, and show somebody with them, and then with beans, what isomers are.
+[end exercise]
+Q: What are isomers?
+a) atoms with different numbers of neutrons
+b) compounds with the same molecular formula and different structures
+c) two states of the same substance
+A: b
+Why: a) would be isotopes.
+
+Q: How many isomers has C_4H_{10}?
+A: 2
+Why: Butane and 2-methylpropane.
+
+Q: How many hydrogen atoms has 2-methylbutane?
+A: 12
+Why: It is a C₅H₁₂.
+
+Q: Which molecule is an isomer of pentane?
+a) 2-methylbutane
+b) 2-methylpropane
+c) pentan-1-ol
+A: a
+Why: Also C₅H₁₂.
+
+Q: CH_3–CH_2–CH(CH_3)–CH_3. What is its name?
+a) 3-methylbutane
+b) pentane
+c) 2-methylbutane
+A: c
+Why: Counted from the right, the branch sits on C2.
+
+Q: What kind of isomers are but-1-ene and but-2-ene?
+a) chain
+b) position
+c) functional group
+A: b
+Why: The double bond has moved.
+
+Q: Which of these boils at the lowest temperature?
+a) 2,2-dimethylpropane
+b) pentane
+c) 2-methylbutane
+A: a
+Why: Nearly round, little contact.
+
+Q: What is needed for cis and trans?
+a) a ring
+b) an OH group
+c) a double bond with two different things on each carbon
+A: c
+Why: The stiff bond, and something that differs.
+
+Q: How many alkanols have the formula C_3H_8O?
+A: 2
+Why: Propan-1-ol and propan-2-ol.
+
+Q: An ester with the formula C_2H_4O_2 is an isomer of …
+a) ethanol
+b) ethanoic acid
+c) ethene
+A: b
+Why: The same atoms, another group.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Draw the skeletons before you answer.
+
+Q: Which alkane has no isomers?
+a) hexane
+b) pentane
+c) propane
+A: c
+Why: Three carbons can only be in a row.
+
+Q: Isomers of an alkane differ in …
+a) boiling point
+b) mass of one molecule
+c) number of hydrogen atoms
+A: a
+Why: The shape changes how strongly they hold together.
+
+Q: How many carbon atoms are in the longest chain of 2-methylpentane?
+A: 5
+Why: Pent = 5.
+
+Q: And how many carbon atoms does it have altogether?
+A: 6
+Why: 5 + 1.
+
+Q: Which formula belongs to the same substance as CH_3CH(CH_3)CH_3?
+a) CH₃CH₂CH₂CH₃
+b) (CH₃)₃CH
+c) CH₃CH₂CH₃
+A: b
+Why: Three CH₃ on one CH.
+
+Q: Which one is an isomer of propan-1-ol?
+a) propanoic acid
+b) propane
+c) methoxyethane, CH₃–O–CH₂–CH₃
+A: c
+Why: C₃H₈O as well, but an ether.
+
+Q: How many isomers has C_6H_{14}?
+A: 5
+Why: Chains of 6, 5 (two places) and 4 (two ways).
+
+Q: In cis-but-2-ene the two CH₃ groups are …
+a) on the same side
+b) on opposite sides
+c) on the same carbon
+A: a
+Why: Cis = on this side.
+
+Q: Why does branched petrol have a higher octane number?
+a) It is heavier
+b) It burns evenly, without knocking
+c) It contains oxygen
+A: b
+Why: Straight chains catch fire too early.
+
+Q: Two drawings show C–C–C–C, one straight and one round a corner. What are they?
+a) isomers
+b) isotopes
+c) the same molecule
+A: c
+Why: The finger can run through without going back.
+
+Q: How many bonds has an oxygen atom in a molecule such as ethanol?
+A: 2
+Why: One to C and one to H.
+
+Q: What is the right name for a chain of 4 carbons with two CH₃ groups, both on the second carbon?
+a) 2-dimethylbutane
+b) 2,2-dimethylbutane
+c) 3,3-dimethylbutane
+A: b
+Why: Both numbers are written, and as small as possible.
+[/quiz]
+[assignment]
+Instructions: After each drawing count the atoms and the bonds. Total: 43 marks.
+
+Q: a) Define isomerism. b) Why has propane no isomers, but butane has one? c) Are ethane and propane isomers? Give a reason. [7]
+A: a) Same molecular formula (1), different structural formulae (1). b) Three carbons can only be joined in a row (1); with four, one can be a branch on the second (2). c) No (1), C₂H₆ and C₃H₈ have different numbers of atoms (1).
+
+Q: Draw all the isomers of C₅H₁₂ with all the bonds. Name each one, and arrange them by boiling point with a reason. [12]
+Paper: blank
+A: Pentane, 2-methylbutane, 2,2-dimethylpropane: drawing 2 each (6), names (3). Pentane highest, 2,2-dimethylpropane lowest (1). The more branched, the less the molecules touch (1), the weaker the forces between them (1).
+
+Q: Draw and name all the alkanols with the formula C₄H₁₀O. Say for two pairs which kind of isomers they are. [10]
+Paper: blank
+A: Butan-1-ol, butan-2-ol, 2-methylpropan-1-ol, 2-methylpropan-2-ol: drawing and name 2 each (8). Butan-1-ol and butan-2-ol: position (1). Butan-1-ol and 2-methylpropan-1-ol: chain (1).
+
+Q: a) Draw the cis and the trans form of but-2-ene. b) Explain why but-1-ene has no such forms, and why butane has none either. [8]
+Paper: blank
+A: a) Cis: both CH₃ on the same side (2). Trans: on opposite sides (2). b) But-1-ene: two H on the first carbon, so both sides are equal (2). Butane: single bonds can turn freely (2).
+
+Q: Look in **your home** or a shop at three things with an ingredients list or a label (cooking oil, margarine, biscuits, sanitiser). a) Write down what you find about fat or alcohol. b) Explain to your family in three sentences what "trans fat" means, and what you would rather buy. [6]
+A: a) Three true findings, such as vegetable oil, hydrogenated fat, ethanol 70% (3). b) Trans fat is the stretched twin of natural oil, made when oil is hardened (1), it harms heart and blood vessels (1), so rather liquid oil or food without hardened fat (1).
+[/assignment]
+[practical questions]
+Instructions: Answer as in the practical paper. Total: 30 marks.
+
+Q: You get 6 black, 14 white balls and enough sticks. a) Which alkane can you build, and what is its formula? b) Draw the skeletons of all five isomers. c) How do you check with the models that two of them are really different? [12]
+Paper: blank
+A: a) Hexane (1), C₆H₁₄ (1). b) Chain of 6; chain of 5 with a branch on C2; with a branch on C3; chain of 4 with two branches on C2; with one each on C2 and C3 (5), no double ones (1). c) Lay side by side and turn or bend them (2): if one must break a bond to make them equal, they are isomers (2).
+
+Q: A learner has built these skeletons for C₅H₁₂: (1) five in a row, (2) four in a row with a branch on C2, (3) four in a row with a branch on C3, (4) five in an L shape. a) Which are the same? Give reasons. b) Which isomer is missing? Draw it. [9]
+Paper: blank
+A: a) 2 and 3 (1): C3 from the one side is C2 from the other (2). 1 and 4 (1): a bent chain is still unbranched (2). b) 2,2-dimethylpropane (1), drawing with four carbons around one (2).
+
+Q: Two bottles without labels contain butan-1-ol and diethyl ether, both C₄H₁₀O. Describe two safe tests or observations with which you can tell them apart. What do you expect? Name one safety rule. [9]
+A: Sodium, a small dry piece (1): bubbles of hydrogen with butan-1-ol (1), none with the ether (1), because only –OH reacts (1). Boiling point (1): butan-1-ol 118 °C, ether 35 °C, so a few drops of ether vanish from a dish much sooner (2). No flames nearby, as ether vapour burns easily, and open windows (2).
+[/practical questions]
