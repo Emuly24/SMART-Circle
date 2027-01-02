@@ -1,0 +1,515 @@
+Title: The map of all elements: the periodic table
+Topic: The periodic table
+Summary: More than a hundred elements, and nobody has to learn them by heart: their place on one sheet of paper tells how they behave. We learn to read groups and periods, meet the big families, and foretell reactions we have never seen.
+Objectives:
+- Explain how the elements are arranged in the periodic table
+- Find group and period from the electron arrangement
+- Describe the alkali metals, the halogens and the noble gases
+- Explain how reactivity changes down a group
+- Tell metals, non-metals and transition metals apart by their place
+===
+# Why this matters to you
+You come to a market that you have never visited. There are a hundred stalls. Do you need to ask at each one what it sells? No: here stands the fish, there the vegetables, at the back the clothes. If you know the **rows**, you find everything, even on the first day.
+
+The elements have such a market, too. Gold, iron, chlorine in the tap water, sodium in the salt, helium in the balloon: each has its stall. Whoever can read the map, looks at a stranger such as caesium and says at once, "This is a soft metal. Do not put it into water. It would explode!", without ever having seen it.
+
+In the exam you get the table **with** the paper. So it is a sheet full of answers. You only have to be able to read it, and this is what you learn now.
+[picture: ptable-market | Know the row, and you know what is sold there. | Left market stalls in rows with fish, vegetables and clothes; right the periodic table with coloured blocks; an arrow between them]
+# Before we start
+## What is this topic about?
+> Imagine: a Russian teacher called Mendeleev, in 1869. He has written each element that he knows on a card, and plays with them as with playing cards. He lays them in order of their weight, and again and again similar ones turn up at equal distances. So he starts new rows, so that the relatives stand below one another. Here and there nothing fits. So he leaves a **gap** and says, "Here one is missing. Somebody will find it, and it will look like this and this." Within twenty years three such gaps were filled, and nearly everything that he had said was right.
+
+First we learn the order, then the two directions: down and across. Then we visit three families, and at the end we use the map to foretell things.
+
+## What you need from before
+- Protons (+) in the nucleus, electrons (−) in shells.
+- The shells hold 2, 8, 8. Sodium (11): 2.8.1.
+- An atom wants a full outer shell.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| atomic number | number of protons |
+| group | a column, from top to bottom |
+| period | a row, from left to right |
+| outer electrons | electrons in the last shell |
+| alkali metals | group 1 |
+| halogens | group 7 |
+| noble gases | group 8 (also called 0) |
+| transition metals | the block in the middle |
+| reactive | reacts easily and strongly |
+# 1. The order: one proton more each time
+Read the table like a page in a book: from left to right, then the next row. At each step there is **one proton more**.
+
+Hydrogen 1, helium 2, lithium 3, beryllium 4 … up to calcium 20. So you can foretell without looking: after number 11 comes number 12.
+[picture: ptable-first20 | The first twenty elements. The number above each symbol is its atomic number. | A table of the first twenty elements with numbers and symbols in eight columns and four rows; hydrogen at the top left and helium at the top right]
+Each box tells you, for example for sodium:
+- **Na**: the symbol (from the Latin name natrium)
+- **11**: the atomic number: 11 protons, and so 11 electrons
+- **23**: the mass number: protons and neutrons together
+
+> Key idea: The elements stand in the order of their **atomic number**, and **not** of the alphabet and not exactly of their mass.
+
+To keep the first twenty in mind, learn them in rows:
+| Row | Elements |
+| 1 | H, He |
+| 2 | Li, Be, B, C, N, O, F, Ne |
+| 3 | Na, Mg, Al, Si, P, S, Cl, Ar |
+| 4 | K, Ca |
+
+> Think of: houses in a street. The number on the door is not chosen by anybody. It follows from the place. Number 11 always stands between 10 and 12, and nobody can push themselves in between, for there are no half protons.
+
+> Stop and think: an element has the atomic number 13. What stands to its right, and how many protons does that one have?
+Answer: The next one: silicon with **14** protons.
+[exercise]
+Q: In which order do the elements stand in the periodic table?
+a) in the order of the alphabet
+b) in the order of their discovery
+c) in the order of their atomic number
+A: c
+Why: One proton more at each step.
+
+Q: Magnesium has the atomic number 12. How many protons has the element directly after it?
+A: 13
+Why: 12 + 1: aluminium.
+
+Q: A box shows 19, K and 39. How many electrons does one atom of it have?
+A: 19
+Why: As many as protons: the atomic number.
+[/exercise]
+# 2. Group and period: the address of an element
+An address has a street and a house number. An element has a **group** and a **period**.
+[picture: ptable-address | 2.8.2: two electrons outside, three shells. Group 2, period 3. | The magnesium atom with shells 2, 8 and 2; an arrow from the outer two electrons to "group 2"; an arrow from the three shells to "period 3"]
+> Key idea: **Group = number of outer electrons.** (Column, down.) **Period = number of shells.** (Row, across.)
+
+> Example: Chlorine has 17 electrons. Where does it stand?
+1. Fill the shells: 2.8.7
+2. Outside: 7 → **group 7**
+3. Shells: 3 → **period 3**
+
+And backwards: group 6, period 2? Two shells, 6 outside: 2.6. Together 8 electrons: **oxygen**!
+
+Two things do not fit quite: **helium** has only 2 outer electrons, but stands in group 8, for its shell is full with these two. And **hydrogen** has one outer electron, but is no metal: it stands alone.
+
+Why is the group so important? Because an atom reacts with its **outer** electrons. The same number outside means the same behaviour. So in a column there stand **relatives**.
+
+> Imagine: people in a minibus. Whoever sits at the edge by the door talks with the people at the stop. The ones in the inner rows never meet anybody. So with atoms: only the outer electrons meet the others. Two buses with one person each at the door behave alike, no matter how many sit inside.
+
+> Stop and think: nitrogen is 2.5, and phosphorus is 2.8.5. Will they behave alike?
+Answer: Yes, in many things: both have 5 outer electrons, so both stand in group 5. Phosphorus only has one shell more.
+[exercise]
+Q: An element has the arrangement 2.8.3. In which group does it stand?
+A: 3
+Why: Three outer electrons.
+
+Q: The same element, 2.8.3: in which period does it stand?
+A: 3
+Why: It has three shells. It is aluminium.
+
+Q: An element stands in group 2 and period 4. What is its arrangement?
+a) 2.8.8.2
+b) 2.8.4
+c) 2.4
+A: a
+Why: Four shells, two electrons outside: calcium.
+
+Q: Why do elements of the same group react alike?
+a) They have the same mass
+b) They have equally many outer electrons
+c) They have equally many shells
+A: b
+Why: Atoms react with their outer electrons.
+[/exercise]
+# 3. Group 1: the wild metals
+Lithium, sodium, potassium. They are called **alkali metals**. Each has **one** electron outside, and wants to get rid of it.
+
+- soft: you can cut them with a knife
+- light: they float on water
+- shiny when just cut, but dull after a few seconds
+- kept **under oil**, for otherwise they react with air and water
+- with water: they hiss, run about on the surface, and make **hydrogen** and an **alkali**
+
+= 2Na + 2H_2O -> 2NaOH + H_2
+[picture: ptable-water | The further down, the wilder. | Three bowls of water: lithium fizzes quietly, sodium runs about as a ball, potassium burns with a lilac flame]
+**Down the group they become wilder.** Why? The outer electron is further and further from the nucleus, and there are more shells in between. So the nucleus holds it only weakly, and it is lost more easily.
+
+> Think of: a mother and a child in a crowded market. If the child holds her hand, nobody can take it away. If it runs ten metres behind her, with many people in between, it is lost in a moment. Potassium's outer electron runs in the fourth row. That of lithium is still in the second.
+
+> Careful: These metals are dangerous. Only a teacher shows this, with a piece as small as a grain of rice, behind a screen.
+
+**Group 2** (magnesium, calcium) has two outer electrons. They react in the same way, but more calmly.
+
+> Stop and think: below potassium stands rubidium. What would happen if it were put into water?
+Answer: It would react even more violently than potassium: it explodes. You knew this from the map, without having seen it!
+[exercise]
+Q: How are sodium and potassium kept?
+a) in water
+b) under oil
+c) in an open dish
+A: b
+Why: So that neither air nor water reaches them.
+
+Q: Which gas comes off when sodium reacts with water?
+a) hydrogen
+b) oxygen
+c) chlorine
+A: a
+Why: And sodium hydroxide, an alkali, stays in the water.
+
+Q: Which one reacts most violently with water?
+a) lithium
+b) sodium
+c) potassium
+A: c
+Why: Its outer electron is furthest from the nucleus.
+[/exercise]
+# 4. Group 7 and group 8: the greedy and the contented
+**Halogens (group 7).** They have 7 outer electrons, and lack only **one**. So they grab it wherever they can.
+
+| Halogen | At room temperature | Where you meet it |
+| fluorine | pale yellow gas | fluoride in toothpaste |
+| chlorine | green-yellow gas, poisonous | chlorine in tap water |
+| bromine | red-brown liquid | disinfecting |
+| iodine | grey-black solid, violet vapour | iodised salt, on wounds |
+
+Here it is the other way round: **down the group they become calmer**. Fluorine is the wildest. Why? A small atom pulls the foreign electron close to its nucleus. In a large one the nucleus is far away, and pulls only weakly.
+
+A stronger halogen pushes a weaker one out of its salt:
+= Cl_2 + 2KBr -> 2KCl + Br_2
+[picture: ptable-halogens | Gas, liquid, solid: down the group they get darker and heavier. | Three closed jars: chlorine green-yellow gas, bromine red-brown liquid with vapour, iodine dark crystals with violet vapour]
+**Sodium and chlorine together:** one wants to give away an electron, and the other wants to have one. A wild metal and a poisonous gas become … **table salt**!
+
+**Noble gases (group 8).** Helium, neon, argon. Their outer shell is **full**. They want nothing, and hardly react with anything.
+- **helium**: in balloons, lighter than air, and it does not burn
+- **neon**: in bright signs
+- **argon**: in lamps, so that the wire does not burn
+
+> Imagine: three people at a table. The first has one bean too many and would like to get rid of it. The second needs just one more bean for a full plate. The third has a full plate and looks out of the window. The first two come to an agreement at once. The third does not even look up. Group 1, group 7, group 8!
+
+[picture: ptable-want | One bean too many, one too few, and a full plate. | Three atoms' outer shells: sodium with one electron, an arrow giving it away; chlorine with seven electrons and one empty place; neon with a full shell of eight]
+> Stop and think: why are balloons filled with helium, and not with the lighter hydrogen?
+Answer: Hydrogen burns, and a spark makes it explode. Helium is a noble gas: it does not react.
+[exercise]
+Q: How many outer electrons does a halogen have?
+A: 7
+Why: So it stands in group 7 and lacks one.
+
+Q: Which halogen is the most reactive?
+a) iodine
+b) bromine
+c) fluorine
+A: c
+Why: In group 7 the smallest is the wildest.
+
+Q: Why do noble gases hardly react?
+a) They are too cold
+b) Their outer shell is full
+c) They have no electrons
+A: b
+Why: They need neither to give nor to take.
+
+Q: Chlorine is put into a solution of potassium iodide. What happens?
+a) Iodine is set free
+b) Nothing
+c) Potassium metal is formed
+A: a
+Why: Chlorine is stronger and takes the place of iodine.
+[/exercise]
+# 5. Metals, non-metals, and the block in the middle
+Through the table runs a **staircase** from boron downwards to the right. Left of it: metals. Right of it: non-metals. Close to the stairs stand the **semi-metals** such as silicon, from which the chips in your phone are made.
+[picture: ptable-blocks | Left and middle: metals. Right of the stairs: non-metals. | An outline of the periodic table with colours: group 1 and 2, transition metals in the middle, stairs, non-metals on the right, halogens and noble gases]
+| | Metals | Non-metals |
+| Place | left and middle | right |
+| Outer electrons | few (1, 2, 3) | many (4 to 8) |
+| React by | **giving away** electrons | **taking** electrons |
+| Ions | positive: Na^{+}, Mg^{2+} | negative: Cl^{-}, O^{2-} |
+| Look | shiny, can be bent | dull, brittle or gases |
+| Oxides | basic | acidic |
+
+**Across a period**, from left to right: first strong metals, then weaker ones, then non-metals, and at the end a noble gas. Period 3: Na, Mg, Al (metals), Si (semi-metal), P, S, Cl (non-metals), Ar (noble gas).
+
+**The transition metals** in the middle are the metals of daily life: iron, copper, zinc, silver, gold. They are hard, dense, melt only when very hot, react slowly, and often make **coloured** salts (blue copper sulphate!).
+
+> Real life: The iron in your hoe, the copper in the wire, the zinc on the iron sheet, the gold in the ring: they all come from the block in the middle. Uranium from Karonga stands right at the bottom.
+
+Let us walk once through period 3, step by step, as along a street. At the first door lives **sodium**: soft, wild, one electron to give away. Next door **magnesium**: harder, calmer, burns with a white light. Then **aluminium**: light and strong, in every pot. At the fourth door **silicon** sits on the fence between the two families. Then come **phosphorus** (in matches and in your bones), **sulphur** (yellow, brittle) and **chlorine** (a greedy green gas). And at the last door **argon** sleeps, and wants to be left in peace. So within eight steps the character has changed completely. Then the next row begins, and the same story starts again from the front.
+
+> Try it: an unknown element stands in period 4, group 7. Say three things about it.
+Answer: 4 shells, 7 outer electrons. A halogen, so a non-metal. It takes one electron and makes ions with the charge −1. It is less reactive than chlorine. (It is bromine.)
+[exercise]
+Q: Where do you find the non-metals?
+a) at the left
+b) on the right-hand side
+c) in the middle
+A: b
+Why: Right of the stairs.
+
+Q: Which is a property of transition metals?
+a) They make coloured salts
+b) They float on water
+c) They are all gases
+A: a
+Why: Copper sulphate, for example, is blue.
+
+Q: How do metals react?
+a) They take electrons
+b) They share protons
+c) They give away electrons
+A: c
+Why: They have only a few outside, and so become positive.
+[/exercise]
+# Practical: Playing Mendeleev with cards
+## What you want to find out
+How one finds the order of the elements from their properties, and how one foretells a missing one.
+## Keep safe
+Only paper, scissors and thinking. No chemicals are needed.
+## What you need
+- 18 pieces of cardboard, as large as playing cards
+- a pen and three colours
+- the list of the first 18 elements with their atomic numbers
+
+**No laboratory?** This practical needs none. Cut the cards from empty boxes of sugar or maize flour.
+## What you do
+1. Write on each card: symbol, atomic number, electron arrangement.
+2. Colour the edge: metal blue, non-metal yellow, noble gas green.
+3. Mix the cards. One person secretly takes **one** card out.
+4. Lay the others in order of the atomic number.
+5. Start a new row each time a shell is full. Put equal numbers of outer electrons below one another.
+6. Look at the gap. Write down what the missing one must be like: protons, shells, outer electrons, metal or not, ion.
+7. Turn the hidden card over and compare.
+[picture: ptable-cards | The gap tells you what is missing. | Cards in rows with symbols and electron arrangements; one place is empty with a question mark; a hand holds the missing card]
+## What you write down
+| What we ask | What we foretold | What the card shows |
+| atomic number | 16 | 16 |
+| arrangement | 2.8.6 | 2.8.6 |
+| metal or non-metal | non-metal | non-metal (yellow) |
+| ion | 2− | S^{2-}: sulphur |
+## What it tells you
+- The same number of outer electrons comes back again and again: after 8 steps. This is why it is called the **periodic** table.
+- From the neighbours above, below, left and right you can foretell what an unknown element is like.
+## What can go wrong
+- Helium is laid above beryllium because it has two electrons. But its shell is full: it belongs to neon.
+- Counting all electrons for the group instead of only the outer ones.
+- Starting a new row too early or too late.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| group = number of shells | group = **outer electrons** | shells give the period |
+| the order of the mass | the order of the **atomic number** | protons count |
+| group 7 gets wilder downwards | it gets **calmer** | only groups 1 and 2 get wilder |
+| Noble gases have no electrons | they have a **full** outer shell | neon: 2.8 |
+| Sodium is kept in water | under **oil** | it reacts with water |
+| helium in group 2 | helium in **group 8** | its one shell is full |
+# Where you will meet it
+- **On the first page of every chemistry paper.**
+- **In the next topic:** the group tells you the charge of the ion, and with this you write formulae.
+- **In agriculture:** N, P, K: nitrogen, phosphorus, potassium.
+- **In medicine:** Ca, Fe, I: what your body needs.
+- **Later:** bonds, electrolysis, radioactivity.
+# In short
+- In the order of the atomic number: one proton more at each step.
+- Group = column = outer electrons. Period = row = shells.
+- Group 1: soft, wild, under oil, wilder downwards.
+- Group 7: lack one electron, calmer downwards. Group 8: full, calm.
+- Metals at the left and in the middle, non-metals at the right.
+
+Now take an element that you do not know (number 9 or 20), and tell somebody its address and how it will behave.
+[end exercise]
+Q: What is a row in the periodic table called?
+a) a group
+b) a period
+c) a shell
+A: b
+Why: The columns are called groups.
+
+Q: What does the number of the group tell you?
+a) the number of neutrons
+b) the number of shells
+c) the number of outer electrons
+A: c
+Why: So relatives stand below one another.
+
+Q: Sulphur is 2.8.6. In which group does it stand?
+A: 6
+Why: Six outer electrons.
+
+Q: In which period does potassium (2.8.8.1) stand?
+A: 4
+Why: Four shells.
+
+Q: Which one is an alkali metal?
+a) potassium
+b) calcium
+c) iron
+A: a
+Why: Group 1.
+
+Q: Which element is a red-brown liquid?
+a) iodine
+b) chlorine
+c) bromine
+A: c
+Why: A halogen.
+
+Q: Why is argon put into lamps?
+a) It gives light by itself
+b) It does not react with the hot wire
+c) It is cheap to eat
+A: b
+Why: It is a noble gas.
+
+Q: What happens to the reactivity of group 7 from top to bottom?
+a) It gets smaller
+b) It gets larger
+c) It stays the same
+A: a
+Why: The nucleus is further away from the outside.
+
+Q: Element X has 20 protons. In which group does it stand?
+A: 2
+Why: 2.8.8.2: calcium.
+
+Q: Which ion does a metal of group 2 make?
+a) 2−
+b) 1+
+c) 2+
+A: c
+Why: It gives away its two outer electrons.
+
+Q: Which three stand in the right order from metal to non-metal?
+a) Na, Si, Cl
+b) Cl, Si, Na
+c) Si, Na, Cl
+A: a
+Why: Period 3 from left to right.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. You may use a periodic table.
+
+Q: Who left gaps for elements that had not yet been found?
+a) Newton
+b) Mendeleev
+c) Pythagoras
+A: b
+Why: And his predictions came true.
+
+Q: An atom has 9 electrons. Which arrangement is right?
+a) 2.7
+b) 8.1
+c) 2.8.7
+A: a
+Why: The first shell holds 2, and 7 are left: fluorine.
+
+Q: In which period does fluorine stand?
+A: 2
+Why: It has two shells.
+
+Q: Two elements have 2.1 and 2.8.1. What do they have in common?
+a) the period
+b) the mass
+c) the group
+A: c
+Why: One outer electron each: lithium and sodium.
+
+Q: Lithium, sodium and potassium are cut with a knife. What does this show?
+a) They are soft
+b) They are poisonous
+c) They are liquid
+A: a
+Why: Alkali metals are softer than other metals.
+
+Q: The solution after sodium has reacted with water is tested with red litmus. What happens?
+a) It stays red
+b) It turns blue
+c) It turns white
+A: b
+Why: Sodium hydroxide is an alkali.
+
+Q: Why does potassium lose its outer electron more easily than lithium?
+a) It has fewer protons
+b) It is colder
+c) The electron is further from the nucleus, with more shells in between
+A: c
+Why: So the nucleus holds it only weakly.
+
+Q: Which halogen could push bromine out of potassium bromide?
+a) iodine
+b) chlorine
+c) no halogen
+A: b
+Why: It stands above bromine and is stronger.
+
+Q: Which element is in iodised salt and protects against goitre?
+a) iodine
+b) neon
+c) lithium
+A: a
+Why: It is a halogen.
+
+Q: Which gas would you put into a balloon at a children's party?
+a) hydrogen
+b) chlorine
+c) helium
+A: c
+Why: It is light and does not burn.
+
+Q: A blue salt dissolves in water. Which kind of metal is probably in it?
+a) an alkali metal
+b) a transition metal
+c) a noble gas
+A: b
+Why: Their salts are often coloured: copper.
+
+Q: An element of group 6 takes electrons until its shell is full. How many does it take?
+A: 2
+Why: 8 − 6 = 2. So its ion is 2−.
+
+Q: An element has the address group 3, period 2. How many protons does it have?
+A: 5
+Why: 2.3: boron.
+
+Q: Which list contains only metals?
+a) iron, copper, calcium
+b) sulphur, iron, zinc
+c) carbon, gold, silver
+A: a
+Why: Sulphur and carbon are non-metals.
+[/quiz]
+[assignment]
+Instructions: You may use a periodic table. Write in full sentences where you explain. Total: 42 marks.
+
+Q: Draw a table for the elements with the atomic numbers 3, 10, 12, 16 and 19. For each give the name, the electron arrangement, the group and the period. [10]
+A: 3 lithium 2.1 group 1 period 2; 10 neon 2.8 group 8 period 2; 12 magnesium 2.8.2 group 2 period 3; 16 sulphur 2.8.6 group 6 period 3; 19 potassium 2.8.8.1 group 1 period 4 (2 marks for each element).
+
+Q: Describe what you see when a small piece of sodium is put into water, write the equation in words, and explain why potassium reacts more violently. [9]
+A: It floats (1), melts to a ball (1), runs about and hisses (1). Sodium + water → sodium hydroxide + hydrogen (2). Potassium has one shell more (1), the outer electron is further from the nucleus (1), is held more weakly (1) and lost more easily (1).
+
+Q: Compare group 1 and group 7: outer electrons, what they do when they react, the charge of their ions, how reactivity changes down the group. [8]
+A: 1 and 7 outer electrons (2). Group 1 gives one away, group 7 takes one (2). Charges 1+ and 1− (2). Group 1 gets more reactive, group 7 less reactive (2).
+
+Q: Look round **at home** and write down eight different elements that you can find there, alone or in a compound. Say what each is in, and whether it is a metal or a non-metal. [10]
+A: Eight elements with right places (8), such as iron in the hoe, chlorine and sodium in salt, carbon in charcoal, aluminium in pots. Metals and non-metals rightly named (2).
+
+Q: Explain to a friend why the periodic table is not only a list but a map. Use an example. [5]
+A: The place tells the number of outer electrons (1) and shells (1). So one can foretell the behaviour (1). Example such as rubidium below potassium (1): it must react even more violently with water (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 22 marks.
+
+Q: A teacher puts equal small pieces of three metals, P, Q and R, into water:
+
+| Metal | What one sees | Time until it is gone |
+| P | fizzes quietly and floats | 48 s |
+| Q | burns with a lilac flame | 4 s |
+| R | melts to a ball and runs about | 15 s |
+
+a) The metals are lithium, sodium and potassium. Which is which? b) Put them in order, the most reactive first. c) What is done with litmus paper to show that an alkali is formed? d) Why must the pieces be equally large? e) Name two safety rules. [12]
+A: a) P lithium, Q potassium, R sodium (3). b) Q, R, P (2). c) Put red litmus into the water (1): it turns blue (1). d) A larger piece needs longer, so the test would not be fair (2). e) Two of: tiny piece, screen, goggles, tongs, stand back (2). Order explained with reactivity (1).
+
+Q: You are given solutions of potassium chloride, potassium bromide and potassium iodide, and chlorine water. Describe how you would show with them that chlorine is more reactive than bromine and iodine. Say what you would see. [6]
+A: Add chlorine water to potassium bromide (1): it turns yellow to orange, bromine (1). Add it to potassium iodide (1): it turns brown, iodine (1). With potassium chloride nothing changes (1). So chlorine pushes the others out (1).
+
+Q: Describe how you would test whether an unknown solid element is a metal or a non-metal. Name two tests and their results. [4]
+A: Conducting: battery, lamp, wires (1), a metal makes the lamp light (1). Hammering: a metal gets flat (1), a non-metal breaks (1).
+[/practical questions]

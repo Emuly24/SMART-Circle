@@ -378,3 +378,102 @@ c) the mass number
 A: b
 Why: The protons make the element what it is.
 [/exercise]
+[quiz]
+Instructions: 13 questions, 1 mark each. Write down protons, neutrons and electrons before you answer.
+
+Q: Which particle has no charge?
+a) the proton
+b) the neutron
+c) the electron
+A: b
+Why: Its name comes from neutral.
+
+Q: What keeps the electrons near the nucleus?
+a) The plus of the protons pulls the minus of the electrons
+b) They are glued to it
+c) The air presses them in
+A: a
+Why: Unlike charges attract.
+
+Q: Of what does an atom consist, for the most part?
+a) of protons
+b) of air
+c) of empty space
+A: c
+Why: The nucleus is tiny, like a pea in a football ground.
+
+Q: Iron has the atomic number 26 and the mass number 56. How many neutrons does it have?
+A: 30
+Why: 56 − 26.
+
+Q: An atom has 17 protons and 20 neutrons. What is its mass number?
+A: 37
+Why: 17 + 20.
+
+Q: What is the electron arrangement of an atom with 15 protons?
+a) 2, 8, 5
+b) 8, 7
+c) 5, 8, 2
+A: a
+Why: From the inside outwards: 2, then 8, then 5.
+
+Q: How many electrons fit into the second shell?
+A: 8
+Why: The first holds 2.
+
+Q: An atom is 2, 8, 1. What does it do most easily?
+a) take seven electrons
+b) give one electron away
+c) nothing at all
+A: b
+Why: Then its outer shell is full.
+
+Q: A sodium atom (11 protons) has lost one electron. What charge does it have now?
+a) no charge
+b) one minus
+c) one plus
+A: c
+Why: 11 plus and only 10 minus.
+
+Q: Chlorine has 17 protons. How many electrons does the ion Cl^{-} have?
+A: 18
+Why: It has taken one.
+
+Q: Chlorine-35 and chlorine-37 are isotopes. In what do they differ?
+a) in the number of protons
+b) in the number of neutrons
+c) in the number of electrons
+A: b
+Why: 18 and 20 neutrons.
+
+Q: Of 100 chlorine atoms 75 have mass 35 and 25 have mass 37. What is the average mass?
+A: 35.5
+Why: (75 × 35 + 25 × 37) ÷ 100 = 3550 ÷ 100.
+
+Q: Which two atoms belong to the same element?
+a) 6 protons with 6 neutrons, and 6 protons with 8 neutrons
+b) 6 protons with 8 neutrons, and 7 protons with 7 neutrons
+c) 8 protons with 8 neutrons, and 7 protons with 8 neutrons
+A: a
+Why: Only the protons decide which element it is.
+[/quiz]
+[assignment]
+Instructions: Draw shells with a compass or round a coin. Total: 42 marks.
+
+Q: Copy the table and fill it in for nitrogen (atomic number 7, mass 14), aluminium (13, 27), argon (18, 40) and calcium (20, 40): protons, neutrons, electrons, electron arrangement. [16]
+A: N: 7, 7, 7, 2.5 (4). Al: 13, 14, 13, 2.8.3 (4). Ar: 18, 22, 18, 2.8.8 (4). Ca: 20, 20, 20, 2.8.8.2 (4).
+
+Q: Draw the atoms of carbon (6) and chlorine (17) with their shells. Say for each how many electrons are missing for a full outer shell. [8]
+Paper: blank
+A: Carbon: nucleus with 6 p (1), 2 and 4 electrons (2), 4 are missing (1). Chlorine: nucleus with 17 p (1), 2, 8 and 7 electrons (2), 1 is missing (1).
+
+Q: Build a model of an atom from things you find **at home**: stones, seeds, bottle tops, string. Describe what you took for each particle, draw your model, and say two things that are wrong in every such model. [9]
+Paper: blank
+A: Element named with right numbers (2), material for protons, neutrons and electrons (3), drawing (2). Two of: the nucleus is much too large, electrons move, there is far more empty space, the particles have no colour (2).
+
+Q: Explain what isotopes are, with carbon-12 and carbon-14 as examples. Why do both burn in the same way? [6]
+A: Atoms of the same element (1) with different numbers of neutrons (1). Both have 6 protons (1), carbon-12 has 6 and carbon-14 has 8 neutrons (1). Reactions depend on the electrons (1), and both have 2.4 (1).
+
+Q: Explain in three sentences why an atom is neutral though it is full of charges. [3]
+A: Protons are positive and electrons are negative (1). There are equally many of each (1). So the charges cancel each other (1).
+[/assignment]

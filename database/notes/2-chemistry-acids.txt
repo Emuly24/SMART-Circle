@@ -1,0 +1,549 @@
+Title: Sour and soapy: acids, bases and indicators
+Topic: Acids, bases and indicators
+Summary: Lemon is sour, soap is slippery, and water is neither. With a flower from the garden you find out which is which, you learn the pH scale, and you see how an acid and a base make each other harmless: in the stomach, in the field and on a bee sting.
+Objectives:
+- Tell acids and bases apart by their properties
+- Use litmus and make an indicator yourself
+- Read the pH scale
+- Explain neutralisation and name the salt that is formed
+- Describe how acids react with metals, carbonates and bases
+- Name uses in daily life, in medicine and in farming
+===
+# Why this matters to you
+Your stomach burns after a greasy meal. Your grandmother stirs a spoon of ash or baking soda into water, and in five minutes it is better. The farmer next door puts white powder on his field, and the maize that was yellow last year stands green. A bee stings your little brother, and soap takes some of the pain away. And in the garage somebody gets battery liquid on their trousers, and a day later there is a hole.
+
+Four times the same thing: **acids and bases**. They are in your food, in your body, in your soil and under every sink. Some are so mild that you drink them. Others blind a person in seconds.
+
+Whoever can tell them apart, can heal a stomach and a field, and keeps their eyes. And the best thing: you need no laboratory for it. A red flower is enough.
+[picture: acid-everyday | Acids on the left, bases on the right, and you meet them every day. | Left a lemon, vinegar and a car battery; right soap, ash and toothpaste; water in the middle]
+# Before we start
+## What is this topic about?
+> Imagine: two families in a village who always quarrel. The one family is sour, sharp and bites into everything. The other is slippery and bitter. Each of them alone can do harm. But one day a son of the one marries a daughter of the other. And from this marriage come two quite peaceful children: **salt and water**. This marriage is called neutralisation.
+
+First we get to know the two families. Then we learn how to recognise them, how strong they are, and what happens when they meet.
+
+## What you need from before
+- Formulae: HCl, NaOH, H_2SO_4, CO_2.
+- Ions have a charge: H^{+}, OH^{-}.
+- Equations in words.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| acid | tastes sour, pH below 7 |
+| base | the opposite of an acid |
+| alkali | a base that dissolves in water |
+| neutral | neither: pH 7 |
+| indicator | shows by its colour what it is |
+| litmus | the best-known indicator |
+| pH | a number from 0 to 14 for how acidic something is |
+| neutralisation | acid and base make each other harmless |
+| corrosive | eats away skin, cloth and metal |
+# 1. The sour family: acids
+Bite into a lemon: your mouth draws together. This taste is the **acid**.
+
+| Acid | Where | Strong? |
+| citric acid | lemon, orange, tomato | weak |
+| ethanoic acid (acetic acid) | vinegar | weak |
+| lactic acid | sour milk (chambiko) | weak |
+| carbonic acid | fizzy drinks | weak |
+| hydrochloric acid, HCl | your stomach | **strong** |
+| sulphuric acid, H_2SO_4 | car battery | **strong** |
+| nitric acid, HNO_3 | making fertiliser | **strong** |
+
+What they have in common:
+- they taste sour (but **never taste in the laboratory!**)
+- they turn **blue** litmus **red**
+- they eat away metals
+- they contain hydrogen, which in water becomes **H^{+}** ions
+
+> Key idea: An **acid** is a substance that makes **H^{+}** ions in water.
+[picture: acid-ions | H+ makes it sour. OH− makes it soapy. Equally many of both: water. | Three beakers: acid with many H+ ions, water with one of each, alkali with many OH− ions]
+> Careful: **Strong** and **concentrated** are two different things. Concentrated means: much acid in little water. And when you thin down an acid: always the **acid slowly into the water**, never the water into the acid! Otherwise it boils up and spurts into your eyes.
+
+> Think of: a dog pack. In weak acids only a few dogs are off the chain; the rest sleep. In strong acids **all** of them are loose at once. The dogs are the H^{+} ions. So vinegar on your salad does nothing to you, but battery acid makes holes.
+
+> Stop and think: why does fresh milk become sour after two days?
+Answer: Bacteria eat the sugar in the milk and make **lactic acid** out of it. Acid tastes sour.
+[exercise]
+Q: Which acid is in a lemon?
+a) sulphuric acid
+b) citric acid
+c) hydrochloric acid
+A: b
+Why: It is weak, so you can eat it.
+
+Q: Which ions make a solution acidic?
+a) OH^{-}
+b) Na^{+}
+c) H^{+}
+A: c
+Why: All acids set them free in water.
+
+Q: How is an acid thinned down safely?
+a) acid slowly into water
+b) water quickly into acid
+c) both at the same time
+A: a
+Why: Otherwise it boils up and spurts.
+[/exercise]
+# 2. The soapy family: bases
+Rub wet soap between your fingers: it is slippery. This is typical of bases.
+
+| Base | Where |
+| sodium hydroxide, NaOH | making soap, cleaning drains (**very corrosive**) |
+| calcium hydroxide, Ca(OH)_2 | lime, white paint for walls |
+| magnesium hydroxide, Mg(OH)_2 | medicine against heartburn |
+| ammonia solution | cleaning windows, fertiliser |
+| sodium hydrogencarbonate, NaHCO_3 | baking soda |
+| potash | water with wood ash in it |
+
+What they have in common:
+- they feel soapy and taste bitter
+- they turn **red** litmus **blue**
+- they dissolve fat (so soap washes!)
+
+If a base dissolves in water, it is called an **alkali**. Then it makes **OH^{-}** ions. So every alkali is a base, but not every base is an alkali: copper oxide, for example, does not dissolve.
+[picture: acid-family | All alkalis are bases. Not all bases are alkalis. | A large circle "bases" with copper oxide in it; inside it a smaller circle "alkalis: they dissolve" with NaOH and ammonia]
+> Real life: People in Malawi made soap long before there were shops. They boil plant ash in water (an **alkali**), and add fat. Out of it comes soap. And the soda that is cooked with okra to make it soft is an alkali, too.
+
+> Imagine: a pot with burnt, greasy relish. Water alone runs off it: fat does not want to have anything to do with water. Now you rub with wet ash. The alkali turns the fat into soap, and the soap takes the rest along with it. Your grandmother is a chemist!
+
+> Stop and think: which is more dangerous for the eye, a strong acid or a strong alkali?
+Answer: Both blind you, but the alkali is often **worse**: it eats its way in quietly and deeply, and at first it does not even hurt very much. Rinse with clean water for at least 15 minutes, and go to hospital at once.
+[exercise]
+Q: How does a base feel between the fingers?
+a) sticky
+b) soapy
+c) rough
+A: b
+Why: It turns the fat of your skin into soap.
+
+Q: What is an alkali?
+a) a base that dissolves in water
+b) a weak acid
+c) every salt
+A: a
+Why: Such as sodium hydroxide.
+
+Q: Somebody gets sodium hydroxide into an eye. What is the first thing to do?
+a) put in some vinegar
+b) close the eye and wait
+c) rinse with clean water for at least 15 minutes
+A: c
+Why: Never neutralise in the eye, for this makes heat.
+[/exercise]
+# 3. Who is who? Indicators and the pH scale
+An **indicator** is a dye that changes its colour.
+
+| Indicator | In acid | Neutral | In alkali |
+| litmus | **red** | purple | **blue** |
+| methyl orange | red | orange | yellow |
+| phenolphthalein | no colour | no colour | **pink** |
+| hibiscus or red cabbage | red | purple | green to blue |
+
+A way to remember it: **A**cid makes it **r**ed like danger, **b**ase makes it **b**lue.
+
+Litmus says only "acid" or "base". It does not say **how strong**. For this there is **universal indicator**: a mixture with many colours. It shows the **pH**:
+[picture: acid-ph | From 0 to 14. In the middle, at 7, is pure water. | A coloured strip from 0 to 14: red, orange, yellow, green at 7, blue, violet; things marked: battery acid 0, stomach 2, lemon 2 to 3, milk 6.5, water 7, blood 7.4, soap 9, ash 11, drain cleaner 14]
+> Key idea: pH **below 7**: acid. pH **7**: neutral. pH **above 7**: base. The further away from 7, the stronger.
+
+Careful: a **small** number means **very** acidic! Each step is **ten times** as much: pH 3 is ten times as acidic as pH 4, and a hundred times as acidic as pH 5.
+
+> Think of: a seesaw with the number 7 in the middle. At 7 it is level. If you go to the left, the acid side goes down, further and further. If you go to the right, the base side goes down. The ends, 0 and 14, are both dangerous.
+
+> Stop and think: three liquids have pH 2, pH 6 and pH 12. Which is the strongest acid, which is nearly neutral, and which one could clean a greasy pan?
+Answer: pH 2 is the strongest acid, pH 6 is nearly neutral, and pH 12 is a strong base: it takes off the fat (with gloves!).
+[exercise]
+Q: What colour does red litmus have in soapy water?
+a) red
+b) blue
+c) no colour
+A: b
+Why: Soap is a base.
+
+Q: Which pH does the strongest acid have?
+a) 1
+b) 5
+c) 9
+A: a
+Why: The smaller the number, the more acidic.
+
+Q: What is the pH of pure water?
+A: 7
+Why: Neutral.
+
+Q: How many times as acidic is pH 4 as pH 5?
+A: 10
+Why: Each step is ten times as much.
+[/exercise]
+# 4. When they meet: neutralisation
+Pour an acid and a base together in the right amounts. The sour one is no longer sour, and the soapy one no longer soapy. What has happened?
+= H^{+} + OH^{-} -> H_2O
+
+The two troublemakers join hands and become **water**! What is left over makes a **salt**.
+= acid + base -> salt + water
+
+= HCl + NaOH -> NaCl + H_2O
+[picture: acid-neutral | H and OH become water. Na and Cl are left: salt. | Two figures H and OH go together to a water drop; Na and Cl go together to a salt crystal]
+Hydrochloric acid and sodium hydroxide are both dangerous. Together they become salt water!
+
+## What is the salt called?
+First name from the **base** (the metal), last name from the **acid**:
+| Acid | The salt is called | Example with sodium |
+| hydrochloric acid | … chloride | sodium chloride |
+| sulphuric acid | … sulphate | sodium sulphate |
+| nitric acid | … nitrate | sodium nitrate |
+| ethanoic acid | … ethanoate | sodium ethanoate |
+
+> Example: What is made from sulphuric acid and potassium hydroxide?
+1. First name from the base: **potassium**
+2. Last name from the acid: **sulphate**
+3. sulphuric acid + potassium hydroxide → **potassium sulphate + water**
+
+## Where it helps
+- **Stomach:** too much acid burns. Magnesium hydroxide or baking soda neutralises it.
+- **Field:** too much fertiliser and rain make the soil sour. **Lime** (a base) brings the pH back to about 6 to 7.
+- **Teeth:** bacteria make acid from sugar. Toothpaste is slightly basic.
+- **Bee sting:** acid; soap helps a little.
+
+[picture: acid-field | Lime brings the sour soil back to the middle. | Left a field with yellow maize and pH 4.5; a person spreads white lime from a bag; right the field with tall green maize and pH 6.5]
+> Imagine: a tug-of-war. On the left pull the H^{+}, on the right the OH^{-}. If equally many pull on both sides, the rope stands still: pH 7. One too many on one side, and it tips over at once. This is why one adds the last drops so slowly.
+
+> Stop and think: the soil of a field has pH 4.5. Maize likes 5.5 to 7. What should the farmer add: lime or vinegar?
+Answer: **Lime**. The soil is too sour, and lime is a base. Vinegar would make it even worse.
+[exercise]
+Q: What is always formed when an acid neutralises a base?
+a) a salt and water
+b) a gas and a metal
+c) only water
+A: a
+Why: H and OH become water, and the rest is the salt.
+
+Q: Which salt is made from nitric acid and potassium hydroxide?
+a) potassium chloride
+b) potassium nitrate
+c) nitrogen hydroxide
+A: b
+Why: Nitric acid makes nitrates.
+
+Q: A farmer's soil is too acidic. What should be put on it?
+a) lime
+b) lemon juice
+c) more ammonium fertiliser
+A: a
+Why: Lime is a base and neutralises the acid.
+[/exercise]
+# 5. What acids do with metals and carbonates
+## With a metal: hydrogen
+= acid + metal -> salt + hydrogen
+
+= Zn + 2HCl -> ZnCl_2 + H_2
+
+It bubbles. Hold a **burning** splint to it: "**pop!**" This is hydrogen. Copper, silver and gold do not react with dilute acids.
+
+So never keep sour food such as tomatoes or chambiko in pots of plain aluminium or zinc for a long time: the acid dissolves some of the metal.
+
+## With a carbonate: carbon dioxide
+= acid + carbonate -> salt + water + carbon dioxide
+
+= CaCO_3 + 2HCl -> CaCl_2 + H_2O + CO_2
+
+It fizzes, too. But here a burning splint goes **out**. And the gas turns **limewater milky**. This is the test for carbon dioxide.
+[picture: acid-two-gases | Both bubble. The test tells you which gas it is. | Two test tubes: zinc in acid with a burning splint and the word pop; limestone in acid with a tube into limewater that turns milky]
+> Example: Baking powder contains baking soda and a dry acid. As soon as it gets wet and warm, CO_2 is made. The bubbles raise the dough: so mandasi become fluffy!
+
+> Real life: Rain takes up carbon dioxide from the air, and is a little sour by itself. Over thousands of years it dissolves limestone: so caves are made. Smoke from factories makes rain much sourer: **acid rain**. It eats away stone figures and harms trees and fish.
+
+> Try it: you get a white powder. How do you find out whether it is washing soda (sodium carbonate) or table salt, without tasting it?
+Answer: Put a few drops of **vinegar** on it. If it fizzes, it is the carbonate. Salt does nothing.
+[exercise]
+Q: Which gas comes off when magnesium is put into an acid?
+a) carbon dioxide
+b) hydrogen
+c) oxygen
+A: b
+Why: It burns with a pop.
+
+Q: How do you show carbon dioxide?
+a) It relights a glowing splint
+b) It pops
+c) It turns limewater milky
+A: c
+Why: This is the test for it.
+
+Q: Which metal does not react with dilute hydrochloric acid?
+a) zinc
+b) magnesium
+c) copper
+A: c
+Why: It is too unreactive.
+[/exercise]
+# Practical: An indicator from flowers
+## What you want to find out
+Whether a red flower can serve as an indicator, and which things at home are acids, and which are bases.
+## Keep safe
+Use only things from the kitchen. **Never** taste the mixtures. No battery acid, no drain cleaner. Never mix cleaning things with one another: a poisonous gas can come out! Wash your hands at the end.
+## What you need
+- a handful of red hibiscus petals or some red cabbage
+- hot water, a cup, a spoon, a piece of cloth or a sieve
+- six small clear glasses or bottle tops
+- lemon juice, vinegar, soapy water, ash in water, clean water, salt water
+
+**No laboratory?** You need none for this. White plastic spoons or the lids of bottles are very good little dishes: on white you see the colours best.
+## What you do
+1. Crush the petals, pour half a cup of hot water on them, stir, and wait 10 minutes.
+2. Pour it through the cloth. The coloured water is your **indicator**.
+3. Put one spoonful of each thing into its own glass, and write its name beside it.
+4. Put **five drops** of the indicator into each glass.
+5. Write down the colour at once.
+6. Put lemon juice into a glass with five drops of indicator. Now add ash water **drop by drop**, and stir. Watch the colour. Count the drops until it changes.
+[picture: acid-practical | One flower, six glasses, six answers. | A red flower, a cup with red water, and six small glasses in a row: red, red, green, green, purple, purple, with names below]
+## What you write down
+| Thing | Colour with hibiscus | So it is |
+| lemon juice | bright red | acid |
+| vinegar | red | acid |
+| soapy water | green | base |
+| ash in water | green | base |
+| clean water | purple | neutral |
+| salt water | purple | neutral |
+
+Lemon juice with ash water: after 14 drops the colour changes from red to purple.
+## What it tells you
+- The dye of the flower is an indicator: red in acids, green in bases.
+- Ash water neutralises lemon juice. At purple it is just neutral. One drop more, and it turns green.
+## What can go wrong
+- Too much indicator: everything is dark, and one sees nothing.
+- The same spoon goes from one glass into the next. Rinse it each time!
+- The flower is not red enough. Take more petals and less water.
+- The water at home is a little basic. Boiled rainwater is the best neutral one.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| A large pH is very acidic | a **small** pH is very acidic | 7 is neutral |
+| Acid turns litmus blue | **red** | **b**ase makes it **b**lue |
+| pouring water into acid | **acid into water** | it spurts |
+| Strong = concentrated | two different things | dogs off the chain |
+| All bases are alkalis | only those that **dissolve** | copper oxide does not |
+| Metal and acid give CO_2 | they give **hydrogen** | carbonates give CO_2 |
+# Where you will meet it
+- **In the kitchen:** vinegar, baking powder, sour milk.
+- **In biology:** stomach acid, teeth, blood.
+- **In agriculture:** the pH of the soil and lime.
+- **Later:** titration, salts, acid rain, making fertiliser.
+# In short
+- Acid: sour, H^{+}, litmus red, pH below 7.
+- Base: soapy, litmus blue, pH above 7. Alkali: dissolves, OH^{-}.
+- Acid + base → salt + water.
+- Acid + metal → salt + hydrogen (pop).
+- Acid + carbonate → salt + water + carbon dioxide (limewater milky).
+- Never taste. Acid into water. Rinse eyes for 15 minutes.
+
+Now make your flower indicator, and let somebody guess which colour the lemon juice will give.
+[end exercise]
+Q: Which property belongs to acids?
+a) They taste sour
+b) They feel soapy
+c) They turn red litmus blue
+A: a
+Why: The others belong to bases.
+
+Q: Which one is a strong acid?
+a) vinegar
+b) hydrochloric acid
+c) citric acid
+A: b
+Why: All its H^{+} ions are free.
+
+Q: A liquid has pH 9. What is it?
+a) an acid
+b) neutral
+c) a base
+A: c
+Why: Above 7.
+
+Q: Phenolphthalein turns pink in a liquid. What is the liquid?
+a) an alkali
+b) an acid
+c) pure water
+A: a
+Why: In acid and water it has no colour.
+
+Q: Which two things are left when all H^{+} and OH^{-} have joined?
+a) acid and base
+b) oxygen and hydrogen
+c) a salt and water
+A: c
+Why: This is neutralisation.
+
+Q: Which salt is made from hydrochloric acid and calcium hydroxide?
+a) calcium sulphate
+b) calcium chloride
+c) calcium nitrate
+A: b
+Why: Hydrochloric acid makes chlorides.
+
+Q: Balance: H_2SO_4 + ? NaOH → Na_2SO_4 + 2H_2O. Which number is missing?
+A: 2
+Why: There are two Na on the right.
+
+Q: A burning splint at the mouth of a test tube makes "pop". What was in the tube before?
+a) a carbonate and an acid
+b) a metal and an acid
+c) a salt and water
+A: b
+Why: It was hydrogen.
+
+Q: Why does baking powder raise the dough?
+a) It makes carbon dioxide
+b) It makes hydrogen
+c) It makes oxygen
+A: a
+Why: Acid and carbonate with water.
+
+Q: Why is magnesium hydroxide taken for heartburn and not sodium hydroxide?
+a) It tastes sweet
+b) It is an acid
+c) It is a weak base and does not burn you
+A: c
+Why: Sodium hydroxide would eat away the throat.
+
+Q: How many times as acidic is a drink with pH 3 as one with pH 5?
+A: 100
+Why: Two steps: 10 × 10.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each.
+
+Q: Which acid is found in the human stomach?
+a) lactic acid
+b) hydrochloric acid
+c) carbonic acid
+A: b
+Why: It helps to digest protein and kills germs.
+
+Q: What do bases do with fat?
+a) They turn it into soap
+b) They make it hard
+c) Nothing
+A: a
+Why: So they clean greasy pots.
+
+Q: Blue litmus stays blue in a liquid. What can you say?
+a) It is surely a base
+b) It is surely water
+c) It is not an acid
+A: c
+Why: It could be a base or neutral. Test it with red litmus as well.
+
+Q: Which order goes from the most acidic to the most basic?
+a) pH 2, pH 7, pH 12
+b) pH 12, pH 7, pH 2
+c) pH 7, pH 2, pH 12
+A: a
+Why: Small numbers are acidic.
+
+Q: Which ions are in every alkali?
+a) H^{+}
+b) OH^{-}
+c) Cl^{-}
+A: b
+Why: Hydroxide ions.
+
+Q: Why does universal indicator tell more than litmus?
+a) It is cheaper
+b) It tastes better
+c) It shows how strong the acid or base is
+A: c
+Why: It has a colour for each pH.
+
+Q: Copper oxide reacts with sulphuric acid. Which salt is made?
+a) copper sulphate
+b) copper chloride
+c) copper sulphide
+A: a
+Why: Blue crystals!
+
+Q: Which word equation is right?
+a) acid + carbonate → salt + hydrogen
+b) acid + carbonate → salt + water + carbon dioxide
+c) acid + carbonate → base + water
+A: b
+Why: So limestone fizzes.
+
+Q: Balance: Mg + ? HCl → MgCl_2 + H_2. Which number is missing?
+A: 2
+Why: Two Cl and two H on the right.
+
+Q: Battery acid has been spilt on the floor of a garage. What is best strewn on it?
+a) salt
+b) sugar
+c) wood ash or lime
+A: c
+Why: They are bases and neutralise it.
+
+Q: Why should sour tomatoes not stand for a day in a zinc bucket?
+a) They get cold
+b) The acid dissolves some of the metal
+c) They become sweet
+A: b
+Why: Acid and metal react.
+
+Q: A gas puts out a burning splint and turns limewater milky. Which gas is it?
+a) hydrogen
+b) oxygen
+c) carbon dioxide
+A: c
+Why: Both belong to it.
+
+Q: 20 ml of an acid need 20 ml of an alkali to be neutral. What is the pH of the mixture then?
+A: 7
+Why: Neutral.
+
+Q: Somebody has added one drop too much of alkali. What does a hibiscus indicator show?
+a) green
+b) red
+c) no colour
+A: a
+Why: Now there are too many OH^{-} ions.
+[/quiz]
+[assignment]
+Instructions: Write word equations and, where asked, equations with formulae. Total: 43 marks.
+
+Q: Make a table with the differences between acids and bases: taste, feel, litmus, pH, ions, two examples each. [12]
+A: Acid: sour (1), not slippery (1), blue litmus red (1), below 7 (1), H^{+} (1), two examples (1). Base: bitter (1), soapy (1), red litmus blue (1), above 7 (1), OH^{-} (1), two examples (1).
+
+Q: Complete and name the salt: a) nitric acid + sodium hydroxide, b) hydrochloric acid + zinc, c) sulphuric acid + magnesium carbonate, d) hydrochloric acid + copper oxide. [8]
+A: a) sodium nitrate + water (2). b) zinc chloride + hydrogen (2). c) magnesium sulphate + water + carbon dioxide (2). d) copper chloride + water (2).
+
+Q: Write balanced equations for a) hydrochloric acid and potassium hydroxide, b) hydrochloric acid and calcium carbonate. [6]
+A: a) HCl + KOH → KCl + H_2O (3). b) 2HCl + CaCO_3 → CaCl_2 + H_2O + CO_2 (3).
+
+Q: Find eight things **at home** and sort them into acids, bases and neutral things. Test at least four of them with a flower indicator and write down the colours. [11]
+A: Eight things rightly sorted (8). Four colours noted that fit (2). The method is described in a sentence (1).
+
+Q: Explain to a farmer why their maize grows badly in sour soil, what they can do, and how they can find out whether it has helped. [6]
+A: In sour soil the roots cannot take up the nutrients well (1). Spread lime (1), a base (1), which neutralises the acid (1). Test the pH before and after (1), and compare the maize on a strip without lime (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 27 marks.
+
+Q: A group tests five liquids:
+
+| Liquid | Blue litmus | Red litmus | With limestone |
+| A | red | red | fizzes |
+| B | blue | blue | nothing |
+| C | blue | red | nothing |
+| D | red | red | fizzes strongly |
+| E | blue | blue | nothing |
+
+a) Which are acids, which are bases, and which is neutral? b) Which acid is probably the stronger one? Give the reason. c) Which gas comes from the limestone, and how do you test it? d) Why must both kinds of litmus paper be used? [13]
+A: a) Acids A and D (2), bases B and E (2), neutral C (1). b) D (1), for it fizzes more strongly (1). c) Carbon dioxide (1), led into limewater (1), which turns milky (1). d) With blue alone one cannot tell a base from a neutral liquid (2): only red litmus shows the base (1).
+
+Q: Describe how you find out how many drops of ash water are needed to neutralise 5 ml of lemon juice. What do you do so that the result is reliable? [8]
+A: Measure 5 ml of lemon juice (1). Add a few drops of indicator (1). Add ash water drop by drop (1) and stir after each (1). Count until the colour just changes (1), to neutral (1). Repeat three times (1) with fresh juice and take the average (1).
+
+Q: You have three unmarked white powders: baking soda, salt and a dry acid (citric acid). Describe tests with water, vinegar and litmus to find out which is which. [6]
+A: Dissolve a little of each in water and test with litmus (1). Blue litmus turns red: citric acid (2). Vinegar on the powder: it fizzes with baking soda (2). Nothing happens in both tests: salt (1).
+[/practical questions]

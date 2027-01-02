@@ -1,0 +1,530 @@
+Title: The language of chemistry: formulae and equations
+Topic: Chemical formulae and equations
+Summary: Symbols are letters, formulae are words and equations are sentences. With the trick of the crossed numbers you write formulae without learning them by heart, and with a pair of scales in your head you balance any equation.
+Objectives:
+- Read a chemical formula and count its atoms
+- Use valencies and charges to write formulae
+- Name simple compounds
+- Write equations in words and in symbols
+- Balance equations
+- Use state symbols
+===
+# Why this matters to you
+On a bottle stands "H2O2". On another stands "H2O". Only one little 2 is different. The one is water, and you may drink it. The other is hydrogen peroxide: it burns your skin and bleaches your hair. Whoever cannot read this, can die of it.
+
+On a fertiliser bag stands NH_4NO_3, and on a packet of baking powder NaHCO_3. On a tin of paint stands TiO_2. These are not secret signs. It is a **language**, and it is the same in Malawi, in China and in Brazil. With about 20 words and three rules you can speak it.
+
+And in the exam? Nearly every question in chemistry contains a formula or an equation. Whoever masters this topic gets marks in **all** the others, too.
+[picture: formula-two-bottles | One small 2 makes the difference. | Two bottles: H2O with a smiling face and a glass; H2O2 with a warning sign]
+# Before we start
+## What is this topic about?
+> Imagine: you are writing down a recipe for nsima for a friend. "2 cups of flour + 4 cups of water → 1 pot of nsima." You see at once **what** goes in, **how much** of it, and **what** comes out. A chemical equation is just such a recipe. Only that in chemistry nothing may get lost: what goes in, must come out again, each single atom.
+
+Letters → words → sentences. Symbols → formulae → equations. In this order we go.
+
+## What you need from before
+- Symbols: H, O, N, C, Na, Mg, Al, S, Cl, K, Ca, Fe, Cu, Zn.
+- The group gives the outer electrons.
+- Metals give electrons away (+), non-metals take them (−).
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| formula | shows which atoms are joined, and how many |
+| subscript | the small number at the bottom |
+| coefficient | the large number in front |
+| valency | how many "hands" an atom has |
+| ion | an atom (or a group) with a charge |
+| reactants | what goes in, left of the arrow |
+| products | what comes out, right of the arrow |
+| to balance | to make the atoms equal on both sides |
+| aqueous (aq) | dissolved in water |
+# 1. Reading a formula
+H_2O: two hydrogen atoms and one oxygen atom, joined together. The small number belongs to the atom **before** it. If there is none, it means **one**.
+
+| Formula | Atoms | Together |
+| H_2O | 2 H, 1 O | 3 |
+| CO_2 | 1 C, 2 O | 3 |
+| NaCl | 1 Na, 1 Cl | 2 |
+| H_2SO_4 | 2 H, 1 S, 4 O | 7 |
+| Ca(OH)_2 | 1 Ca, 2 O, 2 H | 5 |
+
+**Brackets:** the number behind the bracket counts for **everything** inside.
+
+**A number in front** counts whole molecules: 3H_2O = three molecules of water = 6 H and 3 O.
+[picture: formula-read | The small number counts atoms. The large number counts molecules. | 2 H2O written large; an arrow to the 2 in front: two molecules; an arrow to the small 2: two hydrogen atoms; below two water molecules drawn]
+> Think of: eggs. "3 boxes with 6 eggs each." The 6 is fixed by the factory: it belongs to the box, just as the small 2 belongs to the water. The 3 you choose yourself in the shop. So in chemistry: the small number belongs to the substance, and you may **never** change it. The large one you choose.
+
+Let us read a long one slowly together: **Ca(NO_3)_2**, calcium nitrate, a fertiliser.
+1. Ca has no small number: **one** calcium.
+2. In the bracket stand N and O_3: one nitrogen and three oxygens. Together they are called nitrate, and they always travel as one group.
+3. Behind the bracket stands a 2: so there are **two** whole nitrates.
+4. Nitrogen: 1 × 2 = 2. Oxygen: 3 × 2 = 6.
+5. Together: 1 + 2 + 6 = **9 atoms**.
+
+Take a finger and go through it from left to right, one sign after the other. Whoever hurries, makes mistakes here.
+
+> Stop and think: how many oxygen atoms are in 2Ca(NO_3)_2?
+Answer: In the bracket 3, times 2 = 6, and two of these: **12**.
+[exercise]
+Q: How many atoms are there in one molecule of NH_3?
+A: 4
+Why: One nitrogen and three hydrogen.
+
+Q: How many hydrogen atoms are there in one unit of (NH_4)_2SO_4?
+A: 8
+Why: 4 × 2.
+
+Q: How many oxygen atoms are there in 3CO_2?
+A: 6
+Why: 3 × 2.
+
+Q: What does the small 2 in H_2O mean?
+a) two molecules of water
+b) two oxygen atoms
+c) two hydrogen atoms in each molecule
+A: c
+Why: It belongs to the atom before it.
+[/exercise]
+# 2. Hands that hold: valency
+How do we know that water is H_2O and not HO? Each atom has a number of **hands**: its **valency**. And no hand may stay empty.
+[picture: formula-hands | No hand may stay empty. | Oxygen as a figure with two hands holds two hydrogen figures with one hand each; carbon with four hands holds two oxygens with two hands each]
+| Hands | Atoms and groups |
+| 1 | H^{+}, Na^{+}, K^{+}, Cl^{-}, OH^{-} (hydroxide), NO_3^{-} (nitrate), NH_4^{+} (ammonium) |
+| 2 | Mg^{2+}, Ca^{2+}, Zn^{2+}, Cu^{2+}, Fe^{2+}, O^{2-}, S^{2-}, SO_4^{2-} (sulphate), CO_3^{2-} (carbonate) |
+| 3 | Al^{3+}, Fe^{3+}, N^{3-}, PO_4^{3-} (phosphate) |
+
+Where do the numbers come from? From the **group**: group 1, 2, 3 have 1, 2, 3 hands. Group 5, 6, 7 have 3, 2, 1 (8 minus the group).
+
+## The trick with the crossed numbers
+> Example 1: What is the formula of aluminium oxide?
+1. Write the symbols, metal first: Al O
+2. Write the valency above each: Al 3, O 2
+3. **Cross** them, and write them small at the bottom: Al_2O_3
+4. Check it: 2 × 3+ = 6+, and 3 × 2− = 6−. Together 0 ✓
+[picture: formula-cross | Cross the numbers: 3 goes to the oxygen, 2 goes to the aluminium. | Al with 3 above and O with 2 above; two crossing arrows lead to Al2O3]
+> Example 2: Magnesium oxide. Mg 2, O 2. Crossed: Mg_2O_2. Can it be made shorter? Yes, both by 2: **MgO**.
+
+> Example 3: Calcium hydroxide. Ca 2, OH 1. Crossed: Ca_1(OH)_2 → **Ca(OH)_2**. The group needs a **bracket** when there are two or more of it.
+
+> Example 4: Ammonium sulphate, another fertiliser. Here **both** are groups. NH_4 has 1 hand, and SO_4 has 2 hands.
+1. Write them: NH_4 and SO_4
+2. Cross: the 2 goes to the ammonium, and the 1 goes to the sulphate (a 1 is not written).
+3. There are two ammoniums, so a bracket: **(NH_4)_2SO_4**
+4. Check: 2 × 1+ = 2+, and 2− ✓
+
+Each charge must be paid for, like a debt. Nobody goes home with + or −.
+
+> Imagine: a dance at which everybody must hold hands, and no hand may be left over. Aluminium comes with three hands, oxygen with two. With one each, a hand is left. They try it until it fits: two aluminiums (6 hands) and three oxygens (6 hands). Now they can dance!
+
+> Stop and think: what is the formula of sodium carbonate?
+Answer: Na 1, CO_3 2. Crossed: **Na_2CO_3**. (No bracket, for there is only one carbonate.)
+[exercise]
+Q: What is the formula of calcium chloride? (Ca^{2+}, Cl^{-})
+a) CaCl_2
+b) CaCl
+c) Ca_2Cl
+A: a
+Why: Two hands of calcium need two chlorides.
+
+Q: What is the formula of aluminium hydroxide? (Al^{3+}, OH^{-})
+a) AlOH_3
+b) Al_3OH
+c) Al(OH)_3
+A: c
+Why: Three whole groups, so a bracket.
+
+Q: What is the formula of zinc oxide? (Zn^{2+}, O^{2-})
+a) Zn_2O_2
+b) ZnO
+c) ZnO_2
+A: b
+Why: 2 and 2 is made shorter to 1 and 1.
+
+Q: How many chloride ions does one Fe^{3+} need?
+A: 3
+Why: So FeCl_3.
+[/exercise]
+# 3. Giving compounds a name
+**Rule 1:** metal first, and its name stays the same.
+**Rule 2:** the non-metal at the end gets **-ide**: oxygen → ox**ide**, chlorine → chlor**ide**, sulphur → sulph**ide**, nitrogen → nitr**ide**.
+**Rule 3:** groups with oxygen keep their name, mostly with **-ate**: sulph**ate**, nitr**ate**, carbon**ate**.
+
+| Formula | Name | Where |
+| NaCl | sodium chloride | in the kitchen |
+| CaO | calcium oxide | quicklime |
+| FeS | iron sulphide | in rock |
+| CuSO_4 | copper sulphate | against fungus on plants |
+| CaCO_3 | calcium carbonate | limestone, eggshell |
+| CO | carbon **mon**oxide (one O) | poisonous gas from charcoal |
+| CO_2 | carbon **di**oxide (two O) | breath |
+
+Some metals can have different numbers of hands. Then a Roman number says it: iron(**II**) chloride = FeCl_2, iron(**III**) chloride = FeCl_3.
+[picture: formula-names | -ide: two elements. -ate: there is oxygen in it as well. | Two boxes: sulphide with FeS and two balls; sulphate with FeSO4, iron, sulphur and four oxygen balls]
+> Think of: surnames. Sulph**ide** is the sulphur that lives alone with a metal. Sulph**ate** is the sulphur that has brought along its oxygen family. One different ending, and four more people in the house!
+
+> Stop and think: what is the difference between KNO_3 and K_3N?
+Answer: KNO_3 is potassium nitr**ate** (with oxygen, a fertiliser). K_3N is potassium nitr**ide**: only potassium and nitrogen.
+[exercise]
+Q: What is the name of MgO?
+a) magnesium oxide
+b) magnesium oxygen
+c) magnesium oxate
+A: a
+Why: Two elements, so -ide.
+
+Q: Which elements are in copper sulphate?
+a) copper and sulphur
+b) copper, sulphur and oxygen
+c) copper and oxygen
+A: b
+Why: -ate means that there is oxygen in it.
+
+Q: How many oxygen atoms does one molecule of carbon dioxide have?
+A: 2
+Why: Di means two.
+[/exercise]
+# 4. From words to an equation
+Magnesium burns with a bright white light and becomes a white powder.
+1. **In words:** magnesium + oxygen → magnesium oxide
+2. **In formulae:** Mg + O_2 → MgO
+
+Why O_2? Some gases always go in **pairs**: **H_2, N_2, O_2, F_2, Cl_2**, also Br_2 and I_2. Learn these seven!
+
+The arrow means "becomes". Left stand the **reactants**, right the **products**. What one does stands above the arrow, such as "heat".
+
+But now count: left 2 oxygens, right only 1. Where has one got to? **No atom may get lost.** So it is not yet finished.
+
+## State symbols
+Small letters behind the formula tell in which state a substance is:
+| Symbol | Means | Example |
+| (s) | solid | NaCl(s): salt |
+| (l) | liquid | H_2O(l): water |
+| (g) | gas | CO_2(g) |
+| (aq) | dissolved in water | NaCl(aq): salt water |
+[picture: formula-states | The same salt: (s) in the spoon, (aq) in the glass. | A spoon with salt crystals, NaCl(s); a glass of water, H2O(l); a glass of salt water, NaCl(aq); bubbles of gas, CO2(g)]
+> Imagine: you film a football match. "22 players + 1 ball → ?" At the end there must be 22 players and a ball again. They may stand in other places, in other groups, arm in arm. But nobody has been lost, and nobody has been added. So with atoms: in a reaction they only change partners.
+
+> Stop and think: why do we write O_2, and not O, for the oxygen in the air?
+Answer: Its atoms always go in pairs: each has two hands and holds on to another oxygen.
+[exercise]
+Q: What stands on the left of the arrow?
+a) the products
+b) the reactants
+c) the heat
+A: b
+Why: What goes in.
+
+Q: How is nitrogen in the air written?
+a) N
+b) 2N
+c) N_2
+A: c
+Why: It goes in pairs.
+
+Q: What does (aq) mean?
+a) dissolved in water
+b) very hot
+c) a gas
+A: a
+Why: From the Latin word aqua, water.
+[/exercise]
+# 5. Balancing: the scales in your head
+> Key idea: On both sides there must be the **same number of each kind of atom**. You may change **only the large numbers in front**. Never the small ones!
+[picture: formula-balance | First it is crooked. With 2 and 2 it is level. | Above a crooked pair of scales with Mg and O2 on the left and MgO on the right; below level scales with 2 Mg and O2 on the left and 2 MgO on the right]
+> Example 1: Mg + O_2 → MgO
+1. Count: left 1 Mg, 2 O. Right 1 Mg, 1 O.
+2. O is missing on the right. Write a 2 in front: Mg + O_2 → **2**MgO
+3. Count again: left 1 Mg, right 2 Mg. So a 2 in front of Mg: **2**Mg + O_2 → **2**MgO
+4. Check: 2 Mg and 2 O on both sides ✓
+
+> Example 2: H_2 + O_2 → H_2O
+1. Left 2 O, right 1. → H_2 + O_2 → 2H_2O
+2. Right now 4 H, left 2. → **2H_2 + O_2 → 2H_2O** ✓
+
+> Example 3: Al + HCl → AlCl_3 + H_2
+1. Cl: left 1, right 3 → 3HCl. But then there are 3 H, and right they come in twos. So make it even: 6HCl.
+2. 6 Cl on the left → 2AlCl_3. 6 H → 3H_2. 2 Al → 2Al.
+3. **2Al + 6HCl → 2AlCl_3 + 3H_2** ✓
+
+**Order that helps:** metals first, then non-metals, then hydrogen, and oxygen at the end. Single elements such as O_2 always last, for their number disturbs nobody else.
+
+> Think of: a seesaw with coloured stones in two baskets. If on one side two red ones and two blue ones lie, and on the other side two red ones and only one blue one, it hangs crooked. You may not break a stone in two, and you may not paint it. You may only add **whole packets** until both sides have the same colours in the same number.
+
+It helps to draw a small table under the equation, with one line for each kind of atom, and to cross out the old number each time something changes. So you never lose count, even when an equation is long.
+
+> Careful: Never write MgO_2 to make it fit! That is another substance. As if you said, "My recipe for nsima does not work out, so I simply write that it is porridge."
+
+> Real life: The gas stove needs air: CH_4 + 2O_2 → CO_2 + 2H_2O. The equation says that **one** part of gas needs **two** parts of oxygen. If there is too little, soot and poisonous carbon monoxide are formed. So such an equation is a recipe for a safe flame!
+
+> Try it: balance N_2 + H_2 → NH_3.
+Answer: N: 2 left, so 2NH_3. Then there are 6 H on the right, so 3H_2. **N_2 + 3H_2 → 2NH_3.** Out of this reaction come all nitrogen fertilisers.
+[exercise]
+Q: What may you change when you balance?
+a) the small numbers
+b) the symbols
+c) only the large numbers in front
+A: c
+Why: Small numbers belong to the substance.
+
+Q: Balance: 2Na + Cl_2 → ? NaCl. Which number is missing?
+A: 2
+Why: Two Cl and two Na.
+
+Q: Balance: CH_4 + ? O_2 → CO_2 + 2H_2O. Which number is missing?
+A: 2
+Why: There are 2 + 2 = 4 oxygen atoms on the right.
+
+Q: Which equation is balanced?
+a) Fe + O_2 → Fe_2O_3
+b) 4Fe + 3O_2 → 2Fe_2O_3
+c) 2Fe + O_2 → Fe_2O_3
+A: b
+Why: 4 Fe and 6 O on both sides.
+[/exercise]
+# Practical: Nothing gets lost
+## What you want to find out
+Whether the mass changes in a reaction: vinegar and baking soda, once in an open and once in a closed bottle.
+## Keep safe
+In the closed bottle the gas must have room: use a **balloon**, never a screwed top, or the bottle can burst. Do not get vinegar into your eyes. Rinse with water.
+## What you need
+- a small bottle, a balloon, a spoon
+- vinegar (50 ml), baking soda (1 teaspoon)
+- kitchen scales, a cup
+
+**No laboratory?** A pair of scales can be built from a stick, a thread and two equal lids. Then you do not read grams, but see whether the two sides stay level: this is enough here.
+## What you do
+1. **Open:** weigh the bottle with vinegar together with the baking soda on a paper. Note it.
+2. Tip the soda in. Wait until it stops fizzing. Weigh everything again (the paper, too).
+3. **Closed:** clean the bottle, and pour in new vinegar. Put the soda into the **balloon**.
+4. Pull the balloon over the neck of the bottle without letting any soda fall in. Weigh everything.
+5. Lift the balloon up so that the soda falls in. It fills up!
+6. Wait, and weigh again.
+[picture: formula-practical | The balloon catches the gas. Nothing can get lost. | Left an open bottle with bubbles escaping, scales show less; right a bottle with a full balloon, scales show the same]
+## What you write down
+| | Before (g) | After (g) | Change (g) |
+| open | 126 | 124 | −2 |
+| closed with balloon | 129 | 129 | 0 |
+## What it tells you
+- The gas carbon dioxide is formed: NaHCO_3 + CH_3COOH → CH_3COONa + H_2O + CO_2.
+- In the open bottle the gas flies away, so the scales show less.
+- In the closed one nothing gets lost: the **mass stays the same**. This is why equations must be balanced.
+## What can go wrong
+- The balloon does not sit tightly, and gas escapes.
+- Soda falls in before the first weighing.
+- Kitchen scales show only whole grams: take enough soda so that one sees something.
+- The paper or the spoon is weighed only once.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| Mg + O → MgO | 2Mg + O_2 → 2MgO | oxygen goes in pairs |
+| changing MgO to MgO_2 | putting a **2 in front** | another substance |
+| CaOH_2 | Ca(OH)_2 | the bracket is for the whole group |
+| h2o, NACL | H_2O, NaCl | first letter large, second small |
+| CO = Co | CO is a gas, Co is **cobalt** | capital letters count |
+| sulphate = sulphide | -ate has **oxygen** | SO_4 |
+# Where you will meet it
+- **On every label:** fertiliser, medicine, cleaning things.
+- **In biology:** photosynthesis and respiration are equations.
+- **In the coming topics:** acids, metals, carbon.
+- **Later:** calculating how many grams go in and come out.
+# In short
+- Small numbers count atoms, large numbers count molecules.
+- Valency = hands. Cross the numbers, make them shorter, brackets for groups.
+- -ide: two elements. -ate: with oxygen.
+- H_2, N_2, O_2, F_2, Cl_2, Br_2, I_2 go in pairs.
+- Balance: count, put numbers only **in front**, count again.
+- (s) solid, (l) liquid, (g) gas, (aq) in water.
+
+Now show somebody with beans in two colours how 2H_2 + O_2 becomes 2H_2O, and let them count the beans before and after.
+[end exercise]
+Q: How many atoms of all kinds are there in CaCO_3?
+A: 5
+Why: 1 + 1 + 3.
+
+Q: How many oxygen atoms are there in Al_2(SO_4)_3?
+A: 12
+Why: 4 × 3.
+
+Q: What is the formula of potassium sulphate? (K^{+}, SO_4^{2-})
+a) KSO_4
+b) K_2SO_4
+c) K(SO_4)_2
+A: b
+Why: Two K pay for 2−.
+
+Q: What is the formula of magnesium nitrate? (Mg^{2+}, NO_3^{-})
+a) Mg(NO_3)_2
+b) MgNO_3
+c) Mg_2NO_3
+A: a
+Why: Two nitrates, so a bracket.
+
+Q: What is the name of Na_2S?
+a) sodium sulphate
+b) sodium sulphur
+c) sodium sulphide
+A: c
+Why: Only two elements.
+
+Q: Which gas does **not** go in pairs?
+a) hydrogen
+b) helium
+c) chlorine
+A: b
+Why: It is a noble gas and stays alone.
+
+Q: Balance: 2KClO_3 → 2KCl + ? O_2. Which number is missing?
+A: 3
+Why: Six oxygen atoms on the left.
+
+Q: Balance: Zn + ? HCl → ZnCl_2 + H_2. Which number is missing?
+A: 2
+Why: Two Cl and two H are needed.
+
+Q: How is water written that comes out of a tap?
+a) H_2O(l)
+b) H_2O(aq)
+c) H_2O(s)
+A: a
+Why: It is liquid. (aq) is for things dissolved in it.
+
+Q: Why must equations be balanced?
+a) so that they look nice
+b) because heat is needed
+c) because in a reaction no atoms are lost or made
+A: c
+Why: They only change partners.
+
+Q: Nitrogen stands in group 5. How many hands has it?
+A: 3
+Why: 8 − 5.
+[/exercise]
+[quiz]
+Instructions: 15 questions, 1 mark each. Count twice!
+
+Q: How many atoms of all kinds are there in one molecule of sugar, C_6H_{12}O_6?
+A: 24
+Why: 6 + 12 + 6.
+
+Q: How many nitrogen atoms are there in NH_4NO_3?
+A: 2
+Why: One in each group.
+
+Q: What does the 5 in 5CO_2 tell?
+a) five carbon atoms in each molecule
+b) five molecules of carbon dioxide
+c) five oxygen atoms
+A: b
+Why: A number in front counts molecules.
+
+Q: What is the formula of sodium oxide? (Na^{+}, O^{2-})
+a) NaO
+b) NaO_2
+c) Na_2O
+A: c
+Why: Two sodium ions for one O^{2-}.
+
+Q: What is the formula of iron(III) oxide?
+a) Fe_2O_3
+b) Fe_3O_2
+c) FeO_3
+A: a
+Why: Cross 3 and 2.
+
+Q: What is the formula of ammonium chloride?
+a) NHCl_4
+b) NH_4Cl
+c) (NH_4)_2Cl
+A: b
+Why: One hand each.
+
+Q: An element X of group 2 joins with chlorine. What is the formula?
+a) XCl
+b) X_2Cl
+c) XCl_2
+A: c
+Why: X has two hands, chlorine has one.
+
+Q: What is the name of CaCO_3?
+a) calcium carbonate
+b) calcium carbide
+c) calcium carbon
+A: a
+Why: -ate: with oxygen.
+
+Q: Which name tells you that exactly one oxygen atom is in the molecule?
+a) carbon dioxide
+b) carbon monoxide
+c) carbonate
+A: b
+Why: Mono means one.
+
+Q: Which equation stands for: hydrogen and chlorine become hydrogen chloride?
+a) H + Cl → HCl
+b) H_2 + Cl_2 → H_2Cl_2
+c) H_2 + Cl_2 → 2HCl
+A: c
+Why: Both go in pairs, and the product is HCl.
+
+Q: Balance: 4Al + ? O_2 → 2Al_2O_3. Which number is missing?
+A: 3
+Why: Six oxygen atoms on the right.
+
+Q: Balance: C_3H_8 + 5O_2 → 3CO_2 + ? H_2O. Which number is missing?
+A: 4
+Why: Eight hydrogen atoms on the left.
+
+Q: Balance: CaCO_3 + ? HCl → CaCl_2 + H_2O + CO_2. Which number is missing?
+A: 2
+Why: Two Cl in CaCl_2.
+
+Q: In a reaction 12 g of magnesium take up 8 g of oxygen. How many grams of magnesium oxide are made?
+A: 20
+Why: No mass gets lost: 12 + 8.
+
+Q: Which state symbol belongs to the bubbles in a fizzy drink?
+a) (g)
+b) (l)
+c) (aq)
+A: a
+Why: They are carbon dioxide gas.
+[/quiz]
+[assignment]
+Instructions: Show your crossed numbers and your counting. Total: 46 marks.
+
+Q: Write the formulae: a) lithium chloride, b) magnesium sulphide, c) aluminium chloride, d) calcium nitrate, e) ammonium carbonate, f) iron(III) hydroxide. [12]
+A: a) LiCl, b) MgS, c) AlCl_3, d) Ca(NO_3)_2, e) (NH_4)_2CO_3, f) Fe(OH)_3 (2 marks each: right numbers, and brackets where needed).
+
+Q: Name these: a) K_2O, b) ZnCO_3, c) CuCl_2, d) Na_2SO_4, e) SO_2, f) Mg(OH)_2. [6]
+A: a) potassium oxide, b) zinc carbonate, c) copper(II) chloride, d) sodium sulphate, e) sulphur dioxide, f) magnesium hydroxide (1 each).
+
+Q: Balance: a) K + Cl_2 → KCl, b) Ca + O_2 → CaO, c) H_2O_2 → H_2O + O_2, d) Fe + Cl_2 → FeCl_3, e) NaOH + H_2SO_4 → Na_2SO_4 + H_2O. [10]
+A: a) 2K + Cl_2 → 2KCl, b) 2Ca + O_2 → 2CaO, c) 2H_2O_2 → 2H_2O + O_2, d) 2Fe + 3Cl_2 → 2FeCl_3, e) 2NaOH + H_2SO_4 → Na_2SO_4 + 2H_2O (2 each).
+
+Q: Collect six chemical names or formulae from packets **at home** or in a shop (salt, medicine, fertiliser, soap powder, toothpaste). Write down the packet, the name and the elements that are in it. [12]
+A: For each of the six: packet and name (1), elements rightly given (1), for example salt: sodium chloride, with sodium and chlorine.
+
+Q: A learner balances H_2 + O_2 → H_2O by writing H_2 + O_2 → H_2O_2. Explain the mistake, and give the right equation. [6]
+A: They have changed the small number (1). H_2O_2 is another substance, hydrogen peroxide (2). Only the numbers in front may be changed (1). 2H_2 + O_2 → 2H_2O (2).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 23 marks.
+
+Q: A group heats magnesium in a closed crucible and weighs it:
+
+| | Mass (g) |
+| empty crucible with lid | 25.0 |
+| crucible, lid and magnesium | 27.4 |
+| crucible, lid and magnesium oxide | 29.0 |
+
+a) How much magnesium was there? b) How much magnesium oxide was made? c) How much oxygen was taken up, and where did it come from? d) Why does one lift the lid a little from time to time? e) Write the balanced equation with state symbols. [11]
+A: a) 27.4 − 25.0 = 2.4 g (2). b) 29.0 − 25.0 = 4.0 g (2). c) 4.0 − 2.4 = 1.6 g (1), from the air (1). d) So that air gets in (1), without the white smoke getting out (1). e) 2Mg(s) + O_2(g) → 2MgO(s) (3).
+
+Q: Describe an experiment which shows that no mass is lost in a reaction, though a gas is formed. [7]
+A: Bottle with vinegar and balloon with baking soda (2). Pull the balloon over the neck and weigh (1). Let the soda fall in (1). Wait until it stops fizzing and weigh again (1). The mass is the same (1), for the gas is caught in the balloon (1).
+
+Q: In the same experiment without a balloon the scales show 2 g less. Explain why, and say what the learners must **not** conclude. [5]
+A: Carbon dioxide has gone into the air (2). Its 2 g are still there, only not on the scales (1). They must not say that mass has been destroyed (2).
+[/practical questions]

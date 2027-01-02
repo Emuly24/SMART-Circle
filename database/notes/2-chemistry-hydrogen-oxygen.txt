@@ -1,0 +1,526 @@
+Title: The pop and the glow: hydrogen and oxygen
+Topic: Hydrogen and oxygen
+Summary: One of them makes you live, the other is the lightest of all gases, and together they are water. We make both gases in a test tube, catch them, test them with a splint, and ask why a fire needs air and a nail rusts.
+Objectives:
+- Describe how hydrogen and oxygen are made in the laboratory
+- Explain how gases are collected, and choose the right method
+- Carry out the tests for hydrogen and oxygen
+- Describe their properties and uses
+- Explain burning, rusting and breathing as joining with oxygen
+- Explain oxidation and reduction
+===
+# Why this matters to you
+Hold your breath. Ten seconds. Thirty. At some point you cannot go on. What your body cries out for is **oxygen**. Without food you live for weeks, without water for days, and without oxygen for four minutes.
+
+In the hospital a newborn child lies blue in its cot. A thin tube is laid to its nose, out of it flows oxygen, and in a few minutes the child is pink. This machine saves lives in Malawi every day.
+
+The same gas feeds the fire under your pot, makes the iron of your hoe rusty, and lets a welder melt steel. And its lightest brother, **hydrogen**? With it rockets fly into space, and from it the nitrogen fertiliser on your field is made. Perhaps one day buses will drive with it, and out of the exhaust will come … clean water.
+[picture: gas-two | Oxygen keeps alive. Hydrogen lifts. | Left a baby in a cot with a tube from an oxygen cylinder; right a balloon with hydrogen that rises and a rocket]
+# Before we start
+## What is this topic about?
+> Imagine: two sisters. **Oxygen** goes to everybody: she holds hands with iron, with wood, with sugar in your body, and wherever she comes, something gets warm. By herself she does not burn, but without her nobody burns. **Hydrogen** is the lightest in the whole world. Let go of her, and she is off into the sky. And she is hot-tempered: one spark, and she goes off with a bang. When the two meet, they fall into each other's arms with a loud noise. And what is left is a drop of water.
+
+We meet both of them in the laboratory: make, catch, test. And then we see where they work in the world.
+
+## What you need from before
+- H_2 and O_2 go in pairs.
+- Acid + metal → salt + hydrogen.
+- Balancing equations.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| catalyst | makes a reaction faster and is not used up |
+| to collect over water | to catch a gas in a jar full of water |
+| delivery tube | the pipe that leads the gas away |
+| splint | a thin stick of wood for testing |
+| oxide | a compound with oxygen |
+| combustion | burning |
+| oxidation | joining with oxygen |
+| reduction | losing oxygen |
+# 1. Making oxygen
+The air is **one fifth** oxygen (21%). But to have it pure, one sets it free from a compound. The easiest is hydrogen peroxide:
+= 2H_2O_2 -> 2H_2O + O_2
+
+By itself this takes months. With a pinch of black **manganese dioxide** it bubbles at once! The black powder is still there at the end, as much as before. Such a helper is called a **catalyst**.
+[picture: gas-make-oxygen | The gas pushes the water out of the jar. | A flask with black powder; a funnel with hydrogen peroxide; a delivery tube leads under water into an upside-down gas jar with bubbles; labels]
+Step by step:
+1. Black manganese dioxide goes into the flask.
+2. Hydrogen peroxide drips from the funnel. It bubbles.
+3. The gas goes through the delivery tube into a trough with water.
+4. There stands a jar, full of water, **upside down**. The bubbles rise in it and push the water out.
+5. When the jar is full, slide a lid under it, and lift it out.
+
+> Careful: Do not catch the first bubbles. They are still the **air** that was in the flask.
+
+**Why over water?** Oxygen dissolves only very little in water. And one sees exactly how much has come.
+
+In the large world: air is cooled down to −200 °C until it is liquid, and then it is warmed slowly. Nitrogen boils off first, and oxygen is left. Your hospital has a smaller machine that sieves it out of the air.
+
+> Think of: a matchmaker in the village. Two families have known each other for years, and nothing happens. Then the matchmaker comes, drinks a cup of tea with both, and in a week there is a wedding. The matchmaker is not married themselves afterwards. They go on to the next house. This is a catalyst!
+
+> Stop and think: you weigh the manganese dioxide before and after the reaction (washed and dried). Before it is 2 g. And after?
+Answer: **2 g**. A catalyst is not used up.
+[exercise]
+Q: What is the manganese dioxide for?
+a) It gives the oxygen
+b) It colours the liquid
+c) It makes the reaction faster
+A: c
+Why: It is a catalyst and is not used up.
+
+Q: How many percent of the air is oxygen? (whole number)
+A: 21
+Why: About one fifth. Most of it is nitrogen.
+
+Q: Why are the first bubbles not collected?
+a) They are mostly air from the flask
+b) They are too hot
+c) They are poisonous
+A: a
+Why: Otherwise the oxygen is not pure.
+[/exercise]
+# 2. Testing oxygen, and what it does
+**The test:** light a splint of wood, and blow it out, so that it only **glows**. Put it into the jar. It bursts into **flame** again!
+[picture: gas-tests | Glowing splint for oxygen. Burning splint for hydrogen. | Left a glowing splint goes into a jar and bursts into flame, oxygen; right a burning splint at the mouth of a test tube, a small bang and the word pop, hydrogen]
+**Properties:** no colour, no smell, a little heavier than air, dissolves only a little in water (but enough for the fish!). It does not burn itself. It **helps** other things to burn.
+
+What burns in it gives an **oxide**:
+| Burns | What one sees | Oxide | With water |
+| sulphur | blue flame, biting smell | SO_2 | acid |
+| carbon | glows bright orange | CO_2 | weak acid |
+| magnesium | dazzling white light | MgO | base |
+| sodium | yellow flame | Na_2O | base |
+
+[picture: gas-burning | Non-metals on the left, metals on the right. Look at the litmus. | Two jars of oxygen: sulphur burns with a blue flame and the litmus becomes red; magnesium burns with a white light and the litmus becomes blue]
+> Key idea: Oxides of **non-metals** are **acidic**. Oxides of **metals** are **basic**.
+
+> Example: Magnesium burns in oxygen.
+= 2Mg + O_2 -> 2MgO
+
+**What is it used for?** In hospitals, by divers, for welding (with acetylene 3 000 °C), for making steel, in rockets.
+
+> Imagine: a class with one fifth very lively children and four fifths sleepy ones. With this mixture it is just right. Now take out the sleepy ones, and fill the class with lively ones only: everything goes ten times as fast, and it gets wild! In pure oxygen a bit of iron wool burns with sparks. So never smoke near oxygen cylinders.
+
+> Stop and think: fish breathe oxygen. But does water, H_2O, not consist of it anyway?
+Answer: The oxygen in H_2O is firmly bound to hydrogen, and no fish can get it out. They breathe the **oxygen gas** that is dissolved between the water particles. In warm, dirty water there is little of it, and the fish die.
+[exercise]
+Q: How does one test for oxygen?
+a) with a burning splint that pops
+b) with a glowing splint that bursts into flame
+c) with limewater
+A: b
+Why: Oxygen feeds the fire.
+
+Q: Which oxide makes water acidic?
+a) sulphur dioxide
+b) magnesium oxide
+c) sodium oxide
+A: a
+Why: Sulphur is a non-metal.
+
+Q: Which sentence about oxygen is right?
+a) It burns with a blue flame
+b) It is the lightest gas
+c) It helps other things to burn
+A: c
+Why: It does not burn itself.
+[/exercise]
+# 3. Making and testing hydrogen
+You know this already: **acid + metal**. In the laboratory one takes zinc and dilute hydrochloric or sulphuric acid:
+= Zn + 2HCl -> ZnCl_2 + H_2
+
+= Zn + H_2SO_4 -> ZnSO_4 + H_2
+
+The apparatus looks just like that for oxygen: flask, funnel, delivery tube, and it is collected over water. (Copper would not react, and sodium would explode. Zinc is just right.)
+
+**The test:** hold a **burning** splint to the mouth of a test tube: **pop!** This is a tiny explosion: hydrogen burns to water.
+= 2H_2 + O_2 -> 2H_2O
+
+Look closely: on the cool glass there are tiny drops. You have just **made water**!
+
+> Careful: Only test a **test tube** full, never a large jar or a balloon near a flame. Keep the flask itself far away from every flame. Hydrogen mixed with air explodes.
+
+## Three ways of catching a gas
+[picture: gas-collect | Light ones from below, heavy ones from above, and over water if they do not dissolve. | Three drawings: over water; upside-down jar with a light gas rising in, hydrogen; upright jar with a heavy gas sinking in, carbon dioxide]
+| Way | For which gas | Example |
+| over water | hardly dissolves | H_2, O_2 |
+| jar upside **down**, gas rises into it | lighter than air | H_2, ammonia |
+| jar **upright**, gas sinks into it | heavier than air | CO_2, chlorine |
+
+> Think of: smoke and water. Smoke goes up: to catch it, you hold a bag with its mouth downwards over the fire. Water goes down: to catch it, you put a bucket with its mouth upwards under it. A light gas is like smoke, and a heavy one is like water.
+
+> Stop and think: ammonia is lighter than air and dissolves very well in water. How do you collect it?
+Answer: In a dry jar held **upside down**. Not over water, for it would vanish in it.
+[exercise]
+Q: What is heard when hydrogen is tested?
+a) a hiss
+b) a small pop
+c) nothing
+A: b
+Why: It burns in a moment together with the oxygen of the air.
+
+Q: Which two things does one put together to make hydrogen?
+a) zinc and dilute acid
+b) copper and water
+c) hydrogen peroxide and manganese dioxide
+A: a
+Why: Metal and acid.
+
+Q: What is the product when hydrogen burns?
+a) carbon dioxide
+b) hydrogen peroxide
+c) water
+A: c
+Why: 2H_2 + O_2 → 2H_2O.
+
+Q: How would you collect a gas that is much heavier than air and dissolves in water?
+a) over water
+b) in an upright jar
+c) in an upside-down jar
+A: b
+Why: It sinks to the bottom and pushes the air out at the top.
+[/exercise]
+# 4. What hydrogen is good for
+**Properties:** no colour, no smell, hardly dissolves, **14 times lighter than air**, burns with a pale blue flame.
+
+**Uses:**
+- **Fertiliser:** N_2 + 3H_2 → 2NH_3. Half of mankind eats food that has grown with it!
+- **Margarine:** hydrogen makes liquid oil solid.
+- **Rockets:** much energy and little weight.
+- **Fuel for cars and buses:** only water comes out at the back. No smoke, no carbon dioxide.
+
+Why does not everybody drive with it yet? One first has to **make** hydrogen, and for this one needs energy. Clean it is only if this comes from the sun, the wind or the Shire River. And it needs strong, heavy tanks.
+[picture: gas-clean | Petrol makes smoke. Hydrogen makes water. | Left a bus with petrol and dark smoke, CO2; right a bus with hydrogen and a few drops of water, H2O]
+> Real life: In 1937 the airship Hindenburg burned in half a minute. It was filled with hydrogen. Since then airships and balloons have been filled with **helium**: a little heavier, but it cannot burn.
+
+> Imagine: a football filled with hydrogen and a football filled with air, and you let both go under water and in the air. The air football lies on the ground. The hydrogen one pulls a little upwards. Now make it as large as a house: then it lifts people. Nothing in the world is lighter than hydrogen.
+
+> Stop and think: somebody says, "Hydrogen is a source of energy, like the sun." Is this right?
+Answer: Not quite. It is more like a **battery**: you first have to put energy in to make it. Then it gives the energy back when it burns.
+[exercise]
+Q: Why is hydrogen called a clean fuel?
+a) It makes only water when it burns
+b) It has no smell
+c) It is washed
+A: a
+Why: No soot and no carbon dioxide.
+
+Q: What is the most important thing that is made with hydrogen?
+a) table salt
+b) ammonia for fertiliser
+c) rust
+A: b
+Why: N_2 + 3H_2 → 2NH_3.
+
+Q: Why are balloons no longer filled with hydrogen?
+a) It is too heavy
+b) It smells
+c) It burns with an explosion
+A: c
+Why: Helium is safe.
+[/exercise]
+# 5. Fire, rust and breath: three times the same
+Three things, and all are **oxidation**: joining with oxygen.
+[picture: gas-three | Fast, slow, and inside you. | Three pictures: a fire, fast; a rusty hoe, slow; a person breathing with sugar and oxygen, inside you]
+**1. Burning: fast.** A fire needs three things: **fuel, heat and oxygen**. Take one away, and it goes out. A lid on the burning pan: no more oxygen. Water on burning wood: no more heat. (**Never water on burning oil!** It spurts out as a ball of fire.)
+
+**2. Rusting: slow.** Iron needs **water and oxygen together**. What comes out is brown iron oxide, and it crumbles away. Protect it with paint, oil or zinc: then neither can reach it.
+
+**3. Breathing: in every cell.** Sugar + oxygen → carbon dioxide + water + **energy**. It is a quiet, tame fire at 37 °C.
+
+## Oxidation and reduction
+The opposite, when oxygen is **taken away**, is called **reduction**. Lead hydrogen over hot black copper oxide:
+= CuO + H_2 -> Cu + H_2O
+
+The black powder turns into red-brown copper. Copper oxide has **lost** oxygen: it is reduced. Hydrogen has **got** oxygen: it is oxidised. One always goes with the other. This is how metals are won from their ores.
+
+> Think of: a blanket on a cold night. If one pulls it over to their side, the other lies without it. Oxygen is the blanket. Whoever gets it is oxidised, and whoever loses it is reduced. And one cannot happen without the other.
+
+> Try it: three nails: one in a dry jar, one under boiled water with oil on top, one in an open glass with a little water. Which one rusts?
+Answer: Only the **third**. The first one lacks water. The second one lacks oxygen (boiling drives it out, and the oil keeps it out).
+[exercise]
+Q: What does iron need in order to rust?
+a) only water
+b) water and oxygen
+c) only oxygen
+A: b
+Why: If one is missing, nothing happens.
+
+Q: How do you put out burning oil in a pan?
+a) with water
+b) by blowing
+c) with a lid
+A: c
+Why: The fire gets no more oxygen. Water would make a ball of fire.
+
+Q: In CuO + H_2 → Cu + H_2O, what happens to the copper oxide?
+a) It loses oxygen: it is reduced
+b) It gets oxygen: it is oxidised
+c) It stays as it is
+A: a
+Why: Copper is left.
+[/exercise]
+# Practical: Making and testing oxygen
+## What you want to find out
+How one makes oxygen from hydrogen peroxide, and how one shows that it is oxygen. Does yeast or liver work, too, instead of manganese dioxide?
+## Keep safe
+Take hydrogen peroxide of 3% only (from the pharmacy). Stronger one burns the skin. Goggles on. Tie back long hair, and keep paper away from the splint. Have a bucket of water ready.
+## What you need
+- hydrogen peroxide (3%), 30 ml
+- manganese dioxide, or fresh yeast, or a piece of raw liver or potato
+- three test tubes, a rack, splints, matches
+- for collecting: flask, delivery tube, trough
+
+**No laboratory?** Three narrow clear glasses or small bottles, peroxide from the pharmacy, and a pinch of yeast from the shop are enough. For a splint take a thin stick from a broom. Close the glass loosely with a piece of card for one minute, so that the gas collects.
+## What you do
+1. Pour 10 ml of hydrogen peroxide into each of the three glasses.
+2. Add **nothing** to the first one, a pinch of yeast to the second, and a small cube of raw potato to the third.
+3. Lay a card on each, and wait one minute.
+4. Light a splint, and blow it out so that it still glows red.
+5. Take the card off, and hold the splint in the glass, **above** the foam, without touching it.
+6. Note what happens. Repeat with each glass.
+[picture: gas-practical | Hold the glowing splint above the foam, not in it. | Three glasses: nothing, no bubbles; yeast, much foam with a splint bursting into flame; potato, some bubbles]
+## What you write down
+| Glass | Bubbles | Glowing splint |
+| 1: nothing added | none | goes on glowing, then goes out |
+| 2: yeast | very many, foam | bursts into flame |
+| 3: raw potato | some | glows more brightly |
+## What it tells you
+- The gas is **oxygen**: it relights the glowing splint.
+- Yeast and potato contain a natural **catalyst** (an enzyme). Without it nearly nothing happens: glass 1 shows this.
+- Your own blood has it, too: this is why peroxide foams on a wound.
+## What can go wrong
+- The splint gets wet in the foam, and goes out.
+- The splint does not glow any more when you come to the third glass. Light it anew each time.
+- Old peroxide: it has long since become water. Buy a fresh bottle, and keep it dark.
+- Boiled potato: heat destroys the enzyme.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| Oxygen burns | It **helps** burning | wood burns, in oxygen |
+| Oxygen: burning splint pops | **glowing** splint bursts into flame | the pop is hydrogen |
+| The catalyst is used up | it is **still there** | as much as before |
+| The air is mostly oxygen | only **21%** | 78% is nitrogen |
+| Water on burning oil | a **lid** on it | no oxygen |
+| Reduction = getting smaller | **losing oxygen** | copper oxide → copper |
+# Where you will meet it
+- **In the hospital:** oxygen cylinders and concentrators.
+- **In the workshop:** welding, painting against rust.
+- **In biology:** respiration and photosynthesis.
+- **Later:** rates of reaction, enzymes, winning metals, clean energy.
+# In short
+- Oxygen: from H_2O_2 with MnO_2. Glowing splint → flame.
+- Hydrogen: from zinc and acid. Burning splint → pop.
+- Both are collected over water.
+- Non-metal oxides are acidic, metal oxides are basic.
+- Oxidation: getting oxygen (burning, rusting, breathing). Reduction: losing it.
+- Fire: fuel, heat, oxygen. Take one away.
+
+Now put a glass over a burning candle and let somebody count the seconds. Explain to them why it goes out.
+[end exercise]
+Q: Which gas relights a glowing splint?
+a) hydrogen
+b) carbon dioxide
+c) oxygen
+A: c
+Why: The test for oxygen.
+
+Q: Which gas is the lightest of all?
+a) hydrogen
+b) oxygen
+c) helium
+A: a
+Why: One proton and one electron in each atom.
+
+Q: From which compound is oxygen made in the school laboratory?
+a) hydrochloric acid
+b) hydrogen peroxide
+c) table salt
+A: b
+Why: It falls apart into water and oxygen.
+
+Q: Balance: 2H_2O_2 → ? H_2O + O_2. Which number is missing?
+A: 2
+Why: Four hydrogen atoms on the left.
+
+Q: Why can hydrogen be collected over water?
+a) It is heavier than water
+b) It reacts with water
+c) It hardly dissolves in water
+A: c
+Why: So nothing of it gets lost.
+
+Q: Which kind of oxide turns blue litmus red in water?
+a) the oxide of a non-metal
+b) the oxide of a metal
+c) every oxide
+A: a
+Why: Such as sulphur dioxide.
+
+Q: What can one see on the cool glass after the pop?
+a) salt
+b) small drops of water
+c) soot
+A: b
+Why: Hydrogen and oxygen have become water.
+
+Q: Which three things does a fire need?
+a) fuel, water, light
+b) oxygen, wind, smoke
+c) fuel, heat, oxygen
+A: c
+Why: Without one of them it goes out.
+
+Q: How is iron protected from rust?
+a) by painting or oiling it
+b) by keeping it wet
+c) by washing it with salt water
+A: a
+Why: So water and oxygen cannot reach it.
+
+Q: In PbO + H_2 → Pb + H_2O, what is oxidised?
+a) lead oxide
+b) lead
+c) hydrogen
+A: c
+Why: It gets the oxygen and becomes water.
+
+Q: 2 g of a catalyst are put into a reaction. How many grams are there at the end?
+A: 2
+Why: It is not used up.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each.
+
+Q: Which gas makes up most of the air?
+a) nitrogen
+b) oxygen
+c) carbon dioxide
+A: a
+Why: About 78%.
+
+Q: Which property must a gas have to be collected over water?
+a) It must be coloured
+b) It must be heavier than air
+c) It must hardly dissolve in water
+A: c
+Why: Otherwise it stays in the water.
+
+Q: What is a catalyst?
+a) something that stops a reaction
+b) something that makes a reaction faster and is not used up
+c) something that becomes the product
+A: b
+Why: Such as manganese dioxide.
+
+Q: What does one see when sulphur burns in oxygen?
+a) a dazzling white light
+b) orange sparks
+c) a bright blue flame
+A: c
+Why: And the gas bites in the nose.
+
+Q: A piece of magnesium burns, and the white ash is stirred into water with red litmus. What colour appears?
+a) blue
+b) red
+c) no colour
+A: a
+Why: Metal oxides are basic.
+
+Q: Why is copper not used to make hydrogen from dilute acid?
+a) It is too expensive
+b) It does not react with it
+c) It explodes
+A: b
+Why: It is too unreactive.
+
+Q: Which splint do you take to test a gas that could be hydrogen?
+a) a wet one
+b) a glowing one
+c) a burning one
+A: c
+Why: It pops.
+
+Q: Balance: ? H_2 + O_2 → 2H_2O. Which number is missing?
+A: 2
+Why: Four hydrogen atoms on the right.
+
+Q: How many litres of oxygen are there in 50 litres of air, about?
+A: 10
+Why: One fifth (21%).
+
+Q: A gas is lighter than air. How must the dry jar be held to collect it?
+a) with its mouth upwards
+b) with its mouth downwards
+c) lying on its side
+A: b
+Why: The gas rises and stays under the bottom of the jar.
+
+Q: What must nobody do beside an oxygen cylinder?
+a) smoke
+b) sing
+c) drink water
+A: a
+Why: In much oxygen everything burns far more strongly.
+
+Q: Which process is a slow oxidation?
+a) boiling water
+b) melting ice
+c) rusting of a nail
+A: c
+Why: Iron joins with oxygen over weeks.
+
+Q: What is taken away from a fire by a wet blanket that is thrown on it?
+a) fuel
+b) the oxygen
+c) light
+A: b
+Why: The air can no longer get to it (and it gets cooler, too).
+
+Q: In CuO + H_2 → Cu + H_2O, which colour change is seen?
+a) blue to white
+b) white to black
+c) black to red-brown
+A: c
+Why: Black copper oxide becomes copper.
+[/quiz]
+[assignment]
+Instructions: Draw apparatus with a pencil and with labels. Total: 44 marks.
+
+Q: Draw the apparatus with which oxygen is made and collected over water, and name all its parts. Write the balanced equation. [12]
+Paper: blank
+A: Flask (1), funnel reaching into the liquid (1), delivery tube (1), trough with water (1), gas jar upside down (1), bubbles in the right place (1), hydrogen peroxide and manganese dioxide named (2), neat (1). 2H_2O_2 → 2H_2O + O_2 (3).
+
+Q: Make a table that compares hydrogen and oxygen: how they are made, test, weight compared with air, whether they burn, two uses each. [10]
+A: Hydrogen: zinc and acid (1), burning splint pops (1), much lighter (1), burns (1), two uses (1). Oxygen: hydrogen peroxide with a catalyst (1), glowing splint relights (1), a little heavier (1), helps burning (1), two uses (1).
+
+Q: Explain why each of these works: a) sand on a small fire, b) water on burning wood, c) a cleared strip round a bush fire, d) zinc on an iron sheet. [8]
+A: a) It keeps the oxygen away (2). b) It takes away the heat (2). c) The fire finds no more fuel (2). d) Water and oxygen do not get to the iron (2).
+
+Q: Walk round **your home** and find five things that are made of iron. Note how much they have rusted, where exactly, and what protects them or could protect them. [10]
+A: Five things with their state (5). Right place and reason, such as where the paint has come off or where water stands (3). Suitable protection (2).
+
+Q: "Hydrogen is the fuel of the future." Name two reasons for and two against. [4]
+A: For: makes only water (1), gives much energy for its weight (1). Against: energy is needed to make it (1), explosive and hard to store (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 27 marks.
+
+Q: Hydrogen peroxide falls apart, once with and once without manganese dioxide. Every minute the volume of the gas is read:
+
+| Time (min) | 0 | 1 | 2 | 3 | 4 | 5 |
+| with (cm^3) | 0 | 24 | 38 | 46 | 50 | 50 |
+| without (cm^3) | 0 | 0 | 1 | 1 | 2 | 2 |
+
+a) Draw both graphs on one pair of axes. b) When is the reaction with manganese dioxide finished? How do you know? c) What does the experiment show? d) What must be equal in both? [13]
+Paper: grid
+A: a) Axes with names and units (2), scales (1), points for both (2), two smooth curves with names (2). b) After 4 minutes (1), for no more gas comes (1). c) Manganese dioxide makes it much faster: it is a catalyst (2). d) Volume and strength of the peroxide, temperature (2).
+
+Q: You are given three closed test tubes, one with hydrogen, one with oxygen and one with air. Describe how you find out which is which. [7]
+A: Hold a glowing splint into each (1): it bursts into flame, oxygen (2). Hold a burning splint to the other two (1): pop, hydrogen (2). It goes on burning quietly: air (1).
+
+Q: Four nails are kept for a week: in dry air, in boiled water under oil, in tap water, in salt water. Say what you expect for each, and give the reason. [7]
+A: Dry air: no rust, no water (2). Boiled water under oil: no rust, no oxygen (2). Tap water: rust, both are there (1). Salt water: most rust (1), for salt makes it faster (1).
+[/practical questions]

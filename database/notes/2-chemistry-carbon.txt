@@ -1,0 +1,529 @@
+Title: The element of life: carbon and its compounds
+Topic: Carbon and its compounds
+Summary: Pencil, diamond, charcoal, sugar, petrol, plastic and you yourself: all have carbon in them. We compare diamond and graphite, follow carbon on its round trip through the world, meet the first hydrocarbons, and learn how charcoal can kill at night.
+Objectives:
+- Explain why diamond and graphite are so different
+- Describe the properties, tests and uses of carbon dioxide
+- Explain the danger of carbon monoxide
+- Describe the carbon cycle
+- Name and draw the first alkanes, and tell alkanes from alkenes
+- Explain how crude oil is separated, and name uses of its parts
+===
+# Why this matters to you
+In a cold June night in Dedza a family of five takes the charcoal burner into the bedroom and closes the door, so that the warmth stays in. In the morning nobody wakes up. There was no smoke, no smell, no fire. What killed them was a gas that nobody can see: **carbon monoxide**. This happens in Malawi every winter. After this topic you will know why, and you will tell your family. This alone makes the topic worth it.
+
+And carbon can do more. It is in the pencil that you write with, in the most expensive stone in the world, in every grain of maize, in petrol, in plastic bags, in medicine. Of 100 kg of a human being 18 kg are carbon. Nobody lives without it.
+
+No other element makes so many different things. So chemists have given it a subject of its own: **organic chemistry**. Here you open the door to it.
+[picture: carbon-everywhere | All of these contain carbon. | A pencil, a diamond, charcoal, a maize cob, a petrol can and a person round a large black ball marked C]
+# Before we start
+## What is this topic about?
+> Imagine: a player with **four hands**. They can hold four others at once: in front, behind, left and right. And if those others have four hands as well, they can build chains, rings, nets and towers, as large as they like. This player is carbon. Hydrogen has only one hand, oxygen two. With four hands you can build a whole world.
+
+First we look at pure carbon. Then at its two gases, the good and the evil one. Then at its trip round the world. And at the end at the chains which drive cars.
+
+## What you need from before
+- Carbon: atomic number 6, arrangement 2.4, four hands.
+- CO has one oxygen, CO_2 has two.
+- Burning is joining with oxygen.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| allotropes | different forms of the same element |
+| limewater | tests for carbon dioxide |
+| carbon monoxide (CO) | poisonous gas without smell |
+| incomplete combustion | burning with too little air |
+| hydrocarbon | made of hydrogen and carbon only |
+| alkane | hydrocarbon with single bonds: name ends in -ane |
+| alkene | hydrocarbon with a double bond: -ene |
+| crude oil | oil as it comes out of the earth |
+| fossil | from living things of long ago |
+# 1. One element, two faces: diamond and graphite
+Both are made of **nothing but carbon**. One is the hardest substance in nature, and the other leaves a mark on paper, so soft is it. How can this be? It is not the atoms. It is how they **hold hands**.
+[picture: carbon-allotropes | The same atoms, held in a different way. | Left diamond: each atom joined to four others in a strong net, hard; right graphite: flat layers of six-sided rings with gaps between them, slide]
+| | Diamond | Graphite |
+| Each atom holds | **four** others | **three** others |
+| Built like | a net in all directions | flat layers, one above the other |
+| Hardness | the hardest of all | soft, slippery |
+| Look | clear, sparkles | grey-black |
+| Electricity | does not conduct | **conducts** (the 4th electron is free) |
+| Used for | jewels, drills, cutting glass | pencils, oil for locks, electrodes |
+
+When you write, layers of graphite rub off and stay on the paper. Different forms of the same element are called **allotropes**.
+
+**Charcoal** is carbon, too, in tiny untidy pieces with countless holes. It sucks up smells and dirt: so it is put into water filters, and given to people who have swallowed poison.
+
+> Think of: a stack of paper and a steel scaffold. In a stack every sheet is strong, but the sheets slide over one another at the smallest push. In the scaffold every pole is screwed to four others, and nothing gives way. Graphite is the stack, diamond is the scaffold. The same material, built differently!
+
+> Stop and think: why does graphite conduct electricity, and diamond not?
+Answer: In graphite each atom uses only three of its four outer electrons for holding. The fourth is free and can move. In diamond all four are in use.
+[exercise]
+Q: Why is diamond so hard?
+a) Each atom is joined firmly to four others
+b) It is made of metal
+c) It has free electrons
+A: a
+Why: A net in all directions.
+
+Q: What does one call different forms of the same element?
+a) isotopes
+b) allotropes
+c) alloys
+A: b
+Why: Isotopes differ in the number of neutrons.
+
+Q: Why does a pencil write?
+a) The graphite melts
+b) Diamond rubs off
+c) Layers of graphite slide off and stay on the paper
+A: c
+Why: The layers hold each other only weakly.
+[/exercise]
+# 2. The good gas and the evil one
+## Carbon dioxide, CO_2
+It is made when carbon burns with **enough** air, when you breathe, when things rot, and when acid meets a carbonate.
+= C + O_2 -> CO_2
+
+**Properties:** no colour, no smell, **heavier** than air, puts out flames, dissolves a little in water and makes it slightly sour.
+
+**Test:** it turns **limewater milky**. (Calcium hydroxide becomes solid white calcium carbonate.)
+= Ca(OH)_2 + CO_2 -> CaCO_3 + H_2O
+
+**Uses:** fire extinguishers, fizzy drinks, baking, and above all: **plants live on it**.
+
+## Carbon monoxide, CO
+It is made when there is **too little** air: **incomplete combustion**.
+= 2C + O_2 -> 2CO
+
+In the blood the red cells carry oxygen with their haemoglobin. But haemoglobin holds CO **200 times** more firmly! Soon all the seats are taken, and oxygen stays outside. One gets a headache, gets tired, falls asleep … and does not wake up.
+[picture: carbon-co | The seats are taken, and oxygen has to stay outside. | Left enough air: a blue flame, CO2; right a closed room with a charcoal burner and CO; below a red blood cell with CO on its seats and oxygen outside]
+> Real life: **Never** take a charcoal burner into a room where somebody sleeps, not even when it only glows. CO has no smell, and a wet cloth does not help. If it must be warm: burn it outside until there is no more black, bring it in for a short time with **windows open**, and take it out before sleeping. If somebody has a headache beside the fire: **out into the fresh air at once**, and then to hospital. The same with a running car in a garage.
+
+> Imagine: a minibus that brings children to school each morning. One day strangers sit down on all the seats, and do not get off any more. The bus goes its round as always. But no child arrives at school. The bus is your blood, the children are oxygen, and the strangers are carbon monoxide.
+
+> Stop and think: a yellow, sooty flame or a blue one: which is safer?
+Answer: The **blue** one. It gets enough air and makes CO_2. The yellow one has too little: it makes soot and carbon monoxide.
+[exercise]
+Q: How do you show that a gas is carbon dioxide?
+a) It pops
+b) It relights a splint
+c) It turns limewater milky
+A: c
+Why: White calcium carbonate is formed.
+
+Q: When is carbon monoxide made?
+a) when charcoal burns with too little air
+b) when plants grow
+c) when water boils
+A: a
+Why: Incomplete combustion.
+
+Q: Why is carbon monoxide so dangerous?
+a) It burns the skin
+b) It takes the place of oxygen in the blood, and one cannot smell it
+c) It makes the air cold
+A: b
+Why: One falls asleep without noticing anything.
+[/exercise]
+# 3. The round trip: the carbon cycle
+No carbon atom is lost. Each travels round and round, for millions of years. Follow one:
+[picture: carbon-cycle | Out of the air into the plant, into the animal, and back again. | A cycle: CO2 in the air; arrow photosynthesis to maize; arrow eating to a cow; arrows breathing and rotting back to the air; a factory and a bus with an arrow burning; coal and oil under the ground]
+1. **Air → plant:** in photosynthesis a maize leaf takes CO_2 in and builds sugar and starch out of it.
+2. **Plant → animal:** you eat the nsima. Now the atom is in your arm.
+3. **Animal → air:** you breathe it out as CO_2.
+4. **Dead things → air:** bacteria rot leaves and bodies, and give off CO_2.
+5. **Dead things → ground:** some of it gets covered with mud, and becomes coal, oil and gas in millions of years.
+6. **Fuel → air:** we burn it, and give back in one day what has been stored for thousands of years.
+
+For a long time in and out were equal. Now we burn much and cut down forests. So there is more and more CO_2 in the air. It holds back the heat of the earth like a blanket: the **greenhouse effect**. It gets warmer; the rain comes late, or all at once. Malawi makes hardly any of this CO_2, and yet feels its effects heavily.
+
+> Key idea: Photosynthesis takes CO_2 **out** of the air. Breathing, rotting and burning bring it **back in**.
+
+> Think of: a borehole with a bucket. As long as as much rain runs in as is drawn out, the water stays at the same height. Now somebody lays a fat pipe from another lake into it, and stops up half of the outlet: it overflows. The pipe is the burning of coal and oil, and the stopped-up outlet is the felled forest.
+
+> Stop and think: why is planting trees good for the climate?
+Answer: A growing tree takes CO_2 out of the air and stores the carbon in its wood for decades.
+[exercise]
+Q: Which process takes carbon dioxide out of the air?
+a) breathing
+b) photosynthesis
+c) burning
+A: b
+Why: Plants build sugar out of it.
+
+Q: What do bacteria do when leaves rot?
+a) They give carbon dioxide back to the air
+b) They make oxygen
+c) They make diamonds
+A: a
+Why: They breathe, too.
+
+Q: Why does the amount of carbon dioxide in the air rise?
+a) There are too many plants
+b) The sun burns more strongly
+c) We burn fossil fuels and cut down forests
+A: c
+Why: More comes in, and less goes out.
+[/exercise]
+# 4. Chains of carbon: the alkanes
+**Hydrocarbons** are made of **hydrogen and carbon only**. The simplest family are the **alkanes**. Each carbon has four hands. One or two hold the neighbours, and hydrogen hangs on all the others.
+
+| Name | C atoms | Formula | Use |
+| **meth**ane | 1 | CH_4 | biogas, natural gas |
+| **eth**ane | 2 | C_2H_6 | in natural gas |
+| **prop**ane | 3 | C_3H_8 | gas bottles for cooking |
+| **but**ane | 4 | C_4H_{10} | lighters, gas bottles |
+| **pent**ane | 5 | C_5H_{12} | in petrol |
+[picture: carbon-alkanes | Count the hands: each C has four, each H has one. | Structures drawn with lines: methane with one C and four H; ethane with two C and six H; propane with three C and eight H]
+> Key idea: Alkanes have the formula **C_nH_{2n+2}**. So with 3 carbons: 2 × 3 + 2 = 8 hydrogens.
+
+Why + 2? Each carbon in the chain holds two H, above and below. And at both ends one more is hanging.
+
+They burn with much air to carbon dioxide and water:
+= CH_4 + 2O_2 -> CO_2 + 2H_2O
+
+## Alkenes: the double bond
+If two carbons hold each other with **two hands each**, it is an **alkene**. The simplest: **ethene**, C_2H_4. Formula: C_nH_{2n}.
+
+[picture: carbon-alkene | Ethene takes the colour away. Ethane leaves it brown. | Left ethene with a double line between two C; right two test tubes with bromine water: colourless with ethene, brown with ethane]
+The double bond is a free hand in waiting: it opens easily and grabs something new. So alkenes are **more reactive**, and one can hang thousands of them together: out of ethene comes **poly**ethene, the plastic bag.
+
+**Test:** shake with brown **bromine water**. With an alkene it **loses its colour**. With an alkane it stays brown.
+
+> Imagine: children in a chain, holding hands. Each in the middle has both hands full with neighbours, and carries a bag on the head and one on the back: the hydrogens. In an alkene two children hold each other with both hands at once. If somebody comes and wants to join, they can let go of one hand without the chain breaking.
+
+> Stop and think: an alkane has 8 carbon atoms (octane, in petrol). How many hydrogen atoms has it?
+Answer: 2 × 8 + 2 = **18**: C_8H_{18}.
+[exercise]
+Q: How many hydrogen atoms does an alkane with 6 carbon atoms have?
+A: 14
+Why: 2 × 6 + 2.
+
+Q: What is the name of the alkane with one carbon atom?
+a) ethane
+b) propane
+c) methane
+A: c
+Why: Meth- means one.
+
+Q: What does ethene do with bromine water?
+a) It takes away the colour
+b) It makes it blue
+c) Nothing
+A: a
+Why: Its double bond grabs the bromine.
+
+Q: What is a hydrocarbon made of?
+a) water and carbon
+b) hydrogen and carbon only
+c) carbon, hydrogen and oxygen
+A: b
+Why: Sugar, with oxygen in it, is not one.
+[/exercise]
+# 5. Crude oil: a thick soup of chains
+Many millions of years ago tiny living things died in the sea, sank to the bottom and were covered with mud. Pressure and heat turned them into **crude oil**: a black soup of hundreds of hydrocarbons, short and long.
+
+Nobody can do anything with this mixture. But short chains boil **early**, and long ones **late**. So one can separate them: **fractional distillation**.
+
+The oil is heated to about 350 °C and led as vapour into a tall tower that is **hot at the bottom and cool at the top**. Each part rises until it is cool enough for it to become liquid again. There it is caught.
+[picture: carbon-tower | Short chains rise to the top, long ones stay at the bottom. | A tall tower with trays; outlets from top to bottom: gas, petrol, paraffin, diesel, lubricating oil, bitumen; hot at the bottom, cool at the top]
+| From top to bottom | Chain | Used for |
+| gas | 1–4 C | cooking |
+| petrol | 5–10 C | cars |
+| paraffin (kerosene) | 10–16 C | lamps, aeroplanes |
+| diesel | 14–20 C | lorries, minibuses, generators |
+| lubricating oil | 20–50 C | engines |
+| bitumen | over 50 C | **tar on the road** |
+
+The longer the chain: the higher the boiling point, the thicker the liquid, the darker, and the harder to light.
+
+Because the petrol in Malawi comes from far away by lorry, it is dear. That is why people also make **ethanol** from sugar cane, at Dwangwa and Chikwawa, and mix it in. And out of cow dung comes **biogas** (methane) for the kitchen: this carbon only just came out of the air.
+
+> Think of: a mixed crowd that climbs a mountain. Children without luggage run right up to the top. People with a rucksack get half-way. People with a sack of maize on their shoulders stay at the bottom. At the end everybody sits with those of the same weight. So the tower sorts the chains.
+
+> Try it: why must you never use petrol in a paraffin lamp?
+Answer: Petrol has shorter chains, and becomes vapour already in the cool. This vapour mixes with air and **explodes**. Paraffin evaporates only slowly and burns quietly at the wick.
+[exercise]
+Q: By which property is crude oil separated?
+a) by colour
+b) by boiling point
+c) by weight on scales
+A: b
+Why: Short chains boil first.
+
+Q: Which part comes out at the very bottom of the tower?
+a) bitumen
+b) petrol
+c) gas
+A: a
+Why: The longest chains, for roads.
+
+Q: Which fuel has the shortest chains?
+a) diesel
+b) paraffin
+c) cooking gas
+A: c
+Why: 1 to 4 carbon atoms.
+[/exercise]
+# Practical: What is in your breath and in the candle?
+## What you want to find out
+Whether breathed-out air and a burning candle contain carbon dioxide.
+## Keep safe
+**Blow** gently, never suck: limewater burns the mouth. Goggles on. Tie back long hair beside the candle, and have water ready.
+## What you need
+- clear limewater, two clean small glasses
+- a straw, a plastic syringe or a small pump
+- a candle, a jar with a lid, matches
+
+**No laboratory?** Make limewater: stir one spoon of building lime (calcium hydroxide) into a bottle of clean water. Let it stand overnight, and pour off the clear water on top. Do this with an adult, for lime burns the skin.
+## What you do
+1. Pour the same amount of clear limewater into both glasses.
+2. **Glass 1:** blow through the straw gently for one minute. Note when it gets cloudy.
+3. **Glass 2:** push ordinary air through with the syringe for just as long.
+4. **Candle:** put a burning candle into the jar, and close it until it goes out.
+5. Take the candle out quickly, pour in some limewater, close the jar and shake.
+6. Do step 5 with a jar in which no candle has burned.
+[picture: carbon-practical | Your breath makes it milky. Ordinary air hardly does. | Left a person blows through a straw into a glass with milky limewater; middle a syringe with a clear glass; right a jar with a candle and milky water]
+## What you write down
+| Test | Limewater |
+| breath, after 20 s | milky |
+| ordinary air, after 60 s | stays clear |
+| jar after the candle | milky |
+| jar without a candle | stays clear |
+## What it tells you
+- Breathed-out air has about **4%** carbon dioxide, ordinary air only **0.04%**: a hundred times less.
+- A candle is made of hydrocarbons. When it burns, carbon dioxide is formed.
+- The tests with ordinary air are the **control**: they show that it is not the air by itself.
+## What can go wrong
+- The limewater was cloudy from the start. Let it settle, or filter it.
+- Blowing too long: it gets **clear** again, for with much CO_2 the white solid dissolves!
+- Old limewater that stood open has long since taken up CO_2 from the air.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| CO and CO_2 are the same | one is **poison**, the other is in your breath | one O more |
+| CO smells of smoke | it has **no smell** | so nobody notices it |
+| Graphite is lead | it is **carbon** | though we say "lead pencil" |
+| Propane = C_3H_6 | **C_3H_8** | 2n + 2 |
+| Alkanes take the colour from bromine water | **alkenes** do | the double bond |
+| Plants breathe in CO_2 and never give any off | by night they give it off | they breathe as well |
+# Where you will meet it
+- **In the kitchen:** charcoal, gas, baking powder.
+- **In the car:** petrol, diesel, oil, tar on the road.
+- **In biology:** sugar, fat and protein are carbon chains.
+- **Later:** alcohols, acids, plastics, soap: organic chemistry.
+# In short
+- Diamond: four hands, hard. Graphite: three hands, layers, conducts.
+- CO_2: limewater milky, puts out fire, food for plants.
+- CO: too little air, no smell, deadly. Never charcoal in the bedroom!
+- Cycle: photosynthesis takes it out, breathing, rotting and burning bring it back.
+- Alkanes C_nH_{2n+2}: methane, ethane, propane, butane. Alkenes have a double bond: bromine water loses its colour.
+- Crude oil: separated by boiling point. Short at the top, long at the bottom.
+
+Now tell your family today about the charcoal burner in the bedroom. This sentence can save lives.
+[end exercise]
+Q: Which one is an allotrope of carbon?
+a) graphite
+b) methane
+c) limestone
+A: a
+Why: Pure carbon.
+
+Q: Which form of carbon is used to cut glass?
+a) charcoal
+b) graphite
+c) diamond
+A: c
+Why: It is the hardest.
+
+Q: What is formed when charcoal burns with plenty of air?
+a) carbon monoxide
+b) carbon dioxide
+c) methane
+A: b
+Why: Each carbon gets two oxygens.
+
+Q: Why can carbon dioxide be poured over a candle to put it out?
+a) It is heavier than air and does not burn
+b) It is cold
+c) It is a liquid
+A: a
+Why: It sinks and pushes the oxygen away.
+
+Q: What is the first thing to do if somebody has fainted beside a charcoal burner?
+a) give them water
+b) let them sleep
+c) bring them out into the fresh air
+A: c
+Why: Then get help. Each minute counts.
+
+Q: How does carbon get from a maize plant into your body?
+a) by breathing
+b) by eating
+c) through the skin
+A: b
+Why: The starch becomes part of you.
+
+Q: What is the formula of butane?
+a) C_4H_{10}
+b) C_4H_8
+c) C_4H_4
+A: a
+Why: 2 × 4 + 2 = 10.
+
+Q: How many hydrogen atoms does ethene have?
+A: 4
+Why: C_2H_4: 2 × 2.
+
+Q: Balance: C_3H_8 + ? O_2 → 3CO_2 + 4H_2O. Which number is missing?
+A: 5
+Why: 6 + 4 = 10 oxygen atoms on the right.
+
+Q: Where in the tower is it hottest?
+a) at the top
+b) at the bottom
+c) it is the same everywhere
+A: b
+Why: So only the longest chains stay liquid there.
+
+Q: What is biogas mostly made of?
+a) butane
+b) oxygen
+c) methane
+A: c
+Why: Bacteria make it from dung without air.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each.
+
+Q: To how many others is each carbon atom joined in graphite?
+A: 3
+Why: The fourth electron is free, so it conducts.
+
+Q: For which job is graphite better than diamond?
+a) as a drill
+b) as a dry lubricant in a lock
+c) as a jewel
+A: b
+Why: Its layers slide.
+
+Q: Why is charcoal put into water filters?
+a) Its many holes hold smells and dirt
+b) It makes the water sweet
+c) It kills fish
+A: a
+Why: It has a huge inner surface.
+
+Q: What is the white solid in milky limewater?
+a) calcium chloride
+b) sodium carbonate
+c) calcium carbonate
+A: c
+Why: The same as in limestone.
+
+Q: Which sign warns you of too little air at a gas stove?
+a) a yellow, sooty flame
+b) a blue flame
+c) no flame
+A: a
+Why: Then carbon monoxide can be formed.
+
+Q: To what in the blood does carbon monoxide hold on?
+a) to the water
+b) to haemoglobin
+c) to the sugar
+A: b
+Why: So there is no more room for oxygen.
+
+Q: Which two processes give carbon dioxide to the air?
+a) photosynthesis and rotting
+b) photosynthesis and breathing
+c) breathing and burning
+A: c
+Why: Only photosynthesis takes it out.
+
+Q: What does carbon dioxide do in the air round the earth?
+a) It cools the earth
+b) It holds heat back like a blanket
+c) It makes the sky blue
+A: b
+Why: This is the greenhouse effect.
+
+Q: An alkane has 12 hydrogen atoms. How many carbon atoms does it have?
+A: 5
+Why: 2 × 5 + 2 = 12: pentane.
+
+Q: Which formula belongs to an alkene?
+a) C_3H_8
+b) CH_4
+c) C_3H_6
+A: c
+Why: C_nH_{2n}: propene.
+
+Q: What is made by hanging thousands of ethene molecules together?
+a) polyethene
+b) petrol
+c) graphite
+A: a
+Why: The plastic for bags and bottles.
+
+Q: Which has the higher boiling point, petrol or diesel?
+a) petrol
+b) diesel
+c) both the same
+A: b
+Why: It has longer chains.
+
+Q: From what was crude oil formed?
+a) from melted rock
+b) from rainwater
+c) from tiny living things of the sea
+A: c
+Why: Under mud, with pressure and heat, in millions of years.
+
+Q: How many oxygen molecules does one methane molecule need to burn completely?
+A: 2
+Why: CH_4 + 2O_2 → CO_2 + 2H_2O.
+[/quiz]
+[assignment]
+Instructions: Draw with a pencil, and write in full sentences. Total: 46 marks.
+
+Q: Draw how the atoms are joined in diamond and in graphite, and explain with your drawings the differences in hardness and conducting. [10]
+Paper: blank
+A: Diamond with four bonds to each atom (2), graphite in layers of six-sided rings (2). Diamond hard, for all are firmly joined (2). Graphite soft, for the layers slide (2). Graphite conducts through its free electrons, diamond has none (2).
+
+Q: Draw the carbon cycle with at least five arrows and name each process. [10]
+Paper: blank
+A: Carbon dioxide in the air (1), photosynthesis (2), eating (1), breathing of animals and plants (2), rotting (1), fossil fuels (1), burning (1), arrows in the right direction (1).
+
+Q: Draw the structures of ethane, propane and ethene with all the bonds. Describe the test that tells ethane from ethene. [9]
+Paper: blank
+A: Ethane (2), propane (2), ethene with a double bond (2). Shake with bromine water (1): ethene takes the colour away (1), ethane leaves it brown (1).
+
+Q: Write a warning poster in simple words (English or your mother tongue) about charcoal burners in the bedroom. Say what happens, why nobody notices it, and name three rules. **Hang it up at home** and describe what your family said. [12]
+Paper: blank
+A: Carbon monoxide from too little air (2). It takes the place of oxygen in the blood (2). No smell, no colour (1). Three right rules (3). Clear and understandable (2). Report on the talk with the family (2).
+
+Q: Why is ethanol from sugar cane better for the climate than petrol? [5]
+A: The cane took its carbon dioxide out of the air a few months before (2), so burning only gives it back (1). Petrol gives off carbon that was stored for millions of years (2).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 25 marks.
+
+Q: A group burns candles of the same kind under glass jars of different sizes:
+
+| Volume of the jar (cm^3) | 250 | 500 | 750 | 1000 |
+| Time until it goes out (s) | 10 | 21 | 30 | 41 |
+
+a) Draw a graph of the time against the volume. b) Describe the result. c) Explain it. d) What would you expect for 600 cm^3? e) With which liquid do you show that carbon dioxide has been formed, and what do you see? [14]
+Paper: grid
+A: a) Axes with names and units (2), scales (1), points (2), straight line (1). b) The larger the jar, the longer it burns (1), twice the volume, about twice the time (1). c) In a larger jar there is more oxygen (2). d) About 24 to 25 s, read from the graph (2). e) Limewater (1) turns milky (1).
+
+Q: You want to compare how much soot two fuels make, paraffin and ethanol. Describe your experiment, and name two things that must be equal. [7]
+A: Burn each in a small lamp (1). Hold a white tile or a spoon over each flame (1) for the same time (1). Compare the black spots (1). Equal: distance, size of the wick, time (2). Result: paraffin makes more soot (1).
+
+Q: In an experiment limewater turned milky and then clear again after long blowing. Explain both. [4]
+A: Carbon dioxide first makes white solid calcium carbonate (2). With more carbon dioxide it dissolves again (2).
+[/practical questions]

@@ -1,0 +1,557 @@
+Title: Iron, copper, gold: metals and non-metals
+Topic: Metals and non-metals
+Summary: Why is a pot made of aluminium, a wire of copper and a ring of gold? We compare metals and non-metals, put the metals in a league table of reactivity, see one push another out of its place, and keep rust away from the hoe.
+Objectives:
+- Compare the properties of metals and non-metals
+- Explain the properties of metals with their structure
+- Put metals in the reactivity series from experiments
+- Explain and foretell displacement reactions
+- Explain rusting and how it is prevented
+- Choose the right metal or alloy for a job
+===
+# Why this matters to you
+A family buys a cheap hoe. After one rainy season it is brown and thin, and after two it breaks. Their neighbour's hoe is ten years old, and shines. The same iron! The neighbour wipes it dry each evening and rubs a few drops of old oil on it.
+
+In the town somebody steals copper wire, because it brings a lot of money. Why copper, and not iron? And why does a gold ring from great-grandmother's time look as if it had been made yesterday, while the iron nail from last year is falling to pieces?
+
+Every metal has its character. Whoever knows it, buys the right pot, the right wire and the right roof, and keeps them for decades. And in Malawi, where there is titanium, rutile and uranium in the ground, this knowledge is worth much more than a hoe.
+[picture: metal-hoes | The same iron. Only one of them is wiped and oiled. | Left a rusty broken hoe in the rain; right a shining hoe with a cloth and a drop of oil]
+# Before we start
+## What is this topic about?
+> Imagine: a football league. At the top play the wild ones who attack at once: potassium, sodium, calcium. In the middle the steady workers: zinc, iron. Right at the bottom the lazy, noble ones, whom nothing upsets: silver and gold. When a strong team comes to the ground of a weak one, it throws the weak one out and takes its place. If you know the **table**, you know the result before the match has begun.
+
+First we compare the two kinds of elements. Then we build the league table. And then we use it.
+
+## What you need from before
+- Metals stand left and in the middle of the periodic table, non-metals at the right.
+- Metals give electrons away.
+- Acid + metal → salt + hydrogen. Oxidation is joining with oxygen.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| malleable | can be hammered flat |
+| ductile | can be drawn into a wire |
+| brittle | breaks when one bends it |
+| reactivity series | the league table of the metals |
+| displacement | a stronger one pushes out a weaker one |
+| corrosion | being eaten away by air and water |
+| alloy | a mixture of a metal with other elements |
+| ore | rock from which one wins a metal |
+# 1. Two characters
+| | Metals | Non-metals |
+| Look | **shine** when polished | dull |
+| At room temperature | solid (only mercury is liquid) | solid, liquid (bromine) or gas |
+| Hammered | get flat: **malleable** | break: **brittle** |
+| Drawn | give a wire: **ductile** | not possible |
+| Electric current | **conduct** | do not (only graphite does) |
+| Heat | conduct well | badly |
+| Struck | ring like a bell | dull sound |
+| Melt | mostly very high | mostly low |
+| Oxides | basic | acidic |
+[picture: metal-compare | Hammer, battery and sound tell them apart. | Two columns: metal: a hammer makes it flat, a lamp lights, it rings; non-metal: it breaks into pieces, the lamp is dark, dull sound]
+**Exceptions that are asked in exams:**
+- **mercury**: a metal, but liquid
+- **graphite** (carbon): a non-metal, but it conducts
+- **sodium**: a metal, but soft and lighter than water
+
+Examples of non-metals: sulphur, carbon, oxygen, chlorine, iodine, phosphorus.
+
+> Example: An unknown solid is grey and shines a little. It breaks under the hammer. But it lets a lamp light. What is it?
+1. It breaks: so it is no metal.
+2. It conducts: so it is the one exception.
+3. It is **graphite**, as in your pencil.
+
+> Stop and think: a pot has a handle made of plastic or wood. Why not of metal all the way?
+Answer: Metal conducts heat, and you would burn your hand. Plastic and wood conduct it badly.
+[exercise]
+Q: What does "ductile" mean?
+a) can be drawn into a wire
+b) breaks easily
+c) shines
+A: a
+Why: Like copper.
+
+Q: Which metal is liquid at room temperature?
+a) lead
+b) tin
+c) mercury
+A: c
+Why: So it was used in thermometers.
+
+Q: What happens to a piece of sulphur under a hammer?
+a) It gets flat
+b) It breaks into pieces
+c) It rings
+A: b
+Why: It is brittle, like most non-metals.
+
+Q: Which non-metal conducts electricity?
+a) graphite
+b) iodine
+c) oxygen
+A: a
+Why: It is carbon in layers.
+[/exercise]
+# 2. Why are metals like that?
+Look inside! In a metal the atoms lie in tidy rows, packed like oranges in a box. Each has let go of its outer electrons. These no longer belong to anybody. They swim freely between the rows: a **sea of electrons**.
+[picture: metal-sea | Positive ions in rows, and free electrons all round. | Rows of ions with plus signs; small electrons with arrows between them; beside it the same rows with the upper layer moved to the right]
+With this picture you can explain everything:
+- **Conducts current:** the electrons can move on. One pushes at the left, and at the right one comes out.
+- **Conducts heat:** the fast electrons carry the energy quickly through the whole piece.
+- **Malleable:** the rows slide over one another, and the electron sea holds them together afterwards just as before. So it bends and does not break.
+- **High melting point:** plus and minus hold each other firmly.
+
+And why do non-metals break? In sulphur, for instance, there are single small molecules that are held only weakly to one another.
+
+> Think of: bricks. Lay dry bricks in layers on top of one another with honey in between. Push from the side: the layers slide, but nothing falls apart. This is a metal. Without honey, or with hard cement in between, it breaks at the first blow. The honey is the sea of electrons.
+
+> Stop and think: why does a metal spoon in hot tea become hot at the upper end, while a wooden one stays cool?
+Answer: In the metal free electrons carry the heat up quickly. In wood there are no free electrons.
+[exercise]
+Q: What lets metals conduct electricity?
+a) their weight
+b) free electrons
+c) their shine
+A: b
+Why: They can move through the whole piece.
+
+Q: Why does a metal bend and not break?
+a) The rows of atoms slide, and the electron sea holds them together
+b) It is soft like water
+c) It has no atoms
+A: a
+Why: Afterwards they are held just as well as before.
+
+Q: Why do most metals have a high melting point?
+a) They are dark
+b) They are always thick
+c) Plus ions and minus electrons hold one another firmly
+A: c
+Why: Much heat is needed to pull them apart.
+[/exercise]
+# 3. The league table: the reactivity series
+Put pieces of different metals into water and into dilute acid, and watch who is how wild:
+
+| Metal | With cold water | With dilute acid |
+| **potassium** | burns | explodes |
+| **sodium** | runs about, hisses | explodes |
+| **calcium** | bubbles steadily | very violent |
+| **magnesium** | hardly (with steam: yes) | fast bubbles |
+| aluminium | no (oxide skin) | slowly, then fast |
+| **zinc** | no (with steam: yes) | steady bubbles |
+| **iron** | no (rusts slowly) | slow bubbles |
+| tin, lead | no | very slowly |
+| *(hydrogen)* | | *here runs the border* |
+| **copper** | no | **nothing** |
+| silver, gold | no | nothing |
+[picture: metal-ladder | The ladder of the metals: the wild at the top, the noble at the bottom. | A ladder with rungs: K, Na, Ca, Mg, Al, Zn, Fe, Pb, H, Cu, Ag, Au; at the top "very reactive", at the bottom "noble"]
+A sentence for learning it: "**P**lease **S**top **C**alling **M**e **A** **Z**ebra, **I** **L**ike **H**er **C**lever **S**mart **G**oat": Potassium, Sodium, Calcium, Magnesium, Aluminium, Zinc, Iron, Lead, (Hydrogen), Copper, Silver, Gold.
+
+> Key idea: The higher a metal stands, the more easily it **gives electrons away**, and the harder it is to win it from its ore.
+
+Therefore gold lies as pure metal in the river, and people found it thousands of years ago. Aluminium, however, was first won only 200 years ago, with very much electricity. It was once more expensive than gold!
+
+**The secret of aluminium:** it stands high up, and yet pots of it do not corrode. Why? In the air it gets at once a wafer-thin, tight **skin of oxide**, and this protects what lies below.
+
+> Imagine: a school class when a ball flies into the yard. Potassium jumps up before it has landed. Zinc stands up and walks. Copper looks up and reads on. Gold has not noticed anything at all. This is exactly how they behave with water, acid and oxygen.
+
+> Stop and think: why are rings made of gold, and not of calcium?
+Answer: Gold reacts with nothing that is on your skin. Calcium would react with each drop of sweat, and would be gone after the first washing (and your finger would hurt!).
+[exercise]
+Q: Which metal reacts most violently with water?
+a) iron
+b) copper
+c) potassium
+A: c
+Why: It stands right at the top.
+
+Q: Which of these does **not** react with dilute acid?
+a) copper
+b) zinc
+c) magnesium
+A: a
+Why: It stands below hydrogen.
+
+Q: Why does an aluminium pot not corrode?
+a) Aluminium is a noble metal
+b) A tight skin of oxide protects it
+c) It is painted
+A: b
+Why: The skin forms at once in the air.
+
+Q: Which metal is found in nature as pure metal?
+a) sodium
+b) gold
+c) magnesium
+A: b
+Why: It hardly reacts with anything.
+[/exercise]
+# 4. The stronger pushes out the weaker
+Put an iron nail into **blue** copper sulphate solution, and wait ten minutes. The nail becomes **red-brown**, and the blue becomes **paler**.
+= Fe + CuSO_4 -> FeSO_4 + Cu
+
+Iron stands **higher** than copper. It takes the sulphate away, and throws the copper out. The copper settles on the nail as a red-brown coat. This is called **displacement**.
+[picture: metal-displace | Iron is stronger: it goes into the solution, and copper comes out. | Two beakers: before, a grey nail in dark blue solution; after, a red-brown nail in pale solution]
+The other way round? A copper coin in iron sulphate solution: **nothing** happens. The weak one cannot throw the strong one out.
+
+> Key idea: A metal pushes out every metal that stands **below** it in the series.
+
+> Example: What happens when zinc is put into silver nitrate solution?
+1. Zinc stands far above silver. So yes!
+2. Zinc + silver nitrate → zinc nitrate + silver
+3. Zn + 2AgNO_3 → Zn(NO_3)_2 + 2Ag
+4. One sees shining silver needles on the zinc.
+
+With **oxygen** it goes in the same way. Aluminium takes the oxygen away from iron oxide, and it gets so hot that the iron is liquid. With this (thermite) railway lines are welded together.
+= 2Al + Fe_2O_3 -> Al_2O_3 + 2Fe
+
+Carbon also stands in the series, between aluminium and zinc. So one can win zinc, iron and lead from their oxides with **coal**, in the blast furnace. For aluminium and everything above, coal is too weak: here one needs electricity.
+
+> Think of: a dance. Copper dances with sulphate. Then iron comes in, who is stronger and pushier: "May I?" And at once it has taken the partner, and copper stands at the wall. If silver comes and asks the same, everybody laughs, and nothing changes.
+
+> Stop and think: can you keep copper sulphate solution (which farmers spray against fungus) in an iron bucket?
+Answer: No. The iron pushes the copper out, the bucket gets holes, and the spray becomes useless. Take a plastic one.
+[exercise]
+Q: What happens to magnesium in zinc sulphate solution?
+a) Nothing
+b) Magnesium pushes the zinc out
+c) Zinc pushes the magnesium out
+A: b
+Why: Magnesium stands higher.
+
+Q: What happens to silver in copper sulphate solution?
+a) Nothing
+b) The silver gets a copper coat
+c) The solution turns red
+A: a
+Why: Silver stands lower than copper.
+
+Q: Why can aluminium not be won from its oxide with coal?
+a) Coal is too expensive
+b) Aluminium melts too easily
+c) Carbon is less reactive than aluminium
+A: c
+Why: The weaker one cannot take the oxygen away.
+[/exercise]
+# 5. Rust, protection and alloys
+**Rusting:** iron + oxygen + water → brown, crumbly iron oxide. It does not protect, as the skin of aluminium does. It falls off, and the next layer is eaten. Salt makes it faster: so cars by the sea rust sooner.
+
+| Protection | How | Example |
+| painting | keeps air and water away | gates, cars |
+| oil, grease | the same | hoe, bicycle chain |
+| coating with tin | the same | food cans |
+| **galvanising**: coating with zinc | zinc **gives itself up** first | iron sheets, buckets |
+| mixing: stainless steel | chromium makes a tight skin | spoons, knives |
+[picture: metal-rust | No air or no water: no rust. Zinc gives itself up for the iron. | Left an iron sheet with paint, oil and zinc layers; right a scratch in a zinc layer: the zinc dissolves and the iron below stays whole]
+Why is zinc so clever? It is **more reactive** than iron. If the sheet gets a scratch, the zinc reacts first, and the iron stays whole. With a tin can this does not work: if it is scratched, the iron rusts even faster, for tin is **weaker** than iron.
+
+## Alloys: better together
+Pure metals are often too soft. So one mixes:
+| Alloy | Made of | Used for |
+| **steel** | iron + a little carbon | hoes, nails, bridges |
+| **stainless steel** | iron + chromium + nickel | knives, sinks, operating tools |
+| **brass** | copper + zinc | taps, musical instruments |
+| **bronze** | copper + tin | bells, figures, coins |
+| solder | tin + lead (or silver) | joining wires |
+
+Why does an alloy get harder? Foreign atoms of another size sit between the rows, and the rows can no longer slide so easily.
+
+[picture: metal-alloy | In pure iron the rows slide. In steel the small carbon atoms lock them. | Left rows of equal balls with an arrow, soft; right the same rows with small black balls in between, hard]
+> Real life: Which metal for what? **Copper** for wires: conducts very well and bends. **Aluminium** for pots, aeroplanes and power lines: light and does not rust. **Iron** for nearly everything else: cheap and strong. **Gold** for contacts in phones: never corrodes. In old phones there is more gold to the tonne than in many a mine!
+
+> Imagine: a marching band in straight rows: easy to push one row past the other. Now put a few small children and a few giants between them. Every row is stuck. So steel is harder than pure iron.
+
+> Try it: your neighbour wants to build a chicken house at the lake. Painted iron, galvanised iron sheet, or bare iron sheet? Advise them.
+Answer: **Galvanised.** Near the water it is damp, and bare iron would rust through in two to three years. Paint helps until the first scratch. With zinc a scratch does no harm.
+[exercise]
+Q: What is steel?
+a) pure iron
+b) iron with a little carbon
+c) copper with tin
+A: b
+Why: The carbon makes it harder.
+
+Q: Why does a scratched zinc layer still protect the iron?
+a) Zinc reacts first, for it is more reactive
+b) Zinc is heavier
+c) The scratch closes by itself
+A: a
+Why: It gives itself up.
+
+Q: Which metal is used for electric wires in a house?
+a) lead
+b) iron
+c) copper
+A: c
+Why: It conducts very well and can be bent.
+[/exercise]
+# Practical: Who is stronger? A league table of metals
+## What you want to find out
+The order of reactivity of four metals: magnesium, zinc, iron and copper.
+## Keep safe
+Dilute acid only. Goggles on. Hydrogen comes off: no flame near it, except for the test. Copper sulphate is poisonous: do not swallow it, and wash your hands.
+## What you need
+- small equal pieces of magnesium, zinc, iron and copper, rubbed clean with sandpaper
+- dilute hydrochloric acid, copper sulphate solution
+- eight test tubes, a rack, a watch
+
+**No laboratory?** Use strong vinegar in place of the acid (it is slower: wait for an hour). Metals: an iron nail, a piece of copper wire, a strip from a galvanised bucket or the case of an old torch battery (zinc), aluminium foil. Copper sulphate is sold for farmers as a spray against fungus.
+## What you do
+1. **Part A, acid:** pour 5 ml of acid into each of four test tubes.
+2. Put one metal into each **at the same time**. Count the bubbles, or note: fast, steady, slow, none.
+3. **Part B, displacement:** pour 5 ml of copper sulphate solution into each of four other tubes.
+4. Put one metal into each. Wait 10 minutes.
+5. Look at the colour of the solution and of the metal.
+[picture: metal-practical | The same acid, the same size, four answers. | Four test tubes with acid: Mg many bubbles, Zn some, Fe few, Cu none; names below]
+## What you write down
+| Metal | Bubbles in acid | In copper sulphate |
+| magnesium | very fast | red-brown coat, solution loses its colour |
+| zinc | steady | red-brown coat, paler |
+| iron | slow | red-brown coat, a little paler |
+| copper | none | nothing |
+## What it tells you
+- Order: **magnesium, zinc, iron, copper**.
+- The first three are more reactive than copper: they push it out.
+- Both experiments give the same order.
+## What can go wrong
+- The metals were not rubbed clean: an oxide skin holds the acid back (above all with aluminium).
+- Pieces of different sizes: a powder reacts much faster than a lump.
+- The tubes are not warm in the same way: the reaction itself heats the acid.
+- Looking too early: iron needs some minutes.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| All metals are hard | **sodium** can be cut with a knife | exceptions |
+| No non-metal conducts | **graphite** does | free electrons |
+| Copper pushes iron out | iron pushes **copper** out | stronger over weaker |
+| Aluminium is unreactive | it has an **oxide skin** | it stands high up |
+| Iron rusts in dry air | it needs **water and** oxygen | both |
+| An alloy is a compound | it is a **mixture** | one can mix any amounts |
+# Where you will meet it
+- **On the farm:** hoes, iron sheets, sprays with copper sulphate.
+- **In the workshop:** welding, soldering, painting.
+- **In the ground of Malawi:** titanium in Salima and Chipoka, uranium in Kayelekera.
+- **Later:** blast furnace, electrolysis, batteries.
+# In short
+- Metals: shine, conduct, can be hammered. Because of the sea of free electrons.
+- Exceptions: mercury is liquid, graphite conducts, sodium is soft.
+- Series: K, Na, Ca, Mg, Al, Zn, Fe, Pb, (H), Cu, Ag, Au.
+- The higher one pushes out the lower one.
+- Rust needs water and oxygen. Paint, oil, zinc.
+- Alloys are harder, for foreign atoms block the rows.
+
+Now look for five metals or alloys at home, and explain to somebody why just this one was chosen for each thing.
+[end exercise]
+Q: Which property do most metals have?
+a) They are brittle
+b) They conduct heat well
+c) They are gases
+A: b
+Why: So pots are made of them.
+
+Q: Which one is a non-metal?
+a) phosphorus
+b) tin
+c) lead
+A: a
+Why: It stands at the right of the periodic table.
+
+Q: Which metal is right at the top of the reactivity series?
+a) gold
+b) zinc
+c) potassium
+A: c
+Why: It burns on water.
+
+Q: Zinc is put into lead nitrate solution. What happens?
+a) Nothing
+b) Lead comes out
+c) Zinc gets heavier and heavier
+A: b
+Why: Zinc stands above lead and pushes it out.
+
+Q: What does one see when a nail has stood in copper sulphate for an hour?
+a) a red-brown coat
+b) a blue coat
+c) nothing
+A: a
+Why: This is copper.
+
+Q: Which metal can be won from its oxide with coal?
+a) sodium
+b) iron
+c) aluminium
+A: b
+Why: It stands below carbon.
+
+Q: Why are food cans coated with tin?
+a) It makes them lighter
+b) Tin tastes good
+c) Tin keeps air and water away from the iron
+A: c
+Why: It hardly reacts with the food.
+
+Q: Brass is made of copper and …
+a) zinc
+b) tin
+c) carbon
+A: a
+Why: With tin it would be bronze.
+
+Q: Why is steel harder than pure iron?
+a) It has more electrons
+b) Carbon atoms stop the rows from sliding
+c) It is heated longer
+A: b
+Why: They sit between the rows.
+
+Q: Which order goes from unreactive to very reactive?
+a) gold, iron, calcium
+b) calcium, iron, gold
+c) iron, gold, calcium
+A: a
+Why: Read the series from the bottom upwards.
+
+Q: Why does gold shine even after 100 years?
+a) It is polished by the air
+b) It gets a new skin each year
+c) It does not react with air or water
+A: c
+Why: It is right at the bottom of the series.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. You may write down the reactivity series first.
+
+Q: What is the difference between malleable and brittle?
+a) Malleable things bend under the hammer, brittle ones break
+b) Malleable things break, brittle ones bend
+c) There is none
+A: a
+Why: Metals bend, and most non-metals break.
+
+Q: Which pair are both exceptions to the rules?
+a) iron and oxygen
+b) mercury and graphite
+c) copper and sulphur
+A: b
+Why: A liquid metal, and a non-metal that conducts.
+
+Q: What fills the space between the ions in a metal?
+a) air
+b) water
+c) free electrons
+A: c
+Why: The sea of electrons.
+
+Q: A metal reacts with steam but not with cold water. Which could it be?
+a) zinc
+b) potassium
+c) silver
+A: a
+Why: It stands in the middle.
+
+Q: Metal X reacts with acid, metal Y does not. X pushes Y out of its salts. What follows?
+a) Y is more reactive
+b) X is more reactive
+c) Both are equal
+A: b
+Why: Both experiments say the same.
+
+Q: In which solution would an iron nail get a coat of another metal?
+a) magnesium sulphate
+b) sodium chloride
+c) silver nitrate
+A: c
+Why: Silver stands below iron.
+
+Q: Balance: Mg + ? AgNO_3 → Mg(NO_3)_2 + 2Ag. Which number is missing?
+A: 2
+Why: Two nitrates and two silver on the right.
+
+Q: Why was gold known to people thousands of years before aluminium?
+a) Gold is lighter
+b) Gold lies pure in nature, and aluminium is held fast in its ore
+c) Aluminium is rarer than gold
+A: b
+Why: The more reactive, the harder it is to win.
+
+Q: Why does a bicycle near the sea rust faster?
+a) Salt in the damp air speeds it up
+b) The wind is stronger
+c) The sun is hotter
+A: a
+Why: Salt water conducts and helps the reaction.
+
+Q: What is galvanised iron coated with?
+a) tin
+b) paint
+c) zinc
+A: c
+Why: It reacts in place of the iron.
+
+Q: A surgeon's knife must not rust and must stay sharp. Which material is best?
+a) pure copper
+b) stainless steel
+c) lead
+A: b
+Why: Chromium gives it a tight skin.
+
+Q: Why is aluminium used for the long power lines over land?
+a) It is light and conducts well
+b) It is the best conductor of all
+c) It is magnetic
+A: a
+Why: Copper conducts a little better, but is three times as heavy.
+
+Q: Which gas comes off when iron reacts with dilute sulphuric acid?
+a) oxygen
+b) sulphur dioxide
+c) hydrogen
+A: c
+Why: Acid + metal → salt + hydrogen.
+
+Q: An alloy of 200 g contains 30% zinc. How many grams of zinc are in it?
+A: 60
+Why: 30 ÷ 100 × 200.
+[/quiz]
+[assignment]
+Instructions: Write in full sentences. Total: 43 marks.
+
+Q: Compare iron and sulphur in six properties. [6]
+A: One mark for each pair, for example: iron shines, sulphur is dull; iron conducts current, sulphur does not; iron conducts heat, sulphur hardly; iron is malleable, sulphur brittle; iron melts at a high and sulphur at a low temperature; iron rings, sulphur does not.
+
+Q: Explain with a drawing why metals conduct electricity and why they can be bent. [8]
+Paper: blank
+A: Drawing with rows of positive ions (1) and free electrons (1), named (1). The electrons can move through the metal (2). The rows slide over one another (2), and the electrons hold them together (1).
+
+Q: Say for each pair whether a reaction takes place, and write a word equation if it does: a) zinc and copper sulphate, b) copper and magnesium sulphate, c) magnesium and iron sulphate, d) iron and zinc chloride. [8]
+A: a) Yes (1): zinc + copper sulphate → zinc sulphate + copper (1). b) No, copper is weaker (2). c) Yes (1): magnesium + iron sulphate → magnesium sulphate + iron (1). d) No, iron is weaker than zinc (2).
+
+Q: Look **at home** and on the farm for things made of five different metals or alloys. For each write: thing, metal, the property that makes it suitable, and how it is protected. [15]
+A: For each thing: metal rightly named (1), suitable property (1), protection or reason why none is needed (1).
+
+Q: Write a short guide for a neighbour: "How to make your hoe last ten years". Give three pieces of advice, with reasons. [6]
+A: Three right pieces of advice (3) with reasons (3), for example: wipe it dry, for without water it does not rust; rub oil on it, for this keeps off air and water; keep it under a roof.
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 26 marks.
+
+Q: Four metals W, X, Y and Z are put into solutions of one another's salts. ✓ means that a coat forms:
+
+| Metal | salt of W | salt of X | salt of Y | salt of Z |
+| W | | ✗ | ✓ | ✗ |
+| X | ✓ | | ✓ | ✓ |
+| Y | ✗ | ✗ | | ✗ |
+| Z | ✓ | ✗ | ✓ | |
+
+a) Which metal is the most reactive, and how do you see it? b) Write all four in order. c) One of them is copper, and the others are magnesium, zinc and iron. Which is which? d) Write the equation for Z with the sulphate of W. [12]
+A: a) X (1), for it pushes out all the others (2). b) X, Z, W, Y (3). c) X magnesium, Z zinc, W iron, Y copper (4). d) Zn + FeSO_4 → ZnSO_4 + Fe (2).
+
+Q: Plan an experiment which shows that iron needs both water and air in order to rust. Say what you set up, how long you wait, and what you expect. [8]
+A: Three clean nails in three tubes (1). One in dry air with a drying agent (1), one in boiled water with a layer of oil (1), one in water and air (1). Wait about a week (1). Only the third rusts (2). So both are needed (1).
+
+Q: Describe two tests by which you would find out whether a grey solid is a metal. What result would each give for a metal? [6]
+A: Circuit with battery and lamp (1): the lamp lights (1). Hammer (1): it gets flat and does not break (1). Mention of graphite as an exception in the first test (2).
+[/practical questions]
