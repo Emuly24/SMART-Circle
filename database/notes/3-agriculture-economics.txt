@@ -1,0 +1,452 @@
+Title: Clever with little: agricultural economics
+Topic: Agricultural economics
+Summary: Why are tomatoes nearly worthless today and gold in December? Should I buy a third bag of fertilizer? Goats or groundnuts? Economics is the art of choosing well when one cannot have everything. We learn it with sacks, coins and real prices.
+Objectives:
+- Explain scarcity, choice and opportunity cost with examples from the farm
+- Name the four factors of production and the reward of each
+- Explain with demand and supply why prices rise and fall
+- Use the law of diminishing returns to find the best amount of an input
+- Choose between enterprises with gross margins, and combine them
+- Describe how cooperatives and the government can help farmers to a fair price
+===
+# Why this matters to you
+On a Saturday in April Mrs. Nyirenda carries a basket of tomatoes to the market. So have sixty others. In the morning a heap costs K500, at noon K300, and at four o'clock she gives the rest to the goats. She is angry with the buyers. "They want to ruin us!"
+
+In December her cousin comes with only one basket. She is the only one. A heap costs K2 500, and people thank her for it.
+
+Nobody has wanted to ruin anybody. There is a **rule** behind it, as sure as that of falling stones. Whoever knows it plants in such a way that *her* tomatoes ripen in December.
+
+- **In life:** each day you choose: what to do with the time, the money, the field?
+- **On the farm:** two farmers work equally hard. One calculates, the other hopes. After ten years they live differently.
+- **In the exam:** demand and supply, diminishing returns, opportunity cost, gross margin.
+[picture: econ-tomato | April: everybody has some. December: only she has some. | Left a market with many heaps of tomatoes K300, right one single basket with a queue of people K2 500]
+# Before we start
+## What is this topic about?
+> Imagine: you have K5 000 and stand in the shop. You need an exercise book, you would like a soda, your sister asks for a pen. You cannot have everything. Whatever you take, you leave something else behind. Every farmer, every family, every government stands each day in this shop. Economics is not about being rich. It is about **choosing so that one is not sorry afterwards**.
+
+## What you need from before
+- Income, costs, profit; farm records.
+- Reading a table and a simple graph.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| scarcity | there is less than people would like to have |
+| opportunity cost | the best thing that I give up |
+| demand | how much people want and can buy at a price |
+| supply | how much sellers bring to the market at a price |
+| input | what I put in: seed, fertilizer, work |
+| output | what comes out |
+| gross margin | income minus the costs that change with the amount |
+| enterprise | one branch of the farm, such as maize or goats |
+# 1. Not everything at once: choice and opportunity cost
+Land, money and time are **scarce**. So one must choose. And each choice costs something that stands on no receipt: the **opportunity cost**, the value of the best thing that you gave up.
+
+> Example: One acre. Groundnuts would bring K300 000 profit, cotton K250 000, maize K180 000. Mr. Banda plants groundnuts. What is the opportunity cost? Not "cotton plus maize": he could have planted only *one* of them. The best of those given up: **cotton, K250 000**.
+
+[picture: econ-choice | One field, three wishes. The second best is the price of the best. | A crossroads with three signs: nuts K300 000, cotton K250 000, maize K180 000, and a person choosing]
+**Also time has a price.** If you walk three hours to sell two hens K500 dearer each, you have earned K1 000 for three hours. Could you have done something better in three hours? Then the walk was a loss, although there is more money in your pocket.
+
+And maize for the store: yes, it "brings" less. But it gives **safety**. Whoever must buy maize in February pays double. So a good farmer does not only ask for the greatest profit, but also: "What happens if it goes wrong?"
+
+> Think of: a bus with one free seat. Your mother sits down. Her bag of maize must stay behind. The fare is written on the ticket. The bag left behind is not written there. But she thinks about it the whole way: that is opportunity cost.
+
+> Stop and think: a pupil stays away from school for a day to sell charcoal for K3 000. What is the opportunity cost?
+Answer: A day of **lessons**: what would have been understood, and perhaps the exam question for just this day. Not everything that one gives up is money.
+[exercise]
+Q: What is opportunity cost?
+a) the price on the receipt
+b) the sum of all things in the shop
+c) the best alternative that one gives up
+A: c
+Why: It stands on no receipt.
+
+Q: A field could bring K200 000 with soya, K170 000 with sunflower or K90 000 with millet. Soya is chosen. What is the opportunity cost in kwacha?
+A: 170000
+Why: The second best.
+
+Q: What does scarcity mean in economics?
+a) There is less than people would like to have
+b) There is nothing at all
+c) Everything is too cheap
+A: a
+Why: Therefore one must choose.
+[/exercise]
+# 2. What every farm needs: four factors
+| Factor | What it is | What it earns |
+| **Land** | soil, water, forest, climate | rent |
+| **Labour** | work of hands and heads | wages |
+| **Capital** | tools, seed, animals, buildings, money for them | interest |
+| **Management** (enterprise) | deciding, planning, carrying the risk | **profit** |
+[picture: econ-factors | Four legs of a table. Which one is the shortest with you? | A table with four legs named land, labour, capital, management and a cob on it]
+**Fixed and variable costs:**
+- **Fixed:** I pay them even if I plant nothing: rent of the land, a shed, a permanent worker.
+- **Variable:** they grow with the amount: seed, fertilizer, sacks, piece work, transport.
+
+Why does this matter? The decision *"shall I plant one more acre?"* depends only on the **variable** costs. The rent of the shed is there in any case.
+
+**Two farms, same land, same rain.** One has ten hands but no oxen. The other has oxen but nobody who weeds. Both are stuck, but at different places. So do not ask, "What is missing in general?", but: **"Which leg of my table is the shortest?"** There each kwacha helps most.
+
+> Imagine: cooking nsima with a large pot, much flour and firewood for a whole day, but only one cup of water. How much nsima will there be? As much as the cup allows. The shortest thing decides.
+
+> Try it: which factor is meant: a) an ox-cart, b) weeding, c) deciding to plant early, d) the dambo?
+Answer: a) **capital**, b) **labour**, c) **management**, d) **land**.
+[exercise]
+Q: Which one is a factor of production?
+a) the price
+b) labour
+c) the weather report
+A: b
+Why: Land, labour, capital and management.
+
+Q: Which cost is variable?
+a) yearly rent for the land
+b) the shed that was built last year
+c) fertilizer
+A: c
+Why: It grows with the area planted.
+
+Q: What is the reward for the one who decides and carries the risk?
+a) profit
+b) rent
+c) wages
+A: a
+Why: And if it goes wrong, the loss.
+[/exercise]
+# 3. Why prices dance: demand and supply
+**Demand:** how much people want to buy, *and can pay*. If it is cheap, they buy more. If it is dear, less.
+**Supply:** how much sellers bring. If the price is high, they bring more.
+
+Draw both in one graph: demand falls, supply rises. Where they **cross**, both are content: the **equilibrium price**.
+| Price of a heap of tomatoes (K) | Buyers want | Sellers bring |
+| 200 | 90 | 10 |
+| 400 | 70 | 30 |
+| **600** | **50** | **50** |
+| 800 | 30 | 70 |
+| 1 000 | 10 | 90 |
+[picture: econ-cross | Where the lines cross, the price comes to rest. | A graph with amount across and price up; a falling line demand and a rising line supply crossing at 50 heaps and K600]
+At K800: 70 heaps, but only 30 buyers. 40 heaps remain, and somebody lowers the price. At K400: 70 want some, 30 are there. People outbid each other. So the price goes by itself to K600.
+
+**What moves the price?**
+| Event | What changes | Price |
+| all harvest on the same day | supply ↑ | falls |
+| drought, pests | supply ↓ | rises |
+| school opens, a feast, more people | demand ↑ | rises |
+| a cheaper other thing (rice instead of maize) | demand ↓ | falls |
+| a new road to town | buyers come from far | rises for the farmer |
+
+**Why do food prices jump so much?** People must eat even if it is dear, and nobody eats two tonnes if it is cheap. And tomatoes cannot wait. So a **small** change in the amount makes a **great** change in the price.
+
+**What can I do as a farmer?** Harvest at another time (irrigation!), store (PICS bags), dry (tomatoes, mangoes), sell in another place, or sell together.
+
+> Real life: In May buyers stand with their lorry and ask: "K15 000 a bag, now, cash." In January the same bag costs K32 000. Whoever needs school fees in May *must* sell. So some villages have a **warehouse receipt** system or a village savings group (banki m'khonde): one brings the maize to the store, gets a small loan for the fees, and sells in January. Ask in your area whether there is such a thing, and ask too what it costs.
+
+> Stop and think: all farmers of a region see that beans were dear this year. What will probably happen next year?
+Answer: Many plant beans, **supply rises and the price falls**. Therefore the clever one looks not at last year's price, but asks what the others are planting.
+
+**A price in real terms.** Last year a goat cost K60 000, this year K75 000. Has the farmer become richer? That depends on what *she* must buy. If soap, salt and school fees have all risen by a quarter as well, she can buy exactly as much as before: 60 000 × 1.25 = 75 000. If they have risen by half, she has become **poorer**, although she holds more notes in her hand. So do not count notes; count what you get for them. Old farmers do it quite by themselves: "How many goats for one iron sheet?" This is the best of all ways to compare years.
+[picture: econ-real | More notes in the hand, and yet the same basket. | Last year a goat K60 000 and a basket with soap, salt and sugar; this year a goat K75 000 and exactly the same basket]
+[exercise]
+Q: Many tomatoes reach the market on the same day. What happens to the price?
+a) It rises
+b) It falls
+c) It stays for ever
+A: b
+Why: The supply has grown.
+
+Q: At which price in the table do buyers want just as many heaps as the sellers bring, in kwacha?
+A: 600
+Why: 50 and 50.
+
+Q: What is demand?
+a) what people want and can pay for at a price
+b) everything in the store
+c) an order of the chief
+A: a
+Why: A wish without money does not move the price.
+[/exercise]
+# 4. The third bag: diminishing returns
+More fertilizer, more maize. Always? No!
+| Bags of fertilizer | Maize (bags) | Extra from this bag |
+| 0 | 10 | – |
+| 1 | 21 | **11** |
+| 2 | 30 | **9** |
+| 3 | 36 | **6** |
+| 4 | 39 | **3** |
+| 5 | 39 | **0** |
+| 6 | 37 | **−2** |
+Each further bag brings **less** than the one before. This is the **law of diminishing returns**: if one adds more and more of *one* input while the others stay the same, the extra output becomes smaller and smaller.
+[picture: econ-returns | The steps become lower and lower. | A staircase graph: 0 to 6 bags of fertilizer across, maize up; steps of plus 11, 9, 6, 3, 0, minus 2]
+**When does one stop?** Not at the largest harvest! But when the next bag costs **more** than it brings.
+A bag of fertilizer K90 000, a bag of maize K20 000:
+| Bag | brings | costs | gain |
+| 1st | 11 × 20 000 = 220 000 | 90 000 | +130 000 |
+| 2nd | 180 000 | 90 000 | +90 000 |
+| 3rd | 120 000 | 90 000 | **+30 000** |
+| 4th | 60 000 | 90 000 | **−30 000** |
+So **three bags**. With four there is more maize, but less money!
+
+And if the price of maize falls to K10 000? Then the third brings only 60 000 for 90 000: stop after **two**. The best amount depends on the prices.
+
+> Imagine: you are very hungry, and there are mangoes. The first: heaven! The second: good. The third: well, yes. The fifth: a stomach ache. The mangoes have not become worse. **You** are full. Just so is the field "full" of nitrogen: now it lacks water, light or potash.
+
+> Stop and think: a fourth worker in a small garden brings hardly anything. Why?
+Answer: The garden and the hoes have stayed **the same**. They stand in each other's way. Only if land and tools grow too, does the fourth help fully.
+[exercise]
+Q: With 3 bags of fertilizer the harvest is 36, with 4 bags 39. How much does the fourth bag add, in bags of maize?
+A: 3
+Why: 39 − 36.
+
+Q: An extra bag costs K80 000 and adds 5 bags of maize at K18 000. What is the extra gain in kwacha?
+A: 10000
+Why: 90 000 − 80 000.
+
+Q: When should a farmer stop adding an input?
+a) when the harvest is largest
+b) when the money is finished
+c) when the next unit costs more than it brings
+A: c
+Why: Otherwise one throws money on the field.
+[/exercise]
+# 5. Goats or groundnuts? Choosing and combining
+**Gross margin = income − variable costs.** With it one compares enterprises. But compare **for the same scarce thing**: for each acre, or for each day of work, or for each kwacha spent.
+| One acre | Maize | Groundnuts | Soya |
+| Income (K) | 480 000 | 560 000 | 430 000 |
+| Variable costs (K) | 260 000 | 300 000 | 150 000 |
+| **Gross margin** | **220 000** | **260 000** | **280 000** |
+| Days of work | 55 | 104 | 50 |
+| **For each day** | **4 000** | **2 500** | **5 600** |
+Here soya wins in both. But suppose you have much land and few hands: look at the last line. Much family and little land: look at the margin per acre.
+
+**How do enterprises fit together?**
+- **Helping** (complementary): goats give manure to maize, maize gives stalks to goats; bees and sunflowers.
+- **Not disturbing** (supplementary): hens in the yard, tomatoes in the dry season: they use time and room that were free.
+- **Fighting** (competitive): tobacco and maize in December: both want the same hands on the same day.
+[picture: econ-combine | Helping, not disturbing, or fighting? | Three pairs: a goat and maize with round arrows; a hen and a clock with a plus; tobacco and maize pulling on one hoe]
+**Who helps to a fair price?**
+- **Cooperatives:** buy inputs together (cheaper), sell together (a whole lorry: the buyer comes to *them*), one vote for each member.
+- **Government:** news about prices, roads and markets, reserves (buying when it is cheap, selling when it is dear), minimum prices, extension officers, subsidised inputs.
+- **You yourself:** ask the price in three markets by phone before you load the bicycle.
+
+## Slowly, once more: an evening with pencil and paper
+*October. On the table: an oil lamp, a pencil, and K240 000 from the savings group. Father, mother and Alice, who is in Form 3.*
+
+Father: "We buy two bags of fertilizer for the acre, K180 000. And 60 000 for seed. Done."
+
+Alice: "May I calculate?" She draws the table of the bags. "The first brings 11 bags, the second 9. Both are worth it. Good. But on the second field there is **nothing**! There the *first* bag brings 11 as well. If we put one bag here and one bag there: 11 + 11 = 22 instead of 11 + 9 = 20."
+
+Mother: "And who weeds both fields in December?" *Silence.* That is the shortest leg.
+
+Alice thinks. "Then not maize on the second field, but soya. It needs 50 days and not in the same week, and it shades the weeds."
+
+Father: "And if the price of soya falls?" "Then we eat it. Or the hens do." Father laughs.
+
+**What has happened here?** They asked about *diminishing returns*: where does the next bag bring most? About the *shortest factor*: hands in December. About *how the enterprises fit*: maize and soya do not fight. About *risk*: can we eat it? And all of it on the back of a calendar. This is agricultural economics. Nothing more; and nothing less.
+
+> Think of: three pots and one fire. You push the wood to where it cooks best, now here, now there. Nobody puts all the wood under one pot while the other two stay cold.
+
+> Stop and think: why is the first bag on the empty field worth more than the second bag on the good one?
+Answer: Because of the **diminishing returns**: the hungry field gives 11 for it, the field that has already had one gives only 9.
+
+**Do not forget the risk.** A margin in a table is only a hope. Ask for each enterprise three times: What if it goes *well*? *As usual*? *Badly*? For example tomatoes: K700 000, K250 000, or minus K150 000. Maize: K300 000, K220 000, K60 000. Whoever has savings can dare the tomatoes. Whoever would have to take the children out of school after one bad year takes the maize, and plants only **one bed** of tomatoes to learn. Being careful is not the same as being afraid: it is a calculation with three lines instead of one.
+[picture: econ-risk | Good, usual, bad: calculate three times. | Two crops with three bars each: tomatoes very high, middle, below zero; maize middle, middle, low but above zero]
+[exercise]
+Q: Income K380 000, variable costs K145 000. What is the gross margin in kwacha?
+A: 235000
+Why: 380 000 − 145 000.
+
+Q: Goats give manure for maize, and maize stalks feed the goats. These enterprises are …
+a) competitive
+b) complementary
+c) fixed
+A: b
+Why: Each helps the other.
+
+Q: Why can a cooperative get a better price?
+a) It sells large amounts together
+b) Its members pay no taxes
+c) It may print money
+A: a
+Why: The buyer saves transport and comes to them.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| "the largest harvest is the best" | stop when the next bag costs more than it brings | profit counts, not sacks |
+| opportunity cost = all that is given up | only the **best** alternative | one could have done only one |
+| "last year beans were dear, so beans!" | ask what the others plant | supply will rise |
+| demand = wish | wish **and** money | otherwise the price does not move |
+| comparing margins per acre only | also per day of work | hands may be scarcer than land |
+| forgetting the family's own work | write it down | it has a value |
+# Where you will meet it
+- **At the market:** each Saturday a lesson in demand and supply, free of charge.
+- **In Mathematics:** tables, graphs, differences.
+- **In the news:** minimum prices, inflation, fuel.
+- **In the family:** "Shall we buy a goat or an iron sheet?"
+- **As a job:** trader, bank adviser, extension worker, manager of a cooperative.
+# In short
+- Scarcity → choice → opportunity cost (the best given up).
+- Land, labour, capital, management. The shortest leg decides.
+- Much supply: price falls. Much demand: price rises.
+- Each extra bag brings less. Stop when it costs more than it brings.
+- Gross margin: compare per acre **and** per day.
+- Sell together, ask three prices.
+
+Now go with somebody to the market, and explain to them at one stall why just this thing costs just this much today.
+[end exercise]
+Q: Which sentence describes the law of diminishing returns?
+a) Each further unit of an input brings less than the one before
+b) Prices always fall
+c) Every harvest is smaller than the last
+A: a
+Why: While the other inputs stay the same.
+
+Q: Which is NOT a factor of production?
+a) land
+b) capital
+c) the market price
+A: c
+Why: It is a result of demand and supply.
+
+Q: A drought destroys half of the maize of a country. What happens to the price of maize?
+a) It falls
+b) It rises
+c) Nothing
+A: b
+Why: Supply has fallen; people still must eat.
+
+Q: 1 worker hoes 8 ridges, 2 workers 15, 3 workers 20. How many does the third worker add?
+A: 5
+Why: 20 − 15.
+
+Q: Income of an acre is K600 000, variable costs K240 000, and 90 days of work are needed. What is the gross margin for each day, in kwacha?
+A: 4000
+Why: 360 000 ÷ 90.
+
+Q: Which cost does a farmer pay even if nothing is planted this year?
+a) seed
+b) rent of the land
+c) sacks
+A: b
+Why: It is fixed.
+
+Q: At K500 buyers want 40 baskets, and sellers bring 70. How many baskets are left over?
+A: 30
+Why: 70 − 40, and the price will fall.
+
+Q: Tobacco and maize both need weeding in the same week of December, and there are few hands. These enterprises are …
+a) competitive
+b) supplementary
+c) complementary
+A: a
+Why: They fight for the same work.
+
+Q: The extra bag of fertilizer costs K95 000 and adds 4 bags of maize at K21 000. Should it be bought?
+a) yes, there will be more maize
+b) yes, always
+c) no, it brings K84 000 only
+A: c
+Why: The loss would be K11 000.
+
+Q: Which action of the government helps farmers to know where to sell?
+a) higher taxes on hoes
+b) news about prices on the radio
+c) closing small markets
+A: b
+Why: Then they can choose the best place.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Have a pencil ready for four sums.
+
+Q: Why must farmers choose at all?
+a) Their land, money and time are scarce
+b) The law forces them
+c) They like variety
+A: a
+Why: One cannot do everything.
+
+Q: With her savings Mrs. Phiri can buy a goat (gain K60 000 a year) or a sewing machine (K85 000) or keep it in the bank (K10 000). She buys the machine. What is the opportunity cost in kwacha?
+A: 60000
+Why: The best of the things given up.
+
+Q: An ox-plough belongs to which factor of production?
+a) land
+b) labour
+c) capital
+A: c
+Why: It is a tool made to produce with.
+
+Q: The reward for land is called …
+a) wages
+b) rent
+c) profit
+A: b
+Why: Wages are for labour.
+
+Q: The price of eggs rises strongly just before Christmas because …
+a) demand grows
+b) hens stop working
+c) eggs become larger
+A: a
+Why: Everybody bakes and has guests.
+
+Q: The price of beans is high this season. What do many farmers do next season?
+a) plant fewer beans
+b) stop farming
+c) plant more beans
+A: c
+Why: And then the price falls.
+
+Q: Harvests with 1, 2, 3 and 4 bags of fertilizer are 14, 24, 30 and 32 bags. What does the third bag add?
+A: 6
+Why: 30 − 24.
+
+Q: There one bag of fertilizer costs K90 000 and one bag of maize K20 000. How many bags of fertilizer are best?
+A: 3
+Why: The fourth adds only 2 bags: K40 000.
+
+Q: A new tarred road comes to a village. What happens to the price that farmers get?
+a) It falls to nothing
+b) It usually rises, as more buyers can come
+c) It is fixed for ever
+A: b
+Why: Demand from further away.
+
+Q: Enterprise A: margin K300 000 and 100 days. B: K240 000 and 60 days. Which one is better for a family with few hands?
+a) B
+b) A
+c) both are equal
+A: a
+Why: 4 000 against 3 000 for each day.
+
+Q: How many votes has a member of a cooperative who has bought many shares?
+A: 1
+Why: One member, one vote.
+
+Q: How does storing maize until January influence the farmer's price?
+a) It usually becomes worse
+b) It stays exactly as in May
+c) It usually becomes better, as supply is small then
+A: c
+Why: If the weevils do not eat it first.
+[/quiz]
+[assignment]
+Instructions: Show every sum. Total: 45 marks.
+
+Q: a) What is opportunity cost? b) A farmer has one acre and three possibilities: sweet potatoes K310 000, sunflower K190 000, pigeon peas K260 000 profit. Which should be chosen, and what is the opportunity cost? c) Give a reason for which one might still choose differently. [7]
+A: a) The value of the best alternative (1) that is given up (1). b) Sweet potatoes (1), K260 000 (2). c) For example risk, food for the family, little work, good for the soil (2).
+
+Q: The table shows buyers and sellers of pumpkins. Price K100: want 80, bring 20. K200: 60 and 40. K250: 50 and 50. K300: 40 and 60. K400: 20 and 80. a) Draw both lines. b) Read off the equilibrium price. c) What happens at K400? d) A lorry from town buys 30 more at each price. What happens to the price, and why? [12]
+Paper: grid
+A: a) Axes with names (2), falling line of demand (2), rising line of supply (2). b) K250 at 50 pumpkins (2). c) 60 are left over, and the price falls (2). d) Demand rises (1), so the price rises (1).
+
+Q: Harvest of maize with 0 to 5 bags of fertilizer: 8, 18, 26, 31, 33, 33 bags. Fertilizer costs K85 000 a bag, maize K19 000. a) Make a table with the extra bags of maize. b) How many bags of fertilizer are best? Show it. c) What changes if maize costs only K12 000? [11]
+A: a) 10, 8, 5, 2, 0 (3). b) Third bag: 5 × 19 000 = 95 000, more than 85 000 (2). Fourth: 38 000, less (1). So 3 bags (1). c) Second: 8 × 12 000 = 96 000, still worth it (2). Third: 60 000, not (1). So 2 bags (1).
+
+Q: Explain four ways in which a cooperative or the government can help farmers to a fair price. [8]
+A: Selling together in large amounts, stores to wait for a better price, news about prices, roads and markets, minimum prices, buying reserves (4, one each), each explained with its effect on the farmer (4).
+
+Q: Ask at home about two things **your family** produces or could produce (such as hens, maize, mats, tomatoes). For each work out income, variable costs, margin and days of work. Which is better for each day, and would you change something? [7]
+A: Two real enterprises (1), income and costs listed (2), margins right (1), margin per day right (1), a decision with a reason that also thinks of food and risk (2).
+[/assignment]

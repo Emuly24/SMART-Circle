@@ -1,0 +1,508 @@
+Title: Choosing the parents: crop improvement
+Topic: Crop improvement
+Summary: The maize of your great-grandmother looked quite different from the maize of today. People have changed it, seed by seed. We learn how selection, crossing and hybrids work, why hybrid seed must be bought anew each year, and how you can choose better seed in your own field.
+Objectives:
+- Say what crop improvement is and what breeders look for
+- Describe introduction, mass selection and pure-line selection
+- Explain step by step how two varieties are crossed
+- Explain what a hybrid is, and why its grain should not be kept as seed
+- Compare local, open-pollinated, hybrid and genetically modified crops
+- Explain certified seed, seed banks, and test seed for germination
+===
+# Why this matters to you
+In a dry January the rain stays away for three weeks. In the field of Mrs. Mwale the maize rolls up its leaves, turns grey, and that is the end. On the other side of the path, in the same sun, stands maize that has already flowered **before** the dry weeks came. It is an early variety; it needs only 90 days. Its farmer will harvest. Not because she prayed more or worked harder, but because **somebody, somewhere, has chosen the right parents** for this seed.
+
+- **In life:** choosing the seed is the most important decision of the whole year. After that one can only help or harm.
+- **With money:** a wrong bag of seed costs not K20 000, but the whole harvest.
+- **In the exam:** mass selection, hybrids and "why should hybrid grain not be kept as seed?" are favourite questions.
+[picture: cimp-dry | The same sun, the same soil. Only the parents were different. | Left grey rolled-up maize, right green maize with cobs; a hot sun above and a path between them]
+# Before we start
+## What is this topic about?
+> Imagine: your uncle keeps hens. From every brood he eats the small ones, and lets the largest cock and the hen that lays most have chicks. After ten years his hens are larger than all the others in the village. He has never heard the word "breeding". But he has done it. Crop improvement is the same thing with plants: **choosing who may be a parent.**
+
+## What you need from before
+- Flower, pollen, stigma, pollination and fertilisation.
+- Maize has its male flower on top (tassel) and its female one in the middle (cob with silks).
+- Children are like their parents, but not exactly.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| variety | a kind within one crop, such as an early maize |
+| land race | the old local kind that families have grown for generations |
+| selection | choosing the best as parents |
+| cross | pollen of one variety on the stigma of another |
+| hybrid (F_1) | the child of two different pure lines |
+| hybrid vigour | the child is stronger than both parents |
+| certified seed | tested and sealed, with a label |
+# 1. What do we want from a crop?
+Ask ten farmers, and you get ten answers. A breeder collects them:
+- **High yield:** more bags from the same field.
+- **Early maturity:** ready before the rain ends.
+- **Resistance to drought,** and to **diseases and pests**: streak virus, rust, weevils, fall armyworm.
+- **Good food:** protein, vitamin A (orange maize, orange sweet potatoes).
+- **Strong stalks** that do not fall over.
+- **Liked by people:** taste, white colour, hard grain that can be pounded and that keeps in the store.
+- **Useful for harvest and sale:** all ripe at the same time, good for transport.
+[picture: cimp-wish | A wish list. No plant can do everything. | A maize plant in the middle with notes around it: early, many grains, bears drought, no disease, tasty, strong stalk]
+**No variety can do everything.** A high-yielding hybrid often has soft grain that the weevils love. The old local maize gives less, but it is hard and keeps long. So families often plant **both**: hybrid for selling, local for the store at home. This is not backward, it is clever.
+
+> Think of: looking for a football team. You need not eleven strikers, but for each place the right one. So with seed: for the dry plain of Chikwawa an early one, for the cool, rainy Viphya a late one with a high yield.
+
+> Stop and think: why is "ripens all at the same time" good for a large farm, and perhaps bad for a family?
+Answer: A machine can harvest all in one day. But a family is glad if the beans are ready one after the other, so that there is fresh food for many weeks.
+[exercise]
+Q: Which quality helps most where the rains are short?
+a) red grain
+b) early maturity
+c) tall stalks
+A: b
+Why: It is ripe before the drought comes.
+
+Q: Why do many families still plant local maize?
+a) It gives the highest yield
+b) It is the newest
+c) Its hard grain keeps well in the store
+A: c
+Why: Weevils have trouble with hard grain.
+
+Q: Orange-fleshed sweet potatoes have been bred for more …
+a) vitamin A
+b) water
+c) salt
+A: a
+Why: It is good for the eyes of children.
+[/exercise]
+# 2. Introduction and selection
+**Introduction:** one brings a good variety from another country or region, and tests it here. Maize itself came from America! Cassava too, and tobacco, groundnuts and tomatoes. It is quick, but dangerous: diseases and weeds can travel along. This is why there is **quarantine** at borders, and why you must not bring plants home in your bag from abroad.
+
+**Selection:** one chooses the best out of what there is. There are two ways.
+
+**Mass selection** (you can do this yourself!):
+1. Before the harvest walk through the **middle** of the field. Not at the edge: there the plants have more room and light, and look better than they are.
+2. Mark 200 or more healthy plants with a ribbon: strong, good cobs, no disease.
+3. Harvest them separately. Take only the grains from the **middle** of the cob.
+4. Mix the seed of all, and sow it next year.
+5. Repeat each year.
+[picture: cimp-mass | Mark the best while they are standing. Not when they are already in the sack! | A field with plants, the best with red ribbons; an arrow to one basket; an arrow to next year's field with better plants]
+It is cheap and easy, and the plants stay a little different from each other, which protects them. But it is slow, and it does not work quickly with qualities that one cannot see.
+
+**Pure-line selection** (for plants that pollinate themselves: beans, groundnuts, rice):
+1. Choose single best plants.
+2. Sow the seed of **each one** in its own row.
+3. Compare the rows; throw away the bad ones.
+4. Repeat for several years. At the end stands one line in which all plants are equal.
+
+**What is the difference?** In mass selection all the chosen ones are put into *one* basket. In pure-line selection each gets its *own* row, and the children show whether the parent was truly good, or only had a good place.
+
+> Imagine: two boys who are both strong. One is strong because he eats well and works in his father's mill. The other because all in his family are strong. Whose children will be strong? One can only know when one sees the children. So the breeder says: "Do not judge a plant by its looks. Judge it by its children."
+
+> Stop and think: why does Mrs. Mwale choose seed *before* the harvest and not from the heap in the store?
+Answer: In the heap she sees only the cob. In the field she sees the **whole plant**: whether it was ill, whether it fell over, whether it was early. And whether it was big only because it stood alone beside the path.
+[exercise]
+Q: Where should the plants for mass selection be marked?
+a) in the middle of the field
+b) along the path
+c) beside the manure heap
+A: a
+Why: There all have had the same conditions.
+
+Q: In pure-line selection the seed of each chosen plant is …
+a) mixed with all the others
+b) sown in its own row
+c) eaten
+A: b
+Why: So one sees its children.
+
+Q: What is the danger of introducing plants from abroad?
+a) They never grow here
+b) They are always poisonous
+c) New pests and diseases may come along
+A: c
+Why: Therefore quarantine.
+[/exercise]
+# 3. Crossing: two parents, one child
+Variety A gives much, but becomes ill. Variety B stays healthy, but gives little. Could one have a child with **both** good sides? One can try: by **crossing** (hybridisation).
+
+**How it is done with maize:**
+1. Choose the mother and the father plant.
+2. **Bag the mother's cob** before the silks come out, so that no foreign pollen falls on it.
+3. **Cut off the mother's tassel** before it sheds pollen. She must not pollinate herself. This is called detasselling (in flowers with both parts: **emasculation**, taking out the anthers).
+4. **Bag the father's tassel** in the evening, and collect his pollen in the morning.
+5. Dust the pollen on the silks of the mother, and close the bag again at once.
+6. Write a label: mother × father, date.
+7. Harvest the cob, sow the grains, test the children, and choose.
+[picture: cimp-cross | Bag, cut, dust, bag, label. | Two maize plants: on the mother the tassel cut off and a bag over the cob; on the father a bag over the tassel; an arrow brings the pollen to the silks]
+**With beans** it is fiddly work: one opens the closed bud with tweezers, takes out the ten anthers, and puts foreign pollen on the stigma. All with a flower as large as a fingernail.
+
+Not every child is a success. Out of a thousand, perhaps ten are good, and after eight to twelve years of testing **one** becomes a new variety. Breeding needs patience.
+
+> Think of: mixing a relish. Your mother's has a good taste but too much salt, your aunt's too little taste but just enough salt. You mix, and taste. Too thin! Once more. And again. The breeder "tastes" a thousand pots before one goes to the table.
+
+> Try it: why must the bag go back on at once after dusting?
+Answer: The silks stay open for some days. Pollen of other plants flies everywhere, and then one would not know who the father is.
+[exercise]
+Q: Why is the tassel of the mother plant cut off?
+a) So that the plant grows taller
+b) So that she cannot pollinate herself
+c) So that birds do not come
+A: b
+Why: The pollen must come from the father.
+
+Q: What is the bag over the cob for?
+a) It keeps foreign pollen away
+b) It keeps the cob warm
+c) It collects water
+A: a
+Why: So that the father is known for certain.
+
+Q: Taking the anthers out of a flower is called …
+a) germination
+b) quarantine
+c) emasculation
+A: c
+Why: The male part is removed.
+[/exercise]
+# 4. Hybrids: strong children, weak grandchildren
+For hybrid maize, two **pure lines** are first made, by letting plants pollinate **themselves** for six or seven years. These lines become small and weak. Then one crosses line 1 with line 2, and a wonder happens: the children (**F_1**) are taller, stronger and give more than both parents. This is **hybrid vigour**.
+[picture: cimp-hybrid | Two weak lines, one strong child. But look at the grandchildren. | Two small plants line 1 and line 2, below them one large F1 plant, and below it a mixed row F2 of tall, middle and short plants]
+On the seed farm one sees rows: one row of fathers, then several rows of mothers without tassels. Only the cobs of the **mothers** are sold as hybrid seed.
+
+**Why should one not keep the grain of a hybrid as seed?** The F_1 plants all have the same genes and are all equally good. But when **they** have children among themselves (F_2), the genes are **mixed anew**, like cards in a game. Some are tall, some short, some ill. The vigour is partly lost; the yield falls, often by **a fifth to a third**, and the year after still further.
+> Example: Hybrid gives 40 bags. Kept as seed, 25% less: 40 × 0.75 = **30 bags**. 10 bags lost, at K20 000 each: K200 000. And how much would the new seed have cost? Perhaps K40 000.
+
+**The way between: OPV** (open-pollinated variety). Improved, but not a hybrid. Gives less than a hybrid, but one may keep the seed for about **three years**. Good for families who cannot buy new seed each year.
+
+| | Local | OPV | Hybrid |
+| Yield with fertilizer | low | middle | **high** |
+| Keep the seed? | yes | about 3 years | **no**, buy each year |
+| Price of the seed | nothing | low | high |
+| Needs fertilizer | little | some | much |
+| Storage | very good | good | often poor |
+
+> Real life: Somebody offers you "hybrid seed" at the roadside, without a label, at half the price, and coloured pink. Many families have bought such bags: ordinary grain, painted with colour. In February they saw it in the field, and then it was too late. So: look for the sealed bag, the label with the name of the variety, the year, the germination percentage. Keep the receipt and the empty bag.
+
+> Stop and think: why does a seed company put the *cobs of the father rows* not into the seed bags?
+Answer: The fathers have pollinated **themselves**. Their grains are pure line, weak and small, and not hybrids.
+
+**See it with cards.** Write a large T (tall) on ten cards and a small t (short) on ten others. Line 1 gives only T cards, line 2 only t cards. Each child gets one from each parent: all are **Tt**. All alike! Now let the children have children: shuffle the cards of two Tt parents and draw one from each. You get TT, Tt, tT, tt. Suddenly there are three kinds, and one in four is short. Maize has not one such pair but many thousands. Now you see why the field of kept hybrid grain looks so uneven.
+[picture: cimp-cards | First all alike. Then the cards are shuffled. | Two parents with cards TT and tt, four children all Tt, and below four grandchildren TT, Tt, Tt, tt with different heights]
+[exercise]
+Q: What is hybrid vigour?
+a) The child is stronger than both parents
+b) The parents are stronger than the child
+c) The seed is very hard
+A: a
+Why: Two different pure lines help each other.
+
+Q: A hybrid gives 50 bags. Its kept seed gives 20% less. How many bags?
+A: 40
+Why: 50 × 0.8.
+
+Q: Which seed may be kept for about three years?
+a) F_1 hybrid
+b) seed of the father rows
+c) an open-pollinated variety
+A: c
+Why: It changes only slowly.
+[/exercise]
+# 5. New tools, tested seed and seed banks
+**Mutation breeding:** seeds are treated with radiation or chemicals; now and then a useful change appears. In this way short, strong kinds of rice and barley were found.
+
+**Genetic modification (GM):** in the laboratory **one single gene** of another living thing is put into a plant. **Bt cotton** carries a gene of a soil bacterium; if the bollworm eats of it, it dies, and the farmer sprays less. Malawi allows Bt cotton.
+| People hope | People worry |
+| fewer pests, less spraying | pests can become used to it |
+| higher yields, more vitamins | genes may fly to wild relatives |
+| bears drought | farmers depend on companies |
+
+Here an honest person does not shout, but asks: Which gene? What has been tested? Who gains? This is a question on which you may have your own opinion, **with reasons**.
+
+**From the breeder to you, the way of seed:** breeder's seed → basic seed → **certified seed** → you. At each step inspectors look at fields and bags: is it the right variety? clean? healthy? does it germinate?
+
+**Gene banks:** old varieties die out when everybody plants the same new one. But perhaps the old one from Nsanje has a gene against a disease that comes only in 30 years! So seeds are dried, cooled and kept, in Malawi too, at the research station at Chitedze near Lilongwe.
+[picture: cimp-bank | We keep the old ones, for nobody knows what we shall need. | Shelves with labelled jars of different seeds in a cold room, a thermometer, and a person with a tray]
+## Slowly, once more: three sacks, one decision
+It is October. In front of Mrs. Mwale stand three sacks. She has one acre, one bag of fertilizer, and five children. What should she take?
+
+*Sack 1, local maize from the store.* Costs nothing. Its flour is loved. But it needs 140 days, and last year the rain ended after 110.
+
+*Sack 2, kept hybrid grain from last year.* Looks beautiful, large and yellow-white. "It gave so much!" says her son. But we know now: these are the **grandchildren**. The cards are mixed anew. She puts it aside, for eating.
+
+*Sack 3, a small sealed bag of an early hybrid,* 90 days, K40 000. Dear! But she calculates: if the local maize dries up, she must buy 8 bags of food at K25 000: K200 000.
+
+What does she do? She does not put everything on one card: **half the field early hybrid** with the fertilizer, **a quarter local**, **a quarter beans and groundnuts**. If the rain is good, the local one is for the store. If it is bad, the early one saves the family. She has understood more of crop improvement than many a book: the best variety is the one that fits **your** field, **your** rain and **your** pocket.
+
+> Imagine: a family photo of maize. Great-great-grandmother is a wild grass with an ear as long as your finger and ten hard little grains. Then, generation after generation, farmers, mostly women, chose the best cob. Today it has 500 grains. Nobody knows their names. But each time you eat nsima, you eat their patience.
+
+> Stop and think: is it enough if the whole country plants one single, excellent variety?
+Answer: **No.** If a new disease comes that likes just this variety, everything is lost at once. Many varieties are like many walls in a house: if one falls, the others still stand.
+[exercise]
+Q: Bt cotton contains a gene that protects it against …
+a) drought
+b) bollworms
+c) frost
+A: b
+Why: The gene comes from a soil bacterium.
+
+Q: What is a gene bank for?
+a) To keep old varieties for the future
+b) To lend money to farmers
+c) To sell cheap maize
+A: a
+Why: Their genes may be needed one day.
+
+Q: What does the label on certified seed NOT tell?
+a) the variety
+b) the germination percentage
+c) the price of maize next year
+A: c
+Why: Nobody can know that.
+[/exercise]
+# Practical: Testing seed before you plant it
+## What you want to find out
+How many of 100 seeds germinate, and whether chosen seed is better than seed from the heap.
+## Keep safe
+- Bought seed is often treated with **poison** (pink, green or blue). Do not touch it with bare hands, and never eat it or give it to hens.
+- Wash your hands afterwards.
+## What you need
+- 100 seeds from the heap, and 100 that you have chosen: whole, heavy, from the middle of healthy cobs.
+- Two clean cloths or sheets of newspaper, two plates, a pencil, clean water.
+- **No laboratory?** You need none. A wet cloth and a plate at home are all. This test is done in the same way at a seed station.
+## What you do
+1. Wet the cloth, and squeeze it, so that it is moist but does not drip.
+2. Lay 100 seeds on it in 10 rows of 10. Label: kind and date.
+3. Roll it up, put it on a plate, and cover it. Keep it in a warm, shady place.
+4. Keep it moist each day.
+5. After 4 days and after 7 days count the seeds with a healthy root **and** shoot.
+6. Do the same with the other kind.
+## What you write down
+| Seed | Sown | Germinated on day 4 | on day 7 | Percent |
+| from the heap | 100 | | | |
+| chosen | 100 | | | |
+## What it tells you
+Germination percentage = germinated ÷ sown × 100. **90 and more:** very good. **80 to 90:** sow a little more. **Below 70:** look for other seed. If only 75% come up, and you want 30 000 plants, you need 30 000 ÷ 0.75 = 40 000 seeds.
+## What can go wrong
+- Too wet: the seeds have no air and rot.
+- Dried out on one day: the young root dies.
+- Counting a seed that has only burst: it needs a root **and** a shoot.
+- Only 10 seeds: then one single seed changes the result by 10 percent.
+[picture: cimp-test | 10 rows of 10. So you can read the percentage at once. | A cloth with 10 rows of 10 seeds, most with little roots and some without; beside it the sum 88 out of 100 = 88 percent]
+[exercise]
+Q: 92 of 100 seeds have a root and a shoot. What is the germination percentage?
+A: 92
+Why: Out of a hundred.
+
+Q: 36 of 40 seeds germinate. What is the percentage?
+A: 90
+Why: 36 ÷ 40 × 100.
+
+Q: Why must the cloth not drip?
+a) The seeds would become too cold
+b) The seeds would swim away
+c) The seeds need air as well as water
+A: c
+Why: Without air they rot.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| keeping the best grain of a hybrid as seed | buy new seed | the genes mix anew in F_2 |
+| choosing seed from the heap | mark plants in the field | one must see the whole plant |
+| "hybrid = genetically modified" | hybrid is an ordinary cross | GM: a single gene in the laboratory |
+| "the largest plant at the edge is the best" | take from the middle | it only had more light |
+| "coloured seed is certified" | look at the **label** and the seal | colour can be bought |
+| "local maize is useless" | hard grain, bears much | and a treasure for breeders |
+# Where you will meet it
+- **Each October:** when your family chooses seed.
+- **In Biology:** genetics, Mendel, pollination.
+- **With animals:** the same rules for goats, hens and cows.
+- **In the news:** genetically modified food, seed prices.
+- **As a job:** plant breeder, seed inspector, laboratory worker, and seed farmers who grow seed under contract.
+# In short
+- Improvement = choosing or making better parents.
+- Introduction, mass selection, pure line, crossing, mutation, GM.
+- Crossing: bag, take away the male part, dust, bag, label.
+- F_1 strong and equal; F_2 mixed and weaker: buy hybrid seed each year.
+- OPV: about three years. Certified: seal and label. Test: 100 seeds.
+
+Now ask the oldest farmer you know: "Which kinds of maize and beans were there when you were young?" Write the names down. You are a small gene bank.
+[end exercise]
+Q: What is a land race?
+a) an old local variety
+b) a new hybrid
+c) a competition between farmers
+A: a
+Why: Kept by families for generations.
+
+Q: Which is the first step of mass selection?
+a) mixing the seed
+b) marking good plants in the field
+c) buying fertilizer
+A: b
+Why: While they are still standing.
+
+Q: How many seeds must be sown to get 9 000 plants if 90% germinate?
+A: 10000
+Why: 9 000 ÷ 0.9.
+
+Q: The F_2 of a hybrid is uneven because …
+a) the field is too small
+b) the seed is too old
+c) the genes are mixed anew
+A: c
+Why: Like cards in a game.
+
+Q: Which crop normally pollinates itself?
+a) beans
+b) maize
+c) pumpkin
+A: a
+Why: So pure lines are easily made.
+
+Q: In a hybrid seed field, which cobs are sold as seed?
+a) those of the father rows
+b) those of the mother rows without tassels
+c) those at the edge
+A: b
+Why: Only these have two different parents.
+
+Q: A local maize gives 15 bags, an OPV 40% more. How many bags does the OPV give?
+A: 21
+Why: 15 × 1.4.
+
+Q: Which method brings one gene of a bacterium into cotton?
+a) mass selection
+b) introduction
+c) genetic modification
+A: c
+Why: It is done in the laboratory.
+
+Q: Why does a country keep many varieties?
+a) One disease cannot then destroy all
+b) It looks nicer
+c) Shops need many bags
+A: a
+Why: They are different in their strengths.
+
+Q: Seed with 60% germination is offered cheaply. What is best?
+a) buy it and hope
+b) look for other seed
+c) plant it deeper
+A: b
+Why: Nearly half would stay empty.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Think of the parents.
+
+Q: Which quality would a breeder look for against strong wind?
+a) sweet grain
+b) many leaves
+c) short, strong stalks
+A: c
+Why: They do not fall over.
+
+Q: Maize came to Africa from America. Bringing in a crop like this is called …
+a) introduction
+b) mutation
+c) emasculation
+A: a
+Why: It is brought from elsewhere and tested.
+
+Q: The mark of mass selection is that the seed of all chosen plants is …
+a) burnt
+b) mixed together
+c) sown in separate rows
+A: b
+Why: The separate rows belong to the pure line.
+
+Q: At what time must the mother plant lose its tassel?
+a) after the harvest
+b) when the cob is dry
+c) before it sheds pollen
+A: c
+Why: Otherwise she pollinates herself.
+
+Q: How is a pure line of maize made?
+a) by pollinating with itself for several years
+b) by mixing ten varieties
+c) by watering a lot
+A: a
+Why: Then all plants become alike.
+
+Q: A hybrid gives 48 bags; its grain sown again gives 36. By how many percent has the harvest fallen?
+A: 25
+Why: 12 ÷ 48.
+
+Q: 75 of 100 seeds germinate. How many seeds are needed for 15 000 plants?
+A: 20000
+Why: 15 000 ÷ 0.75.
+
+Q: Which seed is best for a family that cannot buy seed each year?
+a) F_1 hybrid
+b) open-pollinated variety
+c) painted grain from the road
+A: b
+Why: It can be kept for some seasons.
+
+Q: Cotton with the Bt gene needs …
+a) more spraying against bollworms
+b) no water
+c) less spraying against bollworms
+A: c
+Why: The plant protects itself.
+
+Q: Who checks that a field for certified seed is pure and healthy?
+a) a seed inspector
+b) the bus driver
+c) the buyer of the maize flour
+A: a
+Why: Several times during the season.
+
+Q: Which sentence is true?
+a) Every hybrid is genetically modified
+b) A hybrid comes from a cross of two different lines
+c) A hybrid needs no fertilizer
+A: b
+Why: The pollen was brought from one line to the other.
+
+Q: Pink maize seed in a sealed bag must not be given to hens because …
+a) hens do not like pink
+b) it is too hard
+c) it is treated with poison
+A: c
+Why: The colour is a warning.
+[/quiz]
+[assignment]
+Instructions: Write in full sentences. Total: 40 marks.
+
+Q: a) Name six qualities that a maize breeder looks for. b) Choose the three that matter most for a dry area such as the Lower Shire, with reasons. [9]
+A: a) Six of: high yield, early, bears drought, resists diseases, resists pests, good food value, strong stalk, good storage, taste (6, one each). b) For example early maturity, drought, resistance to pests, each with a reason (3).
+
+Q: Describe mass selection step by step, as if to a farmer, and give two advantages and two disadvantages. [9]
+A: Mark good healthy plants (1) in the middle of the field (1) before the harvest (1). Harvest separately (1), take grains from the middle of the cob, mix, sow next year and repeat (1). Cheap and easy, keeps variety (2). Slow, parents known only by looks or pollen comes from bad plants too (2).
+
+Q: Draw two maize plants and show with labels how variety A (mother) is crossed with variety B (father). [8]
+Paper: blank
+A: Two plants with tassel and cob (2). Mother: tassel cut (1), bag over the cob (1). Father: tassel bagged, pollen collected (1). Arrow of the pollen to the silks (1), bag again (1), label with both names and date (1).
+
+Q: A farmer harvested 30 bags from hybrid seed that cost K36 000. Her son says: "Let us keep the best cobs and save the money." One bag is worth K22 000, and the kept seed gives 30% less. a) Work out the loss. b) Explain to him in simple words why this happens. [7]
+A: a) 30% of 30 = 9 bags (1), 9 × 22 000 = K198 000 (1), minus 36 000 saved = K162 000 worse (1). b) F1 plants are all alike (1); their children get the genes mixed anew (1), some good and some weak (1), and the hybrid vigour is partly lost (1).
+
+Q: Find out which seed is planted **at your home or by a neighbour**: crops, varieties, where the seed comes from, and why it was chosen. Make a table of at least four crops, and give one piece of advice with a reason. [7]
+A: Table of four crops with variety and source (4), the reasons of the family (1), sensible advice, such as an early variety or buying new hybrid seed (1), with a reason from this topic (1).
+[/assignment]
+[practical questions]
+Instructions: Answer as in a practical examination. Total: 32 marks.
+
+Q: You are given 50 bean seeds, a cloth, water and a plate. a) Describe how you find the germination percentage. b) After 7 days 41 seeds have a root and a shoot, 4 have only burst, and 5 have done nothing. What is the percentage? c) How many seeds does a farmer need for 16 400 plants? [12]
+A: a) Wet cloth, squeezed (1), seeds in rows (1), rolled and covered (1), warm and shady (1), kept moist (1), count after 7 days those with root and shoot (1). b) 41 of 50 (1) = 82% (2), since the burst ones do not count (1). c) 16 400 ÷ 0.82 (1) = 20 000 (1).
+
+Q: You are given a flower of a bean or hibiscus, a razor blade or sharp knife, and a hand lens. a) Draw the flower cut in half and label stigma, style, ovary, anther and filament. b) Mark which parts a breeder takes out of the mother flower, and say when. c) Name one safety rule. [11]
+Paper: blank
+A: a) Large clear drawing (2), five right labels (5). b) Anthers marked (1), before they open, in the bud (1). c) Cut away from the fingers, on a firm board (2).
+
+Q: In a trial the yields in bags per acre were: local 9, OPV 15, hybrid 24; in the next year, from kept seed: local 9, OPV 14, hybrid 17. a) Draw a double bar chart. b) Which lost most, and how many percent? c) What does it teach? [9]
+Paper: grid
+A: a) Axes and scale (2), six right bars with a key (2). b) The hybrid (1), 7 of 24 = 29% (2). c) Hybrid seed should be bought new each year, OPV and local seed can be kept (2).
+[/practical questions]

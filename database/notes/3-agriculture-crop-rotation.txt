@@ -442,3 +442,100 @@ c) millet
 A: b
 Why: Tomato and tobacco are cousins and share illnesses.
 [/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Draw a small plan on rough paper when it helps.
+
+Q: Which order of three crops is best for the soil?
+a) maize, maize, maize
+b) groundnuts, maize, cassava
+c) tobacco, tomato, potato
+A: b
+Why: A legume feeds the maize, and each crop is from another family.
+
+Q: Striga (witchweed) grows on the roots of maize. Which crop starves it?
+a) sorghum
+b) millet
+c) soya beans
+A: c
+Why: Striga needs grasses; soya makes its seeds sprout and die.
+
+Q: A farm of 5 hectares has five equal plots. How many hectares of groundnuts are there if one plot has them?
+A: 1
+Why: 5 ÷ 5.
+
+Q: In a four-year rotation, after how many years does maize return to the same plot?
+A: 4
+Why: Each crop waits for three others.
+
+Q: Who fixes the nitrogen in the nodules of a bean?
+a) bacteria
+b) earthworms
+c) the flowers
+A: a
+Why: They take it from the air of the soil.
+
+Q: Why should a deep-rooted crop follow a shallow-rooted one?
+a) It needs no weeding
+b) It fetches food from another depth
+c) Its seed is cheaper
+A: b
+Why: So the whole depth of the soil is used.
+
+Q: What is the danger of monocropping?
+a) Too many kinds of food at home
+b) The fields become too small
+c) Pests stay, and the same food is taken each year
+A: c
+Why: The pest finds its favourite every year.
+
+Q: Msangu trees are useful in a maize field because they …
+a) drop their leaves in the rainy season and let light through
+b) are always dark
+c) grow only in sand
+A: a
+Why: Their leaves manure the ground just when the maize starts.
+
+Q: Maize and beans are planted in the same field at the same time. This is called …
+a) crop rotation
+b) intercropping
+c) shifting cultivation
+A: b
+Why: Rotation means one after the other.
+
+Q: What makes shifting cultivation impossible today in most villages?
+a) There is not enough land to let it rest
+b) Nobody has a hoe
+c) The rains are too short
+A: a
+Why: Families are many, and fields are small.
+
+Q: Groundnuts leave 40 kg of nitrogen on a hectare. A bag of CAN (50 kg) holds 13.5 kg. About how many bags is that (to the nearest bag)?
+A: 3
+Why: 40 ÷ 13.5 is about 2.96.
+
+Q: Which is a real advantage of mixed farming?
+a) Only one thing must be learnt
+b) No animal can become ill
+c) If the crop fails, the animals still bring money
+A: c
+Why: The risk is shared.
+[/quiz]
+[assignment]
+Instructions: Write full sentences, and draw with a ruler. Total: 42 marks.
+
+Q: a) What is crop rotation? b) Explain five advantages of it. [12]
+A: a) Growing different crops on the same plot, one after the other, in a planned order (2). b) Five of: pests and diseases starve, legumes add nitrogen, roots use different depths, weeds such as striga are broken, soil structure and humus improve, risk and work are shared (5, one each), each with a reason (5).
+
+Q: Draw a four-year rotation plan for four plots with maize, groundnuts, cassava or sweet potato, and tobacco. Say why you have put groundnuts just before maize, and which crop you would never put after tobacco. [9]
+Paper: grid
+A: Table with four plots and four years (2), each crop once on each plot and once in each year (3), right titles (1). Groundnuts leave nitrogen, which maize loves (2). No tomato, potato or other cousin of tobacco (1).
+
+Q: Compare monocropping, intercropping and mixed farming: what each is, one advantage and one disadvantage of each. [9]
+A: Monocropping: one crop each year on the same field; easy work and machines; pests and poor soil. Intercropping: two or more together; covers soil, shares risk; harder to weed and harvest. Mixed farming: crops and animals; manure and money; more work and knowledge (9, one for each point).
+
+Q: A farmer has 2 hectares. Maize after maize gives 24 bags a hectare; maize after soya gives 33 bags. One bag is worth K22 000. a) How much more is earned from 1 hectare of maize after soya? b) The soya itself gave K480 000 with costs of K190 000. Was the year of soya lost? Explain. [6]
+A: a) 9 bags (1) × 22 000 = K198 000 (1). b) Soya profit K290 000 (1). It was not lost (1): it gave money itself and made the next maize better (1), and it broke pests such as striga (1).
+
+Q: Ask at home what has grown **in one of your family's fields** in the last three or four years. Write it in a table. Judge the order by the rules of this topic, and propose the plan for the next three years. [6]
+A: Honest table of three or four years (2), judgement by at least two rules (2), sensible plan with a legume before maize and no cousins after each other (2).
+[/assignment]

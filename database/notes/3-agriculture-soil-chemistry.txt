@@ -1,0 +1,514 @@
+Title: The kitchen under your feet: soil chemistry
+Topic: Soil chemistry
+Summary: Two fields lie side by side, get the same rain and the same fertilizer, and yet one stays poor. The reason cannot be seen: it is sour. We learn what pH is, how a soil holds its food, how to test it with things from home, and how to cure it.
+Objectives:
+- Explain pH, and what acidic, neutral and alkaline soil mean
+- Name the causes of soil acidity and its harm to crops
+- Work out how lime, manure and ash correct an acidic soil
+- Explain how clay and humus hold nutrients (cation exchange)
+- Recognise a lack of nitrogen, phosphorus, potassium and other nutrients by the leaves
+- Take a proper soil sample and test its pH
+===
+# Why this matters to you
+Two neighbours, Mr. Banda and Mrs. Phiri, plant the same maize on the same day. Both buy one bag of fertilizer. Mrs. Phiri harvests 22 bags, Mr. Banda only 9. He says: "Somebody does not wish me well." But a friend from the extension office takes a handful of his soil, mixes it with water, dips a strip of paper into it, and the paper turns **red**. "Your soil is *sour*," the friend says. "You have put the food on the table, but the plants cannot eat it."
+
+Half of the money for his fertilizer was wasted, and nobody saw it. A bag of lime for a little money would have helped more than a second bag of fertilizer.
+
+- **In life:** fertilizer is the most expensive thing that most families buy for the field. Whoever knows the soil does not throw it away.
+- **In the exam:** pH, causes of acidity, liming, signs of hunger on the leaves and "how do you take a soil sample?" are asked again and again.
+[picture: soilc-two | The same seed, rain and fertilizer. One soil is sour. | Two fields side by side: tall green maize with 22 bags, short yellow maize with 9 bags, and a red and a blue paper strip]
+# Before we start
+## What is this topic about?
+> Imagine: the soil is a big kitchen. In it are shelves (clay and humus) on which the food for the plants stands. There is a cook: the small living things that prepare it. And there is a lock on the food cupboard, which opens only if the kitchen is neither too sour nor too soapy. In this topic you learn about the shelves, the cook and the lock.
+
+## What you need from before
+- Soil has sand, silt, clay and humus.
+- Acids are sour and turn litmus red; alkalis turn it blue.
+- Plants take mineral salts from the soil water through the root hairs.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| pH | a number from 0 to 14 that says how sour or soapy something is |
+| acidic | sour, below 7 |
+| alkaline | soapy, above 7 |
+| liming | putting lime on the field against sourness |
+| cation | a particle with a plus charge, such as Ca^{2+} or K^+ |
+| leaching | rain washes the food down, deeper than the roots |
+| deficiency | a lack of something |
+| saline | salty |
+# 1. pH: sour, neutral, soapy
+pH is a scale from 0 to 14.
+- **Below 7: acidic.** Lemon juice has about 2, sour milk about 4.
+- **7: neutral.** Pure water.
+- **Above 7: alkaline.** Soap has about 9, wet wood ash about 11.
+[picture: soilc-scale | Most crops feel well between 5.5 and 7. | A pH scale from 0 to 14 with a lemon at 2, sour milk at 4, water at 7, soap at 9 and ash at 11; a green band between 5.5 and 7 with maize]
+**What is behind it?** Hydrogen ions, H^+. Many of them: sour. And attention: each step on the scale means **ten times**. A soil of pH 5 is ten times as sour as one of pH 6, and a hundred times as sour as one of pH 7. So between 5 and 6 there is a great difference, although it looks like "only one".
+
+**Who likes what?**
+| Crop | Likes a pH of about |
+| maize, beans, groundnuts, tobacco | 5.5 – 6.5 |
+| cotton, lucerne | 6 – 7.5 |
+| **tea** | 4.5 – 5.5 |
+| cassava, sweet potato, Irish potato | 5 – 6 (they bear some sourness) |
+
+Tea **wants** it sour: this is why it grows so well on the rainy hills of Thyolo and Mulanje.
+
+> Think of: your own stomach and tongue. A little lemon in the relish is good. A whole cup of lemon juice, and you cannot eat for a day, even if the best nsima stands in front of you. So it is with maize in a sour soil. The food is there; the mouth hurts.
+
+> Stop and think: soil A has pH 4, soil B pH 6. How many times as sour is A?
+Answer: Two steps: 10 × 10 = **100 times**.
+[exercise]
+Q: Between which pH values do maize and beans grow best?
+a) 3 and 4.5
+b) 8 and 9.5
+c) 5.5 and 6.5
+A: c
+Why: A little below neutral.
+
+Q: A soil has a pH of 8.5. It is …
+a) acidic
+b) alkaline
+c) neutral
+A: b
+Why: Above 7.
+
+Q: Which crop likes a sour soil?
+a) tea
+b) cotton
+c) lucerne
+A: a
+Why: It grows best at about pH 5.
+[/exercise]
+# 2. Why does a soil become sour, and why is that bad?
+**Four causes:**
+1. **Heavy rain.** It washes the good plus particles (calcium, magnesium, potassium) down; H^+ takes their place. This is **leaching**.
+2. **Certain fertilizers.** Urea and above all sulphate of ammonia make the soil sour, when they are given year after year.
+3. **Harvest.** With each bag of maize, groundnuts or tobacco calcium and magnesium leave the field, and do not come back.
+4. **Rotting** of plant remains makes weak acids, and water-logged soil too.
+[picture: soilc-causes | Four roads lead to a sour soil. | A piece of ground with four pictures: rain washing particles down, a bag of sulphate of ammonia, a cart with harvest leaving, and rotting leaves; arrows to pH falling]
+**What does it do to the crop?**
+- **Phosphorus is locked in.** Iron and aluminium grab it, and the plant goes away empty. This is what happened to Mr. Banda.
+- **Aluminium and manganese dissolve** and poison the tips of the roots. The roots stay short and thick.
+- **The little helpers die.** The bacteria in the nodules of beans and groundnuts, and those that turn leaves into humus, cannot bear sourness.
+- Calcium and magnesium are missing.
+
+**Too alkaline** is not good either: iron, zinc and phosphorus are locked in. And in dry places with irrigation, salts gather on the surface like a white crust: **saline** soil. Roots cannot draw water out of it; the plants wilt although the ground is wet.
+
+> Imagine: you are thirsty, and somebody gives you a cup of salty water. You drink, and are thirstier than before. So feels a bean in a salty field. The cure is plenty of good water that washes the salt down and out through drains.
+
+> Stop and think: why does Mr. Banda's second bag of fertilizer not help him?
+Answer: Its phosphorus is **locked in** at once by the sour soil, and the damaged roots cannot reach the rest. First the sourness must go, then the fertilizer works.
+
+**How quickly does it go?** Not in one year, and that makes it so dangerous. A field that had pH 6.2 when grandfather cleared it may have 5.8 after ten years, 5.3 after twenty, and 4.9 today. Each year the harvest was *a little* smaller, and each year people said: "This year the rain was bad." Nobody noticed it, for nobody had measured. So write the pH of your field on a card with the date, and test again after three years.
+[picture: soilc-years | It happens so slowly that nobody notices. | A falling line from pH 6.2 to 4.9 over thirty years, with a large maize cob at the beginning and a small one at the end]
+[exercise]
+Q: Which fertilizer makes a soil sour if it is used for many years?
+a) lime
+b) sulphate of ammonia
+c) wood ash
+A: b
+Why: It leaves acid behind.
+
+Q: Which nutrient is locked in by iron and aluminium in a sour soil?
+a) phosphorus
+b) oxygen
+c) carbon
+A: a
+Why: They hold it fast.
+
+Q: A white crust on an irrigated field shows …
+a) a lack of nitrogen
+b) much humus
+c) salt
+A: c
+Why: The water has gone up into the air and left its salt behind.
+[/exercise]
+# 3. The cure: lime, manure and ash
+**Lime** is ground limestone, calcium carbonate CaCO_3. It takes the H^+ away and gives calcium:
+= CaCO_3 + 2H^+ -> Ca^{2+} + H_2O + CO_2
+The sour particles become ordinary water! **Dolomitic** lime gives magnesium as well.
+
+**How much?** It depends on the pH and on the kind of soil. Clay needs more than sand. For a sour soil of pH 5 often about **2 tonnes for a hectare**. Only a soil test tells it exactly. Too much is harmful.
+
+**How?**
+1. On a day without wind; cover mouth and nose with a cloth.
+2. Spread it **evenly** over the whole field.
+3. Dig it in, about 15 to 20 cm deep.
+4. Do so **two to three months before planting**, for lime works slowly.
+5. Never together with manure or a nitrogen fertilizer on the same day: the nitrogen would fly away as ammonia. Leave some weeks between them.
+[picture: soilc-lime | Spread, dig in, wait, plant. | Four steps: a person spreading white lime, a hoe digging in, a calendar with 2 to 3 months, and a maize seedling]
+> Example: How much lime does Mrs. Phiri need for a garden of 20 m by 25 m at 2 tonnes a hectare?
+1. Area: 20 × 25 = 500 m². A hectare has 10 000 m², so 500 ÷ 10 000 = 0.05 ha
+2. 2 000 kg × 0.05 = **100 kg**: two bags of 50 kg
+
+**Without money for lime?**
+- **Wood ash:** alkaline, and it gives potassium. Old women have always thrown it on their beds of vegetables. Now you know why it works.
+- **Manure and compost:** hold calcium and feed the little helpers.
+- **Other fertilizer:** CAN instead of sulphate of ammonia.
+- **Burnt and ground shells or bones:** a little calcium.
+
+**And if the soil is too alkaline?** Sulphate of ammonia or sulphur, and much humus.
+
+> Real life: In the trials of many agricultural stations the same has been seen again and again: on sour soil, lime *with* fertilizer gives clearly more maize than twice the fertilizer without lime. Lime is heavy and costs transport. So several families often order one lorry together. One neighbour who talks with the others saves more here than one who works alone.
+
+> Try it: how much lime is needed for 0.4 ha at 1.5 tonnes a hectare?
+Answer: 1 500 × 0.4 = **600 kg**, twelve bags of 50 kg.
+[exercise]
+Q: When should lime be put on the field?
+a) on the day of planting
+b) after the harvest has been sold
+c) two to three months before planting
+A: c
+Why: It works slowly.
+
+Q: A garden of 0.1 ha needs 2 tonnes of lime per hectare. How many kg is that?
+A: 200
+Why: 2 000 × 0.1.
+
+Q: Why does one not mix lime and manure on the same day?
+a) Nitrogen escapes as ammonia
+b) The lime becomes sour
+c) The worms would become too fat
+A: a
+Why: One would lose the best part of the manure.
+[/exercise]
+# 4. The shelves: how soil holds its food
+Why does fertilizer stay long in clay, but disappear quickly from sand?
+
+Tiny pieces of clay and humus carry a **minus** charge on their skin. Many nutrients carry a **plus**: Ca^{2+}, Mg^{2+}, K^+, NH_4^+. Minus and plus draw each other on. So they cling to the clay, like iron filings to a magnet, and the rain cannot wash them away.
+
+**And how does the plant get them?** It pays! The root hair gives out an H^+ and gets a K^+ for it. This is **cation exchange**. The number of places on the shelf is called the **cation exchange capacity** (CEC).
+[picture: soilc-exchange | The root pays with H plus, and gets potassium. | A clay particle with minus signs holding Ca, K and Mg; a root hair handing over an H plus and receiving a K plus]
+| Soil | CEC | What follows |
+| sand | very low | little food, leaches quickly: give fertilizer in **small** portions, more often |
+| clay | high | holds well, needs more lime |
+| humus | **very high** | the best shelf of all: this is why compost is so valuable |
+
+**But nitrate, NO_3^-, has a minus!** Minus pushes minus away. Nobody holds it, and the next heavy rain washes it down. So top dressing is not given all at once at planting, but when the maize is knee-high and can eat it quickly.
+
+> Think of: a market woman with a table and one without. The one with a table (clay, humus) spreads out her tomatoes, and when it rains, they are still there. The one without (sand) has to hold all in her hands. When too many come at once, half falls to the ground and rolls into the ditch. Compost builds tables.
+
+> Stop and think: should a farmer on sandy soil give 2 bags of CAN at once, or 1 bag twice?
+Answer: **1 bag twice.** The sand cannot hold so much; the first heavy rain would wash half of it away.
+[exercise]
+Q: Clay can hold potassium because clay has …
+a) a minus charge on its skin
+b) a plus charge on its skin
+c) a high temperature
+A: a
+Why: Plus and minus draw each other on.
+
+Q: Which of them is washed out most easily?
+a) calcium
+b) nitrate
+c) magnesium
+A: b
+Why: It has a minus and is not held.
+
+Q: What raises the holding power of sand best?
+a) more water
+b) more sand
+c) compost
+A: c
+Why: Humus has the highest exchange capacity.
+[/exercise]
+# 5. The leaves speak: signs of hunger
+A plant cannot talk, but it writes on its leaves. First question: **old or young leaves?** N, P, K and Mg can move inside the plant. If there is too little, the plant takes them out of the **old** leaves and gives them to the children. So the **old, lower** leaves become ill first. Iron and calcium cannot move: there the **young** leaves show it.
+[picture: soilc-signs | Read from below: N a yellow V, P purple, K brown edges. Above: iron, yellow with green veins. | Four maize leaves with names: nitrogen with a yellow V from the tip, phosphorus purple, potassium with brown edges, iron with yellow between green veins]
+| Missing | What one sees | Where | What helps |
+| **Nitrogen N** | pale green to yellow, in a V from the tip along the middle | old leaves | CAN, urea, manure, legumes |
+| **Phosphorus P** | purple or reddish, small plant, late | old leaves | 23:21:0, bone meal; correct the pH |
+| **Potassium K** | brown, "burnt" edges; stalks fall over | old leaves | potash, wood ash |
+| **Magnesium Mg** | yellow stripes between green veins | old leaves | dolomitic lime |
+| **Iron Fe** | yellow with green veins | **young** leaves | lower the pH, humus |
+| **Calcium Ca** | tips die; empty groundnut shells, black bottom of tomatoes | young parts, fruits | lime, gypsum |
+
+> Careful: yellow is not always hunger! Too much water, a virus, or streak disease also make yellow. Look: is the whole field like this, or single plants? And what is the weather?
+
+## Slowly, once more: a walk through a sick field
+Come with me into a field of maize. It is knee-high. *From far away:* pale in large patches, mostly at the lower end. *We go closer* and kneel down. Which leaves? The lowest ones are quite yellow, the top is still green. So something that can **move**. *How does the yellow lie?* Like a V, from the tip along the middle rib. Not at the edges. So not potassium. It is **nitrogen**.
+
+*But why only at the lower end?* We dig a little: wet, grey, smells rotten. Water stands here. Without air the roots cannot eat, and nitrogen escapes into the air. So is fertilizer the answer? Not first! **First a drain**, then the fertilizer. Otherwise we throw it into a puddle.
+
+You see: the leaf tells you *what* is missing. Only the soil tells you *why*.
+
+> Imagine: a mother with little food. She gives her share to the children and becomes thin herself. Just so the old leaves give their nitrogen to the young ones. If you see an old leaf turn yellow, you see a mother who is giving.
+
+> Stop and think: a farmer's groundnuts have large plants, but many empty shells. What is missing?
+Answer: **Calcium.** The young pods take it directly out of the soil around them. Gypsum or lime at flowering time helps.
+[exercise]
+Q: Old maize leaves are purple and the plants are small. What is missing?
+a) phosphorus
+b) iron
+c) calcium
+A: a
+Why: Purple is the sign of phosphorus.
+
+Q: Why do the old leaves show a lack of nitrogen first?
+a) They get less light
+b) The plant moves it to the young leaves
+c) They are nearer to the wet soil
+A: b
+Why: Nitrogen can move in the plant.
+
+Q: Brown, burnt edges on old leaves point to a lack of …
+a) nitrogen
+b) iron
+c) potassium
+A: c
+Why: And the stalks fall over easily.
+[/exercise]
+# Practical: Is my soil sour?
+## What you want to find out
+What pH the soil of a field has, and whether another place has a different one.
+## Keep safe
+- Wash your hands afterwards: soil can carry worms and germs.
+- Lime and ash burn in the eyes. Rinse with much water.
+- Never taste the soil.
+## What you need
+- A hoe, a clean bucket, a clean plastic sheet or sack, a spoon.
+- Three clean jars with lids, clean rain water or boiled and cooled water.
+- Litmus paper, or universal indicator with its colour card.
+- **No laboratory?** Cut a red cabbage, or take the red flowers (calyx) of hibiscus, and boil them for ten minutes. The coloured water turns red with acids, and green or blue with alkalis. Try it first with lemon juice and with ash water, so that you know the colours.
+## What you do
+1. Walk over the field in a **zigzag**, and choose 10 to 15 places. Not near paths, ant-hills, trees, old fires or manure heaps.
+2. Clear away leaves. Dig a hole of 15 to 20 cm like a V, and cut a thin slice from the side into the bucket.
+3. Mix all slices well. Spread the soil on the sheet, divide it into four like a cake, throw away two opposite quarters, mix the rest. Repeat until about half a kilogram is left. Dry it in the **shade**.
+4. Put two spoons of dry soil and five spoons of water into a jar. Shake for one minute. Leave it to settle for 30 minutes.
+5. Dip the paper into the clear water on top, or add a little of the coloured water. Compare the colour.
+6. Do the same with a second soil (for example from under a tree), and with water only, as a **control**.
+## What you write down
+| Sample | Place | Colour | pH | Acidic, neutral or alkaline |
+| 1 | maize field | | | |
+| 2 | under the tree | | | |
+| control | water only | | 7 | neutral |
+## What it tells you
+Below about 5.5: too sour for maize and beans; lime is needed. Between 5.5 and 7: good. Above 7.5: look for salt or too much ash. For the exact amount of lime send the sample to a laboratory, for example at a research station, with your name, the place, the date, the depth and the crop you want to grow.
+## What can go wrong
+- Only one place dug: the result speaks only for this spot.
+- Dried in the sun or over a fire: the soil changes.
+- Dirty bucket that held fertilizer: everything is wrong.
+- Tap water with chlorine or salty water from a borehole: the control shows it.
+[picture: soilc-sample | Zigzag, mix, quarter, shake, look. | A field with a zigzag line of points, a bucket, a round heap divided into four with two quarters crossed out, and a jar with settled soil and a paper strip]
+[exercise]
+Q: Why does one walk in a zigzag?
+a) So that the sample speaks for the whole field
+b) So as not to step on the crop
+c) Because it is quicker
+A: a
+Why: Each place may be different.
+
+Q: Where should one NOT take a slice?
+a) in the middle of a ridge
+b) in the lower part of the field
+c) beside an old manure heap
+A: c
+Why: It is not like the rest.
+
+Q: How long should the mixture of soil and water stand, in minutes?
+A: 30
+Why: So that the water on top is clear.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| "Low pH means little acid" | low pH = **very** sour | the scale runs the other way |
+| "Lime is a fertilizer like urea" | it mainly corrects the sourness | and gives calcium |
+| Lime on the day of planting | 2 to 3 months before | it works slowly |
+| "Yellow is always nitrogen" | look at old or young, V or edges | many causes |
+| One handful from one place | 10 to 15 places, mixed | fields differ |
+| "The more lime the better" | only as much as the test says | too much locks in iron and zinc |
+# Where you will meet it
+- **In your garden:** ash on vegetables, but not every day on the same bed.
+- **In Chemistry:** acids, bases, neutralisation, ions.
+- **In Biology:** active transport in root hairs.
+- **With fertilizer:** buying the right bag instead of any bag.
+- **At the soil laboratory:** a job for people who like both nature and numbers.
+# In short
+- pH 0 to 14; most crops 5.5 to 6.5; one step is ten times.
+- Rain, acid fertilizers, harvests and rotting make soil sour; phosphorus is locked in.
+- Lime, ash and humus cure it. 2 to 3 months before planting, and dig it in.
+- Clay and humus hold plus particles; nitrate escapes.
+- N: yellow V. P: purple. K: burnt edges. Fe: young leaves, green veins.
+
+Now go to a maize or vegetable plant near your home, show somebody the lowest leaves, and read to them what the plant has written there.
+[end exercise]
+Q: A soil has pH 5, another pH 7. How many times as sour is the first?
+A: 100
+Why: Two steps of ten.
+
+Q: What does lime do to H^+ in the soil?
+a) It makes more of it
+b) It turns it into water
+c) It hides it under stones
+A: b
+Why: CaCO_3 + 2H^+ gives Ca^{2+}, water and carbon dioxide.
+
+Q: How many kg of lime does a field of 0.25 ha need at 2 tonnes a hectare?
+A: 500
+Why: 2 000 ÷ 4.
+
+Q: Which one is NOT a cause of sour soil?
+a) heavy rain that leaches
+b) adding wood ash
+c) sulphate of ammonia every year
+A: b
+Why: Ash is alkaline.
+
+Q: What is exchanged when a root hair takes up K^+?
+a) H^+
+b) oxygen
+c) sugar
+A: a
+Why: Plus against plus.
+
+Q: Which soil has the lowest cation exchange capacity?
+a) clay
+b) soil rich in humus
+c) sand
+A: c
+Why: It has hardly any charged skin.
+
+Q: Young leaves are yellow, but their veins are green. What is missing?
+a) nitrogen
+b) iron
+c) potassium
+A: b
+Why: Iron cannot move to the young leaves.
+
+Q: How deep does one dig for a soil sample for maize?
+a) 15 to 20 cm
+b) 1 to 2 cm
+c) 2 m
+A: a
+Why: There most roots eat.
+
+Q: Why do beans grow badly in a sour soil?
+a) They dislike iron
+b) They need much salt
+c) The bacteria in their nodules suffer
+A: c
+Why: Then little nitrogen is fixed.
+
+Q: What helps against a salty soil?
+a) more fertilizer
+b) good water and drains that wash the salt away
+c) less water, so that it dries
+A: b
+Why: The salt must be carried out.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Read each word; some answers look alike.
+
+Q: Which number on the pH scale is neutral?
+A: 7
+Why: Pure water.
+
+Q: A soil changes from pH 6 to pH 5. It has become …
+a) ten times as sour
+b) ten times less sour
+c) one sixth as sour
+A: a
+Why: Each step is ten times.
+
+Q: Which substance is agricultural lime?
+a) sodium chloride
+b) potassium nitrate
+c) calcium carbonate
+A: c
+Why: CaCO_3.
+
+Q: Dolomitic lime brings besides calcium also …
+a) magnesium
+b) nitrogen
+c) phosphorus
+A: a
+Why: It contains magnesium carbonate.
+
+Q: A bed of 10 m by 5 m is limed at 200 g for each m². How many kg are needed?
+A: 10
+Why: 50 × 0.2.
+
+Q: In a very sour soil the root tips are poisoned mostly by …
+a) humus
+b) aluminium
+c) water
+A: b
+Why: It dissolves when it is sour.
+
+Q: Why is CAN given to maize when it is knee-high, and not all at planting?
+a) It is cheaper then
+b) Young maize dislikes green leaves
+c) Nitrate would be washed out before the plant can use it
+A: c
+Why: Nothing in the soil holds nitrate.
+
+Q: What does a high cation exchange capacity mean?
+a) The soil can hold many nutrients
+b) The soil is always sour
+c) The soil has no clay
+A: a
+Why: Many places on the shelf.
+
+Q: Tomatoes with a black, sunken bottom lack …
+a) iron
+b) calcium
+c) nitrogen
+A: b
+Why: Blossom-end rot.
+
+Q: Maize falls over, and its lower leaves have brown edges. Which fertilizer element is needed?
+a) nitrogen
+b) phosphorus
+c) potassium
+A: c
+Why: Strong stalks need K.
+
+Q: What is the purpose of quartering the soil sample?
+a) To make it smaller, and still fair
+b) To dry it
+c) To take the stones out
+A: a
+Why: Each quarter stands for the whole.
+
+Q: Which home material makes a sour bed less sour?
+a) vinegar
+b) wood ash
+c) tea leaves
+A: b
+Why: It is alkaline.
+[/quiz]
+[assignment]
+Instructions: Write in full sentences; show your working in sums. Total: 42 marks.
+
+Q: a) What is soil pH? b) Give four causes of soil acidity. c) Explain three ways in which a sour soil harms a crop. [11]
+A: a) A measure from 0 to 14 (1) of how acidic or alkaline the soil is, through its H+ (1). b) Leaching by heavy rain, acid fertilizers, removal of calcium with harvests, rotting of organic matter (4, one each). c) Three of: phosphorus locked in by iron and aluminium, aluminium poisons roots, helpful bacteria die, calcium and magnesium missing (3), each explained (2).
+
+Q: A farmer has a field of 80 m by 50 m with pH 4.8 and wants to plant maize in December. The laboratory advises 2.5 tonnes of lime per hectare. a) How many bags of 50 kg? b) When and how should it be applied? c) Name two precautions. [10]
+A: a) 4 000 m² = 0.4 ha (1), 1 000 kg (1), 20 bags (1). b) In September or early October, 2 to 3 months before (1), spread evenly (1), dug in 15 to 20 cm (1), on a day without wind (1). c) Cover mouth and eyes (1), not together with manure or nitrogen fertilizer (1), not more than advised (1).
+
+Q: Explain with a drawing why a clay soil holds potassium but not nitrate, and how a root gets the potassium. [7]
+Paper: blank
+A: Clay particle drawn with minus charges (1), K+ held on it (1), since plus and minus attract (1). NO3− is pushed away (1) and leached (1). The root hair gives out H+ (1) in exchange for K+ (1).
+
+Q: Draw up a table with the signs of a lack of N, P, K and Fe: what one sees, on which leaves, and what the farmer should do. [6]
+A: N: yellow V, old leaves, CAN or manure. P: purple, old leaves, compound fertilizer and right pH. K: burnt edges, old leaves, potash or ash. Fe: yellow with green veins, young leaves, lower the pH (4, one for each). Right old and young leaves (1), sensible cures (1).
+
+Q: Look at five crop plants **in your own garden or field**. For each write the kind of plant, what the old and the young leaves look like, and what you think is missing or whether it is healthy. Then ask an older person what has been put on this field in the last three years, and say what you would advise. [8]
+A: Five real plants noted (2), old and young leaves told apart (2), sensible judgement (1), the history of the field told (1), advice with a reason that fits what was seen (2).
+[/assignment]
+[practical questions]
+Instructions: Answer as in a practical examination. Total: 34 marks.
+
+Q: You are given soil samples A, B and C, clean water, test tubes and universal indicator. a) Describe how you find the pH of each. b) Your results are A 4.5, B 6.2, C 8.3. Say which one suits maize, which tea, and what you would do with C. c) Why do you also test the water alone? [13]
+A: a) Equal amounts of soil in labelled tubes (1), same amount of water (1), shake (1), let it settle (1), add a few drops of indicator to the clear water (1), compare with the colour card (1). b) B for maize (1), A for tea (1). C: too alkaline (1), much humus and sulphate of ammonia, or wash out salt with good water and drains (2). c) It is the control (1): the water must not change the result (1).
+
+Q: Describe how you take a soil sample from a field of one hectare to send to the laboratory, and what you write on the bag. [11]
+A: Zigzag (1), 10 to 15 places (1), not near paths, trees or heaps (1), clear the surface (1), 15 to 20 cm deep, a slice (1), mix in a clean bucket (1), quarter to about half a kg (1), dry in the shade (1). Label: name and place, date, depth and crop (3).
+
+Q: In a trial, four plots of 10 m by 10 m on a soil of pH 4.9 gave: nothing 12 kg of maize; fertilizer 19 kg; lime 18 kg; lime and fertilizer 41 kg. a) Draw a bar chart. b) How many kg did fertilizer add without lime, and how many with lime? c) Explain the difference. [10]
+Paper: grid
+A: a) Axes with names (1), scale (1), four right bars (2). b) 7 kg (1), 23 kg (1). c) In the sour soil the phosphorus is locked in (1) and the roots are damaged (1). Lime frees it and heals the roots (1), so the crop can use the fertilizer (1).
+[/practical questions]

@@ -1,0 +1,512 @@
+Title: What is in the trough? Feeding farm animals
+Topic: Livestock nutrition
+Summary: Feed is the largest cost of every animal farmer, and the most frequent reason for little milk and few eggs. We learn what animals need, why a goat can live on grass and a pig cannot, and how to mix good feed with a simple square.
+Objectives:
+- Name the nutrients, what each does, and where it is found
+- Compare the stomach of a ruminant and a non-ruminant
+- Group feeds into roughages, concentrates and supplements
+- Explain maintenance and production rations
+- Work out amounts, costs and mixtures with the Pearson square
+- Make hay and silage for the dry season
+===
+# Why this matters to you
+Mrs. Kumwenda has 50 layers. They eat every day, they cluck every day, but they lay hardly 15 eggs. She has given them as much maize bran as they want. The neighbour has 50 layers as well, and collects 42 eggs every morning. Same breed, same houses. What is different? **The trough.** The neighbour mixes soya, sunflower cake and crushed shells with the maize.
+
+An egg is made of protein and lime. Whoever gives the hen only maize asks a builder to build a house, and gives him sand but no cement.
+
+- **In money:** of each K100 that a chicken farmer spends, about K70 are for feed. Here one wins or loses.
+- **In life:** in September, when all grass is brown, the cow of one person becomes thin, and that of another still gives milk. The second has worked in March.
+- **In the exam:** rations, ruminants, silage, and the Pearson square.
+[picture: lfeed-eggs | 50 hens here, 50 hens there. Look into the trough, not at the hens. | Left a hen with a bowl of bran and 15 eggs, right a hen with a mixed bowl and 42 eggs]
+# Before we start
+## What is this topic about?
+> Imagine: an animal is a small factory. Grass and maize go in at the front; milk, eggs, meat and the strength to pull a cart come out. But no factory works without electricity and without the right material. Part of the feed is the *electricity*: it only keeps the factory running, even at night. Only what is left **over** becomes milk. Whoever gives too little pays for the light and gets no goods.
+
+## What you need from before
+- Carbohydrates, proteins, fats, vitamins, minerals, water.
+- Digestion: teeth, stomach, intestine.
+- Percent.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| ration | the amount of feed for one animal in one day |
+| ruminant | an animal that chews the cud: cow, goat, sheep |
+| roughage | bulky feed with much fibre: grass, hay, stalks |
+| concentrate | little volume, much food: maize, soya, cake |
+| dry matter | what remains of a feed when the water is taken out |
+| silage | green feed kept sour without air |
+| hay | grass dried in the sun |
+# 1. Five nutrients and water
+| Nutrient | What for | Where |
+| **Carbohydrates** | energy: warmth, walking, pulling | maize, bran, cassava, molasses; fibre in grass |
+| **Fats** | twice as much energy; shiny coat | sunflower cake, groundnut cake |
+| **Proteins** | building: muscles, milk, eggs, young ones | soya, fish meal, beans, leucaena leaves |
+| **Minerals** | calcium and phosphorus: bones, shells; iron: blood; salt | bone meal, shells, salt lick |
+| **Vitamins** | A: eyes and skin; D: bones; B: nerves | green leaves, yellow maize, sun |
+| **Water** | everything | clean, each day |
+[picture: lfeed-five | Five helpers and a bucket of water. Nobody can do the work of another. | Five cards with maize for energy, a sunflower for fat, soya beans for building, a bone and shell for minerals, a green leaf for vitamins, and a bucket of water]
+**Water is the cheapest feed and the most forgotten.** A cow with much milk drinks 60 to 100 litres on a hot day; a layer about a quarter of a litre. If hens have no water for only one day, they stop laying for two weeks.
+
+**If something is missing:**
+- Little protein: slow growth, little milk, few and small eggs.
+- No calcium: soft shells, weak legs; a cow falls down after calving (milk fever).
+- No vitamin A: watering eyes, blind in the night.
+- No iron: piglets in a concrete pen are pale and weak; a handful of clean red soil helps them.
+- No salt: cattle lick walls, stones and clothes.
+
+> Stop and think: a hen eats her own eggs. What could be missing?
+Answer: Often **calcium** or protein. She takes back what she needs. Give crushed shells and soya, and collect the eggs often.
+
+> Think of: building a house. Bricks are protein, the strength of the workers is starch and fat, nails are the minerals, the foreman who sees to order is the vitamins, and without water nobody can mix any mud. If you deliver a thousand bricks but not a single nail, the house does not get finished. The nutrient that is **missing** decides, not the one of which there is most.
+[exercise]
+Q: Which nutrient builds muscles, milk and eggs?
+a) carbohydrate
+b) protein
+c) water
+A: b
+Why: It is the building material.
+
+Q: Hens lay eggs with soft shells. What should be given?
+a) crushed shells or bone meal
+b) more maize bran
+c) sugar
+A: a
+Why: The shell is made of calcium.
+
+Q: Which feed gives mostly energy?
+a) fish meal
+b) salt
+c) maize
+A: c
+Why: It is full of starch.
+[/exercise]
+# 2. Two kinds of stomach
+**Non-ruminants:** pig, hen, human being. One simple stomach. Grass goes through nearly unused. They need **concentrates**.
+
+The hen has no teeth. Instead: a **crop** (a bag for storing), a glandular stomach with acid, and the **gizzard**, a strong muscle with little stones that grind. So hens need **grit**.
+
+**Ruminants:** cattle, goats, sheep. **Four** chambers:
+1. **Rumen:** a barrel of 100 to 200 litres in a cow. In it live billions of bacteria that break down **fibre**. Nobody else on the farm can do that!
+2. **Reticulum:** a net like a honeycomb. It catches stones and nails and forms balls for chewing again.
+3. **Omasum:** leaves like a book; presses the water out.
+4. **Abomasum:** the true stomach with acid, like ours.
+[picture: lfeed-stomach | One room or four. That decides what may be put into the trough. | Left a pig outline with one simple stomach; right a cow outline with four chambers named rumen, reticulum, omasum, abomasum]
+**Why does a cow chew again?** She swallows quickly in the field, where there may be lions, and later lies in the shade, brings up a ball and chews it 40 to 60 times. This is **rumination**. A cow that does not ruminate is ill.
+
+**The bacteria do even more:** they make **protein** from simple nitrogen, and vitamins B. In the end the cow digests the bacteria too! So she can live on grass, and a pig cannot.
+
+**But the rumen is a house full of living beings.** If you suddenly change from dry hay to a bucket of maize, other bacteria take over, everything becomes sour, gas rises: **bloat**. The left side stands out like a drum, and the cow can die within hours. So: change feed **slowly, over 7 to 14 days**. And no wet young legumes in the morning on an empty stomach.
+
+> Think of: a beer pot for a village feast. Grain, water and the right little helpers, and after some days it bubbles. If somebody tips cold water or a bag of salt into it, the helpers die and the beer is spoilt. The rumen is such a pot, and it works day and night.
+
+> Stop and think: a calf drinks milk. Why does it not go into the rumen first?
+Answer: A groove closes like a pipe and leads the milk straight into the **fourth** stomach. The rumen of a calf is still small; it grows when the calf begins to nibble hay.
+[exercise]
+Q: In which chamber do most bacteria break down fibre?
+a) the abomasum
+b) the omasum
+c) the rumen
+A: c
+Why: It is the large barrel.
+
+Q: Which animal is a non-ruminant?
+a) the pig
+b) the sheep
+c) the goat
+A: a
+Why: It has one simple stomach.
+
+Q: What does the gizzard of a hen do?
+a) It makes eggs
+b) It grinds the food with little stones
+c) It stores milk
+A: b
+Why: The hen has no teeth.
+[/exercise]
+# 3. What feeds are there?
+**Roughages:** much volume, much fibre, little energy.
+- Grass and pasture; Napier grass ("elephant grass"), cut and carried to the stall
+- Maize stalks, groundnut haulms, bean straw
+- Leaves of **leucaena, gliricidia**: 20–25% protein, for nothing!
+
+**Concentrates:** little volume, much inside.
+- For energy: maize, maize bran (madeya), cassava, molasses
+- For protein: soya (must be **roasted** or boiled), sunflower cake, cotton cake, fish meal (usipa)
+
+**Supplements:** small amounts with a great effect: salt, bone meal, vitamins.
+
+**What makes a good feed?** Enough of each nutrient; easy to digest; tasty; clean, **without mould** and without poison; cheap; and always the same.
+
+**Poisons in the trough:**
+- Mouldy maize and nuts: aflatoxin. Never "for the hens, they do not mind". They do, and the poison comes into the eggs and milk.
+- Raw soya: hinders digestion. Roast it.
+- Fresh bitter cassava: prussic acid. Dry it.
+- Too much leucaena: hair falls out. At most a third of the ration.
+[picture: lfeed-kinds | Bulky, strong, tiny: three groups. | Three boxes: roughage with grass and stalks, concentrate with maize, soya and fish, supplement with a salt lick and bone]
+> Real life: In the dry season at many a roadside one sees goats tied to a bush that has long been empty. A goat *needs* leaves of different kinds, and it likes to eat at the height of its head. Two rows of leucaena or pigeon peas along the edge of the field cost only seed. Cut a third each week, and you have green protein in September.
+
+> Try it: name for each group one feed that there is at your home.
+Answer: For example: roughage: maize stalks; concentrate: bran; supplement: kitchen salt or burnt and ground bones.
+
+**Reading the label of a bought bag.** Four lines matter. *For whom?* Chick mash, growers' mash, layers' mash are not the same; a layer needs much calcium, a chick would become ill from it. *Protein in percent.* *Date:* not older than two months. *Salt and additives.* And then open a corner: does it smell fresh? Are there lumps or webs of moths? A cheap old bag is a dear bag.
+[exercise]
+Q: Which one is a roughage?
+a) fish meal
+b) hay
+c) maize grain
+A: b
+Why: Much volume, much fibre.
+
+Q: Why is soya roasted before feeding?
+a) To destroy a substance that hinders digestion
+b) To make it heavier
+c) To take the protein out
+A: a
+Why: Raw soya stops protein from being used.
+
+Q: Which leaves are rich in protein and can grow at the edge of the field?
+a) eucalyptus
+b) pine
+c) leucaena
+A: c
+Why: It is a legume tree.
+[/exercise]
+# 4. How much? Rations and mixtures
+**Maintenance ration:** keeps the animal alive, same weight, no product.
+**Production ration:** what is given **on top** for milk, eggs, growth, young ones or work.
+= complete ration = maintenance + production
+[picture: lfeed-ration | First the light, then the goods. | A bar: the lower part named maintenance, the upper part production with milk and an egg; beside it a short bar with maintenance only and an empty bucket]
+**The rule for ruminants:** dry matter about **2.5 to 3%** of the body weight each day.
+> Example: A cow of 400 kg: 400 × 2.5 ÷ 100 = **10 kg of dry matter**. Fresh grass is only about 25% dry matter. So she needs 10 ÷ 0.25 = **40 kg of fresh grass**. A whole heap!
+
+**For milk:** besides good grass, about 1 kg of concentrate for every 2 to 3 litres above the first 5.
+
+**For hens:** a layer eats about 120 g each day. 50 hens in 30 days: 50 × 0.12 × 30 = **180 kg**.
+
+**How much protein should be in it?**
+| Animal | Protein |
+| chicks (first weeks) | 20–22% |
+| layers | 16–17% |
+| growing pigs | 16–18% |
+| dairy cow, concentrate | 14–16% |
+
+**Mixing with the Pearson square.** Maize has 9%, roasted soya 44%. We want 16% for layers.
+1. Draw a square. On the left above 9 (maize), below 44 (soya). In the middle **16**.
+2. Subtract **crosswise**, always the smaller from the greater: 44 − 16 = **28** (this goes to maize), 16 − 9 = **7** (this goes to soya).
+3. So: 28 parts of maize to 7 parts of soya. Together 35 parts.
+4. For 100 kg: maize 28 ÷ 35 × 100 = **80 kg**, soya **20 kg**.
+5. **Check:** 80 × 9% = 7.2; 20 × 44% = 8.8; together 16. ✓
+[picture: lfeed-square | Subtract along the diagonals. The result stands opposite. | A square with 9 maize at the top left, 44 soya at the bottom left, 16 in the middle, 28 at the top right, 7 at the bottom right, with crossing arrows]
+> Think of: mixing tea with milk. Strong tea alone is too strong, milk alone too weak. You want something in the middle. If your wish lies *nearer* to the milk, take *more* milk. The square does nothing else: the nearer one gets the greater number.
+
+> Stop and think: 16% lies much nearer to maize (9) than to soya (44). Of which do we need more?
+Answer: Of **maize**: 28 parts against 7. That fits. If you get it the other way round, you have mixed up the corners.
+[exercise]
+Q: How many kg of dry matter does a goat of 40 kg need at 3% a day?
+A: 1.2
+Why: 40 × 0.03.
+
+Q: 20 layers eat 120 g each a day. How many kg is that in 10 days?
+A: 24
+Why: 20 × 0.12 × 10.
+
+Q: Bran has 12% and sunflower cake 32% protein. A mix of 17% is wanted. How many parts of bran does the Pearson square give?
+A: 15
+Why: 32 − 17.
+[/exercise]
+# 5. Feed for September: hay and silage
+In March there is more grass than the animals can eat. In September there is none. Clever people carry March over into September.
+
+**Hay:** cut grass **at flowering** (then it has much leaf and protein), dry it two to three days in the sun, turn it, store it dry and in the air. Good hay is **greenish** and smells good. Wet hay becomes mouldy, or even hot until it burns.
+
+**Silage:** green feed is made sour **without air**, like sour porridge. Bacteria turn sugar into acid, and the acid keeps the feed for a year and more.
+1. Cut maize when the grains are like soft dough, or Napier before it becomes woody.
+2. Chop it into pieces of 2 to 3 cm.
+3. Fill a pit, or strong plastic bags. With Napier sprinkle some molasses or bran between the layers.
+4. **Tread, tread, tread!** All air must go out.
+5. Cover airtight with plastic, and earth on top.
+6. Open after **6 weeks**. Good silage is yellow-green, and smells like vinegar or fruit. Black and stinking: throw it away.
+[picture: lfeed-silage | Chop, tread, cover, wait six weeks. | Four steps: a panga chopping maize, a person treading in a pit, a covered pit with plastic and stones, and a cow with a bowl of silage]
+**Maize stalks** are left lying after the harvest everywhere. Chopped and sprinkled with a little salt water or molasses they are eaten better.
+
+## Slowly, once more: Mrs. Kumwenda repairs the trough
+Let us sit down beside her and calculate.
+
+**Step 1. What do the hens get?** Only bran: 12% protein, hardly any calcium. They need 16–17% and a lot of calcium. So *two* things are missing.
+
+**Step 2. What is there?** Maize (9%), soya from her own field (44% after roasting), egg shells and snail shells.
+
+**Step 3. Mix.** From the square above: 80 kg maize, 20 kg soya. She gives some salt (half a kilogram), and in a separate tin crushed shells. So each hen takes as much calcium as she needs.
+
+**Step 4. Cost.** Maize 80 × K500 = K40 000, soya 20 × K900 = K18 000, salt and shells K2 000. Together K60 000 for 100 kg. That is **K600 a kilogram**; in the shop it costs K1 100.
+
+**Step 5. How long does it last?** 50 × 0.12 = 6 kg a day. 100 ÷ 6 = nearly 17 days.
+
+**Step 6. Slowly!** In the first three days three quarters old feed, a quarter new. Then half and half. After ten days only new. If she changed suddenly, the hens would be frightened, eat less and perhaps even moult.
+
+**Step 7. Wait and count.** She writes the eggs down each day. After a week 18. After two weeks 27. After four weeks 38. "So you were not lazy," she says to the hens. "I was giving you sand without cement."
+
+> Imagine: sitting in an exam after a breakfast of water only. You are not stupid; you are empty. Before you call an animal lazy or a bad breed, look into the trough, and the drinking bowl.
+
+> Stop and think: why must silage be trodden down so firmly?
+Answer: If **air** stays in it, moulds and other bacteria grow, and it rots instead of becoming sour.
+[exercise]
+Q: When should grass be cut for hay?
+a) when it is dry and brown
+b) when it has just sprouted
+c) when it begins to flower
+A: c
+Why: Then there is much of it and it is still rich.
+
+Q: What keeps silage from rotting?
+a) acid made without air
+b) ice
+c) much sun
+A: a
+Why: The acid stops the harmful germs.
+
+Q: 100 kg of feed cost K60 000. 6 kg are eaten each day. What does one day cost in kwacha?
+A: 3600
+Why: 6 × 600.
+[/exercise]
+# Practical: Mixing 10 kg of layers' mash
+## What you want to find out
+How to mix a feed with 16% protein out of maize and soya, and whether the mixture is even.
+## Keep safe
+- Hands, buckets and floor clean. No mouldy grain.
+- Roast soya only with an adult near you; the pan and the oil in the beans become very hot.
+- Tie a cloth over nose and mouth: flour dust irritates the lungs.
+- Never mix in a container that has held pesticides.
+## What you need
+- Maize meal 8 kg, roasted and ground soya 2 kg, kitchen salt 50 g, crushed shells.
+- A scale, a clean sheet or cement floor, a shovel, a bag, a label.
+- **No laboratory?** No scale? Take one tin as a measure. Fill it with maize and then with soya; if they weigh about the same, 4 tins of maize to 1 tin of soya are right. Practise with a tenth of it: 800 g and 200 g.
+## What you do
+1. Calculate the parts with the Pearson square, and let a neighbour check.
+2. Weigh the maize, and spread it on the sheet.
+3. Mix the **small** things first: salt with a handful of soya. Then with all the soya.
+4. Spread this evenly over the maize.
+5. Turn the heap from left to right, and back again, at least **five times**, until no streaks can be seen.
+6. Take a handful from three different places, and compare the colour.
+7. Fill it into the bag. Write on the label: kind, for which animal, date, protein. Keep it dry, on a board, away from rats.
+## What you write down
+| Feed | Protein % | kg | kg of protein |
+| maize | 9 | 8 | |
+| soya | 44 | 2 | |
+| together | | 10 | |
+## What it tells you
+8 × 0.09 = 0.72 kg; 2 × 0.44 = 0.88 kg; together 1.6 kg in 10 kg: **16%**. If the three handfuls look alike, each hen gets the same. If one is yellow and another white, some hens get too much and others too little.
+## What can go wrong
+- The salt is put in a lump: some hens are poisoned by it. Mix small things first.
+- Soya is raw: eggs become fewer, not more.
+- Mixed for three months in advance: the fat becomes rancid. Mix for two weeks at most.
+- Bag on a damp floor: mould.
+[picture: lfeed-mix | 8 of maize, 2 of soya. Turn it five times. | A scale with maize 8 kg, a smaller heap of soya 2 kg, a heap with a shovel and round arrows, and a labelled bag 16 percent]
+[exercise]
+Q: How many kg of protein are in 50 kg of a feed with 16%?
+A: 8
+Why: 50 × 0.16.
+
+Q: Why is salt first mixed with a small amount of soya?
+a) So that it tastes sweet
+b) So that it is spread evenly
+c) So that it dissolves
+A: b
+Why: A lump of salt can poison a hen.
+
+Q: For how long should one mix in advance at most?
+a) two weeks
+b) six months
+c) two years
+A: a
+Why: Fat in the feed turns rancid.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| "much feed is good feed" | the right **mixture** counts | bran alone makes no eggs |
+| a cow has four stomachs, each digests alone | one stomach with four chambers | each has its own task |
+| changing feed from today to tomorrow | over 7 to 14 days | the rumen needs time |
+| mouldy maize for the hens | throw it away | aflatoxin |
+| Pearson: subtracting along the side | along the **diagonals** | otherwise the parts are swapped |
+| water once a day | always there, clean | without water no milk and no eggs |
+# Where you will meet it
+- **At home:** hens, goats, a pig behind the house.
+- **In Biology:** digestion, fermentation, balanced diet.
+- **In Mathematics:** percent, ratio, mixture.
+- **In shops:** read the label on a feed bag: protein, calcium, date.
+- **As a job:** feed mixer, dairy farmer, veterinary assistant; feed shops are in every trading centre.
+# In short
+- Energy, fat, protein, minerals, vitamins, and water, always.
+- Ruminants: four chambers and bacteria; they can use fibre.
+- Roughage, concentrate, supplement.
+- Maintenance first, production on top. 2.5–3% of the body weight.
+- Pearson square: diagonals. Check at the end.
+- Hay dry, silage without air. Change slowly.
+
+Now look into the trough of one animal near your home, and explain to its owner what is in there and what might be missing.
+[end exercise]
+Q: What is a maintenance ration?
+a) feed for milk only
+b) feed that only keeps the animal alive at the same weight
+c) feed for repairing the stable
+A: b
+Why: Without any product.
+
+Q: How many chambers has the stomach of a goat?
+A: 4
+Why: It is a ruminant.
+
+Q: A bull of 500 kg eats 2.5% of its weight in dry matter. How many kg?
+A: 12.5
+Why: 500 × 0.025.
+
+Q: What is the first sign of bloat?
+a) a runny nose
+b) the left side stands out like a drum
+c) long hooves
+A: b
+Why: Gas in the rumen.
+
+Q: Which feed is best against a lack of vitamin A?
+a) white maize bran
+b) salt
+c) green leaves
+A: c
+Why: Also yellow maize.
+
+Q: 60 kg of maize (9%) and 40 kg of cake (30%) are mixed. How many percent protein has the mixture?
+A: 17.4
+Why: 5.4 + 12 = 17.4 kg in 100 kg.
+
+Q: Which chamber is the "true stomach" with acid?
+a) the abomasum
+b) the rumen
+c) the reticulum
+A: a
+Why: Like our own.
+
+Q: After about how many weeks can silage be opened?
+A: 6
+Why: Then it is sour enough to keep.
+
+Q: Why do piglets on concrete need iron?
+a) To make them heavier
+b) For strong teeth
+c) They cannot dig in soil, and sow's milk has little iron
+A: c
+Why: Otherwise they become pale and weak.
+
+Q: 30 hens eat 120 g each a day. How many days does a bag of 50 kg last, to the nearest whole day?
+A: 14
+Why: 3.6 kg a day; 50 ÷ 3.6 = 13.9.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Write the sums down.
+
+Q: Which feed is a concentrate rich in protein?
+a) soya cake
+b) Napier grass
+c) maize stalks
+A: a
+Why: Little volume, much protein.
+
+Q: What does the word "ruminate" mean?
+a) to give milk
+b) to bring up food and chew it again
+c) to sleep standing
+A: b
+Why: Cattle, sheep and goats do it.
+
+Q: Fresh grass has 20% dry matter. How many kg of fresh grass hold 9 kg of dry matter?
+A: 45
+Why: 9 ÷ 0.2.
+
+Q: Which part of a hen needs grit?
+a) the crop
+b) the beak
+c) the gizzard
+A: c
+Why: The little stones are its teeth.
+
+Q: A production ration is given for …
+a) milk, eggs, growth or work
+b) keeping the weight only
+c) cleaning the stable
+A: a
+Why: On top of the maintenance ration.
+
+Q: A mix of 20% protein is made from maize (10%) and fish meal (60%). How many parts of maize does the square give?
+A: 40
+Why: 60 − 20.
+
+Q: And how many kg of fish meal are in 50 kg of this mix?
+A: 10
+Why: 10 of 50 parts.
+
+Q: Good hay has the colour …
+a) black
+b) greenish
+c) white with mould
+A: b
+Why: Then the vitamins are still there.
+
+Q: A dairy cow falls down soon after calving. Which mineral is most likely missing in her blood?
+a) calcium
+b) iron
+c) iodine
+A: a
+Why: Milk fever; the milk takes it away.
+
+Q: Why can a cow live on grass and a pig cannot?
+a) A cow has better teeth only
+b) A cow is heavier
+c) Bacteria in the rumen break down the fibre
+A: c
+Why: The pig lacks this barrel.
+
+Q: Which water is right for layers?
+a) a fresh bowl each Sunday
+b) clean water all day long
+c) only after laying
+A: b
+Why: An egg is mostly water.
+
+Q: 200 kg of feed cost K130 000. What does one kg cost in kwacha?
+A: 650
+Why: 130 000 ÷ 200.
+[/quiz]
+[assignment]
+Instructions: Full sentences; show your sums. Total: 43 marks.
+
+Q: Make a table of the five classes of nutrients: what each does, two sources, and what happens if it is missing. [10]
+A: Carbohydrates: energy; maize, bran; thin and weak. Proteins: building; soya, fish meal; slow growth, few eggs. Fats: much energy; oil cakes; poor coat. Minerals: bones, shells, blood; bone meal, salt; soft shells. Vitamins: health; green leaves; blind at night (10, two for each).
+
+Q: a) Draw the stomach of a cow and name its four chambers. b) Say what happens in each. c) Explain why feed must be changed slowly. [11]
+Paper: blank
+A: a) Drawing with four chambers in the right order (2) and names (2). b) Rumen: bacteria break down fibre. Reticulum: catches hard things, forms cud. Omasum: presses out water. Abomasum: acid digests protein (4). c) The bacteria must get used to the new feed (1); else it turns sour or gas forms (1), bloat, and the animal can die (1).
+
+Q: A farmer wants 200 kg of pig feed with 17% protein from maize bran (12%) and sunflower cake (32%). a) Use the Pearson square. b) Check your answer. c) Bran costs K350 and cake K700 a kg. What does 1 kg of the mix cost? [10]
+A: a) Square with right numbers (1), 15 parts of bran and 5 parts of cake (2), 150 kg and 50 kg (2). b) 18 + 16 = 34 kg, 34 ÷ 200 = 17% (2). c) 52 500 + 35 000 = K87 500 (2), K437.50 a kg (1).
+
+Q: Describe how silage is made, step by step, and give a reason for two of the steps. [6]
+A: Cut at the soft-dough stage, chop, fill, tread, cover airtight, wait 6 weeks (4). Treading drives out air so that it does not rot (1). Chopping makes it pack closely (1).
+
+Q: Choose one animal **at your home or at a neighbour's**. Write down for two days everything that it eats and drinks. Say to which group each feed belongs, what may be missing, and what you advise, with things that can be found nearby. [6]
+A: Real list of two days with amounts (2), right groups (1), what is missing with a reason (1), advice that is possible and cheap (2).
+[/assignment]
+[practical questions]
+Instructions: Answer as in a practical examination. Total: 34 marks.
+
+Q: You are given samples A maize grain, B dry grass, C soya beans, D crushed shells, E sunflower cake. a) Name the group of feed (roughage, concentrate for energy, concentrate for protein, supplement) for each. b) Say which animals can make good use of B, and why. c) What must be done with C before feeding? d) Which two would you mix for layers, and what must be added? [12]
+A: a) A energy, B roughage, C protein, D supplement (calcium), E protein (5). b) Ruminants (1), since bacteria in the rumen break down fibre (1). c) Roasted (1), since raw soya hinders digestion (1). d) A with C or E (1), and D for the shells (1), salt and water (1).
+
+Q: Describe an experiment that shows whether soya in the feed gives more eggs. You have 20 layers of the same age. Say what you keep equal, what you measure, and for how long. [10]
+A: Two groups of ten (1), same age, breed and house (2), A gets the old feed, B the new one with soya (1), same amount (1), changed slowly (1), water for both (1), count and weigh the eggs each day (1) for at least four weeks (1), compare the averages (1).
+
+Q: A broiler was weighed each week: 0.04, 0.16, 0.42, 0.85, 1.35, 1.90 kg (weeks 0 to 5). It ate 3.4 kg of feed altogether. a) Draw the graph. b) In which week did it grow most? c) Work out the feed needed for 1 kg of growth. d) Name two reasons why it might grow more slowly. [12]
+Paper: grid
+A: a) Axes with names and units (2), right points (2), smooth line (1). b) In week 5, by 0.55 kg (2). c) Growth 1.86 kg (1), 3.4 ÷ 1.86 = 1.8 (2). d) Too little protein, illness, cold, no water, too crowded (2).
+[/practical questions]

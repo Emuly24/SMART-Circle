@@ -1,0 +1,497 @@
+Title: Rain on demand: irrigation and drainage
+Topic: Irrigation and drainage
+Summary: With rain one harvests once a year, with water from the river two or three times. We learn how water gets to the field, how much a crop really needs, which method fits which farmer, and why getting rid of water is just as important as bringing it.
+Objectives:
+- Explain why and when irrigation is needed
+- Describe the sources of water and ways of lifting it
+- Compare surface, sprinkler, drip and can watering
+- Work out how much water a field needs
+- Recognise the harm of too much water, and describe drainage
+- Build a simple drip system and compare it with a can
+===
+# Why this matters to you
+It is September. The fields of the village are brown and hard, and nobody works. The maize in the store is running low, and a bag has become dear. But down at the stream there is a green spot, not larger than a football field. Tomatoes, onions, green maize. There works Mrs. Nkhoma with a small pump that one drives with the feet. When nobody else has tomatoes, **she** has them. And when nobody has them, one pays three times the price.
+
+She has the same soil as the others. She has only understood that the rain is not the only water.
+
+- **In life:** Malawi has a large lake and many rivers, and yet most fields wait for one rainy season. Here lies a treasure.
+- **With money:** vegetables in the dry season bring the best prices of the year.
+- **In the exam:** methods with advantages and disadvantages, and sums with millimetres and litres.
+[picture: irrig-green | September. Brown all round, green at the stream. | Dry brown land with a stream, a woman on a treadle pump and green beds with tomatoes and maize]
+# Before we start
+## What is this topic about?
+> Imagine: a baby. It cannot fetch its own drink. If you give it nothing for a whole day, it suffers. If you pour a whole bucket over it at once, it suffers too. It wants **a little, often, and at the right time**. A plant is such a baby. Irrigation is the art of giving it the bottle; drainage is the art of changing its wet nappy.
+
+## What you need from before
+- Roots need water **and** air.
+- Sand lets water through quickly; clay holds it.
+- Volume: length × width × height; 1 m³ = 1 000 litres.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| irrigation | bringing water to crops when the rain is not enough |
+| drainage | leading away water that is too much |
+| furrow | a small ditch between two ridges |
+| weir | a low wall across a river that lifts the water |
+| water-logged | the pores of the soil are full of water, without air |
+| infiltration | water going into the soil |
+| evaporation | water going up into the air |
+# 1. Why water, and when?
+**Three reasons to irrigate:**
+- A **second and third harvest** in the dry season.
+- **Saving the crop** when the rain makes a pause of two or three weeks.
+- **Planting early,** before the rains, so as to sell early.
+
+**When does a crop need water most?** Maize: when it **flowers** (tassel and silks). If it is thirsty for only one week at that time, half the grains can be missing. Beans: at flowering and when the pods fill. Vegetables: always a little.
+
+**How do I know that it is thirsty?** Do not wait until the leaves hang. Dig a finger deep, take a handful of soil and press it. Falls apart like sugar: **water**. Stays together like a ball: wait. Water runs out between the fingers: **far too much**.
+[picture: irrig-hand | Ask the soil with your hand. | Three hands: soil falling apart with the word water, a firm ball with wait, and dripping mud with too much]
+**At what time of day?** Early in the **morning** or in the late afternoon. At noon the sun drinks half of it before the roots do. In the evening is good for the water, but leaves that stay wet all night become ill easily. So water the soil, not the leaves.
+
+> Stop and think: a farmer has water for only one watering of his maize. When should he use it?
+Answer: At **flowering**. There each drop decides about the number of grains.
+
+> Think of: a cooking pot of beans on the fire. You do not look at the clock to know whether it needs water. You lift the lid and look. The finger in the soil is the lid of the field.
+[exercise]
+Q: When does maize suffer most from drought?
+a) at flowering
+b) when it is ripe and dry
+c) in the first three days
+A: a
+Why: Then the grains are formed.
+
+Q: A handful of soil falls apart like sugar. What should you do?
+a) wait three days
+b) dig a drain
+c) water the crop
+A: c
+Why: There is not enough water in it.
+
+Q: Why does one not water at noon?
+a) The plants are asleep
+b) Much water evaporates
+c) The water is too cold
+A: b
+Why: The sun takes it before the roots.
+[/exercise]
+# 2. Where does the water come from, and how is it lifted?
+**Sources:** rivers and streams, the lake, dams and small ponds, wells and boreholes, dambos, and roofs in the rainy season.
+
+If the water lies **higher** than the field, it comes by itself: a **weir** or a dam lifts it, and a canal leads it down. This is **gravity irrigation**, the cheapest of all, as nobody must pump. Along the lake shore and in the Shire valley there are large rice schemes of this kind.
+
+If it lies **lower**, it must be lifted:
+| Way of lifting | Costs | Good for |
+| watering can, bucket | nearly nothing, much sweat | a kitchen garden |
+| **treadle pump** | once, no fuel | up to about 0.25 ha; water not deeper than 7 m |
+| motor pump (petrol, diesel) | fuel each day | 1 ha and more |
+| solar pump | dear to buy, then nearly free | sunny places, groups |
+[picture: irrig-lift | High water comes by itself. Low water must be lifted. | Left a river with a weir and a canal running down to a field; right a person on a treadle pump lifting water from a stream up to a bed]
+> Example: A pump gives 2 litres each second. In one hour: 2 × 3 600 = 7 200 litres = **7.2 m³**.
+
+**Good water?** Not every water is good. Salty water from some boreholes kills the soil slowly. Water below a town may carry germs: never for vegetables that are eaten raw.
+
+**And the neighbours below?** Whoever takes the whole stream takes it from the people further down. Therefore there are water committees, turns and permits.
+
+> Think of: a bicycle. You could walk. But with the bicycle your legs carry you three times as far. The treadle pump is a bicycle for water: the same legs, but ten times as much as with the can.
+
+> Stop and think: a can holds 10 litres. How many walks with it does one save if a treadle pump gives 3 000 litres in an hour?
+Answer: 3 000 ÷ 10 = **300 walks**.
+[exercise]
+Q: What makes gravity irrigation so cheap?
+a) The water is warm
+b) No pump and no fuel are needed
+c) The canals are short
+A: b
+Why: Water runs down by itself.
+
+Q: Which pump needs no fuel and costs little?
+a) the treadle pump
+b) the diesel pump
+c) the petrol pump
+A: a
+Why: The feet drive it.
+
+Q: A pump gives 3 litres a second. How many litres is that in one minute?
+A: 180
+Why: 3 × 60.
+[/exercise]
+# 3. Four ways to give the water
+[picture: irrig-four | Four ways to give a field its drink. | Four small pictures: furrows between ridges, a basin with rice, a sprinkler, and a drip pipe with drops at each plant]
+**1. Surface irrigation:** water runs over the ground.
+- **Furrow:** in small ditches between the ridges; for maize, tomatoes, potatoes. Cheap. But the upper end gets too much and the lower end too little, if the slope is wrong.
+- **Basin:** the field has small walls around it and is filled. For **rice**, which likes to stand in water.
+- **Border strip, flood:** wide strips; needs much water and a level field.
+
+**2. Sprinkler (overhead):** pipes with pressure, water falls like rain.
++ works on uneven land and on sand; one can give exactly a few millimetres. − dear, needs pressure, much is lost in wind and sun, and wet leaves become ill.
+
+**3. Drip (trickle):** thin pipes with tiny holes, a drop after the other at each plant.
++ saves **up to half of the water**; weeds stay thirsty; leaves stay dry; fertilizer can go along. − dear to buy, the holes become blocked (filter!), rats and hoes damage the pipes.
+
+**4. Can or bucket:** every drop goes where you want it, no cost; but hard work and only for small beds.
+
+| | Water used well | Costs at the start | Work |
+| furrow | about 50–60% | low | middle |
+| sprinkler | about 75% | high | little |
+| drip | about **90%** | high | little |
+| can | high | very low | **very much** |
+
+> Imagine: twenty children, and you want to give each a cup of water. *Furrow:* you let the water run along the row in a gutter, and each scoops. The first gets plenty, the last one little. *Sprinkler:* you hose all of them from above: the hair gets wet as well. *Drip:* each gets a straw in the mouth. *Can:* you go from child to child with a jug.
+
+**Which one shall I take?** Ask five things: How much water is there? How much money? How steep is the land? What kind of soil? Which crop? On **sand** no furrow: the water sinks in at the first metre. On a **steep slope** no flooding: it washes the soil away.
+
+> Try it: a group of women has a small tank, little water and some money for tomatoes. Which way?
+Answer: **Drip**, perhaps with a bucket kit: a drum on a stand with a few pipes. It uses least water and suits tomatoes, which like dry leaves.
+[exercise]
+Q: Which method wastes the least water?
+a) flood
+b) drip
+c) furrow
+A: b
+Why: Drop by drop at the root.
+
+Q: Which method suits rice?
+a) basin
+b) drip
+c) sprinkler
+A: a
+Why: Rice likes standing water.
+
+Q: Why does one not use furrows on very sandy soil?
+a) Sand is too hot
+b) The ridges become too high
+c) The water sinks in before it reaches the end
+A: c
+Why: Sand lets it through too quickly.
+[/exercise]
+# 4. How much? Sums with millimetres
+Rain is measured in **millimetres**. What does that mean? 1 mm of rain on 1 m² is exactly **1 litre**. (1 m² = 10 000 cm², times 0.1 cm = 1 000 cm³.)
+= litres = millimetres × square metres
+[picture: irrig-mm | 1 mm on 1 square metre is 1 litre. Remember only this. | A square of 1 metre by 1 metre with a thin layer of water 1 mm high, and an arrow to a bottle of 1 litre]
+> Example: A plot of 20 m by 10 m needs 5 mm each day.
+1. Area: 200 m²
+2. 200 × 5 = **1 000 litres** each day = 1 m³
+3. With a can of 10 litres: 100 walks. With a pump of 0.5 litres a second: 2 000 seconds, about 33 minutes.
+
+Vegetables in the hot season need about **5 to 6 mm** each day. One need not give it daily: on clay 30 mm once in 5 or 6 days, on sand 10 mm every second day.
+
+**With losses:** if a furrow brings only 60% to the roots, one must give more: 1 000 ÷ 0.6 = **1 667 litres**. With drip (90%): 1 000 ÷ 0.9 = 1 111 litres.
+
+> Example: How large a garden can one water with 3 m³ a day at 6 mm? 3 000 ÷ 6 = **500 m²**.
+
+> Real life: Before a group buys a pump, somebody must do exactly these sums. In more than one village a pump was bought for 2 hectares, and the stream gave enough for only half a hectare in October, when it is at its lowest. So measure the stream in the **driest** month: hold a 20-litre bucket under it and count the seconds. 20 litres in 10 seconds are 2 litres a second.
+
+> Stop and think: how many litres does a bed of 1 m by 12 m need at 5 mm?
+Answer: 12 m² × 5 = **60 litres**: six cans.
+
+**How much can the soil store?** The soil is a pot too. Sand is a small pot with a hole: in the depth of the roots it holds perhaps 40 mm. Loam holds about 80, clay about 100 mm and more. If you pour 60 mm on sand at once, 20 run away below the roots, and take the nitrate with them. So on sand: **little and often**. On clay: **more, and seldom**. And with young plants, whose roots are short, the pot is smaller still.
+[picture: irrig-pots | Each soil is a pot of another size. | Three pots: a small one for sand with water running over, a middle one for loam, and a large one for clay]
+[exercise]
+Q: How many litres are 8 mm of rain on 50 m²?
+A: 400
+Why: 8 × 50.
+
+Q: A field of 1 000 m² needs 6 mm a day. How many m³ is that?
+A: 6
+Why: 6 000 litres.
+
+Q: A bucket of 20 litres fills in 5 seconds. How many litres a second does the stream give?
+A: 4
+Why: 20 ÷ 5.
+[/exercise]
+# 5. Too much is harmful too: drainage
+**What happens in water-logged soil?** The pores are full of water. No air! The roots suffocate and rot. The plant turns yellow and **wilts, although it stands in water**. Nitrogen escapes into the air. The soil stays cold, and mosquitoes and snails (bilharzia!) are glad.
+
+**And slowly, over years: salt.** All water contains a little salt. The plant drinks the water; the salt stays. Without drainage the ground water rises, the sun draws it up, and a **white crust** remains. Great old cultures have fallen because their fields became salty.
+[picture: irrig-drain | A drain gives the roots their air back. | Left roots in water, yellow plant; right the same with an open ditch beside it, the water level lower, and a green plant]
+**Ways of draining:**
+- **Open ditches:** simple and cheap; but they take land, and must be cleaned.
+- **Cambered beds:** raised beds with a rounded top, so that water runs off to both sides.
+- **Underground pipes** or ditches filled with stones: no land is lost, but dear.
+- **Pumping out,** and trees that drink a lot, such as eucalyptus (but not near wells!).
+
+**Advantages:** air for roots, earlier work on the field, less disease, salt is washed out. Dambos become gardens. But carefully: a dambo that is drained **too** deeply dries out for ever, and the stream below it too.
+
+**Keeping a scheme alive:** clean canals before the season, keep animals away, repair leaks, no washing of spraying cans in the canal, and **wear boots**, for snails in canals carry bilharzia.
+## Slowly, once more: one day at Mrs. Nkhoma's garden
+**5:30.** She digs her finger into the bed. It crumbles. So today water. Her garden: 300 m² of tomatoes. She calculates: 5 mm, 1 500 litres. Her treadle pump gives about 1 litre a second. 1 500 seconds: 25 minutes. Her son and she take turns.
+
+**5:40.** The water runs into the first furrow. She does **not** sit down in the shade. She watches. At the upper end the water stands already, at the lower end it is still dry. So she makes the furrows **shorter**: one wall of earth in the middle, and fills in two parts. Now both ends get the same.
+
+**6:10.** Finished, before the sun becomes strong. She lays dry grass between the plants: **mulch**. It keeps the sun from the soil. Now she must water only every third day instead of every second. One third less pumping, for an hour's work with grass!
+
+**In the lower corner** the leaves are yellow. "They need more water," says her son. She shakes her head, and digs: the hole fills with water. Too **much**! With the hoe she makes a small ditch to the stream. In a week the corner is green.
+
+The same sign, yellow and limp, and two quite opposite causes. Only whoever digs knows.
+
+> Imagine: you hold somebody under a blanket in the heat. He gasps for air. Would you give him another blanket? So is it with a wilting plant in wet soil. Water is now the blanket.
+
+> Stop and think: why does drip irrigation in a dry region still need some extra water now and then?
+Answer: To **wash the salt** down that remains at the edge of the wet spots, and there must be drains that lead it away.
+[exercise]
+Q: Why does a plant in water-logged soil wilt?
+a) Its roots get no air and die
+b) It has drunk too much
+c) The water is too heavy
+A: a
+Why: Dead roots cannot take up water.
+
+Q: A white crust on irrigated land means …
+a) lime
+b) frost
+c) salt
+A: c
+Why: The water has evaporated and left it behind.
+
+Q: What does mulch do in an irrigated bed?
+a) It makes the soil salty
+b) It keeps the water longer in the soil
+c) It feeds snails only
+A: b
+Why: The sun does not reach the soil.
+[/exercise]
+# Practical: Drip bottle against watering can
+## What you want to find out
+Which way of watering needs less water to keep two tomato or bean plants equally fresh.
+## Keep safe
+- Cut plastic away from your body, with a helper of your teacher or parent near you.
+- A hot nail burns: hold it with pliers or a thick cloth, and make the holes outside.
+- Do not step into still water with bare feet: bilharzia.
+## What you need
+- Two plastic bottles of 1 or 2 litres, a nail, a knife, two sticks, string.
+- Two beds or four large pots with the same soil and the same plants.
+- A measuring cup, and dry grass as mulch.
+- **No laboratory?** This is an experiment for the garden. Any old bottle, tin or pot with a small hole will do, and a marked bottle is your measuring cup.
+## What you do
+1. Make two tiny holes in the lid of the bottle. Cut off its bottom.
+2. Put the bottle upside down beside plant A, tied to a stick, the lid just above the soil.
+3. Fill in 500 ml. It should need one to two hours to run empty. Too quick? Put a little cloth inside the lid.
+4. Water plant B with the cup in the ordinary way, until the soil is just as moist (test with the finger, 5 cm deep).
+5. Do this for 14 days. Each time write down how much water each plant got.
+6. Keep everything else equal: light, soil, size of the plant.
+## What you write down
+| Day | Water for A, drip (ml) | Water for B, can (ml) | How the plants look | Weeds |
+| 1 | | | | |
+| 2 | | | | |
+| total | | | | |
+## What it tells you
+Add up both columns. Water saved in percent = (B − A) ÷ B × 100. Usually the drip needs clearly less, and there are fewer weeds, as the soil between the plants stays dry. If B got 9 800 ml and A 6 000 ml: 3 800 ÷ 9 800 = **39% saved**.
+## What can go wrong
+- Holes too large: the bottle is empty in five minutes, and it is no longer drip.
+- Dirt in the lid: no drop comes. Filter the water through a cloth.
+- Plant B stands in the sun and A in the shade: then the test is not fair.
+- It rains: write it down, and lengthen the test.
+[picture: irrig-bottle | A bottle, two tiny holes, a stick: your own drip system. | A tomato plant with an upside-down bottle tied to a stick, drops at its root, mulch around; beside it a plant with a watering can]
+[exercise]
+Q: Plant A got 4 litres, plant B 8 litres. How many percent were saved with the drip bottle?
+A: 50
+Why: 4 ÷ 8.
+
+Q: The bottle is empty after five minutes. What should be changed?
+a) the plant
+b) smaller holes or a cloth in the lid
+c) more water
+A: b
+Why: Drip must be slow.
+
+Q: Why must both plants have the same soil?
+a) So that only the watering is different
+b) Because it is cheaper
+c) So that they look nice
+A: a
+Why: Otherwise the test is not fair.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| yellow and limp: more water! | dig first | perhaps there is too much |
+| a little every day on the surface | less often, but deeply | roots stay at the top otherwise |
+| watering at noon | early morning | the sun drinks half |
+| 1 mm = 1 litre in all | 1 mm = 1 litre **per m²** | the area counts |
+| "irrigation needs no drainage" | both belong together | salt and rotten roots |
+| long furrows on sand | short ones, or drip | the water sinks in |
+# Where you will meet it
+- **At home:** washing water on vegetables (without much soap), a drum under the roof.
+- **In Mathematics:** volume, percent, rates.
+- **In Biology:** osmosis, respiration of roots, bilharzia.
+- **In Geography:** Lake Malawi, the Shire, rice schemes.
+- **As a job:** irrigation technician, solar-pump fitter, vegetable farmer with two harvests more than the others.
+# In short
+- Irrigate at flowering, in the morning, as the hand says.
+- High water: gravity. Low water: can, treadle, motor, solar.
+- Furrow, basin, sprinkler, drip: each has its place.
+- 1 mm on 1 m² = 1 litre.
+- Drain: roots need air, and the salt must go.
+
+Now go to a bed or a pot with somebody, press a handful of soil, and let them decide: water, wait, or drain?
+[end exercise]
+Q: What is irrigation?
+a) measuring the rain
+b) bringing water to crops when the rain is not enough
+c) leading water away
+A: b
+Why: The opposite is drainage.
+
+Q: How many litres are 10 mm of water on 1 m²?
+A: 10
+Why: 1 mm is 1 litre.
+
+Q: What is a weir for?
+a) It lifts the water of a river so that it flows into a canal
+b) It filters salt
+c) It measures rain
+A: a
+Why: Then no pump is needed.
+
+Q: A plot of 30 m by 20 m needs 4 mm. How many litres?
+A: 2400
+Why: 600 × 4.
+
+Q: Which is a disadvantage of sprinklers?
+a) They need level land
+b) They use no water
+c) Wet leaves become ill, and wind blows water away
+A: c
+Why: The water falls from above.
+
+Q: Which disease lurks in slow canals with snails?
+a) malaria
+b) bilharzia
+c) measles
+A: b
+Why: So wear boots.
+
+Q: 900 litres are needed at the roots, and the furrow brings only 60%. How many litres must be given?
+A: 1500
+Why: 900 ÷ 0.6.
+
+Q: What is a cambered bed?
+a) a raised bed with a rounded top
+b) a bed for sleeping
+c) a bed filled with stones
+A: a
+Why: Water runs off to both sides.
+
+Q: In which month should one measure whether a stream gives enough?
+a) in the month with most rain
+b) at Christmas
+c) in the driest month
+A: c
+Why: Then the pump needs it, and there is least.
+
+Q: What is the best sign that a tomato bed needs water?
+a) the calendar
+b) the soil crumbles in the hand, a finger deep
+c) the neighbour is watering
+A: b
+Why: Ask the soil.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. In sums think: litres = mm × m².
+
+Q: Which of these is NOT a reason for irrigation?
+a) a second harvest
+b) making the soil salty
+c) saving the crop in a dry spell
+A: b
+Why: Salt is a danger of it.
+
+Q: A pump gives 1.5 litres each second. How many m³ does it give in 2 hours?
+A: 10.8
+Why: 1.5 × 7 200 = 10 800 litres.
+
+Q: A treadle pump can lift water from a depth of at most about …
+a) 70 m
+b) 700 m
+c) 7 m
+A: c
+Why: It sucks, and the air can push no higher.
+
+Q: A kitchen garden has 40 m² and needs 5 mm a day. How many cans of 10 litres is that?
+A: 20
+Why: 200 ÷ 10.
+
+Q: Which method is best on uneven, sandy land with enough money and pressure?
+a) sprinkler
+b) basin
+c) furrow
+A: a
+Why: It falls like rain, wherever it is.
+
+Q: Why are weeds fewer under drip irrigation?
+a) The drops are poisonous
+b) The ground between the plants stays dry
+c) The pipes eat them
+A: b
+Why: Only the crop gets water.
+
+Q: 2 m³ of water a day is enough for how many m² at 5 mm?
+A: 400
+Why: 2 000 ÷ 5.
+
+Q: Which water is dangerous for lettuce that is eaten raw?
+a) rain water
+b) water from a clean well
+c) stream water below a town
+A: c
+Why: It may carry germs.
+
+Q: Water-logged soil lacks above all …
+a) air
+b) warmth in the night
+c) weight
+A: a
+Why: Water fills all pores.
+
+Q: Drip uses 1 200 litres, furrows 2 000 litres for the same crop. How many percent are saved?
+A: 40
+Why: 800 ÷ 2 000.
+
+Q: Which way of draining takes no land away?
+a) open ditches
+b) underground pipes
+c) a pond
+A: b
+Why: One can plant above them.
+
+Q: Why are canals cleaned before the season?
+a) So that fish can be seen
+b) So that it looks nice for visitors
+c) So that the water reaches the last field
+A: c
+Why: Mud and weeds hold it back.
+[/quiz]
+[assignment]
+Instructions: Show your working. Total: 44 marks.
+
+Q: Compare furrow, sprinkler and drip irrigation in a table: how it works, two advantages, two disadvantages, one fitting crop or place. [12]
+A: For each method: how it works (1), two advantages and two disadvantages (2), a fitting crop or place (1). For example furrow: water runs between ridges; cheap, simple; uneven, needs a slope and much water; maize on loam.
+
+Q: A garden of 25 m by 16 m needs 5 mm of water each day. a) How many litres? b) A solar pump gives 0.8 litres a second. How long must it run if the furrows bring 60% to the roots? c) How long with drip at 90%? [9]
+A: a) 400 m² × 5 (1) = 2 000 litres (1). b) 2 000 ÷ 0.6 (1) = 3 333 litres (1), ÷ 0.8 (1) = 4 167 s, about 69 minutes (1). c) 2 222 litres (1), 2 778 s (1), about 46 minutes (1).
+
+Q: a) Explain three harms of water-logging. b) Describe two ways of draining a field, with a drawing of one. [9]
+Paper: blank
+A: a) Roots get no air and rot; nitrogen escapes; salt comes up; diseases and mosquitoes (3, one each, explained). b) Two ways such as open ditches and cambered beds described (4). Clear drawing with labels and the lower water level (2).
+
+Q: Your village wants to buy a motor pump for 2 ha beside a stream. Write a letter to the committee with four questions that must be answered first, and why. [6]
+A: How much does the stream give in the driest month; fuel and repair costs and who pays; the people downstream; soil and slope; water quality; market for the crops (4, one each). Reasons given (2).
+
+Q: Measure a water source **near your home** with a bucket and a clock (or count slowly). a) How many litres does it give each second? b) How many m² could be watered with a tenth of it, at 6 mm a day, in 8 hours? c) Who else uses this water, and what do they need it for? [8]
+A: a) Real measurement, done at least twice (2), litres ÷ seconds (1). b) Right amount in 8 hours, a tenth of it (2), divided by 6 (1). c) Honest list of users: people, animals, fields below (2).
+[/assignment]
+[practical questions]
+Instructions: Answer as in a practical examination. Total: 33 marks.
+
+Q: You are given two tins with holes in the bottom, sand, clay soil, water and a clock. a) Describe an experiment that shows through which soil the water goes more quickly. b) What result do you expect? c) What follows for the way of irrigating each soil? [12]
+A: a) Same amount of dry soil in each tin (1), cotton or cloth on the holes (1), same amount of water poured in (1), cup below (1), time until water comes out and amount after 10 minutes (1), repeat (1). b) Sand lets it through quickly (1), and clay slowly and holds more (1). c) Sand: small amounts often (1), sprinkler or drip (1). Clay: more at once, less often (1), and watch the drainage (1).
+
+Q: Draw a simple drip system with a 200-litre drum for three beds of tomatoes. Label the drum, stand, tap, filter, main pipe and drip lines. Say why the drum stands on a stand, and why there is a filter. [10]
+Paper: blank
+A: Clear drawing (2), six right labels (6). The height gives pressure so that the water runs by itself (1). The filter keeps dirt out of the small holes (1).
+
+Q: Two bean plants were watered for ten days. Drip: 300 ml each day. Can: 550 ml each day. Both looked alike. a) How many litres did each get? b) How many percent were saved? c) Name three things that had to be equal. d) Give two reasons for the difference. [11]
+A: a) 3 litres and 5.5 litres (2). b) 2.5 ÷ 5.5 (1) = 45% (1). c) Three of soil, light, size of plant, mulch, kind of bean (3). d) Less evaporation from the surface (2), no water runs past the roots (2).
+[/practical questions]
