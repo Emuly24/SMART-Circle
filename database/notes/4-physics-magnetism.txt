@@ -1,0 +1,538 @@
+Title: The force one cannot see: magnetism
+Topic: Magnetism
+Summary: A small needle has led ships across the sea for a thousand years. We find out what attracts and what repels, draw the field that nobody can see, look into the iron with its tiny magnets, and make and destroy magnets ourselves.
+Objectives:
+- Name magnetic materials, and use the law of poles
+- Test whether a bar is a magnet
+- Draw the magnetic field of one and of two magnets
+- Explain magnetism with domains
+- Make a magnet, and take its magnetism away
+- Explain hard and soft materials, and how a compass works
+===
+# Why this matters to you
+A sewing needle has fallen into the sand, and a barefoot child plays there. Where is it? You could search with your fingers for an hour, and find it with your foot. Or you take the round **magnet** from a broken radio, move it slowly over the sand, and *tick*: there it hangs.
+
+The same force, which nobody sees, hears or smells, is at work in the loudspeaker of your phone, in the door of the fridge, in the fuel pump, in each motor, and in each power station. Without it there would be no electricity at Nkula Falls.
+
+And there is the oldest magnet of all: the one **on which you stand**. The whole earth is one. Fishermen and pilots find their way home with it.
+[picture: magn-needle | The magnet finds what the eye does not see. | A hand moves a magnet over sand and a needle jumps up to it]
+# Before we start
+## What is this topic about?
+> Imagine: two children have small magnets in their closed fists. They hold their fists near each other. Suddenly both feel it: something **pushes**, although there is only air in between! Each turns the fist round, and now it **pulls**. Magnets do not need to touch each other. Around each of them there is a region in which it can be felt. We call it a *field*. We will make it visible.
+
+## What you need from before
+- Force: push and pull.
+- Metals: iron, steel, copper, aluminium.
+- North and south on a map.
+- All matter is made of atoms.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| magnet | attracts iron and some other metals |
+| pole | the end where the force is strongest |
+| magnetic field | the region round a magnet where its force acts |
+| field line | shows the direction of the force on a north pole |
+| domain | a tiny region in iron, itself a small magnet |
+| magnetise, demagnetise | make into a magnet, take the magnetism away |
+| soft, hard (magnetically) | easily gained and lost; slowly gained and long kept |
+# 1. What does a magnet attract?
+Only a few materials are magnetic: **iron, steel, nickel, cobalt**. Steel is iron with a little carbon.
+**Not** magnetic: copper, aluminium, brass, gold, silver, lead, tin; also not wood, plastic, glass or paper.
+
+> Careful: "Magnets attract metals" is **wrong**! Hold one to a copper wire or an aluminium pot: nothing. A tin can sticks, because it is made of *steel* with a thin coat of tin. Traders use this: a "gold" ring that sticks to a magnet is iron inside.
+
+**The poles.** Dip a bar magnet into small nails. They hang in thick beards at the two **ends**, and hardly any in the middle. These ends are the **poles**. Hang the magnet on a thread: one end always turns to the north. This is the **north pole** (N), the other one the **south pole** (S).
+
+**The law:**
+> Key idea: **Like poles repel. Unlike poles attract.**
+N and N push. S and S push. N and S pull. And the nearer, the much stronger.
+[picture: magn-poles | Like poles push, unlike poles pull. | Three pairs of bar magnets: N facing N with arrows apart, S facing S with arrows apart, N facing S with arrows together]
+**The only sure test.** Somebody gives you a bar: is it a magnet, or only iron? It is *attracted* by your magnet. This proves nothing, as iron is attracted too! Bring **both ends** near the north pole. If one end is **repelled**, it is a magnet. *Repulsion is the only sure test.*
+
+> Think of: two people on a bench. If one moves closer, this may have many reasons. If one jumps up and moves *away*, you know for sure: there is something between them.
+
+> Stop and think: three bars look the same. A attracts both ends of B. A and C repel each other at one end. What can you say?
+Answer: A and C are **magnets** (repulsion). B is only **iron** (attracted at both ends).
+[exercise]
+Q: Which of these sticks to a magnet?
+a) a copper coin
+b) a steel nail
+c) an aluminium spoon
+A: b
+Why: Steel is mostly iron.
+
+Q: What do two south poles do?
+a) They repel each other
+b) They attract each other
+c) Nothing
+A: a
+Why: Like poles.
+
+Q: What proves that a bar is a magnet?
+a) It is attracted by another magnet
+b) It is heavy and shiny
+c) One of its ends is repelled by another magnet
+A: c
+Why: Unmagnetised iron is never repelled.
+[/exercise]
+# 2. Making the field visible
+Lay a sheet of paper on a bar magnet, strew iron filings on it, and tap. As if by magic they order themselves into curved lines. Each filing has become a tiny magnet, and turns into the direction of the force.
+
+**The rules of field lines:**
+1. They go **out of N** and **into S** (outside the magnet).
+2. They **never cross**.
+3. Where they are **close together**, the field is strong: at the poles.
+4. Each one has an **arrow**: the way in which a north pole would be pushed.
+[picture: magn-field | Out of N, into S, never crossing. | A bar magnet with curved field lines and arrows from N to S]
+**Two magnets together:**
+- **N facing S:** the lines go straight across from one to the other: a strong, even field between them.
+- **N facing N:** the lines bend away from each other. In the middle there is a place without any force: the **neutral point** (X). A compass there does not know where to turn.
+[picture: magn-two | N-S: the lines join. N-N: they bend away, with a neutral point X. | Two pairs of magnets with field lines; between the like poles a cross marks the neutral point]
+**Between the ends of a horseshoe magnet** the field is strong and even. This is why it is used in motors and loudspeakers.
+
+> Careful: field lines are **not threads** that really exist. They are a drawing, like the contour lines on a map. Between the lines there is field too.
+
+> Imagine: wind over a field of maize. You do not see the wind. But all the leaves lie in its direction, and so you see it after all. Iron filings are the maize, and the field is the wind.
+
+> Stop and think: a learner draws two field lines that cross each other. Why can this not be?
+Answer: At the crossing a compass would have to point in **two** directions at the same time. That is impossible.
+[exercise]
+Q: In which direction do the field lines go outside a magnet?
+a) from S to N
+b) from N to S
+c) round the middle only
+A: b
+Why: The way a north pole would be pushed.
+
+Q: Where is the field of a bar magnet strongest?
+a) at the poles
+b) in the middle of the bar
+c) everywhere equally
+A: a
+Why: There the lines are closest.
+
+Q: What is a neutral point?
+a) the middle of a magnet
+b) a pole without force
+c) a place where two fields cancel
+A: c
+Why: A compass there does not turn.
+[/exercise]
+# 3. Looking into the iron
+Break a bar magnet in the middle. What do you get? One N piece and one S piece? No! You get **two whole magnets**, each with N and S. Break them again: four. However often you break, there is never a single pole.
+
+What does this tell us? The magnetism must sit in the **smallest parts**. Iron consists of tiny regions, the **domains**. Each is a small magnet.
+- **Not magnetised:** the domains point in all directions. They cancel.
+- **Magnetised:** many point in the **same** direction. Now they work together.
+- **Saturated:** all in the same direction. It cannot get any stronger.
+[picture: magn-domains | In disorder they cancel. In order they help each other. | Two bars with small arrows: in the left one in all directions, in the right one all to the right with N and S at the ends]
+Now much becomes clear:
+- Why are there poles only at the ends? In the middle each N lies next to an S.
+- Why does hitting or heating destroy it? It shakes the domains into disorder.
+- Why does a nail on a magnet attract a second nail? The magnet orders its domains: **induced magnetism**. Take the magnet away, and the second nail falls.
+
+> Think of: a school yard before the bell. Everybody stands about and looks somewhere. Nobody outside hears one clear word. Now all line up, look to the front, and sing. Not one child more, but what a sound! Magnetising is lining up.
+
+> Real life: Older bank cards have a brown magnetic strip on the back. In it tiny regions lie "N forwards" or "N backwards", like a secret writing. If you put such a card on a strong magnet, for example in a phone case with a magnetic clasp, the writing is gone, and at the machine the card no longer works.
+
+> Stop and think: why does iron attract iron only when a magnet is near?
+Answer: Without a magnet the domains are in disorder, and their forces cancel. The magnet lines them up, so the iron becomes a magnet **for a time**.
+[exercise]
+Q: A bar magnet is broken into 3 pieces. How many north poles are there now?
+A: 3
+Why: Each piece has its own N and S.
+
+Q: What is different in iron that is magnetised?
+a) It has more atoms
+b) Its domains point in the same direction
+c) It is lighter
+A: b
+Why: So they work together.
+
+Q: A nail hangs on a magnet and holds another nail. What is this called?
+a) induced magnetism
+b) friction
+c) gravity
+A: a
+Why: The magnet lines up the domains of the nail.
+[/exercise]
+# 4. Making magnets, destroying magnets
+**Three ways to make one:**
+1. **Stroking.** Stroke a steel needle with **one** pole, always from the same end to the other. On the way back lift the magnet **high** in an arch. 30 to 50 times. The end where you leave the needle gets the pole that is **opposite** to the one you stroke with.
+2. **With electric current** (the best way). Put the bar into a coil, and switch on **direct current**. A short time is enough.
+3. **Hammering.** Lay a steel bar in the north-south direction, and tap it. It becomes weakly magnetic through the earth's field.
+[picture: magn-make | Stroke one way, and back in a high arch. Or: into a coil with a battery. | Left a magnet strokes a needle with an arched path back; right a steel bar in a coil with a cell]
+**Which end becomes N in the coil?** Look at the end of the coil. If the current flows **anti-clockwise**, it is N; **clockwise**: S. (Write the letters N and S with arrows on their tips: the arrows show the direction.)
+
+**Three ways to destroy one:**
+1. **Heat** it until it glows, and let it cool lying east-west.
+2. **Hammer** it hard, or drop it often, lying east-west.
+3. **Alternating current:** pull it slowly out of a coil with a.c. The best way, and it does not hurt the steel.
+
+**How to store magnets:** in pairs, N next to S, with a piece of soft iron (*keeper*) across the ends. So the domains stay in closed rings, and hold each other.
+
+> Imagine: a comb through untidy hair. Comb always in one direction, and it lies smooth. Comb to and fro, and it stands up worse than before. This is why one strokes one way only.
+
+> Try it: you stroke a needle from left to right with the **north** pole. Which pole does its right end become?
+Answer: **South**: the end where the magnet leaves gets the opposite pole.
+[exercise]
+Q: How must one stroke a needle to magnetise it?
+a) to and fro
+b) always in the same direction
+c) in circles
+A: b
+Why: Like combing hair.
+
+Q: Which method takes magnetism away?
+a) heating until it glows
+b) cooling in water
+c) wrapping in paper
+A: a
+Why: The domains are shaken into disorder.
+
+Q: Which current magnetises a steel bar in a coil?
+a) alternating current
+b) no current
+c) direct current
+A: c
+Why: It always lines up the domains in the same direction.
+[/exercise]
+# 5. Hard or soft?
+Not a question for the fingers, but for how the material keeps its magnetism.
+| | soft iron | steel |
+| becomes a magnet | quickly and easily | slowly, with difficulty |
+| loses it | at once | keeps it for years |
+| good for | **temporary** magnets: electromagnet, bell, crane, transformer | **permanent** magnets: compass, loudspeaker, fridge door |
+[picture: magn-soft | Switched off: the soft iron lets go, the steel still holds. | Two coils with cores that held nails: after switching off the nails fall from soft iron and stay on steel]
+**An experiment for it:** hang a strip of soft iron and an equal one of steel on a magnet, and let both touch iron filings. The iron strip picks up **more**. Now take the magnet away. From the iron nearly all filings **fall**. On the steel they **stay**.
+
+**Magnetic shielding.** A sensitive watch is put into a box of **soft iron**. The field lines go through the iron, and not through the inside. Copper or plastic would not help.
+
+> Think of: two friends. One is quickly enthusiastic about everything, and has forgotten it tomorrow: soft iron. The other one needs a long time to be convinced, but then stays with it for life: steel. Both are needed, but not for the same thing.
+
+> Stop and think: why would a crane in the scrap yard with a steel core be useless?
+Answer: When the current is switched off, the steel would **stay** magnetic, and the car would hang on for ever. Soft iron lets go at once.
+[exercise]
+Q: Which material is best for the needle of a compass?
+a) steel
+b) soft iron
+c) copper
+A: a
+Why: It keeps its magnetism.
+
+Q: Which is best for the core of an electric bell?
+a) aluminium
+b) steel
+c) soft iron
+A: c
+Why: It must let go at once.
+
+Q: In what does one put an instrument to shield it from magnetic fields?
+a) a plastic bag
+b) a box of soft iron
+c) a copper tin
+A: b
+Why: The field lines go through the iron.
+[/exercise]
+# 6. The earth, the compass, and a whole question
+The earth behaves as if a huge bar magnet lay in it. A compass needle is a small magnet that can turn freely, and lies down along the field lines of the earth.
+
+**Now a riddle.** The N pole of the needle points to the north. But unlike poles attract each other! So there must be a magnetic **south** pole in the north of the earth. Exactly so it is. It is just a matter of names: *north pole* of a magnet really means "north-*seeking* pole".
+[picture: magn-earth | In the north of the earth lies a magnetic south pole. | The earth with a bar magnet inside, S above and N below, field lines around it and a compass needle pointing up]
+**Two norths:** the magnetic pole does not lie exactly at the geographic one. The angle between both directions is the **declination**. In Malawi it is some degrees to the west. Pilots and surveyors must correct for it.
+
+**Plotting a field with a compass:**
+1. Magnet on paper, draw round it.
+2. Compass beside the N pole. Dots at both ends of the needle.
+3. Move on, so that the back end stands on the last dot. New dot. And so on to the S pole.
+4. Join the dots, with an arrow. Begin again from another place.
+[picture: magn-plot | Dot, move on, dot: so a field line is made. | A bar magnet on paper with a row of small compasses from N to S and dots joined to a curve]
+## Slowly, once more: an exam question
+**You are given three metal bars, which look alike: one magnet, one of soft iron that is not magnetised, and one of brass. You have nothing else, not even a string. How do you find out which is which?**
+
+At first I get a fright: no other magnet! But one of the three *is* one. So let them test each other.
+
+Step 1: bring the ends together, in all pairs. Two of them **attract**. The third one takes no part in anything. So this third one is the **brass**. One marks it.
+
+Step 2: now there are two left, and they attract each other. Each attracts the other! Which one is the magnet? Here is the trick. Think of the nails: where are hardly any? In the **middle** of a magnet! So I hold the **end** of bar A to the **middle** of bar B.
+- Strong pull: then the *end of A* is a pole: **A is the magnet**.
+- Hardly any pull: then A is only iron, and I touch the weak middle of the magnet: **B is the magnet**.
+
+To be sure, the other way round as well.
+
+What did I use? Not a single formula. Only two facts: repulsion or none, and *poles sit at the ends*. In such questions write down each step, **what you do, what you see, and what you conclude from it**. Each of the three gives a mark.
+
+> Imagine: a football match in the dark with one glowing ball. You do not see the players. But from how the ball moves, you soon know where each one stands. So a small compass shows you a field that you cannot see.
+
+> Stop and think: an iron knife in the trouser pocket lies near your compass. What happens?
+Answer: The needle is pulled by the iron and **points wrongly**. Keep iron, phones and loudspeakers away from it.
+[exercise]
+Q: What magnetic pole lies in the far north of the earth?
+a) a north pole
+b) a south pole
+c) none
+A: b
+Why: It attracts the north pole of the needle.
+
+Q: A bar attracts the middle of another bar strongly with its end. What follows?
+a) The first bar is the magnet
+b) The second bar is the magnet
+c) Both are brass
+A: a
+Why: Its end is a pole.
+
+Q: What is the angle between true north and magnetic north called?
+a) latitude
+b) gradient
+c) declination
+A: c
+Why: Surveyors must correct for it.
+[/exercise]
+# Practical: Plot a field, and find the strongest place
+You make the invisible visible. Examiners like both parts: the drawing with arrows, and the small series of readings.
+## What you want to find out
+What does the field of a bar magnet look like, and how does its strength change with the distance?
+## Keep safe
+- Keep iron filings away from eyes, and do not blow on them. Wash your hands.
+- Keep magnets away from phones, bank cards, watches and heart pacemakers.
+- Strong magnets can pinch the skin.
+## What you need
+- a bar magnet, a small compass, a large sheet of paper, a pencil
+- iron filings in a pot with small holes
+- small equal nails or paper clips, a ruler, some sheets of cardboard
+
+**No laboratory?** Take the magnet out of a broken loudspeaker. Iron filings lie under each grindstone; or pull a magnet, wrapped in plastic, through dry sand: the black grains that stick are magnetic iron ore. As a compass, lay a magnetised needle on a leaf in a saucer of water.
+## What you do
+1. Put the magnet under the paper. Strew filings thinly, tap gently, and draw the pattern.
+2. Clean the paper, lay the magnet on top, and draw round it. Mark N and S.
+3. Plot at least **six** field lines with the compass, three on each side. Draw the arrows.
+4. Now the strength: lay **one** sheet of cardboard on a pole, and count how many paper clips it holds through it. Then with two, three, four, five sheets.
+5. Each time three tries, and the mean.
+## What you write down
+| sheets of cardboard | 0 | 1 | 2 | 3 | 4 | 5 |
+| clips held (mean) | 14 | 9 | 6 | 4 | 3 | 2 |
+
+(Example numbers.) Draw a graph: sheets along, clips up.
+## What it tells you
+- The lines leave at N, enter at S, and do not cross. At the poles they are closest.
+- The curve falls **quickly at first, then slowly**: the force becomes weaker very fast with the distance.
+- Magnetism goes through cardboard, and also through wood, glass and water.
+## What can go wrong
+- **Other iron nearby** (legs of the table, a knife, a phone) bends the lines. Work on wood.
+- **Too many filings** make a black heap: strew thinly.
+- **The compass has been near a strong magnet** and points the wrong way: test it first away from everything.
+- **The clips stay magnetic** and stick to each other: use fresh ones, or drop them a few times.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| magnets attract all metals | iron, steel, nickel, cobalt | copper and gold: no |
+| attraction proves a magnet | only **repulsion** | iron is attracted too |
+| breaking gives one N and one S | two whole magnets | domains |
+| lines from S to N | **N to S** outside | the way of a north pole |
+| soft iron for permanent magnets | **steel** | iron forgets |
+| stroking to and fro | only one way, back in an arch | combing |
+| in the north lies a magnetic N pole | an **S** pole | it attracts N |
+# Where you will meet it
+- **In the phone:** loudspeaker, compass.
+- **In the tailor's shop:** the magnet for pins.
+- **At the mill:** magnets catch nails before they get between the stones.
+- **On the lake and in the air:** the compass.
+- **In the next topic:** current makes magnetism, and magnetism makes current.
+# In short
+- Magnetic: iron, steel, nickel, cobalt.
+- Like poles repel, unlike attract. Repulsion is the sure test.
+- Field lines: N to S, never crossing, close = strong.
+- Domains in order = magnet. Heat, blows and a.c. bring disorder.
+- Make: stroke one way, or coil with d.c.
+- Soft iron: quick, but forgets. Steel: slow, but keeps.
+- The earth has a magnetic S pole in the north.
+
+Now magnetise a needle, lay it on a dry leaf in a bowl of water, and show somebody at home where north is. Check it in the evening with the Southern Cross, or in the morning with the sunrise.
+[end exercise]
+Q: Which one is not magnetic?
+a) nickel
+b) brass
+c) cobalt
+A: b
+Why: Brass is made of copper and zinc.
+
+Q: N faces N. What do the magnets do?
+a) They push each other away
+b) They stick together
+c) Nothing happens
+A: a
+Why: Like poles repel.
+
+Q: A bar is attracted at both ends by the same pole of a magnet. What is it?
+a) a magnet
+b) a piece of copper
+c) a piece of iron that is not magnetised
+A: c
+Why: A magnet would be repelled at one end.
+
+Q: A magnet is broken into 4 pieces. How many poles are there altogether?
+A: 8
+Why: N and S on each piece.
+
+Q: Field lines lie close together at a place. What does this mean?
+a) The field is weak there
+b) The field is strong there
+c) There is copper there
+A: b
+Why: As at the poles.
+
+Q: What does hammering do to a magnet?
+a) It weakens it
+b) It makes it stronger
+c) It turns it into copper
+A: a
+Why: The domains fall into disorder.
+
+Q: Why are the magnets in a loudspeaker not made of soft iron?
+a) It is too heavy
+b) It conducts badly
+c) It would lose its magnetism at once
+A: c
+Why: One needs a permanent magnet.
+
+Q: How are bar magnets stored best?
+a) in hot water
+b) in pairs with soft iron keepers
+c) all N poles together
+A: b
+Why: The domains hold each other.
+
+Q: The north pole of a compass needle is attracted by …
+a) a magnetic south pole in the north of the earth
+b) the North Star
+c) the cold of the ice
+A: a
+Why: Unlike poles attract.
+
+Q: A needle is stroked from left to right with a south pole. What does its right end become?
+a) a south pole
+b) no pole
+c) a north pole
+A: c
+Why: Where the magnet leaves, the opposite pole is made.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Think of the domains.
+
+Q: A trader says: "This chain is pure gold." It jumps to your magnet. What do you know?
+a) It is pure gold
+b) It contains iron or steel
+c) It is magnetised gold
+A: b
+Why: Gold is not magnetic.
+
+Q: How many poles has every magnet at least?
+A: 2
+Why: One N and one S.
+
+Q: Which picture of the field between an N pole and an S pole is right?
+a) lines straight across from N to S
+b) lines bending away with a neutral point
+c) circles round each pole
+A: a
+Why: Unlike poles: the lines join.
+
+Q: What does a small compass show at a place?
+a) the strength of gravity
+b) the temperature of the field
+c) the direction of the magnetic field
+A: c
+Why: It lies down along the field line.
+
+Q: What does "saturated" mean for a magnet?
+a) It is wet
+b) All its domains already point the same way
+c) It has lost its magnetism
+A: b
+Why: It cannot get stronger.
+
+Q: Paper clips hang in a chain from a magnet. The magnet is taken off the first one. Why does the chain fall apart?
+a) The domains of the clips fall into disorder again
+b) The clips become heavier
+c) The air pushes them
+A: a
+Why: Induced magnetism lasts only for a time.
+
+Q: The end of a coil has an anti-clockwise current when you look at it. Which pole is it?
+a) S
+b) none
+c) N
+A: c
+Why: The arrows on the tips of the letter N run anti-clockwise.
+
+Q: Which way of demagnetising leaves the steel undamaged?
+a) heating until it glows
+b) pulling it slowly out of a coil with alternating current
+c) hitting it with a hammer
+A: b
+Why: The domains are turned to and fro, more and more weakly.
+
+Q: Through which material does a magnet NOT hold a paper clip well from the other side?
+a) a thick plate of soft iron
+b) cardboard
+c) glass
+A: a
+Why: The field lines stay in the iron.
+
+Q: Why does a mill have magnets above the grain chute?
+a) to warm the maize
+b) to weigh the maize
+c) to catch nails and wire
+A: c
+Why: They would damage the stones and hurt people.
+
+Q: A needle turns to the north. Which pole is at its tip?
+a) its south pole
+b) its north pole
+c) it has no pole
+A: b
+Why: "North-seeking" pole.
+
+Q: Where on a bar magnet do hardly any nails stick?
+a) in the middle
+b) at the N end
+c) at the S end
+A: a
+Why: There each N lies next to an S.
+[/quiz]
+[assignment]
+Instructions: Draw large and clearly, with arrows on all field lines. Total: 42 marks.
+
+Q: Draw the magnetic field a) of a single bar magnet, b) of two bar magnets with N facing S, c) with N facing N. Mark the neutral point. [10]
+Paper: blank
+A: a) Curves from N to S on both sides (2), arrows (1), close at the poles and not crossing (1). b) Lines across from N to S (2), arrows (1). c) Lines bending away from both N poles (2), neutral point X in the middle (1).
+
+Q: Use the domain theory to explain a) why a steel bar becomes a magnet when it is stroked, b) why a magnet loses its force in the fire, c) why a broken magnet has poles again at the break. [9]
+Paper: blank
+A: a) The domains point in all directions and cancel (1), the stroking pole turns them (1) into the same direction, so they add up (1). b) Heat makes the particles shake strongly (1), the domains fall into disorder (1) and cancel (1). c) In each piece the domains still point the same way (1), so at the break there are free ends N and S (2).
+
+Q: a) Describe how you magnetise a steel knitting needle by stroking so that its marked end becomes a north pole. b) How do you test it? c) Describe two ways to take the magnetism away again. [9]
+A: a) Stroke with the S pole (1) towards the marked end (1), always in the same direction (1), back in a high arch, many times (1). b) The marked end is repelled by a known N pole, or turns to the north when it hangs freely (2). c) Heat it until it glows and cool it lying east-west (1), hammer it, or pull it out of a coil with a.c.: two of them, one well described (2).
+
+Q: Make a table that compares soft iron and steel: how quickly they are magnetised, how long they keep it, and two uses each. Then say which one you would take for a) a door catch, b) a scrap-yard crane, with reasons. [7]
+A: Soft iron quickly, loses it at once (1), electromagnet and bell (1); steel slowly, keeps it (1), compass and loudspeaker (1). a) Steel, it must hold all the time (1). b) Soft iron (1), it must let go when the current is off (1).
+
+Q: Search **your home** with a magnet (from an old radio or a fridge door), or with the help of a neighbour. a) Test ten things and make a table: magnetic or not, and what you had guessed before. b) Which one surprised you, and why? c) Find one thing that contains a magnet, and say what it does there. [7]
+A: a) Ten real things with guess and result (4). b) One surprise explained, such as a tin can that is made of steel (2). c) A real magnet and its task, such as loudspeaker, cupboard door or phone case (1).
+[/assignment]
+[practical questions]
+Instructions: Answer as in the practical paper. Total: 32 marks.
+
+Q: A learner lays sheets of cardboard on the pole of a magnet and counts the clips that it holds: 0 sheets: 20; 1: 13; 2: 8; 3: 5; 4: 3; 5: 2. a) Draw the graph. b) How many sheets does one need until only half of the 20 are held? c) Describe in one sentence what the graph shows. d) Name two things that must stay the same. [12]
+Paper: grid
+A: a) Axes with names (2), scale (1), six points (3), smooth curve (1). b) About 1.6 sheets (1), read with lines (1). c) The force falls quickly at first and then more slowly with the distance (1). d) The same magnet and pole, equal clips, equal cardboard: any two (2).
+
+Q: You have a bar magnet, a small compass, paper and a pencil. a) Describe how you plot one field line. b) Draw the result for the whole magnet with at least three lines on each side. c) Why must there be no iron on the table? [11]
+Paper: blank
+A: a) Draw round the magnet and place the compass at the N pole (1), dots at both ends of the needle (1), move on so that the tail stands on the last dot (1), go on to the S pole (1), join the dots and add an arrow (1). b) Three curves on each side from N to S (2), arrows (1), no crossing (1). c) Iron bends the field (1), so the needle would point wrongly (1).
+
+Q: You are given three bars P, Q and R, and a magnet with marked poles. The N pole attracts both ends of P, does nothing to Q, and attracts one end of R and repels the other one. a) What is each bar? Give your reason. b) Mark the poles of R. c) How could you turn P into a magnet that lasts, or can you not? Explain. [9]
+A: a) P: magnetic material that is not magnetised, attracted at both ends (2). Q: not magnetic, such as brass or aluminium (1). R: a magnet, as one end is repelled (2). b) The repelled end is N, the other one S (1). c) Stroke it or put it into a coil with d.c. (1); it lasts only if P is steel (1), soft iron loses it at once (1).
+[/practical questions]

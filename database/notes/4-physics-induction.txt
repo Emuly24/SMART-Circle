@@ -1,0 +1,529 @@
+Title: Motion makes current: electromagnetic induction
+Topic: Electromagnetic induction
+Summary: Push a magnet into a coil, and a current flows, without any battery. On this one trick live Nkula, Tedzani and Kapichira, the bicycle dynamo and every transformer on its pole. We follow the electricity from the Shire River to your lamp.
+Objectives:
+- Explain when a voltage is induced in a coil
+- Say what makes the induced voltage larger
+- Use Lenz's law and the right-hand rule
+- Explain the a.c. and the d.c. generator
+- Calculate with transformers
+- Explain why electricity is sent at a high voltage
+===
+# Why this matters to you
+In the evening you press a switch, and there is light. Where does it come from? Follow the wire: to the pole, to the grey box on the pole, along the line, over hills and through forests, hour after hour, until you stand at the **Shire River**, at Nkula Falls. There water falls down. It turns a wheel. And the wheel turns … a **magnet**.
+
+That is all! No fire, no battery. A magnet turns in a coil of copper wire, and far away in Mzuzu a lamp shines.
+
+- **For your country:** most of Malawi's electricity from the grid comes from water and this trick. When the river is low, or a cyclone has destroyed Kapichira, as Ana did in 2022, half the country sits in the dark.
+- **For your safety:** the grey box (the transformer) holds thousands of volts. Whoever knows what is inside never climbs up.
+- **For the exam:** transformers give easy marks with one single formula.
+[picture: indu-shire | Water turns the wheel, the wheel turns the magnet, and far away a lamp shines. | A waterfall, a turbine with a generator, a power line, a transformer on a pole and a house with a lamp]
+# Before we start
+## What is this topic about?
+> Imagine: a crowd of people stands quietly in a round corridor. Nobody moves. Now somebody walks past outside with a loud drum. All turn their heads and take some steps. When the drum stands still, they too stand still. They do not react to the drum, but to its **coming and going**. The people are the charges in the wire. The drum is the magnet.
+
+## What you need from before
+- Round each magnet there is a field; we draw it with field lines.
+- A current has a magnetic field; coil with iron core = electromagnet.
+- Voltage (V), current (A), power P = V × I.
+- Energy is never made from nothing.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| induce | bring about without touching |
+| induced e.m.f. | the voltage that is brought about |
+| galvanometer | shows small currents and their direction |
+| generator, dynamo | turns motion into electricity |
+| slip rings | two whole rings that lead the current out |
+| transformer | changes the size of an alternating voltage |
+| primary, secondary coil | the coil at the input, at the output |
+| a.c., d.c. | current to and fro; current in one direction |
+# 1. A magnet and a coil
+Join a coil to a galvanometer. No battery anywhere.
+1. Magnet **in**: the needle swings to the right.
+2. Magnet **rests** inside: the needle stands at **0**!
+3. Magnet **out**: the needle swings to the left.
+4. Magnet rests, **coil** moves: it swings too.
+[picture: indu-coil | In: to the right. At rest: nothing. Out: to the left. | Three coils with a galvanometer: magnet moving in, magnet at rest inside, magnet moving out]
+Michael Faraday found this in 1831. He had looked for it for ten years. Why so long? Because he always looked when the magnet already *lay* in the coil.
+
+> Key idea: A voltage is induced in a coil **whenever the number of field lines through it changes**. Not the field makes the voltage, but its **change**.
+
+One can also say: the wire must **cut** field lines.
+
+> Careful: a strong magnet that lies still in a coil gives **nothing**. A weak one that moves gives something. Examiners love this question.
+
+> Think of: rain on a tin roof. Steady rain, and you soon do not hear it any more. But when it begins, and when it stops, you look up. The coil too notices only the changes.
+
+> Stop and think: a magnet falls **through** a coil and out at the bottom. What does the needle do?
+Answer: First to one side (coming in), then to the **other** side (going out). When the magnet is exactly in the middle, it passes through zero.
+[exercise]
+Q: When is a voltage induced in a coil?
+a) when a magnet lies still in it
+b) when the field through it changes
+c) when it is painted
+A: b
+Why: Only the change counts.
+
+Q: The magnet is pulled out instead of pushed in. What does the needle do?
+a) It swings to the other side
+b) It stays at zero
+c) It swings to the same side
+A: a
+Why: The change is the other way round.
+
+Q: The magnet rests and the coil is moved towards it. What happens?
+a) Nothing
+b) The magnet melts
+c) A voltage is induced
+A: c
+Why: Only the motion between them counts.
+[/exercise]
+# 2. How much, and in which direction?
+**How much? (Faraday's law)** The faster the field lines through the coil change, the larger the voltage. So:
+1. **faster** motion
+2. **more turns**
+3. **stronger magnet**
+4. a soft iron core, a larger area of the coil
+
+**In which direction? (Lenz's law)**
+> Key idea: **The induced current flows in such a direction that it opposes the change that makes it.**
+Push the N pole in, and the coil becomes an N pole at this end: it **pushes back**. Pull it out, and the coil becomes an S pole: it **holds on**. Whatever you do, it is against it.
+[picture: indu-lenz | In: it pushes back. Out: it holds on. | Two coils: N pole coming in and the near end marked N with a push back; N pole leaving and the near end marked S pulling]
+**Why must it be so?** Suppose the coil pulled the magnet *in*. Then it would get faster, give more current, pull more strongly, get still faster … energy out of nothing! This does not exist. So you have to **work** against the force. This work becomes electrical energy. Nobody gives you electricity for nothing.
+
+**You can feel it:** on a bicycle with a dynamo it is harder to pedal as soon as the lamp is on.
+
+**For a single wire:** Fleming's **right-hand** rule: first finger field, thu**m**b **m**otion, second finger current. (Left hand: motor. Right hand: generator.)
+
+> Imagine: a stubborn grandfather. Somebody wants to come in: "Out with you!" The guest wants to leave: "Stay here!" Whatever you want, he wants the opposite. Lenz's law is this grandfather.
+
+> Stop and think: a magnet falls through a thick copper tube. It falls remarkably slowly. Copper is not magnetic! Why then?
+Answer: The falling magnet induces currents in the copper. Their field **opposes** the motion (Lenz) and brakes the magnet.
+[exercise]
+Q: What makes the induced voltage larger?
+a) a slower magnet
+b) more turns
+c) a copper core
+A: b
+Why: Each turn adds its part.
+
+Q: An N pole moves towards a coil. What does the near end of the coil become?
+a) an S pole
+b) no pole
+c) an N pole
+A: c
+Why: It opposes the coming.
+
+Q: Which hand is used for the generator?
+a) the right hand
+b) the left hand
+c) both hands
+A: a
+Why: The left one is for the motor.
+[/exercise]
+# 3. The generator
+Instead of pushing in and out one **turns**: a coil between the poles of a magnet, or (in large power stations) a magnet inside a coil.
+
+**The a.c. generator:** the ends of the coil are joined to two whole **slip rings**. Carbon brushes lead the current out. During half a turn one side of the coil moves up, in the next half down. So the current changes its direction each time: **alternating current (a.c.)**.
+[picture: indu-generator | Slip rings: to and fro. Split ring: always one way. | A coil between N and S with two slip rings and a wave graph; beside it a split ring and a graph with humps on one side]
+**The graph** is a wave.
+- Coil **level** (its sides cut straight through the lines): the largest voltage.
+- Coil **upright** (its sides slide along the lines): **zero**.
+One full turn = one full wave. In Malawi the generators make **50** waves in a second: 50 Hz.
+
+**The d.c. generator:** instead of the slip rings a **split ring** (commutator). It changes over the connections every half turn. So the current always flows in the **same** direction, in humps.
+
+| | a.c. generator | d.c. generator |
+| rings | two slip rings | one split ring |
+| current | to and fro | one direction, in humps |
+
+**The bicycle dynamo:** a small magnet is turned by the wheel, inside a coil with an iron core. Fast: bright. Slow: dim. Standing at the crossroads: dark, just when you would need it.
+
+**Who turns the large ones?** Falling water (Nkula, Tedzani, Kapichira), steam from coal or uranium, wind, a diesel engine. Only the **solar panel** does without turning.
+
+> Real life: In the meter box of ESCOM and in a power bank there are two different worlds. From the wall comes a.c., a battery gives d.c. and needs d.c. So there is a small transformer with diodes in every charger: first it makes the voltage smaller, and then it lets it through in one direction only.
+
+> Think of: a child on a swing that pulls a rope to and fro: a.c. With a clever wheel (like the free wheel of a bicycle) the same swinging can turn something always in one direction: d.c.
+
+> Stop and think: a generator is turned twice as fast. Which two things change in the graph?
+Answer: The waves become **higher** (a larger voltage) and **closer** (twice the frequency).
+[exercise]
+Q: What leads the current out of an a.c. generator?
+a) a split ring
+b) slip rings
+c) a transformer
+A: b
+Why: Two whole rings with brushes.
+
+Q: A generator makes 50 turns in a second. How many full waves are that in 10 s?
+A: 500
+Why: One wave for each turn.
+
+Q: In which position of the coil is the induced voltage zero?
+a) upright, when its sides slide along the field lines
+b) level, when its sides cut the lines
+c) never
+A: a
+Why: No lines are cut at that moment.
+[/exercise]
+# 4. The transformer
+Two coils on **one** iron ring. They do not touch. In the first one (*primary*) flows a.c. It makes a field that changes 100 times a second its direction. The iron leads it through the second coil (*secondary*). There the field **changes**, so a voltage is induced.
+= frac{V_s}{V_p} = frac{N_s}{N_p}
+V: voltage. N: number of turns. s: secondary. p: primary. In words: **as the turns, so the volts.**
+- More turns on the secondary: **step-up**.
+- Fewer: **step-down**.
+[picture: indu-transformer | As the turns, so the volts. | An iron ring with 200 turns on the left at 240 V and 50 turns on the right at 60 V]
+> Example: 200 turns on the primary, 50 on the secondary, 240 V at the input. Output?
+1. 50 ÷ 200 = frac{1}{4}
+2. 240 ÷ 4 = **60 V**
+
+> Example: A phone charger makes 6 V out of 240 V. The primary coil has 2,000 turns. How many has the secondary?
+1. 6 ÷ 240 = frac{1}{40}
+2. 2,000 ÷ 40 = **50 turns**
+
+**Does it make energy?** No! What one wins in voltage, one loses in current. In an ideal transformer:
+= V_p × I_p = V_s × I_s
+> Example: 2 A at 240 V go in. 12 V come out. How large can the current be? 480 W ÷ 12 V = **40 A**.
+
+**It does not work with a battery.** Steady current → steady field → no change → **no voltage**. (Only a tiny jump when switching on and off.)
+
+> Think of: gears of a bicycle. Small gear: easy, but you must pedal a lot. Large gear: fast, but heavy. No gear makes you stronger. A transformer is a gear for electricity: volts up, amperes down.
+
+> Try it: a transformer has 100 turns and 2,000 turns. The input is 12 V a.c. What comes out?
+Answer: 20 times as many turns: **240 V**. Out of a harmless voltage a deadly one! Never play with this.
+[exercise]
+Q: A transformer has 500 turns (primary) and 25 turns (secondary). The input is 240 V. What is the output, in V?
+A: 12 V
+Why: A twentieth.
+
+Q: It gives 2 A at the output. What current flows in the primary coil of an ideal transformer, in A?
+A: 0.1 A
+Why: 24 W ÷ 240 V.
+
+Q: Why does a transformer not work with a battery?
+a) A battery is too small
+b) The iron gets too cold
+c) Its steady current makes no changing field
+A: c
+Why: Without change no induction.
+[/exercise]
+# 5. The real transformer, and the long line
+**Four losses, and what one does against them:**
+| loss | remedy |
+| the wires have **resistance** and get warm | thick copper wire |
+| **eddy currents** in the iron core | core of thin sheets, insulated from each other (*laminated*) |
+| turning the domains to and fro (**hysteresis**) | core of soft iron |
+| some field lines miss the second coil | both coils close together on a closed ring |
+
+[picture: indu-eddy | Solid: the currents whirl through all of it. Thin sheets: no room for them. | Left a solid iron block with large whirls and hot; right the same block cut into thin insulated sheets with tiny whirls]
+Good ones still reach **98%**.
+= efficiency = frac{power out}{power in} × 100%
+> Example: 240 V and 0.5 A go in: 120 W. 12 V and 9 A come out: 108 W. Efficiency: 108 ÷ 120 = **90%**.
+
+**Why is electricity sent at a high voltage?** The line has a resistance R. In it heat is lost: **P = I²R**. The smaller the current, the smaller the loss, and it even goes with the *square*. And how does one send much power with little current? With a **high voltage**!
+> Example: 100,000 W are sent through a line of 10 Ω.
+1. At 1,000 V: I = 100 A. Loss: 100² × 10 = **100,000 W**. Everything gone!
+2. At 100,000 V: I = 1 A. Loss: 1² × 10 = **10 W**. Nothing.
+[picture: indu-grid | Up for the long journey, down for the house. | Power station 11 kV, step-up transformer, line with 132 kV, step-down transformer, house 240 V]
+So: power station → **step up** (to 132,000 V and more) → long line → **step down** (33,000, 11,000) → box on the pole → **240 V** at home. This works only with a.c., as only with it transformers work. This is the reason why we have a.c. from the wall.
+
+> Imagine: 1,000 bags of maize are to go over a muddy road. With 1,000 people, each with one bag: the road is churned up, and half get stuck. With ten lorries, each with 100 bags: little traffic, little damage. High voltage means: many joules on each charge, and little traffic on the wire.
+
+> Careful: never go near a fallen line, and never climb a pole with a transformer. At 11,000 V the current jumps through the **air**. Nobody has to touch it to die. Keep at least 10 metres away, keep others away, and call ESCOM.
+
+> Stop and think: the voltage of a line is made 10 times as large, with the same power. What does the loss do?
+Answer: The current becomes a tenth. The loss goes with its square: it becomes **a hundredth**.
+[exercise]
+Q: Why is the core of a transformer made of thin insulated sheets?
+a) to make it lighter
+b) against eddy currents
+c) against rust
+A: b
+Why: They cannot flow round through the whole core.
+
+Q: 200 W go into a transformer and 190 W come out. What is its efficiency, in per cent?
+A: 95
+Why: 190 ÷ 200.
+
+Q: A current of 20 A flows through a line of 5 Ω. How much power is lost, in W?
+A: 2000 W
+Why: 400 × 5.
+[/exercise]
+# 6. Where else, and a whole question
+- **Microphone:** sound moves a coil in a magnet, and a small voltage in time with the voice comes out. It is a loudspeaker turned round!
+- **Induction cooker:** a changing field makes eddy currents in the bottom of the **pot**. The pot gets hot, the plate does not.
+- **Wireless charging:** two coils, one in the plate, one in the phone: a transformer without an iron core.
+- **Metal detector:** it feels the eddy currents in hidden metal.
+- **Brakes** of large lorries and trains: a field holds the turning disc fast, as Lenz says, without rubbing.
+[picture: indu-uses | The same trick in many things. | Four small pictures: a microphone, a pot on an induction plate, a phone on a charging plate, a bicycle dynamo with a lamp]
+## Slowly, once more: an exam question
+**A school gets its electricity through a transformer that changes 11,000 V into 220 V. The secondary coil has 80 turns. In the evening the school uses 50 lamps of 44 W. (a) Is it step-up or step-down? (b) How many turns has the primary coil? (c) What current flows in the secondary and, if it is ideal, in the primary coil? (d) In truth 2,500 W go in. What is the efficiency?**
+
+(a) From much to little: **step-down**. One mark for reading.
+
+(b) How many times? 11,000 ÷ 220 = **50**. As the turns, so the volts: the primary has 50 times as many turns: 50 × 80 = **4,000**. I check: more volts, more turns ✓.
+
+(c) First the power: 50 × 44 W = **2,200 W**. Secondary: I = P ÷ V = 2,200 ÷ 220 = **10 A**. Primary, the same power at 11,000 V: 2,200 ÷ 11,000 = **0.2 A**. A 50th! Volts up, amperes down ✓. And now I see why the wire on the high side may be thin, and that on the low side must be thick.
+
+(d) Out ÷ in = 2,200 ÷ 2,500 = 0.88 = **88%**. Where are the other 300 W? They heat coils and core. This is why the box on the pole is warm, hums, and has cooling ribs.
+
+The whole question hangs on a single number: **50**. Look for the ratio first.
+
+> Think of: a market where you change large notes into small ones. One note of K5,000 becomes ten of K500. More pieces, each worth less, and the same money altogether, except for the small fee of the money changer. The fee is the loss.
+
+> Stop and think: why does a transformer hum?
+Answer: The field changes its direction 100 times a second. The sheets of iron are pulled and let go each time, and **tremble**.
+[exercise]
+Q: What is a microphone?
+a) a motor
+b) a loudspeaker used the other way round
+c) a battery
+A: b
+Why: Motion of a coil becomes a voltage.
+
+Q: 11,000 V are changed into 220 V. How many times as many turns has the primary coil?
+A: 50
+Why: 11,000 ÷ 220.
+
+Q: What gets hot first on an induction cooker?
+a) the bottom of the metal pot
+b) the air
+c) the glass plate
+A: a
+Why: Eddy currents flow in it.
+[/exercise]
+# Practical: Induce a voltage
+No battery, and still the needle moves. You find the three things that make it swing further.
+## What you want to find out
+When is a voltage induced in a coil, and what makes it larger?
+## Keep safe
+- Never join coils or transformers to the **mains**.
+- Strong magnets can pinch, and harm phones and bank cards.
+- Scraped wire ends are sharp.
+## What you need
+- a coil with many turns (300 or more), or two with different numbers of turns
+- one or two bar magnets, a sensitive galvanometer (zero in the middle), leads
+
+**No laboratory?** Wind 200 to 300 turns of thin varnished wire from an old radio round a cardboard tube. As a galvanometer wind 30 turns round a small compass, and place it a metre away from the magnet. Or join an LED to a coil of 1,000 turns (from an old transformer) and shake a strong magnet to and fro in the tube: it flashes. Or simply use a bicycle dynamo.
+## What you do
+1. Join the coil to the galvanometer.
+2. Push the N pole **in**. Note the direction and the size of the swing.
+3. Let it **rest**. Note.
+4. Pull it **out**. Note.
+5. Turn the magnet round, and repeat with the S pole.
+6. Push in **slowly**, and then **fast**.
+7. Use **two** magnets side by side (like poles together).
+8. Use the coil with **more turns**.
+## What you write down
+| what I do | direction | size of the swing |
+| N pole in | right | 4 |
+| N pole rests | – | 0 |
+| N pole out | left | 4 |
+| S pole in | left | 4 |
+| N pole in, fast | right | 9 |
+| two magnets, in | right | 8 |
+| twice the turns, in | right | 8 |
+
+(Example numbers.)
+## What it tells you
+- Only a **changing** field induces a voltage.
+- In and out, N and S give **opposite** directions.
+- Faster, stronger, more turns: larger.
+- Your hand does the work. The energy comes from your breakfast.
+## What can go wrong
+- **The galvanometer stands too near** and is moved by the magnet itself. Move it away, and test without the coil.
+- **Too few turns:** the swing is hardly visible. Wind more, or move faster.
+- **Varnish not scraped off:** no contact.
+- **Comparing with different speeds:** let the magnet fall from the same height each time.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| a magnet in the coil gives current | only when it **moves** | change counts |
+| a transformer works with a battery | only with **a.c.** | changing field |
+| step-up gives more power | more volts, **fewer** amperes | energy is conserved |
+| right hand for the motor | right hand: **generator** | left: motor |
+| high voltage has less resistance | less **current**, less loss | I²R |
+| slip rings give d.c. | the **split** ring does | it changes over |
+# Where you will meet it
+- **At the Shire:** Nkula, Tedzani, Kapichira.
+- **On the pole:** step-down transformer.
+- **In each charger:** a tiny transformer.
+- **On the bicycle:** the dynamo.
+- **In the phone:** microphone and wireless charging.
+# In short
+- A changing field through a coil induces a voltage (Faraday).
+- Larger: faster, more turns, stronger magnet.
+- It always works against its cause (Lenz).
+- Slip rings: a.c. Split ring: d.c.
+- Vs ÷ Vp = Ns ÷ Np. Ideal: VpIp = VsIs.
+- High voltage → small current → small loss I²R.
+
+Now look at the next pole with a grey box (from the ground!), and explain to somebody what goes in, what comes out, and why one never climbs up.
+[end exercise]
+Q: What did Faraday discover?
+a) A changing magnetic field makes a voltage
+b) Current makes light
+c) Iron floats
+A: a
+Why: In 1831.
+
+Q: A magnet lies still in a coil of 1,000 turns. How large is the induced voltage, in V?
+A: 0
+Why: Nothing changes.
+
+Q: What does Lenz's law say about the induced current?
+a) It is always small
+b) It flows only at night
+c) It opposes the change that causes it
+A: c
+Why: Otherwise energy would come from nothing.
+
+Q: Which ring does a d.c. generator have?
+a) two slip rings
+b) a split ring
+c) an iron ring
+A: b
+Why: It changes over every half turn.
+
+Q: A transformer has 400 turns on the primary and 100 on the secondary. 220 V go in. What comes out, in V?
+A: 55 V
+Why: A quarter.
+
+Q: An ideal transformer takes 0.5 A at 240 V. It gives 24 V. What current can it give, in A?
+A: 5 A
+Why: 120 ÷ 24.
+
+Q: How many turns must the secondary coil have to make 12 V out of 240 V with 1,000 turns on the primary?
+A: 50
+Why: A twentieth.
+
+Q: Why is electricity sent over long distances at a high voltage?
+a) The current is small, so little is lost
+b) It gets there sooner
+c) The wires look nicer
+A: a
+Why: Loss = I²R.
+
+Q: What turns the generators at Nkula Falls?
+a) steam from coal
+b) the wind
+c) falling water
+A: c
+Why: The Shire River.
+
+Q: Against which loss does one use thick copper wire?
+a) eddy currents
+b) heating in the coils
+c) field lines that miss the coil
+A: b
+Why: Less resistance.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. First look for the ratio of the turns.
+
+Q: What must happen for a current to be induced in a closed coil?
+a) A magnet must touch the wire
+b) The field through the coil must change
+c) The coil must be cold
+A: b
+Why: Coming, going or turning.
+
+Q: A magnet is pushed into a coil twice as fast. What does the swing of the needle do?
+a) It gets larger
+b) It gets smaller
+c) It stays the same
+A: a
+Why: The field changes faster.
+
+Q: Why is it harder to ride with the dynamo lamp on?
+a) The lamp is heavy
+b) The tyre gets softer
+c) The induced current opposes the turning
+A: c
+Why: Lenz: you pay with work.
+
+Q: A generator makes 3,000 turns in a minute. What is the frequency of its a.c., in Hz?
+A: 50 Hz
+Why: 3,000 ÷ 60.
+
+Q: A doorbell needs 8 V. The transformer has 1,500 turns on the 240 V side. How many has the other side?
+A: 50
+Why: 1,500 ÷ 30.
+
+Q: Which transformer is a step-up one?
+a) 300 turns in, 60 turns out
+b) 100 turns in, 100 turns out
+c) 50 turns in, 800 turns out
+A: c
+Why: More turns at the output.
+
+Q: A transformer takes 400 W and gives 360 W. What is its efficiency, in per cent?
+A: 90
+Why: 360 ÷ 400.
+
+Q: 50,000 W are sent at 10,000 V. What current flows in the line, in A?
+A: 5 A
+Why: 50,000 ÷ 10,000.
+
+Q: The line has 8 Ω. How much power is lost with this current, in W?
+A: 200 W
+Why: 25 × 8.
+
+Q: What is the shape of the voltage of an a.c. generator with time?
+a) a wave above and below zero
+b) a level line
+c) humps only above zero
+A: a
+Why: To and fro.
+
+Q: Why must the core be of soft iron and not of steel?
+a) Steel rusts more slowly
+b) Its domains turn to and fro easily, with little loss
+c) Steel does not conduct
+A: b
+Why: This keeps hysteresis small.
+
+Q: What must you do when a power line lies on the ground?
+a) push it aside with a stick
+b) jump over it
+c) keep far away, warn others and call ESCOM
+A: c
+Why: High voltage can jump through the air.
+[/quiz]
+[assignment]
+Instructions: Write the formula first. Never try anything with the mains. Total: 45 marks.
+
+Q: a) Describe an experiment that shows that only a changing magnetic field induces a voltage. b) Name three ways to make this voltage larger. c) State Lenz's law and explain why it must be so. [10]
+A: a) Coil joined to a galvanometer (1), magnet moved in: swing (1), at rest: none (1), out: swing to the other side (1). b) Faster motion, more turns, stronger magnet (3). c) The induced current opposes the change that causes it (1). If it helped the change, energy would come from nothing (2).
+
+Q: a) Draw an a.c. generator and name its parts. b) Sketch the graph of its voltage for two full turns, and mark where the coil is level and where it is upright. c) What must be changed to get direct current? [10]
+Paper: blank
+A: a) Coil, magnet with N and S, two slip rings, brushes (4). b) Two full waves (2), highest and lowest points at the level coil (1), zero at the upright one (1). c) A split ring in place of the slip rings (1), it changes over every half turn (1).
+
+Q: A transformer for a welding set takes 240 V and gives 24 V. The primary coil has 800 turns. The current for welding is 150 A. Find a) the turns of the secondary coil, b) the power at the output, c) the current in the primary coil if it is ideal, d) the current in the primary coil with an efficiency of 90%. [9]
+A: a) 24 ÷ 240 = 1/10 (1), 80 turns (1). b) 24 × 150 = 3,600 W (2). c) 3,600 ÷ 240 = 15 A (2). d) Power in = 3,600 ÷ 0.9 = 4,000 W (2), 4,000 ÷ 240 = 16.7 A (1).
+
+Q: 200 kW are to be sent from a small power station to a town through a line of 4 Ω. Calculate the current and the lost power a) at 2,000 V, b) at 40,000 V. c) What does the town learn from it? [9]
+A: a) 100 A (1), 100² × 4 = 40,000 W (2): 20% is lost (1). b) 5 A (1), 25 × 4 = 100 W (2): nearly nothing (1). c) Send it at a high voltage and step it down near the houses (1).
+
+Q: Find out where the electricity (or the light in the evening) **in your home** comes from. a) Draw its way from the source to the lamp, with each change of energy. b) What happens in your home or at school when it fails? c) Propose one way in which your village could make electricity itself, and say what would turn the generator, or why none is needed. [7]
+Paper: blank
+A: a) A true chain, such as water – turbine – generator – transformer – lamp, or sun – panel – battery – lamp (3), with the energy changes (1). b) A true example (1). c) A sensible idea, such as a small river wheel, wind or a solar panel (1), with what turns it or that light makes the current directly (1).
+[/assignment]
+[practical questions]
+Instructions: Answer as in the practical paper. Total: 31 marks.
+
+Q: A learner lets a magnet fall from different heights through a coil, and reads the largest swing: 10 cm: 7; 20 cm: 10; 40 cm: 14; 60 cm: 17; 80 cm: 20. a) Draw the graph of the swing against the height. b) Read off the swing for 30 cm. c) Why does the swing grow with the height? d) Why does the needle move first to one side and then to the other? [12]
+Paper: grid
+A: a) Axes with names and units (2), scale (1), points (2), smooth curve (1). b) About 12 (1). c) From higher up the magnet is faster (1), so the field through the coil changes faster (1). d) Coming in the field grows (1), going out it shrinks (1), so the current is the other way round (1).
+
+Q: You have a coil, a galvanometer and two bar magnets. a) Describe how you show that the induced voltage depends on the strength of the magnet. b) Name two things that you must keep the same, and how. c) The needle moves even when the coil is not joined. What is wrong, and what do you do? [10]
+A: a) Push in one magnet and read the swing (1), then both with like poles together (1), at the same speed (1), compare: the swing is larger (1). b) The speed, by letting it fall from the same height (2); the number of turns, by using the same coil (1). c) The magnet pulls the needle directly (2); put the galvanometer further away (1).
+
+Q: You are given a model transformer with 300 and 600 turns, a source of 2 V a.c., a cell of 1.5 V and two voltmeters for a.c. a) Draw the set-up. b) What do you expect at the output when 2 V a.c. are joined to the 300 turns? c) The measured value is 3.7 V. Give two reasons. d) What does the output show with the cell, and why? [9]
+Paper: blank
+A: a) Core with two coils (1), source at the primary, a voltmeter at each side (1). b) 4 V (1), as there are twice as many turns (1). c) Resistance of the wires (1), eddy currents or field lines that miss the coil (1). d) 0 V (1), a steady current gives a field that does not change (2).
+[/practical questions]

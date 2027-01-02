@@ -1,0 +1,487 @@
+Title: Where you push matters: moments of forces
+Topic: Moments of forces
+Summary: Why does a small child lift a heavy one on the seesaw, why do doors have their handles far from the hinges, and why do some lorries fall over and others not? We learn to calculate the turning effect of a force, to balance beams, and to find the one point where the whole weight seems to sit.
+Objectives:
+- Explain what a moment is, and calculate it
+- State and use the principle of moments
+- Include the weight of the beam in a calculation
+- Find the centre of gravity of a flat body
+- Explain what makes a thing stable
+- Recognise levers and couples in everyday life
+===
+# Why this matters to you
+The wheel of the minibus must come off. The nut sits tight, rusty from two rainy seasons. A strong man pulls with all his might at the short spanner: nothing. Then an old mechanic comes, half his weight. He pushes a long iron pipe over the spanner, pulls once at the end, quite calmly, and *crack*, the nut turns.
+
+Was he stronger? No. He knew something: **it does not only count how strongly you push, but also where.** Three times as far from the middle, three times the effect.
+
+- **At work:** spanner, crowbar, wheelbarrow, scissors, oxcart.
+- **For your safety:** why an overloaded lorry with maize bags up to the sky falls over in the bend.
+- **In the exam:** "A uniform plank is supported at …": always 4 to 6 marks, always with the same three steps.
+[picture: mome-spanner | The same hand, three times as far out: three times the effect. | Two spanners on a nut, a short one that does not turn and one with a long pipe that turns]
+# Before we start
+## What is this topic about?
+> Imagine: open a door with one finger at the handle. Easy. Now try it with the same finger close to the hinge. You press, and press, and your finger hurts, and the door hardly moves! The door is the same. Your finger is the same. Only the **distance** from the hinge has changed.
+
+## What you need from before
+- Force in newtons (N), weight = mass × 10.
+- Distance in metres: 30 cm = 0.3 m.
+- Simple equations: 400 × d = 600, so d = 1.5.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| moment | the turning effect of a force |
+| pivot (fulcrum) | the point round which something turns |
+| perpendicular distance | measured at a right angle to the force |
+| clockwise | as the hands of a clock turn |
+| anticlockwise | the other way |
+| equilibrium | everything balanced: nothing moves, nothing turns |
+| uniform | the same everywhere: the weight acts in the middle |
+| centre of gravity | the point where the whole weight seems to act |
+# 1. How strongly does it turn?
+= moment = force × perpendicular distance from the pivot
+= M = F × d
+The unit is the **newton metre (N m)**.
+> Example: You push the door with 20 N, 0.3 m from the hinge: 20 × 0.3 = **6 N m**. At the handle, 0.9 m from the hinge: 20 × 0.9 = **18 N m**. Three times as much.
+[picture: mome-door | Near the hinge hard, at the handle easy. | A door from above with its hinge; 20 N at 0.3 m gives 6, 20 N at 0.9 m gives 18]
+**Perpendicular: what does this mean?** The distance is measured at a **right angle** to the line of the force. If you pull slantingly at the spanner, a part of your strength is wasted. If you pull exactly *towards* the pivot, nothing turns at all: the distance is 0.
+
+> Careful: N m here is **not** the joule, although it looks the same. Work is force × way *in the direction* of the force. A moment is force × distance *across* it. So for moments always write N m.
+
+**Which way round?** Put your finger on the pivot, and imagine that only this one force acts. Would the thing turn like a clock: *clockwise*. Otherwise *anticlockwise*.
+
+> Think of: stirring thick nsima in a large pot. With a short spoon your arm hurts. With the long *mthiko* it goes. The spoon gives no strength. But it puts your hand further away from the pivot.
+
+> Stop and think: a cyclist stands on the pedal. Where is the pedal when the weight turns best, and where does it not turn at all?
+Answer: Best when the crank is **level**: the full distance. Not at all when the pedal is exactly at the **top or bottom**: then the force goes through the pivot, and the distance is 0.
+[exercise]
+Q: A force of 40 N acts 0.25 m from the pivot. What is its moment, in N m?
+A: 10
+Why: 40 × 0.25.
+
+Q: A spanner is to give 30 N m. It is 0.2 m long. With which force must one pull, in N?
+A: 150 N
+Why: 30 ÷ 0.2.
+
+Q: Why does a door have its handle far from the hinge?
+a) It looks better
+b) A small force gives a large moment there
+c) The wood is stronger there
+A: b
+Why: Large distance, large moment.
+[/exercise]
+# 2. Balanced: the principle of moments
+> Key idea: **When a body is balanced, the sum of the clockwise moments about any point is equal to the sum of the anticlockwise moments about the same point.**
+Besides this, the forces up must be equal to the forces down.
+
+> Example: A child of 300 N sits 2 m left of the pivot of a seesaw. Where must a child of 400 N sit?
+1. Anticlockwise: 300 × 2 = 600 N m
+2. Clockwise: 400 × d
+3. 400d = 600, d = **1.5 m** to the right
+[picture: mome-seesaw | 300 × 2 = 400 × 1.5. | A seesaw with a smaller child 2 m to the left and a larger one 1.5 m to the right of the pivot]
+**Check with your feeling:** the heavier one sits **nearer**. Always. If you get it the other way round, look again.
+
+**More than two forces:** add up each side.
+> Example: On the left 20 N at 30 cm and 10 N at 15 cm. On the right F at 25 cm.
+1. Left: 20 × 30 + 10 × 15 = 600 + 150 = 750
+2. Right: F × 25
+3. F = 750 ÷ 25 = **30 N**
+(You may calculate with cm, if you use cm **on both sides**.)
+
+**The pivot carries everything:** in this example 20 + 10 + 30 = 60 N.
+
+> Imagine: a mother carries two buckets on a pole over her shoulder. If both are equally full, she walks with the shoulder in the middle. If one is emptier, she pushes the pole along, until the **heavier** bucket is nearer to her. She solves F₁d₁ = F₂d₂, and hums a song while she does it.
+
+> Try it: on a ruler 3 N hang 20 cm left of the pivot. Where must 4 N hang?
+Answer: 3 × 20 = 4 × d, d = **15 cm** to the right.
+[exercise]
+Q: 50 N act 0.6 m left of the pivot. Which force balances them 0.4 m to the right, in N?
+A: 75 N
+Why: 30 ÷ 0.4.
+
+Q: Left: 6 N at 20 cm. Right: 2 N at 30 cm and F at 10 cm. What is F, in N?
+A: 6 N
+Why: 120 = 60 + 10F.
+
+Q: The heavier child on a balanced seesaw sits …
+a) nearer to the pivot
+b) further from the pivot
+c) exactly as far
+A: a
+Why: Large force, small distance.
+[/exercise]
+# 3. The plank is heavy too
+Up to now we have acted as if the beam weighed nothing. A real plank has weight. Where does it act? If it is **uniform**, in the **middle**.
+
+> Example: A uniform plank of 100 N is 4 m long. It lies on a pivot 1 m from its left end. What force at the left end balances it?
+1. Middle: 2 m from the left end, so 2 − 1 = **1 m right** of the pivot.
+2. Weight: 100 × 1 = 100 N m clockwise.
+3. F at the end: F × 1 anticlockwise. F = **100 N**.
+[picture: mome-plank | The weight of the plank acts in its middle. | A plank of 4 m on a pivot 1 m from the left end; the weight 100 N in the middle; the force F at the left end]
+**How heavy is a ruler, without a balance?** Lay a metre rule on an edge at the 30 cm mark. Hang 2 N at the 10 cm mark. It balances.
+- Weight W acts at 50 cm: 20 cm from the pivot.
+- 2 N: 20 cm from the pivot.
+- W × 20 = 2 × 20, so W = **2 N**, i.e. 200 g.
+
+**Two supports** (a bridge, a table): take one support as the pivot. Then its own force has no moment, and falls out!
+> Example: A bridge of 10 m weighs 20,000 N. A car of 10,000 N stands 2 m from the left support A. What do A and B carry?
+1. Moments about A: 20,000 × 5 + 10,000 × 2 = B × 10
+2. 120,000 = 10B, B = **12,000 N**
+3. Up = down: A = 30,000 − 12,000 = **18,000 N**
+
+[picture: mome-bridge | Who stands nearer to the load carries more. | A bridge on supports A and B with a car near A; A pushes up with 18,000 N and B with 12,000 N]
+> Think of: two people who carry a long pole with a pig in the middle. Each carries half. Now the pig slides towards the one in front. That one groans, and the one behind whistles. Who stands nearer, carries more.
+
+> Stop and think: why do we choose as the pivot just the support whose force we do not know?
+Answer: Its distance from itself is 0, so its moment is 0, and it **disappears** from the equation. One unknown less.
+[exercise]
+Q: Where does the weight of a uniform metre rule act? Give the mark in cm.
+A: 50
+Why: In the middle.
+
+Q: A uniform plank of 6 m and 200 N lies on a pivot 2 m from its left end. How large is the moment of its weight, in N m?
+A: 200
+Why: The middle is 1 m from the pivot.
+
+Q: Two people carry a uniform pole of 80 N at its ends. How much does each one carry, in N?
+A: 40 N
+Why: Both are equally far from the middle.
+[/exercise]
+# 4. One point for the whole weight
+Each crumb of a body has weight. But one can act as if it all sat in **one** point: the **centre of gravity**. Put your finger there, and the thing balances.
+- Uniform ruler: the middle.
+- Square, rectangle: where the diagonals cross.
+- Circle: the centre.
+- Triangle: where the medians cross.
+- A ring: in the middle, where there is **nothing**! It can also lie outside the material.
+
+**How to find it for any flat shape** (a piece of cardboard, such as a map of Malawi):
+1. Make a hole near the edge, and hang the shape freely on a pin.
+2. Hang a **plumb line** (string with a weight) on the same pin.
+3. Draw the line on the cardboard.
+4. Do the same from a second hole, and from a third one to check.
+5. Where the lines **cross**, there it is.
+[picture: mome-plumb | Two lines cross in one point: there it balances. | A cardboard shape hung from two different holes with a plumb line each time; then it balances on a finger]
+**Why does this work?** Something that hangs freely turns until its centre of gravity is exactly **under** the pin. Otherwise the weight would still have a moment.
+
+> Imagine: you carry a tray with cups on one hand in the market. Your hand looks for the right place all by itself: a little to the left, where the teapot stands. Your hand is looking for the centre of gravity.
+
+> Stop and think: you hang a picture on one nail, and it always hangs crooked. What does that tell you?
+Answer: The hook does not sit above its **centre of gravity**. The picture turns until it does. Move the hook to the heavier side.
+[exercise]
+Q: Where is the centre of gravity of a bangle?
+a) in the metal at the top
+b) in the empty middle
+c) It has none
+A: b
+Why: It can lie outside the material.
+
+Q: A body hangs freely from a pin. Where does its centre of gravity come to rest?
+a) exactly below the pin
+b) beside the pin
+c) above the pin
+A: a
+Why: Then its weight has no moment any more.
+
+Q: How many plumb lines does one need at least to find the point?
+A: 2
+Why: Two lines cross in one point; a third one checks it.
+[/exercise]
+# 5. Will it fall over?
+Tilt a bottle a little, and let go. It tips back. Tilt it further: it falls. Where is the border?
+
+> Key idea: A body falls over as soon as the vertical line through its **centre of gravity** passes outside its **base**.
+
+As long as the line falls inside the base, the weight turns it *back*. Outside: the weight turns it *over*.
+[picture: mome-tilt | Inside the base: back. Outside: over. | Three boxes: standing; tilted with the line still inside; tilted further with the line outside]
+So there are two ways to make something stable:
+1. **Low** centre of gravity: the heavy things at the bottom.
+2. **Wide** base.
+
+| stable by | example |
+| low and wide | racing car |
+| wide feet | lamp stand, cooking pot with three legs |
+| heavy bottom | minibus: bags below, not on the roof |
+| legs apart | wrestler, goalkeeper; old people with a stick |
+
+**Three kinds of equilibrium:**
+- *stable*: tilt it, and it comes back (a cone on its base)
+- *unstable*: the smallest touch, and it falls (a cone on its tip)
+- *neutral*: it stays wherever you put it (a cone on its side, a ball)
+
+> Real life: In a canoe nobody should stand up. Sitting, the centre of gravity is low. Standing, it lies high above the narrow base. One small wave is enough. On Lake Malawi people drown each year because somebody stood up to change places.
+
+> Think of: children's towers of stones. A wide flat one at the bottom, and smaller ones on top: stands. The other way round: everybody knows what comes.
+
+> Stop and think: why does a bus carry its heavy luggage underneath, and why must nobody stand on the upper deck of a two-storey bus?
+Answer: Luggage below makes the centre of gravity **lower**. People standing above make it **higher**, and in a bend the line passes outside the wheels more easily.
+[exercise]
+Q: What makes a lamp stand more stable?
+a) a longer pole
+b) a heavy, wide foot
+c) a heavier lamp at the top
+A: b
+Why: Low centre of gravity and wide base.
+
+Q: When does a tilted box fall over?
+a) as soon as it is tilted
+b) when the line through the centre of gravity passes outside the base
+c) when it is heavier than 100 N
+A: b
+Why: Then the weight turns it over.
+
+Q: A ball on level ground is in …
+a) unstable equilibrium
+b) stable equilibrium
+c) neutral equilibrium
+A: c
+Why: It stays wherever one puts it.
+[/exercise]
+# 6. Levers, couples, and a whole question
+**Levers** are moments at work. Small force × large distance = large force × small distance.
+- **Crowbar:** pivot near the stone. 1.2 m on your side, 0.1 m on the other: your 200 N become 2,400 N.
+- **Wheelbarrow:** pivot at the wheel, load in the middle, hands far out.
+- **Scissors, pliers, nutcracker, bottle opener, pump handle.**
+- **Your arm:** the pivot is the elbow. The muscle pulls only 4 cm away from it, the load lies 32 cm away. So the muscle must pull **eight times** as strongly as the weight in your hand!
+[picture: mome-levers | Long on your side, short on the side of the load. | Three levers: a crowbar under a stone, a wheelbarrow, an arm with a load]
+**A couple:** two equal and opposite forces that do not lie in one line, such as both hands on a steering wheel or a tap. They turn without shifting.
+= moment of a couple = one force × distance between the two
+> Example: Both hands pull with 15 N on a steering wheel with a diameter of 0.4 m: 15 × 0.4 = **6 N m**.
+
+## Slowly, once more: an exam question
+**A uniform metre rule is balanced at the 40 cm mark when a mass of 50 g hangs at the 10 cm mark. (a) Find the mass of the rule. (b) The 50 g are replaced by 80 g. Where must they hang so that it balances again?**
+
+I draw a long line and write on it: 10, 40, 50. These are all the important places.
+
+Pivot: 40. What hangs on the left? 50 g at 10. Distance to the pivot: 40 − 10 = **30 cm**. What is on the right? The rule itself, in its middle at 50! Distance: 50 − 40 = **10 cm**. (Here most marks are lost: people take the numbers on the rule, 10 and 50, instead of the **distances**.)
+
+(a) Left = right: 50 × 30 = m × 10. 1,500 = 10m. m = **150 g**. (Mass instead of weight is allowed here, as the 10 N/kg would stand on both sides.)
+
+Is that sensible? The rule is nearer to the pivot, so it must be heavier. 150 is more than 50 ✓. And a wooden metre rule of 150 g: yes.
+
+(b) Nothing has changed on the right: 150 × 10 = 1,500. Left: 80 × d = 1,500. d = **18.75 cm** from the pivot. Where is that on the rule? 40 − 18.75 = **21.25 cm mark**. They asked *where*, so I give the mark, not only the distance.
+
+> Stop and think: why does a tailor put the thick cloth close to the screw of the scissors, and not at the tips?
+Answer: There the distance from the pivot is **small**, so the force on the cloth is **large**.
+[exercise]
+Q: A crowbar: 150 N act 1 m from the pivot, the stone lies 0.1 m from it. What force lifts the stone, in N?
+A: 1500 N
+Why: 150 ÷ 0.1.
+
+Q: Two hands pull with 20 N each on a wheel with a diameter of 0.5 m. What is the moment of the couple, in N m?
+A: 10
+Why: 20 × 0.5.
+
+Q: The biceps pulls 5 cm from the elbow, a load of 40 N lies 30 cm from it. With what force does the biceps pull, in N?
+A: 240 N
+Why: 1,200 ÷ 5.
+[/exercise]
+# Practical: Balance a metre rule
+The most popular practical in the whole paper. It needs only a ruler, string and weights, and it gives you the mass of something that you have never weighed.
+## What you want to find out
+Is the clockwise moment really equal to the anticlockwise one, and how heavy is the metre rule?
+## Keep safe
+- Falling weights hurt toes. Work only a few centimetres above the table.
+- The edge of a knife-edge pivot may be sharp. Do not press your finger on it.
+## What you need
+- a metre rule, a pivot (a triangular block, or a loop of string on a stand)
+- two sets of weights (50 g, 100 g), thin string for loops
+
+**No laboratory?** Take a straight stick of 1 m and mark each centimetre with a pen. Hang it by a string from a branch. Equal bottle tops, or small plastic bags with the same number of stones or coins, are your weights: "4 stones" is as good a unit as grams.
+## What you do
+1. **Balance the empty rule.** Mark the point: this is its centre of gravity (near 50 cm).
+2. Leave the pivot there. Hang 100 g at 20 cm left of it. Shift 50 g on the right until it is **level**.
+3. Note both distances **from the pivot**. Repeat with four other pairs.
+4. **Now the weight of the rule:** move the pivot to the 40 cm mark. Hang 100 g on the left, and shift it until it balances.
+5. Note the distance x of the 100 g, and the distance y from the pivot to the centre of gravity of the rule.
+6. Repeat with the pivot at 35 cm, and take the mean.
+## What you write down
+| left: mass in g | distance in cm | moment | right: mass in g | distance in cm | moment |
+| 100 | 20 | 2,000 | 50 | 39.5 | 1,975 |
+| 100 | 15 | 1,500 | 150 | 10.1 | 1,515 |
+| 50 | 30 | 1,500 | 100 | 15.0 | 1,500 |
+
+(Example numbers.)
+## What it tells you
+- Both moments agree within a few per cent: the **principle of moments** holds.
+- Mass of the rule: 100 × x = m × y, so m = 100x ÷ y. Example: x = 12 cm, y = 10 cm: **120 g**.
+## What can go wrong
+- **Distances read from the end of the rule** instead of from the pivot. The most frequent mistake.
+- **Loops slip:** take thin string, and press it on with a little tape or wax.
+- **Wind and breath:** wait until it stands still. Look from the side whether it is level.
+- **The rule is not uniform:** so do step 1, and do not simply believe in "50 cm".
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| distance from the end of the ruler | from the **pivot** | it turns there |
+| forgetting the weight of the plank | put it in the **middle** | a real plank is heavy |
+| cm on one side, m on the other | the same unit on both | otherwise 100 times wrong |
+| heavier child further out | **nearer** | F × d is the same |
+| moment in joules | N m | no work is done |
+| couple = 2 × F × d | **F × d** | d is the whole distance between them |
+# Where you will meet it
+- **In the workshop:** spanner, crowbar, pliers.
+- **On the farm:** wheelbarrow, pump handle, ox yoke.
+- **On the road:** load low down, do not pile up the roof.
+- **On the lake:** sit in the canoe.
+- **In Biology:** your arms and jaws are levers.
+# In short
+- Moment = force × perpendicular distance from the pivot, in N m.
+- Balanced: clockwise = anticlockwise, and up = down.
+- The weight of a uniform beam acts in the middle.
+- Centre of gravity: hang it up twice, the lines cross there.
+- Stable: low and wide. It falls when the line leaves the base.
+- Couple: one force × distance between both.
+
+Now balance a broom on one finger and mark the point. Ask somebody: if we cut it here, would both parts be equally heavy? (No! The brush side is heavier, as it is shorter.)
+[end exercise]
+Q: 60 N act 0.5 m from a hinge. What is the moment, in N m?
+A: 30
+Why: 60 × 0.5.
+
+Q: A moment of 24 N m is needed, and one can pull with 80 N. How long must the spanner be, in m?
+A: 0.3 m
+Why: 24 ÷ 80.
+
+Q: 500 N sit 1.2 m left of a pivot. Where must 600 N sit on the right, in m?
+A: 1 m
+Why: 600 ÷ 600.
+
+Q: A uniform rule of 1 N balances at 50 cm. 2 N hang at 30 cm. Where must 4 N hang? Give the mark in cm.
+A: 60
+Why: 2 × 20 = 4 × 10, so 10 cm right of 50.
+
+Q: What does the principle of moments say for a balanced beam?
+a) All forces are equal
+b) Clockwise and anticlockwise moments are equal
+c) The weights lie equally far out
+A: b
+Why: About any point.
+
+Q: A uniform plank of 3 m and 150 N rests on its two ends. What does each support carry, in N?
+A: 75 N
+Why: The weight acts in the middle.
+
+Q: Where should heavy bags lie in a pickup?
+a) on the roof of the cabin
+b) far out at the back
+c) low down, near the middle
+A: c
+Why: A low centre of gravity.
+
+Q: Which is a couple?
+a) two hands turning a steering wheel
+b) two people pushing a car forwards
+c) a stone on a string
+A: a
+Why: Equal, opposite, not in one line.
+
+Q: A cone stands on its tip. What kind of equilibrium is this?
+a) stable
+b) neutral
+c) unstable
+A: c
+Why: The smallest touch, and it falls.
+
+Q: Why is a pipe pushed over a short spanner?
+a) to make the distance to the pivot larger
+b) to protect the hand
+c) to make the nut warmer
+A: a
+Why: The same force, a larger moment.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Take g = 10 N/kg.
+
+Q: A pump handle is pressed with 80 N, 1.1 m from its pivot. What is the moment, in N m?
+A: 88
+Why: 80 × 1.1.
+
+Q: The pump rod sits 0.2 m from the same pivot. What force does it get, in N?
+A: 440 N
+Why: 88 ÷ 0.2.
+
+Q: A force acts exactly through the pivot. What is its moment, in N m?
+A: 0
+Why: The distance is zero.
+
+Q: A metre rule is balanced at 50 cm. 30 g hang at 10 cm. At which mark must 40 g hang?
+A: 80
+Why: 30 × 40 = 40 × 30, so 30 cm right of the pivot.
+
+Q: A uniform beam of 400 N and 5 m lies on a pivot 2 m from the left end. What force at the left end balances it, in N?
+A: 100 N
+Why: 400 × 0.5 = F × 2.
+
+Q: A bridge has two supports, 8 m apart, and weighs nothing in this story. A cow of 6,000 N stands 2 m from A. What does B carry, in N?
+A: 1500 N
+Why: 6,000 × 2 ÷ 8.
+
+Q: And what does A carry, in N?
+A: 4500 N
+Why: Together they carry 6,000 N.
+
+Q: Why does a goalkeeper stand with the legs apart?
+a) to be taller
+b) for a wide base and a low centre of gravity
+c) to have less weight
+A: b
+Why: Both make a body more stable.
+
+Q: A plumb line is used to find …
+a) the mass of a card
+b) the area of a card
+c) the centre of gravity of a card
+A: c
+Why: Two lines drawn from two holes cross there.
+
+Q: A wheelbarrow: the load of 600 N lies 0.5 m from the wheel, the hands are 1.5 m from it. What must the hands lift, in N?
+A: 200 N
+Why: 300 ÷ 1.5.
+
+Q: Which is most stable?
+a) a low, wide box
+b) a tall, narrow box
+c) a tall box with a heavy top
+A: a
+Why: Its line leaves the base last.
+
+Q: A tap has arms of 3 cm on each side. Each side is pushed with 10 N. What is the moment, in N cm?
+A: 60
+Why: 10 × 6: the whole distance between the forces.
+[/quiz]
+[assignment]
+Instructions: Draw the beam with all forces and distances first. Total: 43 marks.
+
+Q: a) Define the moment of a force, with its unit. b) State the principle of moments. c) A door is 0.8 m wide. Somebody holds it shut in the middle with 50 N. With what force must you push at the handle edge to open it? [8]
+A: a) Force times perpendicular distance from the pivot (2), N m (1). b) For a balanced body the clockwise moments about a point equal the anticlockwise moments about it (2). c) 50 × 0.4 = F × 0.8 (1), F = 25 N (1), a little more to open it (1).
+
+Q: A uniform plank is 5 m long and weighs 250 N. It rests on a pivot 2 m from the left end. A boy of 400 N stands on the left end. a) Draw the plank with all forces. b) Where must a girl of 500 N stand so that it balances? c) What does the pivot carry? [10]
+Paper: blank
+A: a) Pivot, 400 N at the left end, 250 N in the middle, 500 N on the right (3). b) 400 × 2 = 800 (1); weight of the plank 250 × 0.5 = 125 (2); 500d = 675 (1), d = 1.35 m right of the pivot (1). c) 400 + 250 + 500 (1) = 1,150 N (1).
+
+Q: A bridge of 12 m and 30,000 N rests on supports A and B at its ends. A lorry of 60,000 N stands 3 m from A. a) Find what each support carries. b) How does this change while the lorry drives towards B? [9]
+A: a) About A: 30,000 × 6 + 60,000 × 3 (2) = 360,000 (1) = 12B, B = 30,000 N (2), A = 90,000 − 30,000 = 60,000 N (2). b) B carries more and more, A less and less (1), the sum stays 90,000 N (1).
+
+Q: a) Explain with the centre of gravity and the base why a lorry with a high load falls over in a bend or on a slope, while an empty one does not. b) Give three pieces of advice for loading a pickup. [7]
+Paper: blank
+A: a) The high load lifts the centre of gravity (1), so at a small tilt the vertical line through it passes outside the wheels (2), and its weight turns the lorry over (1). b) Heavy things at the bottom, in the middle, tied down so that they cannot slide, not higher than the sides: any three (3).
+
+Q: Find three levers **in your home or on your farm**. a) Sketch each one, with pivot, effort and load. b) Measure the two distances of one of them, and calculate how many times your force is enlarged. c) How could it be made even stronger? [9]
+Paper: blank
+A: a) Three real levers, each with the three points marked rightly (5). b) Own measurements from the pivot (1), and distance of effort divided by distance of load (2). c) A longer handle or the load nearer to the pivot (1).
+[/assignment]
+[practical questions]
+Instructions: Answer as in the practical paper. Total: 33 marks.
+
+Q: A metre rule is balanced at its centre of gravity, 50.2 cm. A learner hangs 100 g on the left and balances it with a mass M on the right: distance of the 100 g: 10, 15, 20, 25, 30 cm; distance of M: 6.7, 10.0, 13.3, 16.8, 20.0 cm. a) Plot the distance of M (up) against the distance of the 100 g (along). b) Find the gradient. c) Use it to find M. [13]
+Paper: grid
+A: a) Axes with names and units (2), scale (1), five points (3), best line through the origin (1). b) Two far points used (1), gradient about 0.67 (2). c) 100 × a = M × b, so M = 100 ÷ gradient (2) = about 150 g (1).
+
+Q: You have a metre rule, a pivot, string and one 100 g mass, but no balance. a) Describe step by step how you find the mass of the rule. b) The rule balances with the pivot at 35 cm and the 100 g at 15 cm. Its centre of gravity is at 50 cm. Calculate its mass. c) Name two sources of error. [11]
+A: a) Balance the empty rule to find its centre of gravity (1), move the pivot to one side (1), hang the 100 g on the shorter side and shift it until the rule is level (1), note both distances from the pivot (1), calculate with the principle of moments (1). b) 100 × 20 = m × 15 (2), m = 133 g (2). c) Loops that slip, wrong reading, not quite level, wind: any two (2).
+
+Q: You are given a piece of cardboard of any shape, a pin, a string with a small stone, a ruler and a pencil. a) Describe how you find the centre of gravity. b) How do you test whether your point is right? c) Why must the cardboard hang freely? [9]
+A: a) Hole near the edge, hang on the pin (1), plumb line from the same pin (1), mark and draw the line when all is still (1), repeat from another hole (1), the lines cross in the centre of gravity (1). b) A third line must pass through the same point (1), or it balances there on a finger tip (1). c) Otherwise it cannot turn until the centre of gravity lies under the pin (2).
+[/practical questions]
