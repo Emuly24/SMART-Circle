@@ -1,0 +1,486 @@
+Title: Words in teams: phrases and clauses
+Topic: Phrases and clauses
+Summary: Long sentences look like a wall, but they are built from two kinds of stones: phrases and clauses. We learn to see the joints, to name the job of each team, and to join short sentences to good long ones, as the examination asks.
+Objectives:
+- Tell a phrase from a clause by looking for a subject and its verb
+- Name noun, adjective and adverb phrases and give their jobs
+- Tell the main clause from the subordinate clause
+- Use noun, relative (adjective) and adverb clauses
+- Join sentences with who, which, whose, where, because, although and that
+- Turn a clause into a phrase and back again
+===
+# Why this matters to you
+Here is a sentence from a newspaper: *"The boy who found the bag that the nurse had lost while she was running for the bus brought it back."* Who brought what back? Many shake their heads after the first reading.
+
+But whoever knows where the joints are takes it apart like a chicken: *The boy … brought it back.* This is the whole sentence. The rest hangs on it: *who found the bag*, *that the nurse had lost*, *while she was running for the bus*. Four small pieces, each of them easy.
+
+- **When reading:** laws, contracts, exam questions are written like this. Who can take them apart is not cheated.
+- **When writing:** whoever writes only short sentences sounds like a child. Whoever joins everything with *and* does so too.
+- **In the exam:** *Join the sentences with …*, *Name the underlined clause*, *Is it a phrase or a clause?*
+[picture: cl3-chicken | Take it apart at the joints. | A long sentence as a chain of four wagons: the boy … brought it back in green; who found the bag; that the nurse had lost; while she was running for the bus]
+# Before we start
+## What is this topic about?
+> Imagine: a football club. There are single players: **words**. There are small groups that always train together: the goalkeeper and his two defenders, for example. They are a group, but they cannot play a match alone: **phrases**. And there is a whole team with a captain and a ball: a **clause**. If the team can play on its own, it is a main clause. If it may only play with a bigger team beside it, it is a subordinate clause.
+
+## What you need from before
+- Every sentence has a **subject** (who?) and a **verb** (does what?).
+- Nouns, adjectives and adverbs and their jobs.
+- The joining words *and, but, because, when, if*.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| phrase | a group of words **without** subject + verb |
+| clause | a group of words **with** subject + verb |
+| main clause | can stand alone |
+| subordinate clause | cannot stand alone |
+| antecedent | the noun to which *who* or *which* points |
+| to join | to make one sentence out of two |
+# 1. Phrase or clause? Look for the heart
+**A clause has a heart:** a subject and a verb that shows the time. **A phrase has none.**
+| Phrase | Clause |
+| in the early morning | **when the sun rises** |
+| after the rain | **after it rained** |
+| because of her illness | **because she was ill** |
+| the girl with the red bag | the girl **who carries the red bag** |
+| walking along the road | **while we were walking** along the road |
+[picture: cl3-heart | Does it have a heart? Who + does. | Two figures made of words: after the rain without a heart, after it rained with a red heart in which stand it and rained]
+**Careful: -ing and to alone are no heart.** *Walking along the road* has a word of doing, but who walks, and when? No time, no subject: **phrase**. Likewise *to win the match*.
+
+**Test in two seconds:** Can I put the verb into another time? *after it rained → after it rains*: it goes, so it is a **clause**. *after the rain → ?* Nothing there to change: **phrase**.
+
+> Think of: a torch. The phrase is a torch without a battery: it has the form, one can hold it, it is useful for knocking in a nail. But it does not shine on its own. Subject and verb are the battery.
+
+> Stop and think: *before sunset* and *before the sun sets*: which is which?
+Answer: *before sunset* is a **phrase** (only a noun). *before the sun sets* is a **clause**: the sun (subject) sets (verb).
+[exercise]
+Q: "under the big mango tree" is …
+a) a clause
+b) a phrase
+c) a sentence
+A: b
+Why: There is no verb in it.
+
+Q: "because the road was wet" is …
+a) a phrase
+b) a main clause
+c) a subordinate clause
+A: c
+Why: It has the road + was, but it cannot stand alone.
+
+Q: Which one is a clause?
+a) what he said
+b) his last words
+c) during the speech
+A: a
+Why: He said: subject and verb.
+[/exercise]
+# 2. Phrases and their jobs
+A phrase does the work of **one** word. Ask: by which single word could I replace it?
+| Kind | Does the work of | Example |
+| **noun phrase** | a noun | ***The old man with the stick** sat down.* (= He) |
+| **verb phrase** | the verb with helpers | *She **has been waiting**.* |
+| **adjective phrase** | an adjective | *the girl **with the red bag*** (which girl?) |
+| **adverb phrase** | an adverb | *He came **in the evening**.* (when?) |
+| **infinitive phrase** | noun, adjective or adverb | ***To win** is nice.* |
+| **gerund phrase** | a noun | ***Growing tomatoes** is hard work.* |
+| **participle phrase** | an adjective | *the boy **sitting by the door*** |
+
+**The same phrase, two jobs:** *The man **in the shop** is my uncle* (which man? adjective phrase). *I met him **in the shop*** (where? adverb phrase). The form does not decide; the **question** does.
+[picture: cl3-replace | One word can sit in for the whole phrase. | The words The old man with the stick in a big box, an arrow to the small word He; in the evening with an arrow to then]
+**A famous accident:** ✗ *Walking home, **a snake** bit me.* Who was walking home? According to this sentence: the snake! A participle phrase always belongs to the **subject** that follows it. ✓ *Walking home, **I** was bitten by a snake.* Or: *While I was walking home, a snake bit me.*
+
+> Real life: In a school magazine stood: "Cooked with tomatoes, **the head teacher** praised our beans." The whole school laughed for a week. So whenever you begin with *-ing* or *-ed*, look at the first word after the comma: is it the one who does it?
+
+> Try it: replace by one word: *a) She spoke **with great care**. b) **The boys from our class** have won.*
+Answer: a) **carefully** (adverb phrase). b) **They** (noun phrase).
+
+**How do I find where a phrase ends?** Try to push it about as one block. *In the evening | he | reads | a book with many pictures.* You can move *in the evening* to the end as a whole. But you can never tear it apart: ✗ *In he the evening reads*. What moves together, belongs together. This is how you find the joints in any sentence, even in a language that you have only begun to learn.
+[exercise]
+Q: "The woman with the basket is my aunt." What is "with the basket"?
+a) an adverb phrase
+b) a verb phrase
+c) an adjective phrase
+A: c
+Why: It tells which woman.
+
+Q: "We left at midnight." What is "at midnight"?
+a) an adverb phrase
+b) a noun phrase
+c) an adjective phrase
+A: a
+Why: When did we leave?
+
+Q: Which sentence makes sense?
+a) Running fast, the bus was caught by Peter.
+b) Running fast, Peter caught the bus.
+c) Running fast, the door of the bus closed.
+A: b
+Why: Peter ran, so Peter must follow the comma.
+[/exercise]
+# 3. Main clause and subordinate clause
+**Main:** could be written alone with a full stop. ***We went out** when the rain stopped.*
+**Subordinate (dependent):** begins with a word that makes it lean on something: *when, because, although, if, that, who, which, where, until, so that…*
+
+| Kind | Work of | Question | Example |
+| **noun clause** | a noun | what? | *I know **that she is ill**.* |
+| **adjective (relative) clause** | an adjective | which one? | *the boy **who sings*** |
+| **adverb clause** | an adverb | when, where, why, how, in which case? | *She stayed **because she was ill**.* |
+
+And the **conditional** clause (*if it rains*) is an adverb clause too.
+[picture: clause-chairs | The chair gives the job. A word can sit on it, or a whole clause. | Three chairs with signs name, painter, and time place reason; on them sit what you want, that he built, and when it got dark]
+**The same first word, three jobs.** Look at *where*:
+- *I know **where he lives**.* I know **what?** → noun clause.
+- *The house **where he lives** is old.* **Which** house? → adjective clause.
+- *We sat **where there was shade**.* We sat **where?** → adverb clause.
+
+Never name a clause by its first word! Ask the main clause your question, and listen to what it answers.
+
+**The order may change:** *When the rain stopped**,** we went out.* Subordinate first: **comma**. *We went out when the rain stopped.* Main clause first: mostly no comma.
+
+> Imagine: a child on its mother's back. The child can look forward over her shoulder or sleep behind. But it is always tied to her with the cloth: *when, because, who*. If you set it alone at the roadside, ✗ *"Because she was ill."*, everybody who passes asks: "Where is its mother?"
+
+> Stop and think: *I do not know **why he left**. The reason **why he left** is a secret.* What are the two clauses?
+Answer: First: I do not know **what?** → noun clause. Second: **which** reason? → adjective clause.
+
+**How many clauses has a sentence?** Count the verbs that show a time. *When the bell **rang**, the boys who **were playing** outside **ran** to the class.* Three verbs, so three clauses: one main clause (*the boys ran to the class*) and two that lean on it. If you count a verb and can find no subject for it, look again: you have caught an *-ing* or a *to*.
+[exercise]
+Q: "I believe that you are right." What is "that you are right"?
+a) a noun clause
+b) an adverb clause
+c) an adjective clause
+A: a
+Why: I believe what?
+
+Q: "She sang while she was cooking." What is "while she was cooking"?
+a) a noun clause
+b) an adverb clause
+c) the main clause
+A: b
+Why: When did she sing?
+
+Q: "The cup that you broke was mine." What is "that you broke"?
+a) an adverb clause
+b) a noun clause
+c) an adjective clause
+A: c
+Why: Which cup?
+[/exercise]
+# 4. Relative clauses: who, which, whose, where
+| Word | For | Example |
+| **who** | people, does it | the man **who** sells fish |
+| **whom** (formal), who, that, – | people, gets it | the man (**whom**) I met |
+| **which / that** | things, animals | the phone **which** rang |
+| **whose** | belonging | the boy **whose** bicycle was stolen |
+| **where** | place | the village **where** I was born |
+| **when** | time | the day **when** we met |
+
+**How to join:** *The man is my neighbour. He sells fish.*
+1. Same person twice: *the man = he*.
+2. Strike out the second: *he* goes, and **who** comes in its place.
+3. Put the clause **directly behind its noun**: *The man **who sells fish** is my neighbour.* ✓
+✗ *The man is my neighbour who sells fish.* ✗ *The man who **he** sells fish …* (struck out is struck out!)
+[picture: clause-join | The second name goes away. Who takes its place. | Two trains: This is the girl, and She won the prize; the word she is crossed out and a hook marked who joins them]
+**whose:** *The boy went to the police. **His** bicycle was stolen.* his → whose: *The boy **whose bicycle was stolen** went to the police.* (*who's* = who is!)
+
+**May I leave it out?** Yes, if a new subject follows: *the phone (that) **I** bought*. No, if *who/that* is itself the subject: *the phone **that** rang*.
+
+**Commas or not?**
+[picture: clause-commas | Without commas: which one? With commas: extra news that you can lift out. | Left: three brothers, one circled, My brother who lives in Zomba. Right: one brother, and a box with two handles marked who lives in Zomba]
+- *My brother **who lives in Zomba** is a nurse.* (I have several; this one.)
+- *My brother**,** who lives in Zomba**,** is a nurse.* (I have one; by the way, he lives there.) With commas never *that*.
+
+> Think of: a picture frame. Without commas the clause holds the picture itself: take it away, and nobody knows who is meant. With commas it is only a frame: pretty, but one can lift it off.
+
+> Try it: join with *whose*: *The woman thanked us. We had found her goat.*
+Answer: The woman **whose goat we had found** thanked us.
+[exercise]
+Q: Complete with one word: The girl ___ mother is a nurse helped us.
+A: whose
+Why: Her mother: belonging.
+
+Q: Complete with one word: This is the school ___ I learnt to read.
+A: where
+Why: A place.
+
+Q: Which sentence is right?
+a) The dog which it barked was ours.
+b) The dog which barked was ours.
+c) The dog was ours which barked it.
+A: b
+Why: Which takes the place of it.
+[/exercise]
+# 5. From clause to phrase, and back
+Exams love this exchange, and good writers too: a phrase is **shorter**, a clause is **clearer**.
+| Clause | Phrase |
+| **Because it rained**, we stayed. | **Because of the rain** we stayed. |
+| **Although he was ill**, he came. | **In spite of his illness** he came. |
+| the boy **who is sitting by the door** | the boy **sitting by the door** |
+| the house **which was built by my father** | the house **built by my father** |
+| **When I arrived**, … | **On arriving**, … / **On my arrival** … |
+| **After he had eaten**, he slept. | **After eating**, he slept. / **Having eaten**, … |
+| I came **so that I could help**. | I came **to help**. |
+| She is too tired; **she cannot walk**. | She is **too tired to walk**. |
+[picture: cl3-press | Press the clause, and a phrase comes out. | A hand press: on top the clause because it was raining goes in, below the phrase because of the rain comes out; an arrow leads back up]
+**The most important pairs, once more:**
+- *because* + clause – *because of* + noun
+- *although* + clause – *in spite of / despite* + noun or -ing
+- *while* + clause – *during* + noun
+- *as soon as* + clause – *on* + -ing
+
+> Imagine: dried fish. The fresh fish is big and full of water: a clause. Dried it is small and light and can be taken along: a phrase. With water it becomes big again. You need both: dried for the journey, fresh for the feast.
+
+> Stop and think: make a phrase: *Although the road was bad, the bus arrived on time.*
+Answer: **In spite of the bad road** the bus arrived on time.
+[exercise]
+Q: Complete with one word: We stopped because ___ the noise.
+A: of
+Why: Only a noun follows.
+
+Q: Which sentence is right?
+a) In spite of he was tired, he worked.
+b) Although his tiredness, he worked.
+c) In spite of being tired, he worked.
+A: c
+Why: In spite of + noun or -ing.
+
+Q: "The bridge built by the villagers is strong." Which clause is hidden in it?
+a) which was built by the villagers
+b) which built the villagers
+c) who the villagers built
+A: a
+Why: The short form leaves out "which was".
+[/exercise]
+# 6. Joining well
+**Ask first: how do the two sentences belong together?** Reason? Contrast? Time? The same person? Only then choose the word.
+| Relation | Words |
+| reason | because, since, as |
+| result | so … that, such … that, so |
+| purpose | so that, in order to |
+| contrast | although, whereas, but |
+| time | when, while, before, after, until, as soon as |
+| condition | if, unless |
+| the same noun | who, which, whose, where |
+
+- **so … that:** + adjective: *He was **so** tired **that** he slept in his shoes.* **such … that:** + noun: *It was **such a** hot day **that** …*
+- **not only … but also**, **no sooner … than:** *No sooner **had** he sat down **than** the phone rang.* (The verb jumps to the front!)
+## Slowly, once more: five crumbs become bread
+Five sentences of a small child: *Ruth has a brother. His name is John. He is eight. He fell from a tree. He did not cry.*
+
+**First question: what is the main news?** That he fell and did not cry. Everything else is explanation.
+
+**Second: what may become a phrase or a clause?**
+- *His name is John* → just **John** beside *brother*: *Ruth's brother John*. (A whole sentence becomes one word!)
+- *He is eight* → *who is eight*, or shorter **eight-year-old**.
+- *fell* and *did not cry*: a contrast → **although**.
+
+**Third: put together:** *Although Ruth's eight-year-old brother John fell from a tree, he did not cry.*
+
+**Fourth: take it apart again as a test.** Main clause: *he did not cry.* ✓ can stand alone. Subordinate: *although … John fell.* Heart: John + fell ✓. Comma after it ✓.
+
+Thirty words became fourteen, and nothing has been lost. This is not "showing off with long sentences". It is the opposite: you have **tidied up**.
+
+**And do not overdo it.** After two long sentences write a short one. It hits.
+[picture: cl3-crumbs | Five crumbs, one loaf. | Five small crumbs with short sentences on the left, an arrow, and on the right one loaf with the joined sentence]
+> Think of: a wall. Bricks without mortar fall over: short sentences without joints. Mortar without bricks runs away: *and, and, and, which, because*. A good wall has both, and now and then a window.
+
+> Stop and think: join with *so … that*: *The bag was heavy. Nobody could lift it.*
+Answer: The bag was **so heavy that** nobody could lift it.
+[exercise]
+Q: Complete with one word: It was ___ a cold night that the water froze.
+A: such
+Why: Such a + adjective + noun.
+
+Q: "He studied. He wanted to pass." Which join is best?
+a) He studied although he passed.
+b) He studied so that he would pass.
+c) He studied unless he passed.
+A: b
+Why: The purpose.
+
+Q: Which sentence is complete?
+a) Because the bus was late.
+b) Although the bus was late.
+c) We walked because the bus was late.
+A: c
+Why: The main clause is "we walked".
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| ✗ *Because I was late.* | **I ran** because I was late. | the child needs its mother |
+| ✗ The man *who he* came … | The man **who** came … | struck out is struck out |
+| ✗ *Although* he was ill, *but* he came. | Although he was ill, he came. | one joint is enough |
+| ✗ *Despite* it rained | **Although** it rained | despite + noun |
+| ✗ *Walking home, a snake …* | Walking home, **I** … | who was walking? |
+| ✗ the boy *who's* bag … | the boy **whose** bag … | who's = who is |
+| ✗ naming by the first word | ask the question | *where* can do three jobs |
+# Where you will meet it
+- **In laws and contracts:** *Any person who … shall …* Look for the main clause first.
+- **In exam questions:** *"Explain, giving reasons, why the plant that was kept in the dark …"*
+- **In Mathematics:** *the number which is divisible by 3.*
+- **In the Bible and the Quran, in speeches:** long sentences that carry like waves.
+- **In your compositions:** mix short and long.
+# In short
+- Heart (subject + verb): clause. No heart: phrase.
+- Phrase = work of one word. Ask which question it answers.
+- Main clause stands alone; subordinate leans.
+- Noun (what?), adjective (which?), adverb (when, where, why?).
+- who, which, whose, where directly behind the noun.
+- because – because of; although – in spite of.
+
+Now take the longest sentence on any page that you find today, and take it apart with somebody: where is the main clause?
+[end exercise]
+Q: "in spite of the heat" is …
+a) a clause
+b) a phrase
+c) a sentence
+A: b
+Why: No subject with a verb.
+
+Q: Which part can stand alone? "If you hurry, you will catch the bus."
+a) you will catch the bus
+b) if you hurry
+c) hurry, you
+A: a
+Why: The main clause.
+
+Q: Complete with one word: The teacher ___ taught us Physics has retired.
+A: who / that
+Why: A person who does it.
+
+Q: "Nobody knows where the key is." What is "where the key is"?
+a) an adverb clause
+b) an adjective clause
+c) a noun clause
+A: c
+Why: Nobody knows what?
+
+Q: "The shop where I work is closed." What is "where I work"?
+a) an adjective clause
+b) a noun clause
+c) an adverb clause
+A: a
+Why: Which shop?
+
+Q: Complete with one word: He was so angry ___ he could not speak.
+A: that
+Why: So … that.
+
+Q: Which sentence is right?
+a) The woman is a doctor who she lives here.
+b) The woman who lives here is a doctor.
+c) The woman who she lives here is a doctor.
+A: b
+Why: Behind the noun, and without she.
+
+Q: Complete with "because" or "because of": The match was stopped ___ the rain.
+A: because of
+Why: A noun follows.
+
+Q: Complete with "during" or "while": Somebody called ___ you were out.
+A: while
+Why: A clause follows.
+
+Q: "Having finished his work, he went home." What is the first part?
+a) a main clause
+b) a noun clause
+c) a participle phrase
+A: c
+Why: Having finished shows no subject.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Look for the heart.
+
+Q: Which one is a phrase?
+a) as soon as she came
+b) the boys in the back row
+c) when I was young
+A: b
+Why: No verb.
+
+Q: "My plan is that we start early." What is "that we start early"?
+a) a noun clause
+b) an adjective clause
+c) an adverb clause
+A: a
+Why: My plan is what?
+
+Q: "She speaks as her mother does." The second part is …
+a) a noun clause
+b) a phrase
+c) an adverb clause
+A: c
+Why: How does she speak?
+
+Q: "Playing football is fun." What is "playing football"?
+a) a clause
+b) a gerund phrase used as a noun
+c) an adverb phrase
+A: b
+Why: What is fun? It could be replaced by "it".
+
+Q: Complete with one word: The farmer ___ cows were ill called the vet.
+A: whose
+Why: His cows.
+
+Q: In which sentence may the relative word be left out?
+a) The boy who won is here.
+b) The bus that came was full.
+c) The book that I read was good.
+A: c
+Why: A new subject follows: I.
+
+Q: Which sentence has the comma in the right place?
+a) When we arrived, it was dark.
+b) When, we arrived it was dark.
+c) When we, arrived it was dark.
+A: a
+Why: After the subordinate clause in front.
+
+Q: Complete with one word: They worked ___ it was dark, and then went home.
+A: until / till
+Why: Up to this time.
+
+Q: Which word turns "the girl who is standing there" into a phrase?
+a) The girl stands there.
+b) the girl standing there
+c) the girl who there
+A: b
+Why: Who is falls away.
+
+Q: "Although it was late, but we went on." What is the matter?
+a) The comma is missing
+b) The verb is wrong
+c) There is one joining word too many
+A: c
+Why: Either although or but.
+
+Q: My father, who is a driver, is often away. How many fathers has the speaker?
+A: 1
+Why: With commas the clause is only extra news.
+
+Q: Complete with "so" or "such": They are ___ kind people that everybody loves them.
+A: such
+Why: Kind people: a noun follows.
+[/quiz]
+[assignment]
+Instructions: Write whole sentences. Total: 44 marks.
+
+Q: Say whether the underlined part is a phrase or a clause, and name its kind: a) I met him (at the bus stage). b) (What you say) is true. c) The hen (that laid this egg) is brown. d) He left (before the lesson ended). e) (The tall man with the hat) waved. [10]
+A: a) Phrase, adverb. b) Clause, noun. c) Clause, adjective or relative. d) Clause, adverb of time. e) Phrase, noun (10, two each).
+
+Q: Join each pair with the word given: a) The boy is my cousin. He won the race. (who) b) I know a man. His house was burnt. (whose) c) She was hungry. She did not complain. (although) d) The tea was hot. I could not drink it. (so … that) e) That is the hospital. I was born there. (where) f) He sat down. The phone rang. (no sooner) [12]
+A: The boy who won the race is my cousin. I know a man whose house was burnt. Although she was hungry, she did not complain. The tea was so hot that I could not drink it. That is the hospital where I was born. No sooner had he sat down than the phone rang (12, two each).
+
+Q: Change the clause into a phrase: a) Because the sun was hot, we rested. b) Although she had a fever, she sang. c) The letter which was written by Ada is here. d) He came so that he could help. e) While they were at school, it rained. [5]
+A: Because of the hot sun. In spite of her fever, or having a fever. The letter written by Ada. He came to help. During school, or during their lessons (5, one each).
+
+Q: a) What is wrong with "Flying over the lake, we saw a large bird"? Who was flying? b) Write it so that the bird is flying. c) Explain the difference between "My sister who lives in Salima is ill" and "My sister, who lives in Salima, is ill". [7]
+A: a) It says that we were flying (1), for the phrase belongs to the subject after the comma (1). b) We saw a large bird flying over the lake (2). c) Without commas: one of several sisters (1); with commas: the only sister, extra news (1); commas can be lifted out (1).
+
+Q: Write about 100 words on a person **from your family or village** whom you admire. Use at least one noun clause, two relative clauses, two adverb clauses, and one short sentence that stands alone. Underline the clauses, and write their kinds in the margin. [10]
+Paper: lines
+A: A real person, described so that one can see them (3), the clauses asked for, rightly built (4), named rightly (2), good mixture of long and short sentences (1).
+[/assignment]
