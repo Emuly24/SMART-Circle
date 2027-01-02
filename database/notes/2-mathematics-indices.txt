@@ -1,0 +1,499 @@
+Title: The small number with great power: indices
+Topic: Indices
+Summary: One grain of maize, then two, four, eight: after 64 squares no store in the world is large enough. We learn to write such numbers short, to multiply and divide them in the head, and what a zero, a minus or a fraction up there means.
+Objectives:
+- Explain what a base and an index are, and work out powers
+- Use the laws for multiplying, dividing and raising powers
+- Explain why any number to the power of zero is 1
+- Work with negative indices and with fractions as indices
+- Write very large and very small numbers in standard form
+===
+# Why this matters to you
+An old story tells of a clever servant. The king asks, "What do you want as a reward?" The servant points to the chess board: "Lay one grain of maize on the first square, two on the second, four on the third, and always twice as many on the next." The king laughs: so little! But on square 11 there are already 1 024 grains, on square 21 over a million. And for the last square he would need more maize than the whole world harvests in hundreds of years.
+
+This is how things grow that double: a rumour, a message that you forward, bacteria in warm milk, a debt at the money lender's. Whoever does not know this laughs like the king, until it is too late.
+
+The writing for it is tiny: 2^{63}. Two numbers, and there is more in them than in a whole store.
+[picture: ind-chess | 1, 2, 4, 8, 16: harmless. But the board has 64 squares. | The first five squares of a chess board with 1, 2, 4, 8, 16 grains, then an arrow to a hill of maize higher than a house]
+# Before we start
+## What is this topic about?
+> Imagine: you have to write 5 + 5 + 5 + 5 + 5 + 5. This takes long, so people invented a short form: 6 × 5. And if you have to write 5 × 5 × 5 × 5 × 5 × 5? Somebody was lazy here as well, and wrote a small 6 at the top: 5^6. So the small number is only a **counter**: it says how many fives are standing there.
+
+Nearly everything in this topic follows from it. If you ever forget a rule, write the numbers out in full and count them.
+
+## What you need from before
+- Multiplying and dividing.
+- Cancelling fractions: frac{5 x 5 x 5}{5 x 5} = 5.
+- Plus and minus numbers: 3 − 5 = −2.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| base | the large number below, which is multiplied |
+| index (plural: indices) | the small number at the top: how many times |
+| power | base and index together, such as 2^5 |
+| squared | to the power of 2 |
+| cubed | to the power of 3 |
+| reciprocal | one divided by the number: of 5 it is frac{1}{5} |
+| standard form | a number from 1 up to 10, times a power of ten |
+# 1. What does the small number say?
+> Key idea: 2^5 means 2 × 2 × 2 × 2 × 2. The **base** is 2. The **index** 5 counts how many twos there are.
+[picture: ind-name | The base is multiplied. The index only counts. | A large 2 with a small 5 at the top; arrows: base, index; below it 2 × 2 × 2 × 2 × 2 = 32]
+> Example: What is 3^4?
+= 3^4 = 3 x 3 x 3 x 3
+
+1. 3 × 3 = 9
+2. 9 × 3 = 27
+3. 27 × 3 = **81** ✓
+
+The mistake that nearly everybody makes once: 3^4 is **not** 3 × 4 = 12!
+
+Learn these by heart, they come all the time:
+| Power of | 2 | 3 | 4 | 5 |
+| **2** | 4 | 8 | 16 | 32 |
+| **3** | 9 | 27 | 81 | 243 |
+| **5** | 25 | 125 | 625 | 3125 |
+| **10** | 100 | 1 000 | 10 000 | 100 000 |
+
+With ten it is easiest: the index counts the **zeros**.
+
+Careful with minus: (−2)^4 = (−2) × (−2) × (−2) × (−2) = **16**. An even number of minus signs gives plus. But −2^4 without brackets means −(2^4) = **−16**.
+
+A letter without an index has an invisible one: x = x^1.
+
+> Think of: twins. Each of them gets twins, and each of these twins again. In five generations it is not 2 × 5 = 10 children, but 2 × 2 × 2 × 2 × 2 = 32. Multiplying runs away from adding like a minibus from a pedestrian.
+
+> Stop and think: which is larger, 2^{10} or 10^2?
+Answer: 2^{10} = 1 024, and 10^2 = only 100. What counts is the index more than the base.
+[exercise]
+Q: What does 7^3 mean?
+a) 7 × 3
+b) 7 × 7 × 7
+c) 7 + 7 + 7
+A: b
+Why: The index counts how many sevens are multiplied.
+
+Q: Work out 2^6.
+A: 64
+Why: 2, 4, 8, 16, 32, 64.
+
+Q: Work out (−3)^2.
+A: 9
+Why: Minus times minus is plus.
+
+Q: Which number is the base in 5^8?
+a) 5
+b) 8
+c) 40
+A: a
+Why: It stands below and is multiplied.
+[/exercise]
+# 2. Multiplying and dividing: count, do not calculate
+What is 2^3 × 2^4? Write it out:
+= 2^3 x 2^4 = (2 x 2 x 2) x (2 x 2 x 2 x 2) = 2^7
+
+Three twos and four more twos: seven twos.
+[picture: ind-multiply | Three twos and four twos are seven twos. | Three boxes with a 2 and four boxes with a 2 are pushed together into a row of seven boxes, 2 to the power 7]
+> Key idea: **Multiplying: add the indices.** a^m × a^n = a^{m+n}
+
+And dividing? Write it as a fraction, and cancel:
+= frac{2^5}{2^3} = frac{2 x 2 x 2 x 2 x 2}{2 x 2 x 2} = 2^2
+[picture: ind-divide | Three pairs cancel. Two twos are left. | A fraction with five twos above and three twos below; three pairs are crossed out in red and two remain above]
+> Key idea: **Dividing: take the indices away.** a^m ÷ a^n = a^{m−n}
+
+It only works if the **base is the same**. 2^3 × 5^4 cannot be made shorter.
+
+> Example: Simplify 3x^4 × 5x^2.
+1. The numbers: 3 × 5 = 15
+2. The letters: x^4 × x^2 = x^6
+3. So **15x^6** ✓
+
+> Example: Simplify frac{12a^7}{4a^2}.
+1. The numbers: 12 ÷ 4 = 3
+2. The letters: a^{7−2} = a^5
+3. So **3a^5** ✓
+
+Look: with the **large** numbers you calculate as always. Only the **small** ones are added or taken away.
+
+> Imagine: two strings of beads, one with three beads and one with four. You tie them together. Nobody multiplies 3 by 4: you have seven beads on one string. The multiplication sign is only the knot.
+
+> Try it: simplify y^9 ÷ y × y^2. (Think of the invisible one!)
+Answer: 9 − 1 + 2 = 10, so **y^{10}**.
+## Slowly, once more: talking it through
+Let us do one together as if we were sitting side by side: frac{6x^5 x 4x^3}{8x^2}.
+
+First take a breath and look. There are large numbers and there are letters with small numbers. They do not get in each other's way, so we put them in two heaps.
+
+- **Heap one, the large numbers.** Above the line stand 6 and 4, multiplied. This is 24. Below stands 8. And 24 ÷ 8 = 3. Heap one is finished.
+- **Heap two, the letters.** Above there are five x and three more x, all multiplied. So eight x stand there in a row. Below stand two. Each x below takes one x above with it out of the game. Eight minus two: six are left.
+
+Put the heaps together again: **3x^6**. Did you notice that nobody had to know what x is? It could be the number of bags, or the age of your uncle. The rule holds for every number.
+
+If you are ever not sure whether to add or to multiply, take the tiny example 2^1 × 2^1. You know that 2 × 2 = 4 = 2^2. Adding gives 1 + 1 = 2. Right! Multiplying would give 1 × 1 = 1. Wrong! Such a tiny example takes five seconds and saves you a whole question.
+[exercise]
+Q: x^5 × x^4 = x to which power?
+A: 9
+Why: 5 + 4.
+
+Q: a^8 ÷ a^2 = a to which power?
+A: 6
+Why: 8 − 2, and not 8 ÷ 2.
+
+Q: Simplify 2x^3 × 4x^5.
+a) 6x^8
+b) 8x^{15}
+c) 8x^8
+A: c
+Why: 2 × 4 = 8 and 3 + 5 = 8.
+
+Q: Which one cannot be made shorter?
+a) 3^2 × 5^4
+b) 3^2 × 3^4
+c) 5^6 ÷ 5^4
+A: a
+Why: The bases are different.
+[/exercise]
+# 3. A power of a power, and the strange zero
+What is (2^3)^2? The square says: take the bracket **twice**.
+= (2^3)^2 = 2^3 x 2^3 = 2^6
+
+Two groups with three twos each: 2 × 3 = 6.
+[picture: ind-groups | Two groups with three twos each: six twos. | Two rings with three boxes of 2 in each, and below them a row of six boxes: 2 to the power 6]
+> Key idea: **Power of a power: multiply the indices.** (a^m)^n = a^{m x n}
+
+If there are several things in the bracket, **each one** gets the index: (3x^2)^3 = 3^3 × x^6 = **27x^6**. Do not forget the 3!
+
+## And what is 5^0?
+Go down the stairs. At each step we divide by 5:
+| 5^3 | 5^2 | 5^1 | 5^0 |
+| 125 | 25 | 5 | ? |
+
+125 ÷ 5 = 25, then 25 ÷ 5 = 5, and 5 ÷ 5 = **1**. So 5^0 = 1!
+[picture: ind-stairs | Each step down: divide by five. And it goes on below zero. | Stairs going down with 125, 25, 5, 1, one fifth, one twenty-fifth; beside them 5 to the power 3, 2, 1, 0, minus 1, minus 2]
+> Key idea: **Every** number (except 0) to the power of zero is **1**. Not zero!
+
+You can also see it like this: 5^3 ÷ 5^3 = 5^{3−3} = 5^0. And a number divided by itself is 1.
+
+> Think of: a market woman who doubles her money each day. Before the first doubling, on day zero, she does not have nothing: she has her **one** coin, with which it began. The power of zero is the day before the journey.
+
+> Stop and think: what is 1 000 000^0? And (7x)^0?
+Answer: Both are **1**. It does not matter how large the base is.
+[exercise]
+Q: (x^4)^3 = x to which power?
+A: 12
+Why: 4 × 3: three groups with four each.
+
+Q: What is 9^0?
+A: 1
+Why: Any number except 0 to the power of zero is 1.
+
+Q: Simplify (2a^3)^2.
+a) 2a^6
+b) 4a^6
+c) 4a^5
+A: b
+Why: The 2 is squared as well, and 3 × 2 = 6.
+[/exercise]
+# 4. Below the cellar stairs: minus indices
+We go on walking down the stairs:
+| 5^1 | 5^0 | 5^{-1} | 5^{-2} |
+| 5 | 1 | frac{1}{5} | frac{1}{25} |
+
+> Key idea: A minus in the index means "**one over**": a^{-n} = frac{1}{a^n}. It does **not** make the number negative!
+[picture: ind-minus | The minus is a lift: it takes the power to the floor below. | 2 to the power minus 3 above a line goes down with an arrow and becomes 1 over 2 to the power 3, one eighth]
+> Example: What is 2^{-3}?
+1. The minus says: under a line. frac{1}{2^3}
+2. 2^3 = 8
+3. So **frac{1}{8}** ✓ (a small number, but not below zero)
+
+The laws go on working: x^2 × x^{-5} = x^{2−5} = x^{-3} = frac{1}{x^3}. And x^3 ÷ x^{-2} = x^{3+2} = x^5, for minus minus is plus.
+
+With a fraction it simply turns over: (frac{2}{3})^{-2} = (frac{3}{2})^2 = frac{9}{4}.
+
+> Imagine: a house with two floors and a line between them. Plus indices live upstairs, minus indices do not like it there. If they take the stairs down below the line, they lose their minus and are content. And whoever has a minus below the line goes up.
+
+> Try it: what is 4^{-2} × 4^3?
+Answer: −2 + 3 = 1, so 4^1 = **4**. One need not work out a single power.
+## Slowly, once more: where does the minus come from?
+Perhaps you believe it only because it says so here. So let us prove it with the cancelling that you know already. What is 3^2 ÷ 3^5?
+
+One way: write it out. Above the line stand two threes, and below stand five. Two pairs cancel each other. Above nothing is left except a 1 (for everything that cancels leaves a one behind), and below there are still three threes: frac{1}{3^3}.
+
+The other way: use the law. 2 − 5 = −3. So it is 3^{-3}.
+
+Both ways began with the same question. So both answers must be the same: **3^{-3} = frac{1}{3^3}**. Nobody has invented the minus in order to annoy learners. It comes by itself as soon as there are more numbers below the line than above it.
+[exercise]
+Q: What is 10^{-2}?
+a) −100
+b) −20
+c) 0.01
+A: c
+Why: One over a hundred.
+
+Q: What is 2^{-2} as a decimal?
+A: 0.25
+Why: One over four.
+
+Q: x^3 × x^{-7} = x to which power?
+A: -4
+Why: 3 − 7.
+
+Q: What is the same as frac{1}{y^5}?
+a) y^{-5}
+b) −y^5
+c) 5y
+A: a
+Why: Below the line with a plus, above it with a minus.
+[/exercise]
+# 5. Fractions as an index: roots
+What could 9^{frac{1}{2}} be? Let the law decide: 9^{frac{1}{2}} × 9^{frac{1}{2}} = 9^1 = 9. Which number times itself is 9? **Three**. So:
+> Key idea: a^{frac{1}{2}} = sqrt(a), and a^{frac{1}{3}} is the **cube root**: which number three times gives a?
+[picture: ind-roots | Half: the side of the square. A third: the edge of the cube. | Left a square with area 9 and side 3; right a cube with volume 8 and edge 2]
+> Example: What is 8^{frac{2}{3}}?
+1. The number **below** is the root: cube root of 8 = 2.
+2. The number **above** is the power: 2^2 = 4.
+3. So **4** ✓ (First the root: then the numbers stay small.)
+
+> Think of: a tree. What is below is the root, and what is above goes up as a power. In frac{2}{3} the 3 sits in the ground: cube root. The 2 is the branch: squared.
+
+> Stop and think: what is 16^{frac{1}{4}}?
+Answer: Which number four times gives 16? 2 × 2 × 2 × 2 = 16. So **2**.
+[exercise]
+Q: What is 49^{frac{1}{2}}?
+A: 7
+Why: 7 × 7 = 49.
+
+Q: What is 125^{frac{1}{3}}?
+A: 5
+Why: 5 × 5 × 5 = 125.
+
+Q: What is 27^{frac{2}{3}}?
+A: 9
+Why: The cube root is 3, and 3^2 = 9.
+
+Q: What does the lower number of a fraction in the index say?
+a) how often one adds
+b) which root to take
+c) that the number is negative
+A: b
+Why: Root below, power above.
+[/exercise]
+# 6. Standard form: giants and dwarfs
+The sun is 150 000 000 km away. A bacterium is 0.000002 m long. Who wants to count zeros there? So one writes:
+= 150 000 000 = 1.5 x 10^8
+= 0.000002 = 2 x 10^{-6}
+
+> Key idea: **Standard form**: a number from 1 up to (but not) 10, times a power of ten.
+[picture: ind-standard | Count the jumps of the point. Large number: plus. Small number: minus. | 45 000 with four jumps of the point to the left gives 4.5 times 10 to the power 4; 0.0045 with three jumps to the right gives 4.5 times 10 to the power minus 3]
+> Example: Write 0.00045 in standard form.
+1. Put the point after the first number that is not zero: 4.5
+2. How many jumps? 0.00045 → 4.5: four jumps.
+3. The number is small (less than 1), so **minus**: **4.5 × 10^{-4}** ✓
+
+> Example: (3 × 10^4) × (4 × 10^2)
+1. The front numbers: 3 × 4 = 12
+2. The tens: 10^4 × 10^2 = 10^6
+3. 12 × 10^6 is not yet right, for 12 is larger than 10. 12 = 1.2 × 10^1, so **1.2 × 10^7** ✓
+
+> Real life: On a calculator or phone you sometimes see 2.4E8. This means 2.4 × 10^8, and not a mistake. Population figures, distances in space, the size of germs: all of them are written like this.
+
+> Imagine: two suitcases. In one you put the numbers that say something (4.5), and in the other you pack only zeros, and write on the label how many. When you travel you look at the label first: 10^8 or 10^{-6}? Then you know at once whether you meet a giant or a dwarf.
+
+> Try it: what is larger, 9 × 10^4 or 2 × 10^5?
+Answer: 2 × 10^5 = 200 000, and 9 × 10^4 = 90 000. So look first at the **power of ten**.
+## Slowly, once more: which way does the point jump?
+Many learners guess whether it is plus or minus. You need not guess. Ask one single question: "**Is the number large or tiny?**"
+
+- 63 000 is large. So the index must be plus: 6.3 × 10^4.
+- 0.063 is tiny, smaller than one. So the index must be minus: 6.3 × 10^{-2}.
+
+Only after this do you count the jumps. Put your pencil on the old place of the point and hop, number by number, to the new place, and count aloud. With a whole number the point stands invisibly at the very end: 63000**.**
+[exercise]
+Q: 72000 = 7.2 × 10^n. What is n?
+A: 4
+Why: Four jumps of the point.
+
+Q: Write 0.0031 in standard form.
+a) 31 × 10^{-4}
+b) 3.1 × 10^3
+c) 3.1 × 10^{-3}
+A: c
+Why: Three jumps, and the number is smaller than 1.
+
+Q: (2 × 10^3) × (3 × 10^5) = 6 × 10^n. What is n?
+A: 8
+Why: 3 + 5.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| 2^5 = 10 | 2^5 = **32** | multiply, do not add |
+| x^3 × x^4 = x^{12} | x^{**7**} | adding: three and four |
+| x^8 ÷ x^2 = x^4 | x^{**6**} | 8 − 2 |
+| 5^0 = 0 | 5^0 = **1** | go down the stairs |
+| 2^{-3} = −8 | **frac{1}{8}** | minus = one over |
+| (3x)^2 = 3x^2 | **9x^2** | the 3 is in the bracket too |
+| 2^3 × 3^2 = 6^5 | 8 × 9 = 72 | the bases are different |
+# Where you will meet it
+- **In science:** atoms, stars, bacteria: standard form.
+- **On the phone:** kilo, mega, giga are 10^3, 10^6, 10^9.
+- **With money:** compound interest grows with powers.
+- **In Form 3:** logarithms are indices looked at backwards.
+# In short
+- a^n: n times the base. It is multiplied, not added.
+- × : add the indices. ÷ : take away. Power of a power: multiply.
+- a^0 = 1. a^{-n} = frac{1}{a^n}. a^{frac{1}{2}} = sqrt(a).
+- Standard form: a number from 1 to 10, times a power of ten.
+- Forgotten a rule? Write it out and count.
+
+Now tell somebody the story of the grains on the chess board, and let them guess how many lie on square 11.
+[end exercise]
+Q: Work out 4^3.
+A: 64
+Why: 4 × 4 × 4.
+
+Q: m^6 × m × m^2 = m to which power?
+A: 9
+Why: 6 + 1 + 2: the invisible one counts.
+
+Q: Simplify frac{20p^9}{5p^3}.
+a) 4p^3
+b) 15p^6
+c) 4p^6
+A: c
+Why: 20 ÷ 5 = 4 and 9 − 3 = 6.
+
+Q: (5^2)^3 = 5 to which power?
+A: 6
+Why: 2 × 3.
+
+Q: What is 3^0 + 3^1?
+A: 4
+Why: 1 + 3.
+
+Q: What is 5^{-1} as a decimal?
+A: 0.2
+Why: One fifth.
+
+Q: Simplify (4x^5)^2.
+a) 16x^{10}
+b) 8x^{10}
+c) 16x^7
+A: a
+Why: 4 × 4 = 16 and 5 × 2 = 10.
+
+Q: What is 64^{frac{1}{3}}?
+A: 4
+Why: 4 × 4 × 4 = 64.
+
+Q: Which number is in standard form?
+a) 25 × 10^3
+b) 2.5 × 10^4
+c) 0.25 × 10^5
+A: b
+Why: The front number must be from 1 up to 10.
+
+Q: Bacteria double every hour. At the start there is 1. How many are there after 7 hours?
+A: 128
+Why: 2^7.
+
+Q: Simplify frac{x^4 x x^3}{x^5}.
+a) x^{12}
+b) x^2
+c) x^{-2}
+A: b
+Why: 4 + 3 − 5 = 2.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. No calculator.
+
+Q: What is 2^5 + 1?
+A: 33
+Why: 32 + 1.
+
+Q: Which is the largest?
+a) 3^4
+b) 4^3
+c) 9^2 − 1
+A: a
+Why: 81, 64 and 80.
+
+Q: What is (−2)^3?
+A: -8
+Why: Three minus signs give a minus.
+
+Q: b^7 × b^5 = b to which power?
+A: 12
+Why: Add the indices.
+
+Q: Simplify 6a^4 × 2a.
+a) 8a^5
+b) 12a^5
+c) 12a^4
+A: b
+Why: 6 × 2 and 4 + 1.
+
+Q: Work out 2^9 ÷ 2^6.
+A: 8
+Why: 2^3.
+
+Q: What is (x + 5)^0, when x is 3?
+A: 1
+Why: 8 to the power of zero.
+
+Q: Which one equals 3^{-2}?
+a) −9
+b) −6
+c) frac{1}{9}
+A: c
+Why: One over nine.
+
+Q: What is 81^{frac{1}{2}} + 8^{frac{1}{3}}?
+A: 11
+Why: 9 + 2.
+
+Q: Simplify (3y^2)^3.
+a) 27y^6
+b) 9y^6
+c) 27y^5
+A: a
+Why: 3^3 = 27 and 2 × 3 = 6.
+
+Q: 5600000 = 5.6 × 10^n. What is n?
+A: 6
+Why: Six jumps of the point.
+
+Q: Write 8 × 10^{-3} as an ordinary number.
+a) 8000
+b) 0.08
+c) 0.008
+A: c
+Why: Three jumps to the left.
+
+Q: (8 × 10^7) ÷ (2 × 10^3) = 4 × 10^n. What is n?
+A: 4
+Why: 7 − 3.
+
+Q: What is x, if 2^x = 32?
+A: 5
+Why: 2 × 2 × 2 × 2 × 2 = 32.
+[/quiz]
+[assignment]
+Instructions: Show every step. Total: 43 marks.
+
+Q: Work out without a calculator: a) 5^3, b) 2^{-4}, c) 7^0 × 7^2, d) 100^{frac{1}{2}}, e) 32^{frac{2}{5}}. [10]
+A: a) 125 (2). b) frac{1}{16} (2). c) 1 × 49 = 49 (2). d) 10 (2). e) Fifth root of 32 is 2 (1), 2^2 = 4 (1).
+
+Q: Simplify: a) 4x^3 × 3x^5, b) frac{18a^6b^3}{6a^2b}, c) (2m^3n)^4, d) y^5 × y^{-8}. [10]
+A: a) 12x^8 (2). b) 3a^4b^2 (3). c) 16m^{12}n^4 (3). d) y^{-3} (1) = frac{1}{y^3} (1).
+
+Q: Explain to a younger learner in your own words, and with an example, why a^0 = 1 and why 2^{-1} is not a negative number. [6]
+A: With stairs or by dividing: for example 2^3, 2^2, 2^1, each time halved, so 2^0 = 1 (3). One more step gives half of 1, which is frac{1}{2} (2), and this is small but greater than zero (1).
+
+Q: The earth is 1.5 × 10^8 km from the sun. Light travels 3 × 10^5 km in one second. How many seconds does it need, and how many minutes is this? Write the seconds in standard form. [7]
+A: Time = distance ÷ speed (1) = (1.5 × 10^8) ÷ (3 × 10^5) (1) = 0.5 × 10^3 (2) = 5 × 10^2 seconds (1). 500 ÷ 60 (1) is about 8.3 minutes (1).
+
+Q: Ask two people **at home** which they would rather have: K1,000,000 at once, or K1 today, K2 tomorrow, K4 the day after, always double, for 30 days. Then calculate how much there is on day 30 alone, and tell them. Write down what they said. [10]
+A: Answers of two people (2). Day 1 is 2^0, so day 30 is 2^{29} (3). 2^{10} = 1 024, 2^{20} = 1 048 576 (2), 2^{29} = 1 048 576 × 512 = 536 870 912 (2). So doubling is far better (1).
+[/assignment]

@@ -1,0 +1,414 @@
+Title: Round things: the circumference and area of circles
+Topic: Circles: circumference and area
+Summary: A string round a pot, laid across it: it always fits a little more than three times. Out of this one discovery we get the distance that a wheel rolls, the size of a round field, the slice of a cake and the path round a well.
+Objectives:
+- Name the parts of a circle
+- Explain what pi is, and find it by measuring
+- Calculate the circumference and the area of a circle
+- Find the radius from the circumference or the area
+- Calculate the length of an arc and the area of a sector
+- Solve problems with half circles, rings and wheels
+===
+# Why this matters to you
+Look round: the wheel of the bicycle, the pot, the well, the maize store, the drum, the coin, the plate. People love round things: they roll, they have no corners that break, and with the least wall you get the most room inside.
+
+But now you want to lay a ring of bricks round the well. How many bricks? Or you want to know how far you ride when the wheel turns a hundred times. A ruler does not help, for it does not bend.
+
+Four thousand years ago people already found out that in **every** circle on earth, whether coin or moon, the same secret number is hidden. Today you will find it yourself, with a string and a pot.
+[picture: circle-round | One number is hidden in all of them. | A bicycle, a pot, a well and a coin, and above them a large sign pi]
+# Before we start
+## What is this topic about?
+> Imagine: an ant that lives on the rim of a large plate. Every morning it asks itself: shall I walk **round** the outside, or straight **across** through the middle? Across is shorter, clear. But by how much? After many measurements it finds out: round is always a good three times as long as across. On a small plate, on a large one, on every one.
+
+The way round is called the **circumference**. The way across is the **diameter**. And the "good three times" is called **pi**.
+
+## What you need from before
+- Multiplying and dividing decimals.
+- The area of a rectangle: length × width.
+- Squaring: 7^2 = 49, and the square root.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| centre | the point in the middle |
+| radius (r) | from the centre to the edge |
+| diameter (d) | right across through the centre: d = 2r |
+| circumference (C) | once round |
+| chord | a line between two points on the edge |
+| arc | a piece of the edge |
+| sector | a slice, like cake |
+| pi (π) | circumference divided by diameter: 3.14… |
+# 1. What is a circle made of?
+> Think of: a class that forms a ring for a game. If everybody holds the same rope to the teacher in the middle and pulls it tight, the ring is perfectly round.
+Hammer a peg into the ground, tie a goat to it, and wait. It eats everything that it can reach. What is left? A perfect circle. The peg is the **centre**, and the rope is the **radius**.
+[picture: circle-parts | All points have the same distance from the centre. | A circle with centre, radius, diameter, chord, arc and a shaded sector, all named]
+> Key idea: All the points on a circle are **equally far** from the centre.
+
+- The **diameter** is two radii: **d = 2r**. It is the longest chord.
+- A **chord** does not have to go through the centre.
+- A chord cuts off a **segment**. Two radii cut out a **sector**.
+
+> Stop and think: a circle has a diameter of 15 cm. How long is its radius?
+Answer: Half: **7.5 cm**. Always read carefully whether the question gives you r or d!
+[exercise]
+Q: The radius is 6 cm. How long is the diameter, in cm?
+A: 12
+Why: 2 × 6.
+
+Q: What is a slice between two radii called?
+a) a sector
+b) a chord
+c) an arc
+A: a
+Why: Like a slice of cake.
+
+Q: Which is the longest chord of a circle?
+a) the arc
+b) the radius
+c) the diameter
+A: c
+Why: It goes through the centre.
+[/exercise]
+# 2. Once round: pi and the circumference
+Do it now, if you have a pot and a string:
+1. Lay the string **round** the pot, and mark it: this is C.
+2. Lay it **across** the middle: this is d.
+3. Divide C by d.
+
+| Thing | C (cm) | d (cm) | C ÷ d |
+| cup | 25 | 8 | 3.13 |
+| pot | 88 | 28 | 3.14 |
+| wheel | 220 | 70 | 3.14 |
+[picture: circle-string | Three times across, and a little piece more. | A pot; its edge unrolled as a straight line; the diameter fits on it three times and a small red piece is left]
+Always the same! This number is **π** (pi) = 3.14159… It never ends. In school we take **3.14** or **3.142** or frac{22}{7}; the question tells you which.
+
+> Key idea: **C = π × d**, or **C = 2 × π × r**
+
+> Example: A bicycle wheel has a diameter of 70 cm. How far does it roll in one turn? (π = frac{22}{7})
+= C = frac{22}{7} x 70 = 22 x 10 = 220 cm
+
+**2.2 m** ✓ In 100 turns it is 220 m.
+[picture: circle-roll | One turn: the wheel lays its edge down on the road. | A wheel with a red mark at the bottom rolls along the road; after one turn the red mark is at the bottom again; the distance is marked C = 220 cm]
+If 7, 14, 21, 70 occurs, take frac{22}{7}: it cancels beautifully.
+
+**Backwards:** the circumference is known, the diameter is looked for: **d = C ÷ π**.
+
+> Example: A tree is 157 cm round. How thick is it? (π = 3.14)
+= d = 157 ÷ 3.14 = 50 cm
+
+So you need not fell it in order to measure it!
+
+> Think of: a belt. If you unroll it from the belly and lay it on the floor, it is a straight line, and it can be measured with any ruler. Nothing has become longer or shorter. This is what the formula does: it unrolls the circle.
+
+> Try it: a wheel of 2 m circumference rolls 1 km. How many turns does it make?
+Answer: 1 000 ÷ 2 = **500 turns**.
+## Slowly, once more: what am I given, what do I want?
+Nearly all the mistakes in this topic do not happen when calculating. They happen **before**, when reading. So make yourself a habit of three small steps.
+
+- **Step one: draw.** A small circle by hand is enough. Write the number where it belongs. Does it go from the middle to the edge? Then it is r. Does it go right across? Then it is d. Words such as "wide", "across" and "thick" mean d. "The rope is 4 m long" means r.
+- **Step two: what is wanted?** A way round, a fence, a seam, a rolling wheel: this is C. Grass, paint, a floor, a carpet: this is the area.
+- **Step three: only now the formula.** Write it down with letters, and put the numbers below it.
+
+And at the end ask yourself whether the answer can be true. The way round must be a little more than three times the way across. If a cup 8 cm wide comes out with a circumference of 250 cm, you know at once that something has slipped.
+[exercise]
+Q: What is pi?
+a) circumference divided by diameter
+b) diameter divided by radius
+c) area divided by radius
+A: a
+Why: It is the same number in every circle.
+
+Q: The diameter is 10 cm. What is the circumference, in cm? Use π = 3.14.
+A: 31.4
+Why: 3.14 × 10.
+
+Q: The radius is 14 cm. What is the circumference, in cm? Use π = frac{22}{7}.
+A: 88
+Why: 2 × 22/7 × 14 = 2 × 44.
+
+Q: A round pond has a circumference of 62.8 m. How wide is it across, in m? Use π = 3.14.
+A: 20
+Why: 62.8 ÷ 3.14.
+[/exercise]
+# 3. How much is inside? The area
+Cut a round piece of paper into 16 thin slices, and lay them side by side, once point up, once point down. What comes out?
+[picture: circle-slices | Out of slices comes nearly a rectangle: half the circumference long, one radius high. | A circle cut into slices; beside it the slices laid alternately up and down into a shape like a rectangle with length pi times r and height r]
+It is nearly a **rectangle**! Its height is **r**. Its length is **half** the edge: half of 2πr, so πr. Length × height = πr × r.
+
+> Key idea: **A = π × r^2**. First square r, then times π.
+
+> Example: The area of a round table with r = 7 dm (π = frac{22}{7})
+= A = frac{22}{7} x 7 x 7 = 22 x 7 = 154
+
+**154 dm²** ✓
+
+> Example: A round maize store is 4 m wide. How large is its floor? (π = 3.14)
+1. Careful: 4 m is the **diameter**! r = 2 m.
+2. A = 3.14 × 2^2 = 3.14 × 4 = **12.56 m²** ✓
+
+**Backwards:** A = 78.5 cm². First ÷ π: 78.5 ÷ 3.14 = 25. Then the root: r = **5 cm**.
+
+How do you keep the two formulas apart? An area is measured in **square** metres, so the **square** r^2 is in it. And "twice pi r" is only a length.
+
+What happens if the radius is doubled? r = 1: A = π. r = 2: A = 4π. So the area becomes **four times** as large! A pizza with 40 cm is not twice, but four times as much as one with 20 cm.
+[picture: circle-double | Twice as wide, four times as much. | A small circle with radius 1 and area pi; a large one with radius 2 that is as much as four small ones; area 4 pi]
+> Imagine: a goat on a rope of 3 m, and another on a rope of 6 m. The second does not get twice, but four times as much grass. So a little more rope makes a goat very happy, and a neighbour very angry.
+
+> Stop and think: a learner works out 3.14 × 5 = 15.7 and then 15.7^2. What is wrong?
+Answer: They have squared π as well. First r^2 = 25, **then** 3.14 × 25 = 78.5.
+## Slowly, once more: is this rectangle not a cheat?
+Perhaps you say, "But the upper edge of it is wavy!" You are right. With 16 slices there are 16 small bumps. So cut thinner ones: 32 slices. The bumps become flatter. With 100 slices you hardly see them. With a thousand nobody would notice any more that it was ever a circle.
+
+And the area? It has stayed the same the whole time, for you have only cut and moved, and have thrown nothing away.
+
+Why is the length only half of the circumference? Count: of the 16 slices 8 lie with their curved edge at the top, and 8 with it at the bottom. So only half of the edge lies along the bottom. The other half lies along the top.
+
+Another way to see about how large it must be: draw a square round the circle. Its side is 2r, so its area is 4r^2. The circle fits inside and leaves the four corners empty. So its area must be less than 4r^2. About 3.14 r^2: this fits!
+[exercise]
+Q: The radius is 10 m. What is the area, in m²? Use π = 3.14.
+A: 314
+Why: 3.14 × 100.
+
+Q: The diameter is 14 cm. What is the area, in cm²? Use π = frac{22}{7}.
+A: 154
+Why: r = 7, 22/7 × 49.
+
+Q: The area is 12.56 cm². What is the radius, in cm? Use π = 3.14.
+A: 2
+Why: 12.56 ÷ 3.14 = 4, root 2.
+
+Q: The radius is made three times as long. The area becomes …
+a) three times as large
+b) six times as large
+c) nine times as large
+A: c
+Why: 3 × 3.
+[/exercise]
+# 4. A piece of cake: arc and sector
+A whole circle has 360°. A slice with 90° is frac{90}{360} = frac{1}{4} of it. So it has a quarter of the edge, and a quarter of the area.
+[picture: circle-sector | What part of 360 degrees is it? The same part of the edge and of the area. | Three circles with shaded slices: 90 degrees a quarter, 60 degrees a sixth, 120 degrees a third]
+> Key idea: **Arc = frac{angle}{360} × 2πr** and **sector = frac{angle}{360} × πr^2**
+
+> Example: A slice of a round cake has 60° and r = 12 cm. (π = 3.14)
+1. Part: frac{60}{360} = frac{1}{6}
+2. Arc: 2 × 3.14 × 12 ÷ 6 = 75.36 ÷ 6 = **12.56 cm**
+3. Area: 3.14 × 144 ÷ 6 = 452.16 ÷ 6 = **75.36 cm²** ✓
+
+The **whole way round** the slice (its perimeter) is the arc **and two radii**: 12.56 + 12 + 12 = **36.56 cm**. This is often forgotten!
+
+> Think of: the minute hand of a clock. In 60 minutes its tip goes once round: 360°. In 15 minutes only a quarter of it: 90°. Whoever knows the whole, needs only the right part.
+
+> Try it: which part of the circle is a sector with 45°?
+Answer: frac{45}{360} = **frac{1}{8}**.
+[exercise]
+Q: A sector has an angle of 120°. Which part of the circle is it?
+a) a half
+b) a third
+c) a quarter
+A: b
+Why: 120 ÷ 360.
+
+Q: r = 7 cm, angle 90°. How long is the arc, in cm? Use π = frac{22}{7}.
+A: 11
+Why: 44 ÷ 4.
+
+Q: r = 6 cm, angle 60°. What is the area of the sector, in cm²? Use π = 3.14.
+A: 18.84
+Why: 3.14 × 36 ÷ 6.
+[/exercise]
+# 5. Put together and cut out
+**Half circle:** half the edge plus the straight side. With r = 7 cm: 22 + 14 = 36 cm round.
+
+**Ring:** large circle minus small circle.
+[picture: circle-ring | Large minus small: the path round the well. | A well with radius 1 m and a path round it up to radius 3 m; the ring is shaded; below it pi times 9 minus pi times 1]
+> Example: A well with a radius of 1 m gets a path 2 m wide round it. How large is the path? (π = 3.14)
+1. Outer radius: 1 + 2 = **3 m**
+2. Large: 3.14 × 9 = 28.26
+3. Small: 3.14 × 1 = 3.14
+4. Path: 28.26 − 3.14 = **25.12 m²** ✓
+
+**Sports track:** two straight parts and two half circles. Two half circles are **one** whole circle!
+[picture: circle-track | Two straights and two half circles: together one whole circle. | A running track with two straight sides of 100 m and two half circles of diameter 70 m; arrows put the two half circles together to a circle]
+= 2 x 100 + frac{22}{7} x 70 = 200 + 220 = 420 m
+
+> Real life: A tailor needs the circumference for the seam, a potter the area for the glaze, and a mason both for the round house: bricks for the wall (C) and cement for the floor (A).
+
+> Imagine: you bake a flat cake and press out the middle with a cup: a doughnut. How much dough is left? All of it minus the hole. You do not calculate the ring itself; you calculate two full circles and take one away.
+
+> Stop and think: in a square piece of tin of 20 cm a circle as large as possible is cut out. How much is waste? (π = 3.14)
+Answer: Square: 400. The circle has r = 10: 314. Waste: **86 cm²**.
+## Slowly, once more: taking a strange shape to pieces
+If a shape in the exam looks frightening, do not look for a formula for it. There is none. Take a pencil and draw dashed lines until you see only shapes that you know: rectangles, triangles, circles and parts of circles.
+
+Then ask for each piece: is it **there** (plus) or has it been **cut out** (minus)? Write a small list with one line for each piece, and calculate one line after the other. Only at the end do you add up and take away.
+
+And one warning for the way **round**: walk along the edge with your finger. Only what your finger touches on the outside counts. The dashed lines that you have drawn yourself do not belong to it.
+
+For example a window: below a rectangle 60 cm wide and 80 cm high, above it a half circle. Your finger walks up 80, over the bend, down 80, and along the bottom 60. The line between rectangle and half circle it never touches. The bend is half of 3.14 × 60 = 188.4, so 94.2. Together 80 + 94.2 + 80 + 60 = **314.2 cm**.
+[exercise]
+Q: A half circle has a diameter of 14 cm. How long is it all the way round, in cm? Use π = frac{22}{7}.
+A: 36
+Why: 22 for the bend and 14 for the straight side.
+
+Q: A ring lies between r = 10 cm and r = 6 cm. What is its area, in cm²? Use π = 3.14.
+A: 200.96
+Why: 314 − 113.04.
+
+Q: Two half circles with the same diameter are together …
+a) a square
+b) one whole circle
+c) a ring
+A: b
+Why: So one calculates only one circle.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| A = π × d^2 | A = π × **r^2** | halve the diameter first |
+| (π × r)^2 | π × **r × r** | only r is squared |
+| C = π × r | C = **2** × π × r | the radius is only half |
+| area in cm | area in **cm²** | and C in cm |
+| perimeter of a sector = arc | arc **+ 2 radii** | all the way round |
+| ring: π(R − r)^2 | πR^2 **−** πr^2 | two circles, not one |
+# Where you will meet it
+- **On the road:** wheels, turns, distances.
+- **In building:** round houses, wells, pipes.
+- **Next:** the volume of a cylinder is this area times the height.
+- **In Form 3 and 4:** circle theorems, and distances on the globe.
+# In short
+- d = 2r. All points are equally far from the centre.
+- C = πd = 2πr (in cm). A = πr^2 (in cm²).
+- Backwards: d = C ÷ π, r = sqrt(A ÷ π).
+- Slice: angle ÷ 360 of the whole.
+- Ring: large minus small.
+
+Now take a string, measure something round at home both round and across, and show somebody how the number 3.1 comes out.
+[end exercise]
+Q: The diameter of a drum is 42 cm. What is its radius, in cm?
+A: 21
+Why: Half of 42.
+
+Q: What is the circumference with r = 5 cm, in cm? Use π = 3.14.
+A: 31.4
+Why: 2 × 3.14 × 5.
+
+Q: What is the area with r = 5 cm, in cm²? Use π = 3.14.
+A: 78.5
+Why: 3.14 × 25.
+
+Q: A wheel has a circumference of 2.2 m. How many metres does it roll in 50 turns?
+A: 110
+Why: 2.2 × 50.
+
+Q: Which formula gives an area?
+a) 2πr
+b) πd
+c) πr^2
+A: c
+Why: There is a square in it.
+
+Q: The circumference of a pot is 94.2 cm. What is its diameter, in cm? Use π = 3.14.
+A: 30
+Why: 94.2 ÷ 3.14.
+
+Q: The area of a circle is 616 cm². What is the radius, in cm? Use π = frac{22}{7}.
+A: 14
+Why: 616 × 7 ÷ 22 = 196, root 14.
+
+Q: How many degrees has a slice if a cake is cut into 8 equal pieces?
+A: 45
+Why: 360 ÷ 8.
+
+Q: r = 12 cm and the angle is 30°. What is the area of the sector, in cm²? Use π = 3.14.
+A: 37.68
+Why: 452.16 ÷ 12.
+
+Q: Pizza A is 20 cm across and pizza B 40 cm. How many pizzas A are as much as one pizza B?
+A: 4
+Why: Twice as wide, four times the area.
+
+Q: A goat's rope is 7 m long. How many m² can it graze? Use π = frac{22}{7}.
+A: 154
+Why: 22/7 × 49.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: What do all the points on the edge of a circle have in common?
+a) They lie on a straight line
+b) They are equally far from the centre
+c) They are equally far from one another
+A: b
+Why: The radius is the same everywhere.
+
+Q: A chord of 8 cm does not go through the centre. What do you know about the diameter?
+a) It is shorter than 8 cm
+b) It is exactly 8 cm
+c) It is longer than 8 cm
+A: c
+Why: The diameter is the longest chord.
+
+Q: d = 21 cm. What is C, in cm? Use π = frac{22}{7}.
+A: 66
+Why: 22 × 3.
+
+Q: r = 20 cm. What is the area, in cm²? Use π = 3.14.
+A: 1256
+Why: 3.14 × 400.
+
+Q: A bicycle wheel has a circumference of 2 m. How many turns does it make on 3 km?
+A: 1500
+Why: 3000 ÷ 2.
+
+Q: A tree trunk is 1.57 m round. How many metres is it across? Use π = 3.14.
+A: 0.5
+Why: 1.57 ÷ 3.14.
+
+Q: The area of a circle is 314 m². What is its diameter, in m? Use π = 3.14.
+A: 20
+Why: r^2 = 100, r = 10, d = 20.
+
+Q: A radius is halved. The area is then …
+a) half as large
+b) a quarter as large
+c) the same
+A: b
+Why: Half times half.
+
+Q: The minute hand is 10 cm long. How many cm does its tip travel in 30 minutes? Use π = 3.14.
+A: 31.4
+Why: Half of 62.8.
+
+Q: A sector with r = 10 cm has an arc of 15.7 cm. How long is its perimeter, in cm?
+A: 35.7
+Why: 15.7 + 10 + 10.
+
+Q: A garden is a rectangle 10 m by 6 m with a half circle of diameter 6 m at one end. What is its area, in m²? Use π = 3.14.
+A: 74.13
+Why: 60 + 3.14 × 9 ÷ 2.
+
+Q: A round pond with r = 4 m has a path 1 m wide round it. What is the area of the path, in m²? Use π = 3.14.
+A: 28.26
+Why: 78.5 − 50.24.
+[/quiz]
+[assignment]
+Instructions: Write the formula first, then put in the numbers, then the unit. Use π = 3.14 if nothing else is said. Total: 45 marks.
+
+Q: Measure five round things **at home** with a string: once round and once across. Make a table with C, d and C ÷ d. Calculate the average of the last column, and say what you notice. [12]
+A: Five things with C and d (5), C ÷ d rightly divided (3), average (2), always a little more than 3, about 3.14, no matter how large (2).
+
+Q: Draw a circle with a radius of 4 cm with a compass or a string. Draw in and name: centre, radius, diameter, a chord, an arc and a sector of 60°. [8]
+Paper: blank
+A: Circle with the right radius (1), six parts rightly drawn and named (6), sector really 60° (1).
+
+Q: A round house is 6 m wide inside. a) How large is the floor? b) One bag of cement is enough for 5 m². How many bags are needed? c) A carpet strip is to go round the wall, leaving out a door of 1 m. How long is it? [10]
+A: a) r = 3 (1), 3.14 × 9 = 28.26 m² (3). b) 28.26 ÷ 5 = 5.65 (1), so 6 bags (1). c) 3.14 × 6 = 18.84 m (2), minus 1 (1) = 17.84 m (1).
+
+Q: A bicycle wheel has a diameter of 70 cm. How many times does it turn on the way to school of 4.4 km? Use π = frac{22}{7}. [6]
+A: C = 220 cm (2) = 2.2 m (1). 4.4 km = 4400 m (1). 4400 ÷ 2.2 (1) = 2000 turns (1).
+
+Q: Out of a square sheet of 30 cm four equal circles are cut that just fit. What area is left over? What would it be with one large circle? What do you notice? [9]
+Paper: blank
+A: Sketch (1). Small r = 7.5 cm (1): 3.14 × 56.25 = 176.625 (2), four: 706.5 cm² (1). Left over 900 − 706.5 = 193.5 cm² (1). Large: r = 15, 706.5 cm² (2). It is the same (1).
+[/assignment]

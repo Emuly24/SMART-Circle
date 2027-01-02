@@ -1,0 +1,462 @@
+Title: Two clues, two unknowns: simultaneous linear equations
+Topic: Simultaneous linear equations
+Summary: Two pens and a ruler cost K900, one pen and one ruler K600. What does a pen cost? You can nearly see it. We turn this seeing into three sure methods: take away, put in, and draw two lines.
+Objectives:
+- Explain why two unknowns need two equations
+- Solve simultaneous equations by elimination
+- Solve simultaneous equations by substitution
+- Solve them by drawing two lines, and say what the crossing point means
+- Turn word problems into two equations and check the answer
+===
+# Why this matters to you
+At the market the trader does not want to give you the single prices. She says only, "Three mangoes and two bananas, K800." Your friend buys two mangoes and two bananas, and pays K600. You look at one another, and you know: **one mango costs K200**. Nobody has told you. How did you find out?
+
+You had **two clues**, and compared them. What was the same in both fell away. What was left was one mango.
+
+You can use this to check whether the minibus conductor charges everybody the same, to find out how many adults and children were at a concert when only the money is known, and to compare two phone tariffs. And in the MSCE there is such a question nearly every year.
+[picture: sim-market | Take the small bill away from the large one: one mango is left. | Two bills: 3 mangoes and 2 bananas K800; 2 mangoes and 2 bananas K600; the same things crossed out; left one mango K200]
+# Before we start
+## What is this topic about?
+> Imagine: a detective asks, "How old are you two?" One says, "Together we are 20." Hm, this could be 1 and 19, 5 and 15, 10 and 10 … endless possibilities. Then the other says, "And I am 4 years older." Now only **one** pair is left: 8 and 12. One clue was not enough. Two fit together like lock and key.
+
+Each clue is an equation. "**Simultaneous**" means: both must be true **at the same time**.
+
+## What you need from before
+- Solving an equation: 2x + 3 = 11, so x = 4.
+- Plus and minus numbers: −3 − (−5) = 2.
+- Points on a graph.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| unknown | the letter we look for |
+| simultaneous | at the same time true |
+| eliminate | make one letter vanish |
+| substitute | put something in the place of a letter |
+| coefficient | the number before the letter: in 3x the 3 |
+| point of intersection | where two lines cross |
+# 1. Why does one clue not suffice?
+x + y = 10. Which numbers fit?
+| x | 1 | 2 | 3 | 7 | 10 |
+| y | 9 | 8 | 7 | 3 | 0 |
+
+Endlessly many! Now a second clue: x − y = 4.
+| x | 5 | 6 | 7 | 8 |
+| y | 1 | 2 | 3 | 4 |
+
+Only **one** pair is in both lists: x = 7, y = 3.
+
+> Key idea: With **two** unknowns you need **two** equations. The solution is the pair that makes **both** true.
+
+And so you can always check: put the numbers into both.
+= 7 + 3 = 10 ✓     7 − 3 = 4 ✓
+[picture: sim-two-lists | Only one pair is at home in both lists. | Two overlapping rings with pairs of numbers: left those for x + y = 10, right those for x − y = 4; in the middle 7 and 3]
+> Stop and think: does x = 6, y = 4 solve both: x + y = 10 and 2x − y = 9?
+Answer: First: 6 + 4 = 10 ✓. Second: 12 − 4 = 8, not 9 ✗. So **no**. Both must be right.
+[exercise]
+Q: How many pairs of numbers solve x + y = 10?
+a) none
+b) exactly one
+c) very many
+A: c
+Why: One clue alone is not enough.
+
+Q: Which pair solves both x + y = 9 and x − y = 1?
+a) x = 6, y = 3
+b) x = 5, y = 4
+c) x = 4, y = 5
+A: b
+Why: 5 + 4 = 9 and 5 − 4 = 1.
+
+Q: How do you check a solution?
+a) put it into both equations
+b) put it into the first equation only
+c) ask a friend
+A: a
+Why: It must be true at the same time in both.
+[/exercise]
+# 2. Elimination: let one letter vanish
+Back to the market. Write **m** for a mango and **b** for a banana:
+= (1)     3m + 2b = 800
+= (2)     2m + 2b = 600
+
+In both there is 2b. Take (2) away from (1):
+= 3m − 2m + 2b − 2b = 800 − 600
+= m = 200
+
+Then put it back: 2 × 200 + 2b = 600, so 2b = 200, and b = **100**.
+
+> Key idea: **Same signs: subtract. Different signs: add.**
+[picture: sim-signs | The same: take away. Different: add. Then the letter is gone. | Two panels: + 2b and + 2b, subtract, 0; + 2b and − 2b, add, 0]
+> Example: Solve 2x + y = 11 and 3x − y = 4.
+1. y and −y: different signs, so **add**:
+= 5x = 15, so x = 3
+2. Put x = 3 into the first: 6 + y = 11, so y = 5.
+3. Check in the second: 9 − 5 = 4 ✓
+4. **x = 3, y = 5**
+
+> Think of: scales with two full pans. If on both sides lies the same bag of sugar, you may take it off on both sides, and the scales stay as they were. The bag is the letter that you do not want to see now.
+
+> Stop and think: 5x + 3y = 21 and 5x − 2y = 11. Add or subtract? Careful with the y!
+Answer: 5x and 5x are the same, so **subtract**: 3y − (−2y) = 3y + 2y = 5y, and 21 − 11 = 10. So y = 2, and x = 3.
+## Slowly, once more: talking it through
+Let us do one together, and say aloud what we are thinking. 4x + 3y = 25 and 4x − y = 13.
+
+"What do I see? In both there is **4x**. This is my ticket. The signs in front of both are plus, so they are the same: I take one equation away from the other."
+
+"I write them neatly below each other, x under x, y under y, and the equals signs under each other. So I cannot mix anything up."
+
+"Now column by column. 4x minus 4x: gone. Then 3y minus (−y). Stop! Minus a minus is a plus: 3y + y = **4y**. And on the right 25 − 13 = **12**."
+
+"So 4y = 12, and y = 3. But I am not finished, for two were missing! I put the 3 into the first: 4x + 9 = 25, so 4x = 16, so x = 4."
+
+"And now the best moment: I check with the **other** equation, the one that I have not just used. 4 × 4 − 3 = 13. It is right, and I know it, without asking anybody."
+
+Do you notice? Nowhere was there a difficult calculation. What is difficult is only keeping the order. So write tidily.
+[exercise]
+Q: 4x + y = 14 and 2x + y = 8. What is x?
+A: 3
+Why: Subtract: 2x = 6.
+
+Q: x + 2y = 12 and x − 2y = 4. What is x?
+A: 8
+Why: Add: 2x = 16.
+
+Q: 3x + 4y = 20 and 5x − 4y = 12. What do you do first?
+a) subtract
+b) multiply
+c) add
+A: c
+Why: +4y and −4y vanish when added.
+
+Q: What do you do after you have found x?
+a) stop
+b) put it into one of the equations to get y
+c) double it
+A: b
+Why: There are two unknowns to find.
+[/exercise]
+# 3. When nothing matches: multiply first
+= (1)     2x + 3y = 13
+= (2)     4x − y = 5
+
+Nothing is the same. But you may multiply a **whole** equation, as a trader sells everything three times: three times as much goods, three times as much money. Multiply (2) by 3:
+= (1)     2x + 3y = 13
+= (3)     12x − 3y = 15
+
+Now **add**: 14x = 28, so x = 2. Into (2): 8 − y = 5, so y = 3.
+[picture: sim-multiply | Three times the goods, three times the price: it stays fair. | A bill 2 pens and 1 book K500, arrow "times 3", bill 6 pens and 3 books K1 500]
+> Careful: Multiply **every** term, also the number on the right!
+
+Sometimes both have to be multiplied:
+> Example: Solve 3x + 2y = 16 and 2x + 5y = 18.
+1. We want the same number of x: the lowest common multiple of 3 and 2 is 6.
+2. (1) × 2: 6x + 4y = 32
+3. (2) × 3: 6x + 15y = 54
+4. Subtract (the second minus the first): 11y = 22, so y = **2**
+5. Into (1): 3x + 4 = 16, so x = **4**
+6. Check in (2): 8 + 10 = 18 ✓
+
+> Imagine: two people want to dance together, but one takes steps of 2 and the other steps of 3. They meet again after **6**. This is why you look for the lowest common multiple: there both are in step.
+
+> Try it: what do you multiply by what to make y the same in 5x + 2y = 9 and 3x + 4y = 11?
+Answer: Only the first by **2**: 10x + 4y = 18. Then subtract: 7x = 7, so x = 1 and y = 2.
+[exercise]
+Q: You multiply x − 2y = 5 by 4. What comes out?
+a) 4x − 2y = 20
+b) 4x − 8y = 20
+c) 4x − 8y = 5
+A: b
+Why: Every term, and the right side as well.
+
+Q: 2x + y = 7 and 3x + 2y = 12. What is x?
+A: 2
+Why: The first times 2: 4x + 2y = 14. Subtract: x = 2.
+
+Q: 2x + 3y = 12 and 3x + 2y = 13. What is y?
+A: 2
+Why: 6x + 9y = 36 and 6x + 4y = 26, so 5y = 10.
+[/exercise]
+# 4. Substitution: put it in
+Sometimes one letter is already standing alone:
+= (1)     y = 2x
+= (2)     x + y = 12
+
+(1) says: "y is the same as 2x." So you may write **2x** wherever there is a y:
+= x + 2x = 12
+= 3x = 12, so x = 4 and y = 8
+[picture: sim-substitute | Out with the y, in with what it is worth. | The equation x + y = 12 with y in a box; an arrow lifts y out and puts 2x in its place]
+> Example: Solve y = x + 3 and 2x + 3y = 19.
+1. Put x + 3 in the place of y. **With brackets!**
+= 2x + 3(x + 3) = 19
+2. 2x + 3x + 9 = 19, so 5x = 10, so x = **2**
+3. y = 2 + 3 = **5**
+4. Check: 4 + 15 = 19 ✓
+
+When do you take which method? If a letter stands alone or has no number in front of it: **put in**. Otherwise: **make vanish**. Both give the same.
+
+> Think of: a football coach. Player "y" is hurt and goes off. Onto the field comes "2x", who plays exactly as well. The game goes on, and only one name is left on the list.
+
+> Stop and think: why are the brackets in 3(x + 3) so important?
+Answer: The 3 belongs to **both**: 3x + 9. Without brackets you would write 3x + 3, and everything after it would be wrong.
+## Slowly, once more: when no letter is alone yet
+Sometimes you have to set a letter free first. Take 2x + y = 9 and 3x + 4y = 16. Look for a letter with **no number** in front of it: here it is the y in the first one. Bring everything else to the other side:
+= y = 9 − 2x
+
+Now y is ready to be exchanged. In the second equation there is 4y, so 4 times the whole packet:
+= 3x + 4(9 − 2x) = 16
+= 3x + 36 − 8x = 16
+
+The x come together: 3x − 8x = −5x. So −5x = 16 − 36 = −20, and x = **4**. Then back to the free one: y = 9 − 8 = **1**.
+
+What would have happened if you had set free the x in 3x + 4y = 16? Then fractions would have come: x = frac{16 - 4y}{3}. Not wrong, but a lot of work. So look for the lonely letter first.
+[exercise]
+Q: y = 3x and x + y = 20. What is x?
+A: 5
+Why: x + 3x = 20.
+
+Q: y = x − 2 and x + 2y = 11. What is x?
+A: 5
+Why: x + 2x − 4 = 11, so 3x = 15.
+
+Q: y = 4 − x is put into 3x + 2y = 10. What is right?
+a) 3x + 2 × 4 − x = 10
+b) 3x + 4 − 2x = 10
+c) 3x + 2(4 − x) = 10
+A: c
+Why: The whole bracket is multiplied.
+[/exercise]
+# 5. Two lines that cross
+Each equation with x and y is a straight line. On the line lie all the pairs that fit. Where both lines **cross** lies the pair that fits both.
+[picture: sim-graph | Where the lines cross, both are true. | Axes with the lines x + y = 5, falling, and y = x + 1, rising; crossing point (2, 3) marked in red]
+> Example: Solve x + y = 5 and y = x + 1 by drawing.
+1. Table for x + y = 5: (0, 5), (5, 0), (1, 4)
+2. Table for y = x + 1: (0, 1), (2, 3), (4, 5)
+3. Draw both lines on the same axes.
+4. They cross in (2, 3). So **x = 2, y = 3** ✓
+
+What if they never cross? x + y = 5 and x + y = 8 are **parallel**: there is **no** solution. Two numbers cannot be 5 together and 8 at the same time. And 2x + 2y = 10 is the **same** line as x + y = 5: then there are endlessly many.
+[picture: sim-three-cases | One point, no point, all points. | Three small graphs: two crossing lines: one solution; two parallel lines: none; one line on top of the other: endlessly many]
+> Real life: Phone tariff A: K500 each month and K50 for each minute. Tariff B: no basic price, K100 for each minute. Two lines! They cross at 10 minutes. If you talk less, take B, and if you talk more, take A.
+
+> Imagine: two paths through the bush. On one walks Alice, on the other Aaron. Where can they meet? Only where the paths cross. Each path alone has thousands of places; the crossing is one.
+
+> Stop and think: two lines cross in (4, −1). What is the solution?
+Answer: **x = 4 and y = −1**. The first number is always x.
+[exercise]
+Q: Two lines cross in (3, 7). What is y?
+A: 7
+Why: The second number is y.
+
+Q: x + y = 4 and x + y = 9. How many solutions are there?
+a) none
+b) one
+c) endlessly many
+A: a
+Why: Parallel lines never meet.
+
+Q: Tariff A costs 600 + 20x and tariff B 50x kwacha for x minutes. At how many minutes do they cost the same?
+A: 20
+Why: 600 + 20x = 50x, so 30x = 600.
+[/exercise]
+# 6. From words to equations
+Three questions help:
+1. **What do I look for?** Give each a letter, and write down what it means.
+2. **What does the first clue say?** Write an equation.
+3. **What does the second say?** Write the other one.
+[picture: sim-goats | Heads and legs: two clues. | Goats and chickens in a yard; beside it "20 heads: g + c = 20" and "56 legs: 4g + 2c = 56"]
+> Example: On a farm there are goats and chickens, together 20 heads and 56 legs. How many of each?
+1. g = number of goats, c = number of chickens.
+2. Heads: g + c = 20
+3. Legs: 4g + 2c = 56
+4. The first times 2: 2g + 2c = 40. Subtract: 2g = 16, so g = 8.
+5. c = 20 − 8 = 12. **8 goats and 12 chickens** ✓
+6. Check: 32 + 24 = 56 legs. Right!
+
+Write at the end a **sentence** with the answer. Nobody asked "What is g?"
+
+> Careful: The letter stands for a **number**, and not for the thing. g is not "goat", but "how many goats".
+
+> Think of: an interpreter. The question speaks English, and the paper only understands mathematics. "Together" is called +, "costs" is =, "twice as many" is 2 ×. You translate sentence by sentence. Only when everything has been translated do you begin to calculate.
+
+> Try it: two numbers add up to 25. One is 7 larger than the other. Which are they?
+Answer: a + b = 25 and a − b = 7. Add: 2a = 32, a = 16, b = **9**.
+## Slowly, once more: where the clues hide
+Read a question with words three times. The **first** time only in order to understand the story, without a pencil. The **second** time look for the last sentence, for there it says what is wanted, and give the two unknown things letters. The **third** time underline the two places where something is **counted or paid**. These are your equations.
+
+One question often has two kinds of numbers in it: how **many** there are, and how **much** they cost, weigh, or how many legs they have. The one equation is for the "how many", and the other for the "how much". If you mix them, such as goats plus kwacha, something is wrong.
+[exercise]
+Q: 3 exercise books and 1 pen cost K1700; 1 exercise book and 1 pen cost K700. What does one exercise book cost, in kwacha?
+A: 500
+Why: Two exercise books cost 1000.
+
+Q: At a concert adults pay K500 and children K200. 100 people paid K32000. Which equation belongs to the money?
+a) a + c = 32000
+b) 500a + 200c = 32000
+c) 700(a + c) = 32000
+A: b
+Why: Number times price, for both.
+
+Q: How many adults were at this concert?
+A: 40
+Why: 200a + 200c = 20000. Subtract: 300a = 12000.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| finding only x | x **and** y | two unknowns |
+| (2) × 3: 12x − 3y = **5** | 12x − 3y = **15** | the right side as well |
+| 3y − (−2y) = y | **5y** | minus minus is plus |
+| same signs: add | same signs: **subtract** | only then does it vanish |
+| 2x + 3 × x + 3 | 2x + 3**(**x + 3**)** | brackets |
+| (2, 3) means y = 2 | **x = 2**, y = 3 | x comes first |
+# Where you will meet it
+- **When shopping and trading:** prices, mixtures, wages.
+- **In physics:** two forces, two currents.
+- **Next:** linear graphs in detail.
+- **In Form 3 and 4:** one line and one curve, and linear programming.
+# In short
+- Two unknowns, two equations. Both must be true.
+- Eliminate: make the numbers equal, same signs −, different signs +.
+- Substitute: put the expression in, with brackets.
+- Graph: the crossing point (x, y). Parallel: no solution.
+- Words: letters for **numbers**, two clues, solve, check, sentence.
+
+Now think of two numbers, tell somebody their sum and their difference, and teach them how to find the numbers.
+[end exercise]
+Q: x + y = 15 and x − y = 3. What is x?
+A: 9
+Why: Add: 2x = 18.
+
+Q: x + y = 15 and x − y = 3. What is y?
+A: 6
+Why: 15 − 9.
+
+Q: 5x + 2y = 24 and 3x + 2y = 16. What is x?
+A: 4
+Why: Subtract: 2x = 8.
+
+Q: y = 2x + 1 and x + y = 10. What is y?
+A: 7
+Why: 3x + 1 = 10, so x = 3.
+
+Q: 3x + y = 10 and x + 2y = 5. What is x?
+A: 3
+Why: 6x + 2y = 20. Subtract: 5x = 15.
+
+Q: What does "eliminate" mean?
+a) make one letter vanish
+b) draw a line
+c) guess
+A: a
+Why: Then an equation with one unknown is left.
+
+Q: When does one add two equations?
+a) when the signs of the letter are the same
+b) always
+c) when the signs of the letter are different and the numbers the same
+A: c
+Why: Then plus and minus become zero.
+
+Q: Two lines are parallel. What does this mean for the equations?
+a) They have one solution
+b) They have no solution
+c) x and y are equal
+A: b
+Why: There is no common point.
+
+Q: 2 soft drinks and 3 buns cost K1900, 2 soft drinks and 1 bun K1300. What does a bun cost, in kwacha?
+A: 300
+Why: Two buns cost 600.
+
+Q: A bag holds K50 and K100 coins. 12 coins are worth K900. How many K100 coins are there?
+A: 6
+Why: 50a + 100b = 900 and 50a + 50b = 600, so 50b = 300.
+
+Q: The sum of two ages is 50. The mother is 4 times as old as her child. How old is the child?
+A: 10
+Why: 4c + c = 50.
+[/exercise]
+[quiz]
+Instructions: 12 questions. Each is worth 1 mark.
+
+Q: Which pair solves 2x + y = 8 and x − y = 1?
+a) x = 2, y = 4
+b) x = 3, y = 2
+c) x = 4, y = 3
+A: b
+Why: 6 + 2 = 8 and 3 − 2 = 1.
+
+Q: 7x + y = 30 and 4x + y = 18. What is x?
+A: 4
+Why: 3x = 12.
+
+Q: 2x − 5y = 1 and 3x + 5y = 14. What is x?
+A: 3
+Why: Add: 5x = 15.
+
+Q: To solve 3x + y = 9 and 2x − 3y = −5 by elimination, what is the easiest step?
+a) multiply the first by 3
+b) multiply the second by 3
+c) subtract at once
+A: a
+Why: Then +3y and −3y vanish by adding.
+
+Q: 3x + y = 9 and 2x − 3y = −5. What is x?
+A: 2
+Why: 9x + 3y = 27. Add: 11x = 22.
+
+Q: 2x + 3y = 23 and 5x + 2y = 30. What is y?
+A: 5
+Why: 10x + 15y = 115 and 10x + 4y = 60, so 11y = 55.
+
+Q: x = 3y and x + y = 24. What is y?
+A: 6
+Why: 4y = 24.
+
+Q: y = 5 − x is put into 4x − y = 10. What comes out?
+a) 4x − 5 − x = 10
+b) 4x + 5 − x = 10
+c) 4x − 5 + x = 10
+A: c
+Why: −(5 − x) = −5 + x.
+
+Q: The lines y = x and x + y = 12 cross. What is x there?
+A: 6
+Why: x + x = 12.
+
+Q: Which two equations are really the same line?
+a) x + y = 3 and 3x + 3y = 9
+b) x + y = 3 and x + y = 9
+c) x + y = 3 and x − y = 3
+A: a
+Why: The first times 3.
+
+Q: 4 pens and 3 rulers cost K2700, 2 pens and 3 rulers K2100. What does one ruler cost, in kwacha?
+A: 500
+Why: 2 pens cost 600, so 3 rulers cost 1500.
+
+Q: In a yard there are bicycles and cars, 15 vehicles and 44 wheels. How many cars are there?
+A: 7
+Why: 2b + 2c = 30. Subtract from 2b + 4c = 44: 2c = 14.
+[/quiz]
+[assignment]
+Instructions: Number your equations, show every step, and check each answer. Total: 44 marks.
+
+Q: Solve by elimination: a) 3x + 2y = 19 and x + 2y = 9, b) 4x − 3y = 1 and 3x + 2y = 22. [10]
+A: a) Subtract: 2x = 10, x = 5 (2), y = 2 (1), check (1). b) First × 2 and second × 3 (2): 17x = 68 (1), x = 4 (1), y = 5 (1), check (1).
+
+Q: Solve by substitution: y = 3x − 2 and 5x − 2y = 1. [6]
+A: 5x − 2(3x − 2) = 1 (2), −x + 4 = 1 (1), x = 3 (1), y = 7 (1), check 15 − 14 = 1 (1).
+
+Q: Draw x + y = 6 and y = 2x on the same axes from 0 to 6, and read off the solution. [9]
+Paper: grid
+A: Table with three points for each (2), axes with scale and names (2), both lines with a ruler (2), crossing at (2, 4) marked (1), x = 2 and y = 4 (1), check in both (1).
+
+Q: A taxi takes a fixed price and a price for each kilometre. 4 km cost K3200, and 9 km cost K5700. Find both prices. What do 15 km cost? [9]
+A: f + 4k = 3200 and f + 9k = 5700 (2). 5k = 2500, k = 500 (2), f = 1200 (2). 1200 + 15 × 500 (2) = K8700 (1).
+
+Q: Go to a shop or the market **near your home**. Find the prices of two things. Make up a question with two bills out of them, as in this topic, write the solution on a separate sheet, and let somebody solve it. [10]
+A: Two true prices (2), question with two different bills that is understandable (3), two equations (2), right solution with check (2), what the other person did or asked (1).
+[/assignment]

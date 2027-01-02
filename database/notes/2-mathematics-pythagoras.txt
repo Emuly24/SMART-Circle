@@ -403,3 +403,88 @@ Q: A triangle has the sides 13 cm, 13 cm and 10 cm. How high is it over the side
 A: 12 cm
 Why: The height cuts the 10 into 5 and 5. 169 − 25 = 144, root 12.
 [/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: In which triangles is a^2 + b^2 = c^2 true?
+a) in every triangle
+b) in triangles with a right angle
+c) in triangles with two equal sides
+A: b
+Why: The right angle makes it work.
+
+Q: The short sides are 12 cm and 16 cm. How long is the longest side, in cm?
+A: 20
+Why: 144 + 256 = 400.
+
+Q: The hypotenuse is 29 m and one short side is 21 m. How long is the other one, in m?
+A: 20
+Why: 841 − 441 = 400.
+
+Q: What is the first step when a short side is wanted?
+a) add the two squares
+b) halve the hypotenuse
+c) take the smaller square away from the larger
+A: c
+Why: c^2 is already the sum.
+
+Q: The sides are 7 cm, 24 cm and 25 cm. Is there a right angle?
+a) yes
+b) no
+c) one cannot know
+A: a
+Why: 49 + 576 = 625 = 25^2.
+
+Q: The short sides are 1 m and 1 m. How long is the hypotenuse, in m, to 1 decimal place?
+A: 1.4
+Why: The square root of 2.
+
+Q: A rectangle is 12 cm long and 9 cm wide. How long is its diagonal, in cm?
+A: 15
+Why: 144 + 81 = 225.
+
+Q: Sides 4, 5 and 6: why is this not a right-angled triangle?
+a) 4 + 5 is not 6
+b) The numbers follow one another
+c) 16 + 25 is 41 and not 36
+A: c
+Why: The squares must fit exactly.
+
+Q: A kite flies on a tight string of 50 m. It stands above a point 30 m away. How high is it, in m?
+A: 40
+Why: 2500 − 900 = 1600.
+
+Q: A triangle has two sides of 17 cm and a base of 16 cm. How high is it, in cm?
+A: 15
+Why: Half the base is 8: 289 − 64 = 225.
+
+Q: A field is 30 m by 40 m. How many metres shorter is the straight way across than the way along two sides?
+A: 20
+Why: 70 − 50.
+
+Q: Which result for the hypotenuse of a triangle with short sides 5 cm and 9 cm can be right?
+a) 10.3 cm
+b) 8.1 cm
+c) 14.5 cm
+A: a
+Why: Longer than 9, but shorter than 5 + 9.
+[/quiz]
+[assignment]
+Instructions: Make a sketch for each question and mark the right angle. Total: 42 marks.
+
+Q: Draw a right-angled triangle with short sides of 6 cm and 8 cm. Measure the longest side. Then draw a square on each side, and show with the areas that the theorem is true. [9]
+Paper: grid
+A: Triangle right (2), longest side 10 cm (1), three squares (3), areas 36, 64 and 100 (2), 36 + 64 = 100 (1).
+
+Q: Find the missing side: a) short sides 15 cm and 20 cm, b) hypotenuse 26 cm and one side 10 cm, c) short sides 4 m and 7 m, to 1 decimal place. [9]
+A: a) 225 + 400 = 625, 25 cm (3). b) 676 − 100 = 576, 24 cm (3). c) 16 + 49 = 65, 8.1 m (3).
+
+Q: A mason checks whether the corner of a house is square. They mark 3 m on one wall and 4 m on the other. What must the line between the two marks measure? What does it mean if it is 5.2 m? [6]
+A: 9 + 16 = 25, so 5 m (3). 5.2 m is too long (1), so the angle is larger than 90° (1), and one wall must be moved (1).
+
+Q: A pole 8 m high is held by two ropes from its top. One reaches the ground 6 m away from the foot, and the other 15 m away. How much rope is needed altogether? [8]
+A: First: 64 + 36 = 100, 10 m (3). Second: 64 + 225 = 289, 17 m (3). Together 27 m (2).
+
+Q: Find a rectangle **at home**: a door, a table, a window, a mat. Measure its length and width. Calculate the diagonal, and then measure it. How close are they? If they differ, explain why. [10]
+A: Length and width with units (2), sketch (1), calculation (3), measured diagonal (1), difference (1), sensible reason such as measuring error or a corner that is not square (2).
+[/assignment]

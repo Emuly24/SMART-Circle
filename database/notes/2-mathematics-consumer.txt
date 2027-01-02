@@ -1,0 +1,439 @@
+Title: Do not let them cheat you: consumer arithmetic
+Topic: Consumer arithmetic
+Summary: Profit, discount, tax, interest, hire purchase, exchange: words with which others earn money from you, as long as you cannot calculate. After this topic you will see what a loan really costs.
+Objectives:
+- Calculate profit and loss, also as a percentage
+- Calculate discounts, VAT and commission
+- Calculate simple and compound interest
+- Work out what hire purchase really costs
+- Change money from one currency into another
+- Compare offers and loans, and choose the better one
+===
+# Why this matters to you
+A man comes to your aunt. "You need K100,000 for fertiliser? No problem. Only **five percent**!" Only five. This sounds like hardly anything. She signs. What the man said very quietly: five percent **each month**. After a year she has to pay back K160,000. Her neighbour went to the village bank: "Thirty percent a year." This sounded terrible, so nobody went there. But it would have cost only K130,000.
+
+Thirty is less than five? Yes, if one can calculate!
+
+In this topic there is no difficult mathematics. Only percent, times and divided by. But it is perhaps the topic that will save you the most money in your life, and your family, too.
+[picture: con-lenders | Five for each month is more than thirty for the year. | Two lenders: one with a sign "only 5 % a month", the other "30 % a year"; below them what 100 000 costs after a year: 160 000 and 130 000]
+# Before we start
+## What is this topic about?
+> Imagine: money is water, and every time it goes from one hand to another, a little is spilled: the trader keeps some of it, the state takes its tax, the bank wants interest, the agent a commission. None of this is bad. But you should know **how much** runs out, and into whose bucket.
+
+Everywhere the same little tool helps: **percent**. "Per cent" means "out of every hundred". 15 % = frac{15}{100} = 0.15.
+
+## What you need from before
+- Percentages: 20 % of K15,000 is 0.2 × 15 000 = K3,000.
+- Multiplying decimals.
+- Rounding.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| cost price | what the trader paid |
+| selling price | what the trader gets |
+| profit | selling for more than the cost |
+| loss | selling for less than the cost |
+| discount | taken off the price |
+| VAT | tax that is added to the price |
+| commission | pay that is a part of the sales |
+| principal (P) | the money lent or saved |
+| interest | the price for using somebody's money |
+| hire purchase | take it now, pay in parts |
+| exchange rate | what one unit of foreign money costs |
+# 1. Profit and loss
+A trader buys a goat for K40,000, and sells it for K46,000.
+= profit = 46 000 - 40 000 = 6 000
+
+Is this a lot? For a goat yes, for a car no. So one compares it with what was **put in**:
+> Key idea: **Percentage profit = frac{profit}{cost price} × 100 %**
+
+= frac{6 000}{40 000} x 100 = 15
+
+**15 %** ✓ From every K100 that he put in, he got K115 back.
+[picture: con-goat | What is added on top is compared with what was put in. | A goat bought for 40 000 and sold for 46 000; a bar of 40 000 and a small red piece of 6 000 on top, 15 %]
+It always goes by the **cost** price, and not by the selling price! For this is the money that the trader took a risk with.
+
+> Example: A phone was bought for K80,000, and sold for K60,000.
+1. Loss: 80 000 − 60 000 = K20,000
+2. frac{20 000}{80 000} × 100 = **25 % loss** ✓
+
+**Finding the price:** you want 30 % profit on a shirt that cost K8,000. 100 % + 30 % = 130 %. So 1.3 × 8 000 = **K10,400**.
+
+**Backwards:** a trader sells for K11,500 with a profit of 15 %. What did it cost them? K11,500 is 115 %. 11 500 ÷ 1.15 = **K10,000**. (And not 11 500 minus 15 %!)
+
+And do not forget the small costs: transport, market fee, airtime, and what goes rotten. They belong to the cost price.
+
+> Think of: a seed. You plant one cob, and harvest a bag. What matters is not only how much is in the bag, but out of how much seed it grew. Percentage profit asks, "How much has come out of each kwacha?"
+
+> Stop and think: who did better: Alice with K500 profit on a K1,000 cap, or Aaron with K500 profit on a K5,000 bag?
+Answer: Alice: **50 %**. Aaron: only 10 %. With the same K5,000 Alice could have bought five caps, and earned K2,500.
+## Slowly, once more: forwards and backwards
+Draw a bar for the cost price, and write 100 % on it. This is always the start. Is something earned? Then a small piece comes on top. Is something lost? Then a piece is cut off.
+
+Going **forwards** you know the 100 % and look for the longer bar: multiply. Cost K6,000, profit 25 %: 1.25 × 6 000 = K7,500.
+
+Going **backwards** you know the longer bar and look for the 100 %: divide. Sold for K7,500 with 25 % profit: 7 500 ÷ 1.25 = K6,000. You are back at the start, so it is right. If you had simply taken 25 % away from K7,500, you would have got K5,625, and this is not where you came from.
+[exercise]
+Q: Bought for K2000, sold for K2500. What is the profit in percent?
+A: 25
+Why: 500 ÷ 2000.
+
+Q: Bought for K5000, sold for K4000. What is the loss in percent?
+A: 20
+Why: 1000 ÷ 5000.
+
+Q: By which price does one divide for the percentage profit?
+a) by the selling price
+b) by the cost price
+c) by the higher one
+A: b
+Why: This is the money that was put in.
+
+Q: A bag costs the trader K12000. They want 20% profit. What must they sell it for, in kwacha?
+A: 14400
+Why: 1.2 × 12 000.
+[/exercise]
+# 2. Something off, something on: discount, VAT, commission
+**Discount** is taken **off**. A shirt costs K15,000, 20 % discount:
+1. 20 % of 15 000 = K3,000
+2. 15 000 − 3 000 = **K12,000**
+
+Shorter: if 20 % goes away, 80 % stays: 0.8 × 15 000 = 12 000. In one step!
+
+**VAT** is put **on**. Price without tax K10,000, VAT 16.5 %:
+1. 16.5 % of 10 000 = K1,650
+2. 10 000 + 1 650 = **K11,650**
+
+Shorter: 1.165 × 10 000.
+[picture: con-percent-bar | Off: 80 parts stay. On: 116.5 parts. | Two bars: discount, with 20 % cut off and 80 % left; VAT, with 16.5 % put on top, 116.5 %]
+**Commission** is pay: the more you sell, the more you get. 5 % commission on sales of K300,000: 0.05 × 300 000 = **K15,000**. Mobile money agents live like this.
+
+Careful: first 10 % **on** and then 10 % **off** is not the same as before! 1 000 → 1 100 → 990. The second 10 % is taken from a larger number.
+
+## Slowly, once more: one number instead of three steps
+Perhaps the "shorter way" looks like magic to you. So let us cut the price into 100 small pieces. A shirt of K15,000: each piece is K150.
+
+"20 % discount" says: "Give me 20 of the pieces back." Then 80 pieces stay with the price. 80 × 150 = K12,000. And 80 pieces out of 100 is 0.80. So 0.8 × 15 000. It is the same!
+
+"16.5 % VAT" says: "Lay 16 and a half pieces on top." Now there are 116.5 pieces: 1.165.
+
+And if the sale says, "20 % off, and then another 10 % for students"? Do it one after the other: 0.8 × 0.9 = 0.72. So you pay 72 pieces out of 100. Together this is a discount of 28 %, and not 30 %. The shop hopes that you think it is 30.
+
+> Imagine: a loaf with 100 thin slices. Discount: somebody takes slices away before you pay. Tax: you have to buy slices on top, which you do not get to eat, but which are used for building roads and schools.
+
+> Try it: a radio costs K24,000. 25 % discount. What do you pay?
+Answer: 75 % stays: 0.75 × 24 000 = **K18,000**.
+[exercise]
+Q: A bag costs K8000, with 10% discount. What do you pay, in kwacha?
+A: 7200
+Why: 0.9 × 8000.
+
+Q: A lamp costs K20000 without VAT of 16.5%. What is the price with VAT, in kwacha?
+A: 23300
+Why: 1.165 × 20 000.
+
+Q: An agent gets 2% commission on K450000. How much is it, in kwacha?
+A: 9000
+Why: 0.02 × 450 000.
+
+Q: A price goes up by 50% and then down by 50%. What is it then?
+a) the same as before
+b) higher than before
+c) lower than before
+A: c
+Why: 100 → 150 → 75.
+[/exercise]
+# 3. Simple interest: the price of money
+Whoever borrows a bicycle pays for using it. Whoever borrows **money** pays **interest**. Whoever saves gets it.
+
+> Key idea: **I = frac{P x R x T}{100}** (principal × rate × time ÷ 100)
+
+> Example: Atupele borrows K50,000 at 12 % simple interest a year, for 2 years.
+= I = frac{50 000 x 12 x 2}{100} = 12 000
+
+They pay back K50,000 + K12,000 = **K62,000** ✓
+[picture: con-simple | Each year the same step: 6 000. | Bars for year 0, 1, 2, 3: 50 000, 56 000, 62 000, 68 000, each with the same red piece of 6 000 on top]
+**The time must fit the rate!** If the rate is per year, then 6 months = 0.5 years, and 3 months = 0.25.
+
+**Backwards:** K20,000 brought K3,000 in 1 year. What was the rate? 3 000 ÷ 20 000 × 100 = **15 %**.
+
+> Think of: a mango tree that you lend to your neighbour. Every year he brings you the same basket of mangoes for it. The tree stays yours. The tree is the principal, and the basket is the interest.
+
+> Stop and think: lender A takes 5 % **each month**, and lender B 30 % **each year**. You borrow K100,000 for 12 months. Who is cheaper?
+Answer: A: 5 % × 12 = 60 %, so K60,000. B: K30,000. **B** costs half as much. Always ask: "Per month or per year?"
+[exercise]
+Q: K40000 at 10% simple interest a year for 3 years. How much interest, in kwacha?
+A: 12000
+Why: 4000 each year.
+
+Q: K60000 at 20% a year for 6 months. How much interest, in kwacha?
+A: 6000
+Why: Half of 12 000.
+
+Q: What is the principal?
+a) the money that was lent or saved
+b) the interest of the first year
+c) the money with all the interest
+A: a
+Why: P is where it starts.
+
+Q: A lender takes 10% for each month. How many percent simple interest is this in a year?
+A: 120
+Why: 10 × 12.
+[/exercise]
+# 4. Compound interest: when interest has children
+Now you leave the interest in the bank. Next year the **interest earns interest**, too.
+
+> Example: K20,000 at 10 % compound interest, 2 years.
+1. Year 1: 20 000 × 1.1 = 22 000
+2. Year 2: 22 000 × 1.1 = **K24,200** ✓
+
+With simple interest it would be 24 000. Only K200 more? Wait:
+| After | Simple, 10 % | Compound, 10 % |
+| 1 year | 22 000 | 22 000 |
+| 2 years | 24 000 | 24 200 |
+| 10 years | 40 000 | 51 875 |
+| 20 years | 60 000 | 134 550 |
+| 30 years | 80 000 | 348 988 |
+[picture: con-compound | At the beginning hardly any difference, and then it runs away. | A graph over 30 years: a straight line up to 80 000 for simple interest and a curve bending upwards to 349 000 for compound interest]
+> Key idea: **A = P × (1 + frac{R}{100})^T**. Every year times the same number.
+
+Compound interest is your best friend when you **save**, and your worst enemy when you **owe**.
+
+## Slowly, once more: why it bends upwards
+Let us watch a family of rabbits, for it is the same story. With simple interest only the first pair has young ones, each year two. The young ones never have any themselves. So each year there are two more: a straight line.
+
+With compound interest the young ones grow up, and have young ones, too. In the second year it hardly shows. But each year there are more mothers, and soon the yard is full.
+
+Go through it once with money. K1,000 at 50 %, so that it goes fast. After year one: 1 500. Now the 50 % is taken of 1 500, and not of 1 000: 750. So 2 250. Then 50 % of 2 250 is 1 125. So 3 375. Look at the steps: 500, 750, 1 125. Each step is greater than the last one.
+
+This is why one should begin saving early, even with little. Time does the work. And this is why one should pay back a debt with compound interest as fast as one can, for there time works for the lender.
+
+> Imagine: a small ball of mud rolling down a wet hill. At every turn mud sticks to it. Because it gets larger, still more sticks at the next turn. At the bottom it is as large as a house.
+
+> Try it: K10,000 at 20 % compound interest. How much is it after 3 years?
+Answer: 10 000 × 1.2 × 1.2 × 1.2 = 12 000 → 14 400 → **K17,280**.
+[exercise]
+Q: K30000 at 10% compound interest for 2 years. How much is it then, in kwacha?
+A: 36300
+Why: 33 000, then 36 300.
+
+Q: By which number do you multiply each year at 8%?
+A: 1.08
+Why: 108 parts out of 100.
+
+Q: What is special about compound interest?
+a) It is always less than simple interest
+b) Interest is paid on the interest as well
+c) It is paid only once
+A: b
+Why: So it grows faster and faster.
+[/exercise]
+# 5. Hire purchase and foreign money
+**Hire purchase:** you take the thing now, pay a **deposit**, and then parts of it each month.
+
+> Example: A bicycle costs K120,000 in cash. Or K30,000 deposit and 10 payments of K11,000.
+1. Parts: 10 × 11 000 = 110 000
+2. Plus deposit: 110 000 + 30 000 = **K140,000**
+3. More than cash: 140 000 − 120 000 = **K20,000**
+4. frac{20 000}{120 000} × 100 = about **16.7 %** more.
+[picture: con-hire | Only 11 000 a month sounds small. Add it up. | A bicycle with a price tag 120 000 cash; beside it 30 000 and ten small bills of 11 000 = 140 000; 20 000 more in red]
+It is not always wrong: if you can earn money with the bicycle at once, it may be worth it. But **add it up first**. And read what happens if you miss one payment: often they take the bicycle back, and keep your money.
+
+**Changing money:** 1 US dollar costs K1,750 (the rate changes every day).
+- Dollars into kwacha: **times**. 40 × 1 750 = **K70,000**
+- Kwacha into dollars: **divided by**. 350 000 ÷ 1 750 = **200 dollars**
+
+Banks have two rates: they **buy** dollars from you cheaply, and **sell** them to you at a higher price. This is how they live.
+[picture: con-exchange | One dollar is a bundle of 1 750 kwacha. | A dollar note on one side and a bundle of 1 750 kwacha on the other; arrow to the right times 1 750, arrow to the left divided by 1 750]
+> Real life: Before you agree to a loan or to hire purchase, ask four questions: How much do I pay back **altogether**? Is the rate per month or per year? What does it cost to sign? What happens if I am late? Whoever gets angry at these questions does not want to lend you money, but to take it from you.
+[picture: con-questions | Four questions before you sign. | A learner with a paper and four cards: how much altogether, per month or year, what does it cost to sign, what if I am late]
+
+> Think of: a long snake whose head is small and friendly: "Only 11,000!" Always look at the whole snake, up to the end of its tail, before you touch it.
+
+> Stop and think: a phone costs K90,000 in cash, or 12 times K9,500 without a deposit. How much dearer is it?
+Answer: 12 × 9 500 = 114 000. So **K24,000** dearer. If you save K9,500 a month, you can buy it after 10 months, and have money left.
+[exercise]
+Q: Deposit K10000 and 6 payments of K8000. How much is it altogether, in kwacha?
+A: 58000
+Why: 48 000 + 10 000.
+
+Q: The same thing costs K50000 in cash. How much more does hire purchase cost, in kwacha?
+A: 8000
+Why: 58 000 − 50 000.
+
+Q: 1 dollar costs K1750. How many dollars do you get for K87500?
+A: 50
+Why: 87 500 ÷ 1750.
+
+Q: What should you always ask first about a loan?
+a) the name of the lender
+b) how much one pays back altogether
+c) whether there is a gift with it
+A: b
+Why: Only then can one compare.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| 6 000 ÷ 46 000 | 6 000 ÷ **40 000** | the cost price |
+| 6 months: T = 6 | T = **0.5** | the rate is per year |
+| 15 % profit, 11 500 − 15 % | 11 500 **÷ 1.15** | 15 % of the cost |
+| 20 % + 10 % off = 30 % | 0.8 × 0.9: **28 %** | one after the other |
+| compound: 2 × 10 % | × 1.1 **× 1.1** | interest on interest |
+| "only 5 %" | per **month** or per year? | 60 % in the year |
+# Where you will meet it
+- **Every day:** at the market, in shops, with mobile money.
+- **When farming:** loans for seed and fertiliser.
+- **On your pay slip:** tax, pension.
+- **In Form 3 and 4:** shares, depreciation, longer loans.
+# In short
+- Profit % = profit ÷ **cost price** × 100.
+- Discount 20 %: × 0.8. VAT 16.5 %: × 1.165.
+- Simple: I = PRT ÷ 100. Compound: every year × (1 + R/100).
+- Hire purchase: add up everything, compare with cash.
+- Foreign money into kwacha: times. Back: divided by.
+
+Now ask somebody at home about a loan or a sale that they know. Work out together what it really costs in a year.
+[end exercise]
+Q: Bought for K30000, sold for K37500. What is the profit in percent?
+A: 25
+Why: 7500 ÷ 30 000.
+
+Q: A dress costs K25000, with 30% discount. What do you pay, in kwacha?
+A: 17500
+Why: 0.7 × 25 000.
+
+Q: K80000 at 15% simple interest for 2 years. How much must be paid back, in kwacha?
+A: 104000
+Why: 24 000 interest.
+
+Q: K50000 at 20% compound interest for 2 years. How much is it then, in kwacha?
+A: 72000
+Why: 60 000, then 72 000.
+
+Q: A seller earned K12000 at 4% commission. What were the sales, in kwacha?
+A: 300000
+Why: 12 000 ÷ 0.04.
+
+Q: Which loan is cheapest over one year?
+a) 3% a month
+b) 40% a year
+c) 1% a week
+A: a
+Why: 36%, 40% and 52%.
+
+Q: 1 dollar costs K1750. What is a phone of 60 dollars, in kwacha?
+A: 105000
+Why: 60 × 1750.
+
+Q: K12000 deposit and 8 payments of K7000. What is it altogether, in kwacha?
+A: 68000
+Why: 56 000 + 12 000.
+
+Q: A trader sells for K18000 at a profit of 20%. What did it cost, in kwacha?
+A: 15000
+Why: 18 000 ÷ 1.2.
+
+Q: What does VAT do to a price?
+a) It makes it lower
+b) It makes it higher
+c) Nothing
+A: b
+Why: It is added.
+
+Q: For whom is compound interest good?
+a) for somebody who owes money for a long time
+b) for nobody
+c) for somebody who saves for a long time
+A: c
+Why: The savings grow faster and faster.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Amounts in kwacha, without spaces.
+
+Q: 50 mangoes cost K5000. 10 go rotten, and the rest is sold for K150 each. What is the profit?
+A: 1000
+Why: 40 × 150 = 6000.
+
+Q: What is this profit in percent?
+A: 20
+Why: 1000 ÷ 5000.
+
+Q: What is the cost price?
+a) what the customer pays
+b) what the trader paid for the goods
+c) the price with tax
+A: b
+Why: It is the money that was put in.
+
+Q: A shop takes 15% off a K40000 bicycle part. What does the customer pay?
+A: 34000
+Why: 0.85 × 40 000.
+
+Q: First 20% and then another 20% off. By how many percent is the price lower altogether?
+A: 36
+Why: 0.8 × 0.8 = 0.64.
+
+Q: VAT is 16.5%. The price without it is K6000. How much is the tax alone?
+A: 990
+Why: 0.165 × 6000.
+
+Q: K25000 brought K5000 simple interest in 2 years. What was the rate per year, in percent?
+A: 10
+Why: 2500 each year.
+
+Q: For how many years must K10000 be lent at 12% simple interest to bring K6000?
+A: 5
+Why: 1200 each year.
+
+Q: K100000 is saved for 3 years at 10% compound interest. How much is it then?
+A: 133100
+Why: 110 000, 121 000, 133 100.
+
+Q: The time is 9 months and the rate is per year. What is T?
+a) 9
+b) 0.9
+c) 0.75
+A: c
+Why: 9 ÷ 12.
+
+Q: A bank buys a dollar for K1700 and sells it for K1750. You change 100 dollars into kwacha. How much do you get?
+A: 170000
+Why: The bank buys from you.
+
+Q: A sofa costs K200000, or a deposit of 25% and 12 payments of K15000. What does it cost on hire purchase?
+A: 230000
+Why: 50 000 + 180 000.
+
+Q: Why does hire purchase cost more?
+a) The thing is better
+b) One pays interest for the time
+c) The state wants it so
+A: b
+Why: The seller waits for the money.
+
+Q: A seller gets K30000 a month and 3% of the sales. In one month they sold goods for K400000. What is the pay?
+A: 42000
+Why: 30 000 + 12 000.
+[/quiz]
+[assignment]
+Instructions: Write every step and a sentence as the answer. Total: 50 marks.
+
+Q: Mrs Banda buys 3 bags of beans at K45,000, and pays K9,000 for transport and market fees. She sells everything for K180,000. Find the profit and the percentage profit. [7]
+A: 3 × 45 000 = 135 000 (1), plus 9 000 = 144 000 (2). Profit 36 000 (2). 36 000 ÷ 144 000 × 100 = 25 % (2).
+
+Q: A shop puts up its price of K50,000 by 20 % in November. In December it writes, "20 % off everything!" What does the thing cost now? Has the customer been treated honestly? [7]
+A: 50 000 × 1.2 = 60 000 (2). 60 000 × 0.8 = 48 000 (2). So only K2,000 or 4 % cheaper than before (2), and not 20 %: it is misleading (1).
+
+Q: Compare K80,000 for 3 years: a) at 15 % simple interest, b) at 14 % compound interest. Which costs more, and by how much? [10]
+A: a) 80 000 × 15 × 3 ÷ 100 = 36 000 (2), together 116 000 (1). b) 91 200 (1), 103 968 (2), 118 523.52 (2). b) costs about K2,524 more (2).
+
+Q: A sewing machine costs K180,000 in cash, or a deposit of K40,000 and 12 payments of K14,500. How much dearer is hire purchase, also in percent? A tailor can earn K25,000 a month with it. What would you advise them? [12]
+A: 12 × 14 500 = 174 000 (2), plus 40 000 = 214 000 (1). K34,000 dearer (2), 18.9 % (2). Every month 25 000 − 14 500 = 10 500 is left (2), so it can be worth it if they have no cash (2), as long as they can keep to the payments (1).
+
+Q: Find two offers **in your village or in a shop near your home**: two loans, two phone tariffs or two sizes of a packet. Write down the facts, calculate with the same amount and time, and say which is better. [14]
+A: Two true offers with all facts (4), the same amount, time or mass for both (2), right calculations for both (4), difference (2), a decision with a reason (2).
+[/assignment]

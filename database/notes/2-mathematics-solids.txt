@@ -1,0 +1,429 @@
+Title: How much fits in, how much goes round: volume and surface area of solids
+Topic: Volume and surface area of solids
+Summary: Bricks, tins, tents, water tanks: every solid has an inside and a skin. We fill the one with small cubes and unfold the other like a box, and find out how many litres a tank holds and how much tin it needs.
+Objectives:
+- Tell volume, capacity and surface area apart, and use the right units
+- Calculate the volume and surface area of cuboids and cubes
+- Calculate the volume of any prism
+- Calculate the volume and surface area of cylinders
+- Change between cm³, m³ and litres
+- Solve problems about tanks, boxes and building
+===
+# Why this matters to you
+Your family wants to buy a water tank for the rainy season. One trader praises a square one, 1 m long, 1 m wide and 1 m high. The other has a round one: 1 m across and 1.2 m high. Both cost the same. Which holds more?
+
+You cannot see it. Most people will say, "The round one, it is higher." But whoever can calculate needs one minute and a stick, and is not cheated.
+
+Nobody can escape solids: the maize store, the brick, the tin of beans, the grave, the well, the matchbox, the lorry with sand. Two questions come up each time: **How much fits in?** And **how much material goes round it?** They sound alike. But they are as different as the maize in the bag and the bag itself.
+[picture: solid-tanks | Which one holds more? | A square tank 1 m by 1 m by 1 m and a round tank 1 m across and 1.2 m high with a question mark between them]
+# Before we start
+## What is this topic about?
+> Imagine: a shoe box. First fill it with sugar cubes, row by row, layer by layer, until no more fit in. The number of cubes is its **volume**. Now tip them out, cut the box open at the edges, and lay it flat on the floor. The cardboard that lies there is its **surface**. The same box, but two quite different questions.
+[picture: solid-two-questions | Fill it, or unfold it: two different questions. | A box filled with small cubes marked volume; the same box unfolded flat marked surface]
+
+Everything in this topic is one of these two: filling or unfolding.
+
+## What you need from before
+- The area of a rectangle and of a triangle.
+- The area of a circle: πr^2, and the circumference: 2πr.
+- Multiplying decimals.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| solid | a body with length, width and height |
+| face | a flat side |
+| edge | where two faces meet |
+| vertex (plural: vertices) | a corner |
+| volume | how much room it takes up |
+| capacity | how much liquid fits in |
+| surface area | all the faces together |
+| net | the solid unfolded flat |
+| prism | the same shape from one end to the other |
+| cross-section | what one sees when cutting across |
+# 1. Filling with small cubes: the cuboid
+Take a cube with edges of 1 cm, as large as a sugar cube. It takes up **1 cm³**, one cubic centimetre.
+
+Now fill a box: 5 cm long, 4 cm wide, 3 cm high.
+1. Along the length there are 5 cubes in one **row**.
+2. 4 rows lie next to one another: 5 × 4 = 20 cubes in one **layer**.
+3. 3 layers lie on top of one another: 20 × 3 = **60 cubes**.
+[picture: solid-layers | A row, a layer, and then layer on layer. | Three steps: a row of 5 cubes; a layer of 5 by 4 = 20 cubes; a box with 3 layers = 60 cubes]
+> Key idea: **Volume of a cuboid = length × width × height.** V = l × w × h
+
+For a cube all three are the same: V = a × a × a = a^3. This is why we say "a cubed"!
+
+> Example: A brick is 20 cm long, 10 cm wide and 7 cm high. What is its volume?
+= V = 20 x 10 x 7 = 1400 cm³
+
+**Backwards:** a box has 120 cm³, and is 6 cm long and 5 cm wide. How high is it? One layer has 6 × 5 = 30. And 120 ÷ 30 = **4 cm**: four layers.
+
+## Slowly, once more: why three numbers?
+A thread has only a length, so one number is enough: 5 cm. A sheet of paper has a length and a width: two numbers, and we count in squares, cm². A box has a height as well. So three numbers are multiplied, and we count in cubes, cm³. The little 3 up there tells you how many directions there are. If somebody gives you a volume in cm², you know at once, without calculating, that something is wrong.
+
+And one thing more: before you multiply, all three must speak the same language. 2 m × 50 cm × 30 cm is not 3 000 of anything. First change them: 200 cm × 50 cm × 30 cm, or 2 m × 0.5 m × 0.3 m. Both are right, but not mixed.
+
+> Think of: a mason who lays bricks. He does not count each one at the end. He counts one row, then how many rows are in a layer, then how many layers. Three numbers, twice "times", finished.
+
+> Stop and think: a box is made twice as long, twice as wide and twice as high. How many times as much fits in?
+Answer: 2 × 2 × 2 = **8 times**! And not twice.
+[exercise]
+Q: A box is 8 cm long, 5 cm wide and 2 cm high. What is its volume, in cm³?
+A: 80
+Why: 8 × 5 × 2.
+
+Q: A cube has edges of 3 cm. What is its volume, in cm³?
+A: 27
+Why: 3 × 3 × 3.
+
+Q: In which unit does one measure a volume?
+a) cm
+b) cm²
+c) cm³
+A: c
+Why: Three directions, small cubes.
+
+Q: A box holds 240 cm³. It is 10 cm long and 6 cm wide. How high is it, in cm?
+A: 4
+Why: 240 ÷ 60.
+[/exercise]
+# 2. The skin: unfolding
+Cut a matchbox cover open and unfold it. You see rectangles: this is the **net**. A closed box has **6 faces**, always two and two the same:
+- top and bottom: l × w
+- front and back: l × h
+- left and right: w × h
+[picture: solid-net | Six rectangles, always two alike. | A box 5 by 4 by 3 and beside it the unfolded net with six rectangles; equal faces have the same colour, areas 20, 15, 12]
+> Key idea: **Surface area of a cuboid = 2 × (lw + lh + wh)**
+
+> Example: The box with 5 cm, 4 cm, 3 cm.
+1. Bottom: 5 × 4 = 20
+2. Front: 5 × 3 = 15
+3. Side: 4 × 3 = 12
+4. Together 47, and all of it twice: **94 cm²** ✓
+
+A cube has six equal squares: **6a^2**.
+
+Read carefully: does it have a **lid**? An open box has only 5 faces. A room to be painted has 4 walls and a ceiling, but not the floor, and take away the door and window.
+
+> Imagine: you wrap a present. The more paper you need, the larger the surface. What is inside the box, whether a stone or feathers or nothing, does not matter at all to the paper. And the sand that you fill in does not care how thick the paper is. They are two worlds.
+
+> Stop and think: two boxes both hold 64 cm³. One is a cube of 4 cm, and the other is 16 cm long, 2 cm wide and 2 cm high. Which needs more cardboard?
+Answer: Cube: 6 × 16 = 96 cm². The long one: 2 × (32 + 32 + 4) = **136 cm²**. The same content, but much more cardboard. So thick, compact shapes save material.
+[picture: solid-compact | The same content, but not the same amount of cardboard. | A cube of 4 cm with surface 96 and a long box 16 by 2 by 2 with surface 136, both volume 64]
+## Slowly, once more: do not lose a face
+Take a real box into your hand and put a number on each face while you calculate it. Begin with the one that looks at you, then turn the box over to the back: this one is the same. Then the left and the right, and at last the lid and the bottom. Write three lines on your paper, one for each pair. So nothing can be forgotten or counted twice.
+[exercise]
+Q: How many faces does a closed box have?
+A: 6
+Why: Top, bottom, front, back, left, right.
+
+Q: A cube has edges of 5 cm. What is its surface area, in cm²?
+A: 150
+Why: 6 × 25.
+
+Q: A box is 6 cm by 4 cm by 2 cm. What is its surface area, in cm²?
+A: 88
+Why: 2 × (24 + 12 + 8).
+
+Q: What do you calculate for the paint on a box?
+a) the surface area
+b) the volume
+c) the length of the edges
+A: a
+Why: Paint lies on the skin.
+[/exercise]
+# 3. Prisms: the same all the way through
+Cut a loaf of bread anywhere: each slice looks the same. Such a solid is called a **prism**. What one sees at the cut is the **cross-section**.
+[picture: solid-prism | One slice tells you everything: its area times the length. | Three prisms with the cross-section shaded: a loaf-like box, a tent with a triangle, a beam in the shape of an L]
+> Key idea: **Volume of a prism = area of the cross-section × length**
+
+> Example: A tent has a triangle in front: 2 m wide, 1.5 m high. It is 3 m long. How much air is in it?
+1. Triangle: 2 × 1.5 ÷ 2 = 1.5 m²
+2. Times the length: 1.5 × 3 = **4.5 m³** ✓
+
+And its cloth? Unfold it: 2 triangles, and **3** rectangles (two sloping sides and the floor). If the sloping side is 1.8 m long:
+= 2 x 1.5 + 2 x (1.8 x 3) + 2 x 3 = 3 + 10.8 + 6 = 19.8
+
+**19.8 m²** with a floor.
+
+Cuboids are prisms as well: cross-section w × h, times l.
+
+> Think of: a pile of coins or a pack of playing cards. Each card is so thin that it hardly takes up room. But 52 on top of one another make a block. A prism is a pile of very many equal slices. One slice, times how high the pile is.
+
+> Try it: the cross-section of a wooden beam is 30 cm², and it is 4 m long. What is its volume in cm³?
+Answer: First the same units: 4 m = 400 cm. Then 30 × 400 = **12 000 cm³**.
+[exercise]
+Q: What is a prism?
+a) a solid with a round top
+b) a solid with the same cross-section all along
+c) any solid with six faces
+A: b
+Why: Each slice looks the same.
+
+Q: The cross-section has 12 cm², and the prism is 10 cm long. What is its volume, in cm³?
+A: 120
+Why: Area times length.
+
+Q: A prism has a triangle with base 6 cm and height 4 cm, and is 20 cm long. What is its volume, in cm³?
+A: 240
+Why: 12 × 20.
+
+Q: How many faces does a triangular prism have?
+A: 5
+Why: 2 triangles and 3 rectangles.
+[/exercise]
+# 4. The cylinder: a prism with a circle
+A tin of beans. The slice is a **circle**: πr^2. So:
+> Key idea: **Volume of a cylinder = π × r^2 × h**
+
+> Example: The round tank from the beginning: 1 m across, 1.2 m high. (π = 3.14)
+1. r = **0.5 m**, and not 1 m!
+2. Circle: 3.14 × 0.5 × 0.5 = 0.785 m²
+3. Times the height: 0.785 × 1.2 = **0.942 m³**
+
+And the square one: 1 × 1 × 1 = 1 m³. So the **square** one holds more, though it is lower!
+[picture: solid-cylinder | The label of a tin is a rectangle: once round, times the height. | A tin; its label unrolled as a rectangle with length 2 pi r and height h; beside it the two circles for top and bottom]
+**And the skin?** Pull the label off the tin and lay it flat: a **rectangle**! Its height is h, and its length is once round the tin: 2πr. To this come two circles:
+= S = 2 πr h + 2 πr^2
+
+> Example: A closed tin with r = 7 cm and h = 10 cm. (π = frac{22}{7})
+1. Label: 2 × frac{22}{7} × 7 × 10 = 44 × 10 = 440
+2. Two circles: 2 × 154 = 308
+3. Together: **748 cm²** ✓
+
+Open at the top: only **one** circle. A pipe: **no** circle.
+
+## Slowly, once more: three traps with cylinders
+**Trap one: wide or from the middle?** "1 m across" is the diameter. Halve it before you do anything else, and write r = … in large letters beside your drawing.
+
+**Trap two: what is squared?** Only r, and neither π nor h. Say it in words: "pi, times r, times r, times h". Four things, three times "times".
+
+**Trap three: which circles are there?** Take the thing into your hand in your thoughts. A tin of fish has a lid and a bottom: two. A drinking cup has only a bottom: one. A pipe lets the water run through: none. Nobody can tell you this in a formula; you have to look at the thing.
+
+> Imagine: a roll of paper. Rolled up it stands on the table like a tin. If you let go, it unrolls and is a plain rectangle again. The "round" skin was never really round: it was a bent rectangle.
+
+> Stop and think: two cylinders. A: r = 2, h = 9. B: r = 3, h = 4. Which one holds more? Do not use π at all.
+Answer: A: 4 × 9 = 36. B: 9 × 4 = 36. **The same** (36π)! The π is in both, so one can compare without it.
+[exercise]
+Q: r = 3 cm and h = 10 cm. What is the volume, in cm³? Use π = 3.14.
+A: 282.6
+Why: 3.14 × 9 × 10.
+
+Q: The label of a tin is unrolled. Which shape is it?
+a) a circle
+b) a triangle
+c) a rectangle
+A: c
+Why: As long as once round, as high as the tin.
+
+Q: r = 7 cm and h = 5 cm. What is the area of the curved side only, in cm²? Use π = frac{22}{7}.
+A: 220
+Why: 44 × 5.
+
+Q: How many circles belong to the surface of a cup without a lid?
+A: 1
+Why: Only the bottom.
+[/exercise]
+# 5. From cubes to litres
+A cube of 10 cm × 10 cm × 10 cm holds exactly **one litre**. So:
+= 1 litre = 1000 cm³
+= 1 m³ = 1000 litres
+[picture: solid-litre | One litre is a cube of 10 cm. A thousand of them fill one cubic metre. | A cube of 10 cm marked 1 litre beside a bottle; a large cube of 1 m marked 1 000 litres beside a person]
+Careful when changing: 1 m = 100 cm, but 1 m³ = 100 × 100 × 100 = **1 000 000 cm³**!
+
+> Example: A tank is 2 m long, 1.5 m wide and 1 m high. How many litres does it hold? For how many days is it enough, if the family uses 120 litres a day?
+1. V = 2 × 1.5 × 1 = 3 m³
+2. 3 × 1 000 = **3 000 litres**
+3. 3 000 ÷ 120 = **25 days** ✓
+
+> Example: 20 litres of water are poured into a tank with a floor of 50 cm by 40 cm. How high does the water stand?
+1. 20 litres = 20 000 cm³
+2. One layer of 1 cm: 50 × 40 = 2 000 cm³
+3. 20 000 ÷ 2 000 = **10 cm** ✓
+
+> Real life: 1 mm of rain on a roof of 1 m² is exactly 1 litre. If 30 mm fall on your roof of 40 m², then 1 200 litres run down! With a gutter and a tank you have water for ten days.
+
+> Think of: moving house. The litre is a small box in which milk is carried home. The cubic metre is the lorry. Exactly a thousand small boxes fit into the lorry, without any gap.
+
+> Try it: how many litres are 4 500 cm³, and how many cm³ are 0.75 litres?
+Answer: 4 500 ÷ 1 000 = **4.5 litres**. 0.75 × 1 000 = **750 cm³**.
+[exercise]
+Q: How many litres fit into 2.5 m³?
+A: 2500
+Why: 2.5 × 1000.
+
+Q: How many cm³ are 3 litres?
+A: 3000
+Why: One litre is 1000 cm³.
+
+Q: A carton is 10 cm by 10 cm by 5 cm. How many litres does it hold?
+A: 0.5
+Why: 500 cm³.
+
+Q: 30 mm of rain fall on a roof of 50 m². How many litres is this?
+A: 1500
+Why: One litre for each mm and m².
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| volume in cm² | in **cm³** | small cubes |
+| 2 m × 50 cm = 100 | first the same units | 2 m × 0.5 m |
+| triangle: 6 × 4 | 6 × 4 **÷ 2** | half a rectangle |
+| cylinder with d instead of r | halve first | 1 m across: r = 0.5 m |
+| surface = l × w × h | add up the **faces** | skin, not content |
+| 1 m³ = 100 cm³ | **1 000 000 cm³** | 100 × 100 × 100 |
+# Where you will meet it
+- **When building:** sand, cement, bricks, water.
+- **In the kitchen and shop:** packets, tins, oil.
+- **In physics:** density = mass ÷ volume.
+- **In Form 3 and 4:** pyramids, cones and spheres.
+# In short
+- Volume: fill with cubes, cm³. Surface: unfold, cm².
+- Cuboid: V = lwh, S = 2(lw + lh + wh). Cube: a^3 and 6a^2.
+- Prism: cross-section × length.
+- Cylinder: V = πr^2h, S = 2πrh + 2πr^2.
+- 1 litre = 1 000 cm³. 1 m³ = 1 000 litres.
+
+Now measure a box or tin at home, work out how many litres it holds, and check with water and a litre bottle. Show somebody how close you were.
+[end exercise]
+Q: A room is 4 m long, 3 m wide and 2.5 m high. How many m³ of air are in it?
+A: 30
+Why: 4 × 3 × 2.5.
+
+Q: A cube has a volume of 125 cm³. How long is its edge, in cm?
+A: 5
+Why: 5 × 5 × 5.
+
+Q: A cube has a surface area of 54 cm². How long is its edge, in cm?
+A: 3
+Why: 54 ÷ 6 = 9, root 3.
+
+Q: An open box (no lid) is 10 cm by 10 cm by 4 cm. How much cardboard does it need, in cm²?
+A: 260
+Why: 100 + 4 × 40.
+
+Q: What is the cross-section of a cylinder?
+a) a circle
+b) a rectangle
+c) a triangle
+A: a
+Why: Each slice is a circle.
+
+Q: A beam has a cross-section of 0.02 m² and is 5 m long. What is its volume, in m³?
+A: 0.1
+Why: 0.02 × 5.
+
+Q: r = 10 cm and h = 20 cm. What is the volume, in cm³? Use π = 3.14.
+A: 6280
+Why: 314 × 20.
+
+Q: How many litres is this?
+a) 62.8
+b) 0.628
+c) 6.28
+A: c
+Why: 6280 ÷ 1000.
+
+Q: The radius of a cylinder is doubled, and the height stays the same. The volume becomes …
+a) twice as large
+b) four times as large
+c) eight times as large
+A: b
+Why: r is squared.
+
+Q: Bricks of 20 cm by 10 cm by 10 cm are laid to a block of 1 m³. How many bricks are needed?
+A: 500
+Why: 1 000 000 ÷ 2 000.
+
+Q: 12 litres are poured into a trough with a floor of 60 cm by 20 cm. How high does the water stand, in cm?
+A: 10
+Why: 12 000 ÷ 1 200.
+[/exercise]
+[quiz]
+Instructions: 13 questions, 1 mark each. Use π = 3.14 if nothing else is said.
+
+Q: What is the capacity of a bucket?
+a) how heavy it is
+b) how much fits in
+c) how much tin it needs
+A: b
+Why: It is measured in litres.
+
+Q: How many edges does a cuboid have?
+A: 12
+Why: 4 below, 4 above, 4 standing.
+
+Q: A matchbox is 5 cm by 3.5 cm by 1.4 cm. What is its volume, in cm³?
+A: 24.5
+Why: 17.5 × 1.4.
+
+Q: The edge of a cube is made three times as long. How many times as much fits in?
+A: 27
+Why: 3 × 3 × 3.
+
+Q: A box without a lid is 5 cm by 4 cm and 3 cm high. How large is its surface outside, in cm²?
+A: 74
+Why: 94 − 20.
+
+Q: A ditch has a trapezium of 0.6 m² as its cross-section and is 50 m long. How many m³ of soil must be dug out?
+A: 30
+Why: 0.6 × 50.
+
+Q: A roof space is a triangular prism: 6 m wide, 2 m high, 10 m long. What is its volume, in m³?
+A: 60
+Why: 6 m² × 10 m.
+
+Q: A well has a radius of 1 m and is 8 m deep. How many m³ of soil were dug out?
+A: 25.12
+Why: 3.14 × 1 × 8.
+
+Q: What belongs to the surface of an open pipe (outside)?
+a) the curved side only
+b) the curved side and one circle
+c) the curved side and two circles
+A: a
+Why: It is open at both ends.
+
+Q: How many cups of 250 cm³ can be filled out of 5 litres?
+A: 20
+Why: 5000 ÷ 250.
+
+Q: 1 m³ is the same as …
+a) 100 litres
+b) 1 000 litres
+c) 10 000 litres
+A: b
+Why: A thousand cubes of 10 cm.
+
+Q: A tank with a floor of 2 m² gets 500 litres of water. By how many cm does the water rise?
+A: 25
+Why: 0.5 m³ ÷ 2 m² = 0.25 m.
+
+Q: Two boxes hold the same. Which needs less material?
+a) the long, thin one
+b) the flat one
+c) the one that is nearly a cube
+A: c
+Why: Compact shapes have the least skin.
+[/quiz]
+[assignment]
+Instructions: Draw a sketch for each question, write the formula, then the numbers, then the unit. Total: 46 marks.
+
+Q: Draw the net of a closed box 4 cm long, 3 cm wide and 2 cm high in its real size. Write the area into each face, and find the surface area and the volume. [10]
+Paper: grid
+A: Net with six right rectangles that can be folded (4), areas 12, 12, 8, 8, 6, 6 (3), surface 52 cm² (1), volume 24 cm³ (2).
+
+Q: A tent is 2.4 m wide, 1.6 m high and 3 m long. The sloping side is 2 m long. Find its volume, and how much cloth it needs without a floor. [9]
+A: Triangle 2.4 × 1.6 ÷ 2 = 1.92 m² (2). Volume 1.92 × 3 = 5.76 m³ (2). Two triangles 3.84 (2), two sides 2 × 6 = 12 (2), together 15.84 m² (1).
+
+Q: A cooking oil tin has a radius of 10 cm and a height of 35 cm. Does it really hold 10 litres, as is written on it? How much tin is needed for the whole of it? (π = 3.14) [9]
+A: 3.14 × 100 × 35 (2) = 10 990 cm³ (1) = 10.99 litres, so yes (2). Curved side 2 × 3.14 × 10 × 35 = 2 198 (2), two circles 628 (1), together 2 826 cm² (1).
+
+Q: Measure the roof of a house or kitchen **at home** roughly with steps, and find its area. How many litres run off it when 20 mm of rain fall? For how many days is this enough for your family? [10]
+A: Length and width with a method (2), area (2), litres = area × 20 (3), daily use estimated with a reason (1), days calculated (2).
+
+Q: Which cube holds exactly 1 litre? Cut it out of cardboard, glue it, and describe how you checked it. [8]
+A: Edge 10 cm (2), net with six squares of 10 cm (3), filled with sand or maize and compared with a litre bottle (2), result with a reason for the difference (1).
+[/assignment]

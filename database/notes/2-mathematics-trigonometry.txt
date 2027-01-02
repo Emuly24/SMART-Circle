@@ -1,0 +1,445 @@
+Title: Measuring a tree without climbing it: basic trigonometry
+Topic: Basic trigonometry
+Summary: With a protractor, a thread and a stone you find out how high a tree, a tower or a hill is, without leaving the ground. The secret are three fractions that have the same value in every triangle with the same angle: sine, cosine, tangent.
+Objectives:
+- Name the opposite, the adjacent side and the hypotenuse for an angle
+- Explain what sine, cosine and tangent are
+- Find a missing side in a right-angled triangle
+- Find a missing angle
+- Solve problems with angles of elevation and depression
+===
+# Why this matters to you
+The mast of the phone company stands beside the school. How high is it? "Climb up with a tape measure," somebody says. Please do not! In the book it says that the old Greeks measured the pyramids with a stick and a shadow. You can do even better.
+
+Stand 30 m from the mast. Look at its top over a protractor: 40°. Look up one number: 0.84. Calculate 30 × 0.84. The mast is about 25 m higher than your eyes. Two minutes, without a ladder.
+
+This is how surveyors measure mountains, pilots find the right way down to the runway, and carpenters find out how long the beams of a roof must be. And how steep may a ramp be, so that a wheelchair can get up? This, too, is trigonometry.
+[picture: trig-mast | 30 metres away and an angle: this is all you need. | A learner looks up at the top of a mast; distance 30 m on the ground, angle 40 degrees, height with a question mark]
+# Before we start
+## What is this topic about?
+> Imagine: a hill and a small model of it made of clay. In the model the path is as steep as in the real one. If on the model you go 10 cm forward and get 5 cm higher, then outside you go 10 m forward and get 5 m higher. **Half** each time! The fraction "up ÷ forward" depends only on how steep it is, and not on how large everything is.
+
+For each angle people have worked out such fractions, once and for all, and written them into tables and calculators. We only have to look them up.
+
+## What you need from before
+- Right-angled triangles and Pythagoras: c^2 = a^2 + b^2.
+- The angles in a triangle add up to 180°.
+- Solving x ÷ 5 = 0.6.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| hypotenuse (H) | the longest side, across from the right angle |
+| opposite (O) | the side across from our angle |
+| adjacent (A) | the side at our angle that is not the hypotenuse |
+| sine (sin) | O ÷ H |
+| cosine (cos) | A ÷ H |
+| tangent (tan) | O ÷ A |
+| angle of elevation | how far you look **up** |
+| angle of depression | how far you look **down** |
+# 1. Give the sides their names
+It works only in triangles with a **right angle**. Stand in the corner with the angle that the question is about, as if you were an ant there.
+- **H**, the hypotenuse: across from the right angle, always the longest.
+- **O**, the opposite: you look straight at it, and do not touch it.
+- **A**, the adjacent: it is at your feet, together with H.
+[picture: trig-names | Move to the other corner, and O and A change places. | Two equal right-angled triangles; in the left one the angle A is marked at the bottom left, in the right one the angle B at the top; sides named O, A, H each time]
+> Careful: If you take the **other** angle, O and A change places! Only H stays the same.
+
+## Slowly, once more: naming without mistakes
+Do it in the same order each time, and you will never mix them up.
+[picture: trig-order | First H, then O, then A. | One triangle three times: a finger from the right angle to H; a finger from the angle to O; the last side gets A]
+
+**First H.** Look for the small square in the corner: this is the right angle. Put your finger in it, and push it across to the other side of the triangle. The side that your finger hits is H. Write it down.
+
+**Then O.** Put your finger on the angle that is given or looked for. Push it across to the other side. The side that it hits is O.
+
+**Then A.** One side has no name yet. It gets what is left.
+
+This also works if the triangle is standing on its head, or lying on its side, or is hidden in a picture of a house. Turn the paper if it helps you. Nobody has ever lost a mark for turning their exam paper round.
+
+> Think of: a room with a table. Your **opposite** sits across from you; you see their face. Your **neighbour** (adjacent) sits beside you; your elbows touch. If you change your chair, somebody else is opposite you.
+
+> Stop and think: in a triangle the sides are 3, 4 and 5. Across from angle A lies the 3. Name O, A and H.
+Answer: O = **3**, H = **5** (the longest), and what is left is A = **4**.
+[exercise]
+Q: Which side is always the longest?
+a) the opposite
+b) the adjacent
+c) the hypotenuse
+A: c
+Why: It lies across from the right angle.
+
+Q: Which side does not touch the angle that we look at?
+a) the opposite
+b) the adjacent
+c) the hypotenuse
+A: a
+Why: It lies across from it.
+
+Q: What happens if you look from the other small angle?
+a) nothing changes
+b) the opposite and the adjacent side change places
+c) the hypotenuse gets shorter
+A: b
+Why: Names depend on where you stand.
+[/exercise]
+# 2. Three fractions: sine, cosine, tangent
+Draw three triangles with an angle of 30°: a small, a middle and a large one. Measure O and H:
+| Triangle | O | H | O ÷ H |
+| small | 2 cm | 4 cm | 0.5 |
+| middle | 3 cm | 6 cm | 0.5 |
+| large | 5 cm | 10 cm | 0.5 |
+[picture: trig-same | Small or large: with 30 degrees O is always half of H. | Three right-angled triangles inside one another with the same angle of 30 degrees; opposite sides 2, 3, 5 and hypotenuses 4, 6, 10]
+Always 0.5! This number belongs to the angle of 30°. It is called its **sine**: sin 30° = 0.5.
+
+> Key idea:
+> **sin = frac{O}{H}**, **cos = frac{A}{H}**, **tan = frac{O}{A}**
+
+To keep it in mind: **SOH – CAH – TOA**.
+
+> Example: O = 3, A = 4, H = 5. Find sin, cos and tan.
+1. sin = frac{3}{5} = **0.6**
+2. cos = frac{4}{5} = **0.8**
+3. tan = frac{3}{4} = **0.75** ✓
+
+Some values that you may need:
+| Angle | sin | cos | tan |
+| 30° | 0.5 | 0.866 | 0.577 |
+| 35° | 0.574 | 0.819 | 0.700 |
+| 40° | 0.643 | 0.766 | 0.839 |
+| 45° | 0.707 | 0.707 | 1 |
+| 60° | 0.866 | 0.5 | 1.732 |
+
+Sine and cosine can never be larger than 1, for H is the longest side. If 1.3 comes out, you have put the fraction upside down.
+
+> Imagine: each angle has an identity card. On that of 30° stand three numbers: sin 0.5, cos 0.866, tan 0.577. No matter in which triangle you meet the 30°, small as a fingernail or large as a hill: it always shows the same card.
+
+> Stop and think: why is tan 45° exactly 1?
+Answer: With 45° the other angle is 45° as well, so both short sides are **equally long**. And O ÷ A = 1.
+[exercise]
+Q: O = 5, A = 12, H = 13. What is tan as a fraction?
+a) frac{5}{13}
+b) frac{5}{12}
+c) frac{12}{5}
+A: b
+Why: Opposite over adjacent.
+
+Q: O = 6 and H = 10. What is the sine, as a decimal?
+A: 0.6
+Why: 6 ÷ 10.
+
+Q: Which fraction is the cosine?
+a) O over H
+b) O over A
+c) A over H
+A: c
+Why: CAH.
+
+Q: Which number cannot be a sine?
+a) 1.4
+b) 0.9
+c) 0.05
+A: a
+Why: The opposite is never longer than the hypotenuse.
+[/exercise]
+# 3. Finding a side
+Four steps, always the same:
+1. Sketch, and name the sides O, A, H.
+2. Which one do I **have**, and which do I **want**?
+3. Which of the three has exactly these two in it?
+4. Put in and solve.
+[picture: trig-choose | Two sides decide: which one do I have, which do I want? | A chart: O and H: sin; A and H: cos; O and A: tan]
+> Example: A ladder 5 m long leans at an angle of 60° to the ground. How high does it reach? (sin 60° = 0.866)
+1. Have: H = 5. Want: the height = O.
+2. O and H: **sin**.
+3. 0.866 = frac{O}{5}
+4. O = 5 × 0.866 = **4.33 m** ✓
+[picture: trig-ladder | The ladder is H, the wall is O, the ground is A. | A ladder of 5 m against a wall, 60 degrees at the ground; sides marked H, O, A]
+> Example: A rope from the top of a pole goes to a peg 6 m away from the foot. It makes an angle of 40° with the ground. How long is the rope? (cos 40° = 0.766)
+1. Have: A = 6. Want: H.
+2. A and H: **cos**. 0.766 = frac{6}{H}
+3. What is wanted stands **below**. So: H = 6 ÷ 0.766 = **7.83 m** ✓
+
+## Slowly, once more: times or divide?
+This is the place where most people slip. So let us look at it with easy numbers.
+
+If it says 3 = frac{x}{5}, then something divided by 5 is 3. It was 15. So x = 3 **×** 5. What is wanted stands **above**: multiply.
+
+If it says 3 = frac{15}{x}, then 15 divided by something is 3. It was 5. So x = 15 **÷** 3. What is wanted stands **below**: divide.
+
+With 0.766 in place of 3 it is exactly the same. And then check with your eyes: H must be the longest. 7.83 is longer than 6. Good. If 4.6 had come out, you would know that you had multiplied where you should have divided.
+
+> Think of: a recipe. "For 1 cup of rice 2 cups of water." If you have the rice, you multiply. If you have the water and ask how much rice, you divide. The recipe is the same.
+
+> Try it: sin 30° = 0.5, and O = 7 m. How long is H?
+Answer: 0.5 = frac{7}{H}, so H = 7 ÷ 0.5 = **14 m**.
+[exercise]
+Q: H = 20 m and sin of the angle is 0.5. How long is O, in m?
+A: 10
+Why: 20 × 0.5.
+
+Q: A = 10 m and tan of the angle is 0.7. How long is O, in m?
+A: 7
+Why: 10 × 0.7.
+
+Q: A = 8 cm and cos of the angle is 0.8. How long is H, in cm?
+A: 10
+Why: 8 ÷ 0.8.
+
+Q: You know A and want O. What do you take?
+a) tan
+b) sin
+c) cos
+A: a
+Why: TOA: O and A.
+[/exercise]
+# 4. Finding an angle
+Now backwards: the sides are known, and the angle is looked for. A ramp is 4 m long and rises 2 m.
+= sin x = frac{2}{4} = 0.5
+
+Which angle has 0.5 on its card in the column for sin? **30°**. On the calculator: **sin^{-1}** 0.5, or "shift sin".
+
+> Careful: sin^{-1} does not mean "one over" here. It asks, "**Which angle** has this sine?"
+
+> Example: A hut is 3 m high at the side and 5 m high in the middle. The half width is 2 m. How steep is the roof?
+1. The roof rises 5 − 3 = 2 m. This is O. A = 2 m.
+2. tan x = frac{2}{2} = 1
+3. x = **45°** ✓
+[picture: trig-roof | How steep is the roof? Up divided by across. | A hut with a roof; half the width 2 m, rise 2 m, angle with a question mark, a right-angled triangle drawn in]
+If you know one small angle, you get the other for nothing: 90° minus it.
+
+> Imagine: a phone book. Usually you look up the name and find the number. Here you have the number and look for the name. The book is the same; you only read it the other way round.
+
+> Stop and think: in a right-angled triangle one angle is 35°. What is the third one?
+Answer: 90 − 35 = **55°**.
+## Slowly, once more: between two numbers in the table
+What if the number that you have worked out does not stand in the table? Say sin x = 0.61. In our table there is 0.574 for 35° and 0.643 for 40°. So the angle must lie between them, a little past the middle. About 37.5° is a good guess, and the calculator says 37.6°. In this way you can check every calculator: it must give an answer between the two neighbours.
+[exercise]
+Q: O = 7 cm and A = 7 cm. How large is the angle, in degrees?
+A: 45
+Why: tan = 1.
+
+Q: A = 5 m and H = 10 m. How large is the angle, in degrees?
+A: 60
+Why: cos = 0.5.
+
+Q: What does sin^{-1} 0.5 ask?
+a) what one over 0.5 is
+b) which angle has the sine 0.5
+c) what the sine of 0.5° is
+A: b
+Why: One reads the table backwards.
+[/exercise]
+# 5. Looking up and looking down
+**Angle of elevation:** from the level line **up** to the thing.
+**Angle of depression:** from the level line **down**.
+[picture: trig-look | Both angles are measured from the level line. | Left a child on the ground looks up at a bird: angle of elevation; right a person on a cliff looks down at a boat: angle of depression; dashed level lines]
+Both are measured from the **level** line, never from the wall or the tree!
+
+And because level lines are parallel: the angle at which you look **down** at somebody is exactly the one at which they look **up** at you.
+
+> Example: From 30 m away you see the top of a mast at 40°. Your eyes are 1.5 m above the ground. (tan 40° = 0.84)
+1. tan 40° = frac{O}{30}
+2. O = 30 × 0.84 = 25.2 m
+3. Do not forget your own height: 25.2 + 1.5 = **26.7 m** ✓
+
+> Example: From a cliff 50 m high you see a boat at an angle of depression of 45°. How far is it from the foot? (tan 45° = 1)
+1. The same 45° is down at the boat. There O = 50.
+2. 1 = frac{50}{A}, so A = **50 m** ✓
+
+> Real life: You can build the tool yourself: a protractor, a thread with a stone at its centre, a straw along the straight edge. Look through the straw at the top of the tree. The thread hangs straight down. 90° minus the number at the thread is the angle of elevation.
+
+> Think of: two friends, one on the balcony and one in the yard, who pull a string tight between them. It is the same string and the same slope. Only one says "down" and the other "up".
+
+> Try it: a tree throws a shadow of 12 m, and the sun stands at 45°. How high is the tree?
+Answer: tan 45° = 1, so the height is as long as the shadow: **12 m**. At this hour you only have to measure shadows!
+[exercise]
+Q: From what is the angle of elevation measured?
+a) from the level line
+b) from the wall
+c) from the top
+A: a
+Why: Up from the level.
+
+Q: A pole throws a shadow of 10 m, and tan of the sun's angle is 0.7. How high is the pole, in m?
+A: 7
+Why: 10 × 0.7.
+
+Q: From a tower you look down at a person at 25°. At how many degrees does the person look up at you?
+A: 25
+Why: The level lines are parallel.
+
+Q: A learner has worked out 18 m above the eyes. The eyes are 1.6 m high. How high is the tree, in m?
+A: 19.6
+Why: 18 + 1.6.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| using it in any triangle | only with a **right angle** | otherwise there is no H |
+| O is always the upright side | O is **across from the angle** | it depends on the corner |
+| H = 6 × 0.766 | H = 6 **÷** 0.766 | H stands below |
+| sin = 1.5 | turn the fraction round | never above 1 |
+| mast = 25.2 m | **+ 1.5 m** for the eyes | you are not lying on the ground |
+| depression measured from the cliff | from the **level** | 90° minus it |
+# Where you will meet it
+- **When building:** roofs, stairs, ramps.
+- **In physics:** forces on a slope, light.
+- **On the lake and in the air:** together with bearings.
+- **In Form 3 and 4:** sine rule and cosine rule, for triangles without a right angle.
+# In short
+- First name them: H across from the right angle, O across from our angle, A the rest.
+- SOH CAH TOA.
+- Side: wanted above, multiply; below, divide.
+- Angle: read the table backwards, sin^{-1}.
+- Up and down from the level line. Add the height of the eyes.
+
+Now find a tree, step off 20 m, estimate the angle with your arm, and tell somebody how high the tree is. Then explain how you know.
+[end exercise]
+Q: Which triangles does SOH CAH TOA work for?
+a) all triangles
+b) triangles with a right angle
+c) triangles with three equal sides
+A: b
+Why: Only they have a hypotenuse.
+
+Q: O = 8, A = 15, H = 17. What is the cosine as a fraction?
+a) frac{15}{17}
+b) frac{8}{17}
+c) frac{8}{15}
+A: a
+Why: Adjacent over hypotenuse.
+
+Q: H = 50 cm and cos of the angle is 0.6. How long is A, in cm?
+A: 30
+Why: 50 × 0.6.
+
+Q: O = 9 m and sin of the angle is 0.9. How long is H, in m?
+A: 10
+Why: 9 ÷ 0.9.
+
+Q: O = 3 m and A = 4 m. What is tan, as a decimal?
+A: 0.75
+Why: 3 ÷ 4.
+
+Q: A ramp is 5 m long and rises 1 m. What is the sine of its angle, as a decimal?
+A: 0.2
+Why: 1 ÷ 5.
+
+Q: O = 6 cm and H = 12 cm. How large is the angle, in degrees?
+A: 30
+Why: sin = 0.5.
+
+Q: One small angle is 28°. How large is the other one, in degrees?
+A: 62
+Why: 90 − 28.
+
+Q: You know H and want A. What do you take?
+a) sin
+b) tan
+c) cos
+A: c
+Why: CAH.
+
+Q: From 20 m away a tower is seen at 45°, from eyes 1.5 m high. How high is the tower, in m?
+A: 21.5
+Why: 20 × 1 + 1.5.
+
+Q: What is an angle of depression?
+a) the angle down from the level line
+b) the angle between wall and ground
+c) the angle of the sun at noon
+A: a
+Why: One looks down from above.
+[/exercise]
+[quiz]
+Instructions: 13 questions, 1 mark each.
+
+Q: In a right-angled triangle the sides are 7, 24 and 25. Which is the hypotenuse?
+A: 25
+Why: The longest.
+
+Q: With respect to angle P the side next to it, which is not the longest, is called …
+a) opposite
+b) adjacent
+c) hypotenuse
+A: b
+Why: It touches the angle.
+
+Q: Two triangles have the same angle of 50°. One is four times as large. What is true of sin 50°?
+a) It is four times as large
+b) It is a quarter
+c) It is the same in both
+A: c
+Why: Both sides grow together.
+
+Q: O = 24 and H = 25. What is the sine, as a decimal?
+A: 0.96
+Why: 24 ÷ 25.
+
+Q: sin 40° = 0.643 and H = 10 m. How long is O, in m?
+A: 6.43
+Why: 10 × 0.643.
+
+Q: tan 35° = 0.7 and O = 14 m. How long is A, in m?
+A: 20
+Why: 14 ÷ 0.7.
+
+Q: cos 60° = 0.5 and A = 3 m. How long is the ladder (H), in m?
+A: 6
+Why: 3 ÷ 0.5.
+
+Q: Which calculation gives H if A = 12 and the angle is 30°?
+a) 12 × cos 30°
+b) 12 ÷ cos 30°
+c) 12 × sin 30°
+A: b
+Why: H stands below the line.
+
+Q: tan x = 1. How large is x, in degrees?
+A: 45
+Why: Both short sides are equal.
+
+Q: As the angle gets larger from 0° to 90°, the sine …
+a) gets smaller
+b) stays the same
+c) gets larger
+A: c
+Why: From 0 up to 1.
+
+Q: At which time of day is the sun's angle of elevation largest?
+a) at noon
+b) at sunrise
+c) at sunset
+A: a
+Why: So the shadows are shortest.
+
+Q: A kite string is 40 m long and makes an angle with sin = 0.8 with the ground. How high is the kite, in m?
+A: 32
+Why: 40 × 0.8.
+
+Q: From a roof 12 m high one sees a goat at a depression with tan = 0.6. How far is it from the house, in m?
+A: 20
+Why: 12 ÷ 0.6.
+[/quiz]
+[assignment]
+Instructions: Make a sketch for each and name O, A and H. Use the table in the notes. Total: 45 marks.
+
+Q: Draw three right-angled triangles with an angle of 40° and hypotenuses of 5 cm, 8 cm and 10 cm. Measure the opposite side, and calculate O ÷ H for each. What do you notice? [10]
+Paper: blank
+A: Three drawings with the right angle and length (3). Opposite sides about 3.2, 5.1, 6.4 cm (3). Quotients about 0.64 (3), always the same, sin 40° (1).
+
+Q: A right-angled triangle has O = 9 cm and A = 12 cm. Find H, sin, cos and tan. [7]
+A: H^2 = 81 + 144 = 225 (2), H = 15 cm (1). sin = 0.6 (1), cos = 0.8 (1), tan = 0.75 (2).
+
+Q: A ladder 6 m long should stand at 60° to the ground. How far from the wall must its foot be, and how high does it reach? [8]
+A: cos 60° = A ÷ 6 (2), A = 3 m (2). sin 60° = O ÷ 6 (2), O = 6 × 0.866 = 5.2 m (2).
+
+Q: Build the tool with a protractor, a thread, a stone and a straw, or estimate the angle. Measure a tree or a building **near your home**. Write down the distance, the angle, the height of your eyes, and calculate the height. What could make your result wrong? [12]
+A: Distance, angle and eye height written down (3), drawing (2), tan used rightly (3), eye height added (2), two sources of error such as sloping ground, shaking hand, steps of different length (2).
+
+Q: From the top of a hill 80 m above a lake, two boats are seen in the same direction at angles of depression of 30° and 45°. How far are they apart? (tan 30° = 0.577) [8]
+Paper: blank
+A: Sketch with both angles at the boats (2). Near: 80 ÷ 1 = 80 m (2). Far: 80 ÷ 0.577 = 138.6 m (3). Apart: 58.6 m (1).
+[/assignment]

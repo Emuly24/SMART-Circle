@@ -1,0 +1,440 @@
+Title: What do the numbers say? Statistics
+Topic: Statistics
+Summary: Fifty marks on a sheet of paper say nothing. Sort them, count them, draw them, and suddenly they speak. We learn mean, median, mode and range, frequency tables and graphs, and how somebody can lie with true numbers.
+Objectives:
+- Collect data with tally marks and put them into a frequency table
+- Find the mean, the median, the mode and the range
+- Find the mean from a frequency table
+- Draw and read bar charts, pie charts and histograms
+- Choose the right average and recognise misleading graphs
+===
+# Why this matters to you
+"The average wage in our company is K200,000!" says the notice. You are happy, you begin there, and you get K50,000. Has somebody lied? No! Nine workers get K50,000 each, and the owner gets K1,550,000. Together this is K2,000,000, divided by ten: K200,000. Every number is right. And yet you have been fooled.
+
+Whoever does not understand statistics believes everything that has a number in it. Whoever understands it asks one question more.
+
+And you need it yourself: which maize seed gave more? How much does the shop sell on a normal day? Does the new medicine really help? At the health centre, in the newspaper, in football, at elections: everywhere somebody counts, and somebody else must be able to read it.
+[picture: stat-wages | All of them together have a mean of 200 000, and nobody but one gets so much. | Nine small workers with K50 000 each and one large owner with K1 550 000; a dashed line at the mean of 200 000]
+# Before we start
+## What is this topic about?
+> Imagine: a heap of beans of all kinds, red, white, speckled, tipped out on a mat. "What have you got there?" somebody asks. You cannot say. So you sort them into little heaps, count each heap, and now you can answer in one sentence: "Mostly red ones, and only three speckled." This is the whole of statistics: **collect, sort, count, show, tell**.
+
+The things that you collect are called **data**. An **average** is one single number that is meant to speak for all of them.
+
+## What you need from before
+- Adding, dividing, decimals.
+- Putting numbers in order.
+- Angles: a full circle has 360°.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| data | collected facts, often numbers |
+| tally | counting with strokes, in fives |
+| frequency (f) | how often something comes |
+| mean | everything shared out equally |
+| median | the one in the middle |
+| mode | the one that comes most often |
+| range | largest minus smallest |
+| histogram | bars without gaps, for groups |
+# 1. Collecting and counting
+Alice asks 20 classmates, "How many children are there in your family?" The answers:
+
+3, 5, 4, 4, 2, 6, 4, 3, 5, 4, 5, 3, 4, 6, 2, 4, 5, 3, 4, 5
+
+A mess! So she goes through the list **once**, from the front to the back, and for each number she makes a stroke. The fifth stroke goes **across** the other four, like a gate. So at the end she counts in fives.
+[picture: stat-tally | The fifth stroke closes the gate. Then count in fives. | A tally table: 2 children two strokes, 3 children four strokes, 4 children a gate and two, 5 children a gate, 6 children two strokes; frequencies 2, 4, 7, 5, 2]
+| Children (x) | 2 | 3 | 4 | 5 | 6 |
+| Frequency (f) | 2 | 4 | 7 | 5 | 2 |
+
+Check: 2 + 4 + 7 + 5 + 2 = **20** ✓. As many as she asked. If 19 comes out, somebody has been forgotten.
+
+Be careful: what do the two rows say? In the column "4 | 7" there are **7 families** with **4 children** each. Not 4 families.
+
+> Think of: a goalkeeper who cuts a notch in a stick for each goal. Nobody can count 23 notches at one look. But four groups of five and three left over: this can be seen at once.
+
+> Stop and think: why does one go through the list once, and not first look for all the twos, then all the threes?
+Answer: It is faster, and you miss none: each number gets its stroke at once, and you cross it out.
+[exercise]
+Q: What does a tally gate with two single strokes after it show?
+A: 7
+Why: 5 + 2.
+
+Q: What is frequency?
+a) how large a number is
+b) how often something comes
+c) the sum of all numbers
+A: b
+Why: It is counted, not measured.
+
+Q: In the table above, how many families have 5 children?
+A: 5
+Why: The frequency under 5 is 5.
+
+Q: The frequencies must add up to …
+a) the number of all the data
+b) 100
+c) the largest value
+A: a
+Why: Everybody is counted exactly once.
+[/exercise]
+# 2. Three averages and the range
+The marks of eight learners: 4, 5, 5, 6, 8, 8, 8, 9 (already in order).
+
+**Mode:** which comes most often? **8** (three times).
+
+**Median:** the one in the middle. With eight there are two in the middle: 6 and 8. Between them lies (6 + 8) ÷ 2 = **7**.
+
+**Mean:** put everything together and share it out equally: 53 ÷ 8 = **6.625**.
+
+**Range:** largest minus smallest: 9 − 4 = **5**. It is not an average; it says how far everything is **spread**.
+[picture: stat-three | Share out equally, stand in the middle, or come most often. | Three panels: mean: unequal towers of blocks made equal; median: children in order of height with the middle one marked; mode: three of the same shirts]
+> Key idea:
+> **Mean = frac{sum of all}{how many}**
+> **Median: put in order first!** Then the middle one.
+> **Mode:** the most common.
+> **Range:** largest − smallest.
+
+> Example: Median of 7, 3, 9, 4, 8
+1. Order: 3, 4, 7, 8, 9
+2. Cross out one on the left and one on the right, again and again: **7** is left ✓
+
+With very many numbers: the position of the middle is frac{n + 1}{2}. With 21 numbers it is the 11th.
+
+**Backwards:** the mean of five numbers is 6. What do they add up to? 5 × 6 = **30**. With this you find a missing one: 4, 7, 5, 8 and ? make 30. So ? = 30 − 24 = **6**.
+
+## Slowly, once more: what is a mean really?
+Take three children with sweets. Alice has 2, Aaron has 3, and Maria has 10. This is not fair. So they put everything into one bowl: 15 sweets. Then they share them out again, one for you, one for you, one for you, until the bowl is empty. Now each has 5.
+
+This is the mean: what everybody would have **if it were fair**. Look: nobody had 5 at the beginning! A mean need not be there at all in reality. So one can say, "On average there are 4.1 children in a family," though nobody has ever seen a tenth of a child.
+
+And look at how strong Maria is. If she had 100 in place of 10, each would get 35. One single very large number pulls the mean up, like an elephant that sits down on one end of a see-saw. The median does not notice: the middle child still has 3.
+[picture: stat-seesaw | One very large number pulls the mean to its side. The median stays. | A number line with children at 2, 3 and 10; the support of the balance, the mean, is at 5, the median at 3]
+
+> Imagine: a class lines up in order of height. The one who stands exactly in the middle is the median. If a giant joins at the end, the middle moves by half a place at the most. But if you wanted to share out the height of all equally, the giant would make everybody taller.
+
+> Try it: find mean, median, mode and range of 2, 9, 4, 2, 3.
+Answer: Order: 2, 2, 3, 4, 9. Mean 20 ÷ 5 = **4**, median **3**, mode **2**, range **7**.
+[exercise]
+Q: What is the mean of 6, 8, 10 and 4?
+A: 7
+Why: 28 ÷ 4.
+
+Q: What is the median of 12, 5, 9, 20, 7?
+A: 9
+Why: 5, 7, 9, 12, 20.
+
+Q: What is the median of 3, 4, 8, 11?
+A: 6
+Why: (4 + 8) ÷ 2.
+
+Q: What is the range of 14, 8, 21 and 17?
+A: 13
+Why: 21 − 8.
+[/exercise]
+# 3. The mean from a table
+In a table there are 3 families with 2 children, 5 with 4, and 2 with 5. The mean?
+
+Wrong: (2 + 4 + 5) ÷ 3. For there are not three families, but ten!
+| Children x | Families f | f × x |
+| 2 | 3 | 6 |
+| 4 | 5 | 20 |
+| 5 | 2 | 10 |
+| **Sum** | **10** | **36** |
+
+> Key idea: **Mean = frac{sum of f x x}{sum of f}** = 36 ÷ 10 = **3.6** ✓
+[picture: stat-table | Each row is a group. Three families with two children are six children. | Three groups of houses: 3 houses with 2 children, 5 houses with 4, 2 houses with 5; below them 6 + 20 + 10 = 36 children, 10 houses]
+Why f × x? The row "2 children, 3 families" is a short form for 2 + 2 + 2 = 6.
+
+**Mode** from the table: the x with the greatest f. Here **4** children (not 5!).
+
+**Median** from the table: count through. Ten families: the middle lies between the 5th and the 6th. The first three have 2, the 4th to 8th have 4. So both have 4: median **4**.
+
+> Think of: paying at the market. 3 mangoes at K200, 5 at K400. Nobody lays down K200 and K400 once each. You calculate 3 × 200 + 5 × 400. The table is a shopping list.
+
+> Stop and think: of 20 learners 4 got 10 marks, 10 got 12 and 6 got 15. What is the mean?
+Answer: 40 + 120 + 90 = 250. 250 ÷ 20 = **12.5**.
+[exercise]
+Q: 5 learners have 1 book and 5 have 3 books. What is the mean number of books?
+A: 2
+Why: 20 ÷ 10.
+
+Q: Goals: 0 goals in 4 matches, 1 goal in 3, 2 goals in 3. How many goals were there altogether?
+A: 9
+Why: 0 + 3 + 6.
+
+Q: What is the mode here: x = 1, 2, 3 with f = 4, 9, 7?
+a) 9
+b) 2
+c) 3
+A: b
+Why: The value, and not the frequency.
+[/exercise]
+# 4. Pictures of numbers
+**Bar chart:** for things such as favourite food. Gaps between the bars. The height is the frequency.
+
+**Pie chart:** shows **parts of a whole**. The full circle is 360°.
+> Example: 40 learners: 20 walk, 10 cycle, 10 go by minibus. One learner gets 360° ÷ 40 = **9°**.
+- walk: 20 × 9 = 180°
+- cycle: 10 × 9 = 90°
+- minibus: 10 × 9 = 90° (together 360° ✓)
+
+**Histogram:** for measured things in **groups**, such as heights. The bars **touch**, for the numbers go on without a gap.
+[picture: stat-charts | Things: bars with gaps. Parts: a pie. Groups of measures: bars that touch. | Three charts: a bar chart of fruit with gaps, a pie chart with 180, 90 and 90 degrees, a histogram of heights with touching bars]
+How are groups written? 140 ≤ h < 150. So whoever is exactly 150 cm tall goes into the **next** group, and nobody is counted twice.
+[picture: stat-histogram | The axis goes on without a gap, so the bars do as well. | A histogram: heights 140 to 180 cm in groups of 10 with frequencies 4, 9, 6, 2]
+Each graph needs: a **title**, names at both axes, an even scale from **0**, and bars that are equally wide.
+
+> Imagine: three ways of telling about the same feast. The bar chart is the cook: "So many plates of each dish." The pie chart is the host: "Half of it was nsima." The histogram is the doctor at the door, who measures the height of each guest and puts them into groups.
+
+> Try it: in a pie chart "maize" has 120°. 60 farmers were asked. How many grow maize?
+Answer: frac{120}{360} = one third. 60 ÷ 3 = **20 farmers**.
+[exercise]
+Q: 30 learners are shown in a pie chart. How many degrees does one learner get?
+A: 12
+Why: 360 ÷ 30.
+
+Q: In which chart do the bars touch?
+a) in a bar chart
+b) in a histogram
+c) in a pie chart
+A: b
+Why: The measures go on without a gap.
+
+Q: A group is 20 ≤ x < 30. Does 30 belong to it?
+a) yes
+b) no
+c) sometimes
+A: b
+Why: Less than 30, so it goes into the next group.
+
+Q: Half of all the people asked have a phone. How many degrees is this in a pie chart?
+A: 180
+Why: Half of 360.
+[/exercise]
+# 5. Which average, and who is lying?
+| Use | when | Example |
+| **Mean** | all the numbers are similar | marks in a test |
+| **Median** | a few are extremely large or small | wages, prices of houses |
+| **Mode** | it is about choosing or ordering | shoe sizes, favourite drink |
+
+A shoe seller who orders the **mean** size 38.6 goes broke. They need the mode!
+
+In the company at the beginning: mean K200,000, median K50,000, mode K50,000. Two of three tell the truth about normal workers.
+
+**Comparing:** team A: 2, 2, 3, 3 goals. Team B: 0, 0, 5, 5. Both have a mean of 2.5. But the range of A is 1, and that of B is 5. A plays steadily; with B you never know.
+
+**Graphs that fool you:**
+[picture: stat-lie | The same numbers. Only the axis does not begin at zero. | Two bar charts of sales 98 and 100: left the axis begins at 97 and the second bar looks three times as high; right it begins at 0 and both look the same]
+1. Look at the axis: does it begin at **0**?
+2. How many people were asked? Three friends are not "all of Malawi".
+3. Who was asked? Whoever asks about football only in front of the stadium …
+4. Who has paid for it?
+
+## Slowly, once more: choosing the average like a judge
+In the exam it often says, "Which average is best here? Give a reason." Do not guess; question the witnesses one after the other.
+
+First call the **mode**: "How often do you come?" If nearly all the numbers are different, it has nothing to say: send it home. But if it is about things that one cannot add up, such as colours, then it is the only witness. Nobody can calculate the mean of red and blue.
+
+Then look at the two ends: is there a number that stands far away from all the others? If so, do not trust the **mean**, for this one number has bribed it. Call the **median**.
+
+If nothing stands far away, take the **mean**. It is the only one that listens to every single number.
+
+And write your reason in this way: "The median, because one wage of K1,550,000 pulls the mean far up."
+
+> Real life: On the health card the nurse compares your child with the **median** of healthy children. When the weather service says, "More rain than normal," then normal is the mean of 30 years.
+
+> Think of: three friends who describe a village. The first says what everybody would have if all shared. The second shows you the person in the middle. The third tells you what you meet most often. All three are honest. But if you know only one of them, you do not know the village.
+
+> Stop and think: five houses cost (in million kwacha) 4, 5, 5, 6 and 80. Which average would you give a young family, and why?
+Answer: The **median**, 5. The mean is 20, and no house costs about so much: the villa pulls it up.
+[exercise]
+Q: A tailor wants to know which shirt size to sew most. Which average helps?
+a) the mean
+b) the median
+c) the mode
+A: c
+Why: The most common size.
+
+Q: One very high number is added to the data. Which average changes most?
+a) the mean
+b) the median
+c) the mode
+A: a
+Why: It shares out every number.
+
+Q: Two classes have the same mean. Class A has a range of 10 marks, class B of 60. What is true?
+a) Class A is better
+b) The marks in class B are spread more widely
+c) Class B has more learners
+A: b
+Why: The range measures the spread.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| median of 7, 3, 9 is 3 | order first: 3, **7**, 9 | otherwise it is only chance |
+| mode = the greatest f | the **x** that belongs to it | 4 children, not 5 families |
+| (2 + 4 + 5) ÷ 3 | sum of f × x ÷ **sum of f** | there are 10 families |
+| range = 4 to 9 | 9 − 4 = **5** | one number |
+| histogram with gaps | bars **touch** | measures go on |
+| the mean is always best | look for extreme numbers | they pull it |
+# Where you will meet it
+- **At the health centre:** growth cards, cases per month.
+- **In geography and agriculture:** rainfall, harvests.
+- **In the science practical:** the mean of three measurements.
+- **In Form 3 and 4:** cumulative frequency, quartiles, standard deviation.
+# In short
+- Collect, tally, frequency table. Check the sum.
+- Mean: sum ÷ number. Median: order, middle. Mode: most often. Range: largest − smallest.
+- Table: sum of fx ÷ sum of f.
+- Bar chart with gaps, histogram without. Pie: 360° ÷ number.
+- Extreme numbers: median. Does the axis begin at 0?
+
+Now ask ten people one question with a number as the answer, find the mean, median and mode, and tell them the result in one sentence.
+[end exercise]
+Q: What is the mode of 3, 5, 5, 7, 9, 5, 3?
+A: 5
+Why: It comes three times.
+
+Q: What is the mean of 10, 20 and 60?
+A: 30
+Why: 90 ÷ 3.
+
+Q: What is the median of 10, 20 and 60?
+A: 20
+Why: It is in the middle.
+
+Q: The mean of 4 numbers is 9. What do they add up to?
+A: 36
+Why: 4 × 9.
+
+Q: The mean of 6, 9, 12 and x is 10. What is x?
+A: 13
+Why: 40 − 27.
+
+Q: 31 learners stand in order of height. Which one is the median?
+A: 16
+Why: (31 + 1) ÷ 2.
+
+Q: x = 0, 1, 2 with f = 5, 3, 2. What is the mean?
+A: 0.7
+Why: 7 ÷ 10.
+
+Q: Which chart shows best what part of the money goes into food?
+a) a pie chart
+b) a histogram
+c) a tally table
+A: a
+Why: Parts of a whole.
+
+Q: 72 people are shown in a pie chart. A slice has 90°. How many people is this?
+A: 18
+Why: A quarter of 72.
+
+Q: What does the range tell you?
+a) the most common value
+b) the middle
+c) how widely the data are spread
+A: c
+Why: Largest minus smallest.
+
+Q: The axis of a graph begins at 950. What should you think?
+a) The graph is wrong
+b) Small differences look large here
+c) The numbers are made up
+A: b
+Why: The lower part of the bars has been cut off.
+[/exercise]
+[quiz]
+Instructions: 13 questions, 1 mark each.
+
+Q: How many are three gates and four strokes?
+A: 19
+Why: 15 + 4.
+
+Q: What is the range of −3, 4, 9 and 1 (temperatures)?
+A: 12
+Why: 9 − (−3).
+
+Q: What is the mean of 2.5, 3.5, 4 and 6?
+A: 4
+Why: 16 ÷ 4.
+
+Q: What is the median of 15, 11, 18, 11, 20, 14?
+A: 14.5
+Why: 11, 11, 14, 15, 18, 20.
+
+Q: Which average can be used for favourite colours?
+a) the mean
+b) the mode
+c) the median
+A: b
+Why: Colours cannot be added or ordered.
+
+Q: x = 5, 6, 7, 8 with f = 2, 3, 4, 1. How many data are there?
+A: 10
+Why: 2 + 3 + 4 + 1.
+
+Q: What is the mean of the data in the last question?
+A: 6.4
+Why: (10 + 18 + 28 + 8) ÷ 10.
+
+Q: After four tests your mean is 60. In the fifth you get 80. What is your new mean?
+A: 64
+Why: 320 ÷ 5.
+
+Q: In which group is a mass of 50 kg?
+a) 40 ≤ m < 50
+b) 45 ≤ m < 50
+c) 50 ≤ m < 60
+A: c
+Why: 50 is included there.
+
+Q: 24 learners: 8 like football. How many degrees does football get in the pie chart?
+A: 120
+Why: 8 × 15.
+
+Q: Which wage should a trade union give if the director earns a hundred times as much as all the others?
+a) the median
+b) the mean
+c) the range
+A: a
+Why: The director does not pull it up.
+
+Q: What is missing on a graph that has only bars and no words?
+a) colours
+b) title, names and scale
+c) a frame
+A: b
+Why: Without them nobody knows what it shows.
+
+Q: Player A scores 10, 11, 9, 10 and player B 0, 25, 2, 13. Who plays more steadily?
+a) player B
+b) both the same
+c) player A
+A: c
+Why: Same mean, 10, but the range is 2 and not 25.
+[/quiz]
+[assignment]
+Instructions: Show your calculations. Draw graphs with a ruler. Total: 50 marks.
+
+Q: The ages of 15 learners: 14, 15, 13, 14, 16, 14, 15, 17, 14, 13, 15, 14, 16, 15, 14. Make a table with tally and frequency. Find the mode, the median, the range and the mean to 1 decimal place. [12]
+A: Table 13: 2, 14: 6, 15: 4, 16: 2, 17: 1 (4). Mode 14 (1). Median: the 8th, 14 (2). Range 4 (1). Sum 26 + 84 + 60 + 32 + 17 = 219 (2), 219 ÷ 15 = 14.6 (2).
+
+Q: Draw a histogram: masses of 30 goats: 10 ≤ m < 15: 4, 15 ≤ m < 20: 11, 20 ≤ m < 25: 9, 25 ≤ m < 30: 6. Which group is the most common? How many goats weigh less than 20 kg? [9]
+Paper: grid
+A: Axes with names, even scale from 0 and a title (3). Bars of the right height that touch (3). Most common 15 ≤ m < 20 (1). 4 + 11 = 15 goats (2).
+
+Q: A family spends K60,000 in a month: food 30,000, school 15,000, transport 10,000, other things 5,000. Draw a pie chart. [9]
+Paper: blank
+A: K60,000 is 360° (1). Food 180°, school 90°, transport 60°, other 30° (4). Drawn with right angles (3), named with a title (1).
+
+Q: A shop says, "Our sales have doubled!" The graph shows bars of 500 and 510, and the axis begins at 490. What is wrong? Draw it honestly. [7]
+Paper: grid
+A: The axis does not begin at 0 (1), so the second bar looks twice as high (2). Really it is only 10 more, or 2 % (2). Graph with an axis from 0 on which both look nearly the same (2).
+
+Q: Ask at least 12 people **in your village or family** one question with a number as the answer. Make a table, find mean, median, mode and range, and write two sentences about what you have found out. Which average fits best, and why? [13]
+A: Clear question and 12 answers (2), tally and frequency table (3), four values right (4), two sentences that fit the data (2), average chosen with a reason (2).
+[/assignment]

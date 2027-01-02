@@ -1,0 +1,482 @@
+Title: More than, at most, at least: linear inequalities
+Topic: Linear inequalities
+Summary: "At most 16 passengers." "You must be at least 18." Life often does not ask for one number, but for a whole road of numbers. We learn to write it, draw it and solve it, and why the sign turns round once.
+Objectives:
+- Read and write the signs <, >, ≤ and ≥
+- Show an inequality on a number line
+- Solve linear inequalities
+- Explain why the sign turns when dividing by a negative number
+- Work with double inequalities and list whole numbers
+- Turn sentences from everyday life into inequalities
+===
+# Why this matters to you
+On the door of a minibus it says, "Licensed to carry 16 passengers." May 12 travel in it? Yes. 15? Yes. Exactly 16? Yes. 17? No. So the answer is not one number. It is a **whole crowd** of numbers with a fence at one end.
+
+Now listen for a day to how people speak: "You need at least 50 marks." "Do not take more than 8 tablets in a day." "Under 5 years free." "My airtime lasts for 10 minutes at the most." All of these are inequalities! Nobody has ever said at the market, "I have exactly as much money as everything costs." One asks, "Is it **enough**?"
+
+Equations look for a point. Inequalities look for a road. And life is mostly a road.
+[picture: ineq-minibus | At most 16: twelve may, sixteen may, seventeen may not. | A minibus with the sign max. 16; green ticks at 12 and 16, a red cross at 17]
+# Before we start
+## What is this topic about?
+> Imagine: scales with two pans. If they stand level, this is an **equation**: both sides weigh the same. But most scales in the world do not stand level. One side is heavier. This is an **inequality**. And you may do the same things with it as before: put the same on both sides, take the same away. The heavier side stays the heavier one.
+
+Only at one single place does something surprising happen. We will get there slowly, and then you will never forget it.
+
+## What you need from before
+- Solving equations: 2x + 3 = 11.
+- The number line with minus numbers.
+- Which is greater: −5 or −2? (−2, for it lies further to the right.)
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| inequality | two sides that need not be the same |
+| less than: < | smaller, without the number itself |
+| greater than: > | larger, without the number itself |
+| at most: ≤ | this or less |
+| at least: ≥ | this or more |
+| solution | all the numbers that make it true |
+| integer | whole number, also minus and 0 |
+# 1. Four signs and how to read them
+The sign is a hungry crocodile. Its mouth always opens towards the **larger** number: 3 < 8, and 8 > 3.
+[picture: ineq-croc | The crocodile always wants the larger meal. | A crocodile mouth between 3 fish and 8 fish, open towards the 8; below it 3 < 8]
+| Sign | Read | Words in everyday life | Does the number itself count? |
+| x < 5 | less than 5 | under, fewer than | no |
+| x > 5 | greater than 5 | over, more than | no |
+| x ≤ 5 | less than or equal to 5 | **at most**, not more than, up to | **yes** |
+| x ≥ 5 | greater than or equal to 5 | **at least**, not less than, from … on | **yes** |
+
+The little line under the sign is half of an "=". It says: "You are invited as well."
+
+Careful with "at least": it sounds like "less", but it means **more**! "At least 18 years" means 18, 19, 20 … So ≥. And "at most" sounds like more, but it means ≤.
+[picture: ineq-words | At least: up from here. At most: up to here. | Two ladders: at least 50, an arrow upwards from 50; at most 16, an arrow downwards from 16; both marks filled]
+
+> Think of: a feast. "Less than 10 guests" means: the tenth is sent home. "At most 10 guests" means: the tenth still gets a chair. One little line under the sign, and one person more gets to eat.
+
+> Stop and think: write with a sign: "Children under 5 travel free" and "Everybody who has at least 50 marks has passed."
+Answer: a **<** 5 and m **≥** 50. The 5-year-old pays, and whoever has exactly 50 has passed.
+[exercise]
+Q: Which sign means "at most"?
+a) ≥
+b) <
+c) ≤
+A: c
+Why: This number or less.
+
+Q: "You must be at least 1.40 m tall." Which one is right?
+a) h ≥ 1.40
+b) h ≤ 1.40
+c) h < 1.40
+A: a
+Why: 1.40 or more.
+
+Q: Which number fits x > −3?
+a) −5
+b) −1
+c) −3
+A: b
+Why: −1 lies to the right of −3.
+
+Q: "x < 8": what is the largest whole number that fits?
+A: 7
+Why: 8 itself is not in it.
+[/exercise]
+# 2. A road on the number line
+How do you draw "all numbers greater than 3"? You cannot make a dot for each, for between 3 and 4 alone there are endlessly many: 3.1, 3.01, 3.001 … So you draw an **arrow**.
+
+> Key idea:
+> - **Open** circle ○: the number itself is **not** in it (< and >).
+> - **Filled** circle ●: it **is** in it (≤ and ≥).
+> - The arrow points to where the others live.
+[picture: ineq-lines | Open: not invited. Filled: invited. | Two number lines: x > 3 with an open circle at 3 and an arrow to the right; x ≤ 1 with a filled circle at 1 and an arrow to the left]
+And the other way round: if you see a line with a filled circle at −2 and an arrow to the right, it says x ≥ −2.
+
+How can you see the direction quickly? If the x stands on the **left**, the sign is itself like the tip of an arrow: x **<** 5 points to the left, x **>** 5 to the right.
+
+If the x stands on the right, turn everything round first: 7 > x is the same as **x < 7**. The crocodile turns with it: its mouth stays at the 7.
+
+> Imagine: a fence on a long road. With ○ the fence post itself does not belong to your field. With ● it does. And the arrow says on which side of the fence your cows may graze.
+
+> Try it: what does a line with an open circle at 0 and an arrow to the left say?
+Answer: **x < 0**: all negative numbers, without zero.
+[exercise]
+Q: What does a filled circle mean?
+a) The number belongs to it
+b) The number does not belong to it
+c) The line ends here
+A: a
+Why: Filled is for ≤ and ≥.
+
+Q: x ≥ −1. How do you draw it?
+a) open at −1, arrow to the right
+b) filled at −1, arrow to the left
+c) filled at −1, arrow to the right
+A: c
+Why: −1 itself, and everything greater.
+
+Q: 4 < x is the same as …
+a) x < 4
+b) x > 4
+c) x ≥ 4
+A: b
+Why: The mouth stays open towards x.
+[/exercise]
+# 3. Solving: nearly like an equation
+> Example: 2x + 3 > 11
+1. Take 3 away on both sides: 2x > 8
+2. Divide both sides by 2: **x > 4** ✓
+3. Test with a number: x = 5: 13 > 11 ✓. And x = 4: 11 > 11 ✗. Right!
+[picture: ineq-scales | The same away on both sides: the heavier side stays heavier. | Unlevel scales: 2x + 3 on the heavier side and 11 on the other; 3 is taken from both; then half of both: x is heavier than 4]
+> Example: 5x − 7 ≤ 2x + 8
+1. Bring the x together (minus 2x): 3x − 7 ≤ 8
+2. Plus 7: 3x ≤ 15
+3. Divide by 3: **x ≤ 5** ✓
+
+> Example: 3(x − 2) ≥ 12
+1. Open the bracket: 3x − 6 ≥ 12
+2. 3x ≥ 18, so **x ≥ 6** ✓
+
+Keep the sign all the way. Do not write "=" in between: a road does not turn into a point.
+
+What if the answer is not whole? 3x ≥ 16 gives x ≥ 5.33… If whole things are asked for, such as people, then the smallest is **6**. Think with your head: 5 is not enough.
+
+> Think of: two brothers. The elder is 3 years older. In ten years he will still be the elder. Ten years ago he was so, too. Whatever you add to both or take from both: the order stays. So adding and taking away are never dangerous.
+
+> Stop and think: solve 4x + 1 < 21, and give the largest whole number that fits.
+Answer: 4x < 20, x < 5. The largest whole one is **4**, for 5 itself is not in it.
+[exercise]
+Q: Solve x − 4 < 3.
+a) x < 7
+b) x < −1
+c) x > 7
+A: a
+Why: Plus 4 on both sides.
+
+Q: Solve 3x + 2 ≥ 20. What is the smallest solution?
+A: 6
+Why: 3x ≥ 18, and 6 itself counts.
+
+Q: 2x + 5 < 16. What is the largest whole number that fits?
+A: 5
+Why: x < 5.5.
+
+Q: Solve 6x − 4 > 4x + 6.
+a) x > 1
+b) x > 5
+c) x < 5
+A: b
+Why: 2x > 10.
+[/exercise]
+# 4. The one surprise: when the sign turns round
+Look: 2 < 5. This is true. Now multiply both by −1:
+= −2 and −5
+
+Which is greater now? **−2**! So −2 **>** −5. The sign has turned round!
+[picture: ineq-flip | Minus is a mirror at zero: what was further out on the right is now further out on the left. | A number line with 2 and 5 on the right and their mirror images −2 and −5 on the left; below it 2 < 5 and −2 > −5]
+> Key idea: If you multiply or divide both sides by a **negative** number, **turn the sign round**.
+
+> Example: −3x < 12
+1. Divide by −3, and turn round: **x > −4** ✓
+2. Test x = 0: 0 < 12 ✓ and 0 > −4 ✓. Both are true.
+
+> Example: 7 − 2x ≥ 1
+1. Minus 7: −2x ≥ −6
+2. Divide by −2, turn round: **x ≤ 3** ✓
+
+## Slowly, once more: where does it turn, and where not?
+Let us sort it, so that you do not turn it round too often. There are three places where a minus can stand, and only one is dangerous.
+
+**Taking away on both sides.** x + 8 > 3, take away 8: x > −5. There is a minus in the answer. Does the sign turn? No! We have only taken away. Nothing has been mirrored.
+
+**Dividing by a plus number, when a minus stands on the other side.** 4x > −20, divide by 4: x > −5. Does it turn? No! We have divided by **plus** 4. That −20 is negative does not matter.
+
+**Dividing by a minus number.** −4x > 20, divide by **minus** 4: x < −5. Now it turns!
+
+So ask only one question: "By what am I dividing or multiplying just now?" If this number has a minus, turn. Otherwise leave it in peace.
+
+And if you do not trust it at all, there is a way round. In 7 − 2x ≥ 1 bring the 2x over to the other side, so that it becomes positive: 7 ≥ 1 + 2x. Then 6 ≥ 2x, and 3 ≥ x. This is the same as x ≤ 3, and nothing had to be turned round. Both ways are right; take the one that lets you sleep well.
+
+> Imagine: two people in front of a mirror. The one who stands further to the right in the room stands further to the left in the mirror. Multiplying by a minus is holding up this mirror at zero.
+
+> Stop and think: solve −x > 2.
+Answer: Divide by −1, and turn round: **x < −2**. Test with −3: −(−3) = 3 > 2 ✓.
+[exercise]
+Q: When does the sign turn round?
+a) when a minus number is taken away
+b) when one divides by a minus number
+c) always at the end
+A: b
+Why: Only multiplying or dividing by a negative number mirrors.
+
+Q: Solve −2x ≤ 10.
+a) x ≥ −5
+b) x ≤ −5
+c) x ≥ 5
+A: a
+Why: Divided by −2, and turned round.
+
+Q: Solve 5x > −15.
+a) x < −3
+b) x > 3
+c) x > −3
+A: c
+Why: Divided by plus 5: nothing turns.
+
+Q: 9 − x > 4. What is the largest whole number that fits?
+A: 4
+Why: −x > −5, so x < 5.
+[/exercise]
+# 5. Between two fences
+−2 ≤ x < 3 is read like this: "x is from −2 on, and less than 3." So x lives **between** two fences.
+[picture: ineq-between | From −2 (with it) up to 3 (without it). | A number line with a filled circle at −2 and an open circle at 3, the piece between them thick; whole numbers −2, −1, 0, 1, 2 marked]
+Which **whole** numbers are in it? −2, −1, 0, 1, 2: **five**. The 3 is not in it. And do not forget the 0!
+
+> Example: Solve 1 < 2x + 3 ≤ 11.
+1. Do the same to all **three** parts. Minus 3: −2 < 2x ≤ 8
+2. Divide by 2: **−1 < x ≤ 4** ✓
+3. Whole numbers: 0, 1, 2, 3, 4.
+
+Never write 5 < x < 2. Nobody can be greater than 5 and at the same time less than 2.
+
+> Think of: a goat between two fences. It may go where it wants, but not over them. On the left the post belongs to the field: the goat may rub itself on it. On the right somebody has hung thorns on the post: it may come close, but not touch.
+
+> Try it: how many whole numbers lie in −3 < x ≤ 2?
+Answer: −2, −1, 0, 1, 2: **five**.
+## Slowly, once more: counting without forgetting
+When whole numbers are to be counted, do not do it in your head. Draw a short number line, and put a dot on each number that is allowed. Ask at the left fence, "Are you invited?" Ask the same at the right fence. Then count the dots. Write the smallest allowed number on the left, and the largest on the right, and walk from one to the other, without jumping over the zero in the middle.
+[exercise]
+Q: How many whole numbers are in 1 ≤ x ≤ 6?
+A: 6
+Why: 1, 2, 3, 4, 5, 6.
+
+Q: How many whole numbers are in −2 < x < 2?
+A: 3
+Why: −1, 0, 1.
+
+Q: Solve 5 ≤ x + 2 < 9.
+a) 7 ≤ x < 11
+b) 3 ≤ x < 9
+c) 3 ≤ x < 7
+A: c
+Why: Take 2 from all three parts.
+[/exercise]
+# 6. From sentences to signs
+> Example: A minibus takes at most 16 people. 7 are already in it. How many can still get in?
+1. n = how many still get in.
+2. "At most": **≤**. So n + 7 ≤ 16.
+3. n ≤ **9** ✓ At most nine.
+
+> Example: Maria has K5,000. She buys a pen for K800, and wants as many exercise books at K600 as possible.
+1. b = number of books. 600b + 800 ≤ 5 000
+2. 600b ≤ 4 200
+3. b ≤ **7** ✓ Seven books, and nothing is left.
+[picture: ineq-shopping | The money is the fence: 600 for each book and 800 for the pen must stay below 5 000. | A purse with K5 000, a pen K800, exercise books K600 each, and the inequality 600b + 800 ≤ 5000]
+Then always think: can it be a fraction? Books, people, goats: only whole ones. Metres, litres, kilogrammes: fractions as well.
+
+> Real life: A bridge with the sign "Max. 5 t". The empty lorry weighs 2.6 t. How many bags of cement of 50 kg? 2 600 + 50n ≤ 5 000, so n ≤ 48. Whoever does not calculate here ends up in the river.
+
+> Imagine: a judge who has to decide each time, "Is this still allowed?" Put the sentence into their mouth. "17 passengers, allowed?" No. "16?" Yes. So 16 belongs to it, and the sign needs its little line.
+
+> Stop and think: "Tickets cost K500. We need at least K20,000 for the hall." Write it for t tickets, and solve it.
+Answer: 500t ≥ 20 000, so t **≥ 40**. At least 40 tickets must be sold.
+[exercise]
+Q: "A lift carries at most 400 kg. Each person weighs 80 kg." Which one is right for p people?
+a) 80p ≤ 400
+b) 80p ≥ 400
+c) p + 80 ≤ 400
+A: a
+Why: Together at most 400.
+
+Q: You have K3000. Buns cost K250 each. How many can you buy at most?
+A: 12
+Why: 250b ≤ 3000.
+
+Q: You want an average of at least 60 from two tests. In the first you had 52. What is the least you need in the second?
+A: 68
+Why: 52 + x ≥ 120.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| at least: ≤ | at least: **≥** | this or more |
+| −3x < 12, x < −4 | x **>** −4 | divided by a minus: turn |
+| 4x > −20, x < −5 | x **>** −5 | divided by plus: do not turn |
+| x < 5: 5 is in it | the largest whole one is **4** | no little line |
+| ● for > | **○** | not invited |
+| −2 ≤ x < 3: four numbers | **five** | 0 counts as well |
+# Where you will meet it
+- **Every day:** age, weight, money, speed limits.
+- **In science:** "the temperature must stay below 8 °C" for vaccines.
+- **In statistics:** groups such as 10 ≤ x < 20.
+- **In Form 4:** linear programming: the best way within many fences.
+# In short
+- < and > without the number, ≤ and ≥ with it.
+- ○ not in it, ● in it. The arrow shows the road.
+- Solve like an equation, and keep the sign.
+- × or ÷ by a **minus** number: turn it round.
+- Between: do the same to all three parts.
+
+Now collect three inequalities from signs, packets or sentences at home, write them with a sign, and explain to somebody whether the number itself belongs to them.
+[end exercise]
+Q: Which sign belongs to "not more than"?
+a) ≥
+b) ≤
+c) >
+A: b
+Why: The number itself is allowed.
+
+Q: x > 6. What is the smallest whole number that fits?
+A: 7
+Why: 6 itself is not in it.
+
+Q: Solve x + 9 ≤ 4.
+a) x ≤ −5
+b) x ≥ −5
+c) x ≤ 13
+A: a
+Why: Take 9 away; nothing turns.
+
+Q: Solve 7x − 3 > 4x + 9.
+a) x > 2
+b) x < 4
+c) x > 4
+A: c
+Why: 3x > 12.
+
+Q: Solve −5x ≥ 30.
+a) x ≥ −6
+b) x ≤ −6
+c) x ≤ 6
+A: b
+Why: Divided by −5, and turned.
+
+Q: What is the largest whole number with 4x ≤ 27?
+A: 6
+Why: x ≤ 6.75.
+
+Q: How many whole numbers are in −4 ≤ x < 1?
+A: 5
+Why: −4, −3, −2, −1, 0.
+
+Q: An open circle at −2 and an arrow to the left. What does it say?
+a) x < −2
+b) x ≤ −2
+c) x > −2
+A: a
+Why: Left is less, and open is without it.
+
+Q: 2(x + 1) < 14. What is the largest whole number that fits?
+A: 5
+Why: x < 6.
+
+Q: A lorry may carry 3000 kg. A bag weighs 50 kg. How many bags may it carry at most?
+A: 60
+Why: 50b ≤ 3000.
+
+Q: Which number makes both true: x ≥ 4 and x < 5?
+a) 5
+b) 3.9
+c) 4.5
+A: c
+Why: It lies between both fences.
+[/exercise]
+[quiz]
+Instructions: 13 questions. Each is worth 1 mark.
+
+Q: Which one is true?
+a) −7 > −2
+b) −7 < −2
+c) −2 < −7
+A: b
+Why: −7 lies further to the left.
+
+Q: "Fewer than 30 learners in a class." Which one is right?
+a) n < 30
+b) n ≤ 30
+c) n > 30
+A: a
+Why: 30 itself would be too many.
+
+Q: x ≤ −1. Which number does not fit?
+a) −1
+b) −8
+c) 0
+A: c
+Why: 0 is greater than −1.
+
+Q: Solve 8x + 5 ≥ 45. What is the smallest solution?
+A: 5
+Why: 8x ≥ 40.
+
+Q: Solve 10 > x + 3.
+a) x < 7
+b) x > 7
+c) x < 13
+A: a
+Why: 7 > x.
+
+Q: Solve 3 − x < 1.
+a) x < 2
+b) x > 2
+c) x > −2
+A: b
+Why: −x < −2, turned round.
+
+Q: Solve frac{x}{−2} > 3.
+a) x > −6
+b) x < 6
+c) x < −6
+A: c
+Why: Multiplied by −2, and turned.
+
+Q: What is the smallest whole number with 5x > 42?
+A: 9
+Why: x > 8.4.
+
+Q: How many whole numbers are in 3 < x ≤ 10?
+A: 7
+Why: 4, 5, 6, 7, 8, 9, 10.
+
+Q: Solve −1 ≤ 2x + 1 < 9.
+a) −1 ≤ x < 4
+b) 0 ≤ x < 5
+c) −2 ≤ x < 8
+A: a
+Why: Minus 1, then divided by 2.
+
+Q: Which step makes the sign turn round?
+a) adding −4 to both sides
+b) dividing both sides by 4
+c) multiplying both sides by −4
+A: c
+Why: It mirrors the numbers at zero.
+
+Q: Aaron has K2000, and airtime costs K60 for each minute. For how many whole minutes can he talk at most?
+A: 33
+Why: 60m ≤ 2000, m ≤ 33.3.
+
+Q: A club needs at least K45000. It already has K15000, and each member pays K2000. How many members must pay at least?
+A: 15
+Why: 2000m ≥ 30000.
+[/quiz]
+[assignment]
+Instructions: Show every step. Draw number lines with a ruler. Total: 44 marks.
+
+Q: Solve, and draw the solution on a number line: a) 3x − 5 < 7, b) 2x + 9 ≥ 3, c) 4 − 3x > 10. [12]
+Paper: blank
+A: a) x < 4 (2), open circle at 4 and arrow to the left (2). b) x ≥ −3 (2), filled at −3 and arrow to the right (2). c) −3x > 6, x < −2 (2), open at −2 and arrow to the left (2).
+
+Q: Solve 5 < 3x − 1 ≤ 14, and write down all the whole numbers that fit. [6]
+A: Plus 1: 6 < 3x ≤ 15 (2). 2 < x ≤ 5 (2). Whole numbers 3, 4, 5 (2).
+
+Q: A learner writes: −4x ≤ 8, so x ≤ −2. Test it with x = −3 and with x = 0. What is wrong, and what is the right answer? Explain to them why, with a number line. [8]
+Paper: blank
+A: x = −3: 12 ≤ 8 is false, though −3 ≤ −2 (2). x = 0: 0 ≤ 8 is true, though 0 is not ≤ −2 (2). Right: x ≥ −2 (1). Number line with two numbers and their mirror images at zero, the order is the other way round (3).
+
+Q: A rectangle is 3 cm longer than it is wide. Its perimeter must be at most 30 cm. How wide can it be at most? [7]
+A: w and w + 3 (1). 2w + 2(w + 3) ≤ 30 (2). 4w + 6 ≤ 30 (1), 4w ≤ 24 (1), w ≤ 6 cm (1), and greater than 0 (1).
+
+Q: Plan a small feast **at home** with at most K20,000. Choose two things with real prices. Of the first you want a fixed number. Write an inequality for the second, solve it, and say how much money is left. [11]
+A: Two true prices (2), fixed number and its cost (2), inequality with ≤ 20 000 (3), right solution (2), rounded down to a whole number (1), money left (1).
+[/assignment]

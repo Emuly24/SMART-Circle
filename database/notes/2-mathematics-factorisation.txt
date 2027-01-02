@@ -1,0 +1,507 @@
+Title: Packing brackets again: factorisation
+Topic: Factorisation
+Summary: Opening brackets is easy. Now we go back: out of x² + 7x + 12 we make (x + 3)(x + 4), with tiles, a rectangle and one small trick with two numbers. Whoever can do this, can solve quadratic equations next year.
+Objectives:
+- Explain factorising as the opposite of expanding
+- Take out the highest common factor
+- Factorise by grouping four terms
+- Factorise trinomials such as x^2 + 7x + 12 and 2x^2 + 7x + 3
+- Use the difference of two squares, also for working out numbers fast
+===
+# Why this matters to you
+A carpenter gets the order, "Make me a table top of 24 square feet." Can they begin? No! 24 square feet can be 4 by 6, or 3 by 8, or 2 by 12. Only when they know **which two lengths multiplied** give 24 can they saw.
+
+It is the same with an area such as x^2 + 7x + 12. In this form nobody can build anything with it, or see when it becomes zero. As (x + 3)(x + 4) you see at once: a rectangle, so long and so wide.
+
+Factorising means: out of the area find the two sides again. Next year you will use it to find out when a ball hits the ground, or how wide a field must be. And it makes you fast at mental arithmetic: soon you will work out 101^2 − 99^2 in three seconds.
+[picture: fact-table | The area alone is not enough. One must know the sides. | A table top with 24 written on it; beside it three ways: 4 by 6, 3 by 8, 2 by 12]
+# Before we start
+## What is this topic about?
+> Imagine: in the morning somebody unpacks boxes at the market: three bags, in each of them a mango and two bananas. Now everything lies on the table: 3 mangoes and 6 bananas. This was **expanding**: open the bracket, share it out. In the evening everything has to go back: you look for what fits evenly, and pack again three equal bags. This is **factorising**.
+
+So we do nothing new. We only go the same road **backwards**. And the best thing about it: you can always check whether you are right, by unpacking once more.
+
+## What you need from before
+- Expanding brackets: 3(x + 2) = 3x + 6.
+- The highest common factor: of 12 and 18 it is 6.
+- Indices: x^2 = x × x.
+- Plus and minus numbers.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| factor | a number or bracket that is multiplied |
+| expand | multiply out the bracket |
+| factorise | write as a product: with brackets |
+| common factor | is in every term |
+| term | a part between plus and minus signs |
+| trinomial | has three terms: x^2 + 7x + 12 |
+| square number | 1, 4, 9, 16, 25 … |
+# 1. What is in all of them? The common factor
+= 3(x + 2) = 3x + 6     (expand)
+= 3x + 6 = 3(x + 2)     (factorise)
+[picture: fact-two-ways | The same road, once there and once back. | Two boxes: 3(x + 2) and 3x + 6, joined by an arrow to the right "expand" and an arrow to the left "factorise"]
+> Example: Factorise 6ab + 9a.
+1. The numbers: what goes into 6 and 9? **3**.
+2. The letters: what is in both? **a**. (b is only in the first.)
+3. So 3a goes in front of the bracket: 3a( … + … )
+4. What is left? 6ab ÷ 3a = 2b, and 9a ÷ 3a = 3.
+5. **3a(2b + 3)** ✓
+6. Check by expanding: 3a × 2b = 6ab, 3a × 3 = 9a. Right!
+
+Always take the **highest** one out, or it says in the exam: "not complete". 2(4x + 6) is not yet finished, for there is still a 2 in the bracket: 4(2x + 3).
+
+And if a term goes out completely, a **1** is left: 5x + 5 = 5(x + **1**). Not 5(x)!
+
+With powers take the **smallest**: x^5 + x^3 = x^3(x^2 + 1).
+
+> Think of: a family photo in which everybody wears the same hat. Instead of painting the hat on each head, you paint it once, large, in front of the whole family, and write: "All of them have this." The hat is the common factor. Whoever has no hat spoils it: what is not in **every** term may not go out.
+
+> Stop and think: a learner writes 8x + 12y = 4(2x + 12y). What went wrong?
+Answer: They divided only the **first** term. 12y ÷ 4 = 3y. So 4(2x + 3y).
+## Slowly, once more: talking it through
+Take 10x^2y − 15xy^2, and do not be afraid of it. We ask three small questions, one after the other.
+
+- **First question: which number goes into both 10 and 15?** 5 goes into both. 10 does not go into 15. So we write down 5.
+- **Second question: how many x has everybody?** The first term has two (x × x), and the second has one. Only what **everybody** has may go out: one x.
+- **Third question: how many y has everybody?** The first has one, and the second two. So one y.
+
+In front of the bracket stands **5xy**. Now we go to each term and ask, "What is left of you, if I take 5xy away from you by dividing?" The first says: 10 ÷ 5 = 2, one of my x is left, and my y is gone: 2x. The second says: 15 ÷ 5 = 3, my x is gone, one y is left: 3y. The minus between them stays where it was.
+
+So: **5xy(2x − 3y)**. And because we are careful people, we unpack once more: 5xy × 2x = 10x^2y, and 5xy × 3y = 15xy^2. It is right.
+[exercise]
+Q: What is the highest common factor of 12x and 18xy?
+a) 6
+b) 6x
+c) 36xy
+A: b
+Why: 6 from the numbers, and x is in both.
+
+Q: Factorise 5x + 20.
+a) 5(x + 4)
+b) 5(x + 20)
+c) 20(x + 5)
+A: a
+Why: 5 × x and 5 × 4.
+
+Q: 7y + 7 = 7(y + …). Which number is missing?
+A: 1
+Why: 7 ÷ 7 = 1. Something must stay there.
+
+Q: Factorise x^2 − 6x.
+a) x(x − 6)
+b) x(x − 6x)
+c) 6x(x − 1)
+A: a
+Why: x is in both terms.
+[/exercise]
+# 2. Four terms: make two pairs
+Sometimes nothing is in all of them: ax + ay + bx + by. But look at them in **pairs**.
+[picture: fact-group | Two pairs, two small brackets, and then the same bracket twice. | ax + ay and bx + by in two rings; below them a(x + y) + b(x + y); below it (x + y)(a + b)]
+> Example: Factorise ax + ay + bx + by.
+1. Pair 1: ax + ay = a(x + y)
+2. Pair 2: bx + by = b(x + y)
+3. Now there is a(**x + y**) + b(**x + y**). The bracket is in both! So it may go out.
+4. **(x + y)(a + b)** ✓
+
+If the two brackets are **not** the same, you have to turn or swap something. Careful with minus: 3x − 3y − ax + ay = 3(x − y) − a(x − y) = (x − y)(3 − a).
+
+> Imagine: a wedding. Four people stand there and do not know one another. But the first two come from Dowa, and the last two from Salima. So you first make two tables. Then you notice that at both tables sits a couple called "x plus y". You invite the couple up to the front, and a and b shake hands in the second bracket.
+
+> Try it: factorise 2m + 2n + km + kn.
+Answer: 2(m + n) + k(m + n) = **(m + n)(2 + k)**.
+[exercise]
+Q: Factorise px + py + 3x + 3y.
+a) (x + y)(p + 3)
+b) 3p(x + y)
+c) (p + x)(3 + y)
+A: a
+Why: p(x + y) + 3(x + y).
+
+Q: What must be the same after the first step of grouping?
+a) the numbers in front
+b) the two brackets
+c) the signs
+A: b
+Why: Only then can the bracket go out.
+
+Q: Factorise 5a − 5b + ca − cb.
+a) (a + b)(5 + c)
+b) 5c(a − b)
+c) (a − b)(5 + c)
+A: c
+Why: 5(a − b) + c(a − b).
+[/exercise]
+# 3. Three terms: the search for two numbers
+Expand (x + 3)(x + 4), and watch closely:
+= (x + 3)(x + 4) = x^2 + 4x + 3x + 12 = x^2 + 7x + 12
+
+Where does the 7 come from? 3 **+** 4. And the 12? 3 **×** 4. This is the whole secret!
+[picture: fact-tiles | One x-square, seven strips, twelve small ones: a rectangle of x + 3 by x + 4. | A rectangle made of one large square x², strips x and twelve small unit squares; sides marked x + 4 and x + 3]
+> Key idea: For x^2 + bx + c look for **two numbers**: together (**+**) they give **b**, and multiplied (**×**) they give **c**.
+
+> Example: Factorise x^2 + 8x + 15.
+1. Multiplied 15: 1 and 15, or 3 and 5.
+2. Together 8: 1 + 15 = 16 ✗, 3 + 5 = **8** ✓
+3. **(x + 3)(x + 5)**
+
+Always begin with "**times**", for there are only few pairs. With "plus" there would be endlessly many.
+
+What do the signs say?
+| Last term | Middle term | The two numbers |
+| + | + | both **plus** |
+| + | − | both **minus** |
+| − | + or − | one plus, one minus |
+[picture: fact-signs | The last sign decides first: plus: the same, minus: different. | A decision tree: last term plus? yes: both the same sign, that of the middle; no: one plus and one minus]
+> Example: Factorise x^2 − 5x + 6.
+1. Times +6, together −5: both minus.
+2. (−2) × (−3) = 6, and −2 − 3 = −5 ✓
+3. **(x − 2)(x − 3)**
+
+> Example: Factorise x^2 + 2x − 15.
+1. Times −15: one plus, one minus.
+2. 5 and −3: 5 × (−3) = −15, and 5 − 3 = 2 ✓
+3. **(x + 5)(x − 3)**
+
+> Think of: a detective who gets two clues about two strangers: "Together they are 7 years old, and if you multiply their ages you get 12." One clue alone is not enough: there are many with 7. But both together fit only one pair: 3 and 4.
+
+> Stop and think: two numbers multiplied give −12, and together they give −1. Which are they?
+Answer: **−4 and 3**. −4 × 3 = −12 and −4 + 3 = −1. The larger one has the sign of the sum.
+## Slowly, once more: a list that never fails
+If you do not see the two numbers at once, do not stare at the paper. Write a list. For x^2 + 14x + 48 it goes like this:
+
+| Times 48 | Together |
+| 1 and 48 | 49, far too much |
+| 2 and 24 | 26 |
+| 3 and 16 | 19 |
+| 4 and 12 | 16, we are getting closer |
+| **6 and 8** | **14** ✓ |
+
+Begin with 1, then 2, then 3, and go on until the numbers meet. 5 does not go into 48, so leave it out. Do you see how the sums get smaller and smaller? So you always know whether you have to go on or have already gone too far.
+
+The list is not a sign of weakness. Even good mathematicians write it. It costs you one minute, and it gives you a sure answer: if no pair in it fits, then the expression **cannot** be factorised with whole numbers.
+[exercise]
+Q: x^2 + 9x + 20 = (x + 4)(x + …). Which number is missing?
+A: 5
+Why: 4 × 5 = 20 and 4 + 5 = 9.
+
+Q: Factorise x^2 − 7x + 10.
+a) (x + 2)(x + 5)
+b) (x − 2)(x − 5)
+c) (x − 1)(x − 10)
+A: b
+Why: −2 − 5 = −7 and (−2)(−5) = 10.
+
+Q: Which two numbers give −8 multiplied and 2 added?
+a) 2 and −4
+b) −1 and 8
+c) 4 and −2
+A: c
+Why: 4 × (−2) = −8 and 4 − 2 = 2.
+
+Q: In x^2 − 3x − 10 the last term is negative. What follows?
+a) both numbers are negative
+b) one number is positive and one is negative
+c) both numbers are positive
+A: b
+Why: Only different signs give a minus when multiplied.
+[/exercise]
+# 4. When there is a number before x^2
+2x^2 + 7x + 3. Now the trick needs one step more, and uses the grouping from section 2.
+[picture: fact-split | Multiply the outer ones, find the pair, split the middle. | 2x² + 7x + 3 with an arc joining 2 and 3: 2 × 3 = 6; pair 6 and 1; the middle term 7x is split into 6x + 1x]
+> Example: Factorise 2x^2 + 7x + 3.
+1. Multiply the **outer** numbers: 2 × 3 = **6**.
+2. Look for two numbers: times 6, together 7: **6 and 1**.
+3. **Split** the middle: 2x^2 + 6x + 1x + 3
+4. Pairs: 2x(x + 3) + 1(x + 3)
+5. **(x + 3)(2x + 1)** ✓
+6. Check: 2x^2 + x + 6x + 3 = 2x^2 + 7x + 3. Right!
+
+But first look whether you can take something out: 3x^2 + 15x + 18 = 3(x^2 + 5x + 6) = 3(x + 2)(x + 3). This saves you half the work.
+
+> Imagine: a loaf that does not fit into the bag. You cut it in two at the right place, and now both pieces go in. The middle term 7x is the loaf. The two numbers 6 and 1 tell you where to cut.
+
+> Try it: factorise 3x^2 + 10x + 8.
+Answer: 3 × 8 = 24. Times 24, together 10: 6 and 4. 3x^2 + 6x + 4x + 8 = 3x(x + 2) + 4(x + 2) = **(x + 2)(3x + 4)**.
+## Slowly, once more: why do we split the middle?
+It looks like a trick of a magician, so let us look into the sleeve. Expand (x + 3)(2x + 1) the slow way: x × 2x, then x × 1, then 3 × 2x, then 3 × 1. This gives 2x^2 + **1x + 6x** + 3.
+
+Just for a moment, before we tidied up, the 7x stood there in two pieces: 1x and 6x. Whoever goes backwards has to find these two pieces again. And look at what happens if you multiply the two pieces: 1 × 6 = 6. And the two outer numbers: 2 × 3 = 6. The same! This is so because both times the same four numbers (1, 3, 2 and 1) are multiplied, only in a different order.
+
+So splitting is no magic. It is the undoing of the very last step of expanding.
+[exercise]
+Q: For 2x^2 + 9x + 4 you look for two numbers that multiply to … Which number?
+A: 8
+Why: 2 × 4, the outer ones.
+
+Q: How is the middle of 2x^2 + 9x + 4 split?
+a) 8x + 1x
+b) 5x + 4x
+c) 6x + 3x
+A: a
+Why: 8 × 1 = 8 and 8 + 1 = 9.
+
+Q: Factorise 5x^2 + 20x + 15 completely.
+a) 5(x^2 + 4x + 3)
+b) 5(x + 1)(x + 3)
+c) (5x + 5)(x + 3)
+A: b
+Why: First take out 5, then look for 1 and 3.
+[/exercise]
+# 5. The difference of two squares
+Expand (x + 3)(x − 3):
+= x^2 − 3x + 3x − 9 = x^2 − 9
+
+The middle has vanished! So backwards:
+> Key idea: a^2 − b^2 = **(a + b)(a − b)**. A square **minus** a square.
+[picture: fact-squares | Cut off the small square, cut once more, and lay it as a rectangle. | A large square a by a with a small square b by b cut out of the corner; the rest is cut and laid as a rectangle with sides a + b and a − b]
+> Example: Factorise 25x^2 − 16.
+1. Is 25x^2 a square? Yes: (5x)^2. Is 16 one? Yes: 4^2.
+2. Is there a minus between them? Yes.
+3. **(5x + 4)(5x − 4)** ✓
+
+It does **not** work with plus: x^2 + 9 cannot be factorised.
+
+And now the magic for numbers:
+> Example: 101^2 − 99^2
+1. (101 + 99)(101 − 99)
+2. 200 × 2 = **400** ✓ In the head!
+
+> Real life: How large is a path round a square garden? Outside 12 m, inside 10 m: 12^2 − 10^2 = 22 × 2 = 44 m². A tiler calculates like this in their head.
+
+> Think of: a large square of cloth out of whose corner somebody has cut a small square. The rest looks crooked and useless. But with **one** cut and one turn it becomes a beautiful rectangle. Nothing has been lost, and the sides are simply "plus" and "minus".
+
+## Which way do I take?
+[picture: fact-choose | Common factor first. Then count the terms. | A chart: 1. common factor out; then 2 terms: difference of two squares; 3 terms: two numbers; 4 terms: pairs]
+1. **Always first:** is there a common factor?
+2. **Two** terms: difference of squares?
+3. **Three** terms: look for two numbers.
+4. **Four** terms: pairs.
+5. Check by expanding.
+
+> Try it: factorise 3x^2 − 12 completely.
+Answer: Common factor 3: 3(x^2 − 4). Then squares: **3(x + 2)(x − 2)**.
+[exercise]
+Q: Factorise x^2 − 49.
+a) (x − 7)^2
+b) (x + 7)(x + 7)
+c) (x + 7)(x − 7)
+A: c
+Why: x squared minus 7 squared.
+
+Q: Work out 52^2 − 48^2 with factors.
+A: 400
+Why: 100 × 4.
+
+Q: Which one is a difference of two squares?
+a) x^2 + 25
+b) 9y^2 − 1
+c) x^2 − 7x
+A: b
+Why: (3y)^2 − 1^2.
+
+Q: What do you look for first in every question?
+a) a common factor
+b) two numbers
+c) the largest term
+A: a
+Why: It makes everything else easier.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| 5x + 5 = 5(x) | 5(x **+ 1**) | 5 ÷ 5 = 1 |
+| 8x + 12 = 2(4x + 6) | **4(2x + 3)** | take the highest one |
+| x^2 + 7x + 12 = (x + 6)(x + 1) | **(x + 3)(x + 4)** | both clues must fit |
+| x^2 − 5x + 6 = (x − 2)(x + 3) | **(x − 2)(x − 3)** | check the signs |
+| x^2 + 9 = (x + 3)(x + 3) | **not possible** | (x + 3)^2 has 6x in the middle |
+| x^2 − 9 = (x − 3)^2 | **(x + 3)(x − 3)** | one plus, one minus |
+# Where you will meet it
+- **Next year:** solving quadratic equations.
+- **With fractions:** cancelling frac{x^2 - 9}{x + 3} = x − 3.
+- **In mental arithmetic:** 99 × 101 = 100^2 − 1 = 9 999.
+- **When building:** from an area to its sides.
+# In short
+- Factorising is expanding backwards. Check by expanding.
+- 1. common factor (the highest). 2. count the terms.
+- Two: a^2 − b^2 = (a + b)(a − b).
+- Three: two numbers, times c, together b. With a number before x^2: outer × outer, split the middle.
+- Four: pairs.
+
+Now let somebody tell you two numbers from 1 to 10 in secret: only their sum and their product. Find the numbers, and show them how you did it.
+[end exercise]
+Q: What is the opposite of factorising?
+a) adding
+b) expanding
+c) dividing
+A: b
+Why: It opens the bracket again.
+
+Q: Factorise 9x + 6.
+a) 3(3x + 2)
+b) 3(3x + 6)
+c) 9(x + 6)
+A: a
+Why: 3 × 3x and 3 × 2.
+
+Q: 4a^2 + 10a = 2a(2a + …). Which number is missing?
+A: 5
+Why: 10a ÷ 2a.
+
+Q: Factorise km + kn + 2m + 2n.
+a) (k + m)(2 + n)
+b) 2k(m + n)
+c) (m + n)(k + 2)
+A: c
+Why: k(m + n) + 2(m + n).
+
+Q: x^2 + 11x + 24 = (x + 3)(x + …). Which number is missing?
+A: 8
+Why: 3 × 8 = 24 and 3 + 8 = 11.
+
+Q: Factorise x^2 − 9x + 14.
+a) (x − 2)(x − 7)
+b) (x + 2)(x − 7)
+c) (x − 1)(x − 14)
+A: a
+Why: −2 − 7 = −9, and times 14.
+
+Q: Factorise x^2 + 3x − 18.
+a) (x + 3)(x − 6)
+b) (x + 6)(x − 3)
+c) (x + 9)(x − 2)
+A: b
+Why: 6 − 3 = 3 and 6 × (−3) = −18.
+
+Q: x^2 + kx + 12 = (x + 2)(x + 6). What is k?
+A: 8
+Why: 2 + 6.
+
+Q: Factorise 2x^2 + 5x + 2.
+a) (2x + 1)(x + 2)
+b) (2x + 2)(x + 1)
+c) 2(x + 1)(x + 2)
+A: a
+Why: Outer 4: 4 and 1. Split: 2x^2 + 4x + x + 2.
+
+Q: Work out 75^2 − 25^2.
+A: 5000
+Why: 100 × 50.
+
+Q: Factorise 2x^2 − 50 completely.
+a) 2(x^2 − 25)
+b) (2x + 10)(x − 5)
+c) 2(x + 5)(x − 5)
+A: c
+Why: First 2 out, then the squares.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each.
+
+Q: Which one is completely factorised?
+a) 2(6x + 4)
+b) 4(3x + 2)
+c) 12x + 8
+A: b
+Why: In the first there is still a 2 in the bracket.
+
+Q: 15xy − 10x = 5x(3y − …). Which number is missing?
+A: 2
+Why: 10x ÷ 5x.
+
+Q: What is the highest common factor of x^4 and x^2?
+a) x^2
+b) x^6
+c) x
+A: a
+Why: The smallest power is in both.
+
+Q: Factorise 3x + 3y + ax + ay.
+a) 3a(x + y)
+b) (x + y)(3 + a)
+c) (x + a)(y + 3)
+A: b
+Why: The bracket x + y is in both pairs.
+
+Q: Two numbers give 30 multiplied and 11 added. What is the larger one?
+A: 6
+Why: 5 and 6.
+
+Q: Factorise x^2 + 10x + 16.
+a) (x + 4)(x + 4)
+b) (x + 1)(x + 16)
+c) (x + 2)(x + 8)
+A: c
+Why: 2 + 8 = 10 and 2 × 8 = 16.
+
+Q: Factorise x^2 − 8x + 15.
+a) (x − 3)(x − 5)
+b) (x + 3)(x + 5)
+c) (x − 1)(x − 15)
+A: a
+Why: Plus at the end and minus in the middle: both minus.
+
+Q: Factorise x^2 − x − 12.
+a) (x + 4)(x − 3)
+b) (x − 4)(x + 3)
+c) (x − 6)(x + 2)
+A: b
+Why: −4 + 3 = −1.
+
+Q: For 3x^2 + 11x + 6, which two numbers split the middle?
+a) 8 and 3
+b) 6 and 5
+c) 9 and 2
+A: c
+Why: 9 × 2 = 18 and 9 + 2 = 11.
+
+Q: Factorise 3x^2 + 11x + 6.
+a) (3x + 2)(x + 3)
+b) (3x + 3)(x + 2)
+c) (3x + 6)(x + 1)
+A: a
+Why: 3x(x + 3) + 2(x + 3).
+
+Q: Which one cannot be factorised?
+a) x^2 − 4
+b) x^2 + 4x
+c) x^2 + 4
+A: c
+Why: A sum of two squares has no such factors.
+
+Q: Work out 1003 × 997 with the squares 1000 and 3.
+A: 999991
+Why: 1 000 000 − 9.
+
+Q: 16a^2 − 9 = (4a + 3)(4a − …). Which number is missing?
+A: 3
+Why: The difference of two squares.
+
+Q: A rectangle has the area x^2 + 6x + 8 and one side x + 2. What is the other one?
+a) x + 6
+b) x + 4
+c) x + 8
+A: b
+Why: 2 × 4 = 8 and 2 + 4 = 6.
+[/quiz]
+[assignment]
+Instructions: Show each step, and check at least two of your answers by expanding. Total: 44 marks.
+
+Q: Factorise completely: a) 14x − 21, b) 6a^2b + 9ab^2, c) 2pq − 4p + 3q − 6. [8]
+A: a) 7(2x − 3) (2). b) 3ab(2a + 3b) (3). c) 2p(q − 2) + 3(q − 2) (2) = (q − 2)(2p + 3) (1).
+
+Q: Factorise: a) x^2 + 13x + 36, b) x^2 − 11x + 28, c) x^2 + 4x − 21, d) x^2 − 2x − 24. [8]
+A: a) (x + 4)(x + 9) (2). b) (x − 4)(x − 7) (2). c) (x + 7)(x − 3) (2). d) (x − 6)(x + 4) (2).
+
+Q: Factorise: a) 2x^2 + 11x + 12, b) 4x^2 − 81, c) 5x^2 − 45. [10]
+A: a) 2 × 12 = 24, 8 and 3 (2), 2x(x + 4) + 3(x + 4) (1) = (x + 4)(2x + 3) (1). b) (2x + 9)(2x − 9) (2). c) 5(x^2 − 9) (2) = 5(x + 3)(x − 3) (2).
+
+Q: Cut a square with sides of 10 cm out of paper, and cut a square with sides of 4 cm out of one corner. Cut the rest once more, and lay a rectangle. Measure its sides, and explain with them why a^2 − b^2 = (a + b)(a − b). [8]
+Paper: blank
+A: Drawing of the pieces (2). Rectangle of 14 cm by 6 cm (2). 14 = 10 + 4 and 6 = 10 − 4 (2). Both areas are 84 cm² (1), for nothing has been added or taken away (1).
+
+Q: **At your home** there is a square yard with sides of x metres. It is made 5 m longer and 3 m wider. Draw it. Write the new area with brackets and expanded. How large is it when x = 10? [10]
+Paper: blank
+A: Drawing with x, 5 and 3 (3). (x + 5)(x + 3) (2) = x^2 + 8x + 15 (3). For x = 10: 15 × 13 = 195 m² (2).
+[/assignment]

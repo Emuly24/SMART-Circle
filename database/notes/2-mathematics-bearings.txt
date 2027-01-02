@@ -1,0 +1,436 @@
+Title: Never lost again: bearings and scale drawing
+Topic: Bearings and scale drawing
+Summary: "Over there behind the hill" is not enough for a pilot, a fisherman or a rescue team. We learn to say every direction with three figures, to draw a whole district on one sheet of paper, and to find the way home.
+Objectives:
+- Use the directions of the compass and angles from north
+- Give and draw bearings with three figures
+- Find the bearing for the way back
+- Use a scale to change between map and reality
+- Make a scale drawing and read distances and bearings from it
+===
+# Why this matters to you
+At night a fisherman on Lake Malawi has an engine failure. He has one bar left on his phone. "Where are you?" asks the man on the shore. "On the water," he says. "A little to the left of the light." Left? Seen from where? They search for him until morning.
+
+Another one says, "I am 6 kilometres from the lighthouse, bearing 075." Twenty minutes later the boat is with him.
+
+Two numbers: **how far** and **which way**. With them one finds every point on the earth. Pilots, soldiers, surveyors, drones with medicine for health centres: all of them speak this language. And with the same two numbers you can draw a true map of your village, on a sheet of paper.
+[picture: bear-fisherman | Two numbers find the boat: how far, and which way. | A lake at night with a lighthouse on the shore, a north arrow, a line to a small boat marked 6 km and the angle 075 degrees]
+# Before we start
+## What is this topic about?
+> Imagine: you stand in the middle of a football field, and face north. Stretch your arm out straight in front of you. Now turn slowly to the **right**, as the hand of a clock does, until your arm points to the thing you are looking for. How far have you turned? This angle is the **bearing**. Nothing more.
+
+The second half of the topic is about **shrinking**: a kilometre becomes a centimetre, but all the angles stay the same.
+
+## What you need from before
+- Measuring and drawing angles with a protractor.
+- A full turn is 360°, a half turn 180°.
+- Parallel lines: angles between them add up to 180°.
+- Changing cm, m and km.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| compass | its needle always points north |
+| clockwise | turning like the hands of a clock |
+| bearing | angle from north, clockwise, three figures |
+| back bearing | the bearing for the way back |
+| scale | how many times smaller the drawing is |
+| due east | exactly east |
+| protractor | tool for measuring angles |
+# 1. North, east, south, west
+In the morning the sun rises in the **east**. Point your right arm there: then you look to the **north**, your left arm points **west**, and your back faces **south**.
+[picture: bear-compass | Eight directions, and their angles. | A compass rose with N 000, NE 045, E 090, SE 135, S 180, SW 225, W 270, NW 315]
+Between them lie north-east, south-east, south-west, north-west: each exactly in the middle.
+[picture: bear-clock | The 12 to the north: at 3 is east, and at 2 o'clock it is 060. | A clock lying on the ground with 12 at north, 3 at east, 6 at south, 9 at west; an arrow at 2 marked 060]
+
+| Direction | N | NE | E | SE | S | SW | W | NW |
+| Angle from north | 0° | 45° | 90° | 135° | 180° | 225° | 270° | 315° |
+
+But what if something lies a bit more to the east than north-east? Words are not enough for this. So one takes **numbers**: 360 directions in place of 8.
+
+> Think of: a clock lying on the ground, with the 12 to the north. At 3 is east, at 6 south, and at 9 west. Each hour on it is 30°. So the thing "at 2 o'clock" lies on 60°. Soldiers really do speak like this!
+
+> Stop and think: you walk south and turn to your right. In which direction are you walking now?
+Answer: To the **west**. Draw it, or stand up and try it: whoever faces south has west on the right.
+[exercise]
+Q: In which direction does the sun rise?
+a) east
+b) west
+c) north
+A: a
+Why: And it sets in the west.
+
+Q: How many degrees from north, clockwise, is south-east?
+A: 135
+Why: 90 + 45.
+
+Q: You face east and turn 90° to the left. Where do you look?
+a) south
+b) north
+c) west
+A: b
+Why: Left of east is north.
+[/exercise]
+# 2. Three figures: the bearing
+> Key idea: A bearing is measured
+> 1. from **north**,
+> 2. **clockwise**,
+> 3. with **three figures**: 007°, 045°, 260°.
+
+Why three figures? So that nobody mishears on the radio. "Zero four five" is clear. "Forty-five" could also be the rest of "two hundred and forty-five".
+[picture: bear-three | From north, clockwise, until you meet the line. | Three drawings with a north line and a line to a point: 060 degrees; 130 degrees; 250 degrees, each with a red arc clockwise]
+**"The bearing of B from A"**: who stands still? The word after **from**! So put yourself in A, draw the north line **there**, and look at B.
+
+> Example: Measure the bearing of B from A.
+1. Put the pencil on A (after "from").
+2. Draw a line straight up: north.
+3. Lay the centre of the protractor on A, and 0 on north.
+4. Measure **clockwise** to the line AB.
+5. Write three figures.
+
+If the angle is greater than 180°, measure the small one on the other side, and take it away from 360°. For example 110° on the left: 360 − 110 = **250°**.
+
+## Slowly, once more: the word "from"
+More marks are lost through this little word than through all the calculating. So let us read a sentence very slowly: "Find the bearing of the **school** from the **church**."
+
+Cover the first half with your hand. What is left is "… from the church". So you are standing at the church. Draw a small person there. The north line belongs to this person's feet, and not to the school. Now uncover the first half: "the school". This is where the person looks.
+
+Turn the person from north, always to the right, until the nose points at the school. The red arc that the nose has drawn is the answer.
+
+If the sentence is turned round, "the bearing of the church from the school", then everything changes: another place to stand, another north line, another angle.
+
+> Imagine: a ball of wool. At the church you tie one end of it to your belt, and the other end to the flagpole in the north. Then you turn to the right until you see the school, and the wool winds itself round you. The longer it is, the larger the bearing.
+
+> Stop and think: a plane flies due west. What is its bearing?
+Answer: **270°**. Three quarter turns clockwise from north.
+[exercise]
+Q: Which one is written correctly as a bearing?
+a) 65°
+b) 065°
+c) N65E
+A: b
+Why: Always three figures.
+
+Q: "The bearing of P from Q." Where do you draw the north line?
+a) at P
+b) in the middle
+c) at Q
+A: c
+Why: At the place after "from".
+
+Q: A line lies 80° to the left of north. What is its bearing, in degrees?
+A: 280
+Why: 360 − 80.
+
+Q: What is the bearing of south-west, in degrees?
+A: 225
+Why: 180 + 45.
+[/exercise]
+# 3. And back again?
+You walked on 070° to the clinic. On which bearing do you walk home? Turn round on your heel: a half turn, 180°.
+[picture: bear-back | There 070, back 250: a half turn lies between them. | Two parallel north lines at A and B; the line AB with 070 degrees at A and 250 degrees at B]
+> Key idea: **Back bearing:** less than 180°: **+ 180**. 180° or more: **− 180**.
+
+= 070 + 180 = 250
+= 300 - 180 = 120
+
+Why is this so? At A and at B the north lines are **parallel**. So the same angle of 70° is found again at B, only on the other side.
+
+> Think of: two people who phone each other across a valley. "I see you in the north-east!" says one. "And I see you in the south-west!" says the other. Both are right, and both are looking along the same line.
+
+> Try it: the bearing of a ship from the harbour is 205°. What is the bearing of the harbour from the ship?
+Answer: 205 − 180 = **025°**. Do not forget the zero!
+## Slowly, once more: which one, plus or minus?
+You need not learn by heart when to add and when to take away. Just remember that a bearing can never be more than 360°. Try plus first: 070 + 180 = 250. This is allowed, so it is right. With 300 + 180 = 480 you notice that you have turned too far, more than once round. So go the other way: 300 − 180 = 120. Both ways turn you round on your heel; only one of them gives a number that stands on the protractor.
+[exercise]
+Q: The bearing of B from A is 040°. What is the bearing of A from B, in degrees?
+A: 220
+Why: 40 + 180.
+
+Q: The bearing of B from A is 310°. What is the bearing of A from B, in degrees?
+A: 130
+Why: 310 − 180.
+
+Q: Why is there always a difference of 180°?
+a) One makes a half turn
+b) One is half as far away
+c) The earth is round
+A: a
+Why: The way back points exactly the other way.
+[/exercise]
+# 4. A kilometre in a centimetre: the scale
+Nobody has paper as large as a district. So everything is made smaller, **by the same amount**.
+
+**Scale 1 : 50 000** means: 1 cm on the map is 50 000 cm in reality. 50 000 cm = 500 m = **0.5 km**.
+[picture: bear-scale | One step on the map, 50 000 steps outside. | A small map with a ruler 6 cm between two villages; an arrow to the real villages 3 km apart; scale 1 : 50 000]
+> Example: On this map two markets are 6 cm apart. How far is this really?
+1. 6 × 50 000 = 300 000 cm
+2. ÷ 100 = 3 000 m
+3. ÷ 1 000 = **3 km** ✓
+
+> Example: And backwards: how long is a road of 8 km on the map?
+1. 8 km = 8 000 m = 800 000 cm
+2. 800 000 ÷ 50 000 = **16 cm** ✓
+
+A short way: first work out what **1 cm** is (0.5 km). Then there is only one small step.
+
+Which scale for which purpose?
+| Scale | 1 cm is | Good for |
+| 1 : 100 | 1 m | a house |
+| 1 : 5 000 | 50 m | a village |
+| 1 : 50 000 | 0.5 km | a walk |
+| 1 : 1 000 000 | 10 km | the whole country |
+
+## Slowly, once more: the five zeros
+Going from centimetres to kilometres scares many people because of the many zeros. Learn one sentence: **1 km has 100 000 cm: five zeros.** So to change centimetres into kilometres, cross out five zeros, or move the point five places.
+
+300 000 cm: cross out five zeros, and 3 is left. 3 km. Finished!
+
+At 1 : 20 000 there are only four zeros after the 2. Move the point five places: 0.20 000. So 1 cm is 0.2 km. And 15 cm are 15 × 0.2 = 3 km.
+
+Then look up from your paper and ask, "Can this be?" A village that is 300 km long? No. A road to the next market of 3 m? No. Your head knows the real world. Use it as a judge.
+
+> Imagine: a photo of your family. Father is 5 cm tall on it, and the baby 2 cm. Everybody has been made smaller, but equally. If only father had been made smaller, it would be a wrong picture. A map is an honest photo from above.
+
+> Stop and think: which map shows more detail: 1 : 5 000 or 1 : 500 000?
+Answer: **1 : 5 000**. There everything has been made smaller by less, so one can see single houses.
+[exercise]
+Q: Scale 1 : 20000. How many metres are 1 cm?
+A: 200
+Why: 20 000 cm ÷ 100.
+
+Q: Scale 1 : 50000. Two places are 10 cm apart. How many km is this?
+A: 5
+Why: 10 × 0.5.
+
+Q: A plan uses 1 cm for 5 m. A hall is 35 m long. How long is it on the plan, in cm?
+A: 7
+Why: 35 ÷ 5.
+
+Q: A road of 12 km is 24 cm long on a map. How many km are 1 cm?
+A: 0.5
+Why: 12 ÷ 24.
+[/exercise]
+# 5. Drawing a journey
+> Example: A nurse drives from the hospital H 8 km on a bearing of 060° to village A, and from there 6 km on 150° to village B. How far is B from H, and on which bearing?
+1. **Sketch** by hand, without measuring, so that you see where it goes.
+2. **Scale:** 1 cm for 1 km. Write it down!
+3. Mark H **low on the left**, for the way goes to the right. North line.
+4. 60° clockwise, line of 8 cm: A.
+5. **New north line at A.** 150° clockwise, line of 6 cm: B.
+6. Join H and B, and measure: **10 cm, so 10 km**.
+7. Measure the angle at H from north: about **097°** ✓
+[picture: bear-journey | A new north line at each stop. | Scale drawing: H with a north line, 8 cm on 060 to A, north line at A, 6 cm on 150 to B, dashed line H to B 10 cm]
+In this way you solve questions for which there is not yet a formula.
+
+And an unknown point? If you see a tree from A on 040° and from B on 320°, draw both lines. Where they **cross**, there stands the tree. In this way lost boats and forest fires are found.
+[picture: bear-cross | Two people look at the same fire: where the lines cross, it burns. | Two lookout points A and B with north lines; lines 040 and 320 cross at a fire]
+> Real life: To find your way without a compass: in the morning the sun is in the east, and in the evening in the west. At night look for the Southern Cross: its long axis points towards the south.
+
+> Think of: a treasure map. "From the baobab 8 steps towards the sunrise, then turn to the right, and 6 steps." Whoever turns at the wrong place digs in the wrong garden. So the new north line at each stop is so important.
+
+> Try it: why do we put H low on the left in the example?
+Answer: Both ways go to the east (to the right), and the first also up. So the drawing needs room on the right and at the top. A sketch beforehand shows you this.
+## Slowly, once more: when the drawing goes wrong
+If your answer differs a lot from that of your neighbour, look for the fault in this order. Is the second north line really parallel to the first? Lay a ruler along both edges of the paper and compare. Did you read the inner or the outer numbers of the protractor? Is the pencil sharp? A thick line alone can cost you half a kilometre. A difference of 1 mm or of 1° is no mistake at all: nobody can draw more exactly by hand.
+[exercise]
+Q: What do you draw at each new place on a journey?
+a) a circle
+b) a new north line
+c) a square
+A: b
+Why: The bearing is measured from there.
+
+Q: With 1 cm for 2 km, how many cm is a way of 9 km?
+A: 4.5
+Why: 9 ÷ 2.
+
+Q: Somebody walks 3 km north and then 4 km east. How far are they from the start, in km?
+A: 5
+Why: 3, 4, 5: a right-angled triangle.
+
+Q: A fire is seen from two towers. Where is it?
+a) halfway between the towers
+b) at the higher tower
+c) where the two lines of sight cross
+A: c
+Why: Only this point lies on both lines.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| 45° | **045°** | three figures |
+| measuring to the left | **clockwise**, to the right | like a clock |
+| north line at B | at the place after "**from**" | that is where you stand |
+| back: 070 → 110 | 070 + 180 = **250** | half turn |
+| 300 000 cm = 30 km | **3 km** | five zeros |
+| only one north line | one at **each** stop | each angle needs its own |
+# Where you will meet it
+- **On the lake and in the air:** navigation.
+- **In geography:** reading maps, field work.
+- **When building:** plans for houses, roads, water pipes.
+- **In Form 3 and 4:** the same questions solved with sine and cosine rule.
+# In short
+- Bearing: from north, clockwise, three figures.
+- "From A": stand at A.
+- Back: + 180 or − 180.
+- Scale 1 : n: map × n = real. 1 km = 100 000 cm.
+- Journey: sketch, scale, north line at each stop, measure.
+
+Now find out where north is at your home. Point to three places, and tell somebody their bearings roughly.
+[end exercise]
+Q: What is the bearing of due east, in degrees?
+A: 90
+Why: A quarter turn: 090.
+
+Q: The bearing of north-west is …
+a) 045°
+b) 225°
+c) 315°
+A: c
+Why: 270 + 45.
+
+Q: How many degrees lie between two neighbouring directions such as N and NE?
+A: 45
+Why: 360 ÷ 8.
+
+Q: The bearing of the mill from the school is 120°. What is the bearing of the school from the mill, in degrees?
+A: 300
+Why: 120 + 180.
+
+Q: A bearing of 180° points …
+a) south
+b) north
+c) west
+A: a
+Why: Half a turn from north.
+
+Q: Scale 1 : 25000. How many km are 8 cm?
+A: 2
+Why: 200 000 cm.
+
+Q: Scale 1 : 100. A wall is 4.5 m long. How many cm is it on the plan?
+A: 4.5
+Why: 1 cm for 1 m.
+
+Q: On a map 5 cm are 1 km. The scale is 1 : …
+a) 5 000
+b) 20 000
+c) 50 000
+A: b
+Why: 100 000 ÷ 5.
+
+Q: A boat sails on 130° and then turns round and sails straight back. On which bearing does it sail back, in degrees?
+A: 310
+Why: 130 + 180.
+
+Q: From A, B lies 35° to the left of north. What is the bearing of B, in degrees?
+A: 325
+Why: 360 − 35.
+
+Q: What stays the same when a map is made smaller?
+a) the lengths
+b) the areas
+c) the angles
+A: c
+Why: So bearings can be measured on the map.
+[/exercise]
+[quiz]
+Instructions: 13 questions, 1 mark each.
+
+Q: You face west and turn 90° clockwise. Where do you look?
+a) north
+b) south
+c) east
+A: a
+Why: 270 + 90 = 360.
+
+Q: Which bearing lies between south and west?
+a) 110°
+b) 200°
+c) 290°
+A: b
+Why: Between 180 and 270.
+
+Q: What is the bearing of a place that lies exactly in the north?
+a) 090°
+b) 180°
+c) 000°
+A: c
+Why: No turn at all.
+
+Q: B lies on 075° from A. What is the bearing of A from B, in degrees?
+A: 255
+Why: 75 + 180.
+
+Q: The bearing of C from D is 190°. What is that of D from C, in degrees?
+A: 10
+Why: 190 − 180, written 010.
+
+Q: How many cm are 1 km?
+a) 1 000
+b) 100 000
+c) 10 000
+A: b
+Why: Five zeros.
+
+Q: On a map 1 : 200000, two towns are 7 cm apart. How many km is this?
+A: 14
+Why: 1 cm is 2 km.
+
+Q: A field is 120 m long. How many cm is this at the scale 1 : 2000?
+A: 6
+Why: 12 000 ÷ 2000.
+
+Q: Which scale is best for the plan of a classroom?
+a) 1 : 50
+b) 1 : 50 000
+c) 1 : 5 000 000
+A: a
+Why: 8 m become 16 cm.
+
+Q: A learner walks 6 km east and then 8 km south. How far are they from the start, in km?
+A: 10
+Why: 36 + 64 = 100.
+
+Q: In which direction from the start are they then?
+a) north-east
+b) south-east
+c) south-west
+A: b
+Why: East and south together.
+
+Q: A plane flies on 000° and then turns 50° to the right. What is its new bearing, in degrees?
+A: 50
+Why: Clockwise from north, written 050.
+
+Q: Why is one bearing alone not enough to find a boat?
+a) The boat could be at any distance on this line
+b) Boats have no compass
+c) The lake is too large
+A: a
+Why: One needs the distance or a second bearing.
+[/quiz]
+[assignment]
+Instructions: Use a sharp pencil, a ruler and a protractor. Write down your scale each time. Total: 48 marks.
+
+Q: Draw a north line at a point P. Draw lines of 5 cm on the bearings 035°, 110°, 200° and 305°, and write the bearing at each. [8]
+Paper: blank
+A: For each of the four lines: right angle within 2° (1) and right length with label (1).
+
+Q: Write down the back bearing of each: a) 015°, b) 099°, c) 222°, d) 348°. [4]
+A: a) 195° (1), b) 279° (1), c) 042° (1), d) 168° (1).
+
+Q: A ship sails 7 km on 050° and then 5 km on 140°. Draw this with 1 cm for 1 km. Find how far it is from the start, and on which bearing it must sail back. [12]
+Paper: blank
+A: Sketch (1). North line and first way right (3). New north line (1), second way right (2). Distance about 8.6 km (2). Bearing of the ship from the start about 086° (1), so back about 266° (2).
+
+Q: Make a map of your way **from home** to school or to the borehole with at least three parts. Estimate the lengths with steps and the directions with the sun. Choose a scale. [14]
+Paper: blank
+A: Table with lengths and directions of at least three parts (4), a sensible scale written down (2), north arrow (1), lengths right to scale (3), directions right (3), names of places (1).
+
+Q: Two lookouts are 6 km apart, B due east of A. A sees smoke on 050°, and B sees it on 320°. Draw it with 1 cm for 1 km. How far is the fire from A? [10]
+Paper: blank
+A: A and B 6 cm apart on an east–west line (2), north lines at both (2), 050° at A (2), 320° at B (2), crossing point marked (1), about 4.6 km from A (1).
+[/assignment]

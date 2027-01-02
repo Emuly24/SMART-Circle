@@ -1,0 +1,448 @@
+Title: How steep is the road? Linear graphs and gradient
+Topic: Linear graphs and gradient
+Summary: A taxi fare, a climbing road, a filling bucket: whenever something grows evenly, it draws a straight line. We learn to draw it, to measure how steep it is, and to read the whole story out of y = mx + c.
+Objectives:
+- Plot points and draw a straight line from its equation
+- Calculate the gradient of a line from two points
+- Explain what m and c mean in y = mx + c
+- Recognise parallel, level and upright lines
+- Find the equation of a line from its graph or from two points
+- Read real stories from a line graph
+===
+# Why this matters to you
+Aaron wants to charge phones at the market. The solar panel costs K30,000, and each phone brings K200. When will he have his money back? He could write a long list: 1 phone, 2 phones, 3 phones … Or he draws **one line** on paper. Where it crosses zero, there he begins to earn. At one look.
+
+With lines you can see what numbers hide. Two bus companies, one cheap to begin with but dear for each kilometre, the other the other way round: draw both, and you see from where on the second is better. A nurse draws the weight of a baby month by month: does the line go up? Good. Does it go flat? Then something must be done.
+
+And at the road there stands a sign: "Steep hill 10 %". This is a gradient, too. Your legs have known it for a long time. Today you learn to write it down as a number.
+[picture: lin-story | One line tells the whole story: first a debt, and then a gain. | A graph: money on the upright axis from minus 30 000; a straight line rises and crosses zero at 150 phones, marked in red]
+# Before we start
+## What is this topic about?
+> Imagine: you climb stairs on which every step is equally high. One step forward, two hands up. One step forward, two hands up. Seen from the side, your head draws a **straight line**. If one step were suddenly higher than the others, there would be a bend in it. So "straight" means: **with each step the same amount more.**
+
+That "same amount" is the gradient. It is the most important number of this topic.
+
+## What you need from before
+- Plotting points (x, y) on a grid: first across, then up.
+- Plus and minus numbers.
+- Putting a number in the place of a letter.
+- Solving an equation such as 2y = 6x + 4.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| x-axis | the level line with numbers |
+| y-axis | the upright line with numbers |
+| linear | like a straight line |
+| gradient (m) | how steep: up for each 1 across |
+| y-intercept (c) | where the line cuts the y-axis |
+| x-intercept | where it cuts the x-axis |
+| parallel | never meeting: equally steep |
+| coordinates | the two numbers of a point |
+# 1. From an equation to a line
+y = 2x + 1 is a **machine**. You put in an x. It makes it double, adds 1, and out comes y.
+
+Put in a few numbers:
+| x | −1 | 0 | 1 | 2 | 3 |
+| y = 2x + 1 | −1 | 1 | 3 | 5 | 7 |
+
+Each column is a point: (−1, −1), (0, 1), (1, 3), (2, 5), (3, 7). Plot them, lay a ruler along them, and draw.
+[picture: lin-plot | Five points stand in a row like soldiers. The ruler joins them. | Axes with the points (−1, −1), (0, 1), (1, 3), (2, 5), (3, 7) and a straight line through them]
+Step by step:
+1. Choose **three** values for x. Two would be enough for a line; the third checks you.
+2. Work out y for each.
+3. Draw the axes, name them x and y, and write numbers at equal distances.
+4. Plot the points with small crosses.
+5. Draw the line with a ruler, over the points and beyond, and write the equation on it.
+
+If the third point does not lie on the line, you have made a mistake in one of them. Good that you know it!
+
+> Think of: a machine for doughnuts. Flour goes in at the top, doughnuts come out below. If you know what went in, you know what comes out. The line is a photo of everything that this machine can ever do.
+
+> Stop and think: does the point (10, 21) lie on y = 2x + 1? You need not draw so far.
+Answer: Put in x = 10: 2 × 10 + 1 = **21**. Yes, it lies on it.
+[exercise]
+Q: y = 3x − 2. What is y when x = 4?
+A: 10
+Why: 12 − 2.
+
+Q: y = −2x + 5. What is y when x = 3?
+A: -1
+Why: −6 + 5.
+
+Q: Why does one calculate three points, when two are enough?
+a) The line gets longer
+b) The third one shows a mistake
+c) A line needs three points
+A: b
+Why: If it does not fit, something is wrong.
+
+Q: Which point lies on y = x + 4?
+a) (4, 0)
+b) (1, 4)
+c) (2, 6)
+A: c
+Why: 2 + 4 = 6.
+[/exercise]
+# 2. How steep? The gradient
+Two roads go uphill. On the first you get 1 m higher when you walk 10 m forward, and on the second 5 m. Which makes you sweat? So we compare **up** with **across**.
+
+> Key idea: **Gradient m = frac{up}{across} = frac{change in y}{change in x} = frac{y_2 - y_1}{x_2 - x_1}**
+[picture: lin-triangle | Draw a step under the line: how far across, how far up? | A line through (1, 2) and (4, 11) with a step below it: 3 across and 9 up, gradient 9 over 3 = 3]
+> Example: The line through (1, 2) and (4, 11).
+1. Up: from 2 to 11, so 11 − 2 = **9**
+2. Across: from 1 to 4, so 4 − 1 = **3**
+3. m = 9 ÷ 3 = **3** ✓ One across, three up.
+
+> Example: The line through (1, 8) and (3, 2).
+1. Up: 2 − 8 = **−6**. It goes down!
+2. Across: 3 − 1 = 2
+3. m = −6 ÷ 2 = **−3** ✓
+
+Reading from the left to the right:
+| Line | Gradient |
+| goes up | positive, such as 3 |
+| goes down | negative, such as −3 |
+| level | 0 |
+| upright | has none (one cannot divide by 0) |
+[picture: lin-four | Uphill, downhill, level, and a wall. | Four small graphs with a walker: uphill plus, downhill minus, level zero, upright wall no gradient]
+## Slowly, once more: who goes first?
+Many learners are afraid of the minus signs here. So let us take the points (−2, 7) and (4, −5) and go slowly.
+
+Write the points one below the other, and put a name to them: the first is (−2, 7), the second is (4, −5). Now decide: we always start from the **second** and take the first away. Both times! Whoever starts with the second point above and with the first one below gets the wrong sign.
+
+Up: second y minus first y. −5 − 7 = −12.
+Across: second x minus first x. 4 − (−2) = 4 + 2 = 6. Be careful here: minus a minus is a plus.
+Gradient: −12 ÷ 6 = **−2**.
+
+Now look with your eyes: the first point lies high on the left, and the second lies low on the right. So the road goes down. A minus sign **must** come out. It fits!
+
+And if you swap the two points? Up: 7 − (−5) = 12. Across: −2 − 4 = −6. 12 ÷ (−6) = −2. The same. The road does not get steeper because you look at it from the other end.
+
+> Imagine: an ant that always runs along the line from **left to right**. If it has to climb, the gradient is positive. If it can slide, it is negative. If it can go to sleep without rolling away, it is zero.
+
+> Try it: what is the gradient through (0, 3) and (5, 3)?
+Answer: Up: 3 − 3 = 0. Across 5. 0 ÷ 5 = **0**. The line is level.
+[exercise]
+Q: What is the gradient through (2, 1) and (6, 9)?
+A: 2
+Why: 8 ÷ 4.
+
+Q: What is the gradient through (0, 10) and (5, 0)?
+A: -2
+Why: −10 ÷ 5.
+
+Q: A line goes down from left to right. Its gradient is …
+a) positive
+b) zero
+c) negative
+A: c
+Why: y gets smaller.
+
+Q: A road rises by 8 m on 100 m across. What is its gradient, as a decimal?
+A: 0.08
+Why: 8 ÷ 100.
+[/exercise]
+# 3. The secret of y = mx + c
+Look at y = 2x + 1 once more. From column to column y grows by **2**. And at x = 0 it is **1**. These are exactly the two numbers in the equation!
+
+> Key idea: In **y = mx + c**
+> - **m** is the gradient: how steep,
+> - **c** is the y-intercept: where it starts on the y-axis.
+[picture: lin-mc | Begin at c, and then climb with m. | The line y = 2x + 1: a red point at 1 on the y-axis marked c, steps of 1 across and 2 up marked m]
+So you can draw a line **without a table**:
+> Example: y = 3x − 2
+1. c = −2: point on the y-axis at −2.
+2. m = 3: one across, three up. Point at (1, 1).
+3. Once more: (2, 4).
+4. Ruler, line, finished ✓
+
+With a fraction, m = frac{2}{3}: three across, two up. With m = −2: one across, two **down**.
+
+Careful: the equation must first be in this form, with y alone. 2y = 6x + 4 does not have the gradient 6! Divide everything by 2: y = 3x + 2. So m = **3** and c = **2**.
+
+Two special lines: **y = 4** is level (everywhere the height 4). **x = 4** is upright.
+
+> Think of: a taxi. You sit down, and the meter already shows K500, without having gone one metre. This is **c**. Then it adds K300 for each kilometre. This is **m**. Cost = 300x + 500.
+[picture: lin-taxi | It begins at 500, and then each kilometre costs 300 more. | A taxi beside a graph: the line begins at 500 on the upright axis, marked c, and rises 300 for each kilometre, marked m]
+
+> Stop and think: what are the gradient and the intercept of y = 5 − x?
+Answer: Turn it round: y = −1x + 5. So m = **−1** and c = **5**.
+[exercise]
+Q: What is the gradient of y = 7x + 3?
+A: 7
+Why: The number before x.
+
+Q: Where does y = 4x − 6 cut the y-axis?
+A: -6
+Why: This is c.
+
+Q: 3y = 12x − 9. What is the gradient?
+A: 4
+Why: y = 4x − 3.
+
+Q: Which line is level?
+a) x = 3
+b) y = 3x
+c) y = 3
+A: c
+Why: y is 3 everywhere.
+[/exercise]
+# 4. Parallel lines, and where it cuts the x-axis
+**Parallel** lines are equally steep: they have the **same m**. y = 2x + 1 and y = 2x − 3 never meet, like the two rails of a railway.
+[picture: lin-parallel | The same m: they never meet. | Two parallel lines y = 2x + 1 and y = 2x − 3 like rails, equal step triangles at both]
+**Where does a line cut the x-axis?** There the height is zero: **y = 0**.
+
+> Example: y = 2x − 8
+1. Put y = 0: 0 = 2x − 8
+2. 2x = 8, so x = **4** ✓ The point is (4, 0).
+
+And where does it cut the y-axis? There x = 0. This gives c.
+
+With both points you can draw such equations quickly: 2x + 3y = 12.
+- x = 0: 3y = 12, so y = 4: point (0, 4)
+- y = 0: 2x = 12, so x = 6: point (6, 0)
+- Join them!
+
+> Imagine: a river is the x-axis, and your line is a path. "Where does the path cross the river?" There, where you stand neither above the water nor below it: at height zero.
+
+> Try it: which line is parallel to y = 5x − 1: y = x + 5, or 2y = 10x + 4?
+Answer: 2y = 10x + 4 becomes y = **5**x + 2. So this one. The other has the gradient 1.
+## Slowly, once more: zero is a helper
+Why do we put a zero in just here? On the y-axis you have not gone to the right or to the left at all, so x is zero. On the x-axis you have not gone up or down, so y is zero. With a zero half of the equation disappears, and what is left you can solve in your head.
+[exercise]
+Q: What do parallel lines have in common?
+a) the same intercept
+b) the same gradient
+c) the same length
+A: b
+Why: They are equally steep.
+
+Q: Where does y = 3x − 12 cut the x-axis? Give x.
+A: 4
+Why: 3x = 12.
+
+Q: x + 2y = 10. What is y when x = 0?
+A: 5
+Why: 2y = 10.
+[/exercise]
+# 5. From the picture back to the equation
+You see a line, and want its equation. Two questions are enough: **Where does it start?** (c) **How steep is it?** (m)
+
+> Example: The line through (0, 3) and (2, 7).
+1. m = (7 − 3) ÷ (2 − 0) = 4 ÷ 2 = 2
+2. At x = 0 there is 3. So c = 3.
+3. **y = 2x + 3** ✓
+
+> Example: The line through (2, 5) and (4, 11). Here nothing lies on the y-axis.
+1. m = (11 − 5) ÷ (4 − 2) = 6 ÷ 2 = **3**
+2. So y = 3x + c. Put in a point, (2, 5): 5 = 6 + c, so c = **−1**
+3. **y = 3x − 1**
+4. Check with the other: 3 × 4 − 1 = 11 ✓
+[picture: lin-find | First the step, then the start. | A graph with the points (2, 5) and (4, 11), a step 2 across and 6 up, and the line going on down to −1 on the y-axis]
+## Slowly, once more: reading a story
+Alice fills a drum with water from a tap. At the beginning there are already 20 litres in it. Every minute 15 litres come in. Nobody has given us an equation, but all of it is there.
+
+What is there **at the beginning**, before any time has passed? 20. So c = 20. What is added **each** minute? 15. So m = 15. The drum is y = 15x + 20.
+
+Now we can answer anything. After 6 minutes: 15 × 6 + 20 = 110 litres. When is the 200-litre drum full? 200 = 15x + 20, so 180 = 15x, so x = 12 minutes.
+
+In every such story look for the word "each" or "per": beside it stands m. And look for "already", "fixed" or "at the start": beside it stands c. If the thing gets less, such as a candle that burns down, then m is negative.
+
+> Real life: On the graph of a journey the gradient is the **speed**: kilometres up, hours across. On a graph of wages it is the pay per day. On the growth card of a child it is the growth per month.
+
+> Think of: a detective who finds footprints. Two prints are enough to know in which direction somebody walked and how long the steps are. And if they follow the tracks back, they find the house where it all began: this is c.
+
+> Stop and think: a candle is 20 cm long and gets 2 cm shorter each hour. What is the equation?
+Answer: **y = −2x + 20**. After 10 hours y = 0: burnt down.
+[exercise]
+Q: A line goes through (0, 4) and (3, 10). What is m?
+A: 2
+Why: 6 ÷ 3.
+
+Q: What is its equation?
+a) y = 4x + 2
+b) y = 2x + 4
+c) y = 2x + 10
+A: b
+Why: m = 2, c = 4.
+
+Q: y = 2x + c goes through (3, 11). What is c?
+A: 5
+Why: 11 = 6 + c.
+
+Q: A taxi takes K500 and K300 for each km. What do 7 km cost, in kwacha?
+A: 2600
+Why: 2100 + 500.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| m = across ÷ up | **up ÷ across** | y above, x below |
+| 2 − 8 = 6 | **−6** | going down gives a minus |
+| 2y = 6x + 4: m = 6 | m = **3** | y must be alone first |
+| y = 4 is upright | it is **level** | height 4 everywhere |
+| (2, 5): 2 up | 2 **across**, 5 up | x comes first |
+| joining by hand | with a **ruler** | a line has no bends |
+# Where you will meet it
+- **With simultaneous equations:** the crossing point of two lines.
+- **In physics:** speed, acceleration, Ohm's law: everywhere the gradient.
+- **In business:** costs, income, profit.
+- **In Form 3 and 4:** curves, areas under lines, linear programming.
+# In short
+- Table with three points, plot, ruler.
+- m = frac{up}{across}. Up: +. Down: −. Level: 0.
+- y = mx + c: m how steep, c where it starts.
+- Parallel: the same m. Cutting the x-axis: y = 0.
+- From two points: first m, then put in a point for c.
+
+Now draw the line of something that grows evenly at your home, such as savings or the height of a wall, and explain to somebody what m and c are there.
+[end exercise]
+Q: y = 5x − 3. What is y when x = 2?
+A: 7
+Why: 10 − 3.
+
+Q: What is the gradient through (1, 1) and (4, 13)?
+A: 4
+Why: 12 ÷ 3.
+
+Q: What is the gradient through (2, 9) and (5, 3)?
+A: -2
+Why: −6 ÷ 3.
+
+Q: Which line is steepest?
+a) y = 2x + 9
+b) y = 6x − 4
+c) y = x + 20
+A: b
+Why: Only m counts for steepness.
+
+Q: 4y = 8x + 20. What is the y-intercept?
+A: 5
+Why: y = 2x + 5.
+
+Q: Which line is parallel to y = −3x + 2?
+a) y = 3x + 2
+b) y = 2x − 3
+c) y = −3x − 7
+A: c
+Why: The same m, −3.
+
+Q: Where does y = 5x + 10 cut the x-axis? Give x.
+A: -2
+Why: 5x = −10.
+
+Q: The line y = 3x + 1 goes through (k, 16). What is k?
+A: 5
+Why: 3k = 15.
+
+Q: What is the equation of the line through (0, −2) and (4, 6)?
+a) y = 2x − 2
+b) y = −2x + 2
+c) y = 4x − 2
+A: a
+Why: 8 ÷ 4 = 2 and it starts at −2.
+
+Q: In a graph of distance over time, what does the gradient tell you?
+a) the distance
+b) the time
+c) the speed
+A: c
+Why: Kilometres for each hour.
+
+Q: Water in a tank: y = 500 − 20x litres after x days. After how many days is it empty?
+A: 25
+Why: 20x = 500.
+[/exercise]
+[quiz]
+Instructions: 13 questions, 1 mark each.
+
+Q: y = 4 − 3x. What is y when x = −1?
+A: 7
+Why: 4 + 3.
+
+Q: What does "linear" mean for a graph?
+a) It is a straight line
+b) It goes through zero
+c) It goes up
+A: a
+Why: With each step the same amount more.
+
+Q: What is the gradient through (−1, 2) and (3, 10)?
+A: 2
+Why: 8 ÷ 4.
+
+Q: What is the gradient through (−3, 4) and (1, −8)?
+A: -3
+Why: −12 ÷ 4.
+
+Q: A line has the gradient 0. How does it run?
+a) upright
+b) level
+c) sloping down
+A: b
+Why: It does not climb.
+
+Q: What is c in y = 9 − 4x?
+A: 9
+Why: y = −4x + 9.
+
+Q: 2x + y = 8. What is its gradient?
+A: -2
+Why: y = −2x + 8.
+
+Q: How do you draw m = frac{3}{4} from a point?
+a) 3 across, 4 up
+b) 3 across, 4 down
+c) 4 across, 3 up
+A: c
+Why: Up is above the line in the fraction.
+
+Q: Where does 3x + 4y = 24 cut the x-axis? Give x.
+A: 8
+Why: y = 0, 3x = 24.
+
+Q: Two lines are y = 4x + 1 and y = 4x + 9. How often do they meet?
+a) never
+b) once
+c) always
+A: a
+Why: They are parallel.
+
+Q: y = mx + 3 goes through (2, 13). What is m?
+A: 5
+Why: 2m = 10.
+
+Q: A seedling is 6 cm high and grows 2 cm each week. Which equation fits?
+a) y = 6x + 2
+b) y = 2x + 6
+c) y = 8x
+A: b
+Why: 6 at the start, 2 each week.
+
+Q: After how many weeks is this seedling 30 cm high?
+A: 12
+Why: 2x = 24.
+[/quiz]
+[assignment]
+Instructions: Use squared paper, a sharp pencil and a ruler. Name the axes and the lines. Total: 48 marks.
+
+Q: Draw y = 2x − 1 and y = −x + 5 for x from −1 to 5 on the same axes. Where do they cross? [11]
+Paper: grid
+A: Two tables with three points each (4). Axes with names and an even scale (2). Two lines with a ruler, named (3). They cross at (2, 3) (2).
+
+Q: Find the gradient: a) (2, 3) and (7, 13), b) (−4, 1) and (2, −11), c) 5y = 15x − 20. [7]
+A: a) 10 ÷ 5 = 2 (2). b) −12 ÷ 6 = −2 (3). c) y = 3x − 4, m = 3 (2).
+
+Q: Find the equation of the line through (1, 7) and (5, 15), and check it with both points. [7]
+A: m = 8 ÷ 4 = 2 (2). 7 = 2 + c, c = 5 (2). y = 2x + 5 (1). 2 + 5 = 7 and 10 + 5 = 15 (2).
+
+Q: Carpenter A takes K2,000 to come and K1,000 for each hour. Carpenter B takes K1,500 for each hour and nothing for coming. Write both equations, draw both lines for 0 to 8 hours, and say who is cheaper when. [13]
+Paper: grid
+A: y = 1000x + 2000 (2), y = 1500x (2). Axes and scale (2), lines (3). They cross at 4 hours, K6,000 (2). Less than 4 hours B (1), more than 4 hours A (1).
+
+Q: Measure something **at home** that changes evenly, at least four times: the water from a dripping tap, a burning candle, steps on a path. Make a table, draw the graph, and say what the gradient means there. [10]
+Paper: grid
+A: Table with four true measurements and units (3), axes with names and scale (2), points and best straight line (2), gradient calculated (2) and explained with its unit (1).
+[/assignment]
