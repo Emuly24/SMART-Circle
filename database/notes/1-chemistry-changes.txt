@@ -1,0 +1,551 @@
+Title: Physical and chemical changes: only a new dress, or a new person?
+Topic: Physical and chemical changes
+Summary: Ice melts, paper burns, milk turns sour, sugar dissolves. In some changes the stuff stays what it was, in others something new is born. We learn the five signs of a new substance, test them by experiment, and see why no gram ever gets lost.
+Objectives:
+- Tell a physical change from a chemical change
+- Name the signs of a chemical reaction
+- Explain what happens to the particles and the atoms in both
+- Say why dissolving and melting make nothing new
+- Use the law of conservation of mass in sums
+- Write word equations for simple reactions
+===
+# Why this matters to you
+An egg falls into hot water. Ten minutes later it is hard. Put it in the cold again, for as long as you like: it will **never** become liquid again. But butter that melted in the sun gets firm again in the evening. Both were only warmed! Why can one go back, and the other not?
+
+Milk that stood too long is sour. Can one make it fresh again? Rust on the bicycle chain: can one wash it off? A burnt nsima pot, a rotten mango, cement that got wet in the bag: each time somebody lost money, because this was a change of the kind that has **no way back**.
+
+Whoever knows which changes can be undone saves food, tools and money. And all cooking is nothing but choosing the right changes.
+[picture: changes-life | One of them can go back. Which one? | Butter melting in the sun and firm again in the evening with a double arrow; an egg in hot water becoming hard with only one arrow]
+# Before we start
+## What is this topic about?
+> Imagine: your sister puts on a red dress, and then a blue one. She looks different, but she is the same sister. In the evening she hangs up the dress, and everything is as before. This is a **physical change**. And now a caterpillar: it makes a cocoon, and out comes a butterfly. No way back. Something **new** is there. This is a **chemical change**.
+
+New dress or new creature? You only have to ask this one question. In the rest of the notes we learn how to find the answer when it is not so easy.
+
+## What you need from before
+- The changes of state: melting, freezing, evaporating, condensing.
+- Elements are like letters, compounds like words. Atoms joined to groups are molecules.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| physical change | looks different, but is still the same substance |
+| chemical change | a new substance is made; also called a *reaction* |
+| reactant | what goes in |
+| product | what comes out |
+| precipitate | a solid that appears in a clear liquid |
+| to dissolve | to spread in a liquid as tiny grains |
+| conservation | nothing gets lost |
+| word equation | the reaction written in names: reactants -> products |
+| reversible | can be turned back |
+# 1. Physical changes: only the dress
+| Change | What is different | What is it still? |
+| ice melts | state | water |
+| a plate breaks | shape | china |
+| sugar dissolves | size of the grains | sugar |
+| a nail is bent | shape | iron |
+| a wire glows | colour, temperature | metal |
+| a bottle is warmed | length | glass |
+
+Each time: **no new substance**. And most of them are easily undone: freeze the water, evaporate the tea, cool the wire.
+
+> Key idea: In a **physical change** the substance stays the same. Only its state, shape or size changes.
+
+## What do the particles do?
+They go apart, come together, or find other places. But no single molecule is broken. Ice: H_2O. Water: H_2O. Steam: H_2O. Always the same little group of three.
+[picture: changes-particles | Melting: the groups only move apart. | Water molecules in rows as ice, close but mixed as water, far apart as steam; each molecule stays whole]
+> Think of: a football team. First it stands in a row for the photo. Then it runs over the pitch. Then everyone is in a different corner of the town. But it is always the same players, and nobody was swapped.
+
+> Stop and think: sugar in the tea can no longer be seen. Isn't this a chemical change?
+Answer: No. Taste it: sweet, so sugar is still there. Let the water evaporate, and you get the sugar back. Only the grains became too small to be seen.
+[exercise]
+Q: Which one is a physical change?
+a) paper burns
+b) glass breaks
+c) bread is baked
+A: b
+Why: The pieces are still glass.
+
+Q: Water becomes steam. What happens to the molecules?
+a) They break into hydrogen and oxygen
+b) They become bigger
+c) They only move far apart
+A: c
+Why: Steam is still H_2O.
+
+Q: How can you prove that salt dissolved in water is still there?
+a) Let the water evaporate
+b) Look at it closely
+c) Shake it
+A: a
+Why: The salt stays behind in the dish.
+
+Q: Which one can be turned back most easily?
+a) a fried egg
+b) melted candle wax
+c) ash
+A: b
+Why: It only has to cool down.
+[/exercise]
+# 2. Chemical changes: something new is born
+Light a strip of paper. At the end you hold a little black ash, and smoke is in the air. Is this paper? No. Can you make paper of it again? No. **New substances** were made.
+| Change | New substance |
+| wood burns | ash, carbon dioxide, water vapour |
+| iron rusts | rust (iron oxide) |
+| milk turns sour | lactic acid |
+| an egg is cooked | the white becomes firm for ever |
+| a banana ripens | sugar from starch |
+| cement gets hard | a kind of artificial stone |
+
+> Key idea: In a **chemical change** new substances are made. They have new properties. Mostly it is very hard to turn back.
+
+## What do the atoms do?
+Here groups are **broken**, and the atoms join in **new** groups.
+= hydrogen + oxygen -> water
+[picture: changes-atoms | The same balls, but new partners. | Left: two pairs of white balls and one pair of red balls; arrow; right: two water molecules, each with one red and two white balls]
+Count the balls in the picture: before the arrow 4 white and 2 red. After it also 4 white and 2 red. None was lost, none was made. Only the partners are new.
+
+> Imagine: a dance with two dances. In the first, the girls dance with girls and the boys with boys. The music changes, and now everybody takes a new partner. Nobody came in and nobody went out. Yet the picture in the hall is quite a new one.
+
+## Writing it down
+What goes in is the **reactant**, and what comes out is the **product**. The arrow means "becomes":
+= reactants -> products
+= carbon + oxygen -> carbon dioxide
+= iron + oxygen -> iron oxide
+
+[picture: changes-candle | Two changes in one candle. | A burning candle: an arrow to the melted wax that runs down says melting, physical; an arrow to the flame says burning, chemical, with carbon dioxide and water vapour going up]
+> Stop and think: a candle burns. The wax melts and runs down, and the flame eats some of it. Which part is physical and which is chemical?
+Answer: The melting and hardening of the wax is physical: it is still wax. The burning is chemical: carbon dioxide and water vapour are made. Both at the same time in one candle!
+[exercise]
+Q: What is always made in a chemical change?
+a) a flame
+b) a new substance
+c) a gas
+A: b
+Why: A flame or a gas may be there, but need not.
+
+Q: Which one is a chemical change?
+a) water freezes
+b) a stone is broken
+c) milk turns sour
+A: c
+Why: An acid is made that was not there before.
+
+Q: In carbon + oxygen -> carbon dioxide, what is the product?
+a) carbon dioxide
+b) carbon
+c) oxygen
+A: a
+Why: It stands behind the arrow.
+
+Q: What happens to the atoms in a reaction?
+a) They are destroyed
+b) They join in new groups
+c) They change into other atoms
+A: b
+Why: The same atoms have new partners.
+[/exercise]
+# 3. The five signs
+You cannot see atoms. But you can look for **signs** that something new was made:
+1. A **gas** comes: it bubbles, without being boiled.
+2. The **colour** changes, and not only because it was mixed or became thinner.
+3. It gets **hot** or cold by itself, or there is light.
+4. A solid appears in a clear liquid: a **precipitate**.
+5. A new **smell**.
+[picture: changes-signs | Five signs. Two or more together? Then be nearly sure. | Five tubes: one with bubbles, one that changed its colour, one with a thermometer going up, one with a cloudy white solid, one with a smell rising]
+| You do | You see | Which sign? |
+| vinegar on baking soda | foam | gas |
+| a cut apple lies in the air | brown | colour |
+| water on quicklime | hot, steam | heat |
+| breath through limewater | milky | precipitate |
+| fish left for three days | stink | smell |
+
+> Careful: One sign alone can deceive you! Boiling water bubbles, and yet nothing new is made. Ink in water changes its colour, but it was only thinned. So look for **two** signs, and ask in the end: "Is it still the same substance?"
+
+> Think of: a detective. A wet umbrella at the door is a sign of rain, but it may be from the washing. A wet umbrella, wet shoes *and* clouds: now they are sure. So does a chemist collect signs.
+
+> Stop and think: a cold drink is opened. It fizzes. Is this a chemical change?
+Answer: The gas was already dissolved in it, under pressure. Now it comes out. Nothing much new is made, so this is mainly a physical change. The sign "bubbles" alone was not enough.
+[exercise]
+Q: Which one is a sign of a chemical change?
+a) it becomes smaller
+b) a new smell
+c) it is broken
+A: b
+Why: A new smell means new particles.
+
+Q: Two clear liquids are poured together, and white grains appear. What is this solid called?
+a) a precipitate
+b) a solvent
+c) an element
+A: a
+Why: It was made in the reaction and does not dissolve.
+
+Q: Why are bubbles alone not a proof?
+a) Bubbles are always air
+b) They are too small
+c) Boiling water bubbles too, and stays water
+A: c
+Why: Look for a second sign.
+
+Q: Water is poured on quicklime, and it gets very hot. Which sign is this?
+a) heat given out
+b) a precipitate
+c) a change of shape
+A: a
+Why: Nobody lit a fire, and yet there is heat.
+[/exercise]
+# 4. Nothing gets lost
+Burn a log of 1 kg. What is left is 20 g of ash. Where are the other 980 g?
+
+They became **gas**. Long ago people thought that fire "eats" things up. Then Antoine Lavoisier, a chemist in France, burned substances in a **closed** glass and weighed it before and after. The same, to the gram!
+
+> Key idea: **Conservation of mass:** in a reaction, the mass of all reactants together is equal to the mass of all products together.
+
+For the atoms have only changed their partners. None came, none went.
+[picture: changes-mass | Open: gas flies away. Closed: the balance does not move. | Left: an open flask with vinegar and soda, gas leaves, the balance falls from 150 to 148 g; right: the flask closed by a balloon, the balloon fills, the balance stays at 150 g]
+> Example: 12 g of carbon burn with 32 g of oxygen. How much carbon dioxide is made?
+12 + 32 = **44 g**
+
+> Example: 56 g of iron and some sulphur make 88 g of iron sulphide. How much sulphur was it?
+88 − 56 = **32 g**
+
+## Let us walk through one reaction slowly
+You shake a spoon of baking soda into a glass of vinegar. What happens, step by step?
+1. **Before.** A white powder lies on the spoon. A clear sour liquid stands in the glass. Two substances, two different groups of atoms.
+2. **They meet.** The powder falls in. Its groups and those of the vinegar bump into each other.
+3. **They part and join.** Old groups break, and the atoms find new partners. One of the new groups is carbon dioxide. It is a gas, and wants to get out.
+4. **You see it.** Foam climbs up in the glass. If you touch the glass, it has become a little colder.
+5. **After.** The foam falls down. The powder has gone, and the liquid is hardly sour any more. What is left is salty water, which was not there before.
+
+Two signs, gas and a change of temperature, and new substances: this is a chemical change. And the glass now weighs a little less than before. Not because something was destroyed, but because the gas has gone out of the window.
+
+> Real life: This is why one litre of petrol makes more than 2 kg of carbon dioxide, though the petrol weighs only about 0.75 kg! The oxygen from the air is added. The gas that leaves the exhaust is heavier than what you put into the tank.
+
+> Stop and think: iron wool is burned on a balance, and it becomes *heavier*. How can this be?
+Answer: Iron takes oxygen out of the air and holds it. Iron + oxygen = iron oxide. The oxygen has a mass, and now it is weighed too.
+[exercise]
+Q: 24 g of magnesium burn with 16 g of oxygen. How many grams of magnesium oxide are made?
+A: 40 g
+Why: 24 + 16 = 40.
+
+Q: 100 g of limestone become 56 g of quicklime and a gas. How many grams of gas were there?
+A: 44 g
+Why: 100 − 56 = 44.
+
+Q: Why does a log seem to lose mass when it burns?
+a) Atoms are destroyed by fire
+b) The gases fly away
+c) Ash has no mass
+A: b
+Why: In a closed room nothing would be missing.
+
+Q: Why does iron get heavier by rusting?
+a) Rust is wet
+b) Iron makes new atoms
+c) Oxygen joins it
+A: c
+Why: Iron + oxygen = iron oxide.
+[/exercise]
+# 5. Side by side
+| | **Physical** | **Chemical** |
+| New substance? | no | **yes** |
+| Molecules | stay whole | are broken and joined anew |
+| Back again? | mostly easy | mostly very hard |
+| Mass | stays the same | stays the same too! |
+| Heat | sometimes | often much |
+| Example | melting, cutting, dissolving | burning, rusting, cooking |
+[picture: changes-table | Ask: is it still the same substance? | A road that forks at the question "still the same substance?": yes to physical with ice, broken plate, sugar in tea; no to chemical with fire, rusty nail, fried egg]
+## Both kinds at work
+- **Nsima:** the water boils (physical). The starch swells and becomes firm (chemical, no way back).
+- **Charcoal:** wood without air becomes carbon (chemical). Breaking the charcoal into pieces: physical.
+- **Salt at Lake Chilwa:** the water leaves (physical). So salt was not made there; it was only collected.
+
+> Imagine: you are the judge in a court of changes. In front of you stands "Cutting hair". Is it still hair? Yes! Physical. Next: "Hair in the fire". A stink, black crumbs: chemical! Next: "Dyeing hair" … here the dye reacts with the hair, for it cannot be washed out. Chemical. Now be the judge in your own kitchen.
+
+> Stop and think: what is "digesting nsima": physical or chemical?
+Answer: Both. Chewing is physical: the pieces only get smaller. Then juices turn the starch into sugar, and this is chemical.
+[exercise]
+Q: Which one is a chemical change?
+a) charcoal is broken
+b) wood becomes charcoal
+c) charcoal gets wet
+A: b
+Why: Wood was turned into carbon.
+
+Q: What stays the same in both kinds of change?
+a) the mass
+b) the substance
+c) the colour
+A: a
+Why: Atoms are neither lost nor made.
+
+Q: Sea water dries, and salt is left. What is this?
+a) a chemical change, because salt is new
+b) no change
+c) a physical change, because the salt was there before
+A: c
+Why: Only the water left.
+
+Q: Which one is the best question for deciding?
+a) Did it get hot?
+b) Is it still the same substance?
+c) Was there a flame?
+A: b
+Why: All other signs only help to answer this one.
+[/exercise]
+# Practical: Five small changes, and your judgement
+## What you want to find out
+Whether each of five changes is physical or chemical, and whether any mass is lost.
+
+## Keep safe
+- Glasses on. Hold burning things with tongs over a tile or a tin lid.
+- Vinegar stings in the eyes. Rinse with water.
+
+## What you need
+Candle, a piece of paper, sugar, two spoons, water, vinegar, baking soda, a nail, a bottle, a balloon, a balance.
+
+**No laboratory?** Everything here is from the kitchen. Without a balance do steps 1 to 4, and only watch the balloon.
+
+## What you do
+1. Melt a bit of candle wax on a spoon over a flame. Let it cool.
+2. Burn a strip of paper over the tile.
+3. Stir a spoon of sugar into a little water. Let one drop dry on a lid in the sun.
+4. Heat a little dry sugar on an old spoon until it is black.
+5. Put 50 ml of vinegar into the bottle. Put a teaspoon of baking soda into the balloon. Pull the balloon over the neck **without** letting soda fall in. Weigh all of it. Now lift the balloon, so that the soda falls in. Wait. Weigh again.
+[picture: changes-practical | The gas is caught by the balloon. Nothing gets away. | A bottle with vinegar, the balloon hanging with soda; then the balloon upright and filled with gas; both on a balance with the same number]
+## What you write down
+| Change | What you saw | New substance? | Physical or chemical |
+| wax melts | | | |
+| paper burns | | | |
+| sugar in water | | | |
+| sugar heated | | | |
+| vinegar + soda | | | |
+| mass before (g) | | mass after (g) | |
+
+## What it tells you
+Wax and dissolved sugar come back: physical. Paper, heated sugar and soda with vinegar make something new: chemical. And the mass with the balloon stays the same, though a gas was made, because nothing could escape.
+
+## What can go wrong
+- The mass became a little less: the balloon leaks. *Better:* a rubber band around it.
+- The soda fell in too early. Begin again with dry things.
+- Sugar that was heated only a little is just melted. Go on until it is black.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| dissolving is chemical | it is **physical** | evaporate, and you have it back |
+| boiling breaks water into gases | it stays **H_2O** | the molecules stay whole |
+| fire destroys atoms | atoms only change partners | the mass stays the same |
+| bubbles = always chemical | look for a second sign | boiling bubbles too |
+| rust is dirt on the iron | rust is **new**: iron oxide | it cannot be washed off |
+| "chemical" = with chemicals from a factory | cooking is chemical too | new substances are made |
+# Where you will meet it
+- **In the kitchen:** baking, frying, cooking are chemical. Chopping, mixing, freezing are physical.
+- **On the building site:** cement and water react. Once it is hard, no water makes it soft again. So keep the bag dry!
+- **With food:** drying fish (physical) takes away the water, so that the rotting (chemical) cannot begin.
+- **Later:** balancing equations is nothing but "no atom gets lost".
+# In short
+- Physical: same substance, new dress. Mostly easy to undo.
+- Chemical: new substance, no easy way back.
+- Signs: gas, colour, heat or light, precipitate, smell.
+- Reactants -> products.
+- Mass before = mass after. Always.
+- Dissolving and melting are physical.
+
+Now watch somebody cook for ten minutes. Name three changes, and explain to them which kind each one is.
+[end exercise]
+Q: Which one is a physical change?
+a) a nail rusts
+b) ice melts
+c) a mango rots
+A: b
+Why: It is still water.
+
+Q: Which one is a chemical change?
+a) cake is baked
+b) cake is cut
+c) sugar is ground to powder
+A: a
+Why: Dough becomes something new and never goes back.
+
+Q: Which one is **not** a sign of a reaction?
+a) it gets hot by itself
+b) a gas is given off
+c) it is cut into pieces
+A: c
+Why: Cutting only changes the size.
+
+Q: What are the reactants in: iron + oxygen -> iron oxide?
+a) iron oxide
+b) iron and oxygen
+c) only iron
+A: b
+Why: They stand before the arrow.
+
+Q: 4 g of hydrogen react with 32 g of oxygen. How many grams of water are made?
+A: 36 g
+Why: 4 + 32 = 36.
+
+Q: 50 g of a solid are heated. 28 g are left. How many grams of gas flew away?
+A: 22 g
+Why: 50 − 28 = 22.
+
+Q: How do you get sugar back from sugar water?
+a) let the water evaporate
+b) filter it
+c) burn it
+A: a
+Why: Dissolved sugar runs through a filter.
+
+Q: What is true for a chemical change?
+a) Atoms disappear
+b) Nothing is made
+c) Atoms get new partners
+A: c
+Why: So the mass stays the same.
+
+Q: A lump of cement has become hard in the rain. What can you do?
+a) Dry it in the sun
+b) Nothing; it has reacted
+c) Grind it, and it is as good as new
+A: b
+Why: It was a chemical change.
+
+Q: Which one is both, physical and chemical?
+a) a burning candle
+b) a broken cup
+c) freezing water
+A: a
+Why: The wax melts, and it burns.
+
+Q: Complete: What is made in a reaction is called the ___.
+A: product
+Why: It stands behind the arrow.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Ask each time: is it still the same substance?
+
+Q: Bending a wire is …
+a) a physical change
+b) a chemical change
+c) no change at all
+A: a
+Why: Only the shape is different.
+
+Q: Which list has only chemical changes?
+a) freezing, burning, cutting
+b) melting, dissolving, boiling
+c) rusting, burning, turning sour
+A: c
+Why: Each of them makes a new substance.
+
+Q: Two clear liquids become yellow and cloudy. Which two signs are these?
+a) smell and gas
+b) colour and precipitate
+c) heat and light
+A: b
+Why: Cloudy means that a solid appeared.
+
+Q: Steam condenses to water. What are the molecules in both?
+a) H_2O
+b) H_2 and O_2
+c) in steam H_2, in water H_2O
+A: a
+Why: The state changes, and nothing else.
+
+Q: 65 g of zinc react with 32 g of sulphur. How many grams of zinc sulphide are made?
+A: 97 g
+Why: 65 + 32 = 97.
+
+Q: 80 g of copper oxide are made from 64 g of copper. How many grams of oxygen joined it?
+A: 16 g
+Why: 80 − 64 = 16.
+
+Q: An open flask with vinegar and soda loses 3 g. Why?
+a) Some atoms were destroyed
+b) The balance is broken
+c) Carbon dioxide escaped
+A: c
+Why: In a closed flask the mass would stay.
+
+Q: Why is frying an egg chemical?
+a) It gets hot
+b) The white changes for ever into something else
+c) The pan is made of iron
+A: b
+Why: It never becomes liquid again by cooling.
+
+Q: Which change can be undone by cooling?
+a) melting of butter
+b) baking of bread
+c) burning of wood
+A: a
+Why: It becomes firm again.
+
+Q: What is the right word equation for burning carbon?
+a) carbon dioxide -> carbon + oxygen
+b) carbon + carbon dioxide -> oxygen
+c) carbon + oxygen -> carbon dioxide
+A: c
+Why: Reactants first, then the product.
+
+Q: Ink spreads in water and looks lighter. Is this chemical?
+a) Yes, because the colour changed
+b) No, it was only thinned
+c) Yes, because water is a chemical
+A: b
+Why: No new substance was made.
+
+Q: Complete: In every reaction the total ___ stays the same.
+A: mass
+Why: This is the law of conservation.
+[/quiz]
+[assignment]
+Instructions: Give a reason each time. A right answer without a reason gets half of the marks. Total: 31 marks.
+
+Q: Physical or chemical? Write it with a short reason: (a) grass is digested by a cow, (b) a balloon bursts, (c) a match is lit, (d) salt dissolves, (e) an iron roof rusts. [10]
+A: (a) chemical, grass becomes other substances. (b) physical, it is still rubber. (c) chemical, ash and gases are made. (d) physical, evaporating brings the salt back. (e) chemical, iron oxide is made. For each: right kind (1), reason (1).
+
+Q: Keep your eyes open for one day **at home, on the farm and on the way to school**. Write down three physical and three chemical changes. Say for each chemical one which sign you noticed. [9]
+A: Three fitting physical changes (3). Three fitting chemical changes (3). A right sign for each: gas, colour, heat or light, solid, smell (3).
+
+Q: Draw with circles what happens to the molecules when (a) water evaporates, and (b) hydrogen and oxygen become water. [5]
+Paper: blank
+A: (a) Whole water molecules, only farther apart (2). (b) Pairs of hydrogen and a pair of oxygen before (1); water molecules after (1); the number of balls is the same on both sides (1).
+
+Q: 5.6 g of iron burn with 2.4 g of oxygen. (a) Write the word equation. (b) How much iron oxide is made? (c) A student weighs only 7.5 g. Give a possible reason. [4]
+A: (a) iron + oxygen -> iron oxide (1). (b) 5.6 + 2.4 = 8.0 g (1 for the way, 1 for the answer). (c) Some was lost as smoke, or fell down, or not all reacted (1).
+
+Q: Explain to a small child why one can make ice out of water again, but no wood out of ash. [3]
+A: Ice and water are the same stuff, only cold or warm (1). In the fire the wood became other things (1), and a large part flew away as smoke and gas (1).
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Total: 21 marks.
+
+Q: A student did four tests and wrote down:
+
+| Test | What was seen |
+| A: white solid heated | melts, becomes solid again on cooling |
+| B: blue crystals heated | turn white, drops of water at the top of the tube |
+| C: marble in acid | bubbles, the marble gets smaller |
+| D: two clear liquids mixed | yellow solid |
+
+Which of them are chemical changes? Give the sign for each. [6]
+A: B, C and D (1 each, 3). B colour change and water given off (1). C gas (1). D precipitate (1). A is physical.
+
+Q: For test B: how can the student get the blue colour back? What does this show about "chemical changes can never be turned back"? [2]
+A: Put water on the white powder (1). The sentence is too strong: some chemical changes can be turned back (1).
+
+Q: In the balloon experiment the results were: before 162.4 g, after 162.4 g. What does this show? [2]
+A: The mass does not change in a reaction (1), if nothing can escape (1).
+
+Q: Another group had no balloon on the bottle: before 158.0 g, after 155.8 g. How much gas was made at least? Show your working. [2]
+A: 158.0 − 155.8 (1) = 2.2 g (1).
+
+Q: Describe how you would show that the gas is carbon dioxide. [3]
+A: Lead the gas (1) into limewater (1). It turns milky (1).
+
+Q: Plan an experiment to find out whether the heating of **baking soda** is a physical or a chemical change. Name what you need, what you do, and what you look for. [6]
+A: Tube, holder, burner, balance (1). Weigh the soda (1). Heat it (1) and weigh again after cooling (1). Look for gas with limewater, or for drops of water at the glass (1). If it lost mass and a gas was given off, it is chemical (1).
+[/practical questions]

@@ -1,0 +1,547 @@
+Title: Matter and its states, with the eyes of a chemist
+Topic: Matter and its states
+Summary: Everything that you can weigh is matter, and all matter is made of tiny moving grains. We look for proof of them, see them spread and squeeze together, follow them from ice to steam, and learn how a chemist finds out with a thermometer whether a substance is pure.
+Objectives:
+- Say what matter is and test whether something is matter
+- Describe solids, liquids and gases with the help of particles
+- Give proof that particles exist and that they move
+- Name all changes of state, also sublimation
+- Draw and read a cooling curve
+- Use the melting and boiling points to tell a pure substance from an impure one
+===
+# Why this matters to you
+The neighbours fry fish. You sit in your room with the door closed, and you **know**. How? No fish came in. Something far too small to be seen left the pan, flew through the gap under the door, and entered your nose. You have just caught a *particle* of matter.
+
+The mothballs in grandmother's box become smaller each month, until they are gone. Nobody took them, and there is no wet spot. Where did they go?
+
+And a question with money in it: a man sells "pure" honey, cheaply. Is it pure, or is there sugar water in it? Chemists have a simple trick: they ask at which temperature the stuff melts or boils. A pure substance **cannot lie** about this. At the end of these notes you can use the trick yourself.
+[picture: matter-life | What nobody sees: tiny grains of fish on their way to your nose. | A pan with a fish on the fire in one room; small dots spread through a gap under the door to a child in the next room with a happy nose]
+# Before we start
+## What is this topic about?
+> Imagine: a big heap of sand, seen from the road. It looks like one smooth thing. You come nearer, and you see single grains. So it is with *everything*: water, iron, air, your hand. They look smooth, because we are always "far away". If we could come near enough, a hundred million times nearer, we would see grains. We call them **particles**.
+
+One single idea explains this whole topic: **matter is made of tiny particles that never stop moving.** Each time you do not understand something, come back to this sentence and ask: "What do the particles do?"
+
+## What you need from before
+- **Mass** is how much stuff there is (g, kg). **Volume** is how much room it takes (cm^3).
+- Reading a thermometer.
+- Ice melts at 0 °C, water boils at 100 °C at the sea.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| matter | everything that has mass and takes up room |
+| particle | one tiny grain of matter |
+| state | solid, liquid or gas |
+| diffusion | particles spread by themselves from where there are many to where there are few |
+| sublimation | from solid straight to gas |
+| melting point | the temperature at which it melts |
+| boiling point | the temperature at which it boils |
+| pure | only one substance in it |
+| impurity | a little of something else in it |
+| cooling curve | a graph: temperature against time while it cools |
+# 1. What is matter, and what is not?
+Two questions decide it:
+1. Does it have **mass**? Can you weigh it?
+2. Does it take up **room**?
+
+Twice yes: it is **matter**.
+| Thing | Mass? | Room? | Matter? |
+| stone | yes | yes | yes |
+| milk | yes | yes | yes |
+| air | yes! | yes! | yes |
+| light | no | no | no |
+| sound | no | no | no |
+| heat | no | no | no |
+
+## But air is nothing! Is it?
+Push an upside-down glass straight down into a bucket. Inside, a piece of paper sticks at its bottom. Take it out: the paper is **dry**. The water could not get in. Somebody was already there: the air.
+
+Does it have mass? Put an empty ball on a good balance, pump it up, and weigh again: a few grams more.
+[picture: matter-air | The paper stays dry, for the glass is full: full of air. | Left a glass pushed upside down into a bucket of water, with dry paper at its top; right a soft ball and a hard pumped ball on two balances showing 400 g and 408 g]
+> Think of: a minibus that is full. Another person wants to get in and cannot; first somebody must get out. The water under the glass is this person. Tilt the glass: a bubble gets out, "blop", and at once water gets in.
+
+> Stop and think: an empty bottle is "empty". What would a chemist say about it?
+Answer: It is full of air. Air is matter: it has mass and takes up room. Really empty would be a bottle out of which all the air was pumped.
+[exercise]
+Q: Which of these is matter?
+a) light
+b) smoke
+c) a song
+A: b
+Why: Smoke has mass and takes up room. Light and sound do not.
+
+Q: Why does the paper in the upside-down glass stay dry?
+a) The glass is full of air
+b) Paper does not like water
+c) The water is too cold
+A: a
+Why: Two things cannot be in the same place.
+
+Q: A soft ball has a mass of 400 g, pumped up 408 g. How many grams of air were pumped in?
+A: 8 g
+Why: 408 − 400 = 8.
+
+Q: Which two questions decide whether something is matter?
+a) Is it hard? Is it heavy?
+b) Can I see it? Can I hold it?
+c) Does it have mass? Does it take up room?
+A: c
+Why: Air cannot be seen, and still is matter.
+[/exercise]
+# 2. Three ways to live together
+The same particles can live in three ways.
+| | **Solid** | **Liquid** | **Gas** |
+| They are | close, in rows | close, mixed up | far apart |
+| They move | only tremble on the spot | slide past each other | fly fast in all directions |
+| They hold each other | strongly | a little | almost not |
+| Shape | its own | that of the container | fills everything |
+| Can it be squeezed? | no | no | **yes** |
+| Does it flow? | no | yes | yes |
+[picture: matter-states | The same people at assembly, at the market and at break. | Three pictures of small round people: in rows, crowded together, and running far apart, with the names solid, liquid, gas]
+> Imagine: your school. At **assembly** everybody stands in rows, close, and only trembles a little in the cold: a solid. Then all push through the door: still close, but each one slides past the others: a liquid. And then **break**! Everybody runs wherever they like, and the whole yard is full, though they are as many as before: a gas.
+
+## Why you can squeeze air, but not water
+Close the tip of a syringe full of air with your finger and press. It goes in by half! Fill it with water: it does not move at all. Between particles of a gas there is much **empty room**. In a liquid there is none left.
+
+> Careful: The particles **themselves** do not change. They do not become bigger when it gets hot, they do not melt, they are not soft. Only their **distance** and their **speed** change. Steam has just the same particles as ice.
+
+> Stop and think: a tyre can be pumped until it is as hard as wood. Why can one fill more and more air into the same tyre?
+Answer: There is much empty room between the particles of a gas. With each stroke more of them have to share the same room, and they hit the wall more often. This is the pressure.
+[exercise]
+Q: In which state are the particles in rows?
+a) solid
+b) liquid
+c) gas
+A: a
+Why: They only tremble on the spot.
+
+Q: Why can air be squeezed together?
+a) Its particles are soft
+b) It has no particles
+c) There is much empty room between its particles
+A: c
+Why: The room becomes smaller, not the particles.
+
+Q: Ice melts. What changes?
+a) The particles become smaller
+b) The particles leave their rows and slide
+c) The particles become wet
+A: b
+Why: A single particle is neither ice nor wet.
+
+Q: Which sentence is true for a liquid?
+a) It keeps its volume, but not its shape
+b) It keeps its shape and its volume
+c) It keeps neither of them
+A: a
+Why: 200 ml stay 200 ml in every glass.
+[/exercise]
+# 3. Proof that they move: diffusion
+Nobody has ever seen a water particle with the bare eye. How can we be so sure? Because we see what they **do**.
+
+**Proof 1.** Put a drop of ink into still water, and do not touch it. After some hours all the water is coloured.
+
+**Proof 2.** Open a bottle of perfume in a corner. After a minute they smell it at the other side of the room.
+
+Nobody stirred. Nobody fanned. The particles did it by themselves, because they never stand still.
+
+> Key idea: **Diffusion** is when particles spread by themselves from where there are **many** to where there are **few**, until they are everywhere the same.
+[picture: matter-diffusion | Nobody stirs. They do it all by themselves. | Three boxes: at first all dark dots in the left corner; then half spread; then everywhere the same]
+> Think of: a full minibus arrives in an empty yard. Nobody gives an order. Each passenger walks where they like, just by chance. After ten minutes there are people everywhere. Nobody *wanted* to spread out evenly. It happened by itself.
+
+## When does it go faster?
+| Faster when … | Because … |
+| it is **hot** | hot particles move faster |
+| it is a **gas** and not a liquid | they have free room |
+| the particles are **light** | light ones run faster than heavy ones |
+
+There is a famous experiment for the last one. Two bits of cotton wool are pushed into the two ends of a long glass tube. On one is **ammonia**, on the other **hydrochloric acid**. Both give off gas. Where the two gases meet, a white ring is made. But not in the middle! It is nearer to the acid. So ammonia ran farther in the same time: its particles are **lighter**.
+[picture: matter-ammonia | The ring is not in the middle: ammonia is the faster runner. | A long tube with cotton wool at both ends, labelled ammonia and hydrochloric acid, a white ring nearer to the acid; an arrow of 60 cm from the left and one of 40 cm from the right]
+> Example: The tube is 100 cm long. After 5 minutes the ring is 60 cm from the ammonia.
+1. The acid went 100 − 60 = **40 cm**.
+2. Ammonia: 60 ÷ 5 = **12 cm** in one minute.
+3. Acid: 40 ÷ 5 = **8 cm** in one minute.
+
+> Stop and think: why does tea get brown so much sooner in hot water than in cold?
+Answer: In hot water the particles move faster. So the brown particles from the leaves spread sooner through the whole cup.
+[exercise]
+Q: What is diffusion?
+a) Particles are pulled down by gravity
+b) Particles spread by themselves from many to few
+c) Particles break into pieces
+A: b
+Why: Nobody has to stir.
+
+Q: Where does a drop of colour spread fastest?
+a) in hot water
+b) in cold water
+c) in ice
+A: a
+Why: Hot particles move faster.
+
+Q: In a tube of 100 cm the white ring is 62 cm from the ammonia. How many cm is it from the acid?
+A: 38 cm
+Why: 100 − 62 = 38.
+
+Q: Why does ammonia travel farther than the acid in the same time?
+a) It smells stronger
+b) It is colder
+c) Its particles are lighter
+A: c
+Why: Light particles are faster.
+[/exercise]
+# 4. From one state to another
+| Change | Name | Heat |
+| solid -> liquid | **melting** | taken in |
+| liquid -> gas | **evaporation**, **boiling** | taken in |
+| gas -> liquid | **condensation** | given out |
+| liquid -> solid | **freezing** | given out |
+| solid -> gas | **sublimation** | taken in |
+| gas -> solid | deposition | given out |
+[picture: matter-changes | A triangle with six roads. Red: needs heat. Blue: gives heat. | A triangle with solid, liquid and gas at its corners; red arrows for melting, evaporation and sublimation; blue arrows for freezing, condensation and deposition]
+## The secret of the mothballs
+Some solids do not melt when they get warm. They jump right over the liquid: from solid **straight to gas**. This is **sublimation**. Mothballs do it, and **iodine** (from black crystals into a violet cloud), and "dry ice", which is solid carbon dioxide. So the mothballs become smaller, and there is no wet spot.
+
+The other way round, straight from gas to solid, you find on very cold mornings on the Nyika: **frost** on the grass.
+
+> Imagine: stairs with three steps. Nearly all substances walk: first step, second step, third step. Iodine is the naughty boy who jumps from the lowest step right to the top.
+
+> Stop and think: the lid of a pot is wet inside, though the nsima never touched it. Which two changes of state happened?
+Answer: Water evaporated from the pot, and condensed on the cooler lid. Evaporation, and then condensation.
+[exercise]
+Q: What is the name for solid straight to gas?
+a) condensation
+b) sublimation
+c) freezing
+A: b
+Why: Mothballs and iodine do it.
+
+Q: Which change gives heat **out**?
+a) freezing
+b) melting
+c) evaporation
+A: a
+Why: The particles come to rest and give their energy away.
+
+Q: In the morning there is water on the cold window. Which change is this?
+a) melting
+b) sublimation
+c) condensation
+A: c
+Why: Vapour of the air became liquid on the cold glass.
+
+Q: Which of these sublimes?
+a) butter
+b) iodine
+c) ice cream
+A: b
+Why: It goes from black crystals to a violet gas.
+[/exercise]
+# 5. The thermometer that catches liars
+## A cooling curve
+Melt candle wax in hot water, take it out, and read the temperature every minute. At first it falls. Then, for a while, it **stays the same**, though the room is cold! Then it falls again. Why this rest?
+
+In this time the wax becomes solid. The particles find their places and **give heat out**. It is just as much as goes away. Only when all is solid does it go on falling.
+[picture: matter-cooling | The flat part is the time of freezing. | A graph of temperature against time: falling from 80, flat at 58 with the words liquid and solid together, then falling again]
+> Key idea: The flat part of the curve shows the **melting point**, which is also the freezing point. One and the same temperature, only two directions.
+
+## Pure or not pure?
+| | Melting | Boiling |
+| **pure** water | exactly 0 °C | exactly 100 °C at the sea |
+| **salt** water | lower, perhaps −5 °C | higher, perhaps 102 °C |
+| a pure substance | at **one** sharp temperature, flat curve | at one temperature |
+| an impure one | **slowly**, over several degrees | over several degrees |
+
+> Remember: An impurity makes the melting point **lower** and the boiling point **higher**. And the flat part becomes a slope.
+
+> Real life: In cold countries people throw **salt** on icy roads. Salt water freezes only far below 0 °C, so the ice melts and the cars do not slide. And a medicine factory tests each delivery: does this powder melt at just the right temperature? If not, something else is mixed into it, and it goes back.
+
+> Stop and think: paracetamol melts at 169 °C. A packet from the street melts slowly between 150 °C and 160 °C. What do you think of it?
+Answer: It is not pure. Its melting point is too low and not sharp. Something else has been mixed in. Do not take it; buy medicine only at a clinic or a real pharmacy.
+[exercise]
+Q: What happens on the flat part of a cooling curve?
+a) The thermometer is broken
+b) The liquid becomes solid
+c) Nothing at all
+A: b
+Why: Heat is given out while the particles find their places.
+
+Q: What does salt do to the freezing point of water?
+a) It makes it lower
+b) It makes it higher
+c) It does not change it
+A: a
+Why: Therefore salt melts the ice on roads.
+
+Q: A substance melts between 72 °C and 79 °C. What do you know about it?
+a) It is pure
+b) It is a gas
+c) It is impure
+A: c
+Why: A pure substance melts at one sharp temperature.
+
+Q: At the sea a liquid boils at 103 °C. Can it be pure water?
+a) Yes
+b) No
+c) Only when it is hot
+A: b
+Why: Pure water boils there at 100 °C. Something is dissolved in it.
+[/exercise]
+# Practical: The cooling curve of candle wax
+## What you want to find out
+At what temperature candle wax becomes solid, by drawing its cooling curve.
+
+## Keep safe
+- Never melt wax right over a flame! It catches fire. Always in **hot water**.
+- Hot wax burns the skin. Use a holder. Never pour it into a sink; it blocks the pipe.
+
+## What you need
+Boiling tube or a small tin, pieces of candle without the wick, beaker with very hot water, thermometer, clock, holder, graph paper.
+
+**No laboratory?** A small tomato-paste tin stands in a pot with hot water. Without a thermometer, work with your eyes: note each minute whether the wax is clear, cloudy or hard. You will see that "cloudy" lasts long.
+
+## What you do
+1. Fill the tube with pieces of wax, about 3 cm high. Put it into the hot water until all is melted and about 80 °C.
+2. Take it out, dry it from outside, and hold it in a stand.
+3. Start the clock. Stir gently with the thermometer, and read it **every minute**.
+4. Go on until it is below 45 °C. When it gets too hard for stirring, leave the thermometer in it.
+5. To get the thermometer out, melt the wax again. Do not pull!
+## What you write down
+| Time (min) | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| Temperature (°C) | | | | | | | | | |
+| What it looks like | | | | | | | | | |
+
+Then draw the graph: time **across**, temperature **up**. Join the points with a smooth curve.
+[picture: matter-practical | Melt it in hot water, never over the flame. | Left a tube of wax in a beaker of hot water; right the tube in a stand with a thermometer and a clock]
+## What it tells you
+The curve falls, lies nearly flat at about 55 °C to 60 °C, and falls again. Read the height of the flat part: this is the freezing point, and also the melting point. Wax is a mixture of several similar substances, so its flat part is a little sloping.
+
+## What can go wrong
+- No flat part: it cooled too fast. *Better:* wrap some cloth around the tube.
+- It was not stirred: outside it is hard already, and inside still hot.
+- Not enough readings. *Better:* every half minute near the flat part.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| "air is nothing" | air is **matter** | it has mass and takes up room |
+| particles get bigger when hot | they move **faster** and farther apart | the grain stays the same |
+| between the particles there is air | there is **nothing** | air itself is made of particles |
+| bubbles in boiling water are air | they are **water vapour** | liquid became gas |
+| salt makes ice melt at a higher temperature | at a **lower** one | impurity lowers the melting point |
+| sublimation = melting fast | **no** liquid at all | solid straight to gas |
+# Where you will meet it
+- **In the kitchen:** the smell, the wet lid, and butter that gets soft slowly because it is a mixture.
+- **With gas:** a leaking bottle fills the whole room by diffusion. Open the door and make no spark.
+- **In your body:** oxygen goes from the lungs into the blood by diffusion.
+- **Later:** separating mixtures, distilling, and testing whether a substance is pure.
+# In short
+- Matter has mass and takes up room. Air too!
+- Solid: rows. Liquid: close, sliding. Gas: far apart, fast.
+- Diffusion: from many to few, by itself. Faster when hot and when light.
+- Sublimation: solid straight to gas.
+- Flat part of the curve = melting point.
+- Impure: melts lower and slowly, boils higher.
+
+Now tell somebody the story of the assembly, the door and the break. Can they guess what is solid, liquid and gas?
+[end exercise]
+Q: Which one is **not** matter?
+a) heat
+b) water vapour
+c) dust
+A: a
+Why: Heat has no mass and takes up no room.
+
+Q: What is between the particles of a gas?
+a) air
+b) dust
+c) nothing
+A: c
+Why: Empty room.
+
+Q: Which state can be squeezed together easily?
+a) solid
+b) gas
+c) liquid
+A: b
+Why: There is much room between its particles.
+
+Q: Somebody fries onions next door and you smell it. What is this?
+a) diffusion
+b) freezing
+c) condensation
+A: a
+Why: Particles spread through the air.
+
+Q: Which change takes heat **in**?
+a) condensation
+b) freezing
+c) melting
+A: c
+Why: The particles need energy to leave their rows.
+
+Q: Black crystals become a violet gas without melting. What is this called?
+a) evaporation
+b) sublimation
+c) diffusion
+A: b
+Why: Solid straight to gas.
+
+Q: In a tube of 80 cm the ring is 48 cm from the ammonia. How many cm did the acid go?
+A: 32 cm
+Why: 80 − 48 = 32.
+
+Q: A curve is flat at 80 °C. What is the melting point of the substance, in degrees?
+A: 80
+Why: The flat part shows it.
+
+Q: Sea water freezes at about −2 °C and not at 0 °C. Why?
+a) Salt is dissolved in it
+b) The sea is deep
+c) It moves all the time
+A: a
+Why: An impurity lowers the freezing point.
+
+Q: What happens to the particles of a solid when it is heated?
+a) They become larger
+b) They stop
+c) They tremble more strongly
+A: c
+Why: Heat is energy of movement.
+
+Q: Complete: Particles spread by themselves from where there are many to where there are ___.
+A: few
+Why: This is diffusion.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Ask each time: "What do the particles do?"
+
+Q: Which list has only matter?
+a) milk, air, iron
+b) light, water, sand
+c) sound, smoke, oil
+A: a
+Why: Light and sound have no mass.
+
+Q: How can you show that air takes up room?
+a) Look at it closely
+b) Push an upside-down glass with dry paper into water
+c) Smell it
+A: b
+Why: The water cannot come in.
+
+Q: In a liquid the particles …
+a) stand in rows
+b) fly far apart
+c) are close and slide past each other
+A: c
+Why: So a liquid flows, but cannot be squeezed.
+
+Q: Why does a gas fill its whole container?
+a) Its particles are very big
+b) Its particles fly in all directions
+c) It is heavy
+A: b
+Why: Nothing holds them together.
+
+Q: A smell spreads faster on a hot day. Why?
+a) The particles move faster
+b) There are more particles
+c) The particles get bigger
+A: a
+Why: Heat is movement.
+
+Q: In a tube of 60 cm two gases meet 36 cm from the left end after 4 minutes. How many cm did the left gas go in one minute?
+A: 9
+Why: 36 ÷ 4 = 9.
+
+Q: And how many cm did the gas from the right end go in the 4 minutes?
+A: 24 cm
+Why: 60 − 36 = 24.
+
+Q: What is frost on the grass, when vapour turns to ice at once?
+a) melting
+b) gas straight to solid
+c) evaporation
+A: b
+Why: The name is deposition.
+
+Q: The temperature stays the same while a pure solid melts. Where does the heat go?
+a) It is lost through the thermometer
+b) It makes the particles bigger
+c) It loosens the particles from their places
+A: c
+Why: Only afterwards does the liquid get hotter.
+
+Q: Which sample is pure?
+a) It melts sharply at 54 °C
+b) It melts from 49 °C to 54 °C
+c) It becomes softer and softer
+A: a
+Why: One sharp temperature.
+
+Q: Sugar is dissolved in water. What is true about its boiling point?
+a) It is exactly 100 °C
+b) It is higher than 100 °C
+c) It is lower than 100 °C
+A: b
+Why: An impurity makes the boiling point higher.
+
+Q: Complete: From gas to liquid is called ___.
+A: condensation
+Why: For example drops on the lid of a pot.
+[/quiz]
+[assignment]
+Instructions: Use the word "particles" in every explanation. Total: 32 marks.
+
+Q: Draw the particles of a solid, a liquid and a gas in three boxes of the same size. Write one sentence under each about how they move. [6]
+Paper: blank
+A: Solid: touching, in rows (1), tremble on the spot (1). Liquid: touching, without order (1), slide past each other (1). Gas: few and far apart (1), fly fast in all directions (1). All circles have the same size, otherwise take away 1.
+
+Q: Name the change of state: (a) washing dries, (b) candle wax gets hard, (c) a mothball gets smaller, (d) drops on a cold bottle, (e) butter in the sun. [5]
+A: (a) evaporation, (b) freezing, (c) sublimation, (d) condensation, (e) melting (1 each).
+
+Q: Wax was cooled. The results are: 0 min 80 °C, 1 min 70 °C, 2 min 62 °C, 3 min 58 °C, 4 min 58 °C, 5 min 58 °C, 6 min 54 °C, 7 min 48 °C. Draw the cooling curve. Mark the freezing point and write on the curve where the wax is liquid, where both, and where solid. [8]
+Paper: grid
+A: Axes the right way round with names and units (2). Good scale (1). Points right (2). Smooth curve (1). Freezing point 58 °C marked (1). Liquid before the flat part, both on it, solid after it (1).
+
+Q: In your **kitchen or village** find three examples of diffusion and two of evaporation. Say for each what spreads or evaporates. [5]
+A: One mark for each fitting example with the substance, for example smell of frying oil, tea in water, smoke, perfume, salt in the relish; water from a wet floor, sweat.
+
+Q: Two bottles look the same. One holds pure water, one salt water. You may not taste them! Describe two ways to find out which is which. [4]
+A: Heat them and measure the boiling point (1): pure water boils at a fixed point, 100 °C at the sea, salt water higher (1). Let a little of each evaporate on a spoon or glass (1): salt water leaves a white crust (1). Freezing is also right.
+
+Q: Ammonia and hydrochloric acid are put at the ends of a tube of 90 cm. The ring appears 54 cm from the ammonia after 6 minutes. Work out how far each gas went in one minute, and say which particles are lighter. [4]
+A: Ammonia 54 ÷ 6 = 9 cm (1). Acid 90 − 54 = 36 cm (1), 36 ÷ 6 = 6 cm (1). Ammonia has the lighter particles (1).
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Total: 22 marks.
+
+Q: A group cooled a melted solid X and read the temperature every minute:
+
+| Time (min) | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| Temperature (°C) | 95 | 87 | 81 | 80 | 80 | 80 | 77 | 70 | 62 |
+
+Draw the cooling curve of X. [6]
+Paper: grid
+A: Time across and temperature up (1), both with units (1). Scale uses more than half of the paper (1). All points right, one wrong is allowed (2). Smooth curve (1).
+
+Q: What is the melting point of X? How do you see it on the curve? [2]
+A: 80 °C (1). The curve is flat there (1).
+
+Q: In which state was X after 1 minute, after 4 minutes and after 8 minutes? [3]
+A: After 1 minute liquid (1), after 4 minutes liquid and solid together (1), after 8 minutes solid (1).
+
+Q: Explain with particles why the temperature did not fall between 3 and 5 minutes, though the room was cold. [3]
+A: The particles went to fixed places (1). In this, heat is given out (1). It makes up for the heat that is lost to the room (1).
+
+Q: Why must wax be melted in hot water and not over a flame? [2]
+A: Wax vapour catches fire (1). The water never gets hotter than about 100 °C (1).
+
+Q: Another group had some dirt in X. Draw or describe how their curve differs, and say what happens to the melting point. [3]
+A: The flat part slopes down (1), freezing happens over several degrees (1), at a lower temperature (1).
+
+Q: Name three things that must be done to get good readings. [3]
+A: For example: stir gently; read at eye level; read at equal times; the thermometer does not touch the glass; dry the tube from outside (1 each).
+[/practical questions]

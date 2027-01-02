@@ -1,0 +1,589 @@
+Title: Water: the strangest stuff in the world, and how to make it safe
+Topic: Water
+Summary: Water puts fires out, though it is made of two gases that feed the fire. Its ice swims, it dissolves half of the world, and it can carry death in a clear glass. We follow a drop round the earth, test for water, and clean dirty water step by step.
+Objectives:
+- Say what water is made of and name its special properties
+- Describe the water cycle
+- Test whether a liquid contains water, and whether it is pure
+- Tell where water comes from and what makes it unsafe
+- Explain how a town cleans its water, and clean water at home
+- Say what dissolves in water, and what makes dissolving faster
+===
+# Why this matters to you
+Two glasses stand in front of you. Both are as clear as the sky. One of them makes you ill for two weeks, for it holds thousands of **cholera** germs. You cannot see them, smell them or taste them. In some rainy seasons many hundreds of people die of this in Malawi, and nearly all of these deaths could be avoided. It takes chemistry worth a few kwacha: a bit of chlorine, or a fire, or a bottle in the sun.
+
+Your body is water by about two thirds. Your maize is nearly all water when it is green. Lake Malawi feeds fishers, and its water turns the turbines at Nkula, so that you have light.
+
+So water is at the same time the friend and the danger. Whoever knows it well can keep the friend and lock the danger out.
+[picture: water-life | Clear is not the same as clean. | Two equal clear glasses; under a lens the first is empty and the second is full of small germs; a person between them with a question mark]
+# Before we start
+## What is this topic about?
+> Imagine: you are a drop of water in Lake Malawi. The sun gets hotter, and hop! you fly up as vapour. High up it is cold, you meet others, and together you are a cloud. The wind carries you to Zomba mountain. You fall, run down through the forest, get into a borehole, into a bucket, into a girl. In the evening she sweats, and you are off again. You are older than all mountains. Perhaps a dinosaur once drank you.
+
+We go along with this drop. First we see what it is made of, then how it travels, what it picks up on its way, and how we get it clean again.
+
+## What you need from before
+- **Evaporate**: liquid to gas. **Condense**: gas to liquid.
+- Filtering holds back what is not dissolved. Distilling gives pure water.
+- H_2O is a compound of hydrogen and oxygen.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| water cycle | the never-ending journey of water |
+| condensation | vapour becomes drops |
+| ground water | water deep in the earth |
+| germ | a tiny living thing that can make you ill |
+| sedimentation | letting the dirt sink |
+| filtration | pouring through sand or cloth |
+| chlorination | killing germs with chlorine |
+| solvent | a liquid that dissolves something |
+| soluble | it dissolves |
+| saturated | so much is dissolved that no more goes in |
+| anhydrous | without any water |
+# 1. What is water made of?
+Of two gases:
+= hydrogen + oxygen -> water
+= 2H_2 + O_2 -> 2H_2O
+
+**Hydrogen** burns with a pop. **Oxygen** makes everything burn. But the two *joined* put fire out. You know why: a compound has **new** properties.
+
+The proof the other way round: send an electric current through water (with a drop of acid in it). Bubbles rise on both sides. On one side there is **twice** as much gas: hydrogen. On the other side oxygen. Two to one, just as in H_2O.
+[picture: water-split | Twice as much hydrogen as oxygen: H two, O one. | A battery joined to two rods in water; over each a tube upside down; the left tube full of hydrogen, the right one half full of oxygen; beside it a water molecule]
+## Four strange things
+1. **Ice swims.** Nearly every other solid sinks in its own liquid. Water spreads by about one tenth when it freezes, so ice is lighter. Lakes in cold countries freeze on top, and the fish live below.
+2. **It takes a lot of heat.** So the lake shore is cool by day and mild at night, and water is good for cooling engines.
+3. **It dissolves very much.** Nutrients travel in it to the plant, sugar travels in the blood.
+4. **It holds on to itself.** So it makes round drops, and a small insect can walk on it.
+
+> Think of: a full bottle with the lid on, put into the freezer. In the morning it is burst. Nobody hit it. The water needed more room when it became ice, and it took it by force. In cold countries it breaks even rocks in this way.
+
+> Stop and think: why does a block of ice in a full glass not make it run over when it melts?
+Answer: The ice stands out of the water by the part that it had grown. When it melts it shrinks again, and fits just into the hole that it had pushed into the water.
+[exercise]
+Q: What is water made of?
+a) hydrogen and oxygen
+b) oxygen and nitrogen
+c) hydrogen and carbon
+A: a
+Why: H_2O: two hydrogen, one oxygen.
+
+Q: Water is split by a current. There are 30 ml of oxygen. How many ml of hydrogen are there?
+A: 60 ml
+Why: Twice as much hydrogen.
+
+Q: Why does ice swim?
+a) It is colder
+b) There is air in it
+c) Water spreads when it freezes, so ice is lighter
+A: c
+Why: The same mass takes up more room.
+
+Q: What happens to a full closed bottle in the freezer?
+a) nothing
+b) it may burst
+c) it gets lighter
+A: b
+Why: Ice needs about one tenth more room.
+[/exercise]
+# 2. The journey of a drop: the water cycle
+1. **Evaporation**: the sun heats lakes, rivers and wet ground. Water becomes vapour. Plants give vapour off too, through their leaves (*transpiration*).
+2. **Condensation**: high up it is cold. The vapour turns into tiny drops: **clouds**.
+3. **Rain**: the drops join, get heavy, and fall.
+4. **Flowing and soaking in**: a part runs into streams and rivers and back to the lake. A part soaks in and becomes **ground water**, which we pump out of boreholes.
+
+And then from the beginning.
+[picture: water-cycle | It never ends: up, cloud, rain, river, lake. | Lake with sun, arrows of vapour going up, cloud, rain on a mountain, a river back to the lake, a tree giving off vapour, ground water with a borehole]
+> Key idea: The water on the earth does not become less and does not become more. It is always the same water, and only its place and its state change.
+
+When salt water evaporates, the **salt stays behind**. So rain is almost pure, though most of it comes from the salty sea. The sun is the biggest distilling apparatus in the world.
+
+> Imagine: a pot with a lid over a small fire. Water rises, hits the lid, hangs there in drops, and drips back. The lake is the pot, the cold sky is the lid, and the sun is the fire. Only the pot is 580 km long!
+
+> Real life: Where a forest was cut down, the rain no longer soaks in. It runs off at once, and takes the soil along. After a few years the spring at the foot of the hill is dry. So who plants trees on a hill is filling the boreholes of the grandchildren.
+
+> Stop and think: why is there so little rain on the far side of a high mountain?
+Answer: The wind pushes the wet air up the mountain. It cools, and rains out on this side. On the far side only dry air arrives.
+[exercise]
+Q: What makes the water of a lake rise into the air?
+a) the heat of the sun
+b) the moon
+c) the fish
+A: a
+Why: It gives the energy for evaporating.
+
+Q: What are clouds made of?
+a) smoke
+b) tiny drops of water
+c) cotton
+A: b
+Why: The vapour condensed in the cold.
+
+Q: Why is rain not salty, though much of it comes from the sea?
+a) Salt is too sweet
+b) Clouds filter it
+c) Salt stays behind when water evaporates
+A: c
+Why: Just as in distillation.
+
+Q: What is the water called that soaks deep into the ground?
+a) ground water
+b) vapour
+c) dew
+A: a
+Why: Boreholes and wells bring it up.
+[/exercise]
+# 3. Is it water? And is it pure?
+Spirit, vinegar, water: all clear. Never taste! A chemist has two tests for **"Is there water in it?"**
+
+| Test substance | Without water | With water |
+| **copper sulphate**, anhydrous | white | **blue** |
+| **cobalt chloride** paper | blue | **pink** |
+[picture: water-test | White becomes blue, blue becomes pink: there is water in it. | Left: white powder in a dish, a drop falls on it and it turns blue; right: a blue strip of paper that is pink at the wet end]
+> Careful: These tests only say: "There is water **in** it." Vinegar, milk and tea also turn the white powder blue! So how do we know that it is **pure** water? By the thermometer: pure water freezes at exactly **0 °C** and boils at exactly **100 °C** (at the sea). And when it dries on a glass, **nothing** is left.
+
+> Think of: a guard at the gate who asks only, "Is there a teacher in the bus?" The answer "yes" does not tell him who else sits in it. For that he has to look inside. The blue colour is his first question. Boiling point and residue are the look inside.
+
+## The kinds of water
+| Water | What is in it |
+| **distilled** | nothing but water; for batteries and medicines |
+| rain | dust, gases; almost pure |
+| borehole | dissolved minerals, mostly no germs |
+| river, lake | mud, germs, minerals |
+| tap in town | cleaned, a little chlorine |
+| sea | 35 g of salt in each litre |
+
+> Stop and think: why is distilled water put into a car battery, and not tap water?
+Answer: The minerals of tap water stay in the battery when water evaporates, and spoil its plates.
+[exercise]
+Q: White copper sulphate turns blue. What do you know?
+a) The liquid is pure water
+b) There is water in the liquid
+c) The liquid is an acid
+A: b
+Why: There may be other things in it too.
+
+Q: Which colour does cobalt chloride paper get with water?
+a) pink
+b) green
+c) black
+A: a
+Why: Dry it is blue.
+
+Q: How can one prove that water is **pure**?
+a) It is clear
+b) It turns copper sulphate blue
+c) It boils at exactly 100 °C at the sea
+A: c
+Why: Dissolved things would raise the boiling point.
+
+Q: There are 35 g of salt in 1 litre of sea water. How many grams are in 20 litres?
+A: 700 g
+Why: 35 × 20 = 700.
+[/exercise]
+# 4. What makes water dangerous, and how the town cleans it
+| What gets in | From where | What it does |
+| **germs** | latrines, animals, dirty hands | cholera, typhoid, diarrhoea |
+| small worms | standing water | bilharzia |
+| **fertiliser, sprays** | fields | poison; green slime that takes the oxygen from the fish |
+| factory waste | pipes, mines | heavy metals |
+| mud | bare fields | fish and pumps suffer |
+| oil | garages | one litre spoils a million litres |
+
+## In the waterworks
+[picture: water-works | Six stations between river and tap. | A row of tanks joined by a pipe: screen, alum tank, settling tank, sand filter, chlorine, storage tower, and a tap]
+1. **Screen**: a net holds back leaves, plastic and fish.
+2. **Alum**: this salt makes the fine mud stick together into bigger lumps.
+3. **Settling**: the lumps sink. It becomes nearly clear.
+4. **Filter**: through layers of sand and gravel.
+5. **Chlorine**: kills the germs. A little stays in, so that it stays clean in the pipe.
+6. **Storage**: in a high tank, and from there by its own weight to the taps.
+
+> Remember: **Filtering makes it clear. Chlorine makes it safe.** These are two different things! Germs are so small that most of them slip through sand.
+
+> Imagine: a strict school gate. First a fence holds back the goats (screen). Then the small children must hold hands so that nobody slips through (alum). Then everybody has to stand still (settling) and go through a narrow door (filter). And at the end the nurse checks every single one for illness (chlorine).
+
+> Stop and think: a villager says, "I pour river water through a cloth until it is clear. That is enough." What do you answer?
+Answer: The cloth holds back mud and small animals, and this is good. But germs go through. Afterwards you must boil it, or add chlorine, or put it in the sun in clear bottles.
+[exercise]
+Q: What does alum do in the waterworks?
+a) It kills the germs
+b) It makes the fine mud stick together
+c) It gives a good taste
+A: b
+Why: Bigger lumps sink faster.
+
+Q: Which step kills the germs?
+a) chlorine
+b) screen
+c) settling
+A: a
+Why: The others only take out what can be seen.
+
+Q: Why should a latrine be far away from a well?
+a) because of the smell only
+b) so that the way is longer
+c) germs can seep through the ground into the well
+A: c
+Why: At least 30 metres, and lower than the well.
+
+Q: How does fertiliser harm a lake?
+a) It makes the water salty
+b) Green slime grows, and when it rots the fish get no oxygen
+c) It makes the water cold
+A: b
+Why: The slime is fed just like the maize.
+[/exercise]
+# 5. Safe water at home
+| Way | How | Good to know |
+| **boiling** | let it bubble strongly for 1 minute, higher up 3 minutes | costs firewood |
+| **chlorine** (WaterGuard) | as written on the bottle, stir, wait **30 minutes** | the water must be clear first |
+| **sun** | clear plastic bottle, 1 to 2 litres, **6 hours** in full sun; 2 days if cloudy | costs nothing |
+| **ceramic filter** | pour it through a pot of special clay | clean it gently |
+
+Then: a **clean** vessel, a lid, and take it out with a long ladle, never with the cup or the hand.
+[picture: water-home | Three ways to safe water, and a good place to keep it. | A boiling pot; a bucket with a bottle of chlorine and a clock showing 30 minutes; bottles lying on a roof in the sun; a covered bucket with a tap]
+> Example: The label says: 3 ml for 20 litres. How much for a drum of 200 litres?
+1. 200 ÷ 20 = 10 times as much water
+2. 10 × 3 = **30 ml**
+
+> Example: One person needs 20 litres a day. How much does a family of 6 need in one week?
+20 × 6 × 7 = **840 litres**
+
+> Stop and think: a mother treats the water with chlorine, and her child drinks it at once. What is wrong?
+Answer: Chlorine needs time, 30 minutes, to kill the germs.
+[exercise]
+Q: For how many minutes must one wait after adding chlorine?
+A: 30
+Why: It needs this time to kill the germs.
+
+Q: How long must a clear bottle lie in full sun?
+a) 6 minutes
+b) 6 hours
+c) 6 weeks
+A: b
+Why: The rays of the sun and the warmth kill the germs.
+
+Q: The label says 5 ml of chlorine for 20 litres. How many ml do you need for 60 litres?
+A: 15 ml
+Why: Three times 20 litres, so 3 × 5 = 15.
+
+Q: Why must the water be clear **before** chlorine is added?
+a) Mud uses up the chlorine and hides the germs
+b) Chlorine becomes brown
+c) It looks nicer
+A: a
+Why: First let it settle and filter it.
+[/exercise]
+# 6. Water dissolves (nearly) everything
+**Solvent** (water) + **solute** (sugar) = **solution** (sugar water).
+| Dissolves in water | Does not |
+| salt, sugar, baking soda, most fertilisers, a little oxygen | sand, oil, chalk, iron, plastic |
+
+It goes **faster** when the water is **hot**, when you **stir**, and when the grains are **small**.
+
+But there is an end: at 20 °C, 100 g of water can take 36 g of salt. Then the solution is **saturated**, and everything more stays at the bottom. The number 36 is called the **solubility** of salt.
+
+[picture: water-saturated | Full is full, however hard you stir. | Three glasses with 100 g of water: 20 g of salt all dissolved, 36 g all dissolved and saturated, 50 g with 14 g lying at the bottom]
+> Example: How much salt dissolves in 250 g of water at 20 °C?
+36 × 250 ÷ 100 = **90 g**
+
+> Imagine: a minibus with 36 seats for sugar grains and salt grains. Everybody who gets in first finds a seat. When all are taken, the others have to stand at the stage, however hard you push (stir). Hot water is a bigger bus.
+
+## How does oxygen get into the water?
+A little of it dissolves from the air. Fish live on this. **Warm** water holds less gas than cold water. So fish come gasping to the top of a hot pond in October.
+
+> Stop and think: why does oil not dissolve in water, and how do you get it off your hands?
+Answer: Oil and water particles do not hold on to each other. Soap has two ends: one holds the oil, the other holds the water, and so the oil is washed away.
+[exercise]
+Q: What is the solvent in salt water?
+a) the salt
+b) the water
+c) the spoon
+A: b
+Why: It is the one that dissolves something.
+
+Q: 36 g of salt dissolve in 100 g of water. How many grams dissolve in 500 g of water?
+A: 180 g
+Why: 5 × 36 = 180.
+
+Q: What makes sugar dissolve faster?
+a) cold water
+b) big lumps
+c) stirring and hot water
+A: c
+Why: Hot particles are faster, and stirring brings fresh water to the grains.
+
+Q: What is a saturated solution?
+a) no more can dissolve in it
+b) very little is in it
+c) it is hot
+A: a
+Why: What is added now stays at the bottom.
+[/exercise]
+# Practical: Build a filter and clean muddy water
+## What you want to find out
+What a filter of sand and stones can take out of muddy water, and what it cannot.
+
+## Keep safe
+- **Do not drink the water from your filter!** It is clear, but not safe.
+- Careful when cutting the bottle.
+
+## What you need
+A plastic bottle with its bottom cut off, cotton wool or cloth, small pounded charcoal, fine sand, coarse sand, small stones (all washed), muddy water, two clear glasses, a clock.
+
+**No laboratory?** You see: everything is from the yard.
+
+## What you do
+1. Turn the bottle upside down and put cotton wool into its neck.
+2. Fill in from below to above: **charcoal**, **fine** sand, **coarse** sand, **stones**. Each about 5 cm.
+3. Pour clean water through it until it comes out clear. Now the filter is washed.
+4. Let some muddy water stand for 10 minutes. Pour the upper part into another glass. Keep a little for comparing.
+5. Pour it slowly into the filter. Take the time for 100 ml.
+6. Put three glasses side by side: muddy, settled, filtered.
+7. Put a little **salt** into water and pour it through. Let one drop dry on a glass.
+[picture: water-filter | Big stones on top, the finest at the bottom. | A bottle upside down with layers: stones, coarse sand, fine sand, charcoal, cotton wool; muddy water goes in, clear drops fall into a glass]
+## What you write down
+| Water | Colour | Can you read print through it? | Smell |
+| muddy | | | |
+| after settling | | | |
+| after filtering | | | |
+| salt water after filtering: what is left when it dries? | | | |
+
+## What it tells you
+The stones hold the big things, the sand the small ones, the charcoal takes away colour and smell. The water becomes clear. But the salt went through: **dissolved things** are not held back. And germs are so small that many get through as well. So: after filtering comes killing.
+
+## What can go wrong
+- The water comes out black or brown: charcoal or sand was not washed.
+- It runs through in seconds: the sand is too coarse, or there is a hole at the side. *Better:* press it down a little.
+- Nothing comes out: too much mud. Let it settle first.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| clear water is clean water | germs cannot be **seen** | treat it first |
+| blue copper sulphate = pure water | only: water is **in** it | tea does it as well |
+| filtering kills germs | **chlorine, boiling, sun** do | germs slip through |
+| the bubbles of boiling water are hydrogen | they are water **vapour** | the molecules stay whole |
+| drink right after the chlorine | wait **30 minutes** | it needs time |
+| salt melts in water | it **dissolves** | melting needs heat, not water |
+# Where you will meet it
+- **At home:** treated water, a lid, a ladle, and soap after the latrine and before eating.
+- **On the farm:** dissolved fertiliser reaches the roots; but what is too much runs into the lake.
+- **In the body:** lost water must be replaced. ORS at the first sign of diarrhoea.
+- **Later:** hard and soft water, acids, and solubility curves.
+# In short
+- H_2O. Twice as much hydrogen as oxygen.
+- Cycle: evaporate, condense, rain, flow or soak in.
+- Water in it? White copper sulphate turns blue. Pure? Boils at exactly 100 °C.
+- Waterworks: screen, alum, settling, filter, chlorine, storage.
+- Home: boil 1 minute, chlorine 30 minutes, sun 6 hours.
+- Solute + solvent = solution. Full = saturated.
+
+Now look at how water is kept in your home. Lid? Ladle? Treated? Put one thing right today, and explain why.
+[end exercise]
+Q: Which two elements are in water?
+a) hydrogen and nitrogen
+b) hydrogen and oxygen
+c) carbon and oxygen
+A: b
+Why: H_2O.
+
+Q: Which order is right in the water cycle?
+a) evaporation, clouds, rain, river
+b) rain, evaporation, river, clouds
+c) clouds, river, evaporation, rain
+A: a
+Why: Up, cold, down, back.
+
+Q: Which water is the purest?
+a) river water
+b) tap water
+c) distilled water
+A: c
+Why: Only water was evaporated and caught.
+
+Q: Anhydrous copper sulphate is … and becomes … with water.
+a) blue, pink
+b) white, blue
+c) blue, white
+A: b
+Why: Pink belongs to cobalt chloride.
+
+Q: What holds back leaves and plastic at the beginning of the waterworks?
+a) the screen
+b) the chlorine
+c) the storage tank
+A: a
+Why: It is a kind of net.
+
+Q: One person uses 20 litres a day. How many litres do 5 persons need in 3 days?
+A: 300 litres
+Why: 20 × 5 × 3 = 300.
+
+Q: Which one does **not** make water safe to drink?
+a) boiling it
+b) pouring it through a cloth
+c) six hours in the sun in a clear bottle
+A: b
+Why: Germs go through the cloth.
+
+Q: The label says 3 ml of chlorine for 20 litres. How many ml do you need for 100 litres?
+A: 15 ml
+Why: 5 × 3 = 15.
+
+Q: Water is split, and there are 80 ml of hydrogen. How many ml of oxygen are there?
+A: 40 ml
+Why: Half as much.
+
+Q: Why do fish gasp at the top of a hot pond?
+a) They are hungry
+b) The water is too salty
+c) Warm water holds less oxygen
+A: c
+Why: Gases dissolve better in cold water.
+
+Q: Complete: A solution in which no more can dissolve is called ___.
+A: saturated
+Why: All "seats" are taken.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Write numbers with their unit.
+
+Q: What is the formula of water?
+a) HO_2
+b) H_2O
+c) H_2O_2
+A: b
+Why: Two hydrogen, one oxygen.
+
+Q: By about how much does water grow when it freezes?
+a) one tenth
+b) one half
+c) not at all
+A: a
+Why: So ice is lighter and pipes can burst.
+
+Q: Plants give off water vapour through their leaves. What is this called?
+a) condensation
+b) filtration
+c) transpiration
+A: c
+Why: It is a part of the water cycle.
+
+Q: What happens to vapour high up in the sky?
+a) It burns
+b) It cools and condenses
+c) It becomes oxygen
+A: b
+Why: Clouds are made.
+
+Q: Blue cobalt chloride paper is dipped into a clear liquid and stays blue. What do you know?
+a) There is no water in it
+b) It is pure water
+c) It is salt water
+A: a
+Why: With water it would turn pink.
+
+Q: A liquid boils at 102 °C at the sea. What could it be?
+a) distilled water
+b) rain water
+c) salt water
+A: c
+Why: Dissolved salt raises the boiling point.
+
+Q: Which disease comes from dirty water?
+a) malaria
+b) cholera
+c) a broken arm
+A: b
+Why: Its germs travel from the latrine into the water.
+
+Q: In which order does water go through the works?
+a) chlorine, screen, filter
+b) filter, chlorine, screen
+c) screen, filter, chlorine
+A: c
+Why: From coarse to fine, and the killing of germs last.
+
+Q: What is left in water after a sand filter?
+a) dissolved salts and many germs
+b) leaves
+c) stones
+A: a
+Why: They are too small for the sand.
+
+Q: How many ml of chlorine are needed for 50 litres, if the label says 4 ml for 20 litres?
+A: 10 ml
+Why: 50 ÷ 20 = 2.5, and 2.5 × 4 = 10.
+
+Q: 36 g of salt dissolve in 100 g of water at 20 °C. How many grams dissolve in 50 g?
+A: 18 g
+Why: Half of 36.
+
+Q: 50 g of salt are stirred into 100 g of water at 20 °C. How many grams stay at the bottom?
+A: 14 g
+Why: 50 − 36 = 14.
+
+Q: Which one does not dissolve in water?
+a) sugar
+b) baking soda
+c) cooking oil
+A: c
+Why: It swims on top.
+
+Q: Complete: The liquid that dissolves something is called the ___.
+A: solvent
+Why: What is dissolved is the solute.
+[/quiz]
+[assignment]
+Instructions: Show your working in sums. Total: 36 marks.
+
+Q: Draw the water cycle as a picture of **your own area**, with its river, hill or lake. Write these words in the right places: evaporation, condensation, rain, river, ground water, transpiration. [8]
+Paper: blank
+A: Six words in the right places (1 each, 6). Arrows show the right direction and the circle closes (1). The picture shows the own area (1).
+
+Q: Describe what happens in the waterworks from the river to the tap. Name six steps and say what each is for. [6]
+A: Screen: large things. Alum: fine mud sticks together. Settling: lumps sink. Sand filter: small things. Chlorine: kills germs. Storage: keeps water high, so that it runs to the taps (1 each; half a mark if only the name is given).
+
+Q: You have three clear liquids: pure water, salt water, and pure spirit. Plan how to find out which is which, **without tasting**. [6]
+A: Test a little of each with white copper sulphate (1) or cobalt chloride paper (1): spirit does not change it (1), both waters turn it blue or pink (1). Let the two waters evaporate, or measure their boiling point (1). Salt water leaves a white crust or boils above 100 °C (1).
+
+Q: Find out how **your family** gets, treats and keeps its drinking water. Write down the steps, say where a germ could get in, and suggest two improvements. [8]
+A: A clear description of getting, treating and keeping (3). At least two weak points with a reason (3; 2 if only one reason). Two improvements that are possible (2).
+
+Q: A family of 7 uses 18 litres for each person in a day. (a) How many litres are this in a day? (b) How many walks with a 20-litre bucket? (c) How many ml of chlorine do they need for 42 litres of drinking water, if the label says 5 ml for 20 litres? [5]
+A: (a) 7 × 18 = 126 litres (1). (b) 126 ÷ 20 = 6.3 (1), so 7 walks (1). (c) 42 ÷ 20 × 5 (1) = 10.5 ml (1).
+
+Q: Explain why the salt of the sea never comes down as rain. [3]
+A: Only the water evaporates (1), the salt stays behind in the sea (1). The vapour condenses to almost pure water (1).
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Total: 24 marks.
+
+Q: Draw the filter that you built. Label its layers in the right order, and show where the water goes in and out. [6]
+Paper: blank
+A: Bottle upside down (1). From above to below: stones (1), coarse sand (1), fine sand (1), charcoal and cotton wool (1). Arrows for in and out (1).
+
+Q: A group wrote down:
+
+| Water | Time for 100 ml | Clear? | What is left when it dries |
+| muddy | | no | much mud |
+| after filter 1 | 20 s | a little cloudy | a little mud |
+| after filter 2 | 180 s | quite clear | a thin white crust |
+
+Which filter has the finer sand? How do you know? Give two reasons. [3]
+A: Filter 2 (1). The water needs more time (1) and comes out clearer (1).
+
+Q: What is the thin white crust, and why was it not held back by the filter? [3]
+A: Minerals or salts (1) that were dissolved in the water (1). Dissolved particles are too small for a filter (1).
+
+Q: May you drink the water from filter 2? Explain, and say what has to be done. [3]
+A: No (1). There can still be germs in it (1). Boil it, or add chlorine and wait 30 minutes, or put it in the sun for 6 hours (1).
+
+Q: You want to know whether stirring makes sugar dissolve faster. Plan a fair test. Say what you change, what you measure, and what you keep the same. [6]
+A: Two equal glasses, one is stirred and the other not (1 for what is changed). Measure the time until no sugar can be seen (1). The same: amount of water (1), temperature (1), amount and size of sugar grains (1). Repeat it (1).
+
+Q: A white powder is dropped into a clear liquid and turns blue. Name the powder and say what this shows, and what it does **not** show. [3]
+A: Anhydrous copper sulphate (1). It shows that there is water in the liquid (1). It does not show that the liquid is pure water (1).
+[/practical questions]

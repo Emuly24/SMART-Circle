@@ -1,0 +1,616 @@
+Title: Air and burning: the invisible sea in which we live
+Topic: Air and burning
+Summary: We live at the bottom of a sea of air. What is in it, and how do we find out? We burn candles under glasses, make oxygen, learn how to start a fire and how to kill one, why nails rust, and why a charcoal stove in a closed room is a murderer.
+Objectives:
+- Name the gases of the air and how much there is of each
+- Show by experiment that about one fifth of the air is oxygen
+- Make oxygen and carbon dioxide in small amounts and test for them
+- Use the fire triangle to light and to put out a fire
+- Say what rusting needs and how to stop it
+- Explain the dangers of carbon monoxide and dirty air
+===
+# Why this matters to you
+You can live three weeks without food and three days without water. But without air? Three minutes. And still we hardly ever think of it, because nobody can see it.
+
+A cold night in July. A family takes the charcoal stove into the bedroom and closes door and window. In the morning nobody wakes up. There was no smoke, no smell, no fire. This happens in Malawi **every** year. At the end of these notes you will know exactly why, and you will be able to warn people with reasons, not only with fear.
+
+And there are small things: why does blowing help a fire, but kill a candle? Why does sand stop it? Why has the hoe in the rain turned brown, but the one with oil on it not?
+[picture: air-life | The air is at work everywhere. | A child breathing, a fire that is blown at, a rusty hoe, and a closed room with a charcoal stove and a warning sign]
+# Before we start
+## What is this topic about?
+> Imagine: fish live in water all their life, and perhaps they never notice it. We are the fish, and the air is our sea. It is ten kilometres deep and more. We walk about on its ground. And like the water of a lake, it is not *one* stuff. There are several things in it, mixed together. Some of them feed us and our fires, and some do nothing.
+
+First we look at what is in the sea. Then we look at the two big jobs of its most active part, **oxygen**: quick burning and slow rusting.
+
+## What you need from before
+- A **mixture** has parts that are not joined.
+- A **chemical change** makes something new.
+- Percent: 21% means 21 parts out of 100.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| atmosphere | the sea of air around the earth |
+| oxygen O_2 | the gas that we and the fire need |
+| nitrogen N_2 | the lazy gas, most of the air |
+| carbon dioxide CO_2 | made by burning and breathing |
+| combustion | another word for burning |
+| fuel | something that burns |
+| oxide | a compound with oxygen |
+| splint | a thin stick of wood for tests |
+| rust | brown iron oxide with water in it |
+| pollution | harmful things in the air |
+# 1. What is in the air?
+Take 100 litres of dry air and sort it:
+| Gas | Litres out of 100 | What it does |
+| **nitrogen** | 78 | nearly nothing; keeps fires from getting too wild |
+| **oxygen** | 21 | breathing, burning, rusting |
+| argon and others | nearly 1 | nothing at all; fills light bulbs |
+| **carbon dioxide** | 0.04 | food for plants |
+
+Besides, there is **water vapour**, sometimes more, sometimes less, and also dust.
+[picture: air-parts | Nearly four fifths nitrogen, one fifth oxygen, and a tiny rest. | Ten rows of ten little boxes: 78 blue for nitrogen, 21 red for oxygen, 1 grey for the rest]
+> Think of: a class of 100 students. 78 sit there and do nothing; they are called Nitrogen. 21 are lively; they are called Oxygen, and everything that happens comes from them. One dreams: Argon. And carbon dioxide? Only one single student in 25 such classes!
+
+> Careful: Most people say "The air is oxygen". No! Only one fifth of it is. And what we breathe **out** still has 16% oxygen in it. This is why you can save a life by breathing into somebody's mouth.
+
+## Is the air a mixture or a compound?
+A **mixture**. Nothing is joined: the oxygen keeps its own ways and makes things burn. The amounts change a little. And one can separate it by making it very cold.
+
+> Stop and think: in a room there are 50,000 litres of air. About how many litres of oxygen is this?
+Answer: 21% of 50,000 = 50,000 × 21 ÷ 100 = 10,500 litres.
+[exercise]
+Q: Which gas makes up most of the air?
+a) oxygen
+b) nitrogen
+c) carbon dioxide
+A: b
+Why: 78 out of 100 parts.
+
+Q: How many litres of oxygen are in 200 litres of air?
+A: 42 litres
+Why: 200 × 21 ÷ 100 = 42.
+
+Q: What is air?
+a) a mixture
+b) a compound
+c) an element
+A: a
+Why: Its parts are not joined.
+
+Q: Which gas of the air do plants take in for food?
+a) argon
+b) nitrogen
+c) carbon dioxide
+A: c
+Why: Out of it and water they build sugar.
+[/exercise]
+# 2. How do we know that it is one fifth?
+Stand a candle in a bowl of water, light it, and put a glass over it. The flame gets small, and goes out. And the water **climbs up** in the glass!
+
+Why does it go out? It has used up so much oxygen that the rest is too little. This shows: in the air there is something that the flame needs, and there is not much of it.
+
+> Careful: Often you read: "The water rises by one fifth, for this was the oxygen." It is not as simple as that. The hot air in the glass shrinks when it cools, and this pulls the water up as well. Also the candle goes out long before *all* the oxygen has gone. So the candle only shows **that** something is used. For measuring we need something better.
+
+## Better: let iron do it
+Push wet **iron wool** into the bottom of a tall measuring cylinder, and stand it upside down in water. Wait a week. The iron rusts, and for this it takes oxygen, **all** of it, slowly and without heat. The water climbs:
+= 100 ml of air at the start, 79 ml at the end
+= used: 100 − 79 = 21 ml, so 21%
+[picture: air-fifth | The rust has eaten the oxygen. Water fills its place. | Left: an upside-down cylinder with iron wool and 100 ml of air; right: after a week the iron is brown, the water has climbed to 79 ml]
+> Imagine: a box with 100 sweets, 21 of them red. A child eats only the red ones. In the evening you count: 79 are left. So you know how many red ones there were, without ever having seen them. The iron is the child. The red sweets are the oxygen.
+
+> Stop and think: 50 ml of air are left with wet iron wool. How many ml of gas are there after a week, and what is it?
+Answer: 21% of 50 ml = 10.5 ml are used. 39.5 ml are left: nearly all nitrogen.
+[exercise]
+Q: Why does a candle under a glass go out?
+a) The glass is cold
+b) There is too little oxygen left
+c) Water puts it out
+A: b
+Why: Burning uses oxygen up.
+
+Q: 250 ml of air shrink to 200 ml over wet iron wool. How many ml of oxygen were used?
+A: 50 ml
+Why: 250 − 200 = 50, which is one fifth.
+
+Q: Why is iron wool better than a candle for measuring?
+a) It takes all the oxygen and does not heat the air
+b) It is cheaper
+c) It glows
+A: a
+Why: Hot air spreads and shrinks again, and this disturbs the measuring.
+
+Q: What is left at the end?
+a) mostly oxygen
+b) nothing
+c) mostly nitrogen
+A: c
+Why: Iron does not take it.
+[/exercise]
+# 3. Catching gases: oxygen and carbon dioxide
+## Oxygen
+Hydrogen peroxide, H_2O_2, falls apart by itself, but slowly. A pinch of black **manganese dioxide** makes it fast. This is a **catalyst**: it helps, and is not used up.
+= hydrogen peroxide -> water + oxygen
+[picture: air-oxygen | The gas pushes the water out of the jar. | A flask with a thistle funnel and a delivery tube; the tube leads under a gas jar full of water in a trough; bubbles rise]
+We catch the gas **over water**: the jar is full of water at first, and the bubbles push the water out. This works because oxygen hardly dissolves in water. And you can *see* when it is full.
+
+**The test:** blow out a splint so that it only **glows**. Put it into the gas. It bursts into flame again! Only oxygen does this.
+
+## Carbon dioxide
+Put acid on chalk or marble. It bubbles.
+= calcium carbonate + hydrochloric acid -> calcium chloride + water + carbon dioxide
+
+**The test:** lead it into **limewater**. It turns **milky**.
+
+CO_2 is heavier than air. So you can pour it out of a jar over a candle, like water. You see nothing, and the candle goes out!
+| | Oxygen | Carbon dioxide |
+| Colour, smell | none | none |
+| A glowing splint | bursts into flame | goes out |
+| Limewater | stays clear | **milky** |
+| Compared with air | a little heavier | much heavier |
+| Used for | hospitals, welding | drinks, fire extinguishers |
+
+> Think of: two twins who look the same. Nobody can tell them apart by looking. But ask each to sing! One sings high, the other low. The splint and the limewater are the "songs" of the gases.
+
+> Stop and think: blow through a straw into limewater. It turns milky. What does this tell you about your breath?
+Answer: There is carbon dioxide in it. Your body burns food and gives this gas off.
+[exercise]
+Q: What does a glowing splint do in oxygen?
+a) It bursts into flame
+b) It goes out
+c) It turns green
+A: a
+Why: This is the test for oxygen.
+
+Q: Which gas turns limewater milky?
+a) oxygen
+b) nitrogen
+c) carbon dioxide
+A: c
+Why: A white solid is made, calcium carbonate.
+
+Q: What does a catalyst do?
+a) It makes the gas cleaner
+b) It makes a reaction faster and is not used up
+c) It stops a reaction
+A: b
+Why: At the end it is still all there.
+
+Q: Why can carbon dioxide be poured over a candle?
+a) It is heavier than air
+b) It is a liquid
+c) It is hot
+A: a
+Why: It flows down and keeps the oxygen away.
+[/exercise]
+# 4. Burning: three friends make a fire
+A fire needs three things at the same time:
+1. **Fuel**: wood, paraffin, paper.
+2. **Oxygen**: mostly from the air.
+3. **Heat**: to start it.
+
+Take away **one** of them, no matter which, and the fire is dead. We call this the **fire triangle**.
+[picture: air-triangle | Take away one side, and the fire falls. | A triangle with sides named fuel, oxygen, heat around a flame; beside it three ways: clear away the bushes, throw sand on it, pour water on it]
+| You do | What do you take away? |
+| sand, a lid, a wet blanket | oxygen |
+| water | heat |
+| cut a strip without grass | fuel |
+| blow out a candle | heat, and the hot wax vapour |
+
+Now the riddle of the beginning is solved. A big fire is so hot that blowing does not cool it; it only brings **more oxygen**. A candle is so small that blowing takes away its heat.
+
+> Careful: **Never put water on burning oil!** Water is heavier, sinks, boils at once, and throws the burning oil up to the roof. Put the **lid** on, and switch off the heat. And never water on an electric fire: first switch off the current.
+[picture: air-oil | Oil is burning: lid on! Never water. | Left crossed out: water is poured into a burning pan and flames shoot up; right: a hand slides a lid over the pan]
+## What is made?
+When something burns, it joins with oxygen, and an **oxide** is made:
+= carbon + oxygen -> carbon dioxide
+= magnesium + oxygen -> magnesium oxide
+= sulphur + oxygen -> sulphur dioxide
+
+## Too little air: the silent murderer
+With enough air, carbon becomes carbon **di**oxide, CO_2. With **too little** air, it becomes carbon **mon**oxide, **CO**. It has no colour and no smell. In the blood it takes the place of the oxygen and does not let go. First you are tired, then you have a headache, and then you do not wake up.
+
+> Remember: **Never a charcoal stove or a generator in a closed room.** Not even "only for an hour", not even when it only glows without smoke. Opening a window a little is not enough.
+
+> Imagine: your blood is a row of minibuses. Each one carries oxygen to the body. Now carbon monoxide gets in and refuses to get out again. All seats are taken. The buses still drive round, but oxygen stands at the stage and cannot get on.
+
+> Stop and think: your neighbour feels dizzy beside a stove in a closed room. What do you do?
+Answer: Get them out into fresh air at once, open everything, and take the stove out. Call for help. And do not stay inside yourself for long.
+[exercise]
+Q: Which three things does a fire need?
+a) wood, smoke, wind
+b) fuel, oxygen, heat
+c) fuel, water, light
+A: b
+Why: If one is missing, it goes out.
+
+Q: What do you do when oil burns in a pan?
+a) put the lid on
+b) pour water on it
+c) carry it out quickly
+A: a
+Why: No oxygen, no fire. Water would throw the oil up.
+
+Q: What does a strip without grass take away from a bush fire?
+a) the oxygen
+b) the heat
+c) the fuel
+A: c
+Why: There is nothing more to burn.
+
+Q: Which gas is made when charcoal burns with too little air?
+a) oxygen
+b) carbon monoxide
+c) nitrogen
+A: b
+Why: It is poisonous, without colour and smell.
+
+Q: What is made when magnesium burns?
+a) magnesium oxide
+b) magnesium water
+c) carbon dioxide
+A: a
+Why: Metal + oxygen = metal oxide.
+[/exercise]
+# 5. Rusting: the slow fire
+Iron, too, joins with oxygen, but slowly and without a flame. It needs **two** things: **oxygen and water**. If one is missing, nothing happens.
+= iron + oxygen + water -> rust
+
+The proof: three nails in three tubes.
+| Tube | Oxygen? | Water? | Rust? |
+| 1: in ordinary water | yes | yes | **yes** |
+| 2: in boiled water with oil on top | no | yes | no |
+| 3: dry, closed, with a drying powder | yes | no | no |
+[picture: air-rust | Only where water and air are both there does it rust. | Three closed tubes: a nail in water that is brown; a nail in boiled water under oil, clean; a nail in dry air over a drying powder, clean]
+Salt makes it even faster. So cars at the sea rust sooner.
+
+## How to stop it
+Keep **air and water away**:
+- **Paint**: bicycle, gate, roof
+- **Oil or grease**: chain, hoe, sewing machine
+- **Zinc** on top (*galvanised*): iron sheets, buckets, nails
+- **Another metal mixed in**: stainless steel for spoons
+
+> Real life: A hoe costs as much as several days of work. Clean it in the evening, dry it, and rub it with a little used oil. It lasts twice as long. This is all the chemistry you need for it.
+
+## Alike, but not the same
+| | Burning | Rusting | Breathing |
+| needs oxygen | yes | yes | yes |
+| gives out heat | much, quickly | a little, slowly | a little, steadily |
+| light | yes | no | no |
+| what is made | oxides | iron oxide | CO_2 and water |
+
+> Stop and think: why is boiled water used in tube 2, and oil put on top?
+Answer: In ordinary water there is dissolved air. Boiling drives it out. The oil is a lid, so that no new air gets in.
+[exercise]
+Q: What does iron need to rust?
+a) only water
+b) oxygen and water
+c) only oxygen
+A: b
+Why: Both must be there.
+
+Q: Why does oil protect a chain?
+a) It keeps air and water away
+b) It makes iron harder
+c) It is black
+A: a
+Why: Without the two no rust.
+
+Q: What does "galvanised" mean?
+a) painted red
+b) heated
+c) covered with zinc
+A: c
+Why: For example iron sheets for roofs.
+
+Q: What do burning, rusting and breathing have in common?
+a) They give light
+b) They need oxygen
+c) They need water from a tap
+A: b
+Why: All three join something with oxygen.
+[/exercise]
+# 6. Dirty air
+| What gets into the air | Where from | What it does |
+| smoke and dust | cooking fires, burning fields | cough, sore eyes, lung disease |
+| carbon monoxide CO | engines, charcoal | poison in the blood |
+| sulphur dioxide SO_2 | coal, diesel | **acid rain**, sick trees |
+| carbon dioxide CO_2 | everything that burns | makes the earth **warmer** |
+
+What can we do? A stove with a chimney, dry wood, cooking outdoors, planting trees, no burning of plastic (its smoke is poisonous), and walking short ways.
+[picture: air-clean | The same meal, but other air. | Left: a kitchen full of smoke with a coughing person; right: a stove with a chimney, an open window and a tree outside]
+> Imagine: a blanket. The CO_2 in the sky lies around the earth like a blanket. One blanket is good; without it we would freeze. But each year we put one more on top. It gets too warm, and the rain no longer comes when the maize needs it.
+
+> Stop and think: who breathes in most of the smoke in a smoky kitchen, and what would help them most cheaply?
+Answer: The one who cooks, and small children on the back or beside the fire. Cooking outside or under an open roof costs nothing. Dry wood makes less smoke.
+[exercise]
+Q: Which gas causes acid rain?
+a) sulphur dioxide
+b) nitrogen
+c) oxygen
+A: a
+Why: It joins with water and makes an acid.
+
+Q: Why should plastic not be burned?
+a) It is too heavy
+b) Its smoke is poisonous
+c) It does not burn
+A: b
+Why: Bury it, or better use it again.
+
+Q: Which gas makes the earth warmer?
+a) argon
+b) oxygen
+c) carbon dioxide
+A: c
+Why: It lies around the earth like a blanket.
+[/exercise]
+# Practical: What makes nails rust?
+## What you want to find out
+Whether iron needs air, water, or both for rusting.
+
+## Keep safe
+- Nails are sharp. Hot water burns: let it cool in a closed jar.
+- The drying powder (calcium chloride) is not for eating.
+
+## What you need
+Four equal clean nails, sandpaper, four tubes with stoppers, tap water, boiled water, cooking oil, salt, calcium chloride.
+
+**No laboratory?** Four small bottles with lids. In place of the drying powder take dry, just roasted rice or salt that was dried in a pan, under a piece of paper.
+
+## What you do
+1. Rub all nails with sandpaper until they shine.
+2. Tube A: nail half in **tap water**.
+3. Tube B: nail fully in **boiled** water, and 1 cm of **oil** on top.
+4. Tube C: drying powder, cotton wool on top, **dry** nail, stopper.
+5. Tube D: nail half in **salt water**.
+6. Write A to D and the date on them. Look at them each day for a week. Do not shake.
+## What you write down
+| Day | A: water and air | B: water only | C: air only | D: salt water and air |
+| 1 | | | | |
+| 3 | | | | |
+| 5 | | | | |
+| 7 | | | | |
+
+## What it tells you
+A rusts, D rusts more and faster, B and C stay shiny. So iron needs **both**, oxygen and water, and salt speeds it up. The nails B and C are the *control*: they show that one alone is not enough.
+
+## What can go wrong
+- B rusts a little: the water was not boiled long enough, or there was a hole in the oil. *Better:* boil for 10 minutes.
+- C rusts: the stopper leaks, or the powder is wet.
+- All stay shiny: the nails are galvanised. *Better:* take plain iron nails, or rub the zinc off.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| air is oxygen | only 21%; most is **nitrogen** | count the boxes |
+| oxygen burns | it makes **other** things burn | the fuel burns |
+| water on burning oil | **lid** on | water throws the oil up |
+| charcoal without smoke is safe | **CO** has no smell | it kills quietly |
+| water alone makes rust | water **and** oxygen | tube B stays shiny |
+| a glowing splint *goes out* in oxygen | it **relights** | it goes out in CO_2 |
+# Where you will meet it
+- **In the kitchen:** give the fire air from below; stack the wood loosely.
+- **In the field:** a strip without grass around the house before the dry months.
+- **With tools:** dry them, oil them, paint them.
+- **In your family:** tell everyone about the charcoal stove before the cold season. It may be the most important thing you learn this year.
+# In short
+- Air: 78% nitrogen, 21% oxygen, 1% others, 0.04% carbon dioxide.
+- Glowing splint relights: oxygen. Limewater milky: carbon dioxide.
+- Fire: fuel + oxygen + heat. Take one away.
+- Burning oil: lid, never water.
+- Too little air: carbon monoxide, without smell, deadly.
+- Rust: iron + oxygen + water. Paint, oil, zinc.
+
+Now explain the fire triangle to somebody at home with three sticks, and decide together where your sand or your lid is, in case it burns.
+[end exercise]
+Q: About how many parts of 100 parts of air are nitrogen?
+A: 78
+Why: Oxygen 21, and the rest about 1.
+
+Q: How many ml of oxygen are in 300 ml of air?
+A: 63 ml
+Why: 300 × 21 ÷ 100 = 63.
+
+Q: What is the test for oxygen?
+a) limewater turns milky
+b) a glowing splint bursts into flame
+c) it smells sweet
+A: b
+Why: Other gases do not do this.
+
+Q: How does sand put out a fire?
+a) It keeps the oxygen away
+b) It is fuel
+c) It is wet
+A: a
+Why: One side of the triangle is missing.
+
+Q: A fire starts in a switched-on electric heater. What is first?
+a) water
+b) blowing
+c) switch off the current
+A: c
+Why: Water conducts, and you could get a shock.
+
+Q: What is made when sulphur burns?
+a) carbon dioxide
+b) sulphur dioxide
+c) water
+A: b
+Why: Sulphur + oxygen.
+
+Q: Why is carbon monoxide so dangerous?
+a) You cannot smell it, and it takes the place of oxygen in the blood
+b) It burns the skin
+c) It is very hot
+A: a
+Why: People fall asleep and do not notice anything.
+
+Q: In which tube does a nail rust?
+a) boiled water with oil on top
+b) dry air
+c) tap water and air
+A: c
+Why: Oxygen and water are both there.
+
+Q: Which method protects an iron sheet on the roof for years?
+a) washing it
+b) a layer of zinc
+c) polishing it once
+A: b
+Why: Zinc keeps air and water away.
+
+Q: 100 ml of air stand over wet iron wool for a week. How many ml of gas are left?
+A: 79 ml
+Why: The 21 ml of oxygen are used up.
+
+Q: Complete: The thing that burns in a fire is called the ___.
+A: fuel
+Why: Oxygen makes it burn.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Take oxygen as 21% of the air.
+
+Q: Which gas do we need for breathing?
+a) nitrogen
+b) argon
+c) oxygen
+A: c
+Why: It is about one fifth of the air.
+
+Q: How many litres of oxygen are in 1000 litres of air?
+A: 210 litres
+Why: 1000 × 21 ÷ 100 = 210.
+
+Q: Why is air a mixture?
+a) Its parts can be separated without a reaction
+b) It is invisible
+c) It has a fixed formula
+A: a
+Why: And their amounts can change.
+
+Q: A gas puts out a burning splint and makes limewater milky. Which is it?
+a) oxygen
+b) carbon dioxide
+c) hydrogen
+A: b
+Why: The milky limewater is the proof.
+
+Q: With what is oxygen made in the laboratory?
+a) marble and acid
+b) iron and sulphur
+c) hydrogen peroxide and manganese dioxide
+A: c
+Why: The black powder is only a catalyst.
+
+Q: Why can oxygen be caught over water?
+a) It hardly dissolves in water
+b) It is heavier than water
+c) It reacts with water
+A: a
+Why: The bubbles rise and push the water out.
+
+Q: Which side of the triangle does **water** take away from a wood fire?
+a) fuel
+b) heat
+c) oxygen only
+A: b
+Why: It cools the wood below the temperature at which it burns.
+
+Q: Clothes on a person burn. What is right?
+a) run fast
+b) blow on them
+c) roll on the ground or use a blanket
+A: c
+Why: It keeps the oxygen away. Running brings more air.
+
+Q: Which word equation is right?
+a) carbon + oxygen -> carbon dioxide
+b) carbon dioxide + oxygen -> carbon
+c) carbon + nitrogen -> carbon dioxide
+A: a
+Why: Burning means joining with oxygen.
+
+Q: Where is carbon monoxide made?
+a) where much fresh air gets to the fire
+b) where a fire has too little air
+c) in the leaves of plants
+A: b
+Why: The carbon is burned only halfway.
+
+Q: What speeds up rusting?
+a) oil
+b) paint
+c) salt
+A: c
+Why: Therefore cars at the sea rust sooner.
+
+Q: Why is oil put on top of the boiled water?
+a) So that no air gets in
+b) So that the nail shines
+c) So that the water stays warm
+A: a
+Why: Then we have water without oxygen.
+
+Q: 400 ml of air stand over iron wool until nothing more happens. How many ml of oxygen were used?
+A: 84 ml
+Why: 400 × 21 ÷ 100 = 84.
+
+Q: Complete: Rust is a compound of iron, water and ___.
+A: oxygen
+Why: It is an iron oxide with water in it.
+[/quiz]
+[assignment]
+Instructions: Write clearly. Draw with a pencil. Total: 34 marks.
+
+Q: Draw a diagram that shows what is in the air, for example a row of ten boxes or a circle. Write the name and the percentage on each part. [5]
+Paper: blank
+A: Nitrogen 78% (1), oxygen 21% (1), others about 1% (1). The sizes fit to the numbers (1). It is neat and labelled (1).
+
+Q: Copy the table and fill it in for oxygen, carbon dioxide and nitrogen: a glowing splint, limewater, one use. [9]
+A: Oxygen: relights, stays clear, breathing in hospitals or welding. Carbon dioxide: goes out, milky, drinks or fire extinguishers. Nitrogen: goes out, stays clear, for example making fertiliser or keeping food fresh (1 for each right box).
+
+Q: Explain with the fire triangle how each of these stops a fire: (a) a lid on a pan, (b) water on a wood fire, (c) turning off the gas. [6]
+A: (a) No oxygen gets in (2). (b) The water takes away the heat (2). (c) The fuel is missing (2). One mark for the side, one for the explanation.
+
+Q: Look **around your home** for iron things. Write down two that rust and two that do not, and say for each why. Then give two pieces of advice. [8]
+A: Two rusting things with a reason: wet and without protection (2). Two without rust with a reason: paint, oil, zinc, stainless steel, dry (2 for the things, 2 for the reasons). Two sensible pieces of advice (2).
+
+Q: Write a short message (five sentences or more) for your village or your church that warns of charcoal stoves in closed rooms. Say **what** is made, **why** nobody notices it, and **what** one should do instead. [6]
+A: Carbon monoxide is made when there is too little air (1). It has no colour and no smell (1). It takes the place of oxygen in the blood and kills people in their sleep (1). Stove outside, or put it out before sleeping; warm blankets (2). Clear, friendly language (1).
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Total: 26 marks.
+
+Q: Here are the results of a group after seven days:
+
+| Tube | What was in it | The nail |
+| A | tap water, open | brown |
+| B | boiled water, oil on top | shiny |
+| C | dry air, calcium chloride | shiny |
+| D | salt water, open | very brown |
+
+What does a nail need to rust? Explain with the tubes. [4]
+A: Oxygen and water (1). In B the oxygen is missing, and there is no rust (1). In C the water is missing, and there is no rust (1). In A both are there, and it rusts (1).
+
+Q: What does tube D show? [1]
+A: Salt makes rusting faster (1).
+
+Q: What is the job of (a) boiling the water, (b) the oil, (c) the calcium chloride? [3]
+A: (a) It drives out the dissolved air (1). (b) It keeps new air out (1). (c) It takes the water out of the air (1).
+
+Q: Name two things that had to be the same in all tubes. [2]
+A: For example: kind and size of nail, rubbed clean, temperature, number of days (1 each).
+
+Q: Draw the apparatus in which oxygen is made from hydrogen peroxide and caught over water. Label five parts. [7]
+Paper: blank
+A: Flask closed with a stopper (1). Funnel reaches into the liquid (1). Delivery tube begins above the liquid (1) and ends under the gas jar in the water (1). Five right labels: flask, funnel, delivery tube, trough, gas jar, peroxide with manganese dioxide (3; 1 for two labels, 2 for four).
+
+Q: How do you test that the jar holds oxygen? Write what you do and what you see. [2]
+A: Put a glowing splint into it (1). It bursts into flame (1).
+
+Q: In a cylinder there were 80 ml of air over wet iron wool. Readings of the gas: day 0: 80 ml, day 2: 72 ml, day 4: 66 ml, day 6: 64 ml, day 8: 64 ml. (a) How many ml of oxygen were used? (b) What percentage is this? (c) Why did it stop after day 6? (d) Name the gas that is left. [7]
+A: (a) 80 − 64 (1) = 16 ml (1). (b) 16 ÷ 80 × 100 (1) = 20% (1). (c) All the oxygen was used up (1). (d) Mostly nitrogen (1), with a little argon (1).
+[/practical questions]

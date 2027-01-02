@@ -1,0 +1,579 @@
+Title: Elements, compounds and mixtures: the building blocks of everything
+Topic: Elements, compounds and mixtures
+Summary: With about one hundred letters nature writes every thing in the world. We learn to know these letters and their signs, see how they join into words, why salt is harmless though it is made of two dangerous things, and how to tell a real compound from a mere mixture.
+Objectives:
+- Say what an element, a compound and a mixture are
+- Write the names and symbols of the first twenty elements
+- Tell atoms and molecules apart
+- Read a formula and count its atoms
+- Name differences between compounds and mixtures
+- Show by experiment that iron and sulphur make something new
+===
+# Why this matters to you
+On the bag of fertiliser it says **23:21:0+4S**. On a salt packet: **iodised, NaCl**. On a medicine: **Fe**, for weak blood. On a battery: **Li**. Whoever cannot read these signs must believe what the seller says.
+
+They are not secret writing. They are letters of an alphabet that is the same in Malawi, in China and in Brazil. There are only about one hundred of them, and for your whole time at school you need twenty. After today you can read **H_2O** as easily as your own name.
+
+And you get an answer to a strange question: *sodium* is a metal that explodes in water, *chlorine* is a poisonous gas. The two together are … the salt on your egg. How can this be?
+[picture: elements-salt | Two dangerous things join, and make something that we eat. | A piece of sodium that flames in water, plus a green cloud of chlorine with a skull, equals a heap of salt beside a boiled egg]
+# Before we start
+## What is this topic about?
+> Imagine: the 26 letters of the alphabet. With them you can write "mango", "minibus" and every book in the world. No new letter is ever needed; they are only joined in another way. In nature the letters are called **elements**. The words made of them are **compounds**. And if you throw many words into one bag, without joining them, you have a **mixture**.
+
+Letter, word, bag of words. Keep these three pictures in mind, and nothing can go wrong in this topic.
+
+## What you need from before
+- All matter is made of tiny particles.
+- **Pure** means: only one substance in it.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| element | a substance of one kind of atom only; cannot be broken into simpler ones |
+| atom | the smallest part of an element |
+| symbol | the short sign of an element, like O |
+| compound | two or more elements **joined** by a reaction |
+| molecule | a small group of atoms holding on to each other |
+| formula | tells which atoms, and how many: H_2O |
+| mixture | several substances together, but **not joined** |
+| alloy | a mixture of metals, like brass |
+| metal | shiny, carries current, can be hammered flat |
+| non-metal | the others: carbon, oxygen, sulphur |
+# 1. Elements: the letters
+Take pure gold, and cut it, and cut it again. Always gold. Heat it, hammer it, do what you like: you cannot make anything simpler out of it. Gold is an **element**.
+
+> Key idea: An **element** is a substance that cannot be broken down into simpler substances. It has only **one kind of atom**. An **atom** is the smallest part of an element.
+
+There are more than a hundred elements. About ninety are found in nature. Most are metals.
+| Metals | Non-metals |
+| iron, copper, gold, aluminium, zinc, sodium | oxygen, carbon, sulphur, chlorine, nitrogen |
+| shiny | mostly dull |
+| carry current and heat | mostly do not |
+| can be hammered flat | break when hit |
+| solid (but mercury is liquid) | many are gases |
+[picture: elements-metals | Metals shine and bend. Non-metals are dull and break. | Left: copper wire, iron nail, gold ring; right: a piece of charcoal, yellow sulphur powder, a balloon with oxygen]
+## Each one has a sign
+The **symbol** has one letter or two. The rules:
+1. The first letter is always **big**.
+2. The second, if there is one, is always **small**: Co is cobalt, but CO is a poisonous gas of carbon and oxygen!
+3. Some come from **Latin**, so they look strange: Na (natrium) for sodium, K (kalium) for potassium, Fe (ferrum) for iron, Cu (cuprum) for copper.
+
+> Stop and think: a student writes AL for aluminium. What is wrong?
+Answer: The second letter must be small: Al. This is no small thing. In CO and Co it is the difference between a gas that kills and a metal.
+[exercise]
+Q: What is an element?
+a) a substance that cannot be broken into simpler ones
+b) everything that is solid
+c) a mixture of atoms
+A: a
+Why: It has only one kind of atom.
+
+Q: Which one is a non-metal?
+a) copper
+b) sulphur
+c) zinc
+A: b
+Why: It is dull, yellow, breaks, and carries no current.
+
+Q: Which way of writing is right for calcium?
+a) CA
+b) ca
+c) Ca
+A: c
+Why: First letter big, second small.
+
+Q: What is the smallest part of an element called?
+a) a grain
+b) an atom
+c) a formula
+A: b
+Why: Smaller pieces would not be this element any more.
+[/exercise]
+# 2. The first twenty
+Learn them like a song, in groups of four. Number, name, sign:
+| 1 | hydrogen | **H** | 11 | sodium | **Na** |
+| 2 | helium | **He** | 12 | magnesium | **Mg** |
+| 3 | lithium | **Li** | 13 | aluminium | **Al** |
+| 4 | beryllium | **Be** | 14 | silicon | **Si** |
+| 5 | boron | **B** | 15 | phosphorus | **P** |
+| 6 | carbon | **C** | 16 | sulphur | **S** |
+| 7 | nitrogen | **N** | 17 | chlorine | **Cl** |
+| 8 | oxygen | **O** | 18 | argon | **Ar** |
+| 9 | fluorine | **F** | 19 | potassium | **K** |
+| 10 | neon | **Ne** | 20 | calcium | **Ca** |
+
+Five more that you meet everywhere: iron **Fe**, copper **Cu**, zinc **Zn**, silver **Ag**, gold **Au**.
+
+> Tip: A sentence helps for the first ten: "**H**ungry **He**lena **Li**kes **Be**ans, **B**ut **C**lever **N**eighbours **O**nly **F**ry **Ne**ver." Nonsense? Yes! And for just this reason one does not forget it. Make your own one in Chichewa for the next ten.
+[picture: elements-twenty | Your first twenty friends. | A table with twenty boxes in rows, each with number, symbol and name; metals blue and non-metals yellow]
+> Imagine: the first week in a new class. At first there are forty strange faces. After a few days you know: this one is loud, this one shares food, that one is always alone. Learn the elements in this way too. **Helium** is always alone. **Oxygen** makes friends with everybody. **Sodium** loses its temper as soon as it sees water.
+
+> Stop and think: on the bag it says "N : P : K". What is in it?
+Answer: Nitrogen, phosphorus and potassium: the three elements that plants need most.
+[exercise]
+Q: What is the symbol of potassium?
+a) P
+b) Po
+c) K
+A: c
+Why: From the Latin word kalium. P is phosphorus.
+
+Q: Which element has the symbol Na?
+a) sodium
+b) nitrogen
+c) neon
+A: a
+Why: From natrium.
+
+Q: Which number has oxygen in the list?
+A: 8
+Why: It stands between nitrogen (7) and fluorine (9).
+
+Q: Which symbol belongs to iron?
+a) Ir
+b) Fe
+c) I
+A: b
+Why: From ferrum.
+[/exercise]
+# 3. Compounds: the words
+When atoms of **different** elements join in a reaction, something new is born, a **compound**. And it is quite different from its parents:
+| Parents | Child |
+| hydrogen: burns. Oxygen: makes things burn. | **water**: puts fire out! |
+| sodium: explodes in water. Chlorine: poison. | **salt**: we eat it. |
+| carbon: black. Oxygen: a gas. Hydrogen: a gas. | **sugar**: white and sweet. |
+
+> Think of: eggs, flour and sugar. Once the cake is baked, nobody can take the egg out again. It tastes neither like flour nor like egg. Something new has been made. This is how it is with a compound. In a fruit salad, on the other hand, a banana stays a banana.
+
+> Remember: A compound does **not** have the properties of its elements. So salt is not dangerous, though its parents are.
+
+## Molecules
+Many atoms hold on to each other in little groups. Such a group is a **molecule**.
+- H_2O: a group of three, water.
+- O_2: two *equal* atoms. This is a molecule, but of an **element**, for there is only one kind of atom.
+
+So oxygen in the air does not run about alone, but always in pairs. The same is true for H_2, N_2 and Cl_2.
+[picture: elements-molecules | One kind of ball: element. Different balls joined: compound. | Groups of coloured balls with names: O2, H2, N2 as elements; H2O, CO2, NH3 as compounds]
+## Reading a formula
+The small number **behind** a letter tells how many there are of this atom. No number means **one**.
+| Formula | Atoms | Together |
+| H_2O | 2 hydrogen, 1 oxygen | 3 |
+| CO_2 | 1 carbon, 2 oxygen | 3 |
+| NaCl | 1 sodium, 1 chlorine | 2 |
+| CaCO_3 | 1 calcium, 1 carbon, 3 oxygen | 5 |
+| C_6H_12O_6 | 6 carbon, 12 hydrogen, 6 oxygen | 24 |
+
+[picture: elements-formula | The small number belongs to the letter before it. | The formula H2SO4 in big letters with three arrows: 2 hydrogen, 1 sulphur because no number stands there, 4 oxygen; together 7 atoms]
+> Example: How many kinds of elements, and how many atoms are in H_2SO_4?
+1. Letters that are big: H, S, O. So **3 elements**.
+2. Atoms: 2 + 1 + 4 = **7**.
+
+> Stop and think: is H_2O_2 the same as H_2O? There is only one more oxygen in it …
+Answer: No! H_2O is water. H_2O_2 is hydrogen peroxide, which bleaches hair and burns the skin. One atom more makes another substance.
+[exercise]
+Q: What is a compound?
+a) several elements joined by a reaction
+b) two metals lying side by side
+c) another name for an atom
+A: a
+Why: Something new has been made.
+
+Q: How many atoms are in one molecule of CO_2?
+A: 3
+Why: 1 carbon + 2 oxygen.
+
+Q: How many different elements are in CaCO_3?
+A: 3
+Why: Calcium, carbon and oxygen.
+
+Q: What is O_2?
+a) a compound
+b) a molecule of an element
+c) a mixture
+A: b
+Why: There is only one kind of atom in it.
+
+Q: How many hydrogen atoms are in C_2H_6?
+A: 6
+Why: The small number stands behind the H.
+[/exercise]
+# 4. Mixtures: the bag of words
+A **mixture** has several substances in it, which are only *lying together*. Nobody has joined anybody. Each keeps its own ways.
+
+Air: nitrogen, oxygen and some others. Sea water. Soil. Tea with sugar. Porridge. **Brass**, a mixture of the metals copper and zinc, which is called an **alloy**.
+| | **Compound** | **Mixture** |
+| Made by | a reaction | only putting together |
+| Parts are | **joined** | not joined |
+| How much of each? | always the **same** | as you like |
+| Properties | **new** ones | those of the parts |
+| Separate by | a reaction only | sieving, filtering, magnet … |
+| Melting point | one, sharp | over several degrees |
+| Example | salt, water, sugar | air, soil, brass |
+
+> Imagine: a wedding. Two people who stand in the same minibus are a *mixture*: at the next stop each one goes their own way. Two who get married are a *compound*: they have a new name, a new home, and it takes more than opening a door to part them.
+
+## Two kinds of mixture
+- **Same everywhere**: you cannot see the parts. Salt water, air, brass.
+- **Not the same everywhere**: you see them. Soil, maize with beans, fruit salad.
+[picture: elements-compare | Element, compound, mixture: look at the balls. | Four boxes of balls: single equal balls; equal pairs; joined groups of two colours; and different balls and groups lying side by side not joined]
+## Look at the picture, and name it
+This comes in nearly every examination. Ask two questions:
+1. Are all the **groups** the same? No: **mixture**. Yes: pure. Go on.
+2. Is there **one** kind of ball in it, or several? One: **element**. Several, joined: **compound**.
+
+> Stop and think: is the air a compound of nitrogen and oxygen?
+Answer: No, a mixture. Both are still there with their own ways: the oxygen of the air makes fire burn. The amounts change from place to place, and one can separate them without a reaction, by cooling.
+[exercise]
+Q: Which one is a mixture?
+a) water
+b) gold
+c) soil
+A: c
+Why: Sand, clay, humus and water, not joined.
+
+Q: What is an alloy?
+a) a compound of two gases
+b) a mixture of metals
+c) a pure metal
+A: b
+Why: For example brass, of copper and zinc.
+
+Q: How can a compound be split into its elements?
+a) with a sieve
+b) with a magnet
+c) only by a reaction
+A: c
+Why: The atoms are joined.
+
+Q: In a box there are only equal groups of one red and one blue ball. What is it?
+a) a compound
+b) an element
+c) a mixture
+A: a
+Why: All groups are the same, with two kinds of atom in each.
+
+Q: Sea water can have more or less salt in it. What does this show?
+a) It is an element
+b) It is a mixture
+c) It is a compound
+A: b
+Why: In a compound the amounts are always the same.
+[/exercise]
+# 5. Iron and sulphur: the famous proof
+**Iron** is grey, heavy and sticks to a magnet. **Sulphur** is yellow.
+
+*First:* stir iron filings and sulphur powder together. A grey-yellow powder. Under a lens you see both. A magnet pulls the iron out. So: **mixture**.
+
+*Then:* heat it. It begins to glow red, and goes on glowing even when you take the flame away. What is left is a **black** lump. A magnet does not pull it. So: something new, a **compound**, iron sulphide:
+= iron + sulphur -> iron sulphide
+= Fe + S -> FeS
+[picture: elements-iron | Before: the magnet wins. After: the magnet has lost. | Left: yellow and grey dots mixed, a magnet pulls out the grey ones; middle: heat; right: a black lump that the magnet does not pull]
+| | Mixture of iron and sulphur | Iron sulphide |
+| Colour | grey and yellow | black |
+| Magnet | pulls the iron out | nothing happens |
+| In water | sulphur floats, iron sinks | all sinks |
+| With acid | hydrogen: no smell | a gas that smells of bad eggs, **poisonous** |
+
+> Think of: two strangers at a dance. At first each one dances alone; you could lead one of them out of the room by the hand. Then comes the fire of the music, and they hold each other so firmly that nobody can pull one out without the other. The magnet is the hand that tries.
+
+> Real life: Names tell you who is in it. A compound of two elements often ends in **-ide**: sodium chlor*ide*, iron ox*ide* (rust), iron sulph*ide*. If there is oxygen as a third in it, it often ends in **-ate**: calcium carbon*ate* (chalk, limestone), ammonium nitr*ate* (fertiliser).
+
+> Stop and think: why does the mixture go on glowing when the flame is taken away?
+Answer: The reaction itself gives out heat. The flame was only needed to start it, like a match for a fire.
+[exercise]
+Q: How do you get the iron out of a mixture of iron and sulphur?
+a) with a magnet
+b) by heating
+c) not at all
+A: a
+Why: Nothing is joined yet.
+
+Q: What is made when iron and sulphur are heated together?
+a) iron oxide
+b) iron sulphide
+c) brass
+A: b
+Why: The name ends in -ide: two elements.
+
+Q: What does the magnet do with iron sulphide?
+a) pulls it strongly
+b) turns it grey
+c) nothing
+A: c
+Why: The compound no longer has the properties of iron.
+
+Q: Which compound contains oxygen, as its name says?
+a) sodium chloride
+b) iron sulphide
+c) calcium carbonate
+A: c
+Why: The ending -ate tells of oxygen.
+[/exercise]
+# Practical: Mixture or compound? Iron and sulphur
+## What you want to find out
+Whether iron and sulphur are only mixed, or have become something new after heating.
+
+## Keep safe
+- Glasses on, window open or outdoors: a little poisonous gas can come off.
+- Put a loose plug of mineral wool on the tube. Use **small** amounts.
+- Your **teacher** does the test with acid, a tiny bit, outdoors.
+
+## What you need
+7 g of iron filings, 4 g of sulphur powder, balance, boiling tube, holder, burner, magnet in a small plastic bag, lens, paper.
+
+**No laboratory?** Show the first half with sand and iron filings (a magnet pulled through sand collects iron). For "something new" heat a spoon of **sugar** over a candle: it becomes brown, black, and smells. Neither sweet nor white any more: a chemical change.
+
+## What you do
+1. Look at iron and at sulphur alone with the lens. Test both with the magnet.
+2. Mix them on paper. Look again. Test with the magnet **in its bag** (then you get the iron off again).
+3. Put the mixture into the tube, about a quarter full. Heat the **bottom** strongly until it glows.
+4. Take the flame away. Watch.
+5. Let it get quite cold. Take out the lump (the teacher may have to break the tube in a cloth). Test it with the lens and the magnet.
+[picture: elements-practical | Look, magnet, heat, look again, magnet again. | Four numbered steps: powders on paper under a lens, a magnet in a bag over the mixture, a tube heated over a burner and glowing, a black lump with the magnet]
+## What you write down
+| | Iron | Sulphur | Mixture | After heating |
+| Colour | | | | |
+| Under the lens | | | | |
+| Pulled by the magnet? | | | | |
+
+## What it tells you
+In the mixture both kept their own properties, and the magnet could part them. After heating there is a black substance that no magnet pulls. New properties: a new substance, a compound.
+
+## What can go wrong
+- The magnet still pulls it: there was too much iron, or it did not react everywhere. *Better:* weigh 7 g to 4 g, and mix well.
+- It does not glow: dry it, and heat more strongly at one place.
+- Iron sticks to the magnet for ever: you forgot the bag.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| NA, CL, MG | Na, Cl, Mg | second letter small |
+| P for potassium | **K** | P is phosphorus |
+| O_2 is a compound | a molecule of an **element** | only one kind of atom |
+| air is a compound | a **mixture** | not joined, amounts differ |
+| H_2O has 2 atoms | **3** atoms | 2 H and 1 O |
+| salt must be poisonous like chlorine | new properties | a compound is something new |
+# Where you will meet it
+- **On the farm:** 23:21:0+4S means 23 parts nitrogen, 21 parts phosphorus (counted as its oxide), no potassium and 4 parts sulphur in 100.
+- **At the clinic:** iron tablets (Fe) for the blood, zinc (Zn) for diarrhoea, iodine (I) in salt against goitre.
+- **In the pocket:** coins are alloys. Pure metal would be too soft.
+- **Later:** all equations of chemistry are written with these signs.
+# In short
+- Element: one kind of atom. Cannot be made simpler.
+- Compound: different atoms **joined**. New properties.
+- Mixture: together, not joined. Can be separated easily.
+- Symbols: first letter big, second small. Na, K, Fe, Cu!
+- Small number behind = how many of this atom.
+- Magnet test: it pulls iron, but not iron sulphide.
+
+Now find three packets at home with a formula or a symbol on them, and explain one of them to your family.
+[end exercise]
+Q: Which one is an element?
+a) salt
+b) copper
+c) brass
+A: b
+Why: Salt is a compound, brass is a mixture.
+
+Q: What is the symbol of magnesium?
+a) Mg
+b) Ma
+c) MG
+A: a
+Why: First letter big, second small.
+
+Q: Which element has the symbol S?
+a) sodium
+b) silicon
+c) sulphur
+A: c
+Why: Sodium is Na, silicon is Si.
+
+Q: How many atoms are in H_2SO_4?
+A: 7
+Why: 2 + 1 + 4 = 7.
+
+Q: How many different elements are in NaHCO_3 (baking soda)?
+A: 4
+Why: Sodium, hydrogen, carbon and oxygen.
+
+Q: A box shows single red balls and blue pairs side by side. What is it?
+a) a compound
+b) a mixture
+c) an element
+A: b
+Why: Not all groups are the same.
+
+Q: Which property shows that iron sulphide is a new substance?
+a) It is a solid
+b) It has a mass
+c) A magnet does not pull it
+A: c
+Why: Iron was pulled, sulphur was yellow. Both properties are gone.
+
+Q: Which one can be separated by filtering?
+a) muddy water
+b) water into hydrogen and oxygen
+c) salt into sodium and chlorine
+A: a
+Why: It is a mixture. Compounds need a reaction.
+
+Q: What does "K" on a bag of fertiliser mean?
+a) calcium
+b) phosphorus
+c) potassium
+A: c
+Why: From the Latin word kalium.
+
+Q: Which sentence about a compound is true?
+a) It has the properties of its elements
+b) Its parts are always there in the same amounts
+c) One can sieve it apart
+A: b
+Why: Water always has 2 hydrogen to 1 oxygen.
+
+Q: Complete: A small group of atoms holding on to each other is a ___.
+A: molecule
+Why: For example H_2O or O_2.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. You may **not** use the table of elements.
+
+Q: What is the symbol of calcium?
+a) C
+b) Ca
+c) Cl
+A: b
+Why: C is carbon, Cl is chlorine.
+
+Q: Which element is Cu?
+a) copper
+b) carbon
+c) calcium
+A: a
+Why: From the Latin cuprum.
+
+Q: Which one is a metal?
+a) nitrogen
+b) phosphorus
+c) aluminium
+A: c
+Why: It shines and carries current.
+
+Q: Which element has number 6?
+a) oxygen
+b) carbon
+c) neon
+A: b
+Why: H, He, Li, Be, B, C.
+
+Q: How many oxygen atoms are in Fe_2O_3?
+A: 3
+Why: The number behind the O.
+
+Q: How many atoms are in one molecule of NH_3?
+A: 4
+Why: 1 nitrogen + 3 hydrogen.
+
+Q: How many different elements are in C_6H_12O_6?
+A: 3
+Why: Carbon, hydrogen and oxygen.
+
+Q: What is the difference between CO and Co?
+a) There is none
+b) CO is a compound, Co is an element
+c) Co is a gas
+A: b
+Why: Two big letters are two elements.
+
+Q: Which one is a compound?
+a) water
+b) air
+c) oxygen
+A: a
+Why: Hydrogen and oxygen joined.
+
+Q: What is true for brass?
+a) It is an element
+b) It is a compound with a fixed formula
+c) It is a mixture of copper and zinc
+A: c
+Why: One can take more or less zinc.
+
+Q: Which elements are in iron oxide?
+a) iron and oxygen
+b) iron and sulphur
+c) iron, carbon and oxygen
+A: a
+Why: Oxide = with oxygen.
+
+Q: Sulphur and iron are stirred without heating. What do you have?
+a) a compound
+b) a mixture
+c) a new element
+A: b
+Why: A magnet can still separate them.
+
+Q: A box shows many equal pairs of two green balls. What is it?
+a) molecules of an element
+b) a mixture
+c) a compound
+A: a
+Why: Only one kind of ball.
+
+Q: Complete: The sign Na stands for the element ___.
+A: sodium
+Why: From natrium.
+[/quiz]
+[assignment]
+Instructions: Work neatly and check big and small letters. Total: 32 marks.
+
+Q: Write the names and symbols of the first ten elements **from your head**. Then check, and write the wrong ones three times. [5]
+A: H, He, Li, Be, B, C, N, O, F, Ne with names: half a mark for each right pair. The corrections are done.
+
+Q: Write a table for these six: CO_2, sea water, iron, NaCl, soil, O_2. Say for each whether it is an element, a compound or a mixture, and give a short reason. [6]
+A: CO_2 compound, sea water mixture, iron element, NaCl compound, soil mixture, O_2 element (half a mark each, 3). Six fitting reasons (half a mark each, 3).
+
+Q: For each formula write which atoms and how many: (a) MgO (b) H_2S (c) K_2CO_3 (d) CH_4. [6]
+A: (a) 1 magnesium, 1 oxygen (1). (b) 2 hydrogen, 1 sulphur (1). (c) 2 potassium, 1 carbon, 3 oxygen (2). (d) 1 carbon, 4 hydrogen (2).
+
+Q: Draw four boxes with balls: an element with single atoms, an element with molecules, a compound, and a mixture of two elements. Write the name under each. [8]
+Paper: blank
+A: Single equal balls (2). Equal pairs of the same colour (2). Equal groups of different colours that touch (2). Different balls or groups that do not touch each other (2).
+
+Q: Look in your **kitchen, on the farm or in the shop** for four things. Say for each whether it is pure or a mixture, and how you know. [4]
+A: One mark for each fitting example with a reason, for example: iodised salt is a mixture, there is iodine in it; soil is a mixture, one sees different grains; sugar is pure, only one substance.
+
+Q: "Chlorine is a poison. So salt is also a poison." Explain in three sentences why this is wrong. [3]
+A: Salt is a compound (1). In the reaction a new substance was made (1). It has new properties and not those of chlorine (1).
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Total: 23 marks.
+
+Q: You get a grey-yellow powder P. It was made from iron filings and sulphur. Part of it was heated and became a black solid Q. Copy the table and fill it in.
+
+| Test | P | Q |
+| colour | grey and yellow | |
+| magnet | | |
+| stirred into water | | |
+ [5]
+A: Q is black (1). Magnet: pulls out grey iron from P (1), nothing with Q (1). Water: in P the sulphur floats and the iron sinks (1), Q all sinks (1).
+
+Q: Which of them is a mixture, and which a compound? Give one reason for each from the table. [4]
+A: P is a mixture (1), because the magnet can separate it (1). Q is a compound (1), because it has new properties: black, not pulled by the magnet (1).
+
+Q: Write the word equation and the symbol equation for what happened. [2]
+A: iron + sulphur -> iron sulphide (1). Fe + S -> FeS (1).
+
+Q: Why is the magnet put into a plastic bag? [2]
+A: The filings stick to the bag and not to the magnet (1). When the magnet is pulled out, they fall off (1).
+
+Q: The mixture went on glowing when the burner was taken away. What does this show? [2]
+A: The reaction gives out heat (1). The flame was only needed to start it (1).
+
+Q: 7 g of iron and 4 g of sulphur react completely. How many grams of iron sulphide are made? And if one takes 14 g of iron, how much sulphur is needed? [3]
+A: 7 + 4 = 11 g (1). 14 is two times 7 (1), so 2 × 4 = 8 g of sulphur (1).
+
+Q: Describe an experiment to separate a mixture of **sand, salt and iron filings** into three. Write the steps in the right order. [5]
+A: Pull the iron out with a magnet (1). Stir the rest into water, so that the salt dissolves (1). Filter; the sand stays in the paper (1). Evaporate the water (1); the salt stays in the dish (1).
+[/practical questions]

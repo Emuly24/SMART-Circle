@@ -312,6 +312,45 @@ c) with filter paper
 A: a
 Why: They do not mix. The water is below and can be let out.
 [/exercise]
+# Practical: The colours hidden in black ink
+## What you want to find out
+How many colours are in a black felt pen, and whether two black pens are the same inside.
+
+## Keep safe
+- Nothing here is dangerous. Protect your clothes from the ink.
+
+## What you need
+Two strips of filter paper (about 3 cm by 15 cm), two different black felt pens that run in water, a tall glass or beaker, water, a pencil, a ruler, a stick and a paper clip.
+
+**No laboratory?** White tissue or a strip of the white edge of a newspaper does it too. Take a jam jar for the glass. If your pen does not run in water, take a little spirit in place of the water, away from fire.
+
+## What you do
+1. Draw a **pencil** line 2 cm from the end of each strip.
+2. Put a small dot of ink on its middle. Let it dry. Put a second dot on the same place.
+3. Pour water into the glass, only **1 cm** high.
+4. Hang the strip from the stick. Its end touches the water, the dot stays **above** it.
+5. Wait and do not touch it. When the water has nearly reached the top, take the strip out and mark with the pencil at once how far the water came.
+6. Let it dry. Measure from the pencil line to the middle of each colour, and to the mark of the water.
+[picture: sep-practical | The dot hangs above the water. The water climbs, and takes the colours along. | A strip of paper hangs from a stick in a glass; the pencil line and the dot are above the water; beside it the finished strip with three spots and a ruler]
+## What you write down
+| | Pen 1 | Pen 2 |
+| Number of colours | | |
+| Way of the water (cm) | | |
+| Colour 1: way (cm) | | |
+| Colour 2: way (cm) | | |
+| Colour 3: way (cm) | | |
+
+For each colour work out how far it came compared with the water. This number is called **Rf**:
+= Rf = way of the colour ÷ way of the water
+
+## What it tells you
+Several spots: the ink is a **mixture**. One spot: probably a pure dye. The colour that dissolves best in water and holds least to the paper runs farthest. If two pens have the same spots with the same Rf, the same dyes are in them. In this way the police find out with which pen something was written.
+
+## What can go wrong
+- The dot hung **in** the water: the ink washes out into the glass.
+- The line was drawn with a pen: its ink runs too. So take a pencil.
+- The dot was too big: the colours run into each other. *Better:* small dots, one on top of the other.
+- The water ran off the top of the paper: then the Rf cannot be worked out.
 # Mistakes to watch for
 | ✗ Wrong | ✓ Right | Why |
 | Filter salt water to get the salt | **evaporate** it | dissolved salt goes through the paper |
@@ -403,3 +442,146 @@ Q: A green leaf juice gives four spots on the paper. How many dyes are in it at 
 A: 4
 Why: Each spot is at least one dye.
 [/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Ask each time: what can this one do that the others cannot?
+
+Q: Which one is a mixture?
+a) sugar
+b) tea with milk
+c) distilled water
+A: b
+Why: Several things, and none of them joined.
+
+Q: Salt is stirred into water. What is the salt called?
+a) the solute
+b) the solvent
+c) the residue
+A: a
+Why: It is what gets dissolved.
+
+Q: What is in the filter paper after filtering muddy water?
+a) the filtrate
+b) the solution
+c) the residue
+A: c
+Why: What stays behind.
+
+Q: Which mixture can be separated by filtering?
+a) sugar and water
+b) chalk powder and water
+c) spirit and water
+A: b
+Why: Chalk does not dissolve.
+
+Q: With which method do you get salt from sea water most simply?
+a) filtering
+b) a magnet
+c) evaporation
+A: c
+Why: The water leaves, the salt stays.
+
+Q: How do you get pure **water** from sea water?
+a) distillation
+b) evaporation in an open dish
+c) chromatography
+A: a
+Why: The vapour is cooled and caught.
+
+Q: Where does the cold water go into the condenser?
+a) at the top
+b) at the bottom
+c) in the flask
+A: b
+Why: So the outer pipe is always full.
+
+Q: Spirit boils at 78 °C and water at 100 °C. Which one comes over first?
+a) water
+b) both together
+c) spirit
+A: c
+Why: It has the lower boiling point.
+
+Q: Oil swims on water. Which tool separates them?
+a) a filter paper
+b) a separating funnel
+c) a magnet
+A: b
+Why: The lower liquid runs out through the tap.
+
+Q: Why is the line in chromatography drawn with a pencil?
+a) Pencil does not dissolve and does not run
+b) It is easier to rub out
+c) It looks darker
+A: a
+Why: Ink would run along with the others.
+
+Q: Water climbed 10 cm, and a colour 6 cm. What is the Rf of this colour?
+A: 0.6
+Why: 6 ÷ 10 = 0.6.
+
+Q: Iron nails fell into a heap of sand. What is the quickest way?
+a) water and a filter
+b) burning
+c) a magnet
+A: c
+Why: Only iron is pulled.
+
+Q: 200 g of sea water give 7 g of salt. How many grams of salt do 1000 g give?
+A: 35 g
+Why: 1000 is 5 times 200, and 5 × 7 = 35.
+
+Q: Complete: What runs through the filter paper is called the ___.
+A: filtrate
+Why: What stays is the residue.
+[/quiz]
+[assignment]
+Instructions: Draw with a pencil and a ruler. Total: 34 marks.
+
+Q: Choose the best method for each, and say which difference it uses: (a) tea leaves from tea, (b) salt from salt water, (c) water from salt water, (d) colours of a flower, (e) cooking oil from water. [10]
+A: (a) Filtering or a sieve: size, the leaves do not dissolve. (b) Evaporation: only the water evaporates. (c) Distillation: boiling point; the vapour is caught. (d) Chromatography: dissolving and holding to the paper. (e) Separating funnel: they do not mix, the density. For each: method (1), difference (1).
+
+Q: Draw the apparatus for simple distillation. Label the flask, thermometer, condenser, water in, water out, and beaker. [8]
+Paper: blank
+A: Closed flask over a burner (1). The bulb of the thermometer is at the side arm, not in the liquid (1). Condenser slopes down (1). Water in at the bottom, out at the top (1). Open beaker at the end (1). Six right labels (3; half a mark each).
+
+Q: Somebody spilt **rice, salt and iron nails** into one bucket. Write the steps to get all three back, in the right order, and give a reason for each. [6]
+A: Magnet pulls out the nails (1), only iron is pulled (1). Add water and stir, the salt dissolves (1), and pour through a sieve or filter: the rice stays (1). Evaporate the water (1), the salt is left (1).
+
+Q: Find three examples **in your home or village** where people separate mixtures. Say what is separated, how, and which difference is used. [6]
+A: For each: what and how (1), the difference (1). For example: winnowing maize: the wind carries away light husks; sieving flour: size; picking stones out of beans: looks; making salt: evaporation; skimming milk: cream is lighter.
+
+Q: Two people say: "Filtering makes sea water into drinking water." "No, distilling does." Who is right? Explain with the size of the particles. [4]
+A: The second one (1). Dissolved salt is split into tiny particles (1) that go through the holes of the paper (1). In distilling only the water becomes vapour, and the salt stays behind (1).
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Total: 25 marks.
+
+Q: A student tested the black ink of two pens and measured from the pencil line. The water climbed 12.0 cm both times.
+
+| Spot | Pen A | Pen B |
+| yellow | 10.8 cm | |
+| red | 6.0 cm | 6.0 cm |
+| blue | 3.6 cm | 3.6 cm |
+
+Work out the Rf of yellow, red and blue. [3]
+A: Yellow 10.8 ÷ 12.0 = 0.9 (1). Red 6.0 ÷ 12.0 = 0.5 (1). Blue 3.6 ÷ 12.0 = 0.3 (1).
+
+Q: How many dyes are in each pen? Which ones do they have in common? [3]
+A: Pen A three (1), pen B two (1). Red and blue are in both (1).
+
+Q: A cheque was written with one of the two pens. Its ink gives spots at 0.5 and 0.3 only. Which pen was it? Explain. [2]
+A: Pen B (1), because the yellow spot with 0.9 is missing (1).
+
+Q: Draw the strip in the glass at the **start**. Show the level of the water, the pencil line and the dot. [4]
+Paper: blank
+A: The paper touches the water (1). Pencil line and dot are above the water (1). The strip hangs straight and does not touch the glass (1). Labels (1).
+
+Q: What would happen if (a) the dot were below the water, (b) the line were drawn with a ball pen? [2]
+A: (a) The ink would dissolve into the water of the glass (1). (b) The ink of the line might run too and disturb the result (1).
+
+Q: You get a mixture of sand and salt with a mass of 20 g. Describe how you find out how many grams of salt are in it. Name the tools. [7]
+A: Stir it into water in a beaker (1) until the salt is dissolved (1). Filter it through paper in a funnel (1). Wash the sand with a little clean water (1) and dry it (1). Weigh the sand (1). Salt = 20 g − mass of the sand (1). Evaporating the filtrate and weighing the salt is also right.
+
+Q: In such an experiment the dry sand had a mass of 13.5 g. How many grams of salt were there, and what percentage of the mixture is this? [4]
+A: 20 − 13.5 (1) = 6.5 g (1). 6.5 ÷ 20 × 100 (1) = 32.5% (1).
+[/practical questions]
