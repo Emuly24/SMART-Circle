@@ -63,7 +63,7 @@ check "site prose: bold in brand blue"     ".prose strong" "$C"
 check "letters: brand headings"            ".letter h2::after" "$P"
 check "letters: green list markers"        ".letter li::marker" "$P"
 check "letters: colours kept in print"     "print-color-adjust: exact" "$P"
-check "About story uses the prose style"   'class="story__text prose"' "$(curl -s "$BASE/about")"
+check "About story uses the prose style"   'class="story__text prose walk"' "$(curl -s "$BASE/about")"
 
 echo "Sharing"
 H=$(curl -s "$BASE/")

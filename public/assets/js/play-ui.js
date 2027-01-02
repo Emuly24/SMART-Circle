@@ -81,6 +81,7 @@ export function ask(stage, q, sprint, answered, next, last) {
                 tries++;
                 const r = grade(q, o, tries);
                 b.classList.add(r === 'not_yet' ? 'is-other' : 'is-right');
+                if (r === 'got_it') b.dispatchEvent(new CustomEvent('sc:right', { bubbles: true })); // sparks: alive.js
                 if (sprint || r !== 'not_yet' || tries > 1 || q.options.length < 3) {
                     if (!sprint && r === 'not_yet') box.querySelectorAll('button').forEach((x) => x.classList.toggle('is-right', x.value_ === q.answer));
                     close(r, o);

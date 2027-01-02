@@ -56,6 +56,11 @@ check "choose Chichewa"                    "303" "$(post "$SJ" /profile /profile
 check "  used at once"                     'lang="ny"' "$(get "$SJ" /dashboard | grep '<h1')"
 check "  shown as chosen"                  'value="ny" selected' "$(get "$SJ" /profile)"
 check "  nothing else accepted"            "404" "$(post "$SJ" /profile /profile/greeting -d language=fr)"
+H=$(TZ=Africa/Blantyre date +%-H); SKY=dusk; (( H < 16 )) && SKY=day; (( H < 8 )) && SKY=dawn; (( H < 5 || H >= 18 )) && SKY=night
+check "the sky outside behind the greeting" "greet greet--$SKY" "$(get "$SJ" /dashboard)"
+P=$(curl -s "$BASE/"); check "the steps are a path"  'class="steps" data-walk=".step"' "$P"
+check "  the vision lights up as it is read" '<span data-read>' "$P"
+check "  from our own server"              "200" "$(curl -s -o /dev/null -w '%{http_code}' "$BASE/assets/js/alive.js")"
 check "the tutor is greeted too"           'class="greeting"' "$(get "$TJ" /dashboard)"
 
 echo "Going on where you left off"

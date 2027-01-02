@@ -17,10 +17,10 @@ $verses = Verses::of((string) $quote);
 </section>
 
 <?php if ($verses !== []): ?>
-<section class="passage js-passage" aria-label="A passage by Najwa Zebian">
+<section class="passage" aria-label="A passage by Najwa Zebian">
     <div class="passage__sky" aria-hidden="true"><i></i><i></i><i></i></div>
     <figure class="container passage__figure">
-        <blockquote class="passage__verses">
+        <blockquote class="passage__verses" data-walk=".verse">
             <?php foreach ($verses as $v): ?>
                 <p class="verse<?= $v['refrain'] === '' ? ' verse--pause' : '' ?>"><?php if ($v['refrain'] !== ''): ?><span class="verse__refrain"><?= e($v['refrain']) ?></span><?php endif; ?><?php foreach ($v['parts'] as $part): ?><?= $part['strong'] ? '<strong>' . e($part['text']) . '</strong>' : e($part['text']) ?><?php endforeach; ?></p>
             <?php endforeach; ?>
@@ -32,7 +32,7 @@ $verses = Verses::of((string) $quote);
 <?php endif; ?>
 
 <section class="section">
-    <div class="container narrow-wide philosophy-beliefs">
+    <div class="container narrow-wide"><div class="philosophy-beliefs walk" data-walk=".philosophy-belief">
         <article class="card philosophy-belief">
             <h2>We ask “why” before “how”</h2>
             <p>A formula you understand can be rebuilt when you forget it. A formula you memorised is gone. So every lesson says why the topic matters and where it is used in everyday life, before the working begins.</p>
@@ -53,13 +53,13 @@ $verses = Verses::of((string) $quote);
             <h2>Free means free</h2>
             <p>SMART Circle costs no money, and nobody owes anyone a favour. Students pay with discipline; volunteers give because they believe in it.</p>
         </article>
-    </div>
+    </div></div>
 </section>
 
 <section class="section section--vision">
     <div class="container narrow-wide">
         <p class="eyebrow">What we hope for</p>
-        <p class="vision-quote"><?= e(Identity::VISION) ?></p>
+        <p class="vision-quote"><span data-read><?= e(Identity::VISION) ?></span></p>
         <div class="story__join">
             <a class="btn btn--small" href="/about">Read our story</a>
             <?php if ($ctx->isGuest()): ?><a class="btn btn--small btn--ghost" href="/apply">Apply as a student</a><?php endif; ?>
@@ -67,4 +67,4 @@ $verses = Verses::of((string) $quote);
         </div>
     </div>
 </section>
-<?php if ($verses !== []): ?><script src="<?= e($asset('js/passage.js')) ?>" defer></script><?php endif; ?>
+

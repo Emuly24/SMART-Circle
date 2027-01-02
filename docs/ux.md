@@ -1,6 +1,6 @@
 # How the site feels
 
-Calm first: nothing moves for ever, nothing pops up by itself, and nobody is made to feel guilty. Everything below works from
+Alive, but never loud: the site breathes like a sky, nothing pops up by itself, and nobody is made to feel guilty. Everything below works from
 320 px, with the keyboard, in every theme, and as plain links without scripts. "Less movement" in the theme menu, or the device's own
 setting, turns all movement off.
 
@@ -48,3 +48,17 @@ up once, in half a second. Bars fill once.
 
 A form that is sent says "Sending…" on its button, and a second tap does nothing (`site.js`, every POST form without extra work). The button comes
 back after 30 seconds (3 minutes with a file) or with the browser's Back button. Pages that send by themselves call `preventDefault()` and are left alone.
+
+## The living site
+
+The walk from night to morning, first made for the passage on the philosophy page, runs through every page (`alive.js`, "The living site" in `app.css`):
+
+- **Skies** behind the hero, the vision, the footer and the greeting: stars twinkle and the first light grows. The greeting has the sky outside in
+  Malawi: dawn 5–8, day 8–16, dusk 16–18, night. Pages without a hero have a faint morning glow at the top. Inside a sky the colour roles change,
+  so use the roles there too. A sky stops when it is out of sight, and on devices that save data.
+- **Paths:** `data-walk=".item"` on a list lights its items as they are reached and sets `--walked` (0 to 1) for the line; the class `walk` draws the line.
+  **Words:** `<span data-read>` lights up as it is read. **Headings** draw a short line once.
+- **Cards** have a light under the pointer; on a phone the card in the middle of the screen wakes up. A tap leaves a ring of light.
+  A right answer ("Got it") gives sparks: `dispatchEvent(new CustomEvent('sc:right', { bubbles: true }))`. Other answers stay quiet and kind.
+- **Not during a test, a quiz or a lesson:** cards do not react and there is no glow behind the questions. Add such a page to `calm` in `alive.js`.
+- Everything is complete without scripts, in print, and with "Less movement".

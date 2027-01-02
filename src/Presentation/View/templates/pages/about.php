@@ -43,7 +43,7 @@ use SmartCircle\Support\Identity;
             <?php if ($photo !== null): ?><img class="story__photo story__photo--img" src="/site/photo?v=<?= e($photo) ?>" alt="Blessings Emulyn, founder of SMART Circle" width="170" height="170"><?php else: ?><div class="story__photo" aria-hidden="true"><span>BE</span></div><?php endif; ?>
             <figcaption><strong>Blessings Emulyn</strong><span>Founder</span></figcaption>
         </figure>
-        <div class="story__text prose">
+        <div class="story__text prose walk" data-walk=":scope > p">
             <p class="eyebrow">How SMART Circle began, and who carries it</p>
             <h2>Our story</h2>
             <p class="story__lead">SMART Circle is not one person’s project. It is a circle: students, guardians, teachers, schools and volunteers who believe the same thing about learning, each giving what they can.</p>
