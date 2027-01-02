@@ -1,0 +1,534 @@
+Title: Give and take: oxidation and reduction
+Topic: Oxidation-Reduction Reactions
+Summary: Rust, fire, a battery, breath and bleach have one thing in common: electrons change their owner. We learn to follow them with oxidation numbers and half equations, build a cell out of two nails, and save roofs from rust.
+Objectives:
+- Explain oxidation and reduction in three ways
+- Work out oxidation numbers
+- Find out what is oxidised, what is reduced, and by which agent
+- Write half equations and put them together
+- Use the reactivity series to predict reactions and voltages
+- Explain rusting and how to prevent it
+===
+# Why this matters to you
+Look up at the roof. Is it shiny or brown? Each rainy season eats a little more of the iron sheets, and one day it drips on the bed. New sheets cost more than some families earn in three months.
+
+What eats the iron? No animal, no fungus. A chemical reaction, in which **electrons** wander from the iron to the oxygen. The same kind of reaction
+- burns your charcoal and your food in the cells;
+- drives the battery of your phone;
+- bleaches stains, and kills germs in the water;
+- gets iron and copper out of stones.
+Whoever understands it can stop it where it does harm, and use it where it helps.
+[picture: redx-roof | One roof, two fates: rust or protection. | Two houses, one with a brown rusty roof that drips and one with a shiny painted roof]
+# Before we start
+## What is this topic about?
+> Imagine: a football at break. One child gives it away, another one gets it. Can somebody *give away* the ball without anybody *getting* it? No. Giving and taking always happen together, in the same moment. The electrons are the ball. Giving is called *oxidation*, taking *reduction*. And because both happen together, we say **redox**.
+
+## What you need from before
+- Atoms, ions and their charges: Na^+, Mg^{2+}, Cl^−, O^{2−}.
+- Electrons are negative.
+- The reactivity series of the metals.
+- Balanced equations.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| oxidation | loss of electrons |
+| reduction | gain of electrons |
+| oxidising agent | takes electrons from another one, is itself reduced |
+| reducing agent | gives electrons, is itself oxidised |
+| oxidation number | an imagined charge, to keep account |
+| half equation | shows only one side: giving or taking |
+| corrosion | a metal is eaten up by air and water |
+# 1. Three ways to say the same
+**Long ago:** oxygen.
+- Oxidation: **gains oxygen**. 2Mg + O_2 → 2MgO
+- Reduction: **loses oxygen**. CuO + H_2 → Cu + H_2O: copper oxide is reduced, hydrogen is oxidised.
+
+**Later:** hydrogen, the other way round.
+- Oxidation: loses hydrogen. Reduction: gains it.
+
+**Today, and always valid:** electrons.
+> Key idea: **OIL RIG: Oxidation Is Loss, Reduction Is Gain** (of electrons).
+In MgO: magnesium gives 2 electrons and becomes Mg^{2+}. Oxygen takes them and becomes O^{2−}. So magnesium was oxidised, *also* if there had been no oxygen there at all, for instance with chlorine: Mg + Cl_2 → MgCl_2.
+[picture: redx-oilrig | One gives, the other takes, always together. | Two figures, one giving two electrons to the other; under them Oxidation Is Loss, Reduction Is Gain]
+**The agents** (here everybody stumbles):
+- **Oxidising agent:** makes the *other* one oxidised. So it takes the electrons, and is itself **reduced**.
+- **Reducing agent:** gives electrons, and is itself **oxidised**.
+
+> Think of: a *teacher* does not get taught, but teaches others. A *doctor* heals others. So an *oxidising agent* oxidises **others**. What happens to itself is just the opposite.
+
+> Stop and think: in CuO + H₂ → Cu + H₂O, who is the reducing agent?
+Answer: **Hydrogen**: it takes the oxygen from the copper oxide, and is itself oxidised to water.
+[exercise]
+Q: What is oxidation?
+a) gain of electrons
+b) gain of protons
+c) loss of electrons
+A: c
+Why: OIL: Oxidation Is Loss.
+
+Q: Mg → Mg^{2+} + 2e^{−}. What happens to the magnesium?
+a) It is oxidised
+b) It is reduced
+c) Nothing
+A: a
+Why: It gives electrons.
+
+Q: What happens to an oxidising agent in the reaction?
+a) It is oxidised
+b) It is reduced
+c) It stays as it is
+A: b
+Why: It takes the electrons.
+[/exercise]
+# 2. Oxidation numbers: keeping account
+In molecules one does not see at once who has given something. So each atom gets a **number** as if it were an ion.
+
+**Rules, in this order:**
+1. Free elements: **0** (Zn, O_2, Cl_2).
+2. Simple ions: their charge (Na^+: +1, S^{2−}: −2).
+3. Hydrogen: **+1**. Oxygen: **−2** (in peroxides −1).
+4. Group 1: +1. Group 2: +2. Chlorine with metals: −1.
+5. **The sum** is 0 in a neutral compound, and equal to the charge in an ion.
+
+> Example: sulphur in H_2SO_4.
+2 × (+1) + S + 4 × (−2) = 0 → S = **+6**
+
+> Example: manganese in MnO_4^−.
+Mn + 4 × (−2) = −1 → Mn = **+7**
+
+> Example: nitrogen in NH_3: N + 3 = 0 → **−3**.
+[picture: redx-sum | All together must give the charge: here 0. | H₂SO₄ with the numbers +2, +6 and −8 above the atoms and the sum 0]
+**What is it for?** Number goes **up**: oxidised. Number goes **down**: reduced. **Nothing changes**: no redox reaction.
+= Zn + 2HCl → ZnCl_2 + H_2
+Zn: 0 → +2 (oxidised). H: +1 → 0 (reduced). Cl stays at −1.
+= NaOH + HCl → NaCl + H_2O
+Nothing changes. Neutralisation is **not** redox!
+
+**In names:** iron(II) oxide: Fe is +2. iron(III) oxide: +3. The Roman number *is* the oxidation number.
+
+> Imagine: a savings group with an account book. Nobody sees the money itself. But the book shows who has +6 and who has −2, and in the end the sum must be right. If somebody's number has gone up between Monday and Friday, something was paid.
+
+> Try it: what is the oxidation number of chromium in Cr₂O₇²⁻?
+Answer: 2Cr + 7 × (−2) = −2 → 2Cr = 12 → **+6**.
+[exercise]
+Q: What is the oxidation number of carbon in CO_2?
+A: 4
+Why: C + 2 × (−2) = 0.
+
+Q: What is the oxidation number of chlorine in Cl_2?
+A: 0
+Why: A free element.
+
+Q: What is the oxidation number of nitrogen in NO_3^−?
+A: 5
+Why: N − 6 = −1.
+[/exercise]
+# 3. Half equations
+Split the reaction into both halves. It is like watching one player at a time.
+> Example: Zn + Cu^{2+} → Zn^{2+} + Cu
+- Oxidation: Zn → Zn^{2+} + 2e^−
+- Reduction: Cu^{2+} + 2e^− → Cu
+Left and right the **charge** must be the same: first line 0 = +2 − 2 ✓.
+[picture: redx-zinc | The zinc dissolves, copper settles on it, the blue fades. | A zinc strip in blue copper sulphate; zinc atoms go into the solution as ions, copper sits on the strip]
+**Putting them together when the numbers of electrons differ:** multiply until they are the same.
+> Example: aluminium with Cu^{2+}.
+1. Al → Al^{3+} + **3**e^− (× 2)
+2. Cu^{2+} + **2**e^− → Cu (× 3)
+3. 2Al + 3Cu^{2+} → 2Al^{3+} + 3Cu
+6 electrons given, 6 taken. No electron may be left over.
+
+**Two famous agents with colours:**
+| agent | colour before | after |
+| potassium manganate(VII), KMnO_4 in acid | deep **purple** | nearly colourless (Mn^{2+}) |
+| potassium dichromate(VI), K_2Cr_2O_7 in acid | **orange** | **green** (Cr^{3+}) |
+Both are *oxidising* agents. If the colour changes, the other substance was a *reducing* agent. **Potassium iodide** is a reducing agent: with an oxidising one it turns brown (iodine).
+
+> Real life: At roadblocks a driver once had to blow into a tube with orange crystals. Alcohol in the breath turned them green: it reduces the chromium from +6 to +3. Today small electronic devices do it. They too measure a redox reaction.
+
+> Think of: two people change money. The one has only notes of 2, the other only of 3. So that it comes out even, they change 6 at a time. So do aluminium and copper.
+
+> Stop and think: why do *half* equations not really exist by themselves?
+Answer: Electrons do not swim about freely. What the one gives the other must **take at the same moment**.
+[exercise]
+Q: Fe → Fe^{2+} + …e^{−}. How many electrons?
+A: 2
+Why: 0 = +2 − 2.
+
+Q: Which half equation is a reduction?
+a) Na → Na^+ + e^−
+b) Ag^+ + e^− → Ag
+c) Zn → Zn^{2+} + 2e^−
+A: b
+Why: Electrons are taken.
+
+Q: Orange dichromate turns green. What was the other substance?
+a) an oxidising agent
+b) a catalyst
+c) a reducing agent
+A: c
+Why: It gave electrons to the chromium.
+[/exercise]
+# 4. Who gives more gladly? The reactivity series
+= K – Na – Ca – Mg – Al – (C) – Zn – Fe – Sn – Pb – (H) – Cu – Ag – Au
+On the left: gives electrons gladly, strong reducing agent. On the right: keeps them.
+
+> Key idea: A metal pushes out of its solution every metal that stands to the **right** of it.
+- Zn + CuSO_4 → ZnSO_4 + Cu ✓
+- Cu + ZnSO_4 → nothing ✗
+- Left of hydrogen: dissolves in dilute acid. Copper does not.
+- Left of carbon: cannot be got from its ore with coal: electrolysis is needed. Iron stands to the right of it: blast furnace.
+
+**Halogens:** F > Cl > Br > I. Chlorine pushes out bromine and iodine: Cl_2 + 2KI → 2KCl + I_2 (brown).
+
+**A cell (battery):** let the electrons not jump directly, but take the way **through a wire**. Put zinc and copper into salt water, and join them: electrons run from the zinc (−) to the copper (+). A lamp shines.
+[picture: redx-cell | The electrons take the long way through the wire, and work there. | A beaker with a zinc strip and a copper strip in a solution, joined by a wire with a small lamp; arrows for electrons from zinc to copper]
+- The **more reactive** metal is the **negative** pole, and is eaten up.
+- The **further apart** both are in the series, the **larger** the voltage. Zn–Cu: 1.1 V. Mg–Cu: about 2.7 V.
+
+> Imagine: a street with houses. At the top live people who give away everything, at the bottom those who hold on tightly. If you join two houses with a pipe, something flows from top to bottom. The greater the difference in height, the stronger the stream. That is the voltage.
+
+> Stop and think: may one stir copper sulphate fungicide in an iron bucket?
+Answer: No! Iron stands left of copper: Fe + Cu²⁺ → Fe²⁺ + Cu. The bucket is **eaten**, and the fungicide becomes weak. Take plastic.
+[exercise]
+Q: Which metal pushes iron out of its solution?
+a) copper
+b) silver
+c) magnesium
+A: c
+Why: It stands to the left of iron.
+
+Q: Which pair gives the largest voltage?
+a) magnesium and copper
+b) zinc and iron
+c) tin and lead
+A: a
+Why: They lie furthest apart.
+
+Q: In a cell of zinc and copper, which metal is used up?
+a) copper
+b) zinc
+c) neither of them
+A: b
+Why: It gives the electrons and dissolves.
+[/exercise]
+# 5. Rust, and how to stop it
+Iron rusts only if **both** are there: **water and oxygen**. Salt and acid speed it up.
+= 4Fe + 3O_2 + 2xH_2O → 2Fe_2O_3·xH_2O
+First: Fe → Fe^{2+} + 2e^−. The oxygen takes the electrons. Rust is loose and crumbles off, so new iron is laid bare. (The oxide layer of aluminium is tight, and protects it.)
+[picture: redx-rusttest | Only with water AND air does it rust. | Three test tubes with nails: dry air, boiled water under oil, water and air; only the third one is brown]
+**Two ways of protection:**
+1. **Keep out water and air:** paint, oil, grease, plastic, a coat of tin or chromium.
+2. **Sacrifice:** join the iron to a *more reactive* metal. This one is eaten up in its place.
+- **Galvanising:** a coat of **zinc**. Even if it is scratched, the zinc gives its electrons, and the iron stays whole.
+- Blocks of magnesium or zinc on ships' hulls and underground pipes.
+
+**Tin or zinc, what is the difference?** Tin stands to the *right* of iron. Is a tinned can scratched, then the **iron** is sacrificed, and rusts even faster than without tin. So one uses tin for cans (not poisonous), but zinc for roofs.
+
+**Alloy:** stainless steel contains chromium, which forms a tight layer of oxide.
+
+> Think of: an older sister who stands in front of her little brother when there is trouble. As long as she is there, nothing happens to him. Zinc is this sister. Tin is a coat: good as long as it has no hole.
+
+> Stop and think: cyclists put oil on the chain, but not on the rims. Why each?
+Answer: On the chain oil keeps out **water and air** and makes it run smoothly. On the rims the **brakes** would slip; they have a coat of chromium or zinc.
+[exercise]
+Q: What is needed for iron to rust?
+a) only water
+b) only oxygen
+c) water and oxygen
+A: c
+Why: If one is missing, nothing happens.
+
+Q: Why does zinc protect iron even when it is scratched?
+a) It gives its electrons more gladly than iron
+b) It closes the scratch
+c) It is harder
+A: a
+Why: It is sacrificed.
+
+Q: A scratched can with a tin coat rusts quickly. Why?
+a) Tin attracts water
+b) Iron is more reactive than tin and is eaten first
+c) Tin is a gas
+A: b
+Why: Iron stands left of tin.
+[/exercise]
+# 6. Redox everywhere, and a whole question
+- **Burning and breathing:** C_6H_{12}O_6 + 6O_2 → 6CO_2 + 6H_2O. Your cells burn sugar, slowly and without a flame.
+- **Blast furnace:** Fe_2O_3 + 3CO → 2Fe + 3CO_2.
+- **Bleach:** oxidises coloured stains until they are colourless, and kills germs.
+- **A cut apple turns brown:** oxygen. Lemon juice (vitamin C) is a reducing agent and holds it back.
+- **Batteries:** torch (zinc and manganese(IV) oxide), car (lead), phone (lithium).
+[picture: redx-uses | Everywhere the same electrons. | Small pictures: a fire, a phone battery, a cut apple, a bottle of bleach]
+## Slowly, once more: an exam question
+**Chlorine gas is led into a solution of iron(II) chloride: 2FeCl₂ + Cl₂ → 2FeCl₃. (a) Give the oxidation numbers of iron and chlorine before and after. (b) What is oxidised, what is reduced? (c) Name the oxidising agent. (d) Write both half equations. (e) Is this a redox reaction, though there is no oxygen?**
+
+(a) In FeCl₂: Cl is −1, two of them: −2, so Fe **+2**. In FeCl₃: **+3**. Cl₂ alone: a free element, **0**. Afterwards **−1**. (Careful: the chlorine that was already in the FeCl₂ stays at −1. It only looks on.)
+
+(b) Fe from +2 to +3: **up**, oxidised. Cl from 0 to −1: **down**, reduced. I write it exactly: "iron(II) *ions* are oxidised", "chlorine *molecules* are reduced".
+
+(c) Who made the iron oxidised? **Chlorine**. It was itself reduced ✓ (this is my test).
+
+(d) Fe²⁺ → Fe³⁺ + e⁻
+Cl₂ + 2e⁻ → 2Cl⁻
+Check the charges: +2 = +3 − 1 ✓ and −2 = −2 ✓. The first line must be doubled, so that 2 electrons are given: this explains the 2 in front of FeCl₂.
+
+(e) **Yes.** Electrons have changed their owner. The word comes from oxygen, but it has long outgrown it.
+
+The whole question goes by one path: numbers → up or down → agents → electrons. Always walk it in this order, and you never get lost.
+
+> Imagine: a torch in the night. Inside, atom by atom, zinc gives electrons. They run through the filament, make it glow, and come home on the other side. You press the switch, and only open or shut the road for them.
+
+> Stop and think: why does an unused battery also run down after some years?
+Answer: The reaction goes on **very slowly** inside, without the wire. Keep batteries cool, and take them out of devices that are not in use: old ones leak and eat the contacts.
+[exercise]
+Q: Fe_2O_3 + 3CO → 2Fe + 3CO_2. What is the reducing agent?
+a) Fe_2O_3
+b) CO
+c) CO_2
+A: b
+Why: It takes the oxygen and is itself oxidised.
+
+Q: In this reaction the oxidation number of iron falls from +3 to …
+A: 0
+Why: A free element.
+
+Q: Why does lemon juice keep a cut apple white?
+a) It is a reducing agent that oxygen attacks first
+b) It paints the apple
+c) It is cold
+A: a
+Why: Vitamin C is oxidised in place of the apple.
+[/exercise]
+# Practical: Who pushes out whom? And what makes nails rust?
+Two experiments in one: the first is ready after ten minutes, the second after a week.
+## What you want to find out
+What is the order of some metals in the reactivity series, and what does iron need to rust?
+## Keep safe
+- Copper sulphate and silver nitrate are poisonous, and silver nitrate stains the skin black. Gloves, goggles, and wash your hands.
+- Do not pour the solutions into a stream: copper kills fish. Collect them in a marked vessel.
+- Hot water and oil: careful.
+## What you need
+- small clean strips of magnesium, zinc, iron and copper; solutions of their salts (0.1 mol/dm³); a tile with hollows
+- 5 test tubes, 10 clean nails, oil, salt, boiled water, calcium chloride (drying agent)
+
+**No laboratory?** Copper sulphate is sold as a fungicide in farm shops. An iron nail in the blue solution is enough for the first part. For rust take five jars: dry nail with a bag of roasted rice (takes up the water); nail in boiled water with cooking oil on top; tap water; salt water; nail rubbed with Vaseline in tap water.
+## What you do
+1. Rub all metals with sandpaper.
+2. Put a few drops of each solution in the hollows, and one strip in each, in all combinations.
+3. Look after 1, 5 and 10 minutes: new layer? colour fading? Write ✓ or ✗.
+4. Rust: nails into tubes with (A) dry air, (B) boiled water under oil, (C) water and air, (D) salt water and air, (E) painted or galvanised nail in water.
+5. Look each day for a week.
+[picture: redx-tile | Ticks for the strong, crosses for the weak. | A tile with hollows: rows Mg, Zn, Fe, Cu and columns of their ions with ticks and crosses]
+## What you write down
+| metal | Mg²⁺ | Zn²⁺ | Fe²⁺ | Cu²⁺ |
+| Mg | – | ✓ | ✓ | ✓ |
+| Zn | ✗ | – | ✓ | ✓ |
+| Fe | ✗ | ✗ | – | ✓ |
+| Cu | ✗ | ✗ | ✗ | – |
+
+Rust after a week: A none, B none, C some, D much, E none.
+## What it tells you
+- Three ticks: most reactive. Order: **Mg > Zn > Fe > Cu**.
+- Each ✓ is a redox reaction: the strip gives electrons, the ion takes them.
+- Iron needs water **and** oxygen. Salt makes it faster (cars by the sea rust sooner). Zinc protects.
+## What can go wrong
+- **Metal not rubbed clean:** the oxide layer is in the way.
+- **Water not boiled long enough:** it still holds dissolved oxygen, and B rusts a little.
+- **Strips mixed up:** magnesium and zinc look alike. Label them.
+- **Too impatient:** some of it takes an hour.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| oxidising agent is oxidised | it is **reduced** | it oxidises others |
+| reduction = loss | of electrons: **gain** | the number goes down |
+| oxygen in O₂ is −2 | **0** | free element |
+| every reaction is redox | neutralisation is not | numbers stay |
+| electrons left over | multiply until equal | give = take |
+| tin protects like zinc | only while whole | iron is more reactive than tin |
+| copper dissolves in dilute HCl | no | right of hydrogen |
+# Where you will meet it
+- **On the roof:** zinc.
+- **In the phone:** the battery.
+- **In the lungs and muscles:** breathing.
+- **In the kitchen:** the brown apple.
+- **In the next topic:** electrolysis: redox forced by electricity.
+# In short
+- OIL RIG: Oxidation Is Loss, Reduction Is Gain of electrons.
+- Oxidation number up: oxidised. Down: reduced.
+- Agent: does it to the other one.
+- Half equations: charges equal, electrons equal.
+- More reactive metals push out less reactive ones, and are the − pole.
+- Rust: water + oxygen. Protect: keep out, or sacrifice zinc.
+
+Now look for three rusty and three rust-free iron things at home, and explain to somebody what protects the good ones.
+[end exercise]
+Q: What does reduction mean?
+a) gain of electrons
+b) loss of electrons
+c) gain of oxygen
+A: a
+Why: RIG.
+
+Q: What is the oxidation number of sulphur in SO_2?
+A: 4
+Why: S − 4 = 0.
+
+Q: What is the oxidation number of iron in Fe_2O_3?
+A: 3
+Why: 2Fe = 6.
+
+Q: Zn + 2Ag^+ → Zn^{2+} + 2Ag. What is oxidised?
+a) silver ions
+b) silver
+c) zinc
+A: c
+Why: 0 → +2.
+
+Q: Which one is NOT a redox reaction?
+a) 2Mg + O_2 → 2MgO
+b) KOH + HNO_3 → KNO_3 + H_2O
+c) Zn + 2HCl → ZnCl_2 + H_2
+A: b
+Why: No number changes.
+
+Q: How many electrons change their owner in 2Al + 3Cu^{2+} → 2Al^{3+} + 3Cu?
+A: 6
+Why: 2 × 3.
+
+Q: What does one see when an iron nail stands in copper sulphate?
+a) It gets a brown-red coat
+b) It gets hot and melts
+c) Nothing
+A: a
+Why: Copper settles on it.
+
+Q: What colour has acidified potassium manganate(VII) after a reducing agent was added?
+a) deep purple
+b) green
+c) nearly colourless
+A: c
+Why: Manganese goes from +7 to +2.
+
+Q: Which metal protects an underground iron pipe as a sacrifice?
+a) copper
+b) magnesium
+c) lead
+A: b
+Why: It stands left of iron.
+
+Q: In which tube does a nail rust fastest?
+a) in salt water with air
+b) in dry air
+c) in boiled water under oil
+A: a
+Why: Water, oxygen and salt.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Say OIL RIG to yourself first.
+
+Q: Cl_2 + 2e^− → 2Cl^−. What is this?
+a) an oxidation
+b) a reduction
+c) a neutralisation
+A: b
+Why: Electrons are gained.
+
+Q: What is the oxidation number of hydrogen in H_2O?
+A: 1
+Why: Plus one, as nearly always.
+
+Q: What is the oxidation number of phosphorus in H_3PO_4?
+A: 5
+Why: 3 + P − 8 = 0.
+
+Q: What is the oxidation number of chlorine in ClO^− (bleach)?
+A: 1
+Why: Cl − 2 = −1.
+
+Q: Mg + 2H^+ → Mg^{2+} + H_2. What is the oxidising agent?
+a) hydrogen ions
+b) magnesium
+c) hydrogen gas
+A: a
+Why: They take the electrons.
+
+Q: Which Roman number belongs to the name of CuO? copper(…) oxide
+a) I
+b) III
+c) II
+A: c
+Why: Oxygen −2, so copper +2.
+
+Q: Which metal can be got from its oxide with carbon?
+a) iron
+b) aluminium
+c) sodium
+A: a
+Why: It stands right of carbon.
+
+Q: Chlorine is led into potassium iodide solution. What does one see?
+a) The solution turns blue
+b) The solution turns brown
+c) A white solid
+A: b
+Why: Iodine is pushed out.
+
+Q: In a cell of magnesium and iron, from where to where do the electrons run in the wire?
+a) from iron to magnesium
+b) not at all
+c) from magnesium to iron
+A: c
+Why: The more reactive one gives.
+
+Q: Why does aluminium not rust away, although it is so reactive?
+a) A tight layer of oxide protects it
+b) It contains zinc
+c) It repels water
+A: a
+Why: No more oxygen gets through.
+
+Q: Al → Al^{3+} + …e^{−}. How many electrons?
+A: 3
+Why: 0 = +3 − 3.
+
+Q: Why is a can for beans coated with tin and not with zinc?
+a) Tin is stronger
+b) Zinc would dissolve in the sour food and harm health
+c) Zinc is too heavy
+A: b
+Why: Zinc is more reactive.
+[/quiz]
+[assignment]
+Instructions: Follow the path: numbers, up or down, agents, electrons. Total: 45 marks.
+
+Q: Work out the oxidation number of the element that is named: a) nitrogen in HNO₃, b) chromium in K₂Cr₂O₇, c) carbon in CH₄, d) sulphur in H₂S, e) manganese in MnO₂, f) iron in Fe²⁺. Show the sum for two of them. [8]
+A: a) +5 (1). b) +6 (1). c) −4 (1). d) −2 (1). e) +4 (1). f) +2 (1). Two sums shown, such as 1 + N − 6 = 0 (2).
+
+Q: For each reaction say what is oxidised, what is reduced, and name both agents: a) Fe₂O₃ + 3CO → 2Fe + 3CO₂, b) 2Na + Cl₂ → 2NaCl, c) Zn + CuSO₄ → ZnSO₄ + Cu. [12]
+A: a) CO oxidised, Fe₂O₃ (iron) reduced; reducing agent CO, oxidising agent Fe₂O₃ (4). b) Na oxidised, Cl₂ reduced; reducing agent Na, oxidising agent Cl₂ (4). c) Zn oxidised, Cu²⁺ reduced; reducing agent Zn, oxidising agent Cu²⁺ (4).
+
+Q: Write both half equations and the whole ionic equation: a) magnesium and silver ions, b) aluminium and iron(II) ions. [9]
+A: a) Mg → Mg²⁺ + 2e⁻ (1); Ag⁺ + e⁻ → Ag (1); doubled (1): Mg + 2Ag⁺ → Mg²⁺ + 2Ag (1). b) Al → Al³⁺ + 3e⁻ (1); Fe²⁺ + 2e⁻ → Fe (1); × 2 and × 3 (1): 2Al + 3Fe²⁺ → 2Al³⁺ + 3Fe (2).
+
+Q: a) Draw a simple cell of zinc and copper, and label the poles and the way of the electrons. b) What happens at each metal? c) How could you get a larger voltage? [9]
+Paper: blank
+A: a) Beaker with both metals in a solution, joined by a wire (2), zinc −, copper + (1), electrons from zinc to copper in the wire (1). b) Zinc dissolves: Zn → Zn²⁺ + 2e⁻ (1); at the copper electrons are taken up, by Cu²⁺ or H⁺ (1). c) Magnesium in place of zinc, or several cells in series (2), as the distance in the series is larger or the voltages add up (1).
+
+Q: Walk round **your home** with open eyes. a) List six things made of iron, and for each: rusty or not, and what protects it. b) Choose the one that is worst off, and write a plan to save it, with the costs in kwacha as you would estimate them. [7]
+A: a) Six true things with their state and protection (4). b) Brush off the rust (1), then paint, oil or grease it, or keep it dry (1), with a sensible estimate (1).
+[/assignment]
+[practical questions]
+Instructions: Answer as in the practical paper. Total: 33 marks.
+
+Q: Four metals W, X, Y and Z are put into each other's solutions. W pushes out X and Z, but not Y. X pushes out only Z. Y pushes out all the others. a) Draw up a table with ✓ and ✗. b) Arrange them by reactivity. c) Which pair gives the largest voltage in a cell, and which is the − pole? d) Z does not dissolve in dilute acid. Name a metal that it could be. [13]
+A: a) Table with four lines filled in rightly (5). b) Y > W > X > Z (3). c) Y and Z (1), Y is the − pole (1), as it gives electrons most gladly (1). d) Copper or silver (2).
+
+Q: Describe an experiment with four test tubes that proves that iron needs both water and oxygen to rust. Draw the tubes, and say what you expect to see after a week. [12]
+Paper: blank
+A: Dry air with a drying agent (1): no rust (1). Boiled water (1) with oil on top (1): no rust (1). Water and air (1): rust (1). Salt water and air (1): most rust (1). Drawings (2). Clean, equal nails in all (1).
+
+Q: You are given solution P, which may contain an oxidising or a reducing agent. You have potassium iodide solution and acidified potassium manganate(VII). a) How do you find out which it is? b) P makes the purple solution colourless and does nothing to the iodide. What is P? Explain with electrons. [8]
+A: a) Add a little P to each (1). Iodide turns brown: P is an oxidising agent (2). Purple fades: P is a reducing agent (2). b) A reducing agent (1): it gives electrons to the manganese (1), whose number falls from +7 to +2 (1).
+[/practical questions]

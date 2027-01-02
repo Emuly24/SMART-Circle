@@ -1,0 +1,542 @@
+Title: Sour and soapy: acids and bases, titration and salts
+Topic: Acids and Bases
+Summary: Lemon, battery, stomach, soap, ash: all of them are a question of one tiny particle, H⁺. We tell strong from concentrated, count moles, find an unknown concentration drop by drop, and make blue crystals from black powder.
+Objectives:
+- Explain acids and bases with the ions H⁺ and OH⁻
+- Use the pH scale and indicators
+- Tell strong and weak from concentrated and dilute
+- Write the reactions of acids
+- Calculate an unknown concentration from a titration
+- Make a pure, dry salt
+===
+# Why this matters to you
+A mother has a burning pain behind the breastbone after supper. She takes a pinch of ash or baking soda in water, and soon it is better. Why?
+
+A farmer pours fertiliser on the field year after year, and yet the maize gets yellower. An adviser comes, tests the soil with a strip of paper, and says: "Too sour. Strew lime." The next harvest is good again.
+
+Ash, soda and lime do the same: they are **bases**, and destroy **acid**.
+- **In your body:** stomach acid, and the exact pH of the blood.
+- **In the field:** lime for sour soil.
+- **At work:** batteries, soap, cleaning, medicine, laboratory.
+- **In the practical exam:** the titration is *the* classic. Whoever can do it has the marks.
+[picture: acid-life | The same rule everywhere: a base destroys acid. | A person with stomach pain and a cup of soda water; a farmer strewing lime on a field]
+# Before we start
+## What is this topic about?
+> Imagine: a tug-of-war with many people on a rope. Acids are the red team, bases the blue one. If both are equally strong, the rope rests: neutral. In a titration we send in blue people one by one, and count, until the rope stands still. So we know how many red ones there were, without having seen a single one.
+
+## What you need from before
+- Ions: H^+, OH^−, Na^+, SO_4^{2−}.
+- Moles = mass ÷ molar mass.
+- Moles = concentration × volume (in dm³).
+- Balanced equations.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| acid | gives H⁺ ions in water |
+| base | takes up H⁺ (oxides, hydroxides, carbonates) |
+| alkali | a base that dissolves in water, gives OH⁻ |
+| neutralisation | H⁺ + OH⁻ → H₂O |
+| pH | how acidic, from 0 to 14 |
+| indicator | a dye that shows acid or base |
+| titration | adding drop by drop until it is exactly neutral |
+| end point | the moment when the indicator changes |
+# 1. One particle decides
+An **acid** gives off **H^+ ions** in water:
+= HCl → H^+ + Cl^−
+An **alkali** gives **OH^− ions**:
+= NaOH → Na^+ + OH^−
+If both meet:
+= H^+ + OH^− → H_2O
+That is all! Each **neutralisation**, whatever its name, is this small line. The other ions only look on.
+[picture: acids4-ions | H⁺ and OH⁻ find each other and become water. | A beaker with H⁺ and Cl⁻, a beaker with Na⁺ and OH⁻, and a third with water, Na⁺ and Cl⁻]
+**Without water no acid.** Dry citric acid on dry blue litmus: nothing. Add a drop of water, and it turns red. Only water sets the H⁺ free.
+
+**Brønsted** said it even more simply: an acid **gives** a proton (H⁺), a base **takes** it. So ammonia is a base, although it has no OH in its formula: NH_3 + H_2O <=> NH_4^+ + OH^−.
+
+**How many H⁺ does one molecule give?** HCl: 1 (*monobasic*). H_2SO_4: 2 (*dibasic*). H_3PO_4: 3. Ethanoic acid, CH_3COOH: only **1**, that on the O.
+
+> Think of: a market woman who sells hot peppers. The heat does not come from her, not from the basket, not from the colour. Only from a single substance in the pepper. So with acids: lemon, vinegar, battery, all so different. What bites is always the same H⁺.
+
+> Stop and think: why does acid conduct electricity, but pure sugar water not?
+Answer: In acid there are free **ions** that carry the charge. Sugar stays as whole molecules.
+[exercise]
+Q: Which ion makes a solution acidic?
+a) OH⁻
+b) Na⁺
+c) H⁺
+A: c
+Why: It is the same in all acids.
+
+Q: How many H⁺ can one molecule of H_2SO_4 give?
+A: 2
+Why: Dibasic.
+
+Q: What is made from H⁺ and OH⁻?
+a) water
+b) salt
+c) hydrogen gas
+A: a
+Why: Neutralisation.
+[/exercise]
+# 2. The pH scale and its dyes
+| pH | | example |
+| 0–2 | strongly acidic | battery acid, stomach 1–2, lemon 2 |
+| 3–6 | weakly acidic | vinegar 3, rain 5.6, milk 6.5 |
+| **7** | **neutral** | pure water |
+| 8–10 | weakly alkaline | blood 7.4, soda 8.5, soap 9 |
+| 11–14 | strongly alkaline | ash water, lime water 12, caustic soda 14 |
+[picture: acids4-ph | 7 is the middle. Each step is ten times. | A coloured pH scale from 0 to 14 with lemon, vinegar, water, soap and caustic soda]
+**Each step is a factor of 10.** pH 3 is ten times as acidic as pH 4, and a hundred times as acidic as pH 5.
+
+**Indicators:**
+| indicator | acid | neutral | alkali |
+| litmus | red | purple | blue |
+| phenolphthalein | colourless | colourless | **pink** |
+| methyl orange | red | orange | yellow |
+| universal | red – orange | green | blue – violet |
+
+**Which one for the titration?**
+- strong acid + strong alkali: any of them
+- strong acid + **weak** alkali (ammonia, carbonate): **methyl orange**
+- **weak** acid (vinegar) + strong alkali: **phenolphthalein**
+
+> Real life: The flower of the hibiscus and the leaf of red cabbage are indicators. Boil red hibiscus flowers in water: with lemon it becomes bright red, with ash water green. So one can test soil and water in a village without buying anything.
+
+> Imagine: a staircase with 15 steps. But they are strange steps: on each one there are ten times as many people as on the one above. Two steps down, and the crowd is a hundred times as large. This is why a small change in the pH of the blood, by only 0.4, can already be deadly.
+
+> Stop and think: a soil has pH 4, and maize likes 6. By how many times is there too much H⁺?
+Answer: Two steps: 10 × 10 = **100 times**.
+[exercise]
+Q: Which indicator is pink in an alkali and colourless in an acid?
+a) litmus
+b) phenolphthalein
+c) methyl orange
+A: b
+Why: Good for weak acid and strong alkali.
+
+Q: A liquid has pH 9. What is it?
+a) weakly alkaline
+b) strongly acidic
+c) neutral
+A: a
+Why: A little above 7.
+
+Q: How many times as acidic is pH 2 as pH 4?
+A: 100
+Why: 10 × 10.
+[/exercise]
+# 3. Strong is not concentrated
+This pair of words costs half the class a mark, every year.
+- **Strong or weak:** how large a **share** of the molecules splits up. This lies in the *nature* of the acid. You cannot change it.
+- **Concentrated or dilute:** how **much** acid is in a dm³. This *you* decide, with the water jug.
+[picture: acid-strong | Strong: all split. Concentrated: many in the jar. | Four beakers: strong and dilute, strong and concentrated, weak and dilute, weak and concentrated]
+| **strong** (all split) | **weak** (only a few split) |
+| hydrochloric HCl, sulphuric H_2SO_4, nitric HNO_3 | ethanoic (vinegar), carbonic, citric |
+| caustic soda NaOH, KOH | ammonia |
+
+For a weak one we write <=>: CH_3COOH <=> CH_3COO^− + H^+. Only about 1 molecule in 100 has let go of its proton at any one time.
+
+**How does one see it, with equal concentration?** The strong one has a lower pH, conducts better, and fizzes more with magnesium. But in the end both give the **same amount** of gas and need the same amount of alkali: the weak one sends out the rest little by little.
+
+> Careful: diluting strong acids: always **acid into water**, slowly, stirring. Never the other way round! Concentrated sulphuric acid becomes so hot that the water boils and splashes acid into the face.
+
+> Think of: two football teams. Strong = *every* player runs. Weak = one runs, 99 sit. Concentrated = a full stadium of players; dilute = three on the field. A team can be strong and small, or weak and huge.
+
+> Stop and think: put these in words: 0.001 mol/dm³ HCl, and 10 mol/dm³ ethanoic acid.
+Answer: **Strong but dilute**, and **weak but concentrated**. And yet the vinegar burns the skin more!
+[exercise]
+Q: What does "strong acid" mean?
+a) There is much acid in the water
+b) It smells strongly
+c) All its molecules split into ions
+A: c
+Why: It does not depend on the amount.
+
+Q: Which acid is weak?
+a) ethanoic acid
+b) nitric acid
+c) hydrochloric acid
+A: a
+Why: Only few molecules split.
+
+Q: How does one dilute concentrated sulphuric acid safely?
+a) pour water into the acid
+b) pour the acid slowly into water
+c) heat it first
+A: b
+Why: Otherwise it splashes.
+[/exercise]
+# 4. What acids do
+| acid + … | gives | example |
+| metal (not copper, silver) | salt + **hydrogen** | Zn + 2HCl → ZnCl_2 + H_2 |
+| base (oxide, hydroxide) | salt + **water** | CuO + H_2SO_4 → CuSO_4 + H_2O |
+| carbonate | salt + water + **CO_2** | CaCO_3 + 2HCl → CaCl_2 + H_2O + CO_2 |
+| ammonia | ammonium salt | NH_3 + HNO_3 → NH_4NO_3 (fertiliser!) |
+
+**The name of the salt:** first the metal, then the acid: hydrochloric → **chloride**; sulphuric → **sulphate**; nitric → **nitrate**; ethanoic → **ethanoate**.
+
+**Tests for the gases:** hydrogen: a burning splint goes "pop". CO_2: lime water becomes milky.
+[picture: acid-react | Three partners, three results. | Three test tubes with acid: zinc gives hydrogen with a pop, copper oxide gives a blue solution, chalk gives carbon dioxide that turns lime water milky]
+**Oxides in four groups:**
+- metal oxides: mostly **basic** (CaO, CuO, MgO)
+- non-metal oxides: mostly **acidic** (CO_2, SO_2, NO_2: acid rain)
+- **amphoteric**: react with both (Al_2O_3, ZnO)
+- **neutral**: with neither (CO, H_2O, NO)
+
+> Imagine: a wedding register. The first name comes from the one side (the metal), the family name from the other (the acid). If you know the parents, you can read off the name of the child without ever having seen it.
+
+> Try it: which acid and which base make potassium nitrate? Write the equation.
+Answer: KOH + HNO₃ → **KNO₃** + H₂O.
+[exercise]
+Q: What does an acid give with a carbonate?
+a) salt and hydrogen
+b) salt, water and carbon dioxide
+c) only salt
+A: b
+Why: It fizzes, and lime water turns milky.
+
+Q: Which salt comes from nitric acid and magnesium oxide?
+a) magnesium sulphate
+b) magnesium chloride
+c) magnesium nitrate
+A: c
+Why: Nitric → nitrate.
+
+Q: Which oxide is amphoteric?
+a) aluminium oxide
+b) carbon dioxide
+c) calcium oxide
+A: a
+Why: It reacts with acids and with alkalis.
+[/exercise]
+# 5. Titration: counting drop by drop
+One solution is known exactly, the other is not. One lets the one run into the other until it is just neutral.
+[picture: acid-titration | Burette above, flask below, one drop at a time. | A burette in a stand over a conical flask on a white tile]
+**How to calculate, always in the same four steps:**
+1. Write the equation.
+2. Moles of the **known** one: n = c × V (V in **dm³**: cm³ ÷ 1000).
+3. Moles of the unknown one with the **ratio** in the equation.
+4. c = n ÷ V.
+
+> Example: 25 cm³ of NaOH need 20 cm³ of HCl with 0.5 mol/dm³.
+1. NaOH + HCl → NaCl + H_2O (1 : 1)
+2. n(HCl) = 0.5 × 0.020 = **0.010 mol**
+3. n(NaOH) = 0.010 mol
+4. c = 0.010 ÷ 0.025 = **0.4 mol/dm³**
+
+> Example with 1 : 2: 20 cm³ of H_2SO_4 need 40 cm³ of NaOH with 0.1 mol/dm³.
+1. H_2SO_4 + **2**NaOH → Na_2SO_4 + 2H_2O
+2. n(NaOH) = 0.1 × 0.040 = 0.004 mol
+3. n(H_2SO_4) = 0.004 ÷ **2** = 0.002 mol
+4. c = 0.002 ÷ 0.020 = **0.1 mol/dm³**
+
+**In one formula:**
+= frac{c_a V_a}{n_a} = frac{c_b V_b}{n_b}
+n: the numbers in front in the equation. Here the volumes may stay in cm³.
+
+**From mol to grams:** c in g/dm³ = c in mol/dm³ × molar mass. 0.4 mol/dm³ NaOH (40 g/mol): 16 g/dm³.
+
+> Think of: you want to know how many unripe mangoes lie in a closed sack. You have a basket of ripe ones, and exchange one for one, until the sack gives no more. You have counted only your *own*, and now know both.
+
+> Stop and think: a learner forgets the 2 in the equation with sulphuric acid. By how much is the result wrong?
+Answer: It is **twice** as large as the true one.
+[exercise]
+Q: How many moles of HCl are in 50 cm³ with 0.2 mol/dm³?
+A: 0.01
+Why: 0.2 × 0.050.
+
+Q: 20 cm³ of NaOH need 10 cm³ of HCl with 0.6 mol/dm³. What is the concentration of the NaOH, in mol/dm³?
+A: 0.3
+Why: 0.006 ÷ 0.020.
+
+Q: 25 cm³ of H_2SO_4 need 50 cm³ of NaOH with 0.2 mol/dm³. What is the concentration of the acid, in mol/dm³?
+A: 0.2
+Why: 0.010 ÷ 2 = 0.005 mol in 0.025 dm³.
+[/exercise]
+# 6. Making a salt, and a whole question
+**First: does it dissolve?**
+- *All* nitrates, all sodium, potassium and ammonium salts: yes.
+- Chlorides: yes, except silver and lead.
+- Sulphates: yes, except barium, lead (and calcium hardly).
+- Carbonates and hydroxides: no, except Na, K, NH₄.
+
+**Three ways:**
+| salt | way |
+| soluble, with a base that does **not** dissolve | base in excess, filter, crystallise |
+| sodium, potassium, ammonium salts | **titration**, then once more without the indicator |
+| insoluble | **precipitation**: mix two solutions, filter, wash, dry |
+
+**Copper sulphate step by step:**
+1. Warm dilute sulphuric acid (do not boil).
+2. Add black copper oxide, stirring, until some is **left over**. (So that no acid remains!)
+3. Filter: the rest stays behind. A blue solution.
+4. Heat it gently until crystals appear on a cold glass rod.
+5. Let it cool slowly: large blue crystals.
+6. Pour off, and dry between paper. (Do not heat: the water of crystallisation would go, and they would turn white.)
+[picture: acid-salt | Excess – filter – steam off a part – cool – dry. | Five small steps: beaker with black powder, funnel, dish over a flame, blue crystals, paper]
+## Slowly, once more: an exam question
+**A pupil titrates 25.0 cm³ of sodium carbonate solution (10.6 g/dm³) with hydrochloric acid. Burette readings: first 0.0 → 25.6; second 0.0 → 25.0; third 25.0 → 50.0 cm³. Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂. Molar mass Na₂CO₃ = 106. (a) Which average volume? (b) Which indicator? (c) Concentration of the carbonate in mol/dm³? (d) Concentration of the acid?**
+
+(a) Used: 25.6 – 25.0 – 25.0. The first was the *rough* trial, and lies far off. I only take those that agree within 0.1: **25.0 cm³**. Whoever takes the mean of all three loses the mark.
+
+(b) Strong acid, weak base: **methyl orange**.
+
+(c) 10.6 ÷ 106 = **0.10 mol/dm³**. (Grams into moles: divide. Always.)
+
+(d) n(Na₂CO₃) = 0.10 × 0.025 = 0.0025 mol. Ratio 1 : **2**, and the acid is the one with the 2: n(HCl) = 0.0050 mol. c = 0.0050 ÷ 0.025 = **0.20 mol/dm³**.
+
+A check with feeling: equal volumes, but each carbonate needs two acids. So the acid must be twice as concentrated ✓.
+
+> Imagine: a shopkeeper weighs out sugar. At first they pour quickly, then only a thin stream, at last single grains, until the pointer stands exactly in the middle. Who pours the last spoon all at once must begin again from the start. So is the burette.
+
+> Stop and think: why does one add *too much* copper oxide, and not too much acid?
+Answer: Solid oxide can simply be **filtered** off. Acid would remain in the solution, and would stick to the crystals.
+[exercise]
+Q: How does one make the insoluble lead sulphate?
+a) by titration
+b) by precipitation
+c) with lead and acid
+A: b
+Why: Mix two solutions, filter, wash, dry.
+
+Q: Readings: 23.9, 23.2 and 23.3 cm³. Which mean is right, in cm³?
+A: 23.25
+Why: The first one was the rough trial.
+
+Q: Why are crystals dried between paper and not over the flame?
+a) They would lose their water of crystallisation
+b) They would explode
+c) They would become larger
+A: a
+Why: Blue would become white.
+[/exercise]
+# Practical: Titrate an acid against an alkali
+If you can do only one practical really well, then this one.
+## What you want to find out
+What is the concentration of an unknown hydrochloric acid, if sodium hydroxide of 0.10 mol/dm³ is given?
+## Keep safe
+- Goggles. Sodium hydroxide is even worse for the eyes than acid: rinse for 15 minutes, and get help.
+- Never suck up liquid with your mouth: use a pipette filler.
+- Fill the burette *below* eye level, with a funnel, and then take the funnel away.
+## What you need
+- burette 50 cm³ and stand, pipette 25 cm³ with filler, conical flask, white tile
+- NaOH 0.10 mol/dm³, the acid, phenolphthalein or methyl orange, distilled water
+
+**No laboratory?** Take a syringe of 10 ml without a needle as the burette, and another one as the pipette. Lemon juice is the acid, a solution of 1 teaspoon of washing soda in half a litre of water the base, and the red juice of hibiscus flowers the indicator. Count the ml until the colour just changes, and compare two lemons: which one is more sour?
+## What you do
+1. Rinse the burette with the **acid**, the pipette with the **alkali**, the flask only with **water**.
+2. Fill the burette. Let out a little, so that the tip is full, without an air bubble. Read the bottom of the curve (*meniscus*) at eye level.
+3. Pipette 25.0 cm³ of NaOH into the flask. 2 drops of indicator. Flask on the white tile.
+4. **Rough trial:** let the acid run in quickly, swirling, until the colour changes. Read.
+5. **Exactly:** quickly to 1 cm³ before it, then drop by drop. Stop when *one* drop changes the colour for good.
+6. Repeat until two results agree within 0.1 cm³.
+[picture: acid-read | Eye level, and the bottom of the curve. | A burette close up with the curved surface at 20.0 and an eye at the same height; a second eye from above crossed out]
+## What you write down
+| | rough | 1 | 2 | 3 |
+| end reading in cm³ | 20.8 | 40.9 | 20.0 | 40.1 |
+| start reading in cm³ | 0.0 | 20.8 | 0.0 | 20.0 |
+| used in cm³ | 20.8 | **20.1** | **20.0** | **20.1** |
+
+(Example numbers.) Mean of 1, 2 and 3: 20.07 cm³.
+## What it tells you
+- n(NaOH) = 0.10 × 0.0250 = 0.0025 mol. Ratio 1 : 1.
+- c(HCl) = 0.0025 ÷ 0.02007 = **0.125 mol/dm³**.
+## What can go wrong
+- **Flask rinsed with alkali:** extra moles that nobody has counted. Only water!
+- **Air bubble in the tip:** it comes out, and one reads too much.
+- **Reading from above** or at the upper edge of the curve.
+- **Overshooting:** one drop too many cannot be taken back. Begin again.
+- **Too much indicator:** it is itself a weak acid.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| strong = concentrated | share split / amount in a dm³ | two different questions |
+| cm³ in n = c × V | first ÷ 1000 | c is for each dm³ |
+| ratio forgotten | H₂SO₄ : NaOH = 1 : 2 | two H⁺ |
+| water into acid | **acid into water** | otherwise it splashes |
+| mean with the rough trial | only those that agree | 0.1 cm³ |
+| copper + dilute acid → hydrogen | nothing happens | copper is below hydrogen |
+| heat the crystals dry | between paper | otherwise the water goes |
+# Where you will meet it
+- **In the stomach:** tablets against heartburn.
+- **On the field:** lime, and fertiliser out of ammonia and nitric acid.
+- **In the car:** battery acid (about 4 mol/dm³ and more: careful!).
+- **In the kitchen:** baking soda and sour milk make cakes rise.
+- **In the air:** acid rain.
+# In short
+- Acid: H⁺. Alkali: OH⁻. Together: water.
+- pH 7 neutral; each step ten times.
+- Strong: all split. Concentrated: much in a dm³.
+- Metal: hydrogen. Base: water. Carbonate: water and CO₂.
+- Titration: equation, n = cV, ratio, c = n ÷ V.
+- Salt: excess of base, filter, steam off a part, cool, dry.
+
+Now let hibiscus flowers stand in hot water, and show somebody what lemon, soap and ash do to the colour. Let them guess first.
+[end exercise]
+Q: What is an alkali?
+a) a base that dissolves in water
+b) an acid without water
+c) a salt
+A: a
+Why: It gives OH⁻.
+
+Q: What is the pH of a neutral solution?
+A: 7
+Why: The middle.
+
+Q: What colour has litmus in an acid?
+a) blue
+b) green
+c) red
+A: c
+Why: And blue in an alkali.
+
+Q: Which acid is strong?
+a) citric acid
+b) sulphuric acid
+c) carbonic acid
+A: b
+Why: All its molecules split.
+
+Q: How many moles of NaOH are in 200 cm³ with 0.5 mol/dm³?
+A: 0.1
+Why: 0.5 × 0.2.
+
+Q: 25 cm³ of KOH need 30 cm³ of HNO_3 with 0.1 mol/dm³. What is the concentration of the KOH, in mol/dm³?
+A: 0.12
+Why: 0.003 ÷ 0.025.
+
+Q: Zn + 2HCl → ZnCl_2 + …
+a) water
+b) hydrogen
+c) chlorine
+A: b
+Why: Metal and acid.
+
+Q: What does one rinse the conical flask with?
+a) only distilled water
+b) the acid
+c) the alkali
+A: a
+Why: Otherwise there would be extra moles.
+
+Q: How does one know that all the acid has been used up when making copper sulphate?
+a) It smells
+b) It becomes cold
+c) Some black copper oxide is left over
+A: c
+Why: Then there is nothing left that could dissolve it.
+
+Q: NaOH has a molar mass of 40 g/mol. How many g are in 1 dm³ with 0.25 mol/dm³?
+A: 10
+Why: 0.25 × 40.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Write down the equation before you calculate.
+
+Q: Why does dry citric acid not turn dry litmus red?
+a) Litmus is broken
+b) Without water there are no free H⁺ ions
+c) Citric acid is a base
+A: b
+Why: Water sets them free.
+
+Q: Which liquid has the highest pH?
+a) lime water
+b) milk
+c) vinegar
+A: a
+Why: About 12.
+
+Q: How many times as acidic is pH 3 as pH 6?
+A: 1000
+Why: 10 × 10 × 10.
+
+Q: An acid of 0.01 mol/dm³ is completely split. What is it?
+a) weak and concentrated
+b) weak and dilute
+c) strong and dilute
+A: c
+Why: All split, but only little of it.
+
+Q: Which indicator is right for vinegar and caustic soda?
+a) phenolphthalein
+b) methyl orange
+c) none
+A: a
+Why: Weak acid, strong alkali.
+
+Q: 10 cm³ of NaOH need 25 cm³ of HCl with 0.2 mol/dm³. What is the concentration of the NaOH, in mol/dm³?
+A: 0.5
+Why: 0.005 ÷ 0.010.
+
+Q: How many cm³ of HCl with 0.1 mol/dm³ are needed for 20 cm³ of NaOH with 0.3 mol/dm³?
+A: 60
+Why: 0.006 ÷ 0.1 = 0.06 dm³.
+
+Q: 2HCl + Na_2CO_3: how many moles of HCl does 0.05 mol of Na_2CO_3 need?
+A: 0.1
+Why: Two for each one.
+
+Q: Which gas turns lime water milky?
+a) hydrogen
+b) carbon dioxide
+c) oxygen
+A: b
+Why: From acid and carbonate.
+
+Q: Which metal does not react with dilute acid?
+a) zinc
+b) magnesium
+c) copper
+A: c
+Why: It stands below hydrogen in the reactivity series.
+
+Q: How does one make sodium chloride from acid and alkali?
+a) by titration
+b) by filtering
+c) by precipitation
+A: a
+Why: Both are dissolved; one must hit the exact amount.
+
+Q: What does a farmer strew on sour soil?
+a) vinegar
+b) lime
+c) sugar
+A: b
+Why: A base neutralises the acid.
+[/quiz]
+[assignment]
+Instructions: Write balanced equations and show all steps. Total: 46 marks.
+
+Q: a) What is an acid, and what is a base according to Brønsted? b) Explain the difference between a strong and a concentrated acid, with an example of each. c) You have equal volumes of hydrochloric and ethanoic acid, both 0.1 mol/dm³. Name two differences and one thing that is the same when you titrate them. [9]
+A: a) Gives a proton (1), takes a proton (1). b) Strong: all molecules split, such as HCl (2); concentrated: many moles in each dm³, such as 10 mol/dm³ (2). c) pH lower, conducts better or fizzes faster with HCl: two (2); both need the same volume of alkali (1).
+
+Q: Complete and balance: a) Mg + HCl, b) CuO + HNO₃, c) Na₂CO₃ + H₂SO₄, d) NH₃ + H₂SO₄, e) Al₂O₃ + HCl. Name each salt. [10]
+A: a) Mg + 2HCl → MgCl₂ + H₂, magnesium chloride (2). b) CuO + 2HNO₃ → Cu(NO₃)₂ + H₂O, copper nitrate (2). c) → Na₂SO₄ + H₂O + CO₂, sodium sulphate (2). d) 2NH₃ + H₂SO₄ → (NH₄)₂SO₄, ammonium sulphate (2). e) Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O, aluminium chloride (2).
+
+Q: Vinegar is titrated: 25.0 cm³ of it, diluted ten times, need 20.0 cm³ of NaOH with 0.10 mol/dm³. CH₃COOH + NaOH → CH₃COONa + H₂O. a) Concentration of the diluted vinegar? b) And of the undiluted one? c) How many grams of ethanoic acid (M = 60) are in 1 dm³ of vinegar? d) Which indicator, and why? [10]
+A: a) 0.10 × 0.020 = 0.0020 mol (2), ÷ 0.025 (1) = 0.080 mol/dm³ (1). b) 0.80 mol/dm³ (1). c) 0.80 × 60 (1) = 48 g (1). d) Phenolphthalein (1), as it is a weak acid with a strong alkali, and the end point lies above 7 (2).
+
+Q: Describe with drawings how you make dry crystals of zinc sulphate from zinc oxide and sulphuric acid. Give a reason for each step. [10]
+Paper: blank
+A: Warm the acid: faster (1). Add zinc oxide until some is left: all acid is used up (2). Filter: removes the rest (1). Heat until crystals begin to form: steams off a part of the water (2). Cool slowly: large crystals (1). Dry between paper: keeps the water of crystallisation (1). Drawings (2).
+
+Q: Collect at least six liquids or foods **in your home** and test them with hibiscus or red cabbage juice. a) Make a table: thing, colour, acid or base. b) Arrange them from the most acidic to the most alkaline. c) Write for your family which two cleaning things must never be mixed, and why. [7]
+A: a) Six true observations with the right conclusion (3). b) A sensible order (2). c) Bleach and acid cleaner (1), as poisonous chlorine gas is made (1).
+[/assignment]
+[practical questions]
+Instructions: Answer as in the practical paper. Total: 38 marks.
+
+Q: 25.0 cm³ of a potassium hydroxide solution is titrated with sulphuric acid of 0.050 mol/dm³. End readings: 24.6; 24.1; 48.2; 24.0. Start readings: 0.0; 0.0; 24.1; 0.0 cm³. a) Make a table and find the right mean. b) Write the equation. c) Calculate the concentration of the potassium hydroxide in mol/dm³ and in g/dm³ (M = 56). [14]
+A: a) Used: 24.6; 24.1; 24.1; 24.0 (3), leave out the rough one (1), mean 24.07 cm³ (1). b) H₂SO₄ + 2KOH → K₂SO₄ + 2H₂O (2). c) n(acid) = 0.050 × 0.02407 = 0.0012035 mol (2), n(KOH) = 0.002407 mol (2), c = 0.0963 mol/dm³ (2), 5.4 g/dm³ (1).
+
+Q: a) Draw the set-up of a titration and label five parts. b) Describe how you read the burette without an error. c) With what are burette, pipette and flask rinsed, and why not all with the same? [13]
+Paper: blank
+A: a) Burette, stand, tap, conical flask, white tile: drawing (2) and labels (5). b) Eye level (1), bottom of the curve (1), no bubble and no funnel in it (1). c) Burette and pipette with their own solution, so that it is not diluted (1), the flask with water only (1), since leftovers would add moles that are not counted (1).
+
+Q: You are given four bottles without labels: dilute hydrochloric acid, sodium hydroxide, sodium chloride solution and sodium carbonate solution. You have only blue and red litmus paper, and may mix small amounts. Describe how you find out what is in each one. [11]
+A: Test each with litmus (1). Red: hydrochloric acid (2). No change: sodium chloride (2). Two turn it blue (1): add a little of the acid found to each of them (2). It fizzes: carbonate (2). No bubbles, only warm: sodium hydroxide (1).
+[/practical questions]

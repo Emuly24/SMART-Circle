@@ -306,6 +306,81 @@ c) to make them conduct better
 A: a
 Why: The coat keeps air and water away.
 [/exercise]
+# 6. How much metal? Counting electrons
+A metal coat costs money, so the factory wants to know: how long must the current flow for so many grams?
+
+**Step 1: How much charge?**
+= Q = I × t
+Q in coulombs (C), I in amperes, t in **seconds**.
+> Example: 2 A for 10 minutes: 2 × 600 = **1,200 C**.
+
+**Step 2: How many moles of electrons?** One mole of electrons carries about **96,500 C**. This is called one *faraday*.
+= moles of electrons = frac{Q}{96500}
+
+**Step 3: How many moles of metal?** Look at the half equation.
+- Ag^+ + **1**e^− → Ag: 1 mole of electrons gives 1 mole of silver.
+- Cu^{2+} + **2**e^− → Cu: 1 mole of electrons gives only **half** a mole of copper.
+- Al^{3+} + **3**e^− → Al: a third.
+
+**Step 4: Grams** = moles × molar mass.
+[picture: elec-count | Charge, electrons, metal, grams: four steps. | Four boxes joined by arrows: Q = I × t, divided by 96,500, divided by the charge of the ion, times the molar mass]
+> Example: How much copper (64 g/mol) do 9,650 C give?
+1. 9,650 ÷ 96,500 = 0.1 mole of electrons
+2. Cu^{2+} needs 2: 0.1 ÷ 2 = 0.05 mole of copper
+3. 0.05 × 64 = **3.2 g**
+
+> Imagine: a ferry that takes people over the river. The silver ion needs one seat, the copper ion pays two seats, aluminium three. With the same number of seats you bring over many silver ions, but only few aluminium ions. This is why aluminium eats up so much electricity, and why it is worth collecting cans!
+
+> Stop and think: the same current flows for the same time through a silver bath and a copper bath. In which are more *moles* of metal made?
+Answer: In the **silver** bath: twice as many. Silver needs one electron, copper two.
+[exercise]
+Q: 5 A flow for 20 s. What is the charge, in C?
+A: 100
+Why: 5 × 20.
+
+Q: How many moles of electrons are 193,000 C?
+A: 2
+Why: 193,000 ÷ 96,500.
+
+Q: 0.2 moles of electrons flow through a solution with Cu^{2+}. How many moles of copper are made?
+A: 0.1
+Why: Two electrons for each copper.
+[/exercise]
+# Practical: Electrolysis of copper sulphate
+Current, a clock and a balance: here one sees with one's own eyes how metal wanders from one plate to the other.
+## What you want to find out
+How do the masses of the two copper plates change, and does the mass depend on the time?
+## Keep safe
+- Use only a battery or a safe supply up to 6 V, never the mains.
+- Copper sulphate is poisonous: gloves, goggles, wash your hands. Do not pour it into a stream.
+- Propanone (for drying) burns: keep it away from flames.
+## What you need
+- two copper plates, copper sulphate solution (about 0.5 mol/dm³), beaker
+- battery, ammeter, variable resistor, switch, leads, clock, a good balance, sandpaper
+
+**No laboratory?** Copper sulphate from the farm shop, two pieces of thick copper wire with the plastic taken off, and a 9 V battery. Without a balance you can see the result: after 20 minutes the one wire is rough and covered with fresh pink copper, the other one is thinner. As a second experiment a key can be given a copper coat.
+## What you do
+1. Rub both plates clean. Mark them (+) and (−). Weigh each one.
+2. Hang them in the solution, so that they do **not touch** each other. Join battery, ammeter and resistor in series.
+3. Set the current to 0.5 A, and keep it there. Start the clock.
+4. After 10 minutes: switch off. Lift the plates out carefully, rinse them with water, then propanone, and let them dry in the air.
+5. Weigh. Put them back, and go on for another 10 minutes. Do this four times.
+## What you write down
+| time in min | 0 | 10 | 20 | 30 | 40 |
+| gain of the cathode in g | 0 | 0.10 | 0.20 | 0.29 | 0.40 |
+| loss of the anode in g | 0 | 0.10 | 0.21 | 0.30 | 0.40 |
+
+(Example numbers.) Draw a graph: time along, gain up.
+## What it tells you
+- Anode (+): Cu → Cu^{2+} + 2e^−: gets lighter. Cathode (−): Cu^{2+} + 2e^− → Cu: gets heavier.
+- Loss = gain: so the blue colour of the solution stays the same.
+- A straight line through the origin: twice the time, twice the copper.
+- Check: 0.5 A × 2,400 s = 1,200 C; ÷ 96,500 = 0.0124 mole of electrons; ÷ 2 × 64 = **0.40 g** ✓.
+## What can go wrong
+- **Current too large:** the copper sits loosely like red powder, and falls off when it is rinsed.
+- **Plates still wet:** they weigh too much.
+- **Plates rubbed when drying:** fresh copper is lost. Only dab.
+- **Battery getting weaker:** look at the ammeter, and adjust the resistor.
 # Mistakes to watch for
 | ✗ Wrong | ✓ Right | Why |
 | the anode is negative | **positive** | PANIC |
@@ -400,3 +475,112 @@ Q: The cathode gained 32 g of copper (M = 64 g/mol). How many moles is that?
 A: 0.5 mol
 Why: 32 ÷ 64 = 0.5.
 [/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. First ask: which ions are there, and who wanders where?
+
+Q: Which particles carry the current in the wire?
+a) ions
+b) electrons
+c) protons
+A: b
+Why: In the solution it is the ions.
+
+Q: What is the cathode?
+a) the negative electrode
+b) the positive electrode
+c) the liquid
+A: a
+Why: Cations wander to it.
+
+Q: Melted aluminium oxide is electrolysed. What forms at the cathode?
+a) oxygen
+b) carbon dioxide
+c) aluminium
+A: c
+Why: Al³⁺ takes three electrons.
+
+Q: What forms at the anode there?
+a) oxygen
+b) hydrogen
+c) aluminium
+A: a
+Why: 2O²⁻ → O₂ + 4e⁻.
+
+Q: Dilute sulphuric acid gives 20 cm³ of oxygen. How many cm³ of hydrogen come at the same time?
+A: 40
+Why: Twice as much: 2H₂ for each O₂.
+
+Q: Silver nitrate solution is electrolysed with carbon rods. What happens at the anode?
+a) Silver is deposited
+b) Nitrogen comes
+c) Oxygen comes
+A: c
+Why: From the water or OH⁻.
+
+Q: 0.5 A flow for 1 hour. What is the charge, in C?
+A: 1800
+Why: 0.5 × 3,600.
+
+Q: How many grams of silver (108 g/mol) do 9,650 C give? Ag^+ + e^− → Ag
+A: 10.8
+Why: 0.1 mole.
+
+Q: How many moles of electrons are needed for one mole of aluminium from Al^{3+}?
+A: 3
+Why: Three charges.
+
+Q: A key is to be coated with copper. What must it be?
+a) the anode
+b) the cathode
+c) the electrolyte
+A: b
+Why: The copper ions go to the negative electrode.
+
+Q: Which ion is discharged first at a carbon cathode: Na⁺ or H⁺?
+a) H⁺
+b) Na⁺
+c) both at once
+A: a
+Why: Sodium is more reactive and stays in the solution.
+
+Q: In the cleaning of copper, what happens to gold that was in the impure plate?
+a) It dissolves first
+b) It wanders to the cathode
+c) It falls to the bottom as mud
+A: c
+Why: It is less reactive than copper.
+[/quiz]
+[assignment]
+Instructions: Write half equations with charges. Total: 45 marks.
+
+Q: a) Draw an electrolytic cell with melted lead bromide, and label anode, cathode, electrolyte and the way of the ions. b) Write both half equations. c) Which one is oxidation? [10]
+Paper: blank
+A: a) Cell with battery (1), anode + and cathode − (2), electrolyte (1), Pb²⁺ to the cathode, Br⁻ to the anode (2). b) Pb²⁺ + 2e⁻ → Pb (1); 2Br⁻ → Br₂ + 2e⁻ (2). c) The one at the anode (1).
+
+Q: Name the products at both carbon electrodes: a) melted potassium iodide, b) concentrated sodium chloride solution, c) dilute sulphuric acid, d) copper sulphate solution. Explain why b) gives no sodium. [10]
+A: a) Potassium, iodine (2). b) Hydrogen, chlorine (2). c) Hydrogen, oxygen (2). d) Copper, oxygen (2). Sodium is more reactive than hydrogen (1), so H⁺ takes the electrons first (1).
+
+Q: A current of 3 A flows for 32 minutes 10 seconds through copper sulphate solution. a) Calculate the charge. b) How many moles of electrons are that? c) What mass of copper (64 g/mol) settles? d) What mass of silver (108 g/mol) would the same charge give? [9]
+A: a) 1,930 s (1), 5,790 C (1). b) 0.06 (2). c) 0.03 mol (1), 1.92 g (1). d) 0.06 mol (1) × 108 (1) = 6.48 g (1).
+
+Q: a) Describe with a drawing how impure copper is purified. b) Why does the blue colour stay the same? c) Why is it worth it for the factory to collect the mud? [9]
+Paper: blank
+A: a) Impure copper as the anode (1), thin pure copper as the cathode (1), copper sulphate solution (1), drawing (1); copper dissolves at the anode and settles at the cathode (2). b) As many copper ions go into the solution as leave it (1). c) It contains silver and gold (1), which are less reactive and do not dissolve (1).
+
+Q: Look for five things **in your home or on a bicycle** that have been given a metal coat. a) List them, and say which metal it probably is. b) What is each coat for? c) Explain to a younger brother or sister in three sentences how the coat gets on. [7]
+A: a) Five sensible things, such as tap, spoon, bell, rims, buckle, with chromium, nickel, silver, zinc or gold (3). b) Against rust and for beauty (2). c) The thing hangs at the negative pole in a solution of the metal (1), and the current brings the metal on to it (1).
+[/assignment]
+[practical questions]
+Instructions: Answer as in the practical paper. Total: 33 marks.
+
+Q: Copper plates in copper sulphate at 0.4 A. Gain of the cathode: 0 min: 0; 10: 0.08; 20: 0.16; 30: 0.23; 40: 0.32; 50: 0.40 g. a) Draw the graph. b) Read off the gain after 25 minutes. c) What does the shape of the graph show? d) Calculate the expected gain after 50 minutes and compare. (Cu = 64, 1 mole of electrons = 96,500 C) [15]
+Paper: grid
+A: a) Axes with units (2), scale (1), points (2), straight line through the origin (1). b) 0.20 g (1). c) The mass is proportional to the time (2). d) 0.4 × 3,000 = 1,200 C (1), 0.01244 mol of electrons (1), 0.00622 mol of copper (1), 0.398 g (1): agrees very well (2).
+
+Q: You are to show that a solution of sodium sulphate gives two gases when current flows. a) Draw the set-up with which both gases are caught. b) How do you test each gas? c) Which volume ratio do you expect? [10]
+Paper: blank
+A: a) Vessel with two carbon electrodes (1), two test tubes full of the solution upside down over them (2), battery (1). b) Cathode: burning splint, pop: hydrogen (2); anode: glowing splint lights up: oxygen (2). c) Hydrogen to oxygen 2 : 1 (2).
+
+Q: A learner wants to silver-plate a spoon, but the coat is black and can be wiped off. a) Name three possible causes. b) What would you do better for each? [8]
+A: Current too large: make it smaller and wait longer (3). Spoon greasy or dirty: clean it with soda and do not touch it (3). Not turned or too close to the anode: turn it slowly and keep a distance (2).
+[/practical questions]

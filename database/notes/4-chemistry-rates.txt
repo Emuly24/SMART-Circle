@@ -1,0 +1,524 @@
+Title: Fast as fire, slow as rust: rates of chemical reactions
+Topic: Rates of Chemical Reactions
+Summary: Gas explodes in a blink, iron rusts for years. Why? We look at particles that bump into each other, find the five things that make a reaction faster or slower, read rate graphs, and meet reactions that run both ways at once.
+Objectives:
+- Say what the rate of a reaction is, and calculate it
+- Explain with colliding particles what makes reactions faster
+- Read and draw graphs of gas or mass against time
+- Explain what a catalyst does
+- Explain chemical equilibrium and how to shift it
+- Measure the rate of a reaction
+===
+# Why this matters to you
+Two pots of beans stand on two fires. In one the beans are whole, in the other they were soaked overnight and split. Which mother serves supper first?
+
+Meat hangs in the shade in Ngabu, where it is 38 °C. In the evening it smells. The same meat in a fridge is still fresh after three days.
+
+Cooking and rotting are both **chemical reactions**. And somebody who knows what makes them faster or slower holds a lever in the hand:
+- cook with **less firewood**;
+- keep milk, meat and vaccines **good for longer**;
+- understand why **mill dust can explode**, though a maize cob hardly burns;
+- and earn many marks: a rate graph comes in nearly every Paper II.
+[picture: rate-pots | Small pieces, large surface: done sooner. | Two pots on fires, one with whole beans and a long time on the clock, one with split beans and a short time]
+# Before we start
+## What is this topic about?
+> Imagine: a dance hall full of people with closed eyes, who walk about and bump into each other. Now and then two meet **hard** enough and with the **right side** in front, and from then on they dance together. How many pairs are made in a minute? This depends on how many people there are, how fast they walk, and whether somebody helps to bring them together. Exactly so it is with particles.
+
+## What you need from before
+- Matter is made of particles that move; warmer means faster.
+- Acid + metal → salt + hydrogen; acid + carbonate → salt + water + carbon dioxide.
+- Concentration in mol/dm³.
+- Graphs: gradient = up ÷ along.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| rate | how much changes in a certain time |
+| collision | two particles bump into each other |
+| activation energy | the least energy needed for a successful collision |
+| catalyst | makes a reaction faster and is not used up |
+| enzyme | a catalyst in living things |
+| reversible | can run both ways: <=> |
+| equilibrium | both ways run equally fast |
+# 1. How fast is fast?
+= rate = frac{amount that changes}{time}
+The amount can be a **gas** (cm³), a **mass** (g) or moles.
+> Example: A reaction gives 60 cm³ of gas in 30 s: 60 ÷ 30 = **2 cm³/s**.
+This is the *average* rate. It can be faster at the start, and slower later.
+
+**How does one measure it?**
+1. **Collect the gas** in a syringe or an upside-down measuring cylinder, and read every 10 s.
+2. **Weigh:** the flask stands on a balance, gas escapes, the mass falls.
+3. **Stop the time** until something happens: until the metal has gone, until a cross under the flask can no longer be seen.
+In method 3: short time = large rate. So one often takes **1 ÷ time** as the rate.
+[picture: rate-measure | Collect the gas, weigh, or wait for the cross to vanish. | Three set-ups: flask with gas syringe, flask on a balance with cotton wool, flask over a paper with a cross]
+> Think of: two girls who shell groundnuts. Chisomo has 300 g after 20 minutes, Tawina 200 g after 10 minutes. Who is faster? Not the one with the larger heap! 15 g a minute against 20 g a minute. A rate always needs the time as well.
+
+> Stop and think: why does one put cotton wool in the neck of the flask on the balance?
+Answer: The gas can get out, but drops of acid that splash **stay** inside. Otherwise one would weigh too much loss.
+[exercise]
+Q: A reaction gives 90 cm³ of gas in 45 s. What is the average rate, in cm³/s?
+A: 2
+Why: 90 ÷ 45.
+
+Q: A flask loses 1.2 g in 60 s. What is the rate, in g/s?
+A: 0.02
+Why: 1.2 ÷ 60.
+
+Q: The cross vanishes after 20 s in flask A and after 80 s in flask B. Which reaction is faster?
+a) B
+b) both are equal
+c) A
+A: c
+Why: Less time, faster.
+[/exercise]
+# 2. Why do particles react at all?
+Three things must come together (**collision theory**):
+1. The particles must **collide**.
+2. They must collide with **enough energy**, at least the *activation energy*.
+3. They must hit each other with the right side.
+Only a tiny part of all collisions is successful. The others simply bounce off.
+
+> Key idea: **More successful collisions in each second = a faster reaction.** Everything that now follows is this one sentence, in five dresses.
+[picture: rate-collide | Too slow: they bounce off. Fast enough: something new. | Two particles meeting slowly and bouncing off; two meeting fast and joining]
+**The activation energy** is like a hill between two valleys. On this side are the starting materials, on the other side the products. Even if the valley over there lies deeper (energy is set free), one must first get **over the hill**. This is why paper does not burn by itself, although it is surrounded by oxygen: it needs the match.
+
+> Imagine: a stone lies in a hollow at the top of a steep slope. It would love to roll down. But somebody must first push it over the small edge. The match is this push. Afterwards the falling stones push the next ones over the edge themselves.
+
+> Stop and think: a gas cooker needs a match at the start, but not while it is burning. Why?
+Answer: The match gives the **first** molecules the activation energy. Then the reaction itself gives out enough heat for the next ones.
+[exercise]
+Q: What must happen before two particles can react?
+a) They must be equally heavy
+b) They must collide with enough energy
+c) They must rest
+A: b
+Why: Otherwise they bounce off.
+
+Q: What is the activation energy?
+a) the least energy needed for a successful collision
+b) the energy that is set free at the end
+c) the energy of the flask
+A: a
+Why: The hill that must be climbed.
+
+Q: What makes a reaction faster?
+a) fewer collisions
+b) a larger flask alone
+c) more successful collisions in each second
+A: c
+Why: The one sentence behind everything.
+[/exercise]
+# 3. Five levers
+| lever | what the particles do | everyday life |
+| **concentration** up | more particles in the same space, more collisions | strong bleach works faster |
+| **pressure** up (gases) | squeezed together, more collisions | engines |
+| **temperature** up | faster: they meet more often **and harder** | cooking; fridge the other way round |
+| **surface** up (smaller pieces) | more particles can be reached | firewood split thin; chewing |
+| **catalyst** | a lower hill | enzymes, car exhaust |
+[picture: rate-levers | The same sentence five times: more successful collisions. | Small boxes: few and many particles, cold and hot with arrows, one large cube and eight small ones, a high and a low hill]
+**Temperature** is the strongest lever. Rule of thumb: **10 °C more, about twice as fast.**
+> Example: A reaction takes 50 s at 20 °C. How long at 40 °C?
+1. 20 °C more = two steps of 10.
+2. 2 × 2 = 4 times as fast.
+3. 50 ÷ 4 = **12.5 s**
+
+**Surface:** a cube of 2 cm has a surface of 24 cm². Cut it into 8 cubes of 1 cm: 8 × 6 = **48 cm²**. Twice as much, with the same mass!
+
+> Careful: the word is *larger surface*, not "smaller surface because the pieces are smaller". And warming does not make "more particles". They only get faster.
+
+> Real life: In a flour mill nobody may smoke. Flour dust that floats in the air has a gigantic surface, each grain with oxygen all round it. One spark, and the whole room burns in a moment: an explosion. The same flour in a sack just smoulders.
+
+> Think of: one guard with 20 doors. Only at the surface can visitors get in. If you break the big house into many huts, there are doors everywhere.
+
+> Stop and think: why does one chew food well, in terms of chemistry?
+Answer: Small pieces have a larger **surface**, so the enzymes of the stomach reach more of it in the same time.
+[exercise]
+Q: Why does powdered chalk react faster than a lump?
+a) It is warmer
+b) It is lighter
+c) Its surface is larger
+A: c
+Why: More particles can be reached.
+
+Q: The rate doubles for every 10 °C. A reaction takes 80 s at 30 °C. How long does it take at 50 °C, in s?
+A: 20 s
+Why: Four times as fast.
+
+Q: What does a fridge do to the rotting of meat?
+a) It makes it slower
+b) It makes it faster
+c) It stops the time
+A: a
+Why: Slow particles, few successful collisions.
+[/exercise]
+# 4. The catalyst: a short cut over the mountain
+A **catalyst** makes a reaction faster, and is itself **not used up**. At the end it is all still there. How does it do this? It offers another way with a **lower activation energy**. Suddenly many more collisions have enough.
+[picture: rate-hill | The same start, the same end, a lower hill. | An energy diagram with a high curve without a catalyst and a lower one with it]
+**What it does not do:** it does not make more product. It does not turn an impossible reaction into a possible one. It does not change the energy that is set free.
+
+**Examples to learn:**
+| catalyst | reaction |
+| manganese(IV) oxide, MnO_2 | 2H_2O_2 → 2H_2O + O_2 |
+| iron | ammonia in the Haber process |
+| vanadium(V) oxide, V_2O_5 | sulphuric acid (Contact process) |
+| nickel | hardening of cooking oil into margarine |
+| platinum | cleans the exhaust gases of cars |
+| enzymes | digestion, brewing, baking |
+
+**Enzymes** are catalysts of living things, made of protein. Each fits only one thing, like a key. They like warmth (37 °C), but above about 60 °C they are **destroyed**.
+
+> Think of: the road from Lilongwe to Salima over the mountains. Then somebody builds a tunnel. The start is the same, the lake lies where it always lay, but suddenly even old bicycles arrive. The tunnel is not used up by driving through.
+
+> Stop and think: 1 g of MnO₂ was put into hydrogen peroxide. How much is left at the end, and how would you prove it?
+Answer: **1 g.** Filter it off, wash, dry and weigh. And it works again in fresh hydrogen peroxide.
+[exercise]
+Q: What is true of a catalyst?
+a) It is used up
+b) It makes more product
+c) It is not used up
+A: c
+Why: It only shows an easier way.
+
+Q: How does a catalyst work?
+a) It lowers the activation energy
+b) It warms the mixture
+c) It adds particles
+A: a
+Why: So more collisions are successful.
+
+Q: Which catalyst speeds up the breakdown of hydrogen peroxide?
+a) sodium chloride
+b) manganese(IV) oxide
+c) sugar
+A: b
+Why: A black powder.
+[/exercise]
+# 5. Reading graphs
+Time along, gas up. Every curve tells the same story:
+1. **Steep at the start:** many particles, many collisions. Fastest!
+2. **Flatter and flatter:** the particles get used up.
+3. **Level:** over. One material is used up completely.
+[picture: rate-graph | Steep: fast. Level: finished. | A curve of gas against time, steep at first, then flatter, then level, with the three parts marked]
+**Comparing two curves:**
+| change | how the curve changes |
+| warmer, finer, catalyst | steeper at the start, the **same** end height |
+| more of the material that is used up | higher end |
+| half the concentration, same volume | flatter, and ends at **half** the height (if the acid is used up) |
+
+**The rate at one moment:** draw a *tangent* at this point, and take its gradient.
+> Example: the tangent at 10 s goes through (0, 10) and (20, 50): (50 − 10) ÷ 20 = **2 cm³/s**.
+
+> Careful: many say "the reaction is fastest when the curve is highest". Wrong! At the top it has *stopped*. Fast is where it is **steep**.
+
+> Imagine: pupils run out of class at the bell. In the first seconds a flood, then single ones, at last one who was still looking for a pen. If somebody counts who is *outside*, the curve is at first steep and at last level: all are out. Nobody would say: at the end they ran fastest.
+
+> Stop and think: two curves end at the same height, but one is steeper at the start. What was the same, and what was different?
+Answer: The same **amount** of materials. Different: temperature, size of the pieces or a catalyst.
+[exercise]
+Q: Where on the curve is the reaction fastest?
+a) at the start, where it is steepest
+b) at the top, where it is level
+c) exactly in the middle
+A: a
+Why: Most particles are still there.
+
+Q: What does a level line mean?
+a) It is running at full speed
+b) The gas is flowing back
+c) The reaction is finished
+A: c
+Why: No new gas.
+
+Q: After 10 s there are 24 cm³, after 30 s there are 48 cm³. What is the average rate between them, in cm³/s?
+A: 1.2
+Why: 24 ÷ 20.
+[/exercise]
+# 6. Both ways at once: equilibrium, and a whole question
+Some reactions are **reversible**. Blue copper sulphate crystals become white when heated; add water, and they are blue again. One writes **<=>**.
+
+Let such a reaction run in a **closed** vessel. At first only the way there. But the more product, the more runs back. At some time both run **equally fast**. From outside nothing changes any more: **dynamic equilibrium**.
+[picture: rate-equi | As many up as down: the number stays, the people change. | Two escalators or stairs with people going up and down between two floors]
+**Le Chatelier's principle:** disturb an equilibrium, and it moves so as to **weaken** the disturbance.
+> Example: N_2 + 3H_2 <=> 2NH_3, heat is set free.
+| what one does | what the equilibrium does | ammonia |
+| higher **pressure** | to the side with fewer gas particles (4 → 2) | more |
+| higher **temperature** | to the side that takes in heat (back) | **less** |
+| take ammonia away | makes new | more |
+| catalyst | nothing! Only there *sooner* | the same |
+In the factory (Haber): about 200 atmospheres, 450 °C, iron. Why not cold, if this gives more? It would take for ever. 450 °C is a *compromise* between "much" and "soon". From this ammonia comes the fertiliser for your maize.
+
+## Slowly, once more: an exam question
+**Marble chips (calcium carbonate) react with dilute hydrochloric acid in a flask on a balance. Mass lost: 0 min: 0; 1: 0.60; 2: 1.00; 3: 1.25; 4: 1.35; 5: 1.40; 6: 1.40 g. (a) Why does the mass fall? (b) Calculate the average rate in the first minute and in the third. (c) Why is it different? (d) When was it finished? (e) Sketch the curve for the same mass of powder.**
+
+(a) CaCO₃ + 2HCl → CaCl₂ + H₂O + **CO₂**. The gas flies away. (Nothing is destroyed! Only the flask no longer weighs it.)
+
+(b) First minute: 0.60 ÷ 1 = **0.60 g/min**. Third minute: from 2 to 3: 1.25 − 1.00 = **0.25 g/min**. I must not take 1.25 ÷ 3! That would be the average of all three.
+
+(c) The acid is being **used up**. Fewer acid particles, fewer collisions in each second.
+
+(d) Between 5 and 6 nothing more changes. So after about **5 minutes**.
+
+(e) I ask two questions. Faster? Yes, larger surface: **steeper**. More gas? The same mass of chalk, the same acid: **the same end**, 1.40 g, only earlier. I draw both on the same axes, and write on them "chips" and "powder".
+
+Each answer names **particles** and **collisions**. Whoever only writes "because it is faster" has written down the question once more, and gets nothing.
+
+> Think of: an ant road between nest and sugar. At noon as many run there as back. From far away it looks like a brown line at rest. Close up, everything swarms.
+
+> Stop and think: an open bottle of soda goes flat, a closed one does not. What has this to do with equilibrium?
+Answer: CO₂ (dissolved) <=> CO₂ (gas). Closed: equilibrium. Open: the gas flies **away**, so more and more comes out to replace it, until all is gone.
+[exercise]
+Q: What is true at equilibrium?
+a) Both reactions have stopped
+b) Both directions run equally fast
+c) Only product is there
+A: b
+Why: It is dynamic.
+
+Q: N_2 + 3H_2 <=> 2NH_3. What does a higher pressure do?
+a) more ammonia
+b) less ammonia
+c) no change
+A: a
+Why: Towards the side with fewer gas particles.
+
+Q: What does a catalyst do to an equilibrium?
+a) It gives more product
+b) It gives less product
+c) It is only reached sooner
+A: c
+Why: Both directions become faster.
+[/exercise]
+# Practical: How does concentration change the rate?
+A classic with magnesium, acid and a clock. Each group needs hardly anything, and the results nearly always come out well.
+## What you want to find out
+How does the concentration of hydrochloric acid change the time in which a piece of magnesium disappears?
+## Keep safe
+- Goggles on. Acid on the skin: rinse at once with much water.
+- Hydrogen burns: **no flame** nearby.
+- Work at an open window. Do not put your nose over the flask.
+## What you need
+- magnesium ribbon, cut into equal pieces of 2 cm; sandpaper
+- hydrochloric acid 2 mol/dm³, water, measuring cylinder, 5 beakers, a stop-clock, a thermometer
+
+**No laboratory?** Vinegar or lemon juice in place of the acid, and a pinch of baking soda or a piece of eggshell in place of magnesium. Mix vinegar with water 1:0, 1:1, 1:2 and 1:3, and stop the time until the bubbling ends. A phone is the clock.
+## What you do
+1. Clean the ribbon with sandpaper, until it shines. Cut five pieces, exactly equal in length.
+2. Mix in the beakers: 50 + 0, 40 + 10, 30 + 20, 20 + 30 and 10 + 40 cm³ of acid + water. Always **50 cm³** in all.
+3. Measure the temperature: it must be the same in all of them.
+4. Drop in a piece, start the clock, and swirl gently.
+5. Stop when the last bit has gone. Repeat, and take the mean.
+6. Calculate 1 ÷ time.
+[picture: rate-series | The same volume each time, only the strength changes. | Four beakers with fewer and fewer acid particles and a clock under each with a longer time]
+## What you write down
+| acid in cm³ | concentration in mol/dm³ | time in s | 1/time |
+| 50 | 2.0 | 20 | 0.050 |
+| 40 | 1.6 | 31 | 0.032 |
+| 30 | 1.2 | 56 | 0.018 |
+| 20 | 0.8 | 125 | 0.008 |
+
+(Example numbers.) Draw a graph: concentration along, 1/time up.
+## What it tells you
+- The stronger the concentration, the shorter the time: more acid particles in the same space, more collisions in each second.
+- The line rises: larger concentration, larger rate.
+## What can go wrong
+- **Ribbon not cleaned:** the grey oxide layer reacts first, and the time is too long.
+- **Pieces float** on the bubbles, and only one side is wet: push them under with a glass rod.
+- **Changing two things at once:** always the same volume, temperature and length.
+- **The last bit is hard to see:** place the beaker on dark paper.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| small pieces have a small surface | a **larger** one | more doors |
+| warm = more particles | faster, and harder hits | the number stays |
+| catalyst gives more product | only sooner | same height at the end |
+| fastest where the curve is highest | where it is **steepest** | level = finished |
+| equilibrium = standstill | both ways equally fast | dynamic |
+| long time = large rate | **short** time | 1 ÷ time |
+# Where you will meet it
+- **In the kitchen:** soaking, chopping, pressure cooker.
+- **In the fridge and the cold chain of vaccines:** slow down.
+- **At the mill:** dust explosions.
+- **In your body:** thousands of enzymes.
+- **In the factory:** fertiliser with iron as a catalyst.
+# In short
+- Rate = change ÷ time.
+- Particles must collide, hard enough, and with the right side.
+- Faster: more concentrated, more pressure, warmer, finer, with a catalyst.
+- Catalyst: lower hill, not used up.
+- Curve: steep = fast, level = finished.
+- <=>: equilibrium; it dodges each disturbance.
+
+Now put one whole effervescent tablet (or a spoon of baking soda in vinegar) into cold and one into warm water, and explain to somebody with the dance hall why one foams faster.
+[end exercise]
+Q: 45 cm³ of gas come in 15 s. What is the average rate, in cm³/s?
+A: 3
+Why: 45 ÷ 15.
+
+Q: Which of these makes the reaction of zinc with acid slower?
+a) warming it
+b) adding water to the acid
+c) using zinc powder
+A: b
+Why: Fewer acid particles in the same space.
+
+Q: Why does warming help so much?
+a) Particles are faster and hit harder
+b) New particles are made
+c) The flask gets larger
+A: a
+Why: More collisions, and more of them successful.
+
+Q: A reaction takes 60 s at 25 °C and doubles its rate for 10 °C. How long does it take at 35 °C, in s?
+A: 30 s
+Why: Half the time.
+
+Q: A cube of 2 cm is cut into 8 cubes of 1 cm. What is the surface of all the small ones, in cm²?
+A: 48
+Why: 8 × 6.
+
+Q: How much of 2 g of a catalyst is left after the reaction, in g?
+A: 2 g
+Why: It is not used up.
+
+Q: Two curves end at the same height. One is steeper. What might have been different?
+a) the amount of acid that was used up
+b) the amount of gas
+c) the temperature
+A: c
+Why: Same materials, only faster.
+
+Q: Why does flour dust in the air explode?
+a) Flour is poisonous
+b) Its surface is huge and has oxygen all round
+c) The mill is loud
+A: b
+Why: All grains burn at the same time.
+
+Q: N_2 + 3H_2 <=> 2NH_3 gives out heat. What does a higher temperature do at equilibrium?
+a) less ammonia
+b) more ammonia
+c) nothing
+A: a
+Why: It moves to the side that takes in heat.
+
+Q: What are enzymes?
+a) salts in the stomach
+b) metals in the blood
+c) catalysts made by living things
+A: c
+Why: Proteins.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Think of the dance hall: who meets whom, how often, how hard?
+
+Q: A flask loses 0.9 g of gas in 3 minutes. What is the average rate, in g per minute?
+A: 0.3
+Why: 0.9 ÷ 3.
+
+Q: Which reaction is the slowest?
+a) burning of gas
+b) rusting of a roof
+c) fizzing of a tablet
+A: b
+Why: It takes years.
+
+Q: Most collisions in a flask …
+a) lead nowhere, as they lack energy
+b) always lead to a product
+c) break the flask
+A: a
+Why: Only those above the activation energy count.
+
+Q: Which change raises the rate of a reaction between two gases?
+a) a larger vessel
+b) cooling
+c) a higher pressure
+A: c
+Why: The particles lie closer together.
+
+Q: The rate doubles for each 10 °C. How many times as fast is it after 30 °C of warming?
+A: 8
+Why: 2 × 2 × 2.
+
+Q: Why does one split firewood into thin sticks to light a fire?
+a) They weigh less
+b) They have a larger surface for the oxygen
+c) They contain less water always
+A: b
+Why: More wood can burn at the same time.
+
+Q: Which metal is the catalyst in the Haber process?
+a) iron
+b) copper
+c) gold
+A: a
+Why: Finely divided iron.
+
+Q: An enzyme from saliva is boiled and cooled again. What happens?
+a) It works twice as fast
+b) It works as before
+c) It does not work any more
+A: c
+Why: The heat has destroyed its shape.
+
+Q: Gas: 0 s: 0; 20 s: 30; 40 s: 45; 60 s: 50; 80 s: 50 cm³. In which time span was it fastest?
+a) 0 to 20 s
+b) 20 to 40 s
+c) 60 to 80 s
+A: a
+Why: 30 cm³ in 20 s.
+
+Q: In this table, what volume of gas comes altogether, in cm³?
+A: 50
+Why: Then nothing more changes.
+
+Q: What does the sign <=> say?
+a) The reaction is dangerous
+b) The reaction can run both ways
+c) The reaction needs light
+A: b
+Why: Reversible.
+
+Q: What does one do to get more product out of an equilibrium?
+a) wait longer
+b) add a catalyst
+c) take the product away again and again
+A: c
+Why: It makes new product to replace it.
+[/quiz]
+[assignment]
+Instructions: Explain always with particles and collisions. Total: 45 marks.
+
+Q: Explain with collision theory why a reaction gets faster a) when the acid is more concentrated, b) when it is warmed, c) when the solid is ground. [9]
+A: a) More acid particles in the same volume (1), more collisions in each second (1), more successful ones (1). b) Particles move faster (1), collide more often (1) and more of them have the activation energy (1). c) Larger surface (1), more particles of the solid can be reached (1), more collisions in each second (1).
+
+Q: Zinc and acid give hydrogen: 0 s: 0; 10 s: 18; 20 s: 32; 30 s: 42; 40 s: 48; 50 s: 50; 60 s: 50 cm³. a) Draw the graph. b) Calculate the average rate in the first 10 s and between 30 s and 40 s. c) Explain the difference. d) Add the curve for the same experiment at a higher temperature. [14]
+Paper: grid
+A: a) Axes with units (2), scale (1), points (3), smooth curve (1). b) 1.8 cm³/s (1) and 0.6 cm³/s (1). c) Acid is used up (1), so there are fewer collisions in each second (1). d) Steeper at the start (1), ends at 50 cm³ (1), earlier (1).
+
+Q: a) What is a catalyst? b) Draw an energy diagram with and without a catalyst and label the activation energy. c) Name three catalysts and the reaction that each one speeds up. [9]
+Paper: blank
+A: a) A substance that makes a reaction faster (1) and is not used up (1). b) Start and end levels (1), high curve and lower curve (2), activation energy labelled (1). c) Three right pairs, such as iron for ammonia, MnO₂ for hydrogen peroxide, nickel for margarine (3).
+
+Q: 2SO_2 + O_2 <=> 2SO_3, heat is set free. a) What does equilibrium mean? b) What do a higher pressure, a higher temperature and a catalyst do to the amount of SO₃? Give reasons. [7]
+A: a) Both reactions run equally fast, the amounts stay the same (1). b) Pressure: more (1), as there are 3 gas particles on the left and 2 on the right (1). Temperature: less (1), it moves to the side that takes in heat (1). Catalyst: the same amount (1), it is only reached sooner (1).
+
+Q: Look round **your own kitchen at home**. a) Name three things that somebody does there to make a reaction faster, and one to make it slower, each with the reason. b) Write two tips for your family with which they can save firewood, and explain them. [6]
+A: a) Three true examples, such as chopping, soaking, a lid, blowing at the fire (3), and one such as keeping food cool or dry (1). b) Two sensible tips with the reason, such as cutting small and soaking beans: larger surface and water inside (2).
+[/assignment]
+[practical questions]
+Instructions: Answer as in the practical paper. Total: 35 marks.
+
+Q: Equal pieces of magnesium are put into 50 cm³ of acid at different temperatures. Time until the metal is gone: 20 °C: 80 s; 30 °C: 42 s; 40 °C: 20 s; 50 °C: 11 s. a) Add a line with 1000 ÷ time. b) Plot it against the temperature. c) Read off the value for 35 °C and work out the time. d) What does the graph show? Explain with particles. [14]
+Paper: grid
+A: a) 12.5; 23.8; 50; 90.9 (2). b) Axes with units (2), scale (1), points (2), smooth curve (1). c) About 35 (1), so about 29 s (1). d) The warmer, the faster, about double for each 10 °C (2). Faster particles collide more often and harder (2).
+
+Q: You have marble chips, marble powder, hydrochloric acid, a flask, a gas syringe, a balance and a clock. a) Plan an experiment that shows the effect of the surface. b) Which four things must stay the same? c) Sketch the two curves that you expect. [12]
+Paper: blank
+A: a) Weigh equal masses of chips and powder (1), measure equal volumes of the same acid (1), put the chips in, close at once and start the clock (1), read the gas every 10 s (1), repeat with powder (1). b) Mass, volume and concentration of the acid, temperature (4). c) Two curves, powder steeper (2), the same end (1).
+
+Q: In an experiment with a cross under the flask, a learner looks at thiosulphate and acid. a) What does one see, and when is the clock stopped? b) Why must the same person look each time, from above, with the same paper? c) The product is sulphur dioxide as well. Which safety rules follow? [9]
+A: a) The liquid becomes cloudy with sulphur (1), one stops when the cross can no longer be seen (1). b) Everybody sees the cross vanish at a slightly different moment (1), the depth and the angle change what one sees (1), a thicker cross is seen for longer (1): otherwise the times cannot be compared (1). c) Open window or outdoors (1), small amounts and pour it away quickly with much water (1), keep away those with asthma (1).
+[/practical questions]
