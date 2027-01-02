@@ -1,0 +1,426 @@
+Title: Fractions with letters in them
+Topic: Algebraic Fractions
+Summary: Everything you can do with a half and a third you can do with fractions that have x in them: cut down, multiply, add, solve. We go back to ordinary fractions each time, and take the letters along by the hand.
+Objectives:
+- Say for which values a fraction has no meaning
+- Simplify by factorising first and then cancelling
+- Multiply and divide algebraic fractions
+- Add and subtract with a common denominator
+- Solve equations with fractions
+- Turn a story about time, work or price into such an equation
+===
+# Why this matters to you
+Two sisters fetch water. Alice alone fills the drum in 3 hours, Maria alone in 6 hours. Together? Most people say: "4 and a half, the middle." Think for a moment: together they should be faster than Alice **alone**! So it must be less than 3.
+
+The right answer is 2 hours, and you find it with fractions. Alice fills frac{1}{3} of the drum in an hour, Maria frac{1}{6}. Together frac{1}{3} + frac{1}{6} = frac{1}{2}. Half a drum an hour, so 2 hours.
+
+But what if you do not know how long Maria takes? Then there stands frac{1}{x}. A fraction with a letter in the cellar. This is what it is about today.
+
+- **In life:** two taps, two workers, speed there and back, price for each when more people share a bus.
+- **In the exam:** "simplify", "express as a single fraction", "solve": three kinds of question, each worth 3 to 5 marks.
+[picture: afrac-water | Alone 3 hours, alone 6 hours. Together? | Two girls with buckets at one drum; above them one third and one sixth in an hour; the drum is half full with the sign 1 hour]
+# Before we start
+## What is this topic about?
+> Imagine: frac{x + 2}{x − 3} is a house with two floors. On top lives the numerator, below the denominator, and between them is the floor. x is a guest whose name you do not know yet. You may tidy up the house before he comes. The one rule of the house: **the cellar must never be zero.** Otherwise the whole house falls down.
+
+## What you need from before
+- Cancelling: frac{6}{8} = frac{3}{4}, as 2 is a **factor** of both.
+- Common denominator: frac{1}{2} + frac{1}{3} = frac{3}{6} + frac{2}{6} = frac{5}{6}.
+- Factorising: x^2 + 5x + 6 = (x + 2)(x + 3); x^2 − 9 = (x + 3)(x − 3); 3x + 6 = 3(x + 2).
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| numerator | the upper part |
+| denominator | the lower part |
+| factor | something that is **multiplied** |
+| term | something that is **added** or taken away |
+| cancel | divide above and below by the same factor |
+| LCD | lowest common denominator |
+| undefined | has no value, as one would divide by 0 |
+# 1. When does a fraction have no value?
+One cannot divide by 0. 12 mangoes shared among 0 children: how many does each get? The question makes no sense.
+
+So: set the **denominator** equal to 0 and solve. These x are forbidden.
+> Example: frac{5}{x − 4}
+1. x − 4 = 0
+2. x = **4** is forbidden.
+
+> Example: frac{x}{x^2 − 9}
+1. x^2 − 9 = (x + 3)(x − 3) = 0
+2. Forbidden: **x = 3 and x = −3**
+
+And the numerator? It may be 0. frac{0}{5} = 0, quite normal.
+[picture: afrac-zero | No children, no sharing. The denominator must never be zero. | Twelve mangoes with the question how many for each, and zero children; beside it a fraction with x minus 4 below and a stop sign for x equal to 4]
+> Stop and think: for which x has frac{x + 1}{2x + 6} no value?
+Answer: 2x + 6 = 0, so x = **−3**. (x = −1 is allowed: then it is 0.)
+
+**Why can one not divide by 0?** Ask your calculator: 12 ÷ 2 = 6, 12 ÷ 1 = 12, 12 ÷ 0.1 = 120, 12 ÷ 0.01 = 1200, 12 ÷ 0.001 = 12 000. The smaller the number below, the more enormous the answer. At 0 itself it would have no end at all. So the calculator writes "Error", and the mathematician writes "undefined". Nobody has forgotten to work it out. There is nothing to work out.
+[exercise]
+Q: For which x has 7 ÷ (x − 9) no value?
+A: 9
+Why: 9 − 9 = 0.
+
+Q: For which x has x ÷ (3x + 12) no value?
+A: -4
+Why: 3 × (−4) + 12 = 0.
+
+Q: How many forbidden values has 1 ÷ (x^2 − 16)?
+A: 2
+Why: 4 and −4.
+[/exercise]
+# 2. Simplifying: first factorise, then cancel
+You may only cancel **factors**, never terms.
+
+frac{3 × 5}{3 × 7} = frac{5}{7} ✓ But frac{3 + 5}{3 + 7} = frac{8}{10}, **not** frac{5}{7}!
+> Example: frac{x^2 + 5x + 6}{x + 2}
+1. Factorise above: (x + 2)(x + 3)
+2. frac{(x + 2)(x + 3)}{x + 2}
+3. The **whole** bracket (x + 2) goes: **x + 3**
+
+> Example: frac{x^2 − 9}{2x + 6} = frac{(x + 3)(x − 3)}{2(x + 3)} = **frac{x − 3}{2}**
+
+**Four kinds of factorising that you should look for, in this order:**
+1. Something common: 2x + 6 = 2(x + 3)
+2. Difference of squares: x^2 − 9
+3. Three terms: x^2 + 5x + 6
+4. Turned round: 3 − x = −(x − 3)
+[picture: afrac-cancel | Whole parcels may go. Tearing a parcel open is forbidden. | Left two closed parcels marked x plus 2, above and below the line, both crossed out with a tick; right an x torn out of a sum with a big cross]
+> Think of: a bus with parcels, tied with string. (x + 2) is **one** parcel: x and 2 are tied together. You may unload the whole parcel above and below. But you may not cut the string and take only the x out. Then the 2 rolls through the bus.
+
+> Try it: simplify frac{5 − x}{x − 5}.
+Answer: 5 − x = −(x − 5). So frac{−(x − 5)}{x − 5} = **−1**. Test with x = 7: frac{−2}{2} = −1 ✓
+
+**How can I tell a factor from a term?** Look at the sign that stands beside it. Is it × (or nothing at all, as in 3x)? Then it is a factor, and may travel. Is it + or −? Then it is a term, tied up with its neighbour.
+
+Test the forbidden move with a number, and you will never do it again. frac{x + 3}{3} with x = 6: frac{9}{3} = 3. If you "cancel" the 3s, x would be left, so 6. But 3 is not 6! And now a good one: frac{3x + 6}{3} with x = 6: frac{24}{3} = 8. Factorised: frac{3(x + 2)}{3} = x + 2 = 8 ✓.
+[picture: afrac-term | Times: may travel. Plus: tied to its neighbour. | Two cards: 3 times x with the 3 walking away freely and a tick; x plus 3 tied together with a rope and a cross]
+
+Whenever you are not sure, do just this: choose a small number for x, work out the beginning and the end, and compare. If they differ, something has gone wrong on the way, and you have found it before the examiner does.
+[exercise]
+Q: (x^2 − 25) ÷ (x − 5) is …
+a) x − 5
+b) x + 5
+c) x^2 − 5
+A: b
+Why: (x + 5)(x − 5) ÷ (x − 5).
+
+Q: 8x^3 ÷ 2x is …
+a) 4x^2
+b) 4x^3
+c) 6x^2
+A: a
+Why: 8 ÷ 2 and x^3 ÷ x.
+
+Q: Which fraction can be cancelled as it stands?
+a) (x + 3) ÷ 3
+b) (x + 4) ÷ (x + 2)
+c) 3(x + 1) ÷ 3
+A: c
+Why: There 3 is a factor.
+[/exercise]
+# 3. Multiplying and dividing
+**Multiplying:** above times above, below times below. But cancel **first**, then the numbers stay small.
+> Example: frac{2}{x} × frac{x^2}{6} = frac{2x^2}{6x} = **frac{x}{3}**
+
+> Example: frac{x^2 − 4}{5} × frac{10}{x + 2}
+1. Factorise: frac{(x + 2)(x − 2)}{5} × frac{10}{x + 2}
+2. Cancel (x + 2), and 10 with 5
+3. = **2(x − 2)**
+
+**Dividing:** turn the **second** one over, and multiply.
+> Example: frac{x + 1}{4} ÷ frac{x + 1}{12} = frac{x + 1}{4} × frac{12}{x + 1} = **3**
+[picture: afrac-divide | Keep, change, flip. Only the second one stands on its head. | Three steps: first fraction stays, the divide sign becomes times, the second fraction does a handstand]
+Why turn it over? 6 ÷ frac{1}{2}: how many halves are in 6 loaves? 12. And 6 × 2 = 12. Dividing by a half is the same as multiplying by 2.
+
+> Imagine: three acrobats. The first one stands still. The second, the sign, changes his shirt from ÷ to ×. The third does a handstand. **Keep, change, flip.** Never does the first one do a handstand!
+
+> Stop and think: simplify frac{x^2}{3} ÷ frac{x}{9}.
+Answer: frac{x^2}{3} × frac{9}{x} = **3x**.
+
+**A longer one, in which everything happens.** Simplify frac{x^2 − x − 6}{x^2 − 4} ÷ frac{x − 3}{5x − 10}.
+1. Keep, change, flip: frac{x^2 − x − 6}{x^2 − 4} × frac{5x − 10}{x − 3}
+2. Factorise all four, one after the other. x^2 − x − 6 = (x − 3)(x + 2). x^2 − 4 = (x + 2)(x − 2). 5x − 10 = 5(x − 2). x − 3 stays.
+3. Write it out: frac{(x − 3)(x + 2)}{(x + 2)(x − 2)} × frac{5(x − 2)}{x − 3}
+4. Cancel whole parcels: (x − 3), (x + 2), (x − 2). All gone!
+5. What is left? **5**. Out of all these letters comes a single number.
+
+If everything above has been cancelled, a **1** is left there, not 0. (6 ÷ 6 = 1.)
+[exercise]
+Q: (3 ÷ x) × (x ÷ 12) gives one over which number?
+A: 4
+Why: 3 ÷ 12 = 1 ÷ 4.
+
+Q: What does one do first when dividing by a fraction?
+a) add both denominators
+b) turn the second fraction over and multiply
+c) turn the first fraction over
+A: b
+Why: Keep, change, flip.
+
+Q: (x + 3) ÷ 2 divided by (x + 3) ÷ 10 gives which number?
+A: 5
+Why: 10 ÷ 2.
+[/exercise]
+# 4. Adding and subtracting
+As with ordinary fractions: **first the same denominator.** And then only the numerators are added.
+
+**Only numbers below:** frac{x}{2} + frac{x}{3} = frac{3x}{6} + frac{2x}{6} = frac{5x}{6}
+
+**Letters below:**
+> Example: frac{1}{x} + frac{1}{2x}
+1. LCD: 2x
+2. frac{2}{2x} + frac{1}{2x}
+3. = **frac{3}{2x}**
+
+**Brackets below:** multiply both together.
+> Example: frac{3}{x − 1} − frac{2}{x + 2}
+1. LCD: (x − 1)(x + 2)
+2. frac{3(x + 2) − 2(x − 1)}{(x − 1)(x + 2)}
+3. Open above, **mind the minus:** 3x + 6 − 2x **+ 2**
+4. = **frac{x + 8}{(x − 1)(x + 2)}**
+
+Below you leave the brackets closed. That is tidier, and you see whether something can be cancelled.
+[picture: afrac-add | What is missing below gets multiplied above as well. | Two fractions, 3 over x minus 1 and 2 over x plus 2; arrows crosswise: each gets the other's bracket above and below; the result over one line]
+## Slowly, once more: the minus that costs marks
+Look at step 3 again: **−2(x − 1)**. The minus belongs to the 2, and both go into the bracket, to **everybody** there.
+
+−2 times x = −2x. Fine. −2 times **−1** = **+2**. Here it happens! In a hurry one writes −2, and the answer is x + 4 instead of x + 8.
+
+So do it slowly. Write the bracket down first, even if you can do it in your head. Then draw a small bow from the −2 to the x and a second one to the −1. Two bows, two results. Only then go on.
+
+**And test with a number.** Take x = 2 (not 1, this is forbidden). Beginning: frac{3}{1} − frac{2}{4} = 2.5. End: frac{10}{1 × 4} = 2.5 ✓. If you had written x + 4: frac{6}{4} = 1.5 ✗. A test like this takes twenty seconds and saves three marks.
+
+> Think of: two people who want to dance, but one wears the left shoe and the other the right. They cannot start until both have both shoes. The fraction on the left lacks (x + 2): it gets it, above **and** below. The one on the right lacks (x − 1). Now they can dance over one line.
+
+> Try it: write frac{x}{4} − frac{x − 1}{3} as one fraction.
+Answer: LCD 12: frac{3x − 4(x − 1)}{12} = frac{3x − 4x + 4}{12} = **frac{4 − x}{12}**.
+
+**First factorise below, then look for the LCD.** For frac{1}{x^2 − 9} + frac{1}{x + 3} a hurried person multiplies both denominators. But x^2 − 9 = (x + 3)(x − 3), so the second one is already inside! LCD: (x + 3)(x − 3). Only the second fraction lacks something: frac{1 + (x − 3)}{(x + 3)(x − 3)} = frac{x − 2}{(x + 3)(x − 3)}. It is like 12 and 4: the LCD is 12, not 48.
+[exercise]
+Q: x ÷ 3 + x ÷ 6 is …
+a) x ÷ 2
+b) 2x ÷ 9
+c) x ÷ 9
+A: a
+Why: 2x ÷ 6 + x ÷ 6 = 3x ÷ 6.
+
+Q: What is the LCD of 1 ÷ (3x) and 1 ÷ (4x)?
+a) 7x
+b) 12x
+c) 12x^2
+A: b
+Why: 12 is the smallest number for 3 and 4, and x occurs once.
+
+Q: −3(x − 2) gives …
+a) −3x − 6
+b) 3x − 6
+c) −3x + 6
+A: c
+Why: Minus times minus is plus.
+[/exercise]
+# 5. Equations with fractions
+Here is a wonderful trick: multiply **everything** by the LCD, and the fractions are **gone**.
+> Example: frac{x}{2} + frac{x}{3} = 10
+1. LCD 6. Every term times 6: 3x + 2x = **60** (the 10 as well!)
+2. 5x = 60
+3. **x = 12**
+
+**One fraction on each side:** multiply crosswise.
+> Example: frac{x + 1}{2} = frac{x + 4}{3}
+1. 3(x + 1) = 2(x + 4)
+2. 3x + 3 = 2x + 8
+3. **x = 5**
+
+**Sometimes a quadratic equation comes out:**
+> Example: frac{12}{x} = x + 1
+1. Times x: 12 = x^2 + x
+2. x^2 + x − 12 = 0, so (x + 4)(x − 3) = 0
+3. **x = 3 or x = −4**. Neither is forbidden (only 0 is).
+
+> Careful: adding frac{3}{x} + frac{2}{x}: here you must **not** multiply the fractions away! That only works in an **equation**. An expression without "=" keeps its denominator.
+
+> Real life: A minibus to Zomba costs 60 000 kwacha altogether. Some friends want to share it. Then 5 more come along, and each pays 2 000 less. How many were there at first? With x friends: frac{60000}{x} − frac{60000}{x + 5} = 2000. Divide everything by 2 000: frac{30}{x} − frac{30}{x + 5} = 1. Times x(x + 5): 30x + 150 − 30x = x^2 + 5x, so x^2 + 5x − 150 = 0, (x + 15)(x − 10) = 0. **10 friends** (−15 friends do not exist). Each would have paid 6 000, and now pays 4 000 ✓.
+[picture: afrac-bus | More friends, a smaller share each. | A minibus with the price 60 000; above ten persons with 6 000 each, below fifteen with 4 000 each, the difference 2 000]
+> Imagine: an old pair of scales with weights on both pans. If you make **every** weight six times as heavy, they stay level. But if you forget one (the 10 on the right!), they tip. That is why everything gets multiplied, also the number without a fraction.
+
+> Stop and think: Alice fills the drum in 3 hours, Maria in 6. Set up the equation for both together in t hours.
+Answer: frac{t}{3} + frac{t}{6} = 1 (one full drum). Times 6: 2t + t = 6, **t = 2 hours**.
+
+**From the story to the equation, in four steps.**
+1. Ask: *what* do I not know? This becomes x. Write it in words: "x = number of friends at first".
+2. Say each part with x: each pays 60 000 ÷ x; later 60 000 ÷ (x + 5).
+3. Find the sentence with "is", "more" or "less": "each pays 2 000 **less**". There the = comes from.
+4. Solve it, and then ask the answer: **can you live in the story?** −15 friends cannot.
+[picture: afrac-scales | What you do to one pan, you do to everything on both pans. | A pair of scales with x over 2 and x over 3 on the left pan and 10 on the right; below it the same scales with everything times 6: 3x, 2x and 60]
+[exercise]
+Q: Solve x ÷ 4 + x ÷ 2 = 9. What is x?
+A: 12
+Why: Times 4: x + 2x = 36.
+
+Q: Solve 20 ÷ x = 5. What is x?
+A: 4
+Why: 20 = 5x.
+
+Q: Solve (x + 2) ÷ 3 = (x − 1) ÷ 2. What is x?
+A: 7
+Why: 2x + 4 = 3x − 3.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| frac{x + 3}{3} = x | stays as it is | 3 is a term above, no factor |
+| frac{1}{x} + frac{1}{y} = frac{2}{x + y} | frac{x + y}{xy} | never add the denominators |
+| −2(x − 1) = −2x − 2 | −2x **+ 2** | minus times minus |
+| frac{x}{2} + frac{x}{3} = 10, so 3x + 2x = 10 | = **60** | multiply everything |
+| first fraction turned over | the **second** | keep, change, flip |
+| x = 4 as a solution of frac{…}{x − 4} | forbidden | the denominator would be 0 |
+# Where you will meet it
+- **Next:** change of subject, variation, functions.
+- **In Physics:** resistors side by side: frac{1}{R} = frac{1}{R_1} + frac{1}{R_2}; lenses.
+- **In business:** price for each, when more people share.
+- **When working together:** two taps, two workers, two pumps.
+# In short
+- The denominator must never be 0.
+- Factorise, then cancel whole factors.
+- Dividing: keep, change, flip.
+- Adding: the same denominator; brackets round the numerators.
+- Equation: everything times the LCD.
+- Test with a number.
+
+Now tell somebody the story of the two sisters and the drum. Let them guess first, and then show them why it is 2 hours.
+[end exercise]
+Q: For which x has 4 ÷ (x + 7) no value?
+A: -7
+Why: −7 + 7 = 0.
+
+Q: (x^2 + 7x + 10) ÷ (x + 5) is …
+a) x + 2
+b) x + 5
+c) x + 7
+A: a
+Why: (x + 2)(x + 5).
+
+Q: 15x^2 ÷ 5x is …
+a) 3
+b) 10x
+c) 3x
+A: c
+Why: 15 ÷ 5 and x^2 ÷ x.
+
+Q: (x ÷ 6) × (18 ÷ x) gives which number?
+A: 3
+Why: 18 ÷ 6.
+
+Q: (x ÷ 5) ÷ (x ÷ 20) gives which number?
+A: 4
+Why: 20 ÷ 5.
+
+Q: 2 ÷ x + 3 ÷ x is …
+a) 5 ÷ 2x
+b) 5 ÷ x
+c) 6 ÷ x
+A: b
+Why: The denominators are the same already.
+
+Q: Solve x ÷ 3 + x ÷ 6 = 5. What is x?
+A: 10
+Why: Times 6: 2x + x = 30.
+
+Q: Solve 18 ÷ (x + 1) = 3. What is x?
+A: 5
+Why: 18 = 3x + 3.
+
+Q: 1 ÷ x + 1 ÷ 3x is …
+a) 2 ÷ 4x
+b) 2 ÷ 3x
+c) 4 ÷ 3x
+A: c
+Why: 3 ÷ 3x + 1 ÷ 3x.
+
+Q: One tap fills a tank in 4 hours, a second in 12. How many hours do both take together?
+A: 3
+Why: 1/4 + 1/12 = 1/3 of the tank each hour.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Test your answers with a number.
+
+Q: Which value is forbidden in (x − 2) ÷ (2x − 10)?
+A: 5
+Why: 2 × 5 − 10 = 0.
+
+Q: (x^2 − 49) ÷ (x + 7) is …
+a) x − 7
+b) x + 7
+c) x^2 − 7
+A: a
+Why: (x + 7)(x − 7).
+
+Q: (4x + 8) ÷ (x + 2) gives which number?
+A: 4
+Why: 4(x + 2).
+
+Q: (3 − x) ÷ (x − 3) gives which number?
+A: -1
+Why: 3 − x is −(x − 3).
+
+Q: (x^2 ÷ 4) × (8 ÷ x) is …
+a) 2
+b) 2x
+c) 32x
+A: b
+Why: 8 ÷ 4 and x^2 ÷ x.
+
+Q: (x − 1) ÷ 3 divided by (x − 1) ÷ 21 gives which number?
+A: 7
+Why: 21 ÷ 3.
+
+Q: 5 ÷ 2x − 1 ÷ x is …
+a) 4 ÷ x
+b) 4 ÷ 2x
+c) 3 ÷ 2x
+A: c
+Why: 5 ÷ 2x − 2 ÷ 2x.
+
+Q: The numerator of 4 ÷ (x + 1) − 1 ÷ (x − 2) over one line is …
+a) 3x − 9
+b) 3x − 7
+c) 5x − 7
+A: a
+Why: 4x − 8 − x − 1.
+
+Q: Solve x ÷ 2 − x ÷ 5 = 6. What is x?
+A: 20
+Why: Times 10: 5x − 2x = 60.
+
+Q: Solve (2x + 1) ÷ 3 = (x + 3) ÷ 2. What is x?
+A: 7
+Why: 4x + 2 = 3x + 9.
+
+Q: The positive answer of 24 ÷ x = x + 2 is …
+A: 4
+Why: x^2 + 2x − 24 = (x + 6)(x − 4).
+
+Q: Aaron digs a garden in 6 hours, his brother in 3. How many hours do they need together?
+A: 2
+Why: 1/6 + 1/3 = 1/2 in an hour.
+[/quiz]
+[assignment]
+Instructions: Show every step. Total: 42 marks.
+
+Q: Simplify: a) frac{x^2 + 2x − 15}{x + 5} b) frac{2x^2 − 18}{4x + 12} c) frac{x^2 − 4x}{16 − x^2}. [9]
+A: a) (x + 5)(x − 3), so x − 3 (2). b) 2(x + 3)(x − 3) over 4(x + 3) (2) = (x − 3)/2 (1). c) x(x − 4) over (4 + x)(4 − x) (2) = −x/(x + 4) (2).
+
+Q: Work out: a) frac{x^2 − 1}{6} × frac{9}{x + 1} b) frac{x + 4}{x} ÷ frac{x^2 − 16}{2x}. [7]
+A: a) (x + 1)(x − 1) × 9 over 6(x + 1) (2) = 3(x − 1)/2 (1). b) Times 2x over (x + 4)(x − 4) (2) = 2/(x − 4) (2).
+
+Q: Write as one fraction: a) frac{2x}{3} − frac{x − 1}{4} b) frac{5}{x + 3} + frac{2}{x − 1} c) frac{4}{x − 2} − frac{3}{x}. [10]
+A: a) (8x − 3x + 3)/12 = (5x + 3)/12 (3). b) (5x − 5 + 2x + 6) over (x + 3)(x − 1) = (7x + 1) over it (4). c) (4x − 3x + 6) over x(x − 2) = (x + 6) over it (3).
+
+Q: Solve: a) frac{x}{3} + frac{x + 1}{2} = 8 b) frac{6}{x} = x − 1. [8]
+A: a) 2x + 3x + 3 = 48 (2), 5x = 45, x = 9 (2). b) x² − x − 6 = 0 (2), (x − 3)(x + 2) = 0, x = 3 or −2 (2).
+
+Q: Ask **at home** how long two people need for the same job alone (washing dishes, sweeping the yard, shelling groundnuts). Work out how long they would take together, try it if you can, and explain why the real time may differ. [8]
+A: Two real times (1). Parts for each in a minute or hour as fractions (2). Equation (2) and solution (1). A comparison with a reason, for example they get in each other's way or talk (2).
+[/assignment]

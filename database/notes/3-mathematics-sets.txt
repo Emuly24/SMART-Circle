@@ -1,0 +1,412 @@
+Title: Who belongs where? Sets and Venn diagrams
+Topic: Sets
+Summary: Sorting people and things into groups, and counting those who belong to two or three groups at the same time without counting anybody twice. We learn the signs one by one and then use the circles of a Venn diagram.
+Objectives:
+- Describe a set by a list or by a rule
+- Use the signs for member, subset, union, intersection and complement
+- Count the subsets of a set
+- Draw a Venn diagram for two and for three sets
+- Solve word problems by filling the diagram from the inside out
+- Find an unknown number in a diagram with an equation
+===
+# Why this matters to you
+Your class is planning an afternoon of sport. The teacher asks: "Who plays football?" 20 hands. "Who plays netball?" 18 hands. She adds: 38. "But we are only 35!" somebody calls.
+
+Has somebody cheated? No. Some raised their hand **twice**, because they play both. And then there are those who have raised no hand at all. So how many shirts are needed? How many children sit and watch?
+
+Anyone who counts people runs into this problem: the clinic (who has had which vaccination?), the market (who buys tomatoes **and** onions?), the village head (which families grow maize, which grow beans, which neither?).
+
+- **In life:** surveys, lists of members, searching on a phone ("messages from Maria **and** with a picture").
+- **In the exam:** one question with two or three circles comes nearly every year. Whoever knows the trick *from the inside out* gets all the marks.
+[picture: sets-sport | 20 and 18 make 38. But there are only 35! | A teacher in front of children with raised hands; some raise both hands; a board with 20 plus 18 equals 38 and a question mark next to 35]
+# Before we start
+## What is this topic about?
+> Imagine: two large rings of rope lying on the school ground. "Who plays football goes into the red ring, who plays netball into the blue one." A girl who plays both stands still and is puzzled. Then she has an idea: she pulls the two rings over each other, and stands in the place where **both** are. This is the whole invention of Mr. Venn.
+
+## What you need from before
+- Adding and subtracting.
+- Simple equations such as 29 − x = 20.
+- Reading carefully! "only football" is something different from "football".
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| set | a collection with a clear rule who belongs |
+| element, member | one thing in the set |
+| universal set U | everybody we are talking about |
+| empty set ∅ | nobody in it |
+| subset ⊂ | a smaller group inside a group |
+| intersection ∩ | in **both** |
+| union ∪ | in the one **or** the other (or both) |
+| complement A′ | all who are **not** in A |
+# 1. What is a set?
+A set is a collection in which it is **clear** who belongs. "The boys of Form 3" is a set. "The handsome boys of Form 3" is none: there you would quarrel.
+
+We write sets with a capital letter and curly brackets:
+= A = {2, 4, 6, 8}
+- The **order** does not matter: {2, 4} = {4, 2}.
+- Nobody is written **twice**: the letters of "banana" are {b, a, n}.
+- 4 ∈ A: "4 **is a member of** A". 5 ∉ A: "5 is not".
+- n(A) = 4: the **number** of members.
+
+**With a rule** instead of a list: B = {x : x is an even number less than 10}. Read: "all x **for which** x is even and less than 10."
+
+**Some special ones:**
+| Name | Meaning | Example |
+| finite | one comes to an end when counting | days of the week |
+| infinite | no end | {1, 2, 3, …} |
+| empty ∅ or { } | nobody in it | boys in a girls' school |
+| equal | the same members | {1, 2} and {2, 1} |
+| equivalent | the same **number** of members | {1, 2} and {a, b} |
+| disjoint | nobody in common | goats and hens |
+[picture: sets-member | Inside or outside. There is nothing in between. | A rope ring with the letter A around a goat, a cow and a hen; outside stands a bicycle; labels is a member and is not a member]
+> Careful: ∅ and {0} are not the same. ∅ is an empty bag. {0} is a bag in which there is a slip of paper with a 0. And {∅} is a bag with an empty bag inside. So write **either** ∅ **or** { }, never {∅}.
+
+> Stop and think: C = {x : x is a letter of the word "MATHEMATICS"}. What is n(C)?
+Answer: M, A, T, H, E, I, C, S: **8**. (M, A and T come twice, but are written once.)
+[exercise]
+Q: Which of these is a set with a clear rule?
+a) good songs
+b) tall people
+c) months with 31 days
+A: c
+Why: There is no quarrel about it.
+
+Q: What is n({a, e, i, o, u})?
+A: 5
+Why: Five vowels.
+
+Q: The sets {1, 2, 3} and {p, q, r} are …
+a) equivalent
+b) equal
+c) empty
+A: a
+Why: The same number of members, but not the same members.
+[/exercise]
+# 2. Sets inside sets
+If **every** member of B is in A as well, B is a **subset** of A. We write B ⊂ A.
+
+{2, 4} ⊂ {2, 4, 6, 8}. The girls of Form 3 ⊂ all students of Form 3.
+
+Two that are easily forgotten: the **empty** set is a subset of every set, and every set is a subset of itself.
+
+**How many subsets are there?** You go to the market with two things on your list: salt, soap. What can you bring home? nothing, {salt}, {soap}, {salt, soap}: 4 possibilities. With three things 8.
+= number of subsets = 2^n
+Why? For **every** thing you have two choices: buy or do not buy. Three things: 2 × 2 × 2 = 8.
+[picture: sets-subsets | For each thing two choices: in or out. | A tree that branches twice at salt, soap and sugar, yes or no; at the end eight baskets with their contents]
+## The complement
+First we agree on everybody we are talking about: the **universal set U** (many books write ξ). Then A′ ("A dash") means: everybody in U who is **not** in A.
+> Example: U = {1, 2, 3, 4, 5, 6}, A = {2, 4, 6}. Then A′ = {1, 3, 5}.
+
+Without U one cannot say what A′ is. "All who do not play football": in the class? In the village? In the whole world?
+
+> Think of: a photo of your class. U is the **frame** of the photo. A is a group in it. A′ is everyone else **in the frame**. The cook, who is standing outside the picture, does not count.
+
+> Try it: U = {1, 2, …, 10}, P = {prime numbers in U}. Give P and P′, and say how many subsets P has.
+Answer: P = {2, 3, 5, 7}. P′ = {1, 4, 6, 8, 9, 10}. Subsets: 2^4 = **16**.
+
+**⊂ or ∈?** Many mix these two up. ∈ stands between a **member** and a set: 3 ∈ {1, 2, 3}. ⊂ stands between a **set** and a set: {3} ⊂ {1, 2, 3}. The curly brackets show it. Alice ∈ Form 3, but {girls of Form 3} ⊂ Form 3. One person is *in* the class; a group is a *part* of the class.
+[exercise]
+Q: How many subsets has {a, b, c, d, e}?
+A: 32
+Why: 2 × 2 × 2 × 2 × 2.
+
+Q: Which set is a subset of every set?
+a) the universal set
+b) the empty set
+c) {0}
+A: b
+Why: There is nobody in it who could be missing.
+
+Q: n(U) = 40 and n(A) = 27. What is n(A′)?
+A: 13
+Why: 40 − 27.
+[/exercise]
+# 3. Both, either, neither
+**∩ intersection:** who is in A **and** in B. The sign looks like a bridge that both share.
+
+**∪ union:** who is in A **or** in B **or** in both. The sign looks like a bowl: **U** for **U**nion. Everything goes in.
+> Example: A = {1, 2, 3, 4}, B = {3, 4, 5}
+- A ∩ B = {3, 4}
+- A ∪ B = {1, 2, 3, 4, 5} (3 and 4 only **once**)
+[picture: sets-regions | Four places. Everyone in the class stands in exactly one of them. | A rectangle U with two overlapping circles A and B; the four regions named only A, both, only B and neither]
+**The four places** in the diagram have names:
+1. only A
+2. both: A ∩ B
+3. only B
+4. neither, outside the circles: (A ∪ B)′
+
+**The formula:**
+= n(A ∪ B) = n(A) + n(B) - n(A ∩ B)
+Why minus? Those in both were counted **twice**, once with A and once with B. So one takes them away **once**.
+
+> Imagine: two lists of guests for a wedding, one from the bride, one from the groom. Uncle Joseph is on both. If you simply add, he gets two chairs. He is heavy, but not that heavy. So you cross him out **once**. Not twice! Otherwise he stands.
+
+> Stop and think: n(A) = 12, n(B) = 15, n(A ∩ B) = 5. What is n(A ∪ B)?
+Answer: 12 + 15 − 5 = **22**.
+
+**How one shades a region.** The question says: "Shade A′ ∩ B." Do it in two steps, with two pencils:
+1. Shade A′ lightly with thin lines that lean to the **right**. That is everything outside circle A.
+2. Shade B with thin lines that lean to the **left**.
+3. ∩ means *both*: the answer is the place where **both** kinds of lines cross. Here it is the part of B without the middle: "only B".
+
+For ∪ you would take every place that has got **any** lines at all.
+[picture: sets-shade | Two pencils. For "and" take the place where the lines cross. | Three small Venn diagrams: not A shaded, B shaded, and in the third only the right part of B, where both shadings meet]
+[exercise]
+Q: A = {2, 4, 6}, B = {3, 4, 5, 6}. What is n(A ∩ B)?
+A: 2
+Why: 4 and 6.
+
+Q: With the same sets: what is n(A ∪ B)?
+A: 5
+Why: {2, 3, 4, 5, 6}.
+
+Q: What does (A ∪ B)′ mean?
+a) in both
+b) only in A
+c) in neither of them
+A: c
+Why: Not in the union.
+[/exercise]
+# 4. Word problems with two sets
+**The golden rule: fill in from the inside out.** First the middle!
+> Example: In a class of 35, 20 like football, 18 like netball and 8 like both. How many like neither?
+1. Draw the frame and two circles.
+2. The **middle** first: 8.
+3. Only football: 20 − 8 = **12**. (The 20 already contain the 8!)
+4. Only netball: 18 − 8 = **10**.
+5. Together in the circles: 12 + 8 + 10 = 30.
+6. Neither: 35 − 30 = **5**.
+[picture: sets-inside-out | First the middle, then the sides, last the outside. | A Venn diagram F and N in a frame of 35; numbers 8 in the middle, 12 and 10 at the sides and 5 outside, with the steps 1, 2, 3 in circles]
+**Check:** 12 + 8 + 10 + 5 = 35 ✓. Do this each time, it takes five seconds.
+
+## Slowly, once more: "only", and the little words
+Nearly all mistakes here are not mistakes in counting, but in **reading**. Let us hold a magnifying glass over the words.
+
+"20 like football." How many like **only** football? We do not know yet! The 20 are the **whole circle**, also the piece in the middle. Write the 20 outside at the edge of the circle, not inside it.
+
+"12 like **only** football." Now we do know: this 12 goes into the left part, without the middle.
+
+"8 like **both**": the middle. "At least one": everything in the circles. "Exactly one": the two outer parts together, here 12 + 10 = 22. "Neither": outside.
+
+Read each sentence twice, and point with your finger at the place in the drawing. Only then write the number. If you cannot point at a place, the sentence is not yet understood, and it is a good thing that you have noticed.
+
+**When the middle is missing:** call it x!
+> Example: 40 families. 26 grow maize, 21 grow beans, 3 neither. How many grow both?
+1. Middle: x. Only maize: 26 − x. Only beans: 21 − x.
+2. All together: (26 − x) + x + (21 − x) + 3 = 40
+3. 50 − x = 40
+4. **x = 10**
+
+> Try it: 30 people were asked. 17 have a radio, 14 have a bicycle, 6 have both. How many have exactly one of the two?
+Answer: Only radio 11, only bicycle 8. Together **19**. (Neither: 30 − 25 = 5.)
+[exercise]
+Q: 50 students: 28 drink tea, 19 drink milk, 7 drink both. How many drink only tea?
+A: 21
+Why: 28 − 7.
+
+Q: How many of them drink neither?
+A: 10
+Why: 21 + 7 + 12 = 40, and 50 − 40.
+
+Q: In a family 6 eat meat, 5 eat fish, 2 eat both, and everybody eats something. How many people are there?
+A: 9
+Why: 6 + 5 − 2.
+[/exercise]
+# 5. Three circles
+Now there are **eight** places: one in the middle, three where exactly two meet, three "only" ones, and the outside.
+
+Again from the inside out:
+> Example: 40 students. 22 take Biology, 18 Physics, 16 Agriculture. 8 take Biology and Physics, 7 Physics and Agriculture, 6 Biology and Agriculture, 3 take all three.
+1. Middle: **3**
+2. Biology and Physics, but **not** Agriculture: 8 − 3 = **5**
+3. Physics and Agriculture without Biology: 7 − 3 = **4**
+4. Biology and Agriculture without Physics: 6 − 3 = **3**
+5. Only Biology: 22 − (3 + 5 + 3) = **11**
+6. Only Physics: 18 − (3 + 5 + 4) = **6**
+7. Only Agriculture: 16 − (3 + 4 + 3) = **6**
+8. Sum: 3 + 5 + 4 + 3 + 11 + 6 + 6 = 38. None: 40 − 38 = **2**
+[picture: sets-three | Middle, petals, outer parts, outside. Always in this order. | Three overlapping circles B, P and A with the numbers 3 in the middle, 5, 4 and 3 in the petals, 11, 6 and 6 outside them, and 2 in the corner of the frame]
+> Careful: "8 take Biology and Physics" contains those who take all three. "8 take Biology and Physics **only**" does not: then the 8 goes straight into the petal, and nothing is taken away. This little word decides about 5 marks.
+
+> Think of: an onion. One starts eating it from the outside, but in this kitchen we build one: first the heart, then the next skin, then the outer skin, and last the paper around it. Whoever starts with the outer skin finds no room for the heart.
+
+> Real life: The health worker in a village has 60 children on the list. Vaccine A: 45. Vaccine B: 38. Both: 30. Who still needs a visit? 45 + 38 − 30 = 53 have had at least one, 7 none at all, and 15 + 8 = 23 only one of the two. So 30 families are to be visited, and the 7 come first. A drawing with two circles saves a whole day of walking.
+
+[picture: sets-clinic | Two circles tell the health worker where to walk first. | A health worker with a list beside a Venn diagram of vaccine A and B with 15, 30 and 8, and the 7 outside marked in red]
+> Imagine: three light bulbs, red, blue and green, shining on a wall. Where two beams meet, there is a new colour; where all three meet, it is white. Each colour on the wall is one place in the diagram. Count them, with the dark wall: eight.
+
+> Stop and think: three sets, and everybody is in at least one. Only-parts: 5, 6, 7. Petals: 2, 3, 1. Middle: 4. How many people are there altogether?
+Answer: 5 + 6 + 7 + 2 + 3 + 1 + 4 = **28**. Each person stands in exactly one place, so one simply adds.
+[exercise]
+Q: 9 take Maths and Physics, and 4 take Maths, Physics and Biology. How many take Maths and Physics but not Biology?
+A: 5
+Why: 9 − 4.
+
+Q: How many places are there in a diagram with three circles, with the outside?
+A: 8
+Why: 2 × 2 × 2.
+
+Q: Where does one begin?
+a) in the middle
+b) with the largest number
+c) outside
+A: a
+Why: From the inside out.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| n(A ∪ B) = n(A) + n(B) | take away n(A ∩ B) | otherwise counted twice |
+| 20 in the left part | 20 **−** 8 | the 20 is the whole circle |
+| ∅ = {0} | ∅ = { } | the 0 is a member |
+| ∪ means "and" | ∪ means "or" | ∩ is "and" |
+| {1, 2, 2, 3} | {1, 2, 3} | everybody only once |
+| A′ without U | say first what U is | "not in A" within what? |
+# Where you will meet it
+- **Next:** functions go from set to set; probability counts with the same circles.
+- **On the phone:** searching with *and*, *or*, *not*.
+- **In Biology:** sorting living things into groups.
+- **At work:** surveys, stock lists, health registers.
+# In short
+- ∈ member, ⊂ subset, ∩ both, ∪ either or both, ′ not.
+- 2^n subsets.
+- n(A ∪ B) = n(A) + n(B) − n(A ∩ B).
+- From the inside out. Look for the word "only".
+- Everyone stands in exactly one place, and the sum is n(U).
+
+Now ask ten people whether they like sweet potatoes and whether they like cassava. Draw the two circles, and show them where they stand.
+[end exercise]
+Q: What is n({x : x is a prime number less than 12})?
+A: 5
+Why: 2, 3, 5, 7, 11.
+
+Q: P = {1, 3, 5, 7}, Q = {5, 6, 7, 8}. Which is P ∩ Q?
+a) {1, 3, 6, 8}
+b) {5, 7}
+c) {1, 3, 5, 6, 7, 8}
+A: b
+Why: The ones that are in both.
+
+Q: A set has 64 subsets. How many members has it?
+A: 6
+Why: 2^6 = 64.
+
+Q: n(A) = 30, n(B) = 24, n(A ∪ B) = 45. What is n(A ∩ B)?
+A: 9
+Why: 54 − 45.
+
+Q: U = {1, …, 8}, A = {1, 2, 3}, B = {3, 4}. How many members has (A ∪ B)′?
+A: 4
+Why: 5, 6, 7, 8.
+
+Q: Two sets with no common member are …
+a) disjoint
+b) equal
+c) infinite
+A: a
+Why: Their circles do not overlap.
+
+Q: 60 people: 35 speak Chichewa at home, 30 Chitumbuka, and 4 neither. How many speak both?
+A: 9
+Why: 65 − x + 4 = 60.
+
+Q: Which sign says "is a member of"?
+a) ⊂
+b) ∪
+c) ∈
+A: c
+Why: It looks like an E for element.
+
+Q: 25 students: 14 sing, 12 drum, 6 do both. How many do exactly one?
+A: 14
+Why: 8 + 6.
+
+Q: B ⊂ A, n(A) = 20, n(B) = 8. What is n(A ∪ B)?
+A: 20
+Why: B is already inside A.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Draw the circles.
+
+Q: How many members has the set of letters in the word "GROUNDNUT"?
+A: 7
+Why: G, R, O, U, N, D, T.
+
+Q: How many subsets has the set {red, blue, green, white}?
+A: 16
+Why: 2^4.
+
+Q: M = {2, 4, 6, 8, 10} and N = {5, 10, 15}. Which statement is true?
+a) N ⊂ M
+b) M ∩ N = ∅
+c) M ∩ N = {10}
+A: c
+Why: Only 10 is in both.
+
+Q: n(U) = 90, n(A) = 50, n(B) = 45, n(A ∩ B) = 20. How many are in neither?
+A: 15
+Why: 50 + 45 − 20 = 75.
+
+Q: The shaded part is the left circle without the middle. It is …
+a) A ∪ B
+b) A ∩ B′
+c) A′
+A: b
+Why: In A and not in B.
+
+Q: 80 farmers: 52 keep goats, 41 keep hens, 6 keep neither. How many keep both?
+A: 19
+Why: 93 − x + 6 = 80.
+
+Q: How many of these farmers keep only hens?
+A: 22
+Why: 41 − 19.
+
+Q: Which set is empty?
+a) whole numbers between 4 and 5
+b) {0}
+c) even prime numbers
+A: a
+Why: There is none. (2 is an even prime number.)
+
+Q: 15 read paper X and Y, and 6 read X, Y and Z. How many read X and Y only?
+A: 9
+Why: 15 − 6.
+
+Q: In a three-circle diagram the parts of circle P are 10 (only P), 4, 3 (petals) and 2 (middle). What is n(P)?
+A: 19
+Why: 10 + 4 + 3 + 2.
+
+Q: n(A) = 17, n(A ∩ B) = 17. What does this tell us?
+a) A and B are disjoint
+b) B is empty
+c) A is inside B
+A: c
+Why: Every member of A is also in B.
+
+Q: n(only A) = 4x, n(both) = 2x, n(only B) = 5, and n(A ∪ B) = 29. What is x?
+A: 4
+Why: 6x + 5 = 29.
+[/quiz]
+[assignment]
+Instructions: Every word problem needs a Venn diagram with a frame. Total: 42 marks.
+
+Q: U = {1, 2, …, 12}, A = {multiples of 3}, B = {factors of 12}. a) List A and B. b) List A ∩ B, A ∪ B and (A ∪ B)′. c) Draw the Venn diagram with every number in its place. [10]
+Paper: blank
+A: a) A = {3, 6, 9, 12} (1), B = {1, 2, 3, 4, 6, 12} (1). b) {3, 6, 12} (1), {1, 2, 3, 4, 6, 9, 12} (1), {5, 7, 8, 10, 11} (2). c) Frame and two circles (1), all twelve numbers right (3).
+
+Q: 70 members of a church were asked. 38 sing in the choir, 29 belong to the youth group, and 15 belong to neither. Find with an equation how many belong to both, and how many only to the choir. [7]
+A: (38 − x) + x + (29 − x) + 15 = 70 (3). 82 − x = 70, x = 12 (2). Only choir 26 (1). Diagram (1).
+
+Q: At a market 100 buyers were asked. 54 bought tomatoes, 46 onions, 39 beans; 20 tomatoes and onions, 17 onions and beans, 15 tomatoes and beans; 8 bought all three. Fill in a diagram and find a) how many bought none, b) how many bought exactly two things, c) how many bought only beans. [12]
+Paper: blank
+A: Middle 8 (1). Petals 12, 9, 7 (3). Only tomatoes 27, onions 17, beans 15 (3). a) Sum 95, so 5 (2). b) 28 (2). c) 15 (1).
+
+Q: Say for each whether it is true, and why: a) ∅ ⊂ {1, 2} b) n(A ∪ B) = n(A) + n(B) is always right c) If A ⊂ B, then A ∩ B = A. [6]
+A: a) True (1): no member of the empty set is missing (1). b) False (1): only if they have no common member (1). c) True (1): all members of A are also in B (1).
+
+Q: Ask at least 12 people **at home or in your village** two questions that can be answered with yes or no (for example: Do you keep hens? Do you grow beans?). Draw the diagram and write three sentences about what it shows. [7]
+A: Two clear questions and at least 12 answers (2). Diagram with four right numbers and the right sum (3). Three true sentences, for example with only, both, neither (2).
+[/assignment]

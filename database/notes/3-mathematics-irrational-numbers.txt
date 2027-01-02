@@ -1,0 +1,430 @@
+Title: Numbers that never end: irrational numbers and surds
+Topic: Irrational Numbers
+Summary: The diagonal of a square metre is 1.41421356… and the digits never stop and never repeat. We learn to keep such numbers exact, to tidy them up, to add and multiply them, and to clear them out of the denominator.
+Objectives:
+- Tell rational numbers from irrational ones
+- Simplify a surd by taking out a square number
+- Add and subtract like surds
+- Multiply and divide surds, and open brackets with them
+- Rationalise a denominator with one term and with two terms
+- Use exact surds in problems with triangles and areas
+===
+# Why this matters to you
+Your uncle is building a door. It is a square frame, **1 m** by **1 m**, and he wants to nail a board across from corner to corner. How long must the board be?
+
+You know Pythagoras: 1^2 + 1^2 = 2. So the length is the number that gives 2 when it is multiplied by itself. Take the calculator: 1.414213562… Multiply 1.414213562 by itself: 1.99999999… Nearly. But **not** 2!
+
+You take one more digit. Nearly again. And again. However many digits you write, all your life and your grandchildren's too, it will never be exactly 2. Such a number exists (you can lay the board there!), and yet nobody can write it down completely.
+
+The old Greeks were so shocked by this that, as the story goes, they wanted to keep it secret. **You** will learn to work with it, and to be more exact than any calculator.
+
+- **In life:** roofs, diagonals, phone screens, sheets of A4 paper (its sides are 1 to sqrt(2)!).
+- **In the exam:** "leave your answer in surd form" means: no calculator, no rounding.
+[picture: surd-door | The board fits. But its length has no end. | A square door frame with sides of 1 m and a board across; beside it the number 1.41421356237 running on to the edge]
+# Before we start
+## What is this topic about?
+> Imagine: a bag of sweets with a seal. On it stands "sqrt(2)". If you tear it open, sweets roll in all directions: 1, 4, 1, 4, 2, 1, 3 … and you never catch them all. So leave the seal **closed**! You can carry the closed bag, put two of them together (2sqrt(2)), and give them away. And at the end, only if somebody asks, you open it and count roughly.
+
+## What you need from before
+- Square numbers by heart: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144.
+- Square root: sqrt(49) = 7, because 7 × 7 = 49.
+- Like terms: 3x + 2x = 5x, but 3x + 2y stays as it is.
+- (a + b)(a − b) = a^2 − b^2.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| rational | can be written as a fraction of two whole numbers |
+| irrational | **cannot** be written as a fraction |
+| surd | a root that does not come out whole, left as a root |
+| exact | not rounded |
+| like surds | with the same number under the root |
+| rationalise | make the denominator a whole number |
+| conjugate | the same two terms with the other sign between them |
+# 1. Rational or irrational?
+**Rational** comes from *ratio*. Such a number is a fraction of whole numbers: frac{3}{4}, 5 (= frac{5}{1}), −2, 0.7 (= frac{7}{10}).
+
+As a decimal it either **stops** (0.75) or **repeats** itself (0.3333… = frac{1}{3}).
+
+**Irrational** numbers never stop and never repeat: sqrt(2), sqrt(3), sqrt(5), π.
+| Number | Rational? | Why |
+| 0.25 | yes | frac{1}{4} |
+| 0.666… | yes | frac{2}{3}, it repeats |
+| sqrt(9) | **yes** | it is 3 |
+| sqrt(7) | no | 7 is no square number |
+| π | no | 3.14 and frac{22}{7} are only *near* it |
+[picture: surd-line | Irrational numbers have their exact place on the number line too. | A number line from 0 to 3 with 1, 2, 3, a half; the diagonal of a unit square swung down with a compass to the point root 2 between 1 and 2]
+> Careful: not every root is irrational! First look whether it comes out whole. sqrt(16) is a 4 in disguise.
+
+**How can one know that sqrt(2) is no fraction?** Suppose it were frac{a}{b}, cut down as far as it goes. Then a^2 = 2b^2, so a is even, say a = 2c. Then 4c^2 = 2b^2, so b^2 = 2c^2, and b is even as well. But then one could have cut down by 2! That contradicts what we said. So there is no such fraction.
+
+> Stop and think: which are irrational? sqrt(25), sqrt(8), 0.121212…, π, −3.
+Answer: **sqrt(8)** and **π**. sqrt(25) = 5, 0.1212… repeats (it is frac{4}{33}), −3 is whole.
+
+## How close can we get?
+Let us hunt sqrt(2), with nothing but multiplying. You are the hunter; the number is hiding between two fences, and you push the fences closer and closer together.
+1. 1 × 1 = 1 is too small, 2 × 2 = 4 too large. So it sits between 1 and 2.
+2. 1.4 × 1.4 = 1.96 too small, 1.5 × 1.5 = 2.25 too large. Between 1.4 and 1.5.
+3. 1.41 × 1.41 = 1.9881 too small, 1.42 × 1.42 = 2.0164 too large.
+4. And so on. The fences come as close together as you like. But they never meet **on** a decimal number.
+[picture: surd-hunt | The fences come closer and closer. They never touch. | Three number lines under each other, each a zoomed part of the one above: 1 to 2, 1.4 to 1.5, 1.41 to 1.42, with a red dot hiding between the fences]
+This is also how you can find any root **without** a calculator to one or two decimal places. For sqrt(30): 5.4 × 5.4 = 29.16, 5.5 × 5.5 = 30.25. So about 5.5, a little less.
+[exercise]
+Q: Which number is irrational?
+a) 0.75
+b) sqrt(36)
+c) sqrt(11)
+A: c
+Why: 11 is not a square number.
+
+Q: What is 0.333… as a fraction?
+a) a third
+b) three tenths
+c) It is not a fraction
+A: a
+Why: 1 ÷ 3 gives 0.333… without end.
+
+Q: Between which two whole numbers does sqrt(30) lie? Write the smaller one.
+A: 5
+Why: 25 < 30 < 36.
+[/exercise]
+# 2. Tidying up a surd
+There is one rule, and nearly everything follows from it:
+= sqrt(a x b) = sqrt(a) x sqrt(b)
+Test it: sqrt(4 × 9) = sqrt(36) = 6, and 2 × 3 = 6 ✓
+
+**Simplifying** = taking out the largest **square number**.
+> Example: Simplify sqrt(72).
+1. Which square numbers go into 72? 4, 9, **36**. Take the largest: 72 = 36 × 2
+2. sqrt(72) = sqrt(36) × sqrt(2)
+3. = **6sqrt(2)**
+[picture: surd-house | The square number may go out through the door. The rest stays in the house. | A house shaped like a root sign with 36 times 2 inside; the 36 comes out of the door as a 6, the 2 stays inside]
+**And if you did not see the 36?** Take 4: 72 = 4 × 18, so 2sqrt(18). Then 18 = 9 × 2: 2 × 3sqrt(2) = 6sqrt(2). The same, only in two steps. Go on until no square number goes in any more.
+
+**The other way round:** to put a number in, square it first:
+= 5sqrt(3) = sqrt(25 x 3) = sqrt(75)
+Useful for comparing: is 5sqrt(3) larger than 6sqrt(2)? sqrt(75) and sqrt(72): yes.
+
+> Think of: a guard at a gate with the rule "You only get out as a **pair**". Under the root of 72 = 2 × 2 × 2 × 3 × 3 stand three twos and two threes. One pair of twos goes out as **one** 2, the pair of threes as **one** 3. A single 2 has no partner and stays inside. Outside: 2 × 3 = 6. So: 6sqrt(2).
+
+> Try it: simplify sqrt(50) and sqrt(48).
+Answer: 50 = 25 × 2, so **5sqrt(2)**. 48 = 16 × 3, so **4sqrt(3)**.
+
+## The ladder of square numbers
+If you cannot see the square number at once, climb down this ladder from the top, and ask at every step: does it go into my number?
+= 144, 121, 100, 81, 64, 49, 36, 25, 16, 9, 4
+For 48: 36? No. 25? No. **16? Yes**, three times. Stop! You have the largest, and you are finished in one go. For 30: 25? No. 16? No. 9? No. 4? No. So sqrt(30) **cannot** be simplified, and that is an answer as well.
+
+**With letters it works in the same way:** sqrt(x^2) = x, if x is not negative. So sqrt(18x^2) = 3x × sqrt(2).
+[exercise]
+Q: sqrt(12) = a × sqrt(3). What is a?
+A: 2
+Why: 12 = 4 × 3.
+
+Q: Which is sqrt(98) in its simplest form?
+a) 7sqrt(2)
+b) 2sqrt(7)
+c) 49sqrt(2)
+A: a
+Why: 98 = 49 × 2.
+
+Q: 3sqrt(5) = sqrt(n). What is n?
+A: 45
+Why: 9 × 5.
+
+Q: Which square number does one take out of 200?
+A: 100
+Why: 200 = 100 × 2, so 10sqrt(2).
+[/exercise]
+# 3. Adding and taking away
+Only **like** surds can be put together, exactly as with letters:
+= 3sqrt(5) + 4sqrt(5) = 7sqrt(5)      just as 3x + 4x = 7x
+= 3sqrt(5) + 4sqrt(2) stays as it is      just as 3x + 4y
+
+**Simplify first!** Often they look different and are not.
+> Example: sqrt(18) + sqrt(8)
+1. sqrt(18) = sqrt(9 × 2) = 3sqrt(2)
+2. sqrt(8) = sqrt(4 × 2) = 2sqrt(2)
+3. 3sqrt(2) + 2sqrt(2) = **5sqrt(2)**
+[picture: surd-add | Undress them first. Then you see who belongs together. | Two disguised persons labelled root 18 and root 8 take off their coats; underneath stand 3 root 2 and 2 root 2, and together 5 root 2]
+> Careful: the worst mistake in this topic: sqrt(9) + sqrt(16) is **not** sqrt(25)! Work it out: 3 + 4 = 7, but sqrt(25) = 5. **Under the root you may multiply, never add.**
+
+> Imagine: mangoes and oranges. 3 mangoes + 4 mangoes = 7 mangoes. 3 mangoes + 4 oranges are 3 mangoes and 4 oranges, and if you call it "7 mangranges", people laugh at you. sqrt(5) is a mango, sqrt(2) an orange.
+
+> Stop and think: work out sqrt(75) − sqrt(27) + sqrt(3).
+Answer: 5sqrt(3) − 3sqrt(3) + 1sqrt(3) = **3sqrt(3)**. (A lonely sqrt(3) counts as 1!)
+
+**A whole bill, from the top.** Your teacher writes: 2sqrt(12) + sqrt(75) − 4sqrt(3). Do not panic. Take the three guests one by one to the cloakroom:
+1. 2sqrt(12): 12 = 4 × 3, the 4 comes out as 2, **and meets the 2 that is already outside**. They are multiplied: 2 × 2 = 4. So 4sqrt(3).
+2. sqrt(75): 75 = 25 × 3, so 5sqrt(3).
+3. 4sqrt(3) has no coat. It stays.
+4. Now all of them are of one family: 4 + 5 − 4 = 5. **5sqrt(3)**.
+[exercise]
+Q: 7sqrt(2) − 3sqrt(2) = a × sqrt(2). What is a?
+A: 4
+Why: Like surds: 7 − 3.
+
+Q: sqrt(20) + sqrt(45) = a × sqrt(5). What is a?
+A: 5
+Why: 2sqrt(5) + 3sqrt(5).
+
+Q: Which sum cannot be made shorter?
+a) sqrt(8) + sqrt(2)
+b) sqrt(3) + sqrt(12)
+c) sqrt(3) + sqrt(5)
+A: c
+Why: Different numbers, and neither can be simplified.
+[/exercise]
+# 4. Multiplying, dividing, brackets
+**Numbers outside with numbers outside, roots with roots:**
+= 2sqrt(3) x 5sqrt(6) = 10sqrt(18) = 10 x 3sqrt(2) = 30sqrt(2)
+**The same root twice:** the root disappears!
+= sqrt(7) x sqrt(7) = 7
+**Dividing:** frac{sqrt(50)}{sqrt(2)} = sqrt(25) = 5
+
+**Brackets** as always, each with each:
+> Example: (3 + sqrt(2))(4 − sqrt(2))
+1. 3 × 4 = 12
+2. 3 × (−sqrt(2)) = −3sqrt(2)
+3. sqrt(2) × 4 = +4sqrt(2)
+4. sqrt(2) × (−sqrt(2)) = −2
+5. Together: 12 − 2 − 3sqrt(2) + 4sqrt(2) = **10 + sqrt(2)**
+
+**A lovely trick:** the *conjugate*, with the other sign:
+= (sqrt(7) + 2)(sqrt(7) - 2) = 7 - 4 = 3
+No root is left! (a + b)(a − b) = a^2 − b^2. Keep this well: in a moment it will save us.
+[picture: surd-conjugate | Plus meets minus: the middle terms cancel, and the roots are gone. | A table of four boxes: root 7 times root 7 is 7, root 7 times minus 2 and 2 times root 7 crossed out, 2 times minus 2 is minus 4; below it 7 minus 4 is 3]
+> Think of: two magnets. Plus 2sqrt(7) and minus 2sqrt(7) fly together and are gone. What is left are quiet, ordinary numbers.
+
+> Try it: work out (sqrt(5) + 1)^2.
+Answer: (sqrt(5) + 1)(sqrt(5) + 1) = 5 + sqrt(5) + sqrt(5) + 1 = **6 + 2sqrt(5)**. (Not 5 + 1! The middle must not be forgotten.)
+
+**Surds and triangles.** The short sides of a right-angled triangle are sqrt(5) cm and sqrt(11) cm. How long is the longest side? Squares make the roots disappear: 5 + 11 = 16, and sqrt(16) = **4 cm**. Two ugly numbers, and a beautiful answer. In such questions never use decimals in the middle: 2.236 and 3.317 would give you 4.0003, and you would not know whether it is really 4.
+[picture: surd-triangle | Two roots on the short sides, and a clean 4 on the long one. | A right-angled triangle with sides root 5 and root 11 and the longest side 4; beside it 5 plus 11 equals 16]
+[exercise]
+Q: What is sqrt(3) × sqrt(27)?
+A: 9
+Why: sqrt(81).
+
+Q: What is (4sqrt(2))^2?
+A: 32
+Why: 16 × 2.
+
+Q: What is (sqrt(10) + 3)(sqrt(10) − 3)?
+A: 1
+Why: 10 − 9.
+
+Q: 2sqrt(5) × 3sqrt(5) = ?
+A: 30
+Why: 6 × 5.
+[/exercise]
+# 5. No roots in the cellar: rationalising
+frac{6}{sqrt(3)}: dividing by 1.732… by hand is a punishment. So mathematicians agreed: **no root below the line**. You may multiply above and below by the **same** thing, since this is multiplying by 1.
+
+**One term below:** multiply by the root itself.
+> Example: frac{6}{sqrt(3)}
+1. Above and below times sqrt(3): frac{6 × sqrt(3)}{sqrt(3) × sqrt(3)}
+2. = frac{6sqrt(3)}{3}
+3. = **2sqrt(3)**
+
+**Two terms below:** multiply by the **conjugate**.
+> Example: frac{1}{3 − sqrt(2)}
+1. Conjugate: 3 + sqrt(2)
+2. frac{1 × (3 + sqrt(2))}{(3 − sqrt(2))(3 + sqrt(2))}
+3. Below: 9 − 2 = 7
+4. = **frac{3 + sqrt(2)}{7}**
+[picture: surd-rational | Times one, but one in a clever dress. | A fraction 6 over root 3 times a fraction root 3 over root 3 in a circle marked equals 1, then 6 root 3 over 3, then 2 root 3]
+## Slowly, once more: a hard one, step by step
+**Simplify frac{4}{sqrt(5) + 1}.** You are sitting in the exam, and your heart is beating. Breathe out.
+
+**Question 1:** how many terms are below? *Two:* sqrt(5) and 1. So I need the conjugate. **Question 2:** what is it? The same terms, other sign: sqrt(5) **−** 1. **Step 1:** I write a large fraction line, and put brackets round everything, so that I do not lose a sign: frac{4(sqrt(5) − 1)}{(sqrt(5) + 1)(sqrt(5) − 1)}. **Step 2:** only the bottom for now. First times first: 5. Last times last: −1. The middle cancels. 5 − 1 = **4**. **Step 3:** look up. There stands 4 times a bracket, and below a 4. Cancel! What remains is **sqrt(5) − 1**.
+
+**Test** with the calculator: 4 ÷ (2.236 + 1) = 1.236. And 2.236 − 1 = 1.236 ✓. In the exam this check takes ten seconds and gives you peace.
+
+> Real life: A sheet of A4 is 297 mm long and 210 mm wide. Divide: 1.414! If you fold it in the middle, it becomes A5, and that is again 1.414 to 1. Only sqrt(2) can do that. So one can make a page smaller on a copier without cutting off an edge. Take a sheet, fold it and measure.
+
+> Imagine: a market woman who sells only by whole kilos. You come with "a fruit for sqrt(3) kwacha". She shakes her head. You go round the corner, multiply everything by sqrt(3), and come back with clean numbers. The fruit is the same. Only the bill is readable now.
+
+> Stop and think: rationalise frac{10}{sqrt(5)}.
+Answer: frac{10sqrt(5)}{5} = **2sqrt(5)**.
+
+**Why is the cellar rule useful today, when everybody has a phone?** Because of comparing. Two students write frac{6}{sqrt(3)} and sqrt(12) for the same length, and quarrel about it. Tidied up, both are 2sqrt(3), and the quarrel is over. A tidy form is like a clean uniform: you see at once who belongs together.
+[exercise]
+Q: 12 ÷ sqrt(6) = a × sqrt(6). What is a?
+A: 2
+Why: 12sqrt(6) ÷ 6.
+
+Q: With what does one multiply above and below for 1 ÷ (5 + sqrt(3))?
+a) 5 + sqrt(3)
+b) 5 − sqrt(3)
+c) sqrt(3)
+A: b
+Why: The conjugate has the other sign.
+
+Q: What does the denominator (5 + sqrt(3))(5 − sqrt(3)) become?
+A: 22
+Why: 25 − 3.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| sqrt(9) + sqrt(16) = sqrt(25) | 3 + 4 = **7** | never add under the root |
+| sqrt(72) = 2sqrt(18), finished | **6sqrt(2)** | 9 is still in 18 |
+| π = 3.14 | π ≈ 3.14 | only near it |
+| (sqrt(5) + 1)^2 = 6 | **6 + 2sqrt(5)** | the middle terms |
+| 3sqrt(2) × 2 = 3sqrt(4) | **6sqrt(2)** | outside with outside |
+| multiply only the bottom | above **and** below | otherwise the value changes |
+# Where you will meet it
+- **Next in Maths:** lengths of chords, distances in coordinates, sin 60° = frac{sqrt(3)}{2}.
+- **In Physics:** the time of a pendulum and of falling contains a root.
+- **In building:** diagonals of rooms, roofs and doors.
+- **With paper:** A3, A4, A5.
+# In short
+- Rational: fraction; decimal stops or repeats. Irrational: neither.
+- sqrt(ab) = sqrt(a) × sqrt(b). Take out the largest square number.
+- Add only like surds; simplify first.
+- sqrt(a) × sqrt(a) = a.
+- No root below: times the root, or times the conjugate.
+
+Now ask somebody to give you a number between 10 and 100, and show them how you simplify its root, or why it cannot be done.
+[end exercise]
+Q: Which of these is rational?
+a) sqrt(2)
+b) sqrt(49)
+c) sqrt(15)
+A: b
+Why: It is 7.
+
+Q: sqrt(32) = a × sqrt(2). What is a?
+A: 4
+Why: 32 = 16 × 2.
+
+Q: sqrt(63) is …
+a) 3sqrt(7)
+b) 7sqrt(3)
+c) 9sqrt(7)
+A: a
+Why: 63 = 9 × 7.
+
+Q: 5sqrt(3) + 2sqrt(3) − sqrt(3) = a × sqrt(3). What is a?
+A: 6
+Why: 5 + 2 − 1.
+
+Q: What is sqrt(2) × sqrt(50)?
+A: 10
+Why: sqrt(100).
+
+Q: What is sqrt(48) ÷ sqrt(3)?
+A: 4
+Why: sqrt(16).
+
+Q: What is (sqrt(6) + 2)(sqrt(6) − 2)?
+A: 2
+Why: 6 − 4.
+
+Q: 15 ÷ sqrt(3) is …
+a) 5
+b) 3sqrt(5)
+c) 5sqrt(3)
+A: c
+Why: 15sqrt(3) ÷ 3.
+
+Q: The sides of a square are 5 cm. Its diagonal is …
+a) 5sqrt(2) cm
+b) 10 cm
+c) sqrt(10) cm
+A: a
+Why: sqrt(25 + 25) = sqrt(50).
+
+Q: Which is larger: 2sqrt(7) or 3sqrt(3)?
+a) 3sqrt(3)
+b) 2sqrt(7)
+c) They are equal
+A: b
+Why: sqrt(28) against sqrt(27).
+[/exercise]
+[quiz]
+Instructions: No calculator. 12 questions, 1 mark each.
+
+Q: Which decimal belongs to an irrational number?
+a) 0.1010010001… with one more zero each time
+b) 0.454545…
+c) 2.5
+A: a
+Why: It never stops and never repeats.
+
+Q: sqrt(80) = a × sqrt(5). What is a?
+A: 4
+Why: 80 = 16 × 5.
+
+Q: 4sqrt(3) = sqrt(n). What is n?
+A: 48
+Why: 16 × 3.
+
+Q: sqrt(28) + sqrt(63) − sqrt(7) = a × sqrt(7). What is a?
+A: 4
+Why: 2 + 3 − 1.
+
+Q: What is 3sqrt(2) × 4sqrt(8)?
+A: 48
+Why: 12 × sqrt(16).
+
+Q: Which is the same as 8 ÷ sqrt(2)?
+a) 4
+b) 4sqrt(2)
+c) 16sqrt(2)
+A: b
+Why: 8sqrt(2) ÷ 2.
+
+Q: What is (sqrt(11) − 3)(sqrt(11) + 3)?
+A: 2
+Why: 11 − 9.
+
+Q: (2 + sqrt(3))^2 is …
+a) 7
+b) 4 + 3sqrt(3)
+c) 7 + 4sqrt(3)
+A: c
+Why: 4 + 2 × 2sqrt(3) + 3.
+
+Q: A rectangle is sqrt(12) cm by sqrt(3) cm. What is its area, in cm^2?
+A: 6 cm²
+Why: sqrt(36).
+
+Q: 2 ÷ (sqrt(3) − 1) is the same as …
+a) sqrt(3) − 1
+b) sqrt(3) + 1
+c) 2sqrt(3)
+A: b
+Why: 2(sqrt(3) + 1) ÷ (3 − 1).
+
+Q: Which statement is true?
+a) Every root is irrational
+b) The sum of two roots is the root of the sum
+c) sqrt(a) × sqrt(a) = a
+A: c
+Why: That is what a root means.
+
+Q: A right-angled triangle has the short sides 2 and 4. The longest side is a × sqrt(5). What is a?
+A: 2
+Why: sqrt(20) = 2sqrt(5).
+[/quiz]
+[assignment]
+Instructions: No calculator. Show each step. Total: 40 marks.
+
+Q: Sort into rational and irrational, and give a reason for each: sqrt(81), sqrt(6), 0.272727…, π, frac{22}{7}, sqrt(0.25). [6]
+A: Rational: sqrt(81) = 9 (1), 0.2727… repeats, 3/11 (1), 22/7 is a fraction (1), sqrt(0.25) = 0.5 (1). Irrational: sqrt(6) as 6 is no square number (1), π never ends or repeats (1).
+
+Q: Simplify: a) sqrt(108) b) sqrt(45) + sqrt(80) c) 3sqrt(8) − sqrt(50) + sqrt(2) d) 2sqrt(6) × sqrt(15). [10]
+A: a) 36 × 3, so 6sqrt(3) (2). b) 3sqrt(5) + 4sqrt(5) = 7sqrt(5) (2). c) 6sqrt(2) − 5sqrt(2) + sqrt(2) = 2sqrt(2) (3). d) 2sqrt(90) = 6sqrt(10) (3).
+
+Q: Rationalise and simplify: a) frac{9}{sqrt(3)} b) frac{5}{2sqrt(5)} c) frac{sqrt(3)}{2 + sqrt(3)}. [10]
+A: a) 9sqrt(3)/3 = 3sqrt(3) (2). b) 5sqrt(5)/10 = sqrt(5)/2 (3). c) Times 2 − sqrt(3) (1): above 2sqrt(3) − 3 (2), below 4 − 3 = 1 (1), so 2sqrt(3) − 3 (1).
+
+Q: A rectangle is (5 + sqrt(2)) cm long and (5 − sqrt(2)) cm wide. Find the exact perimeter, the exact area and the exact diagonal. [8]
+A: Perimeter 2 × 10 = 20 cm (2). Area 25 − 2 = 23 cm² (2). Diagonal squared: 27 + 10sqrt(2) + 27 − 10sqrt(2) = 54 (3), diagonal 3sqrt(6) cm (1).
+
+Q: Find three rectangles or squares **at home** (a door, a table, a book, a phone). Measure the sides in whole cm, and give the diagonal as a simplified surd. Then measure it and compare. [6]
+A: Three things with sides (1), three diagonals by Pythagoras, rightly simplified (3), measured values beside the rounded surds (1), a remark on why they differ a little (1).
+[/assignment]

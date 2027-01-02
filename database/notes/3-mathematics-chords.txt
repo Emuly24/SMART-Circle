@@ -1,0 +1,406 @@
+Title: The broken plate: chords of a circle
+Topic: Circle Geometry (Chord Properties)
+Summary: From one broken piece one can work out how large the whole plate was. The key is a hidden right-angled triangle that stands in every circle with a chord. We find it, and use it.
+Objectives:
+- Name the parts of a circle that belong to chords
+- Use that a line from the centre at right angles to a chord cuts it in half
+- Calculate radius, length of a chord or its distance from the centre
+- Use that equal chords are equally far from the centre
+- Solve problems with two parallel chords, and with chords that cut each other
+- Find the centre of a circle by construction
+===
+# Why this matters to you
+Your grandmother's favourite plate has fallen down. In your hand you hold **one** piece. She asks: "How large was it? I want to buy the same one." The rest has been swept away.
+
+Impossible? No! You lay a ruler against the curved edge, take two measurements, do one small sum, and say: "26 centimetres across, Grandmother." She thinks you are a magician.
+
+In the same way a mechanic finds the size of a broken wheel, a bricklayer the radius of an arch over a door, and people who dig up old pots can tell from a single piece how large the pot once was.
+
+- **In life:** wheels, arches, plates, pipes half full of water.
+- **In the exam:** the question with the chord, the radius and the distance comes nearly every year. And it is always the **same** triangle.
+[picture: chord-plate | One piece is enough. | A piece of a broken plate with a ruler laid across it as a chord of 24 cm and the height of 8 cm; the rest of the circle dashed; a person with a question mark]
+# Before we start
+## What is this topic about?
+> Imagine: a guitar. A string is stretched from one point of the round hole to another: that is a *chord* (the word really comes from "string"). Now you stand in the exact middle of the hole and look at the string by the shortest way. You always look at the **middle** of the string. Never at the left, never at the right. This is the whole secret.
+
+## What you need from before
+- Pythagoras: in a right-angled triangle a^2 + b^2 = c^2, where c is the longest side, opposite the right angle.
+- Square roots: sqrt(36) = 6.
+- All radii of a circle are equally long.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| chord | a straight line between two points on the circle |
+| diameter | the longest chord, through the centre |
+| perpendicular | at a right angle (90°) |
+| bisect | cut into two **equal** halves |
+| distance from the centre | the **shortest** way, at a right angle |
+| segment | the piece between chord and arc |
+# 1. The main rule
+**A line from the centre at right angles to a chord cuts the chord in half.**
+
+And the other way round: a line from the centre to the **middle** of a chord stands at a right angle to it.
+
+**Why?** Draw the two radii OA and OB. They are equally long. So OAB is an *isosceles* triangle, and if you fold it in the middle, A lands on B.
+[picture: chord-rule | Fold along OM, and A lies exactly on B. | A circle with centre O, chord AB, radii OA and OB, and OM at a right angle to the chord; AM and MB marked as equal]
+**A neat proof.** The triangles OMA and OMB have:
+1. OA = OB (radii)
+2. OM = OM (the same line)
+3. a right angle at M in both
+So they are congruent (RHS), and AM = MB.
+
+> Think of: a tent rope. The pole stands upright in the middle, and both ropes are of the same length. Then the two pegs are **equally far** from the pole. If one peg were farther off, its rope would have to be longer.
+
+> Stop and think: a chord is 18 cm long. The line from the centre meets it at a right angle at M. How long is AM?
+Answer: Half of 18: **9 cm**.
+
+**Try it with paper, before you believe it.** Draw round a cup and cut the circle out. Fold it in half twice: the two folds cross at the centre O. Now draw any chord, not through O. Fold the paper so that one end of the chord lies exactly on the other end. Open it. The new fold goes **through O**, it crosses the chord in the **middle**, and it makes a **right angle** with it. All three things happen together, every time, with every chord. That is what the rule says.
+[exercise]
+Q: What does "bisect" mean?
+a) to cut into two equal parts
+b) to touch once
+c) to go round
+A: a
+Why: Bi means two.
+
+Q: AM = 7 cm, and M is the middle of the chord AB. How long is AB, in cm?
+A: 14 cm
+Why: Twice 7.
+
+Q: The line from the centre to the middle of a chord makes an angle of how many degrees with it?
+A: 90
+Why: The rule the other way round.
+[/exercise]
+# 2. The hidden triangle
+In every picture with a chord there is a right-angled triangle. Its sides are:
+1. the **radius** r: the longest side (hypotenuse),
+2. the **distance** d from the centre,
+3. **half** the chord, h.
+= r^2 = d^2 + h^2
+[picture: chord-triangle | Radius, distance, HALF the chord. Always these three. | A circle with the triangle O M A shaded: OA marked r, OM marked d, MA marked half the chord, right angle at M]
+**Three kinds of question, one triangle:**
+
+> Example A, distance wanted: The chord is 16 cm, the radius 10 cm.
+1. Half the chord: 8
+2. 10^2 = d^2 + 8^2, so 100 = d^2 + 64
+3. d^2 = 36, **d = 6 cm**
+
+> Example B, chord wanted: The radius is 13 cm, the distance 5 cm.
+1. 13^2 = 5^2 + h^2, so 169 = 25 + h^2
+2. h^2 = 144, h = 12
+3. Whole chord: 2 × 12 = **24 cm**. (Do not stop at 12!)
+
+> Example C, radius wanted: The chord is 12 cm, the distance 8 cm.
+1. Half: 6
+2. r^2 = 64 + 36 = 100, **r = 10 cm**
+
+> Careful: the two places where marks get lost: 1. forgetting to **halve** the chord at the beginning. 2. forgetting to **double** at the end.
+
+> Think of: a ladder leaning on a wall. The ladder is the radius (always the longest), the wall the distance, and the ground half the chord. Who knows two of them knows the third.
+
+> Try it: r = 17 cm, chord 30 cm. How far is it from the centre?
+Answer: Half: 15. 289 − 225 = 64. **8 cm**.
+
+**A plan for every question of this kind.** Write it on the inside of your book cover:
+1. Draw a circle. It need not be beautiful.
+2. Draw the chord and the centre.
+3. Draw the **short** way from the centre to the chord, and mark the right angle.
+4. Draw **one** radius to the end of the chord. Now you see the triangle.
+5. Write the numbers on the sides. Write **half** the chord, not the chord!
+6. Ask: do I look for the longest side? Then **add** the squares. For a shorter one? Then **take away**.
+7. Read the question again. Do they want the half or the whole?
+[exercise]
+Q: r = 5 cm, chord 8 cm. How far is the chord from the centre, in cm?
+A: 3 cm
+Why: 25 − 16 = 9.
+
+Q: r = 25 cm, distance 7 cm. How long is the chord, in cm?
+A: 48 cm
+Why: 625 − 49 = 576, root 24, times 2.
+
+Q: A chord of 10 cm is 12 cm from the centre. What is the radius, in cm?
+A: 13 cm
+Why: 144 + 25 = 169.
+
+Q: Which side of the hidden triangle is always the longest?
+a) the distance
+b) the radius
+c) half the chord
+A: b
+Why: It lies opposite the right angle.
+[/exercise]
+# 3. Equal chords, near and far
+**Equal chords are equally far from the centre.** And the other way round: chords that are equally far away are equally long.
+
+**The nearer to the centre, the longer.** The longest of all goes through the centre: the **diameter** (d = 0).
+[picture: chord-equal | Equally long, equally far. The nearer, the longer. | Left a circle with two equal chords at the same distance from O; right a circle with five parallel chords that get longer towards the centre, the middle one is the diameter]
+**Two parallel chords.** First decide: are they on the **same** side of the centre, or on **opposite** sides? Draw it!
+> Example: In a circle with r = 5 cm there are parallel chords of 6 cm and 8 cm. How far apart are they?
+1. First: h = 3, d^2 = 25 − 9 = 16, d = 4
+2. Second: h = 4, d^2 = 25 − 16 = 9, d = 3
+3. On **opposite** sides: 4 + 3 = **7 cm**. On the **same** side: 4 − 3 = **1 cm**.
+
+If the question does not say which, give **both** answers.
+[picture: chord-parallel | Opposite sides: add. Same side: take away. | Two circles, each with parallel chords of 6 and 8 cm: left on both sides of O with 4 and 3 added to 7, right on the same side with 4 minus 3 equal to 1]
+> Imagine: you are standing in the middle of a bridge. Two friends are 4 m and 3 m away from you. How far are they from each other? It depends: one in front and one behind you: 7 m. Both in front of you: 1 m.
+
+> Stop and think: two chords are 10 cm and 10 cm long. One is 12 cm from the centre. How far away is the other one?
+Answer: **12 cm** as well. Equal chords, equal distance. No sum needed.
+[exercise]
+Q: Two chords are both 9 cm from the centre. They are …
+a) equally long
+b) of different length
+c) both diameters
+A: a
+Why: Same distance, same length.
+
+Q: r = 10 cm. Parallel chords of 12 cm and 16 cm lie on opposite sides. How far apart are they, in cm?
+A: 14 cm
+Why: 8 + 6.
+
+Q: The same two chords now lie on the same side. How far apart are they, in cm?
+A: 2 cm
+Why: 8 − 6.
+[/exercise]
+# 4. Chords that cut each other
+Two chords AB and CD cross at X. Then
+= AX x XB = CX x XD
+The two parts of the one multiplied give the same as the two parts of the other.
+[picture: chord-cross | 4 times 6 equals 3 times 8. | A circle with two chords that cross at X; parts marked 4 and 6 on one, 3 and 8 on the other; below it 24 equals 24]
+> Example: AX = 4, XB = 6, CX = 3. How long is XD?
+1. 4 × 6 = 24
+2. 3 × XD = 24
+3. **XD = 8**
+
+**Back to the plate!** The ruler is a chord of 24 cm. The deepest point of the piece is 8 cm away from it. The line through this point and the centre is the **diameter**. It cuts the chord in half: 12 and 12.
+1. 8 × (rest of the diameter) = 12 × 12 = 144
+2. Rest = 18
+3. Diameter = 8 + 18 = **26 cm** ✓
+
+**Or with the triangle:** the distance is r − 8. So (r − 8)^2 + 12^2 = r^2. Then r^2 − 16r + 64 + 144 = r^2, hence 16r = 208 and r = 13. Diameter 26 ✓.
+
+## Slowly, once more: why may one write r − 8?
+Many get stuck at this spot, so let us look at it calmly.
+
+Draw the whole circle, with the centre O somewhere above the chord. From O straight down to the **edge** it is one radius: **r**. On this way you first meet the chord, and after it there are another 8 cm down to the edge. So from O to the chord it is the whole way **without** the last 8 cm: **r − 8**. That is all.
+
+Now there are three sides: r − 8 (distance), 12 (half the chord), r (the radius to the end of the chord). Write Pythagoras: (r − 8)^2 + 12^2 = r^2. Multiply out the bracket, **with the middle term**: r^2 − 16r + 64. On both sides there is an r^2: gone! What looked like a quadratic equation is a very simple one: −16r + 208 = 0. r = 13.
+
+Check: distance 13 − 8 = 5. 5^2 + 12^2 = 25 + 144 = 169 = 13^2 ✓.
+
+> Imagine: water in a lying barrel. If you know how wide the water surface is (the chord) and how deep the water (the 8 cm), you can tell how large the barrel is, without ever seeing it empty. The water board measures its pipes in this way.
+
+> Try it: an arch over a door is 80 cm wide and 20 cm high. What is the radius of the circle?
+Answer: 20 × rest = 40 × 40 = 1 600, rest = 80. Diameter 100, **radius 50 cm**.
+
+## Three right-angled friends
+Three triples of numbers come up again and again in this topic. If you recognise them, you save a lot of work:
+| Short side | Other side | Longest side |
+| 3 | 4 | **5** |
+| 5 | 12 | **13** |
+| 8 | 15 | **17** |
+| 7 | 24 | **25** |
+
+[picture: chord-triples | Four families. Learn their faces. | Four right-angled triangles with the sides 3 4 5, 5 12 13, 8 15 17 and 7 24 25]
+And all their children: 6, 8, 10 (twice the first), 9, 12, 15 (three times), 10, 24, 26 (twice the second). So if you read "radius 10, half the chord 8", the 6 should jump at you. Still write down Pythagoras: for the line with the working there is a mark.
+[exercise]
+Q: AX = 2, XB = 9, CX = 6. How long is XD?
+A: 3
+Why: 18 ÷ 6.
+
+Q: A chord of 16 cm is cut in half by a diameter. One piece of the diameter is 4 cm. How long is the other piece, in cm?
+A: 16 cm
+Why: 64 ÷ 4.
+
+Q: What is then the radius of this circle, in cm?
+A: 10 cm
+Why: (4 + 16) ÷ 2.
+[/exercise]
+# 5. Finding the lost centre
+You have a round table, or the bottom of a bucket drawn round on paper. Where is the centre?
+1. Draw **any** chord.
+2. Construct its perpendicular bisector (compass: the same opening from both ends, two arcs above and below, join them). It goes through the centre!
+3. Draw a second chord, not parallel, and do it again.
+4. Where both lines meet, there is the **centre**.
+[picture: chord-centre | Two chords, two middle lines, one meeting point. | A circle with two chords; on each the perpendicular bisector with compass arcs; the two lines cross at the centre O]
+With three points that are not in a line one can always draw **exactly one** circle through them. In the same way three villages can find the place for a borehole that is equally far from all three.
+
+> Real life: A bricklayer has no compass of two metres. They take a string and a nail. To build an arch, they measure the width and the height, work out the radius as we did, hammer the nail in at the centre, and draw the line with the string. Ask one on a building site. They may call it differently, but it is your triangle.
+
+> Stop and think: why is **one** chord not enough?
+Answer: Its middle line goes through the centre, but the centre could be **anywhere** on it. Only the second line shows where.
+[exercise]
+Q: How many chords does one need to find the centre?
+A: 2
+Why: Two lines meet in one point.
+
+Q: Through which point does the perpendicular bisector of every chord go?
+a) the end of the chord
+b) a point on the circle only
+c) the centre
+A: c
+Why: The centre is equally far from both ends.
+
+Q: How many circles go through three points that are not in a line?
+A: 1
+Why: Exactly one.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| r^2 = d^2 + (whole chord)^2 | with **half** the chord | M is the middle |
+| answer 12 for the chord | 2 × 12 = **24** | double at the end |
+| d^2 = r^2 + h^2 | d^2 = r^2 **−** h^2 | r is the longest |
+| parallel chords: always add | same side: **take away** | draw it |
+| AX + XB = CX + XD | AX **×** XB = CX **×** XD | products |
+| the longer chord is farther out | it is **nearer** to the centre | the diameter is the longest |
+# Where you will meet it
+- **Next:** angles in a circle, tangents.
+- **In building:** arches, round windows, domes.
+- **In repairs:** the size of a broken wheel or gear.
+- **In geography:** three points, one equal distance.
+# In short
+- Centre ⊥ chord: cuts it in half.
+- r^2 = d^2 + h^2, with h half the chord.
+- Equal chords: equal distance. Nearer: longer.
+- Parallel: draw it; add or take away.
+- Crossing: AX × XB = CX × XD.
+- Two middle lines show the centre.
+
+Now take a pot lid, draw round it, and show somebody how you find the centre with only two lines. Then measure the radius together.
+[end exercise]
+Q: A chord is 24 cm long, the radius 15 cm. How far is it from the centre, in cm?
+A: 9 cm
+Why: 225 − 144 = 81.
+
+Q: r = 17 cm, distance 8 cm. How long is the chord, in cm?
+A: 30 cm
+Why: 289 − 64 = 225, 15 × 2.
+
+Q: What is the longest chord of a circle with a radius of 6 cm, in cm?
+A: 12 cm
+Why: The diameter.
+
+Q: Chord AB is 11 cm from the centre, chord CD 7 cm. Which one is longer?
+a) AB
+b) CD
+c) both the same
+A: b
+Why: The nearer, the longer.
+
+Q: AX = 5, XB = 8, CX = 4. How long is XD?
+A: 10
+Why: 40 ÷ 4.
+
+Q: The distance of a chord from the centre is 0. What is the chord?
+a) a diameter
+b) a point
+c) a tangent
+A: a
+Why: It goes through the centre.
+
+Q: A chord of 14 cm is 24 cm from the centre. What is the radius, in cm?
+A: 25 cm
+Why: 576 + 49 = 625.
+
+Q: Why is the triangle OAB (A and B on the circle) isosceles?
+a) AB is a radius
+b) All angles are equal
+c) OA and OB are both radii
+A: c
+Why: All radii are equal.
+
+Q: r = 13 cm. Parallel chords of 10 cm and 24 cm on opposite sides: how far apart, in cm?
+A: 17 cm
+Why: 12 + 5.
+
+Q: A window arch is 60 cm wide and 10 cm high. What is the radius, in cm?
+A: 50 cm
+Why: 30 × 30 ÷ 10 = 90, and (90 + 10) ÷ 2.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Draw a small picture each time.
+
+Q: A perpendicular from the centre meets a chord of 26 cm at M. How long is each half, in cm?
+A: 13 cm
+Why: It bisects the chord.
+
+Q: A chord of 40 cm in a circle with a radius of 29 cm: what is its distance from the centre, in cm?
+A: 21 cm
+Why: 841 − 400 = 441.
+
+Q: The radius is 6.5 cm, the distance 2.5 cm. How long is the chord, in cm?
+A: 12 cm
+Why: 42.25 − 6.25 = 36.
+
+Q: Which triangle rule proves that the two halves are equal?
+a) AAA
+b) SSA
+c) RHS
+A: c
+Why: Right angle, hypotenuse, side.
+
+Q: Two equal chords are drawn in a circle. One is 3.4 cm from the centre. How far is the other, in cm?
+A: 3.4 cm
+Why: Equal chords are equally far.
+
+Q: Chords PQ and RS meet at X. PX = 3, XQ = 12, RX = 4. How long is RS altogether?
+A: 13
+Why: XS = 36 ÷ 4 = 9, and 4 + 9.
+
+Q: A pipe with a radius of 10 cm is partly full. The surface of the water is 16 cm wide, and it is less than half full. How deep is the water, in cm?
+A: 4 cm
+Why: The distance is 6, and 10 − 6.
+
+Q: The same pipe is more than half full, with the same width of the surface. How deep is the water, in cm?
+A: 16 cm
+Why: 10 + 6.
+
+Q: What does one need to draw a circle through three villages?
+a) the perpendicular bisectors of two lines between them
+b) the longest road
+c) a right angle at each village
+A: a
+Why: They meet at the centre.
+
+Q: A chord is as long as the radius, 8 cm. Its distance from the centre is …
+a) 4 cm
+b) 4sqrt(3) cm
+c) 8 cm
+A: b
+Why: 64 − 16 = 48, and sqrt(48) = 4sqrt(3).
+
+Q: A chord moves away from the centre. What happens to its length?
+a) It gets longer
+b) It stays the same
+c) It gets shorter
+A: c
+Why: Until it is only a point at the edge.
+
+Q: A wheel sinks 2 cm into the mud, and the line where it goes in is 20 cm wide. What is its radius, in cm?
+A: 26 cm
+Why: 10 × 10 ÷ 2 = 50, and (50 + 2) ÷ 2.
+[/quiz]
+[assignment]
+Instructions: Every answer needs a labelled drawing. Total: 42 marks.
+
+Q: Prove that a line from the centre of a circle at right angles to a chord bisects the chord. [6]
+Paper: blank
+A: Drawing with O, A, B, M (1). OA = OB, radii (1). OM is common (1). Angles at M are 90° (1). Congruent by RHS (1), so AM = MB (1).
+
+Q: A circle has a radius of 20 cm. a) How far from the centre is a chord of 32 cm? b) How long is a chord that is 16 cm from the centre? c) These two are parallel. Find both possible distances between them. [10]
+A: a) 400 − 256 = 144, 12 cm (3). b) 400 − 256 = 144, 12, so 24 cm (3). c) 16 + 12 = 28 cm (2) or 16 − 12 = 4 cm (2).
+
+Q: A piece of a broken clay pot has a straight edge of 30 cm, and its deepest point is 9 cm from it. Find the radius of the pot with Pythagoras, and check with the rule for crossing chords. [9]
+Paper: blank
+A: Distance r − 9 (1). (r − 9)² + 15² = r² (2). 81 + 225 = 18r (2), r = 17 cm (1). Check: 15 × 15 = 225 = 9 × 25 (2), 9 + 25 = 34 = 2 × 17 (1).
+
+Q: Draw a triangle with sides of 6 cm, 7 cm and 8 cm. Construct the circle that goes through all its corners. Measure the radius, and explain why it must work. [9]
+Paper: blank
+A: Triangle right to 1 mm (2). Two perpendicular bisectors with arcs (3). Circle through all three (1). Radius about 4.1 cm (1). Every point on a bisector is equally far from both ends, so the meeting point is equally far from all three (2).
+
+Q: Find three round things **at home** of which you can only see or reach a part (a pot rim, a basin, a wheel, an arch). Measure a chord and its height, and work out the radius. Then check it with the whole thing. [8]
+A: Three things with chord and height in cm (3). Three right sums (3). Check by measuring across (1) and a reason for the difference, such as a thick edge (1).
+[/assignment]

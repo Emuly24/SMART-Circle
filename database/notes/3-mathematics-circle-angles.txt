@@ -1,0 +1,373 @@
+Title: The view from the edge: angles in a circle
+Topic: Circle Geometry (Angle Properties)
+Summary: From every seat on the same side of a round arena you see the stage at the same angle. We find five such rules by measuring, prove the first one, and use them to find missing angles one after the other.
+Objectives:
+- Find the angle at the circumference from the angle at the centre, and the other way round
+- Use that angles on the same arc are equal
+- Use the right angle in a semicircle
+- Work with cyclic quadrilaterals and their outside angle
+- Decide whether four points lie on one circle
+- Give a reason for every step
+===
+# Why this matters to you
+In the village a dance is being performed in a large circle. At the far side are two drummers, a few steps apart. You are standing on the edge of the circle, your friend ten steps to the left, also on the edge. Each of you stretches out both arms, and points at the two drummers.
+
+Now compare your arms. The opening is **exactly the same**! You move on a little along the edge. Still the same. Strange: you are nearer to one drummer, farther from the other, and yet the angle does not change.
+
+This is no accident. It is a law of the circle, more than two thousand years old. Sailors used it to find their place from two lighthouses, and photographers use it to get the whole group into the picture.
+
+- **In life:** seats in a stadium, a carpenter who finds the centre of a round table with a set square.
+- **In the exam:** "calculate angle x and **give reasons**": 4 to 6 marks, and half of them are for the reasons!
+[picture: cang-dance | Different places, the same angle. | A circle seen from above with two drummers at the top; two children at different places on the lower edge, each with lines to both drummers and the same angle marked]
+# Before we start
+## What is this topic about?
+> Imagine: two pegs on the edge of a circle, and a rubber band that is stretched from one peg round your finger to the other. Put your finger anywhere on the edge and slide it along. The band stretches and slips, but the angle at your finger stays. Lift the finger off the edge towards the centre: at once the angle becomes larger. At the centre itself it is exactly **twice** as large.
+
+## What you need from before
+- The angles of a triangle make 180°, of a quadrilateral 360°.
+- An isosceles triangle has two equal angles at its base.
+- An outside angle of a triangle is the sum of the two inside angles far from it.
+- All radii are equally long.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| circumference | the edge of the circle |
+| arc | a piece of the edge |
+| to subtend | to "look at": the arc AB subtends an angle at P when P looks at A and B |
+| semicircle | half a circle, on a diameter |
+| segment | the part that is cut off by a chord |
+| cyclic quadrilateral | all **four** corners lie on the circle |
+| concyclic | lying on the same circle |
+# 1. Centre and edge: twice as large
+**The angle at the centre is twice the angle at the circumference, on the same arc.**
+= angle AOB = 2 x angle ACB
+[picture: cang-centre | At the centre twice as large as at the edge. | A circle with A and B below, C at the top, O in the middle; the angle at O marked 110 degrees, at C 55 degrees]
+> Example: The angle at the centre is 110°. At the edge: 110 ÷ 2 = **55°**.
+
+> Example: At the edge 35°. At the centre: 2 × 35 = **70°**.
+
+**Why is it so?** Draw a line from C through O, and on to the other side. Now there are two triangles.
+1. OA = OC (radii), so triangle OAC is isosceles: two equal angles, call them *a*.
+2. The **outside** angle at O is a + a = **2a**.
+3. On the other side in the same way: OB = OC, angles *b*, outside angle **2b**.
+4. At the centre: 2a + 2b = 2(a + b). At the edge: a + b. So **twice** as large. ∎
+[picture: cang-proof | Two isosceles triangles do the whole work. | The same circle with the line from C through O; equal angles a, a on the left and b, b on the right; at O the angles 2a and 2b]
+> Careful: both must look at the **same** arc. If the arc is larger than half the circle, the angle at the centre is the large one, more than 180°. For example 250° at the centre, 125° at the edge.
+
+> Stop and think: angle AOB = 84°. C lies on the larger arc. What is angle ACB?
+Answer: 84 ÷ 2 = **42°**. Reason: "angle at the centre is twice the angle at the circumference".
+[exercise]
+Q: The angle at the centre is 136°. What is the angle at the circumference on the same arc, in degrees?
+A: 68
+Why: Half.
+
+Q: The angle at the circumference is 47°. What is the angle at the centre, in degrees?
+A: 94
+Why: Twice.
+
+Q: Why is the triangle OAC isosceles in the proof?
+a) OA and OC are radii
+b) AC is a diameter
+c) All its angles are equal
+A: a
+Why: Radii are equally long.
+[/exercise]
+# 2. The same arc, the same angle
+**Angles in the same segment are equal.** All who stand on the edge on the same side and look at the same arc see the same angle.
+
+Why? Each of them is half of the **same** angle at the centre. Halves of the same thing are equal.
+[picture: cang-same | C, D and E all look at AB. All see 40 degrees. | A circle with a chord AB below and three points C, D, E on the upper arc, each with lines to A and B and 40 degrees marked]
+In drawings this often hides in a **bow tie**: two triangles that touch at a crossing. The angles at the tips that look at the same arc are equal.
+> Example: In a bow tie ACBD, angle CAD = 32°. Then angle CBD = **32°** as well, as both look at the arc CD.
+
+**How do I find out who looks at what?** Put a finger on the corner. Follow the two arms to the edge. Where you arrive, these are the two end points of the arc. If another corner arrives at the same two points, from the same side, the angles are equal.
+
+> Think of: the cinema under the mango tree, with the benches in a round arc. The owner says: "Every seat has the same view of the screen." Exactly right, if the benches stand on a circle that goes through both ends of the screen.
+
+> Try it: in a bow tie with the crossing X, angle ACB = 40° and angle CBD = 25°. Find angle ADB and angle CAD.
+Answer: ADB looks at the arc AB like ACB: **40°**. CAD looks at the arc CD like CBD: **25°**.
+
+**And on the other side of the chord?** If P stands above AB and Q below it, they look at **different** arcs: P at the lower one, Q at the upper one. Then the angles are not equal; together they make 180° (you will see why in part 4). So always ask two questions: the same two end points? The same **side**? Only with two times yes may you write "angles in the same segment".
+[exercise]
+Q: P and Q lie on the same arc above the chord AB. Angle APB = 53°. What is angle AQB, in degrees?
+A: 53
+Why: Same segment.
+
+Q: What must be the same, so that two angles at the edge are equal?
+a) the length of their arms
+b) the distance from the centre
+c) the arc at which they look
+A: c
+Why: Each is half the same centre angle.
+
+Q: Five points on the same arc look at AB, and the centre angle is 90°. How large is each of the five angles, in degrees?
+A: 45
+Why: Half of 90.
+[/exercise]
+# 3. The right angle in the semicircle
+Now let AB be a **diameter**. At the centre there is then a straight line: 180°. At the edge half of it: **90°**!
+**The angle in a semicircle is a right angle.**
+[picture: cang-semi | On a diameter there is always a right angle, wherever C stands. | A half circle on the diameter AB with three points C and right angles at each of them]
+> Example: AB is a diameter, angle CAB = 28°. Find angle ABC.
+1. Angle ACB = 90° (angle in a semicircle)
+2. Angle ABC = 180 − 90 − 28 = **62°** (angles of a triangle)
+
+**If you see a diameter in a drawing, look at once for the right angle.** It is nearly always the key. And then Pythagoras may be used too!
+
+> Real life: A carpenter has a round table top and wants the centre. They lay the corner of a set square (90°) on the edge, and mark where its two arms cross the edge. These two marks are the ends of a **diameter**! Turn it a little, and do it again. Where the two diameters cross, there is the centre. You can do it with the corner of an exercise book and a plate.
+
+> Stop and think: AB is a diameter of 13 cm, AC = 5 cm. How long is BC?
+Answer: There is a right angle at C. 169 − 25 = 144, so BC = **12 cm**.
+
+**How can you prove it in two lines?** Angle AOB is a straight line, 180°. Angle ACB is half of the angle at the centre, so 90°. ∎ You see: once the first rule is proved, the others fall down like ripe mangoes. This is why it is worth learning that one proof really well.
+[exercise]
+Q: AB is a diameter and C lies on the circle. Angle ABC = 37°. What is angle BAC, in degrees?
+A: 53
+Why: 90 − 37.
+
+Q: AB is a diameter of 10 cm, BC = 6 cm. How long is AC, in cm?
+A: 8 cm
+Why: 100 − 36 = 64.
+
+Q: An angle at the edge is 90°. What do its arms cut off?
+a) a tangent
+b) a diameter
+c) a quarter of the circle
+A: b
+Why: The rule works backwards too.
+[/exercise]
+# 4. Four corners on the circle
+A quadrilateral with **all** corners on the circle is called **cyclic**.
+
+**Opposite angles make 180° together.**
+= A + C = 180° and B + D = 180°
+Why? A looks at one part of the edge, C at the rest. Together both centre angles are the whole turn, 360°. Half of it: 180°.
+[picture: cang-cyclic | Opposite corners make 180 degrees. The outside angle equals the opposite inside one. | A cyclic quadrilateral with angles 78 and 102 opposite each other; one side made longer with the outside angle 78 marked]
+> Example: Angle A = 78°. Angle C = 180 − 78 = **102°**.
+
+**The outside angle** equals the **opposite inside** angle. Make the side BC longer: outside there is 180 − 102 = 78°, just as at A.
+
+> Example with letters: opposite angles are 2x and 3x. Then 5x = 180, **x = 36°**. The angles are 72° and 108°.
+
+> Careful: this only holds if **all four** corners are on the edge. If one corner is the centre O, the rule is not valid! Then one takes rule 1. Look first where the corners are.
+
+> Imagine: four friends around a round pizza, and a bill of 360°. Two sitting opposite each other pay exactly half, 180. Whatever one of them pays less, the one opposite pays more.
+
+> Try it: PQRS is cyclic. P = 85°, Q = 110°. Find R and S.
+Answer: R is opposite P: **95°**. S is opposite Q: **70°**. Check: 85 + 110 + 95 + 70 = 360 ✓
+
+[picture: cang-family | One mother rule and her children. | A small family tree: on top centre is twice the edge; below it same segment equal, semicircle 90 degrees, opposite angles 180 degrees, outside equals opposite inside]
+> Think of: a family. The mother is "centre = twice the edge". Her children are: same segment, semicircle, cyclic quadrilateral. Her grandchild is the outside angle. If you forget one of the children in the exam, ask the mother: you can get each of them back from her in a minute.
+[exercise]
+Q: ABCD is cyclic and angle B = 64°. What is angle D, in degrees?
+A: 116
+Why: 180 − 64.
+
+Q: Opposite angles of a cyclic quadrilateral are x and x + 40. What is x, in degrees?
+A: 70
+Why: 2x + 40 = 180.
+
+Q: The outside angle at C is 81°. What is the inside angle at A, opposite C, in degrees?
+A: 81
+Why: The outside angle equals the opposite inside angle.
+[/exercise]
+# 5. Concyclic? And how one solves long questions
+**Do four points lie on one circle?** You may say yes if **one** of these is true:
+1. Opposite angles add up to 180°.
+2. An outside angle equals the opposite inside angle.
+3. Two points on the same side of a line see it at **equal** angles.
+> Example: A quadrilateral has the angles 95°, 70°, 85°, 110° in this order. 95 + 85 = 180 ✓ It is cyclic.
+
+[picture: cang-concyclic | Opposite angles 180? Then a circle fits through all four. | Left a quadrilateral with 95 and 85 opposite, and a dashed circle through all corners; right one with 100 and 90 where the circle misses a corner]
+**Plan for a drawing full of lines:**
+1. Write in all angles you know.
+2. Look for: diameter? Then 90°. Centre O? Then radii: isosceles triangles, and twice. Four corners on the edge? Then 180°. Bow tie? Then equal.
+3. Write in each new angle at once. It opens the next door.
+4. For each step write the **reason**.
+
+## Slowly, once more: a chain of four steps
+**O is the centre. Angle OAB = 25°. C lies on the larger arc AB. D lies on the smaller arc. Find angle ACB and angle ADB.**
+
+You read it and see nothing. This is normal. Draw it, large, with a pencil. Then ask only one small question: *what do I know for certain?* OA and OB are radii. So OAB is isosceles, so angle OBA is **25°** as well. That was the first door.
+
+Now there are two angles in the triangle. The third one: 180 − 25 − 25 = **130°**. This is angle AOB, at the **centre**. Second door.
+
+Centre! Then at the edge it is half: angle ACB = **65°**. Third door. (Reason: angle at the centre.)
+
+And D? A, C, B, D are all on the edge: a cyclic quadrilateral. C and D are opposite each other. Angle ADB = 180 − 65 = **115°**. Fourth door, and finished.
+
+You did not have to see the whole way at the beginning. You only had to find the **next** door, four times.
+
+> Think of: a dark house with many rooms, and a candle in your hand. You cannot see the back door from the front door. But each room that you light shows you the next door. So do not ask "How do I get to x?", but "What can I light **now**?"
+
+> Stop and think: why does one lose marks with a right number without a reason?
+Answer: Because the question says "give reasons", and because a number could have been guessed or measured. Each step with its rule is worth a mark.
+[exercise]
+Q: O is the centre and angle OAB = 35°. What is angle AOB, in degrees?
+A: 110
+Why: 180 − 70.
+
+Q: What is then the angle ACB on the larger arc, in degrees?
+A: 55
+Why: Half of 110.
+
+Q: The angles of a quadrilateral are 80°, 95°, 100° and 85° in this order. Is it cyclic?
+a) No, no two are equal
+b) One cannot say
+c) Yes, opposite angles add up to 180°
+A: c
+Why: 80 + 100 and 95 + 85.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| edge = 2 × centre | centre = 2 × edge | the centre is nearer: larger |
+| opposite angles are equal | they add up to **180°** | equal only in a parallelogram |
+| O as a corner of a cyclic quadrilateral | O is not on the edge | take rule 1 |
+| equal angles from different sides of the chord | same side only | on the other side: 180 − angle |
+| x = 65° without a reason | with the rule | half the marks |
+| measuring in the drawing | calculating | it is "not drawn to scale" |
+# Where you will meet it
+- **Next:** tangents, loci and constructions.
+- **In crafts:** finding the centre, checking a right angle.
+- **On the sea:** finding one's place from two lighthouses.
+- **With a camera:** where must I stand to get everybody into the picture?
+# In short
+- Centre = 2 × edge.
+- Same arc, same side: equal.
+- Diameter: 90°.
+- Cyclic quadrilateral: opposite 180°, outside = opposite inside.
+- Draw large, write in every angle, give each reason.
+
+Now take a plate and the corner of an exercise book, and find the centre of the plate in front of somebody's eyes. Let them guess why it works.
+[end exercise]
+Q: The centre angle is 98°. What is the angle at the edge, in degrees?
+A: 49
+Why: Half.
+
+Q: AB is a diameter. Angle CAB = 51°. What is angle CBA, in degrees?
+A: 39
+Why: 90 − 51.
+
+Q: In a cyclic quadrilateral one angle is 123°. How large is the opposite one, in degrees?
+A: 57
+Why: 180 − 123.
+
+Q: Angles on the same arc and on the same side are …
+a) equal
+b) together 180°
+c) together 90°
+A: a
+Why: Same segment.
+
+Q: The reflex angle at the centre is 240°. What is the angle at the edge that looks at the same large arc, in degrees?
+A: 120
+Why: Half of 240.
+
+Q: O is the centre, angle AOB = 100°. What is angle OAB, in degrees?
+A: 40
+Why: (180 − 100) ÷ 2.
+
+Q: The angle in a semicircle is …
+a) 60°
+b) 180°
+c) 90°
+A: c
+Why: Half of 180.
+
+Q: Opposite angles of a cyclic quadrilateral are 4x and 5x. What is x, in degrees?
+A: 20
+Why: 9x = 180.
+
+Q: Which quadrilateral is always cyclic?
+a) a parallelogram
+b) a rectangle
+c) a rhombus
+A: b
+Why: Opposite angles are 90 + 90.
+
+Q: AB is a diameter of 26 cm and AC = 10 cm. How long is BC, in cm?
+A: 24 cm
+Why: 676 − 100 = 576.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Make a sketch each time.
+
+Q: An arc subtends 38° at the circumference. What does it subtend at the centre, in degrees?
+A: 76
+Why: Twice.
+
+Q: The angle AOB at the centre is 3x, and the angle ACB at the edge is 48°. What is x, in degrees?
+A: 32
+Why: 3x = 96.
+
+Q: A, B, C, D lie on a circle. Angle BAC = 29°. Which angle is 29° for certain?
+a) angle ABC
+b) angle BDC
+c) angle ACD
+A: b
+Why: It looks at the same arc BC.
+
+Q: AB is a diameter, and CA = CB. What is angle CAB, in degrees?
+A: 45
+Why: 90 is left for two equal angles.
+
+Q: PQRS is cyclic with P = 3x and R = 2x + 30. What is x, in degrees?
+A: 30
+Why: 5x + 30 = 180.
+
+Q: One side of a cyclic quadrilateral is made longer, and the outside angle is 107°. What is the opposite inside angle, in degrees?
+A: 107
+Why: They are equal.
+
+Q: O is the centre and OAB = 18°. C is on the larger arc. What is angle ACB, in degrees?
+A: 72
+Why: AOB = 144, half of it.
+
+Q: D is then on the smaller arc AB. What is angle ADB, in degrees?
+A: 108
+Why: 180 − 72.
+
+Q: Why does one draw the line from C through O in the proof?
+a) to measure the diameter
+b) to get a right angle
+c) to get two isosceles triangles
+A: c
+Why: Their outside angles are 2a and 2b.
+
+Q: Which of these is enough to show that A, B, C and D are concyclic?
+a) angle A + angle C = 180°
+b) AB = CD
+c) angle A = angle C
+A: a
+Why: Opposite angles.
+
+Q: A triangle in a circle has the angles 90°, 60° and 30°. Its longest side is 14 cm. What is the radius of the circle, in cm?
+A: 7 cm
+Why: The longest side is the diameter.
+
+Q: The chord AB is as long as the radius. What angle does it subtend on the larger arc, in degrees?
+A: 30
+Why: OAB is equilateral: 60 at the centre.
+[/quiz]
+[assignment]
+Instructions: Make a large sketch for every question and give a reason for every step. Total: 44 marks.
+
+Q: Prove that the angle at the centre is twice the angle at the circumference on the same arc. [7]
+Paper: blank
+A: Drawing with O, A, B, C and the line CO made longer (2). OA = OC, so two equal angles a (1). Outside angle 2a (1). Same on the other side: 2b (1). AOB = 2a + 2b = 2(a + b) (1) = 2 × ACB (1).
+
+Q: O is the centre. A, B, C lie on the circle, and angle AOB = 124°. C is on the larger arc, and OC bisects angle ACB. Find angles ACB, OAB and OAC. [8]
+A: ACB = 62° (1), angle at the centre (1). OAB = (180 − 124)/2 = 28° (2), radii (1). OCA = 31° (1), OAC = 31° (1), OA = OC (1).
+
+Q: ABCD is cyclic, AB is a diameter, and angle BAC = 35°. Find angle ABC and angle ADC. [7]
+A: ACB = 90° (1), angle in a semicircle (1). ABC = 55° (1), triangle (1). ADC = 125° (2), opposite angles of a cyclic quadrilateral (1).
+
+Q: In quadrilateral PQRS, angle P = 4x, Q = 5x + 10, R = 5x and S = 3x + 10. a) Find x. b) Is PQRS cyclic? Show why. [8]
+A: a) 17x + 20 = 360 (2), x = 20 (1). b) P = 80, Q = 110, R = 100, S = 70 (2). P + R = 180 (1) and Q + S = 180 (1), so it is cyclic (1).
+
+Q: Do the experiment of the dance **at home**: draw a large circle on the ground with a string, put two stones on its edge, and measure the angle from three places on the same side, from one on the other side, and from the centre. Write down the results and say which rules they show. [14]
+A: Drawing with the radius (2). Three nearly equal angles (3): same segment (2). One on the other side, together with it about 180° (2): cyclic quadrilateral (1). Centre about twice (2): first rule (1). A reason for small differences, such as thick lines (1).
+[/assignment]

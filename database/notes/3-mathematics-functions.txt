@@ -1,0 +1,412 @@
+Title: The machine that always gives one answer: functions
+Topic: Mapping and Functions
+Summary: A function is like a machine: a number goes in, exactly one number comes out. We learn to read f(x), to find what comes out, to put two machines in a row, and to let a machine run backwards.
+Objectives:
+- Explain what a mapping is and name its four kinds
+- Decide whether a mapping is a function
+- Name domain and range
+- Work out values such as f(3), and find x when f(x) is known
+- Put two functions together
+- Find the inverse of a function
+===
+# Why this matters to you
+At the maize mill there is a board: "K50 per kilo, and K200 for the sack." You bring 10 kilos. You pay 50 × 10 + 200 = 700. Your neighbour brings 10 kilos as well and pays 700 too. Of course! The same kilos, the same price.
+
+Imagine it were different: the same 10 kilos, sometimes 700, sometimes 300, sometimes 5 000. Nobody would go there any more. A machine is only useful if the same thing going in **always** gives the same thing coming out.
+
+Such a reliable machine is called a **function** in mathematics. Every calculator key is one. Every price list. Every table for the dose of a medicine by weight. And the sending of a text message: one number, exactly one phone rings.
+
+- **In life:** prices, wages, exchanging kwacha for dollars, doses of medicine.
+- **In the exam:** "f(x) = 3x − 4. Find f(5) and the inverse." This looks strange, but is easily won.
+[picture: func-mill | Kilos in, price out. The same kilos, the same price. | A maize mill drawn as a machine with a sign times 50 plus 200; 10 kg goes into the funnel, K700 comes out]
+# Before we start
+## What is this topic about?
+> Imagine: a machine with a funnel on top and a hole at the bottom. On its side is a sign that says what it does: "times 3, then minus 4". You throw in a 5. It rumbles: 15, 11. An 11 rolls out. You throw in another 5. Again 11. You can rely on it. Its name is **f**. And instead of "I throw 5 into machine f, and 11 comes out" you write quite shortly: f(5) = 11.
+
+## What you need from before
+- Putting a number in for x: for x = 5, 3x − 4 is 15 − 4 = 11.
+- Negative numbers: (−3)^2 = **9**, not −9.
+- Solving simple equations.
+- Sets: {1, 2, 3}.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| mapping | arrows from one set to another |
+| domain | everything that may go **in** |
+| range | everything that really comes **out** |
+| image | what comes out for one number |
+| function | a mapping with exactly **one** arrow from each |
+| composite | two machines in a row |
+| inverse | the machine running backwards |
+# 1. Arrows from set to set
+A **mapping** joins members of one set with members of another by arrows.
+
+There are four kinds. Think of children and mothers, students and desks:
+| Kind | Picture | Function? |
+| one-to-one | each student has their own exercise book | **yes** |
+| many-to-one | many children have one mother | **yes** |
+| one-to-many | one mother has many children | no |
+| many-to-many | students and the subjects they like | no |
+[picture: func-four | Count the arrows that leave each point on the LEFT. | Four pairs of ovals with arrows: one to one, many to one, both with a tick; one to many, many to many, both with a cross]
+**The test:** look only at the **left** side. Does **exactly one** arrow leave every point? Then it is a function. How many arrive on the right does not matter.
+
+> Think of: a phone. You press "Mother", and exactly one phone rings. Good: a function. Imagine pressing "Mother", and three phones in three districts ring at once. No function, but chaos. That two of your friends also ring at your mother's is no problem at all.
+
+**As ordered pairs:** {(1, 5), (2, 7), (3, 9)} is a function. {(1, 5), (1, 7), (2, 9)} is not: the 1 has two answers.
+
+**As a graph: the ruler test.** Hold a ruler upright and push it slowly across the graph. Does it ever touch the curve in **two** places? Then it is no function. A straight line y = 2x passes; a circle does not.
+[picture: func-ruler | Push an upright ruler across. Two meeting points: no function. | Left a U curve with an upright line that meets it once and a tick; right a circle with an upright line that meets it twice and a cross]
+> Stop and think: "To every person belongs their date of birth." Is this a function? And the other way round: "to every date belongs the person who was born on it"?
+Answer: The first **yes**: everybody has exactly one birthday. The second **no**: on one day many people are born.
+[exercise]
+Q: Which of them is NOT a function?
+a) {(1, 2), (2, 2), (3, 2)}
+b) {(4, 1), (4, 3), (5, 2)}
+c) {(0, 0), (1, 1), (2, 4)}
+A: b
+Why: 4 has two images.
+
+Q: How many arrows leave each member of the domain in a function?
+A: 1
+Why: Exactly one.
+
+Q: Many students have the same class teacher. The mapping student → class teacher is …
+a) one-to-many
+b) many-to-many
+c) many-to-one
+A: c
+Why: Many on the left, one on the right.
+[/exercise]
+# 2. Reading and using f(x)
+f(x) is read "**f of x**". It does **not** mean f times x!
+
+f is the name of the machine, x what goes in, f(x) what comes out.
+> Example: f(x) = 3x − 4
+- f(5) = 3 × **5** − 4 = **11**
+- f(0) = 3 × 0 − 4 = −4
+- f(−2) = 3 × (−2) − 4 = −10
+- f(a) = 3a − 4. Letters may go in too.
+- f(x + 1) = 3(x + 1) − 4 = 3x − 1. So may whole brackets.
+
+The trick: wherever there is an **x**, put an empty **bracket** first: f( ) = 3( ) − 4. Then fill it. So no sign gets lost.
+> Example: g(x) = x^2 + 1. g(−3) = (−3)^2 + 1 = 9 + 1 = **10**.
+
+**Sometimes other ways of writing:** f: x → 3x − 4 means the same. So does y = 3x − 4.
+[picture: func-bracket | Every x is an empty bracket. Put the same thing into each of them. | The line f of x equals 3x minus 4; below it the x replaced by empty brackets, and then a 5 dropping into each bracket]
+**Backwards: f(a) is known, a is wanted.**
+> Example: f(x) = 5x − 2 and f(a) = 18. Find a.
+1. f(a) = 5a − 2
+2. 5a − 2 = 18
+3. 5a = 20, **a = 4**
+
+> Careful: f(3) means: 3 goes **in**. f(x) = 3 means: 3 comes **out**. Read where the 3 stands.
+
+> Try it: h(x) = x^2 − 2x. Find h(4) and h(−1).
+Answer: h(4) = 16 − 8 = **8**. h(−1) = 1 + 2 = **3**.
+
+**Two unknowns in the rule.** Sometimes the sign on the machine has been rubbed off: f(x) = ax + b. But you have watched it: f(1) = 5 and f(3) = 11. What are a and b?
+1. f(1) = a + b = 5
+2. f(3) = 3a + b = 11
+3. Take the first from the second: 2a = 6, so a = 3
+4. b = 5 − 3 = 2. The sign said: **f(x) = 3x + 2**.
+These are simultaneous equations from Form 2. They are back, in new clothes. Two numbers were missing, so you had to watch the machine **twice**.
+[exercise]
+Q: f(x) = 7 − 2x. What is f(3)?
+A: 1
+Why: 7 − 6.
+
+Q: g(x) = x^2 − 5. What is g(−4)?
+A: 11
+Why: 16 − 5.
+
+Q: f(x) = 4x + 1 and f(a) = 21. What is a?
+A: 5
+Why: 4a = 20.
+[/exercise]
+# 3. Domain and range
+**Domain:** what goes in. **Range:** what comes out.
+> Example: f(x) = 2x + 1 with the domain {0, 1, 2, 3}. Range: {1, 3, 5, 7}.
+
+Sometimes the machine cannot swallow everything:
+- frac{1}{x − 2}: x = **2** is forbidden (division by 0).
+- sqrt(x): no negative numbers.
+
+And sometimes life forbids something: for "price of n eggs" n can only be 0, 1, 2, … Nobody buys −3 eggs or half a one.
+[picture: func-domain | Left what goes in, right what comes out. | Two ovals: domain 0, 1, 2, 3 with arrows through a machine 2x plus 1 to the range 1, 3, 5, 7]
+> Example: f(x) = x^2 with the domain {−2, −1, 0, 1, 2}. Range: {4, 1, 0, 1, 4} = **{0, 1, 4}**. Nobody is written twice. And it is *many-to-one*: −2 and 2 both go to 4.
+
+**Finding the domain when the range is given:** f(x) = 3x − 1, and the range is {2, 5, 8}. Then you solve 3x − 1 = 2, 3x − 1 = 5, 3x − 1 = 8, and get the domain {1, 2, 3}.
+
+> Imagine: a guard at the door of the machine with a list. On the list stand those who may go in: the **domain**. At the back door sits a second one and writes down everybody who really comes out: the **range**. He does not write down who *could* perhaps come, only who came.
+
+> Stop and think: which x may not go into frac{5}{3x − 12}?
+Answer: 3x − 12 = 0, so x = **4**.
+
+**The range of a whole curve.** If the domain is *all* numbers, one cannot write a list. Then ask: how deep does it go, how high? For f(x) = x^2 + 1 the smallest value is 1 (at x = 0), and upwards there is no end. Range: all numbers f(x) ≥ 1. For a straight line such as 2x + 1 everything comes out: range all numbers.
+[picture: func-range | Look from the side: how deep, how high? | The curve of x squared plus 1 on a grid; an arrow at the side begins at 1 and goes up without end, marked range]
+[exercise]
+Q: f(x) = x − 3, domain {3, 5, 9}. What is the largest number in the range?
+A: 6
+Why: 9 − 3.
+
+Q: Which x is not allowed in 1 ÷ (x + 6)?
+A: -6
+Why: −6 + 6 = 0.
+
+Q: f(x) = x^2, domain {−3, 0, 3}. How many members has the range?
+A: 2
+Why: {0, 9}.
+[/exercise]
+# 4. Two machines in a row
+What comes out of the first one goes straight into the second. This is a **composite** function.
+> Example: f(x) = 2x, g(x) = x + 3. Find fg(4).
+
+**Careful with the order!** fg(4) means f(g(4)): first **g**, which stands **next to** the number, then f.
+1. g(4) = 7
+2. f(7) = 14. So **fg(4) = 14**
+
+And gf(4)? First f: 8. Then g: **11**. Not the same!
+[picture: func-chain | First the machine next to the number. Order matters. | Two rows of machines: 4 goes into g plus 3, then f times 2, and gives 14; below 4 goes into f first, then g, and gives 11]
+**With x instead of a number:**
+- fg(x) = f(x + 3) = 2(x + 3) = 2x + 6
+- gf(x) = g(2x) = 2x + 3
+
+> Think of: socks and shoes. First socks, then shoes: fine. First shoes, then socks: one sees at once that it is not the same. The **foot** is the x: what stands nearest to it is put on first.
+
+**ff(x)** means the same machine twice: ff(4) = f(8) = 16.
+
+> Try it: f(x) = x^2 and g(x) = x − 1. Find fg(5) and gf(5).
+Answer: fg(5): g(5) = 4, f(4) = **16**. gf(5): f(5) = 25, g(25) = **24**.
+
+**Solving with a composite function.** f(x) = 2x + 1, g(x) = x − 5, and fg(x) = 9. Which x?
+1. Build fg(x): f(x − 5) = 2(x − 5) + 1 = 2x − 9
+2. 2x − 9 = 9
+3. 2x = 18, **x = 9**
+4. Check: g(9) = 4, f(4) = 9 ✓
+Build the long machine first, and only then solve. Whoever does both at once gets lost.
+[exercise]
+Q: f(x) = 3x, g(x) = x + 2. What is fg(1)?
+A: 9
+Why: g(1) = 3, f(3) = 9.
+
+Q: With the same functions: what is gf(1)?
+A: 5
+Why: f(1) = 3, g(3) = 5.
+
+Q: Which function works first in fg(x)?
+a) g
+b) f
+c) both at once
+A: a
+Why: g stands next to the x.
+[/exercise]
+# 5. Backwards: the inverse
+The machine "times 2, plus 6" has turned a number into 14. What went in? You do everything **backwards**, and the **opposite**: minus 6, then divided by 2: 4. This backward machine is called the **inverse** f^{−1}.
+
+**The recipe in four steps:**
+> Example: f(x) = 2x + 6
+1. Write y for f(x): y = 2x + 6
+2. Swap x and y: x = 2y + 6
+3. Solve for y: x − 6 = 2y, y = frac{x − 6}{2}
+4. Write it nicely: **f^{−1}(x) = frac{x − 6}{2}**
+
+**Check:** f(4) = 14, and f^{−1}(14) = 4 ✓. Back where we started!
+[picture: func-inverse | Backwards, and each step the opposite. | A road with the steps times 2 and plus 6 from 4 to 14 on top; below the way back from 14 with minus 6 and divided by 2 to 4]
+> Careful: f^{−1} does **not** mean frac{1}{f}. The small −1 is here only a sign for "backwards".
+
+## Slowly, once more: one with a fraction
+**Find the inverse of f(x) = frac{3x − 1}{4}.** Many students freeze when they see the fraction. So let us undress it first: what does this machine do, step by step?
+
+It takes x. *Times 3.* Then *minus 1.* Then *divided by 4.* Three steps. Write them in a row.
+
+Now go back, beginning with the **last**. Opposite of "divided by 4": **times 4**. Opposite of "minus 1": **plus 1**. Opposite of "times 3": **divided by 3**.
+
+Let x walk this way: x, 4x, 4x + 1, frac{4x + 1}{3}. Finished! **f^{−1}(x) = frac{4x + 1}{3}**.
+
+Test with a number that is easy: f(3) = frac{8}{4} = 2. And f^{−1}(2) = frac{9}{3} = 3 ✓. You did not even have to solve an equation. But do practise the recipe as well: it also works when x stands in two places.
+
+**Not every machine can run backwards.** f(x) = x^2: 9 came out. Was it 3 or −3? Nobody knows. Only **one-to-one** functions have an inverse.
+
+> Real life: The mill: p = 50k + 200. Your mother gives you K1 200 and says: "Bring as much flour as you can get for it." This is the inverse! k = frac{p − 200}{50} = 20 kilos. Whoever exchanges money, works out a phone bundle or reads a map uses an inverse every day, without calling it so.
+
+> Imagine: you walked from home to school like this: straight on, left at the shop, right at the mango tree. How do you get home? First the mango tree, and there **left**, then the shop, and there **right**. Last thing first, and everything turned round. This is exactly an inverse.
+
+> Stop and think: find f^{−1}(x) for f(x) = x − 7, and then f^{−1}(0).
+Answer: f^{−1}(x) = **x + 7**, and f^{−1}(0) = **7**.
+
+**When x stands in two places**, only the recipe helps: f(x) = frac{x + 3}{x − 1}. Swap: x = frac{y + 3}{y − 1}. Times the denominator: xy − x = y + 3. All y to one side: xy − y = x + 3. Take y out: y(x − 1) = x + 3. So y = frac{x + 3}{x − 1}. Surprise: this machine is its **own** inverse! Whoever walks through it twice is back at home.
+[exercise]
+Q: The inverse of f(x) = 5x is …
+a) 5 ÷ x
+b) −5x
+c) x ÷ 5
+A: c
+Why: The opposite of times 5.
+
+Q: f(x) = 4x − 3. What is the inverse of f at 9?
+A: 3
+Why: (9 + 3) ÷ 4.
+
+Q: f(6) = 20. What is the inverse of f at 20?
+A: 6
+Why: It leads back.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| f(x) = f × x | "f of x" | f is a name, not a number |
+| (−3)^2 = −9 | **9** | use brackets |
+| fg(4): first f | first **g** | nearest to the number |
+| f^{−1} = frac{1}{f} | the machine backwards | only a way of writing |
+| inverse of 2x + 6: frac{x}{2} − 6 | frac{x − 6}{2} | last step first |
+| two arrows to one point: no function | it **is** a function | only the left side counts |
+# Where you will meet it
+- **Next:** graphs of quadratic functions, sine and cosine.
+- **In Physics:** distance as a function of time.
+- **On the computer:** every program is built of functions.
+- **In life:** price lists, exchange rates, tables of doses.
+# In short
+- Function: each x has exactly one image.
+- f(5): put 5 in for x, with a bracket.
+- Domain in, range out.
+- fg(x): first g, then f.
+- Inverse: swap x and y, solve. Or the steps backwards with the opposite.
+
+Now be a machine yourself: think of a rule (for example "times 2, plus 1"), let a friend call out numbers, and answer. How many numbers do they need to find your rule?
+[end exercise]
+Q: f(x) = 6x − 5. What is f(2)?
+A: 7
+Why: 12 − 5.
+
+Q: g(x) = 2x^2. What is g(−3)?
+A: 18
+Why: 2 × 9.
+
+Q: f(x) = 3x + 4 and f(a) = −2. What is a?
+A: -2
+Why: 3a = −6.
+
+Q: Which graph is NOT a function?
+a) a straight slanting line
+b) a circle
+c) a U curve
+A: b
+Why: An upright ruler meets it twice.
+
+Q: f(x) = x + 5, g(x) = 2x. What is fg(3)?
+A: 11
+Why: g(3) = 6, f(6) = 11.
+
+Q: With the same functions: gf(3) = ?
+A: 16
+Why: f(3) = 8, g(8) = 16.
+
+Q: What is the range of f(x) = 10 − x with the domain {1, 2, 3}?
+a) {7, 8, 9}
+b) {1, 2, 3}
+c) {11, 12, 13}
+A: a
+Why: 9, 8, 7.
+
+Q: The inverse of f(x) = 3x + 2 is …
+a) 3x − 2
+b) x ÷ 3 − 2
+c) (x − 2) ÷ 3
+A: c
+Why: Minus 2 first, then divide by 3.
+
+Q: f(x) = (x + 1) ÷ 2. What is the inverse of f at 4?
+A: 7
+Why: 4 × 2 − 1.
+
+Q: Why has f(x) = x^2 no inverse for all numbers?
+a) It is not a function
+b) Two numbers have the same image
+c) x^2 is never negative
+A: b
+Why: 3 and −3 both give 9.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: f(x) = 9 − 4x. What is f(−1)?
+A: 13
+Why: 9 + 4.
+
+Q: Which mapping is a function?
+a) person → date of birth
+b) mother → child
+c) student → favourite subjects
+A: a
+Why: Everybody has exactly one.
+
+Q: h(x) = x^2 + 3x. What is h(−5)?
+A: 10
+Why: 25 − 15.
+
+Q: f(x) = 2x − 7 and f(k) = k. What is k?
+A: 7
+Why: 2k − 7 = k.
+
+Q: Which x is not allowed in f(x) = 8 ÷ (2x − 5)?
+A: 2.5
+Why: 2x = 5.
+
+Q: f(x) = x^2, g(x) = x + 1. Which is fg(x)?
+a) x^2 + 1
+b) x^2 + x
+c) (x + 1)^2
+A: c
+Why: First g, then square.
+
+Q: f(x) = 3x − 2. What is ff(2)?
+A: 10
+Why: f(2) = 4, f(4) = 10.
+
+Q: The range of f(x) = 2x + 3 is {5, 9, 13}. What is the largest number in the domain?
+A: 5
+Why: 2x + 3 = 13.
+
+Q: The inverse of f(x) = (x − 4) ÷ 3 is …
+a) (x + 4) ÷ 3
+b) 3x + 4
+c) 3x − 4
+A: b
+Why: Times 3, then plus 4.
+
+Q: A taxi costs f(d) = 300d + 500 kwacha for d km. How far can one go for K2 900, in km?
+A: 8
+Why: 2 400 ÷ 300.
+
+Q: The pairs (2, 7), (3, 7), (4, 7) form a mapping that is …
+a) many-to-one
+b) one-to-many
+c) one-to-one
+A: a
+Why: Three inputs, one output.
+
+Q: f(x) = ax + 1 and f(3) = 16. What is a?
+A: 5
+Why: 3a = 15.
+[/quiz]
+[assignment]
+Instructions: Show every step. Total: 40 marks.
+
+Q: f(x) = 4x − 3 and g(x) = x^2 + 1. Find a) f(−2) b) g(−3) c) a, if f(a) = 25 d) fg(2) e) gf(2). [9]
+A: a) −11 (1). b) 10 (1). c) 4a = 28, a = 7 (2). d) g(2) = 5, f(5) = 17 (2). e) f(2) = 5, g(5) = 26 (3).
+
+Q: Draw an arrow diagram for f(x) = x^2 − 1 with the domain {−2, −1, 0, 1, 2}. Write down the range, name the kind of mapping, and say why it is a function. [8]
+Paper: blank
+A: Two ovals with the numbers and five right arrows (4). Range {−1, 0, 3} (2). Many-to-one (1). Exactly one arrow leaves each number (1).
+
+Q: Find the inverse: a) f(x) = 7x + 2 b) g(x) = frac{2x − 5}{3} c) h(x) = frac{6}{x}. Check each with one number. [10]
+A: a) (x − 2)/7 (2). b) (3x + 5)/2 (3). c) 6/x, the same again (2). Three checks, such as f(1) = 9 and back 1 (3).
+
+Q: f(x) = 2x + k and g(x) = x − 3. Find k, if fg(x) = gf(x) for every x. [5]
+A: fg(x) = 2(x − 3) + k = 2x − 6 + k (2). gf(x) = 2x + k − 3 (2). −6 = −3 can never be true, so there is no such k (1).
+
+Q: Find a price **in your village** that is made of a fixed part and a part for each (mill, taxi, phone bundle, hiring a hoe). Write it as f(x), say what x is, work out two values, find the inverse, and say what the inverse is useful for. [8]
+A: A real price with both parts (1), written as f(x) with the meaning of x (2), two right values (2), inverse (2), its use, such as how much one can get for one's money (1).
+[/assignment]

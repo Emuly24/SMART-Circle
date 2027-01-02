@@ -1,0 +1,405 @@
+Title: Slide, flip, turn, grow: transformations
+Topic: Transformation
+Summary: There are four ways to move a shape on paper: translation, reflection, rotation and enlargement. For each we learn to do it, to describe it completely, and to recognise it when only the result is shown.
+Objectives:
+- Translate a shape with a column vector
+- Reflect a shape in the axes and in other lines
+- Rotate a shape about a point by 90°, 180° or 270°
+- Enlarge a shape with a whole, a fractional and a negative scale factor
+- Describe any transformation completely
+- Do two transformations one after the other and find the single one that replaces them
+===
+# Why this matters to you
+Look at a chitenge. Somewhere on it there is **one** small pattern: a bird, a leaf, a star. The whole cloth, many metres long, was made from this one picture. Here it was pushed along, there flipped over, there turned, and at the edge it is printed larger. The designer drew one bird and let mathematics do the rest.
+
+You have known these four moves since you were small. You push a cup across the table. You see yourself in the water. You turn a key. You enlarge a photo with two fingers on a phone.
+
+- **In life:** patterns on cloth, tiles and baskets; logos; maps; animations.
+- **In the exam:** "Describe **fully** the single transformation that maps A onto B." The word *fully* is where most marks are lost. Today we take care of it.
+[picture: trans-cloth | One leaf. Four moves. A whole cloth. | A piece of cloth with one leaf pattern pushed along, flipped, turned and enlarged, each move with its name]
+# Before we start
+## What is this topic about?
+> Imagine: a shape cut out of cardboard, lying on squared paper. You may **slide** it, **flip it over** like a pancake, or **turn** it round a pin. In all three it stays as large as it was. The fourth is a kind of magic: you shine a torch on it, and on the wall there is a **larger** shadow with the same form.
+
+## What you need from before
+- Coordinates: (3, 5) means 3 to the right, 5 up. First x, then y.
+- Lines: x = 2 is **upright**, y = 2 lies flat, y = x goes up at a slant.
+- Negative numbers.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| object | the shape before |
+| image | the shape after; A becomes A′ ("A dash") |
+| vector | says how far across and how far up |
+| mirror line | the line in which one flips |
+| centre | the point that stays where it is |
+| scale factor | how many times as large |
+| congruent | the same form **and** the same size |
+# 1. Translation: sliding
+Every point moves **equally far** in the same direction. Nothing turns, nothing grows.
+
+We describe it by a **vector**: first across, then up. In your exercise book you write the two numbers **one above the other** in a tall bracket; here in the text (4, −1) is enough.
+- first number: + to the right, − to the left
+- second number: + up, − down
+> Example: Move P(2, 3) by the vector (4, −1).
+1. across: 2 + 4 = 6
+2. up: 3 − 1 = 2
+3. P′ = **(6, 2)**
+[picture: trans-slide | Every corner makes the same walk. | A triangle on a grid and its image 4 to the right and 1 down; three equal arrows join the corners]
+**Finding the vector:** image **minus** object. A(1, 5) goes to A′(−2, 7): −2 − 1 = −3, 7 − 5 = 2. Vector (−3, 2).
+
+**The way back** is the same vector with opposite signs: (3, −2).
+
+> Think of: a line of children who all walk four steps to the right and one back, holding hands. Nobody lets go, nobody turns round. The line looks exactly as before; it only stands somewhere else.
+
+> Stop and think: Q(−1, 4) is moved by (3, −6). Where is Q′?
+Answer: −1 + 3 = 2, 4 − 6 = −2. **Q′(2, −2)**.
+[exercise]
+Q: (5, 1) is moved by the vector (−2, 3). What is the new x?
+A: 3
+Why: 5 − 2.
+
+Q: A(2, 2) goes to A′(7, 0). What is the second number of the vector?
+A: -2
+Why: 0 − 2.
+
+Q: What changes in a translation?
+a) the size
+b) the place
+c) the angles
+A: b
+Why: It only slides.
+[/exercise]
+# 2. Reflection: flipping
+The mirror line is exactly in the **middle** between object and image. Each point and its image are **equally far** from it, and the line joining them crosses it at a right angle.
+
+**For the most important mirrors there are short cuts:**
+| Mirror | (x, y) becomes | Example (3, 5) |
+| x-axis | (x, −y) | (3, −5) |
+| y-axis | (−x, y) | (−3, 5) |
+| line y = x | (y, x) | (5, 3) |
+| line y = −x | (−y, −x) | (−5, −3) |
+
+**For lines like x = 2 count squares:** the point (5, 1) is 3 squares to the right of it. So its image is 3 squares to the left: (−1, 1).
+[picture: trans-mirror | Equally far on both sides of the mirror. | A triangle and its mirror image in the y-axis with equal distances marked; a second image in the x-axis; the coordinates 3 5, minus 3 5 and 3 minus 5]
+> Careful: reflected in the **x-axis**, the **y** changes its sign! The x-axis lies flat like water. Your head goes down in the picture, but you do not move to the left or right.
+
+> Imagine: you are standing at the shore of Lake Malawi, and the lake is as smooth as glass. Your picture in the water has its head at the bottom (up and down are changed), but it stands exactly below you. The shore is the x-axis. In front of a mirror on the **wall** it is different: there right and left are changed. This is the y-axis.
+
+> Try it: reflect (4, −2) a) in the y-axis, b) in the line y = x, c) in the line y = 1.
+Answer: a) **(−4, −2)**. b) **(−2, 4)**. c) −2 lies 3 below 1, so 3 above it: **(4, 4)**.
+
+**Finding the mirror line.** You see an object and its image, and are asked for the mirror. Join one corner to its image. Mark the **middle** of this line. Do the same with a second corner. Draw the line through both middles: this is the mirror. Then write its **equation**. All points with the same x, say 2? Then x = 2. The same y? Then y = … Does it go through (0, 0), (1, 1), (2, 2)? Then y = x.
+[exercise]
+Q: (2, 7) is reflected in the x-axis. What is the new y?
+A: -7
+Why: The x-axis changes the sign of y.
+
+Q: (6, 1) is reflected in the line y = x. What is the new x?
+A: 1
+Why: Swap the two numbers.
+
+Q: (5, 3) is reflected in the line x = 1. What is the new x?
+A: -3
+Why: 4 squares to the right, so 4 to the left.
+[/exercise]
+# 3. Rotation: turning
+A rotation needs **three** things:
+1. the **centre** (where the pin sticks)
+2. the **angle**
+3. the **direction**: clockwise (like the clock) or anticlockwise (against it)
+
+**About the origin (0, 0):**
+| Turn | (x, y) becomes | Example (3, 1) |
+| 90° anticlockwise | (−y, x) | (−1, 3) |
+| 180° | (−x, −y) | (−3, −1) |
+| 90° clockwise | (y, −x) | (1, −3) |
+| 270° clockwise = 90° anticlockwise | (−y, x) | (−1, 3) |
+[picture: trans-turn | Pin, angle, direction. Three things. | A flag shape at the origin turned by 90, 180 and 270 degrees anticlockwise, with the pin at the centre and a turning arrow]
+**No table in your head? Take tracing paper** (or thin plastic): trace the shape, put the tip of a pencil on the centre, turn. In the exam you may ask for it.
+
+**Or the L trick:** (3, 1) is "3 right, 1 up" from the centre. Turn this L by 90° against the clock: "right" becomes "up", "up" becomes "left". So 3 up, 1 left: (−1, 3). This works with **every** centre, also if it is not the origin.
+
+> Example: Turn (5, 3) by 90° anticlockwise about (2, 1).
+1. From the centre: 3 right, 2 up.
+2. Turned: 3 up, 2 left.
+3. Starting from (2, 1): (2 − 2, 1 + 3) = **(0, 4)**.
+
+**Finding the centre:** join a point to its image, draw the perpendicular bisector; do the same with a second point. Where both lines meet, there is the centre. (As with the lost centre of a circle!)
+
+> Think of: a door. It turns about its hinge. The hinge itself does not move at all. The handle makes the longest way, and a point near the hinge only a short one. But **all** have turned by the same angle.
+
+> Stop and think: turn (−2, 5) by 180° about the origin.
+Answer: Both signs change: **(2, −5)**. At 180° the direction does not matter.
+
+**A help for the direction.** Lay your arm on the table, with the elbow on the centre and the finger on the corner. Now move your hand like the hand of a clock: clockwise. The other way: anticlockwise. In some books + stands for anticlockwise and − for clockwise: a rotation of −90° is a quarter turn with the clock. And a quarter turn to one side is the same as three quarters to the other.
+[exercise]
+Q: How many things are needed to describe a rotation?
+A: 3
+Why: Centre, angle, direction.
+
+Q: (4, 0) is turned 90° anticlockwise about the origin. What is the new y?
+A: 4
+Why: (−0, 4): it goes up.
+
+Q: (1, −6) is turned by 180° about the origin. What is the new x?
+A: -1
+Why: Both signs change.
+[/exercise]
+# 4. Enlargement: growing and shrinking
+It needs **two** things: a **centre** and a **scale factor k**.
+= k = length of the image / length of the object
+**How it is done:** from the centre to each corner, count the way, and go it **k times**.
+
+**From the origin** you simply multiply: (2, 5) with k = 3 becomes (6, 15).
+> Example: centre C(1, 1), k = 2, point (3, 2).
+1. Way from C: 2 right, 1 up.
+2. Twice: 4 right, 2 up.
+3. From C: (1 + 4, 1 + 2) = **(5, 3)**.
+[picture: trans-grow | Rays from the centre. Two times as far, two times as large. | A centre with rays through the corners of a small triangle to the corners of a triangle twice as large]
+**What does k tell you?**
+- k larger than 1: larger.
+- k between 0 and 1, such as ½: **smaller** (it is still called enlargement!).
+- k **negative**: on the **other side** of the centre, and upside down.
+
+**Lengths × k, but areas × k^2!** With k = 3 a triangle of 6 cm² becomes 6 × 9 = **54 cm²**. The angles stay the same.
+[picture: trans-negative | A negative factor: through the centre and upside down. | A small arrow shape on the right of the centre and its image with factor minus 2 on the left, twice as large and upside down]
+**Finding the centre:** draw lines through each corner and its image. They all meet in one point.
+
+> Imagine: a torch, a hand and a wall. The torch is the centre, the hand the object, the shadow the image. If the wall is three times as far from the torch as the hand, the shadow is three times as large. Move the hand nearer to the torch: a giant hand! Try it tonight.
+
+> Real life: A mason builds a house from a plan. 1 cm on the plan is 100 cm on the ground: k = 100. A room of 4 cm by 3 cm becomes 4 m by 3 m. But the floor does not need 100 times as many tiles as there is paper: it is 100 × 100 = **10 000** times the area. Who forgets this buys far too little cement.
+
+> Try it: a square with sides of 4 cm is enlarged with k = ½. What are its side and its area?
+Answer: Side **2 cm**. Area 16 × ¼ = **4 cm²**. (And 2 × 2 = 4 ✓)
+
+**With a negative factor, step by step.** Centre (0, 0), k = −2, point (3, 1). Way from the centre: 3 right, 1 up. The minus says: **turn round** and go the other way. The 2 says: twice as far. So 6 left, 2 down: **(−6, −2)**. Every ray goes through the centre and out again on the other side. This is why the image stands on its head, as in a pinhole camera.
+[exercise]
+Q: (3, −2) is enlarged from the origin with k = 4. What is the new y?
+A: -8
+Why: −2 × 4.
+
+Q: A side of 5 cm becomes 15 cm. What is the scale factor?
+A: 3
+Why: 15 ÷ 5.
+
+Q: An area of 7 cm² is enlarged with k = 2. What is the new area, in cm²?
+A: 28 cm²
+Why: 7 × 4.
+[/exercise]
+# 5. Describing fully, and two in a row
+**Which one was it? Ask in this order:**
+1. Another **size**? → **enlargement**: centre and factor.
+2. The same size, but **flipped** (as in a mirror)? → **reflection**: the line.
+3. The same size, **turned**? → **rotation**: centre, angle, direction.
+4. Only in another place? → **translation**: the vector.
+[picture: trans-which | Four questions, and you know which one it was. | A flow chart: other size leads to enlargement, flipped to reflection, turned to rotation, otherwise translation, each with what must be written]
+| Transformation | For full marks you write |
+| translation | vector |
+| reflection | equation of the mirror line |
+| rotation | centre, angle **and** direction |
+| enlargement | centre **and** scale factor |
+
+**Two in a row.** Triangle with the corners (1, 1), (3, 1), (1, 4): first reflect in the y-axis, then move by (4, 0).
+1. Reflection: (−1, 1), (−3, 1), (−1, 4)
+2. Move: (3, 1), (1, 1), (3, 4)
+3. Could one have done it in **one**? It is flipped, so a reflection. (1, 1) → (3, 1): the middle is x = 2. (1, 4) → (3, 4): also x = 2 ✓. **Reflection in the line x = 2.**
+
+## Slowly, once more: "describe fully"
+Mary wrote in the exam: *"It was turned."* She got 1 of 4 marks, and was sad, because it was right! What was missing?
+
+Imagine you are on the phone with a friend who has only triangle A in front of them. They are to draw triangle B, and cannot see your paper. You say: "Turn it!" *"Round which point?"* "Oh. Round (0, 0)." *"How far?"* "90°." *"Left or right?"* "Against the clock." Now they can draw it. **That** is a full description: everything your friend would have to ask.
+
+Do the same with the others. "Flip it!" *"Where is the mirror?"* → the line. "Make it larger!" *"How many times? From where?"* → factor and centre. "Push it!" *"How far, which way?"* → vector. When your friend has no question left, you have all the marks.
+
+And one more thing: the question says "the **single** transformation". Then you must give only **one**. Whoever writes "turned and then moved" gets nothing, even if it is true.
+
+> Think of: telling somebody the way to your house. "Just walk" is not wrong, but nobody will ever arrive.
+
+> Stop and think: A has the corners (1, 1), (2, 1), (1, 3). B has (−1, −1), (−2, −1), (−1, −3). Describe fully.
+Answer: Same size, both signs changed: **rotation by 180° about the origin**. (Enlargement with k = −1 from the origin is right as well!)
+
+[picture: trans-phone | Your friend cannot see your paper. Tell them everything. | Two people on the phone: one with triangle A and B, the other asks: round which point, how far, which way; the full sentence below]
+[exercise]
+Q: Which transformation does not keep the size?
+a) rotation
+b) reflection
+c) enlargement
+A: c
+Why: Except when k is 1 or −1.
+
+Q: What is missing in "a rotation of 90° clockwise"?
+a) the centre
+b) the vector
+c) the scale factor
+A: a
+Why: Round which point?
+
+Q: Reflection in the x-axis and then in the y-axis is the same as …
+a) a translation
+b) a rotation by 180° about the origin
+c) a reflection in y = x
+A: b
+Why: (x, y) becomes (−x, −y).
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| in the x-axis: (−x, y) | (x, **−y**) | think of the lake |
+| vector = object − image | image − object | from the start to the goal |
+| "turned by 90°" | centre and direction too | fully! |
+| area × k | area × **k^2** | two directions grow |
+| k = ½ is a reduction, so no enlargement | it is called enlargement | the name stays |
+| mirror "x = 2" drawn flat | it is **upright** | x is always 2 there |
+# Where you will meet it
+- **Next:** similarity, graphs that are moved and stretched.
+- **In art:** chitenge, baskets, tiles, logos.
+- **In Physics:** mirrors and lenses; the image on the eye is upside down (k is negative!).
+- **On the phone:** moving, turning and zooming a picture.
+# In short
+- Translation: vector. Reflection: line. Rotation: centre, angle, direction. Enlargement: centre, factor.
+- x-axis: (x, −y); y-axis: (−x, y); y = x: swap.
+- 180°: both signs; 90° anticlockwise: (−y, x).
+- Areas grow with k^2.
+- Describe as if on the phone.
+
+Now look for a pattern on a cloth, a basket or a fence, and show somebody the one small piece it is made of, and which moves were used.
+[end exercise]
+Q: (−3, 4) is moved by the vector (5, −2). What is the new x?
+A: 2
+Why: −3 + 5.
+
+Q: (8, 2) is reflected in the y-axis. What is the new x?
+A: -8
+Why: The sign of x changes.
+
+Q: (1, 4) is reflected in the line y = 2. What is the new y?
+A: 0
+Why: 2 above, so 2 below.
+
+Q: (5, 2) turned 90° clockwise about the origin is …
+a) (−2, 5)
+b) (2, −5)
+c) (−5, −2)
+A: b
+Why: (y, −x).
+
+Q: (6, −9) is enlarged from the origin with k = 1/3. What is the new y?
+A: -3
+Why: −9 ÷ 3.
+
+Q: An area of 10 cm² becomes 250 cm². What is the scale factor?
+A: 5
+Why: 25 = 5^2.
+
+Q: Object and image are congruent after which three?
+a) translation, reflection, rotation
+b) translation, rotation, enlargement
+c) reflection, rotation, enlargement
+A: a
+Why: Only the enlargement changes the size.
+
+Q: A(3, 1) goes to A′(3, 7) by a reflection. The mirror line is …
+a) x = 3
+b) y = 3
+c) y = 4
+A: c
+Why: Half-way between 1 and 7.
+
+Q: With k = −2 from the origin (1, 3) becomes (−2, y). What is y?
+A: -6
+Why: 3 × −2.
+
+Q: Which point stays where it is when one rotates?
+a) the corner at the top
+b) the centre
+c) none
+A: b
+Why: There is the pin.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Use squared paper.
+
+Q: Which vector takes (4, −1) to (1, 5)?
+a) (3, −6)
+b) (−3, 6)
+c) (5, 4)
+A: b
+Why: Image minus object.
+
+Q: (−2, −5) is reflected in the x-axis. What is the new y?
+A: 5
+Why: −(−5).
+
+Q: (7, −3) is reflected in the line y = x. What is the new y?
+A: 7
+Why: (−3, 7).
+
+Q: (0, 6) is turned 90° anticlockwise about the origin. What is the new x?
+A: -6
+Why: (−y, x).
+
+Q: (4, 4) is turned by 180° about (1, 2). What is the new x?
+A: -2
+Why: 3 to the right becomes 3 to the left of 1.
+
+Q: (4, 3) is enlarged from the centre (2, 1) with k = 3. What is the new x?
+A: 8
+Why: 2 + 3 × 2.
+
+Q: A photo of 24 cm² is enlarged with k = 1.5. What is its new area, in cm²?
+A: 54 cm²
+Why: 24 × 2.25.
+
+Q: A shape is as large as before but flipped. It was …
+a) a rotation
+b) an enlargement
+c) a reflection
+A: c
+Why: Only the mirror flips.
+
+Q: What is the full description?
+a) enlargement, centre (0, 0), factor 2
+b) enlarged twice
+c) made larger from the middle
+A: a
+Why: Centre and factor.
+
+Q: A translation by (3, −2) followed by one by (−5, 6) is a translation by (p, q). What is p + q?
+A: 2
+Why: (−2, 4).
+
+Q: The mirror image of (x, y) in the line y = −x is …
+a) (y, x)
+b) (−x, −y)
+c) (−y, −x)
+A: c
+Why: Swap and change both signs.
+
+Q: A rectangle has an area of 45 cm² and its image an area of 5 cm². What is 1 ÷ k, if k is positive?
+A: 3
+Why: k^2 = 1/9, k = 1/3.
+[/quiz]
+[assignment]
+Instructions: Use squared paper and a sharp pencil. Write the coordinates of every image. Total: 45 marks.
+
+Q: Draw triangle T with the corners (1, 1), (4, 1), (1, 3). Draw and label a) P, the image by the vector (−6, 2); b) Q, the reflection in the x-axis; c) R, the rotation by 90° anticlockwise about the origin. [12]
+Paper: grid
+A: T right (2). P (−5, 3), (−2, 3), (−5, 5) (3). Q (1, −1), (4, −1), (1, −3) (3). R (−1, 1), (−1, 4), (−3, 1) (3). Axes labelled (1).
+
+Q: Triangle K has the corners (2, 1), (4, 1), (2, 2). Enlarge it from the centre (1, 0) with k = 2. Give the corners and both areas, and compare them. [9]
+Paper: grid
+A: K drawn (1). Corners (3, 2), (7, 2), (3, 4) (3). Rays drawn (1). Areas 1 and 4 square units (2). Four times as large (1), since k² = 4 (1).
+
+Q: Describe fully the single transformation: a) (1, 2), (3, 2), (1, 5) → (1, −2), (3, −2), (1, −5). b) (1, 2), (3, 2), (1, 5) → (−2, 1), (−2, 3), (−5, 1). c) (2, 4), (6, 4), (2, 8) → (1, 2), (3, 2), (1, 4). [9]
+A: a) Reflection (1) in the x-axis (1). b) Rotation (1) by 90° (1) anticlockwise (1) about the origin (1). c) Enlargement (1) with factor ½ (1) from the origin (1).
+
+Q: A point (x, y) is reflected in the y-axis and the image then in the line y = x. Where does it arrive? Which single transformation does the same? [6]
+A: (−x, y) (1), then (y, −x) (2). A rotation by 90° clockwise about the origin (3).
+
+Q: Find a pattern **at home or in your village** (cloth, basket, brickwork, fence). Draw its smallest piece and a part of the pattern, name two transformations you see in it, and describe one of them fully. [9]
+Paper: blank
+A: Smallest piece drawn (2), part of the pattern (2), two right names (2), one described fully with all it needs (3).
+[/assignment]
