@@ -1,6 +1,6 @@
 Title: Livestock health: keeping animals well
 Topic: Livestock health
-Summary: How to see that an animal is ill, the main diseases and parasites, and how to prevent them with clean housing, vaccines and dipping.
+Summary: How to read the signs of an animal that cannot speak, where diseases come from, how ticks and worms live, and why a vaccine for K200 is the best bargain on the farm.
 Objectives:
 - Tell a healthy animal from a sick one
 - Name the causes of disease
@@ -8,31 +8,74 @@ Objectives:
 - Explain how ticks and worms live and how to control them
 - Plan good health care for a farm
 ===
-# 1. Healthy or sick?
-Look at your animals every morning. An animal cannot tell you that it is ill, but it shows you.
+# Why this matters to you
+On Monday the family had thirty hens. The eggs paid for soap, exercise books and sugar. On Wednesday one hen sat in a corner and twisted its neck in a strange way. "It is tired," they said. On Friday four were dead. On the next Tuesday there were two hens left.
+
+Perhaps this has happened at your home. It happens in thousands of homes in Malawi, every year, often in the hot months before the rains. The illness has a name: **Newcastle**. And there is a small bottle with drops against it. It costs less than **one** of those hens.
+
+In many families the animals are the bank. A goat is the school fee of next term. A cow is the hospital money. When the animals die, the bank is empty.
+
+This topic teaches you two things. To **see** illness early, before the others do. And to **stop** it before it comes. Whoever can do this is important in every village.
+[picture: livestock-bank | For many families the animals are the bank. | A hen with an arrow to exercise books and soap, a goat with an arrow to school fees, a cow with an arrow to a hospital]
+# Before we start
+## What is this topic about?
+A sick child says: "My stomach hurts." A cow says nothing. She only stands a little apart from the others, with her head a little lower.
+
+> Imagine: you are a **detective**. Nobody tells you anything. But there are traces everywhere: an eye, a nose, a step, the dung on the ground. Who can read traces knows who did it.
+
+Illness always has three helpers: a **germ** or a parasite, a **way** to travel, and a **weak** animal. If you take away one of the three, it cannot win.
+
+## What you need from before
+- **Germs** are living things too small to see. They make us ill.
+- Blood carries food and oxygen through the body. Some animals drink it from others.
+- A little arithmetic: 1 ml for each 10 kg means: divide the mass by 10.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| fever | the body is hotter than normal |
+| virus, bacteria | two kinds of germs; medicine works only against the second |
+| vaccine | a training for the body *before* the illness comes |
+| parasite | it lives on or in another body and eats from it |
+| vector | a carrier: it takes a germ from one animal to the next |
+| quarantine | new animals wait alone for some weeks |
+| dose | how much medicine for this mass |
+# 1. Reading the traces
+Go to your animals every **morning**, before they leave. Do not only count them. *Look* at them. It takes five minutes.
+[picture: livestock-signs | Learn to see the difference quickly. | Left: a healthy cow with its head up, bright eye and smooth coat. Right: a sick cow with its head down, rough coat and a thin body]
+Go from the front to the back. Then you forget nothing:
 
 | Look at | Healthy | Sick |
-| Eating | eats and drinks well | stops eating, does not chew the cud |
-| Movement | walks with the others | stands alone, head down, limps |
-| Eyes | bright and clear | dull, red or wet |
-| Nose | wet and cool (cattle) | dry, or thick liquid comes out |
-| Coat | smooth and shiny | rough, hair stands up |
-| Dung | normal for the animal | very wet, hard or with blood |
-| Breathing | quiet | fast, or with coughing |
+| **Eyes** | bright, clear | dull, red, wet |
+| **Nose** | wet and cool (cattle) | dry, or something thick runs out |
+| **Mouth** | eats, chews the cud | does not eat, does not chew |
+| **Breathing** | quiet | fast, with coughing |
+| **Coat** | smooth, shiny | rough, hair stands up |
+| **Legs** | walks with the others | alone, head down, limps |
+| **Dung** | normal for this animal | like water, very hard, or with blood |
 
-## Body temperature
-Use a clean thermometer in the rectum.
+> Think of: your best friend. You know at once when something is wrong, even if your friend says "I am fine". Why? Because you know how they *usually* are. So it is with animals. You must know each one on its good days.
+
+## Is it hot? Measure it
+A hand on the ear is not enough. Use a clean thermometer, in the back passage, for about two minutes.
 
 | Animal | Normal temperature |
 | Cattle | about 38.5 °C |
-| Goats and sheep | about 39.5 °C |
 | Pigs | about 39 °C |
+| Goats and sheep | about 39.5 °C |
 | Chickens | about 41.5 °C |
 
-> Example: A cow has 40.5 °C and does not eat. That is 2 °C too high. She has a **fever**. Keep her apart and call the veterinary assistant.
+Look at the hen: 41.5 °C! For you that would be a deadly fever. For her it is a normal Tuesday. So you must always ask: *which animal?*
 
-> Real life: A farmer who sees the illness on the first day can often save the animal. After a week, it may be too late, and others may have it.
-[picture: livestock-signs | Learn to see the difference quickly. | Left: a healthy cow with its head up, bright eye and smooth coat. Right: a sick cow with its head down, rough coat and a thin body]
+> Example: A cow does not eat. The thermometer shows 40.5 °C.
+1. Normal is 38.5 °C.
+2. 40.5 − 38.5 = **2 °C too much**. She has a fever.
+3. Put her apart from the others. Call the veterinary assistant. Today, not next week.
+
+> Stop and think: a hen has 41.5 °C and a goat has 41.5 °C. Who is ill?
+Answer: The goat. Normal for it is 39.5 °C, so it has 2 °C too much. For the hen it is normal.
 [exercise]
 Q: Which is a sign of a sick animal?
 a) a shiny coat
@@ -43,40 +86,59 @@ Why: Sick animals often leave the group and lose their appetite.
 
 Q: A goat has a temperature of 41.5 °C. The normal one is 39.5 °C. How many degrees is it too high?
 A: 2
-Why: 41.5 − 39.5 = 2 °C. The goat has a fever.
+Why: 41.5 − 39.5 = 2. It has a fever.
 
 Q: What should you do first with a sick animal?
 a) keep it apart from the others
 b) sell it quickly
 c) take it to the dip with the others
 A: a
-Why: Many diseases pass from one animal to another. Selling a sick animal spreads them.
+Why: Many diseases jump from one to the next. And who sells a sick animal sells the disease to the neighbour.
+
+Q: When is the best time to look at your animals?
+a) once a month
+b) when one has died
+c) every morning
+A: c
+Why: On the first day an illness can often still be stopped.
 [/exercise]
-# 2. What causes disease?
-| Cause | Examples |
-| **Viruses** | Newcastle disease, foot-and-mouth disease, African swine fever, rabies |
-| **Bacteria** | mastitis, anthrax, blackleg |
-| **Protozoa** | East Coast fever, trypanosomiasis (nagana), coccidiosis |
-| **Parasites** | ticks, lice, worms, liver fluke |
-| **Poor feeding** | milk fever (too little calcium), weak bones |
+# 2. Who did it? The causes of disease
+| The cause | What it is | Examples |
+| **Viruses** | the smallest germs | Newcastle, foot-and-mouth, African swine fever, rabies |
+| **Bacteria** | small germs | mastitis, anthrax, blackleg |
+| **Protozoa** | small animals of one cell | East Coast fever, nagana, coccidiosis |
+| **Parasites** | you can often see them | ticks, lice, worms |
+| **Poor feeding** | no germ at all | milk fever (too little calcium), weak bones |
 
-Germs pass from animal to animal through:
-- touch
-- dirty food and water
-- the air
-- **vectors**: ticks and tsetse flies that carry germs
-- shoes, buckets and lorries
+## How do they travel?
+Germs have no legs and no wings. Somebody must carry them.
+[picture: livestock-ways | Germs cannot walk. Somebody carries them. | A sick cow on the left and a healthy one on the right, and between them five ways: touch, water, air, tick, and shoes]
+- **Touch:** nose to nose at the fence.
+- **Food and water:** a sick animal drinks from the same trough.
+- **Air:** coughing.
+- **Carriers:** ticks and tsetse flies. We call them **vectors**.
+- **You!** Your shoes, your hands, your bucket.
 
-> Key idea: **Antibiotics kill bacteria, not viruses.** Against most viruses there is only one protection: a **vaccine** before the disease comes.
+## Medicine or vaccine?
+This is the point that most people get wrong, for animals and for themselves.
 
-> Careful: Some diseases pass from animals to people: **rabies**, **anthrax**, tuberculosis. Never open or eat an animal that died suddenly. Call the veterinary office.
+> Key idea: **Antibiotics kill bacteria. They do nothing at all against viruses.**
+
+Against a virus there is mostly only one help: a **vaccine**, *before* the illness comes.
+
+> Imagine: soldiers in a village. Somebody shows them a **picture** of the enemy: "He has a red hat." When the enemy comes a month later, they know him at the gate and throw him out. A vaccine is this picture. It trains the body. But if the enemy is already in the house, it is too late to show pictures.
+
+> Careful: Some diseases jump from animals to people: **rabies**, **anthrax**, tuberculosis. If an animal died suddenly, do not open it, and do not eat it. Not even well cooked. Call the veterinary office.
+
+> Stop and think: ten hens already have Newcastle disease. Does it help to vaccinate them now?
+Answer: No, for them it is too late. But vaccinate the healthy hens of the *neighbours* quickly, before it reaches them.
 [exercise]
 Q: Which disease is caused by a virus?
 a) mastitis
 b) East Coast fever
 c) Newcastle disease
 A: c
-Why: It is a virus disease of chickens. So no medicine cures it, and a vaccine is needed.
+Why: So no medicine cures it. Only a vaccine before it protects.
 
 Q: What is a vector?
 a) an animal that carries germs to others
@@ -91,157 +153,261 @@ b) leave it alone and call the veterinary office
 c) cut it open to look
 A: b
 Why: It could be anthrax, which can kill people too.
+
+Q: Antibiotics do not help against …
+a) bacteria
+b) mastitis
+c) viruses
+A: c
+Why: They kill bacteria only.
 [/exercise]
-# 3. Important diseases
-| Disease | Animal | Signs | Prevention |
-| Newcastle | chickens | twisted neck, green droppings, many die | vaccine (eye drops) every 3 to 4 months |
-| East Coast fever | cattle | swollen glands, high fever, hard breathing | dip or spray against ticks, vaccine |
-| Foot-and-mouth | cattle, goats, pigs | sores on the mouth and feet, limping | vaccine, do not move animals, report it |
-| Mastitis | cows, goats | hot, swollen udder; milk with lumps or blood | clean hands and udder, milk it out fully |
-| African swine fever | pigs | high fever, red skin, sudden death | no vaccine in common use: keep pigs in, no kitchen waste with pork |
-| Coccidiosis | young chickens | blood in the droppings | dry litter, medicine in the water |
+# 3. Six diseases that you must know
+Do not learn the table like a poem. Look for the **one sign** that gives each one away.
 
-> Example: Test for mastitis: press the first milk of each teat into a dark cup. Lumps or blood mean mastitis. Do not sell this milk.
+**Newcastle (chickens).** The **twisted neck**, green droppings, many dead in a few days. *Prevent:* eye drops of vaccine, every 3 to 4 months.
+[picture: livestock-newcastle | One drop in the eye, every three to four months. | Left: a hen with a twisted neck. Right: a hand holds a small bottle and lets one drop fall into the eye of a healthy hen]
+**East Coast fever (cattle).** **Swollen lumps** below the ear, high fever, hard breathing. It comes from the bite of the brown ear tick. *Prevent:* dip or spray against ticks; there is also a vaccine.
 
-> Real life: One small bottle of Newcastle vaccine can protect a hundred hens or more. If the neighbours share it, the whole village is protected.
+**Foot-and-mouth (cattle, goats, pigs).** The name says it: **sores on the mouth and on the feet**. The animal drools and limps. *Prevent:* vaccine; do not move animals; report it at once.
+
+**Mastitis (cows, goats).** A **hot, hard udder**; milk with lumps or blood. *Prevent:* clean hands, clean udder, milk it out fully.
+
+**African swine fever (pigs).** High fever, **red skin**, sudden death. In most places there is no vaccine yet. *Prevent:* keep pigs in a closed pen; no kitchen waste with pork; no visitors in the pen.
+
+**Coccidiosis (young chickens).** **Blood in the droppings.** *Prevent:* dry, clean litter; medicine in the water.
+
+> Example: The cup test for mastitis.
+1. Take a dark cup.
+2. Press the first milk of each teat into it.
+3. Look. Smooth and white? Good. Lumps, water or blood? Mastitis.
+4. Do not sell this milk, and do not drink it.
+
+> Real life: One small bottle of Newcastle vaccine is enough for a hundred hens or more. One family alone does not need so much. But ten neighbours together can share it, and then the whole village is safe.
+
+> Stop and think: a cow limps and drools. You find sores between her toes. Which disease do you think of, and what do you NOT do?
+Answer: Foot-and-mouth. Do not take her to the market or to the common dip, and do not let others visit. Report it to the veterinary office.
 [exercise]
 Q: Chickens have twisted necks and green droppings, and many die. Which disease is it?
 a) mastitis
 b) Newcastle disease
 c) foot-and-mouth disease
 A: b
-Why: These are the signs of Newcastle disease.
+Why: The twisted neck gives it away.
 
 Q: How does a cow get East Coast fever?
 a) from a tick bite
 b) from too much sun
 c) from drinking milk
 A: a
-Why: The brown ear tick carries the germ. So fight the ticks.
+Why: The brown ear tick carries the germ. So fight the tick.
 
 Q: How do you prevent mastitis?
 a) milk only once a week
-b) dip the udder in cold mud
-c) wash hands and udder and milk it out fully
+b) put cold mud on the udder
+c) wash hands and udder, and milk it out fully
 A: c
-Why: Bacteria enter through the teat. Cleanliness keeps them out.
-[/exercise]
-# 4. Parasites
-**Parasites** live on or in an animal and take its food or blood.
+Why: Bacteria enter through the teat. Clean hands keep them out.
 
-- **External** (outside): ticks, lice, fleas, mites
-- **Internal** (inside): roundworms, tapeworms, liver fluke
+Q: Young chicks have blood in their droppings. What is it?
+a) coccidiosis
+b) rabies
+c) milk fever
+A: a
+Why: And wet, dirty litter helps it. Keep the litter dry.
+[/exercise]
+# 4. The guests who eat and never pay: parasites
+A **parasite** lives on or in another body and eats from it.
+- **Outside:** ticks, lice, fleas, mites.
+- **Inside:** roundworms, tapeworms, liver fluke.
 
 ## The life of a tick
-1. The female falls to the ground and lays thousands of **eggs**.
-2. Tiny **larvae** (6 legs) climb on grass and then on an animal.
-3. They fall, change into **nymphs** (8 legs) and climb on another animal.
-4. They fall, become **adults**, and climb on again.
+To beat an enemy you must know how it lives. Follow one tick.
+[picture: tick-cycle | Break the circle at any step. | A circle of four steps with arrows: eggs on the ground, larva with 6 legs, nymph with 8 legs, adult on a cow]
+1. A fat female full of blood falls to the ground. She lays thousands of **eggs** and dies.
+2. Tiny **larvae** come out, with only **6 legs**. They climb up the grass and wait, with open arms. A cow comes by. They jump on and drink.
+3. They fall down, change, and are now **nymphs**, with **8 legs**. Up the grass again, on the next animal.
+4. They fall down and change once more: **adults**. Once more on an animal. And the female drinks, falls, and lays eggs.
 
-**How to break the circle:** dip or spray every week in the rainy season, let pastures rest, cut long grass, and pick off big ticks.
+Three times it must find a cow. Three times you can stop it!
+
+- **Dip or spray** every week in the rainy season.
+- **Let the pasture rest.** No cow comes, so the larvae wait and starve.
+- **Cut** the long grass.
+- **Pick off** the big ticks, with the head, and burn them.
+
+> Careful: The dip is poison. Use the right mixture. Let the animals drink *before* the dip, so that they do not drink in it.
 
 ## Worms
-Signs: the animal becomes thin although it eats, has a big belly and a rough coat, and coughs.
+The traces: the animal eats and eats, and is still **thin**. A big belly. A rough coat. Coughing.
 
-**What to do:** give worm medicine (**deworming**) at the start and at the end of the rains. Change the pasture. Keep water places clean and dry, because snails there carry **liver fluke**.
+> Imagine: you cook a big pot of nsima, but ten strangers sit at the table and eat first. You cook more and more, and your own children stay thin. So it is in the stomach of this goat.
+[picture: livestock-worms | It eats much and stays thin: somebody else eats first. | A thin goat with a big belly in which worms eat, beside a full heap of grass]
+**What to do:** give worm medicine at the **start** and at the **end** of the rains. Change the pasture. Keep the drinking place dry and clean, because in wet places live the small **snails** that carry liver fluke.
 
-> Careful: Give the dose for the **mass** of the animal. Too little does not kill the worms, and they get used to the medicine. After treatment, wait as long as the label says before you use milk or meat (the **withdrawal period**).
+## The right dose
+The mass of the animal decides. Too little does not kill all the worms, and the strongest ones survive and have children. Soon the medicine does not work any more.
 
-> Example: The dose is 1 ml for each 10 kg. A goat has 35 kg.
-= dose = frac{35}{10} = 3.5 ml
-[picture: tick-cycle | Break the circle at any step. | A circle of four steps with arrows: eggs on the ground, larva with 6 legs, nymph with 8 legs, adult on a cow]
+> Example: The bottle says: 1 ml for each 10 kg. A goat has 35 kg.
+1. How many times 10 kg? 35 ÷ 10 = 3.5.
+2. So the dose is **3.5 ml**.
+
+> Example: The bottle says: 2 ml for each 50 kg. A cow has 300 kg.
+1. How many times 50 kg? 300 ÷ 50 = 6.
+2. Each time 2 ml: 6 × 2 = **12 ml**.
+
+> Careful: After medicine, **wait** before you use milk or meat, as many days as the label says. This is the **withdrawal period**. Else people eat the medicine.
+
+> Stop and think: a farmer gives each goat "about a spoon" of worm medicine, big and small alike. What goes wrong?
+Answer: The big goat gets too little, and its worms survive and get used to the medicine. The small one may get too much and be poisoned.
 [exercise]
-Q: Which one is an internal parasite?
+Q: Which one lives inside the animal?
 a) a tick
 b) a louse
 c) a roundworm
 A: c
-Why: It lives inside the gut. Ticks and lice live on the skin.
+Why: It lives in the gut. Ticks and lice sit on the skin.
 
 Q: How many legs has a tick larva?
 A: 6
-Why: The larva has 6 legs. Nymphs and adults have 8.
+Why: Nymphs and adults have 8.
 
 Q: The dose is 1 ml for each 10 kg. How many ml does a calf of 80 kg need?
 A: 8 ml
-Why: 80 ÷ 10 = 8 ml.
-[/exercise]
-# 5. Prevention is cheaper than cure
-1. **Housing:** dry, clean, with fresh air. Not too many animals in one place.
-2. **Food and water:** enough, clean and balanced.
-3. **Vaccination:** follow the calendar of the veterinary office.
-4. **Dipping and deworming:** at the right time.
-5. **Quarantine:** keep new animals apart for **2 to 4 weeks**.
-6. **Isolation:** keep sick animals apart. Feed them last.
-7. **Dead animals:** burn them or bury them deep with lime.
-8. **Records:** write down births, illnesses, treatments and costs.
-
-> Example: Is it worth it? A farmer has 30 hens worth K8000 each. The vaccine costs K200 for each hen.
-= cost of vaccine = 30 × 200 = K6000
-= value of the hens = 30 × 8000 = K240 000
-It costs less than **one** hen to protect all of them.
-
-> Real life: At the gate of a good farm there is a tray with disinfectant for shoes. Germs travel on feet.
-[picture: livestock-prevention | Eight ways to keep animals healthy. | A clean animal house in the middle and eight labels: clean house, good food and water, vaccine, dipping, deworming, new animals apart, sick animals apart, records]
-[exercise]
-Q: How long should new animals be kept apart?
-a) one hour
-b) one day
-c) 2 to 4 weeks
-A: c
-Why: In this time a hidden illness shows itself before it reaches the others.
-
-Q: Why should sick animals be fed last?
-a) so that germs are not carried to the healthy ones
-b) because they are not hungry
-c) to save food
-A: a
-Why: Germs stick to hands, shoes and buckets.
-
-Q: A vaccine costs K250 for each hen. How much does it cost for 40 hens, in kwacha?
-A: 10000
-Why: 40 × 250 = K10 000.
-[/exercise]
-# In short
-- Look at the animals every day: eating, walking, eyes, coat, dung.
-- Viruses: vaccines. Bacteria: antibiotics.
-- Ticks carry disease. Dip or spray. Deworm before and after the rains.
-- Keep new and sick animals apart.
-- Give the right dose and wait before you use milk or meat.
-[end exercise]
-Q: Antibiotics do not help against ...
-a) bacteria
-b) viruses
-c) mastitis
-A: b
-Why: Antibiotics kill bacteria only. Against viruses we need vaccines.
-
-Q: Milk from one teat has lumps and blood. Which disease is it?
-a) Newcastle disease
-b) rabies
-c) mastitis
-A: c
-Why: Mastitis is an infection of the udder.
+Why: 80 ÷ 10 = 8.
 
 Q: An animal eats much but is thin and has a big belly. What is the most likely cause?
 a) worms
 b) too much sun
 c) too much salt
 A: a
-Why: Worms in the gut take the food.
+Why: Worms in the gut eat its food first.
+[/exercise]
+# 5. Stop it before it comes
+> Think of: a thatched roof. In August it costs one day of work and some grass. In January, when it leaks, it costs your bed, your books and your maize. Health is the same. Repair the roof in August.
+[picture: livestock-prevention | Eight ways to keep animals healthy. | A clean animal house in the middle and eight labels: clean house, good food and water, vaccine, dipping, deworming, new animals apart, sick animals apart, records]
+1. **House:** dry, clean, with fresh air. Not too many in one place.
+2. **Food and water:** enough, and clean.
+3. **Vaccine:** by the calendar, not by memory.
+4. **Dip and worm medicine:** at the right time.
+5. **Quarantine:** a *new* animal waits alone for **2 to 4 weeks**.
+6. **Isolation:** a *sick* animal stands alone. Feed it **last**.
+7. **Dead animals:** burn them or bury them deep.
+8. **A small book:** births, illnesses, medicine, costs.
+
+Why must a new, healthy goat wait alone? Because an illness can hide. It sits in the body for days before you see anything. If it comes out in quarantine, one goat is ill. If it comes out in the herd, twenty are.
+
+Why feed the sick one last? Because *you* are a carrier. From the healthy to the sick you bring nothing. From the sick to the healthy you bring germs on your hands and shoes.
+
+## Is it worth the money?
+> Example: A farmer has 30 hens. Each is worth K8000. The vaccine costs K200 for each hen.
+1. Vaccine for all: 30 × 200 = **K6000**.
+2. All the hens: 30 × 8000 = **K240 000**.
+3. K6000 is less than the price of **one** hen. It protects thirty.
+[picture: livestock-scale | The vaccine for all costs less than one hen. | A scale: on one side a small bottle with K6000, on the other side thirty hens with K240 000, much heavier]
+> Stop and think: what is the difference between *quarantine* and *isolation*?
+Answer: Quarantine is for **new** animals that look healthy. Isolation is for animals that are already **sick**.
+[exercise]
+Q: How long should new animals be kept apart?
+a) one hour
+b) one day
+c) 2 to 4 weeks
+A: c
+Why: In this time a hidden illness shows itself.
+
+Q: Why should sick animals be fed last?
+a) so that germs are not carried to the healthy ones
+b) because they are not hungry
+c) to save food
+A: a
+Why: Germs travel on your hands, shoes and bucket.
+
+Q: A vaccine costs K250 for each hen. How much does it cost for 40 hens, in kwacha?
+A: 10000
+Why: 40 × 250 = 10 000.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| antibiotics against Newcastle | **vaccine**, before | it is a virus |
+| 41.5 °C is a fever in a hen | it is **normal** | each animal has its own number |
+| sell the sick cow quickly | keep it apart, call the vet | else you sell the disease |
+| eat the cow that died suddenly | never | it may be anthrax |
+| a little medicine for each | dose by **mass** | else the worms get used to it |
+| drink the milk next morning | **wait**, as the label says | the medicine is in it |
+| quarantine is for sick animals | for **new** ones | isolation is for sick ones |
+# Where you will meet it
+- **At home, tomorrow morning:** walk from eye to dung with each animal.
+- **With your own health:** wash your hands after the animals; finish antibiotics; get your vaccines. It is the same science.
+- **With dogs:** rabies. If a dog bites you, wash the wound for 15 minutes with soap and go to the clinic the same day.
+- **At work:** veterinary assistants, milk groups, meat inspectors, agro-vet shops.
+# In short
+- Look every morning: eyes, nose, mouth, breathing, coat, legs, dung.
+- Each kind of animal has its own normal temperature.
+- Viruses: vaccine before. Bacteria: antibiotics.
+- Ticks must find an animal three times: dip, rest the pasture, cut the grass.
+- Worm medicine at the start and the end of the rains; dose by mass; wait before milk and meat.
+- New animals: quarantine. Sick animals: isolation, fed last.
+
+Now teach the morning walk, from eye to dung, to a younger child at home. In one week the child will see more than many adults.
+[end exercise]
+Q: What is the normal temperature of cattle?
+a) about 37 °C
+b) about 38.5 °C
+c) about 41.5 °C
+A: b
+Why: 37 °C is for people, 41.5 °C for chickens.
+
+Q: Milk from one teat has lumps and blood. Which disease is it?
+a) Newcastle disease
+b) rabies
+c) mastitis
+A: c
+Why: It is an infection of the udder.
+
+Q: A pig has 41 °C. Normal is 39 °C. How many degrees is it too high?
+A: 2
+Why: 41 − 39 = 2. It has a fever.
 
 Q: Fill in the gap. Keeping new animals apart for some weeks is called ___.
 A: quarantine
 Why: Isolation is for animals that are already sick.
 
-Q: The dose is 2 ml for each 50 kg. How many ml does a cow of 300 kg need?
-A: 12 ml
-Why: 300 ÷ 50 = 6, and 6 × 2 = 12 ml.
+Q: The dose is 2 ml for each 50 kg. How many ml does a cow of 250 kg need?
+A: 10 ml
+Why: 250 ÷ 50 = 5, and 5 × 2 = 10.
+
+Q: Which animal carries East Coast fever from cow to cow?
+a) the tick
+b) the snail
+c) the hen
+A: a
+Why: It is the vector. The snail carries liver fluke.
+
+Q: How does a vaccine work?
+a) It kills the virus in a sick animal
+b) It makes the animal fat
+c) It trains the body before the illness comes
+A: c
+Why: It is the picture of the enemy for the soldiers.
 
 Q: What is the withdrawal period?
 a) the time a sick animal sleeps
 b) the time to wait after medicine before using milk or meat
 c) the time between two meals
 A: b
-Why: Medicine stays in the milk and meat for some days and could harm people.
+Why: Medicine stays in milk and meat for some days and could harm people.
+
+Q: How many times must a tick find an animal in its life, as larva, nymph and adult?
+A: 3
+Why: Each time it drinks blood and falls down again.
+
+Q: A farmer buys two goats at the market. They look healthy. What now?
+a) put them with the others at once
+b) keep them apart for 2 to 4 weeks
+c) give them antibiotics every day
+A: b
+Why: An illness can hide for days.
+
+Q: 25 hens are worth K8000 each. Without vaccine 80% of them die. How much money is lost, in kwacha?
+A: 160000
+Why: 80% of 25 is 20 hens, and 20 × 8000 = 160 000.
 [/exercise]

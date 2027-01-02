@@ -1,6 +1,6 @@
 Title: Growing maize well
 Topic: Maize production
-Summary: From choosing seed to safe storage: spacing, fertiliser, weeding, pests such as fall armyworm, harvesting, and working out the yield.
+Summary: We follow one maize seed from the shop to the store room: choosing it, planting it, feeding it, protecting it from weeds and worms, drying it, and counting whether the work has paid.
 Objectives:
 - Choose a good variety and prepare the land
 - Plant at the right time, depth and spacing
@@ -8,32 +8,78 @@ Objectives:
 - Control weeds, pests and diseases
 - Harvest, dry and store maize, and work out the yield
 ===
-# 1. Before planting
-Maize is the most important food in many homes. A good harvest begins **before** the rain.
+# Why this matters to you
+*Chimanga ndi moyo.* Maize is life. In most homes, if there is no nsima, people say: "We have not eaten today."
 
-## Choose the seed
-| Kind | Good | Not so good |
-| Local maize | stores well, seed can be kept | smaller harvest |
-| Hybrid maize | big harvest | buy new seed every year, needs fertiliser |
-| Open-pollinated (OPV) | seed can be kept for about 3 years | harvest in the middle |
+February is the hungry month. The old maize is finished, the new one is not ready yet. A bag costs three times as much as at harvest. In some houses the pot stays empty, and children go to school with nothing in the stomach.
 
-Where the rains are short, choose an **early** variety. It is ready before the rain stops.
+But the same small field, with the same rain, can give **8 bags or 30 bags**. The difference is not luck. It is a list of small things: a week earlier, a hand deeper, one seed and not three, a look at the leaves twice a week. None of them is hard. Most of them cost nothing.
 
-## Prepare the land
-1. Clear the field. Leave the old stalks as mulch, or bury them. Do not burn them.
-2. Make ridges **75 cm** apart, across the slope.
-3. Put in manure some weeks before planting.
+This topic teaches you that list. You can use it this year, at home. And in the exam, maize is a favourite.
+[picture: maize-two-fields | The same rain and the same size. The difference is how it was done. | Two fields side by side: on the left few thin maize plants and 8 bags, on the right strong plants in straight lines and 30 bags]
+# Before we start
+## What is this topic about?
+> Imagine: you are not a farmer now. You are a **maize seed**. You are small and hard, and you lie in somebody's hand. What do you wish for? A bed that is not too deep and not too dry. Nobody who steals your light. Food at the right time. No worm in your heart. And at the end, a dry house.
 
-> Example: A simple seed test. Put 10 seeds on a wet cloth. Count after 5 days. If 9 have sprouted, germination is 90%. If fewer than 8 sprout, get other seed.
+Everything in this topic is one of the seed's wishes. When you forget what to do, ask: *what would the seed want?*
 
-> Real life: Do not keep seed from a hybrid. The next plants are weaker and uneven, and the harvest drops.
+## What you need from before
+- Soil has water, air and plant food in it. Topsoil is the best layer.
+- Plants make their food with **light**, water and air.
+- Percent: 46% means 46 out of each 100.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| variety | a kind of maize, like a family with its own qualities |
+| hybrid | a child of two chosen parents; strong, but its own seed is weak |
+| germination | the seed wakes up and sprouts |
+| spacing | how far apart the plants stand |
+| basal dressing | the first fertiliser, at planting |
+| top dressing | the second fertiliser, when the plant is knee-high |
+| pest | an animal that damages the crop |
+| yield | how much you harvest from each hectare |
+
+## The road
+Before the rain → planting → feeding → guarding → harvest and store → counting. We go this road together with our seed.
+# 1. Before the rain
+A good harvest begins when the sky is still blue and the ground is hard. Who begins with the first rain is already late.
+
+## Which seed?
+| Kind | Its good side | Its weak side |
+| Local maize | stores well; you can keep your own seed | smaller harvest |
+| Hybrid | big harvest | buy new seed **every** year; wants fertiliser |
+| Open-pollinated (OPV) | own seed for about 3 years | harvest in the middle |
+
+Ask two questions. *How long is the rain here?* If it is short, take an **early** variety: it is ready before the rain stops. *How much money do I have?* A hybrid without any food is like a strong worker with an empty stomach.
+
+> Careful: Do not plant grains from last year's hybrid. The children of a hybrid are weak and all different. The harvest drops.
+
+## Is the seed alive?
+An old or wet seed is dead, but you cannot see it. Test it, two weeks before planting:
+[picture: maize-seed-test | Ten seeds, a wet cloth, five days. Count the ones that woke up. | A wet cloth with ten maize seeds, nine of them with a small shoot and root, and the words 9 out of 10 is 90 percent]
+1. Put 10 seeds on a wet cloth and roll it up.
+2. Keep it wet and warm for 5 days.
+3. Open it and count the seeds that have sprouted.
+
+9 out of 10? That is **90%**. Very good. Less than 8? Get other seed.
+
+## The bed
+1. Clear the field. **Do not burn** the old stalks. They are food for the soil.
+2. Make ridges **75 cm** apart, *across* the slope, so that the rain does not run away.
+3. Put in **manure** some weeks before planting.
+
+> Stop and think: of 20 seeds, 15 sprout. How many percent is that, and will you use this seed?
+Answer: 15 ÷ 20 × 100 = 75%. That is too low. Every fourth hole would stay empty. Better get other seed.
 [exercise]
 Q: Where the rains are short, which variety is best?
 a) a late variety
 b) an early variety
 c) any variety
 A: b
-Why: It ripens before the rain stops.
+Why: It is ripe before the rain stops.
 
 Q: Of 20 seeds, 18 sprout. What is the germination percentage?
 A: 90%
@@ -44,29 +90,49 @@ a) Kept seed gives a smaller harvest
 b) Old seed is poisonous
 c) The seed changes into beans
 A: a
-Why: The good qualities of a hybrid do not stay in the next generation.
+Why: The good qualities of a hybrid do not stay in its children.
+
+Q: When does a good farmer make the ridges?
+a) after the first weeding
+b) in the middle of the rains
+c) before the rains begin
+A: c
+Why: Then the seed can go into the ground with the first good rain.
 [/exercise]
-# 2. Planting
-**When?** With the first good planting rains, when the soil is wet to a depth of about 15 cm. Each week of delay makes the harvest smaller.
+# 2. Into the ground
+## When?
+With the **first good rains**, when the ground is wet about as deep as your hand is long (15 cm). Push your hand in and feel.
 
-**How deep?** 3 to 5 cm.
+Not at the first small shower! The seed wakes up, the sun comes back, and the young plant dies of thirst. But do not wait too long. Each week of waiting makes the harvest smaller, because the plant loses a week of rain at the end.
 
-**How far apart?** Ridges 75 cm, and on the ridge 25 cm between the plants, with **one seed** in each hole.
+## How deep?
+**3 to 5 cm.** That is from the tip of your finger to the second joint.
+
+> Imagine: you are the seed in the dark. You have a small bag of food with you, for the climb to the light. If they plant you too deep, the food is finished before you see the sun. If they plant you too near the top, the sun dries you, and the hen finds you.
+[picture: maize-depth | Too deep: it never arrives. Too near the top: the hen is happy. Right: 3 to 5 cm. | Three seeds in the ground: one at 1 cm with a hen above it, one at 4 cm with a strong shoot, and one at 12 cm whose shoot stops before the top]
+## How far apart?
+Ridges **75 cm** apart. On the ridge **25 cm** from plant to plant. In each hole **one** seed.
+[picture: maize-spacing | One seed in each hole: 75 cm between ridges, 25 cm between plants. | Two ridges seen from the side and above with maize plants; the distance between ridges is 75 centimetres and between plants 25 centimetres]
+"Only one? My grandmother always puts in three!" Many people do. But think of three children who share one small bed and one plate. All three stay thin. One plant alone becomes strong and carries a big cob.
+
+Too far apart is also wrong: the empty ground belongs to the weeds.
+
+> Tip: Cut a stick of exactly 25 cm. Lay it down from hole to hole. Or tie knots into a long string.
 
 > Example: How many plants stand on one hectare (10 000 m^2)?
-= room for one plant = 0.75 × 0.25 = 0.1875 m^2
-= number of plants = frac{10 000}{0.1875} = about 53 300
+1. One plant has a place of 0.75 m × 0.25 m.
+= 0.75 × 0.25 = 0.1875 m^2
+2. How many such places fit?
+= 10 000 ÷ 0.1875 = about 53 300 plants
 
-Plants that are too close fight for light, water and food. Plants that are too far apart waste land and let weeds grow.
+About a week after the plants come up, walk along the rows and **fill the gaps** with new seed.
 
-> Tip: Use a stick of 25 cm or a string with knots to keep the spacing right.
-
-About one week after the plants come up, **fill the gaps** with new seed (this is called supplying).
-[picture: maize-spacing | One seed in each hole: 75 cm between ridges, 25 cm between plants. | Two ridges seen from the side and above with maize plants; the distance between ridges is 75 centimetres and between plants 25 centimetres]
+> Stop and think: a row is 10 m long. How many plants can stand in it with 25 cm between them?
+Answer: 10 m is 1000 cm. 1000 ÷ 25 = 40 plants (41 if you count one at each end).
 [exercise]
 Q: How far apart are the ridges, in cm?
 A: 75 cm
-Why: 75 cm between ridges and 25 cm between plants gives about 53 000 plants on a hectare.
+Why: 75 cm between the ridges, 25 cm between the plants.
 
 Q: What happens if maize is planted too close together?
 a) The cobs become bigger
@@ -81,76 +147,111 @@ b) with the first good rains
 c) at the end of the rains
 A: b
 Why: The plants then use the whole rainy season.
+
+Q: How deep do you plant the seed?
+a) 3 to 5 cm
+b) 15 to 20 cm
+c) on top of the soil
+A: a
+Why: There it is wet enough, and the shoot can still reach the light.
 [/exercise]
 # 3. Feeding the crop
-Maize needs three main foods:
+The plant speaks with its leaves. You only need to learn three words.
+[picture: maize-hungry | The leaf tells you what is missing. | Three maize leaves: one yellow from the tip along the middle marked N, one purple marked P, and one with brown burnt edges marked K]
+| Food | Its work | If it is missing, the leaf says |
+| **N**itrogen | green leaves, growing | I am **yellow**, from the tip, first the old leaves |
+| **P**hosphorus | strong roots | I am **purple** |
+| **K** (potassium) | strong stalks, health | my **edges** look burnt |
 
-| Food | Work | Sign if there is too little |
-| Nitrogen (N) | green leaves, growth | old leaves turn **yellow** from the tip |
-| Phosphorus (P) | strong roots | leaves turn **purple** |
-| Potassium (K) | strong stalks, fights disease | edges of the leaves look **burnt** |
+> Tip: N for *new leaves*, P for the *part below* (roots), K for *keeping strong*.
 
-## Two times of fertiliser
-1. **Basal dressing:** at planting or within a week. It has N, P and K for the roots.
-2. **Top dressing:** about 3 to 4 weeks later, when the maize is knee-high. It has mostly nitrogen, for example **urea** or CAN.
+## Two meals
+> Think of: a baby. First it needs a little of everything. Later the child grows fast and is hungry all day. Maize is the same. It gets **two meals**.
 
-Put it in a small hole about **5 to 10 cm from the plant** and cover it.
+1. **Basal dressing**, at planting or in the first week: a little of N, P and K, for the young roots.
+2. **Top dressing**, 3 to 4 weeks later, when the maize is as high as your **knee**: much nitrogen, such as **urea** or CAN. Now it shoots up.
 
-> Careful: Fertiliser that touches the seed or the stem burns it. Urea that lies open on the ground is lost to the air.
-
-> Example: How much nitrogen is in a 50 kg bag of urea (46% N)?
-= 50 × frac{46}{100} = 23 kg
-
-> Real life: Manure and a little fertiliser **together** give better results than either one alone. Manure holds the water and the minerals.
+## Where to put it
+Not on the leaves. Not on the stem. Make a small hole **5 to 10 cm beside the plant** (the width of your hand), put it in, and **cover** it with soil.
 [picture: maize-fertiliser | Put it beside the plant, not on it, and cover it. | A young maize plant with a small hole 5 to 10 centimetres from the stem; fertiliser lies in the hole and is covered with soil]
+> Careful: Fertiliser that touches the plant burns it, as salt burns in a wound. And urea that lies open goes into the air as a gas. You can smell your money flying away.
+
+> Example: How much nitrogen is in a 50 kg bag of urea? On the bag you read 46% N.
+= 50 × 46 ÷ 100 = 23 kg
+
+> Real life: Manure **and** a little fertiliser together work better than either alone. The manure holds water and food at the roots, like a sponge.
+
+> Stop and think: why give the nitrogen in two meals, and not all at planting?
+Answer: The baby plant can eat only a little. The rain would wash the rest away before the plant is big enough to need it.
 [exercise]
 Q: The old leaves of maize turn yellow from the tip. What is missing?
 a) nitrogen
 b) phosphorus
-c) water only
+c) potassium
 A: a
-Why: Yellow old leaves are the sign of too little nitrogen.
+Why: Yellow old leaves say: nitrogen, please.
 
 Q: When is top dressing done?
 a) before planting
 b) at harvest
 c) when the maize is knee-high
 A: c
-Why: Then the plant grows fast and needs much nitrogen.
+Why: Then the plant grows fast and is very hungry.
 
 Q: A bag of 50 kg has 10% phosphorus. How many kg of phosphorus is that?
 A: 5 kg
 Why: 50 × 10 ÷ 100 = 5 kg.
+
+Q: Where do you put the fertiliser?
+a) on the leaves
+b) in a small hole beside the plant, covered
+c) touching the stem
+A: b
+Why: It feeds the roots, does not burn, and does not fly away.
 [/exercise]
-# 4. Weeds, pests and diseases
-**Weeds** take water, light and food. Weed first within 2 to 3 weeks, and again before the maize is as high as your chest. Later the maize shades them.
+# 4. Guarding the field
+Three kinds of thieves come: weeds, animals and illness.
 
-**Striga** (witchweed) has pretty purple flowers, but it lives on the roots of maize and steals its food. Pull it out before it makes seed. Plant cowpeas or groundnuts there next year.
+## Weeds: thieves of light and water
+Weed the first time **2 to 3 weeks** after planting, and again before the maize reaches your chest. After that, the maize is tall and its own shadow keeps the weeds down. The first weeding is the most important one: a small plant cannot defend itself.
 
-| Problem | What you see | What to do |
-| Fall armyworm | holes in the young leaves, wet "sawdust" in the heart | look twice a week, crush eggs and worms, plant early, spray in the evening if many plants have it |
-| Stalk borer | rows of small holes, broken stalks | bury or feed old stalks, plant early |
-| Termites | plants fall over | use mulch and manure, harvest at once |
-| Maize streak virus | thin yellow lines along the leaves | plant varieties that resist it, pull out sick plants |
+**Striga** is a special thief. It has pretty purple flowers, but under the ground it ties its roots to the roots of the maize and drinks from them. Pull it out **before** it makes seed. Next year plant cowpeas or groundnuts there. Striga cannot drink from them.
 
-> Careful: If you spray, wear gloves, a mask and long clothes. Read the label. Do not spray against the wind. Wash afterwards, and never use the bottle again.
-
-> Tip: The fall armyworm has a light **Y upside down** on its head and **four dark dots in a square** near its tail.
+## Fall armyworm
+Look at this worm well. It can eat a whole field.
 [picture: maize-armyworm | Look for these signs of fall armyworm. | A caterpillar with an upside-down Y on its head and four dark dots in a square near the tail, beside a maize leaf with ragged holes]
+- On its head: a light **Y, upside down**.
+- Near its tail: **four dark dots** in a square.
+- On the plant: torn holes, and something like wet sawdust deep in the heart. That is its dung.
+
+> Imagine: you are a doctor, and the maize plants are your patients. Twice a week you walk through the field in a zigzag and look deep into the heart of 20 plants. If you find the worm on the second day, your fingers are enough. If you find it after two weeks, no poison reaches it any more.
+
+What to do: plant early. Look twice a week. Crush eggs and worms with your fingers. If many plants have it, spray in the evening, when the worm comes out to eat.
+
+## Others
+| What you see | Who it is | What to do |
+| a row of small holes, stalks break | stalk borer | bury old stalks, or feed them to the cattle; plant early |
+| plants fall over | termites | mulch and manure; harvest at once |
+| thin yellow lines along the leaves | streak virus | plant a variety that resists it; pull out sick plants |
+
+> Careful: Spray is poison, for you too. Wear gloves, a mask and long clothes. Read the label. Never spray against the wind. Wash afterwards. Never use the bottle for water, not even after washing it ten times.
+
+> Stop and think: Aaron finds worms in 2 plants out of 100. Should Aaron buy poison?
+Answer: No. Two plants can be cleaned by hand, today. Poison costs money and also kills the insects that eat the worm. But look again in three days.
 [exercise]
 Q: What does striga do?
 a) It lives on maize roots and takes their food
 b) It eats the cobs
 c) It gives nitrogen to the soil
 A: a
-Why: Striga is a parasite. It joins its roots to the maize roots.
+Why: It ties its roots to the roots of the maize.
 
-Q: You see ragged holes in young leaves and wet "sawdust". Which pest is it?
+Q: You see torn holes in young leaves and wet "sawdust" in the heart. Who is it?
 a) termites
 b) fall armyworm
 c) weevils
 A: b
-Why: The worm feeds in the heart of the plant and leaves droppings like sawdust.
+Why: The worm eats in the heart of the plant. The sawdust is its dung.
 
 Q: When should you weed for the first time?
 a) after harvest
@@ -158,87 +259,186 @@ b) after 3 months
 c) within 2 to 3 weeks
 A: c
 Why: Young maize suffers most from weeds.
+
+Q: When is the best time to spray against armyworm?
+a) in the evening
+b) at noon
+c) in strong wind
+A: a
+Why: Then the worm comes out to eat. In the heat of the day it hides.
 [/exercise]
-# 5. Harvest, storage and yield
-Maize is ready when the leaves and husks are dry and there is a **black layer** at the base of the grain.
+# 5. Home and dry
+The cobs hang down. The leaves rustle. Is it ready? Break out one grain and look at its foot, where it sat on the cob. Is there a small **black layer**? Then it is ripe. It will not grow any more. Now each day in the field is only a gift to termites, rats and thieves.
 
-1. Harvest quickly, so that termites and rain do not spoil it.
-2. Dry the grain in the sun on a clean mat, **not on the bare ground**, until it has only about **13% water**.
-3. Shell it and take out broken and mouldy grain.
-4. Store it in clean, dry, closed bags, off the floor and away from the wall. Airtight (PICS) bags stop weevils without poison.
+1. **Harvest** quickly.
+2. **Dry** it in the sun, on a clean mat or plastic sheet, **never on the bare ground**.
+3. **Shell** it. Take out broken and mouldy grains.
+4. **Store** it: dry, clean, closed, off the floor.
 
-> Example: Bite a grain, or shake some in a dry bottle with a little salt. If it cracks hard, or if the salt does not stick to the bottle, it is dry enough.
+## Is it dry enough?
+It should have only about **13% water**. Who has a machine for that? Nobody. But everybody has a bottle and some salt:
+[picture: maize-salt-test | If the salt sticks to the glass, there is still too much water in the grain. | Two bottles with maize grains and salt: in the left one the salt sticks to the glass, marked still wet; in the right one the salt lies loose, marked dry enough]
+- Put some grains and a spoon of dry salt into a dry bottle. Shake it. Wait a few minutes.
+- Salt **sticks** to the glass: still too wet.
+- Salt falls down freely: dry enough.
 
-> Careful: Mould can make **aflatoxin**, a poison that you cannot see or boil away. Never eat mouldy maize or give it to animals.
+Or bite one: dry maize cracks hard.
 
-## Working out the yield
-= yield = frac{mass of grain}{area}
-
-> Example: A farmer harvests 1500 kg from 0.5 hectares.
-= yield = frac{1500}{0.5} = 3000 kg for each hectare
-
-And the profit:
-= profit = money from sales − all costs
+> Careful: Wet maize gets mould, and mould can make **aflatoxin**. It is a poison that destroys the liver. You cannot see it, smell it or **boil it away**. Never eat mouldy maize, never make beer from it, never give it to the hens.
 [picture: maize-storage | Dry, clean, closed and off the floor. | Maize bags on a wooden rack above the floor and away from the wall, in a dry store with a roof and a rat guard on the legs]
+Airtight bags (PICS bags) have several layers. Inside, the weevils use up the air and die. No poison is needed.
+
+> Stop and think: why must the bags not touch the wall or the floor?
+Answer: Wall and floor are often a little wet, and the water creeps into the bag. Also, rats and termites climb up there, and air cannot pass.
 [exercise]
 Q: How much water may be in maize that goes into the store?
 a) about 30%
 b) about 13%
 c) none at all
 A: b
-Why: At about 13% mould and insects cannot live well in the grain.
+Why: Then mould and insects cannot live well in it.
 
-Q: A field of 2 hectares gives 5000 kg. What is the yield, in kg for each hectare?
-A: 2500
-Why: 5000 ÷ 2 = 2500 kg for each hectare.
+Q: In the salt test, the salt sticks to the glass. What does it mean?
+a) The maize is still too wet
+b) The maize is ready for the store
+c) The salt is old
+A: a
+Why: Water from the grains made the salt wet.
 
 Q: Why is mouldy maize dangerous?
-a) It can have a poison, aflatoxin
-b) It is too sweet
-c) It is hard to cook
+a) It is too sweet
+b) It is hard to cook
+c) It can have a poison that cooking does not destroy
+A: c
+Why: Aflatoxin harms the liver, and boiling does not help.
+
+Q: What shows that the grain is ripe?
+a) a black layer at its foot
+b) green leaves
+c) red silk
 A: a
-Why: Aflatoxin damages the liver, and cooking does not destroy it.
+Why: The black layer closes the grain. Nothing more can go in.
 [/exercise]
-# In short
-- Good seed, early planting, right spacing: 75 cm × 25 cm, one seed.
-- Basal dressing at planting, top dressing at knee height.
-- Weed early. Look for fall armyworm twice a week.
-- Dry to 13%, then store closed and off the floor.
-- Yield = mass ÷ area.
-[end exercise]
-Q: How deep should maize seed be planted?
-a) 15 to 20 cm
-b) 3 to 5 cm
-c) on top of the soil
+# 6. Did it pay?
+"I have 20 bags" says nothing. 20 bags from a big farm is little. 20 bags from a garden is wonderful. So we ask: how much from **each hectare**? That is the **yield**.
+= yield = mass of grain ÷ area
+
+> Example: Alice's family harvests 1500 kg from half a hectare.
+= 1500 ÷ 0.5 = 3000 kg from each hectare
+The neighbour harvests 2000 kg, but from 2 hectares.
+= 2000 ÷ 2 = 1000 kg from each hectare
+The neighbour has more maize. But Alice's family farms **three times as well**.
+
+And the money?
+= profit = money that came in − money that went out
+
+> Example: 20 bags are sold for K50 000 each. Seed, fertiliser and work cost K400 000.
+= 20 × 50 000 = K1 000 000 came in
+= 1 000 000 − 400 000 = K600 000 profit
+
+> Think of: two people with a full hand of money after the market. One counts only what came in and feels rich. The other has written down each bag of fertiliser in a small book. Only the second one knows whether the work has paid.
+
+> Stop and think: a farmer sells for K300 000 and has spent K350 000. What happened?
+Answer: 300 000 − 350 000 = −50 000. A loss of K50 000. Without the small book, the farmer would not know it.
+[exercise]
+Q: A field of 2 hectares gives 5000 kg. What is the yield, in kg for each hectare?
+A: 2500
+Why: 5000 ÷ 2 = 2500.
+
+Q: Maize sells for K50 000 a bag. A farmer sells 12 bags and had costs of K250 000. What is the profit, in kwacha?
+A: 350000
+Why: 12 × 50 000 = 600 000. 600 000 − 250 000 = K350 000.
+
+Q: Who farms better: 900 kg from 0.3 hectares, or 2000 kg from 1 hectare?
+a) the second, because 2000 is more
+b) the first, with 3000 kg for each hectare
+c) both the same
 A: b
-Why: There it is wet enough, and the shoot can still reach the light.
+Why: 900 ÷ 0.3 = 3000. That is more than 2000 for each hectare.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| three seeds in each hole | **one** seed, 25 cm apart | they fight for light and food |
+| planting at the first shower | wait until the soil is wet 15 cm deep | else the young plant dies of thirst |
+| fertiliser on the stem | **beside** the plant, covered | it burns; urea flies away |
+| top dressing at planting | when it is **knee-high** | the baby cannot eat so much |
+| drying on the ground | on a clean **mat** | mould and aflatoxin |
+| boiling makes mouldy maize safe | throw it away | the poison stays |
+| yield = all my bags | bags ÷ **area** | else you cannot compare |
+# Where you will meet it
+- **At home, this season:** take one small piece of the field and do everything from this list. Compare it at harvest.
+- **With money:** who can store dry maize until February sells for a much better price.
+- **At work:** seed companies, agro-dealers, extension officers, mills.
+- **In the exam:** spacing, signs of hunger on leaves, armyworm, yield and profit come often.
+# In short
+- Before the rain: test the seed, make ridges across the slope, manure.
+- Plant with the first good rains, 3 to 5 cm deep, 75 cm × 25 cm, **one** seed.
+- Two meals: basal at planting, top dressing at knee height, beside the plant and covered.
+- Weed after 2 to 3 weeks. Look for armyworm twice a week.
+- Dry to 13%. Store dry, closed, off the floor. No mouldy maize.
+- Yield = mass ÷ area. Profit = in − out.
+
+Now tell somebody at home the story of the seed: what it wishes for, from the cloth test to the dry house.
+[end exercise]
+Q: 40 seeds are tested and 34 sprout. What is the germination percentage?
+A: 85
+Why: 34 ÷ 40 × 100 = 85%.
 
 Q: Maize leaves are purple. What is missing?
 a) nitrogen
 b) potassium
 c) phosphorus
 A: c
-Why: Purple leaves are a sign of too little phosphorus.
-
-Q: Maize sells for K50 000 a bag. A farmer sells 20 bags and had costs of K400 000. What is the profit, in kwacha?
-A: 600000
-Why: 20 × 50 000 = 1 000 000. 1 000 000 − 400 000 = K600 000.
-
-Q: Where do you put the fertiliser?
-a) 5 to 10 cm from the plant, covered with soil
-b) on the leaves
-c) touching the stem
-A: a
-Why: It feeds the roots without burning the plant.
+Why: Purple says: phosphorus, please.
 
 Q: How many maize plants can stand in a row of 50 m with 25 cm between them? (Divide the length by the space.)
 A: 200
-Why: 25 cm = 0.25 m. 50 ÷ 0.25 = 200 plants.
+Why: 25 cm is 0.25 m. 50 ÷ 0.25 = 200.
+
+Q: Why is one seed in a hole better than three?
+a) It looks nicer
+b) One strong plant gives more than three thin ones
+c) Three seeds make the soil sour
+A: b
+Why: They would share the same light, water and food.
+
+Q: Which sign belongs to the fall armyworm?
+a) a Y upside down on its head
+b) red wings
+c) a long tail
+A: a
+Why: And four dark dots in a square near its tail.
+
+Q: A seed is planted 15 cm deep. What happens?
+a) It grows faster
+b) It makes two cobs
+c) Its food is finished before it reaches the light
+A: c
+Why: Plant it 3 to 5 cm deep.
+
+Q: Fill in the gap. The second fertiliser, when maize is knee-high, is called ___ dressing.
+A: top
+Why: The first one, at planting, is called basal dressing.
+
+Q: How much nitrogen is in 25 kg of urea with 46% N? Answer in kg.
+A: 11.5 kg
+Why: 25 × 46 ÷ 100 = 11.5 kg.
 
 Q: Which is a good way to dry maize?
 a) on the bare ground
-b) in a closed plastic bag in the sun
-c) on a clean mat in the sun
-A: c
-Why: On the ground it can get mould and aflatoxin. In a closed bag it stays wet.
+b) on a clean mat in the sun
+c) in a closed plastic bag in the sun
+A: b
+Why: On the ground it can get mould. In a closed bag it stays wet.
+
+Q: A quarter of a hectare (0.25) gives 1000 kg. What is the yield, in kg for each hectare?
+A: 4000
+Why: 1000 ÷ 0.25 = 4000.
+
+Q: What helps against striga next year?
+a) maize again in the same place
+b) cowpeas or groundnuts in that place
+c) more water
+A: b
+Why: Striga cannot drink from their roots, so its seeds wake up and die.
 [/exercise]

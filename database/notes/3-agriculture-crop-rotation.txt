@@ -1,96 +1,223 @@
 Title: Crop rotation and farming systems
 Topic: Crop rotation and farming systems
-Summary: Why crops should change places every year, how to plan a four-year rotation, and how to choose a farming system.
+Summary: Why a field gets tired when it carries the same crop each year, how crops can take turns and help each other, how to draw a four-year plan that never goes wrong, and how a family chooses the system that fits its land.
 Objectives:
 - Explain what crop rotation is and why it helps
 - Use the rules of a good rotation
 - Plan a four-year rotation
 - Compare mixed farming, monocropping, intercropping and agroforestry
+- Choose a farming system that fits a family
 ===
-# 1. What is crop rotation?
-**Crop rotation** means growing different crops on the same field in a fixed order, year after year.
+# Why this matters to you
+An old man in the village shows his field. "When I was young," he says, "this field gave 25 bags. Ten years later 15. Now it gives 9. The rain is the same. I work the same. The field has become *old*."
 
-> Example: On one field: maize this year, groundnuts next year, then cassava, then maize again.
+Is that true? Can a field become old, like a person?
 
-Growing the same crop on the same field every year is **monocropping** (also called monoculture when it is the only crop).
+On the other side of the road is another field. Same age, same rain, same soil. It gives 24 bags, as it did thirty years ago. What does the neighbour do? Nothing expensive. Each year something **different** grows there: maize, then groundnuts, then cassava, then beans. The field is never bored, and never robbed.
 
-## Why does rotation help?
-| Reason | How |
-| Food for the soil | groundnuts, beans and soya put nitrogen into the soil |
-| Fewer pests and diseases | a pest of maize finds no maize next year and dies |
-| Fewer weeds | striga cannot live without cereals |
-| Better use of the soil | deep roots and shallow roots take food from different depths |
-| Less risk | if one crop fails, another can still sell |
+This trick is called **crop rotation**. It costs no money at all, only a little thinking. It saves fertiliser, it saves poison, and it puts more kinds of food on the plate. Your own family can begin with it this year. And in the exam, "plan a rotation" is a question with easy marks, if you know how.
+[picture: rotation-tired | The same crop every year empties the field. Crops that take turns keep it alive. | Two rows of fields over four years: above maize each year, getting smaller; below maize, groundnuts, cassava and beans in turn, all strong]
+# Before we start
+## What is this topic about?
+> Imagine: four children live in one house. In the kitchen there are nsima, beans, vegetables and fruit. The first child eats *only* nsima. If four children like that lived here, the nsima would be finished at once, and the rest would rot. But if each likes something different, the kitchen lasts for everybody. Crops are like these children. Each has its own favourite food, and takes it from its own shelf.
 
-## How do beans feed the soil?
-On their roots are small balls called **nodules**. Bacteria live inside. They take nitrogen from the air and turn it into plant food. Plants of this family are **legumes**.
+A field is a kitchen. Who cooks the same thing every day empties one shelf. This topic is about *letting crops take turns* and about the bigger question: how does a family use its land, crops and animals **together**?
 
-> Key idea: Maize **takes** nitrogen. Legumes **give** nitrogen.
+## What you need from before
+- Plants need **nitrogen** for green leaves. Maize needs a lot of it.
+- A **pest** is an animal that damages crops. Most pests like only one family of plants.
+- Roots can be short (near the top) or long (deep).
 
-> Real life: Farmers often see it: maize after groundnuts is greener and taller than maize after maize.
-[picture: rotation-nodules | Nodules on the roots of a legume. | A bean plant with roots that carry many small round nodules; nitrogen from the air goes into the nodules]
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| rotation | crops take turns on one field, in a fixed order |
+| monocropping | the same crop on the same field each year |
+| legume | a plant of the bean family, with little balls on its roots |
+| nodule | one of these little balls |
+| cereal | maize, rice, sorghum, millet: the grass family |
+| intercropping | two crops in one field at the same time |
+| mixed farming | crops **and** animals |
+| agroforestry | trees together with crops |
+# 1. Why crops should take turns
+**Crop rotation** means: on the same field, different crops follow each other in a fixed order, year after year. When the order is finished, it begins again.
+
+> Example: One field. This year maize. Next year groundnuts. Then cassava. Then beans. Then maize again.
+
+The opposite is **monocropping**: maize, maize, maize, maize.
+
+Let us see what happens, with five little stories.
+
+**1. The food.** Maize is a big eater. It takes nitrogen out. Groundnuts and beans bring nitrogen **in**. Taking and giving, in turns.
+
+**2. The pest.** A stalk borer sleeps in the ground and dreams of maize. It wakes up in November, hungry. It looks for maize. But now there are beans everywhere! It does not eat beans. It dies.
+[picture: rotation-pest | The worm wakes up hungry and finds the wrong kitchen. | Two fields: in year 1 a fat worm eats maize; in year 2 the same worm stands thin in a field of beans and says: where is my maize?]
+**3. The weed.** Striga drinks from the roots of maize. Without maize it has nothing to drink from.
+
+**4. The shelves.** Maize has short roots: it eats from the top shelf. Cassava and pigeon peas have long roots: they eat from the bottom shelf. So nothing is wasted.
+
+**5. The risk.** If the price of one crop falls, or one illness comes, the other crops still stand.
+
+> Key idea: Different crop, different food, different enemies. That is the whole secret.
+
+> Stop and think: a farmer changes each year: maize, sorghum, maize, sorghum. Will the stalk borer die?
+Answer: No! Sorghum and maize are cousins. The borer eats both. The crop must come from *another family*.
 [exercise]
 Q: What is crop rotation?
 a) growing the same crop every year
 b) turning the soil with a hoe
-c) growing different crops in a fixed order on the same field
+c) crops take turns on the same field in a fixed order
 A: c
-Why: The crops change from year to year, and after some years the order starts again.
-
-Q: What is inside root nodules?
-a) bacteria that take nitrogen from the air
-b) water only
-c) young beans
-A: a
-Why: The bacteria give nitrogen to the plant, and some stays in the soil.
+Why: After some years the order begins again.
 
 Q: Why are there fewer pests with rotation?
 a) The pests are washed away
 b) The pest does not find its food plant next year
 c) Birds eat the crops
 A: b
-Why: Most pests live on only one family of plants.
+Why: Most pests can live on only one family of plants.
+
+Q: How does rotation help against striga?
+a) It needs the roots of cereals, and they are not there
+b) Goats eat it
+c) It needs shade
+A: a
+Why: Its seeds wake up, find nothing to drink from, and die.
+
+Q: Maize, maize, maize, maize on one field. What is this called?
+a) intercropping
+b) rotation
+c) monocropping
+A: c
+Why: Mono means one.
 [/exercise]
-# 2. Rules for a good rotation
-1. **Change the family.** Do not plant two crops of one family after each other. Maize and sorghum are both cereals. Tomatoes, potatoes and tobacco are also one family.
-2. **Deep roots after shallow roots.** Cotton or pigeon peas after maize.
-3. **Heavy feeders after legumes.** Maize comes directly after beans or groundnuts.
-4. **Include a legume** at least once in the rotation.
-5. **Include rest**, if you have enough land: grass or a green manure crop.
+# 2. The little factories under the beans
+Pull a groundnut or a cowpea plant out of wet soil, carefully, with all its roots. Look closely. You see small round balls on the roots, as big as the head of a pin or a grain of rice. Cut one open with your nail. Is it **pink** inside? Then it is working!
+[picture: rotation-nodules | Nodules on the roots of a legume. | A bean plant with roots that carry many small round nodules; nitrogen from the air goes into the nodules]
+These balls are **nodules**. In each one live millions of tiny living things: bacteria.
 
-| Family | Crops |
-| Cereals | maize, rice, sorghum, millet |
-| Legumes | beans, groundnuts, soya, cowpeas, pigeon peas |
-| Root and tuber crops | cassava, sweet potato |
-| Potato family | tomato, Irish potato, tobacco |
+> Imagine: a small factory under the ground. The air around us is full of nitrogen, but no plant can eat it from the air. It is like money in a foreign country: you have it, but the shop does not take it. The bacteria are the *money changers*. They take nitrogen from the air and change it into food for plants. The bean pays them with a little sugar. Both are happy.
 
-> Example: Is this a good order: maize, sorghum, rice, maize? **No.** All of them are cereals, so they take the same food and share the same pests.
+When the harvest is over, roots and leaves stay in the soil and rot. Now the nitrogen is there for the **next** crop.
 
-> Careful: Tobacco, tomatoes and groundnuts can all suffer from root-knot eelworms (nematodes). Put maize or grass between them.
+Plants that have this friendship are **legumes**: beans, groundnuts, soya, cowpeas, pigeon peas.
+
+> Key idea: Maize **takes** nitrogen. Legumes **give** it. So maize comes right **after** a legume.
+
+> Careful: If you pull out the whole bean plant with its roots and carry it away, you carry the nitrogen away too. Cut the stem, and leave the roots in the ground.
+
+> Real life: Many farmers in Malawi know it well: maize that follows groundnuts is greener and taller than maize that follows maize.
+
+> Stop and think: you cut a nodule open and it is grey or white inside. What does it tell you?
+Answer: This factory is not working. Perhaps the soil is too acid, or too wet. Pink means: working.
+[exercise]
+Q: What is inside root nodules?
+a) bacteria that take nitrogen from the air
+b) water only
+c) young beans
+A: a
+Why: They change it into food that plants can use.
+
+Q: Which of these is a legume?
+a) maize
+b) cassava
+c) cowpeas
+A: c
+Why: It belongs to the bean family and has nodules.
+
+Q: Fill in the gap. The small balls on the roots of beans are called ___.
+A: nodules / nodule / root nodules
+Why: Bacteria live in them.
+
+Q: What should you do with the roots of beans after harvest?
+a) pull them out and burn them
+b) leave them in the ground
+c) wash them
+A: b
+Why: The nitrogen in them feeds the next crop.
+[/exercise]
+# 3. Four rules for a good order
+First learn the families. You can only change the family if you know who belongs to it!
+
+| Family | Members |
+| **Cereals** | maize, rice, sorghum, millet |
+| **Legumes** | beans, groundnuts, soya, cowpeas, pigeon peas |
+| **Roots and tubers** | cassava, sweet potato |
+| **Potato family** | tomato, Irish potato, tobacco |
+
+Surprised? Yes, tobacco and tomato are cousins. They share the same illnesses.
+
+Now the four rules:
+
+1. **Change the family** every year.
+2. **Maize after a legume.** The big eater sits down where the table is full.
+3. **Deep roots after short roots.** So both shelves are used.
+4. **At least one legume** in the round. Better two.
+
+And if the family has enough land: let one plot rest under grass or a green plant that you dig in.
+
+> Think of: a football team. You do not put eleven goalkeepers on the field. Each player has another task. A good rotation is a good team: one who scores (maize), one who gives the ball (legume), one who works deep at the back (cassava).
+
+> Example: Is this order good: tomato, groundnuts, maize, tobacco?
+1. Families: potato family, legume, cereal, potato family. It changes each time. Good.
+2. Maize comes after groundnuts. Good.
+3. But when the round begins again, tomato follows **tobacco**: cousins! Put something between them.
+
+> Careful: Tobacco, tomato and groundnuts can all suffer from tiny worms in the roots (nematodes). Put maize or grass between them.
+
+> Stop and think: what is wrong with maize, sorghum, rice?
+Answer: All three are cereals. Same food, same enemies. For the field it is nearly like maize, maize, maize.
 [exercise]
 Q: Which crop should come directly after groundnuts?
 a) soya
 b) maize
 c) beans
 A: b
-Why: Maize is a heavy feeder. It uses the nitrogen that the groundnuts left.
+Why: It is the big eater, and the groundnuts have filled the table.
 
 Q: Which two crops are of the same family?
 a) tomato and Irish potato
 b) maize and beans
 c) cassava and rice
 A: a
-Why: They share the same diseases, for example blight.
+Why: They share the same illnesses, for example blight.
 
-Q: Why should deep roots follow shallow roots?
-a) They look better
-b) They need no water
-c) They take food from another depth
+Q: Which order is best for one field?
+a) maize, sorghum, rice
+b) tomato, potato, tobacco
+c) maize, groundnuts, cassava
 A: c
-Why: So the minerals at all depths are used.
+Why: Three different families, and a legume among them.
+
+Q: Why should deep roots follow short roots?
+a) They look better
+b) They take food from another depth
+c) They need no water
+A: b
+Why: So the top shelf can rest and the bottom shelf is used.
 [/exercise]
-# 3. Planning a four-year rotation
-Divide the farm into **four equal plots**. Each year every crop moves to the next plot.
+# 4. Drawing the four-year plan
+But wait. If the whole farm has cassava this year, where does the nsima come from? You want to eat maize **every** year!
+
+The answer is simple: divide the land into **four equal plots**. Each plot is at another place in the round. So each year you have all four crops, but always somewhere else.
+
+> Imagine: four friends on four chairs around a table. When you clap, each moves one chair further. After four claps everybody is back. The crops are the friends. The plots are the chairs. The clap is the new year.
+[picture: rotation-four | Every year each crop moves to the next plot. | A circle of four boxes joined by arrows: maize, groundnuts, cassava, beans, and back to maize]
+Let us draw the table together. The order is: maize → groundnuts → cassava → beans → back to maize.
+
+**Step 1.** Write the order into the first column, from top to bottom.
+
+| | Plot A | Plot B | Plot C | Plot D |
+| Year 1 | **maize** | | | |
+| Year 2 | **groundnuts** | | | |
+| Year 3 | **cassava** | | | |
+| Year 4 | **beans** | | | |
+
+**Step 2.** For Plot B begin **one step later**: groundnuts. Then go on in the same order. After beans comes maize.
+
+**Step 3.** Plot C begins one step later again: cassava. Plot D begins with beans.
 
 | | Plot A | Plot B | Plot C | Plot D |
 | Year 1 | maize | groundnuts | cassava | beans |
@@ -98,145 +225,220 @@ Divide the farm into **four equal plots**. Each year every crop moves to the nex
 | Year 3 | cassava | beans | maize | groundnuts |
 | Year 4 | beans | maize | groundnuts | cassava |
 
-Look at **one plot** down the table: Plot A has maize, groundnuts, cassava, beans, and then maize again.
+**Step 4. Check it.** Read *across* one line: are all four crops there? Good, the family eats. Read *down* one column: are all four crops there, in the right order? Good, the field is happy.
 
-Look at **one year** across the table: the family always has all four crops.
+Look also: on Plot D maize comes after **beans**. On each plot it does. Rule 2 is kept.
 
-> Tip: To make your own table, write the order once in the first column. For the next column, start one step later.
+> Example: A farm has 2 hectares and four plots. How big is each?
+= 2 ÷ 4 = 0.5 hectares
 
-> Example: A farm has 2 hectares and four plots.
-= size of each plot = frac{2}{4} = 0.5 hectares
+> Tip: Write the plan into a small book, with a drawing of the farm. After two years nobody remembers what stood where.
 
-> Real life: Write the plan down. After two years nobody remembers exactly what grew where.
-[picture: rotation-four | Every year each crop moves to the next plot. | A circle of four boxes joined by arrows: maize, groundnuts, cassava, beans, and back to maize]
+> Stop and think: what grows on Plot C in year 5?
+Answer: After four years the round begins again. Year 5 is the same as year 1: cassava.
 [exercise]
 Q: Look at the table. What grows on Plot A in year 3?
 a) maize
 b) cassava
 c) beans
 A: b
-Why: The order on Plot A is maize, groundnuts, cassava, beans.
+Why: Down the column: maize, groundnuts, cassava.
 
 Q: In which year does maize come back to Plot A?
 A: 5
-Why: There are four crops, so the order begins again after four years.
+Why: Four crops need four years. In the fifth year the round begins again.
 
 Q: A farm of 3 hectares is divided into 4 equal plots. How big is each, in hectares?
 A: 0.75
-Why: 3 ÷ 4 = 0.75 hectares.
+Why: 3 ÷ 4 = 0.75.
+
+Q: Why do we use four plots and not one big field?
+a) so that all four crops are harvested every year
+b) so that the hoe lasts longer
+c) because maize needs shade
+A: a
+Why: The family wants to eat maize each year, not only each fourth year.
 [/exercise]
-# 4. Farming systems
-A **farming system** is the way a farmer uses land, crops and animals.
+# 5. Farming systems: how everything works together
+A **farming system** is the way a family uses its land, crops, trees and animals. Let us visit five farms.
+[picture: farming-five | Five farms, five ways. | Five small drawings: only maize; maize with beans between the rows; a cow beside maize; maize under a tree; and a family that walks from a tired field to a new one]
+**Farm 1: one crop only (monocropping).** Maize as far as you can see. Easy to plant and to sell. But tired soil, many pests, and if the price falls, everything falls.
 
-| System | What it is | Good | Not so good |
-| Monocropping | one crop only | easy to manage and sell | pests, tired soil, big risk |
-| Intercropping | two crops in one field at the same time | uses land well, less risk | harder to weed with machines |
-| Mixed farming | crops **and** animals | manure for crops, stalks for animals | needs more skill and work |
-| Agroforestry | trees with crops or animals | firewood, shade, better soil | trees need time and space |
-| Shifting cultivation | move to new land when the soil is tired | soil rests | needs very much land, forests are lost |
+**Farm 2: two crops at once (intercropping).** Between the rows of maize grow beans or pigeon peas. The maize stands up and takes the light above, the beans cover the ground and keep the weeds away. When the maize is home, the pigeon peas still grow.
 
-## Mixed farming is a circle
-Animals give **manure** to the crops. Crops give **stalks and bran** to the animals. Very little is wasted.
-
-> Example: Good trees for agroforestry are *Faidherbia albida* (msangu) and *Gliricidia*. Msangu loses its leaves in the rainy season, so it does not shade the maize. The leaves feed the soil.
-
-> Real life: Maize with pigeon peas in the same field is a good partner. When the maize is harvested, the pigeon peas are still growing.
+**Farm 3: crops and animals (mixed farming).** The cow eats the stalks. The field eats the manure. Nobody buys much from outside.
 [picture: farming-circle | In mixed farming nothing is wasted. | A circle: cattle give manure to the maize field; the field gives stalks and bran to the cattle; the family gets maize, milk and money]
+**Farm 4: trees and crops (agroforestry).** In the middle of the maize stands a big tree: **msangu**. Should it not take the light? Here is the wonder: msangu drops its leaves in the **rainy** season, when maize needs the light. And it is green in the dry season, when the cow needs shade. Its leaves feed the soil.
+[picture: farming-msangu | In the rains msangu is bare and gives light. In the dry season it is green and gives shade. | Left: a bare tree over green maize under rain clouds. Right: the same tree full of leaves over a resting cow in the sun]
+**Farm 5: move on (shifting cultivation).** When the soil is tired, the family clears a new piece and lets the old one rest for years. That was good when there was much land and few people. Today it costs forests.
+
+| System | Good | Not so good |
+| Monocropping | easy to do and to sell | pests, tired soil, big risk |
+| Intercropping | uses land well, covers the soil | harder to weed and harvest |
+| Mixed farming | manure and food for each other | needs more skill and daily work |
+| Agroforestry | firewood, shade, better soil | trees need years |
+| Shifting cultivation | the soil rests | needs very much land |
+
+> Stop and think: what is the difference between *rotation* and *intercropping*?
+Answer: In rotation crops come **after** each other, year by year. In intercropping they stand in the field **at the same time**.
 [exercise]
 Q: What is mixed farming?
 a) growing only maize
 b) two kinds of maize
 c) crops and animals on one farm
 A: c
-Why: Each helps the other: manure for the crops and stalks for the animals.
+Why: Manure for the crops, stalks for the animals.
 
 Q: Maize and beans grow in the same field at the same time. What is this called?
 a) intercropping
 b) monocropping
 c) shifting cultivation
 A: a
-Why: Inter means between. One crop grows between the rows of the other.
+Why: Inter means between: one crop between the rows of the other.
 
 Q: Why is msangu a good tree in a maize field?
-a) It is eaten by people
+a) People eat it
 b) It has no leaves in the rainy season, when maize needs light
 c) It kills the weeds with poison
 A: b
-Why: So it does not shade the maize, and its leaves feed the soil.
-[/exercise]
-# 5. Choosing a system
-Before you choose, ask:
-- **Land:** How much? Flat or steep?
-- **Rain and soil:** Which crops grow well here?
-- **Money:** What can I pay for seed, fertiliser and animals?
-- **Work:** How many people can help?
-- **Market:** Who will buy, and how far is it?
-- **Food:** Will my family have enough to eat?
-
-> Example: A family has 0.5 hectares, little money and a market near the road. A good plan: maize with pigeon peas for food, a small plot of vegetables for the market, and some hens for eggs, manure and quick money.
-
-> Key idea: The best system is the one that fits the land, the family and the market. There is not one answer for everybody.
-
-> Careful: Do not put all the land under one cash crop. If the price falls, there is no money **and** no food.
-[exercise]
-Q: Why is one crop on all the land a risk?
-a) It needs no work
-b) If it fails or the price falls, nothing else is left
-c) It grows too well
-A: b
-Why: Different crops and animals share the risk.
-
-Q: A family has very little land. Which system does NOT fit?
-a) shifting cultivation
-b) intercropping
-c) keeping hens
-A: a
-Why: Shifting cultivation needs much land, because some of it must rest for years.
-
-Q: A farm of 2 hectares earns K900 000. How much is that for each hectare, in kwacha?
-A: 450000
-Why: 900 000 ÷ 2 = K450 000 for each hectare.
-[/exercise]
-# In short
-- Rotation: different crops in a fixed order on one field.
-- It feeds the soil and breaks the life of pests, diseases and weeds.
-- Change the family, include a legume, put maize after the legume.
-- Mixed farming joins crops and animals.
-- Choose what fits land, money, work, market and food.
-[end exercise]
-Q: Which of these is a legume?
-a) maize
-b) cassava
-c) cowpeas
-A: c
-Why: Cowpeas have nodules with bacteria that fix nitrogen.
-
-Q: Which order is best for one field?
-a) maize, sorghum, rice
-b) maize, groundnuts, cassava
-c) tomato, potato, tobacco
-A: b
-Why: Three different families, with a legume in between.
-
-Q: How does rotation help against striga?
-a) Striga cannot live without cereal roots
-b) Striga is eaten by goats
-c) Striga needs shade
-A: a
-Why: If there is no maize or sorghum for some seasons, its seeds sprout and die.
-
-Q: Fill in the gap. The small balls on the roots of beans are called ___.
-A: nodules / nodule / root nodules
-Why: Bacteria in them turn nitrogen from the air into plant food.
-
-Q: A rotation has 5 crops on 5 plots. After how many years does a crop come back to the same plot?
-A: 5
-Why: The crop must visit all 5 plots first.
+Why: So it does not take the light, and its leaves feed the soil.
 
 Q: What do crops give to the animals in mixed farming?
 a) manure
 b) milk
 c) stalks and bran
 A: c
-Why: Animals eat what people do not. They give back manure.
+Why: Animals eat what people do not, and give manure back.
+[/exercise]
+# 6. Which one fits my family?
+There is no "best" system for everybody, as there is no shoe that fits every foot. Ask six questions first:
+[picture: farming-questions | Ask six questions before you choose. | A family in the middle and six boxes around it: land, rain and soil, money, hands, market, food]
+- **Land:** how much? Flat or steep?
+- **Rain and soil:** what grows well here?
+- **Money:** what can we pay for seed, fertiliser, animals?
+- **Hands:** how many people can work, and when?
+- **Market:** who buys, and how far is it?
+- **Food:** will we ourselves have enough to eat?
+
+> Example: A family has half a hectare, little money, and a road with a market nearby.
+1. Little land: shifting cultivation is not possible. Two crops at once: yes.
+2. Little money: legumes instead of much fertiliser.
+3. Market near: vegetables can be sold fresh.
+**Plan:** maize with pigeon peas for food, a small plot of tomatoes and leaves for the market, and ten hens for eggs, manure and quick money.
+
+> Careful: Never put **all** the land under one crop for sale. If the price falls, there is no money, and no food either. First the pot, then the market.
+
+> Think of: carrying eggs to the market. Would you put all of them into one basket? If you fall, all are broken. Several crops are several baskets.
+
+> Stop and think: a widow with two small children has one hectare. Which system would be too much work?
+Answer: Many big animals with daily feeding would be hard for one person. Hens, intercropping and a good rotation give much for little work.
+[exercise]
+Q: Why is one crop on all the land a risk?
+a) It needs no work
+b) If it fails or the price falls, nothing else is left
+c) It grows too well
+A: b
+Why: All eggs in one basket.
+
+Q: A family has very little land. Which system does NOT fit?
+a) shifting cultivation
+b) intercropping
+c) keeping hens
+A: a
+Why: There some land must rest for years. This family needs every piece.
+
+Q: A farm of 2 hectares earns K900 000. How much is that for each hectare, in kwacha?
+A: 450000
+Why: 900 000 ÷ 2 = 450 000.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| maize, sorghum, maize is a rotation | change the **family** | cousins share food and enemies |
+| beans after groundnuts | **maize** after groundnuts | the big eater uses the nitrogen |
+| the bean makes the nitrogen | **bacteria** in the nodules do | they take it from the air |
+| rotation = two crops at once | that is **intercropping** | rotation: one after the other |
+| pull out the bean roots | leave them in the ground | the nitrogen is in them |
+| one best system for all | the one that fits **this** family | land, money, hands, market |
+# Where you will meet it
+- **At home:** look at your family's field. What stood there last year, and the year before?
+- **On the plate:** rotation brings maize, beans, groundnuts and cassava into one kitchen. That is a better meal.
+- **In the forest:** where the soil stays fertile, nobody must cut new forest for a field.
+- **At work:** tobacco, cotton and seed companies all ask their farmers for a rotation plan.
+# In short
+- Rotation: crops take turns on one field, in a fixed order.
+- It feeds the soil, starves pests and weeds, uses both shelves, shares the risk.
+- Legumes give nitrogen (bacteria in the nodules). Maize comes after them.
+- Plan: four plots; write the order down the first column; each next column begins one step later.
+- Systems: monocropping, intercropping, mixed farming, agroforestry, shifting cultivation.
+- Choose with six questions: land, rain and soil, money, hands, market, food.
+
+Now draw your family's land on paper, divide it into plots, and make a plan for the next four years. Show it at home.
+[end exercise]
+Q: Which pair is from two different families?
+a) maize and rice
+b) beans and soya
+c) cassava and maize
+A: c
+Why: Cassava is a root crop, maize is a cereal.
+
+Q: What does maize take out of the soil most?
+a) nitrogen
+b) sand
+c) worms
+A: a
+Why: It needs it for its many green leaves.
+
+Q: A nodule is pink inside. What does it show?
+a) It is ill
+b) The bacteria are working
+c) The bean is ripe
+A: b
+Why: Pink means that nitrogen is being taken from the air.
+
+Q: A rotation has 5 crops on 5 plots. After how many years does a crop come back to the same plot?
+A: 5
+Why: It must visit all five plots first.
+
+Q: The order is maize, beans, cassava, soya. What grows the year after soya?
+a) maize
+b) beans
+c) cassava
+A: a
+Why: The round begins again. And maize after a legume is just right.
+
+Q: Look at the four-year table. Which plot has maize in year 3?
+a) Plot A
+b) Plot B
+c) Plot C
+A: c
+Why: In the line of year 3, maize stands under Plot C.
+
+Q: Which system gives manure for the field and milk for the family?
+a) monocropping
+b) mixed farming
+c) shifting cultivation
+A: b
+Why: There are animals on the farm.
+
+Q: Why does intercropping mean less weeding later?
+a) The beans cover the ground between the maize
+b) Weeds are afraid of maize
+c) Nobody looks at the weeds
+A: a
+Why: Covered ground gives weeds no light.
+
+Q: A farm of 6 hectares has a four-year rotation with equal plots. How many hectares of maize are there each year?
+A: 1.5
+Why: 6 ÷ 4 = 1.5.
+
+Q: Maize after maize gave 12 bags. Maize after groundnuts gives 25% more. How many bags is that?
+A: 15
+Why: 25% of 12 is 3, and 12 + 3 = 15.
+
+Q: Tobacco stood in the field this year. Which crop should NOT follow?
+a) maize
+b) tomato
+c) millet
+A: b
+Why: Tomato and tobacco are cousins and share illnesses.
 [/exercise]
