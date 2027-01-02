@@ -1,0 +1,512 @@
+Title: Poles, ropes and hinges: how we move
+Topic: Locomotion
+Summary: Lift your arm. 206 bones, over 600 muscles, and the whole thing works without squeaking. We take arm and leg apart, find hinges, ropes and grease, and then look at how a fish swims and a bird flies.
+Objectives:
+- Name the functions and the main bones of the human skeleton
+- Describe a synovial joint, and tell hinge from ball-and-socket joints
+- Tell tendon, ligament and cartilage apart
+- Explain how antagonistic muscles move an arm
+- Explain how fish and birds are suited to swimming and flying
+- Look after bones and muscles, and give first aid for a broken bone
+===
+# Why this matters to you
+Bend your finger. Did you notice anything? No cable, no oil, no noise. And yet your brain sent an order, a muscle in your **forearm** (not in the finger!) pulled on a rope, and a hinge turned. Quicker than you can read the word.
+
+Only when something breaks does one notice how clever it is. A boy falls out of the mango tree. His arm stands at a strange angle. All the people shout. One pulls at it: "I will put it back!" **That** is exactly what may cost him the use of his hand. What would you do?
+
+A grandmother gets up from her mat, holding her knee: it hurts, it cracks. A bean carrier lifts a bag with a round back, and something shoots into his spine. A football player lies on the grass and holds his heel.
+
+All of them have trouble with **poles, ropes, hinges or grease**. When you know which, you also know what helps.
+[picture: loc-life | A fall, a stiff knee, a bad way to lift: three times the moving parts. | A child on the ground below a tree with a bent arm; an old person holding a knee; a person lifting a bag with a round back, crossed out]
+# Before we start
+## What is this topic about?
+> Imagine: a tent. Without poles it is a heap of cloth on the ground. Without ropes the poles fall over. Without somebody who pulls at the ropes nothing moves. Your body is the tent: the bones are the poles, ligaments and tendons the ropes, and the muscles are the people who pull. And one thing matters very much: on a rope you can only **pull**. You can never push with it.
+
+## What you need from before
+- Muscles need glucose and oxygen for energy.
+- A lever turns round a point (Physics). Force × distance.
+- Food with calcium: milk, small fish with their bones, green leaves.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| skeleton | all the bones together |
+| joint | where two bones meet |
+| cartilage | smooth, tough, elastic cushion |
+| ligament | joins bone to **bone** |
+| tendon | joins **muscle** to bone |
+| synovial fluid | the grease in a joint |
+| antagonistic | a pair that work against each other |
+| vertebra | one bone of the spine |
+# 1. The poles: the skeleton
+**Five jobs:**
+1. **Support:** it gives the shape.
+2. **Protection:** the skull the brain, the rib cage heart and lungs, the spine the spinal cord.
+3. **Movement:** muscles pull at the bones.
+4. **Making blood:** in the red marrow.
+5. **Store:** of calcium and phosphate.
+[picture: loc-skeleton | Learn these twelve by pointing at yourself. | A human skeleton from the front with labels: skull, collar bone, shoulder blade, rib cage, humerus, radius, ulna, spine, pelvis, femur, tibia, fibula]
+| Part | Bones |
+| upper arm | **humerus** |
+| forearm | **radius** (thumb side) and **ulna** (elbow) |
+| thigh | **femur**, the longest bone |
+| lower leg | **tibia** (shin, thick) and **fibula** (thin) |
+| knee cap | patella |
+| spine | 33 vertebrae: 7 neck, 12 chest, 5 back, sacrum, tail bone |
+| ribs | 12 pairs |
+**What a bone is made of:** calcium phosphate makes it **hard**, protein fibres make it **tough**. Put a clean chicken bone into vinegar for a week: the calcium dissolves, and you can **bend** it like rubber. Burn one in the fire: the fibres are gone, and it crumbles. It needs both!
+
+It is also hollow like a pipe: light, and nearly as strong as a full one.
+
+> Think of: a bamboo pole and a full iron bar of the same weight. The bamboo is far harder to bend, because its material sits **outside**. Long bones are built like bamboo.
+
+> Stop and think: children who get too little calcium and vitamin D have bent legs (rickets). Why do they bend instead of breaking?
+Answer: There is too little **calcium phosphate**, so the bones are soft, but the tough **fibres** are there. The weight of the body bends them.
+[exercise]
+Q: Which bone is the longest in the body?
+a) the humerus
+b) the femur
+c) the tibia
+A: b
+Why: In the thigh.
+
+Q: What protects the heart and the lungs?
+a) the pelvis
+b) the skull
+c) the rib cage
+A: c
+Why: Twelve pairs of ribs.
+
+Q: How many bones are in the forearm?
+A: 2
+Why: Radius and ulna.
+[/exercise]
+# 2. Hinges and grease: joints
+Where two bones meet there is a *joint*. Three kinds:
+| Kind | How it moves | Examples |
+| fixed | not at all | skull |
+| slightly movable | a little | between the vertebrae |
+| freely movable (**synovial**) | much | elbow, knee, hip, shoulder |
+**Two synovial joints you must know:**
+- **Hinge joint:** to and fro in **one** direction, like a door: elbow, knee, fingers.
+- **Ball-and-socket joint:** round in **all** directions: shoulder, hip.
+(Also: a *pivot* joint in the neck, which turns your head for "no", and *gliding* joints in wrist and ankle.)
+[picture: loc-joint | Cap, grease, bag, band: nothing rubs on anything. | A joint cut open: two bone ends with smooth cartilage caps, synovial fluid between them, a synovial membrane and a capsule round it, and ligaments at the sides, each named]
+**A synovial joint from inside:**
+- **Cartilage** on the ends of the bones: smooth, takes up shocks.
+- **Synovial fluid:** thick like raw egg white, the grease.
+- **Synovial membrane:** makes the fluid.
+- **Capsule** and **ligaments:** hold the bones together.
+
+**Tendon or ligament?**
+| | Tendon | Ligament |
+| joins | **muscle** to bone | bone to **bone** |
+| stretches | hardly | a little |
+| why | the pull should reach the bone at once | so that the joint can move |
+| example | Achilles tendon at your heel | sides of the knee |
+
+> Remember: **L**igament **l**inks bone to bone ("like to like"). **T**endon **t**ies muscle.
+
+> Imagine: two rough bricks that rub on each other: dust, noise, heat. Now glue a smooth rubber mat on each, pour oil between them, pack the whole in a tight bag, and tie strong straps round it. Now they glide for seventy years. That is your knee. In *osteoarthritis* the mats are worn through, and brick rubs on brick.
+
+> Try it: move your elbow, then your shoulder. Which can go round in a circle? Why do you need both kinds?
+Answer: The **shoulder** (ball-and-socket) goes round. The **elbow** (hinge) only bends and stretches, but it is stronger and safer there. With both together the hand reaches every spot.
+[exercise]
+Q: Which joint is a hinge joint?
+a) the knee
+b) the hip
+c) the shoulder
+A: a
+Why: It moves like a door.
+
+Q: What joins one bone to another?
+a) a tendon
+b) a ligament
+c) a nerve
+A: b
+Why: Tendons join muscle to bone.
+
+Q: What is the synovial fluid for?
+a) It feeds the brain
+b) It makes blood
+c) It lets the joint glide
+A: c
+Why: It is the grease.
+[/exercise]
+# 3. Muscles pull, and only pull
+A muscle can do just one thing: become **shorter** and thicker. It cannot push itself long again. So each needs a partner that pulls the other way: an *antagonistic pair*.
+| | Arm **bends** | Arm **stretches** |
+| **biceps** (in front) | contracts: short, thick | relaxes: long, thin |
+| **triceps** (behind) | relaxes | contracts |
+[picture: loc-arm | One pulls, the other lets go. Then the other way round. | Two drawings of an arm: left bent with a thick biceps and thin triceps, right stretched with a thin biceps and thick triceps; humerus, radius and ulna, tendons]
+Biceps goes to the **radius**, triceps to the **ulna** at the point of the elbow. A muscle that bends is called a *flexor*, one that stretches an *extensor*.
+
+**Three kinds of muscle:**
+- **Skeletal** (striped): at the bones, you order it, gets tired.
+- **Smooth:** gut, vessels: works by itself, slow, does not tire.
+- **Heart muscle:** works by itself, never rests.
+
+**The arm as a lever:** elbow = pivot. The biceps pulls 4 cm from the elbow, and the weight lies in the hand, 32 cm away. So the biceps has to pull 32 ÷ 4 = **8 times** as hard as the weight! Why such a bad lever? Because the hand then moves 8 times as **far and fast**. Good for throwing.
+
+## Slowly, once more: you lift a cup
+It stands on the table. You want to drink.
+
+**First** the brain sends a message down the spinal cord and along a nerve into your upper arm. It takes about a fiftieth of a second. **Second,** two messages arrive at the same time! "Biceps: **pull!** Triceps: **let go!**" If both pulled, the arm would stand stiff. Try it: tense everything. Nothing moves. **Third,** the biceps gets shorter and thicker. Put your other hand on it: you feel the lump. **Fourth,** the tendon does not stretch. So the pull reaches the radius at once. **Fifth,** the forearm turns round the elbow, cartilage on cartilage, in grease. The cup rises. You drink.
+
+And putting it down? Now the biceps lets go only **slowly**, little by little. If it let go at once, there would be tea on your trousers.
+
+And the heat that you feel afterwards? About three quarters of the energy turn into **warmth**. That is why you shiver when you are cold: the muscles work only to heat.
+
+> Think of: two people with a two-handed saw. One pulls while the other lets it run. Then the other way round. If both pull at once, the saw stands still. If nobody pulls, too. Biceps and triceps are two such sawyers.
+
+> Stop and think: why can one not open one's own mouth **and** close it with the same muscle?
+Answer: A muscle can only **pull**, not push. One pair of muscles pulls the jaw up, others pull it down.
+[exercise]
+Q: What does the biceps do when the arm bends?
+a) It gets longer
+b) It gets shorter and thicker
+c) Nothing
+A: b
+Why: It contracts and pulls the radius up.
+
+Q: Why do muscles work in pairs?
+a) A muscle can only pull
+b) Two look better
+c) One is a spare
+A: a
+Why: The partner pulls it long again.
+
+Q: A bag of 50 N hangs in the hand, 30 cm from the elbow. The biceps pulls at 5 cm. With what force, in N?
+A: 300 N
+Why: 50 × 30 = 1 500; 1 500 ÷ 5.
+[/exercise]
+# 4. How fish swim and birds fly
+**Fish:** water is thick and hard to push aside, but it carries.
+- Shape like a **spindle** (streamlined), slimy scales that all lie backwards.
+- Blocks of muscle on both sides, in the shape of a W. The left side contracts, then the right: the body bends like a wave, and the **tail fin** pushes water backwards. The fish goes forwards.
+- **Tail fin:** drives. **Back and belly fin:** keep it from rolling over. **Pairs of fins in front and behind:** steer, brake, up and down.
+- **Swim bladder:** a bag of gas. More gas: it floats higher.
+[picture: loc-fish | Left, right, left: the tail pushes water back, and the fish goes forwards. | A fish from the side with named fins and swim bladder; beside it a fish from above in two positions with the tail to the left and to the right and arrows]
+**Birds:** air carries hardly at all. So: light, strong, and well shaped.
+- **Hollow bones** with struts, a beak instead of teeth, no bladder, eggs are laid one at a time.
+- **Wings** curved above, flatter below: the air pushes up (*lift*).
+- **Feathers:** light; large flight feathers hook together like a zip.
+- A **keel** on the breast bone, where huge flight muscles hold: up to a third of the weight. The larger one pulls the wing **down** (power), the smaller one pulls it **up**: again an antagonistic pair!
+- **Air sacs** behind the lungs: much oxygen.
+[picture: loc-bird | Light bones, big muscles on a keel, feathers that hook together. | A bird in flight with labels hollow bone, flight feathers, keel, flight muscles; a cut hollow bone with struts; arrows lift and push]
+> Real life: Stroke a hen's feather against its direction: it comes apart. Stroke it the right way: it is closed again. Those are tiny hooks. Farmers clip the flight feathers of **one** wing, so that the hen cannot fly over the fence: it does not hurt, just as cutting hair does not, and they grow again.
+
+> Imagine: you run through water up to your chest. Arms wide open: you hardly get anywhere. Now you put your arms to your sides and make yourself narrow: it goes at once. The fish has been narrow for 400 million years.
+
+> Stop and think: why has an ostrich no keel on its breast bone?
+Answer: It does not fly, so it has no large **flight muscles** that would need a place to hold on. Its muscles are in the legs.
+[exercise]
+Q: Which fin drives the fish forwards?
+a) the back fin
+b) the belly fin
+c) the tail fin
+A: c
+Why: It pushes water backwards.
+
+Q: How are the bones of flying birds?
+a) hollow and light
+b) heavy and full
+c) made of cartilage
+A: a
+Why: With struts inside they are still strong.
+
+Q: What holds on to the keel of a bird?
+a) the feathers
+b) the flight muscles
+c) the stomach
+A: b
+Why: They need a large place.
+[/exercise]
+# 5. Looking after the poles and ropes
+| Trouble | What it is | What helps |
+| **sprain** | ligament overstretched, swells | **R**est, **I**ce or cold water, **C**ompress with a cloth, **E**levate (RICE) |
+| **dislocation** | bone out of its socket | do not pull; support it, hospital |
+| **fracture** | bone broken | **splint**, do not move it, hospital |
+| **cramp** | muscle does not let go | stretch it gently, drink, a little salt |
+| **arthritis** | joint inflamed or worn | move gently, lose weight, clinic |
+| **osteoporosis** | bones thin in old age | calcium, sun, moving, no smoking |
+**First aid for a broken arm:**
+1. Calm the person. **Do not pull, do not straighten.**
+2. Is there a wound? Cover it with a clean cloth.
+3. Put a splint (a straight piece of wood or a folded newspaper) alongside, padded. It should reach **past the joint above and below**.
+4. Tie it firmly, but fingers must stay warm and pink. Sling.
+5. Nothing to eat or drink (perhaps there will be an operation). To the hospital.
+[picture: loc-splint | Past both joints, padded, tied in several places, then a sling. | An arm with a wooden splint from above the elbow to the hand, padded and tied with three strips of cloth; beside it a person with the arm in a sling]
+**Lifting:** knees bent, back **straight**, the load close to your body. With a round back the discs between the vertebrae are squeezed out at one side.
+
+**Strong for life:** run and jump (bones grow where there is load), small fish with bones, beans, green leaves, sunlight.
+
+> Think of: a bicycle. If it stands in the shed for two years, the chain rusts and everything gets stiff. If it is ridden and greased every day, it runs for twenty years. Joints are greased by **moving**.
+
+> Try it: your sister has twisted her ankle. It is thick and hot. The grandmother wants to rub it hard with hot oil. What do you do?
+Answer: In the first two days **cold**, not hot, and no hard rubbing: warmth brings more blood and more swelling. Rest, cold water, a firm cloth, foot up. Can she not stand on it at all, or does it stand crooked: hospital, it may be broken.
+[exercise]
+Q: What must you never do with a broken arm?
+a) support it with a splint
+b) go to the hospital
+c) pull it straight
+A: c
+Why: Sharp ends may cut nerves and vessels.
+
+Q: How does one lift a heavy bag?
+a) with bent knees and a straight back
+b) with a round back and straight legs
+c) with one hand, far from the body
+A: a
+Why: The legs do the work.
+
+Q: What does the C in RICE mean?
+a) cook
+b) compress
+c) cry
+A: b
+Why: A firm cloth stops the swelling.
+[/exercise]
+# Practical: A chicken wing tells everything
+## What you want to find out
+How muscles, tendons, ligaments, cartilage and bones work together, and how strong your own arm is.
+## Keep safe
+Raw chicken may carry germs: wash hands, board and knife with **hot water and soap**, and do not touch your face. Cut away from your fingers. Afterwards one may cook and eat the wing if everything was clean.
+## What you need
+- a fresh chicken wing (or a foot with its tendons), a knife or scissors, a board
+- tweezers or two toothpicks, paper, pencil, ruler
+- two strips of cardboard, a paper pin, two rubber bands
+
+**No laboratory?** This is kitchen work. Ask for it when a hen is slaughtered. The **foot** is the nicest: pull at the white strings where it was cut, and the toes close!
+## What you do
+**A: the wing**
+1. Bend and stretch it. Which joint is a hinge?
+2. Cut the skin lengthwise and pull it off.
+3. Find two pink muscles in front and behind. **Pull** one: what moves? Then the other.
+4. Find the white shiny tendon at its end. Try to tear it.
+5. Cut open the joint. Look for the bluish white smooth cartilage, slippery liquid, and short bands from bone to bone.
+6. Break the bone: is it hollow?
+7. Draw the wing with six labels.
+
+**B: a model arm**
+8. Pin two strips of cardboard together. Fix one rubber band in front and one behind. Bend it: which band gets shorter, which one longer?
+[picture: loc-practical | Pull one muscle and the wing bends. Pull the other and it stretches. | A chicken wing without skin with two muscles, white tendons and joint labelled, tweezers pulling one; beside it a cardboard model arm with two rubber bands]
+## What you write down
+| Part | Looks like | What it does |
+| muscle | pink, soft, in bundles | pulls |
+| tendon | white, shiny, hard to tear | muscle to bone |
+| ligament | short, white, at the joint | bone to bone |
+| cartilage | smooth, bluish white | glides, takes up shocks |
+| bone | hard, hollow | supports |
+## What it tells you
+- Each muscle moves the wing in only **one** direction. For the way back one needs the other.
+- The tendon does not stretch: so the whole pull arrives.
+## What can go wrong
+- The tendon is cut through by mistake: then the muscle pulls at nothing. Just as with a torn Achilles tendon!
+- The wing was frozen: the joint liquid is gone. Fresh is better.
+- In the model **rubber** bands pull by themselves, real muscles only on an order.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| a tendon joins bone to bone | **muscle** to bone | bone to bone: ligament |
+| muscles push | they only **pull** | hence pairs |
+| the biceps stretches the arm | it **bends** it | triceps stretches |
+| the hip is a hinge | **ball and socket** | it goes round |
+| cartilage is a soft bone that is broken | a smooth cushion of its own kind | feel it at your ear |
+| put a broken bone straight | leave it as it **lies** | splint and hospital |
+# Where you will meet it
+- **In sport:** warm up, stretch, strengthen both partners.
+- **When carrying water and sacks:** from the knees.
+- **In the hospital:** plaster, X-ray pictures.
+- **In Physics:** levers.
+# In short
+- Skeleton: support, protect, move, make blood, store.
+- Hinge: elbow, knee. Ball and socket: shoulder, hip.
+- Cartilage glides, synovial fluid greases.
+- Tendon: muscle to bone. Ligament: bone to bone.
+- Muscles only pull: biceps bends, triceps stretches.
+- Fish: streamlined, tail pushes. Bird: light, keel, feathers.
+
+Now show somebody at home how to lift a full bucket with a straight back, and let them feel which muscles do the work.
+[end exercise]
+Q: How many pairs of ribs has a human being?
+A: 12
+Why: They form the rib cage.
+
+Q: Which mineral makes bones hard?
+a) calcium
+b) iron
+c) iodine
+A: a
+Why: As calcium phosphate.
+
+Q: Which muscle stretches the arm?
+a) the biceps
+b) the triceps
+c) the diaphragm
+A: b
+Why: It lies at the back of the upper arm.
+
+Q: What covers the ends of the bones in a joint?
+a) skin
+b) tendon
+c) cartilage
+A: c
+Why: Smooth and elastic.
+
+Q: Where is there a ball-and-socket joint?
+a) in the hip
+b) in the knee
+c) in the finger
+A: a
+Why: The leg can go in all directions.
+
+Q: What keeps a fish at the same depth without swimming?
+a) its tail
+b) its swim bladder
+c) its scales
+A: b
+Why: A bag of gas.
+
+Q: 20 N hang in the hand at 35 cm. The biceps pulls at 5 cm. How many N does it need?
+A: 140 N
+Why: 20 × 35 ÷ 5.
+
+Q: What is the grease in joints called?
+a) bile
+b) saliva
+c) synovial fluid
+A: c
+Why: Made by the synovial membrane.
+
+Q: What belongs to first aid for a sprained ankle?
+a) cold, rest and keeping it up
+b) hot oil and rubbing
+c) running on it
+A: a
+Why: So it swells less.
+
+Q: What do you call a muscle pair that work against each other?
+a) parallel
+b) antagonistic
+c) synovial
+A: b
+Why: When one pulls, the other lets go.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: A bone lay in vinegar for a week. What is it like now?
+a) soft and easy to bend
+b) harder than before
+c) it crumbles to ash
+A: a
+Why: The acid dissolved the calcium; the fibres are left.
+
+Q: Which two bones meet the humerus at the elbow?
+a) tibia and fibula
+b) radius and ulna
+c) femur and pelvis
+A: b
+Why: The bones of the forearm.
+
+Q: The footballer's heel tendon is torn. What can he no longer do?
+a) breathe
+b) bend his arm
+c) stand on the tips of his toes
+A: c
+Why: The calf muscle pulls, but the heel bone does not get the pull.
+
+Q: What would happen if biceps and triceps pulled equally at the same time?
+a) The arm would stay stiff
+b) The arm would spin
+c) The arm would fall off
+A: a
+Why: The two pulls cancel each other.
+
+Q: How many vertebrae are in a human neck?
+A: 7
+Why: A giraffe has seven too.
+
+Q: Which muscle works all your life without getting tired?
+a) the thigh muscle
+b) the heart muscle
+c) the biceps
+A: b
+Why: It rests only between two beats.
+
+Q: Why are the large feathers of a wing smooth and closed?
+a) glue holds them
+b) they are painted
+c) tiny hooks join their parts
+A: c
+Why: The bird tidies them with its beak.
+
+Q: Which fins stop a fish from rolling over?
+a) back and belly fin
+b) the tail fin only
+c) none
+A: a
+Why: They stand like a keel.
+
+Q: The biceps pulls with 240 N at 4 cm. What weight can the hand hold at 32 cm, in N?
+A: 30 N
+Why: 240 × 4 ÷ 32.
+
+Q: Who needs the most calcium?
+a) a stone
+b) growing children and women who are pregnant or breastfeeding
+c) men over forty only
+A: b
+Why: They build new bones, or give calcium to the baby.
+
+Q: How far should a splint reach?
+a) only over the broken spot
+b) once round the whole body
+c) past the joint above and the joint below
+A: c
+Why: So the broken ends cannot move.
+
+Q: What makes the pain when cartilage is worn away?
+a) bone rubs on bone
+b) the blood stands still
+c) the tendon gets longer
+A: a
+Why: The smooth cushion is missing.
+[/quiz]
+[assignment]
+Instructions: Total: 40 marks.
+
+Q: Draw the human skeleton as a simple sketch and label twelve bones. [12]
+Paper: blank
+A: Twelve bones at the right place, for example skull, collar bone, shoulder blade, ribs, spine, pelvis, humerus, radius, ulna, femur, tibia, fibula (12).
+
+Q: Draw a synovial joint cut open, label six parts, and say what each of four of them does. [10]
+Paper: blank
+A: Six right labels (6). Cartilage: glides, takes up shocks. Fluid: greases. Membrane: makes the fluid. Ligament: holds bones together (4).
+
+Q: Explain with a drawing how biceps and triceps bend and stretch the arm. Use contract, relax, tendon, antagonistic. [8]
+Paper: blank
+A: Drawing with both muscles at the right bones (3). Bending: biceps contracts, triceps relaxes (2). Stretching: the other way round (1). Tendons pass on the pull (1), antagonistic as muscles only pull (1).
+
+Q: Compare how a fish and a bird are built for moving: shape, covering, what drives it, what makes it light or lets it float. [5]
+A: Both streamlined (1). Scales with slime, feathers (1). Tail fin with side muscles, wings with flight muscles on the keel (2). Swim bladder, hollow bones with air sacs (1).
+
+Q: Watch **at your home or at the borehole** how three people lift or carry something heavy. Describe or sketch what they do well or badly for their back, and how you would explain it to them politely. [5]
+A: Three honest observations (3). Advice: bend the knees, straight back, load close, or share the load on both sides (1), in friendly words with the reason (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 34 marks.
+
+Q: You are given a chicken wing without its skin. a) Draw it and label humerus, radius, ulna, a muscle, a tendon and the joint. b) Pull muscle X on the front: what happens? c) What is the partner of X called in general, and what does it do? d) Describe the tissue that covers the bone ends and give its job. [16]
+Paper: blank
+A: a) Clear drawing (3), six labels (6). b) The wing bends (1), since X gets shorter and pulls the bone (1). c) Antagonist (1), it stretches the wing again (1). d) Cartilage (1), smooth, bluish white (1), lets bones glide and takes up shocks (1).
+
+Q: A learner holds weights in the hand, 30 cm from the elbow. The biceps holds on 5 cm from the elbow. a) Work out the force of the biceps for 10, 20, 30 and 40 N. b) Draw the graph. c) What does the shape tell? [11]
+Paper: grid
+A: a) 60, 120, 180, 240 N (4). b) Axes with units (2), points and straight line through 0 (3). c) The force is proportional, always six times the weight (2).
+
+Q: Describe how you show that a bone consists of a hard mineral and of tough fibres. Use two chicken bones. [7]
+A: One bone into vinegar for a week (1): becomes soft and bends (1), as the calcium salts are dissolved (1). The other into a strong fire (1): brittle, crumbles (1), as the fibres are burnt (1). Compare with an untreated bone (1).
+[/practical questions]

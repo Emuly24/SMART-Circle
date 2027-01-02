@@ -1,0 +1,503 @@
+Title: Small enemies, wrong fuel: human diseases
+Topic: Human diseases
+Summary: Why does one child get cholera and the neighbour's child not? Who causes malaria, and who only carries it? We look at the diseases of our country like a detective: culprit, way, signs, protection.
+Objectives:
+- Tell communicable from non-communicable diseases, and name the groups of pathogens
+- Describe cause, way of spreading, signs, treatment and prevention of malaria, cholera, TB and HIV
+- Explain how the body defends itself, and how a vaccine works
+- Explain why antibiotics do not help against viruses, and how resistance arises
+- Name deficiency and life-style diseases and how to avoid them
+- Read and explain data about an epidemic
+===
+# Why this matters to you
+January, the rains have come. In a village by the lake forty people are down with diarrhoea within one week. Four die. One family of seven stays healthy, although they live right in the middle and fetch water at the same borehole. Luck? A charm?
+
+No. They had a bar of soap next to the latrine, and a lid on the bucket.
+
+Diseases are not blind fate. They travel on **roads**, and every road can be blocked. Malaria travels on a mosquito, cholera in water, TB through the air, and diabetes does not travel at all: it grows on your own plate. Who knows the road stands in the right place with the barrier.
+
+With malaria, cholera, TB and HIV most deaths in our country are **avoidable**. Not only by doctors. By you.
+[picture: hdis-life | Same village, same borehole. Soap and a lid made the difference. | Two houses: one with a latrine, soap, a bucket with a lid and healthy people; one without these things and a person lying ill]
+# Before we start
+## What is this topic about?
+> Imagine: a detective comes to the scene. He asks four questions. **Who** did it? **How** did he get in? **What** traces did he leave? **How** do we lock the door? We ask just the same of every disease: pathogen, way, signs, prevention. Four boxes, and you can write any answer in an examination.
+
+## What you need from before
+- Blood has red cells, white cells, plasma and platelets.
+- Bacteria are cells, viruses are much smaller and need other cells.
+- Nutrients, vitamins and minerals.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| pathogen | a living thing (or virus) that makes ill |
+| communicable | can be passed on |
+| vector | an animal that carries the pathogen |
+| incubation period | time from infection to the first signs |
+| epidemic | very many cases at once in one area |
+| immunity | the body can defend itself |
+| antibody | protein that fits one pathogen exactly |
+| resistance | the medicine no longer works on the germ |
+# 1. Two families of diseases
+| **Communicable** | **Non-communicable** |
+| caused by pathogens, pass from one to another | not catching |
+| malaria, cholera, TB, HIV, measles, flu | diabetes, high blood pressure, cancer, asthma, deficiency, sickle cell |
+**Five groups of pathogens:**
+| Group | Example of a disease | What helps |
+| **virus** | HIV, flu, measles, COVID-19 | vaccine; antiviral medicine; **no** antibiotic |
+| **bacterium** | cholera, TB, typhoid | **antibiotic**, vaccine |
+| **protozoan** (one cell) | malaria, sleeping sickness | special medicine |
+| **fungus** | ringworm, athlete's foot | cream |
+| **worm** | bilharzia, hookworm | worm tablets |
+[picture: hdis-groups | Five groups of culprits. Not drawn to the same size! | Five drawings: a virus with spikes, rod-shaped bacteria with tails, a protozoan inside a red blood cell, a fungus with threads, a worm]
+**Ways of spreading:**
+1. **Air and droplets:** TB, flu, measles.
+2. **Water and food:** cholera, typhoid. ("The four F": **f**aeces, **f**ingers, **f**lies, **f**ood.)
+3. **Vectors:** mosquito (malaria), snail (bilharzia), tsetse fly.
+4. **Body fluids:** HIV, hepatitis B.
+5. **Touch:** scabies, ringworm.
+
+> Think of: a town with five gates. The guard may be ever so strong: if he stands at the wrong gate, the thief walks in. A mosquito net does not help against cholera. Soap does not help against TB. First ask **through which gate**, and then put the guard there.
+
+> Stop and think: malaria. Who is the pathogen, and who is the vector?
+Answer: The pathogen is **Plasmodium**, a protozoan. The vector is the female **Anopheles** mosquito. The mosquito does not cause the disease, it only carries it: like a bus with a thief inside.
+[exercise]
+Q: Which disease is not communicable?
+a) cholera
+b) diabetes
+c) TB
+A: b
+Why: It is not caused by germs.
+
+Q: To which group does the cause of cholera belong?
+a) bacteria
+b) viruses
+c) worms
+A: a
+Why: Vibrio cholerae.
+
+Q: What is a vector?
+a) a medicine
+b) a kind of fever
+c) an animal that carries a pathogen
+A: c
+Why: For example a mosquito.
+[/exercise]
+# 2. Four that you must know
+| | **Malaria** | **Cholera** | **TB** | **HIV/AIDS** |
+| pathogen | Plasmodium (protozoan) | bacterium | bacterium | virus |
+| way | bite of Anopheles at night | water, food, hands | droplets from coughing | blood, sex, mother to child |
+| incubation | 7–14 days or more | hours to 5 days | weeks to years | years |
+| signs | fever in waves, shivering, headache | **watery** diarrhoea like rice water, vomiting | cough over 2 weeks, night sweats, thin | first like flu, then nothing for long, then many infections |
+| treatment | **LA** or other tablets after a test | **ORS**, drip, antibiotic | 6 months of antibiotics, free | **ART** every day for life |
+| prevention | net, no standing water, spraying, vaccine for small children | clean water, latrine, soap | vaccine (BCG), open windows, treat early | waiting, faithful, condom, tests, clean needles |
+[picture: hdis-four | Four roads, four barriers. | Four rows: mosquito with a net, dirty cup with soap and a lid, coughing person with an open window, a drop of blood with a tablet]
+**Cholera kills by drying out:** up to 15 litres of water a day can be lost. So ORS at once: 1 litre of clean water, 6 level teaspoons of sugar, half a teaspoon of salt.
+
+**HIV** attacks the helper cells of the white blood cells: the commanders of the defence. Without them even a harmless germ can win. ART stops the virus from multiplying. If so little is left that the test does not find it, it is **no longer passed on by sex** (U = U: undetectable = untransmittable).
+
+HIV does **not** pass by: shaking hands, hugging, eating together, mosquitoes, toilets. So nobody has to be shut out.
+
+[picture: dis-ors | Six level spoons of sugar, half a spoon of salt, one litre of clean water. | A one-litre bottle of water, six spoons of sugar and half a spoon of salt]
+**HIV** again, as a story:
+
+> Imagine: a country at war. HIV does not fight the soldiers one by one. It removes the **generals**. The soldiers are still there, but nobody gives an order. Then a small band of robbers (TB, a fungus) can take the town. ART puts the generals back in their places.
+
+> Real life: In March 2023, after the long cholera outbreak and the storm *Freddy*, whole quarters had no clean water. The health workers gave out chlorine, and told everyone: "20 litres of water, one measure of chlorine, wait **30 minutes**, then drink." No more was needed to save thousands. Ask at your health post how much of *their* chlorine goes into a bucket: bottles differ in strength.
+
+> Stop and think: a mother has HIV and takes her tablets. May she cook for other children?
+Answer: Yes, of course. HIV does not pass by food, hands or spoons. What hurts is not her soup, but **being shut out**.
+[exercise]
+Q: How does one get cholera?
+a) through dirty water and food
+b) through a mosquito
+c) through cold
+A: a
+Why: With traces of faeces in them.
+
+Q: How long does the treatment of TB last, in months?
+A: 6
+Why: Who stops early breeds resistant germs.
+
+Q: Which cells does HIV attack?
+a) red blood cells
+b) helper cells of the white blood cells
+c) nerve cells only
+A: b
+Why: They steer the whole defence.
+
+Q: By which of these can HIV be passed on?
+a) hugging
+b) a mosquito bite
+c) a shared needle
+A: c
+Why: There is blood in it.
+[/exercise]
+# 3. How the body defends itself
+**First wall:** skin, mucus and cilia, tears, stomach acid, clotting of blood.
+
+**Second wall:** eater cells (*phagocytes*) go for everything that is foreign, and swallow it. The place gets red, hot and thick. Pus = dead eaters and germs.
+
+**Third wall:** *lymphocytes* make **antibodies**. Each fits only **one** kind of germ, like a key. It takes some days until the right one is found. But then **memory cells** remain. If the same germ comes again, the answer comes in hours.
+[picture: hdis-defence | Wall, eater, key. And a memory that lasts for years. | Three steps: skin as a wall with germs outside; a large cell swallowing a germ; Y-shaped antibodies fitting on to one germ and not on another]
+**Immunity:**
+| | Active (made by yourself) | Passive (given) |
+| natural | after an illness (measles) | from the mother: placenta, milk |
+| artificial | **vaccine** | injection with ready antibodies (snake bite, rabies) |
+| lasts | years | weeks to months |
+**A vaccine** holds dead or weakened germs, or only pieces of them. The body practises with them, and memory cells are made. It does **not** make you ill with the disease. A sore arm or a little fever shows that it is practising.
+
+## Slowly, once more: measles comes twice
+**First visit.** You are four, and not vaccinated. The measles virus flies in on a droplet. It is unknown. The eaters swallow some of them, but the virus multiplies in your cells faster. **Day 3:** fever. Lymphocytes look through millions of patterns: "Who has the key for **this**?" **Day 7:** found! Now copies are made, thousands an hour. Rash, fever, you feel terrible. **Day 12:** the antibodies stick to the viruses, the eaters clear up. You are healthy, but weak. Some children do not live to see day 12.
+
+**What is left?** A few hundred memory cells. They hang about in your blood like old watchmen and say nothing.
+
+**Second visit, ten years later.** The same virus. A watchman looks up: "**You** again!" Within hours there are thousands of antibodies. The virus is gone before you have even noticed. **You are immune.**
+
+And the **vaccine**? It skips the first visit. It shows your lymphocytes only a **picture** of the thief. They find the key, and the watchmen stay. Without fever for twelve days, and without danger.
+
+> Imagine: a school where the fire drill is practised twice a year. There is no fire. It is a bit of trouble, and one misses a lesson. But on the day when it really burns everybody knows the way, and nobody is hurt. A vaccination is a fire drill.
+
+> Stop and think: why do you get a cold again and again, but measles only once?
+Answer: There are more than **200** different cold viruses, and they keep changing. Each needs a new key. The measles virus stays nearly the same: the old key fits.
+[exercise]
+Q: What makes antibodies?
+a) red blood cells
+b) lymphocytes
+c) platelets
+A: b
+Why: A kind of white blood cell.
+
+Q: What kind of immunity does a vaccine give?
+a) active
+b) passive
+c) none
+A: a
+Why: The body makes its own antibodies and memory cells.
+
+Q: What does a baby get from its mother's milk?
+a) vaccines
+b) ready antibodies
+c) bacteria that make ill
+A: b
+Why: Passive immunity for some months.
+[/exercise]
+# 4. Medicines: the right one, to the end
+**Antibiotics** kill **bacteria** or stop them growing. Against viruses (cold, flu, measles, HIV) they do **nothing**, as viruses have no cell wall and no machinery of their own which one could hit.
+
+**How resistance arises:**
+1. Among a million bacteria there are perhaps three that are a little tougher, by chance.
+2. You take the antibiotic for two days. The weak ones die. You feel better and **stop**.
+3. The three tough ones are left, without any rivals. They multiply.
+4. Now **all** are tough. The tablet does not work any more: for you, and for whoever you infect.
+[picture: hdis-resist | Stopped too early: only the tough ones are left, and they multiply. | Three frames with dots: many weak and few strong germs; after two days only the strong ones; then many strong ones; beside it a tablet pack finished to the end with a tick]
+**Three rules:** only when a health worker prescribes them. **Finish** the packet. Never share or buy single tablets at the market.
+
+Resistant TB (MDR-TB) has to be treated for many months, with more side effects.
+
+> Think of: weeding. You pull out the small weeds, and leave the three with the deepest roots because you are tired. Next year the field is full of the children of just **these** three. Whoever weeds must weed to the end.
+
+> Try it: your brother has a cold and wants to buy two capsules of amoxicillin. What do you tell him?
+Answer: A cold comes from **viruses**. The antibiotic does not help, costs money, may cause diarrhoea and breeds resistant germs. Drink warm things, rest, a week, and it is over. With high fever or trouble breathing: clinic.
+[exercise]
+Q: Against what does an antibiotic help?
+a) flu
+b) HIV
+c) TB
+A: c
+Why: TB is caused by bacteria.
+
+Q: What happens if one stops taking an antibiotic too early?
+a) The toughest bacteria are left and multiply
+b) One gets well faster
+c) The bacteria turn into viruses
+A: a
+Why: That is how resistance arises.
+
+Q: A pack has 21 tablets, 3 a day. For how many days must one take it?
+A: 7
+Why: Even if one feels well on day 3.
+[/exercise]
+# 5. Diseases that do not pass on
+**Something is missing (deficiency):**
+| Disease | Missing | Signs | Food |
+| kwashiorkor | protein (and more) | swollen belly and feet, thin hair | beans, eggs, fish |
+| marasmus | all energy | skin and bones | more meals |
+| anaemia | **iron** | pale, tired | green leaves, beans, small fish, meat |
+| goitre | **iodine** | thick neck | iodised salt |
+| night blindness | **vitamin A** | sees badly at dusk | carrots, orange sweet potato, mango |
+| scurvy | vitamin C | bleeding gums | oranges, guava, tomatoes |
+| rickets | vitamin D, calcium | bent legs | sun, small fish with bones |
+**Too much of something (life style):**
+- **Diabetes:** too much glucose stays in the blood. Signs: thirst, much urine, tired, wounds heal badly. Type 1: no insulin, injections. Type 2: mostly with too much weight; helped by moving, less sugar, tablets.
+- **High blood pressure:** mostly no signs! Less salt, moving, no smoking, measuring.
+- **Cancer:** cells divide without an order. Less risk: no smoking, HPV vaccine for girls, check-ups.
+
+**Born with it:** sickle cell disease, albinism. Nobody is to blame, it is not catching, and it has nothing to do with magic. People with **albinism** need a hat, long sleeves, sun cream, and our protection.
+[picture: hdis-plate | Too little of one thing, too much of another. | Left a plate with only nsima and three empty places marked iron, vitamin A, protein; right a bottle of fizzy drink with many sugar cubes and a salt shaker]
+> Imagine: a lorry. If you drive without oil, something breaks (deficiency). If you load it with double the weight every day, something breaks as well, only later (life style). The mechanic cannot do much if you go on just the same.
+
+> Stop and think: a bottle of fizzy drink of 500 ml contains about 54 g of sugar. A teaspoon holds 4.5 g. How many spoons is that?
+Answer: 54 ÷ 4.5 = **12 teaspoons**. Would you put twelve spoons into your tea?
+[exercise]
+Q: What is missing in goitre?
+a) iron
+b) iodine
+c) vitamin C
+A: b
+Why: So the thyroid gland swells.
+
+Q: Which sign fits diabetes?
+a) great thirst and much urine
+b) watery diarrhoea
+c) a cough with blood
+A: a
+Why: The body tries to wash out the sugar.
+
+Q: What lowers high blood pressure?
+a) more salt
+b) smoking
+c) moving and less salt
+A: c
+Why: And one should have it measured.
+[/exercise]
+# Practical: Are your hands really clean?
+## What you want to find out
+Whether germs and spores sit on hands, and whether water alone or soap takes them off.
+## Keep safe
+Once the bags are closed they are **never opened again**. Mould and bacteria may make you ill. At the end burn them or bury them closed. Whoever has an allergy or asthma stays away. Wash hands.
+## What you need
+- 4 slices of fresh bread without preservative (or boiled potato slices), all alike
+- 4 clear plastic bags that close well, a marker, tape
+- soap, clean water, clean tongs or a boiled spoon
+
+**No laboratory?** All of this is in the kitchen. Boiled sweet potato works too. A warm shelf serves as the incubator.
+## What you do
+1. Boil the spoon. Take **one** slice with it straight into bag A: control, never touched.
+2. With **unwashed** hands after break touch a slice all over: bag B.
+3. Rinse hands with water only, for 5 seconds. Touch: bag C.
+4. Wash hands with **soap for 20 seconds**, let them dry in the air. Touch: bag D.
+5. Put 5 drops of clean water into each bag. Close, tape, label, date.
+6. Leave them in a warm, dark place. Look at them **through the bag** every day for 7 days. Draw them, and estimate how much of the slice is covered.
+[picture: hdis-practical | Closed bags. Look, but never open. | Four clear bags with slices of bread labelled A not touched, B dirty hands, C only water, D soap; spots of mould: none, many, some, hardly any]
+## What you write down
+| Day | A not touched | B dirty | C water only | D soap |
+| 1 | 0 % | 0 % | 0 % | 0 % |
+| 3 | 0 % | 15 % | 5 % | 0 % |
+| 5 | 2 % | 45 % | 25 % | 5 % |
+| 7 | 5 % | 80 % | 50 % | 10 % |
+## What it tells you
+- Something that grows was on the hands, though one saw **nothing**.
+- Water takes off some, soap most: it loosens the fat to which germs cling.
+- A also has a little: spores fly in the air. That is why one needs the control.
+## What can go wrong
+- The bread has preservative in it: nothing grows at all for a week.
+- Bags of different size, or one stands in the sun: not fair.
+- Mould is a fungus. Most **germs of diseases** grow on hands as well, but you do not see them here. Do not say "D is free of germs", only "fewer".
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| the mosquito causes malaria | it **carries** Plasmodium | vector, not pathogen |
+| antibiotics help against flu | only against **bacteria** | flu: virus |
+| HIV = AIDS | HIV is the virus, AIDS the **late stage** | with ART one need not get it |
+| vaccines make ill | they make **memory cells** | dead or weak germs |
+| cold weather causes colds | **viruses** do | |
+| with diarrhoea drink less | **more**: ORS | drying out kills |
+# Where you will meet it
+- **At home:** net, soap, lid, latrine, chlorine.
+- **At the clinic:** tests, vaccination card, finishing tablets.
+- **On the phone:** rumours about illnesses. Ask: who says so?
+- **Next:** how whole populations grow, and what diseases have to do with it.
+# In short
+- Ask: who, which way, which signs, how to stop it.
+- Virus, bacterium, protozoan, fungus, worm.
+- Malaria: net. Cholera: water, soap, ORS. TB: 6 months. HIV: ART.
+- Skin, eaters, antibodies, memory.
+- Antibiotics: bacteria only, to the end of the pack.
+- Deficiency: something is missing. Life style: too much.
+
+Now walk once round your home and count the barriers: net, soap, lid, latrine, window. Tell your family which one is missing.
+[end exercise]
+Q: What causes malaria?
+a) a virus
+b) a protozoan
+c) bad air
+A: b
+Why: Plasmodium.
+
+Q: Which disease is prevented by iodised salt?
+a) goitre
+b) TB
+c) scurvy
+A: a
+Why: Iodine is missing there.
+
+Q: What is the time between infection and first signs called?
+a) epidemic
+b) immunity
+c) incubation period
+A: c
+Why: One may already pass it on during it.
+
+Q: Which white blood cells swallow germs?
+a) platelets
+b) phagocytes
+c) red cells
+A: b
+Why: The eater cells.
+
+Q: A village of 500 people has 60 cases of malaria. What per cent is that?
+A: 12 %
+Why: 60 ÷ 500 × 100.
+
+Q: What is the first help for cholera?
+a) an antibiotic from the market
+b) no water
+c) ORS
+A: c
+Why: Loss of water kills.
+
+Q: Who needs ART?
+a) people with HIV
+b) everyone with a cold
+c) people with a broken leg
+A: a
+Why: Every day, for life.
+
+Q: Which disease is not catching at all?
+a) ringworm
+b) sickle cell disease
+c) measles
+A: b
+Why: One is born with it.
+
+Q: What remains after a vaccination for years?
+a) the needle
+b) the fever
+c) memory cells
+A: c
+Why: They know the germ again.
+
+Q: 1 in 5 of 250 learners had flu. How many is that?
+A: 50
+Why: 250 ÷ 5.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: Which pair belongs together?
+a) TB: mosquito
+b) bilharzia: water snail
+c) cholera: tsetse fly
+A: b
+Why: The snail is the host in between.
+
+Q: Why does a mosquito net not help against typhoid?
+a) Typhoid comes through food and water
+b) The holes are too large
+c) It is a virus
+A: a
+Why: Another gate.
+
+Q: During an outbreak there were 20, 45, 90, 60, 25 cases in five weeks. How many were there altogether?
+A: 240
+Why: Add them up.
+
+Q: What can one say about the peak in these numbers?
+a) It was in week 1
+b) It was in week 5
+c) It was in week 3
+A: c
+Why: 90 cases.
+
+Q: How does passive immunity differ from active?
+a) It lasts all life
+b) The antibodies are given ready-made and last a short time
+c) It needs no blood
+A: b
+Why: There are no memory cells.
+
+Q: What is the best proof for malaria?
+a) fever alone
+b) sweating
+c) a blood test
+A: c
+Why: Many illnesses bring fever.
+
+Q: A person with HIV has an undetectable amount of virus. What does that mean?
+a) The virus is not passed on by sex
+b) The person is healed and may stop the tablets
+c) The test is broken
+A: a
+Why: As long as the tablets are taken.
+
+Q: Which habit breeds resistant bacteria?
+a) washing hands
+b) sharing leftover antibiotics
+c) vaccinating
+A: b
+Why: Everyone gets too little.
+
+Q: A child sees badly in the evening. What should be on the plate?
+a) white rice only
+b) more salt
+c) orange sweet potato and green leaves
+A: c
+Why: Vitamin A.
+
+Q: Of 800 people 5 % have diabetes. How many is that?
+A: 40
+Why: 800 × 0.05.
+
+Q: Why does a TB patient open the window?
+a) The bacteria are blown away and thinned out
+b) Cold kills them at once
+c) To see better
+A: a
+Why: Others then breathe in fewer.
+
+Q: What is an epidemic?
+a) a single case
+b) many more cases than usual at once in one area
+c) a kind of medicine
+A: b
+Why: All over the world it is a pandemic.
+[/quiz]
+[assignment]
+Instructions: Total: 40 marks.
+
+Q: Make a table for malaria, cholera, TB and HIV with pathogen, way of spreading, two signs and two ways of prevention. [16]
+A: For each disease: right group and name of pathogen (1), way (1), two signs (1), two measures (1), that is 4 marks for each of the four diseases (16).
+
+Q: Explain with a drawing or in steps how a vaccine protects, and why one falls ill less or not at all when the real germ comes. [7]
+A: Dead or weak germs or pieces (1), lymphocytes find the fitting antibody (2), memory cells remain (2), at the second meeting many antibodies within hours (2).
+
+Q: A patient with TB feels well after 2 months and wants to stop. Write what you would say, with four biological reasons or facts. [6]
+A: Some bacteria are still alive (1), the toughest ones (1), they multiply and become resistant (2), others would be infected with them (1), treatment then takes longer and is harder (1).
+
+Q: Name three deficiency diseases and two life-style diseases. Give for each one cause and one way to prevent it. [5]
+A: One mark for each disease with a right cause and prevention, for example anaemia: iron, green leaves; diabetes type 2: too much weight, moving (5).
+
+Q: Make a health check **of your own home**: look at water, latrine, soap, nets, rubbish, windows and food store. Say what is good, which two dangers you see, and what you will change this week without much money. [6]
+Paper: lines
+A: At least five points described honestly (2), two dangers with the disease that could follow (2), two changes that can be done (2).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 35 marks.
+
+Q: The cases of cholera in a district were:
+
+| Week | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| Cases | 5 | 20 | 60 | 110 | 120 | 70 | 30 | 10 |
+
+a) Draw a graph. b) In which week was the peak? c) In week 4 chlorine was given out. When did it begin to show, and why not at once? d) Between which weeks did cases rise fastest? e) Name two other measures. [16]
+Paper: grid
+A: a) Axes with units (2), points (3), line (1). b) Week 5 (1). c) From week 6 on (1), as people were already infected: incubation, and not all had it at once (3). d) From week 3 to 4, by 50 (2). e) Soap, latrines, boiling water, ORS points (3).
+
+Q: Three agar or bread plates were touched with: unwashed fingers, fingers rinsed with water, fingers washed with soap. a) What do you expect to see after five days? b) Which plate is missing for a fair test? c) Why are the dishes kept closed? d) Name three things to keep the same. [11]
+A: a) Most spots on the first, fewer on the second, fewest on the third (3). b) One that was not touched: the control (2). c) So that nothing gets in from the air and nobody catches anything (2). d) Size, temperature, time, moisture, same person (4).
+
+Q: Under the microscope you see a blood smear. Of 200 red cells 6 contain a parasite. a) What per cent is that? b) What is the disease, and the parasite? c) Explain why the patient may be pale and tired. [8]
+A: a) 6 ÷ 200 × 100 = 3 % (2). b) Malaria (1), Plasmodium (1). c) The parasites burst the red cells (2), less haemoglobin, less oxygen for the cells (2).
+[/practical questions]

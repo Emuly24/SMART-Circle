@@ -1,0 +1,487 @@
+Title: How many are we, and how many shall we be? Human population
+Topic: Human Population
+Summary: When your grandparents were children, there were about 4 million people in Malawi. Today there are over 20 million, on the same land. We learn how one counts, why it grows so fast, and what it means for field, school and forest.
+Objectives:
+- Define population, birth rate, death rate, migration and density
+- Work out rates per 1 000 people, growth in per cent, and density
+- Read and draw a population pyramid
+- Explain why populations grow, and what slows them down
+- Explain the effects on land, food, water, school and health
+- Discuss family planning and other ways to a balance
+===
+# Why this matters to you
+Your great-grandfather had a field of four hectares. He had four children, and each got one hectare. Your grandfather on his one hectare had five children. Your father got a fifth of it: 0.2 hectares. Not even as much as half a football pitch. And how many brothers and sisters have **you**?
+
+Nobody did anything wrong. Everybody loved their children. But the field did not grow along.
+
+It is the same with the classroom, where 110 learners sit in front of one teacher. With the forest on the hill, from which everybody takes only "a little" firewood. With the queue at the borehole at four in the morning.
+
+Behind all this stands the same thing: **numbers**. And numbers can be understood, worked out, and changed.
+[picture: pop-field | The field stays the same. The pieces get smaller and smaller. | Three squares of the same size: undivided with one person, divided into four, divided into twenty tiny strips]
+# Before we start
+## What is this topic about?
+> Imagine: a bucket under a running tap, with a hole at the bottom. What runs in: births. What runs out: deaths. If as much runs out as runs in, the water stays at the same height. Two hundred years ago the tap was wide open, and the hole was wide as well. Then medicine, soap and vaccines came and made the **hole smaller**. How good! But the tap is still wide open. So it rises and rises.
+
+## What you need from before
+- Percentage, and "per thousand".
+- Reading and drawing graphs.
+- From Form 2: in nature food, space, disease and enemies limit how many live somewhere.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| population | all the people (or living things of one kind) in one area |
+| birth rate | births in one year for every 1 000 people |
+| death rate | deaths in one year for every 1 000 people |
+| immigration, emigration | moving **in**, moving **out** |
+| density | people on each km^2 |
+| census | counting everybody, mostly every 10 years |
+| carrying capacity | how many an area can feed for good |
+| family planning | deciding when and how many children to have |
+# 1. Counting and working out
+**Why not simply "300 births"?** In a town 300 are few, in a village a great many. So we ask: how many for **every 1 000**?
+= Birth rate = births / population x 1000
+= Death rate = deaths / population x 1000
+> Example: A district has 50 000 people. In one year 1 750 babies are born, and 500 people die.
+1. Birth rate: 1 750 ÷ 50 000 × 1 000 = **35 per thousand**
+2. Death rate: 500 ÷ 50 000 × 1 000 = **10 per thousand**
+3. Natural increase: 35 − 10 = 25 per thousand = **2.5 %** in a year
+
+**With moving:**
+= Change = (births + moving in) - (deaths + moving out)
+> Example: A town of 20 000: 700 births, 200 deaths, 250 move in, 150 move out.
+1. In: 700 + 250 = 950
+2. Out: 200 + 150 = 350
+3. Change: 950 − 350 = +600. New: **20 600**
+
+**Density** = people ÷ area. Malawi: about 20 million on 94 000 km^2 of land: about **210 on each km^2**. Zambia: about 27.
+[picture: pop-bucket | Births and moving in pour in, deaths and moving out run out. | A bucket with water; above two taps marked births and moving in; below two holes marked deaths and moving out; an arrow shows the level rising]
+> Think of: a classroom. Is it full? "60 learners" says nothing as long as you do not know how large the room is. 60 in a hall is airy, 60 in a store room is unbearable. Density is this question: how many on **how much room**?
+
+> Stop and think: a village has 2 000 people, 80 births and 20 deaths in a year. By how many per cent does it grow?
+Answer: 80 − 20 = 60. 60 ÷ 2 000 × 100 = **3 %**.
+
+## Why death rates fell first
+In 1950 about **one child in three** in our country died before its fifth birthday. Today it is about one in twenty-five. What has happened in between? No miracle, but many small things: vaccines against measles and polio, nets against malaria, ORS, soap, boreholes, clinics, mothers who can read a medicine label.
+
+That was quick. It took only two generations. But how many children people **want** changes more slowly, because it hangs on custom, on fear ("what if some of them die?") and on old age ("who will care for me?"). So for a time both stand side by side: **few** die, and still **many** are born. Exactly in this gap the population shoots up.
+
+Every country in the world has gone through this gap, one after the other: England two hundred years ago, Brazil seventy years ago. At the end the birth rate falls as well, and it gets calm again. This road is called the *demographic transition*. The only question is how long a country stays in the gap.
+[exercise]
+Q: 900 births in a town of 30 000. What is the birth rate per thousand?
+A: 30
+Why: 900 ÷ 30 000 × 1 000.
+
+Q: 12 000 people live on 60 km^2. What is the density, in people on each km^2?
+A: 200
+Why: 12 000 ÷ 60.
+
+Q: What is a census?
+a) a tax
+b) counting all the people
+c) an illness
+A: b
+Why: Mostly every ten years.
+
+Q: A village of 5 000: 200 births, 60 deaths, 30 move in, 70 move out. How many live there after a year?
+A: 5100
+Why: 5 000 + 230 − 130.
+[/exercise]
+# 2. Why it grows like an avalanche
+3 % sounds small. But next year it is 3 % of **more**, and the children have children themselves. It is called *exponential* growth.
+
+**Rule of thumb:** 70 ÷ per cent = years until it has **doubled**. With 3 %: 70 ÷ 3 ≈ 23 years. With 2.5 %: 28 years.
+| Year | Malawi, about (million) |
+| 1966 | 4 |
+| 1977 | 5.5 |
+| 1987 | 8 |
+| 1998 | 10 |
+| 2008 | 13 |
+| 2018 | 17.5 |
+[picture: pop-curve | First it creeps, then it climbs, then it shoots up. | A graph of the population of Malawi from 1966 to 2018 with points at 4, 5.5, 8, 10, 13 and 17.5 million, a curve that gets steeper and steeper]
+**Three curves:**
+- **J-curve:** shoots up without a brake, and then often crashes.
+- **S-curve:** slow, fast, then level: at the *carrying capacity*.
+- Humans shift the limit with fertiliser, medicine and trade, but they do not remove it.
+
+## Slowly, once more: the lily on the pond
+A water lily covers **one** leaf on day 1. Each day it doubles. On day 30 the whole pond is covered, and the fish suffocate.
+
+**Question:** on which day is the pond **half** covered? Most people say day 15. Think. It doubles every day. Full on day 30. So the day before it was half: day **29**!
+
+And on day **25**? Half of half of half … day 29: a half, 28: a quarter, 27: an eighth, 26: a sixteenth, 25: one thirty-second. Only **3 %** of the pond! If somebody had said on day 25 "We have a problem", everybody would have laughed: "97 % of the pond is free!" Five days later it was over.
+
+*That* is the trap of doubling. For a long time one sees nothing. And when one sees it, there is hardly any time left. So one has to **work it out**, not wait until one sees it.
+
+[picture: pop-beans | 1, 2, 4, 8, 16 … harmless at first, and then it overflows. | A row of bawo pits with 1, 2, 4, 8 and 16 beans, then an arrow to a pit that overflows marked 512]
+> Imagine: you put one bean into the first pit of a bawo board, two into the next, four, eight, sixteen … On the 10th pit there are 512. On the 20th more than half a million. On the 30th more than 500 million. There are not so many beans in the whole district. Nobody believes it until they do the sum.
+
+> Stop and think: a country grows by 2 % a year. After how many years will it have about doubled?
+Answer: 70 ÷ 2 = **35 years**.
+[exercise]
+Q: A population grows by 3.5 % a year. In how many years does it double, by the rule of 70?
+A: 20
+Why: 70 ÷ 3.5.
+
+Q: What shape has growth with a brake?
+a) an S
+b) a J
+c) a circle
+A: a
+Why: It becomes level at the carrying capacity.
+
+Q: The lily covers the pond on day 30, doubling daily. On which day was a quarter covered?
+A: 28
+Why: Day 29: half, day 28: a quarter.
+[/exercise]
+# 3. The pyramid: reading a people
+A *population pyramid* shows how many there are of each **age**, boys and men on the left, girls and women on the right. Children at the bottom, old people at the top.
+[picture: pop-pyramids | Wide at the bottom: many children. Straight: in balance. | Two pyramids: left a wide base with steep steps marked growing fast, right a nearly straight tower marked stable; ages from 0 to 80 at the side, male left, female right]
+| Shape | What it says | Example |
+| wide base, pointed | many births, many die early; **grows fast** | Malawi, Niger |
+| straight like a tower | births = deaths; stable | Sweden |
+| narrow base | few children, many old people; shrinks | Japan |
+**In Malawi** about **43 in 100** people are under 15. They need food, school and vaccines, but do not earn yet. They are called *dependants*, just like old people.
+
+**Dependency ratio** = (under 15 + over 64) ÷ (15 to 64) × 100.
+> Example: 440 children, 30 old people, 530 in between: 470 ÷ 530 × 100 ≈ **89**. So 100 who can work care for 89 others.
+
+**The good news:** when the base gets narrower, there comes a time with **many** who work and few children. If these young people have gone to school, a country can become rich in those years. This is called the *demographic dividend*.
+
+> Think of: a family cart. If two pull and eight sit on it, it goes slowly. If five pull and three sit on it, it runs. The same family, only some years later. So it is with a whole country.
+
+> Try it: a pyramid is suddenly narrow between 30 and 45 years. What may have happened?
+Answer: Many people of that age have **died** (as of AIDS in the 1990s), or they have **gone away** to work, for example to South Africa. Or fewer were born at that time.
+[exercise]
+Q: What does a wide base of the pyramid mean?
+a) many old people
+b) many children
+c) many men
+A: b
+Why: At the bottom stand the youngest.
+
+Q: 400 children, 50 old people and 500 in between: what is the dependency ratio?
+A: 90
+Why: 450 ÷ 500 × 100.
+
+Q: Which shape has a population that stays the same?
+a) nearly a straight tower
+b) a wide triangle
+c) upside-down triangle
+A: a
+Why: As many are born as die.
+[/exercise]
+# 4. What it does to land, water and school
+| Where | What happens |
+| **field** | pieces get smaller; no fallow, soil is used up |
+| **forest** | firewood and charcoal; bare hills, soil washes away |
+| **water** | queues; boreholes dry up; dirty rivers |
+| **lake** | too many nets, fish get smaller |
+| **school** | over 100 in a class |
+| **health** | too few nurses; diseases spread faster when people live close together |
+| **work** | many young people, few jobs; moving to the towns |
+| **town** | huts on steep slopes, no drains, cholera |
+[picture: pop-effects | More people, the same hill, the same water. | Left a hill with trees, a few houses, a clear river; right the same hill bare with stumps and gullies, many houses, a queue of buckets at a pump]
+**But honestly:** numbers alone are not to blame. One person in a rich country often uses as much energy as a whole street here. And more people also means more hands, ideas and markets. The question is: does everything else grow along, **school, work, harvest**?
+
+**Carrying capacity** can be raised: manure and fertiliser, better seed, irrigation, trees on the field, other work than farming. It can also be **destroyed**: if the soil is gone, the limit sinks.
+
+> Real life: Ask an old person in your village: "Where did you fetch firewood when you were ten? And where now? How long did it take?" The answer is often "behind the house" then, and "two hours" today. This is population biology without a single book. Write it down. It is real data.
+
+> Imagine: a mango for one: feast. For two: good. For five: everybody gets a slice. For twenty: everybody licks a finger. The mango is not worse than before. But now there are two ways: fewer hands for each mango, **or** plant more mango trees. A clever village does both.
+
+> Stop and think: a hill gives 400 bundles of firewood a year without harm. Each family needs 20. How many families can live from it for good? What happens with 30 families?
+Answer: 400 ÷ 20 = **20 families**. With 30 families 600 bundles are cut: 200 too many. Each year there is less forest, so the next year it gives even less. The limit sinks.
+[exercise]
+Q: What is carrying capacity?
+a) how many an area can feed for good
+b) how much a lorry can carry
+c) the number of births
+A: a
+Why: Without destroying the land.
+
+Q: A forest grows by 300 bundles a year, 450 are cut. How many bundles too many is that?
+A: 150
+Why: 450 − 300.
+
+Q: Which step can raise the carrying capacity?
+a) cutting all the trees
+b) fewer schools
+c) manure, better seed and irrigation
+A: c
+Why: The same land gives more.
+[/exercise]
+# 5. Finding a balance
+**What makes birth rates fall?** Not force. Look at countries where it has worked:
+1. **Girls stay at school.** With secondary school they marry later and have about half as many children.
+2. **Children survive.** Who is sure that the children will live does not need eight to keep three.
+3. **Family planning** is there, free, and both partners decide.
+4. **Work and savings** for old age, not only children as insurance.
+
+**Spacing:** at least **2 years** from a birth to the next pregnancy. So the mother's body recovers, the older child is breastfed longer, and both live more safely.
+
+**Family planning methods** (see Reproduction): implant, injection, pill, condom, coil, operation, natural methods. The health centre gives advice, free of charge, to men too.
+[picture: pop-school | The strongest brake is a school bag. | Two lines of steps: a girl with a book goes up steps marked school, work, two or three healthy children; below a path marked married at 15 with many small children]
+**What not?** Nobody may be forced, neither to have children nor not to have any. China's one-child rule brought much suffering. Each couple decides **freely**, with good knowledge.
+
+> Think of: planting maize. If you put six seeds into each hole, you do not get six times as many cobs. You get six thin stalks. With two, well fed, there is more in the store in the end. That is no lack of love for maize. It is care.
+
+> Stop and think: why does vaccinating children make the population grow **slower** in the long run, though fewer die?
+Answer: At first it grows, as more live. But after some years parents see: our children survive. Then they decide for **fewer**. So has it gone in nearly every country.
+[exercise]
+Q: What lowers the birth rate most surely without force?
+a) longer schooling for girls
+b) less food
+c) closing clinics
+A: a
+Why: They marry later and decide for themselves.
+
+Q: How many years should lie between a birth and the next pregnancy, at least?
+A: 2
+Why: For the health of mother and child.
+
+Q: Who should decide about the number of children?
+a) the neighbours
+b) the couple, freely and well informed
+c) the chief alone
+A: b
+Why: It is a right.
+[/exercise]
+# Practical: The pyramid of our own village
+## What you want to find out
+How many people of which age live in twenty households, and how large the birth and death rate is.
+## Keep safe
+Go in pairs and by day. Ask the **village head** for permission first. Introduce yourselves, explain what it is for, and accept a "no" kindly. **Write no names.** About deaths ask gently, or leave it out.
+## What you need
+- a table prepared on paper, a pencil, squared paper, a ruler
+- a letter from the school
+
+**No laboratory?** The village **is** the laboratory. If you cannot go out, ask every learner in your class about the people in their own household, without names: forty learners give about two hundred people.
+## What you do
+1. Prepare a table: age groups 0–9, 10–19, 20–29 … 70 and over; male and female.
+2. Choose 20 households **by chance**: for example every fifth house along the path.
+3. At each ask: how many live here? Age and sex? How many were born in the last 12 months? How many died? How many moved in or away?
+4. Put a stroke for each person into the right box.
+5. Add up. Work out the percentage of each group.
+6. Draw the pyramid: males to the left, females to the right, youngest at the bottom.
+7. Work out birth rate, death rate and dependency ratio.
+[picture: pop-practical | Strokes in a table become bars, and bars become a pyramid. | Left a tally table with age groups and strokes for male and female; an arrow; right a pyramid with bars of matching length]
+## What you write down
+| Age | Male | Female |
+| 0–9 | 18 | 17 |
+| 10–19 | 14 | 15 |
+| 20–29 | 8 | 10 |
+| 30–39 | 6 | 7 |
+| 40–49 | 4 | 5 |
+| 50–59 | 3 | 3 |
+| 60 and over | 2 | 3 |
+Altogether **115** people; 4 births, 1 death.
+## What it tells you
+- Under 20 years: 64 of 115 = **56 %**. A very young village.
+- Birth rate: 4 ÷ 115 × 1 000 ≈ 35 per thousand.
+- Between 20 and 29 there are fewer men than women: perhaps they work in town.
+## What can go wrong
+- With only 115 people a single birth changes the rate by nearly 9. So say "about", and ask more households.
+- Old people often do not know their year of birth. Ask about events: "Were you at school when Malawi became independent (1964)?"
+- Only houses by the road are asked: bias.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| birth rate = number of births | births for every **1 000** people | otherwise you cannot compare |
+| 3 % is hardly anything | doubles in **23 years** | growth on growth |
+| density = number of people | people ÷ **area** | |
+| emigration = moving in | **e**migration = **e**xit | immigration = in |
+| the pyramid shows wealth | it shows **age** and sex | |
+| family planning = no children | the number and **time** one wants | spacing |
+# Where you will meet it
+- **In the census:** every ten years, questions at your door.
+- **In planning:** how many teachers, clinics and boreholes?
+- **In the family:** talking about spacing and school.
+- **In Mathematics:** exponential growth is the same as interest at the bank.
+# In short
+- Rate = number ÷ population × 1 000.
+- Change = births + in − deaths − out.
+- 70 ÷ per cent = years to double.
+- Wide base: many children, grows fast.
+- Carrying capacity: how many the land feeds for good.
+- School for girls, children who survive, planning, freely chosen.
+
+Now tell somebody the riddle of the water lily. Let them guess the day on which the pond is half full, and then explain what it has to do with us.
+[end exercise]
+Q: What is the birth rate measured in?
+a) births for each village
+b) births for every 1 000 people in a year
+c) births in a day
+A: b
+Why: So one can compare.
+
+Q: 10 000 people, 380 births, 90 deaths. What is the natural increase in one year, in people?
+A: 290
+Why: 380 − 90.
+
+Q: By how many per cent is that?
+A: 2.9 %
+Why: 290 ÷ 10 000 × 100.
+
+Q: What is emigration?
+a) people move away
+b) people move in
+c) people are born
+A: a
+Why: E like exit.
+
+Q: 45 000 people live on 150 km^2. What is the density?
+A: 300
+Why: 45 000 ÷ 150.
+
+Q: Which of these makes a population smaller?
+a) immigration
+b) vaccines
+c) a high death rate
+A: c
+Why: More runs out of the bucket.
+
+Q: What does a pyramid with a narrow base show?
+a) few children are being born
+b) many children are being born
+c) nobody grows old
+A: a
+Why: The population will shrink.
+
+Q: At 1 % a year, in how many years does a population double?
+A: 70
+Why: 70 ÷ 1.
+
+Q: What happens when more wood is cut than grows?
+a) the forest gets larger
+b) the carrying capacity sinks
+c) nothing
+A: b
+Why: Less forest gives even less wood.
+
+Q: Which is a good reason for spacing children?
+a) It is a rule of fashion
+b) The mother has to hide
+c) Mother and children are healthier
+A: c
+Why: The body needs about two years.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: A district of 80 000 has 2 400 births in a year. What is the birth rate per thousand?
+A: 30
+Why: 2 400 ÷ 80 000 × 1 000.
+
+Q: In the same district 720 people die. What is the death rate per thousand?
+A: 9
+Why: 720 ÷ 80.
+
+Q: By how many per cent does it grow, without moving?
+A: 2.1 %
+Why: 30 − 9 = 21 per thousand.
+
+Q: Why did the population rise so quickly after 1950?
+a) The birth rate suddenly doubled
+b) The death rate fell thanks to medicine, vaccines and clean water
+c) People became taller
+A: b
+Why: The hole in the bucket became smaller.
+
+Q: What does the letter S stand for with growth curves?
+a) slow start, fast rise, then level
+b) sudden crash
+c) no growth at all
+A: a
+Why: The environment puts on the brake.
+
+Q: Which age group is at the very top of a pyramid?
+a) babies
+b) school children
+c) the oldest people
+A: c
+Why: It starts with the youngest at the bottom.
+
+Q: 600 under 15, 60 over 64, 660 in between. What is the dependency ratio?
+A: 100
+Why: 660 ÷ 660 × 100.
+
+Q: Which is a sign that the carrying capacity has been passed?
+a) there is more and more fallow land
+b) soil is washed away and harvests fall
+c) the forest spreads
+A: b
+Why: More is taken than grows again.
+
+Q: A town has 50 000 people. 1 500 are born, 500 die, 800 move in and 300 move out. How many live there afterwards?
+A: 51500
+Why: 50 000 + 2 300 − 800.
+
+Q: What is the demographic dividend?
+a) a time with many working people and few dependants
+b) a tax for large families
+c) money from the census
+A: a
+Why: If they are educated and find work.
+
+Q: Why do many young men leave a village?
+a) They dislike maize
+b) The census tells them to
+c) They look for work in towns or abroad
+A: c
+Why: So the pyramid is narrow there on the left.
+
+Q: Which sentence about family planning is right?
+a) It is only for women
+b) Both partners can get advice, and decide freely
+c) It is forced on people
+A: b
+Why: At every health centre, free of charge.
+[/quiz]
+[assignment]
+Instructions: Show your working. Total: 40 marks.
+
+Q: A district has 120 000 people on 800 km^2. In one year there were 4 200 births and 1 080 deaths, 900 moved in and 600 moved out. Work out density, birth rate, death rate, natural increase in per cent, and the population at the end of the year. [12]
+A: Density 150 per km² (2). Birth rate 35 (2), death rate 9 (2) per thousand. Increase 26 per thousand = 2.6 % (2). 120 000 + 5 100 − 1 680 = 123 420 (4).
+
+Q: Draw a graph of the population of Malawi: 1966: 4; 1977: 5.5; 1987: 8; 1998: 10; 2008: 13; 2018: 17.5 million. Read off the number for 1993, estimate it for 2030, and say why an estimate can be wrong. [10]
+Paper: grid
+A: Axes with even steps and units (3), points (3), curve (1). About 9 million in 1993 (1). About 23 to 25 million in 2030 (1). Birth rate, diseases or moving may change (1).
+
+Q: Sketch the pyramids of a country that grows fast and one that stays the same. Label axes and explain two differences. [8]
+Paper: blank
+A: Both shapes right (4), age and male and female labelled (2). Wide base: many births; straight sides: few die young, as many births as deaths (2).
+
+Q: "More children mean more hands for work and care when we are old." Write what is right about it, and two points against it, with reasons. [4]
+A: Right: help on the field and in old age where there is no pension (1). Against: land is divided, less food and school for each (2), two with a good education can often help more (1).
+
+Q: Ask two old people **in your village** how forest, water, fields and the number of houses were when they were children. Compare with today, and suggest two things your village could do. [6]
+Paper: lines
+A: Honest reports from two people, no names needed (2). Comparison of at least three points (2). Two sensible suggestions, for example planting trees, better stoves, manure, keeping girls at school (2).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 35 marks.
+
+Q: In a survey of 200 people these numbers were found:
+
+| Age | 0–14 | 15–29 | 30–44 | 45–64 | 65+ |
+| Male | 45 | 24 | 15 | 10 | 3 |
+| Female | 44 | 29 | 16 | 10 | 4 |
+
+a) Draw the pyramid. b) What per cent are under 15? c) Work out the dependency ratio. d) Name one thing that is striking, and give a possible reason. [17]
+Paper: grid
+A: a) Youngest at the bottom (1), male left and female right (1), bars of right length (5), labels (1). b) 89 ÷ 200 × 100 = 44.5 % (3). c) 96 ÷ 104 × 100 = 92 (3). d) Fewer men than women from 15 to 29 (1), they may have gone away to work (2).
+
+Q: Yeast cells were counted in sugar water:
+
+| Time (h) | 0 | 2 | 4 | 6 | 8 | 10 | 12 |
+| Cells (thousand in 1 ml) | 5 | 10 | 20 | 40 | 62 | 70 | 70 |
+
+a) Draw the curve. b) During which time did they double every 2 hours? c) Why does it become level? d) How is it like human population, and how is it not? [12]
+Paper: grid
+A: a) Axes (2), points and smooth curve (3). b) From 0 to 6 hours (2). c) Sugar runs out, alcohol poisons them: carrying capacity (2). d) Like: growth has a limit. Not like: people can plan, trade and invent (3).
+
+Q: Describe how you would choose households for a survey so that the result is fair, and name two rules for dealing with the people you ask. [6]
+A: By chance, for example every fifth house or numbers from a hat (2), from all parts of the village, enough of them (1). Ask for permission, explain the purpose, no names, accept a no (3).
+[/practical questions]

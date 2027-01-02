@@ -1,0 +1,498 @@
+Title: Twenty thousand breaths a day: the human respiratory system
+Topic: Human respiratory system
+Summary: You breathe about twenty thousand times a day and hardly ever think of it. We follow one breath down to the smallest bag in the lungs, see how air gets in without being sucked by a hand, and what smoke does there.
+Objectives:
+- Name the parts of the respiratory system in order, and say what each does
+- Explain how ribs and diaphragm move air in and out
+- Explain how the alveoli are suited to gas exchange
+- Compare breathed-in with breathed-out air, and test for carbon dioxide
+- Work out breathing rate and the volume of air breathed
+- Explain the harm of smoking and smoke, and name diseases of the lungs
+===
+# Why this matters to you
+Hold your breath. Now. Count slowly.
+
+At twenty it gets uncomfortable. At forty your belly begins to jerk. At sixty most people can think of nothing else in the world but **air**. You can live weeks without food, three days without water, and only a few minutes without oxygen.
+
+And still many lungs are treated badly. Your mother cooks beans for three hours in a small kitchen without a window, and coughs every night. An uncle smokes "only ten a day". A cousin has asthma, and when an attack comes, nobody in the house knows what to do. The neighbour has been coughing for five weeks and says "it will pass". Perhaps it is TB, which can be healed, if he **goes**.
+
+Whoever understands how lungs work cooks differently, sits differently beside a person in an attack, and knows after which week a cough belongs to the clinic.
+[picture: brt-life | Smoke, a wheezing chest, a long cough: three lungs that need help. | Three pictures: a person cooking over a smoky fire in a closed room; a person holding the chest with an inhaler; a person coughing with a calendar showing three weeks]
+# Before we start
+## What is this topic about?
+> Imagine: a market with one single gate. Every five seconds a crowd comes in with goods (oxygen), sells them, loads rubbish (carbon dioxide) and goes out through the **same** gate. Behind the stalls a river flows by, the blood, which takes the goods away at once and brings new rubbish. If the gate gets narrow or the stalls fall down, the whole town gets too little. Your lungs are this market.
+
+## What you need from before
+- Cells need oxygen to set energy free from glucose (respiration). Carbon dioxide is the waste.
+- Diffusion: from where there is much to where there is little.
+- Red blood cells carry oxygen.
+- **Breathing** moves air. **Respiration** happens in every cell. These are two things!
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| trachea | windpipe |
+| bronchus, bronchi | branch to one lung, branches to both |
+| bronchiole | a tiny branch |
+| alveolus, alveoli | tiny air bag, air bags |
+| diaphragm | sheet of muscle below the lungs |
+| pleura | two smooth skins round the lungs |
+| cilia | tiny hairs that sweep |
+| tidal volume | air in one calm breath |
+# 1. The way of the air
+[picture: brt-system | From the nose down to the bags: wide road, branches, twigs, leaves. | Head and chest with nose, throat, voice box, trachea with rings, two bronchi, bronchioles, lungs, ribs and the curved diaphragm, each named]
+1. **Nose:** hairs hold back dust, mucus catches germs, blood vessels make the air warm and damp. The mouth can do none of this well.
+2. **Throat** (pharynx): crossing of food and air. The **epiglottis** shuts the windpipe when you swallow.
+3. **Voice box** (larynx): two vocal cords. Put a finger there and hum!
+4. **Trachea:** about 11 cm long. Rings of **cartilage**, shaped like a C, hold it open. Feel them at your neck. Why not full rings? At the back lies the gullet, and a big bite needs room.
+5. **Two bronchi**, one for each lung.
+6. **Bronchioles:** finer and finer, like twigs, without cartilage.
+7. **Alveoli:** about 300 to 500 million tiny bags.
+
+**The cleaning service.** The wall of trachea and bronchi has two kinds of cells. One makes sticky **mucus**, in which dust and germs get caught. The other has **cilia**, which beat and sweep the mucus up, towards the throat, day and night. There you swallow it without noticing, and stomach acid does the rest.
+
+> Think of: an upside-down tree. The trunk is the trachea, the big branches are the bronchi, the twigs the bronchioles, and the leaves are the alveoli. And just like a real tree its leaves are there for exchanging gases.
+
+> Stop and think: why is it better to breathe through the nose than through the mouth?
+Answer: The nose **cleans**, **warms** and **moistens** the air, and smells whether something is burning or bad. So less dust, and fewer germs reach the lungs.
+[exercise]
+Q: In which order does the air go in?
+a) bronchi, trachea, alveoli
+b) alveoli, bronchioles, nose
+c) trachea, bronchi, bronchioles, alveoli
+A: c
+Why: From the trunk to the leaves.
+
+Q: What keeps the windpipe open?
+a) rings of cartilage
+b) bones
+c) mucus
+A: a
+Why: They are shaped like a C.
+
+Q: What do the cilia do?
+a) They take in oxygen
+b) They sweep mucus with dust upwards
+c) They make sounds
+A: b
+Why: Smoke makes them lame.
+[/exercise]
+# 2. How air gets in: a trick with room
+Lungs have **no muscles**. They cannot suck. And still air flows in. How?
+
+Here is the rule: **more room, less pressure; less room, more pressure.** And air always flows from high to low pressure.
+| | **Breathing in** | **Breathing out** (at rest) |
+| muscles between the ribs (outer) | pull together | relax |
+| ribs | **up and out** | down and in |
+| diaphragm | pulls together, becomes **flat** | relaxes, becomes a **dome** |
+| room in the chest | **larger** | smaller |
+| pressure | falls | rises |
+| air | flows **in** | flows **out** |
+[picture: brt-move | In: ribs up, diaphragm flat, more room. Out: ribs down, diaphragm up, less room. | Two chests side by side: left wide with arrows up and a flat diaphragm, air going in; right narrow with a domed diaphragm, air going out]
+**Feel it:** put one hand on your ribs, the other on your belly. Breathe in deeply. The ribs go up, and the belly goes out, as the diaphragm pushes down.
+
+The **pleura** are two smooth skins with a little liquid between them. They let the lungs slide without rubbing, and hold them to the chest wall like two wet panes of glass. If a knife or a rib makes a hole there, air gets in between, and the lung falls in on itself.
+
+> Imagine: a syringe without a needle. You pull the piston back. Do you suck with your mouth? No. You have only made **more room**, and the air outside pushes itself in. The piston is your diaphragm. It does not pull air. It makes room, and the air comes by itself.
+
+> Try it: a person has hiccups. Which muscle is jerking there?
+Answer: The **diaphragm**. It suddenly pulls together, air rushes in, and the vocal cords snap shut: hic!
+[exercise]
+Q: What does the diaphragm do when you breathe in?
+a) It rises into a dome
+b) It becomes flat
+c) It stays still
+A: b
+Why: So the chest gets longer.
+
+Q: What happens to the pressure in the chest when there is more room?
+a) It falls
+b) It rises
+c) It stays the same
+A: a
+Why: So air flows in from outside.
+
+Q: Why do the lungs not rub against the ribs?
+a) They do not touch anything
+b) They are made of cartilage
+c) The pleura and its liquid make them slide
+A: c
+Why: Two smooth wet skins.
+[/exercise]
+# 3. The exchange: 300 million tiny bags
+Each alveolus is as small as a grain of fine sand, and round it lies a net of capillaries. Here oxygen goes **in**, and carbon dioxide goes **out**. By diffusion, without any work.
+
+**Why it goes so well, in five words:**
+1. **Many:** spread out, about 70 m^2, as large as a good classroom.
+2. **Thin:** the wall is one cell thick, and the capillary too.
+3. **Moist:** oxygen first dissolves in a film of water.
+4. **Much blood:** it carries the oxygen away at once, so the gradient stays steep.
+5. **Fresh air:** each breath renews it.
+[picture: brt-alveolus | Two walls, each one cell thick. Oxygen in, carbon dioxide out. | One large air bag with a capillary curving round it: blue blood coming in, red blood going out; an arrow oxygen from the bag to the blood, an arrow carbon dioxide from the blood to the bag]
+**What comes in, what goes out?**
+| Gas | In | Out |
+| oxygen | 21 % | 16 % |
+| carbon dioxide | 0.04 % | **4 %** |
+| nitrogen | 78 % | 78 % |
+| water vapour | it varies | much |
+| warmth | like outside | about 34 °C |
+Look: there is still 16 % oxygen in the air you breathe out. That is why one can save somebody by **mouth-to-mouth** breathing!
+
+And nitrogen? In and out, unchanged. The body cannot use it.
+
+## Slowly, once more: one breath, seen from inside
+You are an oxygen particle. Let us call you Oxy. You are floating in front of a nose.
+
+**Whoosh.** More room has been made inside. The pressure falls, and you are carried in with the stream. Hairs: you are so small that you slip through. The speck of dust next to you gets stuck. It is warm and damp. **Down** the wide pipe, with rings in its wall. A fork: you take the left bronchus, a bit narrower as the heart needs room. A fork again. And again. Twenty-three times! The pipe is now thinner than a hair. And then: a small round room. An **alveolus**. Dead end.
+
+The wall is wet. You dissolve in the water. On this side there are many like you, on the other side only few, for the blood that comes has given its oxygen away. So you drift across: **one** cell, and **one** more cell, and you are in the blood. A large red disc swims by. Haemoglobin grips you: "Get in!" At the same moment CO_2 jumps out of the plasma, across the other way, and is blown out with the next breath.
+
+The whole crossing has taken less than a quarter of a **second**. You are already on your way to the heart.
+
+> Imagine: a long fence between two villages, with a gate in only one place. Everything takes ages. Now build 300 million gates, and make the fence as thin as paper. And on the other side stand carts that leave at once. That is a lung.
+
+> Stop and think: a person's alveoli have grown together into few large bubbles (emphysema). What is the trouble?
+Answer: The **surface** is much smaller. Less oxygen gets into the blood in the same time. The person is out of breath after a few steps.
+[exercise]
+Q: How thick is the wall of an alveolus, in cells?
+A: 1
+Why: The way is as short as possible.
+
+Q: How many per cent of oxygen are still in breathed-out air, about?
+A: 16 %
+Why: That is why mouth-to-mouth breathing helps.
+
+Q: By what process does oxygen go into the blood?
+a) osmosis
+b) diffusion
+c) digestion
+A: b
+Why: From much to little.
+
+Q: Which gas stays the same, in and out?
+a) nitrogen
+b) oxygen
+c) carbon dioxide
+A: a
+Why: 78 % both ways.
+[/exercise]
+# 4. Breaths in numbers
+At rest you breathe about **15 times a minute**, each time about **0.5 litres** (tidal volume).
+= 15 x 0.5 = 7.5 litres each minute
+= 7.5 x 60 = 450 litres each hour
+**When running:** 40 breaths with 2.5 litres: 100 litres a minute!
+
+- **Vital capacity:** breathe in as deeply as you can, and blow everything out: about 3 to 5 litres.
+- **Residual volume:** about 1.2 litres always stay in, otherwise the lungs would stick together.
+[picture: brt-graph | Small waves at rest. One deep breath in and out shows the vital capacity. | A graph of the volume of the lungs against time: small even waves marked 0.5 litres, then one high peak and a deep valley marked vital capacity, below it a band marked stays in]
+**Who gives the order to breathe?** The brain. But it does not measure the oxygen. It measures the **carbon dioxide** in the blood! When you run, more CO_2 is made, and the brain says: "Faster! Deeper!" That is also why holding your breath becomes unbearable: too much CO_2.
+
+**After a race** you go on panting, although you are sitting down. In your muscles there is *lactic acid*, made without oxygen. To clear it away you need extra oxygen: the **oxygen debt**.
+
+> Think of: a smoke alarm in a kitchen. It does not ring when there is too little fresh air. It rings when there is too much **smoke**. Your brain is built like that too: it takes care of the rubbish, and the fresh air comes along.
+
+> Try it: a girl breathes 18 times a minute with 0.4 litres each. How many litres is that in 10 minutes?
+Answer: 18 × 0.4 = 7.2 litres a minute. × 10 = **72 litres**.
+[exercise]
+Q: 20 breaths of 0.5 litres each: how many litres in one minute?
+A: 10
+Why: 20 × 0.5.
+
+Q: Which gas in the blood makes you breathe faster?
+a) nitrogen
+b) oxygen
+c) carbon dioxide
+A: c
+Why: The brain measures it.
+
+Q: Why do you go on panting after a race?
+a) to clear away lactic acid with extra oxygen
+b) out of habit
+c) because the heart stands still
+A: a
+Why: The oxygen debt is paid back.
+[/exercise]
+# 5. Smoke and sick lungs
+**What is in cigarette smoke?**
+| Substance | What it does |
+| **tar** | sticks to the lungs, makes the cilia lame, causes **cancer** |
+| **nicotine** | makes you addicted, narrows vessels, raises the blood pressure |
+| **carbon monoxide** | takes the place of oxygen on the haemoglobin |
+| hot smoke and soot | wears away the alveoli |
+Since the cilia are lame, the mucus lies there. What is left is **coughing**: "smoker's cough". A baby in the womb gets less oxygen and is born too small. Whoever sits beside a smoker smokes along.
+
+**Kitchen smoke** does nearly the same. A smoky fire indoors: as bad as many cigarettes a day. Help: cook outside or with a window and a chimney, dry wood, a better stove, and keep small children away.
+[picture: brt-smoke | Left the brooms sweep. Right they lie flat, and the dirt stays. | Two walls of a windpipe: left cells with upright hairs, and mucus with dust moving up; right cells with flat hairs, thick mucus and black tar]
+**Diseases:**
+| Disease | Signs | What to do |
+| **asthma** | bronchioles narrow, whistling, short of breath | **let the person sit up**, loosen clothes, blue inhaler, calm; no better: hospital |
+| **TB** | cough longer than **2 weeks**, night sweats, loss of weight | sputum test, 6 months of tablets, free |
+| **pneumonia** | fever, fast breathing, chest drawn in, above all in small children | **the same day** to the clinic |
+| bronchitis | cough with much mucus | warm drinks, no smoke |
+| lung cancer | cough with blood, loss of weight | hospital; mostly through smoking |
+
+> Real life: Count the breaths of a small child with a cough while it is **calm**, for a full minute. From 2 months to 1 year **50 or more**, from 1 to 5 years **40 or more** in a minute mean fast breathing: perhaps pneumonia. Go to the health centre the same day. This is exactly how health workers in the villages do it. With a watch and your knowledge you can save a brother or a sister.
+
+[picture: brt-count | A calm child, a watch, a full minute. This can save a life. | A calm small child with arrows up and down beside the chest, a clock showing one minute, a table: under 1 year 50, 1 to 5 years 40]
+> Stop and think: your friend has an asthma attack. People crowd around, somebody lays them down, somebody gives water. What do you do?
+Answer: Send the crowd away: **air**. Let the friend **sit up**, a bit forward, arms on a table. Give the **inhaler**. Speak calmly and breathe slowly along. If it is no better after ten minutes, or the lips turn blue: to the hospital at once. Never lay them down.
+[exercise]
+Q: Which substance makes smokers addicted?
+a) tar
+b) nicotine
+c) water vapour
+A: b
+Why: It gets into the brain in seconds.
+
+Q: After how many weeks of coughing should one have a TB test at the latest?
+A: 2
+Why: The earlier, the better it heals, and the fewer are infected.
+
+Q: What does carbon monoxide do?
+a) It takes the place of oxygen in the blood
+b) It cleans the lungs
+c) It feeds the cilia
+A: a
+Why: It holds on to haemoglobin much more tightly.
+[/exercise]
+# Practical: Limewater, and a lung in a bottle
+## What you want to find out
+A: Whether breathed-out air has more carbon dioxide than breathed-in air. B: How a diaphragm moves air. C: How running changes breathing.
+## Keep safe
+**Blow** into limewater, never suck: it burns the mouth. Goggles. A new straw for everyone. Who has asthma or is ill only counts and writes in part C.
+## What you need
+- limewater, two glasses or tubes, two straws, a stop-watch
+- a plastic bottle of 1.5 litres, two balloons, a straw or pipe, clay or chewing gum, a knife
+- a partner, paper for a table
+
+**No laboratory?** Limewater: stir a spoon of builder's lime into a bottle of water, let it stand for a day, and pour off the **clear** part carefully. A phone is a stop-watch.
+## What you do
+**A:** Two glasses with the same amount of limewater. Into the first one you blow gently through the straw. Through the second you press ordinary air with a bicycle pump or an empty squeezy bottle. Time how long each takes to turn milky.
+
+**B:** Cut the bottom off the bottle. Tie one balloon to the straw, put it in through the neck, and seal with clay. Cut the other balloon and stretch it over the bottom. Pull the skin down, and let it go.
+
+**C:** Count your partner's breaths for one minute at rest. Then run on the spot for 3 minutes. Count again at once, and every minute until all is as it was.
+[picture: brt-practical | Pull the skin down: more room, and the balloon fills by itself. | Left two glasses of limewater, one milky with a straw, one clear with a pump; right a cut bottle with a balloon on a straw inside and a stretched balloon as the bottom, drawn twice: skin flat and balloon small, skin pulled down and balloon large]
+## What you write down
+| Part | Result |
+| A: breathed out | milky after 15 s |
+| A: ordinary air | milky only after more than 10 min |
+| B: skin down | balloon **gets larger** |
+| C: rest / straight after / 1 / 2 / 3 / 4 min | 16 / 38 / 30 / 23 / 18 / 16 |
+## What it tells you
+- A: Breathed-out air contains about a hundred times as much CO_2.
+- B: The skin is the diaphragm, the bottle the chest, the balloon a lung, the straw the windpipe. Nobody blew into the balloon: more **room** was enough.
+- C: Muscles need more oxygen and make more CO_2. After 4 minutes the debt is paid.
+## What can go wrong
+- B: air leaks at the neck or at the skin. Use more clay.
+- B is only a model: the bottle does not move, but real **ribs** do.
+- C: whoever knows that they are being counted breathes differently. Hold the wrist as if you were taking the pulse, and count the chest.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| breathing = respiration | breathing moves air, respiration frees **energy** in cells | two things |
+| we breathe in oxygen and out carbon dioxide only | in both there is mostly **nitrogen** | look at the table |
+| the air blows up the lungs, so the chest gets larger | the chest gets larger, **so** air flows in | room first |
+| the lungs have muscles | ribs and diaphragm do the work | lungs are like sponges |
+| the brain notices too little oxygen | it notices too much **CO_2** | |
+| lay down somebody with asthma | **sit** them up | so there is more room |
+# Where you will meet it
+- **In the kitchen:** window, chimney, dry wood.
+- **In sport:** training makes deeper breaths, so fewer are needed.
+- **At the clinic:** counting breaths, sputum tests, inhalers.
+- **Next:** bones and muscles, which use all this oxygen.
+# In short
+- Nose, trachea, bronchi, bronchioles, alveoli.
+- In: ribs up, diaphragm flat, more room, less pressure.
+- Alveoli: many, thin, moist, much blood, fresh air.
+- In 21 % O_2, 0.04 % CO_2; out 16 % and 4 %.
+- Breaths × tidal volume = litres in a minute.
+- Tar, nicotine, carbon monoxide. Cough over 2 weeks: test.
+
+Now let somebody at home put their hands on their ribs and belly, and explain to them what moves and why the air comes in.
+[end exercise]
+Q: Where does the gas exchange take place?
+a) in the trachea
+b) in the alveoli
+c) in the nose
+A: b
+Why: There the walls are thin and full of blood.
+
+Q: Which part shuts the windpipe during swallowing?
+a) the diaphragm
+b) the pleura
+c) the epiglottis
+A: c
+Why: So no food gets into the lungs.
+
+Q: What happens to the ribs when you breathe in?
+a) They move up and out
+b) They move down and in
+c) They stay still
+A: a
+Why: So the chest becomes wider.
+
+Q: How many litres are breathed in an hour with 12 breaths a minute of 0.5 litres?
+A: 360
+Why: 6 litres × 60.
+
+Q: With which substance does one test for carbon dioxide?
+a) iodine
+b) limewater
+c) Biuret
+A: b
+Why: It turns milky.
+
+Q: Which part of smoke causes cancer?
+a) water
+b) oxygen
+c) tar
+A: c
+Why: It lies in the lungs for years.
+
+Q: Why are the alveoli moist?
+a) so that oxygen can dissolve
+b) because of the rain
+c) so that they shine
+A: a
+Why: Only then can it pass through the wall.
+
+Q: At rest 15 breaths, after running 42. How many more is that in one minute?
+A: 27
+Why: 42 − 15.
+
+Q: What is the tidal volume?
+a) all the air in the lungs
+b) the air in one calm breath
+c) the air that always stays in
+A: b
+Why: About half a litre.
+
+Q: What should somebody with an asthma attack do?
+a) lie flat
+b) run a little
+c) sit up and use the inhaler
+A: c
+Why: And all around keep calm.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: In the bottle model, what does the stretched skin at the bottom stand for?
+a) the diaphragm
+b) the ribs
+c) the heart
+A: a
+Why: Pulled down, it makes more room.
+
+Q: What is the difference between breathing and respiration?
+a) There is none
+b) Breathing moves air, respiration sets energy free in cells
+c) Respiration is only for plants
+A: b
+Why: One happens in the chest, the other in every cell.
+
+Q: How many times as much CO_2 is in breathed-out air (4 %) as in fresh air (0.04 %)?
+A: 100
+Why: 4 ÷ 0.04.
+
+Q: Which wall lines the trachea?
+a) smooth bone
+b) skin with nails
+c) cells with cilia and cells that make mucus
+A: c
+Why: They catch and sweep out dust.
+
+Q: A swimmer breathes 30 times a minute with 2 litres each. How many litres is that in 5 minutes?
+A: 300
+Why: 60 × 5.
+
+Q: Why does the oxygen in the alveolus go into the blood and not the other way?
+a) There is less of it in the blood that arrives
+b) The blood sucks
+c) The brain orders it
+A: a
+Why: Diffusion goes from much to little.
+
+Q: What happens when air gets between the two skins of the pleura?
+a) Nothing
+b) The lung falls in on itself
+c) The lung gets larger
+A: b
+Why: It is no longer held to the chest wall.
+
+Q: Why does a woman who smokes often have a smaller baby?
+a) She eats more
+b) The baby smokes too much air
+c) Carbon monoxide means less oxygen for the baby
+A: c
+Why: It needs it to grow.
+
+Q: What happens to the bronchioles in asthma?
+a) They become narrow and full of mucus
+b) They become wider
+c) They turn to bone
+A: a
+Why: Hence the whistling.
+
+Q: A child of two years breathes 52 times a minute while calm and has a fever. What is right?
+a) wait a week
+b) go to the health centre today
+c) give it cola
+A: b
+Why: 40 or more at that age is fast breathing.
+
+Q: What fills the oxygen debt after a race?
+a) sleeping at once
+b) eating salt
+c) deep and fast breathing for some minutes
+A: c
+Why: It removes the lactic acid.
+
+Q: Why can mouth-to-mouth breathing help?
+a) In breathed-out air there is still 16 % oxygen
+b) It is pure oxygen
+c) It warms the feet
+A: a
+Why: Enough to keep the brain alive.
+[/quiz]
+[assignment]
+Instructions: Total: 40 marks.
+
+Q: Draw the human respiratory system and label ten parts. Show the way of the air with arrows. [12]
+Paper: blank
+A: Right shape and order (3). Nose, throat, epiglottis, voice box, trachea, bronchus, bronchiole, alveoli, lung, ribs, diaphragm, pleura: ten of them (8). Arrows (1).
+
+Q: Explain step by step how you breathe in and how you breathe out. Use the words muscle, ribs, diaphragm, room, pressure. [9]
+A: In: muscles between the ribs pull together (1), ribs up and out (1), diaphragm flat (1), more room (1), pressure falls and air flows in (1). Out: muscles relax (1), ribs down, diaphragm a dome (1), less room, pressure rises (1), air flows out (1).
+
+Q: Name five ways in which alveoli are suited to gas exchange, with the reason for each, and say what happens to them in a heavy smoker. [8]
+A: Many: surface (1), thin: short way (1), moist: dissolves (1), much blood: steep gradient (1), fresh air renewed (1). Walls break down to large bubbles, less surface, tar (2), short of breath (1).
+
+Q: A boy breathes 16 times a minute with 0.5 litres at rest, and 36 times with 1.5 litres while playing football. Work out the volume in a minute for both, and how many times more it is. Explain why the body needs this. [6]
+A: 8 litres (1) and 54 litres (1); 54 ÷ 8 = 6.75 times (2). Muscles need more oxygen for energy, and more carbon dioxide must go (2).
+
+Q: Look at the kitchen **in your home or at a neighbour's**. Describe where the smoke goes, who breathes it, and make three suggestions that cost little. [5]
+A: An honest description with place, openings and people (2). For example cooking outside or at the window, dry wood, an opening in the roof, a clay stove, keep small children away (3).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 36 marks.
+
+Q: The apparatus has two flasks of limewater, A and B, joined so that air comes in through A and goes out through B. a) In which one does the limewater turn milky first? b) What does this show? c) Why is flask A there at all? d) Draw the apparatus with the right lengths of the tubes. e) Name one safety rule. [14]
+Paper: blank
+A: a) In B (2). b) Breathed-out air has more carbon dioxide (2). c) It shows how much is in the air breathed in: the control (2). d) In each flask the tube bringing air dips into the limewater, the other ends above it (4), labels (2). e) Breathe gently, do not suck up limewater, clean mouthpiece (2).
+
+Q: The breaths of two learners were counted each minute:
+
+| Time (min) | 0 | 1 run | 2 run | 3 | 4 | 5 | 6 |
+| Alice | 14 | 24 | 30 | 20 | 15 | 14 | 14 |
+| Aaron | 18 | 34 | 42 | 36 | 30 | 24 | 19 |
+
+a) Draw both lines in one graph. b) Who is better trained? Give two reasons. c) Explain why the lines do not fall at once after the run. d) How do you make sure that the counting is right? [14]
+Paper: grid
+A: a) Axes with units (2), both lines right (4), a key (1). b) Alice (1): fewer breaths at rest, and quicker back to normal (2). c) Oxygen debt, lactic acid has to go, much CO_2 in the blood (2). d) Count a whole minute, repeat, without the person noticing (2).
+
+Q: Describe the model with a bottle and two balloons. Name what each part stands for, and give two ways in which the model is not like a real chest. [8]
+A: Bottle: chest, balloon inside: lung, straw: trachea, stretched skin: diaphragm (4). Skin down, balloon larger (2). The bottle does not move like ribs, there is only one lung, no pleura, a real diaphragm is a dome: two of them (2).
+[/practical questions]

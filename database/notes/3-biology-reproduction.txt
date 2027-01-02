@@ -1,0 +1,456 @@
+Title: How a human life begins: reproduction
+Topic: Reproduction
+Summary: From two cells that one cannot even see properly a child grows in forty weeks. Calmly, clearly and without giggling we learn how the body gets ready for it, how a pregnancy begins and grows, and how one protects oneself.
+Objectives:
+- Describe the changes of puberty, and say which hormones cause them
+- Name the parts of the male and female reproductive systems and their work
+- Explain the menstrual cycle with its days and hormones
+- Follow fertilisation, implantation, pregnancy and birth
+- Explain the work of the placenta, the umbilical cord and breast milk
+- Explain how pregnancy and sexually transmitted infections are prevented
+===
+# Why this matters to you
+At thirteen it begins. The voice jumps about. Hair grows in places where there was none. One morning a girl finds blood on her clothes and thinks that she is ill. Nobody has told her anything. At school somebody laughs. She stays at home for four days, and next month again. In a year she has missed many weeks of school, only because nobody spoke about it.
+
+Or this: a boy has heard from his friends that "the first time nothing can happen". That is **wrong**. And the price is paid by a girl of sixteen who leaves school, a baby that is born too small, and two families that are no longer on speaking terms.
+
+What people do not know fills up with fear and rumours. What they **do** know they can talk about calmly. Here you learn it as it is in the body: as clearly as the heart or the lungs. It is nothing to laugh about, and nothing to be ashamed of.
+[picture: hrep-life | Questions that everyone has. Here are the answers. | Four clothed young people of different heights with question bubbles: Am I ill? Why does my voice jump? Is it normal? Whom can I ask?]
+# Before we start
+## What is this topic about?
+> Imagine: a book of building plans in two volumes. The mother has one volume, and the father the other. Each alone is useless: half of the pages are missing. Only when both are laid together can one build. The father's volume is as small as a speck of dust and can swim. The mother's is larger, for she packs food for the first days along with it. And then a house is built from it that has never been there before: **you**.
+
+## What you need from before
+- A cell has a nucleus with the plans (chromosomes).
+- Hormones are messengers in the blood.
+- Diffusion: from much to little, through thin walls.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| gamete | sex cell: sperm or egg |
+| fertilisation | the nuclei of sperm and egg join |
+| zygote | the first cell of a new human being |
+| ovulation | an egg leaves the ovary |
+| menstruation | the lining of the womb comes away with some blood |
+| implantation | the tiny embryo settles in the lining |
+| placenta | the place of exchange between mother and baby |
+| contraception | preventing a pregnancy |
+# 1. The body changes: puberty
+Between about 9 and 16 years a small gland below the brain (*pituitary*) wakes up. It sends hormones to the ovaries and testes, and these make their own.
+| | Girls | Boys |
+| hormone | **oestrogen** (and progesterone) | **testosterone** |
+| begins | about 9 to 14 | about 10 to 15 |
+| changes | breasts grow, hips become wider, periods begin | voice breaks, beard, broader shoulders, sperm is made |
+| in both | growing quickly, hair under the arms and round the sex organs | the same, and sweat, pimples, strong feelings |
+[picture: hrep-puberty | One early, one late. Both are right. | A line of six clothed young people from small to tall with the ages 9, 11, 13, 13, 16, 19 below; two of them aged 13 of quite different heights]
+Everybody has their **own clock**. Who begins at 15 is as healthy as who begins at 10.
+
+What you can do: wash every day, fresh clothes, sleep, eat well (girls need **iron**: beans, green leaves, small fish, some meat), and talk with somebody you trust.
+
+> Think of: a mango tree. Some trees in the village bear in November, others only in January. Nobody says the late tree is ill. In the end all of them have mangoes.
+
+> Stop and think: a boy's voice jumps from deep to high in the middle of a word. What is going on?
+Answer: **Testosterone** makes the voice box larger and the vocal cords longer and thicker. Until the muscles are used to it, the voice jumps. After some months it is over.
+[exercise]
+Q: Which hormone brings the changes in boys?
+a) insulin
+b) testosterone
+c) oestrogen
+A: b
+Why: It is made in the testes.
+
+Q: Where are the first signals of puberty made?
+a) in the pituitary gland below the brain
+b) in the stomach
+c) in the lungs
+A: a
+Why: Its hormones wake the ovaries and testes.
+
+Q: Alice is 14 and has no periods yet. What is right?
+a) She is ill
+b) She must take tablets
+c) This can be quite normal; at 16 one asks at the clinic
+A: c
+Why: Everybody has their own clock.
+[/exercise]
+# 2. The organs and the two cells
+**In a woman** (all inside the body):
+| Part | Work |
+| two **ovaries** | store and ripen the eggs; make oestrogen and progesterone |
+| two **oviducts** | catch the egg and carry it; here **fertilisation** happens |
+| **uterus** (womb) | strong muscle, lined with blood vessels; the baby grows here |
+| **cervix** | narrow neck of the womb, nearly closed |
+| **vagina** | way to the outside; birth canal |
+[picture: hrep-female | Two stores, two ways, one room. | A simple chart of the female organs from the front: two ovaries, two oviducts, uterus with lining, cervix, vagina, each named]
+**In a man:**
+| Part | Work |
+| two **testes** | make sperm and testosterone |
+| **scrotum** | skin bag that holds them outside the body: 2 to 3 °C cooler, as sperm need it |
+| **sperm ducts** | carry the sperm |
+| **glands** (prostate, seminal vesicles) | add liquid with sugar: together this is **semen** |
+| **urethra** and **penis** | lead semen or urine out, never both at once |
+[picture: hrep-male | The way of the sperm as a road map. | A chain of boxes with arrows: testis makes sperm, sperm duct, glands add liquid, urethra, out]
+**The two cells:**
+| | **Sperm** | **Egg** |
+| size | tiny: 0.05 mm long, mostly tail | 0.1 mm, just visible |
+| how many | 200 to 300 million at a time | mostly **one** in a month |
+| moves | swims with its tail | is carried |
+| carries along | mitochondria for energy, a cap with enzymes | food store |
+| lives | up to 5 days in the womb | about **1 day** |
+| chromosomes | **23** | **23** |
+[picture: hrep-cells | Small and quick, large and well supplied. | A large round egg cell with nucleus, food store and jelly coat; beside it small sperm cells with head, middle piece and tail, each part named]
+23 + 23 = **46**: the full number. The egg always carries an X. The sperm carries X or Y: with X it will be a girl, with Y a boy. So it is the **sperm** that decides. To blame a woman because there are "only girls" is wrong, and the man is not to blame either: it is chance.
+
+> Imagine: a letter and a parcel. The letter is thin and quick, and 200 million of them are sent, because most get lost. The parcel is large, full of food, and there is only one. One single letter arrives, and then the door closes.
+
+> Stop and think: why do the testes hang outside the body, where they are much less protected?
+Answer: Sperm ripen best at about **35 °C**. Inside it is 37 °C: too warm. It is a cooling bag.
+[exercise]
+Q: Where are the eggs kept?
+a) in the uterus
+b) in the ovaries
+c) in the cervix
+A: b
+Why: About one ripens in a month.
+
+Q: How many chromosomes does a human egg cell have?
+A: 23
+Why: Half of 46.
+
+Q: Who decides whether the child will be a boy or a girl?
+a) the mother alone
+b) what the mother eats
+c) the chromosome in the sperm, X or Y
+A: c
+Why: The egg always carries X.
+[/exercise]
+# 3. The cycle: once round in about 28 days
+Each month the womb prepares a room for a guest. If nobody comes, it is cleared out, and everything starts again.
+| Days | What happens | Hormone |
+| **1–5** | **menstruation**: the lining comes away with some blood | both are low |
+| **6–13** | a new lining grows; an egg ripens | **oestrogen** rises |
+| **14** (about) | **ovulation**: the egg leaves the ovary | (LH from the pituitary) |
+| **15–28** | the lining is kept thick and soft | **progesterone** is high |
+| then | no pregnancy: progesterone falls → day 1 | |
+[picture: hrep-cycle | Clear out, build up, egg, wait. And again from the beginning. | A circle with 28 days: red days 1 to 5 menstruation, green 6 to 13 lining grows, a mark at 14 ovulation, amber 15 to 28 lining is kept]
+28 is only the **mean**. 21 to 35 days are normal, and with young girls it often jumps about. So nobody can rely on "safe days".
+
+**The fertile days:** sperm live up to 5 days, the egg 1 day. So about day **9 to 15**, and since ovulation can move, earlier or later too.
+
+**When you have your period:** it is not an illness, not dirt and no curse. Change the pad or cloth every 4 to 6 hours, wash cloths with soap and dry them **in the sun**. You may bath, cook, go to school and play football. For cramps: warmth and gentle moving. Go to the clinic if it is very strong or lasts longer than 7 days.
+
+## Slowly, once more: one month in the womb
+Think of the womb as a guest house. **Day 1:** no guest came last month, so the old mattress is thrown out. That is the blood: about three to five spoonfuls, no more, even if it looks like a lot. **Day 6:** all clean. The ovary says "Get ready!" (oestrogen), and a new soft mattress grows, full of fine blood vessels. At the same time an egg is ripening. **Day 14:** pop! The egg leaves the ovary, and the fringes of the oviduct catch it. Now the door is open for **one** day. **Day 15:** the empty shell in the ovary turns yellow (*corpus luteum*) and calls: "Keep the bed warm!" (progesterone). **Day 20, 22, 25:** the room is waiting. **If a guest comes** (an embryo), it sends a message itself: "I am here!" Progesterone stays high, and the mattress stays. No period comes. That is often the first sign of a pregnancy. **If nobody comes:** day 28, the yellow body gives up, progesterone falls, the vessels close, the mattress comes away. **Day 1.**
+
+> Imagine: a mother who cooks an extra plate each evening, because a visitor might come. Nobody came? Then she does not keep the plate for weeks. She clears it away and cooks a fresh one tomorrow. That is no failure. That is good housekeeping.
+
+> Try it: a girl's period begins on 3 March. Her cycle is 28 days. On which date is the next one to be expected?
+Answer: 3 March + 28 days = **31 March**. (Write it into a calendar: then you are prepared.)
+[exercise]
+Q: What happens about day 14?
+a) menstruation
+b) ovulation
+c) birth
+A: b
+Why: The egg leaves the ovary.
+
+Q: Which hormone keeps the lining thick after ovulation?
+a) progesterone
+b) insulin
+c) testosterone
+A: a
+Why: When it falls, menstruation comes.
+
+Q: A cycle lasts 30 days and began on 1 June. On which day of July does the next begin?
+A: 1
+Why: June has 30 days.
+
+Q: What is a period?
+a) an illness
+b) a punishment
+c) the lining of the womb coming away
+A: c
+Why: Healthy and normal.
+[/exercise]
+# 4. Forty weeks: from one cell to a child
+1. **Meeting:** during sexual intercourse semen gets into the vagina. Sperm swim through cervix and womb into the oviducts. Of 250 million a few hundred arrive.
+2. **Fertilisation** in the **oviduct:** one sperm gets through. The coat of the egg closes at once. Both nuclei join: a *zygote*.
+3. **Dividing:** 2, 4, 8, 16 … while it is carried along to the womb.
+4. **Implantation:** after about 6 to 7 days it settles in the lining.
+5. **Embryo** (to week 8): heart beats, organs form. **Foetus** (from week 9): it grows.
+[picture: hrep-journey | It begins in the oviduct and settles down in the womb. | A chart of one ovary, oviduct and half of the womb: egg, sperm meeting it in the oviduct, then 2, 4, 8 cells and a ball that settles in the lining, numbered 1 to 5]
+| Week | Size like | What it can do |
+| 4 | a poppy seed | |
+| 8 | a bean | the heart beats |
+| 12 | a lemon | all organs are there |
+| 20 | a banana | mother feels it kicking |
+| 28 | an aubergine | may survive with help |
+| 40 | a pumpkin, about 3 kg | ready |
+**The placenta: a market without a shared road.** Mother's blood and baby's blood flow close past each other, but do **not mix**. Only a very thin wall lies between.
+- To the baby: oxygen, glucose, amino acids, minerals, antibodies.
+- To the mother: carbon dioxide, urea.
+- It also lets through: **alcohol, nicotine, some medicines**, HIV and malaria can do harm here.
+The *umbilical cord* joins baby and placenta. The *amniotic fluid* protects like a cushion of water.
+[picture: hrep-placenta | Close together, never mixed. What is good goes over, and so does poison. | A schematic womb with a small foetus in fluid, cord and placenta; beside it an enlarged thin wall: mother's vessel and baby's vessel with arrows oxygen and food one way, carbon dioxide and urea the other]
+**Birth:** the cervix opens, the womb contracts (labour pains), the baby comes head first. The cord is clamped and cut, and it does not hurt. Then the placenta comes. Always with a **trained** helper, at a health centre: bleeding can become dangerous within minutes.
+
+**Breast milk:** the first, yellow milk (*colostrum*) is full of antibodies: the **first vaccination**. Never throw it away! Six months **only** breast milk, not even water.
+
+> Real life: A pregnant woman needs at least **eight** visits to the antenatal clinic, the first in the first three months: blood pressure, blood, iron and folic acid tablets, malaria tablets, a mosquito net, HIV test. If a mother has HIV and takes her medicine (ART) every day, her child is almost always born **without** HIV. Who knows that will go along with their sister.
+
+> Think of: two houses wall to wall with a thin fence between. The families hand each other salt and fish through the fence. But nobody ever climbs over. So mother and child may even have different blood groups.
+
+> Stop and think: a pregnant aunt says: "One beer will not hurt the child, it has its own blood." What do you say?
+Answer: Yes, it has its own blood, but **alcohol** goes through the placenta. The child's liver is far too small to break it down. Its brain may be harmed for life. There is no amount known to be safe: better none at all.
+[exercise]
+Q: Where does fertilisation take place?
+a) in the ovary
+b) in the oviduct
+c) in the vagina
+A: b
+Why: There egg and sperm meet.
+
+Q: What goes from the baby to the mother through the placenta?
+a) oxygen
+b) glucose
+c) carbon dioxide
+A: c
+Why: Waste goes to the mother, who breathes it out.
+
+Q: How many weeks does a pregnancy last about, counted from the last period?
+A: 40
+Why: Roughly nine months.
+
+Q: Why is the first yellow milk so good?
+a) It is full of antibodies
+b) It is old
+c) It makes the baby sleep
+A: a
+Why: It protects like a vaccination.
+[/exercise]
+# 5. Protecting yourself and others
+**Too early is dangerous.** Under 18 the pelvis is often not yet wide enough: long labour, tears (*fistula*), death of mother or child happen more often. And school is over for many.
+
+| Method | How it works | Also protects against infections? |
+| **waiting** (abstinence) | no sperm, no egg | **yes** |
+| **condom** | a cover that holds sperm back | **yes**, if used rightly every time |
+| injection, pill, implant | hormones: no ovulation | no |
+| coil (IUD) | no fertilisation or implantation in the womb | no |
+| operation | ducts are closed | no |
+| counting days | avoids fertile days | no; very unsafe with young people |
+[picture: hrep-protect | Only two of them guard against infections too. | Four shields with words: waiting and condom with two ticks each for pregnancy and infections; injection or pill and coil with one tick and one cross]
+**Sexually transmitted infections (STIs):** HIV, syphilis, gonorrhoea, chlamydia, hepatitis B. Signs: discharge, sores, burning when passing urine, pain in the belly, or **nothing at all**. So: **test**. Most can be healed, and HIV can be treated well. Both partners must be treated, otherwise it comes back.
+
+**No means no.** Nobody has the right to touch you if you do not want it: no friend, no teacher, no relative. It is never your fault. Talk to somebody you trust, and go to a health centre or the One Stop Centre **at once**: within **72 hours** medicine can prevent HIV, and within 5 days a pregnancy can be prevented. The child helpline in Malawi is **116**, free of charge.
+
+> Imagine: a road with a bridge. You may drive over it, but only once it is finished. Who drives on to it too early does not only fall in himself. Your body and your life are still building. To wait is not weak. It is clever building.
+
+> Try it: a friend says: "The first time one cannot get pregnant." Explain what is true.
+Answer: The egg does not know whether it is the first time. Ovulation can come even **before** the very first period. If sperm and egg meet, a pregnancy begins: the first time or the hundredth.
+[exercise]
+Q: Which method also protects against HIV?
+a) a condom
+b) the pill
+c) the injection
+A: a
+Why: It keeps the liquids apart.
+
+Q: Within how many hours must HIV protection medicine be started after an emergency?
+A: 72
+Why: The sooner the better.
+
+Q: How does the injection prevent pregnancy?
+a) It kills the sperm in the man
+b) It closes the vagina
+c) Its hormones stop ovulation
+A: c
+Why: No egg, no fertilisation.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| fertilisation happens in the womb | in the **oviduct** | the womb is for growing |
+| the baby shares the mother's blood | the bloods **never mix** | exchange through a thin wall |
+| the baby breathes in the womb | oxygen comes through the **placenta** | the lungs are still full of liquid |
+| urethra = uterus | urethra: urine; uterus: **womb** | two quite different things |
+| the mother decides on boy or girl | the **sperm**, by chance | X or Y |
+| the first milk is bad | it is the **best** | antibodies |
+# Where you will meet it
+- **With yourself:** periods, voice, growing up.
+- **In the family:** going along to the antenatal clinic.
+- **In farming:** heat, mating and gestation of cows, goats and pigs follow the same laws.
+- **Next:** genetics: how the plans from both parents are mixed.
+# In short
+- Oestrogen, progesterone, testosterone.
+- Ovary → oviduct (fertilisation) → womb (implantation) → birth.
+- Cycle: 1–5 blood, 14 ovulation, then progesterone.
+- 23 + 23 = 46. X or Y comes from the sperm.
+- Placenta: exchange without mixing.
+- Waiting or condom protect against both. Help: clinic, 116.
+
+Now explain to a younger brother or sister, or to a friend, calmly and in proper words what a period is. So one child less will be afraid.
+[end exercise]
+Q: What is a zygote?
+a) an unfertilised egg
+b) the first cell after fertilisation
+c) a hormone
+A: b
+Why: Both nuclei have joined.
+
+Q: Which organ makes sperm?
+a) the testis
+b) the prostate
+c) the bladder
+A: a
+Why: And testosterone as well.
+
+Q: What does the umbilical cord do?
+a) It feeds the mother
+b) It holds the womb
+c) It joins the baby to the placenta
+A: c
+Why: Blood vessels run in it.
+
+Q: How many chromosomes has a human body cell?
+A: 46
+Why: 23 from each parent.
+
+Q: On about which day of a cycle of 28 days does ovulation happen?
+A: 14
+Why: In the middle.
+
+Q: How long should a baby get only breast milk, in months?
+A: 6
+Why: Not even water.
+
+Q: What is the amniotic fluid for?
+a) as a cushion against knocks
+b) as drinking water for the mother
+c) for making blood
+A: a
+Why: The baby floats in it.
+
+Q: Which sentence about periods is right?
+a) One must not bath
+b) One must not cook
+c) One may do everything as usual
+A: c
+Why: It is no illness.
+
+Q: Which infection can be passed on without any signs?
+a) none
+b) HIV
+c) a broken leg
+A: b
+Why: So one should be tested.
+
+Q: Why do testes lie outside the body?
+a) There it is a little cooler
+b) There is more light
+c) There is no room inside
+A: a
+Why: Sperm need about 35 °C.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: Which hormone makes the lining grow in the first half of the cycle?
+a) testosterone
+b) oestrogen
+c) insulin
+A: b
+Why: It comes from the ovary.
+
+Q: The egg lives 1 day, sperm up to 5 days. Ovulation is on day 14. What is the earliest day on which intercourse could lead to a pregnancy?
+A: 9
+Why: 14 − 5. But ovulation may move.
+
+Q: What stops a second sperm from getting in?
+a) The sperm fight
+b) The womb closes
+c) The coat of the egg changes at once
+A: c
+Why: So the number of chromosomes stays right.
+
+Q: Where does implantation take place?
+a) in the lining of the womb
+b) in the ovary
+c) in the placenta
+A: a
+Why: About a week after fertilisation.
+
+Q: After how many divisions are there 16 cells out of one?
+A: 4
+Why: 2, 4, 8, 16.
+
+Q: Why must the mother's blood and the baby's not mix?
+a) It would be too red
+b) The blood groups may differ, and the pressure would be too high
+c) The baby has no blood
+A: b
+Why: So a thin wall keeps them apart.
+
+Q: Which adaptation helps a sperm to swim?
+a) a food store
+b) a jelly coat
+c) a tail, and mitochondria for energy
+A: c
+Why: The way is very long for it.
+
+Q: A woman with HIV is pregnant. What is best for the child?
+a) She takes her ART every day
+b) She stops all medicine
+c) Nothing can be done
+A: a
+Why: Then the child is nearly always born without HIV.
+
+Q: What is a sign for going to the clinic?
+a) a period of 5 days
+b) bleeding for longer than 7 days
+c) a cycle of 30 days
+A: b
+Why: Very long or strong bleeding must be looked at.
+
+Q: Which method prevents pregnancy but not infections?
+a) waiting
+b) a condom
+c) an implant
+A: c
+Why: Its hormones stop ovulation only.
+
+Q: What does colostrum contain in large amounts?
+a) antibodies
+b) alcohol
+c) urea
+A: a
+Why: They protect the newborn child.
+
+Q: A family has five girls. What is true?
+a) The mother did something wrong
+b) Each time it was chance which sperm arrived
+c) The sixth must be a boy
+A: b
+Why: Every time the chance is about one half again.
+[/quiz]
+[assignment]
+Instructions: Write in correct biological words. Total: 40 marks.
+
+Q: Describe the menstrual cycle of 28 days. Draw a time line, mark four stages, and name the hormone that matters most in each half. [10]
+Paper: blank
+A: Time line from 1 to 28 (2). Menstruation 1 to 5 (1), lining grows 6 to 13 (1), ovulation about 14 (1), lining kept 15 to 28 (1). Oestrogen first half (1), progesterone second half (1). When it falls, menstruation (2).
+
+Q: Compare sperm and egg in a table with five rows, and explain for three features how they help the cell in its work. [8]
+A: Size, number, movement, store, life span or chromosomes: five rows (5). For example tail for swimming, mitochondria for energy, food store for the first days (3).
+
+Q: Explain what the placenta does. Name three things going each way or to the baby, and two harmful ones, and say why the bloods do not mix. [9]
+A: Exchange by diffusion through a thin wall with large surface (2). Oxygen, glucose, amino acids, antibodies to the baby (3). Carbon dioxide and urea back (1). Alcohol, nicotine, germs (2). Different groups, pressure of the mother's blood too high (1).
+
+Q: Name four methods of contraception, say how each one works, and which also protects against infections. [8]
+A: Four methods (4), how each one works (3). Waiting and condoms also guard against infections (1).
+
+Q: Write a short, friendly text (about ten sentences) for younger learners **in your village** about one of these: first period, why a girl should stay at school, why one goes to the antenatal clinic. Put right at least one wrong rumour. [5]
+Paper: lines
+A: Right facts (2), friendly and understandable (1), one rumour named and corrected with a reason (2).
+[/assignment]
