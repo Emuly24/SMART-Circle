@@ -1,0 +1,445 @@
+Title: The address on paper: coordinates and graphs
+Topic: Coordinates and graphs
+Summary: Two numbers are enough to find any place on a map or a sheet of paper. We learn to read and plot points in all four quarters, to turn a rule into a table and the table into a line, and to read stories out of graphs: of tanks that fill and buses that stop.
+Objectives:
+- Read and plot points with positive and negative coordinates
+- Make a table of values for a rule such as y = 2x + 1
+- Draw the straight line and read values from it
+- Say what steep, flat, rising and falling lines mean
+- Read and tell the story of a graph from real life
+===
+# Why this matters to you
+You order a parcel and send your location with the phone. On the way there go two numbers, something like −15.38 and 35.32. With these two alone the driver finds your house among millions. In chess, in a game on the phone, in the seats of a theatre, on a map in geography: everywhere a place has **an address made of two things**.
+
+And a **graph** is the quickest way in the world to tell a story with numbers. The nurse looks for one second at the line in the baby's health book and knows: this child has gained no weight for two months. In a table she would have to search. The line shouts it out.
+
+Whoever can draw and read graphs wins easy marks in mathematics, physics, biology, chemistry, geography and agriculture. Six subjects, one skill. It is worth doing it slowly and properly here.
+[picture: graph-life | Two numbers find a place, and a line tells a story. | Left a phone with a map pin and two numbers; right a baby weighed and a growth line that becomes flat, with an exclamation mark]
+# Before we start
+## What is this topic about?
+> Imagine: you stand at the gate of the school and want to tell a visitor where the library is. "**Four** steps to the right, and then **three** steps up the hill." With this they find it at once. The gate is the beginning for both of you. If you say only "four", they do not know. If you swap the two, they stand in front of the latrine. Two numbers, a fixed beginning, a fixed order: this is the whole secret of coordinates.
+
+First we learn to give and find addresses. Then a rule makes many addresses, and these lie on a line. And in the end we read lines like a story.
+
+## What you need from before
+- Directed numbers: where is −3?
+- Putting numbers in: what is 2x + 1 for x = −2?
+- A ruler and squared paper.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| axis, axes | the two number lines that cross |
+| origin | the point (0, 0), where they cross |
+| coordinates | the address of a point: (x, y) |
+| quadrant | one of the four quarters |
+| plot | put a point in its place |
+| table of values | x on top, y below |
+| gradient | how steep a line is |
+| intercept | where the line cuts an axis |
+# 1. The address of a point
+Take **two** number lines. One lies flat: the **x-axis**. The other stands up: the **y-axis**. They cross at nought, and this point is called the **origin**.
+
+Each point gets two numbers in brackets: **(x, y)**.
+- The first: how far to the **right** (+) or to the **left** (−).
+- The second: how far **up** (+) or **down** (−).
+
+> Remember: First along the **corridor**, then up the **stairs**. Nobody can climb the stairs before they have got to them. And x comes before y, in the alphabet as well.
+
+> Example: Plot (4, 3). Begin at the origin. 4 steps to the right. 3 steps up. Make a small cross.
+
+> Example: Plot (−2, 5). From the origin 2 to the **left**, then 5 up.
+[picture: graph-plane | First along the corridor, then up the stairs. | A grid with both axes from minus 5 to 5; the points A (4, 3), B (−2, 4), C (−3, −2), D (3, −4) with dashed ways to A]
+## Four quarters
+The axes cut the paper into four **quadrants**. They are counted against the clock, beginning at the top right.
+| Quadrant | x | y | Example |
+| 1st, top right | + | + | (4, 3) |
+| 2nd, top left | − | + | (−2, 4) |
+| 3rd, bottom left | − | − | (−3, −2) |
+| 4th, bottom right | + | − | (3, −4) |
+
+A point **on** the x-axis has no height, so y = 0: (5, 0). A point on the y-axis has x = 0: (0, 5). These two are mixed up most often of all. Say it slowly: (0, 5): nought steps along, five up. So you stay at the foot of the stairs, and go straight up.
+
+> Think of: seats in a big church. "Row 4, place 7" and "row 7, place 4" are two different seats. If you swap them, you sit on somebody's lap. (4, 7) and (7, 4) are not the same point either.
+
+[picture: graph-swap | Swap the two numbers, and you stand in another place. | A grid with the point (4, 1) at the library and the point (1, 4) somewhere else, both with their dashed ways from the gate]
+
+> Stop and think: A (1, 2), B (5, 2) and C (5, 6) are three corners of a square. Where is D?
+Answer: At (1, 6): below A, so x = 1, and as high as C, so y = 6.
+[exercise]
+Q: In (7, 2), what does the 2 say?
+a) how far to the right
+b) how far up
+c) the distance from the origin
+A: b
+Why: The second number is y: up the stairs.
+
+Q: Where is (−4, −1)?
+a) top left
+b) bottom right
+c) bottom left
+A: c
+Why: Left and down.
+
+Q: Which point lies on the y-axis?
+a) (0, −3)
+b) (−3, 0)
+c) (3, 3)
+A: a
+Why: Its x is 0.
+
+Q: You start at (2, 1) and go 5 to the left. What is the new x?
+A: -3
+Why: 2 − 5.
+[/exercise]
+# 2. Drawing axes that are good
+Half the marks are often for the axes, before one point has been drawn! So:
+1. Look at the table: what is the smallest, what is the largest x? And y?
+2. Choose a **scale**: one big box for 1, 2, 5 or 10. Use as much of the paper as possible.
+3. **Equal steps** all along. Write the numbers **on the lines** and not in the boxes.
+4. Draw the axes with a ruler, arrows at the ends, and write x and y.
+5. Small thin crosses (×) for the points, no fat dots.
+
+The two axes may have different scales: for example 1 box for 1 hour, and 1 box for 10 km. But on **one** axis all steps must be equal.
+[picture: graph-axes | The steps must be equal. Otherwise the graph tells lies. | Left an axis with 0, 1, 3, 4, 8 in equal distances and a cross; right an axis with 0, 2, 4, 6, 8 and a tick]
+> Imagine: a ruler on which the centimetres are sometimes long and sometimes short. Nobody could measure with it. An axis with unequal steps is such a broken ruler. A straight line on it suddenly has a bend that does not exist at all.
+
+> Stop and think: your y values go from 0 to 85, and you have 10 big boxes. Which scale do you choose?
+Answer: 1 box for 10. Then 85 fits, and one can read easily. 1 box for 9 would fit too, but nobody can count well in nines.
+[exercise]
+Q: Where do you write the numbers on an axis?
+a) in the middle of the boxes
+b) exactly on the lines
+c) anywhere
+A: b
+Why: So that one can find the place of each value.
+
+Q: Which scale is good for values from 0 to 48 on 10 boxes?
+a) 1 box for 5
+b) 1 box for 1
+c) 1 box for 7
+A: a
+Why: 50 fits, and one counts easily in fives.
+
+Q: May x and y have different scales?
+a) no, never
+b) only in physics
+c) yes, as long as each has equal steps
+A: c
+Why: For example hours and kilometres.
+[/exercise]
+# 3. From a rule to a line
+The rule is y = 2x + 1. In words: "Take x, double it, add one." We feed it with several numbers and write down what comes out:
+
+| x | −2 | −1 | 0 | 1 | 2 | 3 |
+| 2x | −4 | −2 | 0 | 2 | 4 | 6 |
+| + 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| **y** | **−3** | **−1** | **1** | **3** | **5** | **7** |
+
+Each column is an address: (−2, −3), (−1, −1), (0, 1) … Plot all of them. What do you see? They stand in a **straight line**, like well-trained soldiers. Draw the line with a ruler through all of them, and a little beyond.
+[picture: graph-line | The table gives points, and the points give a line. | A table of values for y = 2x + 1 and the graph with the points −3 to 7 joined by a straight line]
+- For a line two points would be enough. Take a **third one** as a guard: if it does not lie on the line, you have miscalculated somewhere.
+- If one point falls out of the line, do **not** bend the line. Check this one point. Mostly a minus was lost.
+
+> Example: Does (4, 9) lie on y = 2x + 1? Put x = 4 in: 2 × 4 + 1 = 9 ✓. **Yes.** And (5, 12)? 2 × 5 + 1 = 11. **No.**
+
+**Reading:** What is y for x = 1.5? Go from 1.5 on the x-axis up to the line, and then across to the y-axis: 4. And backwards too: for which x is y = 6? From 6 across to the line and down: 2.5. The line knows also those values that were not in the table.
+
+> Think of: a washing line between two posts. The posts are two points that you calculated. But you can hang things up anywhere between them. Every point on the line makes the rule true, and no point beside it does.
+
+> Stop and think: y = 5 − x. Where does the line cut the x-axis?
+Answer: There y = 0: 0 = 5 − x, so x = 5. At (5, 0).
+[exercise]
+Q: y = 3x − 2. What is y when x = 3?
+A: 7
+Why: 9 − 2.
+
+Q: y = 4 − 2x. What is y when x = −1?
+A: 6
+Why: 4 − (−2) = 6.
+
+Q: Which point lies on y = x + 5?
+a) (5, 0)
+b) (1, 5)
+c) (2, 7)
+A: c
+Why: 2 + 5 = 7.
+
+Q: One of six points does not lie on your line. What do you do?
+a) bend the line
+b) calculate this point again
+c) rub out all points
+A: b
+Why: Probably a sign was lost.
+[/exercise]
+# 4. Steep, flat, rising, falling
+Look at y = 2x + 1 once more. For each step to the right the line goes **2 up**. This 2 is the number in front of x. It is called the **gradient**. And at x = 0 the line stands at **1**. This is the number without an x: where the line **starts** on the y-axis.
+= y = 2x + 1: 2 up for each step, starting at 1
+
+| Rule | For each step to the right | Cuts the y-axis at | It looks |
+| y = 2x + 1 | 2 up | 1 | rising, steep |
+| y = x + 1 | 1 up | 1 | rising, less steep |
+| y = −x + 5 | 1 **down** | 5 | falling |
+| y = 3 | nothing | 3 | flat |
+| x = 2 | – | – | straight up |
+[picture: graph-steep | The number in front of x says how steep, the number behind it says where the line starts. | Four lines on one grid: y = 2x + 1, y = x + 1, y = −x + 5 and the flat y = 3]
+**x = 2** surprises many people. It means: all points with x equal to 2, whatever y may be: (2, 0), (2, 1), (2, 5) … They stand above one another. So the line goes straight **up**, and not across. And y = 3 lies flat, at the height of 3.
+[picture: graph-upright | All points with x = 2 stand above one another. All points with y = 3 lie side by side. | Left a grid with the points (2, 0), (2, 1), (2, 2), (2, 3) on an upright red line; right a grid with a flat blue line at the height 3]
+
+Two lines with the **same gradient** are **parallel**: y = 2x + 1 and y = 2x + 4 never meet.
+
+> Imagine: a hill. Somebody who walks from left to right goes up when the gradient is positive, and down when it is negative. With gradient 0 they walk on a flat road. The larger the number, the more they pant.
+
+> Stop and think: a line goes through (0, 2) and rises by 3 for each step. What is its rule?
+Answer: y = 3x + 2. Start at 2, and 3 up for each step.
+[exercise]
+Q: How much does y = 4x + 7 rise for each step to the right?
+A: 4
+Why: The number in front of x.
+
+Q: Where does y = 4x + 7 cut the y-axis?
+A: 7
+Why: At x = 0 only the 7 is left.
+
+Q: Which line falls?
+a) y = 3x − 5
+b) y = −2x + 8
+c) y = 6
+A: b
+Why: The number in front of x is negative.
+
+Q: The line y = −1 is …
+a) flat
+b) straight up
+c) slanting
+A: a
+Why: y is −1 everywhere.
+[/exercise]
+# 5. Graphs that tell stories
+A tank holds 20 litres. Every minute 5 litres run in.
+| Minutes | 0 | 1 | 2 | 3 | 4 |
+| Litres | 20 | 25 | 30 | 35 | 40 |
+
+The rule is litres = 5 × minutes + 20. It starts at 20, and rises by 5 for each minute. Here the gradient has a **meaning**: how fast the water runs in.
+[picture: graph-tank | It starts at 20 and rises by 5 each minute. | Left a tank with a tap, filled to 20 litres; right a graph through 20, 25, 30, 35, 40]
+
+## The way of a bus
+On the x-axis is the time, on the y-axis the way from home.
+| Line | What is happening |
+| rising | the bus drives away |
+| steeper | it drives faster |
+| flat | it **stands** |
+| falling | it comes back |
+| at the bottom | it is home again |
+[picture: graph-bus | Rising: away. Flat: standing. Falling: back home. | A graph of way against time: rising from 7 to 8 o'clock to 40 km, flat until 9, rising to 60 km at 9:30, falling to 0 at 11]
+Read it slowly, piece by piece, as in a picture story. From 7 to 8 o'clock it drives 40 km. Then the line is flat for an hour: it stands at the market. From 9 to half past nine 20 km more. Then it goes back, 60 km in one and a half hours. At 11 o'clock it is home.
+
+> Careful: The graph is **not** a picture of the road! A rising line does not mean that the bus drives uphill. It means that it gets further away from home.
+
+> Think of: a film of your day that somebody pulls out into one long strip. On the left is the morning, on the right the evening. The line says for each moment how far from home you were. It says nothing about hills, trees or the colour of the bus.
+
+> Real life: The growth chart in the health book of a child: the age goes across, the weight goes up. The line should rise. If it gets flat, something is wrong, long before anyone sees it in the child. If you can read such a line, you can help your sister to go to the clinic in time.
+
+> Stop and think: you walk to the well, rest there, fill the bucket, and come back more slowly because it is heavy. What does the graph look like?
+Answer: It rises, then it is flat, and then it falls, but less steeply than it rose, because the way back takes longer.
+[exercise]
+Q: A flat piece in a graph of way against time means …
+a) the bus stands
+b) the road is flat
+c) the bus drives evenly
+A: a
+Why: Time goes by, but the way does not change.
+
+Q: A tank holds 50 litres, and 4 litres run out each minute. How many litres are in it after 5 minutes?
+A: 30
+Why: 50 − 20.
+
+Q: Which piece shows the fastest drive?
+a) the longest
+b) the flattest
+c) the steepest
+A: c
+Why: Much way in little time.
+
+Q: A candle of 24 cm burns down 3 cm each hour. After how many hours is it finished?
+A: 8
+Why: 24 ÷ 3.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| (4, 3): 4 up, 3 right | 4 **right**, 3 up | corridor, then stairs |
+| (0, 5) lies on the x-axis | on the **y-axis** | nought steps along |
+| axis 0, 1, 3, 4, 8 | equal steps | otherwise the graph lies |
+| joining points by hand | with a **ruler** | it is a straight line |
+| x = 2 is a flat line | it goes straight **up** | all points have x = 2 |
+| a rising graph is a hill | the **distance** grows | read the axes first |
+# Where you will meet it
+- **Phone and maps:** each place has two numbers.
+- **Physics:** way and time, force and the length of a spring.
+- **Business:** cost and income as two lines. Where they cross, one begins to earn.
+- **Later:** two equations at once, curves, and straight lines with y = mx + c.
+# In short
+- (x, y): first along, then up. Origin (0, 0).
+- Axes: equal steps, numbers on the lines, names.
+- Rule, table, points, line; the third point is the guard.
+- Number in front of x: how steep. Number without x: where it starts.
+- Read graphs from left to right like a story.
+
+Now draw a graph of your way to school this morning, with stops, and let somebody guess what happened.
+[end exercise]
+Q: What are the coordinates of the origin?
+a) (1, 1)
+b) (0, 0)
+c) (0, 1)
+A: b
+Why: There both axes cross.
+
+Q: Point P is 5 to the left of the origin and 2 above it. It is …
+a) (−5, 2)
+b) (2, −5)
+c) (5, 2)
+A: a
+Why: Left is minus, and x comes first.
+
+Q: In which quarter is (6, −1)?
+a) top right
+b) top left
+c) bottom right
+A: c
+Why: Right and down.
+
+Q: y = 2x − 3. What is y when x = 0?
+A: -3
+Why: There the line cuts the y-axis.
+
+Q: y = 2x − 3. What is y when x = −2?
+A: -7
+Why: −4 − 3.
+
+Q: For which x is y = 2x − 3 equal to 5?
+A: 4
+Why: 2x = 8.
+
+Q: Which line is steepest?
+a) y = x + 9
+b) y = 5x
+c) y = 2x + 20
+A: b
+Why: 5 is the largest number in front of x.
+
+Q: Which line is parallel to y = 3x + 1?
+a) y = x + 3
+b) y = −3x + 1
+c) y = 3x − 4
+A: c
+Why: The same gradient.
+
+Q: Three corners of a rectangle are (1, 1), (6, 1) and (6, 4). What is the **y** coordinate of the fourth?
+A: 4
+Why: It is at (1, 4).
+
+Q: A plant is 6 cm high and grows 2 cm each week. How high is it after 7 weeks, in cm?
+A: 20
+Why: 6 + 14.
+
+Q: Complete: The flat axis is called the ___-axis.
+A: x
+Why: The one that stands up is the y-axis.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Make a quick sketch for each one.
+
+Q: Which point is the same distance to the right as it is down?
+a) (3, −3)
+b) (−3, 3)
+c) (3, 3)
+A: a
+Why: 3 to the right, 3 down.
+
+Q: Point A is (−1, 4). You go 6 to the right and 5 down. What is the new **y**?
+A: -1
+Why: 4 − 5. The new point is (5, −1).
+
+Q: Where do (2, 0), (5, 0) and (−3, 0) lie?
+a) on the y-axis
+b) on the x-axis
+c) in the first quarter
+A: b
+Why: All have y = 0.
+
+Q: How long is the line from (−2, 3) to (5, 3)?
+A: 7
+Why: 2 to the y-axis and 5 beyond it.
+
+Q: The corners of a rectangle are (0, 0), (4, 0), (4, 3) and (0, 3). What is its area?
+A: 12
+Why: 4 × 3.
+
+Q: y = −x + 6. What is y when x = 8?
+A: -2
+Why: −8 + 6.
+
+Q: Which rule fits the table x: 0, 1, 2 and y: 3, 5, 7?
+a) y = 3x
+b) y = x + 3
+c) y = 2x + 3
+A: c
+Why: It starts at 3, and rises by 2.
+
+Q: At which x does y = 2x − 8 cut the x-axis?
+A: 4
+Why: 2x − 8 = 0.
+
+Q: (a, 10) lies on y = 3x + 1. What is a?
+A: 3
+Why: 3a = 9.
+
+Q: What is the gradient of y = 7 − 2x?
+A: -2
+Why: The number in front of x, with its sign.
+
+Q: All points with y = 5 make …
+a) a flat line
+b) a line straight up
+c) one point
+A: a
+Why: At the height of 5.
+
+Q: Airtime starts at K1,000, and each minute costs K50. Which graph is this?
+a) a rising line
+b) a falling line that starts at 1,000
+c) a flat line
+A: b
+Why: y = 1000 − 50x.
+
+Q: After how many minutes is this airtime used up?
+A: 20
+Why: 1,000 ÷ 50.
+
+Q: Complete: The point where both axes cross is called the ___.
+A: origin
+Why: Its coordinates are (0, 0).
+[/quiz]
+[assignment]
+Instructions: Use squared paper, a ruler and a sharp pencil. Total: 36 marks.
+
+Q: Draw axes from −6 to 6. Plot A (2, 5), B (−4, 5), C (−4, −1) and D (2, −1). Join them in order. What shape is it, and what is its area? [7]
+Paper: grid
+A: Good axes (2). Four right points (2). Square (1). Side 6, area 36 (2).
+
+Q: Make a table for y = 3x − 2 with x from −2 to 3, and draw the line. Read from it the x for which y = 2.5. [9]
+Paper: grid
+A: y: −8, −5, −2, 1, 4, 7 (3). Axes and scale (2). Points (1). Straight line with a ruler (1). x = 1.5 (2).
+
+Q: Without drawing, say for y = 4x + 1, y = −2x + 3 and y = 4x − 5: which fall, which are parallel, and where does each cut the y-axis? [6]
+A: y = −2x + 3 falls (1). y = 4x + 1 and y = 4x − 5 are parallel (1), because both have the gradient 4 (1). They cut at 1, 3 and −5 (3).
+
+Q: Draw the graph of a real way **that you go** (to school, the well, the market, church), with the time across and the distance up. It must have at least one stop. Tell its story in four sentences. [8]
+Paper: grid
+A: Axes with names, units and equal steps (2). Line that fits, with a flat piece (3). Story that fits the graph (2). Times and distances that are possible (1).
+
+Q: Water costs K500 a month and K20 for each bucket. Write a rule, and make a table for 0, 20, 40, 60 and 80 buckets. What does the number in front of the letter mean? [6]
+A: y = 20x + 500 (2). 500, 900, 1,300, 1,700, 2,100 (3). The price of one bucket (1).
+[/assignment]

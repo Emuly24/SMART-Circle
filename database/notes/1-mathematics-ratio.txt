@@ -1,0 +1,447 @@
+Title: Fair shares: ratio, rate and proportion
+Topic: Ratio, rate and proportion
+Summary: How much cement to how much sand? Who gets how much of the profit? Is the small bottle or the large one cheaper? We learn to compare by dividing, to share fairly, to find the price of one, and to tell apart what grows together from what goes the opposite way.
+Objectives:
+- Write and simplify a ratio with equal units
+- Share an amount in a given ratio
+- Work out a rate, such as km per hour or kwacha per kilogram
+- Solve problems of direct and inverse proportion
+- Find the better buy
+- Use the scale of a map
+===
+# Why this matters to you
+Chikondi puts K20,000 into a small business with mandasi, and Limbani puts in K30,000. After a month there is a profit of K6,000. "Half each," says Chikondi. Is that **fair**? Limbani gave more. Quarrels over such things have broken friendships. With ratio you can settle them on one line of paper.
+
+The builder mixes cement, sand and stones 1 : 2 : 4. With too much sand the wall crumbles, with too little the money is wasted. The nurse mixes ORS. The cook makes nsima for 4 or for 40. The driver asks whether the petrol will last to Mzuzu. In the shop there are two sizes of the same oil, and the big one is *not* always cheaper!
+
+All of this is **one** idea: comparing by dividing. It costs you one afternoon, and then you will use it each day until you are old.
+[picture: ratio-share | K20,000 and K30,000: the profit is shared 2 to 3. | Two friends with piles of two and three notes, and below them the profit cut into five equal parts, two for one and three for the other]
+# Before we start
+## What is this topic about?
+> Imagine: you make orange squash: 1 cup of syrup to 4 cups of water. It tastes just right. Now ten friends come. Do you take 1 cup of syrup and much more water? It would taste of nothing! You take 2 cups to 8, or 3 cups to 12. The **amounts** change, but the **taste** stays. This taste, which stays the same, is the ratio.
+
+First we learn to write this taste. Then we share with it. Then we ask, "How much for *one*?" And in the end we look at things that do not grow together, but against each other.
+
+## What you need from before
+- Simplifying fractions: frac{12}{18} = frac{2}{3}
+- The HCF of two numbers.
+- Multiplying and dividing.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| ratio | compares amounts by dividing: 2 : 3 |
+| part | one of the equal portions of a ratio |
+| rate | how much of one thing **for each one** of another |
+| unit price | the price of one |
+| proportion | two ratios that are equal |
+| direct | one doubles, the other doubles |
+| inverse | one doubles, the other halves |
+| scale | 1 cm on the map is how much in reality? |
+# 1. What is a ratio?
+In a bag there are 12 red and 18 blue beans.
+= red : blue = 12 : 18
+
+We read, "twelve to eighteen". The **order** counts: 12 : 18 is not the same as 18 : 12.
+
+Where do ratios come from? People could also compare by taking away: "There are 6 more blue ones." This is right, but it says little. Six more, if there are 12 and 18, is a lot. Six more, if there are 1,000 and 1,006, is next to nothing. Dividing shows how they stand to **each other**, and this is what counts for a mixture, a team or a fair share.
+
+## Simplify, as with fractions
+Divide both by the same number, as long as it works. The HCF of 12 and 18 is 6.
+= 12 : 18 = 2 : 3
+
+This means: for every 2 red ones there are 3 blue ones.
+[picture: ratio-beans | For every 2 red ones there are 3 blue ones. | 12 red and 18 blue dots put into 6 equal groups, each with 2 red and 3 blue]
+[picture: ratio-squash | One taste in three sizes: 1 to 4, 2 to 8, 3 to 12. | Three jugs of different size with cups of syrup and water in front: 1 and 4, 2 and 8, 3 and 12, all with the same colour]
+> Careful: **Equal units first!** What is 50 cm : 2 m? Not 50 : 2, but 50 cm : 200 cm = 1 : 4.
+
+> Example: Simplify 20 minutes : 1 hour.
+1. Equal units: 20 min : 60 min
+2. Divide by 20: **1 : 3**
+
+Why do we have to make the units equal? Think of two sticks. One is "50", the other is "2". Which one is longer? Nobody can say until they know 50 *what* and 2 *what*. Fifty centimetres is as long as your arm, and two metres is taller than the door. As soon as both are in centimetres, 50 and 200, everybody sees at once: the second one is four times as long. So always write the unit behind the number first, change one of them, and only then leave the units out.
+
+## Part of the whole
+In the ratio 2 : 3 there are 2 + 3 = **5 parts** in all. So red is frac{2}{5} of all beans, and **not** frac{2}{3}!
+
+> Think of: a mixed football team of 2 girls for every 3 boys. If you call 5 of them, 2 are girls. Girls are two *fifths* of the team, and two thirds *of the boys*. It is important to ask each time: part of what?
+
+> Stop and think: in a class there are 15 girls and 10 boys. What is the ratio in its simplest form, and what fraction are the boys?
+Answer: 15 : 10 = 3 : 2. There are 5 parts, 2 of them boys: frac{2}{5}.
+[exercise]
+Q: Simplify 8 : 20.
+a) 4 : 10
+b) 2 : 5
+c) 5 : 2
+A: b
+Why: Divide both by 4. 4 : 10 can still be divided by 2.
+
+Q: Simplify 30 cm : 1 m.
+a) 3 : 10
+b) 30 : 1
+c) 1 : 3
+A: a
+Why: 30 cm : 100 cm, divided by 10.
+
+Q: Red to blue is 1 : 3. What fraction is red?
+a) frac{1}{3}
+b) frac{3}{4}
+c) frac{1}{4}
+A: c
+Why: There are 1 + 3 = 4 parts.
+
+Q: 2 : 5 = 6 : x. What is x?
+A: 15
+Why: 2 × 3 = 6, so 5 × 3 = 15.
+[/exercise]
+# 2. Sharing fairly
+Chikondi and Limbani share K6,000 in the ratio 2 : 3.
+
+1. **Add** the parts: 2 + 3 = 5
+2. **One** part: 6,000 ÷ 5 = K1,200
+3. **Multiply**: Chikondi 2 × 1,200 = **K2,400**, Limbani 3 × 1,200 = **K3,600**
+4. **Check**: 2,400 + 3,600 = 6,000 ✓
+
+> Remember: **A**dd, **D**ivide, **M**ultiply, **C**heck.
+[picture: ratio-bar | Cut the amount into 5 equal parts and hand them out. | A bar of 6,000 in five equal boxes of 1,200, two coloured for Chikondi with 2,400 and three for Limbani with 3,600]
+Does it look fair to you? Look at it from the side of the two friends. For each K10,000 that somebody had put in, they now get K1,200 back. Chikondi had put in two of these, Limbani three. Each of their ten-thousands has worked equally hard, and each one has earned the same. This is exactly what "fair" means here: not the same amount for each **person**, but the same amount for each **part**.
+
+## When you know only one share
+Alice and Maria share in the ratio 3 : 5. Alice gets K4,500. How much does Maria get?
+1. Alice has 3 parts: 4,500 ÷ 3 = K1,500 is **one** part.
+2. Maria: 5 × 1,500 = **K7,500**
+
+> Imagine: you cut a bar of soap into equal slices. If you know how heavy **one** slice is, you know everything. So the question is always the same: "How much is *one* part?"
+
+> Careful: Not each amount may be divided by the sum. In the second problem K4,500 belonged to **3** parts and not to all 8.
+
+> Stop and think: share 35 mangoes in the ratio 1 : 2 : 4.
+Answer: 7 parts, one part is 5 mangoes: 5, 10 and 20. Together 35.
+[exercise]
+Q: Share K8,000 in the ratio 3 : 5. How many kwacha is the **smaller** share?
+A: 3000
+Why: 8 parts of K1,000 each.
+
+Q: Share 48 kg in the ratio 1 : 3. How many kg is the **larger** share?
+A: 36 kg
+Why: 4 parts of 12 kg each.
+
+Q: Cement to sand is 1 : 4. You have 5 pails of cement. How many pails of sand do you need?
+A: 20
+Why: One part is 5 pails.
+
+Q: In the ratio 2 : 7 the smaller share is 10. What is the larger one?
+A: 35
+Why: One part is 5, and 7 × 5 = 35.
+[/exercise]
+# 3. Rate: how much for one?
+A bus drives 150 km in 3 hours. How many km in **one** hour?
+= 150 ÷ 3 = 50 km per hour
+
+A ratio compares things of the same kind. A **rate** compares different kinds: kilometres and hours, kwacha and kilograms. The small word **per** means "for each one".
+
+| Rate | Divide |
+| speed: km per hour | km ÷ hours |
+| price: kwacha per kg | kwacha ÷ kg |
+| wage: kwacha per day | kwacha ÷ days |
+| petrol: km per litre | km ÷ litres |
+
+Which number do you divide by which? Listen to the words. "Kilometres **per** hour": the word in front of *per* goes on top, the word behind *per* goes below. So kilometres divided by hours. "Kwacha per kilogram": kwacha divided by kilograms. If you turn it round, you get kilograms per kwacha, which is also a rate, but answers another question: how much do I get for one kwacha?
+
+## The better buy
+Oil: 500 ml for K1,800, or 2 litres for K6,800. Which is cheaper?
+1. Price for **one litre** of each.
+2. Small: 2 bottles make one litre: 2 × 1,800 = K3,600
+3. Large: 6,800 ÷ 2 = K3,400
+4. The **large** one is cheaper by K200 per litre.
+[picture: ratio-oil | Compare the price of one litre. | A small bottle of 500 ml for K1,800, which is K3,600 per litre, and a large bottle of 2 litres for K6,800, which is K3,400 per litre, with a tick]
+> Real life: Sellers know that many people do not calculate. The "family pack" is sometimes dearer than two small ones. And sometimes the large one is cheaper, but you have to throw half of it away. Ask both: what does *one* cost, and do I need so much?
+
+> Think of: a race between a small child and a grown-up, but the grown-up runs 100 m and the child only 40 m. You cannot compare this. Only when both run the **same** distance is it fair. The price of one is the same distance for prices.
+
+> Stop and think: 6 eggs cost K2,100, and 10 eggs K3,300. Which is the better buy?
+Answer: 2,100 ÷ 6 = K350 each. 3,300 ÷ 10 = K330 each. The ten are cheaper.
+[exercise]
+Q: A car needs 12 litres for 180 km. How many km does it drive on one litre?
+A: 15
+Why: 180 ÷ 12 = 15.
+
+Q: You earn K21,000 in 6 days. How many kwacha is this per day?
+A: 3500
+Why: 21,000 ÷ 6.
+
+Q: Rice: 2 kg for K5,000 or 5 kg for K12,000. Which is cheaper per kg?
+a) 2 kg
+b) both the same
+c) 5 kg
+A: c
+Why: K2,500 against K2,400 per kg.
+
+Q: A tap gives 45 litres in 5 minutes. How many litres does it give in 8 minutes?
+A: 72
+Why: 9 litres per minute, times 8.
+[/exercise]
+# 4. Direct proportion: both grow together
+Four exercise books cost K2,800. What do seven cost?
+
+The safe way goes **through one**:
+| Books | Kwacha | |
+| 4 | 2,800 | |
+| **1** | **700** | ÷ 4 |
+| 7 | 4,900 | × 7 |
+
+Read the table slowly from top to bottom. In the first line stands what you know. In the second line you go down to **one**: one book must cost a quarter of four books. In the third line you go up again to what you are asked for. Down and up, like a person who goes down one flight of stairs and up another one. The step "one" in the middle is never asked for in the question, and so many pupils forget to write it. Write it all the same: it earns a mark of its own.
+
+Twice as many books, twice the price. Half the books, half the price. This is called **direct proportion**.
+[picture: ratio-direct | Down to one, then up to seven. | A staircase with three steps: 4 books 2,800; down to 1 book 700 with divide by 4; up to 7 books 4,900 with times 7]
+> Example: A recipe for 4 people needs 600 g of rice. How much for 10?
+1. One person: 600 ÷ 4 = 150 g
+2. Ten: 150 × 10 = **1,500 g**
+
+## Maps
+On a map it says: 1 cm stands for 5 km.
+- 7 cm are 7 × 5 = **35 km**.
+- 60 km are 60 ÷ 5 = **12 cm**.
+
+From the map to the real road the numbers get bigger, so you multiply. From the real road to the map they get smaller, so you divide. A road does not fit on paper in any other way.
+
+
+[picture: ratio-map | Each centimetre on the map is 5 km of road. | A map with a road of 7 cm between two villages on a ruler, and below it the real road of 35 km with a bus]
+A scale of 1 : 50,000 means: 1 cm on the map is 50,000 cm in reality. 50,000 cm = 500 m.
+
+> Stop and think: 3 kg of sugar cost K7,500. How much do you get for K20,000?
+Answer: One kg costs K2,500. 20,000 ÷ 2,500 = 8 kg.
+[exercise]
+Q: 5 pens cost K1,500. What do 8 pens cost, in kwacha?
+A: 2400
+Why: One costs K300.
+
+Q: On a map 1 cm stands for 4 km. How many km are 9 cm?
+A: 36
+Why: 9 × 4.
+
+Q: With 10 litres a motorcycle drives 350 km. How many litres does it need for 140 km?
+A: 4
+Why: 35 km per litre, and 140 ÷ 35 = 4.
+
+Q: Which one is in direct proportion?
+a) the age and the height of a person
+b) the number of loaves and the price
+c) the number of workers and the days
+A: b
+Why: Twice as many loaves cost twice as much.
+[/exercise]
+# 5. Inverse proportion: one up, the other down
+6 workers need 10 days to dig a well. How long do 4 workers need?
+
+Careful! Fewer workers do **not** need less time, but **more**. So think of the whole work first:
+1. Whole work: 6 × 10 = **60 worker-days**
+2. Shared by 4: 60 ÷ 4 = **15 days**
+
+Is 15 days sensible? Before you go on, always ask this. With six workers it took 10 days. Two have gone home, so the four others must work longer. 15 is more than 10. Good! If you had got 6 or 7 days, you would know at once that you had gone down the wrong road: then the four would be faster than the six, and it would be best to send all of them home.
+
+| | Direct | Inverse |
+| one doubles | the other doubles | the other **halves** |
+| what stays the same | the answer when you **divide** | the answer when you **multiply** |
+| example | books and price | workers and days |
+[picture: ratio-inverse | The heap of work is the same. Fewer hands, more days. | Above 6 people with 10 days, below 4 people with 15 days; between them the same heap of 60 squares of work]
+> Imagine: a pot of nsima on the table. If 4 children come, each one gets a big portion. If 8 come, each one gets half. The pot does not grow! The pot is the 60 worker-days. Whenever there is a **fixed pot**, it is inverse.
+
+[picture: ratio-ask | Ask this one question first. | A question box: if this gets more, does the other get more or less; an arrow to direct with two bars growing, and an arrow to inverse with one growing and one shrinking]
+Before each problem ask yourself: **"If this gets more, does the other get more or less?"** More: direct. Less: inverse.
+
+> Stop and think: food lasts 12 goats for 20 days. How long does it last for 15 goats?
+Answer: More goats, fewer days: inverse. 12 × 20 = 240 portions. 240 ÷ 15 = 16 days.
+[exercise]
+Q: 3 pumps empty a tank in 8 hours. How many hours do 4 pumps need?
+A: 6
+Why: 3 × 8 = 24, and 24 ÷ 4 = 6.
+
+Q: A bus at 60 km per hour needs 4 hours. How many hours does it need at 80 km per hour?
+A: 3
+Why: The way is 240 km, and 240 ÷ 80 = 3.
+
+Q: More workers, fewer days: what kind of proportion is this?
+a) inverse
+b) direct
+c) none
+A: a
+Why: The work stays the same.
+
+Q: 5 women weed a field in 6 days. How many women are needed to do it in 3 days?
+A: 10
+Why: 30 ÷ 3 = 10. Half the time, double the hands.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| 50 cm : 2 m = 25 : 1 | **1 : 4** | equal units first |
+| ratio 2 : 3, so red is frac{2}{3} | frac{2}{5} | part of the **whole** |
+| K6,000 in 2 : 3: 6,000 ÷ 2 and ÷ 3 | ÷ **5**, then × 2 and × 3 | add the parts first |
+| 4 workers need less time than 6 | they need **more** | fixed pot |
+| the large pack is always cheaper | calculate the price of **one** | sellers know this trick |
+| swapping the order of 2 : 3 | keep the order of the words | otherwise the wrong one gets more |
+# Where you will meet it
+- **Building:** mortar 1 : 5, concrete 1 : 2 : 4.
+- **Farm:** seed per hectare, medicine per litre of water.
+- **Health:** how many milligrams per kilogram of the child.
+- **Group savings:** the interest is shared in the ratio of what each one paid in.
+- **Later:** chemistry (amounts in a reaction), similar triangles, speed.
+# In short
+- Ratio: same unit, right order, simplify.
+- Share: add, divide, multiply, check.
+- Rate: how much for **one**?
+- Direct: through one. Inverse: first the whole pot, then share.
+- Always ask: more, or less?
+
+Now look at two sizes of the same thing at the market or in the shop, and show somebody with numbers which one is cheaper.
+[end exercise]
+Q: Simplify 45 : 60.
+a) 3 : 4
+b) 9 : 12
+c) 4 : 3
+A: a
+Why: The HCF is 15.
+
+Q: Simplify 400 g : 2 kg.
+a) 200 : 1
+b) 1 : 5
+c) 4 : 2
+A: b
+Why: 400 g : 2000 g.
+
+Q: Share K14,000 in the ratio 2 : 5. How many kwacha is the **larger** share?
+A: 10000
+Why: 7 parts of K2,000, and 5 × 2,000.
+
+Q: Boys to girls is 4 : 5. There are 20 boys. How many pupils are in the class?
+A: 45
+Why: One part is 5, and there are 9 parts.
+
+Q: 3 kg of meat cost K27,000. How many kwacha does one kg cost?
+A: 9000
+Why: 27,000 ÷ 3.
+
+Q: A walker makes 12 km in 3 hours. How many km in 5 hours?
+A: 20
+Why: 4 km per hour.
+
+Q: On a map 1 cm stands for 10 km. How many cm are 85 km?
+A: 8.5
+Why: 85 ÷ 10.
+
+Q: 8 people need 6 days for a job. How many days do 12 people need?
+A: 4
+Why: 48 ÷ 12.
+
+Q: Which one is inverse?
+a) kilograms and price
+b) speed and time for the same way
+c) hours and wage
+A: b
+Why: The faster, the shorter the time.
+
+Q: Soap: 250 g for K900 or 1 kg for K3,800. Which is cheaper?
+a) 1 kg
+b) both the same
+c) 250 g
+A: c
+Why: 4 × 900 = K3,600 for 1 kg.
+
+Q: Complete: A ratio compares amounts by ___.
+A: dividing / division
+Why: 12 : 18 is as the fraction 12 over 18.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Ask each time: more, or less?
+
+Q: Which ratio is equal to 6 : 9?
+a) 9 : 6
+b) 2 : 3
+c) 3 : 6
+A: b
+Why: Divide by 3.
+
+Q: Simplify 45 minutes : 2 hours.
+a) 45 : 2
+b) 3 : 4
+c) 3 : 8
+A: c
+Why: 45 : 120, divided by 15.
+
+Q: Milk to water is 3 : 1. What fraction is milk?
+a) frac{3}{4}
+b) frac{1}{3}
+c) frac{3}{1}
+A: a
+Why: 3 of 4 parts.
+
+Q: Share 60 sweets in the ratio 1 : 2 : 3. How many sweets is the **middle** share?
+A: 20
+Why: 6 parts of 10.
+
+Q: Concrete is mixed 1 : 2 : 4. You need 35 pails altogether. How many pails are cement?
+A: 5
+Why: 7 parts of 5 pails.
+
+Q: Two sisters share in the ratio 5 : 3. The first gets K2,000 more than the second. How many kwacha does the first get?
+A: 5000
+Why: 2 parts are K2,000, so one is K1,000.
+
+Q: A car drives 210 km in 3.5 hours. What is its speed in km per hour?
+A: 60
+Why: 210 ÷ 3.5 = 60.
+
+Q: A tin of 400 g costs K1,600, one of 250 g K1,100. Which is the better buy?
+a) the tin of 400 g
+b) the tin of 250 g
+c) both the same
+A: a
+Why: 100 g cost K400 against K440.
+
+Q: 7 chickens lay 28 eggs in a week. How many eggs do 12 such chickens lay?
+A: 48
+Why: 4 eggs each.
+
+Q: A scale is 1 : 20,000. How many metres are 3 cm on this map?
+A: 600
+Why: 60,000 cm = 600 m.
+
+Q: 9 taps fill a tank in 4 hours. How many hours do 6 taps need?
+A: 6
+Why: 36 ÷ 6.
+
+Q: 5 m of cloth cost K12,500. How many metres do you get for K20,000?
+A: 8
+Why: K2,500 per metre.
+
+Q: Food lasts 30 boarders for 8 days. 10 more come. How many days does it last now?
+A: 6
+Why: 240 ÷ 40.
+
+Q: Complete: When one amount doubles and the other halves, the proportion is ___.
+A: inverse
+Why: The product stays the same.
+[/quiz]
+[assignment]
+Instructions: Write the way to your answer, not only the number. Total: 34 marks.
+
+Q: Simplify: a) 24 : 36, b) 75 cm : 3 m, c) 1.5 kg : 500 g. [6]
+A: a) 2 : 3 (2). b) 75 : 300 = 1 : 4 (2). c) 1500 : 500 = 3 : 1 (2).
+
+Q: Three friends pay K10,000, K15,000 and K25,000 into a business. The profit is K30,000. Share it fairly, and check your answer. [7]
+A: Ratio 2 : 3 : 5 (2). 10 parts of K3,000 (2). K6,000, K9,000, K15,000 (2). Sum K30,000 (1).
+
+Q: 15 men build a road in 12 days. a) How long would 20 men need? b) How many men are needed to finish in 6 days? [6]
+A: The work is 15 × 12 = 180 man-days (2). a) 180 ÷ 20 = 9 days (2). b) 180 ÷ 6 = 30 men (2).
+
+Q: Find a product **in a shop near you** which is sold in two sizes. Write down both prices, work out the price of one unit (1 kg, 1 litre, 100 g), and give your advice. [6]
+A: Product with two sizes and prices (2). Both unit prices worked out rightly (3). Advice that fits the numbers (1).
+
+Q: A recipe for 6 people needs 900 g of flour, 3 eggs and 450 ml of milk. Write the recipe for 10 people. [6]
+A: One person: 150 g, half an egg, 75 ml (3). Ten: 1,500 g, 5 eggs, 750 ml (3).
+
+Q: Explain to a smaller child, with an example of your own, the difference between direct and inverse proportion. [3]
+A: Direct: both grow together, with an example (1). Inverse: one grows, the other gets smaller, with an example (1). Clear words for a child (1).
+[/assignment]

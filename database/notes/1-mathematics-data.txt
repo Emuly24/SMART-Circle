@@ -1,0 +1,509 @@
+Title: Let the numbers speak: collecting and showing data
+Topic: Collecting and presenting data
+Summary: How do most of us come to school? Which seed gives more? Whoever asks, counts and draws can answer with facts and not with feelings. We learn to ask good questions, to tally, to draw bar charts, pictograms, pie charts and line graphs, and to find mean, median and mode.
+Objectives:
+- Write good questions for a survey and choose whom to ask
+- Collect data in a tally table
+- Draw and read bar charts, pictograms, pie charts and line graphs
+- Find the mean, the median, the mode and the range
+- Choose the right chart and the right average, and notice charts that deceive
+===
+# Why this matters to you
+"All pupils come late because they are lazy," says somebody at the meeting. Is this true? One class asks, counts and draws: of 40 late comers, 26 walk more than five kilometres, 9 fetch water before school, and only 5 overslept. One small table, and suddenly nobody talks about laziness any more, but about a borehole and bicycles. **This is the power of data.** It can protect people from unfair words.
+
+At the clinic they count the cases of cholera, and see after two days from which well it comes. The farmer writes down the harvest of both kinds of seed, and next year buys the better one. The government counts all of us every ten years, and then decides where a school is built.
+
+And on the phone you get pictures with charts every day. Some of them lie, without one false number. You will learn to see through them.
+[picture: data-late | Before counting there was only an opinion. After counting one knows what to do. | Left a person with a speech bubble "lazy!"; right a bar chart: far to walk 26, fetch water 9, overslept 5]
+# Before we start
+## What is this topic about?
+> Imagine: somebody empties a big bag of mixed beans on the table and asks, "What is in it?" You could say, "Many beans." But you can also sort them by colour, count them, and lay them in rows. Now everybody sees **at one glance** that there are mostly red ones. This is exactly what we do with data: collect, sort, count, show, and then tell what we see.
+
+These five steps are also the order of our sections. At the end we look for one number that can speak for all: the average.
+
+## What you need from before
+- Adding and dividing.
+- Fractions and percentages.
+- Measuring angles with a protractor (for the pie chart).
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| data | facts that were collected |
+| survey | asking many people the same questions |
+| population | all those about whom one wants to know something |
+| sample | the part of them that one asks |
+| tally | counting with strokes |
+| frequency | how often something occurs |
+| mean | add all and share equally |
+| median | the one in the middle when they stand in order |
+| mode | what occurs most often |
+| range | largest minus smallest |
+# 1. Asking well
+First think: **what do I want to know?** Then write the question.
+
+| Bad question | Why | Better |
+| You like reading, don't you? | It puts the answer in one's mouth. | How much do you like reading: much, a little, not at all? |
+| Do you read much? | What is "much"? | How many books did you read last month? |
+| How old are you: 10–13, 13–16? | Where does 13 belong? | 10–12, 13–15, 16 or more |
+| Why do you never help at home? | It hurts, and it says something untrue. | Which jobs do you do at home? |
+
+A good question is **short**, **clear**, **friendly**, and has an answer that can be **counted**.
+
+## Whom do I ask?
+You cannot ask everybody in Malawi. So you take a **sample**. But be careful: if you want to know how the pupils of a school come to school, and you only ask those at the bicycle stand, the result is nonsense. The sample must be a **small picture of the whole**: girls and boys, all classes, near and far.
+[picture: data-sample | A spoonful tells you about the pot only if you have stirred it. | A cook stirs a pot and tastes one spoon; below a crowd of people of many colours and a small group with the same colours]
+> Think of: soup. Nobody eats the whole pot in order to know whether there is enough salt in it. One spoonful is enough. But you have to **stir** first! If all the salt is at the bottom, your spoon from the top tells you a lie. Choosing people at random is the stirring.
+
+Data that you collect yourself are called **primary**. Data that others have collected, in a book or on the internet, are **secondary**. With these always ask: who counted, when, and why?
+
+> Stop and think: a radio asks its listeners to phone and say whether they like radio. 98% say yes. What is wrong?
+Answer: Only those who listen can hear the question, and only those who love it phone. The sample is not a picture of the whole.
+[exercise]
+Q: Which question is best?
+a) Don't you agree that our school is the best?
+b) How many minutes do you walk to school?
+c) Do you walk far?
+A: b
+Why: It is clear, and the answer is a number.
+
+Q: What is a sample?
+a) everybody in the country
+b) the largest number
+c) the part of the people that one asks
+A: c
+Why: It should be a small picture of the whole.
+
+Q: You read the number of inhabitants in a book. These data are …
+a) secondary
+b) primary
+c) wrong
+A: a
+Why: Somebody else collected them.
+
+Q: What is wrong with the groups 0–5, 5–10, 10–15?
+a) They are too small
+b) 5 and 10 belong to two groups
+c) Nothing
+A: b
+Why: Nobody knows where to put them. Better: 0–4, 5–9, 10–14.
+[/exercise]
+# 2. Counting with strokes
+You sit at the road and count what passes by. Writing numbers would be too slow. So you make a **stroke** for each, and the **fifth** one goes across the four others, like a gate. Then you can count in fives at the end.
+[picture: data-tally | Four posts and a board across: five. | A tally table: on foot with four gates and two strokes is 22, bicycle two gates and four strokes is 14, minibus four strokes is 4; total 40]
+| Way to school | Tally (in words) | Frequency |
+| on foot | four gates and two | 22 |
+| bicycle | two gates and four | 14 |
+| minibus | four | 4 |
+| **Total** | | **40** |
+
+Always add up the last column. If 40 pupils were asked and your total is 39, somebody got lost: look for the mistake now, and not after you have drawn everything.
+
+## Many different numbers? Make groups!
+The marks of a test go from 12 to 98. If each number got its own line, the table would be a metre long. So make **equal groups**: 0–19, 20–39, 40–59, 60–79, 80–99. Five to ten groups are good.
+
+> Stop and think: in a tally there are three gates and three single strokes. How many is this?
+Answer: 3 × 5 + 3 = 18.
+[exercise]
+Q: How many are six gates and one stroke?
+A: 31
+Why: 6 × 5 + 1.
+
+Q: What is the frequency?
+a) how often something occurs
+b) how fast one counts
+c) the largest number
+A: a
+Why: It is the count of each line.
+
+Q: Frequencies are 7, 12, 5 and 6. How many people were asked?
+A: 30
+Why: Add them all.
+
+Q: Why does one make groups?
+a) to hide numbers
+b) so that it looks nicer only
+c) because otherwise the table gets too long
+A: c
+Why: Above all with many different numbers.
+[/exercise]
+# 3. Bars and pictures
+**Bar chart:** the higher the bar, the more often.
+1. Draw two axes. Across: the things. Up: the number.
+2. Choose a **scale** with equal steps that **begins at 0**.
+3. Draw bars of **equal width** with **equal gaps**.
+4. Write names on both axes, and a title above.
+
+Ask yourself before you draw: how large is my largest number, and how much room do I have? If the largest is 22 and the paper has 12 boxes, then one box for 2 is good. One box for 3 is not good, because nobody can count well in threes. Steps of 1, 2, 5, 10 or 20 are best.
+[picture: data-bars | Equal width, equal gaps, beginning at 0. | A bar chart of the way to school: on foot 22, bicycle 14, minibus 4, with names on the axes and steps of 5]
+**Pictogram:** small pictures in place of bars. The **key** says what one picture stands for. If one cow stands for 4 cows, 6 and a half pictures are 26 cows. All pictures must be equally large, otherwise one thinks of the wrong amount.
+
+## Charts that deceive
+[picture: data-trick | The same numbers. Only the beginning of the axis is different. | Two bar charts of 50 and 52: left beginning at 48, the second bar looks twice as high; right beginning at 0, both nearly equal]
+Two kinds of soap: one sells 50 boxes, the other 52. If the axis begins at 48, the second bar looks **twice** as high! No number is wrong, and yet you are cheated. So always look first at the **beginning of the axis**.
+
+> Imagine: two friends stand behind a wall that is 1.50 m high. One is 1.55 m tall, the other 1.60 m. You only see what is above the wall: 5 cm of the one and 10 cm of the other. "He is twice as tall!", you would think. An axis that does not begin at 0 is such a wall.
+
+> Stop and think: in a pictogram one book stands for 10 books. Class A has 4 and a half pictures, class B 3. How many more books has A?
+Answer: 45 − 30 = 15 books.
+[exercise]
+Q: What must all bars have in common?
+a) the same colour
+b) the same height
+c) the same width
+A: c
+Why: Only the height may tell the number.
+
+Q: One picture stands for 20 bags. How many bags are 3 and a half pictures?
+A: 70
+Why: 3.5 × 20.
+
+Q: Where should the scale of a bar chart begin?
+a) at the smallest number
+b) at 0
+c) at 10
+A: b
+Why: Otherwise differences look too large.
+
+Q: The bars show 22, 14 and 4. How many more walk than come by minibus?
+A: 18
+Why: 22 − 4.
+[/exercise]
+# 4. Slices and lines
+**Pie chart:** it shows which **part of the whole** each one has. The whole circle has 360°.
+= angle = frac{number}{total} × 360°
+
+> Example: 40 pupils, 10 of them walk.
+frac{10}{40} × 360 = frac{1}{4} × 360 = **90°**
+
+A trick: first work out how many degrees **one** pupil gets: 360 ÷ 40 = 9°. Then multiply each number by 9. In the end all the angles must make 360°. Check it before you draw!
+
+| Way | Number | × 9° |
+| on foot | 22 | 198° |
+| bicycle | 14 | 126° |
+| minibus | 4 | 36° |
+| | 40 | **360° ✓** |
+
+**How to draw:** circle, one line from the middle to the top. Protractor on this line, first angle. Then put it on the **new** line, next angle, and so on.
+[picture: data-pie | One pupil gets 9 degrees. Together it is the whole circle. | A pie chart with the slices on foot 198 degrees, bicycle 126 degrees, minibus 36 degrees]
+**Line graph:** for what **changes with time**: temperature, the height of a plant, a price. Points joined by lines. If the line goes up, it grows. The steeper, the faster.
+
+| I want to show … | I take a … |
+| how often, compare things | bar chart |
+| parts of a whole | pie chart |
+| a change in time | line graph |
+| for small children or a poster | pictogram |
+
+> Think of: a cook who chooses the right spoon. With a fork one cannot eat soup, though the fork is a good tool. Each chart is good, but only for its own task.
+
+> Stop and think: a slice of a pie chart has 72°. What percentage is this?
+Answer: 72 ÷ 360 = 0.2 = 20%.
+[exercise]
+Q: 60 people were asked. How many degrees does one person get in the pie chart?
+A: 6
+Why: 360 ÷ 60.
+
+Q: 15 of these 60 like football most. How many degrees has their slice?
+A: 90
+Why: 15 × 6.
+
+Q: Which chart shows how a child has grown in 12 months?
+a) a pie chart
+b) a line graph
+c) a pictogram
+A: b
+Why: It is a change in time.
+
+Q: A slice has 180°. What percentage is this?
+A: 50%
+Why: It is half a circle.
+[/exercise]
+# 5. One number that speaks for all
+Five pupils have 3, 7, 4, 7 and 9 exercise books. How many does "a usual pupil" have? There are three answers:
+
+**Mean:** put all on one heap and share equally.
+= 3 + 7 + 4 + 7 + 9 = 30, and 30 ÷ 5 = 6
+
+**Median:** put them in order and take the one in the **middle**.
+= 3, 4, **7**, 7, 9
+
+With an even number there are two in the middle. Then take half of their sum: for 3, 4, 8, 9 it is (4 + 8) ÷ 2 = 6.
+
+**Mode:** what occurs **most often**: **7**.
+
+> Imagine: the whole class stands in a row, from the shortest to the tallest. Now the first and the last step back together, and again the first and the last, until only one is left in the middle. This one is the median: as many are shorter as are taller.
+
+[picture: data-median | In order first. Then the one in the middle. | Five people in a row from short to tall with 3, 4, 7, 7 and 9 books; an arrow points at the third one]
+And the **range** says how far they are apart: 9 − 3 = 6. A small range means that all are nearly alike.
+[picture: data-mean | The mean: make all towers equally high, without adding or taking away a block. | Five towers of blocks 3, 7, 4, 7 and 9 high; below the same 30 blocks in five towers of 6]
+## Which one is honest?
+In a small firm four people earn K50,000 a month, and the boss K800,000.
+- Mean: 1,000,000 ÷ 5 = **K200,000**
+- Median: **K50,000**
+
+"With us one earns K200,000 on average!" says the boss. It is calculated rightly, and yet nobody earns it. One single very large number pulls the mean up. Here the **median** is more honest.
+
+> Real life: The shoe shop does not order the *mean* of all sizes, 39.4. Nobody has such a foot! It orders the **mode**, the size that is asked for most. The teacher takes the mean of the marks. The newspaper should take the median for wages. So always ask, "Which average is meant?"
+
+> Example: The mean of four tests is 65. How many marks are this together? 4 × 65 = **260**. So if you want a mean of 70 after five tests, you need 5 × 70 = 350 altogether. 350 − 260 = **90** in the last one.
+
+> Imagine: a seesaw on which children sit at their numbers. The mean is the place where you have to put the support so that it is level. If one child sits very far out, the support must move towards them. The median does not care how far out the last one sits.
+
+> Stop and think: find the median of 8, 3, 5, 9, 1.
+Answer: Put them in order first: 1, 3, **5**, 8, 9. The median is 5. In the list as it stood, 5 was only by chance in the middle.
+[exercise]
+Q: What is the mean of 4, 6, 10 and 12?
+A: 8
+Why: 32 ÷ 4.
+
+Q: What is the median of 12, 5, 9, 20, 7?
+A: 9
+Why: In order: 5, 7, 9, 12, 20.
+
+Q: What is the mode of 2, 3, 3, 5, 5, 5, 8?
+A: 5
+Why: It occurs three times.
+
+Q: What is the range of 14, 3, 9, 21, 8?
+A: 18
+Why: 21 − 3.
+[/exercise]
+# Practical: A survey of your own
+## What you want to find out
+Something that you really want to know about your class, your village or your road, and for which one must count.
+
+## Keep safe
+- Ask friendly, and say what it is for. Nobody has to answer.
+- Do not write down names with the answers. Do not ask about illness, religion or money in a way that could shame somebody.
+
+## What you need
+Paper, pencil, ruler, compasses, protractor, and about 30 people or things to count.
+
+**No laboratory?** You need none. Your laboratory is the road, the market or the school yard.
+
+## What you do
+1. Write your question, for example: "How many litres of water does your family fetch each day?"
+2. Say first what you **expect**. Write it down.
+3. Try out the question on two people. Do they understand it?
+4. Choose your sample: who, how many, where? Everybody must have a chance.
+5. Collect with a tally table.
+6. Add up. Is the total right?
+7. Draw a fitting chart.
+8. Find the mean, median or mode, whatever fits.
+[picture: data-steps | Ask, count, draw, tell. | Four steps with arrows: a question mark, a tally table, a bar chart, and a person who tells others]
+## What you write down
+| Answer | Tally | Frequency | Degrees in the pie chart |
+| | | | |
+| | | | |
+| | | | |
+| Total | | | 360 |
+
+## What it tells you
+Write three sentences: what you **see** ("most …"), whether you had **expected** it, and what one could **do** now. Also say honestly what your survey cannot tell: 30 people from one village are not all of Malawi.
+
+## What can go wrong
+- You only asked your friends: they often think as you do. *Better:* ask every third person who comes by.
+- Somebody was counted twice. *Better:* stay at one place, and note the time.
+- The total in the table does not fit the number of people: look for it before you draw.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| median without putting in order | first **in order** | the middle one must really be the middle |
+| mean = the largest ÷ 2 | sum ÷ **how many** | put all on one heap |
+| bars with different widths | **equal** width | otherwise they deceive |
+| scale 0, 5, 20, 30 | **equal** steps | 0, 10, 20, 30 |
+| pie chart: 22 pupils = 22° | 22 × **9°** | first one pupil |
+| "the average" | say **which one** | there are three |
+# Where you will meet it
+- **Health:** the growth chart of a baby is a line graph.
+- **Farm:** rain and harvest of each year, side by side.
+- **Elections and news:** who was asked, and how many?
+- **Subjects:** geography, biology and agriculture are full of charts.
+# In short
+- Ask clearly and fairly; stir the soup.
+- Tally in gates of five; check the total.
+- Bars compare, pies show parts, lines show time, pictures need a key.
+- Mean: heap and share. Median: middle in order. Mode: most often. Range: largest − smallest.
+- Look at where the axis begins.
+
+Now ask five people how many hours they slept, and tell them the mean, the median and the range.
+[end exercise]
+Q: What does "Everybody likes our soap, don't they?" do wrong?
+a) It is too long
+b) It pushes people towards one answer
+c) It has no number
+A: b
+Why: A question must be open to both sides.
+
+Q: How many are four gates and four strokes?
+A: 24
+Why: 4 × 5 + 4.
+
+Q: Which chart shows best what part of a family's money goes to food?
+a) a pie chart
+b) a line graph
+c) a tally
+A: a
+Why: Parts of a whole.
+
+Q: 72 people were asked. How many degrees does one person get in the pie chart?
+A: 5
+Why: 360 ÷ 72.
+
+Q: A slice has 90°, and 120 people were asked. How many people are in the slice?
+A: 30
+Why: A quarter of 120.
+
+Q: What is the mean of 15, 20 and 25?
+A: 20
+Why: 60 ÷ 3.
+
+Q: What is the median of 6, 2, 9, 4?
+A: 5
+Why: In order 2, 4, 6, 9, and (4 + 6) ÷ 2.
+
+Q: The mean of 5 numbers is 12. What is their sum?
+A: 60
+Why: 5 × 12.
+
+Q: Which average does a shoe shop need?
+a) the mean
+b) the range
+c) the mode
+A: c
+Why: The size that is asked for most often.
+
+Q: One very rich person moves into a small village. What changes most?
+a) the mean income
+b) the median income
+c) the mode
+A: a
+Why: One very large number pulls the mean up.
+
+Q: Complete: The largest number minus the smallest is called the ___.
+A: range
+Why: It says how far apart the data are.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Put numbers in order before you look for the middle.
+
+Q: You want to know how much pupils of your school sleep. Whom do you ask?
+a) ten from each form, chosen by lot
+b) your best friends
+c) those who come late
+A: a
+Why: Everybody has a chance; it is a small picture of the whole.
+
+Q: You measure the height of your classmates yourself. These data are …
+a) secondary
+b) useless
+c) primary
+A: c
+Why: You collected them yourself.
+
+Q: How many are two gates and three strokes?
+A: 13
+Why: 2 × 5 + 3.
+
+Q: In a pictogram one house stands for 8 houses. How many houses are 5 and a quarter pictures?
+A: 42
+Why: 40 + 2.
+
+Q: Which steps are good for the axis of a bar chart?
+a) 0, 3, 10, 12
+b) 0, 5, 10, 15
+c) 2, 4, 8, 16
+A: b
+Why: Equal steps that begin at 0.
+
+Q: 90 farmers were asked. 25 grow cotton. How many degrees has their slice?
+A: 100
+Why: 4° for each.
+
+Q: A slice of 54° is what percentage of the whole?
+A: 15%
+Why: 54 ÷ 360 = 0.15.
+
+Q: A line graph goes flat for two hours. What does this mean?
+a) Nobody measured
+b) The value fell to nought
+c) Nothing changed in this time
+A: c
+Why: Neither up nor down.
+
+Q: Rain on five days: 0, 12, 3, 0 and 20 mm. What is the mean, in mm?
+A: 7
+Why: 35 ÷ 5. The days with 0 count as well.
+
+Q: What is the median of these five days, in mm?
+A: 3
+Why: 0, 0, 3, 12, 20.
+
+Q: What is the mode of these five days, in mm?
+A: 0
+Why: It occurs twice.
+
+Q: Six tests have a mean of 60. After the seventh the mean is 62. How many marks did the seventh have?
+A: 74
+Why: 7 × 62 − 6 × 60 = 434 − 360.
+
+Q: One bar is twice as high as the other, but the numbers are 100 and 104. What was done?
+a) The axis does not begin at 0
+b) The bars have the same width
+c) The title is missing
+A: a
+Why: So a small difference looks large.
+
+Q: Complete: The value that occurs most often is called the ___.
+A: mode
+Why: Mean and median are the two other averages.
+[/quiz]
+[assignment]
+Instructions: Use ruler, compasses and protractor. Every chart needs a title. Total: 35 marks.
+
+Q: Rewrite these questions so that they are good: a) "You hate homework, right?" b) "Do you often eat fruit?" c) "Age: 5–10, 10–15, 15–20". [6]
+A: a) Open to all answers, for example "How do you like homework: much, a little, not at all?" (2). b) With a number and a time, "On how many days last week …" (2). c) Groups without overlap, 5–9, 10–14, 15–19 (2).
+
+Q: Goals in 15 matches: 2, 0, 1, 3, 1, 1, 4, 0, 2, 1, 3, 2, 1, 0, 2. Make a tally table, and find mode, median and mean. [8]
+A: 0: 3, 1: 5, 2: 4, 3: 2, 4: 1, total 15 (3). Mode 1 (1). Median: the 8th in order is 1 (2). Mean 23 ÷ 15 = 1.5 (2).
+
+Q: 30 families were asked where they fetch water: borehole 15, tap 9, river 6. Draw a pie chart, with the angles worked out. [7]
+Paper: blank
+A: One family is 12° (1). 180°, 108°, 72° (3). Drawn to within 2 degrees, with names (2). Title (1).
+
+Q: Write down the temperature, the price of tomatoes or the number of eggs **at your home** for seven days. Draw a line graph, and write two sentences about it. [9]
+Paper: grid
+A: Seven real values with unit (2). Axes with names and equal steps (2). Points right and joined (2). Title (1). Two sentences that fit the graph (2).
+
+Q: In a village nine families have 2 goats each, and one has 82. Find the mean and the median. Which one would you put in the newspaper, and why? [5]
+A: Mean 100 ÷ 10 = 10 (2). Median 2 (1). The median (1), because nobody in the village has 10 goats, one large number pulls the mean up (1).
+[/assignment]
+[practical questions]
+Instructions: These are like the questions with a table and grid paper in the examination. Total: 27 marks.
+
+Q: These are the marks of 20 pupils: 34, 56, 71, 48, 62, 55, 39, 67, 80, 44, 58, 61, 73, 52, 49, 66, 57, 35, 60, 53. Make a tally table with the groups 30–39, 40–49, 50–59, 60–69, 70–79 and 80–89. [5]
+A: 3, 3, 6, 5, 2, 1 (4; take off 1 for each wrong one). Total 20 (1).
+
+Q: Draw a bar chart of this table. [6]
+Paper: grid
+A: Axes with names (1). Equal steps from 0 (1). Heights right (2). Equal widths (1). Title (1).
+
+Q: In which group do most of the pupils lie? What percentage has 60 marks or more? [3]
+A: 50–59 (1). 8 of 20 (1) = 40% (1).
+
+Q: The height of a bean plant was measured.
+
+| Day | 0 | 2 | 4 | 6 | 8 | 10 |
+| Height (cm) | 0 | 1 | 4 | 9 | 13 | 15 |
+
+Draw a line graph. Between which two days did it grow fastest? [7]
+Paper: grid
+A: Day across and height up, with units (2). Good scale (1). Points right (2). Joined (1). Between day 4 and day 6: 5 cm (1).
+
+Q: Use your graph to read the height on day 5. Why can one not be quite sure about it? [2]
+A: About 6.5 cm (1). Nobody measured on this day, we only suppose that it grew evenly (1).
+
+Q: Plan a survey to find out whether pupils who live far away come late more often. Name the question, the sample, the table and the chart. [4]
+A: Questions for the distance and for the days late (1). Sample by lot from all classes (1). Table with groups of distance (1). Fitting chart, for example bars of the mean days late for each group (1).
+[/practical questions]

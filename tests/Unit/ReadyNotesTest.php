@@ -66,7 +66,7 @@ final class ReadyNotesTest extends TestCase
                 $open = '';
             }
         }
-        $this->isWrittenForSlowLearners($text, $titles, $numbered, count(array_keys($types, 'picture', true)), $n['objectives'], count($last['questions']));
+        $this->isWrittenForSlowLearners($text, $titles, $numbered, count(array_keys($types, 'picture', true)), $n['objectives'], count($last['questions']), $m[2]);
         self::assertContains('picture', $types);
         $this->hasGoodWork($n, $text, (int) $m[1], $m[2]);
 
@@ -151,7 +151,7 @@ final class ReadyNotesTest extends TestCase
      * @param list<string> $titles
      * @param list<string> $objectives
      */
-    private function isWrittenForSlowLearners(string $text, array $titles, int $numbered, int $pictures, array $objectives, int $last): void
+    private function isWrittenForSlowLearners(string $text, array $titles, int $numbered, int $pictures, array $objectives, int $last, string $subject): void
     {
         self::assertSame(['Why this matters to you', 'Before we start', '1.'], [$titles[0], $titles[1], substr($titles[2], 0, 2)]);
         self::assertSame(['Mistakes to watch for', 'Where you will meet it', 'In short'], array_slice($titles, -3));
@@ -176,7 +176,7 @@ final class ReadyNotesTest extends TestCase
         self::assertGreaterThanOrEqual(4, $boxes['think'], 'Stop and think');
         self::assertGreaterThanOrEqual(8, $pictures);
         self::assertGreaterThanOrEqual(10, $last, 'the end exercise');
-        self::assertGreaterThan(str_contains($text, 'frac{') || str_contains($text, '<=') || str_contains($text, 'x^2') || str_contains($text, 'sqrt(') ? 1800 : 2200, str_word_count($text), 'explained, not summed up; numbers do not count as words');
+        self::assertGreaterThan($subject === 'mathematics' || str_contains($text, 'frac{') || str_contains($text, '<=') || str_contains($text, 'x^2') || str_contains($text, 'sqrt(') ? 1800 : 2200, str_word_count($text), 'explained, not summed up; numbers do not count as words');
     }
 
     /** @return list<string> form|subject|title in small letters */

@@ -1,0 +1,430 @@
+Title: Corners and crossings: angles and lines
+Topic: Angles and lines
+Summary: How far does a door open? Why do two strips of a roof run side by side? We learn to name, measure and draw angles with a protractor, and to find angles without measuring: on a straight line, round a point, where lines cross, and where a line cuts two parallel ones.
+Objectives:
+- Name the kinds of angles and estimate their size
+- Measure and draw angles with a protractor
+- Use angles on a straight line, round a point and opposite each other
+- Find corresponding, alternate and co-interior angles at parallel lines
+- Give the reason for each step
+===
+# Why this matters to you
+A carpenter cuts two pieces of wood for a window frame. If the corner is not exactly right, the window jams. A roof that is too flat leaks, and one that is too steep eats up money for iron sheets. A solar panel must lean at the right angle to the sun, or it gives only half the current. A footballer who wants to hit the corner of the goal, a pilot who steers, a surveyor who measures your family's field: all of them work with **angles**.
+
+And there is something wonderful in this topic. If you know **one** single angle at a crossing of two parallel roads, you know all **eight**, without measuring. You only need to think. This is where real geometry begins: knowing things that nobody has measured.
+[picture: ang-life | An angle is hidden in nearly everything that is built. | Four scenes: a roof, an open door seen from above, a solar panel leaning to the sun, and the hands of a clock, each with its angle marked]
+# Before we start
+## What is this topic about?
+> Imagine: you stand on a spot and stretch out your arm. Now turn slowly, until you look the same way again. This was **one full turn**. People cut it into 360 small steps, and each of them is one **degree**. Half a turn: you look back, 180 degrees. A quarter turn, like a soldier at "right turn": 90 degrees. An angle says **how far you have turned**. It has nothing to do with how long your arms are!
+
+First we learn to name and to measure angles. After that we put the protractor away and begin to think: on the line, at the crossing, and at the railway with its two rails.
+
+## What you need from before
+- Adding and taking away up to 360.
+- Simple equations: x + 125 = 180.
+- A ruler, a pencil with a sharp point, and a protractor.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| angle | how far one line is turned away from another |
+| vertex | the corner point |
+| arm | one of the two lines of the angle |
+| degree, ° | one of 360 small steps of a full turn |
+| parallel | side by side, never meeting, like rails |
+| perpendicular | meeting at a right angle |
+| transversal | a line that cuts two others |
+| complementary | add up to 90° |
+| supplementary | add up to 180° |
+# 1. What kinds of angles are there?
+Two lines start from one point. The point is the **vertex**, and the lines are the **arms**. We name an angle with three letters: **∠ABC**. The vertex always stands in the **middle**: here it is B.
+
+| Name | Size | Think of |
+| **acute** | less than 90° | a slice of cake |
+| **right** | exactly 90° | the corner of this sheet |
+| **obtuse** | between 90° and 180° | a deck chair |
+| **straight** | exactly 180° | a ruler |
+| **reflex** | between 180° and 360° | the cake after one slice has gone |
+[picture: ang-kinds | From the narrow to the wide one. | Five angles side by side: acute 40 degrees, right 90 with a small square, obtuse 130, straight 180, reflex 300]
+A right angle is not marked with a bow but with a **small square**. You can always carry one with you: fold any piece of paper, and then fold it again so that the edge lies exactly on itself. Now you have a perfect right angle in your pocket. Hold it against the corner of the table, the door and the book.
+
+> Careful: Long arms do not make a large angle! The angle between the hands of a small watch and those of a church clock is the same at 3 o'clock: 90°.
+
+> Think of: a crocodile and a small lizard. Both open their mouths as wide as they can. The jaws of the crocodile are a metre long, those of the lizard one centimetre. But if both are open equally **wide**, the angle is the same.
+
+[picture: ang-arms | 3 o'clock on a small watch and on a large clock: 90 degrees both times. | A small and a large clock that both show 3 o'clock, each with a right angle marked between the hands]
+
+> Stop and think: through how many degrees does the minute hand turn in 20 minutes?
+Answer: In 60 minutes it turns 360°, so 6° in each minute. 20 × 6 = 120°.
+[exercise]
+Q: An angle of 72° is …
+a) acute
+b) obtuse
+c) reflex
+A: a
+Why: It is smaller than 90°.
+
+Q: How many degrees has a straight angle?
+A: 180
+Why: It is half a turn.
+
+Q: Which letter shows the vertex in ∠PQR?
+a) P
+b) Q
+c) R
+A: b
+Why: The vertex always stands in the middle.
+
+Q: Through how many degrees does the minute hand turn in 15 minutes?
+A: 90
+Why: A quarter of 360.
+[/exercise]
+# 2. Measuring and drawing
+The **protractor** is half a circle with 180 small steps. It has **two** rows of numbers, one from the left and one from the right. Most mistakes come from reading the wrong one.
+
+**Measuring:**
+1. Put the **middle point** of the protractor exactly on the vertex.
+2. Turn it until the **zero line** lies on one arm.
+3. Begin at the **0 on this arm**, and follow this row up to the other arm.
+4. Before you write: **does it fit?** If the angle looks smaller than a right one, the answer must be below 90.
+
+[picture: ang-protractor | Begin at the nought that lies on the arm. | A protractor on an angle of 50 degrees: the middle point on the vertex, the zero line on the lower arm; the right row with 50 is marked with a tick and the other one with 130 is crossed out]
+**Drawing** an angle of 65°:
+1. Draw one arm with a ruler, and mark the vertex at its end.
+2. Middle point on the vertex, zero line on the arm.
+3. Go along the row that begins with 0 up to 65, and make a small dot.
+4. Take the protractor away, and join vertex and dot.
+
+**Estimate first.** A trained eye is worth a lot. Half of a right angle is 45°, a third is 30°. Before each measuring say aloud, "I think it is about …" After ten times you will be right to within 5 degrees.
+
+> Stop and think: Aaron measures an angle that is clearly pointed, and writes 140°. What happened?
+Answer: They read the wrong row. 180 − 140 = 40. The angle is 40°, and it must be smaller than 90 because it is acute.
+[exercise]
+Q: What lies on the vertex when you measure?
+a) the number 90
+b) the edge of the protractor
+c) the middle point of the protractor
+A: c
+Why: Only from there do the steps fit.
+
+Q: An acute angle lies between the marks 130 and 50. What is its size in degrees?
+A: 50
+Why: Acute means below 90.
+
+Q: What should you do before you measure?
+a) estimate the size
+b) make the arms longer than 1 m
+c) close your eyes
+A: a
+Why: Then you notice at once if you have read the wrong row.
+
+Q: Half a right angle is how many degrees?
+A: 45
+Why: 90 ÷ 2.
+[/exercise]
+# 3. Angles that belong together
+**On a straight line** they add up to **180°**.
+> Example: x and 125° lie on a straight line.
+x + 125 = 180, so x = **55°**. Reason: *angles on a straight line*.
+
+**Round a point** they add up to **360°**.
+> Example: 110°, 90° and x lie round a point.
+x = 360 − 110 − 90 = **160°**. Reason: *angles at a point*.
+
+**Opposite each other**, where two lines cross, they are **equal**.
+[picture: ang-three | Three rules, and each one you can see. | Left a straight line with 55 and 125; middle a point with 110, 90 and 160; right two crossing lines with 70, 110, 70, 110]
+Why are opposite angles equal? Let us prove it, it takes only two lines. Call the angles a, b and c, one after the other. a and b lie together on a straight line: a + b = 180. But b and c lie on the other straight line: b + c = 180. So a and c must be the **same**, because both make 180 together with b. You have just proved something for **all** crossings in the world, and not only for the one on your paper.
+
+> Imagine: a pair of scissors. Open them a little: the blades make a small angle, and the handles on the other side make the same small one. Open them wider, and both grow together. They can never be different.
+
+[picture: ang-scissors | The blades and the handles always open equally wide. | Scissors with the angle 40 between the blades and the angle 40 between the handles]
+
+Two more words: two angles that add up to 90° are **complementary** (35° and 55°). If they add up to 180°, they are **supplementary** (35° and 145°).
+
+> Stop and think: two lines cross. One angle is four times as large as its neighbour. How large are they?
+Answer: x + 4x = 180, so x = 36. The angles are 36° and 144°. Here the equation from the last topic helps.
+[exercise]
+Q: Two angles on a straight line: one is 48°. What is the other one, in degrees?
+A: 132
+Why: 180 − 48.
+
+Q: Round a point there are 150°, 120° and x. What is x, in degrees?
+A: 90
+Why: 360 − 270.
+
+Q: Two lines cross. One angle is 65°. What is the one opposite, in degrees?
+A: 65
+Why: Opposite angles are equal.
+
+Q: What is the complement of 28°, in degrees?
+A: 62
+Why: 90 − 28.
+[/exercise]
+# 4. Parallel lines: one angle gives you eight
+Two rails of a railway are **parallel**: always equally far apart, never meeting. In a drawing small arrows show this. Now a third line, the **transversal**, runs across both. There are two crossings with four angles each: eight altogether. But only **two different sizes**!
+
+| Name | Letter | Where | Rule |
+| **corresponding** | **F** | same place at both crossings | **equal** |
+| **alternate** | **Z** | inside, on different sides | **equal** |
+| **co-interior** | **C** (or U) | inside, on the same side | add up to **180°** |
+[picture: ang-parallel | F and Z: equal. C: together 180. | Three pairs of parallel lines with a transversal: the shape F with two equal angles of 65, the shape Z with two equal angles of 65, the shape C with 65 and 115]
+Trace the letter with your finger on the drawing. The F can stand on its head or look to the left, and the Z can look like an N. It stays an F or a Z.
+
+Why are corresponding angles equal? Think of the upper crossing as a stamp. Push it along the transversal, without turning it, until it lies on the lower one. Because both lines point in the same direction, it fits exactly. So each angle at the top has its twin at the bottom.
+
+> Example: One angle is 65°. Find all eight.
+1. At the first crossing: opposite 65°, neighbours 180 − 65 = 115°.
+2. At the second one the same again (corresponding angles).
+3. So **four times 65° and four times 115°**.
+
+[picture: ang-eight | One angle of 65° is given. The other seven follow by thinking. | Two parallel lines and a transversal with all eight angles written in, four of 65 and four of 115 degrees]
+> Think of: a ladder that leans on a wall, with its rungs parallel. The angle between the side and the first rung is the same as at the second, the third, the tenth. If one were different, the ladder would be crooked, and nobody would climb up. Carpenters use this: they set the angle only **once**.
+
+> Real life: The iron sheets on a roof lie on beams that must be parallel. The builder holds a bevel, a wooden tool with a fixed angle, at each beam. If it fits everywhere, the beams are parallel. This is the rule of the F read backwards: **equal angles, therefore parallel lines**.
+
+> Stop and think: two roads are parallel, and a path cuts both. Inside on the same side there are 70° and y. How large is y?
+Answer: Co-interior angles, the C: y = 180 − 70 = 110°.
+[exercise]
+Q: Which pair adds up to 180° at parallel lines?
+a) corresponding
+b) co-interior
+c) alternate
+A: b
+Why: This is the shape C.
+
+Q: The corresponding angle of 118° is how large, in degrees?
+A: 118
+Why: The F: equal.
+
+Q: The shape Z shows …
+a) alternate angles
+b) angles round a point
+c) right angles
+A: a
+Why: They lie inside on different sides.
+
+Q: Co-interior angles: one is 82°. What is the other one, in degrees?
+A: 98
+Why: 180 − 82.
+[/exercise]
+# 5. Show your reasons
+In geometry the answer alone is only half of the work. Each step needs its **reason**. In the examination there is usually one mark for the number and one for the reason.
+
+> Example: AB is parallel to CD. An angle at the upper line is 3x, and the co-interior one at the lower line is 2x + 30. Find x.
+1. 3x + 2x + 30 = 180 (*co-interior angles, AB parallel to CD*)
+2. 5x = 150 (*take 30 away*)
+3. **x = 30**
+4. So the angles are 90° and 90°. Check: 180 ✓
+
+These short reasons are enough:
+- angles on a straight line
+- angles at a point
+- vertically opposite angles
+- corresponding angles, AB ∥ CD
+- alternate angles, AB ∥ CD
+- co-interior angles, AB ∥ CD
+
+[picture: ang-reason | Number and reason belong together. | Two answers to the same question: one with only 55, and one with 55 and the words angles on a straight line, with one mark and two marks]
+> Imagine: a judge who says, "Guilty!", and goes home. Nobody would accept this. They must say **why**. In geometry you are the judge, and your reasons are the law.
+
+When you do not know how to go on, write **every** angle into the drawing that you can find, even if nobody has asked for it. Mostly the one you are looking for will turn up on the way.
+
+> Stop and think: in a drawing two angles look exactly equal, but nothing is said about parallel lines. May you write that they are equal?
+Answer: No. A drawing may deceive you. Only what is written, marked or follows from a rule is valid.
+[exercise]
+Q: 2x and 3x lie on a straight line. What is x, in degrees?
+A: 36
+Why: 5x = 180.
+
+Q: Two alternate angles at parallel lines are 4x and 80°. What is x?
+A: 20
+Why: They are equal: 4x = 80.
+
+Q: Which reason fits: "the two angles are 130° and 50° and lie beside each other on a line"?
+a) alternate angles
+b) angles on a straight line
+c) vertically opposite angles
+A: b
+Why: They add up to 180°.
+
+Q: What is only an opinion and not a reason?
+a) "corresponding angles"
+b) "angles at a point"
+c) "it looks like that"
+A: c
+Why: Drawings may deceive.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| long arms = large angle | only the **turning** counts | see clock and watch |
+| reading 130 in place of 50 | begin at the **0 on the arm** | two rows of numbers |
+| ∠ABC has its vertex at A | at **B** | the middle letter |
+| opposite angles add up to 180° | they are **equal** | neighbours add up to 180° |
+| co-interior angles are equal | they add up to **180°** | C is not F or Z |
+| using F and Z without parallel lines | only when they are **parallel** | arrows or the text must say so |
+# Where you will meet it
+- **Building:** roofs, stairs, corners, tiles.
+- **Farming:** ridges across the slope, all parallel, stop the rain from washing the soil away.
+- **Physics:** light leaves a mirror at the same angle at which it came.
+- **Maps:** directions are angles from the north, the *bearings* of Form 2 and 3.
+# In short
+- Full turn 360°, line 180°, right angle 90°.
+- Protractor: middle on the vertex, begin at the 0 on the arm.
+- Line 180, point 360, opposite equal.
+- Parallel: F equal, Z equal, C together 180.
+- Always write the reason.
+
+Now look for one acute, one right and one obtuse angle in the room, and for a pair of parallel lines. Show them to somebody and let them estimate.
+[end exercise]
+Q: An angle of 200° is …
+a) obtuse
+b) reflex
+c) straight
+A: b
+Why: Between 180° and 360°.
+
+Q: How many degrees are three quarters of a full turn?
+A: 270
+Why: 3 × 90.
+
+Q: Two angles on a straight line are equal. How large is each, in degrees?
+A: 90
+Why: 180 ÷ 2.
+
+Q: Round a point there are five equal angles. How large is each, in degrees?
+A: 72
+Why: 360 ÷ 5.
+
+Q: The supplement of 74° is how many degrees?
+A: 106
+Why: 180 − 74.
+
+Q: Two lines cross, and one angle is 90°. What are the others?
+a) all 90°
+b) 45° and 135°
+c) one cannot know
+A: a
+Why: Opposite equal, neighbours 180 − 90.
+
+Q: A transversal cuts two parallel lines. How many different sizes of angles are there at most?
+A: 2
+Why: One angle and its neighbour on the line.
+
+Q: Alternate angles at parallel lines are …
+a) together 90°
+b) together 180°
+c) equal
+A: c
+Why: The shape Z.
+
+Q: At 4 o'clock, what is the smaller angle between the hands, in degrees?
+A: 120
+Why: 4 × 30°, since each hour is 30°.
+
+Q: x, 2x and 3x lie on a straight line. What is x, in degrees?
+A: 30
+Why: 6x = 180.
+
+Q: Complete: Lines that never meet and are always equally far apart are called ___.
+A: parallel
+Why: Like the two rails of a railway.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Make a small drawing for each one.
+
+Q: Which angle is obtuse?
+a) 91°
+b) 89°
+c) 181°
+A: a
+Why: Between 90° and 180°.
+
+Q: How many degrees does the hour hand turn in one hour?
+A: 30
+Why: 360 ÷ 12.
+
+Q: You face north and turn 270° to the right. Where do you look?
+a) east
+b) west
+c) south
+A: b
+Why: Three quarter turns: east, south, west.
+
+Q: Three angles on a straight line are 40°, 85° and y. What is y, in degrees?
+A: 55
+Why: 180 − 125.
+
+Q: The reflex angle beside an angle of 75° is how many degrees?
+A: 285
+Why: 360 − 75.
+
+Q: Two lines cross. One angle is 112°. How large is its neighbour, in degrees?
+A: 68
+Why: 180 − 112.
+
+Q: Which of these pairs is complementary?
+a) 60° and 120°
+b) 45° and 50°
+c) 27° and 63°
+A: c
+Why: Together 90°.
+
+Q: Corresponding angles lie …
+a) in the same place at both crossings
+b) both at the same crossing
+c) round one point
+A: a
+Why: The shape F.
+
+Q: Two parallel lines are cut. Inside on the same side there are 5x and 4x. What is x?
+A: 20
+Why: 9x = 180.
+
+Q: An alternate angle of 2x + 10 is equal to 70°. What is x?
+A: 30
+Why: 2x = 60.
+
+Q: A builder measures the same angle of 60° at three beams. What does this tell them?
+a) The beams are equally long
+b) The beams are parallel
+c) The roof is flat
+A: b
+Why: Equal corresponding angles mean parallel lines.
+
+Q: Somebody measures 35° for an obtuse angle. What is probably right, in degrees?
+A: 145
+Why: They read the wrong row: 180 − 35.
+
+Q: One angle is 20° larger than its neighbour on a straight line. How large is the **smaller** one, in degrees?
+A: 80
+Why: x + x + 20 = 180.
+
+Q: Complete: A line that cuts two other lines is called a ___.
+A: transversal
+Why: It makes eight angles with them.
+[/quiz]
+[assignment]
+Instructions: Use a ruler, a protractor and a sharp pencil. Give a reason for each angle. Total: 34 marks.
+
+Q: Draw angles of 35°, 90°, 128° and 240°, and write the name of its kind beside each. [8]
+Paper: blank
+A: Each one right to within 2 degrees (1) and with the right name (1): acute, right, obtuse, reflex. For 240° one draws 120° and marks the outer side.
+
+Q: Two straight lines cross. One angle is (3x + 15)° and the one opposite is 75°. Find x and all four angles. [5]
+A: 3x + 15 = 75, vertically opposite (2). x = 20 (1). Angles 75°, 105°, 75°, 105° (2).
+
+Q: Draw two parallel lines and a transversal. One angle is 52°. Write in all eight angles, and mark one F pair, one Z pair and one C pair. [8]
+Paper: blank
+A: Neat drawing with arrows for parallel (1). Four angles of 52° and four of 128° (4). F, Z and C marked rightly (3).
+
+Q: Find five angles **at your home or on your way to school** (roof, ladder, branch, door, path). Estimate each one, and if you can, measure it. Write a table. [7]
+A: Five real angles with place (2). Estimates with the right kind (3). At least two measured, and compared with the estimate (2).
+
+Q: Prove that opposite angles at a crossing are equal. Use the letters a, b and c. [3]
+A: a + b = 180, straight line (1). b + c = 180, straight line (1). So a = c (1).
+
+Q: Explain why a farmer should make ridges that are parallel, and run across the slope. [3]
+A: Parallel: equal distance, room for the hoe and for the plants (1). Across the slope: they stop the water (1), so that it sinks in and does not carry the soil away (1).
+[/assignment]

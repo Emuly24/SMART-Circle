@@ -1,0 +1,433 @@
+Title: Below zero: directed numbers
+Topic: Directed numbers
+Summary: Cold, debts, the floors below the ground, goals that you got against you: all these are numbers below zero. We walk on the number line, learn to add, take away, multiply and divide with minus numbers, and see why minus times minus is plus.
+Objectives:
+- Say where negative numbers are met in daily life
+- Order directed numbers on the number line
+- Add and subtract directed numbers
+- Multiply and divide them with the rule of signs
+- Solve problems with debts, temperatures and heights
+===
+# Why this matters to you
+Your phone shows **−K200**. Minus! You have borrowed airtime, and the next K200 that you pay in will vanish at once. In a cold store for medicines it says −4 °C. In the league table a team has the goal difference −7. In the bank book of a shop there is a K50,000 in red letters, and in an election a party "lost" 3 points.
+
+All these are numbers **below zero**. Without them nobody could say how deep the lake is, how large a debt is, or how cold it is on Kilimanjaro. Whoever can calculate with them never again mixes up *having nothing* with *owing something*. These are two very different things!
+
+In Form 2 to 4 minus numbers are in every equation. Nine out of ten mistakes in algebra are mistakes with a **minus sign**. Learn it well here, and you will win marks for four years.
+[picture: dir-life | Below zero is everywhere. | Four scenes: a phone with minus 200 kwacha, a thermometer at minus 4, a fish 30 m under the water of a lake, a football table with minus 7]
+# Before we start
+## What is this topic about?
+> Imagine: a tall house with a cellar. The ground floor is 0. Upstairs are the floors 1, 2, 3. Downstairs in the cellar are −1, −2, −3. You stand in the lift. **Plus** means up, **minus** means down. From floor 2 go down 5 floors. Where are you? On −3! You have just calculated 2 − 5 = −3, and nobody had to explain a rule to you.
+
+We use this lift, or a number line, for the whole topic. First we look at where the numbers stand. Then we ride up and down. And at the end we multiply.
+
+## What you need from before
+- Adding, taking away and multiplying with usual numbers.
+- The order of calculation: brackets first.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| positive number | larger than 0, with + or no sign |
+| negative number | smaller than 0, with − |
+| directed number | a number with a direction: + or − |
+| integer | a whole number: … −2, −1, 0, 1, 2 … |
+| number line | a line on which the numbers stand in order |
+| opposite | 5 and −5 |
+| balance | what is left on an account |
+# 1. The number line
+= … −5, −4, −3, −2, −1, 0, 1, 2, 3, 4, 5 …
+
+- To the **right** the numbers get **larger**.
+- To the **left** they get **smaller**.
+- 0 is neither positive nor negative.
+[picture: dir-line | To the right always larger, to the left always smaller. | A number line from minus 6 to 6, the negative side blue, the positive side red, arrows named smaller and larger]
+Draw such a line yourself now, with a ruler, one centimetre for each step, and hang it over your table. It looks like something for small children. But even engineers draw it when a sum gets difficult. Look at it for a moment as at a mirror: 1 and −1 are equally far from nought, 2 and −2 too, and so on without end. Each number on the right has its mirror picture on the left. We call the two **opposites**.
+
+Notice also that we usually leave out the plus. 5 and +5 are the same. The minus, however, may **never** be left out.
+
+## Which one is larger: −3 or −8?
+Many people say −8, because 8 is larger than 3. But look at the line: −3 stands further to the **right**. So
+= −3 > −8
+
+> Think of: two friends. One owes K300, the other K800. Neither has money. But who is **better off**? The one with the debt of K300! −300 is more than −800. And −3 °C is warmer than −8 °C.
+
+> Example: Put in order from small to large: 2, −5, 0, −1, 4.
+On the line from the left: **−5, −1, 0, 2, 4**
+
+[picture: dir-thermo | −3 is warmer than −8. | Two thermometers side by side: one at minus 3 degrees and one at minus 8 degrees, with the zero line across both]
+This is the place where our feeling deceives us most. For years we have learnt that 8 is more than 3. On the left side of nought everything is turned round as in a mirror: the larger the number *behind* the minus, the **deeper** we are. So do not look at the size of the digit. Look at where it stands on the line.
+
+> Careful: The sign > is like the open mouth of a crocodile: it always wants to eat the larger one. −3 > −8.
+
+> Stop and think: in Ekwendeni it is 6 °C, in a freezer −18 °C, on a mountain −7 °C. Where is it coldest?
+Answer: In the freezer. −18 stands furthest to the left.
+[exercise]
+Q: Which number is the largest?
+a) −9
+b) −2
+c) −5
+A: b
+Why: It stands furthest to the right.
+
+Q: Which one is right?
+a) −6 > −4
+b) 0 > −3
+c) −1 > 1
+A: b
+Why: Zero stands to the right of all negative numbers.
+
+Q: What is the opposite of 7?
+A: -7
+Why: It is equally far from 0, on the other side.
+
+Q: How many whole numbers lie between −3 and 2, without these two?
+A: 4
+Why: −2, −1, 0 and 1.
+[/exercise]
+# 2. Adding: walk along the line
+Start at the **first** number. Then look at what comes:
+- **+ 3**: walk 3 steps to the **right**
+- **− 3**: walk 3 steps to the **left**
+
+> Example: −5 + 8
+1. Start at −5.
+2. 8 steps to the right: −4, −3, −2, −1, 0, 1, 2, **3**
+
+> Example: 4 − 11
+1. Start at 4.
+2. 11 steps to the left. After 4 steps you are at 0, and 7 are left: **−7**
+There is a quick way without counting each step. Go to **nought first**. From 4 to nought are 4 steps. We have to walk 11 altogether, so 7 are still left, and these lead us below nought: −7. And for −5 + 8: five steps bring us up to nought, three are left over: 3. Nought is like a resting place on the way. Stop there shortly, and count what is left.
+
+[picture: dir-walk | Start at −5, and go 8 steps to the right. | A number line from minus 6 to 6 with a person at minus 5 and eight small jumps to 3; below from 4 eleven jumps back to minus 7]
+## With money
+Most people calculate better with money than with numbers on paper. Use this! Turn each sum into a small story, and the answer comes almost by itself. Do you have more at the end or less? Do you still owe something?
+Plus is money, minus is debt.
+| Sum | Story | Answer |
+| −700 + 450 | owe 700, pay back 450 | −250: still owe 250 |
+| −300 − 200 | owe 300, borrow another 200 | −500 |
+| −100 + 400 | owe 100, earn 400 | 300 |
+
+[picture: dir-stones | 5 cold and 8 hot stones: 3 hot ones are left. | Five blue stones with minus and eight red stones with plus; five pairs are crossed out and three red ones are left]
+> Imagine: hot and cold stones in a pot. Each hot stone (+1) makes it one degree warmer, each cold stone (−1) one degree colder. Together a hot and a cold one do nothing at all: they cancel. In −5 + 8 there are 5 cold and 8 hot ones. Five pairs cancel, and 3 hot ones are left: +3.
+
+> Stop and think: −4 − 6: is it −10 or 2?
+Answer: −10. You are below zero already, and go down further: four owed and six more borrowed.
+[exercise]
+Q: Work out −3 + 7.
+A: 4
+Why: 3 steps to zero, and 4 more.
+
+Q: Work out 5 − 9.
+A: -4
+Why: 5 steps down to zero, and 4 more.
+
+Q: Work out −2 − 6.
+A: -8
+Why: Down and further down.
+
+Q: It is −6 °C and gets 10 degrees warmer. How many °C is it now?
+A: 4
+Why: −6 + 10 = 4.
+[/exercise]
+# 3. Taking away a minus number
+What is 6 − (−3)? The two signs stand right next to each other. This looks strange, so think of debts:
+
+> Imagine: you owe your aunt K3. She says, "Forget it, I **take away** your **debt**." Are you richer or poorer now? Richer, by K3! To take away a debt is as good as a present. So 6 − (−3) = 6 + 3 = **9**.
+
+Perhaps you do not believe it yet. Then look at it in another way. What do you have to add to −3 in order to get 6? From −3 to nought are 3 steps, and from nought to 6 are 6 more: 9 steps in all. And 6 − (−3) asks for exactly this distance between the two numbers. Both ways lead to 9.
+
+The rule for two signs side by side:
+| You see | It becomes | Think |
+| + (+3) | + 3 | get money |
+| + (−3) | − 3 | get a debt |
+| − (+3) | − 3 | lose money |
+| − (−3) | **+ 3** | lose a debt |
+
+> Key idea: **Same signs** side by side become **+**. **Different signs** become **−**.
+[picture: dir-debt | Taking away a debt makes you richer. | An aunt tears up a paper with "you owe 3"; the purse goes from 6 to 9]
+> Example: −4 − (−9) + (−2)
+1. Tidy up first: −4 + 9 − 2
+2. Walk: −4 to 5, then to **3**
+
+The first line is the most important one: **before** you begin to calculate, make one sign out of every two that stand side by side. Write the line out new. Only then walk. Whoever does both at the same time in the head makes mistakes, even teachers do.
+
+> Careful: The rule holds only for two signs **right beside** each other. In −4 − 6 a 4 stands between them, so nothing changes: −10.
+
+> Stop and think: in the afternoon it is 5 °C, at night −8 °C. What is the difference?
+Answer: 5 − (−8) = 5 + 8 = 13 degrees. Check on the line: 5 down to zero, then 8 more.
+[exercise]
+Q: Work out 3 − (−5).
+A: 8
+Why: Minus minus becomes plus.
+
+Q: Work out −7 + (−2).
+A: -9
+Why: + (−2) becomes − 2.
+
+Q: Work out −6 − (−6).
+A: 0
+Why: −6 + 6.
+
+Q: A diver is at −12 m and a bird at 20 m. How many metres are between them?
+A: 32
+Why: 20 − (−12) = 20 + 12.
+[/exercise]
+# 4. Multiplying and dividing
+**Plus times minus.** 3 × (−2) means "three times a debt of 2": −2 − 2 − 2 = **−6**. Three debts are a bigger debt. So: negative.
+
+And (−2) × 3? It is the same, because one may swap the two numbers in a multiplication: 3 rows of 2 chairs are as many chairs as 2 rows of 3.
+
+**Minus times minus.** Here the story with the debts is no longer so easy: what should "minus two times" mean? So let us trust a pattern. Look at this row and go on:
+| Sum | Answer |
+| 2 × (−3) | −6 |
+| 1 × (−3) | −3 |
+| 0 × (−3) | 0 |
+| (−1) × (−3) | **3** |
+| (−2) × (−3) | **6** |
+
+Each line the answer gets 3 larger. So that the pattern does not break, **minus times minus must be plus**.
+[picture: dir-pattern | The pattern goes up by 3 each time, straight through zero. | A staircase of answers: 2 × −3 = −6, 1 × −3 = −3, 0 × −3 = 0, −1 × −3 = 3, −2 × −3 = 6]
+> Think of: a film. Somebody walks **backwards**: minus. You play the film **backwards**: minus. What do you see? The person walks **forwards**! Backwards of backwards is forwards.
+
+[picture: dir-signs | Same signs give plus, different signs give minus. | A table of signs: plus plus is plus, minus minus is plus in green; plus minus is minus, minus plus is minus in red]
+The same rule holds for dividing, and for a good reason. Dividing is multiplying backwards. (−20) ÷ 5 asks: which number times 5 makes −20? It must be −4, for (−4) × 5 = −20. And (−20) ÷ (−5) asks: which number times −5 makes −20? It is 4, for 4 × (−5) = −20. So you can check every division yourself by multiplying back.
+| Signs | Answer | Example |
+| same: + + or − − | **plus** | (−20) ÷ (−5) = 4 |
+| different: + − or − + | **minus** | (−20) ÷ 5 = −4 |
+
+With multiplying it does not matter how large the numbers are. First decide on the **sign**, and write it down. Then multiply the numbers as if there were no minus in the world. Two small steps are safer than one large one.
+
+## Many factors
+**Count the minus signs.** An even number: plus. An odd number: minus.
+= (−2) × 3 × (−4) = 24
+= (−2) × (−3) × (−4) = −24
+
+Why does it work? Two minus signs always cancel to a plus, like a pair of shoes that leaves the room together. If all find a partner, nothing is left: plus. If one stays behind alone, the answer is minus.
+
+> Careful: (−3)^2 = (−3) × (−3) = **9**. But −3^2 means −(3 × 3) = **−9**. The bracket decides!
+
+> Stop and think: what is (−1) × (−1) × (−1) × (−1) × (−1)?
+Answer: Five minus signs, an odd number: −1.
+[exercise]
+Q: Work out (−4) × 5.
+A: -20
+Why: Different signs, minus.
+
+Q: Work out (−7) × (−3).
+A: 21
+Why: Same signs, plus.
+
+Q: Work out (−36) ÷ (−9).
+A: 4
+Why: Same signs, plus.
+
+Q: Work out (−5)^2.
+a) −25
+b) −10
+c) 25
+A: c
+Why: (−5) × (−5).
+[/exercise]
+# 5. All together
+Here the order of calculation holds as always: brackets, powers, × and ÷, + and −.
+
+> Example: 4 − 3 × (−2) + (−10) ÷ 5
+1. Multiply: 3 × (−2) = −6
+2. Divide: (−10) ÷ 5 = −2
+3. Put in: 4 − (−6) + (−2)
+4. Tidy: 4 + 6 − 2 = **8**
+
+Do you see how each line has only **one** thing that changes? This is how mathematicians write, and this is how one finds one's own mistakes: one looks at two lines under each other and asks whether the second follows from the first. Somebody who writes only the answer, and the answer is wrong, gets nothing. Somebody who shows the way gets nearly all the marks, even with a slip in the last line.
+
+> Example: The mean temperature of four nights: 3, −2, −5 and 0 °C.
+1. Sum: 3 − 2 − 5 + 0 = −4
+2. Divide by 4: **−1 °C**
+[picture: dir-balance | A shop account over four days. | A graph with the balance of a shop on four days: 500, −300, −100, 400 as bars above and below a zero line]
+> Real life: A shop account: Monday K500. Tuesday K800 is spent on sugar. Wednesday K200 comes in. Thursday K500. So 500, −300, −100, 400. Whoever writes this down daily sees on Tuesday already that money will be short, and not at the end of the month, when it is too late.
+
+> Imagine: a football team at the end of a season: 21 goals scored, 28 let in. Its goal difference is 21 − 28 = −7. If two teams have the same points, this number decides who goes down. So each goal counts, even when one has lost the match.
+
+> Stop and think: a quiz gives +3 for a right answer and −1 for a wrong one. You have 6 right and 4 wrong. How many points?
+Answer: 6 × 3 + 4 × (−1) = 18 − 4 = 14.
+[exercise]
+Q: Work out 10 + 4 × (−3).
+A: -2
+Why: First −12, then 10 − 12.
+
+Q: Work out (−8 + 2) ÷ 3.
+A: -2
+Why: The bracket is −6.
+
+Q: Work out the mean of −4, 6 and −8.
+A: -2
+Why: The sum is −6, divided by 3.
+
+Q: You have K1,200 and buy for K2,000 on credit. What is your balance in kwacha?
+A: -800
+Why: 1,200 − 2,000.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| −8 > −3 | −3 > −8 | further right is larger |
+| −4 − 6 = 2 or 10 | **−10** | down and further down |
+| −5 + 8 = −13 | **3** | 8 steps to the **right** |
+| 6 − (−3) = 3 | **9** | minus minus is plus |
+| (−3)^2 = −9 | **9** | (−3) × (−3) |
+| "minus and minus is plus" for −4 − 6 | only when signs stand **side by side**, or for × and ÷ | here a number is between them |
+# Where you will meet it
+- **Money:** balance, loan, airtime debt, profit and loss.
+- **Weather and medicine:** vaccines travel in a cold box between 2 and 8 °C, some below −15 °C.
+- **Heights:** the bottom of Lake Malawi lies about 230 m **below** the sea level.
+- **Later:** coordinates to the left and below, equations, vectors, charges in physics and chemistry.
+# In short
+- Right larger, left smaller. −3 > −8.
+- + right, − left.
+- Side by side: same signs +, different signs −.
+- × and ÷: same signs plus, different signs minus. Count the minus signs.
+- Order as always.
+
+Now make up a short story of a debt and a repayment for −700 + 450, and tell it to somebody.
+[end exercise]
+Q: Which temperature is the highest?
+a) −12 °C
+b) −1 °C
+c) −20 °C
+A: b
+Why: It stands furthest to the right.
+
+Q: Work out −9 + 4.
+A: -5
+Why: 9 steps below zero, 4 back up.
+
+Q: Work out 7 − 15.
+A: -8
+Why: 7 to zero and 8 more.
+
+Q: Work out −3 − (−8).
+A: 5
+Why: −3 + 8.
+
+Q: Work out (−6) × 7.
+A: -42
+Why: Different signs.
+
+Q: Work out (−45) ÷ (−5).
+A: 9
+Why: Same signs.
+
+Q: Work out (−2)^3.
+a) 8
+b) −6
+c) −8
+A: c
+Why: Three minus signs: odd, so minus.
+
+Q: Work out 2 × (−5) − 4.
+A: -14
+Why: −10 − 4.
+
+Q: A lift is on floor −2 and goes up 9 floors. On which floor is it?
+A: 7
+Why: −2 + 9.
+
+Q: The temperature falls from 4 °C to −9 °C. By how many degrees?
+A: 13
+Why: 4 − (−9).
+
+Q: Complete: Numbers smaller than zero are called ___ numbers.
+A: negative
+Why: They have a minus sign.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Draw a number line when you are not sure.
+
+Q: Which list goes from small to large?
+a) −1, −4, 0, 3
+b) 0, −1, −4, 3
+c) −4, −1, 0, 3
+A: c
+Why: From left to right on the line.
+
+Q: Which number is 5 smaller than 2?
+A: -3
+Why: 2 − 5.
+
+Q: Work out −12 + 12.
+A: 0
+Why: Opposites cancel.
+
+Q: Work out −15 − 5.
+A: -20
+Why: Further down.
+
+Q: Work out 8 + (−11).
+A: -3
+Why: 8 − 11.
+
+Q: Work out −10 − (−4).
+A: -6
+Why: −10 + 4.
+
+Q: Work out (−9) × (−4).
+A: 36
+Why: Same signs.
+
+Q: Work out 56 ÷ (−8).
+A: -7
+Why: Different signs.
+
+Q: What sign has the product of seven negative numbers?
+a) plus
+b) minus
+c) it is zero
+A: b
+Why: Seven is odd.
+
+Q: Work out −4^2.
+a) −16
+b) 16
+c) −8
+A: a
+Why: Without a bracket the minus stays in front: −(4 × 4).
+
+Q: Work out 6 − 2 × (−7).
+A: 20
+Why: 6 + 14.
+
+Q: The balance is −K350. Somebody pays in K1,000. What is it in kwacha now?
+A: 650
+Why: −350 + 1,000.
+
+Q: The mean of four numbers is −3. What is their sum?
+A: -12
+Why: 4 × (−3).
+
+Q: Complete: Minus times minus is ___.
+A: plus / positive
+Why: Backwards of backwards is forwards.
+[/quiz]
+[assignment]
+Instructions: Write each step on a new line. Total: 33 marks.
+
+Q: Draw a number line from −8 to 8. Show −3 + 7 on it with one colour and 4 − 9 with another one, and write the answers. [6]
+Paper: blank
+A: Line with equal steps and right numbers (2). First jump from −3 to 4 (2). Second jump from 4 to −5 (2).
+
+Q: Work out: a) −14 + 9, b) −6 − 13, c) 5 − (−12), d) (−8) × 6, e) (−72) ÷ (−9), f) (−3)^3. [6]
+A: a) −5, b) −19, c) 17, d) −48, e) 8, f) −27 (1 each).
+
+Q: Work out with all steps: 12 − 4 × (−2) + (−18) ÷ 3. [4]
+A: 4 × (−2) = −8 (1). (−18) ÷ 3 = −6 (1). 12 + 8 − 6 (1) = 14 (1).
+
+Q: Keep the account of a small shop **or of your own pocket money** for five days, with money in (+) and money out (−). At least one day must end below zero. Write the balance of each day and explain what it means to be below zero. [8]
+A: Five days with in and out (2). All balances right (4). One is negative (1). Below zero means a debt (1).
+
+Q: In a quiz there are +4 points for right, −2 for wrong, and 0 for left out. Maria has 7 right, 5 wrong and 3 left out. Aaron has 6 right, 1 wrong and 8 left out. Who has more points? [5]
+A: Maria: 28 − 10 = 18 (2). Aaron: 24 − 2 = 22 (2). Aaron has 4 more (1).
+
+Q: A friend writes: −5 − 3 = 8, "because minus and minus is plus". Explain the mistake with a story. [4]
+A: The right answer is −8 (1). The signs do not stand side by side and nothing is multiplied (1). Story, for example: owing 5 and borrowing 3 more makes a debt of 8 (2).
+[/assignment]

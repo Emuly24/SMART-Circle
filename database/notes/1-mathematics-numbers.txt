@@ -1,0 +1,495 @@
+Title: Numbers: the alphabet of mathematics
+Topic: Numbers and place value
+Summary: Ten small signs are enough to write any number in the world. We learn why the place of a digit matters, how to read and round big numbers, in which order to calculate, and how prime numbers, factors and multiples solve real puzzles with bells, buses and baskets.
+Objectives:
+- Say the value of each digit in a large number, and write numbers in words
+- Round numbers and use this to check an answer
+- Calculate in the right order
+- Tell prime numbers, factors and multiples apart
+- Write a number as a product of primes
+- Find the HCF and the LCM, and know when to use which
+===
+# Why this matters to you
+A message comes on the phone: "You have received K47,305." Another one: "K43,705." The same digits, and yet K3,600 apart! Whoever does not look at the **place** of each digit loses money. And those who cheat on the phone count on just this.
+
+Your uncle wants to lay square tiles in a room of 420 cm by 360 cm and does not want to cut one single tile. What is the largest tile that he can buy? Two minibuses leave the depot together at 6 o'clock, one comes back every 12 minutes, the other every 15. When do they stand there together again? These two questions look different. Both are answered with the same small tool, which you learn here: **factors**.
+
+And each topic in mathematics, physics and chemistry after this one is built of numbers. This is the floor of the house. Let us make it firm.
+[picture: num-phone | The same digits, but K3,600 apart. | Two phone messages, one with K47,305, the other with K43,705; the digits 7 and 3 that changed places are marked]
+# Before we start
+## What is this topic about?
+> Imagine: a school with only ten pupils, named 0, 1, 2, 3, 4, 5, 6, 7, 8 and 9. With these ten you can play every number that exists. How? By the **chair** on which each one sits. If 7 sits on the last chair, it is worth 7. If the same 7 sits three chairs further to the left, it is worth 7,000. It is the same pupil, but another chair.
+
+First we look at the chairs. Then we learn to round and to calculate in the right order. In the second half we take numbers apart like a radio, and look at what they are made of.
+
+## What you need from before
+- Counting, adding and taking away.
+- The times tables up to 12. Practise them daily for five minutes. It pays off for four years.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| digit | one of the ten signs 0 to 9 |
+| place value | what a digit is worth on its chair |
+| round | replace by a near, easy number |
+| factor | divides a number without a rest |
+| multiple | a number from the times table of another |
+| prime number | has exactly two factors: 1 and itself |
+| product | the answer of a multiplication |
+| HCF | highest common factor |
+| LCM | lowest common multiple |
+# 1. Each digit has a chair
+Take the number 47,305.
+| ten thousands | thousands | hundreds | tens | ones |
+| 4 | 7 | 3 | 0 | 5 |
+| 40,000 | 7,000 | 300 | 0 | 5 |
+
+Each chair is worth **ten times** as much as the one on its right. And why do we write the 0, when it is worth nothing? It keeps the chair free! Without it we would have 4,735, quite another number.
+[picture: num-chairs | The chair tells what the digit is worth. | Five chairs in a row labelled ten thousands, thousands, hundreds, tens, ones with the digits 4, 7, 3, 0, 5 on them and the values below]
+## Reading large numbers
+Cut the number from the right into **groups of three**: 12,040,600.
+- first group from the left: 12 **million**
+- second: 40 **thousand**
+- third: 600
+
+So: *twelve million, forty thousand, six hundred*.
+
+And the other way: "three million, seven thousand and five" is 3,007,005. Each group after the first needs **three** digits, so fill up with noughts!
+
+> Example: Write twelve thousand and forty in digits.
+1. Group of thousands: 12
+2. Last group: forty = 040
+3. Together: **12,040**
+
+Do it with a small drawing until you are sure. Draw as many short lines as the number has places, and mark the groups of three: _ _ , _ _ _. Write the thousands on the lines in front of the comma, and the rest behind it. Each line that is still empty gets a nought. Nobody in the examination room minds if you draw lines, and the mistake with the missing nought will never happen to you again.
+
+> Careful: 1,240 and 12,040 and 120,040. One nought decides whether you can buy a phone or a cow.
+
+> Stop and think: what is the largest number that you can make from the digits 3, 0, 8 and 5? And the smallest with four digits?
+Answer: The largest: 8530, put the big ones on the left. The smallest: 3058. Nought may not sit in front, otherwise it would have only three digits.
+[exercise]
+Q: What is the digit 6 worth in 36,214?
+A: 6000
+Why: It sits on the chair of the thousands.
+
+Q: Write in digits: five thousand and seven.
+A: 5007
+Why: The places of the hundreds and tens are filled with noughts.
+
+Q: How many times as much is the first 4 worth as the second 4 in 4,400?
+a) 1 time
+b) 10 times
+c) 100 times
+A: b
+Why: 4000 is ten times 400.
+
+Q: How do you read 2,030,000?
+a) two million, thirty thousand
+b) two million, three thousand
+c) twenty-three thousand
+A: a
+Why: The middle group 030 stands for thousands.
+[/exercise]
+# 2. Rounding: near enough
+"How many people were at the match?" Nobody says 11,867. We say, "About 12,000."
+
+To round to the nearest hundred:
+1. Find the **place** to which you round (hundreds).
+2. Look at the digit **right behind it**.
+3. Is it **5 or more**? Then one up. **4 or less**? Leave it.
+4. Everything behind becomes 0.
+
+> Example: Round 3,864 to the nearest hundred.
+1. Hundreds: 8
+2. Behind it: 6. It is 5 or more, so up.
+3. **3,900**
+
+> Think of: the road between two villages, 3,800 and 3,900. You stand at 3,864 and must sleep in one of them. To which one is the way shorter? 3,900! And if you stand exactly in the middle, at 3,850? Then people have agreed: go up.
+[picture: num-round | Go to the nearer village. | A road from 3,800 to 3,900 with the middle 3,850 marked; a walker stands at 3,864, and an arrow points to 3,900]
+Let us walk through 2,347 to the nearest **ten**, quite slowly. Put your finger on the tens: it is the 4. Look at the neighbour on the right: a 7. Seven is more than five, so the 4 goes up and becomes a 5. All that stood behind it becomes nought. The answer is 2,350. Now the same number to the nearest **thousand**: finger on the 2, neighbour 3, too small, so the 2 stays. The answer is 2,000. The same number, two answers, because the question was a different one each time.
+
+## What is it good for? Checking!
+You work out 498 × 21 on paper and get 1,458. Right? Round: 500 × 20 = 10,000. So the answer must be near **ten thousand**. Yours is far too small. The real one is 10,458. This check takes three seconds and saves marks.
+
+> Stop and think: round 2,996 to the nearest ten.
+Answer: 3,000. Behind the tens (9) stands a 6, so up. 9 tens plus one are 10 tens, which goes over to the hundreds, and on to the thousands.
+[exercise]
+Q: Round 4,738 to the nearest hundred.
+A: 4700
+Why: Behind the 7 stands a 3, so it stays.
+
+Q: Round 65 to the nearest ten.
+A: 70
+Why: With a 5 we go up.
+
+Q: 612 × 19 is near …
+a) 1,200
+b) 120,000
+c) 12,000
+A: c
+Why: 600 × 20 = 12,000.
+
+Q: Round 27,500 to the nearest thousand.
+A: 28000
+Why: The digit behind the 7 is a 5.
+[/exercise]
+# 3. In what order?
+What is 5 + 3 × 4? One pupil says 32, another says 17. Both calculated rightly, but in a different order. So people had to agree:
+
+1. **B**rackets first
+2. **P**owers, such as 3^2
+3. **M**ultiply and **D**ivide, from left to right
+4. **A**dd and **S**ubtract, from left to right
+
+= 5 + 3 × 4 = 5 + 12 = 17
+= (5 + 3) × 4 = 8 × 4 = 32
+
+> Think of: shopping. You buy a loaf for K500 and 3 eggs at K400 each. You would never add the loaf and the three first! You work out the eggs: 3 × 400 = 1,200, and then the loaf: 1,700. So the rule only says what your head does in the shop anyway: **first the packets, then the sum**.
+[picture: num-order | First the packet of eggs, then the loaf. | A loaf for 500 plus three eggs at 400 each; the eggs are circled first as 1,200, and below stands 500 + 3 × 400 = 1,700]
+> Example: 20 − 12 ÷ 4 + 2 × 3
+1. Divide: 12 ÷ 4 = 3
+2. Multiply: 2 × 3 = 6
+3. 20 − 3 + 6 = **23**
+
+> Careful: In 20 − 3 + 6 go from **left to right**. First 17, then 23. Not 20 − 9!
+
+> Stop and think: put brackets into 6 + 4 ÷ 2 so that 5 comes out.
+Answer: (6 + 4) ÷ 2 = 10 ÷ 2 = 5. Without brackets it is 8.
+[exercise]
+Q: Work out 18 − 2 × 5.
+A: 8
+Why: First 2 × 5 = 10.
+
+Q: Work out (7 + 5) ÷ 3.
+A: 4
+Why: The bracket comes first: 12 ÷ 3.
+
+Q: Work out 2 + 3^2.
+a) 25
+b) 11
+c) 8
+A: b
+Why: The power first: 9. Then 2 + 9.
+
+Q: Work out 16 ÷ 4 × 2.
+A: 8
+Why: From left to right: 4 × 2 = 8.
+[/exercise]
+# 4. Factors, multiples and prime numbers
+You have **12** chairs and want to make equal rows. How can you place them?
+= 1 × 12 | 2 × 6 | 3 × 4
+
+So the **factors** of 12 are 1, 2, 3, 4, 6 and 12. They always come **in pairs**.
+
+The **multiples** of 12 are its times table: 12, 24, 36, 48 … There is no end to them.
+
+> Remember: **F**actors are **f**ew, **m**ultiples are **m**any. A factor is never larger than the number, a multiple never smaller.
+
+Now take **7** chairs. Only 1 × 7 works! Such stubborn numbers are called **prime numbers**: exactly two factors.
+= 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 …
+
+- **1** is not a prime number. It has only one factor.
+- **2** is the only even one.
+[picture: num-rows | 12 chairs can be placed in several ways, 7 chairs only in one row. | Left 12 dots in rows of 1 by 12, 2 by 6 and 3 by 4; right 7 dots in only one row, with the word prime]
+## Quick tests
+| Divisible by | How you see it |
+| 2 | last digit 0, 2, 4, 6, 8 |
+| 3 | the sum of its digits is divisible by 3 |
+| 5 | last digit 0 or 5 |
+| 9 | the sum of its digits is divisible by 9 |
+| 10 | last digit 0 |
+
+[picture: num-primes | The numbers to 30. What is left over is prime. | The numbers 1 to 30 in a grid; the primes 2, 3, 5, 7, 11, 13, 17, 19, 23 and 29 are coloured, the others crossed out]
+> Example: Is 471 divisible by 3? 4 + 7 + 1 = 12, and 12 is divisible by 3. **Yes:** 471 = 3 × 157.
+
+> Stop and think: is 51 a prime number?
+Answer: It looks like one, but 5 + 1 = 6, so it is divisible by 3: 51 = 3 × 17. Not prime!
+[exercise]
+Q: Which number is a prime number?
+a) 9
+b) 1
+c) 13
+A: c
+Why: 9 = 3 × 3, and 1 has only one factor.
+
+Q: How many factors has 10?
+A: 4
+Why: 1, 2, 5 and 10.
+
+Q: Which is a multiple of 6?
+a) 3
+b) 42
+c) 16
+A: b
+Why: 7 × 6 = 42. 3 is a factor of 6.
+
+Q: Which number is divisible by 9?
+a) 738
+b) 439
+c) 901
+A: a
+Why: 7 + 3 + 8 = 18.
+[/exercise]
+# 5. Taking a number apart
+Each number is built of prime numbers, like a house of bricks. We find the bricks with a **factor tree**.
+
+Take 84. Split it into any two factors, and go on until only primes are left:
+= 84 = 2 × 42 = 2 × 2 × 21 = 2 × 2 × 3 × 7
+= 84 = 2^2 × 3 × 7
+[picture: num-tree | Split until only primes are left. | A factor tree: 84 splits into 2 and 42, 42 into 2 and 21, 21 into 3 and 7; the primes are circled]
+> Key idea: However you begin, in the end you always get the **same bricks**. 84 = 7 × 12 also leads to 2, 2, 3 and 7.
+
+> Imagine: you take a radio apart, and your sister takes apart one of the same kind. You begin at the back, she at the front. In the end the same parts lie on both tables. So it is with numbers.
+
+The neat way is the **ladder**: always divide by the smallest prime that fits.
+| Divide by | Number |
+| 2 | 60 |
+| 2 | 30 |
+| 3 | 15 |
+| 5 | 5 |
+| | 1 |
+
+So 60 = 2^2 × 3 × 5.
+
+> Stop and think: 2 × 3^2 × 5: which number is this?
+Answer: 3^2 = 9. 2 × 9 × 5 = 90.
+[exercise]
+Q: 36 as a product of primes is …
+a) 4 × 9
+b) 2^2 × 3^2
+c) 2 × 18
+A: b
+Why: 4, 9 and 18 are not prime.
+
+Q: Which number is 2^3 × 5?
+A: 40
+Why: 2 × 2 × 2 = 8, and 8 × 5 = 40.
+
+Q: What is the largest prime factor of 42?
+A: 7
+Why: 42 = 2 × 3 × 7.
+
+Q: Which number has the primes 2 × 3 × 5?
+A: 30
+Why: 2 × 3 = 6, and 6 × 5 = 30.
+[/exercise]
+# 6. HCF and LCM: tiles and bells
+## Highest common factor: the largest piece that fits into both
+Factors of 12: 1, 2, 3, 4, **6**, 12. Factors of 18: 1, 2, 3, **6**, 9, 18. The highest that is in both lists is **6**.
+
+With primes: 12 = **2** × 2 × **3**, 18 = **2** × **3** × 3. Take what **both** have: 2 × 3 = 6.
+
+## Lowest common multiple: when do they meet?
+Multiples of 4: 4, 8, **12**, 16 … Multiples of 6: 6, **12**, 18 … The first that is in both lists is **12**.
+
+With primes: 4 = 2^2, 6 = 2 × 3. Take **the most** of each brick: 2^2 × 3 = 12.
+[picture: num-bells | They ring together again after 60 minutes. | Two lines of time from 0 to 60: a bell every 12 minutes above, a bell every 15 minutes below; both meet at 60]
+Both are quickly mixed up, so say it aloud once: the **H**CF is called "highest", and yet it is a **small** number, never larger than the smaller of the two. The **L**CM is called "lowest", and yet it is a **large** number, never smaller than the larger of the two. If your HCF is larger than your numbers, you have found the other one.
+
+## Which one do I need?
+| The story speaks of … | You need |
+| **cutting, sharing, packing** equally, as large as possible | **HCF** |
+| **again**, **at the same time**, **next time together** | **LCM** |
+
+[picture: num-tiles | 60 cm is the largest tile that fits both sides. | A room of 420 cm by 360 cm covered with square tiles of 60 cm, seven along the long side and six along the short side]
+> Example: A room is 420 cm by 360 cm. What is the largest square tile that fits without cutting?
+1. Cutting into equal pieces: HCF.
+2. 420 = 2^2 × 3 × 5 × 7 and 360 = 2^3 × 3^2 × 5
+3. Both have: 2^2 × 3 × 5 = **60 cm**
+
+> Imagine: two drummers. One beats every 4th step, the other every 6th. You wait for the moment when both beat at once, "BOOM". This is the LCM. And now two ropes of 12 m and 18 m from which you want to cut equal pieces, as long as you can, with nothing left. This is the HCF.
+
+> Real life: Nurses, drivers and cooks use the LCM without knowing it. One medicine every 6 hours, another one every 8 hours: both together every 24 hours. So the big alarm on the phone is set once a day.
+
+> Stop and think: 24 mandasi and 36 sweets are to be packed into equal bags with nothing left. How many bags at most?
+Answer: The HCF of 24 and 36 is 12. So 12 bags, each with 2 mandasi and 3 sweets.
+[exercise]
+Q: What is the HCF of 20 and 30?
+A: 10
+Why: It is the largest number that divides both.
+
+Q: What is the LCM of 6 and 8?
+A: 24
+Why: 24 is the first number in both times tables.
+
+Q: Two buses leave together, one every 10 minutes, one every 25 minutes. You look for the next time together. What do you need?
+a) the HCF
+b) the sum
+c) the LCM
+A: c
+Why: "Together again" means a common multiple.
+
+Q: After how many minutes do these two buses leave together again?
+A: 50
+Why: It is the first number in the tables of both 10 and 25.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| twelve thousand and forty = 1,240 | **12,040** | three digits in the last group |
+| 5 + 3 × 4 = 32 | **17** | multiply first |
+| 1 is a prime number | it is **not** | only one factor |
+| 84 = 4 × 21 as a product of primes | 2^2 × 3 × 7 | 4 and 21 are not prime |
+| LCM of 4 and 6 = 24 | **12** | the **lowest** one |
+| 2,996 to the nearest ten = 2,990 | **3,000** | 6 goes up |
+# Where you will meet it
+- **Money:** read amounts aloud in groups of three before you press "send".
+- **Building:** tiles, bricks, planks: HCF.
+- **Time tables and medicine:** LCM.
+- **Secrets:** your phone protects messages with prime numbers of hundreds of digits. Easy to multiply, nearly impossible to take apart.
+- **Later:** fractions need the LCM for a common bottom number, and algebra needs the HCF for taking out a factor.
+# In short
+- The chair decides the value. Noughts keep chairs free.
+- Round: look at the next digit. 5 or more: up.
+- Brackets, powers, × and ÷, then + and −.
+- Factors few, multiples many. Primes have exactly two factors.
+- HCF: cut and share. LCM: meet again.
+
+Now tell somebody your phone credit to the nearest hundred, and take the number of your house or your age apart into primes.
+[end exercise]
+Q: What is the digit 9 worth in 193,406?
+A: 90000
+Why: It sits on the chair of the ten thousands.
+
+Q: Write in digits: one million, two hundred thousand and sixty.
+A: 1200060
+Why: 1,200,060: the last group is 060.
+
+Q: Round 8,449 to the nearest hundred.
+A: 8400
+Why: Only the next digit counts, the second 4.
+
+Q: Work out 30 − 4 × (2 + 3).
+A: 10
+Why: Bracket 5, then 4 × 5 = 20, then 30 − 20.
+
+Q: Which list has only prime numbers?
+a) 2, 3, 5, 9
+b) 11, 13, 17, 19
+c) 1, 3, 7, 11
+A: b
+Why: 9 and 1 are not prime.
+
+Q: Which number is a factor of 48?
+a) 96
+b) 9
+c) 16
+A: c
+Why: 3 × 16 = 48.
+
+Q: 90 as a product of primes is …
+a) 2 × 3^2 × 5
+b) 2 × 5 × 9
+c) 3 × 30
+A: a
+Why: 9 and 30 are not prime.
+
+Q: What is the HCF of 24 and 40?
+A: 8
+Why: 24 = 8 × 3 and 40 = 8 × 5.
+
+Q: What is the LCM of 9 and 12?
+A: 36
+Why: 9 = 3^2, 12 = 2^2 × 3, so 2^2 × 3^2.
+
+Q: 48 boys and 36 girls are to make equal groups, each with the same number of boys and girls. How many groups at most?
+A: 12
+Why: HCF of 48 and 36. Each group has 4 boys and 3 girls.
+
+Q: Complete: A number with exactly two factors is called a ___ number.
+A: prime
+Why: Its factors are 1 and itself.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Write your steps on paper.
+
+Q: Which number is the smallest?
+a) 30,450
+b) 30,045
+c) 30,405
+A: b
+Why: It has 0 hundreds.
+
+Q: Write in digits: forty thousand, three hundred and nine.
+A: 40309
+Why: 40 in the first group, 309 in the second.
+
+Q: How much larger is 47,305 than 43,705?
+A: 3600
+Why: 47,305 − 43,705 = 3,600.
+
+Q: Round 149,720 to the nearest thousand.
+A: 150000
+Why: Behind the 9 stands a 7, so 149 thousand goes up to 150 thousand.
+
+Q: Your calculator shows 2,034 for 678 × 30. What is wrong?
+a) Nothing
+b) A nought is missing: it must be near 21,000
+c) It is too large
+A: b
+Why: 700 × 30 = 21,000. The right answer is 20,340.
+
+Q: Work out 6 + 18 ÷ 3 − 2.
+A: 10
+Why: 18 ÷ 3 = 6, then 6 + 6 − 2.
+
+Q: Work out 2 × 3^2.
+A: 18
+Why: First 3^2 = 9, then 2 × 9.
+
+Q: How many factors has 16?
+A: 5
+Why: 1, 2, 4, 8, 16. In a square number one pair is equal, so the count is odd.
+
+Q: How many prime numbers are there between 20 and 30?
+A: 2
+Why: 23 and 29.
+
+Q: Which number is divisible by 2, 3 and 5?
+a) 105
+b) 120
+c) 125
+A: b
+Why: It ends in 0, and 1 + 2 + 0 = 3.
+
+Q: 72 = 2^3 × 3^2. Which one is a factor of 72?
+a) 2^4
+b) 5
+c) 2 × 3^2
+A: c
+Why: 18 uses only bricks that 72 has.
+
+Q: What is the HCF of 45 and 60?
+A: 15
+Why: 45 = 3^2 × 5, 60 = 2^2 × 3 × 5; both have 3 × 5.
+
+Q: What is the LCM of 8 and 10?
+A: 40
+Why: 2^3 × 5.
+
+Q: Planks of 120 cm and 90 cm are cut into equal pieces, as long as possible, with nothing left. How many pieces are there together?
+A: 7
+Why: HCF is 30 cm: 4 pieces and 3 pieces.
+[/quiz]
+[assignment]
+Instructions: Show all your steps. Total: 35 marks.
+
+Q: Write 5,070,308 in words, and say the value of the digit 7. [3]
+A: Five million, seventy thousand, three hundred and eight (2). The 7 is worth 70,000 (1).
+
+Q: Work out: a) 7 + 2 × 9, b) (7 + 2) × 9, c) 40 − 24 ÷ 8 + 5, d) 2 × (3 + 4)^2. [8]
+A: a) 25 (2), b) 81 (2), c) 42 (2), d) 98 (2). One mark for the right order, one for the answer.
+
+Q: Write 126 and 180 as products of primes. Use them to find the HCF and the LCM. [8]
+A: 126 = 2 × 3^2 × 7 (2). 180 = 2^2 × 3^2 × 5 (2). HCF = 2 × 3^2 = 18 (2). LCM = 2^2 × 3^2 × 5 × 7 = 1,260 (2).
+
+Q: Three lamps blink every 4, 6 and 10 seconds. They have just blinked together. After how many seconds do they blink together again? How often does this happen in one hour? [6]
+A: LCM needed (1). 4 = 2^2, 6 = 2 × 3, 10 = 2 × 5 (1). LCM = 60 seconds (2). 3,600 ÷ 60 (1) = 60 times (1).
+
+Q: Look for three large numbers **at home or in the shop** (a price, a phone credit, the population of your district). Write each in digits and in words, and round it to the nearest thousand. [6]
+A: For each: digits and words agree (1) and rounding is right (1).
+
+Q: A friend says: "All odd numbers are prime." Show them that this is wrong, and say which prime number is not odd. [4]
+A: An example such as 9 = 3 × 3 or 15 = 3 × 5 (2), which has more than two factors (1). 2 is prime and even (1).
+[/assignment]

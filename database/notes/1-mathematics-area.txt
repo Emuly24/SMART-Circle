@@ -1,0 +1,428 @@
+Title: Round it or cover it: perimeter and area
+Topic: Perimeter and area
+Summary: How much wire for the fence, and how much cement for the floor? These are two different questions. We learn to tell perimeter from area, see where the formulas for rectangle, parallelogram, triangle and trapezium come from, cut up difficult shapes, and change units such as hectares.
+Objectives:
+- Tell perimeter from area and use the right unit
+- Find the perimeter and area of rectangles and squares
+- Find the area of parallelograms, triangles and trapeziums
+- Find the area of shapes made of several parts
+- Change between cm², m² and hectares
+- Solve problems with tiles, paint, fences and fields
+===
+# Why this matters to you
+Your mother wants a fence round the vegetable garden and asks, "How many metres of wire must I buy?" Your uncle wants to put a cement floor in a room and asks, "How many bags do I need?" Both speak of the same kind of shape, a rectangle. But one of them wants to know how far it is **round** it, and the other how much there is **inside** it. Whoever mixes up the two buys far too much or far too little.
+
+Land is the most precious thing that many families have. "My field is larger than yours," says a neighbour and paces out the edges. Is it? You will see that a field with a *longer* edge can have much *less* land. People have sold land below its value because they did not know this. After this topic it will not happen to you.
+[picture: area-garden | The fence runs round the garden. The plants grow in it. | A garden seen from above, twice: once the red fence round the edge named perimeter in m, once the green inside filled with squares named area in m²]
+# Before we start
+## What is this topic about?
+> Imagine: an ant and a goat in the same garden. The ant walks **along the edge**, once all round, and counts its steps. This is the **perimeter**. The goat does not care about the edge. It wants to eat all that grows **inside**, square for square. This is the **area**. Ask yourself with each problem: am I the ant or the goat?
+
+We begin with the edge and the small squares. Then we look at how a parallelogram and a triangle are secretly rectangles. Then we cut up difficult shapes, and at the end we measure fields.
+
+## What you need from before
+- Multiplying and adding, also with decimals.
+- The names of shapes: rectangle, parallelogram, trapezium.
+- 1 m = 100 cm.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| perimeter | the way once round |
+| area | how much there is inside |
+| square metre, m² | a square with sides of 1 m |
+| base | the side on which the shape stands |
+| height | straight up from the base, at a right angle |
+| hectare, ha | 10,000 m², a field of 100 m by 100 m |
+| compound shape | made of several simple ones |
+# 1. The ant and the goat
+Take a rectangle 7 cm long and 4 cm wide.
+
+**The ant:** 7 + 4 + 7 + 4 = **22 cm**. Or shorter: one length and one width, and this twice.
+= perimeter = 2 × (length + width)
+
+**The goat:** how many small squares of 1 cm by 1 cm fit inside? In one row there are 7, and there are 4 rows: 4 × 7 = **28**. So
+= area = length × width
+[picture: area-count | 4 rows with 7 squares each: 28. | A rectangle divided into 7 by 4 small squares; an ant walks along the edge with 22 cm, and the squares are counted as 28 cm²]
+The unit tells you which of the two you have found. The ant walks a **length**: cm, m, km. The goat eats **squares**: cm², m². Read m² as "square metres", and really think of small square tiles of one metre by one metre. If you write the wrong unit in the examination, a mark is gone.
+
+For a **square** with the side s: perimeter 4s, area s × s = s^2.
+
+> Example: A square has an area of 49 cm². How long is its side?
+Which number times itself is 49? **7 cm**.
+
+## The same fence, but more land?
+With 24 m of wire one can fence in different rectangles:
+| Length | Width | Perimeter | Area |
+| 11 m | 1 m | 24 m | 11 m² |
+| 9 m | 3 m | 24 m | 27 m² |
+| 7 m | 5 m | 24 m | 35 m² |
+| 6 m | 6 m | 24 m | **36 m²** |
+
+[picture: area-same | The same wire, and yet three times as much room. | Three rectangles with the same perimeter of 24 m: a long thin one with 11 m², one of 27 m² and a square with 36 m²]
+The long thin garden and the square one need the same wire, but the square holds more than three times as many plants! So never compare land by walking round it.
+
+> Stop and think: a room is 5 m by 4 m. The skirting board at the bottom of the wall costs by the metre, and the carpet by the square metre. How much of each does one need?
+Answer: Skirting: ant, 2 × 9 = 18 m (take off the door). Carpet: goat, 5 × 4 = 20 m².
+[exercise]
+Q: A rectangle is 8 m by 3 m. What is its perimeter, in m?
+A: 22
+Why: 2 × (8 + 3).
+
+Q: What is the area of this rectangle, in m²?
+A: 24
+Why: 8 × 3.
+
+Q: The perimeter of a square is 36 cm. How long is one side, in cm?
+A: 9
+Why: 36 ÷ 4.
+
+Q: You want to paint a wall. What do you need to know?
+a) its area
+b) its perimeter
+c) the length of its edge
+A: a
+Why: Paint covers the inside: the goat.
+[/exercise]
+# 2. Parallelogram: push it straight
+How large is a leaning shape? Look: cut off the small triangle on the left with scissors, and put it on the right. You get a **rectangle** with the same base and the same height. Nothing has been added, nothing has been thrown away.
+= area = base × height
+[picture: area-parallelogram | Cut off on the left, put on at the right: a rectangle. | A parallelogram with base 9 and height 5; the triangle on the left is cut off and moved to the right, so that a rectangle 9 by 5 comes out]
+> Careful: The **height** goes straight up, at a right angle to the base. The slanting side is **not** the height! In the question there are often both. The slanting one stands there to lead you into a trap.
+
+> Example: A parallelogram has the base 9 cm, the height 5 cm and a slanting side of 6 cm.
+Area = 9 × 5 = **45 cm²**. The 6 is only needed for the perimeter: 2 × (9 + 6) = 30 cm.
+
+> Imagine: a pile of exercise books. It stands straight, and from the side it is a rectangle. Now push it gently, so that it leans. It is a parallelogram now. Has the paper become more? No! There are equally many books, equally wide, and the pile is equally high. Therefore the area is the same.
+
+> Stop and think: a parallelogram has an area of 48 cm² and a height of 6 cm. How long is its base?
+Answer: base × 6 = 48, so the base is 8 cm.
+[exercise]
+Q: A parallelogram has the base 12 cm and the height 4 cm. What is its area, in cm²?
+A: 48
+Why: 12 × 4.
+
+Q: What is the height of a leaning shape?
+a) the slanting side
+b) the longest side
+c) the way straight up from the base
+A: c
+Why: It makes a right angle with the base.
+
+Q: Base 10 m, slanting side 7 m, height 6 m. What is the area, in m²?
+A: 60
+Why: The 7 is not needed.
+
+Q: The area is 63 cm² and the base 9 cm. What is the height, in cm?
+A: 7
+Why: 63 ÷ 9.
+[/exercise]
+# 3. Triangle: half of it
+Take a rectangular sheet of paper, and cut it from corner to corner. Two equal triangles! So each of them is **half** of the rectangle. And a triangle without a right angle? Two equal ones of this kind can always be laid together to a parallelogram. So it holds for all:
+= area = frac{1}{2} × base × height
+[picture: area-triangle | Two equal triangles make a parallelogram. So each is half of it. | Left a rectangle cut in two right-angled triangles; right a slanting triangle with its twin laid to a parallelogram, base and height marked]
+> Example: A flower bed in the shape of a triangle has a base of 5 m and a height of 4 m.
+frac{1}{2} × 5 × 4 = **10 m²**
+
+It does not matter in which order you calculate. You may halve first whatever can be halved easily: half of 4 is 2, and 5 × 2 = 10. Good calculators look for the easy number first.
+
+You may choose **any** side as the base. But then you must take the height that belongs to **this** side. In a right-angled triangle it is easy: take the two sides at the right angle. One is the base, the other the height.
+
+> Think of: a chapati. You cut it straight through the middle, and there are two halves. Nobody would say that each half is a whole one. But many pupils forget the half for the triangle. Say to yourself each time: "Triangle? Half a chapati!"
+
+> Stop and think: a triangle has an area of 30 cm² and a base of 10 cm. How high is it?
+Answer: Twice 30 is 60, the whole parallelogram. 60 ÷ 10 = 6 cm.
+[exercise]
+Q: A triangle has the base 8 cm and the height 7 cm. What is its area, in cm²?
+A: 28
+Why: Half of 56.
+
+Q: A right-angled triangle has the sides 6, 8 and 10 cm. What is its area, in cm²?
+A: 24
+Why: Half of 6 × 8. The 10 is the slanting side.
+
+Q: A triangle has the area 20 m² and the height 5 m. What is its base, in m?
+A: 8
+Why: 40 ÷ 5.
+
+Q: Why is there a half in the formula?
+a) Triangles are always small
+b) Two equal triangles make a parallelogram
+c) It is only a custom
+A: b
+Why: So one of them is half of it.
+[/exercise]
+# 4. Trapezium: the mean of two sides
+A trapezium has two parallel sides, a long one and a short one, *a* and *b*. Lay a second one upside down beside it: a parallelogram with the base a + b! Ours is half of it:
+= area = frac{1}{2} × (a + b) × height
+
+> Example: Parallel sides 6 cm and 10 cm, height 4 cm.
+1. Add: 6 + 10 = 16
+2. Half: 8
+3. Times height: 8 × 4 = **32 cm²**
+
+Look at line 2 once more: 8 is exactly the **mean** of 6 and 10. So a trapezium is as large as a rectangle with the mean width. If you think of it like this, you need not learn a formula.
+[picture: area-trapezium | Two equal trapeziums, one on its head, make a parallelogram. | A trapezium with sides 6 and 10 and height 4, and its twin turned round beside it, together a parallelogram with the base 16]
+> Imagine: a heap of sand that slopes evenly from the high side to the low one. Take a board and push the sand from the high side to the low side until all is level. Now it is a rectangle, and its height is the mean of both. No grain has been lost.
+
+> Real life: The end wall of a house with a roof that slopes to one side is a trapezium: 2 m high in front, 3 m at the back, 4 m deep. Mean height 2.5 m, so 10 m² of wall. A builder needs about 50 bricks for each square metre: 500 bricks. In five minutes you know what to order.
+
+> Stop and think: a dam is 12 m wide at the bottom, 4 m at the top and 5 m high. How large is its end?
+Answer: The mean width is 8 m, and 8 × 5 = 40 m².
+[exercise]
+Q: Parallel sides 5 cm and 9 cm, height 6 cm. What is the area, in cm²?
+A: 42
+Why: The mean is 7, and 7 × 6.
+
+Q: What do two equal trapeziums make together?
+a) a triangle
+b) a circle
+c) a parallelogram
+A: c
+Why: One of them stands on its head.
+
+Q: Parallel sides 3 m and 8 m, height 4 m. What is the area, in m²?
+A: 22
+Why: Half of 11 × 4.
+[/exercise]
+# 5. Difficult shapes: cut or complete
+An L-shaped room: 6 m by 5 m, and a corner of 2 m by 2 m is missing.
+
+**Complete it:** the whole rectangle 6 × 5 = 30, take the corner away 2 × 2 = 4: **26 m²**.
+
+**Cut it:** a piece of 6 × 3 = 18 and a piece of 4 × 2 = 8: **26 m²**. The same answer! If you have time, do it both ways. This is the best check there is.
+[picture: area-lshape | Cut it into two, or complete it and take away: 26 both times. | An L-shaped room drawn twice: once cut into 6 by 3 and 4 by 2, once as a rectangle 6 by 5 with a missing corner of 2 by 2]
+For the perimeter be the ant again, and go along **every** side. Missing lengths you find by comparing: if it is 6 m at the bottom and 4 m at the top, the step in between must be 2 m. For the L: 6 + 5 + 4 + 2 + 2 + 3 = 22 m. Surprise: just as long as round the whole rectangle!
+
+> Imagine: a dress maker with a strange piece of cloth. They do not look for a formula for "strange". They cut it into pieces that they know. There is no shape with straight sides that cannot be cut into triangles and rectangles.
+
+> Stop and think: a path of 1 m runs all round a lawn of 8 m by 5 m. How large is the path?
+Answer: Outside it is 10 m by 7 m = 70 m². Take away the lawn: 70 − 40 = 30 m². Notice: 1 m is added on **both** sides.
+[picture: area-path | The path adds 1 m on the left and 1 m on the right. | A green lawn of 8 m by 5 m with a brown path all round it; the whole is 10 m by 7 m]
+[exercise]
+Q: A wall of 5 m by 3 m has a door of 1 m by 2 m. How many m² have to be painted?
+A: 13
+Why: 15 − 2.
+
+Q: A house wall: a rectangle 6 m by 3 m and above it a triangle with the height 2 m. What is the area, in m²?
+A: 24
+Why: 18 + 6.
+
+Q: A picture of 20 cm by 30 cm has a frame 5 cm wide all round. How wide is the whole thing at the shorter side, in cm?
+A: 30
+Why: 5 cm are added on both sides.
+
+Q: What is the best way to check the area of an L-shape?
+a) cut it in another way
+b) measure the perimeter
+c) round it up
+A: a
+Why: Both ways must give the same.
+[/exercise]
+# 6. Units, tiles and fields
+How many cm² are there in 1 m²? Not 100! A square metre is 100 cm long **and** 100 cm wide:
+= 1 m² = 100 × 100 = 10,000 cm²
+
+| | |
+| 1 cm² | 100 mm² |
+| 1 m² | 10,000 cm² |
+| 1 hectare | 10,000 m² (100 m × 100 m) |
+| 1 km² | 100 ha |
+| 1 acre | about 4,000 m² = 0.4 ha |
+
+A hectare is a little more than a football field. Think of the field at your school when somebody talks of hectares.
+[picture: area-units | 100 rows with 100 squares: 10,000. | A square of 1 m with 100 cm marked on both sides and 10,000 cm² inside; beside it a field of 100 m by 100 m with a football pitch in it, named 1 hectare]
+> Think of: a chessboard. It is 8 squares long and 8 wide, and yet it does not have 8 squares or 16, but 64. In the same way a square metre is 100 cm long and 100 cm wide, and does not have 100 small squares, but 100 rows of 100.
+
+> Example: Tiles of 20 cm by 20 cm for a floor of 3 m by 2 m.
+1. Everything in cm: 300 by 200.
+2. Along the long side: 300 ÷ 20 = 15 tiles.
+3. Along the short side: 200 ÷ 20 = 10 tiles.
+4. 15 × 10 = **150 tiles**. Buy about 10 more, some will break.
+
+> Example: A field is 150 m by 80 m. How many hectares?
+150 × 80 = 12,000 m², and ÷ 10,000 = **1.2 ha**
+
+If the adviser recommends 2 bags of fertiliser for each hectare, you now know: 2.4 bags. So the area decides over money, seed and harvest. Farmers who *guess* the size of their field mostly spread too much or too little.
+
+> Stop and think: how many cm² are 0.5 m²?
+Answer: Half of 10,000: 5,000 cm². Not 50!
+[exercise]
+Q: How many cm² are 3 m²?
+A: 30000
+Why: 3 × 10,000.
+
+Q: How many hectares are 25,000 m²?
+A: 2.5
+Why: 25,000 ÷ 10,000.
+
+Q: How many tiles of 50 cm by 50 cm cover a floor of 4 m by 3 m?
+A: 48
+Why: 8 × 6.
+
+Q: A field is 200 m by 100 m. How many hectares is it?
+A: 2
+Why: 20,000 m².
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| area in m, perimeter in m² | area in **m²**, perimeter in **m** | goat and ant |
+| slanting side as the height | height at a **right angle** | the trap in the question |
+| triangle = base × height | **half** of it | half a chapati |
+| 1 m² = 100 cm² | **10,000 cm²** | 100 × 100 |
+| path of 1 m: add 1 to each length | add **2** | it runs on both sides |
+| longer fence = more land | not at all | 11 m² or 36 m² |
+# Where you will meet it
+- **Building:** bricks, iron sheets, tiles, paint, plaster.
+- **Farm:** seed, fertiliser and harvest are given per hectare.
+- **Sewing:** how much cloth do I need?
+- **Later:** circles, surfaces of boxes and tins, volumes.
+# In short
+- Perimeter: once round, in m. Area: inside, in m².
+- Rectangle: length × width. Parallelogram: base × height.
+- Triangle: half of base × height. Trapezium: mean of the parallel sides × height.
+- Difficult shapes: cut them or complete them.
+- 1 m² = 10,000 cm². 1 ha = 10,000 m².
+
+Now measure a room or a table with your own feet or a tape, and tell somebody its perimeter and its area, each with the right unit.
+[end exercise]
+Q: A square has the side 11 cm. What is its area, in cm²?
+A: 121
+Why: 11 × 11.
+
+Q: A rectangle has the area 54 m² and the length 9 m. What is its perimeter, in m?
+A: 30
+Why: The width is 6, and 2 × 15 = 30.
+
+Q: Which needs the perimeter?
+a) painting a wall
+b) tiling a floor
+c) a fence round a field
+A: c
+Why: The fence runs round it.
+
+Q: A parallelogram: base 15 cm, height 6 cm, slanting side 7 cm. What is its area, in cm²?
+A: 90
+Why: 15 × 6.
+
+Q: A triangle: base 14 cm, height 5 cm. What is its area, in cm²?
+A: 35
+Why: Half of 70.
+
+Q: A trapezium: parallel sides 7 m and 13 m, height 3 m. What is its area, in m²?
+A: 30
+Why: The mean is 10.
+
+Q: From a square of 10 cm a small square of 4 cm is cut out. How many cm² are left?
+A: 84
+Why: 100 − 16.
+
+Q: How many m² are 4.5 ha?
+A: 45000
+Why: 4.5 × 10,000.
+
+Q: How many tiles of 30 cm by 30 cm cover a wall of 3 m by 1.5 m?
+A: 50
+Why: 10 × 5.
+
+Q: With the same fence, which rectangle gives the most land?
+a) a very long and thin one
+b) the square
+c) all give the same
+A: b
+Why: See the table with 24 m.
+
+Q: Complete: The way once round a shape is called its ___.
+A: perimeter
+Why: It is measured in cm, m or km.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Ask each time: ant, or goat?
+
+Q: A rectangle is 12 cm by 5 cm. What is its perimeter, in cm?
+A: 34
+Why: 2 × 17.
+
+Q: The area of a square is 81 m². What is its perimeter, in m?
+A: 36
+Why: The side is 9.
+
+Q: Cloth costs K3,000 per m². What do 4 m by 1.5 m cost, in kwacha?
+A: 18000
+Why: 6 m² × 3,000.
+
+Q: A garden of 9 m by 6 m gets a fence with three rows of wire. How many metres of wire are needed?
+A: 90
+Why: 30 m round, three times.
+
+Q: A parallelogram has the area 72 cm² and the base 12 cm. What is its height, in cm?
+A: 6
+Why: 72 ÷ 12.
+
+Q: A triangle has the same base and the same height as a rectangle of 40 cm². What is its area, in cm²?
+A: 20
+Why: It is half.
+
+Q: A right-angled triangle has the sides 9 cm, 12 cm and 15 cm. What is its area, in cm²?
+A: 54
+Why: Half of 9 × 12.
+
+Q: A trapezium has the parallel sides 4 cm and 10 cm, and the area 35 cm². What is its height, in cm?
+A: 5
+Why: The mean is 7, and 35 ÷ 7.
+
+Q: A rectangle of 8 m by 6 m has two corners of 1 m by 1 m cut out. What is its area, in m²?
+A: 46
+Why: 48 − 2.
+
+Q: A lawn of 10 m by 6 m has a path of 1 m all round. What is the area of the **path**, in m²?
+A: 36
+Why: 12 × 8 − 60.
+
+Q: How many cm² are 0.2 m²?
+a) 20
+b) 200
+c) 2,000
+A: c
+Why: 0.2 × 10,000.
+
+Q: A field of 250 m by 120 m is how many hectares?
+A: 3
+Why: 30,000 m².
+
+Q: If each side of a square is doubled, its area becomes …
+a) twice as large
+b) four times as large
+c) eight times as large
+A: b
+Why: Twice as long and twice as wide.
+
+Q: Complete: The height always makes a ___ angle with the base.
+A: right
+Why: 90 degrees, straight up.
+[/quiz]
+[assignment]
+Instructions: Draw each shape, write the formula, then the numbers, then the unit. Total: 35 marks.
+
+Q: Find the area and the perimeter of a rectangle of 12.5 m by 8 m. [4]
+A: Area 100 m² (2). Perimeter 41 m (2). Take off half for a missing unit.
+
+Q: Find the area of: a) a parallelogram with base 14 cm and height 9 cm, b) a triangle with base 18 cm and height 7 cm, c) a trapezium with parallel sides 11 cm and 5 cm and height 6 cm. [6]
+A: a) 126 cm² (2). b) 63 cm² (2). c) 48 cm² (2).
+
+Q: You have 32 m of wire for a chicken run. Make a table of at least four rectangles with this perimeter, find their areas, and give your advice. [7]
+A: Four right rectangles with length + width = 16 (2). Right areas (3). The square of 8 m by 8 m has the most, 64 m² (1). Advice (1).
+
+Q: A floor is 4.2 m by 3 m. Tiles are 30 cm by 30 cm and cost K1,400 each. How many tiles are needed, and what do they cost? [6]
+A: 420 ÷ 30 = 14 (1) and 300 ÷ 30 = 10 (1). 140 tiles (2). K196,000 (2).
+
+Q: Measure a room, a garden or a piece of land **at your home** (steps are allowed: say how long one of your steps is). Draw a plan with the lengths, and find perimeter and area. [8]
+Paper: grid
+A: Plan with lengths, and the step explained (3). Perimeter right (2). Area right, also when cut into parts (2). Units (1).
+
+Q: Explain with a drawing why the area of a triangle is half of base times height. [4]
+Paper: blank
+A: Triangle with its twin, or a rectangle that is cut (2). Together they make a parallelogram or rectangle with the same base and height (1). So one is half (1).
+[/assignment]

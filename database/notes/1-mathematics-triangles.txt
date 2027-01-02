@@ -1,0 +1,463 @@
+Title: The strongest shape: triangles and polygons
+Topic: Triangles and polygons
+Summary: A gate of four boards sags, and one slanting board makes it firm. We learn the kinds of triangles, why their angles always make 180 degrees, what holds for four, five and many corners, and how to construct triangles and angles exactly with ruler and compasses.
+Objectives:
+- Name triangles by their sides and by their angles
+- Use the sum of the angles and the outside angle of a triangle
+- Name the quadrilaterals and say what is special about each
+- Find the inside and outside angles of any polygon
+- Construct triangles and special angles with ruler and compasses
+===
+# Why this matters to you
+Look at a bridge, the mast of a phone company, the roof of your school, the frame of a bicycle. Everywhere you will find **triangles**. Why? Nail four boards together to a square and push at one corner: it gives way and becomes crooked. Nail three boards together: you can push as much as you like, it does **not** move. The triangle is the only shape of straight boards that cannot be pushed out of shape. So a gate that sags needs only one slanting board, and it holds for twenty years.
+
+Bees build with six corners, tiles lie with four, a football is sewn of fives and sixes. Why not with any other shape? You will be able to answer this at the end with a small sum.
+
+And whoever can draw exactly with a compass can lay out a house, sew a dress from a pattern, or cut a logo. Here your hands and your head learn together.
+[picture: tri-gate | Four boards give way. One slanting board makes two triangles, and the gate holds. | Left a sagging gate of four boards with an arrow pushing at the corner; right the same gate with a diagonal board standing firm]
+# Before we start
+## What is this topic about?
+> Imagine: three friends with three sticks. They can lay them together in only **one** way, for there is only one triangle with these three sides. Now four friends with four sticks: they can lay a square, then push it, and it gets thinner and thinner. So three sticks decide everything, and four leave something open. This is why every larger shape is cut up into triangles when one wants to understand it. If you know the triangle, you know them all.
+
+First we get to know the family of triangles. Then comes the great rule of 180 degrees. Then we cut up larger shapes. And last we take ruler and compasses in our hands.
+
+## What you need from before
+- Angles on a straight line: 180°. Alternate angles: the Z.
+- Measuring with a protractor.
+- Solving simple equations.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| polygon | a closed shape with straight sides |
+| equilateral | all sides equal |
+| isosceles | two sides equal |
+| scalene | no sides equal |
+| quadrilateral | a shape with four sides |
+| interior angle | an angle inside |
+| exterior angle | the angle outside, when one side is made longer |
+| regular | all sides and all angles equal |
+| construct | draw exactly with ruler and compasses |
+# 1. The family of triangles
+Name them **by their sides**:
+| Name | Sides | Angles |
+| **equilateral** | 3 equal | all 60° |
+| **isosceles** | 2 equal | the two at the base are equal |
+| **scalene** | none equal | all different |
+
+Or **by their largest angle**:
+| Name | Largest angle |
+| **acute-angled** | smaller than 90° |
+| **right-angled** | exactly 90° |
+| **obtuse-angled** | larger than 90° |
+
+Each triangle has **two** names, like a person with a first name and a family name: a folded square of paper is *right-angled and isosceles*.
+[picture: tri-kinds | Look at the small strokes: equal strokes, equal sides. | Three triangles named equilateral with one stroke on each side, isosceles with strokes on two sides, scalene without equal strokes; below three named acute, right and obtuse]
+> Think of: three siblings. With the **equilateral** triangle all three have the same height, like triplets. With the **isosceles** one there are twins and one who is taller or shorter. With the **scalene** one each has a height of their own. Each triangle that you will ever see belongs to one of these three families.
+
+Small strokes across the sides say: these are equally long. Get used to looking for them first. They are often the key to the whole question, because **equal sides lie opposite equal angles**.
+
+> Imagine: you fold an isosceles triangle of paper exactly in the middle, from the top down to the base. One half covers the other one without a rest. So the two corners at the bottom must be equally large. You need not believe the rule. Fold it and look.
+
+> Real life: The roof over most houses is an isosceles triangle. Both sides have the same length, so both halves need equally many iron sheets, and the rain runs off equally on both sides. If you know one of the angles at the bottom, you know the other one too.
+
+## Can any three sides make a triangle?
+Take sticks of 3 cm, 4 cm and 9 cm. Lay down the 9. The two others reach towards each other from the ends, but 3 + 4 is only 7: they **do not meet**. So:
+
+> Key idea: Two sides **together** must always be longer than the third one.
+
+> Stop and think: can there be a triangle with two right angles?
+Answer: No. Two right angles on one side: the two other sides stand up straight next to each other. They are parallel and never meet.
+[exercise]
+Q: A triangle has the sides 5 cm, 5 cm and 8 cm. It is …
+a) equilateral
+b) isosceles
+c) scalene
+A: b
+Why: Two sides are equal.
+
+Q: Which three sides can make a triangle?
+a) 2, 3, 6
+b) 4, 5, 9
+c) 5, 6, 7
+A: c
+Why: 5 + 6 is more than 7. 4 + 5 is only equal to 9, and that gives a flat line.
+
+Q: How large is each angle of an equilateral triangle, in degrees?
+A: 60
+Why: 180 ÷ 3.
+
+Q: The largest angle of a triangle is 105°. It is …
+a) obtuse-angled
+b) right-angled
+c) acute-angled
+A: a
+Why: It is larger than 90°.
+[/exercise]
+# 2. The angles always make 180
+Do this now, it takes two minutes: draw any triangle on paper, as crooked as you like. Cut it out. **Tear off** the three corners, and lay them side by side with their points together. They always make a **straight line**: 180°.
+[picture: tri-tear | Tear off three corners and lay them together: a straight line. | A triangle with the corners a, b and c coloured differently; beside it the three torn corners laid side by side on a straight line]
+Try it with a second one, and your friend with a third. It always works. But is "always" really certain, if we have tried only three? Mathematicians want a **proof**. Draw a line through the top corner, parallel to the base. Now there are two Z shapes: the left angle at the top is as large as the left one at the bottom, and the right one likewise. Together with the angle at the tip they lie on a straight line. So it is 180° for *every* triangle, also for those that nobody has ever drawn.
+
+> Example: Two angles are 48° and 67°. Find the third one.
+180 − 48 − 67 = **65°**. Reason: *angles of a triangle*.
+
+> Example: An isosceles triangle has 40° at the top. Find the angles at the base.
+1. Left for both: 180 − 40 = 140°
+2. They are equal: 140 ÷ 2 = **70° each**
+
+## The outside angle
+Make one side longer. The angle outside is called the **exterior angle**. It is exactly as large as the **two far inside angles together**.
+
+Why? The exterior angle and its neighbour inside make 180. The neighbour and the two others also make 180. So they must be equal.
+
+> Example: The outside angle is 110°, and one far inside angle is 45°. The other is 110 − 45 = **65°**.
+[picture: tri-outside | The outside angle is as large as the two far inside angles together. | A triangle with angles 45 and 65 inside and the base made longer; the outside angle 110 is marked]
+> Think of: a cake of exactly 180 grams for three people. If one takes more, there is less for the other two. It is never 181, never 179. If you know what two have got, you know the third.
+
+> Stop and think: the angles of a triangle are x, 2x and 3x. What kind of triangle is it?
+Answer: 6x = 180, so x = 30. The angles are 30°, 60° and 90°: it is right-angled.
+[exercise]
+Q: Two angles of a triangle are 35° and 80°. What is the third, in degrees?
+A: 65
+Why: 180 − 115.
+
+Q: An isosceles triangle has 50° at each end of the base. What is the angle at the top, in degrees?
+A: 80
+Why: 180 − 100.
+
+Q: The two far inside angles are 55° and 60°. What is the outside angle, in degrees?
+A: 115
+Why: It is their sum.
+
+Q: A right-angled triangle has an angle of 28°. What is the third one, in degrees?
+A: 62
+Why: 90 − 28.
+[/exercise]
+# 3. Four corners
+The angles of every **quadrilateral** add up to **360°**. Why? Draw one line from corner to corner: there are **two triangles**, and 2 × 180 = 360. This cutting is the trick for everything that follows.
+
+| Name | What is special |
+| **square** | 4 equal sides, 4 right angles |
+| **rectangle** | 4 right angles, opposite sides equal |
+| **rhombus** | 4 equal sides, opposite angles equal |
+| **parallelogram** | opposite sides parallel and equal |
+| **trapezium** | **one** pair of parallel sides |
+| **kite** | two pairs of equal neighbours |
+[picture: tri-quads | One family, and the square is the one with everything. | Six shapes with names: square, rectangle, rhombus, parallelogram, trapezium, kite, with strokes for equal sides and arrows for parallel ones]
+These shapes are a family. A square is also a rectangle, for it has four right angles. It is also a rhombus, for it has four equal sides. And all three are parallelograms. It sounds strange at first. But think of people: a nurse is also a woman or a man, and also a Malawian, and also a human being. One thing may have several names if it fulfils several conditions.
+
+> Example: A quadrilateral has the angles 80°, 95° and 110°. Find the fourth.
+360 − 285 = **75°**
+
+> Imagine: a cardboard box without bottom and lid. From above it is a rectangle. Push at one corner: it becomes a parallelogram. The sides have stayed the same, only the angles have changed. And the four angles together are still 360°, however flat you push it.
+
+> Stop and think: one angle of a parallelogram is 70°. What are the others?
+Answer: The opposite one is 70° too. The neighbours are co-interior angles: 180 − 70 = 110°. So 70, 110, 70, 110.
+[exercise]
+Q: The angles of a quadrilateral are 90°, 100°, 85° and x. What is x, in degrees?
+A: 85
+Why: 360 − 275.
+
+Q: Which shape has only one pair of parallel sides?
+a) a rhombus
+b) a trapezium
+c) a rectangle
+A: b
+Why: The others have two pairs.
+
+Q: Which sentence is right?
+a) Every rectangle is a square
+b) Every kite is a square
+c) Every square is a rectangle
+A: c
+Why: A square has four right angles.
+
+Q: One angle of a rhombus is 120°. What is its neighbour, in degrees?
+A: 60
+Why: Neighbours add up to 180°.
+[/exercise]
+# 4. Many corners
+| Corners | Name | Triangles inside | Sum of the inside angles |
+| 3 | triangle | 1 | 180° |
+| 4 | quadrilateral | 2 | 360° |
+| 5 | pentagon | 3 | 540° |
+| 6 | hexagon | 4 | 720° |
+| 8 | octagon | 6 | 1,080° |
+| **n** | n-gon | **n − 2** | **(n − 2) × 180°** |
+
+[picture: tri-cut | From one corner, always two triangles fewer than corners. | A pentagon cut into 3 triangles from one corner, and a hexagon cut into 4 triangles]
+Do not learn the formula only by heart. Draw the shape, choose one corner, and draw lines from it to all the others. Count the triangles. There are always two fewer than corners, because you can draw no line to yourself and none to your two neighbours.
+
+## The outside angles
+Walk once round a field with many corners. At each corner you turn a little. When you are back at the beginning and look the same way as before, you have turned **once** all round: **360°**. So the outside angles of every polygon add up to 360°, whether it has 3 corners or 300.
+
+> Example: A regular pentagon. Outside: 360 ÷ 5 = **72°**. Inside: 180 − 72 = **108°**.
+
+> Example: A regular polygon has outside angles of 30°. How many corners? 360 ÷ 30 = **12**.
+
+> Imagine: you are an ant on the edge of a coin. You walk and turn, walk and turn, with very many tiny corners. Nevertheless, after one round you have turned exactly once: 360°. A circle is a polygon with so many corners that one no longer sees them.
+
+Why do bees build hexagons? At one point the angles must fill 360° without a gap. Hexagon: 120°, and 3 × 120 = 360 ✓. Square: 4 × 90 ✓. Triangle: 6 × 60 ✓. Pentagon: 108, and 360 ÷ 108 does not work out. So you never see a floor of regular pentagons. And among the three that fit, the hexagon needs the least wax.
+
+[picture: tri-bees | 120 + 120 + 120 = 360: no gap. 108 + 108 + 108 = 324: a gap is left. | Left three hexagons that meet at a point without a gap; right three pentagons round a point with a red gap]
+
+> Stop and think: each inside angle of a regular polygon is 135°. How many sides has it?
+Answer: Outside: 180 − 135 = 45°. 360 ÷ 45 = 8. An octagon.
+[exercise]
+Q: What do the inside angles of a pentagon add up to, in degrees?
+A: 540
+Why: 3 triangles.
+
+Q: What do the outside angles of a polygon with 9 corners add up to, in degrees?
+A: 360
+Why: It is always one full turn.
+
+Q: How large is each outside angle of a regular hexagon, in degrees?
+A: 60
+Why: 360 ÷ 6.
+
+Q: How many triangles are there in a polygon with 10 corners, cut from one corner?
+A: 8
+Why: n − 2.
+[/exercise]
+# Practical: Constructing with ruler and compasses
+## What you want to find out
+How to draw triangles and the angles 60°, 30°, 90° and 45° exactly, **without** a protractor. This is examined nearly every year.
+
+## Keep safe
+- The point of the compasses is sharp. Push it into paper, never towards a person. Put a cork on it in your bag.
+
+## What you need
+Compasses with a firm screw and a sharp hard pencil, a ruler, blank paper, and some old newspaper under it, so that the point holds.
+
+**No laboratory?** Two pencils tied together with a string make large circles on the ground: one holds still, the other draws. Builders lay out houses in this way.
+
+## What you do
+**A triangle with the sides 7 cm, 6 cm and 5 cm:**
+1. Draw AB = 7 cm.
+2. Open the compasses to 6 cm. Point on A, draw a bow.
+3. Open them to 5 cm. Point on B, draw a second bow that crosses the first one.
+4. The crossing is C. Join it with A and B.
+
+[picture: tri-construct | Two bows meet in the only point that fits. | Construction of a triangle: base AB of 7 cm, a bow of 6 cm round A and a bow of 5 cm round B crossing in C]
+**60°:** Point on A, draw a bow that cuts the line. Do **not** change the opening. Point on the cut, and draw a second bow. Join A with the crossing. Why 60? You have drawn an equilateral triangle!
+
+**Cutting an angle in half (30° from 60°):** Point on the vertex, draw a bow that cuts both arms. From both cuts draw equal bows inside. Join their crossing with the vertex.
+
+**The perpendicular in the middle of a line (90°):** Open the compasses to more than half of AB. Bows from A and from B, above and below. Join the two crossings.
+
+[picture: tri-bisect | Equal bows from both sides: nobody is favoured, so the line runs exactly in the middle. | Left an angle cut in half with three bows; right a line AB with the perpendicular through its middle, made by two pairs of bows]
+**45°:** first 90°, then cut it in half.
+## What you write down
+| | Wanted | Measured with ruler or protractor | Difference |
+| third side or angle at C | | | |
+| 60° | 60 | | |
+| 30° | 30 | | |
+| 90° | 90 | | |
+
+## What it tells you
+If you have drawn well, the difference is at most 1 mm or 1 degree. Leave **all bows** standing: the examiner marks them and not only the result.
+
+## What can go wrong
+- The compasses slip and open while you draw: tighten the screw.
+- A blunt pencil: a line of 1 mm already makes 1 degree of mistake.
+- The bows do not cross: you have opened them too little.
+- You rubbed out the bows: you lose the marks for the construction.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| sides 4, 5, 9 make a triangle | they make a **flat line** | two must be longer than the third |
+| angles of a quadrilateral 180° | **360°** | two triangles |
+| n × 180 for n corners | **(n − 2) × 180** | two triangles fewer |
+| outside angles of a hexagon 720° | always **360°** | once all round |
+| the isosceles triangle has all angles equal | only the **two at the base** | all equal is equilateral |
+| a square is not a rectangle | it **is** one | four right angles |
+# Where you will meet it
+- **Building:** slanting boards, roofs, masts, bridges.
+- **Sewing and design:** patterns, stars, logos.
+- **Football:** black pentagons, white hexagons.
+- **Later:** Pythagoras, similar triangles, trigonometry: three whole topics only about the triangle.
+# In short
+- Names by sides: equilateral, isosceles, scalene. By angles: acute, right, obtuse.
+- Triangle 180°. Outside angle = the two far inside ones together.
+- Quadrilateral 360°. n corners: (n − 2) × 180°.
+- Outside angles always 360°.
+- Construct with bows, and leave them standing.
+
+Now tear off the corners of a paper triangle in front of somebody, lay them together, and explain to them why it is always a straight line.
+[end exercise]
+Q: A triangle with no equal sides is called …
+a) isosceles
+b) scalene
+c) equilateral
+A: b
+Why: Equilateral means all three are equal.
+
+Q: Two angles of a triangle are 90° and 45°. What is the third one, in degrees?
+A: 45
+Why: 180 − 135.
+
+Q: An isosceles triangle has 100° at the top. What is each angle at the base, in degrees?
+A: 40
+Why: 80 ÷ 2.
+
+Q: The outside angle is 130°, one far inside angle is 70°. What is the other, in degrees?
+A: 60
+Why: 130 − 70.
+
+Q: Which shape has four equal sides but no right angles?
+a) a rhombus
+b) a rectangle
+c) a trapezium
+A: a
+Why: With right angles it would be a square.
+
+Q: What do the inside angles of an octagon add up to, in degrees?
+A: 1080
+Why: 6 × 180.
+
+Q: How large is each inside angle of a regular hexagon, in degrees?
+A: 120
+Why: 720 ÷ 6.
+
+Q: A regular polygon has outside angles of 40°. How many sides has it?
+A: 9
+Why: 360 ÷ 40.
+
+Q: The angles of a triangle are x, x + 20 and x + 40. What is x, in degrees?
+A: 40
+Why: 3x + 60 = 180.
+
+Q: Why does a slanting board make a gate firm?
+a) It makes two triangles of the gate
+b) It makes it heavier
+c) It looks better
+A: a
+Why: A triangle cannot be pushed out of shape.
+
+Q: Complete: A polygon with all sides and all angles equal is called ___.
+A: regular
+Why: For example the square and the equilateral triangle.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Draw the shape first, then calculate.
+
+Q: A triangle has the sides 6 cm, 6 cm and 6 cm. How large is its largest angle, in degrees?
+A: 60
+Why: All three angles are equal.
+
+Q: Which sticks **cannot** make a triangle?
+a) 7 cm, 8 cm, 9 cm
+b) 3 cm, 3 cm, 5 cm
+c) 2 cm, 4 cm, 7 cm
+A: c
+Why: 2 + 4 is less than 7.
+
+Q: Two angles of a triangle are 23° and 64°. What is the third, in degrees?
+A: 93
+Why: 180 − 87.
+
+Q: An isosceles triangle has one angle of 72° at the base. What is the angle at the top, in degrees?
+A: 36
+Why: 180 − 144.
+
+Q: The angles of a triangle are 2x, 3x and 4x. What is x?
+A: 20
+Why: 9x = 180.
+
+Q: What is right for every parallelogram?
+a) All sides are equal
+b) Opposite angles are equal
+c) All angles are 90°
+A: b
+Why: The others hold only for special ones.
+
+Q: The angles of a quadrilateral are x, x, 2x and 2x. What is x, in degrees?
+A: 60
+Why: 6x = 360.
+
+Q: What is the sum of the inside angles of a polygon with 12 sides, in degrees?
+A: 1800
+Why: 10 × 180.
+
+Q: How many sides has a regular polygon with inside angles of 150°?
+A: 12
+Why: Outside 30°, and 360 ÷ 30.
+
+Q: Why is there no floor of regular pentagons only?
+a) They are too small
+b) 108° does not fit into 360° a whole number of times
+c) Nobody has tried it
+A: b
+Why: Gaps would remain.
+
+Q: Which angle do you construct by drawing an equilateral triangle, in degrees?
+A: 60
+Why: All its angles are 60°.
+
+Q: How do you get 30° with compasses?
+a) cut 90° in half
+b) draw two right angles
+c) cut 60° in half
+A: c
+Why: 60 ÷ 2.
+
+Q: Which shape is a square as well?
+a) a rectangle with four equal sides
+b) a trapezium with one right angle
+c) a kite with an angle of 50°
+A: a
+Why: Four right angles and four equal sides.
+
+Q: Complete: A polygon with five corners is called a ___.
+A: pentagon
+Why: A hexagon has six.
+[/quiz]
+[assignment]
+Instructions: Use ruler, compasses and a sharp pencil. Write reasons. Total: 36 marks.
+
+Q: Draw one triangle of each kind: equilateral, isosceles and right-angled, scalene and obtuse-angled. Mark equal sides with strokes. [6]
+Paper: blank
+A: Each drawing fits both names (1 each, 3). Strokes or the square for the right angle are there (1 each, 3).
+
+Q: In triangle ABC the side BC is made longer to D. Angle A is 52° and angle ACD is 118°. Find the angles ACB and ABC, with reasons. [6]
+A: ACB = 180 − 118 = 62° (2), angles on a straight line (1). ABC = 118 − 52 = 66° (2), outside angle of a triangle (1).
+
+Q: Prove with a drawing that the angles of every triangle add up to 180°. [5]
+Paper: blank
+A: Triangle with a line through the top parallel to the base (1). Two pairs of alternate angles marked as equal (2). The three angles at the top lie on a straight line (1), so 180° (1).
+
+Q: A regular polygon has 10 sides. Find the sum of its inside angles, each inside angle and each outside angle. [5]
+A: 8 × 180 = 1,440° (2). Each 144° (1). Outside 36° (2).
+
+Q: Look for three triangles and three other polygons **on buildings or things near your home**. Draw each one small, name it, and say why this shape was chosen. [9]
+Paper: blank
+A: Six real examples, drawn and named rightly (6). Good reasons for three of them, for example firmness, fitting together without gaps, saving material (3).
+
+Q: The sides of a triangle are 4 cm, 9 cm and x cm, and x is a whole number. What are the smallest and the largest possible x? Explain. [5]
+A: x must be larger than 9 − 4 = 5 (2), so at least 6 (1), and smaller than 4 + 9 = 13, so at most 12 (1). Two sides together must be longer than the third (1).
+[/assignment]
+[practical questions]
+Instructions: Use only ruler and compasses, unless a question says otherwise. Do not rub out your bows. Total: 27 marks.
+
+Q: Construct triangle ABC with AB = 8 cm, AC = 6 cm and BC = 5 cm. Measure the angle at A with a protractor. [6]
+Paper: blank
+A: AB = 8 cm, to within 1 mm (1). Bow of 6 cm round A (1). Bow of 5 cm round B (1). C joined (1). Angle A about 39° (2; 1 for 37 to 41 with unclear bows).
+
+Q: Construct an angle of 60° and cut it in half. [5]
+Paper: blank
+A: Two equal bows for 60° (2). Bow that cuts both arms (1). Two equal bows inside, and the line (1). Each half is 30° to within 1 degree (1).
+
+Q: Draw a line PQ of 9 cm, and construct the perpendicular through its middle. What is special about every point on it? [5]
+Paper: blank
+A: PQ = 9 cm (1). Bows from both ends, above and below (2). Line through the crossings (1). Each point is equally far from P and Q (1).
+
+Q: Construct triangle XYZ with XY = 7 cm, angle X = 60° and angle Y = 45°. Measure XZ. [7]
+Paper: blank
+A: XY = 7 cm (1). 60° at X with bows (2). 90° at Y and cut in half, with bows (2). Z where both arms meet (1). XZ about 5.1 cm (1).
+
+Q: A builder on a field has only pegs and a long string. Explain how they can find a right angle for the corner of a house. [4]
+A: Mark a line with two pegs A and B (1). With a string longer than half of it draw bows from A and from B on both sides (2). The line through the crossings stands at a right angle (1). Also right: a triangle of 3 m, 4 m and 5 m.
+[/practical questions]

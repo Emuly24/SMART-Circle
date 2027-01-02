@@ -1,0 +1,538 @@
+Title: Letters for numbers: algebraic expressions
+Topic: Algebraic expressions
+Summary: Why are there letters in mathematics? Because sometimes we do not know a number yet, and sometimes it is different each time. From bags with an unknown number of sweets we learn to read and write expressions, to collect like terms, to put numbers in, and to open brackets.
+Objectives:
+- Say why we use letters, and read expressions such as 3n + 5
+- Turn a story into an expression
+- Collect like terms
+- Find the value of an expression for a given number
+- Open brackets, also with a minus in front
+- Take out a common factor
+===
+# Why this matters to you
+A bicycle taxi asks K500 to start and K300 for each kilometre. What does the ride cost? "It depends," you say, "how far?" Quite right! For 2 km it is 500 + 2 × 300. For 7 km it is 500 + 7 × 300. Instead of writing a new line for each ride, you write **one** line for all rides of the world:
+= 500 + 300k
+
+This is **algebra**. One short line says what a whole book of examples could not say. The electricity company, the bank, the mobile network: all of them keep such a line, and your bill comes out of it. Whoever can read it sees whether it is right.
+
+Many pupils are afraid of the letters. You need not be. A letter is only a **closed bag**: there is a number in it, and we have not looked inside yet.
+[picture: alg-taxi | One line for all rides. | A bicycle taxi with the board "start 500, each km 300"; rides of 2 km, 7 km and k km with 1,100, 2,600 and 500 + 300k]
+# Before we start
+## What is this topic about?
+> Imagine: on the table stand 3 closed bags with sweets and next to them lie 5 loose sweets. In each bag there are equally many, but you do not know how many. How many sweets are there? You can write it down although you do not know: **3 bags + 5**. We call the number in one bag *n*, and write 3n + 5. If somebody opens a bag and counts 10, you know at once: 3 × 10 + 5 = 35.
+
+First we learn to read and write this language. Then we tidy up. Then we open the bags. And at last we work with brackets.
+
+## What you need from before
+- Directed numbers: −3 × 2 = −6, and minus minus is plus.
+- The order of calculation.
+- The HCF.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| variable | a letter that stands for a number |
+| expression | numbers and letters with + − × ÷, without = |
+| term | one piece of an expression, with its sign |
+| coefficient | the number in front of the letter |
+| constant | a number without a letter |
+| like terms | terms with exactly the same letters |
+| substitute | put a number in for the letter |
+| expand | open the bracket |
+| factorise | put into a bracket |
+# 1. The language of letters
+| We write | It means |
+| 3n | 3 × n |
+| n | 1n |
+| ab | a × b |
+| frac{x}{4} | x ÷ 4 |
+| x^2 | x × x |
+| 2x^2 | 2 × x × x |
+
+Read it aloud a few times, as you would in a new language: "three n", "a b", "x over four", "x squared", "two x squared". Nobody is born with this language. It was made by people who were tired of writing long sentences, and after a week it will feel quite normal to you.
+
+We leave out the × because it looks too much like an x. And the number always stands **in front**: 3n, not n3.
+
+Look at 5x + 2y − 7:
+- It has three **terms**: 5x, +2y and −7.
+- The **coefficient** of x is 5.
+- −7 is a **constant**.
+- The sign **in front** belongs to the term!
+[picture: alg-bags | 3 bags and 5 loose ones: 3n + 5. | Three closed bags each marked n and five loose sweets; below the expression 3n + 5 with labels coefficient, variable, constant]
+Why do these names matter? Because the question in the examination uses them. "Write down the coefficient of x" is worth a mark, and it costs you only two seconds if you know the word. Think of it like this: the **variable** varies, it can be anything. The **constant** is constant, it always stays the same. And the **coefficient** is the helper that stands in front and says how many bags there are.
+
+> Careful: 3n is not "thirty-something". If n = 4, then 3n is **3 × 4 = 12** and not 34!
+
+[picture: alg-square | 2x is two strips, and x squared is a full square. | Left two strips of length x and width 1 named 2x; right a square of x by x named x squared]
+> Careful: a + a = 2a, but a × a = a^2. Two goats are not a goat times a goat.
+
+> Stop and think: what is the difference between 2x and x^2 if x = 5?
+Answer: 2x = 10, and x^2 = 25.
+[exercise]
+Q: What does 6y mean?
+a) 6 + y
+b) 6 × y
+c) sixty-something
+A: b
+Why: The times sign is left out.
+
+Q: How many terms has 4a − 3b + 9?
+A: 3
+Why: 4a, −3b and +9.
+
+Q: What is the coefficient of x in 7 − 2x?
+A: -2
+Why: The sign in front belongs to it.
+
+Q: How do we write m × m?
+a) 2m
+b) mm2
+c) m^2
+A: c
+Why: A letter times itself is a square.
+[/exercise]
+# 2. From words to letters
+| In words | Expression |
+| 5 more than x | x + 5 |
+| 5 less than x | x − 5 |
+| twice x | 2x |
+| half of x | frac{x}{2} |
+| x taken from 20 | 20 − x |
+| 3 more than twice x | 2x + 3 |
+| twice the sum of x and 3 | 2(x + 3) |
+
+Be careful with the words "less than" and "taken from". They turn the order round! "5 less than x" begins with the 5, but in the expression x comes first: x − 5. You have x, and 5 go away from it. Ask each time: **who** loses something? The one who loses stands in front.
+
+> Tip: If you are stuck, take a **real number** first. What do five pens cost at K200 each? 5 × 200. And at p kwacha each? 5 × p = 5p. Do the same with the letter.
+
+> Example: Alice is a years old. Her brother is 3 years younger. Her mother is twice as old as her brother. How old is the mother?
+1. Brother: a − 3
+2. Mother: 2 × (a − 3) = **2(a − 3)**
+[picture: alg-words | The order of the words decides where the bracket goes. | Two lines: "twice x, then 3 more" with two bars x and a piece 3; "x and 3, then twice" with two bars, each of x and 3]
+> Think of: two cooks. The first doubles the rice and then adds one spoon of salt. The second adds the spoon of salt to the rice and then doubles **everything**. In the second pot there are two spoons of salt! 2x + 1 and 2(x + 1) are two different meals.
+
+> Stop and think: a rope is 30 m long. Somebody cuts off x metres, and the rest is cut into two equal pieces. How long is one of them?
+Answer: The rest is 30 − x, and half of it is frac{30 − x}{2}.
+[exercise]
+Q: An egg costs e kwacha. What do 12 eggs cost?
+a) 12 + e
+b) 12e
+c) frac{e}{12}
+A: b
+Why: 12 times the price of one.
+
+Q: "7 less than n" is …
+a) 7 − n
+b) 7n
+c) n − 7
+A: c
+Why: With n = 10 it is 3 = 10 − 7.
+
+Q: "Twice the sum of y and 4" is …
+a) 2(y + 4)
+b) 2y + 4
+c) y + 8
+A: a
+Why: First the sum, and then double all of it.
+
+Q: You have K1,000 and buy b bananas at K50 each. What is left?
+a) 1000 + 50b
+b) 950b
+c) 1000 − 50b
+A: c
+Why: The bananas cost 50b.
+[/exercise]
+# 3. Tidy up: collect like terms
+Here lie 5 apples, 3 bananas, and then 2 apples are taken away, and 1 banana comes. What is left? 3 apples and 4 bananas. Nobody would say "7 apple-bananas".
+= 5a + 3b − 2a + b = 3a + 4b
+
+**How?**
+1. Mark like terms, **with their sign**: 5a and −2a; +3b and +b.
+2. Work out the numbers: 5 − 2 = 3; 3 + 1 = 4.
+3. Write the letter behind them.
+[picture: alg-like | Goats to goats, hens to hens. | A wild yard with goats and hens; below it sorted into two pens: 5a − 2a = 3a and 3b + b = 4b]
+A trick with coloured pencils: take a red one and draw a ring round each a-term **together with the sign in front of it**. Then take a blue one for the b-terms. Now work out only the red rings, and then only the blue ones. In this way no minus gets lost. After a week you will no longer need the colours, but at the beginning they save nearly all mistakes.
+
+Like terms have **exactly** the same letters with the same powers:
+| Like | Not like |
+| 3x and −7x | 3x and 3y |
+| 4ab and ba | 4a and 4ab |
+| 2x^2 and 5x^2 | 2x and 2x^2 |
+| 6 and −1 | 6 and 6x |
+
+> Example: 7x − 2 − 3x + 9
+1. x-terms: 7x − 3x = 4x
+2. numbers: −2 + 9 = 7
+3. **4x + 7**
+
+> Careful: 4x + 7 is finished. It is **not** 11x! Four bags and seven loose sweets are not eleven bags.
+
+> Imagine: a drawer with socks. You put blue to blue and red to red. In the end you say, "3 blue, 4 red". More cannot be done, and it need not be done. An expression like 3a + 4b is an answer. It does not have to become one number.
+
+> Stop and think: simplify 2x^2 + 5x − x^2 + x.
+Answer: x^2 + 6x. Squares to squares: 2 − 1 = 1. And 5x + x = 6x, for x is 1x.
+[exercise]
+Q: Simplify 8m − 3m + m.
+a) 6m
+b) 5m
+c) 12m
+A: a
+Why: 8 − 3 + 1 = 6.
+
+Q: Simplify 4p + 2q − p + 5q.
+a) 10pq
+b) 3p + 7q
+c) 5p + 7q
+A: b
+Why: 4 − 1 = 3 and 2 + 5 = 7.
+
+Q: Which one is a like term of 3xy?
+a) 3x
+b) 3y
+c) −5xy
+A: c
+Why: It has exactly the same letters.
+
+Q: Simplify 6 + 2k − 9 + 3k.
+a) 5k − 3
+b) 2k
+c) 5k + 15
+A: a
+Why: 2k + 3k = 5k, and 6 − 9 = −3.
+[/exercise]
+# 4. Put a number in
+Now we open the bag. Find 4x − 3 when x = 5.
+1. Write a **bracket** in place of the letter: 4(5) − 3
+2. Calculate: 20 − 3 = **17**
+
+Here the old order of calculation is valid: first what is multiplied, then what is added or taken away. Many write 4x − 3 with x = 5 as 45 − 3. They have only pushed the 5 in beside the 4. But between the 4 and the x there stands an invisible ×. The bracket makes it visible again.
+
+The bracket protects you, above all with minus numbers:
+
+Write it out in two lines, even if you can do it in your head: one line with the brackets, and a second one with the answer. Then the teacher sees what you meant, and you can find a slip later by yourself.
+
+> Example: x^2 − 2x when x = −3
+1. (−3)^2 − 2(−3)
+2. 9 − (−6)
+3. 9 + 6 = **15**
+
+> Example: The taxi: 500 + 300k. You ride 7 km.
+500 + 300 × 7 = 500 + 2,100 = **K2,600**
+[picture: alg-machine | A number goes in, a number comes out. | A machine named 4x − 3; 5 goes in on the left and 17 comes out on the right; below, −1 goes in and −7 comes out]
+> Think of: a maize mill. You pour in, it works, and out comes flour. An expression is a mill for numbers. 4x − 3 always does the same: times four, take away three. Only what you pour in changes.
+
+> Stop and think: for which x is 4x − 3 equal to 1?
+Answer: For x = 1: 4 − 3 = 1. You have just solved your first equation! This is the next topic.
+[exercise]
+Q: What is 3a + 2 when a = 6?
+A: 20
+Why: 18 + 2.
+
+Q: What is 2a − b when a = 5 and b = 7?
+A: 3
+Why: 10 − 7.
+
+Q: What is x^2 + 1 when x = −4?
+A: 17
+Why: (−4)^2 = 16.
+
+Q: What is 10 − 3n when n = 4?
+A: -2
+Why: 10 − 12.
+[/exercise]
+# 5. Open the brackets
+3 children each get a packet with one apple **and** 4 sweets. Altogether: 3 apples and 12 sweets.
+= 3(a + 4) = 3a + 12
+
+How do we know that this is right? Let us test it with a number. Take a = 2. On the left: 3 × (2 + 4) = 3 × 6 = 18. On the right: 3 × 2 + 12 = 18. Equal! Now test the wrong one, 3a + 4: 3 × 2 + 4 = 10. Not equal. You can check **every** step in algebra like this: put in any small number, and both sides must give the same. It is like a friend who sits beside you in the examination and may tell you whether you are right.
+
+> Key idea: The number in front of the bracket is multiplied with **each** term inside.
+[picture: alg-area | Two rooms, one house: 3 times a and 3 times 4. | A rectangle of height 3 and width a + 4, divided into an area 3a and an area 12]
+> Imagine: a postman with letters for a house in which two families live. If he gives the letter only to the first door, the second family complains. So go to **every** door in the bracket.
+
+[picture: alg-postman | Every term in the bracket gets its letter. | A postman with the number 3 and two arrows to two doors with a and 4; on the doors 3a and 12]
+## With a minus in front
+= −2(x − 5) = −2x + 10
+
+Minus times minus is plus! And if only a minus stands there, think of −1:
+= −(x − 1) = −x + 1
+
+**All** signs in the bracket turn round.
+
+> Example: 2(x + 3) − (x − 1)
+1. Open: 2x + 6 − x + 1
+2. Collect: **x + 7**
+
+> Stop and think: simplify 5(y − 2) − 3(y − 4).
+Answer: 5y − 10 − 3y + 12 = 2y + 2. Look out at the last term: −3 × −4 = +12.
+[exercise]
+Q: Expand 5(x + 2).
+a) 5x + 2
+b) 5x + 10
+c) 7x
+A: b
+Why: The 5 goes to both.
+
+Q: Expand 4(2a − 3).
+a) 8a − 12
+b) 8a − 3
+c) 6a − 7
+A: a
+Why: 4 × 2a = 8a and 4 × (−3) = −12.
+
+Q: Expand −3(y − 2).
+a) −3y − 6
+b) −3y − 2
+c) −3y + 6
+A: c
+Why: Minus times minus is plus.
+
+Q: Simplify 3(x + 1) + 2x.
+a) 5x + 3
+b) 5x + 1
+c) 6x
+A: a
+Why: 3x + 3 + 2x.
+[/exercise]
+# 6. The way back: factorise
+Opening the bracket backwards. Look for the **largest thing** that is in every term, and put it in front.
+= 6x + 9 = 3(2x + 3)
+
+1. HCF of 6 and 9: **3**
+2. 6x ÷ 3 = 2x, and 9 ÷ 3 = 3
+3. Check by opening: 3 × 2x + 3 × 3 = 6x + 9 ✓
+
+Did you take out **everything** that is common? Look into the bracket once more: 2x and 3 have nothing in common any more, so we are finished. If you had written 6x + 12 = 2(3x + 6), this would be true, but not finished: 3 still hides in both. Then take it out as well: 6(x + 2).
+
+A letter can also be common:
+= x^2 + 5x = x(x + 5)
+= 4ab − 6a = 2a(2b − 3)
+
+[picture: alg-back | Opening and putting back: two directions of one road. | 3 (2x + 3) on the left and 6x + 9 on the right; above an arrow to the right named expand, below one to the left named factorise]
+> Real life: 7 pupils each pay K2,500 for the bus and K1,500 for food. You can work out 7 × 2,500 + 7 × 1,500. Or quicker: 7 × (2,500 + 1,500) = 7 × 4,000 = K28,000. In your head! Factorising saves work.
+
+> Stop and think: factorise 8x + 8.
+Answer: 8(x + 1). Do not forget the 1! 8 ÷ 8 is 1 and not nothing.
+[exercise]
+Q: Factorise 5x + 15.
+a) 5(x + 15)
+b) 5(x + 3)
+c) 3(x + 5)
+A: b
+Why: 5 × x and 5 × 3.
+
+Q: Factorise 12a − 8.
+a) 4(3a − 2)
+b) 2(6a − 8)
+c) 4(3a − 8)
+A: a
+Why: The HCF is 4.
+
+Q: Factorise y^2 − 7y.
+a) 7(y − y)
+b) y(y + 7)
+c) y(y − 7)
+A: c
+Why: y is in both terms.
+
+Q: How can you check a factorisation?
+a) Open the bracket again
+b) Count the letters
+c) One cannot
+A: a
+Why: The first expression must come out again.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| 3n = 34 for n = 4 | **12** | 3 **times** 4 |
+| 4x + 7 = 11x | stays **4x + 7** | not like terms |
+| a + a = a^2 | **2a** | a × a is a^2 |
+| 3(a + 4) = 3a + 4 | **3a + 12** | go to every door |
+| −(x − 1) = −x − 1 | **−x + 1** | all signs turn |
+| 8x + 8 = 8(x) | **8(x + 1)** | the 1 stays |
+# Where you will meet it
+- **Bills:** fixed price + price per unit × number.
+- **Spreadsheets:** in a computer table you write = B2 * 300 + 500. This is algebra.
+- **Physics:** v = u + at, F = ma.
+- **Later:** equations, graphs, formulas: all begin with exactly these steps.
+# In short
+- A letter is a closed bag with a number.
+- Sign and number belong to the term.
+- Collect only like terms.
+- Put numbers in with brackets.
+- Open: multiply every term. Minus turns all signs.
+- Factorise: the largest common part in front.
+
+Now ask somebody for the price of a ride or for units of electricity, and write one expression for it that holds for every number.
+[end exercise]
+Q: A book costs b kwacha and a pen p kwacha. What do 2 books and 3 pens cost?
+a) 5bp
+b) 2b + 3p
+c) 6bp
+A: b
+Why: Different things stay apart.
+
+Q: How many terms has 3x^2 − x + 4y − 1?
+A: 4
+Why: Each with its sign.
+
+Q: Simplify 9k − 4k − k.
+a) 4k
+b) 5k
+c) 4
+A: a
+Why: 9 − 4 − 1 = 4.
+
+Q: Simplify 2a + 5 − 6a − 8.
+a) −4a − 3
+b) 8a − 3
+c) −4a + 13
+A: a
+Why: 2 − 6 = −4 and 5 − 8 = −3.
+
+Q: What is 5x − 2y when x = 2 and y = 3?
+A: 4
+Why: 10 − 6.
+
+Q: What is 2x^2 when x = 3?
+A: 18
+Why: First the square: 9, then 2 × 9.
+
+Q: Expand 7(2 − x).
+a) 14 − x
+b) 9 − 7x
+c) 14 − 7x
+A: c
+Why: 7 × 2 and 7 × (−x).
+
+Q: Simplify 4(x + 2) − 3(x − 1).
+a) x + 5
+b) x + 11
+c) 7x + 5
+A: b
+Why: 4x + 8 − 3x + 3.
+
+Q: Factorise 10x − 25.
+a) 5(2x − 5)
+b) 10(x − 25)
+c) 5(2x − 25)
+A: a
+Why: 5 × 2x and 5 × 5.
+
+Q: The sides of a rectangle are x and 4. What is its perimeter?
+a) 4x
+b) x + 4
+c) 2x + 8
+A: c
+Why: 2(x + 4).
+
+Q: Complete: Terms with exactly the same letters are called ___ terms.
+A: like
+Why: Only these can be collected.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. When you are not sure, put a small number in and compare.
+
+Q: What is the constant in 8 + 3x?
+A: 8
+Why: The number without a letter.
+
+Q: "Half of x, and then 6 more" is …
+a) frac{x + 6}{2}
+b) frac{x}{2} + 6
+c) 2x + 6
+A: b
+Why: First halve, then add.
+
+Q: Maria has m kwacha. Aaron has K200 less than twice as much. How much does Aaron have?
+a) 2(m − 200)
+b) 200 − 2m
+c) 2m − 200
+A: c
+Why: First double, then 200 less.
+
+Q: Simplify 3xy + 2x − xy.
+a) 2xy + 2x
+b) 4xy
+c) 3 + 2x
+A: a
+Why: xy-terms: 3 − 1 = 2.
+
+Q: Simplify −5t + 2t.
+a) −7t
+b) 3t
+c) −3t
+A: c
+Why: −5 + 2 = −3.
+
+Q: What is 20 − x^2 when x = 4?
+A: 4
+Why: 20 − 16.
+
+Q: What is frac{a + b}{2} when a = 9 and b = −3?
+A: 3
+Why: 6 ÷ 2.
+
+Q: What is 3(x − 1) when x = −2?
+A: -9
+Why: 3 × (−3).
+
+Q: Expand x(x + 6).
+a) 2x + 6
+b) x^2 + 6x
+c) x^2 + 6
+A: b
+Why: x times both.
+
+Q: Simplify 6 − (2 − y).
+a) 4 + y
+b) 4 − y
+c) 8 − y
+A: a
+Why: 6 − 2 + y.
+
+Q: Factorise 9x + 3.
+a) 3(3x)
+b) 9(x + 3)
+c) 3(3x + 1)
+A: c
+Why: The 1 must not be lost.
+
+Q: Factorise 2x^2 − 8x.
+a) 2x(x − 4)
+b) 2(x − 8x)
+c) x(2x + 8)
+A: a
+Why: 2x is in both.
+
+Q: A taxi costs 500 + 300k. How many kwacha do 12 km cost?
+A: 4100
+Why: 500 + 3,600.
+
+Q: Complete: A letter that stands for a number is called a ___.
+A: variable
+Why: Its value can vary.
+[/quiz]
+[assignment]
+Instructions: Write down each step. Total: 35 marks.
+
+Q: Simplify: a) 6x + 4 − 2x − 9, b) 3a − 5b + a + 7b, c) 2x^2 + 3x − 5x + x^2. [6]
+A: a) 4x − 5 (2). b) 4a + 2b (2). c) 3x^2 − 2x (2).
+
+Q: Find the value for x = 4 and y = −2: a) 3x + y, b) xy, c) x^2 − y^2. [6]
+A: a) 12 − 2 = 10 (2). b) −8 (2). c) 16 − 4 = 12 (2).
+
+Q: Expand and simplify: a) 3(2x − 1) + 4, b) 5(a + 2) − 2(a − 3). [6]
+A: a) 6x − 3 + 4 (1) = 6x + 1 (1). b) 5a + 10 (1) − 2a + 6 (2) = 3a + 16 (1).
+
+Q: Factorise: a) 14x + 21, b) 6y − 6, c) 3a^2 + 12a. [6]
+A: a) 7(2x + 3) (2). b) 6(y − 1) (2). c) 3a(a + 4) (2).
+
+Q: Find something **in your own life** which has a fixed price and a price for each one (phone, transport, milling maize, printing). Write an expression, say what the letter means, and work out two examples. [6]
+A: Real situation with both prices (2). Right expression, and the letter explained (2). Two right examples (2).
+
+Q: The long side of a garden is 3 m longer than twice the short side. The short side is w. Write the perimeter as simply as you can, and find it for w = 5. [5]
+A: Long side 2w + 3 (1). Perimeter 2(w + 2w + 3) (1) = 6w + 6 (2). For w = 5: 36 m (1).
+[/assignment]

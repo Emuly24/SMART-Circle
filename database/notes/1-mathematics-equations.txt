@@ -1,0 +1,455 @@
+Title: Keep the balance: linear equations
+Topic: Linear equations
+Summary: An equation is a scale with two pans, and somewhere in it a number is hiding. We learn to find it step by step without guessing, also when the letter stands on both sides, in brackets or in a fraction, and turn real stories into equations.
+Objectives:
+- Say what an equation is and what "solve" means
+- Solve equations by doing the same on both sides
+- Solve equations with the letter on both sides, with brackets and with fractions
+- Check every solution
+- Turn a story into an equation and solve it
+===
+# Why this matters to you
+You have saved K4,000. Each week you put K1,500 aside. A school bag costs K13,000. In how many weeks can you buy it? You can try: one week, two weeks, three … Or you write one line and know it after ten seconds:
+= 1500w + 4000 = 13,000
+
+This line is an **equation**. It asks: for which w is this true? The answer is w = 6.
+
+Shopkeepers solve such lines when they set a price. Nurses do it when they work out a dose, and builders when they plan how many bricks they can buy with the money that is left. And in physics, chemistry and mathematics hardly a day goes by without one. If you can solve equations safely, one third of the whole examination becomes easier. This is not said to frighten you, but to give you courage: for **one** skill you get so much.
+[picture: eq-save | 1,500 each week and 4,000 already there: when is the bag paid? | A money box with 4,000, six weeks with 1,500 each in a staircase, and a school bag with the price 13,000 at the top]
+# Before we start
+## What is this topic about?
+> Imagine: the old scale at the market with two pans. On the left lie 3 equal closed bags and 5 loose sweets, on the right 20 loose sweets. The scale stands **level**. How many sweets are in one bag? You may not open the bags. But you may take things off, as long as you do the same on **both** sides, so that it stays level. Take 5 away from each side: 3 bags on the left, 15 sweets on the right. Share both sides into three: **one bag holds 5**. That is the whole secret of this topic.
+
+We begin with one step, then two. Then letters stand on both sides, then come brackets and fractions. And at the end we write our own equations from stories.
+
+## What you need from before
+- Directed numbers.
+- Opening brackets: 3(x − 2) = 3x − 6.
+- Collecting like terms: 5x − 2x = 3x.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| equation | two sides with = between them |
+| unknown | the number that hides behind the letter |
+| solve | find the number that makes it true |
+| solution | this number |
+| inverse operation | the step that undoes another one |
+| linear | the letter has no power: only x, not x^2 |
+| consecutive | one after the other: 7, 8, 9 |
+# 1. A scale with two pans
+An **expression** has no equals sign: 3x + 5. One can only tidy it up. An **equation** has one: 3x + 5 = 20. One can **solve** it.
+
+The sign = does not mean "now comes the answer". It means: **both sides are worth the same**, like two pans of a scale that stand level.
+
+> Key idea: You may do **anything** to an equation, as long as you do the **same to both sides**.
+[picture: eq-scale | Level stays level when you take the same from both sides. | Three scales under each other: 3 bags and 5 sweets against 20; 3 bags against 15; 1 bag against 5]
+## The steps that undo each other
+| Done with x | It is undone by |
+| + 5 | − 5 |
+| − 5 | + 5 |
+| × 5 | ÷ 5 |
+| ÷ 5 | × 5 |
+
+Think of shoes. You put on first the sock, then the shoe. To undo it, you must take off the **shoe first** and then the sock. What was done last is undone first.
+[picture: eq-undo | Put on: sock, then shoe. Take off: shoe, then sock. | Above a foot gets a sock and then a shoe; below the way back: first the shoe comes off and then the sock]
+## One step
+= x + 8 = 15
+Eight was added to x. So take 8 from both sides:
+= x = 7
+
+= 4x = 36
+x was multiplied by 4. So divide both sides by 4:
+= x = 9
+
+**Check** by putting it in: 4 × 9 = 36 ✓. An equation is the only kind of sum in which you can know for certain that you are right, before anybody has marked it. Use this present each time!
+
+> Stop and think: solve x − 6 = −2.
+Answer: Add 6 to both sides: x = 4. Check: 4 − 6 = −2 ✓
+[exercise]
+Q: Which one is an equation?
+a) 3x + 5
+b) 2x = 8
+c) 7 − x
+A: b
+Why: Only this one has an equals sign.
+
+Q: Solve x + 9 = 14.
+A: 5
+Why: Take 9 from both sides.
+
+Q: Solve 6x = 42.
+A: 7
+Why: Divide both sides by 6.
+
+Q: How do you undo "÷ 3"?
+a) × 3
+b) − 3
+c) ÷ 3
+A: a
+Why: Multiplying undoes dividing.
+[/exercise]
+# 2. Two steps
+Take our scale again, 3x + 5 = 20. What has happened to x? First it was multiplied by 3, and then 5 was added. Undo the **last** step first.
+
+| Line | What we do | Why |
+| 3x + 5 = 20 | | |
+| 3x = 15 | − 5 on both sides | the loose sweets go first |
+| x = 5 | ÷ 3 on both sides | share into three bags |
+
+**Check:** 3 × 5 + 5 = 20 ✓
+[picture: eq-steps | Undo the last step first, like the shoe before the sock. | Above: x goes through times 3 and plus 5 to 20; below the way back from 20 through minus 5 and divided by 3 to 5]
+How to write it:
+- Each step on a **new line**.
+- The equals signs stand **under each other**.
+- Only **one** = on each line.
+
+Read the table above once more, aloud this time, with a finger on each line: "Three bags and five sweets are as heavy as twenty sweets. I take five away on both sides, and it is still level. Three bags are as heavy as fifteen sweets. I share both sides into three. One bag is as heavy as five sweets." If you can **tell** an equation like this, you will never again have to ask, "Do I add now, or do I take away?" The story tells you.
+
+It looks like a small tower. In such a tower you find a mistake at once, and you get marks for each floor, even if the roof has fallen in.
+
+> Example: 2x − 7 = 11
+1. + 7: 2x = 18
+2. ÷ 2: **x = 9**
+3. Check: 18 − 7 = 11 ✓
+
+> Example: 10 − 3x = 4
+1. − 10: −3x = −6
+2. ÷ (−3): **x = 2**
+3. Check: 10 − 6 = 4 ✓
+
+> Careful: In the second one the minus belongs to the 3x. After taking away 10, −3x is left, not 3x.
+
+> Imagine: a parcel with your present in it, wrapped first in paper, then in a bag, then in a box. You cannot begin with the paper. First open the box, then the bag, then the paper. x is the present, and each step of the equation was one wrapping.
+
+[picture: eq-parcel | Unwrap from the outside to the inside until only x is left. | Three boxes inside one another named paper, bag and box, with the present x in the middle and an arrow from outside to inside]
+
+> Stop and think: solve 5x + 12 = 2.
+Answer: −12: 5x = −10. ÷ 5: x = −2. Solutions may be negative! Check: −10 + 12 = 2 ✓
+[exercise]
+Q: Solve 4x + 3 = 27.
+A: 6
+Why: 4x = 24.
+
+Q: Solve 3x − 8 = 13.
+A: 7
+Why: 3x = 21.
+
+Q: What do you do first in 7x + 2 = 30?
+a) divide by 7
+b) take away 2
+c) multiply by 7
+A: b
+Why: What was done last is undone first.
+
+Q: Solve 20 − 2x = 6.
+A: 7
+Why: −2x = −14.
+[/exercise]
+# 3. The letter on both sides
+= 5x = 2x + 12
+
+On the left 5 bags, on the right 2 bags and 12 sweets. Take **2 bags away from both sides**:
+= 3x = 12
+= x = 4
+
+Check: left 5 × 4 = 20. Right 2 × 4 + 12 = 20 ✓. Notice: with the letter on both sides you have to work out **each side for itself** and compare.
+[picture: eq-both | Take two bags from each side, and the letter stands on one side only. | A scale with 5 bags on the left and 2 bags and 12 sweets on the right; two bags on each side are crossed out; below 3 bags against 12 sweets]
+> Think of: two neighbours who want to know who has more flour. Both have closed bags that weigh the same, and some loose kilograms. Nobody opens the bags. Each of them puts two bags away, and what remains is easier to compare. Nothing has become unfair, because both have put away the same.
+
+> Tip: Always take away the **smaller** number of x. Then no minus comes in front of the letter.
+
+> Example: 3x + 10 = 7x − 6
+1. − 3x: 10 = 4x − 6
+2. + 6: 16 = 4x
+3. ÷ 4: 4 = x, so **x = 4**
+4. Check: 12 + 10 = 22 and 28 − 6 = 22 ✓
+
+How do we decide what goes first? Make yourself a plan with two sentences. "All letters go to the side where there are **more** of them. All loose numbers go to the other side." Here 7x is more than 3x, so the letters gather on the right, and the −6 has to leave. With this plan you always know your next step, even if the equation is long and looks dangerous.
+
+It does not matter at all that the x stands on the right in the end. 4 = x and x = 4 say the same, as "Maria is my sister" and "my sister is Maria".
+
+> Stop and think: solve 9 − x = 3x + 1.
+Answer: + x: 9 = 4x + 1. − 1: 8 = 4x. x = 2. Check: 7 and 7 ✓
+[exercise]
+Q: Solve 7x = 4x + 15.
+A: 5
+Why: 3x = 15.
+
+Q: Solve 6x − 1 = 2x + 11.
+A: 3
+Why: 4x = 12.
+
+Q: Solve x + 20 = 5x.
+A: 5
+Why: 20 = 4x.
+
+Q: How do you check a solution when x stands on both sides?
+a) Work out both sides and compare
+b) Only look at the left
+c) Ask a friend
+A: a
+Why: Both must be worth the same.
+[/exercise]
+# 4. Brackets and fractions
+**Brackets:** open them first. Then go on as before.
+= 3(x − 2) = 15
+= 3x − 6 = 15
+= 3x = 21
+= x = 7
+
+**Fractions:** multiply **everything** by the number below the line. Then the fraction is gone.
+= frac{x}{4} + 1 = 6
+First take away 1, then multiply by 4:
+= frac{x}{4} = 5
+= x = 20
+
+Why does multiplying make the fraction go away? frac{x}{4} means: x was shared among four. If you collect all four shares again, you have the whole x back. This is exactly what × 4 does.
+
+And with two fractions? Multiply by the LCM of the bottom numbers.
+
+> Example: frac{x}{2} + frac{x}{3} = 10
+1. LCM of 2 and 3 is 6. Times 6, **every** term: 3x + 2x = 60
+2. 5x = 60
+3. **x = 12**
+4. Check: 6 + 4 = 10 ✓
+[picture: eq-fraction | Times 6, and the fractions are gone. | The equation x over 2 plus x over 3 equals 10; each term gets times 6; below 3x plus 2x equals 60]
+> Imagine: each fraction is a cake that is cut into pieces. One is cut into halves, the other one into thirds. Calculating with crumbs is tiresome. So you order six times as much of everything, and suddenly there are only whole cakes on the table. This is what "times the LCM" does.
+
+> Careful: **Every** term must be multiplied, the 10 too. Who forgets it has lost the balance.
+
+> Think of: three shopping bags of one family. If the price of everything is doubled, each bag gets dearer, and not only the first one. Times 6 goes to each term.
+
+> Stop and think: solve 2(x + 3) − (x − 1) = 12.
+Answer: 2x + 6 − x + 1 = 12, so x + 7 = 12, and x = 5. The minus before the bracket turns both signs.
+[exercise]
+Q: Solve 2(x + 4) = 18.
+A: 5
+Why: 2x + 8 = 18.
+
+Q: Solve frac{x}{3} = 7.
+A: 21
+Why: Times 3.
+
+Q: Solve frac{x}{5} − 2 = 1.
+A: 15
+Why: frac{x}{5} = 3.
+
+Q: By what do you multiply frac{x}{4} + frac{x}{6} = 5?
+a) 10
+b) 12
+c) 5
+A: b
+Why: 12 is the LCM of 4 and 6.
+[/exercise]
+# 5. From a story to an equation
+This is the real art. Five steps always help:
+1. **Read** it twice. What is asked?
+2. **Let** x be what you look for. Write it down: "Let x be …"
+3. **Write** everything else with x.
+4. **Set up** the equation: what is equal to what?
+5. **Solve, check** against the story, and **answer** in a sentence.
+
+> Example: A mother is four times as old as her son. Together they are 50. How old are they?
+1. Let x be the age of the son.
+2. The mother is 4x.
+3. Together: x + 4x = 50
+4. 5x = 50, so x = 10
+5. **The son is 10, and the mother is 40.** Check: 40 + 10 = 50 ✓
+[picture: eq-ages | One part for the son, four equal parts for the mother: 50 in all. | A bar of one box x for the son and a bar of four boxes x for the mother; a bracket on the side with 50]
+Draw such boxes when a story looks difficult. One box for the unknown, four boxes for four times as much. Often you see the answer in the drawing before you have written the equation.
+
+> Example: Three consecutive numbers add up to 72.
+1. Let x be the smallest. Then the others are x + 1 and x + 2.
+2. x + x + 1 + x + 2 = 72
+3. 3x + 3 = 72, so 3x = 69 and x = 23
+4. **23, 24 and 25.** Check: 72 ✓
+
+> Real life: A phone company offers two prices. A: K1,000 fixed and K20 a minute. B: no fixed price and K45 a minute. From when on is A cheaper? Set them equal: 1000 + 20m = 45m, so m = 40. Under 40 minutes take B, over 40 take A. With one equation you can compare any two offers.
+
+[picture: eq-offers | At 40 minutes both cost the same. Before it B is cheaper, after it A. | A graph with two lines: A starts at 1,000 and rises slowly, B starts at 0 and rises fast; they cross at 40 minutes]
+
+> Imagine: you are a detective. The story is the witness. They do not tell you the name of the thief, but they say, "Four times as old as the son, and together 50." You give the thief a name for the time being, x, and follow the tracks. At the end you put x before the witness and ask, "Was it this one?" This is the check.
+
+> Stop and think: a rope of 30 m is cut into two pieces. One is 6 m longer than the other. How long are they?
+Answer: Let x be the shorter one. x + x + 6 = 30, 2x = 24, x = 12. The pieces are 12 m and 18 m long.
+[exercise]
+Q: I think of a number, multiply it by 3 and add 4. I get 25. What is my number?
+A: 7
+Why: 3x + 4 = 25.
+
+Q: Maria has x kwacha. Aaron has K500 more. Together they have K3,500. Which equation fits?
+a) x + 500 = 3500
+b) 500x = 3500
+c) x + x + 500 = 3500
+A: c
+Why: Maria's x and Aaron's x + 500.
+
+Q: How many kwacha does Maria have then?
+A: 1500
+Why: 2x = 3,000.
+
+Q: Two consecutive numbers add up to 31. What is the smaller one?
+A: 15
+Why: 2x + 1 = 31.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| 3x + 5 = 20, so 3x = 25 | 3x = **15** | take away on **both** sides |
+| 4x = 36, so x = 32 | x = **9** | × is undone by ÷ |
+| 10 − 3x = 4, so 3x = −6 | **−3x** = −6 | the minus belongs to 3x |
+| frac{x}{2} + 3 = 7 times 2: x + 3 = 14 | x + **6** = 14 | times 2 for every term |
+| stop at "x = 10" | "The son is 10, the mother 40." | answer the question of the story |
+| x + 8 = 15 = 7 | one = on each line | 15 is not equal to 7 |
+# Where you will meet it
+- **Money:** saving, comparing offers, finding a fair price.
+- **Physics:** v = u + at: every formula is an equation.
+- **Chemistry:** how many grams are missing?
+- **Later:** two unknowns at once, inequalities, quadratic equations. All of them stand on the same scale.
+# In short
+- An equation is a level scale.
+- Do the same on both sides. Undo the last step first.
+- Letters to one side, numbers to the other.
+- Open brackets. Clear fractions by multiplying **every** term.
+- Story: let x be …, equation, solve, check, answer.
+
+Now think of a number, double it, add 9 and tell somebody the result. Then show them how they can find your number.
+[end exercise]
+Q: What does "solve" mean?
+a) find the number that makes the equation true
+b) write it in a shorter way
+c) take away the equals sign
+A: a
+Why: This number is called the solution.
+
+Q: Solve x − 13 = 20.
+A: 33
+Why: Add 13 on both sides.
+
+Q: Solve 8x = −40.
+A: -5
+Why: −40 ÷ 8.
+
+Q: Solve 5x + 6 = 41.
+A: 7
+Why: 5x = 35.
+
+Q: Solve 9x = 5x + 28.
+A: 7
+Why: 4x = 28.
+
+Q: Solve 4(x − 1) = 20.
+A: 6
+Why: 4x − 4 = 20.
+
+Q: Solve frac{x}{6} + 2 = 5.
+A: 18
+Why: frac{x}{6} = 3.
+
+Q: Is x = 3 the solution of 7x − 4 = 5x + 2?
+a) no
+b) yes, both sides are 17
+c) it cannot be known
+A: b
+Why: 21 − 4 = 17 and 15 + 2 = 17.
+
+Q: A rectangle is 3 cm longer than it is wide. Its perimeter is 26 cm. How wide is it, in cm?
+A: 5
+Why: 2(x + x + 3) = 26, so 4x + 6 = 26.
+
+Q: 4 equal exercise books and a pen for K300 cost K2,700 together. What does one exercise book cost, in kwacha?
+A: 600
+Why: 4x + 300 = 2,700.
+
+Q: Complete: You must always do the same on ___ sides.
+A: both
+Why: Otherwise the scale tips over.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Put your solution in to check it before you go on.
+
+Q: Solve x + 17 = 9.
+A: -8
+Why: 9 − 17.
+
+Q: Solve 12 = 3x.
+A: 4
+Why: It does not matter on which side x stands.
+
+Q: Solve 7x − 5 = 30.
+A: 5
+Why: 7x = 35.
+
+Q: Solve 15 − 4x = 3.
+A: 3
+Why: −4x = −12.
+
+Q: What is the first line after opening the bracket in 5(x − 3) = 10?
+a) 5x − 3 = 10
+b) 5x − 15 = 10
+c) x − 15 = 10
+A: b
+Why: The 5 goes to both terms.
+
+Q: Solve 5(x − 3) = 10.
+A: 5
+Why: 5x = 25.
+
+Q: Solve 8x + 3 = 3x + 23.
+A: 4
+Why: 5x = 20.
+
+Q: Solve frac{2x}{3} = 8.
+A: 12
+Why: Times 3: 2x = 24.
+
+Q: Solve frac{x}{2} − frac{x}{5} = 6.
+A: 20
+Why: Times 10: 5x − 2x = 60.
+
+Q: Which equation has the solution 2?
+a) 3x + 1 = 8
+b) 10 − x = 12
+c) 6x − 5 = 7
+A: c
+Why: 12 − 5 = 7.
+
+Q: A father is 30 years older than his daughter. Together they are 54. How old is the daughter?
+A: 12
+Why: 2x + 30 = 54.
+
+Q: Three equal angles and one of 60° make 360°. How large is each of the three, in degrees?
+A: 100
+Why: 3x + 60 = 360.
+
+Q: Offer A: K800 fixed and K30 a minute. Offer B: K50 a minute. After how many minutes do both cost the same?
+A: 40
+Why: 800 = 20m.
+
+Q: Complete: Numbers that follow one another, such as 5, 6, 7, are called ___ numbers.
+A: consecutive
+Why: We write x, x + 1, x + 2.
+[/quiz]
+[assignment]
+Instructions: One step on each line, and check each solution. Total: 35 marks.
+
+Q: Solve: a) 6x − 11 = 25, b) 3x + 14 = 2, c) 9 − 2x = 1. [6]
+A: a) x = 6 (2). b) x = −4 (2). c) x = 4 (2).
+
+Q: Solve: a) 7x − 4 = 4x + 11, b) 3(2x − 1) = 4x + 9. [6]
+A: a) 3x = 15 (2), x = 5 (1). b) 6x − 3 = 4x + 9 (1), 2x = 12 (1), x = 6 (1).
+
+Q: Solve: a) frac{x}{4} − 3 = 2, b) frac{x}{3} + frac{x}{4} = 14. [6]
+A: a) frac{x}{4} = 5 (1), x = 20 (1). b) Times 12: 4x + 3x = 168 (2), 7x = 168 (1), x = 24 (1).
+
+Q: In a triangle the second angle is twice as large as the first, and the third is 20° larger than the first. All three add up to 180°. Find them. [6]
+A: Let the first be x (1). x + 2x + x + 20 = 180 (2). 4x = 160, x = 40 (2). Angles 40°, 80° and 60° (1).
+
+Q: Write a story **from your own life** (money, age, distances, a harvest) that leads to an equation with two steps. Write the equation, solve it, check it and answer in a sentence. [7]
+A: A real and clear story (2). "Let x be …" and the right equation (2). Right solution in steps (2). Check and sentence (1).
+
+Q: A classmate writes: 4x + 8 = 20, so 4x = 28, so x = 24. Find both mistakes, and explain them kindly. [4]
+A: 8 must be taken away, not added: 4x = 12 (2). 4x is undone by dividing by 4, not by taking away 4: x = 3 (2).
+[/assignment]
