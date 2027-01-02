@@ -391,6 +391,40 @@ Q: Fill in the gap. Different forms of the same element are called ___.
 A: allotropes / allotrope
 Why: Diamond and graphite are allotropes of carbon.
 [/exercise]
+# Practical: Ionic, covalent or metallic?
+## What you want to find out
+Which kind of bond is in a substance, by looking only at melting, dissolving and conducting.
+## Keep safe
+Heat only a **little** (as much as a grain of maize) on a spoon. Wax and sugar can catch fire: a lid ready, hair tied back. Cells of at most 6 V, never the socket.
+## What you need
+- salt, sugar, candle wax, sand, a nail or a strip of aluminium foil
+- two to four cells, a small lamp or LED, three wires, two pencil leads as rods
+- spoon, candle or burner, water in glasses
+
+**No laboratory?** A torch lamp or an LED from a broken torch is enough. Instead of a spoon take the lid of a tin, held with a peg. Distilled water is rain water or water from melted ice of a fridge.
+## What you do
+1. Look at each substance: crystals? shiny? soft?
+2. Heat a little of each for one minute. Does it melt at once, late, or not at all?
+3. Stir a little into water. Does it dissolve?
+4. Build a circuit with cells, lamp and a **gap**. Touch the **dry** substance with both ends. Does the lamp shine?
+5. Hold both ends in the **solution**. (Do not let them touch!) Rinse them each time.
+6. Write everything down, and decide.
+[picture: bond-practical | The same gap four times. Where does the lamp shine? | A circuit with cells, a lamp and two rods; four glasses: salt dry, dark; salt in water, bright; sugar in water, dark; a nail, bright]
+## What you write down
+| Substance | Melts? | In water | Lamp, dry | Lamp, solution | Bond |
+| salt | not in the candle | dissolves | dark | **shines** | ionic |
+| sugar | soon, turns brown | dissolves | dark | dark | covalent, small molecules |
+| wax | at once | does not | dark | – | covalent, small molecules |
+| sand | not at all | does not | dark | – | covalent, **giant** |
+| nail | not in the candle | does not | **shines** | – | metallic |
+## What it tells you
+- Free **ions** (salt solution) or free **electrons** (metal) carry the current. Sugar has neither.
+- Melts easily: only weak pulls **between** molecules. Melts hardly: strong bonds through the **whole** solid.
+## What can go wrong
+- The rods touch each other in the glass: the lamp shines each time.
+- The rods were not rinsed: a bit of salt gets into the sugar water.
+- Water from the tap conducts a little by itself: test it alone first.
+- The LED is the wrong way round: it never shines. Turn it.
 # Mistakes to watch for
 | ✗ Wrong | ✓ Right | Why |
 | Sodium gives an electron, so it is Na^{-}. | It is Na^+. | it gave away a minus |
@@ -482,3 +516,121 @@ c) It is very hard
 A: a
 Why: The pull between the layers is weak, so they slip like sheets of paper.
 [/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Electrons: O 2,6; Na 2,8,1; Mg 2,8,2; Al 2,8,3; Cl 2,8,7; C 2,4; N 2,5; H 1.
+
+Q: Aluminium is 2, 8, 3. What is the charge of its ion?
+a) 3−
+b) 3+
+c) 5+
+A: b
+Why: It gives away three electrons.
+
+Q: What is the formula of magnesium chloride?
+a) MgCl_2
+b) Mg_2Cl
+c) MgCl
+A: a
+Why: Magnesium gives two, and each chlorine takes one.
+
+Q: What is the formula of aluminium oxide?
+a) AlO
+b) Al_3O_2
+c) Al_2O_3
+A: c
+Why: 2 × 3 electrons given, 3 × 2 taken.
+
+Q: How many shared pairs of electrons are in a molecule of oxygen, O_2?
+A: 2
+Why: Each atom needs two more: a double bond.
+
+Q: How many electrons of its own does nitrogen not share in ammonia, NH_3?
+A: 2
+Why: It has five and shares three: one lone pair is left.
+
+Q: A solid melts at 801 °C, does not conduct, but conducts when melted. What is it?
+a) a metal
+b) an ionic substance
+c) a wax
+A: b
+Why: Only in the melt can the ions move.
+
+Q: A substance melts at 44 °C and never conducts. What is it made of?
+a) small molecules
+b) a giant net of ions
+c) metal ions in a sea of electrons
+A: a
+Why: Weak pulls between the molecules, and no charges.
+
+Q: Why does silicon dioxide (sand) not melt in a fire?
+a) It is wet
+b) It has free electrons
+c) Strong covalent bonds go through the whole crystal
+A: c
+Why: Like diamond it is a giant structure.
+
+Q: Why is graphite used in locks and machines as dry grease?
+a) It is a liquid
+b) Its sheets slide over each other
+c) It is magnetic
+A: b
+Why: Between the sheets there are only weak pulls.
+
+Q: Which needs the most energy?
+a) melting ice
+b) boiling petrol
+c) breaking the bonds inside a water molecule
+A: c
+Why: Covalent bonds are far stronger than the pulls between molecules.
+
+Q: Why is copper used for wires and not sulphur?
+a) Copper has free electrons
+b) Copper is red
+c) Sulphur is too heavy
+A: a
+Why: Metallic bond: the electrons can move.
+
+Q: How many outer electrons stand round the oxygen in a water molecule altogether?
+A: 8
+Why: Two shared pairs and two lone pairs.
+[/quiz]
+[assignment]
+Instructions: Draw with dots and crosses, outer electrons only. Total: 40 marks.
+
+Q: Draw the dot-and-cross diagrams of sodium oxide Na_2O and of ammonia NH_3. Say for each what kind of bond it is, and why. [12]
+Paper: blank
+A: Two Na^+ ions (2) and one O^{2−} with eight electrons, two of them from sodium, with brackets and charges (3). Ionic: metal gives, non-metal takes (1). Ammonia: nitrogen in the middle, three shared pairs (3), one lone pair (2). Covalent: two non-metals share (1).
+
+Q: Compare sodium chloride, sugar, diamond and copper in a table: kind of bond, melting point high or low, does the solid conduct, does it conduct when melted or dissolved? [8]
+A: Sodium chloride: ionic, high, no, yes (2). Sugar: covalent molecules, low, no, no (2). Diamond: giant covalent, very high, no, does not dissolve (2). Copper: metallic, high, yes, yes (2).
+
+Q: Explain why metals can be beaten into pots, but a salt crystal breaks to pieces. Use a drawing for both. [7]
+A: Metal: rows of ions slide, the sea of electrons holds them together at every place (2). Salt: after a blow plus lies beside plus and minus beside minus (2), they push each other away (1). Two right drawings (2).
+
+Q: Diamond and graphite are both pure carbon. Explain the differences in hardness, in conducting and in use from their structure. [7]
+A: Diamond: each carbon is joined to four others, a strong net, hard, no free electrons, for cutting and drilling (3). Graphite: each is joined to three, sheets that slide (2), one free electron for each atom, conducts (1), for pencils, electrodes, grease (1).
+
+Q: Choose six things **in your kitchen or yard** (such as a pot, salt, a plastic cup, sand, a candle, a coin). Say what kind of bond each has, and how one can tell from its behaviour. [6]
+A: Six things with the right bond, for example pot and coin metallic, salt ionic, plastic and candle covalent molecules, sand giant covalent (3). A sign for each: conducts, melts easily, shiny, bends, dissolves (3).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 34 marks.
+
+Q: Four substances were tested:
+
+| | Melting point | Conducts as a solid | Conducts in water |
+| P | 98 °C | yes | reacts strongly |
+| Q | 770 °C | no | yes |
+| R | 146 °C | no | no |
+| S | 1700 °C | no | does not dissolve |
+
+a) What kind of bond or structure has each one? Give a reason. b) Which could be sodium, potassium chloride, sand or glucose? c) Draw the circuit with which one tests conducting. [16]
+Paper: blank
+A: a) P metallic: conducts as a solid (2). Q ionic: only in solution, high melting point (2). R small covalent molecules: low melting, never conducts (2). S giant covalent: very high, does not dissolve (2). b) P sodium, Q potassium chloride, R glucose, S sand (4). c) Cells, lamp or ammeter, two electrodes, gap (4).
+
+Q: You have two white powders, salt and sugar. You may not taste them. Plan two different tests, and write down what you would see. [10]
+A: Test 1: dissolve both in clean water, and put in two electrodes (3). Salt: the lamp shines, sugar: dark (2). Test 2: heat a little of both on a spoon (2). Sugar melts, turns brown and then black, salt does not change (2). Clean electrodes and equal amounts (1).
+
+Q: A learner writes: "Water conducts, so it is ionic." a) What is wrong? b) With what experiment would you show it? c) Why must one not touch switches with wet hands all the same? [8]
+A: a) Pure water has covalent bonds and hardly conducts. Salts dissolved in it conduct (3). b) Test distilled or rain water first, then add salt, and compare (3). c) Water from the tap and sweat contain ions, so the wet skin conducts (2).
+[/practical questions]

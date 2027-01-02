@@ -1,0 +1,503 @@
+Title: Air, matches and fertiliser: nitrogen, sulphur and phosphorus
+Topic: Nitrogen, Sulphur and Phosphorus
+Summary: Three elements without which no maize grows and nobody lives. We follow nitrogen from the air into the fertiliser bag, make ammonia and sulphuric acid as the great factories do, learn to handle a dangerous acid safely, and see how the same elements can also spoil rain and lakes.
+Objectives:
+- Describe the properties and uses of nitrogen, sulphur and phosphorus
+- Explain the Haber process and the properties and test of ammonia
+- Explain the contact process and the properties of sulphuric acid
+- Dilute concentrated acid safely
+- Calculate the percentage of nitrogen in a fertiliser
+- Explain acid rain and the harm of too much fertiliser
+===
+# Why this matters to you
+In November the whole of Malawi talks about three letters: **NPK**. How much does the bag cost? Is there any at the depot? 23:21:0+4S it says on it. Without it the maize stays yellow and small, with it stands green and tall. But what is in there? What are 23, 21, 0 and 4? And why does one have to **buy** nitrogen, when nearly the whole air consists of it?
+
+More than a hundred years ago scientists warned: soon there will not be enough food for all people on earth. Then a chemist found out how one can make ammonia out of **air**. Today about **half** of all people on earth live from food that grew with this ammonia. In half of the protein of your body there is perhaps nitrogen that went through a factory.
+
+But the same family also has dark sides: smoke that turns rain into acid, and an acid that eats through clothes, skin and sugar. Whoever works with it must know it. Today you get to know it.
+[picture: nsp-bag | 23 : 21 : 0 + 4S. After this lesson you can read the bag. | A bag of fertiliser with 23:21:0+4S; arrows to N, P, K, S; left small yellow maize, right tall green maize]
+# Before we start
+## What is this topic about?
+> Imagine: you are standing at the lake, and you are dying of thirst, because the water is locked in a glass tank. So it is with the maize. 78 % of the air is nitrogen, N_2. But the two atoms hold each other with **three** bonds, as firmly as a lock. The plant cannot open it. First somebody has to break the lock: a flash of lightning, bacteria on the roots of beans, or a factory.
+
+## What you need from before
+- N, P, S: non-metals. N and P are in group 5, S in group 6.
+- Acid and base make salt and water. Litmus.
+- Molar mass: add all the atoms.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| inert | lazy: hardly reacts |
+| catalyst | makes a reaction faster and is not used up |
+| reversible (⇌) | goes in both directions |
+| allotropes | different forms of the same element |
+| dehydrating agent | takes water out of things |
+| eutrophication | too much fertiliser lets a lake die |
+# 1. Nitrogen: the lazy gas
+**Nitrogen N_2:** no colour, no smell, a little lighter than air, hardly dissolves in water. It does not burn and lets nothing burn. Why so lazy? N has five outer electrons and needs three more. So two atoms share **three pairs**: N≡N.
+
+**How does one get it?** Cool down air until it is liquid (−200 °C), then **fractional distillation**: nitrogen boils at −196 °C and goes over first, oxygen at −183 °C.
+
+**Uses:** to make ammonia; in packets of crisps, so that nothing goes bad; liquid, to freeze cattle semen and vaccines; in light bulbs.
+
+**The way round** (nitrogen cycle): lightning and *Rhizobium* bacteria in the knobs on the roots of beans and groundnuts make nitrates from N_2. Plants take in nitrates and build protein. Animals eat plants. Dung and dead bodies rot: ammonia, and again nitrates. Other bacteria send a part back into the air.
+[picture: nsp-cycle | From the air into the soil, into the maize, into you, and back. | A circle: air N2, lightning and beans, nitrates in the soil, maize, a person and a goat, dung, soil, and an arrow back to the air]
+> Think of: money. The nitrogen in the air is a large banknote that no shop can change. Lightning, beans and the factory are the bank: they change it into small coins, nitrates. Only with these can the plant go shopping.
+
+> Stop and think: why does maize grow better in a field where groundnuts stood last year?
+Answer: Bacteria in the **root knobs** of the groundnuts have turned nitrogen from the air into **nitrates**. Part of them stays in the soil.
+[exercise]
+Q: How much of the air is nitrogen, in percent?
+A: 78 %
+Why: Nearly four fifths.
+
+Q: Why does nitrogen hardly react?
+a) It is too heavy
+b) The two atoms hold each other with three bonds
+c) It is a metal
+A: b
+Why: The triple bond is very strong.
+
+Q: How many pairs of electrons are shared in N_2?
+A: 3
+Why: Each atom needs three more electrons.
+[/exercise]
+# 2. Ammonia: nitrogen becomes useful
+**The Haber process** makes it from air and hydrogen (from natural gas):
+= N_2 + 3H_2 ⇌ 2NH_3 (gives out heat)
+| Condition | Why |
+| iron as **catalyst** | faster |
+| pressure about **200 atm** | 4 molecules become 2: pressure pushes to the smaller side |
+| about **450 °C** | hotter would be faster, but the ammonia would fall apart again. A compromise |
+| ammonia is cooled and taken out as a liquid, the rest goes **round again** | nothing is wasted |
+[picture: nsp-haber | In go nitrogen and hydrogen, out comes ammonia. What is left goes round again. | A flow chart: nitrogen from air and hydrogen go into a tower with iron, 450 degrees and 200 atm; then a cooler, liquid ammonia runs out below; the rest goes back in an arrow]
+> Imagine: a dance hall where couples find each other, and part again after a while. The music (heat) should be lively, so that they meet quickly, but not so wild that they part again at once. The hall (pressure) should be tight. And each couple that has formed is led out quickly by the door, before it changes its mind. This is the Haber process.
+
+**In the laboratory:** warm an ammonium salt with a base:
+= 2NH_4Cl + Ca(OH)_2 -> CaCl_2 + 2H_2O + 2NH_3
+Dry it with calcium oxide, and collect it **upwards** (jar on its head).
+
+**Properties:** no colour, a biting smell (old urine!), lighter than air, dissolves in water in huge amounts. A **base**: damp **red litmus turns blue**. With hydrogen chloride it gives white smoke: NH_3 + HCl → NH_4Cl.
+
+**Uses:** fertiliser (most of it), cleaning agents, nitric acid, cooling.
+
+**Ammonium salts** are fertilisers:
+= NH_3 + HNO_3 -> NH_4NO_3
+> Example: How much nitrogen is in ammonium nitrate, NH_4NO_3?
+1. M = 14 + 4 + 14 + 48 = **80**
+2. Nitrogen: 2 × 14 = 28
+3. 28 ÷ 80 × 100 = **35 %**
+
+> Example: And in urea, CO(NH_2)_2? M = 12 + 16 + 28 + 4 = 60. 28 ÷ 60 × 100 = **46.7 %**. So in a 50 kg bag of urea are about 23 kg of nitrogen.
+
+> Careful: Never put lime and ammonium fertiliser on the field at the same time! Lime is a base: it drives out the ammonia. You smell your money flying away.
+
+> Try it: how much nitrogen is in ammonium sulphate, (NH_4)_2SO_4? (N 14, H 1, S 32, O 16)
+Answer: M = 28 + 8 + 32 + 64 = 132. 28 ÷ 132 × 100 = **21.2 %**.
+[exercise]
+Q: What is the catalyst in the Haber process?
+a) iron
+b) platinum
+c) salt
+A: a
+Why: Cheap and good enough.
+
+Q: How many moles of hydrogen are needed for 2 mol of nitrogen?
+A: 6
+Why: 1 to 3.
+
+Q: What does ammonia do with damp red litmus?
+a) It turns it green
+b) It bleaches it
+c) It turns it blue
+A: c
+Why: It is a base.
+
+Q: What is the molar mass of NH_3, in g/mol? (N 14, H 1)
+A: 17
+Why: 14 + 3.
+[/exercise]
+# 3. Sulphur, and smoke that bites
+**Sulphur:** a yellow, brittle solid, does not conduct, does not dissolve in water. It is found near volcanoes, and is taken out of crude oil.
+
+Two **allotropes**: *rhombic* (eight-sided yellow crystals, below 96 °C) and *monoclinic* (needles, above 96 °C). In both, eight atoms are joined in a ring, like a crown: S_8.
+
+**Uses:** sulphuric acid; matches and gunpowder; against mildew on plants; and **vulcanisation**: soft, sticky rubber is heated with sulphur, and becomes hard and elastic: tyres!
+
+It burns with a **blue** flame:
+= S + O_2 -> SO_2
+**Sulphur dioxide:** a biting gas, makes one cough, turns orange dichromate paper **green**. It kills germs and keeps dried fruit fresh.
+
+**Acid rain:** coal and bad diesel contain sulphur. The smoke rises, and with water and oxygen in the clouds it becomes acid:
+= SO_2 + H_2O -> H_2SO_3
+Nitrogen oxides from engines do the same. Such rain kills fish and trees, eats marble and iron roofs, and leaches the soil.
+**What helps:** take the sulphur out of the fuel, wash the smoke with limewater, catalytic converters, sun and water power.
+[picture: nsp-rain | Smoke goes up. Acid comes down. | A factory and a lorry with smoke SO2, a cloud, rain on a dying tree, a lake with a dead fish and a rusty roof]
+> Think of: somebody who throws rubbish over the neighbour's wall. It is gone from the own yard. But the wind carries smoke over borders: the rain falls in the next district, on people who never had a factory.
+
+> Stop and think: why is there hardly any acid rain in most of Malawi?
+Answer: We burn little coal, and most of our electricity comes from **water power** on the Shire. But near coal boilers and dense traffic it can occur.
+[exercise]
+Q: With what colour does sulphur burn?
+a) green
+b) blue
+c) red
+A: b
+Why: A small, blue flame with a biting smell.
+
+Q: What is it called when rubber is heated with sulphur?
+a) vulcanisation
+b) filtration
+c) fermentation
+A: a
+Why: So it becomes hard and elastic.
+
+Q: How many atoms are in one ring of sulphur?
+A: 8
+Why: S_8, like a crown.
+
+Q: Which gas is most to blame for acid rain?
+a) oxygen
+b) nitrogen
+c) sulphur dioxide
+A: c
+Why: With water it becomes an acid.
+[/exercise]
+# 4. Sulphuric acid: the strongest servant
+It is made in larger amounts than any other chemical: for fertiliser, soap, paints, car batteries.
+
+**The contact process:**
+1. Burn sulphur: S + O_2 → SO_2
+2. Now the difficult step, over **vanadium(V) oxide** as catalyst, at 450 °C:
+= 2SO_2 + O_2 ⇌ 2SO_3
+3. Lead the SO_3 into concentrated **sulphuric acid** (not into water: it would make a terrible mist): SO_3 + H_2SO_4 → H_2S_2O_7 (*oleum*)
+4. Dilute it with water: H_2S_2O_7 + H_2O → 2H_2SO_4
+[picture: nsp-contact | Sulphur, smoke, catalyst, oleum, acid. | Four boxes in a row: burn S to SO2, over V2O5 to SO3 at 450 degrees, into sulphuric acid to oleum, add water to acid]
+**Diluted** it behaves like any acid: with metals hydrogen, with carbonates CO_2, with bases salt and water.
+
+**Concentrated** it can do more: it is a **dehydrating agent**. It tears water out of everything:
+= C_12H_22O_11 -> 12C + 11H_2O
+White sugar becomes a black, smoking mountain of **carbon**. With skin, wood and cloth it does the same.
+
+> Careful: **Diluting: acid into water, never water into acid!** It gets extremely hot. If one pours the heavy acid slowly into much water and stirs, the heat spreads. If one pours water on top of the acid, it boils at once and sprays acid into the face.
+[picture: nsp-dilute | Acid into water: good. Water into acid: into the face. | Left: acid runs slowly along a rod into a large beaker of water, tick; right: water into acid sprays up, cross]
+> Imagine: hot fat in a pan. A drop of water falls in, and it spits all over the kitchen. But a spoonful of hot fat into a large pot of cold water? Nothing happens, it just gets lukewarm. It is the same with the acid.
+
+**If it gets on the skin:** rinse at once with **very much** water, for at least 15 minutes. Then go to the clinic.
+
+**Test for sulphate:** add dilute hydrochloric acid and **barium chloride**: a white solid, BaSO_4.
+
+> Try it: in a car battery there is dilute sulphuric acid. Why does a shirt get holes some days after a drop has fallen on it, even though nothing was to be seen at first?
+Answer: The water evaporates, the acid stays and becomes **concentrated**. Then it takes the water out of the cotton, and carbon is left.
+[exercise]
+Q: What is the catalyst in the contact process?
+a) iron
+b) vanadium(V) oxide
+c) copper
+A: b
+Why: For SO_2 to SO_3.
+
+Q: How does one dilute concentrated acid?
+a) water quickly into the acid
+b) both at the same time
+c) acid slowly into much water, stirring
+A: c
+Why: So the heat spreads.
+
+Q: What is left when concentrated sulphuric acid acts on sugar?
+a) carbon
+b) salt
+c) chlorine
+A: a
+Why: The water has been torn out.
+[/exercise]
+# 5. Phosphorus, and reading the bag
+**Phosphorus** has two important allotropes:
+| | white | red |
+| looks | waxy, yellowish | dark red powder |
+| in air | catches fire **by itself** at 35 °C | only when heated |
+| poison | **very** poisonous | not poisonous |
+| kept | under **water** | in a jar |
+| used for | (earlier weapons) | the side of a **matchbox** |
+It burns with a white smoke: P_4 + 5O_2 → P_4O_10.
+
+**In your body:** bones and teeth are calcium phosphate; each cell stores energy in phosphorus compounds (ATP); it is also in the genes.
+
+**In the field:**
+| Element | For what | If it is missing |
+| **N** nitrogen | green leaves, protein | old leaves turn **yellow** |
+| **P** phosphorus | **roots**, seed, ripening | leaves turn **purple**, small roots |
+| **K** potassium | health, strong stalks, fruit | leaf **edges** go brown |
+| **S** sulphur | protein | **young** leaves turn yellow |
+The bag **23:21:0+4S** means: 23 % N, 21 % P (as P_2O_5), no K, and 4 % S. It is given at planting, since P is for the roots. Later comes **urea** (46 % N) as top dressing.
+[picture: nsp-leaves | The leaf tells you what is missing. | Four maize leaves: yellow from the tip along the middle, N; purple, P; brown edges, K; young leaf pale, S]
+**Too much harms:** rain washes nitrates and phosphates into the lake. There **algae** grow like mad, a green carpet. No light gets through, plants below die, bacteria rot them and use up the **oxygen**. The fish suffocate. This is called **eutrophication**.
+
+## Slowly, once more: one atom of nitrogen travels
+Let us go along with one single atom. We call it Nitro. For thousands of years it has been holding hands with its twin, high above Mulanje: N≡N.
+
+**First**, it is sucked into a factory. At 450 °C, pressed by 200 atmospheres, it meets a grain of iron. There the twins let go. Three hydrogen atoms seize Nitro: now it is **NH_3**, ammonia. **Second**, with carbon dioxide it becomes **urea**, a white grain in a bag, over sea and road to Kasungu. **Third**, Alice's mother puts it beside a maize plant, 5 cm deep, and closes the hole. (If it lay on top, it would fly away as ammonia.) **Fourth**, bacteria in the damp soil turn it into **nitrate**, and the root drinks it. **Fifth**, in the leaf it becomes a part of the green chlorophyll. **Sixth**, the plant moves it into the grain: now it is **protein**.
+
+**Seventh**, you eat nsima with beans. Nitro is now a piece of your arm muscle. And one day it will go on: into the soil, into a bean, or back up to the twins. Nothing of it has ever been lost.
+
+> Real life: Agricultural advisers, for example from the research station at Chitedze near Lilongwe, teach it every year: a farmer who gives the same fertiliser in **two** portions, covers it with soil, and adds manure, harvests more than one who scatters all of it at once on dry ground. Knowing chemistry makes one bag into nearly two.
+
+> Stop and think: the oldest leaves of a maize plant are turning yellow from the tip. What is missing, and what could help, even without money for urea?
+Answer: **Nitrogen.** Manure, compost, or beans and groundnuts in the field in turn with maize.
+[exercise]
+Q: How is white phosphorus kept?
+a) in the sun
+b) in a paper bag
+c) under water
+A: c
+Why: It catches fire by itself in the air.
+
+Q: How many kilograms of nitrogen are in a 50 kg bag of 23:21:0?
+A: 11.5 kg
+Why: 23 % of 50.
+
+Q: For what does the plant need phosphorus most?
+a) for roots
+b) for the colour of the flower only
+c) for shade
+A: a
+Why: So it is given at planting.
+
+Q: Why do fish die in a lake with too much fertiliser?
+a) They get too fat
+b) Rotting algae use up the oxygen
+c) The water freezes
+A: b
+Why: Eutrophication.
+[/exercise]
+# Practical: Ammonia from fertiliser, and a test for nitrogen
+## What you want to find out
+Which bags of fertiliser contain ammonium, and how one recognises the gas.
+## Keep safe
+Only **small** amounts (half a teaspoon), outdoors or at an open window. Ammonia bites in eyes and nose: fan it towards you with your hand, and never sniff directly. Goggles on. Lime burns the skin.
+## What you need
+- a little of each: CAN or 23:21:0, urea, ammonium sulphate, common salt (for comparison)
+- builder's lime (calcium hydroxide), water
+- red and blue litmus paper, test tubes, a holder, a candle or burner
+
+**No laboratory?** Take jam jar lids and wood ash instead of lime. Instead of litmus: boil hibiscus flowers or red cabbage. This juice is red in acid and green in a base. Dip a strip of paper in it.
+## What you do
+1. Put a little fertiliser and the same amount of lime into a tube. Add three drops of water.
+2. Hold damp **red** litmus paper over the opening. It must not touch the glass.
+3. Warm it gently. Fan the smell towards you.
+4. Do the same with the other substances.
+5. Clean up: much water, wash your hands.
+[picture: nsp-practical | Damp red paper above the opening: if it turns blue, it is ammonia. | A test tube with fertiliser and lime over a small flame, held with a holder; damp litmus paper above it is half red, half blue]
+## What you write down
+| Substance | Smell | Red litmus | Ammonium in it? |
+| 23:21:0 | biting | blue | yes |
+| ammonium sulphate | biting | blue | yes |
+| urea | little at first, later biting | slowly blue | not as ammonium, but it gives ammonia when heated |
+| common salt | none | stays red | no |
+## What it tells you
+A base drives ammonia out of ammonium salts: NH_4^+ + OH^- → NH_3 + H_2O. So one recognises ammonium. And you see why lime and fertiliser do not go onto the field together.
+## What can go wrong
+- The litmus is dry: then nothing happens. It must be **damp**.
+- The paper touches the wet lime: it turns blue from this and not from the gas.
+- Too much at once: it bites terribly.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| plants breathe in nitrogen from the air | they drink **nitrates** from the soil | N_2 is locked |
+| ammonia is an acid | a **base** | red litmus turns blue |
+| ammonia NH_4 | **NH_3**; NH_4^+ is ammonium | gas and ion |
+| water into the acid | **acid into water** | it would spray |
+| SO_3 into water | into **H_2SO_4** | otherwise mist |
+| more fertiliser is always better | the right amount at the right time | burns plants, kills lakes |
+# Where you will meet it
+- **In the field:** every bag, every yellow leaf.
+- **In the car:** battery acid, tyres.
+- **In Agriculture and Biology:** nitrogen cycle, protein.
+- **Next:** bonding and stoichiometry; in Form 4 fertiliser factories.
+# In short
+- N_2: 78 % of the air, triple bond, lazy.
+- Haber: N_2 + 3H_2 ⇌ 2NH_3, iron, 450 °C, 200 atm. Ammonia: base, litmus blue.
+- Contact: S → SO_2 → SO_3 (V_2O_5, 450 °C) → oleum → H_2SO_4.
+- Acid into water! Concentrated it takes out water.
+- White phosphorus under water, red on the matchbox.
+- N leaves, P roots, K health. Too much: eutrophication.
+
+Now read a fertiliser bag with somebody and explain each number on it.
+[end exercise]
+Q: What is made in the Haber process?
+a) ammonia
+b) sulphuric acid
+c) oxygen
+A: a
+Why: From nitrogen and hydrogen.
+
+Q: How many moles of NH_3 come from 3 mol of N_2?
+A: 6
+Why: 1 to 2.
+
+Q: How does one collect ammonia in the laboratory?
+a) over water
+b) in an upright jar
+c) in a jar on its head
+A: c
+Why: Light, and dissolves in water.
+
+Q: What is the percentage of nitrogen in NH_3, rounded to whole percent? (N 14, H 1)
+A: 82 %
+Why: 14 ÷ 17 × 100 = 82.4.
+
+Q: Which acid is in a car battery?
+a) ethanoic acid
+b) sulphuric acid
+c) lemon juice
+A: b
+Why: Diluted, but still dangerous.
+
+Q: Into what is SO_3 led in the contact process?
+a) into concentrated sulphuric acid
+b) into cold water
+c) into ammonia
+A: a
+Why: With water it would make a mist.
+
+Q: The leaves of young maize are purple. What is missing?
+a) nitrogen
+b) sulphur
+c) phosphorus
+A: c
+Why: And its roots are small.
+
+Q: What is the molar mass of H_2SO_4, in g/mol? (H 1, S 32, O 16)
+A: 98
+Why: 2 + 32 + 64.
+
+Q: What is on the striking side of a matchbox?
+a) white phosphorus
+b) red phosphorus
+c) pure sulphur
+A: b
+Why: White would be poisonous and catch fire by itself.
+
+Q: What does one see when ammonia meets hydrogen chloride?
+a) white smoke
+b) a blue flame
+c) red drops
+A: a
+Why: Tiny crystals of ammonium chloride.
+
+Q: How many kilograms of nitrogen are in 50 kg of urea with 46 % N?
+A: 23 kg
+Why: 0.46 × 50.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. N 14, H 1, O 16, S 32, C 12.
+
+Q: Liquid air is slowly warmed. Which boils away first?
+a) oxygen, at −183 °C
+b) nitrogen, at −196 °C
+c) both together
+A: b
+Why: The lower boiling point.
+
+Q: Why are crisps packed in nitrogen?
+a) Without oxygen the fat does not go bad
+b) It makes them salty
+c) It makes the bag heavier
+A: a
+Why: Nitrogen is lazy.
+
+Q: Why is the Haber process not run at 800 °C, although it would be faster?
+a) Iron would freeze
+b) It would be too quiet
+c) Too much ammonia would fall apart again
+A: c
+Why: The forward reaction gives out heat.
+
+Q: How many grams of ammonia can be made from 28 g of nitrogen?
+A: 34 g
+Why: 1 mol gives 2 mol, 2 × 17.
+
+Q: A farmer spreads lime and ammonium sulphate on the same day. What happens?
+a) The nitrogen is doubled
+b) Ammonia escapes into the air
+c) Nothing at all
+A: b
+Why: The base drives it out.
+
+Q: What is the percentage of nitrogen in calcium nitrate Ca(NO_3)_2, rounded to whole percent? (Ca 40)
+A: 17 %
+Why: 28 ÷ 164 × 100 = 17.1.
+
+Q: A gas turns orange dichromate paper green. Which is it?
+a) ammonia
+b) nitrogen
+c) sulphur dioxide
+A: c
+Why: That is its test.
+
+Q: How many moles of SO_3 come from 4 mol of SO_2 if all of it reacts?
+A: 4
+Why: 2SO_2 give 2SO_3.
+
+Q: Somebody gets concentrated acid on the hand. What is right?
+a) rinse at once with very much water
+b) rub it with lime
+c) wait until it dries
+A: a
+Why: For at least 15 minutes, then to the clinic.
+
+Q: To a solution one adds hydrochloric acid and barium chloride. A white solid forms. What was in it?
+a) ammonium
+b) chloride only
+c) sulphate
+A: c
+Why: Barium sulphate does not dissolve.
+
+Q: Why is urea covered with soil?
+a) So that birds do not eat it
+b) So that its nitrogen does not fly away as ammonia
+c) So that it gets warm
+A: b
+Why: On the surface much of it is lost.
+
+Q: In what order does a lake die through fertiliser?
+a) algae grow, light is missing, rotting uses the oxygen, fish die
+b) fish die, then algae come, then fertiliser
+c) the water freezes, then algae rot
+A: a
+Why: At the beginning stands too much food for the algae.
+[/quiz]
+[assignment]
+Instructions: Write equations balanced. N 14, H 1, O 16, S 32, C 12. Total: 40 marks.
+
+Q: Draw a flow chart of the Haber process with raw materials, conditions, catalyst and product. Explain why one takes 450 °C and not 200 °C or 800 °C. [10]
+Paper: blank
+A: Nitrogen from air, hydrogen from natural gas (2), iron (1), 450 °C and 200 atm (2), cooling, liquid ammonia, rest goes back (2). At 200 °C too slow (1). At 800 °C the ammonia falls apart (1). 450 °C is a compromise (1).
+
+Q: Compare ammonium nitrate NH_4NO_3, urea CO(NH_2)_2 and ammonium sulphate (NH_4)_2SO_4: find the percentage of nitrogen in each. Which gives most nitrogen in a bag? [9]
+A: 28 ÷ 80 = 35 % (2.5). 28 ÷ 60 = 46.7 % (2.5). 28 ÷ 132 = 21.2 % (2.5). Urea (1.5).
+
+Q: Write the four steps of the contact process with equations, name the catalyst, and explain why SO_3 is not led into water. [8]
+A: S + O_2 → SO_2 (1). 2SO_2 + O_2 ⇌ 2SO_3 (2), V_2O_5 (1). SO_3 + H_2SO_4 → H_2S_2O_7 (1). H_2S_2O_7 + H_2O → 2H_2SO_4 (1). It would get very hot and make a mist of acid (2).
+
+Q: Look at the plants **in a field or garden near you**. Describe three leaves that do not look healthy. What could be missing, and what do you advise, once with and once without money? [8]
+A: Three real descriptions (3). Right guesses: yellow old leaves N, purple P, brown edges K, pests or drought (3). Advice: the right fertiliser, and manure, compost, beans in rotation (2).
+
+Q: Explain how a lake can die from fertiliser, in five steps, and name two ways to prevent it. [5]
+A: Rain washes it in, algae grow, light is missing, bacteria rot and use up oxygen, fish die (3). For example smaller portions covered with soil, strips of grass at the bank, not before heavy rain (2).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 34 marks.
+
+Q: You have three white powders A, B, C: ammonium sulphate, sodium chloride, calcium carbonate. You have lime, water, dilute hydrochloric acid, barium chloride solution and red litmus. Plan how you find out which is which, and write down what you would see. [14]
+A: Warm a little with damp lime and hold damp red litmus over it (2): blue means ammonium sulphate (2). Check with hydrochloric acid and barium chloride: white solid (2). Add acid to the two others (2): the one that fizzes is calcium carbonate (2), gas turns limewater milky (1). The third is sodium chloride (1). Clean spatula, same amounts (2).
+
+Q: A learner prepares ammonia from ammonium chloride and calcium hydroxide. a) Draw the apparatus. b) Write the equation. c) With what is it dried? d) Why is the jar on its head? e) How does one see that the jar is full? [12]
+Paper: blank
+A: a) Tube sloping downwards, heat, drying tube, jar upside down (4). b) 2NH_4Cl + Ca(OH)_2 → CaCl_2 + 2H_2O + 2NH_3 (3). c) Calcium oxide (1). d) Lighter than air, and dissolves in water (2). e) Damp red litmus at the opening turns blue (2).
+
+Q: Describe exactly how you make 100 cm^3 of dilute acid from 10 cm^3 of concentrated sulphuric acid. Name three precautions. [8]
+A: First put about 80 cm^3 of cold water into a beaker (1). Pour the 10 cm^3 of acid in slowly, stirring (2). Let it cool, fill up to 100 cm^3 (2). Goggles, gloves, acid into water, water ready for rinsing (3).
+[/practical questions]

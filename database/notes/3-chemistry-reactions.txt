@@ -1,0 +1,504 @@
+Title: New partners: kinds of chemical reactions, and their heat
+Topic: Chemical Reactions
+Summary: Millions of reactions, but only a handful of patterns. We learn to balance equations in baby steps, recognise four kinds of reactions as if they were dances, use the league table of metals, and find out why some reactions make hot and others cold.
+Objectives:
+- Write and balance chemical equations
+- Recognise combination, decomposition, displacement and double decomposition
+- Use the reactivity series to predict displacement
+- Tell exothermic from endothermic reactions, and draw energy diagrams
+- Calculate the heat of a reaction from a rise in temperature
+- Explain oxidation and reduction with electrons
+===
+# Why this matters to you
+The footballer lies on the grass and holds his ankle. The helper runs up, takes a small bag out of the box, squeezes it, something cracks, and the bag becomes **ice-cold**, in the middle of the midday heat, without any fridge. How?
+
+A mason throws white lumps into a bucket of water. It hisses, steams, **boils**! No fire anywhere. How?
+
+Your grandfather's hoe has been lying out in the rain for a year, and now it crumbles between your fingers. Somebody has eaten the iron. Who?
+
+Behind all three there is the same thing: atoms **change their partners**. And each time they do, heat comes out or goes in. There are millions of such reactions. Nobody can learn them by heart. But luckily nature has only a few dances, and who knows the steps can often say **beforehand** what will happen. That is the difference between learning by heart and understanding.
+[picture: reac-life | Cold without a fridge, hot without a fire, iron that disappears. | Three pictures: a cold bag on an ankle with snow signs, a bucket with lime that steams, a hoe full of rust holes]
+# Before we start
+## What is this topic about?
+> Imagine: a dance evening. At the beginning some people stand alone, others come as couples. Then the music starts. Two single ones get together. A couple has a quarrel and parts. A strong one comes and takes away somebody's partner. Two couples swap. When the evening is over, exactly the **same people** are there as before. Nobody has disappeared, and nobody new has come. Only the couples are new. This is chemistry.
+
+## What you need from before
+- Formulas: H_2O, CO_2, NaCl, CaCO_3.
+- The small number belongs to the formula, the large one in front counts the molecules.
+- An ion has a charge; metals give away electrons.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| reactants | what you put in |
+| products | what comes out |
+| displacement | a stronger one takes the place of a weaker one |
+| precipitate | a solid that suddenly forms in a clear solution |
+| exothermic | heat goes **out**: it gets hot |
+| endothermic | heat goes **in**: it gets cold |
+| activation energy | the push that is needed at the start |
+| oxidation, reduction | losing electrons, gaining electrons |
+# 1. Balancing: nobody may get lost
+Atoms do not disappear and do not appear. So on both sides there must be the **same number of each kind**. You may only put numbers **in front**. Never change the small ones: H_2O_2 is not water, it bleaches hair!
+
+> Example: Aluminium burns.
+1. Words into formulas: Al + O_2 → Al_2O_3
+2. Count: left 1 Al, 2 O. Right 2 Al, 3 O.
+3. Begin with the one that looks most difficult: oxygen. 2 and 3: both go into **6**. So 3O_2 and 2Al_2O_3.
+4. Now there are 4 Al on the right. So 4Al on the left.
+= 4Al + 3O_2 -> 2Al_2O_3
+5. Check: Al 4 = 4, O 6 = 6 ✓
+[picture: reac-balance | Count each kind on both sides. The scale must be level. | A scale with four Al balls and three pairs of O on the left, and two groups of Al2O3 on the right]
+**The order that nearly always works:** metals, then non-metals, then hydrogen, and oxygen **last**.
+
+**State symbols:** (s) solid, (l) liquid, (g) gas, (aq) dissolved in water.
+
+**Ionic equations** show only those who really do something. For silver nitrate and salt:
+= Ag^+ (aq) + Cl^- (aq) -> AgCl (s)
+Sodium and nitrate only look on. They are *spectator ions*, left out like people who sit at the edge of the dance floor.
+
+> Think of: packing school bags. Each bag needs 2 books and 3 pens (Al_2O_3). Books come singly, pens only in packets of two (O_2). With one bag it does not come out. With **two** bags: 4 books, 3 packets of pens, nothing left over.
+
+> Stop and think: balance Fe + Cl_2 → FeCl_3.
+Answer: Chlorine 2 and 3: 6. So **2Fe + 3Cl_2 → 2FeCl_3**.
+[exercise]
+Q: Balance: ? H_2 + O_2 → 2H_2O. Which number stands before H_2?
+A: 2
+Why: Four hydrogen atoms on both sides.
+
+Q: Balance: N_2 + ? H_2 → 2NH_3. Which number stands before H_2?
+A: 3
+Why: Six hydrogen atoms on the right.
+
+Q: What may you change when you balance?
+a) the small numbers in the formulas
+b) the signs of the elements
+c) only the numbers in front of the formulas
+A: c
+Why: Otherwise it is another substance.
+
+Q: What does (aq) mean?
+a) a gas
+b) dissolved in water
+c) solid
+A: b
+Why: From aqua, water.
+[/exercise]
+# 2. Four dances
+| Kind | Dance | Pattern | Example |
+| **combination** | two single ones get together | A + B → AB | 2Mg + O_2 → 2MgO |
+| **decomposition** | a couple parts | AB → A + B | CaCO_3 → CaO + CO_2 |
+| **displacement** | a strong one takes the partner | A + BC → AC + B | Zn + CuSO_4 → ZnSO_4 + Cu |
+| **double decomposition** | two couples swap | AB + CD → AD + CB | AgNO_3 + NaCl → AgCl + NaNO_3 |
+[picture: reac-dances | Get together, part, take away, swap. | Four boxes with coloured balls: two become a couple; a couple parts; a third one takes the place; two couples swap partners]
+**Two special ones of double decomposition:**
+- **Precipitation:** two clear solutions, and suddenly it is cloudy. A solid that does not dissolve (AgCl, BaSO_4, PbI_2 in bright yellow) falls out.
+- **Neutralisation:** acid + base → salt + water. HCl + NaOH → NaCl + H_2O.
+
+[picture: reac-precip | Two clear ones come together, and suddenly there is a solid. | Two glasses with clear liquids are poured into a third one, in which a bright yellow solid sinks to the bottom]
+**How can one tell which products dissolve?** All sodium, potassium and ammonium salts, and all nitrates dissolve. Chlorides too, except of silver and lead. Sulphates too, except of barium, lead and (only a little) calcium. Carbonates and hydroxides mostly **not**.
+
+> Try it: copper sulphate solution and sodium hydroxide are mixed. Swap the partners. Which solid falls out?
+Answer: CuSO_4 + 2NaOH → **Cu(OH)_2** + Na_2SO_4. Copper hydroxide, **blue** like a cloud. (Sodium salts always dissolve.)
+[exercise]
+Q: CaO + H_2O → Ca(OH)_2. Which kind of reaction is it?
+a) decomposition
+b) combination
+c) displacement
+A: b
+Why: Two become one.
+
+Q: Mg + 2HCl → MgCl_2 + H_2. Which kind is it?
+a) displacement
+b) decomposition
+c) neutralisation
+A: a
+Why: Magnesium takes the place of hydrogen.
+
+Q: Two clear solutions are mixed, and a yellow solid forms. What is it called?
+a) a residue
+b) an indicator
+c) a precipitate
+A: c
+Why: It does not dissolve, and falls out.
+[/exercise]
+# 3. Who is stronger? The league table of metals
+Whether a displacement happens depends on who is **stronger**:
+= K > Na > Ca > Mg > Al > Zn > Fe > Pb > (H) > Cu > Ag > Au
+A metal pushes out all that stand **below** it. Never the other way round.
+
+Zinc in blue copper sulphate solution: the blue fades, and red-brown copper settles on the zinc:
+= Zn + CuSO_4 -> ZnSO_4 + Cu
+Copper in zinc sulphate? Nothing. And silver in copper sulphate? Nothing.
+
+**Hydrogen** stands in the table too: metals above it get hydrogen out of acids, those below (copper, silver, gold) do not. That is why coins and pots are made of copper.
+[picture: reac-league | Who stands higher pushes out who stands lower. | Left a ladder with K, Na, Ca, Mg, Al, Zn, Fe, Pb, H, Cu, Ag, Au; right a zinc strip in blue solution with brown copper on it, and a copper strip in clear solution with nothing]
+**What really happens** is a handover of electrons: Zn gives two, Cu^{2+} takes two.
+- **Oxidation** is **l**osing electrons: Zn → Zn^{2+} + 2e^-
+- **Reduction** is **g**aining: Cu^{2+} + 2e^- → Cu
+> Remember: **OIL RIG**: **O**xidation **I**s **L**oss, **R**eduction **I**s **G**ain. Both always happen **together**: a *redox reaction*.
+
+> Imagine: a bench with one place in the shade. A small boy sits on it. An older, stronger one comes: "Get up!" The small one goes. But when the strong one sits there and the small one comes, nothing happens at all. This bench is the sulphate.
+
+**Where one uses it:**
+- *Thermite:* 2Al + Fe_2O_3 → Al_2O_3 + 2Fe. So hot that liquid iron flows: railway lines are welded with it.
+- *Protecting ships and pipes:* a block of zinc or magnesium is fastened to the iron. It is eaten instead of the iron.
+
+> Stop and think: can one keep copper sulphate (against mildew) in an iron bucket?
+Answer: **No!** Iron is above copper. It goes into the solution: the bucket gets holes, and the bottom is covered with copper. Take **plastic**.
+[exercise]
+Q: Which metal can push silver out of its solution?
+a) gold
+b) copper
+c) none
+A: b
+Why: Copper stands above silver, gold below.
+
+Q: Copper is put into dilute hydrochloric acid. What happens?
+a) much hydrogen
+b) The acid turns red
+c) nothing
+A: c
+Why: Copper stands below hydrogen.
+
+Q: Zn → Zn^{2+} + 2e^- is …
+a) oxidation
+b) reduction
+c) neutralisation
+A: a
+Why: Electrons are lost: OIL.
+[/exercise]
+# 4. Hot or cold: energy of reactions
+**Breaking** bonds **costs** energy. **Making** bonds **gives** energy. What is left over in the end is what you feel.
+| | Exothermic | Endothermic |
+| heat | goes **out** | is taken **in** |
+| thermometer | **rises** | **falls** |
+| sign of ΔH | **negative** (−) | **positive** (+) |
+| products | lie **lower** | lie **higher** |
+| examples | burning, neutralisation, quicklime and water, breathing | cold bag (ammonium nitrate in water), baking, photosynthesis, heating limestone |
+[picture: reac-energy | Out: the stairs go down. In: the stairs go up. But first there is always a hill. | Two energy diagrams: exothermic with products lower, endothermic with products higher; in both a hill marked activation energy]
+**The hill at the start** is called *activation energy*. Firewood has been lying there for a year and does not burn by itself. It needs a **match**: the push over the hill. After that it gives back more than enough for the next piece.
+
+A **catalyst** is a tunnel through the hill: the same start, the same goal, but easier. Enzymes in your body are such tunnels.
+
+> Think of: a stone in a hollow on the mountain. In the valley it would lie much better. But first somebody has to lift it over the edge (activation energy). Then it rolls down by itself, and pulls all kinds of things along with it (heat that is given out).
+
+> Careful: The **minus** in ΔH = −890 kJ does not mean "cold". It means: the **substances** have lost 890 kJ. And where have they gone? To you! It gets hot.
+
+> Try it: to break the bonds in a reaction costs 1 370 kJ. The new bonds give 1 850 kJ. Exothermic or endothermic? How much?
+Answer: More comes out than goes in: **exothermic**. ΔH = 1 370 − 1 850 = **−480 kJ**.
+[exercise]
+Q: A reaction makes its glass cold. What is it?
+a) exothermic
+b) endothermic
+c) no reaction
+A: b
+Why: It takes heat from the glass.
+
+Q: What is the sign of ΔH when something burns?
+a) negative
+b) positive
+c) zero
+A: a
+Why: The substances lose energy.
+
+Q: Breaking costs 900 kJ, making gives 750 kJ. What is ΔH, in kJ?
+A: 150 kJ
+Why: 900 − 750: positive, endothermic.
+
+Q: What does a catalyst do?
+a) It makes more product in the end
+b) It makes the reaction cold
+c) It lowers the activation energy
+A: c
+Why: A tunnel through the hill.
+[/exercise]
+# 5. Measuring the heat
+Let the reaction warm up **water**, and measure how much warmer it gets. From Physics you know: 1 g of water needs 4.2 J for 1 °C.
+= heat = mass of the solution x 4.2 x rise in temperature
+> Example: 50 cm^3 of acid and 50 cm^3 of alkali are mixed in a plastic cup. The temperature rises from 24 °C to 31 °C.
+1. Mass: 50 + 50 = **100 g** (1 cm^3 weighs about 1 g)
+2. Rise: 31 − 24 = **7 °C**
+3. Heat: 100 × 4.2 × 7 = 2 940 J = **2.94 kJ**
+
+**For one mole:** if 0.05 mol have reacted: 2.94 ÷ 0.05 = **59 kJ/mol**. So ΔH = −59 kJ/mol. (The book says −57.)
+
+> Imagine: you want to know how much money a visitor left in the village, but you did not see it. You look at the shops: each of 100 shops has 7 kwacha more in the evening. So it was 700. The water is the village: you count how much warmer **each gram** has become, and add it all up.
+
+**How good is a fuel?** 1 g of ethanol burns under a tin with 200 g of water, and it gets 21 °C warmer: 200 × 4.2 × 21 = 17 640 J, nearly 18 kJ. The book says 30 kJ. Where is the rest? In the **air**, the tin, the stand.
+
+## Slowly, once more: why does quicklime boil the water?
+The mason throws in a white lump, CaO. Let us look at it in slow motion.
+
+**First:** in the lump calcium ions and oxide ions sit side by side, tightly packed. The water comes in through fine cracks. **Second:** to change anything at all, the bonds in some water molecules must break. That **costs** energy. For a moment it is the hill. **Third:** the oxide seizes a piece of the water, and there are two hydroxide ions, OH^-. New, **strong** bonds are made, and water clings to the ions. That **gives** energy, much more than was needed before.
+
+**Fourth:** the rest has to go somewhere. It goes into the **shaking** of the particles all around. And what is faster shaking of particles? **Heat!** So much that the water boils. **Fifth:** the lump falls to a fine white powder, slaked lime, Ca(OH)_2.
+= CaO + H_2O -> Ca(OH)_2
+[picture: reac-slake | Cracks, water goes in, new bonds, heat, white powder. | Four steps: a white lump in water; water runs into cracks; it steams and boils; fine white powder lies at the bottom]
+*Which dance?* Combination. *Which sign?* Minus. *What kind?* Exothermic. You have just answered a whole exam question.
+
+> Real life: This lime is used in every village: for whitewash on walls, in pit latrines against smell and germs, and on sour soils. Whoever slakes it stands **to windward**, puts the lime into the water (not the water onto a heap of lime), protects the eyes, and keeps children away. Every year eyes are lost because somebody did not know that it boils.
+
+> Stop and think: in which cup does one measure better, in one of tin or in one of foam plastic? Why?
+Answer: In **foam plastic**: it conducts heat badly. In tin much of it goes into the hand and the air.
+[exercise]
+Q: 200 g of solution get 5 °C warmer. How much heat is that, in J?
+A: 4200 J
+Why: 200 × 4.2 × 5.
+
+Q: 0.1 mol of a fuel give 80 kJ. How much does 1 mol give, in kJ?
+A: 800 kJ
+Why: 80 ÷ 0.1.
+
+Q: Why is the heat measured with a tin and a burner nearly always too small?
+a) The water takes too much
+b) Much heat goes into the air
+c) The thermometer uses it up
+A: b
+Why: So one puts a shield around it.
+[/exercise]
+# Practical: Hot and cold, and who is stronger
+## What you want to find out
+Which reactions give out heat and which take it in, and the order of three metals.
+## Keep safe
+Goggles. Copper sulphate is poisonous: do not taste it, and wash your hands. Lime burns the eyes. Do not pour remains on plants: dilute them with much water.
+## What you need
+- foam or plastic cups, a thermometer, a spoon, a watch
+- vinegar, baking soda, lime or wood ash, urea or CAN fertiliser, soap powder, water
+- copper sulphate solution, an iron nail, a zinc strip (from a dead torch battery), a piece of copper wire
+
+**No laboratory?** A clinical thermometer does not go high enough, so use your fingers on the outside of the cup: warmer or colder? Copper sulphate can be bought from agro-dealers. Urea makes a clear cold effect.
+## What you do
+**Part A, heat:**
+1. Put 50 cm^3 of water into a cup. Measure its temperature.
+2. Add two spoons of **urea**. Stir, and read the temperature every 15 seconds.
+3. Do the same with **soap powder**, and with a small piece of quicklime (only the teacher!).
+4. Put 50 cm^3 of vinegar into a cup, measure, and add a spoon of baking soda.
+
+**Part B, strength:**
+5. Put copper sulphate solution into three glasses. Put in a nail, a zinc strip, a copper wire.
+6. Look after 1, 5 and 20 minutes.
+[picture: reac-practical | Falls or rises? And on which metal does copper settle? | Left two cups with thermometers, one falling, blue, one rising, red; right three glasses with blue solution and a nail, a zinc strip and a copper wire, two of them with a brown layer]
+## What you write down
+| Mixture | Start | End | Change | Kind |
+| urea in water | 25 | 17 | −8 | takes heat in |
+| soap powder in water | 25 | 30 | +5 | gives heat out |
+| vinegar and baking soda | 25 | 20 | −5 | takes heat in |
+
+| Metal in CuSO_4 | After 20 minutes |
+| iron | brown layer, solution paler |
+| zinc | thick brown-black layer, nearly colourless |
+| copper | nothing |
+## What it tells you
+- Urea and baking soda with vinegar take in heat; soap powder gives it out.
+- Zinc and iron stand above copper. Zinc works faster, so it stands above iron.
+## What can go wrong
+- You read only once: the lowest or highest point lasts only a moment.
+- The nail has paint or oil on it: rub it with sand first.
+- Too much water: the temperature hardly changes.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| change H_2O to H_2O_2 to balance it | put a **number in front** | otherwise another substance |
+| exothermic: ΔH positive | **negative** | the substances lose energy |
+| making bonds costs energy | it **gives** energy | breaking costs |
+| copper pushes out iron | the **stronger** pushes out | look at the league table |
+| oxidation = gaining electrons | **losing** | OIL RIG |
+| heat = mass of the salt × 4.2 × rise | mass of the **solution** | it is the water that gets warm |
+# Where you will meet it
+- **In the body:** breathing is exothermic: so you are 37 °C warm.
+- **In the field:** lime, fertiliser, compost that gets hot inside.
+- **In batteries:** redox, with the electrons sent through a wire.
+- **Next:** organic reactions; in Form 4 electrolysis.
+# In short
+- Balance with numbers in front: same atoms on both sides.
+- Combination, decomposition, displacement, double decomposition.
+- The higher metal pushes out the lower one.
+- OIL RIG: oxidation is loss, reduction is gain.
+- Exo: hot, ΔH minus, products lower. Endo: cold, plus, higher.
+- Heat = m × 4.2 × rise.
+
+Now put a spoon of washing powder into your damp hand, and let somebody guess which kind of reaction it is. (Then rinse well.)
+[end exercise]
+Q: Balance: 2Na + ? H_2O → 2NaOH + H_2. Which number belongs there?
+A: 2
+Why: Two oxygen atoms on the right.
+
+Q: 2KClO_3 → 2KCl + 3O_2 is …
+a) combination
+b) displacement
+c) decomposition
+A: c
+Why: One becomes two.
+
+Q: Silver nitrate and sodium chloride solution are mixed. What falls out?
+a) silver chloride
+b) sodium nitrate
+c) water
+A: a
+Why: It is white, and does not dissolve.
+
+Q: Which metal pushes iron out of its solution?
+a) copper
+b) magnesium
+c) silver
+A: b
+Why: It stands above iron.
+
+Q: Cu^{2+} + 2e^- → Cu is …
+a) oxidation
+b) combustion
+c) reduction
+A: c
+Why: Electrons are gained.
+
+Q: A solution rises from 22 to 30 °C. What kind of reaction is it?
+a) exothermic
+b) endothermic
+c) neither
+A: a
+Why: Heat comes out.
+
+Q: 100 g of solution get 10 °C warmer. How much heat is that, in J?
+A: 4200 J
+Why: 100 × 4.2 × 10.
+
+Q: What is the top of the hill in an energy diagram for?
+a) the heat given out
+b) the activation energy, seen from the reactants
+c) the mass of the products
+A: b
+Why: The push that is needed.
+
+Q: What must be equal on both sides of an equation?
+a) the number of molecules
+b) the colours
+c) the number of atoms of each kind
+A: c
+Why: Nobody gets lost.
+
+Q: Breaking costs 600 kJ, making gives 1 000 kJ. What is ΔH, in kJ?
+A: -400 kJ
+Why: 600 − 1 000.
+
+Q: HCl + NaOH → NaCl + H_2O is called …
+a) neutralisation
+b) decomposition
+c) displacement
+A: a
+Why: Acid and base become salt and water.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: Balance: C_3H_8 + ? O_2 → 3CO_2 + 4H_2O. Which number belongs there?
+A: 5
+Why: 6 + 4 = 10 oxygen atoms.
+
+Q: Balance: 2Al + ? HCl → 2AlCl_3 + 3H_2. Which number belongs there?
+A: 6
+Why: Six chlorine atoms on the right.
+
+Q: Which equation is balanced?
+a) Mg + O_2 → MgO
+b) 2Mg + O_2 → 2MgO
+c) Mg + 2O → MgO_2
+A: b
+Why: Two Mg and two O on both sides.
+
+Q: Barium chloride and sodium sulphate are mixed. What is the precipitate?
+a) barium sulphate
+b) sodium chloride
+c) chlorine
+A: a
+Why: Sodium salts dissolve, barium sulphate does not.
+
+Q: Which ions only look on when HCl and NaOH react?
+a) H^+ and OH^-
+b) H^+ and Na^+
+c) Na^+ and Cl^-
+A: c
+Why: They are dissolved before and after.
+
+Q: An iron nail lies in copper sulphate solution. What is oxidised?
+a) the iron
+b) the copper ions
+c) the sulphate
+A: a
+Why: Iron loses two electrons.
+
+Q: A block of zinc is screwed to the iron rudder of a ship on the lake. Why?
+a) It makes the ship faster
+b) It is pretty
+c) The zinc is eaten instead of the iron
+A: c
+Why: Zinc stands above iron.
+
+Q: Why does firewood not start to burn by itself?
+a) It needs activation energy first
+b) It is endothermic
+c) It contains no energy
+A: a
+Why: The match brings it over the hill.
+
+Q: 250 g of water get 4 °C colder when a salt dissolves. How much heat was taken in, in J?
+A: 4200 J
+Why: 250 × 4.2 × 4.
+
+Q: 0.02 mol react and give out 1.2 kJ. What is ΔH for one mole, in kJ?
+A: -60 kJ
+Why: 1.2 ÷ 0.02, with a minus.
+
+Q: In an endothermic reaction the products lie …
+a) lower than the reactants
+b) higher than the reactants
+c) at the same height
+A: b
+Why: They have taken in energy.
+
+Q: You may choose a bucket for copper sulphate. Which one is good?
+a) one of iron
+b) one of zinc
+c) one of plastic
+A: c
+Why: Metals above copper would be eaten.
+[/quiz]
+[assignment]
+Instructions: Balance each equation, and write state symbols where asked. Total: 40 marks.
+
+Q: Balance these, and name the kind: a) Na + Cl_2 → NaCl, b) Fe_2O_3 + CO → Fe + CO_2, c) Pb(NO_3)_2 + KI → PbI_2 + KNO_3, d) NaHCO_3 → Na_2CO_3 + H_2O + CO_2, e) Ca + H_2O → Ca(OH)_2 + H_2. [10]
+A: a) 2, 1, 2, combination (2). b) 1, 3, 2, 3, redox or displacement of oxygen (2). c) 1, 2, 1, 2, double decomposition (2). d) 2, 1, 1, 1, decomposition (2). e) 1, 2, 1, 1, displacement (2).
+
+Q: Draw the energy diagrams of an exothermic and an endothermic reaction. Mark reactants, products, activation energy and ΔH. Draw in red how a catalyst changes it. [9]
+Paper: blank
+A: Axes and curve of the first, products lower (2). Second, products higher (2). Activation energy in both (2). ΔH in both with its direction (2). A lower hill with the same start and end (1).
+
+Q: 50 cm^3 of hydrochloric acid of 1 mol/dm^3 and 50 cm^3 of sodium hydroxide of 1 mol/dm^3 are mixed. The temperature rises from 23.0 to 29.5 °C. Find the heat, the moles, and ΔH for one mole. [8]
+A: 100 × 4.2 × 6.5 = 2 730 J (3). 0.05 mol (2). 2.73 ÷ 0.05 = 54.6 kJ (2), so ΔH = −54.6 kJ/mol (1).
+
+Q: A learner has the metals A, B and C. A pushes B out of its solution. C pushes out neither A nor B. B does not push out A. Put them in order, and say what happens with each in acid if only C gives no hydrogen. [6]
+A: A, B, C (3). A and B stand above hydrogen and give bubbles (2), A faster (1).
+
+Q: Find seven reactions **at home, in the kitchen or in the yard**. Say for each whether it gives out or takes in heat, and how one notices. [7]
+A: Seven good examples such as burning wood, baking, breathing, compost, slaking lime, rusting, soap powder in the hand, cooking an egg, photosynthesis, with the right kind, 1 mark each (7).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 36 marks.
+
+Q: Urea was stirred into 50 g of water:
+
+| Time (s) | 0 | 15 | 30 | 45 | 60 | 90 | 120 |
+| Temperature (°C) | 25.0 | 20.5 | 18.0 | 17.0 | 17.0 | 17.5 | 18.5 |
+
+a) Draw the graph. b) What is the lowest temperature? c) Exothermic or endothermic? d) Work out the heat (use 50 g). e) Why does it rise again after 60 s? f) How could one measure better? [17]
+Paper: grid
+A: a) Axes with units (2), points (2), smooth curve (1). b) 17.0 °C (1). c) Endothermic (2). d) 50 × 4.2 × 8 = 1 680 J (4). e) Heat flows in from the warmer air (2). f) Foam cup, lid, stir, read more often (3).
+
+Q: You have strips of magnesium, zinc, iron and copper, and solutions of their sulphates. Plan an experiment to find their order. Draw the table that you would fill in. [11]
+Paper: blank
+A: Put each clean metal into each solution of another one (3). Same amounts, same time (2). Look for a layer and a change of colour (2). Table with metals at the side and solutions on top (2). The metal with the most reactions stands at the top: Mg, Zn, Fe, Cu (2).
+
+Q: Describe how you compare the heat from 1 g of two fuels, for example ethanol and paraffin. Name what must be kept the same and one danger. [8]
+A: Weigh the burner before and after (2). Heat the same mass of water in the same tin (2). Measure the rise, heat = m × 4.2 × rise, divide by the grams burnt (2). Same distance and shield (1). Fire: nothing that burns near it, never fill a burning lamp (1).
+[/practical questions]

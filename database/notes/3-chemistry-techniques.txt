@@ -1,0 +1,514 @@
+Title: Pure or not pure? Experimental techniques
+Topic: Experimental techniques
+Summary: Nearly everything around us is a mixture, and chemists must take it apart. We learn five ways of separating, how to grow clean crystals, how to follow colours up a strip of paper, how to prove that something is pure, and how to catch a gas that nobody can see.
+Objectives:
+- Choose the right method to separate a mixture, and explain why it works
+- Describe simple and fractional distillation with a labelled drawing
+- Use chromatography and calculate an R_f value
+- Prepare pure, dry crystals from a solution
+- Test purity with melting and boiling points
+- Collect, dry and name gases by the right method
+===
+# Why this matters to you
+A woman at the market in Zomba buys a small bottle of malaria syrup at half the price. The label looks right, the colour too. Three days later her child is worse. In the bottle there was water, sugar and food colour. Nobody had noticed.
+
+How could one have noticed? In Lilongwe there is a laboratory in which somebody puts **one tiny drop** of such a medicine on a strip of paper, stands the strip in a liquid, and after twenty minutes sees: the spot that should be there is missing. Fake! A strip of paper has saved children's lives.
+
+And the salt in your kitchen? It came out of brown, salty mud. The sugar from Dwangwa? It came out of a green, sticky juice. The petrol in the minibus? It was once thick, black and stinking. Someone has **taken apart** each of them, cleanly and cleverly.
+
+Taking mixtures apart is the daily work of a chemist. It needs no magic, only one question: **In what are the parts different?**
+[picture: tech-fake | The label lies. The strip of paper does not. | Two medicine bottles that look the same; below each a strip of paper: on the left a spot of medicine, on the right no spot]
+# Before we start
+## What is this topic about?
+> Imagine: somebody has tipped out maize, beans, sand, nails and salt together on the floor. How do you sort them? Large ones you pick out by hand. The sand falls through a sieve. The nails hang on a magnet. And the salt? It goes into water, and the others stay. For each pair you have found **one difference**: size, iron, dissolving. Every method in this lesson is such a difference.
+
+## What you need from before
+- Mixture: not joined, can be separated. Compound: joined chemically.
+- Solution: a solid (*solute*) is spread out in a liquid (*solvent*).
+- Water boils at 100 °C, and steam becomes water again when it is cooled.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| residue | what stays in the filter paper |
+| filtrate | what has run through |
+| distillate | the liquid that is caught after boiling and cooling |
+| condenser | a cooled tube in which vapour becomes liquid again |
+| volatile | evaporates easily |
+| saturated | no more solid will dissolve at this temperature |
+| immiscible | two liquids that do not mix |
+| R_f value | how far a spot has gone, compared with the liquid |
+# 1. Which method for which mixture?
+Always ask first: **In what are they different?**
+| Mixture | Difference | Method |
+| sand and water | sand does not dissolve | **filtering** |
+| salt and water, one wants the **salt** | salt does not evaporate | **evaporating** or **crystallising** |
+| salt and water, one wants the **water** | water boils, salt does not | **simple distillation** |
+| ethanol and water | different **boiling points** | **fractional distillation** |
+| oil and water | they do not mix | **separating funnel** |
+| colours in ink | they run at different speeds | **chromatography** |
+| iodine and sand | iodine becomes a gas at once | **sublimation** |
+[picture: tech-choose | Ask first: in what are they different? | Six small drawings with names: filter funnel, evaporating dish, distillation, separating funnel, chromatography strip, sublimation with a cold funnel]
+**Filtering:** the paper has tiny holes. Water and everything that is **dissolved** go through. Grains that are not dissolved stay behind. Therefore you can *not* get salt out of sea water by filtering!
+
+**Separating funnel:** oil swims on top. One opens the tap, lets the water out, and closes it just when the oil comes.
+
+**Sublimation:** iodine, ammonium chloride and dry ice jump from solid to gas without becoming liquid. One heats the mixture gently; the vapour settles as clean crystals on a cold glass.
+
+> Think of: a door guard at a dance. The guard lets in people who are small enough (filter), who weigh little (evaporate), or who know the right song (magnet). The guard only needs **one** difference, and already there are two groups.
+
+> Stop and think: salt and sand are mixed. What do you do, step by step, to have both separately?
+Answer: **Add water** and stir: the salt dissolves. **Filter**: the sand stays. **Evaporate** the filtrate: the salt is left.
+[exercise]
+Q: What goes through a filter paper?
+a) sand in water
+b) salt that is dissolved in water
+c) chalk powder in water
+A: b
+Why: Dissolved particles are much smaller than the holes.
+
+Q: Which method separates cooking oil from water?
+a) a separating funnel
+b) filtering
+c) a magnet
+A: a
+Why: They do not mix, and the oil swims on top.
+
+Q: What is left in the paper called?
+a) the filtrate
+b) the distillate
+c) the residue
+A: c
+Why: It resides there: it stays.
+[/exercise]
+# 2. Distillation: boil, cool, catch
+**Simple distillation** gives pure water from salt water:
+1. Heat the solution in the flask. The **water** boils at 100 °C, the salt stays (it would boil only at 1 400 °C).
+2. The steam goes through the side arm into the **condenser**, a tube inside a tube, with cold water between.
+3. There it cools and becomes liquid.
+4. Drops of pure water fall into the beaker: the **distillate**.
+[picture: tech-distil | The steam goes over, the salt stays behind. | A flask with salt water over a burner, a thermometer at the side arm, a sloping condenser with cold water in at the bottom and out at the top, drops falling into a beaker]
+**Three points that always bring marks:**
+- The bulb of the thermometer is **at the side arm**, and not in the liquid: it is to measure the vapour that goes over.
+- The cold water goes **in at the bottom** and out at the top: so the jacket is always full.
+- Some small stones (*anti-bumping granules*) in the flask: so it boils quietly.
+
+**Fractional distillation** separates two liquids whose boiling points are close, such as ethanol (78 °C) and water (100 °C). Between flask and condenser stands a tall **column** full of glass beads. Both evaporate. On the cool beads the water turns back again and again and drips down. Ethanol gets to the top and goes over first. The thermometer stands at **78 °C** as long as ethanol comes. When it climbs, one changes the beaker.
+
+In a refinery **crude oil** is separated like this in a tower 50 m high: at the top gas, then petrol, paraffin, diesel, and at the bottom bitumen for roads.
+[picture: tech-fraction | On the beads the water turns back. The ethanol gets over. | A flask with a mixture, a tall column with beads, arrows of two colours: one goes up and over at 78 degrees, the other drips down]
+> Imagine: a hundred goats and a hundred chickens are to climb a steep hill with many steps. At each step a few chickens give up and run back. After one step both are still mixed. After fifty steps there are only goats at the top. Each bead in the column is one step.
+
+> Try it: in a mixture of propanone (56 °C) and water (100 °C), which goes over first? What does the thermometer show?
+Answer: **Propanone**, at **56 °C**: it has the lower boiling point.
+[exercise]
+Q: Where does the bulb of the thermometer belong?
+a) in the boiling liquid
+b) in the beaker
+c) at the side arm
+A: c
+Why: It measures the vapour that goes over.
+
+Q: Ethanol boils at 78 °C, water at 100 °C. What is distilled first?
+a) ethanol
+b) water
+c) both at the same time
+A: a
+Why: The lower boiling point.
+
+Q: Where does the cold water enter the condenser?
+a) at the top
+b) at the bottom
+c) through the flask
+A: b
+Why: So the jacket is always full of cold water.
+[/exercise]
+# 3. Chromatography: a race on paper
+A spot of ink on a strip of paper, and below it a liquid that climbs up in the paper. The liquid takes the colours along. Some like to swim with the **liquid**: they get far. Others rather hold on to the **paper**: they stay behind. After a while the one spot has become several.
+
+**How to do it:**
+1. Draw a line with a **pencil**, 2 cm above the lower end. (Ink would run too!)
+2. Put on a **small** spot. Let it dry, and put another one on top of it.
+3. Hang the strip into the solvent. The spot must be **above** the liquid!
+4. Cover the glass. Wait until the liquid is nearly at the top.
+5. Take it out, and mark **at once** with a pencil how far the liquid has come.
+[picture: tech-chroma | Spot above the liquid, line with pencil. Then measure both ways. | Left a strip in a glass with a pencil line and one spot above the liquid; right the finished strip with three spots, the distance of a spot 4 cm and of the solvent 10 cm]
+**The R_f value** says how far a spot has gone compared with the liquid:
+= R_f = frac{distance of the spot}{distance of the solvent}
+> Example: The spot has gone 4 cm, the solvent 10 cm. R_f = 4 ÷ 10 = **0.4**. It has no unit, and it is always between 0 and 1.
+
+In the same solvent and paper each substance has its own R_f: like a fingerprint. So one recognises medicines, colours in sweets, poisons and drugs. **One** spot only: pure. **Several** spots: a mixture.
+
+Colourless substances, such as sugars, are made visible with a spray (a *locating agent*) or under ultraviolet light.
+
+> Think of: a walk through the market with three friends. One greets nobody, and is through in five minutes. One buys something at every third stall. One stops at **every** stall. After a quarter of an hour they are far apart, although they all started together.
+
+> Stop and think: the dye in a sweet gives two spots: R_f 0.3 and 0.8. A forbidden dye has 0.8. What do you say?
+Answer: The sweet contains (at least) **two** dyes, and one of them is probably the **forbidden** one. To be sure, test both side by side in a second solvent.
+[exercise]
+Q: A dye goes 6 cm, and the solvent 12 cm. What is its R_f value?
+A: 0.5
+Why: 6 ÷ 12.
+
+Q: A substance has R_f = 0.25. The solvent goes 16 cm. How far does the spot go, in cm?
+A: 4 cm
+Why: 0.25 × 16.
+
+Q: Why is the line drawn with a pencil?
+a) Pencil is cheaper
+b) The colours of ink would run along
+c) Pencil makes the paper wet
+A: b
+Why: Graphite does not dissolve.
+
+Q: A sample gives only one spot. What does this show?
+a) It is probably pure
+b) It is a mixture of two
+c) The paper is broken
+A: a
+Why: A mixture would split up.
+[/exercise]
+# 4. Crystals, and how one proves purity
+**To grow pure, dry crystals** (for example blue copper sulphate) from a dirty solution:
+1. **Filter**, to get rid of the dirt.
+2. **Heat**, until a part of the water is gone. Test: dip in a cold glass rod. If crystals form on it, the solution is **saturated**.
+3. **Cool slowly.** The solid comes out as crystals. *Slowly* gives **large** ones, quickly gives small ones.
+4. **Filter** off the crystals.
+5. **Wash** them with a little **cold** water (warm water would dissolve them).
+6. **Dry** them between filter papers, and not over the flame: they would lose their water and become white powder.
+[picture: tech-crystal | Filter, heat, cool slowly, filter, wash, dry. | Six small steps in a row with numbers: funnel, dish over a flame, rod with crystals, dish with large crystals, funnel, crystals between papers]
+Why do they come out on cooling? Hot water can hold **more** than cold. What no longer fits must come out.
+
+**Is it pure?** A pure substance melts and boils at **one** sharp temperature:
+| | pure | with something in it |
+| melting | sharp: ice at exactly 0 °C | **lower**, and over a range (salt ice: −5 to −2 °C) |
+| boiling | sharp: water at exactly 100 °C | **higher** (salt water: 102 °C) |
+> Key idea: dirt pulls the melting point **down** and pushes the boiling point **up**.
+
+> Imagine: a dance group in which everybody knows the same steps. At the signal all start together: a sharp point. Now ten strangers are mixed in. They disturb, some start too early, others too late. The start becomes a mess over a whole minute.
+
+> Try it: aspirin melts at exactly 135 °C. A tablet begins to melt at 126 °C and is liquid at 132 °C. What do you think of it?
+Answer: It is **not pure**: it melts too low and over a range.
+[exercise]
+Q: How does one get large crystals?
+a) by cooling slowly
+b) by cooling quickly in ice
+c) by boiling everything away
+A: a
+Why: The particles have time to find their places.
+
+Q: With what are the crystals washed?
+a) with much hot water
+b) with oil
+c) with a little cold water
+A: c
+Why: Hot water would dissolve them again.
+
+Q: Water with salt in it boils …
+a) at exactly 100 °C
+b) above 100 °C
+c) below 50 °C
+A: b
+Why: Impurities raise the boiling point.
+[/exercise]
+# 5. Catching and drying gases
+**How to collect?** Two questions: *Does it dissolve in water?* and *Is it lighter or heavier than air (about 29 g for one mole)?*
+| Method | For gases that | Examples |
+| **over water** | hardly dissolve | hydrogen, oxygen, carbon dioxide (a little is lost) |
+| **upwards** (jar on its head) | are **lighter** than air | ammonia (17), hydrogen (2) |
+| **downwards** (jar upright) | are **heavier** than air | carbon dioxide (44), sulphur dioxide (64), chlorine (71) |
+| **gas syringe** | one wants to measure | all |
+Ammonia dissolves in water in gigantic amounts, so **never** over water!
+[picture: tech-gas | Dissolves? Lighter? Heavier? Then you know the way. | Three drawings: over water with bubbles into a jar; a jar upside down for ammonia; a jar upright for carbon dioxide]
+**Drying a gas:** send it through something that drinks water:
+| Drying agent | Good for | Not for |
+| concentrated sulphuric acid | oxygen, chlorine, sulphur dioxide | **ammonia** (they react) |
+| anhydrous calcium chloride | most gases | ammonia |
+| calcium oxide (quicklime) | **ammonia** | acidic gases |
+**Tests, to learn by heart:**
+| Gas | Test |
+| hydrogen | burning splint: **pop** |
+| oxygen | glowing splint: **lights up** |
+| carbon dioxide | limewater: **milky** |
+| ammonia | damp red litmus: **blue** |
+| chlorine | damp litmus: **bleached** white |
+| sulphur dioxide | orange dichromate paper: **green** |
+| water vapour | white copper sulphate: **blue** |
+
+## Slowly, once more: from brown mud to white salt
+At Lake Chilwa people have made salt from the soil for a long time. Let us go with them, and name each step.
+
+**First** they scrape off the salty crust in the dry season. A **mixture**: salt, sand, clay, bits of plants. *In what are they different?* Salt dissolves, the others do not. So: **second**, they put it into a basket lined with grass or cloth, and pour water over it. The water takes the salt along, and the mud stays: that is **dissolving and filtering** in one. The brown stuff in the basket is the **residue**, the clear salty water the **filtrate**.
+
+**Third**, the water is boiled in a large pot. Steam goes up, and the salt cannot go with it: **evaporating**. When a crust forms at the edge, the solution is **saturated**. **Fourth**, now less fire and patience: so cleaner, larger grains grow. What else was dissolved in small amounts stays in the last bit of water, and that is poured off. **Fifth**, dry it in the sun.
+
+Everything that you have learned today, somebody at Lake Chilwa did long before there were any school books.
+
+> Real life: At the Malawi Bureau of Standards in Blantyre and in the laboratory of the Pharmacy and Medicines Regulatory Authority people test sugar, oil, salt and medicines each day, just with the methods of this lesson. Someone who likes to work exactly can find a profession there.
+
+> Stop and think: you want to collect dry ammonia. Why not over water, and why not with sulphuric acid?
+Answer: It **dissolves** in water, and it **reacts** with sulphuric acid (base and acid). Right: dry it with **calcium oxide**, and collect it **upwards**.
+[exercise]
+Q: How does one collect ammonia?
+a) over water
+b) upwards, in a jar on its head
+c) downwards, in an upright jar
+A: b
+Why: It is lighter than air and dissolves in water.
+
+Q: What does chlorine do with damp litmus paper?
+a) It bleaches it
+b) It turns it green
+c) Nothing
+A: a
+Why: The colour disappears.
+
+Q: With what does one dry ammonia?
+a) concentrated sulphuric acid
+b) cold water
+c) calcium oxide
+A: c
+Why: Ammonia is a base, and so is calcium oxide: they do not react.
+[/exercise]
+# Practical: Chromatography of ink and leaves
+## What you want to find out
+How many colours are in black ink, in a felt pen, and in a green leaf. And what their R_f values are.
+## Keep safe
+Methylated spirit burns easily: **no flame in the room**, windows open. Do not drink it, and wash your hands.
+## What you need
+- white filter paper or blotting paper, cut into strips of 2 cm × 12 cm
+- pencil, ruler, two tall glasses, a stick or a paper clip for hanging
+- black and coloured felt pens, a green leaf
+- water, a little methylated spirit
+
+**No laboratory?** White coffee filters, paper towels or the edge of a newspaper without print will do. Glasses are jam jars. For leaves rub them with a coin directly onto the pencil line.
+## What you do
+1. Draw a pencil line 2 cm above the lower end of each strip.
+2. Put a small spot of black pen in the middle of the line. Let it dry, and repeat three times.
+3. Hang it into 1 cm of water. The spot stays **above** the water.
+4. Cover the glass, and wait 10 to 15 minutes.
+5. When the water is 1 cm below the upper end, take it out and mark its edge at once.
+6. Measure from the line to the middle of each spot, and from the line to the edge of the water.
+7. Do the same with the leaf, but with **methylated spirit** instead of water.
+[picture: tech-practical | One spot goes in, and out comes a rainbow. | A jam jar with a strip on a pencil; beside it a finished strip of black ink with yellow, red and blue spots, and a strip of a leaf with green and yellow]
+## What you write down
+| Sample | Colour | Spot (cm) | Solvent (cm) | R_f |
+| black pen | yellow | 7.8 | 9.0 | 0.87 |
+| | red | 5.4 | 9.0 | 0.60 |
+| | blue | 3.6 | 9.0 | 0.40 |
+| leaf | yellow | 8.1 | 9.0 | 0.90 |
+| | green | 5.0 | 9.0 | 0.56 |
+## What it tells you
+Black is a **mixture** of several colours. The leaf too has more than green in it: yellow colours that one sees only when the green disappears in the dry season.
+## What can go wrong
+- The spot hangs in the water: it washes off into the glass.
+- The spot is too large: the colours run into each other.
+- The solvent runs over the upper edge: then no R_f can be worked out.
+- Waterproof pens do not run in water: take spirit.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| filter salt water to get the salt | **evaporate** it | dissolved salt goes through |
+| thermometer in the liquid | at the **side arm** | the vapour counts |
+| condenser water in at the top | in at the **bottom** | otherwise the jacket is half empty |
+| start line with a pen | with a **pencil** | ink runs too |
+| R_f = solvent ÷ spot | **spot ÷ solvent** | always below 1 |
+| dry crystals over the flame | between **papers** | they lose their water |
+# Where you will meet it
+- **Drinking water:** filtering, and in dry countries distilling the sea.
+- **Sugar from Dwangwa and Nchalo:** filter, evaporate, crystallise.
+- **Kachasu:** is distilled, but at home without a thermometer: poisonous methanol may go over too. It has blinded and killed people.
+- **Next:** organic compounds are cleaned by distilling.
+# In short
+- Ask: in what are the parts different?
+- Filter: undissolved. Evaporate: I want the solid. Distil: I want the liquid.
+- Fractional distillation: boiling points that are close.
+- R_f = spot ÷ solvent. One spot: pure.
+- Crystals: filter, heat, cool slowly, filter, wash cold, dry.
+- Pure: sharp melting point. Gas: dissolves? lighter? heavier?
+
+Now mix salt, sand and a few drops of oil in a glass of water, and explain to somebody in which order you would separate them.
+[end exercise]
+Q: What is the liquid called that has run through the filter?
+a) filtrate
+b) residue
+c) distillate
+A: a
+Why: The residue stays above.
+
+Q: Which method gives pure water from salt water?
+a) filtering
+b) chromatography
+c) distillation
+A: c
+Why: The water boils and is caught, the salt stays.
+
+Q: A spot goes 3 cm, the solvent 10 cm. What is the R_f value?
+A: 0.3
+Why: 3 ÷ 10.
+
+Q: Crude oil is separated by …
+a) a separating funnel
+b) fractional distillation
+c) filtering
+A: b
+Why: Its parts have different boiling points.
+
+Q: An R_f value is 0.6 and the solvent goes 15 cm. How far does the spot go, in cm?
+A: 9 cm
+Why: 0.6 × 15.
+
+Q: A solid melts between 110 and 118 °C. What do you know?
+a) It is not pure
+b) It is pure
+c) It is water
+A: a
+Why: A pure one melts at one sharp temperature.
+
+Q: Which gas may be collected in an upright jar?
+a) ammonia
+b) hydrogen
+c) carbon dioxide
+A: c
+Why: It is heavier than air.
+
+Q: What does one see when oxygen meets a glowing splint?
+a) It goes out
+b) It lights up
+c) It turns blue
+A: b
+Why: Oxygen makes things burn better.
+
+Q: Iodine and sand are heated gently, and crystals form on a cold glass above. What is this called?
+a) sublimation
+b) filtering
+c) melting
+A: a
+Why: Iodine goes straight from solid to gas and back.
+
+Q: When is a solution saturated?
+a) when it is hot
+b) when it has a colour
+c) when no more solid dissolves at this temperature
+A: c
+Why: It is full.
+
+Q: At what temperature does the thermometer stand while pure ethanol goes over, in °C?
+A: 78 °C
+Why: That is its boiling point.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: You want the clean salt out of a mixture of salt and broken glass. What do you do first?
+a) heat the mixture strongly
+b) add water and stir
+c) use a magnet
+A: b
+Why: Salt dissolves, glass does not.
+
+Q: Why does one put small stones into the flask when distilling?
+a) They make the water pure
+b) They cool the steam
+c) So that it boils quietly and does not jump
+A: c
+Why: Bubbles form on them little by little.
+
+Q: The beads in a fractionating column are there so that …
+a) vapour can condense and evaporate again many times
+b) the flask stands more firmly
+c) no heat gets out
+A: a
+Why: Each time there is a little more of the one that boils lower.
+
+Q: While a mixture of ethanol and water is distilled, the thermometer rises from 78 to 100 °C. What is now going over?
+a) more ethanol
+b) nothing at all
+c) water
+A: c
+Why: The ethanol is finished.
+
+Q: The solvent has gone 12.5 cm, the dye 10 cm. What is the R_f value?
+A: 0.8
+Why: 10 ÷ 12.5.
+
+Q: A spot was put too low and hung in the solvent. What happens?
+a) The colour washes off into the liquid
+b) The spot runs twice as far
+c) The R_f becomes greater than 1
+A: a
+Why: So the line must be above the liquid.
+
+Q: Sweets A and B each give spots at 0.2 and 0.7. C gives one at 0.5. What follows?
+a) All three have the same colours
+b) A and B have the same two dyes, C has another one
+c) C is a mixture of A and B
+A: b
+Why: Same R_f in the same solvent: the same substance.
+
+Q: Why are blue copper sulphate crystals not dried over a flame?
+a) They would explode
+b) They would melt the paper
+c) They would lose their water and turn to white powder
+A: c
+Why: Their water belongs to the crystal.
+
+Q: Hot water holds 60 g of a salt, cold water only 20 g. A full hot solution is cooled. How many grams of crystals come out?
+A: 40 g
+Why: 60 − 20.
+
+Q: A gas turns damp red litmus blue and is lighter than air. Which is it?
+a) chlorine
+b) carbon dioxide
+c) ammonia
+A: c
+Why: The only common gas that is a base.
+
+Q: A gas of 71 g for each mole is to be collected. How?
+a) in a jar on its head
+b) in an upright jar
+c) in a balloon that flies up
+A: b
+Why: It is much heavier than air (29).
+
+Q: With which substance does one show that a colourless liquid contains water?
+a) white copper sulphate
+b) limewater
+c) a glowing splint
+A: a
+Why: It turns blue.
+[/quiz]
+[assignment]
+Instructions: Use complete sentences, and a ruler for drawings. Total: 40 marks.
+
+Q: Draw the apparatus for the simple distillation of salt water and label eight parts. Show where the cold water goes in and out. [10]
+Paper: blank
+A: Flask, salt water, burner, thermometer at the side arm, condenser, water in at the bottom, water out at the top, beaker with distillate (8). Clear and in the right order, closed joints, sloping condenser (2).
+
+Q: A learner has a brown, dirty solution of copper sulphate, and wants clean, dry, large crystals. Write down the six steps with a reason for each. [9]
+A: Filter: dirt away (1.5). Heat until crystals form on a cold rod: saturated (1.5). Cool slowly: large crystals (1.5). Filter off (1.5). Wash with a little cold water: removes the rest without dissolving them (1.5). Dry between papers: heat would drive out their water (1.5).
+
+Q: On a strip, spots were found at 2.4 cm, 4.8 cm and 7.2 cm, and the solvent had gone 12 cm. a) Find the three R_f values. b) Pure or a mixture? c) A forbidden dye has 0.60. Is it in it? d) Why must the solvent be the same? [8]
+A: a) 0.2, 0.4, 0.6 (3). b) A mixture, three spots (1). c) Probably yes, the third has 0.60 (2). d) In another solvent each substance has another R_f (2).
+
+Q: Choose the method, and give the reason: a) paraffin and water, b) sugar from sugar water, c) petrol from crude oil, d) gold dust and sand, e) iodine and salt. [5]
+A: a) Separating funnel, do not mix (1). b) Evaporating or crystallising (1). c) Fractional distillation, different boiling points (1). d) Washing in water, gold is heavier (1). e) Sublimation, iodine becomes a gas (1).
+
+Q: Find four places **at home or in your village** where mixtures are separated (kitchen, mill, washing, water). Name the method and the difference that is used. [8]
+A: Four real examples, such as sieving flour, straining tea, winnowing groundnuts, picking stones out of rice, letting muddy water settle (4). The right method and difference for each (4).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 36 marks.
+
+Q: You are given a black felt pen, filter paper, a beaker, water, a pencil and a ruler. a) Describe step by step how you find out how many dyes are in it. b) Draw the apparatus. c) Name two precautions. d) How do you work out the R_f value? [15]
+Paper: blank
+A: a) Pencil line, small spot, dry, repeat, hang into water below the spot, cover, wait, mark the front (6). b) Drawing with spot above the liquid (4). c) For example pencil instead of pen, small spot, covered glass, take it out in time (2). d) Measure both from the line (1), spot ÷ solvent (2).
+
+Q: A mixture of sand, salt and iodine is to be separated. Plan the experiment so that you have all three at the end. [9]
+A: Heat gently under a cold funnel or dish: iodine sublimes and is scraped off (3). Add water to the rest, stir, filter: sand stays, wash and dry it (3). Evaporate the filtrate: salt (3).
+
+Q: While a mixture was distilled, the temperature was read every 2 minutes: 25, 48, 77, 78, 78, 78, 86, 97, 100, 100 °C. a) Draw the graph. b) At which temperatures do the two liquids boil? c) Which liquids could they be? d) When must the beaker be changed, and why? [12]
+Paper: grid
+A: a) Axes with units (2), points (2), line with two flat parts (1). b) 78 °C and 100 °C (2). c) Ethanol and water (2). d) When the temperature begins to rise after the first flat part, at about 11 to 12 minutes (2), otherwise water gets into the ethanol (1).
+[/practical questions]
