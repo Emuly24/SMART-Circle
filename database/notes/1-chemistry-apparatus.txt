@@ -1,0 +1,532 @@
+Title: The tools of the chemist: laboratory apparatus
+Topic: Laboratory apparatus
+Summary: A cook who takes a fork for the soup stays hungry. We get to know the tools of the laboratory: what each is for, how to draw it with a few lines, how to read it exactly, and what you can take in its place when your school has none.
+Objectives:
+- Name the common pieces of apparatus and say what each is for
+- Choose the right tool for measuring, heating, holding and separating
+- Draw apparatus with simple lines
+- Read a measuring cylinder, a burette and a thermometer
+- Put together a set-up for heating
+- Make simple tools from things at home
+===
+# Why this matters to you
+You want to cook nsima. Somebody gives you a fork, a hammer and a comb. You will stay hungry, however clever you are. With a pot, a stick and a fire it is easy. Each work needs its **tools**, and you must know their names, so that somebody can hand them to you.
+
+In the examination you see drawings: "Name the parts A, B and C." These are easy marks, and half of the class throws them away, because nobody ever sat down and learned them. It takes one evening.
+
+And think of the nurse who takes 2.5 ml of medicine for a baby. Not "about half a syringe". She needs the **right** tool, and must read it **rightly**. With medicine a careless eye can cost a life.
+[picture: apparatus-kitchen | A laboratory is a kitchen: each tool has its sister. | Pairs: a pot and a beaker, a cooking fire and a Bunsen burner, a sieve and a filter funnel, a cup and a measuring cylinder]
+# Before we start
+## What is this topic about?
+> Imagine: you come as a guest into a strange kitchen. "Please bring me the *mthiko*!" If you do not know this word, you stand there helpless, though it hangs in front of your nose. After one day in this kitchen you know them all. Today is your first day in the kitchen of chemistry. Let us open the cupboards, one after the other.
+
+There are four cupboards: tools for **holding**, for **measuring**, for **heating**, and for **separating**. Who remembers these four does not have to learn a long list.
+
+## What you need from before
+- The safety rules of the laboratory, and how to light the burner.
+- Reading a scale: first ask, "How much is one small step?"
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| apparatus | the tools of a laboratory |
+| volume | how much room something takes up, in cm^3 or ml |
+| scale | the line with marks and numbers |
+| meniscus | the curved surface of a liquid in a narrow glass |
+| set-up | several tools put together |
+| gauze | a net of wire that spreads the heat |
+| tripod | a stand with three legs |
+| residue | what stays in the filter paper |
+# 1. Tools that hold
+Here we put things in, mix them and watch them.
+[picture: apparatus-hold | The cupboard for holding. | Drawn apparatus: test tube, boiling tube, beaker, conical flask, round-bottomed flask, gas jar, watch glass]
+| Tool | What it is for | How to remember it |
+| **test tube** | small amounts, small tests | as long as a finger |
+| **boiling tube** | the same, but wider; for heating | its big brother |
+| **beaker** | mixing, heating, pouring | a cup with a beak |
+| **conical flask** | mixing by swirling; nothing splashes out | a cone: wide below, narrow above |
+| **round-bottomed flask** | boiling for a long time | round, so the heat spreads evenly |
+| **gas jar** | catching a gas | a tall glass with a lid of glass |
+| **watch glass** | a little solid, drying, covering | like the glass of a big watch |
+| **test-tube rack** | tubes stand in it | a bench for tubes |
+
+> Think of: a bucket and a bottle. You want to shake water. From the bucket it splashes on your feet, from the bottle it does not. This is why a chemist who has to swirl takes the **conical flask**, with its narrow neck, and not the beaker.
+
+> Careful: A beaker has marks at the side. But they are only rough: "about 100 ml". Never use a beaker to **measure**. For this there is another cupboard.
+
+> Stop and think: you want to heat a little blue powder until it changes its colour. Test tube or measuring cylinder?
+Answer: A test tube, better a boiling tube. Its thin glass can stand heat. The thick glass of a measuring cylinder would crack.
+[exercise]
+Q: Which tool is best for swirling two liquids?
+a) a beaker
+b) a conical flask
+c) a watch glass
+A: b
+Why: The narrow neck stops splashing.
+
+Q: In which tool do you catch a gas?
+a) in a gas jar
+b) in a funnel
+c) on a watch glass
+A: a
+Why: It can be closed with a glass plate.
+
+Q: Why is a flask for long boiling round at the bottom?
+a) so that it can roll
+b) it is cheaper
+c) the heat spreads evenly and the glass does not crack
+A: c
+Why: Corners would be under strain.
+[/exercise]
+# 2. Tools that measure
+Now it gets exact. Which tool you take depends on **how exactly** you must know it.
+| Tool | It measures | How exact |
+| **measuring cylinder** | any volume, quickly | to about 1 ml |
+| **pipette** | **one** fixed volume, mostly 25 ml | very exact |
+| **burette** | how much has **run out** | to 0.1 ml |
+| **syringe** | small volumes, also of a gas | good |
+| **balance** | mass, in g | to 0.1 g or 0.01 g |
+| **thermometer** | temperature, in °C | to 1 °C |
+| **stop-watch** | time, in s | to 0.1 s |
+[picture: apparatus-measure | The cupboard for measuring. | Drawn apparatus: measuring cylinder, pipette with a bulb in its middle, burette with a tap, syringe, thermometer, electronic balance]
+## How to read them
+1. Stand the cylinder on a **level** table.
+2. Bring your **eye** down to the height of the liquid.
+3. Read the **lowest** point of the curve, the *meniscus*.
+4. How much is **one step**? Take two numbers and count the steps between them.
+= one step = frac{difference of two numbers}{steps between them}
+
+> Example: Between 20 ml and 30 ml there are 5 steps. The water stands at the third step after 20.
+1. One step: 10 ÷ 5 = 2 ml
+2. Three steps: 3 × 2 = 6 ml
+3. 20 + 6 = **26 ml**
+
+## The burette stands on its head!
+On a burette the **0 is at the top**. It does not tell how much is *in* it, but how much has **gone out**. So you read it from top to bottom, and you need two readings:
+= used = reading at the end − reading at the start
+
+> Example: At the start it shows 1.2 ml, at the end 23.7 ml.
+23.7 − 1.2 = **22.5 ml** have run out.
+[picture: apparatus-reading | Left: count upwards. Right: on a burette you count downwards. | Left a measuring cylinder with 26 ml, an eye at the level of the liquid; right a burette with the zero at the top and the liquid at 23.7]
+> Imagine: the fuel gauge at a filling station. It does not show how much petrol is still in the big tank. It shows how much has gone into your car. So is a burette.
+
+> Stop and think: you need exactly 25.0 ml of an acid. Which tool do you take: beaker, measuring cylinder or pipette?
+Answer: The pipette. It is made for just this one volume and is the most exact. Fill it with a safety filler and never with your mouth!
+[exercise]
+Q: Which tool measures exactly 25 ml, and nothing else?
+a) a measuring cylinder
+b) a beaker
+c) a pipette
+A: c
+Why: It has only one mark.
+
+Q: Between 40 ml and 50 ml there are 10 steps. The liquid stands at the 7th step after 40. How many ml are that?
+A: 47 ml
+Why: One step is 1 ml, and 40 + 7 = 47.
+
+Q: A burette shows 2.5 ml at the start and 27.0 ml at the end. How many ml have run out?
+A: 24.5 ml
+Why: 27.0 − 2.5 = 24.5.
+
+Q: Where is the 0 of a burette?
+a) at the top
+b) in the middle
+c) at the bottom
+A: a
+Why: It shows how much has gone out.
+
+Q: Which point of the curved surface do you read?
+a) the highest, at the glass
+b) the lowest, in the middle
+c) it does not matter
+A: b
+Why: Nearly all liquids climb up a little at the glass.
+[/exercise]
+# 3. Tools for heat and for holding on
+| Tool | What it is for |
+| **Bunsen burner** | the flame |
+| **tripod** | carries the thing over the flame |
+| **wire gauze** | lies on the tripod, spreads the heat, carries the beaker |
+| **clay triangle** | carries a crucible on the tripod |
+| **crucible** | small pot of china for very strong heat |
+| **evaporating dish** | shallow bowl, to boil water away |
+| **heat-proof mat** | protects the table |
+| **tongs** | take hold of hot things |
+| **test-tube holder** | holds a tube in the flame |
+| **stand and clamp** | hold something for a long time |
+| **spatula** | the small spoon for powders |
+
+## Building it up
+We build a set-up from **below**, like a house:
+1. mat, 2. burner, 3. tripod, 4. gauze, 5. beaker, 6. thermometer on a clamp.
+[picture: apparatus-heating | From the floor to the roof, like a house. | A set-up with labels: heat-proof mat, Bunsen burner, tripod, wire gauze, beaker with water, thermometer held by a clamp on a stand]
+> Think of: cooking on three stones. The stones are the tripod, the pot is the beaker. Only the gauze has no sister at home. It is there because glass is not iron: a pointed flame on one place would break it. The gauze makes one pointed flame into a wide warm one.
+
+> Stop and think: a student puts a measuring cylinder on the gauze and lights the burner. What will happen?
+Answer: The thick glass becomes hot inside and out at different speed, and cracks. Only thin glass for heating may stand over a flame: beaker, flask, boiling tube.
+[exercise]
+Q: What is the gauze for?
+a) It spreads the heat and carries the beaker
+b) It makes the flame blue
+c) It filters the water
+A: a
+Why: So the glass does not crack at one place.
+
+Q: Which tool stands very strong heat?
+a) a watch glass
+b) a crucible
+c) a measuring cylinder
+A: b
+Why: It is made of china and has a lid.
+
+Q: With what do you take hold of a hot crucible?
+a) with a wet cloth
+b) with your fingers, quickly
+c) with tongs
+A: c
+Why: Hot china looks just like cold china.
+
+Q: What stands at the very bottom of the set-up?
+a) the tripod
+b) the heat-proof mat
+c) the gauze
+A: b
+Why: It protects the table.
+[/exercise]
+# 4. Tools for separating and for leading away
+| Tool | What it is for |
+| **filter funnel** and **filter paper** | take solid out of a liquid |
+| **separating funnel** | two liquids that do not mix, like oil and water |
+| **thistle funnel** | pour liquid into a closed flask |
+| **delivery tube** | leads a gas away |
+| **condenser** | turns vapour back into liquid |
+| **trough** | a wide bowl of water, for catching gases |
+| **mortar and pestle** | grind something to powder |
+| **dropper** | add drop by drop |
+[picture: apparatus-separate | The cupboard for separating and leading away. | Drawn apparatus: filter funnel with paper, separating funnel with two layers, thistle funnel, delivery tube, condenser, mortar and pestle]
+> Real life: You know the **mortar and pestle** from home: it is the small sister of the *mtondo* and *munsi* with which maize is pounded. Why do chemists pound? Small grains dissolve faster and react faster, because they have much more outside. For just this reason you chew your food.
+
+## Folding a filter paper
+1. Fold the round paper in half.
+2. Fold it in half again: a quarter.
+3. Open **one** pocket: three layers on one side, one on the other. It is a cone!
+4. Put it into the funnel and make it wet, so that it sticks.
+5. Pour slowly, and never above the edge of the paper.
+
+> Stop and think: cooking oil and water are in one bottle. Which tool separates them: filter funnel or separating funnel?
+Answer: The separating funnel. Both are liquids and would run through the paper. In the separating funnel the water lies below and is let out through the tap first.
+[exercise]
+Q: Which tool separates sand from water?
+a) a thistle funnel
+b) a separating funnel
+c) a filter funnel with filter paper
+A: c
+Why: The sand stays in the paper, the water runs through.
+
+Q: What does a condenser do?
+a) It turns vapour into liquid
+b) It makes things hotter
+c) It grinds powder
+A: a
+Why: Cold water runs around the inner tube.
+
+Q: Which tool at home is like the mortar and pestle?
+a) the sieve
+b) mtondo and munsi
+c) the lid
+A: b
+Why: Both pound hard things to powder.
+
+Q: How many times do you fold a filter paper before you open it?
+A: 2
+Why: In half, and in half again. Then open one pocket.
+[/exercise]
+# 5. Drawing it like a chemist
+Nobody draws the shine on the glass. A chemist draws a **cut** through the tool, as if somebody had sawn it in half: only a few lines.
+
+The rules:
+1. **Pencil** and **ruler**. No colours, no shadow.
+2. Open things stay **open at the top**! A beaker with a line across it would be closed.
+3. Draw things in the right **size** to each other.
+4. Where two tools belong together, the lines must touch. No gas may get out.
+5. **Labels** at the side, with straight lines that **touch** the thing. No arrowheads, no crossing lines.
+6. Draw liquids as a line, with a few short lines below.
+[picture: apparatus-drawing | Not like an artist. Like a builder, with few lines. | Left a shaded beautiful beaker marked no; right a simple line drawing of a beaker, open at the top, with a label line, marked yes]
+> Imagine: a builder gets a plan of your house. The builder does not want to see flowers in the window. They need walls, doors and sizes. Your drawing is a plan: somebody in Karonga must be able to build the same with it.
+
+> Remember: A beaker is a "U" with corners and a small beak. A test tube is a long, narrow "U". A conical flask is a triangle with a neck. With these three shapes you can draw half of all set-ups!
+
+> Stop and think: a student has drawn a flask with a stopper, and the delivery tube ends **above** the stopper. Why can this set-up not work?
+Answer: The gas in the flask has no way out. The tube must go **through** the stopper into the flask.
+[exercise]
+Q: What is wrong in a drawing of a beaker with a straight line across its top?
+a) It looks closed
+b) The line should be red
+c) Nothing
+A: a
+Why: Open things are drawn open.
+
+Q: With what do chemists draw apparatus?
+a) coloured pens
+b) pencil and ruler
+c) a brush
+A: b
+Why: Few clear lines, easy to put right.
+
+Q: How should label lines be?
+a) with arrowheads and crossing each other
+b) far away from the thing
+c) straight, touching the thing, not crossing
+A: c
+Why: So that there is no doubt what is meant.
+[/exercise]
+# Practical: How exact are my tools?
+## What you want to find out
+Whether the marks of a beaker, a measuring cylinder and a pipette or syringe tell the truth. We test them with water, because **1 ml of water has a mass of 1 g**.
+
+## Keep safe
+- Never suck with your mouth at a pipette. Use a filler.
+- Wipe up spilt water. Carry glass with both hands.
+
+## What you need
+Beaker, measuring cylinder (100 ml), pipette (25 ml) with filler or syringe, balance, dropper, water, a small dry cup.
+
+**No laboratory?** A medicine syringe of 5 or 10 ml from the chemist's shop, a medicine cup, a marked baby bottle, and a kitchen balance or the balance of a shop.
+
+## What you do
+1. Weigh the small dry cup. Write it down.
+2. With the **beaker** measure 50 ml of water as well as you can. Pour it into the cup. Weigh again.
+3. Take away the mass of the cup. This many grams are this many ml.
+4. Dry the cup. Do the same with the **measuring cylinder**, and then with the **pipette** (two times 25 ml) or the **syringe** (ten times 5 ml).
+5. Do each tool three times.
+[picture: apparatus-practical | 1 ml of water has 1 g. So the balance tells us the truth. | Three ways to measure 50 ml: with a beaker, a measuring cylinder and a pipette; each is poured into a cup on a balance that shows grams]
+## What you write down
+| Tool | Try 1 (g) | Try 2 (g) | Try 3 (g) | Farthest from 50 |
+| beaker | | | | |
+| measuring cylinder | | | | |
+| pipette or syringe | | | | |
+
+## What it tells you
+The results of the beaker jump about, perhaps between 45 and 56. The cylinder is near to 50, the pipette nearest of all, and its three results are almost the same. So: beaker for "about", cylinder for everyday work, pipette when it must be exact.
+
+## What can go wrong
+- The cup was still wet: too much. *Better:* dry it each time.
+- Drops stay in the tool. *Better:* hold it upside down and count to ten.
+- You read from above. *Better:* eye at the height of the surface.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| measuring with a beaker | with a measuring cylinder | its marks are only rough |
+| heating a measuring cylinder | beaker or boiling tube | thick glass cracks |
+| a burette read from below | 0 is at the **top** | it shows what has run out |
+| pipette with the mouth | with a **filler** | poison in the mouth |
+| a beaker drawn closed | **open** at the top | only a stopper closes |
+| flask without a tube through the stopper | the tube goes **through** it | the gas needs a way |
+# Where you will meet it
+- **At the clinic:** syringe, dropper, medicine cup. Ask the nurse to show you the mark for your dose.
+- **In the kitchen:** sieve, funnel, measuring cup, thermometer for milk.
+- **On the farm:** the cup on the cap of a spray bottle. "20 ml for 16 litres" is an exact thing!
+- **In the examination:** naming, drawing and reading tools brings sure marks each year.
+# In short
+- Hold: test tube, beaker, conical flask, gas jar.
+- Measure: cylinder, pipette, burette, balance, thermometer.
+- Heat: burner, tripod, gauze, crucible, tongs.
+- Separate: filter funnel, separating funnel, condenser, mortar.
+- One step = difference ÷ steps. Eye level, lowest point.
+- Draw with a pencil, open at the top, labels with lines.
+
+Now choose five tools from your kitchen, and tell somebody which tool of the laboratory is the sister of each.
+[end exercise]
+Q: Which tool measures a temperature?
+a) a burette
+b) a thermometer
+c) a balance
+A: b
+Why: In degrees Celsius.
+
+Q: Which tool looks like a cone with a narrow neck?
+a) a conical flask
+b) a beaker
+c) a gas jar
+A: a
+Why: Wide below, narrow above, good for swirling.
+
+Q: With which tool do you take a powder out of a bottle?
+a) a dropper
+b) a pipette
+c) a spatula
+A: c
+Why: It is the small spoon of the chemist.
+
+Q: Between 0 and 10 °C on a thermometer there are 5 steps. How many degrees is one step?
+A: 2
+Why: 10 ÷ 5 = 2.
+
+Q: A burette shows 0.8 ml at the start and 18.3 ml at the end. How many ml were used?
+A: 17.5 ml
+Why: 18.3 − 0.8 = 17.5.
+
+Q: What stands between the tripod and the beaker?
+a) the mat
+b) the clamp
+c) the gauze
+A: c
+Why: It spreads the heat.
+
+Q: Which tool is used to boil the water away from salt water?
+a) an evaporating dish
+b) a gas jar
+c) a separating funnel
+A: a
+Why: It is wide and shallow, so the water goes quickly.
+
+Q: Which is **not** allowed over a flame?
+a) a boiling tube
+b) a measuring cylinder
+c) a crucible
+A: b
+Why: Its thick glass cracks.
+
+Q: How do you fill a pipette?
+a) with your mouth
+b) with a spoon
+c) with a safety filler
+A: c
+Why: Nothing may get into your mouth.
+
+Q: An empty cup has 42 g, with water it has 91 g. How many ml of water are in it?
+A: 49 ml
+Why: 91 − 42 = 49 g, and 1 g of water is 1 ml.
+
+Q: Complete: The tool for two liquids that do not mix is the separating ___.
+A: funnel
+Why: The lower liquid runs out through the tap first.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Picture the tool in your mind before you answer.
+
+Q: You need about 200 ml of water for cooling. Which tool is good enough?
+a) a beaker
+b) a pipette
+c) a burette
+A: a
+Why: "About" is enough here.
+
+Q: Which three tools belong to measuring?
+a) tongs, gauze, tripod
+b) funnel, mortar, trough
+c) balance, burette, thermometer
+A: c
+Why: The others heat or separate.
+
+Q: A cylinder has 10 steps between 50 ml and 100 ml. The liquid stands at the 4th step after 50. How many ml are in it?
+A: 70 ml
+Why: One step is 5 ml, and 50 + 4 × 5 = 70.
+
+Q: A burette goes from 12.4 ml to 31.9 ml. How many ml have run out?
+A: 19.5 ml
+Why: 31.9 − 12.4 = 19.5.
+
+Q: What is a crucible used for?
+a) measuring gases
+b) heating a solid very strongly
+c) mixing liquids
+A: b
+Why: It is a small pot of china.
+
+Q: Which order is right from below to above?
+a) burner, tripod, gauze, beaker
+b) gauze, burner, beaker, tripod
+c) tripod, burner, gauze, beaker
+A: a
+Why: And the heat-proof mat below them all.
+
+Q: Why does one fold the filter paper to a cone?
+a) It looks better
+b) So that it fits into the funnel
+c) To make it thinner
+A: b
+Why: Three layers on one side, one on the other.
+
+Q: Which tool leads a gas from a flask to a gas jar?
+a) a spatula
+b) a thermometer
+c) a delivery tube
+A: c
+Why: It goes through the stopper.
+
+Q: What is special about the pipette?
+a) It gives one fixed volume very exactly
+b) It can measure every volume
+c) It can be heated
+A: a
+Why: Mostly 25.0 ml.
+
+Q: Why do we grind a solid before dissolving it?
+a) It becomes lighter
+b) Small grains dissolve faster
+c) It changes its colour
+A: b
+Why: They have more outside that touches the water.
+
+Q: What is wrong with reading a cylinder that you hold in your hand?
+a) The hand makes it hot
+b) Nothing
+c) It may be at a slant, and the surface is not level to the marks
+A: c
+Why: Always put it on a level table.
+
+Q: Complete: The curved surface of a liquid in a narrow glass is called the ___.
+A: meniscus
+Why: Read its lowest point.
+[/quiz]
+[assignment]
+Instructions: Draw with a pencil and a ruler. Total: 34 marks.
+
+Q: Draw these five tools with simple lines and name each: test tube, beaker, conical flask, filter funnel, tripod. [10]
+Paper: blank
+A: For each tool: the shape is right and open where it must be (1), and the name is written beside it with a line (1).
+
+Q: Write beside each job the best tool: (a) measure 18 ml of water, (b) give exactly 25.0 ml, (c) hold a hot crucible, (d) take oil off water, (e) boil water away from salt, (f) grind a stone. [6]
+A: (a) measuring cylinder, (b) pipette, (c) tongs, (d) separating funnel, (e) evaporating dish, (f) mortar and pestle (1 each).
+
+Q: Draw a set-up in which water is heated and its temperature measured. Label six parts. [6]
+Paper: blank
+A: Burner, tripod, gauze, beaker with water, thermometer, stand with clamp: half a mark each (3). Right order from below to above (1). The thermometer is in the water and does not touch the bottom (1). Label lines are straight and touch the part (1).
+
+Q: A burette shows 3.4 ml at the start. At the end it shows 28.9 ml. (a) How much has run out? (b) Explain why the 0 of a burette is at the top. [4]
+A: (a) 28.9 − 3.4 (1) = 25.5 ml (1). (b) A burette shows how much has run out (1). At the start nothing has run out, and it is full (1).
+
+Q: Your school has no laboratory. Name five things **from home or the market** that could take the place of laboratory tools. Say which tool each replaces and what one must be careful about. [8]
+A: Five things with the right tool (1 each, 5). Three sensible remarks (1 each), for example: a tin for a beaker, edges are sharp; cloth or cotton wool for filter paper, lets fine dust through; syringe for a pipette, wash it; jam jar, must not be heated.
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Total: 22 marks.
+
+Q: Three students measured 50 ml of water, each with another tool, and weighed it.
+
+| Tool | Try 1 (g) | Try 2 (g) | Try 3 (g) | Mean (g) |
+| X | 46 | 55 | 52 | |
+| Y | 50.0 | 50.1 | 49.9 | |
+| Z | 49 | 51 | 50 | |
+
+Work out the means. [3]
+A: X: 153 ÷ 3 = 51 g (1). Y: 50.0 g (1). Z: 50 g (1).
+
+Q: Which of X, Y and Z was the beaker, which the measuring cylinder, and which the pipette? Explain how you know. [4]
+A: X beaker, Y pipette, Z measuring cylinder (2; 1 if only one is right). The results of X lie far apart (1), those of Y are almost the same each time (1).
+
+Q: Explain why the **mean** of X does not show how bad the tool is. [2]
+A: The mean is near 50 by chance, because too much and too little cancel out (1). One must look at how far the single results lie apart (1).
+
+Q: Draw a measuring cylinder (0 to 100 ml, one step = 5 ml) that holds 65 ml. Show the meniscus and the place of the eye. [4]
+Paper: blank
+A: Steps of 5 ml right (1). Lowest point of the curve at 65 (1). The curve goes up at the glass (1). Eye at the same height (1).
+
+Q: Describe how you filter muddy water. Name the tools, and say what stays behind and what runs through. [6]
+A: Fold the filter paper twice and open it to a cone (1), put it into the funnel (1), over a beaker or flask (1). Pour slowly, not above the edge (1). The mud stays behind, it is the residue (1). The water runs through, it is the filtrate (1).
+
+Q: Name three safety rules for work with glass. [3]
+A: For example: carry it with both hands; do not put hot glass in cold water; do not touch hot glass, use tongs; sweep up broken glass with a brush; never push a tube into a stopper with force (1 each).
+[/practical questions]

@@ -1,0 +1,554 @@
+Title: What is chemistry? And how to work safely with chemicals
+Topic: Introduction to chemistry and laboratory safety
+Summary: Soap, medicine, cement, nsima: behind all of them is chemistry. We learn what chemists ask, where chemistry hides in your home, how to light and read a burner, and how to live safely with chemicals that could hurt you.
+Objectives:
+- Say what chemistry is and name its branches
+- Give examples of chemistry in the home, on the farm and in work
+- Name careers that need chemistry
+- Read the danger signs on bottles
+- Light a Bunsen burner and choose the right flame
+- Do the right thing when a chemical gets on the skin, in the eye or in the mouth
+===
+# Why this matters to you
+This morning you washed your hands with **soap**. Soap is made from oil and something that eats skin! Mix the two in the right way, and out comes something gentle that takes dirt away. Who found this out? People who did chemistry.
+
+The **salt** in your relish, the **fertiliser** on the maize, the **cement** in the wall, the **paint** on the door, the tablet against **malaria**, the fuel in the minibus: every one of them was made by chemistry. In the kitchen your mother is a chemist several times a day. She only does not write it down.
+
+And there is a dark side. Each year children in Malawi drink paraffin from a soft drink bottle. Farmers fall ill from sprays. Batteries burst in the fire. Somebody who can read one small picture on a label can save a life. Perhaps your own.
+[picture: chemistry-life | Chemistry made every one of these things. | A bar of soap, a bag of fertiliser, a bag of cement, tablets, a tin of paint and a pot on the fire]
+# Before we start
+## What is this topic about?
+> Imagine: you have a box of ten kinds of building blocks. With the same ten kinds you can build a house, a bus or an elephant. Nothing new comes in, and still each thing is quite different. So it is in nature. There are about one hundred kinds of blocks. Out of these few everything is built: water, salt, leaves, gold, and you. A chemist asks: **which blocks are in it, how are they joined, and what happens if I join them in another way?**
+
+In the first part we find out what this science is. In the second part we enter the laboratory and learn its rules. These rules will stay with you for four years. Nobody does an experiment before they know them.
+
+## What you need from before
+Nothing. Only eyes, a nose that is careful, and the wish to ask "What is this made of?"
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| chemistry | the study of what things are made of and how they change |
+| substance | one kind of stuff: water, salt, iron |
+| property | what a substance is like: colour, smell, melts easily |
+| reaction | substances change into new ones |
+| chemical | any substance; also water and salt! |
+| corrosive | eats into skin, cloth and metal |
+| flammable | catches fire easily |
+| toxic | poisonous |
+| oxidising | makes other things burn more strongly |
+| Bunsen burner | the gas flame of the laboratory |
+# 1. What do chemists ask?
+Put a nail, a spoon of sugar and a candle on the table. A chemist asks four questions about each:
+1. **What is it made of?** Sugar: of carbon, hydrogen and oxygen.
+2. **What is it like?** White, sweet, goes into water. These are its *properties*.
+3. **How does it change?** Heat it: it becomes brown, then black.
+4. **What can we use it for?** Food, sweets, fuel for cars.
+
+> Key idea: **Chemistry** is the study of **substances**: what they are made of, what they are like, how they change, and how we can use them.
+
+> Careful: "Full of chemicals!" people say, as if this were bad. But *everything* is made of chemicals. Water is one. Salt is one. You are made of them. The question is never "Is it a chemical?" but "**Which** one, and **how much** of it?"
+
+## The branches
+| Branch | It looks at | For example |
+| **organic** chemistry | substances with carbon, mostly from living things | sugar, oil, plastic, medicine |
+| **inorganic** chemistry | all the others | salt, metals, rocks |
+| **physical** chemistry | heat, speed, energy in reactions | why it goes faster when hot |
+| **analytical** chemistry | what is in it, and how much | is this water clean? |
+| **biochemistry** | reactions in living things | how you digest nsima |
+[picture: chemistry-branches | One tree with five branches. | A tree with five branches named organic, inorganic, physical, analytical and biochemistry, each with a small example]
+> Think of: a kitchen with five cooks. One works only with things that once lived. One works with salt and stones. One watches the fire. One tastes: "What is in this, and how much?" And the fifth asks what happens afterwards in the stomach. All five do chemistry.
+
+> Stop and think: a woman tests whether there is too much chlorine in the water of the town. Which branch is this?
+Answer: Analytical chemistry. She asks what is in it, and how much.
+[exercise]
+Q: What does chemistry study?
+a) stars and planets
+b) substances and how they change
+c) old buildings
+A: b
+Why: What they are made of, what they are like, how they change, what they are good for.
+
+Q: Is water a chemical?
+a) Yes, every substance is one
+b) No, because it is natural
+c) Only when it is dirty
+A: a
+Why: Natural or from a factory makes no difference.
+
+Q: Which branch looks at substances with carbon, such as sugar and oil?
+a) inorganic chemistry
+b) physical chemistry
+c) organic chemistry
+A: c
+Why: Most of them come from living things.
+
+Q: "Sugar is white and goes into water." What are these?
+a) properties
+b) reactions
+c) branches
+A: a
+Why: They say what sugar is like.
+[/exercise]
+# 2. Chemistry where you live
+Let us walk through a day.
+| Where | What happens | The chemistry |
+| fireplace | wood becomes ash and smoke | burning |
+| bread oven | the dough rises | yeast makes a gas |
+| bathroom | soap takes the oil away | one end of soap loves oil, the other water |
+| bicycle | the chain becomes brown | rusting |
+| field | fertiliser feeds the maize | plants take in substances through the roots |
+| pit latrine | ash on top, less smell | ash hinders the germs |
+| clinic | ORS for diarrhoea | sugar and salt in the right amount |
+
+> Real life: **ORS** is perhaps the best chemistry in the world. It has saved more than fifty million children. In an emergency without a packet: 1 litre of clean water, **6 level teaspoons** of sugar and **half** a level teaspoon of salt. Not more salt! Taste it: it must not be saltier than tears. And then go to the clinic.
+
+## Work with chemistry
+Pharmacist, nurse, doctor, farmer, brewer, teacher, soap maker, painter, water tester at the Water Board, miner, engineer at the cement works, and the police officer who finds out what a white powder is.
+[picture: chemistry-jobs | Each of them uses chemistry at work. | Four people: a pharmacist with tablets, a farmer with a bag of fertiliser, a water tester with a bottle, and a soap maker with bars of soap]
+> Imagine: two women sell soap at the market. Both buy oil and caustic soda. One mixes "by feeling": sometimes the soap burns the skin, sometimes it stays soft. The other has learned to **weigh**, to write down, and to test. Her soap is good each time. After a year she has a shop. This is the difference that chemistry makes.
+
+> Stop and think: find three things in your kitchen that **change into something new** when they are used.
+Answer: For example: wood becomes ash, dough becomes bread, milk becomes sour milk, an iron pan becomes rusty. Cutting a tomato does not count; it stays tomato.
+[exercise]
+Q: What makes bread dough rise?
+a) the salt
+b) a gas that yeast makes
+c) the heat of the hand
+A: b
+Why: The yeast eats sugar and gives off carbon dioxide.
+
+Q: How many level teaspoons of sugar are in 1 litre of home-made ORS?
+A: 6
+Why: And half a level teaspoon of salt.
+
+Q: Who needs chemistry at work?
+a) only people in factories
+b) nobody in a village
+c) a farmer, a nurse and a soap maker
+A: c
+Why: All three work with substances each day.
+
+Q: Why should the soap maker weigh the caustic soda?
+a) Too much of it burns the skin
+b) It looks nicer
+c) So that it smells good
+A: a
+Why: Chemistry needs the right amounts.
+[/exercise]
+# 3. The language of the label
+Chemicals come from all countries. So the danger signs are **pictures**. Learn them like the letters of the alphabet.
+[picture: chemistry-signs | The same signs in Blantyre, in Berlin and in Beijing. | Six danger signs: flame for flammable, skull for toxic, liquid on hand for corrosive, flame over a circle for oxidising, exclamation mark for irritant, dead tree and fish for harm to nature]
+| Sign | Word | For example | What you do |
+| flame | **flammable** | petrol, spirit, spray cans | no fire near it |
+| skull | **toxic** | rat poison, farm sprays | gloves, never taste, lock it away |
+| liquid on a hand | **corrosive** | battery acid, caustic soda | gloves, glasses, rinse at once |
+| flame over a circle | **oxidising** | pool chlorine, some fertiliser | keep away from things that burn |
+| ! | **irritant** | bleach, some glues | not on the skin, fresh air |
+| tree and fish | harms **nature** | pesticides | never into the river |
+
+> Think of: a dog with a sign at the gate: "Beware of the dog". The dog is not evil. But you should know that it is there *before* you open the gate. A danger sign tells you the same: you may come in, but now you know how.
+
+[picture: chemistry-bottle | Which one is the drink? A child cannot know. | Two equal drink bottles, one with a real drink and one with paraffin; a small child reaches for them; beside them the paraffin in its own can with a label, high on a shelf]
+## Four laws for chemicals at home
+1. **Never** put a chemical into a drink bottle. A child sees only the Fanta.
+2. Keep it in its own bottle with its label, high up and locked away.
+3. Never mix cleaning things. **Bleach and toilet cleaner** together make a poisonous gas, chlorine.
+4. Never use an empty pesticide can for water or food, however well you wash it. Make holes in it.
+
+> Stop and think: a can has a skull and a flame on it. Name three things that you would not do with it.
+Answer: Not smoke or cook near it, not touch it with bare hands or taste it, not pour it into another bottle, not keep it where children can reach it.
+[exercise]
+Q: What does the sign "liquid on a hand" mean?
+a) Wash your hands first
+b) It eats into the skin
+c) It is good for the skin
+A: b
+Why: The word for it is corrosive.
+
+Q: Which word means "catches fire easily"?
+a) flammable
+b) toxic
+c) irritant
+A: a
+Why: For example petrol and spirit.
+
+Q: Why must paraffin never be kept in a soft drink bottle?
+a) The bottle melts
+b) It loses its strength
+c) Somebody may drink it
+A: c
+Why: It goes into the lungs and can kill a child.
+
+Q: What happens when bleach is mixed with an acid toilet cleaner?
+a) It cleans better
+b) A poisonous gas is made
+c) Nothing
+A: b
+Why: Chlorine. Open all windows and go out at once.
+[/exercise]
+# 4. The flame of the laboratory
+The **Bunsen burner** is the cooker of the chemist. Its secret is a small **hole** at the bottom, the *air hole*, with a ring that you can turn.
+[picture: chemistry-burner | Hole closed: yellow. Hole open: blue and hot. | Two Bunsen burners: one with the air hole closed and a yellow waving flame, one with it open and a blue flame with an inner cone; parts labelled chimney, air hole, collar, base, gas tube]
+| | Air hole **closed** | Air hole **open** |
+| Colour | yellow, bright | blue, hardly to be seen |
+| Heat | not so hot | very hot |
+| Soot? | yes, makes the glass black | no |
+| Used for | a rest: "I am here!" | heating |
+
+Why? With more air the gas burns **completely**. With too little air some carbon stays over. It glows yellow, and sits down as black soot on your pot.
+
+> Imagine: a class that gets too little food: half of the work is left undone. So the flame with too little air: it does not finish its work, and leaves the black rest behind. A smoky, yellow cooking fire tells you: "Give me more air!"
+
+## Lighting it: step by step
+1. Long hair back, sleeves up, papers away.
+2. **Close** the air hole.
+3. **First light the match**, and hold it above the chimney.
+4. **Then** turn on the gas. (The other way round, a cloud of gas gathers and goes bang.)
+5. Open the air hole for the blue flame when you want to heat.
+6. Between two jobs: back to yellow. Everybody sees it.
+
+## Heating a test tube
+- Hold it with a **holder**, near the top, at a slant.
+- The mouth points **away** from you and from everybody else.
+- Not more than a third full.
+- Move it to and fro in the flame, so that it does not shoot out.
+
+The hottest place is just **above the inner blue cone**, and not down at the burner.
+
+> Stop and think: your pot at home becomes black outside. What does this say about the fire, and what can you do?
+Answer: The wood burns with too little air and leaves soot. Use dry wood, not too much at once, and raise it a little so that air gets in from below.
+[exercise]
+Q: Which flame do you use for heating?
+a) yellow, air hole closed
+b) blue, air hole open
+c) yellow, air hole open
+A: b
+Why: It is hotter and makes no soot.
+
+Q: What comes first when you light a burner?
+a) Light the match
+b) Turn on the gas
+c) Open the air hole
+A: a
+Why: If the gas came first, it would gather and explode.
+
+Q: Where is the hottest place of the blue flame?
+a) at the very bottom
+b) inside the inner cone
+c) just above the inner cone
+A: c
+Why: Inside the cone there is gas that does not yet burn.
+
+Q: Where must the mouth of a hot test tube point?
+a) to yourself, so that you can see
+b) away from all people
+c) straight up
+A: b
+Why: The hot liquid can shoot out.
+[/exercise]
+# 5. Rules, and what to do when it goes wrong
+## The ten rules
+1. Only with the teacher. Only the experiment that was set.
+2. **Read** the label **twice**: before you take the bottle, and before you pour.
+3. **Glasses** for your eyes. Always.
+4. Never taste. Never eat or drink there.
+5. Smelling: with the hand, **fan** a little of it to your nose. Never put your nose over it.
+6. Take only a **little**.
+7. Never pour anything **back** into the bottle. It would spoil the whole bottle.
+8. Acid into water, drop by drop. **Never** water into acid! It spits.
+9. Broken things and accidents: tell the teacher at once.
+10. At the end: clean up, wash your hands.
+[picture: chemistry-smell | Fan a little to your nose. Never put your nose over it. | Left, crossed out: a person with the nose over a tube; right: a person holds the tube away and fans the smell with the hand]
+## First help
+| What happened | What you do at once |
+| on the **skin** | much running water, 15 minutes, take off wet clothes |
+| in the **eye** | hold it open under gently running water, 15 minutes; then clinic |
+| **swallowed** | do **not** make them vomit! Rinse the mouth, clinic, take the bottle along |
+| gas **breathed in** | out into fresh air |
+| clothes burn | stop, drop, roll; blanket |
+| hot glass touched | cold water, 20 minutes |
+
+> Remember: Why no vomiting? What burned on the way **down** would burn a second time on the way **up**. And paraffin would get into the lungs.
+
+> Stop and think: a child has drunk a little paraffin. The grandmother wants to give milk with oil, so that it vomits. What do you say?
+Answer: No, please do not! If the child vomits, paraffin gets into the lungs, and this is the real danger. Rinse the mouth, keep the child upright, and go to hospital at once, with the bottle.
+[exercise]
+Q: How do you smell a chemical?
+a) Fan a little to your nose with your hand
+b) Put your nose over the bottle
+c) Taste it first
+A: a
+Why: So only a little of it reaches you.
+
+Q: What is right when you mix acid and water?
+a) Pour water into acid
+b) Pour both at the same time
+c) Pour acid slowly into water
+A: c
+Why: Otherwise it boils up and spits.
+
+Q: For how many minutes do you rinse an eye with a chemical in it?
+A: 15 minutes
+Why: It feels long. But the eye is worth it.
+
+Q: Too much powder was taken out. What do you do with the rest?
+a) Put it back into the bottle
+b) Give it to the teacher
+c) Pour it into the sink
+A: b
+Why: Put back, it could make the whole bottle dirty.
+[/exercise]
+# Practical: Which flame is best for heating?
+## What you want to find out
+With which flame water gets hot sooner, and which one makes soot.
+
+## Keep safe
+- Glasses on, hair tied back, papers away. First the match, then the gas.
+- Use a holder or tongs. Hot glass looks like cold glass!
+
+## What you need
+Bunsen burner, tripod, gauze, two equal beakers, measuring cylinder, thermometer, stop-watch, a white plate or a piece of broken tile, tongs.
+
+**No laboratory?** Two candles or two small charcoal stoves: one with its air opening free, the other with the opening half closed by a stone. Two equal tins, and a white piece of tile to look for soot. Do it outside, for smoke and gas from charcoal are poisonous in a closed room.
+
+## What you do
+1. Light the burner with the air hole **closed**. With the tongs hold the tile into the yellow flame for 5 seconds. Look at it.
+2. Open the air hole. Do the same with a clean place on the tile.
+3. Measure 100 ml of water into a beaker. Read its temperature.
+4. Heat it with the **yellow** flame for 3 minutes. Read again.
+5. Take a fresh beaker with 100 ml. Heat it with the **blue** flame for 3 minutes, without turning the gas up or down. Read.
+[picture: chemistry-soot | Five seconds in each flame, then look at the tile. | Two tiles held with tongs into a yellow flame and a blue flame; the first has a black spot, the second stays white]
+## What you write down
+| | Yellow flame | Blue flame |
+| Colour of the tile | | |
+| Temperature at the start (°C) | | |
+| After 3 minutes (°C) | | |
+| Rise (°C) | | |
+
+## What it tells you
+The yellow flame leaves black soot, the blue one none. The water gets hotter with the blue flame in the same time. So the blue flame gives more heat from the same gas, because all of it is burned.
+
+## What can go wrong
+- The gas was turned up between the two. Then it is not a fair test.
+- The flame was blown to the side by the wind. *Better:* close the window or put a board beside it.
+- The thermometer touched the bottom. *Better:* hold it in the middle of the water.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| "chemicals are always bad" | everything is a chemical | which one, and how much? |
+| gas first, then the match | **match first** | or a cloud of gas explodes |
+| heating with the yellow flame | with the **blue** one | hotter, no soot |
+| water into acid | acid into **water** | or it spits |
+| making a child vomit after paraffin | never; **clinic** | it gets into the lungs |
+| rest back into the bottle | give it away | the bottle would become dirty |
+# Where you will meet it
+- **On the farm:** read the sign and the amount on the label. Wind from behind, long sleeves, wash afterwards, and no children near.
+- **In the kitchen:** soot on the pot = give the fire more air.
+- **In the bedroom:** never sleep with a charcoal stove inside. It makes carbon monoxide, a gas without any smell that kills.
+- **Later:** soap, candles, paint and dried fruit are small businesses that begin with chemistry.
+# In short
+- Chemistry: what things are made of, what they are like, how they change.
+- Branches: organic, inorganic, physical, analytical, biochemistry.
+- Signs: flammable, toxic, corrosive, oxidising, irritant, harms nature.
+- Burner: match first, then gas. Blue for heating, yellow for the break.
+- Glasses on, read twice, never taste, acid into water.
+- Skin and eye: 15 minutes of water. Swallowed: no vomiting, clinic.
+
+Now go through your house with a grown-up. Is there anything dangerous in a drink bottle? Put it right today.
+[end exercise]
+Q: Which question does a chemist ask?
+a) Who built it?
+b) What is it made of?
+c) How much does it cost?
+A: b
+Why: And then: what is it like, how does it change, what can I use it for?
+
+Q: Which one is studied in inorganic chemistry?
+a) salt
+b) cooking oil
+c) plastic
+A: a
+Why: Oil and plastic contain carbon from living things.
+
+Q: A bottle shows a dead tree and a dead fish. What must you never do?
+a) Keep it in the shade
+b) Read the label
+c) Pour the rest into the river
+A: c
+Why: It kills fish and other living things.
+
+Q: What is the word for "poisonous"?
+a) oxidising
+b) toxic
+c) corrosive
+A: b
+Why: Its sign is the skull.
+
+Q: The flame is yellow and makes the glass black. What do you do?
+a) Open the air hole
+b) Turn the gas up
+c) Close the air hole
+A: a
+Why: With more air the gas burns completely.
+
+Q: How full may a test tube be for heating?
+a) quite full
+b) half full at least
+c) not more than a third
+A: c
+Why: So that it does not boil over.
+
+Q: Which order is right?
+a) gas, match, open the hole
+b) match, gas, open the hole
+c) open the hole, gas, match
+A: b
+Why: The match must be there before the gas.
+
+Q: Battery acid has splashed on an arm. What is first?
+a) much running water
+b) a bandage
+c) soap powder
+A: a
+Why: For at least 15 minutes, and take off the wet shirt.
+
+Q: The water rose from 24 °C to 61 °C. By how many degrees did it get warmer?
+A: 37
+Why: 61 − 24 = 37.
+
+Q: How many level teaspoons of salt are in 1 litre of home-made ORS?
+A: 0.5
+Why: Half a teaspoon. More salt is dangerous for a child.
+
+Q: Complete: A substance that eats into skin and metal is called ___.
+A: corrosive
+Why: For example battery acid and caustic soda.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Work alone. You see your marks when you have finished.
+
+Q: Which sentence is right?
+a) Only factories use chemicals
+b) Chemicals are always poison
+c) Salt and water are chemicals
+A: c
+Why: Every substance is one.
+
+Q: A chemist finds out how much iron is in a sample of water. Which branch is this?
+a) organic chemistry
+b) analytical chemistry
+c) biochemistry
+A: b
+Why: What is in it, and how much?
+
+Q: How you digest nsima belongs to …
+a) biochemistry
+b) inorganic chemistry
+c) no branch of chemistry
+A: a
+Why: It is chemistry in a living thing.
+
+Q: Pool chlorine carries a sign with a flame over a circle. What does it mean?
+a) It is cold
+b) It makes other things burn more strongly
+c) It is harmless
+A: b
+Why: The word is oxidising.
+
+Q: Which bottle needs the sign "flammable"?
+a) vinegar
+b) salt water
+c) methylated spirit
+A: c
+Why: It catches fire very easily.
+
+Q: The air hole of a burner is closed. What does the flame look like?
+a) yellow and waving
+b) blue and roaring
+c) green
+A: a
+Why: Too little air, so carbon glows yellow.
+
+Q: Why do we use the yellow flame during a break?
+a) It is cheaper
+b) Everybody can see it
+c) It is the hottest
+A: b
+Why: The blue one is hard to see, and somebody could reach into it.
+
+Q: Somebody has swallowed battery acid. What is **wrong**?
+a) going to hospital at once
+b) rinsing the mouth
+c) making them vomit
+A: c
+Why: It would burn the throat a second time.
+
+Q: A label should be read …
+a) twice, before taking and before pouring
+b) only when the bottle is empty
+c) only by the teacher
+A: a
+Why: Two bottles can look the same.
+
+Q: Why is sleeping beside a charcoal stove deadly?
+a) It uses up the blankets
+b) It gives off carbon monoxide
+c) It makes the air wet
+A: b
+Why: A gas that you can neither see nor smell.
+
+Q: With a yellow flame the water got warmer by 18 degrees, with a blue one by 45 degrees. How many times as much is that?
+A: 2.5
+Why: 45 ÷ 18 = 2.5.
+
+Q: Complete: Always pour the acid slowly into the ___.
+A: water
+Why: Never the other way round.
+[/quiz]
+[assignment]
+Instructions: Write in full sentences and with your own words. Total: 28 marks.
+
+Q: Explain what chemistry is. Then name three branches, and for each one thing that it studies. [5]
+A: The study of substances, what they are made of (1) and how they change (1). Three branches, each with a fitting example (1 each).
+
+Q: Look at the bottles, tins and packets **at home, in the shop or on the farm**. Find four with a danger sign or a warning. Write a table: name, sign or warning, where it is kept, and where it should be kept. [8]
+A: For each of the four: name with the right sign or warning (1), and a place that makes sense: in its own bottle, high up, locked, away from food and fire (1).
+
+Q: Draw a Bunsen burner and name five of its parts. Draw the blue flame on it and mark the hottest place. [6]
+Paper: blank
+A: Chimney, air hole, collar, base, gas tube: half a mark each, and a clear drawing (3 together). Blue flame with an inner cone (1). Hottest place marked just above the inner cone (2).
+
+Q: Describe step by step how you light a Bunsen burner, and give the reason for the order. [4]
+A: Close the air hole (1). Light the match and hold it over the chimney (1). Then turn on the gas (1). If the gas came first, it would gather and explode (1).
+
+Q: Write a short notice in **Chichewa or English** for the wall of a shop that sells paraffin and farm sprays. It should tell customers in simple words how to keep these things safely. [5]
+A: At least four true pieces of advice (4), for example: not in drink bottles, out of reach of children, not near fire, not near food, wash your hands, do not use the empty can again. Simple and friendly words (1).
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Total: 20 marks.
+
+Q: Two groups heated 100 ml of water. Copy the table and work out the rise in temperature.
+
+| Flame | Start (°C) | After 3 min (°C) | Rise (°C) |
+| yellow | 23 | 44 | |
+| blue | 22 | 71 | |
+ [2]
+A: Yellow 21 degrees (1). Blue 49 degrees (1).
+
+Q: Which flame is better for heating? Give **two** reasons from the experiment. [3]
+A: The blue one (1). It warms the water more in the same time (1). It makes no soot (1).
+
+Q: Name three things that had to be the same in both tests. [3]
+A: Any three: amount of water, kind of beaker, time, amount of gas, height above the flame (1 each).
+
+Q: Explain why the yellow flame makes soot. [3]
+A: The air hole is closed, so there is too little air (1). The gas does not burn completely (1). Carbon is left over as a black powder (1).
+
+Q: Describe how you heat a liquid in a test tube safely. [5]
+A: Glasses on (1). Not more than a third full (1). Hold it with a holder near the top (1), at a slant, with the mouth away from people (1). Move it to and fro in the flame (1).
+
+Q: During the practical a student gets a drop of acid in the eye. Write down what you do. [4]
+A: Call the teacher (1). Hold the eye open under gently running water (1) for at least 15 minutes (1). Then go to the clinic (1).
+[/practical questions]

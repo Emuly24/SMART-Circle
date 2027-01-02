@@ -121,6 +121,9 @@ final class ReadyNotesTest extends TestCase
         self::assertSame($practicals[0] !== [], isset($n['work']['practical questions']));
         foreach ($n['work'] as $name => $w) {
             self::assertNotSame('', $w['instructions'], $name);
+            if (preg_match('/Total: (\d+) marks/', $w['instructions'], $sum) === 1 || preg_match('/^(\d+) questions/', $w['instructions'], $sum) === 1) {
+                self::assertSame((int) $sum[1], array_sum(array_column($w['questions'], 'marks')), $name . ': the marks add up');
+            }
             self::assertSame(count($w['questions']), count(array_unique(array_column($w['questions'], 'prompt'))), $name);
             foreach ($w['questions'] as $q) {
                 self::assertSame([], QuestionForm::validate(['form' => $form, 'subject' => $subject] + $q)['errors'], $q['prompt']);
