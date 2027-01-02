@@ -1,0 +1,487 @@
+Title: How much, and which way? Scalars and vectors
+Topic: Scalars and Vectors
+Summary: 3 + 4 is not always 7. If two people pull a stuck cow, it matters which way each one pulls. We learn to draw forces as arrows, to add them on paper and by calculation, and to split one arrow into two that are easier to handle.
+Objectives:
+- Tell scalar and vector quantities apart, with examples
+- Represent a vector by an arrow drawn to scale
+- Add vectors along one line and at right angles
+- Find a resultant with the parallelogram or triangle, and by calculation
+- Split a vector into two components
+===
+# Why this matters to you
+A minibus is stuck in the mud near Chikwawa. Ten strong people want to help. Five push at the back, and five, full of good will, push at the front. What happens? Nothing at all. Ten people sweat, and the bus stands still. With only **three** at the back it would be out long ago.
+
+It is not enough to be strong. One must also push in the right **direction**.
+
+On the Shire a canoe wants to cross to the other side. The paddler aims straight at the big tree over there. But the river is flowing. And the canoe lands 200 metres further down. Was the paddler too weak? No. The paddler forgot that **two** movements add up.
+
+An aeroplane from Lilongwe to Blantyre with wind from the side, a load on two ropes, a ladder against the wall, a sack that is pulled up a slope: in all of these things one must ask **two** questions: *how much?* and *which way?* Quantities that need both answers are called **vectors**. They have their own way of adding, and today you will learn it.
+[picture: vec-bus | Ten people, and nothing moves. The direction counts too. | A minibus in the mud; people push from the left and from the right with equally long arrows towards each other]
+# Before we start
+## What is this topic about?
+> Imagine: somebody asks you the way to the clinic. You say, "Two kilometres." Is this an answer? No! "Two kilometres **towards the church**" is an answer. But if somebody asks how much sugar you want, then "two spoons" is enough. Nobody asks, "Two spoons to the north?" So there are things with a direction, and things without.
+
+## What you need from before
+- Force in newtons, mass in kilograms.
+- Measuring with a ruler and a protractor.
+- Pythagoras: in a right-angled triangle a^2 + b^2 = c^2.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| scalar | only how much |
+| vector | how much **and** which way |
+| magnitude | the size, the "how much" |
+| resultant | one single arrow that does the work of all |
+| equilibrium | all arrows cancel out: nothing changes |
+| component | a part of an arrow in a chosen direction |
+| scale | for example 1 cm stands for 10 N |
+# 1. With or without a direction?
+| Scalars (only size) | Vectors (size and direction) |
+| mass: 50 kg | **weight**: 500 N downwards |
+| distance: 5 km | **displacement**: 5 km to the north |
+| speed: 60 km/h | **velocity**: 60 km/h to the east |
+| time: 3 hours | **acceleration** |
+| temperature, energy, volume, density | **force**, momentum |
+[picture: vec-walk | 7 km on foot. But only 5 km away from home. | A walk from home 3 km east and then 4 km north; the straight arrow from home to the end is 5 km long]
+**Distance and displacement:** Maria walks 3 km to the east, and then 4 km to the north. The feet say: **7 km** (distance, a scalar). A bird that flies straight from home says: **5 km** (displacement, a vector). And if Maria walks home again? Distance 14 km, displacement **0**!
+
+> Think of: a dog that runs about the house the whole day. In the evening it lies in front of the door again. Its distance: perhaps 10 km. Its displacement: zero. The legs count the distance, the map counts the displacement.
+
+> Careful: **Mass** is a scalar, but **weight** is a vector, for it is a force, and always pulls downwards.
+
+> Stop and think: a runner runs once round the football field, 400 m, and stops at the start. What are the distance and the displacement?
+Answer: Distance **400 m**, displacement **0 m**.
+[exercise]
+Q: Which of these is a vector?
+a) mass
+b) force
+c) time
+A: b
+Why: A force always has a direction.
+
+Q: Which of these is a scalar?
+a) temperature
+b) velocity
+c) weight
+A: a
+Why: Nobody asks "30 degrees in which direction?"
+
+Q: You walk 8 km to the south and 3 km back to the north. What is your displacement, in km to the south?
+A: 5 km
+Why: 8 − 3.
+
+Q: And what distance have you walked, in km?
+A: 11 km
+Why: 8 + 3.
+[/exercise]
+# 2. A vector is an arrow
+One draws a vector as an **arrow**:
+- its **length** shows how much (with a scale),
+- its **head** shows which way.
+
+With the scale **1 cm = 10 N** a force of 40 N to the right is an arrow of 4 cm to the right. Write the scale beside the drawing, **always**.
+
+**Along one line** it is easy:
+- **Same direction:** add. 30 N and 20 N to the right: 50 N to the right.
+- **Against each other:** take away. 30 N to the right and 20 N to the left: 10 N to the **right**. The larger one wins.
+[picture: vec-line | Same way: add. Against each other: take away. | Above two arrows of 30 N and 20 N one behind the other, together 50 N; below 30 N to the right and 20 N to the left, left over 10 N to the right]
+One single force that has the same effect as all of them together is called the **resultant**.
+
+If the resultant is **zero**, the thing is in **equilibrium**: it stays as it is. It lies still, or it goes on at the same speed.
+
+> Imagine: a tug-of-war. Left 800 N, right 800 N. Everybody is red in the face, and the knot in the middle does not move by one centimetre. The resultant is 0. Now one person on the left sneezes: 700 N against 800 N. The knot moves to the right, as if only **one** person were pulling with 100 N.
+
+> Try it: a cart is pulled by an ox with 400 N forwards. Friction pulls with 150 N backwards. What is the resultant?
+Answer: 400 − 150 = **250 N forwards**.
+[exercise]
+Q: 35 N and 25 N act in the same direction. What is the resultant, in N?
+A: 60 N
+Why: Add them.
+
+Q: 90 N act to the left and 120 N to the right. What is the resultant to the right, in N?
+A: 30 N
+Why: 120 − 90.
+
+Q: The scale is 1 cm = 20 N. How long is the arrow for 70 N, in cm?
+A: 3.5 cm
+Why: 70 ÷ 20.
+
+Q: All forces on a book cancel out. What do we call this?
+a) a component
+b) a scale
+c) equilibrium
+A: c
+Why: The resultant is zero.
+[/exercise]
+# 3. At right angles: 3 + 4 = 5
+Two children pull a box. One pulls with **30 N to the east**, and the other with **40 N to the north**. Where does the box go, and with what force?
+
+It goes neither east nor north, but **between** them, and nearer to the stronger one.
+
+**On paper (parallelogram):**
+1. Scale: 1 cm = 10 N.
+2. Draw both arrows from **one** point: 3 cm to the right, 4 cm up.
+3. Draw the two other sides, so that there is a rectangle.
+4. The **diagonal** from the starting point is the resultant. Measure it: 5 cm. So 50 N.
+5. Measure the angle with a protractor: 53° from the east.
+[picture: vec-rect | The diagonal is the resultant: 50 N, and not 70 N. | Two arrows from one point, 30 N to the right and 40 N up; completed to a rectangle; the diagonal 50 N with the angle 53 degrees]
+**By calculation (Pythagoras):**
+= R^2 = 30^2 + 40^2 = 900 + 1600 = 2500
+= R = sqrt(2500) = 50 N
+**The angle:** tan(angle) = opposite ÷ adjacent = 40 ÷ 30 = 1.33, so the angle is 53°.
+
+> Example: A canoe is paddled straight across at 4 m/s. The river flows at 3 m/s. How fast does it really go?
+1. Right angle: R^2 = 4^2 + 3^2 = 16 + 9 = 25
+2. R = **5 m/s**, slanting down the river
+3. The river is 80 m wide. Time = 80 ÷ 4 = 20 s. In this time the river carries it 3 × 20 = **60 m** down.
+[picture: vec-river | You aim at the tree. The river takes you with it. | A river from above; a canoe with an arrow 4 m/s straight across, an arrow 3 m/s of the river, and the real way as the diagonal 5 m/s]
+Remember the friendly triples: **3-4-5**, 6-8-10, 5-12-13. Examiners love them!
+
+> Think of: two dogs on leads. One wants to the butcher's, the other to the river. You are going to neither of them. You are going somewhere in between, and nearer to the stronger dog.
+
+> Stop and think: 6 N to the north and 8 N to the east. How large is the resultant?
+Answer: 36 + 64 = 100, and the root is **10 N**.
+[exercise]
+Q: 5 N and 12 N act at right angles. What is the resultant, in N?
+A: 13 N
+Why: 25 + 144 = 169.
+
+Q: 9 N to the east and 12 N to the north: what is the resultant, in N?
+A: 15 N
+Why: 81 + 144 = 225.
+
+Q: Which line of the rectangle is the resultant?
+a) the longer side
+b) the diagonal from the common starting point
+c) the other diagonal
+A: b
+Why: It shows where the thing really goes.
+
+Q: A bird flies at 8 m/s to the north. The wind blows at 6 m/s to the east. How fast is it over the ground, in m/s?
+A: 10 m/s
+Why: 64 + 36 = 100.
+[/exercise]
+# 4. Any angle: parallelogram and triangle
+What if the angle is not 90°, but 60°? Then Pythagoras does not help. But **drawing always helps**.
+
+**Parallelogram:** draw both arrows from one point, with the right angle between them. Complete it with two parallel lines. Diagonal = resultant.
+
+**Triangle (head to tail):** draw the first arrow. At its **head** begin the second one. The line from the very first beginning to the very last end is the resultant. It works for three, four, ten forces as well!
+[picture: vec-para | Two ways to draw, one result. | Left a parallelogram with two arrows of 50 N and 30 N at 60 degrees and the diagonal 70 N; right the same arrows head to tail as a triangle]
+> Example: 50 N and 30 N with 60° between them. Scale 1 cm = 10 N: arrows of 5 cm and 3 cm. The diagonal measures **7 cm**: so 70 N.
+
+**What can come out?** The smaller the angle, the larger the resultant:
+| Angle between 50 N and 30 N | Resultant |
+| 0° (same direction) | 80 N, the most |
+| 60° | 70 N |
+| 90° | 58 N |
+| 120° | 44 N |
+| 180° (against each other) | 20 N, the least |
+
+**Three forces in equilibrium:** if a thing hangs still on two ropes, the arrows head to tail make a **closed triangle**. You come back to where you began: resultant 0.
+
+> Imagine: a treasure map. "30 steps to the big tree, then 50 to the rock, then 20 to the well." If you draw these arrows one behind the other, the straight line from the beginning to the end shows the short way to the treasure. This is the triangle rule.
+
+> Try it: can 50 N and 30 N together give 90 N? And 10 N?
+Answer: **Neither.** At the most 80 N (the same direction), and at the least 20 N (against each other).
+[exercise]
+Q: What is the largest resultant of 40 N and 15 N, in N?
+A: 55 N
+Why: Both in the same direction.
+
+Q: And what is the smallest, in N?
+A: 25 N
+Why: Against each other.
+
+Q: How does one draw the triangle rule?
+a) Both arrows from one point
+b) The second arrow begins at the head of the first
+c) The two heads touch
+A: b
+Why: Like a way with two parts.
+
+Q: The angle between two forces gets larger. What happens to the resultant?
+a) It gets smaller
+b) It gets larger
+c) It stays the same
+A: a
+Why: They work more and more against each other.
+[/exercise]
+# 5. One arrow becomes two: components
+Now the other way round. Aaron pulls a sack over the ground with a rope. The rope slants upwards. Of his 100 N only a **part** pulls forwards. Another part lifts the sack a little.
+
+These two parts are called **components**. One asks: how long is the **shadow** of the arrow on the ground, and how long is it on the wall?
+= horizontal: F x cos(angle)
+= vertical: F x sin(angle)
+The angle is measured from the ground.
+[picture: vec-comp | One slanting arrow, two shadows: forwards and upwards. | A hand pulls a sack with a rope at 30 degrees to the ground; the arrow of 100 N is split into 87 N forwards and 50 N upwards]
+> Example: 100 N at 30° to the ground.
+1. Forwards: 100 × cos 30° = 100 × 0.87 = **87 N**
+2. Upwards: 100 × sin 30° = 100 × 0.5 = **50 N**
+3. Check: 87^2 + 50^2 = 7 569 + 2 500 = 10 069, about 100^2. Right!
+
+Here are the numbers that one needs most:
+| Angle | cos | sin |
+| 0° | 1 | 0 |
+| 30° | 0.87 | 0.5 |
+| 45° | 0.71 | 0.71 |
+| 60° | 0.5 | 0.87 |
+| 90° | 0 | 1 |
+
+**What is it good for?** The flatter the rope, the more goes forwards. If you hold it straight up, 0 N go forwards, and you can pull until the evening!
+
+> Think of: a torch high above a slanting stick. On the ground you see its shadow. Hold the stick flat: a long shadow. Hold it upright: nearly no shadow. The shadow on the ground is the horizontal component.
+
+## Slowly, once more: on a slope
+A box of 200 N stands on a slope of 30°. Its weight pulls straight **down**. But it cannot fall through the board. So what does the weight do? Two things at the same time:
+- it presses the box **onto** the board: 200 × cos 30° = 174 N
+- it pulls the box **down along** the board: 200 × sin 30° = 100 N
+
+So to hold it you need only **100 N**, and not 200. This is why people roll heavy drums up a plank instead of lifting them. And the steeper the slope, the larger the part that pulls down: at 90° it is the whole weight, for then the box is simply falling.
+
+Here *sin* belongs to the part **along** the slope. Many mix this up. Ask yourself: what if the slope were flat (0°)? Then nothing should pull it down. sin 0° = 0. Right! So the part along it must have the sine.
+
+> Real life: When washing is hung on a line that has been pulled very tight, the line can break, even if the shirts weigh only 20 N. With a nearly flat line each side points almost only sideways. So it has to pull enormously, so that its small upward part can carry the shirts. So let a washing line hang down a little!
+
+> Stop and think: 60 N pull at 60° to the ground. How much goes forwards?
+Answer: 60 × cos 60° = 60 × 0.5 = **30 N**.
+[exercise]
+Q: 80 N act at 60° to the ground. What is the horizontal component, in N? (cos 60° = 0.5)
+A: 40 N
+Why: 80 × 0.5.
+
+Q: 80 N act at 30° to the ground. What is the vertical component, in N? (sin 30° = 0.5)
+A: 40 N
+Why: 80 × 0.5.
+
+Q: A rope is held straight up. What is its horizontal component?
+a) the whole force
+b) half of it
+c) zero
+A: c
+Why: cos 90° = 0.
+
+Q: A box of 500 N stands on a slope of 30°. What force pulls it down along the slope, in N? (sin 30° = 0.5)
+A: 250 N
+Why: 500 × 0.5.
+[/exercise]
+# Practical: Three strings, one point
+## What you want to find out
+Is the resultant that you draw really the one that nature makes? You test the parallelogram rule.
+## Keep safe
+Stretched rubber bands and springs can fly off: keep your eyes away, and let go slowly. Put a box under hanging weights so that nobody gets them on the foot.
+## What you need
+- three spring balances (or two balances and a weight)
+- three strings, tied to one small ring (or one knot)
+- a board with three nails, a sheet of paper, pencil, ruler, protractor
+
+**No laboratory?** Take three equal rubber bands. First hang weights on one of them, for example bags with 100 ml of water (1 N), and note how long it becomes: this is your spring balance. Or use the bands on a board with nails, and read the force from their length.
+## What you do
+1. Lay the paper under the ring. Hook a balance into each string, and pull so that the ring hangs quietly above the middle of the paper.
+2. Fasten the balances to the nails. The ring is now in equilibrium.
+3. Mark the middle of the ring, and the direction of each string with two dots. Write the force beside each.
+4. Take everything off, and draw the three lines through the middle.
+5. Scale: 1 cm = 1 N. Draw the three forces as arrows from the middle.
+6. Complete A and B to a **parallelogram**, and draw the diagonal.
+7. Compare the diagonal with force C: how long is it, and where does it point?
+8. Do it again with other angles.
+[picture: vec-practical | The diagonal of A and B is as long as C, and points the other way. | A board with a ring in the middle and three strings with spring balances A 6 N, B 8 N and C 10 N; the parallelogram drawn on paper; the diagonal dashed opposite C]
+## What you write down
+| | A (N) | B (N) | Angle between A and B | Diagonal (N) | C (N) |
+| 1st try | 6.0 | 8.0 | 90° | 10.0 | 9.9 |
+| 2nd try | 5.0 | 5.0 | 120° | 5.0 | 5.1 |
+| 3rd try | 5.0 | 3.0 | 60° | 7.0 | 6.9 |
+## What it tells you
+The diagonal is as **long** as C and points **exactly the other way**. So A and B together do the same as one single force, their resultant, and C holds it in balance.
+## What can go wrong
+- The balances do not show 0 when nothing hangs on them: zero error.
+- The strings rub on the paper, or are not at one height.
+- The marks for the direction are too near to the ring. Put them far out!
+- You forget the scale, or take different ones.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| 30 N and 40 N are always 70 N | only in the same direction | at 90° it is 50 N |
+| "the force is 20 N" | 20 N **to the left** | a vector needs its direction |
+| mass is a vector | **weight** is | mass has no direction |
+| resultant = the other diagonal | the one from the **common starting point** | the other one is the difference |
+| F × sin for the part along the ground | F × **cos** (angle from the ground) | flat rope: cos 0° = 1 |
+| no scale in the drawing | 1 cm = … N | otherwise nobody can read it |
+# Where you will meet it
+- **On the road:** pulling cars out, loads on ropes.
+- **On the lake and in the air:** boats and aeroplanes with a side wind.
+- **In building:** roofs, bridges, ladders.
+- **Next:** linear motion with velocity and acceleration; in Mathematics vectors with columns of numbers.
+# In short
+- Scalar: how much. Vector: how much and which way.
+- Draw an arrow with a scale.
+- Same way: add. Against: take away. At 90°: Pythagoras.
+- Any angle: parallelogram or head to tail.
+- Equilibrium: the resultant is zero.
+- Components: forwards F × cos, upwards F × sin.
+
+Now pull a bag over the floor with somebody, once with a flat string and once with a steep one, and explain why it does not go equally well.
+[end exercise]
+Q: 30 N to the east and 40 N to the north. What is the resultant, in N?
+A: 50 N
+Why: 900 + 1600 = 2500.
+
+Q: Which pair are both vectors?
+a) speed and mass
+b) force and velocity
+c) time and energy
+A: b
+Why: Both have a direction.
+
+Q: 65 N pull to the right and 40 N to the left. What is the resultant to the right, in N?
+A: 25 N
+Why: 65 − 40.
+
+Q: You walk 6 km to the east and then 8 km to the north. What is your displacement, in km?
+A: 10 km
+Why: 36 + 64 = 100.
+
+Q: Somebody runs three times round a field of 300 m. What is the displacement, in m?
+A: 0 m
+Why: Back at the start.
+
+Q: 200 N act at 60° to the ground. What is the horizontal part, in N? (cos 60° = 0.5)
+A: 100 N
+Why: 200 × 0.5.
+
+Q: A lamp hangs still on two strings. What is the resultant of all forces on it?
+a) as large as its weight
+b) twice its weight
+c) zero
+A: c
+Why: It is in equilibrium.
+
+Q: With 1 cm = 5 N an arrow is 7 cm long. What is the force, in N?
+A: 35 N
+Why: 7 × 5.
+
+Q: 20 N and 20 N can together give at the least …
+a) 0 N
+b) 20 N
+c) 40 N
+A: a
+Why: Exactly against each other.
+
+Q: A swimmer swims at 1.2 m/s across a river that flows at 0.5 m/s. How fast does the swimmer really move, in m/s?
+A: 1.3 m/s
+Why: 1.44 + 0.25 = 1.69.
+
+Q: What is the difference between speed and velocity?
+a) Speed is always larger
+b) Velocity also has a direction
+c) None
+A: b
+Why: Speed is a scalar.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: "The wind blows at 20 km/h from the south-east." What kind of quantity is this?
+a) a vector
+b) a scalar
+c) neither
+A: a
+Why: Size and direction are given.
+
+Q: Alice goes 9 km to the west and 4 km back. How large is the displacement, in km?
+A: 5 km
+Why: 9 − 4.
+
+Q: 7 N and 24 N act at right angles. What is the resultant, in N?
+A: 25 N
+Why: 49 + 576 = 625.
+
+Q: Three forces act along one line: 50 N and 30 N to the right, 65 N to the left. What is the resultant to the right, in N?
+A: 15 N
+Why: 80 − 65.
+
+Q: A force of 45 N is drawn as 9 cm. What does 1 cm stand for, in N?
+A: 5 N
+Why: 45 ÷ 9.
+
+Q: Which of these can 12 N and 5 N together not give?
+a) 13 N
+b) 7 N
+c) 18 N
+A: c
+Why: The largest is 17 N.
+
+Q: An aeroplane flies at 120 km/h to the south. The wind blows at 50 km/h to the west. How fast is it over the ground, in km/h?
+A: 130 km/h
+Why: 14 400 + 2 500 = 16 900.
+
+Q: A rope pulls a sledge with 50 N at 30° to the ground. What is the part that goes upwards, in N? (sin 30° = 0.5)
+A: 25 N
+Why: 50 × 0.5.
+
+Q: At which angle does a rope pull a sack forwards best, if it does not have to be lifted?
+a) 90°
+b) 45°
+c) 0°
+A: c
+Why: cos 0° = 1: the whole force.
+
+Q: Three forces drawn head to tail make a closed triangle. What does this mean?
+a) The drawing is wrong
+b) The resultant is zero
+c) The forces are equal
+A: b
+Why: One comes back to the beginning.
+
+Q: A box on a slope of 30° weighs 120 N. What force holds it, without friction, in N? (sin 30° = 0.5)
+A: 60 N
+Why: 120 × 0.5.
+
+Q: Why should a washing line hang down a little?
+a) With a flat line the pull in it becomes very large
+b) It dries faster
+c) The shirts get lighter
+A: a
+Why: Its small upward part must carry the weight.
+[/quiz]
+[assignment]
+Instructions: Use a ruler and a protractor. Write the scale. Total: 40 marks.
+
+Q: Make a table with five scalars and five vectors. Add for each vector an example with size and direction. [8]
+A: Five right scalars, such as mass, time, temperature, energy, volume (3). Five right vectors (3). Examples with size and direction (2).
+
+Q: Draw to scale and measure: 60 N and 40 N with an angle of 60° between them. What are the size and direction of the resultant? [9]
+Paper: blank
+A: Scale written (1). Arrows of the right length with 60° (3). Parallelogram completed (2). Diagonal about 87 N (2), about 23° from the 60 N (1).
+
+Q: A canoe is paddled straight across a river at 2.4 m/s. The river flows at 1.0 m/s and is 72 m wide. a) How fast does the canoe really go? b) How long does it need? c) How far down the river does it land? [9]
+A: a) 5.76 + 1.00 = 6.76; root 2.6 m/s (3). b) 72 ÷ 2.4 = 30 s (3). c) 1.0 × 30 = 30 m (3).
+
+Q: A suitcase is pulled with 80 N at 60° to the ground. Find both components. Then say what changes at 30°, and which is better for moving it. (cos 60° = 0.5, sin 60° = 0.87) [7]
+A: Forwards 40 N (2), upwards 69.6 N (2). At 30° it is the other way round: about 70 N forwards and 40 N upwards (2). 30° moves it better (1).
+
+Q: Look for three situations **at home, on the farm or on the road** where several forces act on one thing. Draw the arrows, and say where the resultant points. [7]
+Paper: blank
+A: Three sensible situations, for example an ox cart, a hanging lamp, a person who pushes a wheelbarrow (3). Arrows in the right direction (3). Resultant or "zero" (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 36 marks.
+
+Q: A ring is held still by three strings. A pulls with 3.0 N to the east, B with 4.0 N to the north. a) Draw A and B with the scale 1 cm = 0.5 N. b) Find the resultant by drawing. c) Check it by calculation. d) How strongly and in which direction must C pull? e) Name two sources of error in this experiment. [16]
+Paper: grid
+A: a) Arrows of 6 cm and 8 cm from one point (4). b) Diagonal 10 cm = 5.0 N, about 53° from the east (4). c) 9 + 16 = 25; root 5 N (2). d) 5.0 N, exactly the other way, to the south-west side (3). e) For example zero error, friction of the strings, marks too near (3).
+
+Q: A block was pulled up a board with a spring balance. The block weighs 10 N.
+
+| Angle | 0° | 15° | 30° | 45° | 60° | 90° |
+| Force to hold it (N) | 0 | 2.6 | 5.0 | 7.1 | 8.7 | 10.0 |
+
+a) Draw a graph of force against angle. b) At which angle is the force half the weight? c) How is the force calculated? Check it for 30°. d) Why is it 10 N at 90°? [14]
+Paper: grid
+A: a) Axes with units (2), points (3), smooth curve (1). b) At 30° (2). c) Weight × sin of the angle (2); 10 × 0.5 = 5.0 N (2). d) Then the block hangs freely and the board carries nothing (2).
+
+Q: You have two spring balances, string, paper and a stone that weighs 6 N. Describe how you show that two slanting strings can hold the stone, and that each of them may have to pull with more than 3 N. [6]
+A: Hang the stone on a knot with two strings, each on a spring balance (2). Read both forces at a small and at a large angle between the strings (1). Mark the directions on paper and draw the arrows to scale (1). The resultant of the two is always 6 N upwards (1); the flatter the strings, the more each one has to pull (1).
+[/practical questions]

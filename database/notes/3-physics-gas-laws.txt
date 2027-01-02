@@ -1,0 +1,483 @@
+Title: Squeeze it, heat it: the gas laws
+Topic: Gas Laws
+Summary: A bicycle pump gets hard to push, a tyre bursts in the sun, a balloon shrinks in the cold. Three people found three simple rules for this, and together they are one. We learn to use them step by step, always in kelvin.
+Objectives:
+- State Boyle's law, Charles' law and the pressure law
+- Explain each law with particles
+- Calculate with P1V1 = P2V2, V1/T1 = V2/T2 and P1/T1 = P2/T2
+- Use the combined gas law, with temperatures in kelvin
+- Draw and read the graphs of the gas laws
+===
+# Why this matters to you
+It is half past twelve, in Ngabu, in October. A bicycle is leaning against a wall, in the full sun. In the morning the owner pumped the tyre as hard as a stone. Suddenly: BANG! Everybody jumps. Nobody has touched it. What has happened?
+
+Your hands know another story. Close the end of a bicycle pump with your thumb, and push. At first it is easy. Then it gets harder and harder, and in the end you cannot push any further, however strong you are. You are fighting against **air**!
+
+And a diver knows a third one. Deep down in the lake a small bubble leaves the mouth. On its way up it gets larger and larger. Nobody blows into it.
+
+A gas has three things that one can measure: how much **room** it has, how hard it **pushes**, and how **hot** it is. If you change one, another one must change too. The rules for this are so simple that you can learn them in an afternoon, and so useful that no engine, no fridge, no gas cylinder and no weather forecast does without them.
+[picture: gas-life | Room, push and heat belong together. | Three panels: a tyre bursts in the sun; a hand pushes a closed pump; bubbles get larger on their way up from a diver]
+# Before we start
+## What is this topic about?
+> Imagine: twenty bees in a shoe box. They fly about and bump against the walls. Now make the box half as large: the walls are hit twice as often. Or warm the box up: the bees get faster, and bump harder. The box is the **volume**, the bumping is the **pressure**, the speed is the **temperature**. The bees are the particles of the gas. This one box explains the whole topic.
+
+## What you need from before
+- The pressure of a gas comes from particles that hit the walls.
+- Hotter means faster particles.
+- K = °C + 273.
+- An equation: what you do on one side, you do on the other.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| volume V | how much room the gas has, in cm^3, litres or m^3 |
+| pressure P | how hard it pushes, in Pa, kPa or atmospheres |
+| temperature T | how hot, **always in kelvin** |
+| constant | stays the same |
+| inversely proportional | one doubles, the other halves |
+| directly proportional | one doubles, the other doubles |
+| compress | press together |
+# 1. Boyle's law: less room, more push
+Robert Boyle (1662) kept the **temperature the same**, and changed only the room.
+
+*If the temperature of a fixed mass of gas stays the same, its pressure is **inversely proportional** to its volume.*
+= P_1 x V_1 = P_2 x V_2
+Little 1 means **before**, little 2 means **after**.
+[picture: gas-boyle | Half the room, twice as many hits, twice the pressure. | Three cylinders with the same eight particles: 12 litres and 1 atmosphere, 6 litres and 2, 3 litres and 4]
+**Why?** In half the room the particles reach the walls in half the time. So they hit **twice as often**. Twice the hits: twice the pressure.
+
+Look at the numbers: 12 × 1 = 12. 6 × 2 = 12. 3 × 4 = 12. The **product** always stays the same. That is the whole law.
+
+> Example: 200 cm^3 of gas at 100 kPa are pressed together to 50 cm^3. What is the pressure now?
+1. Write down what you know: P_1 = 100, V_1 = 200, V_2 = 50, P_2 = ?
+2. Law: 100 × 200 = P_2 × 50
+3. 20 000 = P_2 × 50
+4. Divide by 50: P_2 = **400 kPa**
+5. Does it make sense? A quarter of the room, four times the pressure. Yes!
+
+> Think of: a mattress for two. If four sleep on it, each one is pushed twice as often in the night. Less room for each, more bumping.
+
+**The bubble:** 40 m deep the water and the air press together with 5 atmospheres. A bubble of 2 cm^3 rises to the surface, where there is 1 atmosphere: 5 × 2 = 1 × V_2, so V_2 = **10 cm^3**. Five times as large!
+
+> Stop and think: a gas takes up 300 cm^3 at 2 atmospheres. How much room does it need at 6 atmospheres?
+Answer: 2 × 300 = 6 × V_2, so V_2 = 600 ÷ 6 = **100 cm^3**. Three times the pressure, a third of the room.
+[exercise]
+Q: 12 litres of gas are at 1 atmosphere. What is the volume at 4 atmospheres, in litres?
+A: 3 litres
+Why: 1 × 12 ÷ 4.
+
+Q: 500 cm^3 at 80 kPa are pressed together to 200 cm^3. What is the pressure, in kPa?
+A: 200 kPa
+Why: 80 × 500 ÷ 200.
+
+Q: What must stay the same in Boyle's law?
+a) the volume
+b) the pressure
+c) the temperature
+A: c
+Why: And the amount of gas.
+
+Q: The pressure of a gas is made three times as large, at the same temperature. Its volume becomes …
+a) three times as large
+b) a third
+c) the same
+A: b
+Why: Inversely proportional.
+[/exercise]
+# 2. Charles' law: hotter, more room
+Now the **pressure stays the same**, and the gas is heated. It may expand as much as it likes.
+
+*If the pressure of a fixed mass of gas stays the same, its volume is **directly proportional** to its **kelvin** temperature.*
+= frac{V_1}{T_1} = frac{V_2}{T_2}
+[picture: gas-charles | Twice the kelvin, twice the room. | Two cylinders with a movable piston and the same weight on it: at 300 K the gas takes up 2 litres, at 600 K 4 litres; a fire under the second]
+**Why?** The hot particles hit harder. So the piston is pushed up, until the hits are spread over so much more wall that the pressure is as before.
+
+> Careful: **Always kelvin!** From 20 °C to 40 °C is *not* twice as hot. In kelvin it is from 293 to 313: only a little more. Who forgets to change gets the whole question wrong.
+
+> Example: A balloon has 2 litres at 27 °C. What is its volume at 87 °C, at the same pressure?
+1. **Kelvin first:** T_1 = 27 + 273 = 300 K, T_2 = 87 + 273 = 360 K
+2. Law: 2 ÷ 300 = V_2 ÷ 360
+3. V_2 = 2 × 360 ÷ 300 = **2.4 litres**
+4. Sense? Hotter, so more room. Yes.
+
+**How cold can it get?** Draw the volume against °C, and make the line longer to the left. It reaches zero at **−273 °C**! No gas can have less than no room. This is how one found absolute zero.
+[picture: gas-zero | All lines meet at minus 273. Colder is not possible. | A graph of volume against temperature in Celsius; three lines for three gases, solid above zero and dashed to the left, meet at −273]
+> Imagine: dancers in a hall. Slow music: each one needs half a square metre. Fast, wild music: they swing their arms, and need more room, so they push the circle outwards. Nobody has come in. But the circle is larger.
+
+> Try it: 600 cm^3 of air at 27 °C are cooled to −73 °C at the same pressure. What is the volume?
+Answer: 300 K and 200 K. V_2 = 600 × 200 ÷ 300 = **400 cm^3**.
+[exercise]
+Q: 3 litres of gas at 300 K are heated to 400 K at the same pressure. What is the volume, in litres?
+A: 4 litres
+Why: 3 × 400 ÷ 300.
+
+Q: What is 127 °C in kelvin?
+A: 400 K
+Why: 127 + 273.
+
+Q: 450 cm^3 at 27 °C are heated to 127 °C at the same pressure. What is the volume, in cm^3?
+A: 600 cm^3
+Why: 450 × 400 ÷ 300.
+
+Q: At which temperature in °C would a gas have no volume, if it stayed a gas?
+A: -273
+Why: Absolute zero.
+[/exercise]
+# 3. The pressure law: hotter in a closed tin
+Now the **volume stays the same**: a closed tin, a gas cylinder, and nearly also a tyre.
+
+*If the volume of a fixed mass of gas stays the same, its pressure is **directly proportional** to its **kelvin** temperature.*
+= frac{P_1}{T_1} = frac{P_2}{T_2}
+**Why?** The particles are faster, and the walls cannot move away. So they hit harder **and** more often.
+[picture: gas-pressure | The walls cannot move away. So the push grows. | A closed gas cylinder in the shade with the pointer at 200 and in the sun with the pointer at 220; the particles have longer arrows]
+> Example: A tyre has 300 kPa at 27 °C. In the sun it reaches 57 °C. What is the pressure, if its volume stays the same?
+1. Kelvin: 300 K and 330 K
+2. P_2 = 300 × 330 ÷ 300 = **330 kPa**
+
+Now you know why the tyre in Ngabu went BANG. And why it says on every spray can: *Do not throw into the fire, even when empty!* For "empty" means: it is still full of gas.
+
+> Imagine: children in a locked classroom, and somebody shouts, "Ice cream!" The room does not get larger. But the door is hit harder and harder.
+
+**All three in one table:**
+| Law | Stays the same | What happens | Formula |
+| Boyle | T | P up, V down | P_1 V_1 = P_2 V_2 |
+| Charles | P | T up, V up | V_1 ÷ T_1 = V_2 ÷ T_2 |
+| Pressure law | V | T up, P up | P_1 ÷ T_1 = P_2 ÷ T_2 |
+
+> Stop and think: a gas cylinder has 1 500 kPa at 300 K. It bursts at 2 000 kPa. At which temperature is that?
+Answer: T_2 = 300 × 2 000 ÷ 1 500 = **400 K**, and that is 127 °C. In a burning house it gets much hotter than that!
+[exercise]
+Q: A closed tin has 100 kPa at 300 K. What is the pressure at 450 K, in kPa?
+A: 150 kPa
+Why: 100 × 450 ÷ 300.
+
+Q: A tyre has 240 kPa at 27 °C. What is the pressure at 77 °C, in kPa, if the volume stays the same?
+A: 280 kPa
+Why: 240 × 350 ÷ 300.
+
+Q: Which law belongs to a closed gas cylinder in the sun?
+a) the pressure law
+b) Boyle's law
+c) Charles' law
+A: a
+Why: The volume stays the same.
+[/exercise]
+# 4. All in one: the combined gas law
+What if **everything** changes at once? A balloon rises: it gets colder **and** the pressure falls. Then one takes all three together:
+= frac{P_1 x V_1}{T_1} = frac{P_2 x V_2}{T_2}
+This is the only formula that you really must know! For whatever stays the same can be crossed out:
+- T the same → Boyle is left.
+- P the same → Charles is left.
+- V the same → the pressure law is left.
+[picture: gas-cover | Cross out what stays the same, and the right law is left. | The combined formula three times: T crossed out gives Boyle, P crossed out gives Charles, V crossed out gives the pressure law]
+> Example: 300 cm^3 of gas are at 100 kPa and 27 °C. What is the volume at 200 kPa and 127 °C?
+1. Kelvin: T_1 = 300, T_2 = 400
+2. (100 × 300) ÷ 300 = (200 × V_2) ÷ 400
+3. Left: 100. Right: V_2 ÷ 2
+4. V_2 = **200 cm^3**
+
+**Five steps that always work:**
+1. Make a list: P_1, V_1, T_1, P_2, V_2, T_2. Put ? for what is asked.
+2. Change °C into **K**.
+3. What stays the same? Cross it out.
+4. Put the numbers in, and solve.
+5. Does it make sense? More or less than before?
+
+**S.T.P.** in a question means *standard temperature and pressure*: 0 °C = 273 K, and 1 atmosphere (about 101 kPa).
+
+> Think of: a recipe for three cooks. If one of them sits still, you have to watch only the other two.
+
+> Try it: 6 litres at 100 kPa and 300 K come to 50 kPa and 250 K. What is the volume?
+Answer: V_2 = (100 × 6 × 250) ÷ (300 × 50) = 150 000 ÷ 15 000 = **10 litres**.
+[exercise]
+Q: 200 cm^3 at 100 kPa and 300 K come to 300 K and 250 kPa. What is the volume, in cm^3?
+A: 80 cm^3
+Why: T stays the same: 100 × 200 ÷ 250.
+
+Q: 4 litres at 150 kPa and 300 K come to 100 kPa and 400 K. What is the volume, in litres?
+A: 8 litres
+Why: 150 × 4 × 400 ÷ (300 × 100).
+
+Q: What is S.T.P.?
+a) 25 °C and 10 atmospheres
+b) 0 K and no pressure
+c) 0 °C and 1 atmosphere
+A: c
+Why: So that all over the world one can compare.
+[/exercise]
+# 5. The laws in pictures, and in the world
+**Three graphs** that come in examinations again and again:
+| Graph | Shape |
+| P against V | a **curve** that falls: first steep, then flat |
+| P against 1 ÷ V | a straight line through 0 |
+| V (or P) against T in **kelvin** | a straight line through 0 |
+[picture: gas-graphs | A curve for Boyle. A straight line through zero for kelvin. | Three small graphs: P against V as a falling curve; P against one over V as a line through zero; V against T in kelvin as a line through zero]
+> Careful: If you draw V against **°C**, the line is straight too, but it does **not** go through 0. It cuts the axis at −273.
+
+**Where do you meet it?**
+- **Breathing:** the chest gets larger, the pressure in it falls, air flows in. This is Boyle, 20 000 times a day!
+- **A hot-air balloon:** hot air needs more room, so some flows out at the bottom. What stays inside is lighter.
+- **A diesel engine:** air is pressed together so quickly and strongly that it gets hot enough to light the fuel without any spark.
+- **Divers** must breathe out on the way up. Otherwise the air in their lungs would grow like the bubble, and tear them.
+
+## Slowly, once more: what does "inversely" really mean?
+Many learners mix up *directly* and *inversely*. Let us do it with something from home. You have 12 sweets.
+
+**Directly:** each child gets 2. For 1 child you need 2, for 2 children 4, for 3 children 6. More children, more sweets. Divide them: 2 ÷ 1, 4 ÷ 2, 6 ÷ 3: always **2**. In a *direct* relationship the **quotient** stays the same. So it is with V and T: V ÷ T.
+
+**Inversely:** now you share the 12 sweets. 1 child gets 12, 2 children get 6 each, 3 get 4, 4 get 3. More children, **fewer** for each. Multiply: 1 × 12, 2 × 6, 3 × 4, 4 × 3: always **12**. In an *inverse* relationship the **product** stays the same. So it is with P and V: P × V.
+
+If you remember the sweets, you need not remember which formula has a × and which one a ÷.
+
+> Real life: Before a long journey the driver of a minibus from Mzuzu to Lilongwe measures the tyres in the **morning**, when they are cold. Whoever measures them hot, after driving, reads too much, lets air out, and then drives with tyres that are too soft. This costs fuel, and sometimes lives.
+
+> Stop and think: a balloon is taken from a warm room into a refrigerator. What happens, and which law is it?
+Answer: It gets **smaller**. The pressure stays (nearly) the same, the temperature falls: **Charles' law**. Take it out again, and it grows back.
+[exercise]
+Q: What does the graph of P against V look like at the same temperature?
+a) a straight line through 0
+b) a falling curve
+c) a flat line
+A: b
+Why: Twice the volume, half the pressure.
+
+Q: At which place does the line of V against °C cut the temperature axis?
+a) at 0 °C
+b) at 100 °C
+c) at −273 °C
+A: c
+Why: At absolute zero.
+
+Q: Why does air flow into your lungs?
+a) The chest gets larger, and the pressure inside falls
+b) The air is sucked by the heart
+c) The air is heavy
+A: a
+Why: More room, less pressure: Boyle.
+[/exercise]
+# Practical: Boyle's law with a syringe
+## What you want to find out
+How the volume of trapped air changes when one presses harder on it.
+## Keep safe
+Put only **light** weights on carefully, and keep your feet away: books can fall. Never point a closed syringe at a face: the cap can fly off. Use a **new or clean** syringe without a needle.
+## What you need
+- a large plastic syringe (20 or 50 ml) without a needle
+- something to close the tip: a cap, melted plastic, or a finger
+- equal weights: books, or bottles with 1 litre of water (10 N each)
+- a stand, or a hole in a wooden board that holds the syringe upright
+
+**No laboratory?** A syringe without a needle from the health post, a board with a hole, and water bottles are enough. Without weights, just press with your thumb, and feel how the force grows.
+## What you do
+1. Pull the piston out to 20 ml, and then close the tip tightly.
+2. Press the piston a little and let it go: does it come back to 20? Then it is tight, and runs easily.
+3. Put the syringe upright. Put on the first weight. **Wait half a minute**, so that the air gets its old temperature back.
+4. Read the volume at the edge of the piston, with your eye at the same height.
+5. Add one weight after the other, and read each time.
+6. Take them off again one by one, and read once more.
+7. Find the area of the piston: measure its diameter, and A = 3.14 × r^2.
+8. Pressure of the air in the syringe = pressure of the atmosphere (100 kPa) + weight ÷ area.
+[picture: gas-practical | More weight, less room. Wait before you read. | A closed syringe upright in a board with a platform and bottles on the piston; the volume scale; the eye at the height of the piston]
+## What you write down
+Area of the piston 4 cm^2 = 0.0004 m^2. So 10 N make 25 kPa more.
+| Weight (N) | 0 | 10 | 20 | 30 | 40 |
+| P (kPa) | 100 | 125 | 150 | 175 | 200 |
+| V (ml) | 20.0 | 16.0 | 13.3 | 11.4 | 10.0 |
+| P × V | 2 000 | 2 000 | 1 995 | 1 995 | 2 000 |
+## What it tells you
+The product P × V is always nearly 2 000. So P and V are **inversely proportional**: Boyle was right. In the graph of P against 1 ÷ V the points lie on a straight line.
+## What can go wrong
+- The piston is stiff: push it a little down and a little up, and take the middle.
+- Air leaks out at the tip: in the end it does not come back to 20 ml.
+- You forget the 100 kPa of the atmosphere. Then nothing fits!
+- You press fast and read at once: the air is still warm from the pressing.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| 27 °C and 54 °C: twice | 300 K and 327 K: a little more | only kelvin begins at zero |
+| P_1 ÷ V_1 = P_2 ÷ V_2 | P_1 **×** V_1 = P_2 **×** V_2 | the product stays the same |
+| hotter in a closed tin: more volume | more **pressure** | the walls do not move |
+| "the particles get larger" | the **distances** grow | particles stay as they are |
+| P in kPa before, in atmospheres after | the **same unit** on both sides | otherwise one cannot divide |
+| an "empty" spray can is harmless | it is full of gas | it bursts in the fire |
+# Where you will meet it
+- **On the road:** tyres, engines, air brakes.
+- **At the clinic:** oxygen cylinders, syringes, breathing.
+- **In Chemistry:** the volumes of gases in calculations.
+- **In the sky:** balloons, clouds (rising air gets cold).
+# In short
+- Boyle: T the same, P × V the same.
+- Charles: P the same, V ÷ T the same.
+- Pressure law: V the same, P ÷ T the same.
+- Together: P_1 V_1 ÷ T_1 = P_2 V_2 ÷ T_2. Cross out what stays the same.
+- **Always kelvin.** And at the end: does it make sense?
+
+Now tell somebody with a bicycle why one should not pump a tyre stone-hard in the cool morning and then leave it in the sun.
+[end exercise]
+Q: 12 litres at 1 atmosphere are pressed together to 2 litres, at the same temperature. What is the pressure, in atmospheres?
+A: 6
+Why: 1 × 12 ÷ 2.
+
+Q: 27 °C in kelvin?
+A: 300 K
+Why: 27 + 273.
+
+Q: 2 litres at 300 K are heated to 450 K at the same pressure. What is the volume, in litres?
+A: 3 litres
+Why: 2 × 450 ÷ 300.
+
+Q: A tyre has 300 kPa at 27 °C. What is the pressure at 57 °C, in kPa? (same volume)
+A: 330 kPa
+Why: 300 × 330 ÷ 300.
+
+Q: Why must a spray can never come into the fire?
+a) It gets cold
+b) The pressure inside rises until it bursts
+c) Its volume becomes smaller
+A: b
+Why: The pressure law.
+
+Q: Which quantity is the same before and after in Boyle's law?
+a) P + V
+b) P ÷ V
+c) P × V
+A: c
+Why: 12 × 1 = 6 × 2 = 3 × 4.
+
+Q: A bubble of 3 cm^3 is at 4 atmospheres. What is its volume at 1 atmosphere, in cm^3?
+A: 12 cm^3
+Why: 4 × 3 ÷ 1.
+
+Q: 250 cm^3 at 100 kPa are pressed together to 100 cm^3. What is the pressure, in kPa?
+A: 250 kPa
+Why: 100 × 250 ÷ 100.
+
+Q: A gas is cooled at the same pressure. Its volume …
+a) gets smaller
+b) gets larger
+c) stays the same
+A: a
+Why: Charles' law.
+
+Q: 100 cm^3 at 200 kPa and 300 K come to 100 kPa and 600 K. What is the volume, in cm^3?
+A: 400 cm^3
+Why: 200 × 100 × 600 ÷ (300 × 100).
+
+Q: V against T is a straight line through zero if T is measured in …
+a) °C
+b) K
+c) both
+A: b
+Why: 0 K is the true zero.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Change °C into K first.
+
+Q: 8 litres of gas at 150 kPa expand to 12 litres at the same temperature. What is the pressure, in kPa?
+A: 100 kPa
+Why: 150 × 8 ÷ 12.
+
+Q: Why does the pressure double in half the room?
+a) The particles become twice as fast
+b) The walls are hit twice as often
+c) There are twice as many particles
+A: b
+Why: The ways between the walls are shorter.
+
+Q: 500 cm^3 at 250 K are heated to 400 K at the same pressure. What is the volume, in cm^3?
+A: 800 cm^3
+Why: 500 × 400 ÷ 250.
+
+Q: 900 cm^3 at 177 °C are cooled to 27 °C at the same pressure. What is the volume, in cm^3?
+A: 600 cm^3
+Why: 900 × 300 ÷ 450.
+
+Q: A cylinder has 1 200 kPa at 300 K. What is the pressure at 350 K, in kPa?
+A: 1400 kPa
+Why: 1 200 × 350 ÷ 300.
+
+Q: A closed tin is at 100 kPa and 27 °C. At how many kelvin does the pressure reach 200 kPa?
+A: 600 K
+Why: 300 × 2.
+
+Q: A learner doubles 20 °C to 40 °C and says that the gas must now take up twice the room. What is wrong?
+a) The gas shrinks
+b) Only the pressure changes
+c) In kelvin it goes only from 293 to 313
+A: c
+Why: So the volume grows by about 7 % only.
+
+Q: 2 litres at 300 kPa and 400 K come to 100 kPa and 300 K. What is the volume, in litres?
+A: 4.5 litres
+Why: 300 × 2 × 300 ÷ (400 × 100).
+
+Q: In P_1 V_1 ÷ T_1 = P_2 V_2 ÷ T_2 the pressure stays the same. Which law is left?
+a) Charles' law
+b) Boyle's law
+c) the pressure law
+A: a
+Why: P is crossed out on both sides.
+
+Q: Why must a diver breathe out on the way up?
+a) Water would come in
+b) The air in the lungs expands
+c) The air gets hotter
+A: b
+Why: The pressure around the diver falls.
+
+Q: A graph shows P against 1 ÷ V as a straight line through 0. What does it show?
+a) Charles' law
+b) that the gas is leaking
+c) Boyle's law
+A: c
+Why: P is proportional to 1 ÷ V.
+
+Q: When should the pressure of a tyre be measured?
+a) before driving, when it is cold
+b) directly after a long journey
+c) in the hottest sun
+A: a
+Why: A hot tyre shows too much.
+[/quiz]
+[assignment]
+Instructions: List, kelvin, law, answer, and check. Total: 40 marks.
+
+Q: A gas takes up 600 cm^3 at 120 kPa. a) What is its volume at 180 kPa and the same temperature? b) At which pressure does it take up 900 cm^3? [8]
+A: a) 120 × 600 = 180 × V (2); V = 400 cm^3 (2). b) 120 × 600 = P × 900 (2); P = 80 kPa (2).
+
+Q: A balloon has 3.0 litres at 27 °C. a) What is its volume in a refrigerator at −3 °C? b) At which temperature in °C would it have 3.5 litres? The pressure stays the same. [9]
+A: a) 300 K and 270 K (2); V = 3.0 × 270 ÷ 300 = 2.7 litres (2). b) T = 300 × 3.5 ÷ 3.0 = 350 K (3) = 77 °C (2).
+
+Q: 400 cm^3 of oxygen were collected at 27 °C and 90 kPa. What volume would it have at 0 °C and 100 kPa? [7]
+A: T = 300 K and 273 K (2). V = 90 × 400 × 273 ÷ (300 × 100) (3) = 327.6 cm^3, about 328 cm^3 (2).
+
+Q: Find **at home or on the road** three places where a gas law is at work. Say which quantity stays the same, and explain what happens with particles. [9]
+A: Three examples such as a pump, a tyre in the sun, a syringe, breathing, a balloon, a lid on a pot (3). For each what stays the same (3) and how often and how hard the particles hit (3).
+
+Q: Sketch the graphs of P against V, V against T in kelvin, and V against t in °C. Mark −273 °C in the last one. [7]
+Paper: blank
+A: Falling curve that does not touch the axes (2). Straight line through 0 (2). Straight line that cuts the axis on the left at −273 °C (2). Axes with names (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 36 marks.
+
+Q: Trapped air in a syringe was pressed with weights:
+
+| P (kPa) | 100 | 125 | 160 | 200 | 250 |
+| V (cm^3) | 40 | 32 | 25 | 20 | 16 |
+
+a) Work out P × V for each pair. b) What do you conclude, and what is the law called? c) Draw a graph of P against V. d) Read off V at 140 kPa, and check by calculating. e) Why must one wait a little after each new weight? [18]
+Paper: grid
+A: a) Always 4 000 (4). b) The product stays the same, so P and V are inversely proportional (2): Boyle's law (1). c) Axes with units (2), points (2), smooth curve (1). d) About 28.5 from the graph (1); 4 000 ÷ 140 = 28.6 cm^3 (2). e) Pressing makes the air warmer; the temperature must be the same again (3).
+
+Q: A thin glass tube closed at the bottom holds air under a small drop of oil. It is put into water of different temperatures:
+
+| t (°C) | 7 | 27 | 47 | 67 | 87 |
+| Length of the air (cm) | 5.6 | 6.0 | 6.4 | 6.8 | 7.2 |
+
+a) Change the temperatures into kelvin. b) Show with two pairs that Charles' law holds. c) What keeps the pressure the same? d) How long would the air be at 127 °C? [12]
+A: a) 280, 300, 320, 340, 360 K (3). b) 5.6 ÷ 280 = 0.02 and 7.2 ÷ 360 = 0.02 (4). c) The drop can move freely, so the pressure is always that of the atmosphere and the drop (2). d) 400 × 0.02 = 8.0 cm (3).
+
+Q: You have a closed syringe, warm water, ice and a thermometer. Plan an experiment that shows how the volume of air changes with the temperature when the pressure stays the same. Name three steps and one precaution. [6]
+A: Put the closed syringe with a piston that runs easily into ice water, wait, read volume and temperature (2). Do the same in water of at least four other temperatures (1). Draw volume against temperature in kelvin (1). The piston must be free, so that the pressure stays that of the atmosphere (1). Precaution, for example stir the water, wait until the air has the same temperature (1).
+[/practical questions]

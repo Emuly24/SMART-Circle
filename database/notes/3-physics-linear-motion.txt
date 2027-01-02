@@ -1,0 +1,479 @@
+Title: Starting, racing, braking: linear motion
+Topic: Linear Motion
+Summary: How long does a minibus need to stop for a child on the road? How deep is a well if the stone falls for two seconds? We learn four small equations of motion, two kinds of graphs, and how a strip of paper with dots tells the whole story of a movement.
+Objectives:
+- Explain displacement, velocity and acceleration, with units
+- Use v = u + at, s = ut + half at^2 and v^2 = u^2 + 2as
+- Draw and read distance-time and velocity-time graphs
+- Describe free fall and terminal velocity
+- Read a ticker tape and find velocity and acceleration from it
+===
+# Why this matters to you
+A minibus drives at 72 km/h on the M1. Suddenly a child runs after a ball. The driver sees it, is startled, presses the brake. Where does the bus stop? After 10 metres? After 50?
+
+Let us calculate it. 72 km/h are **20 metres in each second**. Before the foot is on the brake, one second has gone: 20 metres. Then the bus needs about another 40 metres. Together **60 metres**. More than half a football field! If you know this, you never run across the road just in front of a car. And as a driver you slow down near a school.
+
+This calculation is not for experts. It needs three small formulas and a clear head, and you will have both in two hours.
+
+With the same formulas you can find out how **deep a well** is with nothing but a stone and a watch, why a parachute saves lives, and how long the runway at Kamuzu International Airport must be. And in the MSCE paper there is **every year** a velocity-time graph. These marks are waiting for you.
+[picture: lin-brake | One second of fright, then the brakes. Together 60 m. | A road with a minibus at 20 m/s; the first 20 m marked thinking, the next 40 m marked braking; a child with a ball at the end]
+# Before we start
+## What is this topic about?
+> Imagine: you film a minibus from above, and look at each second as a single picture. In some pictures it has moved a little way, in others a long way. If it moves **equally far** in each second, its speed is steady. If the steps get **longer** each time, it is getting faster. If they get shorter, it is braking. That is all there is to it. The formulas only count these steps for you.
+
+*Linear* means: along a straight **line**.
+
+## What you need from before
+- Speed = distance ÷ time.
+- A vector has a direction: velocity is speed with a direction.
+- 72 km/h = 20 m/s: divide by **3.6**.
+- Gradient of a line: up ÷ across.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Sign | Word | What it means | Unit |
+| s | displacement | how far, and in which direction | m |
+| u | initial velocity | how fast at the **start** | m/s |
+| v | final velocity | how fast at the **end** | m/s |
+| a | acceleration | by how much v changes in each second | m/s^2 |
+| t | time | how long | s |
+| g | acceleration of free fall | about 10 m/s^2 | m/s^2 |
+# 1. Acceleration: how quickly does the speed change?
+A bus starts. After 1 s it has 2 m/s, after 2 s 4 m/s, after 3 s 6 m/s. In each second **2 m/s are added**. So its acceleration is "2 metres per second, in each second": **2 m/s^2**.
+= a = frac{v - u}{t}
+[picture: lin-steps | In each second 2 m/s are added. | The same bus after 0, 1, 2 and 3 seconds, in four rows; its speed is 0, 2, 4, 6 m/s; each step is longer than the one before]
+> Example: A car speeds up from 10 m/s to 25 m/s in 5 s.
+1. u = 10, v = 25, t = 5
+2. a = (25 − 10) ÷ 5 = 15 ÷ 5 = **3 m/s^2**
+
+**Braking:** from 20 m/s to 0 in 4 s: a = (0 − 20) ÷ 4 = **−5 m/s^2**. The **minus** says: it gets slower. This is also called *deceleration* or *retardation*.
+
+If one turns the formula round, one gets the **first equation of motion**:
+= v = u + a x t
+In words: *what I had at the start, plus what has been added in each second.*
+
+> Think of: pocket money. You have K200 in your box (that is u). Each week you get K50 more (that is a). After 4 weeks (t) you have 200 + 50 × 4 = K400 (that is v). Exactly the same formula!
+
+> Stop and think: a cyclist rides at 4 m/s, and speeds up with 0.5 m/s^2 for 6 s. How fast is the cyclist now?
+Answer: v = 4 + 0.5 × 6 = **7 m/s**.
+[exercise]
+Q: A bus starts from rest with 2 m/s^2. How fast is it after 5 s, in m/s?
+A: 10 m/s
+Why: 0 + 2 × 5.
+
+Q: A car goes from 12 m/s to 30 m/s in 6 s. What is its acceleration, in m/s^2?
+A: 3 m/s^2
+Why: 18 ÷ 6.
+
+Q: A minibus brakes from 24 m/s to a stop in 8 s. What is its acceleration, in m/s^2?
+A: -3
+Why: (0 − 24) ÷ 8. The minus means slower.
+
+Q: How many m/s are 90 km/h?
+A: 25 m/s
+Why: 90 ÷ 3.6.
+[/exercise]
+# 2. How far does it get? Two more equations
+If the speed is steady: s = v × t. But if it changes? Then one takes the **mean** of start and end:
+= s = frac{u + v}{2} x t
+And from this, with a little algebra, come the two famous ones:
+= s = u x t + frac{1}{2} x a x t^2
+= v^2 = u^2 + 2 x a x s
+**Which one do I take?** Write down what you know, and what you are looking for. Take the equation in which the letter that is **missing** does not occur:
+| Equation | Not in it |
+| v = u + at | s |
+| s = ½(u + v)t | a |
+| s = ut + ½at^2 | v |
+| v^2 = u^2 + 2as | t |
+[picture: lin-choose | Which letter is missing? It tells you which equation to take. | Four doors with the equations; on each door a crossed-out letter: s, a, v, t; a learner with a list u, v, a, s, t in front of them]
+> Example 1: A bus starts from rest with 2 m/s^2. How far does it get in 5 s?
+1. u = 0, a = 2, t = 5, s = ?. Not mentioned: v.
+2. s = 0 × 5 + ½ × 2 × 5^2 = ½ × 2 × 25 = **25 m**
+
+> Example 2: A car at 20 m/s brakes with −5 m/s^2. How long is the braking distance?
+1. u = 20, v = 0, a = −5, s = ?. Not mentioned: t.
+2. 0^2 = 20^2 + 2 × (−5) × s
+3. 0 = 400 − 10 × s, so s = **40 m**
+
+And at **40 m/s**? 1600 ÷ 10 = **160 m**. Twice as fast, and **four times** the braking distance! Remember this your whole life long.
+
+> Imagine: a box full of spanners, and a screw. You do not try each one. You look at the screw, and then you take the one that fits. The list with u, v, a, s, t is your look at the screw.
+
+> Try it: a train starts from rest, and after 200 m it has 20 m/s. What is its acceleration?
+Answer: t is missing: 20^2 = 0 + 2 × a × 200, so 400 = 400 × a, and a = **1 m/s^2**.
+[exercise]
+Q: A car starts from rest with 3 m/s^2. How far does it get in 4 s, in m?
+A: 24 m
+Why: ½ × 3 × 16.
+
+Q: A bicycle goes from 2 m/s to 8 m/s in 10 s. How far does it get, in m?
+A: 50 m
+Why: The mean is 5 m/s, times 10.
+
+Q: u = 10 m/s, a = 2 m/s^2, t = 3 s. What is s, in m?
+A: 39 m
+Why: 30 + ½ × 2 × 9.
+
+Q: You know u, v and a, and look for s. Which equation fits?
+a) v = u + at
+b) s = ut + ½at^2
+c) v^2 = u^2 + 2as
+A: c
+Why: There is no t in it.
+[/exercise]
+# 3. Falling: everything with the same g
+Which falls faster, a stone or a mango that is ten times lighter? Most people say: the stone. Galileo said: **both the same!** And he was right, if the air does not disturb.
+
+All things fall with the same acceleration: **g = 10 m/s^2** (more exactly 9.8). In each second **10 m/s** are added.
+| After | Velocity | Fallen |
+| 1 s | 10 m/s | 5 m |
+| 2 s | 20 m/s | 20 m |
+| 3 s | 30 m/s | 45 m |
+[picture: lin-fall | Second by second the steps get longer: 5, 15, 25 m. | A tall tower with a falling stone at 0, 1, 2, 3 s; on the left the speeds 0, 10, 20, 30 m/s; on the right 0, 5, 20, 45 m]
+For falling from rest the equations are especially short, for u = 0:
+= v = g x t
+= s = frac{1}{2} x g x t^2
+> Example: A stone falls into a well, and you hear "splash!" after 2 s. How deep is it?
+s = ½ × 10 × 2^2 = 5 × 4 = **20 m**.
+
+**Throwing upwards:** now g works **against** you: a = −10. A ball goes up with 20 m/s: after 1 s it has 10 m/s, after 2 s **0**. That is the highest point. Then it falls back. It needs as long down as up, and comes back with 20 m/s.
+
+**And the feather?** It falls slowly because the **air** holds it back. The faster something falls, the harder the air pushes against it. At some point the push is as large as the weight. Then the resultant is 0, and it gets **no faster**: this is the **terminal velocity**. A raindrop has about 8 m/s, a person without a parachute 55 m/s, with one 5 m/s.
+[picture: lin-terminal | When the air pushes as hard as the weight pulls, it gets no faster. | Three pictures of a parachutist: start with a long arrow down; faster with a small arrow up; equal arrows with the words steady speed]
+> Think of: running into the water of the lake. In the first steps you still get faster. But the deeper and faster, the more the water holds you. In the end you run with all your strength, and do not get any faster.
+
+> Stop and think: a mango falls from a tree for 1 s. How high did it hang, and how fast does it hit the ground?
+Answer: s = ½ × 10 × 1 = **5 m**, and v = 10 × 1 = **10 m/s** (36 km/h!). So do not sleep under a mango tree.
+[exercise]
+Q: A stone falls for 3 s. How fast is it, in m/s? (g = 10 m/s^2)
+A: 30 m/s
+Why: 10 × 3.
+
+Q: How far does it fall in 4 s, in m?
+A: 80 m
+Why: ½ × 10 × 16.
+
+Q: A ball is thrown straight up at 30 m/s. After how many seconds is it at the top?
+A: 3 s
+Why: 30 ÷ 10.
+
+Q: What is true at the terminal velocity?
+a) The weight has disappeared
+b) The push of the air equals the weight
+c) The acceleration is 10 m/s^2
+A: b
+Why: The resultant is zero, so the speed stays the same.
+[/exercise]
+# 4. Two graphs that tell stories
+**Distance-time graph:** the **gradient** is the **velocity**.
+| Line | Story |
+| flat | standing still |
+| straight, rising | steady speed |
+| steeper | faster |
+| a curve that gets steeper | speeding up |
+
+**Velocity-time graph:** here there are **two** secrets:
+- **gradient = acceleration**
+- **area under the line = distance**
+[picture: lin-vt | Gradient: acceleration. Area: distance. | A velocity-time graph: up from 0 to 20 m/s in 10 s, steady for 20 s, down to 0 in 5 s; the areas are coloured A, B, C]
+> Example: A minibus between two stops (see the picture).
+1. **Part A:** from 0 to 20 m/s in 10 s. a = 20 ÷ 10 = **2 m/s^2**. Triangle: ½ × 10 × 20 = **100 m**
+2. **Part B:** steady at 20 m/s for 20 s. a = **0**. Rectangle: 20 × 20 = **400 m**
+3. **Part C:** down to 0 in 5 s. a = **−4 m/s^2**. Triangle: ½ × 5 × 20 = **50 m**
+4. Together: **550 m** in 35 s. Mean speed: 550 ÷ 35 = 15.7 m/s.
+
+**Why is the area the distance?** In part B it is easy to see: 20 m/s × 20 s is length times width of the rectangle. And this *is* the distance! In the triangle the mean speed is half of 20, and so one takes half of the rectangle.
+
+> Careful: A **flat** line means something different in each of the two graphs! In the distance-time graph: *it stands still*. In the velocity-time graph: *it drives steadily*. So first look at what is written on the **axis**.
+
+> Imagine: a painter who is paid by the square metre. The area under the line is the wall. Fast for a long time: a large wall, a long way.
+
+> Try it: a cyclist speeds up from 0 to 6 m/s in 4 s, and then rides steadily for 10 s. How far is that?
+Answer: ½ × 4 × 6 + 10 × 6 = 12 + 60 = **72 m**.
+[exercise]
+Q: In a velocity-time graph a line rises from 0 to 15 m/s in 5 s. What is the acceleration, in m/s^2?
+A: 3 m/s^2
+Why: The gradient: 15 ÷ 5.
+
+Q: What is the distance in these 5 s, in m?
+A: 37.5 m
+Why: ½ × 5 × 15.
+
+Q: A velocity-time graph is flat at 12 m/s for 8 s. How far does it go, in m?
+A: 96 m
+Why: 12 × 8.
+
+Q: What does a flat line in a distance-time graph mean?
+a) It is standing still
+b) steady speed
+c) braking
+A: a
+Why: The distance does not change.
+[/exercise]
+# 5. The paper that remembers: ticker tape
+How does one measure a movement that takes only one second? With a **ticker timer**: a small hammer hits **50 times in each second** on a strip of paper that is pulled along by the moving thing. So there are dots, and from one dot to the next it always takes **1/50 s = 0.02 s**.
+- dots far apart: **fast**
+- dots close together: **slow**
+- distances equal: **steady**
+- distances growing: **speeding up**
+[picture: lin-tape | The dots are the footprints of time. | Three strips of paper: equal distances, growing distances, shrinking distances, with the words steady, faster, slower]
+**Five spaces** together take 5 × 0.02 = **0.1 s**. So one cuts the tape into pieces of five spaces, and sticks them side by side. This gives a velocity-time graph without any calculation!
+
+> Example: The first piece of 5 spaces is 2 cm long, and the one 0.5 s later is 12 cm.
+1. u = 2 cm ÷ 0.1 s = **20 cm/s**
+2. v = 12 cm ÷ 0.1 s = **120 cm/s**
+3. a = (120 − 20) ÷ 0.5 = **200 cm/s^2** = 2 m/s^2
+
+## Slowly, once more: reading a tape like a detective
+You find a strip of paper. What does it tell you? **First**, which end went through the timer first? The dots there are usually closest together, for everything begins slowly. Often there is a black spot: there the trolley was still standing, and the hammer hit the same place again and again. Do not count this spot.
+
+**Second**, mark a clear dot as **0**. Then count five **spaces**, and not five dots! It is like a fence: between six posts there are five gaps. Mark dot number 5, 10, 15, and so on.
+
+**Third**, measure the length of each piece. Are they 2, 4, 6, 8 cm? In each tenth of a second 2 cm are added: the acceleration is steady. Are they 5, 5, 5? Steady speed.
+
+**Fourth**, divide each length by 0.1 s. Dividing by 0.1 is the same as times 10. So 2 cm becomes 20 cm/s. You have read the speed from a strip of paper.
+
+> Real life: Lorries and many buses have an instrument that writes down the speed the whole day long. After an accident the police can read from it how fast the driver was, and when the brakes were pressed. It is a ticker tape for grown-ups.
+
+> Stop and think: ten spaces on a tape are 30 cm long. What was the mean speed?
+Answer: 10 × 0.02 = 0.2 s. 30 ÷ 0.2 = **150 cm/s = 1.5 m/s**.
+[exercise]
+Q: A ticker timer makes 50 dots a second. How long do 5 spaces take, in s?
+A: 0.1 s
+Why: 5 × 0.02.
+
+Q: 5 spaces are 8 cm long. What is the speed, in cm/s?
+A: 80 cm/s
+Why: 8 ÷ 0.1.
+
+Q: The dots come closer and closer together. What is the trolley doing?
+a) speeding up
+b) moving steadily
+c) braking
+A: c
+Why: Shorter ways in equal times.
+
+Q: The speed rises from 30 cm/s to 90 cm/s in 0.3 s. What is the acceleration, in cm/s^2?
+A: 200
+Why: 60 ÷ 0.3.
+[/exercise]
+# Practical: Roll down a slope
+## What you want to find out
+Does a thing on a slope have a steady acceleration? And how large is it?
+## Keep safe
+Put a soft bag or a brick with a cloth at the lower end, to catch the trolley. Nobody stands in its way. Electric ticker timers only with the low voltage that belongs to them (about 6 to 12 V), and never straight into the socket.
+## What you need
+- a board of 2 m (or a plank, a gutter, a table with two legs raised)
+- a trolley with a ticker timer and tape, **or** a marble and a stop-watch
+- a ruler, chalk, books to put under the board
+
+**No laboratory?** Take a gutter or two sticks side by side as rails, a marble and a phone as a watch. Film it with the phone: then you can even look at each picture. Marks with chalk: 0, 20, 45, 80, 125 and 180 cm.
+## What you do
+**With a marble:**
+1. Raise one end by only 5 to 10 cm: it should roll **slowly**, or you cannot time it.
+2. Hold the marble at 0 with a pencil. Take the pencil away (do not push!), and start the watch.
+3. Stop when it reaches the mark at 45 cm. Do it three times, mean.
+4. The same for 80, 125 and 180 cm.
+5. Work out t^2 for each, and a = 2 × s ÷ t^2.
+
+**With a ticker timer:** let the trolley pull the tape, mark each fifth space, and measure the pieces.
+[picture: lin-practical | Slowly enough to time, and do not push. | A sloping gutter on books with a marble and marks at 0, 45, 80, 125, 180 cm; a pencil as a gate; a watch]
+## What you write down
+| s (cm) | t (s), mean | t^2 | 2 × s ÷ t^2 (cm/s^2) |
+| 45 | 1.50 | 2.25 | 40 |
+| 80 | 2.00 | 4.00 | 40 |
+| 125 | 2.50 | 6.25 | 40 |
+| 180 | 3.00 | 9.00 | 40 |
+## What it tells you
+The last column is always nearly the same: the acceleration is **steady**, here 40 cm/s^2 = 0.4 m/s^2. In twice the time it goes **four times** as far (45 cm in 1.5 s, and 180 cm in 3 s). In a graph of s against t^2 the points lie on a straight line.
+## What can go wrong
+- You give the marble a push: then u is not 0.
+- The slope is too steep, the times are too short: your thumb is too slow.
+- The board bends in the middle: put a book under it.
+- You count dots instead of spaces.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| 72 km/h put into the formula | **20 m/s** first | all units must fit together |
+| s = ½ × a × t | ½ × a × t**^2** | the time counts twice |
+| braking with a = +5 | a = **−5** | otherwise it gets faster |
+| heavy things fall faster | **all** with g, without air | try it with a stone and a coin |
+| flat in the v-t graph = standing | = **steady** speed | look at the axis |
+| 5 dots = 0.1 s | 5 **spaces** | fence posts and gaps |
+# Where you will meet it
+- **On the road:** braking distance, speed limits, accidents.
+- **In sport:** the start, the long jump, the throw.
+- **In the air and in space:** runways, rockets, parachutes.
+- **Next:** work and energy; in Form 4 Newton's laws: *why* something accelerates.
+# In short
+- a = (v − u) ÷ t, in m/s^2. Minus: slower.
+- v = u + at; s = ½(u + v)t; s = ut + ½at^2; v^2 = u^2 + 2as.
+- List first, then choose the equation without the missing letter.
+- Free fall: g = 10 m/s^2 for all. Terminal velocity: air = weight.
+- v-t graph: gradient = a, area = distance.
+- Tape: 1 space = 0.02 s.
+
+Now find the height of a wall or a tree with somebody by dropping a small stone from it and timing the fall. Nobody stands below!
+[end exercise]
+Q: A bus starts from rest and has 15 m/s after 6 s. What is its acceleration, in m/s^2?
+A: 2.5 m/s^2
+Why: 15 ÷ 6.
+
+Q: u = 5 m/s, a = 3 m/s^2, t = 4 s. What is v, in m/s?
+A: 17 m/s
+Why: 5 + 12.
+
+Q: A stone falls into a well for 2 s. How deep is the water, in m? (g = 10 m/s^2)
+A: 20 m
+Why: ½ × 10 × 4.
+
+Q: A car at 30 m/s brakes with −5 m/s^2. How long is the braking distance, in m?
+A: 90 m
+Why: 900 ÷ 10.
+
+Q: What does the area under a velocity-time graph give?
+a) the acceleration
+b) the distance
+c) the time
+A: b
+Why: Velocity times time.
+
+Q: How many m/s are 54 km/h?
+A: 15 m/s
+Why: 54 ÷ 3.6.
+
+Q: What is the unit of acceleration?
+a) m/s
+b) m
+c) m/s^2
+A: c
+Why: Metres per second, in each second.
+
+Q: A ball is thrown up at 20 m/s. How high does it get, in m? (g = 10 m/s^2)
+A: 20 m
+Why: 400 ÷ 20.
+
+Q: The driver goes twice as fast. The braking distance becomes …
+a) four times as long
+b) twice as long
+c) the same
+A: a
+Why: v is squared.
+
+Q: A stone and a coin fall from the same height, without air. Which arrives first?
+a) the stone
+b) both together
+c) the coin
+A: b
+Why: The same g for all.
+
+Q: On a tape 5 spaces measure 6 cm. What is the speed, in cm/s?
+A: 60 cm/s
+Why: 6 ÷ 0.1.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. g = 10 m/s^2.
+
+Q: A motorcycle goes from 8 m/s to 20 m/s in 4 s. What is its acceleration, in m/s^2?
+A: 3 m/s^2
+Why: 12 ÷ 4.
+
+Q: How far does it get in these 4 s, in m?
+A: 56 m
+Why: The mean is 14 m/s, times 4.
+
+Q: A train brakes from 25 m/s with −0.5 m/s^2. After how many seconds does it stop?
+A: 50 s
+Why: 25 ÷ 0.5.
+
+Q: A trolley starts from rest with 4 m/s^2. How fast is it after 8 m, in m/s?
+A: 8 m/s
+Why: v^2 = 2 × 4 × 8 = 64.
+
+Q: A coin falls from a bridge for 1.5 s. How fast does it reach the water, in m/s?
+A: 15 m/s
+Why: 10 × 1.5.
+
+Q: What is the acceleration of a ball at its highest point?
+a) 0
+b) 10 m/s^2 downwards
+c) 10 m/s^2 upwards
+A: b
+Why: Only the velocity is 0 there. Gravity never takes a break.
+
+Q: A v-t graph falls in a straight line from 18 m/s to 0 in 6 s. How far does the car get, in m?
+A: 54 m
+Why: ½ × 6 × 18.
+
+Q: A distance-time graph goes up in a curve that gets steeper. What is happening?
+a) It is standing still
+b) It moves steadily
+c) It is speeding up
+A: c
+Why: The gradient is the speed, and it grows.
+
+Q: Why does a parachute save lives?
+a) It makes the terminal velocity small
+b) It makes the person lighter
+c) It switches gravity off
+A: a
+Why: The large area is held back more by the air.
+
+Q: The driver needs 1 s to react at 25 m/s. How far does the car go in this second, in m?
+A: 25 m
+Why: 25 × 1.
+
+Q: The pieces of five spaces are 3, 5, 7 and 9 cm long. What kind of movement is it?
+a) steady speed
+b) steady acceleration
+c) braking
+A: b
+Why: Each time 2 cm are added.
+
+Q: Ten spaces of a ticker tape take how many seconds? (50 dots a second)
+A: 0.2 s
+Why: 10 × 0.02.
+[/quiz]
+[assignment]
+Instructions: First the list u, v, a, s, t, then the equation. g = 10 m/s^2. Total: 40 marks.
+
+Q: A minibus drives at 90 km/h. a) How many m/s are that? b) The driver reacts after 0.8 s. How far does the bus go in that time? c) It brakes with −5 m/s^2. How long is the braking distance? d) Does it stop in time for a cow 85 m away? [10]
+A: a) 25 m/s (2). b) 20 m (2). c) 0 = 625 − 10 × s, s = 62.5 m (4). d) 82.5 m: yes, just in time (2).
+
+Q: Draw the velocity-time graph: from rest to 12 m/s in 6 s, steady for 14 s, down to 0 in 4 s. Find each acceleration, the whole distance and the mean speed. [12]
+Paper: grid
+A: Graph with axes, units and right points (4). 2 m/s^2, 0 and −3 m/s^2 (3). 36 + 168 + 24 = 228 m (3). 228 ÷ 24 = 9.5 m/s (2).
+
+Q: A ball is thrown straight up with 15 m/s. a) How long does it rise? b) How high? c) How fast is it when it comes back to the hand, and after how long altogether? [7]
+A: a) 1.5 s (2). b) 225 ÷ 20 = 11.25 m (2). c) 15 m/s downwards (1), 3.0 s (2).
+
+Q: Explain with forces why a falling raindrop does not get faster and faster. What would happen on your head if there were no air? [5]
+A: The air pushes up, more and more, the faster the drop is (2). When this push equals the weight, the resultant is zero and the speed is steady (2). Without air it would hit very fast, over 100 m/s (1).
+
+Q: Measure your own speed **on your way to school or to the well**: a measured distance, three times. Work out the mean, and say how long you would need for 5 km. [6]
+A: Distance measured and named (1), three times with their mean (2), speed in m/s with the working, usually 1 to 2 m/s (2), 5 000 m divided by the speed (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 36 marks.
+
+Q: A trolley pulls a tape through a ticker timer with 50 dots a second. The pieces of five spaces measure:
+
+| Piece | 1 | 2 | 3 | 4 | 5 | 6 |
+| Length (cm) | 1.5 | 3.0 | 4.5 | 6.0 | 7.5 | 9.0 |
+
+a) How long does each piece take? b) Find the speed for each piece in cm/s. c) Draw a graph of speed against time. d) Find the acceleration from the gradient. e) Say in words how the trolley moves. [18]
+Paper: grid
+A: a) 0.1 s (2). b) 15, 30, 45, 60, 75, 90 cm/s (4). c) Axes with units (2), points (2), straight line (1). d) 15 cm/s are added in each 0.1 s: 150 cm/s^2 or 1.5 m/s^2 (5). e) It speeds up steadily (2).
+
+Q: A marble rolls down a gutter from rest:
+
+| s (cm) | 20 | 45 | 80 | 125 |
+| t (s) | 1.0 | 1.5 | 2.0 | 2.5 |
+
+a) Work out t^2 for each. b) What do you notice when you divide s by t^2? c) Find the acceleration with s = ½at^2. d) Name two precautions. [12]
+A: a) 1.00, 2.25, 4.00, 6.25 (3). b) Always 20: s is proportional to t^2 (3). c) a = 2 × 20 = 40 cm/s^2 (3). d) For example do not push, small slope, several tries and the mean (3).
+
+Q: Plan how you would find the acceleration of free fall, g, with a stone, a tape measure and a watch. Name the measurements, the calculation, a safety rule and the largest source of error. [6]
+A: Measure the height of fall h, at least 10 m if possible (1). Time the fall several times and take the mean (1). g = 2 × h ÷ t^2 (2). Nobody stands below, and nobody leans over the edge (1). The reaction of the thumb, because the time is short (1).
+[/practical questions]

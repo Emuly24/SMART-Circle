@@ -1,0 +1,467 @@
+Title: Nothing gets lost: work, energy and power
+Topic: Work and Energy
+Summary: A bag of maize on the roof, a mango that falls, water at Nkula that lights a lamp in Mzuzu. Behind all of them stands the same account book of energy, and it is always right. We learn to calculate work, height energy, movement energy and power.
+Objectives:
+- Calculate work with W = F x s, and say when no work is done
+- Calculate potential and kinetic energy, and change one into the other
+- State the law of conservation of energy
+- Calculate power, and compare people and machines
+- Compare renewable and non-renewable sources of energy in Malawi
+===
+# Why this matters to you
+Two people carry maize into a store. Both carry ten bags up the same steps. Chikondi needs 5 minutes, and Ben needs 20. Who has done more **work**? And who was more **powerful**? Most people say, "Chikondi, to both." But only one of the two is right. And whoever pays by the bag and not by the hour already knows the difference, although perhaps without the word.
+
+At Nkula water falls from the Shire, 50 metres down. At the bottom it turns large wheels. And 400 kilometres away a child in Mzuzu is reading under a lamp. Water falls in the south, light shines in the north. What has travelled from one to the other?
+
+It is **energy**. You cannot see it, or weigh it, or hold it. But you can **count** it, as one counts money. And like money it can change its clothes: coins, notes, a number on the phone. It is always the same value. In this lesson you learn to keep the account book of nature, in which not one single joule has ever been missing.
+[picture: wen-two | The same work. But not the same power. | Two people on equal steps with ten bags each; one with a clock showing 5 minutes, the other 20 minutes]
+# Before we start
+## What is this topic about?
+> Imagine: energy is **money**, and work is **paying**. When you lift a bag, you pay with energy from your breakfast, and the bag now has this energy in its account. If it falls down, it pays it out again, as movement, and at the end as noise and a little heat. Who pays, who gets, how much? That is all that we ask here.
+
+## What you need from before
+- Force in newtons. Weight = mass × 10 N/kg.
+- Velocity in m/s.
+- Forms of energy: chemical, movement, height, heat, light, sound, electrical.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply | Unit |
+| work W | force times the way in its direction | joule (J) |
+| energy E | the ability to do work | joule (J) |
+| potential energy | energy of height | J |
+| kinetic energy | energy of movement | J |
+| power P | how much work in each second | watt (W) |
+| conserved | neither gets more nor less | |
+| renewable | comes back by itself | |
+# 1. Work: force times distance
+In physics **work** has an exact meaning: a force moves something **in its own direction**.
+= W = F x s
+Work in **joules** = force in newtons × distance in metres. One joule is small: it is about what you need to lift a mango by half a metre.
+
+> Example: You lift a bucket of 20 kg by 1.5 m.
+1. Force = weight = 20 × 10 = 200 N
+2. W = 200 × 1.5 = **300 J**
+
+**When is no work done?**
+- **No way:** you push with all your might against a wall. It does not move: s = 0, so W = 0. You are sweating, yes! But the *wall* has got nothing.
+- **Wrong direction:** you carry a bucket across the yard, always at the same height. Your force points up, the way goes sideways. So the force of lifting does no work on the bucket.
+[picture: wen-nowork | Much sweat, but no work: nothing moves in the direction of the force. | Three panels: lifting a bucket, tick; pushing against a wall, cross; carrying a bucket on the level, cross]
+> Think of: a shopkeeper who pays for each crate that is put **up** on the shelf. You stand there for an hour and hold one in your arms? You are tired, but you get nothing. Only the way in the direction of the force counts.
+
+> Stop and think: an ox pulls a plough with 800 N over 50 m. How much work is that?
+Answer: 800 × 50 = **40 000 J = 40 kJ**.
+[exercise]
+Q: A force of 25 N pushes a box 8 m. What is the work, in J?
+A: 200 J
+Why: 25 × 8.
+
+Q: You lift 12 kg by 2 m. What is the work, in J? (g = 10 N/kg)
+A: 240 J
+Why: 120 × 2.
+
+Q: A learner pushes a wall with 300 N for a minute. It does not move. How much work is done on it, in J?
+A: 0 J
+Why: The way is zero.
+
+Q: 900 J of work are done over 15 m. What was the force, in N?
+A: 60 N
+Why: 900 ÷ 15.
+[/exercise]
+# 2. Energy of height and energy of movement
+**Potential energy:** what stands high can fall, and so it can do work. How much? Just as much as somebody needed to lift it:
+= PE = m x g x h
+> Example: A bag of 50 kg on a shelf 2 m high: 50 × 10 × 2 = **1 000 J**.
+
+**Kinetic energy:** what moves can push, break, turn:
+= KE = frac{1}{2} x m x v^2
+> Example: A stone of 2 kg flies at 10 m/s: ½ × 2 × 10^2 = ½ × 2 × 100 = **100 J**.
+
+> Careful: First **square** the velocity, then multiply by the mass, then take the half. Only the v is squared!
+
+Look at what the square does:
+| A minibus of 2 000 kg at | KE |
+| 10 m/s (36 km/h) | 100 000 J |
+| 20 m/s (72 km/h) | **400 000 J** |
+| 30 m/s (108 km/h) | **900 000 J** |
+Twice as fast: **four** times the energy. Three times as fast: **nine** times. And all this energy has to go somewhere if it hits something.
+[picture: wen-ke | Twice as fast: four times the energy. | Three minibuses at 10, 20 and 30 m/s; above them towers of 1, 4 and 9 blocks]
+> Imagine: a hoe lifted above your head. Now it has potential energy. You let it swing down: it gets faster and faster, and the height turns into movement. In the end it goes deep into the ground, and the movement has become work on the soil. That is why one lifts the hoe high!
+
+> Try it: what has more kinetic energy, a football of 0.5 kg at 20 m/s, or a child of 40 kg at 2 m/s?
+Answer: Ball: ½ × 0.5 × 400 = **100 J**. Child: ½ × 40 × 4 = **80 J**. The little ball!
+[exercise]
+Q: What is the potential energy of 6 kg at a height of 5 m, in J? (g = 10 N/kg)
+A: 300 J
+Why: 6 × 10 × 5.
+
+Q: What is the kinetic energy of 4 kg at 3 m/s, in J?
+A: 18 J
+Why: ½ × 4 × 9.
+
+Q: A bicycle goes three times as fast. Its kinetic energy is then …
+a) three times as large
+b) six times as large
+c) nine times as large
+A: c
+Why: 3 × 3.
+
+Q: 1 200 J of potential energy are in a box of 40 kg. How high does it stand, in m?
+A: 3 m
+Why: 1 200 ÷ 400.
+[/exercise]
+# 3. The account is always right: conservation
+**Law:** *Energy cannot be made or destroyed. It only changes from one form into another.*
+
+Let a mango of 0.5 kg fall from 5 m:
+| Height | PE | KE | Together |
+| 5 m | 25 J | 0 J | **25 J** |
+| 3 m | 15 J | 10 J | **25 J** |
+| 1 m | 5 J | 20 J | **25 J** |
+| just above the ground | 0 J | 25 J | **25 J** |
+What the one account loses, the other one gains.
+[picture: wen-fall | What the height loses, the movement gains. Together always 25 J. | A mango falls from a tree; at four heights two bars for PE and KE, together always equally long]
+So one can find the **speed at the bottom** without knowing the time:
+= m x g x h = frac{1}{2} x m x v^2
+The m stands on both sides, and can be crossed out! So v^2 = 2 × g × h.
+
+> Example: How fast is the mango after falling 5 m? v^2 = 2 × 10 × 5 = 100, so v = **10 m/s**. And a coconut ten times as heavy? Also 10 m/s.
+
+**"But the swing does stop in the end!"** Yes. Where has its energy gone? Into the **air** and the **rope**: they have become a tiny bit warmer. It is not lost. It is only spread so thinly that we cannot use it any more. Nearly every change of energy pays a little **heat** as a fee.
+= efficiency = frac{useful energy out}{energy in} x 100%
+
+> Think of: changing money at the border. You change kwacha into another currency and back again, and each time there is a small fee. In the end you have less in your hand. But the money has not vanished from the world. Somebody has it.
+
+> Stop and think: a ball falls from 2 m, and bounces back only to 1.5 m. Its mass is 0.4 kg. How much energy has become heat and sound?
+Answer: 0.4 × 10 × 2 = 8 J before, 0.4 × 10 × 1.5 = 6 J after. So **2 J**.
+[exercise]
+Q: A stone falls from 20 m. How fast is it at the bottom, in m/s? (g = 10 m/s^2)
+A: 20 m/s
+Why: v^2 = 2 × 10 × 20 = 400.
+
+Q: A mango has 30 J of potential energy. Half-way down it has 15 J of it. How much kinetic energy has it there, in J?
+A: 15 J
+Why: Together it stays 30 J.
+
+Q: A machine gets 500 J and gives 350 J of useful work. What is its efficiency, in %?
+A: 70 %
+Why: 350 ÷ 500 × 100.
+
+Q: A swing stops in the end. Where is its energy?
+a) in the air and the rope, as heat
+b) It has been destroyed
+c) in the child
+A: a
+Why: It is spread, but not gone.
+[/exercise]
+# 4. Power: how quickly is the work done?
+Chikondi and Ben do the **same work**: the same bags, the same steps. But Chikondi does it in a quarter of the time. So Chikondi is four times as **powerful**.
+= P = frac{W}{t}
+Power in **watts** = work in joules ÷ time in **seconds**. 1 kW = 1 000 W.
+
+> Example: A learner of 50 kg runs up steps 4 m high in 5 s.
+1. W = 50 × 10 × 4 = 2 000 J
+2. P = 2 000 ÷ 5 = **400 W**. As much as four strong lamps of 100 W! But only for some seconds.
+
+With a moving thing one can also write: P = F × v (force times speed).
+| Who or what | Power |
+| a person, all day | about 75 W |
+| a radio | 10 W |
+| an ox | 500 W |
+| a maize mill | 15 000 W |
+| a minibus | 80 000 W |
+| one turbine at Nkula | over 20 000 000 W |
+[picture: wen-power | One maize mill does the work of 200 people. | A row of bars with a person 75 W, an ox 500 W, a maize mill 15 kW; beside them small figures]
+> Imagine: two taps fill equal buckets. One drips, the other one gushes. In the end both buckets are equally full: the same work. But one tap was done long ago. Power asks: how fast does it flow?
+
+> Try it: a pump lifts 300 kg of water by 10 m in one minute. What is its power?
+Answer: W = 3 000 × 10 = 30 000 J. P = 30 000 ÷ **60** = **500 W**. Did you change the minute into seconds?
+[exercise]
+Q: 600 J of work are done in 20 s. What is the power, in W?
+A: 30 W
+Why: 600 ÷ 20.
+
+Q: A motor of 200 W runs for 1 minute. How much work does it do, in J?
+A: 12000 J
+Why: 200 × 60.
+
+Q: A learner of 60 kg climbs 3 m in 6 s. What is the power, in W? (g = 10 N/kg)
+A: 300 W
+Why: 1 800 ÷ 6.
+
+Q: Two people do the same work. One of them needs half the time. Then this one has …
+a) done twice the work
+b) twice the power
+c) half the power
+A: b
+Why: The same work in half the time.
+[/exercise]
+# 5. Where does our energy come from?
+Nearly all comes, in the end, from the **sun**. It lifts the water into the clouds, makes the wind blow, lets the trees grow, and once let the forests grow from which coal was made.
+| Renewable: comes back | Non-renewable: once it is gone, it is gone |
+| water (Nkula, Tedzani, Kapichira) | coal (for example from Mchenga near Rumphi) |
+| sun (solar panels) | petrol, diesel, paraffin |
+| wind | gas |
+| biogas from dung | uranium |
+| wood: **only if** one plants as much as one cuts | |
+[picture: wen-hydro | Height, movement, turning, electricity, light. | A chain: dam with water high up, falling water, turbine, generator, pylon, lamp; under each the form of energy]
+**The chain at Nkula:** the sun lifts water → water high up (**potential**) → falling (**kinetic**) → turbine turns (**kinetic**) → generator (**electrical**) → lamp (**light** and heat).
+
+More than nine tenths of Malawi's electricity comes from **water**, and nearly all of it from one single river. What happens in a dry year, or when a cyclone damages the dam, as in 2022? Then the lights go out. So the country is also building solar plants, for example at Salima and Golomoti.
+
+And at home? Most households cook with **firewood and charcoal**. An open fire on three stones gives only about 10 % of its heat to the pot. A clay stove (chitetezo mbaula) gives more than twice as much. So it saves half the wood, and half the walking.
+[picture: energy-two-stoves | The same food. Half the wood. | An open fire on three stones and a clay stove side by side; the open fire needs much more firewood for the same pot]
+
+> Think of: two bank accounts. From the one you live on the **interest**, and it fills up again each year: this is renewable. The other one is an inheritance: you take out and take out, and nobody puts anything in. However large it is, one day it is empty.
+
+## Slowly, once more: one plate of nsima, followed backwards
+You lift a bag of maize and do 1 000 J of work. Where did you get them? From your **muscles**. And they? From sugar in the blood: **chemical** energy. And the sugar? From the nsima. And the nsima? From the maize. And the maize? It built it up in its leaves from **sunlight**. And the sun? In its middle tiny particles melt together and give off energy: **nuclear** energy.
+
+So in the end you lift the bag with sunlight from last summer. And when the bag falls down, its energy becomes sound and heat, flies out into space, and is never seen again on earth. But it is not gone. Somewhere it is still travelling.
+
+> Real life: The Shire does not only give light. Each kilowatt-hour from water means that somewhere no diesel has to be burned that Malawi would have to buy with dear foreign money. So weeds and soil that are washed from the hills into the river are not only a problem for farmers: they block the turbines. Who plants trees on the slopes of the Shire also protects the light bulb at home.
+
+> Stop and think: is firewood renewable?
+Answer: **Only if** as many trees grow again as are cut. In Malawi more is cut at present than grows. So at the moment we are using it up like coal.
+[exercise]
+Q: Which is a renewable source?
+a) coal
+b) diesel
+c) water
+A: c
+Why: Rain brings it again.
+
+Q: What is the order at a hydroelectric power station?
+a) potential, kinetic, electrical
+b) electrical, kinetic, potential
+c) chemical, heat, electrical
+A: a
+Why: High water, falling water, generator.
+
+Q: A solar panel gets 800 J of sunlight and gives 144 J of electrical energy. What is its efficiency, in %?
+A: 18 %
+Why: 144 ÷ 800 × 100.
+[/exercise]
+# Practical: How powerful are you?
+## What you want to find out
+Your own power in watts when you climb steps, and whether you are stronger walking or running.
+## Keep safe
+Only on dry, firm steps with a rail, one after the other, and with proper shoes. Who has **asthma, a weak heart, or is ill** times the others and does not run. Nobody is laughed at because of a weight or a time.
+## What you need
+- steps or a small steep hill, at least 2 m high
+- a ruler or tape, a stop-watch or phone
+- a scale for people (or the last mass from the clinic card)
+
+**No laboratory?** You need none. No steps in the village? Step 20 times up on a firm block 25 cm high and down again: that is 20 × 0.25 = 5 m of climbing.
+## What you do
+1. Measure **one** step from top to top. Count the steps. Height = steps × height of one.
+2. Write down your mass, and work out your weight.
+3. Walk up at your normal pace. Somebody else times it.
+4. Rest for three minutes.
+5. Run up. Time it.
+6. Each one three times. Means.
+7. Work out W and P.
+[picture: wen-practical | Only the height counts, and not the slanting way. | A flight of steps with a runner; the height h is marked vertically; the slanting way is crossed out; a friend with a watch]
+## What you write down
+Mass 50 kg, weight 500 N, 16 steps of 0.20 m: h = 3.2 m. W = 500 × 3.2 = 1 600 J.
+| | Time (s) | Power (W) |
+| walking | 8.0 | 200 |
+| running | 4.0 | 400 |
+## What it tells you
+- The **work** is the same both times: 1 600 J. For the height and the weight are the same.
+- Running in half the time needs **twice the power**.
+- Nobody can keep up 400 W for long. Over a whole day a person manages about 75 W.
+## What can go wrong
+- You measure the slanting way instead of the **vertical height**.
+- You put in the mass (50) and not the weight (500).
+- The watch starts too late: on a short flight of steps this counts a lot.
+- You give the second run with tired legs, without a rest.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| W = 20 kg × 1.5 m | **200 N** × 1.5 m | force, not mass |
+| KE = (½ × m × v)^2 | ½ × m × **v^2** | only the v is squared |
+| carrying on the level is work on the bucket | no | the way is not in the direction of the force |
+| "the energy is used up" | it has **changed** | the account is always right |
+| P = W ÷ 5 minutes | ÷ **300 s** | watts need seconds |
+| who is faster has done more work | the same work, more **power** | bags and steps were the same |
+# Where you will meet it
+- **On the farm:** pumps, mills, ox ploughs.
+- **On the road:** why speed kills: v^2.
+- **At home:** stoves, lamps, the electricity bill.
+- **Next:** machines, which change force and way; then electrical power.
+# In short
+- W = F × s, in the direction of the force. 1 J = 1 N × 1 m.
+- PE = m g h. KE = ½ m v^2.
+- Energy is conserved: PE + KE stays the same, apart from heat.
+- v^2 = 2 g h for something that falls.
+- P = W ÷ t, in watts, with seconds.
+- Renewable: water, sun, wind, biogas. Protect the forests and the Shire.
+
+Now race somebody up the steps and work out which of you has more power. It is not always the faster one!
+[end exercise]
+Q: A force of 40 N pushes a cart 30 m. What is the work, in J?
+A: 1200 J
+Why: 40 × 30.
+
+Q: What is the potential energy of 50 kg at 4 m, in J? (g = 10 N/kg)
+A: 2000 J
+Why: 50 × 10 × 4.
+
+Q: What is the kinetic energy of 2 kg at 6 m/s, in J?
+A: 36 J
+Why: ½ × 2 × 36.
+
+Q: 4 500 J in 30 s: what is the power, in W?
+A: 150 W
+Why: 4 500 ÷ 30.
+
+Q: Which of these is not renewable?
+a) wind
+b) coal
+c) sunlight
+A: b
+Why: It took millions of years to form.
+
+Q: A stone falls from 45 m. How fast is it at the bottom, in m/s? (g = 10 m/s^2)
+A: 30 m/s
+Why: v^2 = 900.
+
+Q: What happens to the whole amount of energy when a mango falls?
+a) It stays the same
+b) It grows
+c) It disappears
+A: a
+Why: It only changes its form.
+
+Q: What is the unit of power?
+a) joule
+b) newton
+c) watt
+A: c
+Why: 1 W = 1 J in each second.
+
+Q: You hold a bag of 100 N still for 10 minutes. How much work do you do on it, in J?
+A: 0 J
+Why: No way.
+
+Q: A motor takes in 2 000 J and gives 1 500 J of useful work. What is the efficiency, in %?
+A: 75 %
+Why: 1 500 ÷ 2 000 × 100.
+
+Q: A car goes twice as fast. Its kinetic energy is …
+a) twice as large
+b) four times as large
+c) the same
+A: b
+Why: The velocity is squared.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. g = 10 N/kg.
+
+Q: A bucket of 15 kg is pulled up from a well 12 m deep. How much work is done, in J?
+A: 1800 J
+Why: 150 × 12.
+
+Q: 750 J of work were done with a force of 50 N. How long was the way, in m?
+A: 15 m
+Why: 750 ÷ 50.
+
+Q: In which case is work done on the thing?
+a) A bag stands on a table
+b) A child pushes a locked door
+c) A box is pulled over the floor
+A: c
+Why: It moves in the direction of the force.
+
+Q: A dove of 0.3 kg flies at 10 m/s. What is its kinetic energy, in J?
+A: 15 J
+Why: ½ × 0.3 × 100.
+
+Q: A goalkeeper throws a ball of 0.5 kg straight up with 25 J. How high does it get, in m?
+A: 5 m
+Why: 25 ÷ (0.5 × 10).
+
+Q: A trolley rolls from 1.8 m down to the ground without friction. How fast is it, in m/s?
+A: 6 m/s
+Why: v^2 = 2 × 10 × 1.8 = 36.
+
+Q: A heavy and a light ball fall from the same wall without air. Which has the greater speed at the bottom?
+a) both the same
+b) the heavy one
+c) the light one
+A: a
+Why: The mass can be crossed out.
+
+Q: A pump of 400 W works for 5 minutes. How much work does it do, in J?
+A: 120000 J
+Why: 400 × 300.
+
+Q: A lamp gets 60 J and gives 6 J of light. Where do the other 54 J go?
+a) They are destroyed
+b) They become heat
+c) They flow back
+A: b
+Why: The bulb gets hot.
+
+Q: An ox pulls with 600 N at 0.8 m/s. What is its power, in W?
+A: 480 W
+Why: P = F × v.
+
+Q: Why is it risky that most of our electricity comes from one river?
+a) Water is not renewable
+b) Turbines need coal
+c) In a dry year or after a flood much fails at once
+A: c
+Why: Several sources make a country safer.
+
+Q: What does a better stove do?
+a) It gives a greater part of the heat to the pot
+b) It makes more energy than the wood has
+c) It cools the kitchen
+A: a
+Why: Higher efficiency, less wood.
+[/quiz]
+[assignment]
+Instructions: Formula, numbers, unit. g = 10 N/kg. Total: 40 marks.
+
+Q: A learner of 45 kg climbs the steps to the classroom, 3.6 m high, in 9 s. Find the weight, the work and the power. What is the power if it is done in 6 s? [8]
+A: 450 N (1). W = 450 × 3.6 = 1 620 J (3). P = 1 620 ÷ 9 = 180 W (2). In 6 s: 270 W (2).
+
+Q: A stone of 2 kg falls from a bridge 20 m high. Make a table with PE, KE and the sum at 20 m, 15 m, 10 m, 5 m and 0 m. How fast is it at the bottom? [10]
+A: PE: 400, 300, 200, 100, 0 J (3). KE: 0, 100, 200, 300, 400 J (3). Sum always 400 J (1). v^2 = 2 × 10 × 20 = 400, v = 20 m/s (3).
+
+Q: A minibus of 2 500 kg drives at 20 m/s. a) What is its kinetic energy? b) The brakes stop it over 50 m. How large is the braking force? c) What becomes of the energy? [8]
+A: a) ½ × 2 500 × 400 = 500 000 J (3). b) 500 000 ÷ 50 = 10 000 N (3). c) Heat in the brakes, tyres and road (2).
+
+Q: Follow the energy in two things **in your home or village** back to the sun, for example in a radio and in a fire. Name each form. [7]
+A: Two complete chains with the right order of forms, for example sun, wood chemical, fire heat and light (3 each, 6 together). Both end at the sun (1).
+
+Q: Your village may choose: a diesel generator or solar panels. Write three reasons for and three against the solar panels, and then your decision. [7]
+A: For, for example: renewable, no fuel to buy, no smoke, little noise (3). Against, for example: dear at the beginning, no sun at night so batteries are needed, theft or damage (3). A decision with a reason (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Take g = 10 N/kg. Total: 36 marks.
+
+Q: Five learners ran up steps 4.0 m high:
+
+| Learner | A | B | C | D | E |
+| Mass (kg) | 40 | 50 | 55 | 60 | 50 |
+| Time (s) | 5.0 | 4.0 | 5.5 | 8.0 | 10.0 |
+
+a) Find the work and the power of each. b) Who has done the most work? c) Who has the most power? d) Compare B and E. e) Name two precautions in this experiment. [17]
+A: a) Work: 1 600, 2 000, 2 200, 2 400, 2 000 J (5). Power: 320, 500, 400, 300, 200 W (5). b) D (1). c) B (1). d) Same work, but B has 2.5 times the power because of the shorter time (2). e) For example measure the vertical height, repeat and take the mean, rest between runs (3).
+
+Q: A ball was dropped from different heights, and the height of the bounce was measured:
+
+| Drop (cm) | 50 | 100 | 150 | 200 |
+| Bounce (cm) | 35 | 70 | 105 | 140 |
+
+a) Draw a graph of bounce against drop. b) Find the gradient. c) What part of the energy does the ball keep? d) Where is the rest? [13]
+Paper: grid
+A: a) Axes with units (2), points (2), straight line through 0 (1). b) 140 ÷ 200 = 0.7 (3). c) 70 % (2). d) It has become heat in the ball and the ground, and sound (3).
+
+Q: Plan how you would find the power of a person who lifts stones onto a table. Name the instruments, the measurements and the calculation, and say why it is better to lift twenty stones than one. [6]
+A: Scale, ruler, watch (1). Mass of the stones, height of the table, time for all (2). Work = weight × height × number, power = work ÷ time (2). The time is then longer, so the error of the thumb counts less (1).
+[/practical questions]
