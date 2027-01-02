@@ -1,0 +1,396 @@
+Title: What do all these numbers say? Statistics
+Topic: Statistics
+Summary: A list of marks says nothing until you ask it the right questions. We learn to find the middle of many numbers, to measure how far they are spread, to work with classes, and to read the median from a curve.
+Objectives:
+- Find mean, median, mode and range, and choose the fitting one
+- Work out the mean from a frequency table
+- Estimate the mean of grouped data with class midpoints
+- Draw and use a cumulative frequency curve: median and quartiles
+- Work out variance and standard deviation
+- Compare two groups with an average and a spread
+===
+# Why this matters to you
+Two shops want to employ you. Shop A says: "Our average wage is K100 000." Shop B says: "Ours is K70 000." Which one do you take?
+
+Wait. In Shop A work five people. Four earn K40 000, and the owner takes K340 000. (4 × 40 000 + 340 000) ÷ 5 = 100 000. The sentence was **true**, and yet it has deceived you! In Shop B all five earn about K70 000.
+
+Whoever understands averages and spread cannot be deceived so easily: not by advertisements, not in elections, not by "nine out of ten doctors say".
+
+- **In life:** wages, yields of two kinds of maize, waiting times at the clinic, weight of babies.
+- **In the exam:** a table with classes, 8 to 12 marks: mean, standard deviation, cumulative frequency curve. Long, but each step is easy.
+[picture: stats-wages | Both sentences are true. Only one shop is good for you. | Two rows of five workers with heaps of coins: shop A four small heaps and one huge one; shop B five equal heaps]
+# Before we start
+## What is this topic about?
+> Imagine: you come home from a class of 60, and your grandmother asks: "How was the test for your class?" You cannot read 60 numbers to her. She wants **two** things: "About how much did they get?" (the **middle**) and "Were they all about the same, or were there very good and very weak ones?" (the **spread**). Statistics is the art of answering grandmother with two numbers.
+
+## What you need from before
+- Mean: add all, divide by how many.
+- Putting numbers in order.
+- Frequency tables from Form 2.
+- Squares and square roots.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| mean | share it out equally |
+| median | the one in the middle when all stand in a row |
+| mode | the one that occurs most often |
+| range | largest − smallest |
+| frequency f | how often |
+| class | a group of values such as 10–19 |
+| quartile | a quarter of the way through the row |
+| standard deviation | how far the values lie from the mean, on average |
+# 1. Three averages, and which one to take
+Marks of seven pupils, already in order: 4, 4, 5, 6, 6, 6, 11.
+- **Mean:** 42 ÷ 7 = **6**
+- **Median:** in order, the 4th of 7: **6**
+- **Mode:** most often: **6**
+- **Range:** 11 − 4 = **7**
+
+**Which place is the middle?** The (n + 1) ÷ 2-th. For 7 values the 4th. For 8 values the 4.5th: half-way between the 4th and 5th.
+> Example: 3, 5, 8, 12: (4 + 1) ÷ 2 = 2.5. Between 5 and 8: **6.5**.
+
+**When which?**
+| Situation | Take | Why |
+| values all near each other | mean | uses every value |
+| one giant among them (wages!) | **median** | the giant cannot pull it |
+| shoe sizes in a shop | **mode** | which one shall I order most? |
+[picture: stats-three | Share out, stand in the middle, most often. | Three little scenes: levelling heaps for the mean, a row of children with the middle one marked for the median, and a shelf with most shoes of one size for the mode]
+> Think of: the mean as sharing. Everybody puts their mangoes into one basket, and then each gets the same number. The median is different: all stand in a row by height, and the one in the middle steps forward. If a giant joins at the end of the row, the middle hardly moves. But if the giant throws 1 000 mangoes into the basket, suddenly all are "rich".
+
+> Stop and think: shop A pays 40 000, 40 000, 40 000, 40 000, 340 000. What is the median?
+Answer: The third: **K40 000**. This is the honest answer to "What will *I* earn there?"
+[exercise]
+Q: What is the median of 7, 2, 9, 4, 5?
+A: 5
+Why: In order 2, 4, 5, 7, 9.
+
+Q: What is the mean of 3, 8, 10, 11?
+A: 8
+Why: 32 ÷ 4.
+
+Q: A shoe shop wants to know which size to order most. It takes …
+a) the mode
+b) the mean
+c) the range
+A: a
+Why: The size asked for most often.
+[/exercise]
+# 2. The mean from a table
+How many children are there in 20 families?
+| Children x | 1 | 2 | 3 | 4 | 5 |
+| Families f | 3 | 5 | 6 | 4 | 2 |
+
+One does **not** write (1 + 2 + 3 + 4 + 5) ÷ 5! For there are 6 families with 3 children, but only 2 with 5. So first **x times f**:
+| x | f | fx |
+| 1 | 3 | 3 |
+| 2 | 5 | 10 |
+| 3 | 6 | 18 |
+| 4 | 4 | 16 |
+| 5 | 2 | 10 |
+| | **20** | **57** |
+= mean = frac{sum of fx}{sum of f} = frac{57}{20} = 2.85
+[picture: stat-fx | Not five numbers, but twenty families. | Five columns of little houses, 3, 5, 6, 4 and 2 high, above the numbers of children 1 to 5]
+2.85 children? Nobody has 0.85 of a child. But it says: in 100 such families there are about 285 children. For planning a school this is exactly what one needs.
+
+**The median** is the 10.5th family: 3 + 5 = 8 (not yet), + 6 = 14 (there!): **3 children**. **The mode:** 3 children (f = 6 is the largest). Attention: the mode is **3**, not 6!
+
+> Imagine: somebody hands you twenty school bags, sorted in five heaps. You want to know how many books there are in all. You do not count one bag from each heap, but each heap as often as it has bags. That is what fx does.
+
+> Try it: marks 2, 3, 4 with the frequencies 5, 10, 5. Find the mean.
+Answer: (10 + 30 + 20) ÷ 20 = **3**.
+
+**Two checks that cost nothing.** First: the mean must lie **between** the smallest and the largest value. If your mean of 1 to 5 children is 11.4, you have divided by 5 instead of by 20. Secondly: it should lie near the values with many f. Here most families have 2 or 3 children, and 2.85 fits well.
+[exercise]
+Q: x: 1, 2, 3 with f: 4, 3, 3. What is the sum of fx?
+A: 19
+Why: 4 + 6 + 9.
+
+Q: What is the mean in the same table?
+A: 1.9
+Why: 19 ÷ 10.
+
+Q: The values 5, 6, 7 have the frequencies 8, 12, 9. What is the mode?
+A: 6
+Why: It occurs 12 times.
+[/exercise]
+# 3. Classes: when there are many different values
+50 pupils, marks from 0 to 49. Nobody makes a table with 50 columns. One makes **classes**. But now the single marks are lost: somebody in the class 10–19 may have 11 or 18. What do we do? We pretend that all stand in the **middle** of their class.
+= midpoint x = frac{lower + upper}{2}
+| Marks | f | midpoint x | fx |
+| 0–9 | 4 | 4.5 | 18 |
+| 10–19 | 10 | 14.5 | 145 |
+| 20–29 | 18 | 24.5 | 441 |
+| 30–39 | 12 | 34.5 | 414 |
+| 40–49 | 6 | 44.5 | 267 |
+| | **50** | | **1 285** |
+
+Mean = 1 285 ÷ 50 = **25.7**. Since we only pretended, it is an **estimate**. Write this word; it is often asked.
+
+**Modal class:** the class with the largest f: **20–29**.
+[picture: stat-classes | We let everybody stand in the middle of their room. | Five rooms 0 to 9 up to 40 to 49 with dots for the pupils; in each room a flag in the middle with 4.5, 14.5 and so on]
+> Careful: the midpoint is not the width of the class. 10–19: (10 + 19) ÷ 2 = **14.5**, not 9 and not 10.
+
+> Think of: a teacher who asks in which row somebody sits. "In the third." Then you know roughly where, and if you must throw the chalk, you aim at the middle of the row. Sometimes too far, sometimes too short; over many throws it evens out.
+
+> Stop and think: what is the midpoint of the class 150–154 cm, and of 20 ≤ x < 30?
+Answer: **152** and **25**.
+
+**Drawing it: the histogram.** For classes one draws bars **without gaps**, since 19 is followed directly by 20. Between two classes the border lies half-way: 9.5, 19.5, 29.5. A bar chart for favourite foods has gaps, as between rice and beans there is nothing. If one joins the tops of the bars in the middle with straight lines, one gets a **frequency polygon**. With it one can lay two classes of a school over each other and compare them.
+[picture: stats-histogram | Classes: no gaps. The line over the middles is the polygon. | A histogram with the frequencies 4, 10, 18, 12, 6 and a red line joining the middles of the bar tops]
+[exercise]
+Q: What is the midpoint of the class 30–34?
+A: 32
+Why: 64 ÷ 2.
+
+Q: Classes with midpoints 5, 15, 25 and frequencies 2, 5, 3. What is the estimated mean?
+A: 16
+Why: (10 + 75 + 75) ÷ 10.
+
+Q: Why is a mean from classes only an estimate?
+a) Because one has rounded
+b) Because the single values are not known any more
+c) Because some pupils were missing
+A: b
+Why: We used the midpoints.
+[/exercise]
+# 4. Counting up: the cumulative frequency curve
+Add the frequencies one after the other: how many are there **up to here**?
+| Marks up to | 9.5 | 19.5 | 29.5 | 39.5 | 49.5 |
+| cumulative frequency | 4 | 14 | 32 | 44 | 50 |
+
+Plot each number above the **upper end** of its class (everybody up to there has been counted), begin at 0, and join in a soft curve. It looks like a long **S**.
+[picture: stat-ogive | Half of the pupils: go across, then down. There is the median. | An S-shaped curve from 0 to 50 pupils; dashed lines at 25 to the median near 25.5, and at 12.5 and 37.5 to the quartiles]
+**Reading it** (n = 50):
+- **Median:** at frac{n}{2} = 25: across to the curve, down: about **25.5** marks
+- **Lower quartile Q1:** at frac{n}{4} = 12.5: about 18
+- **Upper quartile Q3:** at frac{3n}{4} = 37.5: about 34
+- **Interquartile range:** Q3 − Q1 = about **16**. The middle half of the class lies within 16 marks.
+
+**How many passed with 30 or more?** At 29.5 up: 32 are below. So 50 − 32 = **18** passed.
+
+> Real life: At the under-five clinic the nurse puts a dot into a green card with curved bands. These bands come from thousands of children who were weighed: in the middle runs the median, below it lines beyond which only few healthy children lie. If a child's dots slip towards the lower band, the nurse asks about food and sickness before it is serious. This card, which your mother may still have at home, is statistics that saves lives.
+
+> Try it: 80 people were asked. At which cumulative frequency does one read the median, and where Q3?
+Answer: 40 and **60**.
+[exercise]
+Q: The frequencies are 3, 7, 12, 8. What is the third cumulative frequency?
+A: 22
+Why: 3 + 7 + 12.
+
+Q: The points are plotted above …
+a) the midpoint of the class
+b) the upper end of the class
+c) the lower end of the class
+A: b
+Why: Up to there all are counted.
+
+Q: Q1 = 22 and Q3 = 41. What is the interquartile range?
+A: 19
+Why: 41 − 22.
+[/exercise]
+# 5. How far apart? Variance and standard deviation
+Class A: 5, 5, 5, 5, 5. Class B: 1, 3, 5, 7, 9. Both have a mean of 5. But what a difference! The **range** shows it (0 and 8), but it looks only at two values. The **standard deviation** asks everybody: "How far are you from the mean?"
+
+**Five steps** (for 1, 3, 5, 7, 9):
+1. Mean: 25 ÷ 5 = 5
+2. Distance of each from the mean: −4, −2, 0, 2, 4
+3. Square them (so that minus does not cancel plus): 16, 4, 0, 4, 16
+4. Mean of the squares: 40 ÷ 5 = **8**. This is the **variance**.
+5. Square root: sqrt(8) = **2.83**. This is the **standard deviation**.
+[picture: stat-spread | The same middle, but a different spread. | Two number lines with the mean 5: class A with five dots on one place; class B with dots at 1, 3, 5, 7, 9 and arrows showing the distances]
+**With a table:** variance = frac{sum of f(x − mean)^2}{sum of f}. The quicker formula:
+= variance = frac{sum of fx^2}{sum of f} − mean^2
+Test it on class B: (1 + 9 + 25 + 49 + 81) ÷ 5 − 25 = 33 − 25 = **8** ✓
+
+**What does it tell me?** Small: all near the mean, reliable. Large: widely spread.
+
+**Comparing** two groups always needs **two sentences**: one on the average, one on the spread.
+> Example: Maize A: mean 32 bags, standard deviation 2. Maize B: mean 34, standard deviation 9. "B gives a little more on average. But A is much more reliable: with B a family may go hungry in a bad year." Now a farmer can decide.
+## Slowly, once more: why on earth do we square?
+Aaron tries it without squares. The distances in class B: −4, −2, 0, 2, 4. He adds them up: **0**. "So nobody is away from the mean?" That cannot be. It is always 0, in every list in the world, for the mean lies exactly so that those on the left and on the right balance, as on a seesaw.
+
+So the minus signs must go. By squaring they do: (−4)^2 = 16. But now we have the squares of marks ("marks squared", what is that?). Therefore at the end the **root** brings us back to ordinary marks. Squaring and root: in with one foot, out with the other.
+
+[picture: stats-seesaw | The distances on both sides always balance. So we must square them. | A seesaw with the mean as its support; minus 4 and minus 2 on the left, plus 2 and plus 4 on the right, level]
+> Imagine: two roads to school, both 30 minutes long on average. On road A you need 29 to 31 minutes. On road B there is a river: sometimes 15 minutes, sometimes 60. School begins at 7:30, and the gate is closed on time. Which road do you take before the exam? Now you know what the standard deviation is good for.
+
+> Stop and think: every pupil gets 5 extra marks. What happens to the mean and to the standard deviation?
+Answer: The mean rises by **5**. The standard deviation stays **the same**: all have moved together, and nobody is further away from the others.
+
+**How to set out the table in the exam:** five columns: class, f, x, fx, fx^2. Here fx^2 means f × x × x, **not** (fx)^2. The quickest way is: fx, and then once more times x. Take the first row of our marks: f = 4, x = 4.5: fx = 18, and 18 × 4.5 = 81. Add up the columns at the bottom, and then only the formula is left. Round at the very end, not in the middle.
+
+A rule of thumb: in many ordinary groups about **two thirds** of the people lie within one standard deviation of the mean. With a mean of 50 and a standard deviation of 10, about two of three pupils have between 40 and 60 marks.
+[exercise]
+Q: The values 2, 4, 6 have the mean 4. What is the sum of the squared distances?
+A: 8
+Why: 4 + 0 + 4.
+
+Q: The variance is 49. What is the standard deviation?
+A: 7
+Why: The square root.
+
+Q: Two players score 20 on average. P has the standard deviation 2, R has 11. Who is more reliable?
+a) R
+b) P
+c) Both the same
+A: b
+Why: P's scores lie close together.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| median without putting in order | first put in order | the middle of a row |
+| mean = sum of fx ÷ 5 classes | ÷ sum of **f** | so many people there are |
+| mode = largest f | the **value** with the largest f | 3 children, not 6 |
+| points above the midpoints | above the **upper end** | counted up to there |
+| variance given as standard deviation | take the root | last step |
+| "B is better" | average **and** spread | two sentences |
+# Where you will meet it
+- **In Biology and Agriculture:** each experiment ends with a mean and a spread.
+- **In Geography:** rain and population.
+- **At the clinic:** growth cards.
+- **In the newspaper:** now you ask back: "Mean or median? How many were asked?"
+- **In Form 4:** probability.
+# In short
+- Mean shares, median stands in the middle, mode is the most frequent.
+- Table: sum of fx ÷ sum of f. Classes: with midpoints, an estimate.
+- Cumulative: upper ends, S-curve, across at n ÷ 2, down.
+- Standard deviation: distances, squares, mean, root.
+- Compare with two sentences.
+
+Now ask ten people how many minutes they walk to school or to the well. Find the mean, the median and the range, and explain to one of them what the numbers say.
+[end exercise]
+Q: What is the range of 12, 5, 19, 8?
+A: 14
+Why: 19 − 5.
+
+Q: What is the median of 4, 7, 9, 15, 20, 30?
+A: 12
+Why: Half-way between 9 and 15.
+
+Q: Five numbers have the mean 12. What is their sum?
+A: 60
+Why: 5 × 12.
+
+Q: One very large value is among them. Which average is hardly changed?
+a) the mean
+b) the range
+c) the median
+A: c
+Why: It looks only at the place in the row.
+
+Q: x: 10, 20, 30 with f: 1, 3, 6. What is the mean?
+A: 25
+Why: 250 ÷ 10.
+
+Q: What is the midpoint of the class 60–69?
+A: 64.5
+Why: 129 ÷ 2.
+
+Q: 120 pupils wrote a test. At which cumulative frequency is Q1 read?
+A: 30
+Why: 120 ÷ 4.
+
+Q: The cumulative frequency at 39.5 is 52 of 60 pupils. How many have 40 or more?
+A: 8
+Why: 60 − 52.
+
+Q: What is the variance of 4, 4, 4, 4?
+A: 0
+Why: Nobody is away from the mean.
+
+Q: The sum of fx^2 ÷ sum of f is 125 and the mean is 10. What is the standard deviation?
+A: 5
+Why: 125 − 100 = 25.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. A calculator is allowed.
+
+Q: What is the mean of 6, 9, 9, 12, 14?
+A: 10
+Why: 50 ÷ 5.
+
+Q: The mean of four numbers is 7. Three of them are 5, 6 and 8. What is the fourth?
+A: 9
+Why: 28 − 19.
+
+Q: The median of 21 values is which value in the row?
+A: 11
+Why: 22 ÷ 2.
+
+Q: Goals 0, 1, 2, 3 in 4, 6, 7, 3 matches. What is the mean number of goals?
+A: 1.45
+Why: 29 ÷ 20.
+
+Q: In the same table the median is …
+a) 1
+b) 1.5
+c) 2
+A: b
+Why: The 10th match has 1 and the 11th has 2.
+
+Q: Weights 40–44, 45–49, 50–54 kg with f = 5, 9, 6. What is the modal class?
+a) 50–54
+b) 40–44
+c) 45–49
+A: c
+Why: The largest f.
+
+Q: What is the estimated mean in the same table, in kg?
+A: 47.25
+Why: (210 + 423 + 312) ÷ 20.
+
+Q: A cumulative frequency curve never …
+a) falls
+b) rises
+c) lies flat
+A: a
+Why: One only adds.
+
+Q: Q1 = 35, median = 48, Q3 = 60. What share of the people lies between 35 and 60?
+a) a quarter
+b) half
+c) three quarters
+A: b
+Why: The middle half.
+
+Q: What is the variance of 3, 5, 7?
+A: 2.67
+Why: 8 ÷ 3.
+
+Q: Every value is doubled. The standard deviation …
+a) stays the same
+b) becomes four times as large
+c) becomes twice as large
+A: c
+Why: All distances are doubled.
+
+Q: Class P: mean 55, standard deviation 4. Class Q: mean 55, standard deviation 15. Which sentence is right?
+a) Q has both very good and very weak pupils
+b) P is better on average
+c) Both classes are alike in every way
+A: a
+Why: The same middle, a wider spread.
+[/quiz]
+[assignment]
+Instructions: Write the whole table each time. A calculator is allowed. Total: 52 marks.
+
+Q: Nine people wait at a clinic for 12, 25, 18, 90, 20, 15, 22, 18 and 32 minutes. a) Find mean, median, mode and range. b) Which average would you put on a notice for the patients? Why? [8]
+A: a) 252/9 = 28 (2), in order 12, 15, 18, 18, 20, 22, 25, 32, 90 (1), median 20 (1), mode 18 (1), range 78 (1). b) The median (1), as the one person with 90 minutes pulls the mean up (1).
+
+Q: The heights of 40 seedlings in cm: 1–5: 4, 6–10: 9, 11–15: 14, 16–20: 10, 21–25: 3. a) Write the modal class. b) Estimate the mean. c) Estimate the standard deviation. [13]
+A: a) 11–15 (1). b) Midpoints 3, 8, 13, 18, 23 (2); fx 12, 72, 182, 180, 69 (2); sum 515 (1), ÷ 40 = 12.9 cm (1). c) fx² = 36, 576, 2 366, 3 240, 1 587 (2), sum 7 805 (1), ÷ 40 = 195.1 (1), minus 165.8 = 29.4 (1), root 5.4 cm (1).
+
+Q: Use the seedlings of question 2. a) Make a cumulative frequency table. b) Draw the curve. c) Read the median and both quartiles. d) How many seedlings are taller than 18 cm? [13]
+Paper: grid
+A: a) 4, 13, 27, 37, 40 (2). b) Axes with names (2), points above 5.5, 10.5, 15.5, 20.5, 25.5 (3), soft curve (1). c) At 20: about 13 cm (1), at 10: about 9 cm (1), at 30: about 17 cm (1). d) About 32 are below (1), so about 8 (1).
+
+Q: Two kinds of beans were tried on six plots each. Kind A: 10, 11, 9, 10, 12, 8 kg. Kind B: 4, 18, 12, 6, 15, 11 kg. a) Find the mean and the standard deviation of both. b) Advise a poor family, in two sentences or more. [9]
+A: a) A: mean 10 (1), squares 0, 1, 1, 0, 4, 4 = 10 (1), root of 1.67 = 1.3 (1). B: mean 11 (1), squares 49, 49, 1, 25, 16, 0 = 140 (1), root of 23.3 = 4.8 (1). b) B gives slightly more on average (1), but A is far more reliable (1), so A for a family that cannot afford a bad harvest (1).
+
+Q: Count or measure something **at home or in your village** with at least 20 values (eggs, steps to the well, people in a house, minutes of waiting). a) Make a table. b) Find the mean and the median. c) Draw a fitting graph. d) Write three sentences on what your numbers tell, and who could use them. [9]
+Paper: grid
+A: At least 20 real values in a table (3), right mean and median (2), a graph with names on the axes (2), sentences that explain average and spread and name a use (2).
+[/assignment]

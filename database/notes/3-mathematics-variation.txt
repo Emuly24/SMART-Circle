@@ -1,0 +1,393 @@
+Title: When one changes, the other changes too: variation
+Topic: Variations
+Summary: More bags of maize cost more; more workers need less time. We learn four ways in which two things can hang together, how to find the secret number k, and how to answer every question with the same three steps.
+Objectives:
+- Tell direct from inverse variation, in life and in a table
+- Write a sentence about variation as an equation with k
+- Find k and use it
+- Work with squares, cubes and roots
+- Solve joint and partial variation
+- Recognise a variation by its graph
+===
+# Why this matters to you
+Two sentences from any village:
+
+"If I buy **more** sugar, I pay **more**." Three times the sugar, three times the money.
+
+"If **more** people help with the harvest, it takes **less** time." Three times the people, a third of the time.
+
+In the first, both grow together. In the second, one grows and the other shrinks. You have known this since you were small. Now you learn to **calculate** with it: if 4 people need 6 days, how long do 3 people need? Many answer too quickly: "fewer people, so 4.5 days". Fewer people, and ready *earlier*? Something is wrong there!
+
+- **In life:** prices, wages, fuel, seed per hectare, how long the maize lasts for a family.
+- **In the exam:** "y varies inversely as the square of x. When …, find …". Three steps, always the same, 4 to 6 safe marks.
+- **In science:** nearly every law of Physics is a variation: Ohm, Hooke, Boyle.
+[picture: var-two | Both grow together, or one grows and the other shrinks. | Left: one bag with one coin, three bags with three coins; right: one worker with a big clock of 6 days, three workers with 2 days]
+# Before we start
+## What is this topic about?
+> Imagine: two children on a seesaw. One goes up, the other goes down. This is **inverse** variation. Now imagine the same two children side by side in a swing boat: one goes up, the other goes up too. This is **direct** variation. Before you calculate anything, always ask: seesaw or swing boat?
+
+## What you need from before
+- Ratio and proportion.
+- Changing the subject of a formula.
+- Squares and roots.
+- Simultaneous equations (for part 5).
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| y varies directly as x, y ∝ x | twice x, twice y |
+| y varies inversely as x | twice x, **half** of y |
+| constant k | the fixed number that joins the two |
+| joint variation | hangs on two things at once |
+| partial variation | a fixed part **plus** a part that changes |
+| ∝ | "is proportional to", "varies as" |
+# 1. Direct variation: y = kx
+| Bags x | 1 | 2 | 3 | 5 |
+| Price y (K) | 900 | 1 800 | 2 700 | 4 500 |
+
+Divide y by x each time: 900, 900, 900, 900. Always the same! This number is the **constant k**. Here it is simply the price of one bag.
+= y ∝ x means y = kx, and k = frac{y}{x}
+**The three steps that solve everything:**
+1. **Sentence → equation with k.**
+2. **Put the known pair in, find k.**
+3. **Write the equation with the number, and answer.**
+> Example: y varies directly as x. When x = 4, y = 20. Find y when x = 7, and x when y = 45.
+1. y = kx
+2. 20 = k × 4, k = **5**
+3. y = 5x. x = 7: y = **35**. And 45 = 5x: x = **9**
+[picture: var-steps | Three steps. Always the same three. | Three signs on a path: 1 sentence to equation with k, 2 find k, 3 answer]
+**The graph** is a straight line through the **origin**. Its gradient is k. If a line does not go through (0, 0), it is not direct variation!
+
+> Think of: k as the price on the label. First you find out from one purchase what *one* costs. Afterwards you can answer every customer, however many he wants.
+
+> Stop and think: a boy is 1 year old and 75 cm tall, and at 10 years 135 cm. Does the height vary directly as the age?
+Answer: **No.** Ten times the age would have to be ten times the height: 7.5 metres! Both grow, but not in the same ratio. Direct variation means more than "both grow".
+[exercise]
+Q: y ∝ x, and y = 24 when x = 3. What is k?
+A: 8
+Why: 24 ÷ 3.
+
+Q: With the same k, what is y when x = 10?
+A: 80
+Why: 8 × 10.
+
+Q: Which graph shows direct variation?
+a) a line through (0, 5)
+b) a line through the origin
+c) a curve that falls
+A: b
+Why: x = 0 gives y = 0.
+[/exercise]
+# 2. Inverse variation: y = k ÷ x
+| People x | 1 | 2 | 3 | 4 | 6 |
+| Days y | 24 | 12 | 8 | 6 | 4 |
+
+Now it does not help to divide. **Multiply**: 24, 24, 24, 24, 24. Always the same! So here k = xy.
+= y ∝ frac{1}{x} means y = frac{k}{x}, and k = xy
+What does this 24 mean? 24 days of work in all ("man-days"). This is how much work there **is**. It does not become less because more people come; it is only shared.
+> Example: 4 people need 6 days. How long do 3 people need?
+1. y = frac{k}{x}
+2. k = 4 × 6 = **24**
+3. y = frac{24}{3} = **8 days**. Fewer people, longer: that is sensible ✓
+[picture: var-work | The work is always 24 little squares. Only the sharing changes. | A rectangle of 24 squares as 4 wide and 6 high, and as 3 wide and 8 high]
+**The graph** is a curve that comes down steeply and then lies flatter and flatter, but never touches the axis. (However many people come, 0 days is impossible.)
+[picture: var-graphs | Know them by their faces. | Three small graphs: a straight line from the origin, a curve that bends up y = kx squared, and a curve that falls y = k over x]
+> Imagine: one pot of nsima and a family. Two eat: each gets much. Six eat: each gets less. Nobody has made the pot smaller. The pot is k.
+
+> Try it: y varies inversely as x. When x = 5, y = 12. Find y when x = 20.
+Answer: k = 60. y = 60 ÷ 20 = **3**. (Four times x, a quarter of y.)
+
+**The quick test, before you calculate.** Say the sentence aloud with "more": "More workers, … days?" If your mouth says *fewer*, it is inverse. "More kilos, … kwacha?" *More*: direct. And after the calculation ask once more: has the answer moved in the right direction? 3 people instead of 4, so it must be **more** than 6 days. 8 is more than 6 ✓. This one question would save thousands of marks each year.
+[exercise]
+Q: y varies inversely as x, and y = 9 when x = 4. What is k?
+A: 36
+Why: 4 × 9.
+
+Q: With the same k, what is y when x = 12?
+A: 3
+Why: 36 ÷ 12.
+
+Q: 6 taps fill a tank in 10 minutes. How many minutes do 4 taps need?
+A: 15
+Why: 60 ÷ 4.
+[/exercise]
+# 3. Squares, cubes and roots
+The sentence tells you exactly what belongs to k. Read slowly, word by word:
+| Sentence | Equation |
+| y varies as the **square** of x | y = kx^2 |
+| y varies as the **cube** of x | y = kx^3 |
+| y varies as the **square root** of x | y = ksqrt(x) |
+| y varies **inversely** as the **square** of x | y = frac{k}{x^2} |
+> Example: y varies as the square of x. y = 18 when x = 3. Find y when x = 5, and x when y = 72.
+1. y = kx^2
+2. 18 = k × 9, k = 2
+3. y = 2 × 25 = **50**. 72 = 2x^2, x^2 = 36, x = **6** (or −6)
+
+> Example: y varies inversely as the square of x, y = 5 when x = 2. Find y when x = 10.
+1. y = frac{k}{x^2}, 2. k = 5 × 4 = 20, 3. y = frac{20}{100} = **0.2**
+
+**Without k, quickly:** if x is doubled, what happens to y?
+- y = kx^2: 2^2 = **4 times**
+- y = frac{k}{x}: **half**
+- y = frac{k}{x^2}: **a quarter**
+- y = ksqrt(x): only 1.41 times
+[picture: var-lamp | Twice as far from the lamp: the light is spread over four times the area. | A lamp whose light falls on 1 square at distance 1, on 4 squares at distance 2, and on 9 at distance 3]
+> Real life: Sit 1 metre away from a lamp with your book. Then move to 2 metres. It is not half as bright, but only a **quarter**, because the light falls on an area twice as wide and twice as high. So whoever wants to read well in the evening should not buy a stronger lamp, but move closer. This is an inverse square, and it costs nothing.
+
+> Stop and think: the braking distance of a minibus varies as the square of its speed. At 50 km/h it is 20 m. How long is it at 100 km/h?
+Answer: Twice the speed, 2^2 = 4 times the distance: **80 m**. Remember this when a driver hurries.
+
+**Percent questions.** "x is increased by 10%. By how many percent does y = kx^2 rise?" The new x is 1.1 times the old one. So the new y is 1.1^2 = 1.21 times the old one: **21%** more, not 20%. For y = k ÷ x and x 25% larger: 1 ÷ 1.25 = 0.8, so y falls by **20%**. You do not need k at all. Write only the factor, and do with it what the formula does with x.
+[picture: var-square | 10% longer on both sides: not 20%, but 21% more. | A square of side 10 with a strip on two sides of width 1 and a small corner: 100 plus 10 plus 10 plus 1]
+[exercise]
+Q: y = kx^2, and y = 45 when x = 3. What is k?
+A: 5
+Why: 45 ÷ 9.
+
+Q: y varies as the square root of x. y = 12 when x = 16. What is y when x = 25?
+A: 15
+Why: k = 3, 3 × 5.
+
+Q: y varies inversely as the square of x. If x is made 3 times as large, y becomes …
+a) 3 times as large
+b) a third
+c) a ninth
+A: c
+Why: 1 ÷ 3^2.
+[/exercise]
+# 4. Joint variation: two at once
+The fare for a group hangs on the number of **people** and on the **distance**. More people: more. Further: more.
+= y ∝ xz means y = kxz
+Direct goes **on top**, inverse goes **below**.
+| Sentence | Equation |
+| y varies jointly as x and z | y = kxz |
+| y varies directly as x and inversely as z | y = frac{kx}{z} |
+| y varies as x and inversely as the square of z | y = frac{kx}{z^2} |
+> Example: t varies directly as d and inversely as s. t = 3 when d = 12 and s = 8. Find t when d = 20 and s = 5.
+1. t = frac{kd}{s}
+2. 3 = frac{12k}{8}, k = 3 × frac{8}{12} = **2**
+3. t = frac{2 × 20}{5} = **8**
+
+> Example from life: 5 people weed 2 hectares in 4 days. How many days do 8 people need for 6 hectares?
+1. Days: more hectares → more (on top). More people → less (below). D = frac{kH}{P}
+2. 4 = frac{2k}{5}, k = 10
+3. D = frac{10 × 6}{8} = **7.5 days**
+[picture: var-joint | More field: longer. More people: shorter. Direct on top, inverse below. | Fraction D equals k H over P with an arrow up beside the field on top and an arrow down beside the people below]
+> Think of: a fraction as a bunk bed. Everybody who *helps* y to grow sleeps on top. Everybody who makes y *smaller* sleeps below. k always sleeps on top. Before you write, ask each one: "Do you make it more or less?" and send them to their bed.
+
+> Try it: y varies jointly as x and z; y = 60 when x = 3 and z = 4. Find y when x = 2 and z = 7.
+Answer: k = 60 ÷ 12 = 5. y = 5 × 14 = **70**.
+[exercise]
+Q: y = kxz, and y = 48 when x = 2 and z = 6. What is k?
+A: 4
+Why: 48 ÷ 12.
+
+Q: "P varies directly as T and inversely as V" is …
+a) P = kT ÷ V
+b) P = kTV
+c) P = kV ÷ T
+A: a
+Why: Direct on top, inverse below.
+
+Q: 3 hens lay 12 eggs in 6 days. How many eggs do 6 hens lay in 10 days?
+A: 40
+Why: k = 12 ÷ 18 = 2/3; 2/3 × 60.
+[/exercise]
+# 5. Partial variation: a fixed part and a changing part
+A taxi: K500 for getting in, and then K300 for each km. A wedding: the tent costs the same for 50 or for 200 guests, but the food is paid by the head.
+= y = a + bx
+Now **two** numbers are unknown, so you need **two** pairs, and simultaneous equations.
+> Example: The cost C of a feast is partly constant and partly varies as the number of guests n. 50 guests cost K350 000, 80 guests K500 000. What do 120 guests cost?
+1. C = a + bn
+2. 350 000 = a + 50b and 500 000 = a + 80b. Take away: 150 000 = 30b, b = **5 000**, a = 350 000 − 250 000 = **100 000**
+3. C = 100 000 + 5 000 × 120 = **K700 000**
+[picture: var-partial | The tent is paid once. The food is paid per guest. | A graph that begins at 100 000 on the axis: below it a level block called tent, above it a rising wedge called food]
+**Other partial sentences:** "partly as x and partly as the square of x": y = ax + bx^2. Here too: two pairs, two equations.
+## Slowly, once more: reading the sentence
+**"The resistance R of a wire varies directly as its length L and inversely as the square of its diameter d. A wire of 50 m and 2 mm has 3 ohms. Find the resistance of a wire of 80 m and 4 mm."**
+
+Long. Take a pencil and cut the sentence up like a loaf:
+
+*"R varies"*: R stands alone on the left. R = frac{k …}{…}. *"directly as its length L"*: L goes on top. *"and inversely as"*: now comes something for below. *"the **square** of its diameter d"*: d^2 below. So: R = frac{kL}{d^2}. (Here is where most marks are lost: many forget the small word *square*. Underline it!)
+
+*Now k.* 3 = frac{k × 50}{2^2} = frac{50k}{4}. Times 4: 12 = 50k. k = 0.24.
+
+*The answer.* R = frac{0.24 × 80}{4^2} = frac{19.2}{16} = **1.2 ohms**.
+
+*Is it sensible?* The wire is longer: more resistance. But twice as thick: a quarter. Together 3 × 1.6 ÷ 4 = 1.2 ✓. A thick wire lets the current through more easily, as a wide road lets through the minibuses.
+
+> Imagine: each sentence on variation as a recipe from your grandmother. She does not say "multiply". She says "more of this", "less of that", "a good deal more of this (square)". You write it down so that everybody can cook it.
+
+> Stop and think: how do you see in a table of x and y in half a minute which variation it is?
+Answer: y ÷ x always the same: direct. x × y always the same: inverse. y ÷ x^2 always the same: square. Nothing fits, but equal steps give equal steps: partial.
+[exercise]
+Q: C = a + bn. 10 items cost K700, 20 items K1 200. What is b?
+A: 50
+Why: 500 ÷ 10.
+
+Q: What is a in the same question?
+A: 200
+Why: 700 − 500.
+
+Q: Why do we need two pairs in partial variation?
+a) Because there are two unknown constants
+b) Because the answer must be checked
+c) Because x is squared
+A: a
+Why: a and b.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| 3 people: 6 × 3 ÷ 4 = 4.5 days | 24 ÷ 3 = **8** | inverse: fewer need longer |
+| inverse square written k ÷ x | k ÷ **x^2** | read each word |
+| k left out: y = x^2 | y = **k**x^2 | first find k |
+| inverse: k = y ÷ x | k = **xy** | multiply |
+| y = k(a + x) for partial | y = a + bx | two constants |
+| "both grow", so direct | check the ratio | age and height |
+# Where you will meet it
+- **In Physics:** Hooke F = ke, Ohm V = IR, Boyle PV = k.
+- **In Chemistry:** the gas laws.
+- **In Agriculture:** seed and fertilizer per hectare.
+- **In business:** fixed and changing costs.
+- **In nursing:** the dose per kilogram.
+# In short
+- Three steps: equation with k, find k, answer.
+- Direct: k = y ÷ x. Inverse: k = xy.
+- Square, cube, root: exactly as the sentence says.
+- Joint: direct on top, inverse below.
+- Partial: y = a + bx, two pairs.
+
+Now ask at home: "If our maize lasts 30 days for 6 people, how long for 9?" Let them guess, and then explain the answer with one pot of nsima (20 days).
+[end exercise]
+Q: y ∝ x. y = 35 when x = 5. What is y when x = 8?
+A: 56
+Why: k = 7.
+
+Q: y varies inversely as x. y = 10 when x = 6. What is x when y = 15?
+A: 4
+Why: k = 60.
+
+Q: y varies as the square of x. y = 12 when x = 2. What is y when x = 5?
+A: 75
+Why: k = 3.
+
+Q: y varies as the cube of x. y = 16 when x = 2. What is k?
+A: 2
+Why: 16 ÷ 8.
+
+Q: In a table x × y is always 30. It is …
+a) direct variation
+b) partial variation
+c) inverse variation
+A: c
+Why: k = xy.
+
+Q: 8 people eat a bag of maize in 15 days. How many days does it last for 10 people?
+A: 12
+Why: 120 ÷ 10.
+
+Q: y = kx ÷ z. y = 6 when x = 9 and z = 3. What is k?
+A: 2
+Why: 6 = 3k.
+
+Q: If y varies as the square of x and x is made 5 times as large, y becomes how many times as large?
+A: 25
+Why: 5^2.
+
+Q: A phone plan costs K400 a month plus K2 for each minute. This is …
+a) inverse variation
+b) partial variation
+c) direct variation
+A: b
+Why: A fixed part and a changing one.
+
+Q: The graph of y = k ÷ x …
+a) falls and never touches the axes
+b) goes through the origin
+c) is a straight line
+A: a
+Why: y never becomes 0.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. First: seesaw or swing boat?
+
+Q: y varies directly as x and y = 21 when x = 6. What is y when x = 10?
+A: 35
+Why: k = 3.5.
+
+Q: y varies inversely as x and y = 8 when x = 2.5. What is y when x = 4?
+A: 5
+Why: k = 20.
+
+Q: y varies inversely as the square of x. y = 4 when x = 3. What is y when x = 6?
+A: 1
+Why: k = 36.
+
+Q: y varies as the square root of x. y = 10 when x = 4. What is x when y = 35?
+A: 49
+Why: k = 5, root 7.
+
+Q: Three pairs (x, y) are (2, 12), (3, 27), (4, 48). Which variation is it?
+a) y = 6x
+b) y = 24 ÷ x
+c) y = 3x^2
+A: c
+Why: y ÷ x^2 is 3 each time.
+
+Q: A machine with 5 workers fills an order in 12 hours. How many workers are needed for 4 hours?
+A: 15
+Why: 60 ÷ 4.
+
+Q: "F varies jointly as m and n and inversely as the square of r" is …
+a) F = kmn ÷ r^2
+b) F = k(m + n) ÷ r^2
+c) F = kr^2 ÷ mn
+A: a
+Why: Jointly means multiplied.
+
+Q: W varies jointly as x and y. W = 90 when x = 5 and y = 6. What is W when x = 4 and y = 7?
+A: 84
+Why: k = 3.
+
+Q: Cost = a + bn. 4 chairs cost K11 000 and 10 chairs K20 000 to hire. What does one chair cost, in kwacha?
+A: 1500
+Why: 9 000 ÷ 6.
+
+Q: What is the fixed part in the same question, in kwacha?
+A: 5000
+Why: 11 000 − 6 000.
+
+Q: The brightness varies inversely as the square of the distance. At twice the distance one has …
+a) half of the light
+b) a quarter of the light
+c) four times the light
+A: b
+Why: 1 ÷ 4.
+
+Q: Which of these is NOT direct variation?
+a) litres of fuel and their price
+b) hours of work and the wage, paid per hour
+c) age and height of a child
+A: c
+Why: The ratio does not stay the same.
+[/quiz]
+[assignment]
+Instructions: Write the three steps each time. Total: 44 marks.
+
+Q: y varies directly as the square of x, and y = 20 when x = 2. a) Find the equation. b) Find y when x = 7. c) Find x when y = 125. d) What happens to y if x is halved? [8]
+A: a) y = kx² (1), k = 5 (1), y = 5x² (1). b) 245 (1). c) x² = 25 (1), x = 5 or −5 (1). d) It becomes a quarter (1), as (1/2)² = 1/4 (1).
+
+Q: The time T to plough a field varies directly as its area A and inversely as the number N of oxen teams. 3 teams plough 4 hectares in 8 hours. a) Find the equation. b) How long do 5 teams need for 10 hectares? c) How many teams are needed for 6 hectares in 4 hours? [10]
+A: a) T = kA/N (1), 8 = 4k/3 (1), k = 6 (1), T = 6A/N (1). b) 60/5 (1) = 12 hours (2). c) 4 = 36/N (1), N = 9 teams (2).
+
+Q: The cost of running a maize mill is partly constant and partly varies as the number of bags ground. 20 bags cost K26 000, and 50 bags K50 000. a) Find both parts. b) What do 75 bags cost? c) For how many bags does one pay K42 000? d) Sketch the graph. [12]
+A: a) C = a + bn (1), two equations (2), b = 800 (1), a = 10 000 (1). b) K70 000 (2). c) 32 000/800 (1) = 40 bags (1). d) Axes (1), straight line starting at 10 000 and not at the origin (2).
+
+Q: The table shows x = 1, 2, 4, 8 and y = 40, 20, 10, 5. a) Which variation is it? Prove it. b) Find the equation. c) Find y when x = 16. [6]
+A: a) Inverse (1), as xy = 40 for each pair (2). b) y = 40/x (1). c) 2.5 (2).
+
+Q: Find **at home or in your village** one example of direct variation, one of inverse and one of partial variation. For each: say in one sentence why, give a real pair of numbers, and write the equation with its constant. [8]
+A: Three right examples with a reason (3). Real numbers (2). Three right equations (3), such as price = 900 × bags, days = 240/people, fare = 500 + 300 × km.
+[/assignment]

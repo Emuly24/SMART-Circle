@@ -1,0 +1,430 @@
+Title: At least, at most: inequalities
+Topic: Inequalities
+Summary: Life seldom says "exactly". It says "at most K5 000" or "at least 18 years". We learn to write this, to solve it, to show it on a number line and as a region in a graph, and why the sign turns round when we divide by a negative number.
+Objectives:
+- Turn sentences with "at least" and "at most" into inequalities
+- Solve linear inequalities, and know when the sign turns
+- Show solutions on a number line
+- Draw the region of an inequality with two letters
+- Find a region that fulfils several inequalities
+- Solve quadratic inequalities
+===
+# Why this matters to you
+"The bus carries **at most** 16 people." "You must be **at least** 18 to vote." "I have K5 000, **not more**." "Keep the medicine **below** 30 degrees."
+
+Count once how often in one day somebody says "exactly", and how often "at least", "at most", "not more than". Life is made of limits! With an equation you get **one** answer. But if you have K5 000 and a pen costs K600, you are allowed to buy 8 pens, or 7, or none. Many answers are right. What you want to know is: *how far may I go?*
+
+- **In life:** budget, load on a lorry, temperature, age, time.
+- **In the exam:** solving, number line, and "shade the region" on graph paper; in Form 4 a whole big question is built on it (linear programming).
+[picture: ineq-limits | Life speaks in limits. | Three signs: a minibus with at most 16, a card with at least 18 years, and a thermometer with below 30 degrees]
+# Before we start
+## What is this topic about?
+> Imagine: a goat on a rope, tied to a post. An equation tells you: "The goat stands exactly here." An inequality tells you: "The goat is somewhere in **this area**, and no further than the rope." You do not know the exact place. But you know which beans are in danger!
+
+## What you need from before
+- Solving 3x + 5 = 20.
+- The number line with negative numbers.
+- Drawing the line y = 2x + 1, or x + y = 6.
+- Factorising x^2 − x − 6.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Sign | Words |
+| x < 5 | less than 5, below 5 |
+| x > 5 | more than 5, above 5 |
+| x <= 5 | 5 **or** less, at most, not more than |
+| x >= 5 | 5 **or** more, at least, not less than |
+| integer | a whole number: … −2, −1, 0, 1, 2 … |
+| region | the area in which all is allowed |
+# 1. Writing it, and showing it on a line
+**The sign is a hungry crocodile.** Its open mouth always looks at the larger number: 3 < 7.
+
+The most dangerous two words: **at least** means *more or equal* (>=), although one hears "least". **At most** means *less or equal* (<=).
+> Example: "A child must be at least 5 years old to start school": a >= 5. May a child of exactly 5 start? Yes. So the little line below the sign belongs to it.
+
+**On the number line:**
+- **filled** circle ●: the number itself is included (<=, >=)
+- **empty** circle ○: it is not included (<, >)
+[picture: ineq-line | Filled: I am in. Empty: up to here, but without me. | Two number lines: x greater or equal 2 with a filled circle and an arrow to the right; x less than 2 with an empty circle and an arrow to the left]
+**Two limits at once:** −2 < x <= 3. Read from the middle: "x is larger than −2 **and** at most 3." Whole numbers in it: −1, 0, 1, 2, 3.
+
+> Think of: a fence with a gate-post. Filled circle: the post belongs to your land, you may paint it. Empty circle: your land goes right up to the post, but the post belongs to the neighbour.
+
+> Stop and think: which whole numbers fulfil −3 <= x < 2?
+Answer: **−3, −2, −1, 0, 1**. The −3 is in, the 2 is not.
+
+**Little words, big difference.** Collect them in two baskets. Into the basket >= belong: *at least, not less than, a minimum of, no fewer than, … or more*. Into the basket <= belong: *at most, not more than, a maximum of, up to, … or less*. Without the "equal" are: *more than, above, over* (>) and *less than, below, under* (<). If you are not sure, try the number itself: "Under 18 enter free." I am exactly 18. Do I pay? Yes! So 18 is not in it: a < 18.
+[exercise]
+Q: "At least 40 chairs are needed." Which is right?
+a) c < 40
+b) c <= 40
+c) c >= 40
+A: c
+Why: 40 or more.
+
+Q: How many whole numbers fulfil 1 < x <= 6?
+A: 5
+Why: 2, 3, 4, 5, 6.
+
+Q: An empty circle on the number line means …
+a) the number itself is not included
+b) the number itself is included
+c) there is no answer
+A: a
+Why: Less than, or more than.
+[/exercise]
+# 2. Solving: like an equation, with one trap
+> Example: 3x + 5 < 20
+1. minus 5: 3x < 15
+2. divided by 3: **x < 5**
+
+Everything goes as with equations. Brackets, fractions, letters on both sides: all the same. Except for **one** thing.
+
+**When you multiply or divide by a negative number, the sign turns round.**
+> Example: −2x < 8
+1. divided by −2, **turn**: **x > −4**
+
+**Why?** Take something that is surely true: 2 < 5. Now multiply both by −1: −2 and −5. Which is larger now? On the number line −2 stands further to the right. So −2 **>** −5. The mirror has changed right and left!
+[picture: ineq-mirror | In the mirror left and right change places. So does the sign. | A number line from minus 5 to 5 with a mirror at 0; 2 and 5 on the right, minus 2 and minus 5 on the left, and the signs 2 less than 5 and minus 2 greater than minus 5]
+> Imagine: you and your taller friend stand before a pond. Your friend's head is above yours. But look into the water: there the head of your friend hangs **lower** than yours. The minus is the water. Everything is upside down in it, and so is the sign.
+
+**If you do not trust yourself,** bring the x to the side where it becomes positive:
+7 − 2x > 1 → 7 > 1 + 2x → 6 > 2x → 3 > x, so x < 3. No negative number, no trap.
+
+**Three parts at once:** −1 < 2x + 3 <= 9. Do each step in all three parts: −4 < 2x <= 6, **−2 < x <= 3**.
+
+**Always test** with one number: x < 3, so take 0: 7 − 0 > 1 ✓
+
+> Try it: solve 5 − 3x >= 11.
+Answer: −3x >= 6, divided by −3 and turned: **x <= −2**. Test with −3: 5 + 9 = 14 ✓
+
+**Word problems.** Alice has K5 000. She buys one exercise book for K1 400 and then as many pens at K600 as possible. How many?
+1. 600p + 1 400 <= 5 000
+2. 600p <= 3 600
+3. **p <= 6**
+
+And what if it had come out as p <= 6.8? Then also 6: nobody sells 0.8 of a pen. With "at most" one goes **down** to the whole number, with "at least" **up**. If 50 pupils need at least b buses of 16 places, then b >= 3.125, and that means **4** buses. With 3 buses two pupils would stand at the roadside.
+[picture: ineq-buses | 3.125 buses? Two pupils are still standing there. So 4. | Three full buses with 16 each and two pupils left at the roadside, and a fourth bus drawn with broken lines]
+[exercise]
+Q: Solve 4x − 7 < 13. x is less than …
+A: 5
+Why: 4x < 20.
+
+Q: Solve −5x >= 20.
+a) x >= −4
+b) x <= −4
+c) x <= 4
+A: b
+Why: Divided by −5, turned round.
+
+Q: What is the largest whole number with 2x + 1 < 12?
+A: 5
+Why: x < 5.5.
+[/exercise]
+# 3. Two letters: a whole region
+x + y <= 6. Which pairs are right? (1, 2): 3 ✓. (0, 6) ✓. (4, 1) ✓. (5, 5): 10 ✗. There are endlessly many! One cannot list them. So we **draw** them: an area.
+
+**Three steps:**
+1. **Draw the line** x + y = 6. For <= and >= **solid** (the line belongs to it), for < and > **broken** (it does not).
+2. **Take a test point** that is not on the line, best (0, 0).
+3. Is it true there? Then this side is right. If not, the other. **Shade** as the question says.
+
+Attention: in Malawi one often shades the **unwanted** side, so that the good region stays clean. Read the question: "shade the region R", or "shade the unwanted region"?
+[picture: ineq-region | Line, test point, shade. | The line x + y = 6 on a grid, the test point 0, 0 with a tick, and the unwanted side shaded]
+> Example: 2x + y > 4
+1. Line 2x + y = 4 through (0, 4) and (2, 0), **broken**
+2. Test (0, 0): 0 > 4? No.
+3. So the other side, without the origin, is right.
+
+**Simple ones:** x >= 2 is everything to the right of the upright line x = 2. y < 3 is everything below the level line y = 3.
+
+> Think of: a river that divides the land. On one side is your village, on the other the neighbours. To find out which side is which you need not ask everybody. Ask **one** person. If this one says "I belong to you", all on that side do. The test point (0, 0) is this person.
+
+> Stop and think: which side of y = x is y > x?
+Answer: Test (0, 5): 5 > 0 ✓. So the side **above** the line. (The origin cannot be taken here, as it lies on the line.)
+
+**From the picture back to the inequality.** Sometimes the region is drawn, and you must say what it is. First find the equation of the line: where does it cut the axes, what is its gradient? Say y = −x + 6. Then take one point from the clean side, for example (1, 1), and put it in: 1 and −1 + 6 = 5. Here y is *smaller*: so y < −x + 6. Last look at the line: solid? Then <=. Broken? It stays <.
+[exercise]
+Q: The line for x + 2y < 8 is drawn …
+a) solid
+b) not at all
+c) broken
+A: c
+Why: The line itself does not belong to it.
+
+Q: Is the point (3, 4) in the region 2x + y <= 10?
+a) Yes, as 10 <= 10
+b) No, as 10 is not less than 10
+c) One cannot know
+A: a
+Why: Equal is allowed.
+
+Q: Where does 3x + y = 9 cut the x-axis? Give x.
+A: 3
+Why: y = 0.
+[/exercise]
+# 4. Several conditions together
+> Example: Show the region R with x >= 1, y >= 0, x + y <= 5.
+1. Draw all three lines.
+2. For each one shade what is **not** wanted.
+3. What stays clean is R: a triangle with the corners (1, 0), (5, 0), (1, 4).
+[picture: ineq-three | Three fences. What stays white is allowed. | A grid with the lines x = 1, y = 0 and x + y = 5; the outside shaded, and a white triangle R with its corners]
+**Whole-number points** in the region: count them with dots. Here for x = 1: y = 0 to 4 (5 points), x = 2: 4, x = 3: 3, x = 4: 2, x = 5: 1. Together **15**.
+
+**From words:** A pen costs K300, a book K500. Alice has at most K3 000 and needs at least 2 books. With p pens and b books:
+- money: 300p + 500b <= 3 000, shorter **3p + 5b <= 30**
+- books: **b >= 2**
+- one cannot buy fewer than none: **p >= 0**
+
+May she buy 5 pens and 3 books? 15 + 15 = 30 <= 30 ✓, 3 >= 2 ✓. Yes, and nothing is left over.
+
+> Real life: A clinic orders two kinds of food for small children. It needs at least so much protein, at least so much energy, and has at most so much money. Each condition is a line on the paper, and the white region in the middle shows **every** plan that works. Then one looks for the cheapest corner. This is how large organisations plan food for thousands of people. And it begins with the three fences you have just drawn.
+
+> Try it: Which point belongs to the region x >= 1, y >= 0, x + y <= 5: (0, 3), (2, 2) or (4, 3)?
+Answer: **(2, 2)**. (0, 3) fails x >= 1; (4, 3) gives 7.
+
+**Order saves the picture.** Draw lightly, and write the equation beside each line at once; with four lines nobody knows afterwards which is which. After each line shade only a **narrow** strip on the unwanted side, not the whole half of the sheet. At the end the clean region in the middle is seen clearly. Write a large R into it, and test one point from it in **all** the conditions.
+
+> Imagine: three neighbours who each put up one fence. The first says: "Not to my left." The second: "Not below me." The third: "Not beyond me." Where may the goat still graze? Only where all three are content.
+[exercise]
+Q: "At most 12 passengers, a adults and c children" is …
+a) a + c >= 12
+b) a + c <= 12
+c) ac <= 12
+A: b
+Why: Together not more than 12.
+
+Q: x >= 0, y >= 0, x + y <= 2. How many whole-number points are in the region?
+A: 6
+Why: 3 + 2 + 1.
+
+Q: 3p + 5b <= 30 with b = 3. What is the largest p?
+A: 5
+Why: 3p <= 15.
+[/exercise]
+# 5. Quadratic inequalities
+> Example: x^2 − x − 6 < 0
+1. First the **equation**: (x − 3)(x + 2) = 0, roots **3 and −2**.
+2. Sketch: + x^2, a bowl that cuts at −2 and 3.
+3. "< 0" means: where is the curve **below** the axis? Between the roots: **−2 < x < 3**.
+[picture: ineq-quad | Below the axis: between the roots. Above it: outside. | A bowl curve with roots minus 2 and 3; the part below the axis red, the parts above it green]
+**With > 0:** above the axis, so **outside**: x < −2 **or** x > 3. These are two pieces. One may not write 3 < x < −2; no number is larger than 3 and smaller than −2 at the same time!
+
+**Without a sketch: the sign table.**
+| | x < −2 | −2 < x < 3 | x > 3 |
+| x + 2 | − | + | + |
+| x − 3 | − | − | + |
+| product | **+** | **−** | **+** |
+
+> Careful: x^2 < 16 is **not** just x < 4. Take −10: (−10)^2 = 100, much too large! Right: **−4 < x < 4**.
+## Slowly, once more: a question from beginning to end
+**"Solve 2x^2 + 5x − 3 >= 0 and show the answer on a number line."**
+
+*I breathe.* It is an x^2, so there will be a curve. I am looking for where it lies **above** the axis or touches it.
+
+*The roots.* 2 × (−3) = −6, and the sum 5: that is 6 and −1. 2x^2 + 6x − x − 3 = 2x(x + 3) − (x + 3) = (2x − 1)(x + 3). Roots **frac{1}{2}** and **−3**.
+
+*The picture in my head.* + 2x^2: bowl. It comes from high up on the left, dives under the axis at −3, comes up again at frac{1}{2}. Above: left of −3 and right of frac{1}{2}.
+
+*Equal allowed?* >=, yes. So filled circles.
+
+*So I write:* **x <= −3 or x >= frac{1}{2}**.
+
+*Test*, one number for each piece: x = −4: 32 − 20 − 3 = 9 ✓. x = 0: −3 ✗ (right, 0 must not be in it). x = 1: 4 ✓. Three little sums, and I can sleep quietly.
+[picture: ineq-two-parts | Two pieces with a hole between them. | A number line with filled circles at minus 3 and one half, arrows to the left and to the right, and a gap between]
+> Imagine: a bowl standing in a pond. The water surface is the x-axis. What is **under** water is in the middle, in one piece. What is **dry** is the rim, left and right, in two pieces. "< 0": wet. "> 0": dry.
+
+> Stop and think: what is the solution of x^2 + 1 < 0?
+Answer: There is **none**. x^2 is never negative, so x^2 + 1 is always at least 1. The bowl hangs completely in the dry.
+[exercise]
+Q: Solve (x − 1)(x − 5) < 0.
+a) 1 < x < 5
+b) x < 1 or x > 5
+c) x < 5
+A: a
+Why: Below the axis: between the roots.
+
+Q: Solve x^2 > 9.
+a) x > 3
+b) −3 < x < 3
+c) x < −3 or x > 3
+A: c
+Why: Outside the roots.
+
+Q: How many whole numbers fulfil x^2 < 10?
+A: 7
+Why: −3 to 3.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| −2x < 8, so x < −4 | x **>** −4 | divided by a negative number |
+| "at least 5" as x <= 5 | x **>=** 5 | 5 or more |
+| x^2 < 16, so x < 4 | −4 < x < 4 | negative numbers too |
+| 3 < x < −2 | x < −2 **or** x > 3 | two pieces |
+| solid line for < | **broken** | the line is not in it |
+| sign turned when taking away 5 | only for × and ÷ by a negative | − 5 only shifts |
+# Where you will meet it
+- **In Form 4:** linear programming, the best plan.
+- **In business:** budget, smallest order.
+- **In Chemistry and Biology:** pH between 6 and 7, temperature below 40.
+- **In computers:** every "if" is an inequality.
+- **In law and sport:** age, weight, time.
+# In short
+- At least >=, at most <=. Filled = included.
+- Solve like an equation; negative × or ÷: turn the sign.
+- Region: line (solid or broken), test point, shade.
+- Quadratic: roots, sketch, below = between, above = outside.
+- Test with one number.
+
+Now ask somebody at home for three rules with "at least" or "at most" (money, time, age), and write each as an inequality for them.
+[end exercise]
+Q: Solve 2x + 9 > 1. x is larger than …
+A: -4
+Why: 2x > −8.
+
+Q: Solve 6 − x < 2.
+a) x < 4
+b) x > 4
+c) x < −4
+A: b
+Why: −x < −4, turned round.
+
+Q: What is the smallest whole number with 3x >= 14?
+A: 5
+Why: x >= 4.67.
+
+Q: −5 < 2x − 1 <= 7. What is the largest x?
+A: 4
+Why: 2x <= 8.
+
+Q: How many whole numbers fulfil −2 <= x < 4?
+A: 6
+Why: −2, −1, 0, 1, 2, 3.
+
+Q: The region y >= 2x + 1 has a line that is …
+a) solid
+b) broken
+c) level
+A: a
+Why: Equal is allowed.
+
+Q: Which point lies in x + y > 7?
+a) (0, 0)
+b) (3, 4)
+c) (5, 3)
+A: c
+Why: 8 > 7.
+
+Q: Solve (x + 4)(x − 2) > 0.
+a) −4 < x < 2
+b) x < −4 or x > 2
+c) x > −4
+A: b
+Why: Above the axis: outside.
+
+Q: A lift carries at most 400 kg. Each bag weighs 50 kg and the worker 75 kg. How many bags at most?
+A: 6
+Why: 50b <= 325.
+
+Q: Which sentence is true?
+a) −3 > −1
+b) −7 < −2
+c) 0 < −4
+A: b
+Why: −7 lies further to the left.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Test each answer with a number.
+
+Q: Solve 5x − 3 <= 17. What is the largest x?
+A: 4
+Why: 5x <= 20.
+
+Q: Solve 8 − 3x > 20.
+a) x < −4
+b) x > −4
+c) x > 4
+A: a
+Why: −3x > 12, turned round.
+
+Q: Solve 4(x − 1) >= 2x + 6. What is the smallest x?
+A: 5
+Why: 2x >= 10.
+
+Q: Which number line shows x > −1?
+a) filled circle at −1, arrow to the right
+b) empty circle at −1, arrow to the left
+c) empty circle at −1, arrow to the right
+A: c
+Why: Without −1, and larger.
+
+Q: How many whole numbers fulfil −1 < 2x + 1 < 9?
+A: 4
+Why: −1 < x < 4: 0, 1, 2, 3.
+
+Q: "A farmer has goats g and cows c, at least 3 times as many goats as cows." Which is right?
+a) c >= 3g
+b) g >= 3c
+c) g <= 3c
+A: b
+Why: The goats are more.
+
+Q: Which point is NOT in the region x + 2y <= 10?
+a) (4, 3)
+b) (2, 4)
+c) (6, 3)
+A: c
+Why: 12 is more than 10.
+
+Q: The corners of a region are found by …
+a) solving two of the line equations together
+b) guessing
+c) putting in (0, 0)
+A: a
+Why: There both are true.
+
+Q: The region x >= 0, y >= 0, x + y <= 4 is a triangle. What is its area in squares?
+A: 8
+Why: 4 × 4 ÷ 2.
+
+Q: Solve x^2 − 7x + 10 < 0.
+a) x < 2 or x > 5
+b) 2 < x < 5
+c) −5 < x < −2
+A: b
+Why: The roots are 2 and 5.
+
+Q: How many whole numbers fulfil x^2 <= 25?
+A: 11
+Why: −5 to 5.
+
+Q: Solve x^2 >= 6x.
+a) x >= 6 only
+b) 0 <= x <= 6
+c) x <= 0 or x >= 6
+A: c
+Why: x(x − 6) >= 0: outside.
+[/quiz]
+[assignment]
+Instructions: Show each step, and test your answers. Total: 46 marks.
+
+Q: Solve and show on a number line: a) 7x − 4 > 3x + 12 b) 9 − 2x >= 3 c) −3 <= 4x + 5 < 17. [10]
+Paper: lines
+A: a) 4x > 16 (1), x > 4 (1), empty circle, arrow right (1). b) −2x >= −6 (1), x <= 3 (1), filled circle, arrow left (1). c) −8 <= 4x < 12 (1), −2 <= x < 3 (2), filled at −2 and empty at 3 (1).
+
+Q: Draw on graph paper, for x and y from 0 to 8, the lines x = 2, y = 1 and x + y = 7. Shade what is not wanted for x >= 2, y >= 1, x + y <= 7. Write the three corners, and count the whole-number points in the region, with its edges. [11]
+Paper: grid
+A: Axes (1), three right solid lines (3), right shading (2). Corners (2, 1), (6, 1), (2, 5) (3). Points 5 + 4 + 3 + 2 + 1 = 15 (2).
+
+Q: Solve: a) x^2 − 2x − 15 <= 0 b) 3x^2 > 12 c) 4x − x^2 > 0. Use a sketch each time. [9]
+A: a) Roots −3 and 5 (1), sketch (1), −3 <= x <= 5 (1). b) x² > 4 (1), sketch (1), x < −2 or x > 2 (1). c) x(4 − x), roots 0 and 4 (1), a hill (1), 0 < x < 4 (1).
+
+Q: A school trip: minibuses take 15 pupils, cars take 4. At least 60 pupils go, and there are at most 8 drivers, one for each vehicle. a) Write inequalities for m minibuses and c cars, four in all. b) Do 3 minibuses and 4 cars work? c) Find a plan with the fewest minibuses. [8]
+A: a) 15m + 4c >= 60 (1), m + c <= 8 (1), m >= 0, c >= 0 (1). b) 45 + 16 = 61 >= 60 (1), 7 <= 8, yes (1). c) m = 2: 30 + 24 = 54, too few (1); m = 3 with c = 4 or 5 (2).
+
+Q: You may spend at most K5 000 **at your market or shop** on two things your family really needs (say sugar and soap). a) Write their real prices and an inequality. b) Find three different ways to buy that are allowed, and one that is not. c) Draw the line and the region. [8]
+Paper: grid
+A: Real prices (1), right inequality (2). Three right pairs and one wrong pair, each tested (3). Line and region drawn (2).
+[/assignment]

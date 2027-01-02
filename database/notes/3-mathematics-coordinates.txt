@@ -1,0 +1,413 @@
+Title: Meet me half-way: coordinate geometry
+Topic: Coordinate Geometry (Midpoint Formula)
+Summary: Two numbers are enough to say where a place is. With them we find the point half-way, the distance without walking, the steepness of a path and the equation of a line, and we prove whether two paths are parallel or cross at a right angle.
+Objectives:
+- Plot and read points with positive and negative coordinates
+- Find the midpoint of two points, and an end point from the midpoint
+- Work out the distance between two points
+- Work out a gradient and the equation of a straight line
+- Recognise parallel and perpendicular lines by their gradients
+- Prove facts about shapes with coordinates
+===
+# Why this matters to you
+Alice lives in one village, Aaron in another. Between them lies open land. They want to study together every Saturday, and nobody should walk further than the other. **Where should they meet?** Half-way, of course. But where on the map is half-way?
+
+Alice's house lies at 2 east and 1 north; Aaron's at 8 east and 5 north. You need no ruler and no walking. East: between 2 and 8 lies **5**. North: between 1 and 5 lies **3**. They meet at (5, 3). You have just used the midpoint formula, before anybody has shown it to you.
+
+- **In life:** where to put the borehole so that two villages walk equally far; how long a pipe must be; how a phone shows you the way; how an aeroplane is led to the airport.
+- **In the exam:** midpoint, distance, gradient, "find the equation of the line", "show that the triangle is right-angled". Every year, and always the same few formulas.
+[picture: coor-meet | East: between 2 and 8 is 5. North: between 1 and 5 is 3. | A grid map with Alice's house at 2, 1 and Aaron's house at 8, 5 and a star half-way at 5, 3]
+# Before we start
+## What is this topic about?
+> Imagine: a town with streets from left to right and from bottom to top, all at the same distance, like the squares in your exercise book. In the middle is a well. "Go 3 to the right and 2 up" brings everybody to the same house. So each house has an address of two numbers. And with addresses one can **calculate**. This is the whole idea.
+
+## What you need from before
+- Negative numbers: 3 − (−2) = 5.
+- Pythagoras: c^2 = a^2 + b^2.
+- The straight line y = mx + c.
+- The mean of two numbers: add, and halve.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| coordinates (x, y) | the address of a point: first right or left, then up or down |
+| origin | the point (0, 0), the well |
+| midpoint | the point exactly half-way |
+| gradient | how steep: how much up for 1 to the right |
+| intercept | where a line cuts an axis |
+| perpendicular | crossing at a right angle |
+# 1. Half-way: the midpoint
+Half-way between two numbers is their **mean**: add them and halve. Do it once for x, once for y:
+= M = ( frac{x_1 + x_2}{2} , frac{y_1 + y_2}{2} )
+> Example: A(2, 1) and B(8, 5).
+1. x: (2 + 8) ÷ 2 = 5
+2. y: (1 + 5) ÷ 2 = 3
+3. **M(5, 3)**
+
+> Example with negative: A(−3, 4) and B(5, −2).
+1. x: (−3 + 5) ÷ 2 = 2 ÷ 2 = 1
+2. y: (4 + (−2)) ÷ 2 = 2 ÷ 2 = 1
+3. **M(1, 1)**
+
+[picture: coor-mid | The same step once more. | Points A 2, 1, M 5, 3 and B 8, 5 on a grid, with two equal steps of 3 right and 2 up]
+**The other way round.** One end and the middle are known; the other end is wanted.
+> Example: A(1, 2), midpoint M(4, 6). Find B.
+1. From A to M: 3 to the right, 4 up.
+2. The same step **once more**: 4 + 3 = 7, 6 + 4 = 10
+3. **B(7, 10)**. Check: (1 + 7) ÷ 2 = 4 ✓, (2 + 10) ÷ 2 = 6 ✓
+
+> Think of: a stream with one stone in the middle. If one jump brings you from the bank onto the stone, then the same jump brings you to the other bank. So for the end point, jump twice.
+
+> Careful: for the midpoint one **adds**. Taking away gives the distance, not the middle. Half of (8 − 2) is 3, and at 3 nobody is half-way between 2 and 8.
+
+> Stop and think: what is the midpoint of (−6, 0) and (−2, 7)?
+Answer: x: −8 ÷ 2 = −4; y: 7 ÷ 2 = 3.5. **(−4, 3.5)**. Halves are allowed.
+
+**Why add, and not take away?** Stand on a ladder on step 2, and your friend on step 8. Which step lies between you? You could climb half of the 6 steps that separate you: 2 + 3 = 5. That works, but it is two sums, and with negative numbers one easily loses the way. (2 + 8) ÷ 2 gives the same 5 in one go. Try both ways with −3 and 5: half of the 8 steps is 4, and −3 + 4 = **1**. And (−3 + 5) ÷ 2 = **1**. The same again.
+[picture: coor-ladder | Step 2 and step 8: the middle is step 5. | A ladder with numbered steps from 1 to 9, one child at step 2, one at step 8, and step 5 in red]
+[exercise]
+Q: A(1, 4) and B(9, 10). What is the x of the midpoint?
+A: 5
+Why: 10 ÷ 2.
+
+Q: What is the midpoint of (−4, 3) and (2, 7)?
+a) (−1, 5)
+b) (−3, 2)
+c) (3, 5)
+A: a
+Why: −2 ÷ 2 and 10 ÷ 2.
+
+Q: One end is (2, 3), the middle (5, 4). What is the x of the other end?
+A: 8
+Why: 5 + 3.
+[/exercise]
+# 2. How far? The distance
+You cannot walk along the squares; you go straight across. So between two points there hides a **right-angled triangle**: across, up, and the slanting way. Pythagoras does the rest:
+= d = sqrt( (x_2 − x_1)^2 + (y_2 − y_1)^2 )
+[picture: coor-dist | The distance is the long side of a right-angled triangle. | Points 1, 2 and 5, 5 joined; below the line a right-angled triangle with sides 4 and 3 and the long side 5]
+> Example: A(1, 2), B(5, 5).
+1. Across: 5 − 1 = 4. Up: 5 − 2 = 3.
+2. d = sqrt(4^2 + 3^2) = sqrt(16 + 9) = sqrt(25) = **5**
+
+> Example: A(−2, 3), B(4, −1).
+1. Across: 4 − (−2) = **6**. Up: −1 − 3 = **−4**.
+2. d = sqrt(36 + 16) = sqrt(52) = **7.2** (or 2sqrt(13))
+
+The minus in −4 does no harm: (−4)^2 = 16. So it does not matter with which point you begin.
+
+> Imagine: a goat and a well-behaved donkey. The donkey follows the field path: 4 along, then 3 up, 7 in all. The goat runs straight across the field: only 5. Mathematics here always asks for the way of the goat.
+
+**What for?** To see whether a triangle is isosceles (two equal distances), whether a point lies on a circle (distance to the centre = radius), how long a pipe must be.
+
+> Try it: how far is the point (6, 8) from the origin?
+Answer: sqrt(36 + 64) = sqrt(100) = **10**.
+
+**A plan for every distance question.** First write both points below each other, x below x and y below y. Then take away down the columns. Put brackets round each negative number before you do so. Then square both results: now no minus can be left. Add. Only at the very end comes the root. If somebody takes the root too early, out of 16 + 9 come 4 + 3 = 7, and this is the way of the donkey, not of the goat.
+
+An answer such as sqrt(52) need not frighten you. In the exam read what is wanted: "leave in surd form" means 2sqrt(13) is right; "to 1 decimal place" means 7.2.
+[exercise]
+Q: What is the distance from (0, 0) to (5, 12)?
+A: 13
+Why: 25 + 144 = 169.
+
+Q: What is the distance from (−1, 2) to (7, 8)?
+A: 10
+Why: 64 + 36.
+
+Q: From 3 to −5 one moves how many squares?
+A: 8
+Why: 3 − (−5).
+[/exercise]
+# 3. How steep? The gradient
+= m = frac{up}{across} = frac{y_2 − y_1}{x_2 − x_1}
+> Example: A(1, 2), B(4, 8): m = frac{8 − 2}{4 − 1} = frac{6}{3} = **2**. For each step to the right, two up.
+
+| Gradient | The path |
+| positive | goes uphill (from left to right) |
+| negative | goes downhill |
+| 0 | level |
+| does not exist | straight up, like a wall (across = 0) |
+[picture: coor-slopes | Always read from left to right, as you read a book. | Four small paths: uphill plus, downhill minus, level 0, and a wall with no gradient]
+> Careful: begin **above and below with the same point**. frac{8 − 2}{1 − 4} has mixed them, and a path uphill suddenly becomes one downhill.
+
+**Three points on one line?** Show that the gradient AB is the same as BC. A(1, 1), B(3, 5), C(6, 11): frac{4}{2} = 2 and frac{6}{3} = 2. Equal, and B is in both: so they lie on **one line**.
+
+> Real life: At the side of a mountain road stands a sign "10%". It means a gradient of 0.1: 10 metres up for 100 metres across. The road down from Dedza to Golomoti has such signs, and lorry drivers take them seriously, for brakes become hot. The roof of a house too has a gradient: too flat, and the rain comes in; too steep, and it costs too many iron sheets.
+
+> Stop and think: a line goes through (0, 5) and (5, 0). Uphill or downhill? What is m?
+Answer: From left to right it falls: downhill. m = frac{0 − 5}{5 − 0} = **−1**.
+[exercise]
+Q: What is the gradient through (2, 3) and (5, 15)?
+A: 4
+Why: 12 ÷ 3.
+
+Q: What is the gradient through (−1, 6) and (3, −2)?
+A: -2
+Why: −8 ÷ 4.
+
+Q: The line through (1, 4) and (9, 4) is …
+a) straight up
+b) uphill
+c) level
+A: c
+Why: y does not change; m = 0.
+[/exercise]
+# 4. The equation of a line
+= y = mx + c
+m is the gradient, c is where the line cuts the **y-axis**.
+> Example: Find the line with gradient 2 through the point (1, 5).
+1. y = 2x + c
+2. Put the point in: 5 = 2 × 1 + c
+3. c = 3, so **y = 2x + 3**
+
+> Example: through two points, A(2, 1) and B(4, 7).
+1. First m = frac{7 − 1}{4 − 2} = 3
+2. y = 3x + c; with A: 1 = 6 + c, c = −5
+3. **y = 3x − 5**. Check with the **other** point: 3 × 4 − 5 = 7 ✓
+[picture: coor-line | c tells you where to begin, m how to go on. | The line y equals 2x plus 3: a start point at 3 on the y-axis, then steps of 1 to the right and 2 up]
+**Does a point lie on the line?** Put it in. (3, 9) on y = 2x + 3? 2 × 3 + 3 = 9 ✓ Yes. (4, 10)? 11, not 10: no.
+
+**Another dress:** 3x + 2y = 12. Make y the subject: 2y = −3x + 12, y = −frac{3}{2}x + 6. So m = −1.5, c = 6.
+
+**Where does it cut the axes?** On the y-axis x = 0; on the x-axis y = 0. For 3x + 2y = 12: (0, 6) and (4, 0).
+
+> Think of: telling a stranger the way. "Start at the third house on the main road (c = 3). Then always one house to the right and two up (m = 2)." With these two sentences he finds the whole street. A line needs no more.
+
+> Try it: find the line with gradient −1 through (2, 6).
+Answer: 6 = −2 + c, c = 8: **y = −x + 8**.
+
+**Drawing without a table.** For y = 2x + 3 put your pencil on 3 on the y-axis. From there go 1 to the right and 2 up, make a cross; again 1 to the right and 2 up, another cross. Three crosses are enough: if they do not lie on one line, you have made a mistake, and you notice it at once. For a fraction such as frac{2}{3} go **3** to the right and 2 up. For −frac{2}{3} go 3 to the right and 2 **down**.
+[exercise]
+Q: What is the gradient of y = 5 − 3x?
+A: -3
+Why: The number in front of x.
+
+Q: A line has the gradient 4 and goes through (2, 11). What is c?
+A: 3
+Why: 11 − 8.
+
+Q: Where does 2x + 5y = 20 cut the x-axis? Give x.
+A: 10
+Why: y = 0.
+[/exercise]
+# 5. Parallel, perpendicular, and proofs
+**Parallel:** the same gradient. y = 2x + 3 and y = 2x − 7 never meet.
+
+**Perpendicular (right angle):** the gradients multiplied give **−1**.
+= m_1 × m_2 = −1
+So: turn it over, and change the sign. 2 becomes −frac{1}{2}; −frac{3}{4} becomes frac{4}{3}.
+[picture: coor-perp | Turn the triangle by a quarter: up becomes across. | Two lines crossing at a right angle with step triangles 2 across 1 up, and 1 across 2 down]
+**Why?** Turn a sheet of paper by a quarter. What went 2 across and 1 up now goes 1 to the left and 2 up. Across and up have changed places, and one of them has got a minus. That is all.
+
+> Example: Find the line through (4, 1) perpendicular to y = 2x + 3.
+1. New gradient: −frac{1}{2}
+2. 1 = −frac{1}{2} × 4 + c, c = 3
+3. **y = −frac{1}{2}x + 3**
+
+**Proof that a triangle is right-angled.** A(1, 1), B(5, 3), C(3, 7).
+1. AB: m = frac{2}{4} = frac{1}{2}
+2. BC: m = frac{4}{−2} = −2
+3. frac{1}{2} × (−2) = −1, so the angle at **B** is a right angle ∎
+
+You could also take the three distances and Pythagoras. But the gradients are quicker.
+## Slowly, once more: one task, all tools
+**A(−2, 1), B(4, 9) are the ends of a diameter of a circle. Find the centre, the radius, and the equation of the perpendicular bisector of AB.**
+
+*First a sketch.* Not exact, only so that I see it. A left below, B right above. I expect: a centre somewhere at the right of the y-axis, a long radius, a line uphill, and its partner downhill. Now I shall notice if something is silly.
+
+*The centre* of a circle lies half-way on the diameter. So: midpoint! (−2 + 4) ÷ 2 = 1 and (1 + 9) ÷ 2 = 5: **M(1, 5)**.
+
+*The radius:* from M to B, 3 across and 4 up: sqrt(9 + 16) = **5**. Or the whole diameter, 10, and halve it.
+
+*The perpendicular bisector.* A long name; what does it say? "Bisector": goes through the **middle**, so through M(1, 5). "Perpendicular": turned-over gradient. AB has m = frac{8}{6} = frac{4}{3}, so the new one is −frac{3}{4}. Then 5 = −frac{3}{4} × 1 + c, c = 5.75: **y = −frac{3}{4}x + 5.75**.
+
+See? One long question was four small ones that you already know. A name that frightens you is mostly only two small words glued together.
+[picture: coor-circle | One sketch, and the long question falls into small ones. | A circle with the diameter A to B, centre M 1, 5, the radius 5 and the perpendicular bisector through M]
+> Imagine: everybody who stands on the perpendicular bisector has exactly as far to A as to B. If A and B are two villages, the whole line is the place for a fair borehole, not only the point in the middle. So the engineer may look for the spot on this line where there really is water.
+
+> Stop and think: a quadrilateral has the gradients 2, 3, 2, 3 one after the other. What is it?
+Answer: Two pairs of parallel sides: a **parallelogram**. Not a rectangle, as 2 × 3 is not −1.
+
+**Which tool for which shape?** When an exam question says "show that …", think first what makes the shape what it is:
+- isosceles triangle: two equal **distances**
+- right angle: two **gradients** with the product −1
+- parallelogram: both pairs of sides with equal **gradients**, or both diagonals with the same **midpoint**
+- rhombus: four equal **distances**
+- square: four equal distances **and** a right angle
+
+And always write a last sentence: "So the triangle is right-angled at B." Without it the proof has no end, and often one mark is missing.
+[exercise]
+Q: What is the gradient of a line parallel to y = 7x − 2?
+A: 7
+Why: The same one.
+
+Q: What is the gradient perpendicular to a line with gradient −0.25?
+A: 4
+Why: −0.25 × 4 = −1.
+
+Q: Which line is perpendicular to y = 3x + 1?
+a) y = 3x − 1
+b) y = −x ÷ 3 + 4
+c) y = −3x + 1
+A: b
+Why: 3 × (−1/3) = −1.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| (8 − 2) ÷ 2 for the middle | (8 **+** 2) ÷ 2 | mean of both |
+| 4 − −2 = 2 | 4 − (−2) = **6** | put brackets |
+| sqrt(16 + 9) = 4 + 3 | sqrt(25) = **5** | never split a sum |
+| frac{x_2 − x_1}{y_2 − y_1} | **up** above, across below | y on top |
+| perpendicular to 2 is −2 | **−frac{1}{2}** | turn over as well |
+| (3, 2) plotted as 3 up, 2 right | first right, then up | x before y |
+# Where you will meet it
+- **Next:** linear programming, graphs of quadratics, circles.
+- **In Geography:** grid references on maps.
+- **In Physics:** gradient of a graph = speed or acceleration.
+- **In your phone:** each point of the picture has an address.
+- **On the farm:** the slope of a field, contour ridges.
+# In short
+- Middle: add and halve, once for x, once for y.
+- Distance: Pythagoras over across and up.
+- Gradient: up ÷ across, left to right.
+- Line: y = mx + c; put a point in to find c.
+- Parallel: equal. Perpendicular: the product is −1.
+
+Now draw a small map of your village on squares, give the well and two houses their addresses, and show somebody at home where both would have to walk equally far.
+[end exercise]
+Q: What is the midpoint of (3, 8) and (7, 2)?
+a) (4, 6)
+b) (5, 5)
+c) (2, 3)
+A: b
+Why: 10 ÷ 2 and 10 ÷ 2.
+
+Q: The middle of A and B is (0, 0). A is (4, −3). What is the y of B?
+A: 3
+Why: The same step once more.
+
+Q: What is the distance from (2, 1) to (8, 9)?
+A: 10
+Why: 6 and 8.
+
+Q: What is the gradient through (0, 2) and (6, 5)?
+A: 0.5
+Why: 3 ÷ 6.
+
+Q: A line goes through (0, −4) with gradient 3. What is its equation?
+a) y = −4x + 3
+b) y = 3x + 4
+c) y = 3x − 4
+A: c
+Why: c = −4.
+
+Q: Does (5, 12) lie on y = 2x + 2?
+a) Yes
+b) No, y would be 10
+c) No, y would be 14
+A: a
+Why: 10 + 2 = 12.
+
+Q: What is the gradient of 4x + 2y = 9?
+A: -2
+Why: 2y = −4x + 9.
+
+Q: Two lines have the gradients 5 and −0.2. They are …
+a) parallel
+b) perpendicular
+c) the same line
+A: b
+Why: 5 × −0.2 = −1.
+
+Q: The points (1, 2), (3, 6) and (6, y) lie on one line. What is y?
+A: 12
+Why: m = 2, and 6 + 3 × 2.
+
+Q: A circle has the centre (1, 1) and goes through (4, 5). What is its radius?
+A: 5
+Why: 3 and 4.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Make a small sketch each time.
+
+Q: A(−5, 2) and B(3, 8). What is the y of the midpoint?
+A: 5
+Why: 10 ÷ 2.
+
+Q: The x of the same midpoint is …
+A: -1
+Why: −2 ÷ 2.
+
+Q: P(1, −2) is one end, (3, 1) the middle. The other end is …
+a) (2, −0.5)
+b) (4, 3)
+c) (5, 4)
+A: c
+Why: 2 across and 3 up once more.
+
+Q: What is the distance from (−3, −4) to the origin?
+A: 5
+Why: 9 + 16 = 25.
+
+Q: What is the distance from (4, 7) to (4, −2)?
+A: 9
+Why: Straight down.
+
+Q: What is the gradient through (−2, −3) and (2, 5)?
+A: 2
+Why: 8 ÷ 4.
+
+Q: A line through (3, 1) has the gradient 2. What is c?
+A: -5
+Why: 1 = 6 + c.
+
+Q: Which line is parallel to y = 4x + 1?
+a) 4x + y = 1
+b) y − 4x = 9
+c) y = x ÷ 4
+A: b
+Why: y = 4x + 9.
+
+Q: A line is perpendicular to y = x ÷ 5. What is its gradient?
+A: -5
+Why: 1/5 × (−5) = −1.
+
+Q: Where does y = 3x − 12 cut the x-axis? Give x.
+A: 4
+Why: 3x = 12.
+
+Q: The gradients of two sides of a triangle are 3/4 and −4/3. The triangle is …
+a) right-angled
+b) equilateral
+c) impossible
+A: a
+Why: The product is −1.
+
+Q: A line straight up, such as x = 3, has the gradient …
+a) 3
+b) 0
+c) no gradient
+A: c
+Why: One cannot divide by 0.
+[/quiz]
+[assignment]
+Instructions: A sketch for each question. Total: 45 marks.
+
+Q: A(−4, 3) and B(8, −2). Find a) the midpoint b) the length of AB c) the gradient of AB d) the equation of AB. [10]
+A: a) (2, 0.5) (2). b) 12 and −5, sqrt(169) = 13 (3). c) −5/12 (2). d) 3 = −5/12 × (−4) + c (1), c = 4/3 (1), y = −5x/12 + 4/3 or 5x + 12y = 16 (1).
+
+Q: The line l has the equation 2y = 6x − 8. a) Write its gradient and where it cuts both axes. b) Find the line parallel to l through (2, 7). c) Find the line perpendicular to l through (6, 1). [11]
+A: a) y = 3x − 4 (1), m = 3 (1), (0, −4) (1) and (4/3, 0) (1). b) m = 3, 7 = 6 + c (1), c = 1 (1), y = 3x + 1 (1). c) m = −1/3 (1), 1 = −2 + c (1), c = 3 (1), y = −x/3 + 3 (1).
+
+Q: Show that A(0, 1), B(4, 3), C(3, 5) and D(−1, 3) is a rectangle. [7]
+A: AB: 2/4 = 1/2 (1). BC: 2/(−1) = −2 (1). CD: 2/4 = 1/2 (1). DA: −2/1 = −2 (1). AB ∥ CD and BC ∥ DA, a parallelogram (1). 1/2 × (−2) = −1, a right angle (1), so a rectangle (1).
+
+Q: P(1, 2), Q(7, 10) and R(9, k) are given. a) Find the perpendicular bisector of PQ. b) Find k so that P, Q and R lie on one line. [8]
+A: a) M(4, 6) (1), m of PQ = 8/6 = 4/3 (1), perpendicular −3/4 (1), 6 = −3 + c, c = 9 (1), y = −3x/4 + 9 (1). b) (k − 10)/2 = 4/3 (2), k = 12 2/3 (1).
+
+Q: Draw a map **of your home and village** on squares (1 square = 50 steps or another length). Mark your house, a well, the school or church, and a friend's house. a) Write the coordinates. b) Work out two distances, in squares and in steps. c) Find a fair meeting place for you and your friend. d) Walk one of the distances, count your steps and compare. [9]
+Paper: grid
+A: Map with scale and four points (2), coordinates written rightly (2), two distances with Pythagoras (2), midpoint (1), real steps counted (1) and a sensible reason for the difference, such as the path not being straight (1).
+[/assignment]

@@ -431,3 +431,84 @@ Q: The sides of a right-angled triangle are x, x + 1 and 5, where 5 is the longe
 A: 3
 Why: x^2 + (x + 1)^2 = 25 gives x^2 + x − 12 = 0, so (x + 4)(x − 3) = 0. It is the 3, 4, 5 triangle.
 [/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Put your answer back into the equation to check it.
+
+Q: Solve (x + 2)(x − 9) = 0. What is the positive root?
+A: 9
+Why: The second bracket is 0.
+
+Q: Solve x^2 − 8x + 15 = 0. What is the smaller root?
+A: 3
+Why: 3 × 5 = 15 and 3 + 5 = 8.
+
+Q: Solve x^2 + 2x − 24 = 0. What is the negative root?
+A: -6
+Why: (x + 6)(x − 4).
+
+Q: Which equation is NOT quadratic?
+a) 3x − 7 = 0
+b) x^2 = 5
+c) x(x + 1) = 2
+A: a
+Why: It has no x^2.
+
+Q: Solve 5x^2 = 45. What is the positive root?
+A: 3
+Why: x^2 = 9.
+
+Q: Solve 3x^2 − 7x + 2 = 0. What is the root that is a whole number?
+A: 2
+Why: (3x − 1)(x − 2).
+
+Q: What must be added to x^2 − 10x to make a perfect square?
+A: 25
+Why: Half of 10, squared.
+
+Q: x^2 + 6x + 2 = 0 is the same as …
+a) (x + 3)^2 = 2
+b) (x + 6)^2 = 34
+c) (x + 3)^2 = 7
+A: c
+Why: x^2 + 6x + 9 = 9 − 2.
+
+Q: For 2x^2 − 3x − 4 = 0, what is b^2 − 4ac?
+A: 41
+Why: 9 + 32.
+
+Q: An equation has b^2 − 4ac = 0. How many different roots has it?
+A: 1
+Why: The curve only touches.
+
+Q: Two whole numbers, one after the other, have the product 56. Which equation fits?
+a) x + (x + 1) = 56
+b) x(x + 1) = 56
+c) x^2 + 1 = 56
+A: b
+Why: The next number is x + 1.
+
+Q: What is the smaller of these two positive numbers?
+A: 7
+Why: 7 × 8 = 56.
+[/quiz]
+[assignment]
+Instructions: Say each time which key you use, and check your roots. Total: 42 marks.
+
+Q: Solve by factorising: a) x^2 − 11x + 24 = 0 b) x^2 = 3x + 28 c) 2x^2 + 7x + 3 = 0 d) 9x^2 − 4 = 0. [10]
+A: a) (x − 3)(x − 8) = 0 (1), 3 and 8 (1). b) x² − 3x − 28 = 0 (1), (x − 7)(x + 4) (1), 7 and −4 (1). c) (2x + 1)(x + 3) (2), −1/2 and −3 (1). d) (3x − 2)(3x + 2) (1), 2/3 and −2/3 (1).
+
+Q: Solve x^2 + 10x + 4 = 0 by completing the square. Leave the answer with a root, then give it to 2 decimal places. [6]
+A: x² + 10x = −4 (1), (x + 5)² = 21 (2), x = −5 ± sqrt(21) (1), −0.42 and −9.58 (2).
+
+Q: Solve 3x^2 − 5x − 1 = 0 with the formula, to 2 decimal places. [6]
+A: a = 3, b = −5, c = −1 (1). b² − 4ac = 25 + 12 = 37 (2). x = (5 ± 6.083)/6 (1). 1.85 (1) and −0.18 (1).
+
+Q: A rectangular tobacco seedbed is 4 m longer than it is wide, and its area is 45 m^2. a) Make an equation. b) Solve it, and say why one root is thrown away. c) How many metres of string go round it? [8]
+A: a) x(x + 4) = 45 (1), x² + 4x − 45 = 0 (1). b) (x + 9)(x − 5) = 0 (1), x = 5 (1), −9 is no length (1). 5 m by 9 m (1). c) 2(5 + 9) = 28 m (2).
+
+Q: Measure a rectangle **at home** (a mat, a door, a garden bed), in whole units. Write its area and the difference between its sides. Now give only these two numbers to a friend: he or she must find the sides with a quadratic equation. Write the whole calculation, and compare it with the measured sides. [6]
+A: Real measures (1), right area and difference (1). Equation x(x + d) = A (1), solved with any key (2), compared with the real sides (1).
+
+Q: Without solving, say how many real roots each has, and why: a) x^2 + x + 1 = 0 b) 4x^2 − 12x + 9 = 0 c) x^2 − 5x − 3 = 0. [6]
+A: a) 1 − 4 = −3: none (2). b) 144 − 144 = 0: one (2). c) 25 + 12 = 37: two (2).
+[/assignment]
