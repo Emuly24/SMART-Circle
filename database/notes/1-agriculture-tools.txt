@@ -1,0 +1,568 @@
+Title: The farmer's extra hands: tools and equipment
+Topic: Farm tools and equipment
+Summary: Why does one person dig a field in a day and another one in three? Often it is the tool, and how it is looked after. We learn to know the tools of the farm, what each is for, how to use them safely, how to keep rust away and how to choose what is worth its money.
+Objectives:
+- Name common farm tools and say what each is for
+- Group tools by the work they do
+- Use tools safely
+- Clean, sharpen, repair and store tools
+- Explain how rust forms and how to stop it
+- Choose between hand tools, animal power and machines
+===
+# Why this matters to you
+Look at the hands of your grandmother. Much of what they have done was done with one single tool: the **hoe**. With a hoe the fields of Malawi are made, ridge by ridge, every year anew. Whoever has a good sharp hoe with a firm handle finishes before the sun gets hot. Whoever has a blunt one with a loose handle works twice as long, gets blisters and may hurt somebody.
+
+A hoe costs as much as several days of work. If you leave it outside in the rain, it is eaten by rust in two or three years. If you clean it and oil it, it lasts ten years or more. So five minutes in the evening can be worth a whole goat!
+
+In the examination, tools are easy marks: you see a picture, and are asked, "What is it called? What is it used for? How do you look after it?" If you have had each of them in your hands once, you will not forget it again.
+[picture: tools-two-hoes | The same age, bought on the same day. Only the care was different. | Left a shiny hoe with a straight handle hanging under a roof; right a brown hoe with holes in its blade and a loose handle lying in a puddle]
+# Before we start
+## What is this topic about?
+> Imagine: your hand is the first tool that there ever was. It can scratch, pull, carry and press. But it is soft. So people long ago tied a stone to a stick. Now the arm was **longer** and the fingers were **harder**. A hoe is nothing else: a long arm with an iron fingernail. A rake is a hand with iron fingers. A watering can is two hands full of water that do not leak. Look at each tool and ask, "Which part of my body does it make longer, harder or stronger?"
+
+First we meet the tools, sorted by the work they do. Then we look at how one works safely with them. Then we fight against rust. Last we ask when a machine is worth its money.
+
+## What you need from before
+- Levers from physics: a long handle saves force.
+- Rusting from chemistry: iron, water and air.
+- If you know neither yet, do not worry. We take it slowly.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| tool | something simple that helps the hand |
+| equipment | larger things for the work, such as a sprayer |
+| implement | what an animal or a tractor pulls |
+| blade | the sharp part |
+| rose | the part with many small holes on a watering can |
+| maintenance | looking after something so that it lasts |
+| rust | brown crumbs that iron turns into |
+| wedge | a small piece that is hammered in to hold something firm |
+# 1. Meet the tools
+Do not try to learn a long list. Think of the **year** in the field, and take the tools in the order in which you need them.
+
+**Clearing the land**
+| Tool | What it is for |
+| **panga** (panga knife) | cutting bushes, branches and tall grass |
+| **axe** | felling trees, splitting wood |
+| **slasher** | cutting grass low |
+
+[picture: tools-cutting | Four tools that cut: for wood, for branches, for grass and for stalks. | Axe, panga, slasher and sickle side by side, each with the thing it cuts]
+**Digging and making the bed**
+| Tool | What it is for |
+| **hoe** | digging, ridging, weeding |
+| **pick** | breaking very hard, stony ground |
+| **spade** | flat blade: digging, and cutting clean edges |
+| **shovel** | hollow blade: lifting loose soil, sand, manure |
+| **garden fork** | loosening soil, lifting potatoes without cutting them |
+| **rake** | breaking small lumps, levelling, gathering leaves |
+
+**Planting and caring**
+| Tool | What it is for |
+| **garden line** and pegs | straight rows |
+| **dibber** | a pointed stick for planting holes |
+| **trowel** | a small hand shovel for seedlings |
+| **watering can** with rose | soft rain for young plants |
+| **hand fork** | weeding between small plants |
+| **knapsack sprayer** | spraying against pests, carried on the back |
+
+**Harvesting and carrying**
+| Tool | What it is for |
+| **sickle** | cutting rice, wheat and grass |
+| **secateurs** | cutting thin twigs and fruit |
+| **wheelbarrow** | carrying soil, manure, harvest |
+| **maize sheller** | taking the grain off the cob |
+[picture: tools-digging | Hoe, pick, spade, shovel, fork and rake: look at the end, and you know the work. | Six tools side by side with names: hoe, pick, spade with a flat blade, shovel with a hollow blade, fork with four prongs, rake with many teeth]
+Spade and shovel are mixed up most often. Say it like this: the **spade** is flat and has a straight edge, for it *cuts*. The **shovel** is hollow like a spoon, for it *carries*. Nobody eats soup with a knife.
+[picture: tools-planting | For small plants one needs small, soft tools. | A garden line between two pegs, a dibber, a trowel, a watering can with a rose and soft drops, and a sprayer]
+> Think of: a kitchen. There is a knife for cutting, a spoon for stirring and a pot for carrying water. One *could* stir with the knife. But it goes badly, and the knife suffers. In the field it is the same: each job has its tool.
+
+> Stop and think: you want to harvest Irish potatoes without hurting them. Hoe, spade or fork?
+Answer: The fork. Its prongs go between the potatoes and lift them. A hoe or spade cuts many of them, and cut potatoes rot in the store.
+[exercise]
+Q: Which tool has a flat blade for cutting into the soil?
+a) a shovel
+b) a rake
+c) a spade
+A: c
+Why: The shovel is hollow, for carrying.
+
+Q: What is a garden line for?
+a) making straight rows
+b) tying up goats
+c) measuring rain
+A: a
+Why: It is stretched between two pegs.
+
+Q: With what does one break hard, stony ground?
+a) with a trowel
+b) with a pick
+c) with a sickle
+A: b
+Why: Its point puts all the force on a small spot.
+
+Q: Why does a watering can have a rose?
+a) So that it looks nice
+b) So that the water comes out faster
+c) So that the water falls softly
+A: c
+Why: A hard jet washes out seeds and breaks seedlings.
+[/exercise]
+# 2. Why a tool saves work
+Take a nail and push it into wood with your thumb: impossible. With a hammer: three blows. What does the tool do? One of three things:
+
+**1. It makes the force larger.** A long handle is a **lever**. If you hold the hoe at the end of its handle, you can lift much more soil than if you hold it in the middle. The wheelbarrow is a lever as well: the load lies near the wheel, your hands are far away from it. So you lift 60 kg as if it were 20.
+
+**2. It makes the surface smaller.** A sharp blade puts all your force on a very thin line. A blunt one spreads it, and the blade bounces off. So you have to hit harder with a blunt tool, and it slips more easily. **Blunt tools are more dangerous than sharp ones!**
+
+**3. It does many things at once.** A rake has fourteen fingers. A watering can makes a hundred drops at the same time.
+[picture: tools-lever | Hands far from the wheel, load near the wheel: three times as light. | A wheelbarrow from the side with a load of 60 kg near the wheel and the hands at the far end lifting only 20 kg]
+> Example: In the wheelbarrow the load of 60 kg lies 0.5 m from the wheel, and the hands hold it 1.5 m from the wheel. The hands are three times as far away. So they need only a third: 60 ÷ 3 = **20 kg**.
+
+> Imagine: a big stone in your garden. You push and push, and it does not move. Then your friend brings a long strong pole and a small stone as a support. One push on the far end, and the giant rolls over. You have not become stronger. You have become cleverer.
+
+> Stop and think: why does one sharpen a hoe every few days, and not only once a year?
+Answer: Sand and stones blunt the edge with every blow. A blunt hoe needs perhaps one and a half times the force. In one morning of two thousand blows one feels this in the back.
+[exercise]
+Q: Where should you hold a hoe so that you have most force?
+a) near the blade
+b) towards the end of the handle
+c) at the blade
+A: b
+Why: A long lever makes the force larger.
+
+Q: Why does a sharp blade cut better?
+a) The force acts on a very small area
+b) It is heavier
+c) It is newer
+A: a
+Why: Small area, large pressure.
+
+Q: The load is 0.4 m from the wheel, the hands are 1.6 m from it. How many times lighter does the load feel?
+A: 4
+Why: 1.6 ÷ 0.4.
+[/exercise]
+# 3. Safe hands, safe feet
+Every year people are hurt in the field, and nearly always it would have been easy to prevent.
+[picture: tools-safe | The blade shows down and away from you, and nobody stands within reach. | Left a person carries a hoe with the blade down at their side; right a person swings a hoe with a red circle around them in which nobody may stand]
+> Imagine: a goalkeeper who knows that at any time a ball may come from any side. They keep their eyes open and their hands ready. In the field you are the goalkeeper of your own feet and of the heads of the others. Before each job ask for one second, "What could go wrong here?"
+
+**When you carry something**
+- Point and blade **downwards**, close to your side, and never over the shoulder when others walk behind you.
+- Put a sickle, a panga or an axe into a cover.
+- Never run with it.
+
+**When you work**
+- Look round before you swing. Nobody within **two or three metres**!
+- Check the handle first. Does the blade wobble? Repair it, and only then begin.
+- Wear closed shoes. Your toes are exactly where the blade comes down.
+- Cut **away** from your body, never towards it.
+
+**When you rest**
+- Never leave a rake with its teeth **up**. Somebody steps on it, and the handle hits them in the face.
+- Put tools together in one place, not hidden in the grass.
+
+**With the sprayer**
+- Gloves, long sleeves, boots, something over mouth and nose.
+- Never spray against the wind. Do not eat or smoke.
+- Mix exactly what the label says. Much does **not** help much.
+- Wash yourself and the sprayer afterwards, but never in the river: the fish would die. Never use the bottle for drinking water!
+
+> Careful: If somebody has cut themselves deeply, press a clean cloth firmly on the wound, hold the arm or leg up, and take them to the clinic. Iron in the soil may bring **tetanus**. An injection protects you from it.
+
+> Real life: In one village the children used an empty bottle of poison for water at school, because it was so nice and blue. Two of them had to go to hospital. Since then the club has made a rule: every empty bottle gets three holes and is buried far from the well. A hole costs nothing.
+
+> Stop and think: you are hoeing in a row with four friends. How do you stand?
+Answer: Beside each other, with at least two arm and hoe lengths between you, and all of you move in the same direction. Nobody stands in front or behind.
+[exercise]
+Q: How do you put down a rake when you take a rest?
+a) across the path
+b) with the teeth up
+c) with the teeth down, or leaning in its place
+A: c
+Why: Otherwise somebody steps on it, and it hits them.
+
+Q: When is the best time to check whether a handle is loose?
+a) before the work
+b) after an accident
+c) once a year
+A: a
+Why: A flying blade can kill.
+
+Q: How do you spray?
+a) against the wind
+b) with the wind at your back
+c) at any time without gloves
+A: b
+Why: So the poison flies away from you.
+
+Q: What do you do with an empty poison bottle?
+a) fill it with drinking water
+b) give it to children
+c) make holes in it and bury it far from water
+A: c
+Why: Traces of poison always stay inside.
+[/exercise]
+# 4. The enemy is called rust
+Why does a hoe become brown and thin? Iron joins with **oxygen** from the air and with **water**. Together they make **rust**, a brown crumbly stuff without any strength. It flakes off, and below it the next layer begins. Rust does not stop by itself. It eats on until nothing is left.
+
+Salt makes it even faster, and so do fertiliser and manure. So a shovel that has carried fertiliser must be washed the same day!
+
+> Key idea: No water or no air, no rust. All care of tools has this one aim: **keep water and air away from the iron**.
+[picture: tools-rust | Iron + water + air = rust. Take one of them away, and it cannot begin. | Three signs for iron, water and air with plus signs and an arrow to a brown blade; below the same with the drop crossed out and an oil can, and a clean blade]
+## Five minutes in the evening
+1. **Scrape** the soil off with a stick or a piece of wood.
+2. **Wash** it if it is sticky, and above all after manure, fertiliser and poison.
+3. **Dry** it at once with a cloth or in the sun.
+4. **Oil** the iron: old engine oil, grease or cooking oil on a rag. The thin film shuts out water and air.
+5. **Hang it up** in a dry place under a roof.
+
+If you will not use a tool for months, oil it more thickly. Parts that are not blades can be **painted**. Some things are covered with zinc in the factory (*galvanised*), for example watering cans and buckets.
+
+And the wooden handle? Rub it with oil from time to time, keep it out of the rain and away from termites. Smooth it with sandpaper, so that nobody gets splinters.
+
+> Think of: your own teeth. You brush them every evening, and not only when they hurt. When it hurts, the hole is already there. Rust is the same kind of hole.
+
+> Stop and think: two nails lie in two bottles, one in water that was boiled and has oil on top, the other one in ordinary water. Which one rusts?
+Answer: The one in ordinary water. Boiling drives the air out, and the oil lets no new air in. So there is water, but no oxygen.
+[exercise]
+Q: What does iron need in order to rust?
+a) only sun
+b) water and oxygen
+c) oil
+A: b
+Why: If one of them is missing, nothing happens.
+
+Q: Why does one oil a hoe?
+a) The oil keeps water and air away
+b) So that it smells good
+c) So that it becomes heavier
+A: a
+Why: Like a thin raincoat.
+
+Q: What is the right order?
+a) oil, wash, dry
+b) dry, oil, wash
+c) scrape off, wash, dry, oil, hang up
+A: c
+Why: Oil on wet iron shuts the water in!
+
+Q: Which tool must be washed on the same day in any case?
+a) the garden line
+b) the shovel that carried fertiliser
+c) the dibber of wood
+A: b
+Why: Fertiliser is a salt, and makes iron rust very fast.
+[/exercise]
+# 5. Hoe, ox or tractor?
+There are three kinds of power on a farm:
+
+| | Hand tools | Animal power | Tractor |
+| To buy | cheap | middle | very dear |
+| Work for one acre of ridges | about 8 to 10 days | about 1 day | about 1 hour |
+| Needs | food and strength | pasture, training, health | diesel, a driver, spare parts |
+| Good for | small plots, steep slopes, gardens | 2 to 20 acres | large flat fields |
+| Gives besides | – | **manure**, milk, calves | can carry and pump |
+[picture: tools-power | More power costs more, and needs more land to pay for itself. | Three fields of different size: a person with a hoe on a small one, two oxen with a plough on a middle one, a tractor on a large one]
+> Think of: going to the market. For one kilometre you walk. For ten you take a bicycle. For a hundred you take the bus. Nobody takes the bus to the neighbour's house, and nobody walks to Mzuzu. Power on a farm is the same: the distance, that is the size of the field, decides.
+
+Do not think, "The tractor is always best." Calculate!
+
+> Example: Hiring a tractor costs K60,000 for an acre. Hiring ten people for a day costs K50,000. An ox team costs K35,000. For one acre the ox team is the cheapest, if there is one nearby. On a steep slope the tractor may not drive at all, or it will tip over.
+
+And: a dear machine that stands still for eleven months is a very dear shade for chickens. Therefore farmers often **share**: one sheller for ten families, one sprayer for the club.
+
+## How to buy well
+- Press and bend: does the blade give way? Then it is too soft.
+- Is the hole for the handle round and firm?
+- Is the handle straight, dry and without knots?
+- Is there a spare part for it in town?
+- What does it cost for **each year** in which it will last? A hoe for K6,000 that lasts two years costs K3,000 a year. One for K12,000 that lasts eight years costs K1,500 a year. The dearer one is the cheaper one!
+
+> Stop and think: a maize sheller costs K80,000. Ten families share it. Each saves three days of work every year. Is it worth it?
+Answer: Each pays K8,000, once. For this they save three days each year, for many years. One day of work is worth about K5,000. So it has paid for itself in the first year already.
+[exercise]
+Q: What does an ox team give that a tractor cannot give?
+a) speed
+b) diesel
+c) manure
+A: c
+Why: And calves and milk as well, if there are cows.
+
+Q: A spade costs K15,000 and lasts 10 years. What does it cost a year, in kwacha?
+A: 1500
+Why: 15,000 ÷ 10.
+
+Q: Where does a hand hoe suit better than a tractor?
+a) on a small steep plot
+b) on 50 flat hectares
+c) on the road
+A: a
+Why: A tractor would tip over there.
+
+Q: A machine for K120,000 is shared by 8 families. How many kwacha does each pay?
+A: 15000
+Why: 120,000 ÷ 8.
+[/exercise]
+# Practical: A hoe gets well again
+## What you want to find out
+How to clean, sharpen and repair a hoe, and how much difference a sharp edge really makes.
+
+## Keep safe
+- Wear closed shoes and, if you have them, gloves.
+- Move the file **away** from your body, and keep your fingers behind the edge.
+- Nobody stands near when you try out the hoe.
+
+## What you need
+An old hoe, a stick, a wire brush or a rough stone, a bucket of water, a rag, a flat file, a little oil, a piece of hard wood for a wedge, a hammer, a watch.
+
+**No laboratory?** In place of the file take a flat rough stone with a little water, as your grandparents did. For the oil ask at a garage for a little used engine oil.
+
+## What you do
+1. Look at the hoe and write down its state: rust, edge, handle.
+2. Before you repair it, dig a strip of 1 m by 2 m, and measure the time.
+3. Scrape and brush off soil and rust. Wash it. Dry it well.
+4. Hold the blade firmly (foot on a board, or a friend helps). File the edge from **one** side only, always in the same direction, until it shines.
+5. Is the handle loose? Put in a thin wedge of hard wood, and hammer it home. Lay the head in water overnight, so that the wood swells.
+6. Rub the blade with oil.
+7. Dig a second strip of the same size beside the first one. Measure the time again.
+
+[picture: tools-sharpen | File away from you, only from one side, until the edge shines. | A hoe blade lying on a block, a file with an arrow pointing away from the body, a wedge being hammered into the eye of the handle, and an oil rag]
+## What you write down
+| | Before | After |
+| state of the blade | | |
+| handle firm? | | |
+| time for 2 m² (minutes) | | |
+| how does your back feel? | | |
+
+## What it tells you
+Work out how much time you save: for example 9 minutes before, 6 minutes after. This is 3 of 9, a third. For a field that takes nine days this means **three days** less work, for ten minutes of care.
+
+## What can go wrong
+- The second strip is harder or has more grass. Then the comparison is not fair. *Better:* choose two equal ones, or let somebody else choose them.
+- You were tired the second time. *Better:* rest for ten minutes between them.
+- You filed to and fro: the edge becomes rough. Lift the file on the way back.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| spade and shovel are the same | spade flat, shovel **hollow** | cutting and carrying |
+| a blunt tool is safer | it **slips** | and you hit harder |
+| wash the hoe and put it away wet | **dry and oil** it | water brings rust |
+| a rake is for digging | for **levelling** and gathering | the teeth are short |
+| more poison helps more | exactly what the label says | it harms you and the soil |
+| the cheapest tool saves money | look at the cost **per year** | it breaks sooner |
+# Where you will meet it
+- **Every field day at school:** who knows the tools leads the group.
+- **Physics:** levers, wedges, pressure.
+- **Chemistry:** rusting, and how one stops it.
+- **Jobs:** welders, blacksmiths and mechanics live from tools. Many of Malawi's hoes, ploughs and carts are made in small workshops by the road.
+# In short
+- Group them: clearing, digging, planting and caring, harvesting and carrying.
+- Long handle: more force. Sharp edge: more pressure.
+- Carry blades down, keep your distance, check the handle.
+- Iron + water + oxygen = rust. Scrape, wash, dry, oil, hang up.
+- Calculate before you buy or hire.
+
+Now go to the tools at your home. Clean and oil one of them, and show somebody why.
+[end exercise]
+Q: Which tool do you take to lift sweet potatoes without cutting them?
+a) a fork
+b) a panga
+c) a slasher
+A: a
+Why: The prongs lift them from below.
+
+Q: Which tool is used to level a seedbed?
+a) a pick
+b) an axe
+c) a rake
+A: c
+Why: It breaks small lumps and draws the soil flat.
+
+Q: A dibber is …
+a) a bag for seed
+b) a pointed stick for making planting holes
+c) a kind of hoe
+A: b
+Why: One can make it oneself from a branch.
+
+Q: What is a wheelbarrow in physics?
+a) a lever
+b) a pulley
+c) a battery
+A: a
+Why: The wheel is its turning point.
+
+Q: How does one carry a sickle?
+a) open over the shoulder
+b) between the teeth
+c) in a cover, with the point down
+A: c
+Why: So nobody gets hurt when you stumble.
+
+Q: What is rust?
+a) a kind of soil
+b) iron that has joined with oxygen and water
+c) old paint
+A: b
+Why: It crumbles and has no strength.
+
+Q: Which one protects a fence of iron for a long time?
+a) paint or a layer of zinc
+b) salt water
+c) scratching it every week
+A: a
+Why: It shuts out water and air.
+
+Q: A hoe that costs K9,000 lasts 6 years with care. What does it cost a year, in kwacha?
+A: 1500
+Why: 9,000 ÷ 6.
+
+Q: Where do you hang up tools?
+a) on a tree in the rain
+b) in a dry shed, each in its place
+c) in the grass beside the field
+A: b
+Why: Dry, safe, and nobody has to search.
+
+Q: When does a tractor pay for itself?
+a) on a garden of 10 m²
+b) when it stands still most of the year
+c) on large flat fields, or when many share it
+A: c
+Why: Its high price is then spread over much land.
+
+Q: Complete: Looking after tools so that they last is called ___.
+A: maintenance
+Why: Cleaning, sharpening, repairing, storing.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Picture each tool in your mind before you answer.
+
+Q: Which two tools are both for clearing land?
+a) a trowel and a rake
+b) a panga and a slasher
+c) a watering can and a dibber
+A: b
+Why: Both cut plants above the ground.
+
+Q: With which tool do you move a heap of loose sand?
+a) with a shovel
+b) with a sickle
+c) with a garden fork
+A: a
+Why: It is hollow like a spoon. Sand falls through a fork.
+
+Q: For which work is a knapsack sprayer?
+a) for carrying harvest
+b) for watering trees
+c) for putting a fine mist against pests on plants
+A: c
+Why: It is carried on the back and pumped by hand.
+
+Q: You put seedlings into the field. Which tools do you need?
+a) trowel, garden line, watering can
+b) axe, pick, sickle
+c) slasher, sheller, shovel
+A: a
+Why: Straight rows, small holes, soft water.
+
+Q: A load of 90 kg lies 0.5 m from the wheel. The hands are 1.5 m from it. How many kg do the hands lift?
+A: 30
+Why: Three times as far, so a third.
+
+Q: What makes a blunt axe dangerous?
+a) It is too light
+b) It slips off the wood
+c) It rusts faster
+A: b
+Why: It does not bite into the wood, and bounces to the side.
+
+Q: What do you do first when the blade of a hoe wobbles?
+a) work more carefully
+b) give it to somebody else
+c) stop, and fix it with a wedge
+A: c
+Why: Otherwise the blade flies off one day.
+
+Q: Why should poison not be washed off in a river?
+a) It harms fish, animals and people downstream
+b) The water is too cold
+c) It wastes time
+A: a
+Why: Somebody further down drinks this water.
+
+Q: Which step is missing: scrape, wash, …, oil, hang up?
+a) sharpen with salt
+b) dry
+c) paint the blade
+A: b
+Why: Under the oil no water may be left.
+
+Q: Where does iron rust fastest?
+a) in dry sand
+b) under oil
+c) in a wet shed beside bags of fertiliser
+A: c
+Why: Water, air and salt come together there.
+
+Q: Ten days by hand cost K5,000 a day. An ox team does it for K35,000. How many kwacha does one save with the ox team?
+A: 15000
+Why: 50,000 − 35,000.
+
+Q: What is a galvanised bucket?
+a) an iron bucket covered with zinc
+b) a bucket of wood
+c) a bucket with holes
+A: a
+Why: The zinc protects the iron.
+
+Q: In which direction do you file a blade?
+a) to and fro
+b) always away from you in one direction
+c) towards your stomach
+A: b
+Why: So the edge becomes smooth, and you stay whole.
+
+Q: Complete: The part of a watering can with many small holes is called the ___.
+A: rose
+Why: It turns a jet into soft rain.
+[/quiz]
+[assignment]
+Instructions: Use full sentences, and draw with a sharp pencil. Total: 37 marks.
+
+Q: Draw a hoe, a spade, a shovel and a rake. Write the name and one use beside each, and label handle and blade on one of them. [10]
+Paper: blank
+A: Each drawing shows the special shape (1 each, 4). Right name and use (1 each, 4). Handle and blade labelled (2).
+
+Q: Explain with the ideas "lever" and "pressure" why a long handle and a sharp edge save work. [4]
+A: A long handle is a long lever: with the same push more soil is moved (2). A sharp edge puts the force on a small area, the pressure is larger, so it cuts in more easily (2).
+
+Q: Look at all the tools **at your home**. Make a table: name, use, state, and what it needs (cleaning, sharpening, a new handle). Then do one of these jobs, and describe what you did. [9]
+A: At least five tools with use and state (5). Sensible care for each (2). One job carried out and described in order (2).
+
+Q: Write six safety rules for the school garden, and give the reason for two of them. [8]
+A: Six clear rules about carrying, distance, handles, shoes, rakes or poison (6). Two right reasons (2).
+
+Q: A family can buy hoe A for K5,000 that lasts 2 years, or hoe B for K14,000 that lasts 8 years. Which one do you advise? Show your calculation, and name one reason why somebody may buy A all the same. [6]
+A: A: K2,500 a year (2). B: K1,750 a year (2). B is cheaper in the long run (1). They may not have K14,000 at the moment (1).
+[/assignment]
+[practical questions]
+Instructions: In the examination, tools may lie on the table as specimens A, B, C … Total: 24 marks.
+
+Q: Specimen A is a garden fork, specimen B is a spade. Name one use of each, and explain why one takes A for harvesting potatoes. [4]
+A: A: loosening soil or lifting root crops (1). B: digging, cutting edges (1). The prongs go between the potatoes and lift them, without cutting them (2).
+
+Q: Describe how you clean and store a hoe after a day's work. Give a reason for two of the steps. [7]
+A: Scrape off the soil, wash, dry, oil, hang up in a dry place (5). Two reasons, for example drying and oiling keep water and air from the iron (2).
+
+Q: Describe an experiment with three nails that shows that iron needs both water and air to rust. Say what you expect. [6]
+A: One nail in ordinary water (1). One in boiled water under oil (1). One in dry air, closed (1). Wait for a week (1). Only the first one rusts (1), because only there are both water and air (1).
+
+Q: A pupil needed 12 minutes for a strip with a blunt hoe and 8 minutes with the sharpened one. How much time was saved, and what percentage is this? [3]
+A: 4 minutes (1). 4 ÷ 12 × 100 = 33% (2; 1 for the method).
+
+Q: The blade of a hoe is loose. Describe how to make it firm again. [4]
+A: Take out the old wood or push the head up (1). Cut a thin wedge from hard wood (1). Hammer it into the eye beside the handle (1). Lay it in water so that the wood swells, and test it (1).
+[/practical questions]

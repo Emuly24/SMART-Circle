@@ -1,0 +1,572 @@
+Title: From one seed to a full store: growing crops
+Topic: Growing crops
+Summary: Walk with one field through a whole year: choosing and testing seed, preparing the land, planting at the right time, depth and distance, weeding, feeding, protecting, harvesting, drying and storing. With a seed test that you can do on a plate.
+Objectives:
+- Name the groups of crops with examples
+- Put the work of a season into the right order
+- Test seed and work out the germination percentage
+- Explain planting time, depth and spacing
+- Explain weeding, thinning, mulching and feeding
+- Harvest, dry and store a crop without loss
+===
+# Why this matters to you
+Put one grain of maize into the palm of your hand. It weighs less than a coin. If you plant it well, after four to five months there stands a plant with a cob of about **400 grains**. One becomes four hundred! Is there a bank in the world that gives you this?
+
+But not every field gives this. Of two neighbours with the same rain, one harvests eight bags from an acre, and the other one twenty-five. What did the second one do? No magic. He planted in the first good week. He tested his seed. He kept the right distance. He weeded before the weeds were as high as his knee. And in April he dried the grain, so that the weevils did not eat it.
+
+Each of these steps costs little and brings much. Farming is like a chain: **it breaks at its weakest link**. In this topic we look at each link.
+[picture: crops-one-seed | One grain, four months later: about 400 grains. | A hand with one grain, an arrow, a maize plant with a cob, an arrow and a heap of grains with the number 400]
+# Before we start
+## What is this topic about?
+> Imagine: a baby. It needs a warm bed, food, protection from illness, and somebody who looks at it every day. If you forget it for one month, you cannot make up for it later. A seed is a baby plant, asleep in its coat, with a small bag of food for the journey. You wake it up when you plant it. From this day on you are its parent, until the harvest.
+
+We go through the year in the order in which the work comes. Look at the calendar in the first section again and again. It is the red thread.
+
+## What you need from before
+- Plants make their food from light, air and water.
+- Good soil has air, water, minerals and humus.
+- Percentages: 17 of 20 is 85%.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| season | the time in which a crop can grow |
+| variety | one kind of a crop, for example early maize |
+| germination | the seed wakes up and begins to grow |
+| seedbed | the prepared soil for the seed |
+| spacing | distance between rows and between plants |
+| thinning | taking out plants that stand too close |
+| mulch | a cover of dry grass or leaves |
+| weed | a plant in the wrong place |
+| yield | how much one harvests from an area |
+| legume | a crop with pods: beans, groundnuts |
+# 1. Groups of crops, and a year in the field
+Nobody can learn two hundred crops. So we put them into families that need similar care.
+
+| Group | We use | Examples |
+| **cereals** | grains of grasses | maize, rice, sorghum, millet, wheat |
+| **legumes** | seeds in pods | beans, groundnuts, soya, pigeon peas |
+| **roots and tubers** | what grows below | cassava, sweet potatoes, potatoes |
+| **oil crops** | oil in the seeds | sunflower, groundnuts, soya |
+| **fibre crops** | threads | cotton, sisal |
+| **drinks and others** | leaves, beans, juice | tea, coffee, sugar cane, tobacco |
+[picture: crops-groups | Six families of crops. | Six small boxes: a maize cob for cereals, a pod for legumes, a cassava root for roots, a sunflower for oil crops, a cotton boll for fibre crops, a tea leaf with a cup for drinks]
+Groundnuts stand in two boxes: they are a legume, and they give oil. Such things happen. One plant can be a teacher, a mother and a singer all at once.
+
+**Annual** crops live for one season: maize, beans, groundnuts. **Perennial** crops live for many years: tea, coffee, mangoes, sugar cane.
+
+## The calendar of maize
+| Month | Work |
+| **August to October** | clear the land, make ridges, collect manure, buy and test seed |
+| **November, December** | plant with the first good rains |
+| **December, January** | fill gaps, weed, feed |
+| **January, February** | weed again, look for pests, feed again |
+| **March** | the cobs ripen, the leaves turn brown |
+| **April, May** | harvest, dry, shell, store |
+| **June, July** | sell a part, plan, grow vegetables where there is water |
+[picture: crops-calendar | The year is a circle. Each month has its work. | A circle of twelve months with small pictures: a hoe in September, rain and a seed in December, a weeding hoe in January, a cob in April, a granary in May]
+Do you see that the work begins long **before** the rain? Whoever begins to make ridges when it thunders is too late already.
+
+> Stop and think: why does one clear and ridge in September, when it is so hot and dry?
+Answer: So that everything is ready when the first good rain falls. Each day of delay costs harvest, because the rain at the end of the season will then be missing.
+[exercise]
+Q: To which group does sorghum belong?
+a) legumes
+b) fibre crops
+c) cereals
+A: c
+Why: It is a grass with grains, like maize.
+
+Q: Which one is a legume?
+a) pigeon peas
+b) cassava
+c) sunflower
+A: a
+Why: Its seeds sit in pods.
+
+Q: Which crop is perennial?
+a) maize
+b) tea
+c) beans
+A: b
+Why: A tea bush lives for fifty years and more.
+
+Q: When are the ridges made for rain-fed maize?
+a) in March
+b) before the rains, from about August to October
+c) after the harvest of the cobs
+A: b
+Why: So everything is ready for the first good rain.
+[/exercise]
+# 2. Good seed, and a good bed
+## Which seed?
+- **Local seed** you keep yourself. It is cheap, and it knows your place.
+- **Improved open-pollinated seed** gives more. You may keep it for about three years.
+- **Hybrid seed** gives most, but you must buy it **new** every year. If you plant its grains again, the children are weaker and all different.
+
+Look at the packet: is the seal whole? Is the date still good? Is the variety right for your place: an *early* one where the rains are short, a *late* one where they are long?
+
+Good seed is whole, heavy, clean, without holes, and it **germinates**. You cannot see this last thing. You have to test it, and we do this in the practical.
+
+## The seedbed
+A seed is small. Between large hard lumps it lies in the air and dries out. So the bed should be
+- **free of weeds**, so that nobody steals water and light,
+- **loose and deep**, so that roots get down easily,
+- **not too fine**, or the rain closes it like cement,
+- **level or ridged**, so that the water stays.
+
+**Ridges** are made because they gather the loose, good soil in one place, keep the roots out of standing water, and hold the rain between them. They must run **across** the slope. And if you lay the stalks of last year between them in place of burning them, you feed the soil.
+[picture: crops-ridge | On the ridge the plant has loose soil and dry feet. In the furrow the water stays. | A cut through two ridges with a maize plant on each, roots in the loose soil, water and dry stalks in the furrow between]
+> Think of: your own bed. If there are stones in it, you do not sleep. If it is under water, you do not sleep either. If others lie in it already, there is no room. A seed wants the same as you: a soft, dry, empty bed.
+
+> Stop and think: your neighbour keeps grains of his hybrid maize and plants them next year to save money. What happens?
+Answer: The plants become uneven, some tall, some short, and together they give much less. What he saves for the seed he loses several times over at the harvest.
+[exercise]
+Q: Which seed must be bought new every year?
+a) local seed
+b) hybrid seed
+c) bean seed from the garden
+A: b
+Why: Its children are weaker and uneven.
+
+Q: Why do ridges run across the slope?
+a) They hold the rain back
+b) It looks better
+c) The sun shines on them longer
+A: a
+Why: Down the slope they would become small rivers.
+
+Q: Where the rains are short, one chooses …
+a) a late variety
+b) no crop at all
+c) an early variety
+A: c
+Why: It is ripe before the water ends.
+
+Q: What is wrong with a seedbed full of large hard lumps?
+a) The seed lies in air gaps and dries out
+b) It is too warm
+c) Birds cannot find the seed
+A: a
+Why: The seed must touch damp soil.
+[/exercise]
+# 3. Planting: when, how deep, how far apart
+Three small words decide about half of the harvest.
+
+## When?
+With the **first good planting rain**: about **25 mm** within two or three days, so that the soil is wet down to the length of your hand. Not with the very first drops! These often come in November, and then it is dry for two weeks. The seed wakes up, finds no water, and dies.
+
+But do not wait for long either. Every week that maize is planted later costs about a tenth of the harvest or more.
+
+## How deep?
+| Crop | Depth |
+| maize, groundnuts | about 5 cm |
+| beans, soya | 3 to 5 cm |
+| sorghum, sunflower | 2 to 4 cm |
+| finger millet, tobacco, tiny seeds | hardly covered |
+
+The rule: about **two to three times as deep as the seed is thick**, a little deeper in dry sand. Too shallow: birds and the sun get it. Too deep: the food in the bag is used up before the shoot has reached the light.
+[picture: crops-depth | Too shallow, right, too deep. | Three holes in the soil: a seed near the surface with a bird above it, a seed at 5 cm with a strong shoot, a seed very deep with a shoot that has not reached the light]
+## How far apart?
+For maize a distance of **75 cm** between the rows and **25 cm** between the plants is often advised, with **one seed** in each hole.
+
+> Example: How many plants are there on one hectare?
+1. One plant has 0.75 m × 0.25 m = 0.1875 m².
+2. A hectare has 10,000 m².
+3. 10,000 ÷ 0.1875 = about **53,300 plants**.
+
+If everybody has enough room, then they have enough light, water and food as well. Too close: thin stalks, small cobs. Too far: the sun shines on bare ground, and weeds grow there.
+[picture: crops-spacing | 75 cm from row to row, 25 cm from plant to plant. | A field seen from above with three rows of plants; the distances 75 cm and 25 cm are marked and the rectangle of one plant is coloured]
+> Imagine: a minibus for 14 people. With 14 they all arrive well. With 30 nobody can breathe, and the axle breaks. With 3 the driver loses money. The field is a minibus too. Spacing is the number of seats.
+
+> Stop and think: on 12 November there are 8 mm of rain. Your neighbours run to plant. What do you do?
+Answer: Wait. 8 mm only wet the top two centimetres. Get everything ready, and plant when about 25 mm have fallen in a few days.
+[exercise]
+Q: How much rain should have fallen before one plants maize?
+a) about 25 mm in a few days
+b) 2 mm
+c) 500 mm
+A: a
+Why: Then the soil is wet deep enough.
+
+Q: A seed was planted much too deep. What happens?
+a) It grows faster
+b) Birds eat it
+c) Its food runs out before it reaches the light
+A: c
+Why: It can only make food when it has leaves in the light.
+
+Q: Ridges are 75 cm apart. How many ridges fit into 15 m?
+A: 20
+Why: 15 ÷ 0.75.
+
+Q: What happens if maize stands much too close?
+a) large cobs
+b) thin stalks and small cobs
+c) no weeds and more grain on each plant
+A: b
+Why: All of them fight for light, water and food.
+[/exercise]
+# 4. Looking after the crop
+**Gap filling.** After a week go through the rows. Where nothing has come up, plant again at once.
+
+**Thinning.** If three plants stand in one hole, take out the weakest when they are about as high as your hand, best when the soil is damp. It hurts, but one strong plant gives more than three weak ones.
+
+**Weeding.** A weed is any plant that stands where you do not want it. It steals **water, light, food and room**, and it hides pests. The worst time is the **first six weeks**, when the crop is still small. So weed the first time after two to three weeks, and a second time after five to six. And never let weeds make seed: "One year's seeding, seven years' weeding."
+
+**Witchweed** (kaufiti) is a special thief with pretty red or purple flowers. It sits on the roots of maize and sucks them out. Pull it out before it flowers, rotate with groundnuts or soya, and give manure.
+
+**Mulching.** Lay dry grass between the rows. It keeps the water in the ground, cools the soil, breaks the force of the rain, smothers weeds and rots into humus.
+
+**Feeding.** Plants eat through their roots: nitrogen (N) for leaves, phosphorus (P) for roots and flowers, potassium (K) for strength. Give the first fertiliser at planting or a week later, the second when the maize is as high as your knee. A hand's width **beside** the plant, and cover it. Never on the leaves: it burns them. Manure goes into the soil before planting.
+
+**Protecting.** Walk through the field twice a week. Look at the underside of the leaves and into the heart of the maize. If you find the fall armyworm when it is small, your fingers, sand or soap water are often enough. If it is large, even poison hardly helps.
+[picture: crops-care | Five things that the crop asks of you. | Five pictures: a hoe with weeds, a hand that pulls a weak plant, dry grass around a stem, fertiliser beside the plant and an eye that looks at a leaf with a caterpillar]
+> Imagine: a family at table. A stranger comes in, sits down and eats with them. Then a second one, a third one. The mother has cooked no more than before. Who goes to bed hungry? The children, for they are the smallest. Weeds are these strangers. So show them the door while your plants are still children.
+
+> Stop and think: a farmer weeds only once, in February, when the maize is taller than he is. What has he gained?
+Answer: Hardly anything. In the first six weeks the weeds had already taken what the maize needed. Only the harvest becomes easier, and fewer weed seeds fall.
+[exercise]
+Q: When do weeds do most harm?
+a) in the last week before the harvest
+b) after the harvest
+c) in the first six weeks
+A: c
+Why: The crop is small, and loses the fight for light and water.
+
+Q: What does one do when thinning?
+a) take out the weakest plants
+b) cut off the leaves
+c) give less water
+A: a
+Why: The strong ones then have room.
+
+Q: Where does fertiliser go?
+a) on the leaves
+b) beside the plant, covered with soil
+c) right on the seed in large amounts
+A: b
+Why: On leaves and seeds it burns.
+
+Q: What does mulch do?
+a) It brings more weeds
+b) It makes the soil hotter
+c) It keeps water in the ground
+A: c
+Why: It is a blanket against sun and wind.
+[/exercise]
+# 5. Harvest, dry, store
+Many people think that now the work is over. But a large part of the harvest can still be lost: to rain, mould, weevils, rats and thieves. What was lost in the store was planted, weeded and carried for nothing.
+
+**When is it ripe?** With maize the leaves of the cob are dry and pale, the cob hangs down, and at the base of the grain you see a **black dot**. Groundnuts: lift one plant. If most shells are dark inside, it is time. Beans: dry yellow pods, before they burst open.
+
+**Drying.** Grain in the field still has 20 to 25% water. In the store it should have at most about **13%**. Dry it on a mat or a raised rack, never on bare ground. How do you know that it is dry? Bite on a grain: it must **crack**, not give way. Or shake a little of it with dry salt in a bottle for some minutes. If salt sticks to the glass, the grain is still damp.
+
+**Shelling and cleaning.** Without broken grains, for weevils like these most.
+
+**Storing.** The store should be
+- **dry:** a roof without leaks, and off the ground,
+- **cool and airy,** or quite the other way round: *airtight* bags in which the weevils have no air to breathe,
+- **clean:** sweep out last year's grain, or last year's weevils will move over,
+- **closed to rats:** smooth metal collars round the legs, no tree beside it.
+[picture: crops-store | Dry, off the ground, clean, and no way up for rats. | A granary on four legs with metal collars, a rat that slides down, a grass roof with rain running off, and an airtight bag beside it]
+> Real life: Ten bags of maize in the store. Weevils can eat two of them by January. In three-layer bags that are tied firmly the weevils use up the air in a few days, and die, without any poison. Such a bag costs about as much as two or three kilograms of maize in January, and saves fifteen.
+
+> Example: Mrs Gondwe harvested 1,200 kg and loses 15% in the store. 1,200 × 0.15 = **180 kg**. This is more than three bags of 50 kg, enough for one adult for a whole year.
+
+> Think of: a bucket with a hole. You can run to the well as often as you like, it will not be full. First mend the hole. Good storage is mending the hole. It costs less than working for three more bags.
+
+> Stop and think: why must groundnuts above all not be stored damp?
+Answer: A mould grows on them that makes aflatoxin. This poison harms the liver, and one cannot see, taste or boil it away. Throw away mouldy nuts, do not feed them to animals either.
+[exercise]
+Q: At most how much water should maize have in the store?
+a) about 25%
+b) about 13%
+c) about 50%
+A: b
+Why: Otherwise it gets mouldy.
+
+Q: What does one put round the legs of a granary?
+a) grass
+b) salt
+c) smooth metal collars
+A: c
+Why: Rats cannot climb up on them.
+
+Q: Why do weevils die in airtight bags?
+a) They have no oxygen
+b) They are afraid of the dark
+c) The bag is poisonous
+A: a
+Why: They use it up themselves.
+
+Q: 800 kg are stored, and 10% are lost. How many kg are left?
+A: 720
+Why: 800 − 80.
+[/exercise]
+# Practical: Will your seed grow?
+## What you want to find out
+What percentage of your seeds germinates, **before** you put a whole bag into the ground.
+
+## Keep safe
+- Seed from the shop is often coloured with poison. Do not eat it, do not put it in your mouth, and wash your hands afterwards.
+
+## What you need
+20 seeds from the bag (or better, twice 20), a plate or a flat basket, two pieces of cloth or soft paper, clean water, a pencil and a label.
+
+**No laboratory?** You need none. A plate at home is enough. Damp sand in an old tin works as well.
+
+## What you do
+1. Put your hand **deep** into the bag, and take out seeds from several places without choosing. If you take only the nicest ones, you deceive yourself.
+2. Count 20 of them.
+3. Lay a damp cloth on the plate. Put the seeds on it in rows of five, so that they do not touch.
+4. Cover them with the second damp cloth. Write on the label what it is, and the date.
+5. Put the plate in a warm place, not in the full sun.
+6. Keep the cloth **damp**, not wet. Look every day.
+7. After 7 days count all the seeds with a healthy root and shoot.
+
+[picture: crops-test | 17 of 20 have a healthy root: 85 percent. | A plate with a damp cloth and 20 seeds in rows of five; 17 have a shoot, three have none; a label with the date]
+## What you write down
+| Day | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| germinated | | | | | | | |
+
+= germination percentage = frac{seeds germinated}{seeds tested} × 100
+For 17 of 20: frac{17}{20} × 100 = **85%**
+
+## What it tells you
+| Result | What you do |
+| 85% and more | good seed, plant as usual |
+| 60 to 84% | plant a little closer, or two seeds in some holes |
+| below 60% | look for other seed |
+
+## What can go wrong
+- The cloth dried out for one day: the young roots die. *Better:* choose a person for each day.
+- The cloth was dripping wet: the seeds got no air, and became mouldy.
+- You tested only 5 seeds. Then one single seed is 20%. *Better:* 20 or even 50.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| plant with the first drops | wait for about **25 mm** | otherwise the seed dies of thirst |
+| deeper is safer | about **5 cm** for maize | its food runs out |
+| three plants in a hole give three times as much | one **strong** one | they starve each other |
+| weed when there is time | in the **first six weeks** | then it counts |
+| fertiliser on the leaves | beside the plant, **covered** | it burns |
+| 17 of 20 is 17% | **85%** | divide by the number tested |
+# Where you will meet it
+- **Your own field at home:** every one of these steps.
+- **School garden:** one class, one plot, and a real harvest.
+- **Mathematics:** spacing, percentages, yields.
+- **Later:** maize, tobacco, groundnuts and rice, each one in a topic of its own.
+# In short
+- Groups: cereals, legumes, roots and tubers, oil, fibre, drinks.
+- Before the rain: clear, ridge, manure, seed test.
+- Plant with about 25 mm, 5 cm deep, 75 cm by 25 cm.
+- Fill gaps, thin, weed early, mulch, feed beside the plant, look twice a week.
+- Harvest ripe, dry to 13%, store dry, clean and safe from rats.
+
+Now ask somebody at home which of these steps costs them the most harvest. Listen first, and then tell them about the seed test.
+[end exercise]
+Q: Which two are both roots or tubers?
+a) cassava and sweet potatoes
+b) rice and beans
+c) cotton and tea
+A: a
+Why: We eat what has grown below the ground.
+
+Q: What is the right order?
+a) plant, ridge, harvest, weed
+b) ridge, plant, weed, harvest
+c) weed, harvest, plant, ridge
+A: b
+Why: The bed comes first.
+
+Q: 18 of 24 seeds germinate. What percentage is this?
+A: 75%
+Why: 18 ÷ 24 = 0.75.
+
+Q: One plant has 0.75 m by 0.5 m. How many plants stand on 300 m²?
+A: 800
+Why: 300 ÷ 0.375.
+
+Q: Why does one fill gaps soon?
+a) Otherwise the late plants are shaded and stay small
+b) Otherwise the seed bag gets lost
+c) So that the birds have something to eat
+A: a
+Why: The others are already taller.
+
+Q: What is witchweed?
+a) a kind of maize
+b) a fertiliser
+c) a weed that sucks on the roots of maize
+A: c
+Why: It is called kaufiti. Pull it out before it flowers.
+
+Q: Which plant food is mainly for green leaves?
+a) potassium
+b) nitrogen
+c) iron
+A: b
+Why: Without it the leaves turn yellow.
+
+Q: What is the sign that maize grains are ripe?
+a) a black dot at the base of the grain
+b) green leaves on the cob
+c) the silk is fresh
+A: a
+Why: The plant has closed the way for food.
+
+Q: You shake grain with dry salt in a bottle, and salt sticks to the glass. What does this mean?
+a) The grain is ready for the store
+b) The salt is bad
+c) The grain is still damp
+A: c
+Why: The salt has taken up water from it.
+
+Q: Why should last year's grain be swept out of the store?
+a) It is too heavy
+b) Weevils are still living in it
+c) It makes the new one sweet
+A: b
+Why: They move at once into the new harvest.
+
+Q: Complete: A cover of dry grass or leaves on the soil is called ___.
+A: mulch
+Why: It keeps water in and weeds down.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Go through the year in your head.
+
+Q: Sunflower belongs to the …
+a) oil crops
+b) cereals
+c) tubers
+A: a
+Why: Cooking oil is pressed from its seeds.
+
+Q: Which seed may a farmer keep for about three years and plant again?
+a) hybrid seed
+b) roasted seed
+c) improved open-pollinated seed
+A: c
+Why: Its children stay nearly as good as their parents.
+
+Q: What is the work of September in a rain-fed maize field?
+a) harvesting
+b) clearing and ridging
+c) second weeding
+A: b
+Why: Everything must be ready when the rain comes.
+
+Q: Rain of 9 mm, 11 mm and 7 mm falls on three days. Is this enough for planting maize?
+a) yes, 27 mm altogether
+b) no, it must be 100 mm
+c) no, it must be one single rain
+A: a
+Why: About 25 mm within a few days are needed.
+
+Q: How deep does one plant maize?
+a) 1 cm
+b) about 5 cm
+c) 20 cm
+A: b
+Why: Deep enough for damp soil, shallow enough for the light.
+
+Q: 46 of 50 seeds germinate. What percentage is this?
+A: 92%
+Why: 46 ÷ 50 = 0.92.
+
+Q: The rows are 0.9 m apart and the plants 0.3 m. How many m² does one plant have?
+A: 0.27
+Why: 0.9 × 0.3.
+
+Q: What do weeds **not** take from a crop?
+a) water
+b) light
+c) weevils
+A: c
+Why: Water, light, food and room are what they steal.
+
+Q: Maize is as high as your knee. Which work is due now?
+a) the second feeding, with weeding
+b) shelling
+c) testing seed
+A: a
+Why: Now it grows fast, and needs much nitrogen.
+
+Q: Small young armyworms are found in a small plot. What is best first?
+a) wait for a month
+b) pick them off, or put sand or soap water into the heart of the plant
+c) cut down all the maize
+A: b
+Why: When they are small this helps, and it costs nothing.
+
+Q: What kills groundnuts as food in a damp store?
+a) too much light
+b) the cold
+c) mould that makes aflatoxin
+A: c
+Why: It is poisonous, and boiling does not remove it.
+
+Q: A field gives 1,500 kg. 12% are lost in the store. How many kg are lost?
+A: 180
+Why: 1,500 × 0.12.
+
+Q: Which store is best?
+a) a dark wet corner on the floor
+b) a raised granary with a good roof and rat collars
+c) an open heap under a tree
+A: b
+Why: Dry, airy, and closed to rats.
+
+Q: Complete: The seed wakes up and begins to grow. This is called ___.
+A: germination
+Why: It needs water, air and warmth for this.
+[/quiz]
+[assignment]
+Instructions: Show your calculations. Total: 38 marks.
+
+Q: Make a calendar for one crop of your area (not maize, if possible). Write for each month what is done. [8]
+A: A real crop of the area (1). Land preparation before the rain (1), planting (1), weeding at the right time (2), feeding or protection (1), harvest (1), drying and storing (1).
+
+Q: Explain why each of these is important: a) planting early, b) right spacing, c) early weeding. [6]
+A: a) More rain and time for growing (2). b) Each plant has light, water and food, and no ground stays empty (2). c) Small crops lose the fight against weeds in the first weeks (2).
+
+Q: A field is 60 m long and 45 m wide. The ridges are 75 cm apart and run along the length. The plants are 25 cm apart. How many ridges and how many plants are there? [6]
+A: 45 ÷ 0.75 = 60 ridges (2). 60 ÷ 0.25 = 240 plants on each ridge (2). 60 × 240 = 14,400 plants (2).
+
+Q: Look at how maize or another crop is stored **at your home** or at a neighbour's. Draw the store, write what is good about it, and give two ways to make it better. [9]
+Paper: blank
+A: Clear drawing with labels (3). Two good points (2). Two improvements (2) with reasons (2), such as collars against rats, or drying and testing with salt.
+
+Q: Two neighbours have the same land. One harvests 8 bags and the other one 25. Write a short talk of about ten sentences in which the second one explains what he does. [9]
+A: At least six right steps in a good order (6). Two of them with the reason (2). Clear and friendly language (1).
+[/assignment]
+[practical questions]
+Instructions: In the examination you may see seeds on a damp cloth, or a table with results. Total: 24 marks.
+
+Q: Describe how you test whether a bag of bean seed is good. [7]
+A: Take seeds from several places without choosing (1). Count them, at least 20 (1). Lay them on a damp cloth and cover them (1). Warm place (1). Keep damp (1). After about 7 days count those with root and shoot (1). Work out the percentage (1).
+
+Q: The results of a test with 40 seeds:
+
+| Day | 2 | 3 | 4 | 5 | 6 | 7 |
+| germinated altogether | 0 | 6 | 19 | 30 | 34 | 34 |
+
+Work out the germination percentage, and say what you advise the farmer. [4]
+A: 34 ÷ 40 × 100 (1) = 85% (1). The seed is good (1), plant with the usual spacing (1).
+
+Q: Between which two days did most of the seeds germinate, and how many were they? [2]
+A: Between day 3 and day 4 (1). 19 − 6 = 13 seeds (1).
+
+Q: Draw the graph of these results. [6]
+Paper: grid
+A: Days across and number up, both labelled (2). Equal steps (1). Points right (2). Joined (1).
+
+Q: One pupil kept the cloth swimming in water. Only 3 of 20 seeds grew, and the others smelled bad. Explain. [3]
+A: The water drove out the air (1). Seeds need oxygen to breathe and grow (1). Without it they died and rotted (1).
+
+Q: Why is a test with 5 seeds not good enough? [2]
+A: One single seed is already 20 percent (1). Chance decides too much, so take 20 or more (1).
+[/practical questions]

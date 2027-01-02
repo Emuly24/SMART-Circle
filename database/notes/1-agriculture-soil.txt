@@ -346,6 +346,51 @@ c) The hoe is too old
 A: a
 Why: The savings tin is emptied each harvest.
 [/exercise]
+# Practical: What is in your soil, and how much water does it hold?
+## What you want to find out
+What two soils from different places are made of, and which one holds more water for the plants.
+
+## Keep safe
+- Wash your hands after touching soil, and cover any wound.
+- Keep glass away from the edge of the table. Plastic is better.
+
+## What you need
+Two clear bottles with lids, soil from **two** places (for example the garden and the river bank), water, a ruler, two equal tins with small holes in the bottom, two pieces of cloth, a cup or measuring cylinder, a watch.
+
+**No laboratory?** Cut two plastic bottles in the middle. The upper half, turned over and with a piece of cloth in its neck, is a funnel, and the lower half catches the water. Mark a bottle with a ruler, and you have a measuring cylinder.
+
+## What you do
+**Test 1: the layers**
+1. Fill a third of each clear bottle with one of the soils.
+2. Add water until nearly full, and close it.
+3. Shake for one minute. Put it down, and leave it until the next day.
+4. Measure the height of each layer. At the bottom sand, then silt, then clay. Humus floats.
+
+**Test 2: the water**
+1. Dry both soils well in the sun.
+2. Put the cloth into the funnels, and fill in **equally much** soil, for example three cups each.
+3. Pour 200 cm³ of water slowly onto each, and start the watch.
+4. Write down after how many seconds the first drop falls.
+5. When nothing drips any more, measure the water below.
+
+## What you write down
+| | Soil 1 | Soil 2 |
+| place | | |
+| sand (cm) | | |
+| silt (cm) | | |
+| clay (cm) | | |
+| first drop after (s) | | |
+| water poured on (cm³) | 200 | 200 |
+| water run through (cm³) | | |
+| water held (cm³) | | |
+
+## What it tells you
+Water held = water poured on − water run through. If 130 cm³ have run through, the soil holds 200 − 130 = 70 cm³. The soil with much sand lets the first drop fall early, and holds little. The one with much clay lets it wait, and holds much. Which one would you choose for vegetables, and what would you mix into the other one?
+
+## What can go wrong
+- One soil was damp already: then it seems to hold less. *Better:* dry both equally long.
+- You took unequal amounts of soil. Then the comparison is not fair.
+- The bottle was moved in the night, and the layers are mixed. Shake it, and wait again.
 # Mistakes to watch for
 | ✗ Wrong | ✓ Right | Why |
 | Soil is only broken rock | rock, water, air **and** humus | half of it is water and air |
@@ -437,3 +482,144 @@ c) only more fertiliser
 A: b
 Why: The ridges slow the water, mulch covers the soil, and manure holds water in the sand.
 [/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Think of the jar, the hand and the field.
+
+Q: Which part of soil comes from rotted leaves and animals?
+a) silt
+b) humus
+c) gravel
+A: b
+Why: It is dark and soft, and holds water like a sponge.
+
+Q: Which part of good soil is the largest?
+a) small pieces of rock
+b) humus
+c) worms
+A: a
+Why: It makes up about 45 percent.
+
+Q: A field was pressed flat by lorries, and the maize is poor. What is mainly missing for the roots?
+a) light
+b) colour
+c) air
+A: c
+Why: The gaps between the grains were closed.
+
+Q: Groundnuts like a light, loose soil that is easy to dig. Which one?
+a) heavy clay
+b) sandy loam
+c) solid rock
+A: b
+Why: The pods must push into the ground.
+
+Q: What helps both sandy soil and clay soil?
+a) more sun
+b) more stones
+c) compost and manure
+A: c
+Why: In sand it holds water, in clay it lets air in.
+
+Q: 150 cm³ of water are poured on a soil, and 90 cm³ run through. How many cm³ does it hold?
+A: 60
+Why: 150 − 90.
+
+Q: In which layer do you find most roots and worms?
+a) in the topsoil
+b) in the subsoil
+c) in the solid rock
+A: a
+Why: There are most food, air and humus.
+
+Q: A soil has a pH of 4.6. What is it?
+a) neutral
+b) sour (acid)
+c) a base
+A: b
+Why: Below 7 is acid, and 4.6 is too sour for maize.
+
+Q: What does a farmer put on soil that is too sour?
+a) vinegar
+b) more ammonium fertiliser
+c) lime
+A: c
+Why: Lime is a base, and takes away the acid.
+
+Q: What should come first against erosion on a slope?
+a) cover the ground and make ridges across the slope
+b) burn the grass
+c) make ridges down the slope
+A: a
+Why: Cover breaks the drops, and ridges hold the water.
+
+Q: Why is brown river water in January bad news?
+a) Fish like it
+b) It is somebody's topsoil
+c) It is only colour
+A: b
+Why: The best soil is being carried away.
+
+Q: What makes a compost heap hot inside?
+a) the sun only
+b) stones
+c) tiny living things that are at work
+A: c
+Why: They breathe as we do, and give off heat.
+
+Q: A layer of 2 cm of soil needs about 600 years to form. How many years is this for 1 cm?
+A: 300
+Why: 600 ÷ 2.
+
+Q: Complete: The slow breaking of rock into small pieces is called ___.
+A: weathering
+Why: Sun, rain, frost and roots do it.
+[/quiz]
+[assignment]
+Instructions: Answer in full sentences, and draw neatly. Total: 36 marks.
+
+Q: Name the four parts of good soil, and say what each one does for a plant. [8]
+A: Rock pieces: hold the plant and give minerals (2). Water: for drinking, and carries minerals (2). Air: roots breathe (2). Humus: food, and holds water (2).
+
+Q: Draw a soil profile, label four layers, and mark where most roots are. [6]
+Paper: blank
+A: Topsoil, subsoil, broken rock and solid rock in the right order (4). Roots in the topsoil (1). Neat drawing (1).
+
+Q: Compare sandy soil and clay soil in four points, and say how each can be made better. [6]
+A: Four fair points, for example size of the pieces, water, air, food, digging (4). Manure or compost for both, with the reason: a sponge in sand, and air into clay (2).
+
+Q: Walk to a field, a path or a river bank **near your home** after rain. Look for signs of erosion. Describe three signs, draw one of them, and say what the people there could do. [10]
+Paper: blank
+A: Three real signs, such as small gullies, bare roots, brown water, soil heaped up at the bottom (3). Drawing that shows it (3). Two possible steps with reasons (4).
+
+Q: A farmer says, "My maize is small, so I will buy twice as much fertiliser." Name three other questions you would ask about the soil first, and explain why. [6]
+A: For example: what is the pH, because food is locked up in sour soil (2). Is there humus, because without it fertiliser is washed out (2). Is soil being lost, or has maize grown there every year (2).
+[/assignment]
+[practical questions]
+Instructions: In the examination you get two soils, funnels, water and a watch, or a table with results. Total: 25 marks.
+
+Q: Describe how you find out which of two soils holds more water. Name two things that must be the same for both. [7]
+A: Dry soils in two funnels with cloth or cotton (1). Pour on the same amount of water (1). Catch and measure what runs through (1). Water held = poured on − run through (1). The one with the larger difference holds more (1). Same: amount of soil, amount of water, dryness (2).
+
+Q: These are the results.
+
+| Soil | Water poured on (cm³) | Water run through (cm³) |
+| A | 100 | 82 |
+| B | 100 | 35 |
+| C | 100 | 58 |
+
+Work out the water held by each soil. [3]
+A: A holds 18 cm³ (1), B holds 65 cm³ (1) and C holds 42 cm³ (1).
+
+Q: Which of these soils is sandy, which one is clay and which one is loam? Give a reason for one of them. [4]
+A: A sandy, B clay, C loam (3). For example, A lets most of the water through because of the large gaps (1).
+
+Q: You shake soil with water and let it stand. Draw the bottle after one day, and label the layers. [6]
+Paper: blank
+A: From the bottom: sand or gravel (1), silt (1), clay (1), cloudy water (1), humus floating on top (1). Neat drawing with label lines (1).
+
+Q: You wet some soil and roll it into a thread that can be bent into a ring. What does this tell you, and for what is this soil used besides farming? [2]
+A: It is clay or has much clay in it (1). For pots and bricks (1).
+
+Q: How do you show that there is air in soil? [3]
+A: Put a dry lump of soil into a glass of water (1). Bubbles rise (1). They are the air that was between the grains (1).
+[/practical questions]

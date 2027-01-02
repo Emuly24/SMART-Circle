@@ -1,0 +1,555 @@
+Title: Reading the sky: weather and farming
+Topic: Weather and farming
+Summary: Will it rain tomorrow? For a farmer this is not small talk. We learn what weather is made of, build and read the instruments, get to know the seasons of Malawi, and see what a farmer does when the rain comes late, too hard or not at all.
+Objectives:
+- Tell weather from climate
+- Name the parts of weather and the instruments that measure them
+- Describe the seasons of Malawi
+- Explain how rain, heat, wind, frost and hail act on crops and animals
+- Measure rain, and work out totals, means and ranges
+- Use the weather report to decide what to do on the farm
+===
+# Why this matters to you
+Two brothers stand in the same field, on the same day in November. The first rain has fallen. One of them plants at once. The other one puts his finger into the soil, looks at the sky, listens to the radio, and says, "We wait for four more days." Then there is no rain for twelve days. The seed of the first brother dies. He has to buy seed a second time, and he has lost two weeks.
+
+The second one is no prophet. He has only learnt to **read** the weather. A farmer without this knowledge plays cards with the sky, and the sky does not show its cards gladly.
+
+You too make such decisions: Do I hang up the washing? Do I take the maize from the mat? Do we cross the river now? And one day perhaps: Do I spray today, do I harvest, do I sell my cattle before the drought? In this topic you will learn to look, to measure and then to decide.
+[picture: weather-brothers | The same field, the same rain. One planted at once, and one waited four days. | Left dried seedlings in cracked soil under a hot sun with one brother holding an empty bag; right green seedlings in rain with the other brother holding a rain gauge]
+# Before we start
+## What is this topic about?
+> Imagine: the air round you is a huge invisible sea, and you live at the bottom of it. Like water it can be warm or cold, still or wild. It can carry water, drop it, and push things over. What this sea is doing **just now**, above your head, we call weather. Farmers, pilots and fishers look at it first thing in the morning, before they say "good morning".
+
+First we learn to keep two words apart that are often mixed up. Then we open the box with the instruments. Then we walk through the year in Malawi. And then we see what the weather does to the field, and what we can do.
+
+## What you need from before
+- Heat makes water evaporate; when vapour cools it becomes drops.
+- Adding, mean and range.
+- When maize is planted and harvested.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| weather | how the air is now, here |
+| climate | how the weather usually is, over about 30 years |
+| temperature | how hot or cold |
+| humidity | how much water vapour is in the air |
+| precipitation | all water that falls: rain, hail, drizzle |
+| drought | a long time with far too little rain |
+| dry spell | some dry weeks within the rainy season |
+| forecast | what the weather will probably be |
+| frost | ice on the ground on very cold nights |
+# 1. Weather or climate?
+"It is raining today in Zomba." This is **weather**: today, here.
+"In Zomba it rains most in January." This is **climate**: for many years, usually.
+
+> Think of: a person. Today your friend is angry. This is their **mood**. But in general they are friendly. This is their **character**. The mood changes in an hour, the character hardly in ten years. Weather is the mood of the air, and climate its character.
+
+Why does a farmer need both?
+- The **climate** tells them **what** to plant: tea in Mulanje, cotton in Chikwawa.
+- The **weather** tells them **when**: today, or next week.
+
+## What is weather made of?
+| Part | What one asks |
+| **temperature** | how hot, how cold? |
+| **rainfall** | how much, for how long, how hard? |
+| **wind** | from where, how strong? |
+| **humidity** | how damp is the air? |
+| **sunshine and clouds** | how many hours of sun? |
+| **air pressure** | how hard does the air press? |
+[picture: weather-parts | Six pieces make one picture: the weather of today. | Six small boxes: thermometer, rain drops with a gauge, a bent tree for wind, a damp mirror for humidity, sun behind a cloud, arrows pressing down for pressure]
+**Air pressure** sounds difficult, but it helps with looking ahead. If it falls, air is rising somewhere, clouds form, and rain is likely. If it rises, the weather mostly becomes fine.
+
+> Stop and think: "Nsanje is hot and dry." "Yesterday there was a storm in Nsanje." Which sentence is about the climate?
+Answer: The first. It tells how it usually is there. The second one tells of a single day.
+[exercise]
+Q: Which sentence is about the weather?
+a) In Dedza June is usually cold
+b) This afternoon there is strong wind in Dedza
+c) Dedza gets about 900 mm of rain in most years
+A: b
+Why: It tells of one place at one moment.
+
+Q: Over how many years does one look at the weather in order to speak of climate?
+a) about 30
+b) 1
+c) 2
+A: a
+Why: Then single odd years do not count so much.
+
+Q: What does falling air pressure often announce?
+a) a very clear night
+b) nothing
+c) clouds and rain
+A: c
+Why: Air rises, cools down, and drops form.
+
+Q: What decides mostly **which** crop is right for a district?
+a) the weather of yesterday
+b) the climate
+c) the price of hoes
+A: b
+Why: A crop has to live with it for the whole season.
+[/exercise]
+# 2. The box with the instruments
+Feelings deceive. After a cold bath the air seems warm, and after running it seems hot. So we **measure**.
+
+| Instrument | Measures | In |
+| **rain gauge** | rainfall | mm |
+| **thermometer** | temperature | °C |
+| **maximum and minimum thermometer** | the hottest and the coldest of the day | °C |
+| **wind vane** | where the wind comes **from** | north, south … |
+| **anemometer** | how fast the wind is | km/h or m/s |
+| **hygrometer** (wet and dry bulb) | humidity | % |
+| **barometer** | air pressure | hPa |
+| **sunshine recorder** | hours of sunshine | hours |
+[picture: weather-tools | Six instruments, and what each one tells you. | Rain gauge, maximum and minimum thermometer, wind vane, anemometer with cups, wet and dry bulb, barometer, each with its name]
+**What does "20 mm of rain" mean?** Imagine a flat tray on the ground, from which nothing runs off and nothing dries up. After the rain the water in it stands 20 mm deep. And: 1 mm of rain is **1 litre on each square metre**. So 20 mm on your bed of 6 m² are 120 litres, twelve full watering cans, for nothing!
+
+[picture: weather-litre | 1 mm of rain on 1 square metre is exactly 1 litre. | A square tray of 1 m by 1 m with water 1 mm deep, an arrow, and a bottle of 1 litre; below a bed of 6 m² with 20 mm and twelve watering cans]
+**The white box.** Thermometers stand in the **Stevenson screen**: a white wooden box on legs, about 1.2 m above the grass, with walls like half-open blinds. White, so that it does not get hot. Blinds, so that air can move through. On legs, so that the heat of the ground does not reach it. We want to measure the heat of the **air** and not that of the sun on the glass.
+
+**The rain gauge** stands in the open: at least twice as far from a tree or house as this is high, and its edge about 30 cm above the ground, so that nothing splashes in. One reads it every day at the **same time**, mostly at 8 o'clock in the morning.
+[picture: weather-station | White, airy, above the grass, and far from trees. | A white box with blinds on legs on short grass, a rain gauge in the open, a fence, and a tree far away with an arrow showing twice its height]
+**The wind vane** confuses many people. Its arrow points to where the wind **comes from**. A "south-east wind" comes from the south-east, and blows towards the north-west. Say to yourself, "A wind is named like a visitor: after the place from which he comes."
+
+> Imagine: three people taste the same soup. One says "hot", one says "warm", one says "just right". Who is right? Now put a thermometer in. It says 62 °C, to all three the same. This is what instruments are for: they have no mood.
+
+> Stop and think: why is the thermometer not simply hung on a sunny wall?
+Answer: Then it measures how hot the glass and the wall become, and not the air. It may show 45 °C while the air has only 30.
+[exercise]
+Q: What does an anemometer measure?
+a) the direction of the wind
+b) the speed of the wind
+c) the dampness of the air
+A: b
+Why: Its cups turn faster in a strong wind.
+
+Q: A wind vane points to the east. Where is the wind blowing?
+a) towards the west
+b) towards the east
+c) upwards
+A: a
+Why: It comes from the east.
+
+Q: 15 mm of rain fall on a bed of 4 m². How many litres is this?
+A: 60
+Why: 1 mm is 1 litre on each m²: 15 × 4.
+
+Q: Why is the Stevenson screen white?
+a) so that one finds it at night
+b) because white paint is cheap
+c) so that the sun does not heat it up
+A: c
+Why: White throws the light back.
+[/exercise]
+# 3. The year in Malawi
+| Season | Months | How it is | On the farm |
+| **cool and dry** | May to August | nights cold, hardly any rain; in Thyolo and Mulanje fine drizzle, *chiperoni* | harvest, drying, vegetables near water |
+| **hot and dry** | September to October, November | up to 40 °C in the Lower Shire, dust, hot wind | clear the land, ridges, feed for animals |
+| **warm and wet** | November to April | nearly all the rain, most in January | plant, weed, feed, protect |
+[picture: weather-seasons | Three seasons, and each has its work. | A circle in three parts: cool and dry with a person in a blanket and a maize heap, hot and dry with sun and a hoe, warm and wet with rain and green maize]
+Where does the rain come from? From November on the sun stands nearly straight above us. The ground gets hot, and the air rises. From the ocean and from the Congo damp winds come in. They meet over Malawi, rise, cool down, and let their water fall. This meeting line wanders. If it stays away, there is a dry spell.
+
+Not every place gets the same:
+- **Much:** Nkhata Bay, Mulanje (up to 2,000 mm and more). Mountains force the air up.
+- **Middle:** Lilongwe, Kasungu (about 800 to 900 mm).
+- **Little:** Chikwawa, Nsanje (about 600 to 800 mm), and it evaporates quickly there.
+
+> Example: The rain in Lilongwe in one year: November 70, December 180, January 230, February 200, March 130, April 40 mm, all other months together 10. Altogether: **860 mm**. January alone brought more than a quarter.
+
+Not only the **sum** matters, but how it is spread. 800 mm in five good months make a fine harvest. 800 mm in three weeks make a flood, and then hunger.
+
+> Imagine: your mother gives you 30 plates of food for a month. If you get one every day, you grow. If all 30 stand on the table on the first day, you will be ill, and then you go hungry for 29 days. The maize feels the same about rain.
+
+> Stop and think: in which months would you dry tobacco and groundnuts in the open, and why?
+Answer: From April to June. The rain is over, the sun shines, the air is dry, and it is not yet too windy and dusty.
+[exercise]
+Q: In which season does nearly all of Malawi's rain fall?
+a) May to August
+b) November to April
+c) September to October
+A: b
+Why: The sun stands high, and damp winds come in.
+
+Q: What is a chiperoni?
+a) a cool wind with fine drizzle in the south
+b) a hot dust storm
+c) an instrument
+A: a
+Why: It comes in the cool season, above all to the Shire Highlands.
+
+Q: Why does Mulanje get much more rain than Nsanje?
+a) More people live there
+b) It lies further north
+c) The mountain forces damp air up, and there it cools down
+A: c
+Why: Cool air can hold less water.
+
+Q: Rain in three months: 180, 230 and 190 mm. What is the mean, in mm?
+A: 200
+Why: 600 ÷ 3.
+[/exercise]
+# 4. What the weather does to crops and animals
+| Weather | Good | Bad |
+| **rain** | water for growth, germination, full dams | too much: erosion, food washed out, fungus; too little: wilting |
+| **heat** | plants grow faster, grain dries | too hot: flowers fall off, hens lay less, milk goes down |
+| **cold** | kills some pests | growth stops; frost kills leaves |
+| **wind** | pollinates maize, dries grain | breaks stalks, dries the soil, carries pests |
+| **damp air** | less water is lost | blight on potatoes and tomatoes, mould in the store |
+| **hail** | – | tears leaves, knocks off fruits |
+| **sunshine** | food for plants (photosynthesis) | burns fruits and soft seedlings |
+[picture: weather-effects | The same weather can help and harm. | Four pairs: gentle rain on maize and a flood; a breeze with pollen and a storm with broken stalks; sun drying grain on a mat and wilted flowers; damp air and a leaf with brown spots]
+**Three moments when maize must not be thirsty:** when it germinates, when it **flowers** (about 8 weeks after planting), and when the grain fills. Two dry weeks at flowering can take half of the harvest. Two dry weeks in the fourth week do much less harm.
+
+**Frost** forms on clear, calm nights in June and July in high places such as Dedza, Nyika and Viphya. The ground gives off its heat to the open sky, and the dew freezes. The water in the leaves turns to ice and bursts the cells. In the morning they are black. Clouds are like a blanket: on cloudy nights there is hardly any frost.
+
+**Animals** sweat too. At 35 °C cows stand in the shade, and give less milk. Hens open their beaks. So in the hot months: shade, twice as much water, feed in the cool hours.
+
+> Real life: In March 2023 Cyclone Freddy brought in a few days more rain to the south of Malawi than usually falls in months. Whole slopes slid down, and fields and houses lay under mud. Many people lost their lives. Where trees still stood on the slopes, more soil was held. We cannot stop a cyclone. But we can leave trees standing, not build in the path of the water, and take warnings seriously.
+
+> Stop and think: why does potato blight come above all when it drizzles for days?
+Answer: The fungus needs wet leaves and cool, damp air in order to grow. On dry leaves it cannot get in.
+[exercise]
+Q: When does a dry spell harm maize most?
+a) when it flowers
+b) after it is ripe
+c) when it is stored
+A: a
+Why: Without water no grains form.
+
+Q: On which night is frost most likely?
+a) cloudy and windy in January
+b) clear and calm in July in Dedza
+c) rainy in December in Salima
+A: b
+Why: Without clouds the heat of the ground escapes.
+
+Q: What does a light wind do for maize?
+a) It eats the weeds
+b) It cools the roots
+c) It carries the pollen to the silk
+A: c
+Why: Maize is pollinated by the wind.
+
+Q: What helps hens on very hot days?
+a) much cool water and shade
+b) feed at noon
+c) a closed house
+A: a
+Why: They cannot sweat, and get rid of heat through the open beak.
+[/exercise]
+# 5. Looking ahead: the farmer and the forecast
+Long ago people looked at birds, at ants, at the flowering of trees. Some of this is right: when termites fly, the air is damp and the rain near. Today there are in addition satellites and computers. The **Department of Climate Change and Meteorological Services** sends its forecast by radio, by phone and through the extension workers.
+
+A forecast is no promise. "70% chance of rain" means: on ten days like this one it rains on seven. So do not be angry when it stays dry. But whoever goes by it every time wins more often than they lose.
+
+| The forecast says … | The farmer … |
+| rain from Thursday on | gets seed and fertiliser ready, and plants afterwards |
+| no rain for ten days | does not plant or give fertiliser; weeds, mulches, waters the vegetables in the evening |
+| heavy rain tomorrow | does not spray and gives no fertiliser; opens the drains, covers the grain |
+| strong wind | ties up bananas and tomatoes, fixes the roof, does not spray or burn |
+| a clear cold night in the hills | waters the vegetables in the evening, covers them with grass |
+| little rain this season | early varieties, sorghum, cassava, pigeon peas; sells some animals in time |
+[picture: weather-decide | The same news, and three clever answers. | A radio with a speech bubble "ten dry days"; three arrows to a person who puts mulch on a bed, a bag of seed that stays closed, and a person who spreads maize to dry]
+> Imagine: you play football against a strong team, and somebody whispers to you before the match where they will shoot most of their penalties. You would be foolish not to listen. The whisperer is wrong sometimes. But you will still stop more balls than before.
+
+## When the climate itself changes
+Your grandparents planted at nearly the same time every year. Today the rain comes later and stops earlier in many years, and when it comes it is often harder. So farmers have to be like good boxers, quick on their feet: several crops, several varieties, water stored in the soil by mulch and in small dams, and trees on the slopes. You will meet this again in Form 4.
+
+> Stop and think: the radio says "heavy rain tonight". Your uncle wants to give his maize top dressing this afternoon. What do you advise?
+Answer: To wait. Heavy rain washes the fertiliser away before the roots can take it up. Money would flow into the river. After the rain, when the soil is damp, is the right time.
+[exercise]
+Q: "80% chance of rain" means …
+a) it rains for 80% of the day
+b) on 8 of 10 such days it rains
+c) 80 mm will fall
+A: b
+Why: It tells how likely it is.
+
+Q: Strong wind is expected. What should one **not** do?
+a) spray
+b) tie up bananas
+c) fix the roof
+A: a
+Why: The poison would fly everywhere.
+
+Q: Little rain is expected for the whole season. What suits?
+a) rice on the hill
+b) a late maize variety
+c) sorghum, cassava and early maize
+A: c
+Why: They need less water or less time.
+
+Q: Of 20 forecasts 15 were right. What percentage is this?
+A: 75%
+Why: 15 ÷ 20 = 0.75.
+[/exercise]
+# Practical: Your own weather station
+## What you want to find out
+How much rain falls at your home, from where the wind comes, and how the temperature changes in one week.
+
+## Keep safe
+- Let an adult help with cutting the bottle, and cover the sharp edge with tape.
+- In a thunderstorm stay **inside**. Never stand under a tree or beside a metal pole.
+
+## What you need
+A straight plastic bottle, a knife, tape, a ruler, small stones; for the vane a straw or reed, a pin, a pencil with a rubber at its end, cardboard; a thermometer if there is one; an exercise book.
+
+**No laboratory?** Without a thermometer, note how it **feels**: cold, cool, warm, hot, always at the same time and in the shade. A straight jam tin also catches rain.
+
+## What you do
+**The rain gauge**
+1. Cut off the top third of the bottle. Turn it over, and put it into the lower part: a funnel that lets rain in and keeps it from drying up.
+2. Put stones in, so that it does not fall over. Fill in water up to a line. This line is **zero**.
+3. Tape the ruler to the side, with its 0 at the line.
+4. Put it in the open, far from trees and roofs, with its edge about 30 cm above the ground.
+5. Read it every morning at 8 o'clock, with your **eye at the height of the water**. Write it down, and pour out water down to zero.
+
+**The wind vane**
+1. Cut an arrowhead and a **larger** tail out of cardboard, and put them into the ends of the straw.
+2. Put the pin through the middle of the straw and into the rubber of the pencil. It must turn easily.
+3. Mark north, east, south and west round it. Where the sun rises is east.
+[picture: weather-bottle | Funnel, zero line, ruler, and your eye at the height of the water. | A bottle with its top turned over as a funnel, stones, a zero line, a ruler on its side and water above the line, an eye level with the water; beside it a wind vane of straw and cardboard on a pencil]
+## What you write down
+| Day | Rain (mm) | Wind from | Temperature 8:00 | Temperature 14:00 | Clouds |
+| Mo | | | | | |
+| Tu | | | | | |
+| We | | | | | |
+| Th | | | | | |
+| Fr | | | | | |
+
+## What it tells you
+Work out the **total** rain, the **mean** for a day (total ÷ number of days, the dry days count as well!), and the **range** of temperature (highest − lowest). Draw the rain as a bar chart and the temperature as a line. Has enough fallen for planting, about 25 mm within a few days?
+
+## What can go wrong
+- A goat knocks the bottle over. *Better:* dig it in a little, and put thorns round it.
+- You read it from above: you read too much or too little. *Better:* eye at the height of the water.
+- You forgot two days: write the sum for three days, and write beside it that you did. Do not invent numbers.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| weather and climate are the same | weather **now**, climate **usually** | mood and character |
+| an east wind blows to the east | it comes **from** the east | like a visitor |
+| thermometer in the sun | in the shade, with air | otherwise the glass is heated |
+| dry days do not count in the mean | they **do** count, with 0 | divide by all the days |
+| much rain is always good | spread well over the season | 30 plates on one day |
+| fertiliser just before heavy rain | **after** it, in damp soil | it is washed away |
+# Where you will meet it
+- **Every morning**, when you step out of the house.
+- **In geography:** pressure, winds, the map of the world.
+- **On the lake and in the air:** fishers and pilots live by the forecast.
+- **Jobs:** meteorologist, pilot, irrigation engineer, insurance for harvests.
+# In short
+- Weather: here and now. Climate: about 30 years.
+- Rain gauge, thermometer, vane, anemometer, hygrometer, barometer.
+- 1 mm of rain = 1 litre on 1 m².
+- Cool and dry, hot and dry, warm and wet.
+- Water counts most at germination, flowering and grain filling.
+- Listen to the forecast, and then decide.
+
+Now go outside, look at the sky, feel the wind, and tell somebody what you think the weather will be tomorrow. Write it down, and check it.
+[end exercise]
+Q: Which instrument shows from where the wind comes?
+a) a barometer
+b) a rain gauge
+c) a wind vane
+A: c
+Why: Its arrow points into the wind.
+
+Q: What does a hygrometer measure?
+a) humidity
+b) height
+c) rain
+A: a
+Why: How much water vapour there is in the air.
+
+Q: Rain from Monday to Friday: 5, 0, 18, 0 and 12 mm. What is the mean for a day, in mm?
+A: 7
+Why: 35 ÷ 5.
+
+Q: The highest temperature was 31 °C and the lowest 17 °C. What is the range, in °C?
+A: 14
+Why: 31 − 17.
+
+Q: How many litres fall on a roof of 30 m² when 10 mm of rain come down?
+A: 300
+Why: 30 × 10. So gutters and a tank are worth it.
+
+Q: Where must a rain gauge **not** stand?
+a) in the open
+b) under a tree
+c) on a flat lawn
+A: b
+Why: The leaves hold the rain back, and drip later.
+
+Q: When is it hot and dry in Malawi?
+a) in June
+b) in January
+c) in October
+A: c
+Why: Just before the rains begin.
+
+Q: Why do clouds at night protect against frost?
+a) They hold the heat of the ground back like a blanket
+b) They give light
+c) They bring salt
+A: a
+Why: Under a clear sky the heat escapes.
+
+Q: What happens to ripe grain in damp air?
+a) It becomes sweeter
+b) It becomes mouldy
+c) It grows larger
+A: b
+Why: So one dries it and stores it dry.
+
+Q: The forecast says: ten days without rain. What do you do with your seed?
+a) plant it at once
+b) throw it away
+c) keep it, and wait for good rain
+A: c
+Why: In dry soil it would die after it has sprouted.
+
+Q: Complete: The usual weather of a place over many years is called its ___.
+A: climate
+Why: The weather changes every day.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Think first: now, or usually?
+
+Q: "Salima is warm all the year round." This sentence is about …
+a) climate
+b) today's weather
+c) the forecast
+A: a
+Why: It tells how it usually is.
+
+Q: Which pair is right?
+a) barometer: rain
+b) thermometer: wind
+c) anemometer: speed of the wind
+A: c
+Why: The barometer measures air pressure.
+
+Q: Why does one read the rain gauge at the same time every day?
+a) because the rain is punctual
+b) so that each reading stands for exactly one day
+c) so that the bottle stays clean
+A: b
+Why: Otherwise the days cannot be compared.
+
+Q: The wind is called "south-east". To where does it blow?
+a) to the north-west
+b) to the south-east
+c) to the south
+A: a
+Why: It is named after the place from which it comes.
+
+Q: 8 mm fell on Monday, 11 mm on Tuesday and 9 mm on Wednesday. How many mm is this altogether?
+A: 28
+Why: Enough for planting maize.
+
+Q: A garden of 50 m² gets 12 mm of rain. How many watering cans of 10 litres would one have had to carry?
+A: 60
+Why: 50 × 12 = 600 litres.
+
+Q: Why does the Stevenson screen stand on legs?
+a) against goats only
+b) so that it can be moved
+c) so that the heat of the ground does not falsify the reading
+A: c
+Why: We want to know the temperature of the air.
+
+Q: Which months belong to the cool dry season?
+a) May to August
+b) November to April
+c) September and October
+A: a
+Why: The nights are cold then.
+
+Q: Why does it rain so much in Nkhata Bay?
+a) There are many boats there
+b) Damp air from the lake is forced up at the hills
+c) It lies in the far south
+A: b
+Why: It rises, cools down, and the water falls.
+
+Q: Maize has flowers, and it has been dry for two weeks. What will happen?
+a) nothing at all
+b) it will grow taller
+c) many cobs will have gaps, and the harvest will be much smaller
+A: c
+Why: At flowering thirst does most harm.
+
+Q: Leaves of beans in Dedza are black one morning in July. What was it?
+a) hail
+b) frost
+c) too much nitrogen
+A: b
+Why: The water in the cells has frozen.
+
+Q: Temperatures at noon: 28, 30, 27, 31 and 29 °C. What is the mean, in °C?
+A: 29
+Why: 145 ÷ 5.
+
+Q: Heavy rain is expected tonight. What do you do this afternoon?
+a) give top dressing
+b) spray the tomatoes
+c) bring in the grain from the mat and open the drains
+A: c
+Why: Fertiliser and spray would be washed off.
+
+Q: Complete: A few weeks without rain in the middle of the rainy season are called a dry ___.
+A: spell
+Why: A drought lasts much longer.
+[/quiz]
+[assignment]
+Instructions: Use full sentences. Total: 37 marks.
+
+Q: Explain the difference between weather and climate, with an example of each **from your own district**. Why does a farmer need both? [6]
+A: Weather: now, here, with example (2). Climate: usual, about 30 years, with example (2). Climate decides what to grow, weather decides when to do the work (2).
+
+Q: Make a table of six weather instruments with what each one measures and in what unit. [6]
+A: One mark for each instrument with the right quantity and unit, for example rain gauge, rainfall, mm.
+
+Q: The rain at a school in one season (mm): Nov 60, Dec 170, Jan 240, Feb 190, Mar 110, Apr 30. Draw a bar chart. Find the total and the mean for these months. [10]
+Paper: grid
+A: Axes with names and unit (2). Equal steps from 0 (1). Heights right (3). Title (1). Total 800 mm (1). Mean 800 ÷ 6 = 133 mm (2).
+
+Q: Ask an older person **at home or in your village** how they know that rain is near, and how the seasons have changed since they were young. Write down three signs and two changes, and say which signs science can explain. [8]
+A: Three signs (3). Two changes (2). At least one sign explained, for example termites fly when the air is damp, or swallows fly low (2). Clear writing (1).
+
+Q: For each forecast say what a farmer should do, and why: a) heavy rain tomorrow, b) ten dry days just after the first rain, c) a clear, cold night in the hills. [7]
+A: a) No fertiliser or spray, they would be washed off; cover the grain (2). b) Do not plant, the seed would die; mulch and weed (3). c) Cover or water the vegetables against frost (2).
+[/assignment]
+[practical questions]
+Instructions: In the examination you may see an instrument, or a table with readings. Total: 26 marks.
+
+Q: Describe how you make a simple rain gauge from a bottle, and where you put it. [7]
+A: Cut off the top and turn it over as a funnel (1). Stones, and water up to a zero line (2). Ruler with 0 at this line (1). In the open, far from trees and houses (1). Edge above the ground against splashing (1). Read every day at the same time, and empty down to zero (1).
+
+Q: The readings of one week:
+
+| Day | Mo | Tu | We | Th | Fr | Sa | Su |
+| Rain (mm) | 0 | 6 | 14 | 9 | 0 | 0 | 13 |
+| Highest (°C) | 31 | 28 | 26 | 27 | 30 | 31 | 30 |
+| Lowest (°C) | 19 | 18 | 17 | 17 | 18 | 19 | 18 |
+
+Find the total rain, the mean rain for a day, and the range of temperature on Monday. [5]
+A: Total 42 mm (1). 42 ÷ 7 (1) = 6 mm (1). 31 − 19 (1) = 12 °C (1).
+
+Q: Use the same table. On which day would you plant maize for the first time, and why? [3]
+A: On Thursday or Friday (1), because 6 + 14 + 9 = 29 mm have fallen by then (1), and the soil is wet deep enough (1).
+
+Q: Draw a Stevenson screen, and write beside it why it is white, why it has slits and why it stands on legs. [6]
+Paper: blank
+A: Drawing with box, slits and legs (3). White: throws back the sunlight (1). Slits: air moves through (1). Legs: away from the heat of the ground (1).
+
+Q: A pupil has made a wind vane, but its arrow points in the direction to which the wind blows. What is wrong with it? How should it be made? [3]
+A: The tail is smaller than the head (1). The wind pushes the larger surface away (1), so the tail must be the larger one, and then the head points into the wind (1).
+
+Q: Two pupils read the same gauge. One looks from above and reads 23 mm, the other one has the eye at the height of the water and reads 20 mm. Who is right, and why? [2]
+A: The one with 20 mm (1). Only at the height of the water does one see the right mark (1).
+[/practical questions]

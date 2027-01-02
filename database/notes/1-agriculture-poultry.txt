@@ -1,0 +1,609 @@
+Title: From the egg to the market: poultry production
+Topic: Poultry production
+Summary: Nearly every house has hens, and nearly every year most of them die of one disease that can be prevented for a few kwacha. We learn to choose, house, warm, feed, water and vaccinate chickens, look into an egg with a torch, and calculate whether it pays.
+Objectives:
+- Name kinds of poultry, and tell broilers, layers and local chickens apart
+- Compare the ways of keeping chickens
+- Prepare a brooder and look after day-old chicks
+- Feed, water and house chickens well
+- Prevent the most important diseases
+- Name the parts of an egg, and work out laying percentage and profit
+===
+# Why this matters to you
+Ask in your village, "Who has chickens?" Nearly every hand goes up. Ask, "Whose chickens died last October?" Nearly the same hands go up again.
+
+It is called **Newcastle disease**, *chitopa*. In one week it can empty a whole village of its hens. And against it there is a drop into the eye, which costs less than one egg for each bird! Most people simply do not know this, or nobody organises it. You could be the one who does.
+
+Chickens are also the **cheapest way into farming**. You need no land, only a corner of the yard. After **six weeks** a broiler is ready to be sold. A hen lays from her fifth or sixth month on. An egg a day for a child is worth more than much medicine: in it there is everything that a whole chick needs to grow, and so there is much in it that *you* need to grow.
+[picture: poultry-october | The same village. On the right somebody had given a drop in time. | Left an empty yard with feathers and a sad person; right a yard with five healthy hens and a hand that puts a drop into a hen's eye]
+# Before we start
+## What is this topic about?
+> Imagine: a chick that has hatched today. It weighs 40 grams, no more than an egg without its shell. It has no mother who warms it, for it came in a box from Lilongwe. It is as soft as cotton and shivers. Everything in its world now depends on you: the warmth, the water, the food, the dry floor. In six weeks it will weigh two kilograms, **fifty times** as much. If a human baby grew like this, it would weigh 150 kg after six weeks!
+
+We go with this chick, day by day. Before this we choose what kind of chicken we want, and how it is to live.
+
+## What you need from before
+- What a living thing needs: food, water, air, warmth.
+- Germs, and how a vaccination works.
+- Percentages.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| poultry | birds that are kept for eggs or meat |
+| broiler | a chicken that grows fast, for meat |
+| layer | a hen that lays many eggs |
+| brooder | a warm place for chicks |
+| litter | dry material on the floor |
+| incubation | keeping eggs warm until they hatch |
+| point of lay | the time when a hen lays her first egg |
+| ration | the amount of feed for one day |
+| cull | take out birds that do not pay |
+# 1. Which bird do you want?
+**Poultry** are all birds that people keep: chickens, ducks, guinea fowl, turkeys, pigeons, quails.
+
+With chickens there are three roads:
+| | Local chicken | Broiler | Layer |
+| For | meat, eggs, chicks | meat | eggs |
+| Eggs a year | 40 to 60 | – | 250 to 300 |
+| Ready after | 6 months or more | **5 to 6 weeks** | lays from about **5 months** on |
+| Needs | little; finds much by itself | much good feed, warmth | good feed, light, calm |
+| Health | tough | delicate | delicate |
+| Taste and price | many pay more for it | cheaper per kg | – |
+
+In Malawi one also finds the **Black Australorp** (*Mikolongwe*): black, tough, and lays about 150 to 200 eggs. It is a good middle road for the village.
+[picture: poultry-three | Three roads: tough, fast, or busy. | Three hens: a brown speckled local hen with chicks, a heavy white broiler with a scale, a slim brown layer beside a tray of eggs]
+> Think of: athletes. One runs 100 metres like lightning, but cannot go far. One runs the marathon. And one plays a bit of everything, every day, without a trainer. The broiler is the sprinter, the layer the marathon runner, and the local hen plays everywhere.
+
+A layer lays eggs **without a cock**. These eggs are good to eat, but never become chicks. For chicks a cock must live with the hens, about one for ten hens.
+
+> Stop and think: a friend wants to keep broilers for eggs. What do you say?
+Answer: It does not pay. Broilers are bred to put everything into meat. They become too heavy, lay few eggs, and eat very much. For eggs take layers or Black Australorp.
+[exercise]
+Q: After how many weeks is a broiler ready for the market?
+a) after 5 to 6
+b) after 20
+c) after 52
+A: a
+Why: It was bred for quick growth.
+
+Q: Which hen lays most eggs in a year?
+a) the local hen
+b) the broiler
+c) the layer
+A: c
+Why: 250 to 300, if she is well fed.
+
+Q: For what does one need a cock?
+a) for eggs to eat
+b) for eggs that are to become chicks
+c) so that hens drink more
+A: b
+Why: Hens lay without one as well.
+
+Q: Which bird does **not** belong to poultry on a farm?
+a) the crow
+b) the duck
+c) the guinea fowl
+A: a
+Why: Nobody keeps it for eggs or meat.
+[/exercise]
+# 2. Four ways to live
+| Way | How it is | Good | Not so good |
+| **free range** | they run about all day | cheap, tasty meat | thieves, hawks, disease, lost eggs |
+| **semi-intensive** | house with a fenced run | fresh air, safer, some own food | needs a fence |
+| **deep litter** | in the house on dry litter | many birds, warm, good manure | litter must stay dry |
+| **battery cages** | a few in each cage | clean eggs, easy to count | dear, and the birds can hardly move |
+[picture: poultry-ways | Free, half free, on litter, in cages. | Four pictures: hens under a tree, a house with a fenced run, hens on litter in a house, hens in a row of cages with eggs rolling forward]
+## A good house
+- **Dry and raised** a little, so that no rain runs in.
+- **Long side east to west**, so that the sun does not shine in for the whole day.
+- Walls **half closed, with wire above**: air must move, for the droppings give off a sharp gas (ammonia) that burns eyes and lungs.
+- Wire so narrow that no rat, snake or wild cat gets in.
+- **Room:** about 10 broilers or 5 to 6 layers on each square metre.
+- **Perches** for sleeping, and **nest boxes**, one for about 5 hens, dark and soft.
+- A **foot bath** with disinfectant at the door. You carry germs in on your shoes!
+
+**Litter** is dry wood shavings, chopped dry grass or groundnut shells, about 10 cm deep. Turn it over every two days. Wet spots must go at once. Afterwards it is a wonderful fertiliser, but let it rot first.
+
+> Example: A house is 4 m by 3 m. How many layers have room? 12 m² × 5 = **60 layers**. Nest boxes: 60 ÷ 5 = **12**.
+
+> Imagine: 60 pupils sleep in one room for 12, and nobody opens the window. In the morning all of them have a headache, and by Friday all of them have a cough. Too many hens in a closed house feel the same. They begin to pick at each other until blood comes.
+
+> Stop and think: you come into the hen house in the morning, and your eyes sting. What is wrong, and what do you do?
+Answer: It is ammonia from wet litter and droppings. Open up so that air can move, take out wet litter, put in dry litter, and look for the leaking drinker or roof.
+[exercise]
+Q: What is the litter on the floor for?
+a) It is feed
+b) It makes light
+c) It keeps the floor dry and warm
+A: c
+Why: It soaks up the droppings.
+
+Q: How many broilers have room on 8 m², at 10 for each m²?
+A: 80
+Why: 8 × 10.
+
+Q: Why is there wire at the top of the walls instead of bricks?
+a) so that air can move
+b) so that it is cheaper to paint
+c) so that the hens can fly out
+A: a
+Why: The ammonia must go out, but thieves must not come in.
+
+Q: What is in the foot bath at the door?
+a) milk for the hens
+b) a disinfectant that kills germs on shoes
+c) feed
+A: b
+Why: Many diseases come in on people's feet.
+[/exercise]
+# 3. The first weeks: the brooder
+Day-old chicks have only soft down. They cannot keep themselves warm for the first three weeks. So they need a second mother: the **brooder**. This is a corner with a round wall of cardboard, dry litter and a source of heat: a lamp, a charcoal stove behind a guard, or a pot of hot water wrapped in cloth.
+
+**Before they come:** clean and disinfect the house, let it stand empty for two weeks, put in litter, and light the heat **some hours before**. The water should stand there when they arrive.
+
+| Week | Warmth at chick height |
+| 1 | about 33 °C |
+| 2 | about 30 °C |
+| 3 | about 27 °C |
+| 4 | as warm as the air, if the nights are not cold |
+
+You have no thermometer? The **chicks** are the thermometer:
+[picture: poultry-brooder | The chicks tell you how warm it is. | Three round brooders from above with a lamp in the middle: chicks crowded together at the lamp, too cold; chicks spread out evenly, right; chicks at the edge far from the lamp, too hot]
+- All in a heap under the lamp, cheeping loudly: **too cold**.
+- All at the edge, beaks open: **too hot**.
+- Spread out evenly, eating, drinking, sleeping: **just right**.
+
+Why round? In a corner they crowd together when they are afraid, and the lowest ones are crushed.
+
+**On the first day** give water with a little sugar first, and only then feed. Dip a few beaks into the water; the others will copy them. Put the feed on clean paper for the first two days, so that they find it.
+
+> Imagine: you have travelled for a whole day in a dark box without eating and drinking. You arrive in a strange house. What do you want first? To be warm. Then to drink. Then to eat. And then to sleep in peace. Exactly this, in this order, you give to your chicks.
+
+> Careful: A charcoal stove needs fresh air. In a closed room it makes carbon monoxide, a gas without smell, and chicks **and people** die of it.
+
+> Stop and think: at night you hear loud cheeping. You find all the chicks in a heap. What do you do?
+Answer: They are cold. Hang the lamp lower, or add a second source of heat, close gaps where wind comes in, and push the heap gently apart.
+[exercise]
+Q: Chicks stand at the edge with open beaks. What does this mean?
+a) They are hungry
+b) They are too hot
+c) They are too cold
+A: b
+Why: They go as far from the heat as they can.
+
+Q: Why is the wall of a brooder round?
+a) So that they cannot crowd into a corner
+b) So that it looks nice
+c) So that the lamp is brighter
+A: a
+Why: The lowest ones would be crushed.
+
+Q: What do day-old chicks get first?
+a) whole maize
+b) medicine only
+c) clean water
+A: c
+Why: After the journey they are thirsty. Feed comes afterwards.
+
+Q: Week 1 needs 33 °C, and each week it is 3 °C less. How many °C does week 3 need?
+A: 27
+Why: 33 − 3 − 3.
+[/exercise]
+# 4. Feed and water
+Two thirds of all your costs go into the feed trough. So look at it carefully.
+
+A good feed is like a good plate:
+| Part | What for | From what |
+| **energy** | warmth, walking | maize, bran, sorghum |
+| **protein** | meat, feathers, eggs | soya cake, sunflower cake, dried fish, termites |
+| **calcium** | shells, bones | crushed snail shells, burnt and crushed bones, lime for feed |
+| **vitamins** | health | green leaves, premix |
+| **water** | everything | the well: clean, always |
+
+**Young ones need the most protein.** So there are different bags:
+- broilers: **starter** (weeks 1 and 2), **grower**, and **finisher** until the sale,
+- layers: **chick mash** to 8 weeks, **grower mash** to about 18 weeks, then **layer mash** with much calcium.
+
+A layer eats about 120 g a day and drinks twice as much: a quarter of a litre, in the heat even more. If she has no water **for one day**, she may stop laying for two weeks.
+
+Hens have no teeth. They swallow small stones, and in the **gizzard**, a strong muscle, the food is ground with these. Hens that are shut in need some **grit** for this reason.
+[picture: poultry-feed | A hen's plate, and the stones that are her teeth. | Left a round plate cut into maize, soya and fish, shells and green leaves, with a drinker beside it; right a hen with crop and gizzard drawn in, and small stones in the gizzard]
+> Example: 50 layers, 120 g each a day. 50 × 120 = 6,000 g = **6 kg** a day. A bag of 50 kg lasts a little more than **8 days**. Do you have enough money for the next bag? Ask this *before* you buy the hens.
+
+How to keep feed from being wasted: fill the troughs only a **third** full, hang them at the height of the birds' **backs**, and store the bags on wood, away from the wall and from rats. Mouldy feed kills (aflatoxin again!).
+
+> Stop and think: the eggs of your hens have thin shells that break easily. What is missing?
+Answer: Calcium. Give layer mash, or crushed shells in a bowl of their own, so that each hen takes what she needs.
+[exercise]
+Q: Which feed gives protein?
+a) maize bran
+b) soya cake
+c) lime
+A: b
+Why: Maize and bran give mostly energy.
+
+Q: 80 hens eat 125 g each a day. How many kg do they eat together?
+A: 10
+Why: 80 × 125 = 10,000 g.
+
+Q: What does a hen use instead of teeth?
+a) her gizzard with small stones in it
+b) her wings
+c) her comb
+A: a
+Why: There the grains are ground.
+
+Q: How full should a feeding trough be?
+a) to the brim
+b) always empty
+c) about a third
+A: c
+Why: Otherwise they scratch half of it out.
+[/exercise]
+# 5. Healthy birds
+| Disease | How one sees it | What one does |
+| **Newcastle disease** (chitopa) | gasping, green droppings, twisted neck, many dead in a few days | no cure; **vaccinate** every 3 to 4 months |
+| **Gumboro** | young birds, white watery droppings, ruffled feathers | vaccinate in the first weeks |
+| **Coccidiosis** | bloody droppings, hanging wings | dry litter, medicine in the water |
+| **Fowl pox** | wart-like spots on comb and eyes | vaccinate, keep mosquitoes away |
+| **Worms, mites, lice** | thin, pale comb, restless at night | worm medicine, ash bath, clean perches |
+[picture: poultry-signs | Left a healthy hen, right one that needs help. | A healthy hen with red comb, bright eye and smooth feathers; a sick one with a pale comb, closed eye, hanging wings and a twisted neck]
+**The drop against Newcastle:** In many villages of Malawi a trained neighbour, the *community vaccinator*, gives each bird one drop of the I-2 vaccine into the eye, **three times a year**, well before the dangerous months of September to November. All the birds of the village must take part on the same day. If only you vaccinate, the disease still goes round among all the others.
+
+> Key idea: A virus has no cure. Vaccination works only **before** the disease, and only on **healthy** birds. Keep the vaccine cool and out of the sun.
+
+Six rules that cost hardly anything:
+1. All in, all out: do not mix old and young birds.
+2. New birds stay apart for two weeks.
+3. Wash the drinkers every day.
+4. Visitors stay outside.
+5. Take out sick birds at once. Burn or bury dead ones. **Never sell them.**
+6. Then clean, disinfect, and let the house rest for two weeks.
+
+> Think of: a fire in a village with grass roofs. If your roof alone is wet, it is not enough, for sparks fly from every other one. If all the roofs are wet, the fire finds nothing. Vaccination on the same day makes all the roofs wet.
+
+> Stop and think: your neighbour's hens begin to die. You quickly want to vaccinate yours. Does this help?
+Answer: Probably it is too late. The protection needs about two weeks to form, and some of your birds may already carry the virus. Shut them in, let nobody in, and next time vaccinate before September.
+[exercise]
+Q: What helps against Newcastle disease?
+a) vaccination in time
+b) more maize
+c) selling the sick ones quickly
+A: a
+Why: There is no medicine against the virus.
+
+Q: Droppings with blood in young birds point to …
+a) hunger
+b) fowl pox
+c) coccidiosis
+A: c
+Why: It comes mostly from wet litter.
+
+Q: Why should the whole village vaccinate on the same day?
+a) because it is a feast
+b) so that the disease finds no bird any more
+c) so that the vaccine gets warm
+A: b
+Why: One open door is enough for the virus.
+
+Q: What do you do with a hen that has died of a disease?
+a) burn it or bury it deeply
+b) give it to the dog
+c) sell it cheaply
+A: a
+Why: Otherwise you carry the disease on.
+[/exercise]
+# 6. The egg, and the money
+Crack an egg into a white plate, and look at it properly for once:
+
+| Part | Its work |
+| **shell** | protects; has about 10,000 tiny pores for air |
+| **shell membranes** | two thin skins that keep germs out |
+| **air space** | at the blunt end; the first breath of the chick |
+| **white** (albumen) | water and protein, and a soft cushion |
+| **chalazae** | two twisted white strings that hold the yolk in the middle |
+| **yolk** | food: fat, protein, vitamins |
+| **germ spot** | a small pale dot on the yolk; from it the chick grows |
+[picture: poultry-egg | A whole house for a chick, packed to travel. | An egg cut lengthwise with labels: shell, membranes, air space, white, chalazae, yolk, germ spot]
+For a chick an egg needs **21 days** at about 38 °C, damp air, and it must be **turned** several times a day, so that the chick does not stick to the shell. A broody hen does all this by herself. A machine that does it is called an *incubator*. Ducks need 28 days.
+
+**Good eggs for hatching** are clean, of middle size, with a smooth shell, not older than seven days, from hens with a cock.
+
+## Does it pay?
+= laying percentage = frac{eggs in a day}{number of hens} × 100
+30 eggs from 40 hens: frac{30}{40} × 100 = **75%**. Above 70% is good. If it falls suddenly, ask at once: water? feed? light? fright? illness?
+
+> Example: 50 broilers.
+| Cost | Kwacha |
+| 50 chicks at 1,500 | 75,000 |
+| feed, 4 bags at 45,000 | 180,000 |
+| medicine, litter, charcoal | 25,000 |
+| **Together** | **280,000** |
+
+3 die. You sell 47 at K7,500: **K352,500**. Profit: **K72,500** in six weeks. But if 15 die because the brooder was too cold, you get only K262,500, and **lose** K17,500. Do you see what a warm night is worth?
+
+[picture: poultry-money | The same fifty chicks. Warm nights decide between profit and loss. | Two rows: 47 alive and a profit of K72,500 in green; 35 alive and a loss of K17,500 in red]
+> Real life: In many villages women have founded savings groups with hens. Each member buys five hens, and each week puts the money for ten eggs into the box. After one year some of them have bought the first goat with it, and after three years iron sheets. They began with something that fits into a basket.
+
+> Stop and think: of 60 hens 42 lay today, and last week it was 51. Should you worry?
+Answer: 51 of 60 is 85%, 42 of 60 is 70%. This is a large fall within one week. Look at the water, the feed and the birds today.
+[exercise]
+Q: How long does a chicken's egg need to hatch?
+a) 7 days
+b) 21 days
+c) 50 days
+A: b
+Why: At about 38 °C.
+
+Q: What do the chalazae do?
+a) They hold the yolk in the middle
+b) They let in light
+c) They are the beginning of the chick
+A: a
+Why: The beginning of the chick is the germ spot.
+
+Q: 36 eggs from 45 hens: what is the laying percentage?
+A: 80%
+Why: 36 ÷ 45 = 0.8.
+
+Q: 30 broilers are sold at K8,000 each. All costs were K190,000. What is the profit, in kwacha?
+A: 50000
+Why: 240,000 − 190,000.
+[/exercise]
+# Practical: Look into an egg
+## What you want to find out
+What is inside an egg, whether it is fresh, and how one can see through the shell.
+
+## Keep safe
+- Wash your hands before and after: raw eggs may carry germs (salmonella).
+- Do not taste raw egg. Cook what you have looked at, if it was fresh and kept clean.
+
+## What you need
+Two or three eggs (one fresh, one about two weeks old), a white plate, a bowl of water, a torch, a piece of cardboard with a hole smaller than an egg, a toothpick, a ruler.
+
+**No laboratory?** The light of a phone in a dark room is a good torch. For the cardboard you can use your hand, closed to a tube.
+
+## What you do
+**1. Candling:** Go into a dark room. Put the egg on the hole, blunt end up, and the light below it. You see the air space and the shadow of the yolk. In an egg that has been under a hen for 7 days you see fine red threads like a spider.
+**2. Floating:** Lay the eggs in water. Watch whether they lie, stand or float.
+**3. Opening:** Crack the egg onto the plate. Look for each part. Measure how wide the white has spread. Lift a chalaza with the toothpick.
+**4. The shell:** Look at the blunt end from inside. Find the two skins and the space between them.
+[picture: poultry-candle | Three tests: with light, in water, on the plate. | An egg on a cardboard with a torch below it showing the air space; a bowl with one egg lying on the ground, one standing and one floating; a fresh egg with a high yolk and an old one that has spread flat]
+## What you write down
+| | Fresh egg | Older egg |
+| height of the air space (mm) | | |
+| in water it … | | |
+| yolk high or flat? | | |
+| width of the white (cm) | | |
+
+## What it tells you
+Water leaves the egg through the pores, and air comes in. So the air space grows day by day. This is why a fresh egg **lies** at the bottom, an older one **stands** with its blunt end up, and a bad one **floats**. In a fresh egg the yolk is high and round, and the white holds together.
+
+## What can go wrong
+- The room is not dark enough: you see nothing. Wait for the evening.
+- The shell is very brown or thick: use a stronger light.
+- The yolk broke when you opened it: crack the egg close above the plate.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| no cock, no eggs | hens lay **without** him | only chicks need him |
+| vaccinate when they are dying | **before**, and healthy birds | the body needs two weeks |
+| chicks in a heap are tired | they are **cold** | lower the lamp |
+| the yolk becomes the chick | the **germ spot** does | the yolk is its food |
+| 30 of 40 is 30% | **75%** | divide by the number of hens |
+| fill the trough to the top | **a third** | they scratch it out |
+# Where you will meet it
+- **In your own yard**, this evening.
+- **At the market:** eggs are sold every day, and broilers above all before feasts.
+- **In biology:** incubation, viruses, the digestion of birds.
+- **Later:** feeding, records, and budgets of a whole farm.
+# In short
+- Broiler: meat in 6 weeks. Layer: eggs from about 5 months. Local: tough.
+- House: dry, airy, safe from rats; 10 broilers or 5 layers on 1 m².
+- Brooder: 33 °C, and less each week. Watch how the chicks lie.
+- Clean water always, protein for the young, calcium for the layers.
+- Vaccinate all the birds of the village before September.
+- Write down eggs, feed and deaths every day.
+
+Now show somebody at home the floating test with an egg, and explain why an old egg rises.
+[end exercise]
+Q: What are layers kept for?
+a) for eggs
+b) for pulling carts
+c) for feathers only
+A: a
+Why: Broilers are for meat.
+
+Q: Which way of keeping hens costs least, but loses most birds to hawks and thieves?
+a) battery cages
+b) deep litter
+c) free range
+A: c
+Why: They run about without protection.
+
+Q: What is the work of a brooder?
+a) to hatch eggs
+b) to keep chicks warm
+c) to store feed
+A: b
+Why: An incubator hatches eggs.
+
+Q: Why do you not mix old and young birds?
+a) The old ones carry germs that make the young ones ill
+b) They eat different colours
+c) They cannot see each other
+A: a
+Why: Grown birds may look healthy and still carry germs.
+
+Q: How many layers fit into 15 m², at 5 for each m²?
+A: 75
+Why: 15 × 5.
+
+Q: What do soft or thin eggshells show?
+a) too much light
+b) too little calcium
+c) too much grit
+A: b
+Why: Shells are made of it.
+
+Q: One hen drinks 0.25 litres a day. How many litres do 60 hens drink?
+A: 15
+Why: 60 × 0.25.
+
+Q: Which sign fits Newcastle disease?
+a) warts on the comb only
+b) fast growth
+c) gasping, a twisted neck, many sudden deaths
+A: c
+Why: Warts point to fowl pox.
+
+Q: What does one see first when candling an egg?
+a) the air space at the blunt end
+b) the beak
+c) the feathers
+A: a
+Why: It lets the light through best.
+
+Q: An egg floats in water. What does this tell you?
+a) It is very fresh
+b) It is old, do not eat it
+c) It is a duck egg
+A: b
+Why: Much water has gone out and air has come in.
+
+Q: Complete: A dry material such as wood shavings on the floor of a hen house is called ___.
+A: litter
+Why: Keep it dry, and turn it often.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Think of the chick, the house and the cash box.
+
+Q: Which chicken suits a village family that wants both eggs and toughness?
+a) Black Australorp
+b) a broiler
+c) a battery hen
+A: a
+Why: It lays well and can look for some of its own food.
+
+Q: Why must the long sides of a hen house look north and south?
+a) so that the hens know the direction
+b) so that rain comes in
+c) so that the low sun does not shine in for long
+A: c
+Why: The short ends then face the morning and the evening sun.
+
+Q: How many nest boxes do 45 hens need, one for 5?
+A: 9
+Why: 45 ÷ 5.
+
+Q: Chicks are spread out evenly and some are asleep. What do you change?
+a) the lamp lower
+b) nothing
+c) take the lamp away
+A: b
+Why: It is just right.
+
+Q: Which feed does a hen get that is laying?
+a) broiler starter
+b) only bran
+c) layer mash
+A: c
+Why: It has much calcium for the shells.
+
+Q: A bag of 50 kg feeds 100 birds that eat 100 g a day. For how many days?
+A: 5
+Why: 100 × 100 g = 10 kg a day.
+
+Q: What is the gizzard?
+a) a muscle that grinds food with small stones
+b) the place where eggs are made
+c) a disease
+A: a
+Why: Birds have no teeth.
+
+Q: When should village chickens be vaccinated against Newcastle disease?
+a) when half of them are dead
+b) before the dangerous months, and again every few months
+c) once in their life on their first birthday
+A: b
+Why: The protection fades after some months.
+
+Q: Which birds should **not** be vaccinated today?
+a) healthy hens
+b) healthy cocks
+c) birds that are already ill
+A: c
+Why: Vaccination works only on healthy birds.
+
+Q: From what does the chick grow in a fertile egg?
+a) from the shell
+b) from the white strings
+c) from the germ spot on the yolk
+A: c
+Why: Yolk and white are its food.
+
+Q: Why are eggs turned during incubation?
+a) So that the chick does not stick to the shell
+b) So that they get clean
+c) So that they become round
+A: a
+Why: The hen does it with her beak.
+
+Q: 200 hens laid 1,120 eggs in 7 days. What was the mean laying percentage?
+A: 80%
+Why: 160 eggs a day, and 160 ÷ 200 = 0.8.
+
+Q: 100 chicks were bought, and 6 died. The others were sold at K7,000. How many kwacha came in?
+A: 658000
+Why: 94 × 7,000.
+
+Q: Complete: A chicken that is bred for fast growth and meat is called a ___.
+A: broiler
+Why: It is ready after about six weeks.
+[/quiz]
+[assignment]
+Instructions: Write in full sentences, and show your calculations. Total: 39 marks.
+
+Q: Compare broilers and layers in five points. [5]
+A: One mark for each fair pair, for example aim, body, time until ready, feed, how long they are kept.
+
+Q: Your school will get 100 day-old chicks on Friday. Write a list of what must be done on the days before, on Friday and in the first week. [9]
+A: Before: clean and disinfect, litter, round wall, heat on some hours before (4). Friday: water first, then feed, watch how they lie (3). First week: about 33 °C, clean water every day, take out dead ones, vaccinate as advised (2).
+
+Q: Draw an egg cut lengthwise, label six parts, and write the work of three of them. [9]
+Paper: blank
+A: Right shape with a blunt end (1). Six labels in the right place (6). Three right functions (2; take off half for each wrong one).
+
+Q: Find out how chickens are kept in three houses **near your home**: how many, how they live, what they eat, whether they are vaccinated, and how many died last year. Make a table, and write what the village should do together. [9]
+A: Table with three houses and the five answers (5). A sensible plan, for example one day for vaccination, one responsible person, the cost for each bird (4).
+
+Q: Somebody buys 60 chicks for K1,400 each. Feed costs K210,000 and other things K26,000. 5 die, the others are sold for K7,200. Work out costs, income and profit. What would the profit be if 20 had died? [7]
+A: Costs 84,000 + 210,000 + 26,000 = K320,000 (2). Income 55 × 7,200 = K396,000 (2). Profit K76,000 (1). With 40 sold: K288,000, a loss of K32,000 (2).
+[/assignment]
+[practical questions]
+Instructions: In the examination you may see an egg, feed or a drawing of a brooder. Total: 26 marks.
+
+Q: Describe two ways to test whether an egg is fresh **without** breaking it. Explain why they work. [6]
+A: Water test: fresh lies, old stands or floats (2). Light: small air space in a fresh one, large in an old one (2). Water leaves through the pores, and air takes its place (2).
+
+Q: You open an egg on a plate. Name the white twisted strings, the small pale dot on the yolk and the space at the blunt end, and give the work of each. [6]
+A: Chalazae: hold the yolk in the middle (2). Germ spot: becomes the chick in a fertile egg (2). Air space: first air for the chick (2).
+
+Q: Draw three brooders from above, and show by the place of the chicks: too cold, right, too hot. [6]
+Paper: blank
+A: Heat source in the middle each time (1). Too cold: crowded at the lamp (1). Right: spread out evenly (1). Too hot: at the edge (1). Labels (2).
+
+Q: The eggs of 50 hens in one week:
+
+| Day | Mo | Tu | We | Th | Fr | Sa | Su |
+| Eggs | 41 | 40 | 42 | 39 | 24 | 22 | 30 |
+
+Work out the laying percentage on Monday and on Saturday. What could have happened on Thursday? Give two possible reasons. [5]
+A: Monday 82% (1). Saturday 44% (1). Two reasons such as no water, a fright by a dog or a snake, a change of feed, the beginning of a disease (2). It is getting better on Sunday, so it was probably not a deadly disease (1).
+
+Q: Feed A is whole maize, and feed B is a mixture of maize, soya and crushed shells. Which one is better for layers, and why? [3]
+A: B (1). Soya gives protein for the egg (1), and shells give calcium for the eggshell (1).
+[/practical questions]
