@@ -1,0 +1,529 @@
+Title: From the radio to the X-ray: the electromagnetic spectrum
+Topic: Electromagnetic Spectrum
+Summary: The voice from the radio, the warmth of the fire, the colours of the rainbow and the X-ray in the hospital are all one family: waves that need nothing to travel in, all with the same speed. We learn their order, their work, their dangers, and how to calculate with them.
+Objectives:
+- Name the seven members of the family in their order
+- Say what all of them have in common, and what is different
+- Give uses and sources of each one
+- Explain the dangers and how to protect oneself
+- Calculate with v = fλ
+===
+# Why this matters to you
+Sit by the fire in the evening. The **light** of the flame reaches your eyes. The **warmth** reaches your skin, even with your eyes shut. Beside you the **radio** plays, from a station 200 km away. In your pocket the phone searches for a network.
+
+Four quite different things? No: **four brothers of one family.** All are waves of the same kind, all race at the same speed. Only their *length* is different. And there are three more brothers, and one should know them well: one burns your skin, one looks through your flesh, one can kill.
+
+- **For your health:** why one should never look into a welding arc, and what an X-ray does.
+- **For work:** radio, phone, hospital, security check at the airport.
+- **In the exam:** the order, one use, one danger and one calculation: this question comes every year or so.
+[picture: spec-fire | Light, warmth, radio, phone: one family. | A fire with light and warmth, a radio, a phone, each with waves going out]
+# Before we start
+## What is this topic about?
+> Imagine: a piano with an endless row of keys. On the far left, deep slow notes. On the far right, high quick ones. You can hear them all, as they are all sound. Now imagine a piano of **light**. Our eyes see only *one single octave* in the middle: red to violet. All the keys to the left and right are played as well, day and night, but we see nothing of them.
+
+## What you need from before
+- Wavelength λ (in m): from crest to crest.
+- Frequency f (in Hz): waves in a second.
+- v = f × λ.
+- Powers of ten: 10^6 is a million.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| spectrum | a row, ordered by wavelength |
+| electromagnetic wave | electric and magnetic fields that swing and travel on |
+| vacuum | empty space, without air |
+| infrared | "below red": heat rays |
+| ultraviolet | "beyond violet": tans and burns |
+| ionise | knock electrons out of atoms |
+| MHz, GHz | a million, a thousand million hertz |
+# 1. One family, one speed
+What do all have in common?
+1. They travel in a **vacuum** at the same speed: **300,000,000 m/s** (3 × 10^8 m/s). Nothing in the world is faster.
+2. They need **no material**. This is why sunlight reaches us through empty space. (Sound cannot do this!)
+3. They are **transverse** waves.
+4. They can be **reflected, refracted** and diffracted.
+5. They carry **energy**, but no charge: no magnet bends them.
+
+**What is different?** Wavelength and frequency. Long waves swing slowly, short ones fast. And the faster, the **more energy** in each packet, and so the more dangerous.
+
+The order, from **long to short**:
+= radio – microwaves – infrared – light – ultraviolet – X-rays – gamma
+[picture: spec-row | From long and harmless to short and dangerous. | Seven coloured boxes in a row with their names; above a wave that gets shorter and shorter]
+**A sentence to remember it:** "**R**ain **M**akes **I**rrigation **V**ery **U**seless – e**X**cellent **G**ardens!" (V for visible light.) Or make up your own: what one has invented oneself, one does not forget.
+
+> Think of: seven runners who all run equally fast, side by side. The first one is a giant with steps of a kilometre. The last one makes steps so small that a million million of them fit into one millimetre, and his feet go so fast that nobody sees them. But they arrive at the same time.
+
+> Stop and think: a star explodes. Do we see the light first, or do we measure its gamma rays first?
+Answer: Both at the **same time**, if they set out together: in space all have the same speed.
+[exercise]
+Q: What do all electromagnetic waves have in common?
+a) the same wavelength
+b) the same speed in a vacuum
+c) the same colour
+A: b
+Why: 300,000,000 m/s.
+
+Q: Which one comes directly after infrared, towards shorter waves?
+a) visible light
+b) microwaves
+c) X-rays
+A: a
+Why: Infrared means: below red.
+
+Q: Which wave is NOT electromagnetic?
+a) radio
+b) gamma
+c) sound
+A: c
+Why: It needs a material.
+[/exercise]
+# 2. The long ones: radio, microwaves, infrared
+**Radio waves** (from about 10 cm to kilometres). Made by electrons that swing in an aerial. They carry radio and television. *Long* ones bend round hills and are thrown back by a layer high up in the air. So one can hear a far country on short wave at night. VHF (FM) goes nearly straight: a hill in between, and it crackles.
+
+**Microwaves** (about 1 mm to 10 cm).
+- **Phone** and wifi, satellites (they go through the clouds).
+- **Radar:** ships, aeroplanes, the speed gun of the traffic police.
+- **Microwave oven:** they make the water molecules in the food swing: it gets hot from within a few centimetres.
+
+**Infrared** (IR): each warm thing sends it out: fire, iron, charcoal, and you yourself.
+- Remote control; toasters; heat cameras that find people at night or in smoke.
+- Solar cookers and greenhouses catch it.
+- Measuring fever without touching.
+[picture: spec-long | Radio, microwaves, infrared and what we use them for. | Four small pictures: a radio mast, a phone with a satellite, a remote control, hands warming at a fire]
+> Real life: Press a button of a remote control, and look at its front with your eyes: nothing. Now look through the **camera of a phone**: a violet flash! Many cameras see infrared that our eyes do not. So you can test whether the battery is empty.
+
+> Imagine: you sit in a dark hut, and somebody has just put down a hot iron. You do not see it. You turn your face to and fro, and your *cheek* tells you where it stands. Your skin is an eye for infrared.
+
+> Stop and think: why does the radio still play in a hut without windows, while it is dark inside?
+Answer: Radio waves go through mud and wood, light does not. What a wave can go through depends on its **wavelength**.
+[exercise]
+Q: Which waves does a mobile phone use?
+a) gamma rays
+b) microwaves
+c) ultraviolet
+A: b
+Why: They carry much information and go through clouds and walls.
+
+Q: What does every warm body send out?
+a) infrared
+b) X-rays
+c) sound
+A: a
+Why: Your skin feels it as warmth.
+
+Q: Which waves bend best round a hill?
+a) light
+b) microwaves
+c) long radio waves
+A: c
+Why: The longer, the more they bend.
+[/exercise]
+# 3. The small window: visible light
+Between 0.0007 mm (red) and 0.0004 mm (violet) lies all that we see. A thin slit!
+= red – orange – yellow – green – blue – indigo – violet
+**Red: longest wave.** **Violet: shortest.**
+
+**White light is all of them together.** A glass prism sorts them: violet is bent **most**, red **least**. This is called *dispersion*. Raindrops do the same: a **rainbow**. You see it only with the sun *behind* you and the rain in front.
+[picture: spec-prism | Violet is bent most, red least. | White light enters a prism and comes out as a band from red to violet on a screen]
+**Why is a leaf green?** White light falls on it. It swallows red and blue (for its food), and throws back the green. In pure red light it looks **black**: there is no green there that it could throw back.
+
+**Primary colours of light:** red, green, blue. Together: white. Red + green = yellow. The screen of your phone has only these three! Put a tiny drop of water on it, and look.
+
+> Careful: with *paint* it is different: paints take away. So do not mix up both in the exam.
+
+> Think of: a large family that always walks in one tight group, so that from far away one sees only one white cloud. At the corner (the prism) each turns at a different sharpness, and suddenly one sees: there are seven, each with another coloured shirt.
+
+> Stop and think: a red *chitenje* hangs in pure green light. Which colour does it have?
+Answer: **Black.** It throws back only red, and there is no red in the light.
+[exercise]
+Q: Which colour is bent most by a prism?
+a) violet
+b) red
+c) green
+A: a
+Why: It has the shortest wavelength.
+
+Q: Which three colours make up the picture on a phone screen?
+a) red, yellow, blue
+b) black, white, grey
+c) red, green, blue
+A: c
+Why: The primary colours of light.
+
+Q: A green leaf lies in pure red light. What does it look like?
+a) green
+b) black
+c) white
+A: b
+Why: It swallows the red.
+[/exercise]
+# 4. The short ones: ultraviolet, X-rays, gamma
+Now it becomes serious. From ultraviolet on, a packet has enough energy to change or **ionise** molecules. It can harm the DNA of a cell, and so cause cancer.
+
+**Ultraviolet (UV):** from the sun, from welding arcs, from special lamps.
+- *Good:* helps the skin to make vitamin D; kills germs in drinking water; shows forged banknotes and hidden marks.
+- *Bad:* sunburn, wrinkles, skin cancer, clouded eyes (cataract), "welder's eye".
+- Most of it is kept away by the **ozone layer**.
+
+**X-rays:** made when fast electrons hit a metal target.
+- Flesh lets them through, **bone** and metal stop them: a shadow picture.
+- Broken bones, tuberculosis of the lungs, teeth, bags at the airport, cracks in metal.
+
+**Gamma rays (γ):** from the nuclei of radioactive atoms.
+- Kill cancer cells; sterilise syringes, and food.
+- Go through nearly everything. Only thick lead or concrete weakens them.
+[picture: spec-short | Useful in the right hands, dangerous in the wrong ones. | Three small pictures: sun rays on skin with a hat, an X-ray of a hand, a gamma machine behind a lead wall]
+**How does one protect oneself?**
+- UV: hat, long sleeves, shade between 10 and 15 o'clock; welding mask. People with **albinism** have hardly any melanin, which protects the skin: for them hat, sunscreen and shade are not vanity, but life.
+- X-rays and gamma: short **time**, large **distance**, **lead** in between. Pregnant women say so before an X-ray.
+
+> Imagine: people throw things at a wall of clay. Soft cotton balls, for hours: nothing happens (radio waves). One single stone: a hole (UV). It does not count how *many* come, but how *hard* each single one is. So a strong radio station does nothing to your skin, but a small UV lamp does.
+
+> Stop and think: the nurse goes behind a wall for each X-ray, but the patient stays. Is this unfair?
+Answer: The patient gets it **once**. The nurse would get it **many times each day**, all year long. The harm adds up.
+[exercise]
+Q: What makes a picture of a broken bone?
+a) ultraviolet
+b) X-rays
+c) radio waves
+A: b
+Why: Bones stop them, flesh does not.
+
+Q: Which layer of the air keeps away most of the UV?
+a) the clouds
+b) the carbon dioxide
+c) the ozone layer
+A: c
+Why: High up in the air.
+
+Q: Where do gamma rays come from?
+a) from nuclei of radioactive atoms
+b) from aerials
+c) from hot charcoal
+A: a
+Why: The nucleus gives off energy.
+[/exercise]
+# 5. Calculating
+Only one formula, with c = 300,000,000 m/s:
+= c = f × λ
+= λ = frac{c}{f}
+= f = frac{c}{λ}
+
+> Example: A station sends at 100 MHz. Which wavelength?
+1. 100 MHz = 100,000,000 Hz
+2. 300,000,000 ÷ 100,000,000 = **3 m**
+
+**A quick trick:** with f in **MHz**: λ = **300 ÷ f**. 100 MHz → 3 m ✓. 150 MHz → 2 m.
+
+> Example: Microwaves of 0.12 m. Which frequency?
+300,000,000 ÷ 0.12 = 2,500,000,000 Hz = **2.5 GHz**
+
+> Example: Red light has λ = 0.0000006 m = 6 × 10^{-7} m. Frequency?
+3 × 10^8 ÷ (6 × 10^{-7}) = **5 × 10^{14} Hz**: five hundred million million swings in one second!
+
+**Distance with time:** c = s ÷ t.
+> Example: A radar signal comes back after 0.0002 s. How far is the aeroplane?
+1. There and back: 300,000,000 × 0.0002 = 60,000 m
+2. One way: **30,000 m = 30 km**. (Do not forget to halve!)
+[picture: spec-radar | There and back: so halve the way. | A radar dish sends a wave to an aeroplane and it comes back]
+> Think of: shouting against a mountain and waiting for the echo. Radar is an echo with radio waves, a million times as fast as with sound.
+
+> Try it: the sun is 150,000,000 km away. How long is its light on the way?
+Answer: 150,000,000,000 m ÷ 300,000,000 = **500 s**, a good 8 minutes. You always see the sun as it was 8 minutes ago.
+[exercise]
+Q: A station sends at 60 MHz. What is the wavelength, in m?
+A: 5 m
+Why: 300 ÷ 60.
+
+Q: Waves of 1,500 m. What is the frequency, in Hz?
+A: 200000
+Why: 300,000,000 ÷ 1,500.
+
+Q: A radar echo comes back after 0.0001 s. How far away is the ship, in m?
+A: 15000 m
+Why: 30,000 there and back.
+[/exercise]
+# 6. Who is who? And a whole question
+| member | wavelength about | source | use | danger |
+| radio | over 10 cm | aerial | radio, TV | hardly any |
+| microwaves | 1 mm – 10 cm | phone, oven | phone, radar, cooking | heat within the body |
+| infrared | 0.7 µm – 1 mm | hot things | remote control, heat | burns |
+| light | 0.4 – 0.7 µm | sun, lamp | seeing, photos | glare |
+| ultraviolet | 10 nm – 0.4 µm | sun, arc | germs, banknotes | skin cancer, eyes |
+| X-rays | 0.01 – 10 nm | X-ray tube | bones | cells, cancer |
+| gamma | under 0.01 nm | nuclei | cancer treatment | cells, cancer |
+[picture: spec-detect | Each one needs its own detector. | Aerial, skin, eye, banknote that glows, photographic film, and a counter]
+**How does one notice them?** Aerial (radio, microwaves) – skin, blackened thermometer, phototransistor (IR) – eye, film (light) – substances that glow (UV) – film (X-rays) – Geiger counter (gamma).
+
+## Slowly, once more: an exam question
+**The diagram shows part of the spectrum: radio | P | infrared | light | Q | X-rays | R. (a) Name P, Q and R. (b) Which one has the highest frequency? (c) Q is used in shops and is dangerous to welders. Explain both. (d) The waves of P have a frequency of 10 GHz. Calculate the wavelength in cm.**
+
+(a) I write my sentence on the edge of the paper: Rain Makes Irrigation Very Useless – eXcellent Gardens. R M I V U X G. Now I only count off: P = **microwaves**, Q = **ultraviolet**, R = **gamma**.
+
+(b) Radio is the longest and slowest. So the last one swings fastest: **R**, gamma.
+
+(c) Two halves, two marks each. Shop: genuine banknotes have marks that **glow** under UV, forged ones do not. Welder: the arc sends out strong UV, which **burns the eyes and the skin**. So a mask with dark glass.
+
+(d) Unit first! 10 GHz = 10,000,000,000 Hz. λ = 300,000,000 ÷ 10,000,000,000 = 0.03 m = **3 cm**. Does this fit microwaves? 1 mm to 10 cm: yes ✓.
+
+With one silly sentence and one formula the whole question was solved.
+
+> Imagine: for one day you had eyes for *all* these waves. The sky would be bright from the radio stations, each phone a flashing torch, each person a soft glowing lamp of warmth. It is all there, this very moment. You would hardly find your way to school.
+
+> Stop and think: a message in the village says that the phone mast gives everybody cancer like X-rays. What do you answer?
+Answer: The mast sends **microwaves**. Their packets are far too weak to ionise; they can only warm a little, and at a distance hardly that. X-rays have packets many thousand times as strong. Science keeps checking it, but the two are not the same.
+[exercise]
+Q: Which order is right, from long to short?
+a) radio, infrared, light, X-rays
+b) X-rays, light, infrared, radio
+c) light, radio, gamma, infrared
+A: a
+Why: Rain Makes Irrigation Very Useless …
+
+Q: With what does one prove gamma rays?
+a) an aerial
+b) a Geiger counter
+c) a thermometer
+A: b
+Why: It counts ionising rays.
+
+Q: Waves have a frequency of 3 GHz. What is the wavelength, in cm?
+A: 10 cm
+Why: 300,000,000 ÷ 3,000,000,000 = 0.1 m.
+[/exercise]
+# Practical: Find the invisible heat beyond red
+In 1800 William Herschel held thermometers into the colours of a prism. The warmest place lay *beside* the red, where nothing could be seen. So he found infrared. You can repeat it.
+## What you want to find out
+Is there something invisible beyond the red end of the spectrum? And which surface takes in heat rays best?
+## Keep safe
+- **Never** look into the sun, and never through a prism into the sun.
+- Hot tins and lamps burn. Let them cool.
+- Put a broken thermometer aside; do not touch the liquid.
+## What you need
+- a glass prism, white card, a box for shade
+- three thermometers with blackened bulbs (soot from a candle)
+- two equal tins, one black with soot, one shiny; water; a clock
+
+**No laboratory?** Instead of a prism put a mirror slantingly into a dish of water in the sun, and catch the colours on a white wall. Instead of thermometers use the two tins: after half an hour in the sun a finger feels which water is warmer.
+## What you do
+1. Let sunlight fall through the prism into the shaded box. A band of colours appears on the card.
+2. Lay one thermometer in the **blue**, one in the **red**, one just **beyond the red**, where nothing can be seen.
+3. Read all three each minute, for 8 minutes.
+4. Put a fourth one into the shade for comparison.
+5. Second part: fill the black and the shiny tin with equal amounts of water, put both in the sun, and read each 5 minutes.
+[picture: spec-herschel | The warmest place lies where the eye sees nothing. | A prism throws colours on a card; three thermometers in blue, red and beyond red, the last one highest]
+## What you write down
+| place | at the start | after 8 minutes | rise |
+| shade | 26 °C | 26 °C | 0 |
+| blue | 26 °C | 27 °C | 1 |
+| red | 26 °C | 29 °C | 3 |
+| beyond red | 26 °C | 31 °C | 5 |
+
+(Example numbers.)
+## What it tells you
+- Beyond red there **is** something, although one sees nothing: **infrared**.
+- It carries heat.
+- Black surfaces take in infrared well, shiny ones throw it back. So a solar cooker has a **black** pot and **shiny** walls.
+## What can go wrong
+- **Sun moves:** the colours wander away from the thermometers. Turn the prism every two minutes.
+- **Too bright round it:** the band is hardly to be seen. Make more shade.
+- **Bulbs not black:** they throw the rays back, and the difference is small.
+- **Clouds:** wait for a clear sky, or compare only readings of the same minute.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| gamma is faster than radio | same speed in a vacuum | only f and λ differ |
+| red has the shortest wave | the **longest** | violet is bent most |
+| sound belongs to them | no | it needs a material |
+| calculating with MHz as it is | first into **Hz** | × 1,000,000 |
+| forgetting to halve a radar echo | there **and** back | as with the echo |
+| infrared = red light | invisible, **below** red | we feel it |
+# Where you will meet it
+- **At home:** radio, remote control, fire, phone.
+- **In the hospital:** X-rays, gamma, UV against germs.
+- **At the bank:** UV lamp.
+- **On the road:** radar.
+- **In the sky:** rainbow, satellites.
+# In short
+- Radio, microwaves, infrared, light, ultraviolet, X-rays, gamma: long to short.
+- All: 300,000,000 m/s, no material, transverse, carry energy.
+- Shorter = higher frequency = more energy = more dangerous.
+- c = f × λ. With MHz: λ = 300 ÷ f.
+- UV, X-rays, gamma ionise or harm cells: time, distance, shield.
+
+Now find the frequency of your favourite radio station, calculate how long its waves are, and show somebody with your arms how long that is.
+[end exercise]
+Q: Which member has the longest waves?
+a) gamma
+b) radio
+c) light
+A: b
+Why: Up to kilometres.
+
+Q: Which colour has the shortest wavelength?
+a) violet
+b) orange
+c) red
+A: a
+Why: It stands at the other end.
+
+Q: What is the speed of X-rays in a vacuum, in millions of metres per second?
+A: 300
+Why: The same as light.
+
+Q: Which waves heat food in an oven by making water molecules swing?
+a) ultraviolet
+b) gamma rays
+c) microwaves
+A: c
+Why: It heats from inside.
+
+Q: A station sends at 75 MHz. What is the wavelength, in m?
+A: 4 m
+Why: 300 ÷ 75.
+
+Q: How does the energy of the waves come through the empty space between sun and earth?
+a) They need no material
+b) Through the wind
+c) Along wires
+A: a
+Why: Electromagnetic waves travel in a vacuum.
+
+Q: Which ray shows forged banknotes?
+a) infrared
+b) ultraviolet
+c) radio
+A: b
+Why: The genuine marks glow.
+
+Q: What does ionise mean?
+a) make something cold
+b) make something heavy
+c) knock electrons out of atoms
+A: c
+Why: So cells are harmed.
+
+Q: Light needs 1.3 s from the moon to us. How far away is it, in km?
+A: 390000 km
+Why: 300,000 km/s × 1.3.
+
+Q: Why does a radiographer stand behind a lead wall?
+a) because of the noise
+b) because lead weakens X-rays
+c) because of the light
+A: b
+Why: The harm of many X-rays adds up.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Write R M I V U X G on the edge first.
+
+Q: Which member lies between ultraviolet and gamma?
+a) X-rays
+b) infrared
+c) microwaves
+A: a
+Why: … U, X, G.
+
+Q: Which one has the lowest frequency?
+a) light
+b) infrared
+c) radio waves
+A: c
+Why: Longest wave, slowest swing.
+
+Q: A wave has f = 150 MHz. What is its wavelength, in m?
+A: 2 m
+Why: 300 ÷ 150.
+
+Q: A wave is 0.05 m long. What is its frequency, in GHz?
+A: 6
+Why: 300,000,000 ÷ 0.05 = 6,000,000,000 Hz.
+
+Q: What does a heat camera use to find a person in smoke?
+a) ultraviolet
+b) infrared
+c) gamma
+A: b
+Why: Each warm body sends it out.
+
+Q: Which pot is best for a solar cooker?
+a) a shiny one
+b) a white one
+c) a black one
+A: c
+Why: Black takes in the rays best.
+
+Q: What happens to white light in a prism?
+a) It is split into its colours
+b) It becomes sound
+c) It becomes faster
+A: a
+Why: Each colour is bent by a different amount.
+
+Q: Which of these can NOT harm DNA directly by ionising?
+a) X-rays
+b) radio waves
+c) gamma rays
+A: b
+Why: Their packets are far too weak.
+
+Q: A radar pulse needs 0.00004 s there and back. How far away is the car, in m?
+A: 6000 m
+Why: 12,000 ÷ 2.
+
+Q: Where must the sun stand when you see a rainbow?
+a) in front of you
+b) above you
+c) behind you
+A: c
+Why: The drops in front of you send the light back.
+
+Q: For whom is protection from UV especially important?
+a) for people who sit indoors
+b) for people with albinism
+c) for people who wear dark clothes
+A: b
+Why: Their skin has hardly any protecting melanin.
+
+Q: Red and green light fall on the same white spot. What colour does one see?
+a) yellow
+b) blue
+c) black
+A: a
+Why: Light adds up.
+[/quiz]
+[assignment]
+Instructions: Show every calculation with units. Total: 43 marks.
+
+Q: Make a table of the whole spectrum from long to short with a source, a use and a detector for each member. [10]
+Paper: blank
+A: Right order of the seven members (3), a right source and use for each (5), fitting detectors (2).
+
+Q: a) Name four things that all electromagnetic waves have in common. b) Name two that differ. c) Why can we see the sun, but not hear it? [8]
+A: a) Same speed in a vacuum, no material needed, transverse, can be reflected and refracted, carry energy: any four (4). b) Wavelength and frequency (2). c) Light crosses empty space (1), sound needs a material (1).
+
+Q: a) A radio station sends at 96 MHz. Calculate its wavelength. b) Green light has λ = 5 × 10^{-7} m. Calculate its frequency. c) A signal to a satellite 36,000 km above the earth goes up and comes back. How long does it take? [9]
+A: a) 300 ÷ 96 (1) = 3.1 m (2). b) 3 × 10^8 ÷ 5 × 10^{-7} (1) = 6 × 10^{14} Hz (2). c) 72,000,000 m (1) ÷ 300,000,000 (1) = 0.24 s (1).
+
+Q: a) Explain why UV, X-rays and gamma rays are more dangerous than radio waves. b) For each of the three, name a use and a way to protect oneself. c) Why is a small risk accepted for an X-ray? [10]
+A: a) They have a higher frequency (1) and more energy in each packet (1), so they can change or ionise molecules in cells (1). b) UV: germs or banknotes; hat, shade, mask (2). X-rays: bones; lead and distance (2). Gamma: cancer treatment; thick lead, short time (2). c) The use, such as finding a break, is greater than the small risk of a short picture (1).
+
+Q: For one day, note down every electromagnetic wave that you meet **at home and on your way**. a) Make a list with at least six things and the member of the family. b) Which one could you not do without, and why? c) Write two sentences of advice for a family with a child with albinism. [6]
+A: a) Six true examples with the right member (3). b) A choice with a reason (1). c) Hat, long sleeves, shade at midday, sunscreen, and regular checks of skin and eyes: two good pieces of advice, kindly written (2).
+[/assignment]
+[practical questions]
+Instructions: Answer as in the practical paper. Total: 30 marks.
+
+Q: Two tins with equal amounts of water stand in the sun, one black and one shiny. Black: 0 min: 24 °C; 5: 28; 10: 32; 15: 35; 20: 38. Shiny: 24, 25, 26, 27, 28 °C. a) Draw both curves in one graph. b) How much faster does the black one warm up in the first 10 minutes? c) Which waves are at work, and what does the experiment show? [13]
+Paper: grid
+A: a) Axes with units (2), scale (1), both sets of points (4), two labelled lines (1). b) 8 °C against 2 °C (1): four times as fast (1). c) Infrared and light (1), black takes them in well (1), shiny surfaces throw them back (1).
+
+Q: You are to show that there are invisible heat rays beyond the red end of the spectrum. a) Draw the set-up. b) Describe what you do. c) Why are the bulbs blackened, and why is there a thermometer in the shade? [10]
+Paper: blank
+A: a) Sunlight, prism, band of colours on the card (2), thermometers in blue, red and beyond red (1). b) Read all at the start (1), leave them for some minutes (1), move the prism along with the sun (1), read again and compare the rises (1). c) Black takes in the rays better (1); the one in the shade shows the change that does not come from the rays (2).
+
+Q: A remote control does not work any more. You have a phone with a camera. a) How do you test whether it sends out anything? b) Describe an experiment that shows which materials (paper, glass, hand, tin) its rays go through. [7]
+A: a) Point it at the camera and press a button (1); a flash on the screen shows infrared (1), no flash: battery empty or broken (1). b) Hold each material between remote control and device (1), same distance and angle each time (1), note whether the device reacts (1), repeat, and arrange the results in a table (1).
+[/practical questions]

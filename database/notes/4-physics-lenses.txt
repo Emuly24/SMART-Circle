@@ -1,0 +1,524 @@
+Title: Bending light to see better: light and lenses
+Topic: Light and lenses
+Summary: A drop of water on a leaf makes the veins large: the first lens in the world. We follow the light through the glass with three simple rays, calculate where the picture appears, and find the same lens in the camera, in the spectacles and in your own eye.
+Objectives:
+- Tell a converging lens from a diverging one, and name their parts
+- Draw ray diagrams for every place of the object
+- Describe an image: real or virtual, upright or inverted, larger or smaller
+- Calculate with the lens formula, magnification and power
+- Compare the eye and the camera, and explain how spectacles help
+- Measure the focal length of a lens
+===
+# Why this matters to you
+Your grandmother holds the Bible further and further away from her eyes. At last her arm is too short. She sighs: "The letters have become so small." They have not! It is the lens in her eye that has become stiff. A pair of spectacles for a few thousand kwacha, and she reads again, and weeps for joy.
+
+Such a small piece of bent glass! It can do even more:
+- make the malaria parasite visible under the microscope;
+- hold a wedding for ever, in the camera;
+- bring the moon close;
+- light a fire from the sun.
+And the best lens of all you carry with you, twice: in your **eyes**.
+[picture: lens-grandma | It is not the letters, it is the lens. | An old woman holding a book far away with blurred letters, and then with spectacles and the book near]
+# Before we start
+## What is this topic about?
+> Imagine: soldiers marching in step, in a straight row. They come slantingly to a muddy field. Those who step into the mud first get slower. So the whole row **turns**. This is exactly what light does when it goes from air into glass: one side gets slower first, and the ray bends. A lens is a field of mud with a clever shape: it makes all rows turn towards *one* point.
+
+## What you need from before
+- Light travels in straight lines.
+- From air into glass light bends **towards** the normal, and out again **away** from it.
+- Real image: can be caught on a screen. Virtual: cannot (as in a mirror).
+- Fractions: 1/10 − 1/30.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| converging (convex) lens | thick in the middle: brings rays together |
+| diverging (concave) lens | thin in the middle: spreads them |
+| principal axis | the line through the middle of the lens |
+| focus F | the point where parallel rays meet |
+| focal length f | from the lens to F |
+| u, v | distance of the object, of the image |
+| magnification | how many times as large |
+| dioptre (D) | unit of the power of a lens |
+# 1. Two kinds of lenses
+Feel with your fingers (at the edge, not on the glass!):
+- **Thick in the middle** = **converging** (convex): like a lentil or a drop of water. Parallel rays meet in the **focus F**.
+- **Thin in the middle** = **diverging** (concave): parallel rays spread out, *as if* they came from F.
+[picture: lens-two | Thick in the middle: together. Thin in the middle: apart. | Parallel rays through a convex lens meet at F; through a concave lens they spread out as if from F]
+**The focal length f** is the distance from the lens to F. The **fatter** the lens, the shorter f, and the stronger the lens.
+
+**A quick test:** hold the lens over some letters. Larger: converging. Smaller: diverging.
+
+**Two foci:** there is one F on each side, equally far away. The point at twice this distance is called **2F**.
+
+> Careful: never look at the **sun** through a lens, and never leave a lens or a bottle of water lying in the sun on dry grass. At F the whole sunlight of the lens meets: it burns paper, and the eye.
+
+> Think of: pupils streaming out of a school through a wide gate that gets narrow: they all meet at one point, and then run apart again. Light does the same at F. It does not stop there. It goes on, and the rays cross.
+
+> Stop and think: a fisherman's wife has only a clear round bottle full of water. Which kind of lens is this?
+Answer: **Converging**: thick in the middle. Letters behind it look larger, and it can start a fire.
+[exercise]
+Q: What does a lens look like that is thick in the middle?
+a) diverging
+b) converging
+c) flat
+A: b
+Why: It brings the rays together.
+
+Q: What is the distance from the lens to the focus called?
+a) focal length
+b) magnification
+c) power
+A: a
+Why: f.
+
+Q: A lens makes letters look smaller. Which kind is it?
+a) a magnifying glass
+b) a converging lens
+c) a diverging lens
+A: c
+Why: Thin in the middle.
+[/exercise]
+# 2. Three rays are enough
+From each point of an object countless rays go out in all directions. But three of them have a path that one knows in advance:
+1. **Parallel** to the axis → after the lens through **F**.
+2. Through the **centre** of the lens → straight on, without bending.
+3. Through **F** before the lens → after it **parallel**.
+Where two of them cross, there is the image of this point. The third is to check.
+[picture: lens-rays | Parallel, centre, focus: three rays meet in one point. | An object arrow, a lens with F and 2F, three rays from its tip crossing below the axis at the image]
+**How to draw it, step by step (ruler and sharp pencil!):**
+1. Axis as a long line, lens as an upright line in the middle.
+2. Mark F and 2F on both sides, to scale.
+3. Object as an arrow standing on the axis.
+4. From its **tip**: ray 1, ray 2.
+5. Where they cross: the tip of the image. Draw the image as an arrow from the axis.
+6. Arrows on all rays.
+
+**Describe the image with four words:** where? – *real* or *virtual*? – *upright* or *inverted*? – *larger*, *smaller* or the *same size*?
+
+> Imagine: two friends leave the same house by two different roads, and meet again on a square. If you know both roads, you know the square. You do not need to ask the other thousand people who left the house as well: they all come to the same square.
+
+> Stop and think: half of the lens is covered with paper. Is half of the image missing?
+Answer: No! The **whole** image is there, only **dimmer**. Each point still sends rays through the other half.
+[exercise]
+Q: Where does a ray go that comes in parallel to the axis?
+a) straight on
+b) back to the object
+c) through the focus
+A: c
+Why: So the focus is defined.
+
+Q: How does the ray through the centre of the lens go on?
+a) straight, without bending
+b) through F
+c) parallel to the axis
+A: a
+Why: There both faces are nearly parallel.
+
+Q: How many rays does one need at least to find the image of a point?
+A: 2
+Why: Where they cross, there it is.
+[/exercise]
+# 3. Walk with the object towards the lens
+The image depends only on **where the object stands**. Let it walk slowly from far away towards the lens:
+| object | image | like in |
+| very far | at F, tiny point | telescope, eye, burning glass |
+| beyond 2F | between F and 2F, real, inverted, **smaller** | camera, eye |
+| at 2F | at 2F, real, inverted, **same size** | copying machine |
+| between F and 2F | beyond 2F, real, inverted, **larger** | projector, microscope |
+| at F | none: rays go out parallel | torch, searchlight |
+| inside F | on the same side, **virtual, upright, larger** | magnifying glass |
+[picture: lens-walk | Far away: small. Near: large. Inside F: suddenly upright. | Three small ray diagrams: object beyond 2F with a small inverted image, between F and 2F with a large inverted image, inside F with a large upright virtual image]
+**Two rules to remember:** real images of a single lens are always **inverted**, virtual ones always **upright**. And: the *nearer* the object comes to F, the further away and the larger the real image.
+
+**Inside F:** the rays spread out behind the lens and never meet. But your eye follows them back in a straight line, and sees a large upright picture behind the lens. There is nothing there: *virtual*. In the drawing dashed lines lead back.
+
+**The diverging lens** makes it easy: always virtual, upright, **smaller**, wherever the object stands.
+
+> Think of: a dancer in front of a magic mirror. From far away she sees a tiny dancer upside down. She comes closer, and the other one grows. At F the other one fills the whole world and is gone. One step further: there she is again, huge, and standing on her feet.
+
+> Stop and think: a film projector throws a large picture on the wall. How must the film be put in?
+Answer: **Upside down**: the lens turns it round again.
+[exercise]
+Q: An object stands at 2F. What is its image like?
+a) larger and upright
+b) the same size and inverted
+c) smaller and virtual
+A: b
+Why: At 2F on the other side.
+
+Q: Where must a beetle be for a magnifying glass to show it upright and large?
+a) between the lens and F
+b) far beyond 2F
+c) exactly at 2F
+A: a
+Why: Then the image is virtual and upright.
+
+Q: What kind of image does a diverging lens always make?
+a) real and large
+b) real and inverted
+c) virtual, upright and smaller
+A: c
+Why: Wherever the object stands.
+[/exercise]
+# 4. Calculating: lens formula and magnification
+= frac{1}{f} = frac{1}{u} + frac{1}{v}
+u: object to lens. v: image to lens. f: focal length. All in the same unit.
+**To find v:** 1/v = 1/f − 1/u.
+
+> Example: f = 10 cm, u = 30 cm.
+1. frac{1}{v} = frac{1}{10} − frac{1}{30} = frac{3}{30} − frac{1}{30} = frac{2}{30}
+2. v = 30 ÷ 2 = **15 cm**
+[picture: lens-formula | u in front, v behind, f up to the focus. | A lens with the object 30 cm in front, the image 15 cm behind and F at 10 cm]
+> Careful: at the end you have **1/v**, not v! Turn the fraction over. This forgotten step is the most expensive one in the whole topic.
+
+**Magnification:**
+= m = frac{height of image}{height of object} = frac{v}{u}
+In the example: 15 ÷ 30 = **0.5**: half as large.
+
+**If v comes out negative:** then the image is **virtual**, on the same side as the object.
+> Example: f = 10 cm, u = 5 cm: 1/v = 1/10 − 1/5 = −1/10. v = **−10 cm**. Virtual. m = 10 ÷ 5 = **2 times**. A magnifying glass!
+
+**Diverging lens:** put in f as a **negative** number.
+
+**The power of a lens** in dioptres:
+= P = frac{1}{f} (f in **metres**)
+f = 0.5 m → **2 D**. f = 25 cm = 0.25 m → **4 D**. Diverging: −. Two lenses together: add the powers.
+
+> Think of: a seesaw of distances. f is fixed. If u gets larger, v must get smaller, and the other way round, so that the sum of the two fractions always stays the same.
+
+> Try it: f = 20 cm, u = 60 cm. Find v and m.
+Answer: 1/20 − 1/60 = 2/60, v = **30 cm**. m = 30 ÷ 60 = **0.5**.
+[exercise]
+Q: f = 12 cm and u = 36 cm. What is v, in cm?
+A: 18 cm
+Why: 1/12 − 1/36 = 2/36.
+
+Q: u = 10 cm and v = 40 cm. What is the magnification?
+A: 4
+Why: 40 ÷ 10.
+
+Q: What is the power of a lens with f = 20 cm, in D?
+A: 5
+Why: 1 ÷ 0.2.
+[/exercise]
+# 5. Camera, magnifying glass, projector
+**Camera:** the object is far beyond 2F. So the image is real, inverted, small: on the film or the sensor.
+- *Focusing:* the lens is moved **to and fro**. Near object: lens further out.
+- *Aperture:* the hole, large or small: how much light.
+- *Shutter:* how long the light comes in. For a running footballer very short, or the picture is blurred.
+
+**Magnifying glass:** object inside F. **Projector:** object just outside F.
+
+**Microscope:** two converging lenses. The first one (*objective*) makes an enlarged real image, the second one (*eyepiece*) is the magnifying glass with which one looks at it. **Telescope:** a large lens with a long f catches the light of the star, and again an eyepiece.
+[picture: lens-camera | Lens, aperture, shutter, sensor. | A camera cut open with lens, aperture and sensor; rays from a tree make a small inverted picture]
+> Real life: At Queen Elizabeth Central Hospital in Blantyre, and in many small clinics as well, somebody sits at a microscope and looks for malaria parasites in drops of blood. Each one is a few thousandths of a millimetre large. Without two pieces of bent glass nobody would know why the child has a fever.
+
+> Imagine: your phone camera is you, in a dark room with only one small window. On the wall opposite, upside down, you see the whole street in colour. This really happens: a room with a small hole is called *camera obscura*, "dark room". From this the camera has its name.
+
+> Stop and think: why does one need a larger aperture or a longer time for a photo in the evening?
+Answer: Little light comes from the object. The sensor needs a certain **amount** of light: larger hole or longer open.
+[exercise]
+Q: How does a camera focus on a near object?
+a) The lens gets fatter
+b) The lens is moved away from the sensor
+c) The flash goes on
+A: b
+Why: Near object: larger v.
+
+Q: What does the aperture control?
+a) the amount of light
+b) the colour
+c) the weight
+A: a
+Why: A hole that can be large or small.
+
+Q: Where does the slide stand in a projector?
+a) far beyond 2F
+b) inside F
+c) between F and 2F
+A: c
+Why: So the image is real and enlarged.
+[/exercise]
+# 6. Your eye, spectacles, and a whole question
+| camera | eye |
+| lens of glass | lens, soft and elastic, and the cornea |
+| aperture | iris with the pupil |
+| film, sensor | **retina** |
+| lens moves to and fro | lens becomes **fatter or thinner** |
+| shutter | eyelids (and the brain) |
+
+**Accommodation:** far away: the lens is thin. Near: the ciliary muscles make it **fat**. The image on the retina is real, small and *inverted*. The brain turns it round.
+
+**Short sight (myopia):** sees near things clearly, far ones blurred. The eyeball is too long: the image falls **in front of** the retina. Help: a **diverging** lens.
+**Long sight (hypermetropia):** sees far things clearly, near ones blurred. The eyeball is too short: **behind** the retina. Help: a **converging** lens.
+**Old sight (presbyopia):** the lens has become stiff; like long sight for reading.
+[picture: lens-sight | Short sight: diverging lens. Long sight: converging lens. | Two eyes: rays meeting in front of the retina and corrected by a concave lens; rays meeting behind the retina and corrected by a convex lens]
+## Slowly, once more: an exam question
+**An object of 4 cm stands 15 cm in front of a converging lens with f = 10 cm. (a) Calculate the place and the size of the image. (b) Describe the image. (c) Check it with a drawing. (d) The object is pushed to 6 cm. What changes?**
+
+(a) I write down: f = 10, u = 15, v = ?
+1/v = 1/10 − 1/15. Common denominator 30: 3/30 − 2/30 = **1/30**. Turn over: v = **30 cm**.
+m = 30 ÷ 15 = **2**. Size: 2 × 4 = **8 cm**.
+
+(b) v is positive, so behind the lens: **real**. Real means **inverted**. m = 2: **larger**. It stands beyond 2F (20 cm), and the object between F and 2F: fits my table ✓.
+
+(c) Scale: 1 cm in the exercise book for 5 cm along the axis, and 1 cm for 2 cm in height. Object at 3 cm, F at 2 cm, image to be expected at 6 cm. Ray 1: parallel, and then through F. Ray 2: through the centre. They cross 6 cm behind the lens, 4 cm below the axis. ✓ (Height and length may have *different* scales. But write them down!)
+
+(d) 6 is less than 10: **inside F**. I already know: virtual, upright, larger. Calculation: 1/10 − 1/6 = 3/30 − 5/30 = −2/30, v = **−15 cm**. m = 15 ÷ 6 = **2.5**. So a magnifying glass.
+
+First think in the table, then calculate, then compare. Three ways, one answer: so you are sure.
+
+> Think of: a tailor who takes in a dress that is too wide with a seam, and lets out one that is too tight. Spectacles do not heal the eye. They take the light "in" or "out", until it fits the retina.
+
+> Stop and think: a pupil in the last row copies nonsense from the board, but reads their book without trouble. What do you suspect, and what would you do?
+Answer: **Short sight.** Let them sit in front, tell them kindly, and see that the eyes are tested. It has nothing to do with being lazy.
+[exercise]
+Q: Where is the image made in the eye?
+a) on the iris
+b) on the pupil
+c) on the retina
+A: c
+Why: It is the screen of the eye.
+
+Q: Which lens helps with short sight?
+a) a diverging lens
+b) a converging lens
+c) a flat glass
+A: a
+Why: It spreads the rays a little before they enter the eye.
+
+Q: How does the eye focus on near things?
+a) The lens moves forwards
+b) The lens becomes fatter
+c) The pupil turns
+A: b
+Why: The ciliary muscles do it.
+[/exercise]
+# Practical: Measure the focal length of a lens
+Two ways: a quick one for a first guess, and an exact one with a graph. Examiners like the second one.
+## What you want to find out
+What is the focal length of this converging lens?
+## Keep safe
+- Never look at the sun or at a bright lamp through the lens.
+- Do not leave the lens lying in the sun: danger of fire.
+- Candle: tie back hair, and keep paper away. Hold the lens at its edge.
+## What you need
+- a converging lens (f between 10 cm and 20 cm) with a holder or a lump of clay
+- a white card as a screen, a metre rule
+- a candle, or a lamp behind a card with a cross cut out
+
+**No laboratory?** A lens from reading spectacles (+2 to +4; the number is its power: +4 means f = 25 cm), or from an old torch or camera. Clay from the river holds lens, card and candle. Work in a darkened room or in the evening.
+## What you do
+**Quick way:** hold the lens so that it throws the picture of a **far** tree or window on the card. Distance lens to card = about **f**.
+
+**Exact way:**
+1. Put candle, lens and screen in one line on the metre rule, all at the same height.
+2. Object distance u = 3 × your first f. Move the screen until the image is **sharp**. Measure v.
+3. Repeat with five other values of u, always greater than f.
+4. For each, calculate 1/u, 1/v, and the sum.
+5. Look at the image each time: upright? larger?
+[picture: lens-bench | Candle, lens and screen in one line. | A metre rule with a candle, a lens and a screen with a small inverted flame; u and v marked]
+## What you write down
+| u in cm | v in cm | 1/u | 1/v | 1/f | f in cm |
+| 60.0 | 20.1 | 0.0167 | 0.0498 | 0.0665 | 15.0 |
+| 45.0 | 22.4 | 0.0222 | 0.0446 | 0.0668 | 15.0 |
+| 30.0 | 30.2 | 0.0333 | 0.0331 | 0.0664 | 15.1 |
+| 25.0 | 37.3 | 0.0400 | 0.0268 | 0.0668 | 15.0 |
+| 20.0 | 60.5 | 0.0500 | 0.0165 | 0.0665 | 15.0 |
+
+(Example numbers.)
+## What it tells you
+- 1/u + 1/v is always nearly the same: the lens formula holds. Mean: f = **15 cm**.
+- In the graph of 1/v (up) against 1/u (along) the line cuts both axes at **1/f**.
+- At u = 30 cm = 2f: v = 30 cm, and the image is as large as the object.
+## What can go wrong
+- **"Sharp" is hard to judge:** go beyond it and back, and take the middle.
+- **Not on one line:** the image sits slantingly or is missing.
+- **Too bright:** the image is hardly to be seen. Darken the room.
+- **u smaller than f:** you can search for an image for hours. It is virtual.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| 1/v = 2/30, so v = 2/30 | turn over: **15** | 1/v is not v |
+| half the lens, half the image | whole, but dimmer | each part makes all of it |
+| power with f in cm | f in **metres** | dioptre = 1/m |
+| long sight: diverging lens | **converging** | the image lies behind the retina |
+| eye focuses by moving the lens | it changes its **shape** | the camera moves it |
+| virtual images on a screen | cannot be caught | the rays do not meet |
+# Where you will meet it
+- **On noses:** spectacles.
+- **In the clinic:** microscope.
+- **In the phone:** camera and flash.
+- **At the cinema:** projector.
+- **In the grass:** a bottle that starts a fire: pick it up!
+# In short
+- Converging: thick, together. Diverging: thin, apart.
+- Three rays: parallel → F; centre → straight; F → parallel.
+- Far: small and inverted. Between F and 2F: large and inverted. Inside F: large, upright, virtual.
+- 1/f = 1/u + 1/v; m = v/u; P = 1/f in metres.
+- Short sight: diverging. Long sight: converging.
+
+Now put a drop of water on a clear plastic bag over a newspaper, and show somebody the oldest magnifying glass in the world.
+[end exercise]
+Q: Which lens brings parallel rays together?
+a) a diverging lens
+b) a window pane
+c) a converging lens
+A: c
+Why: In the focus.
+
+Q: f = 15 cm and u = 30 cm. What is v, in cm?
+A: 30 cm
+Why: The object is at 2F.
+
+Q: f = 8 cm and u = 24 cm. What is v, in cm?
+A: 12 cm
+Why: 1/8 − 1/24 = 2/24.
+
+Q: An object of 3 cm has an image of 12 cm. What is the magnification?
+A: 4
+Why: 12 ÷ 3.
+
+Q: What is the power of a lens with f = 0.1 m, in D?
+A: 10
+Why: 1 ÷ 0.1.
+
+Q: How does one see that an image is real?
+a) It can be caught on a screen
+b) It is always large
+c) It is always upright
+A: a
+Why: The rays really meet there.
+
+Q: Which part of the eye does the work of the aperture?
+a) the retina
+b) the iris
+c) the optic nerve
+A: b
+Why: It makes the pupil large or small.
+
+Q: Spectacles have a power of −2 D. What does the person suffer from?
+a) long sight
+b) nothing
+c) short sight
+A: c
+Why: Minus means diverging.
+
+Q: The object stands exactly at F. Where is the image?
+a) nowhere, the rays go out parallel
+b) at 2F
+c) on the lens
+A: a
+Why: As in a torch.
+
+Q: What is the image in a camera like?
+a) virtual and upright
+b) real, inverted and smaller
+c) real, upright and larger
+A: b
+Why: The object is far beyond 2F.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Think first in the table, then calculate.
+
+Q: What does one call the point where parallel rays meet behind a converging lens?
+a) the centre
+b) the focus
+c) the pole
+A: b
+Why: F.
+
+Q: f = 20 cm and u = 30 cm. What is v, in cm?
+A: 60 cm
+Why: 1/20 − 1/30 = 1/60.
+
+Q: And how large is the magnification?
+A: 2
+Why: 60 ÷ 30.
+
+Q: u = 12 cm and v = 6 cm. What is f, in cm?
+A: 4 cm
+Why: 1/12 + 2/12 = 3/12.
+
+Q: A lens has a power of 2.5 D. What is its focal length, in cm?
+A: 40 cm
+Why: 1 ÷ 2.5 = 0.4 m.
+
+Q: The lower half of a lens is covered. What happens to the image on the screen?
+a) It gets dimmer, but stays whole
+b) The upper half is missing
+c) It turns round
+A: a
+Why: The rest of the lens still makes the whole image.
+
+Q: Which ray is NOT bent by the lens?
+a) the one parallel to the axis
+b) the one through F
+c) the one through the centre
+A: c
+Why: There both faces are nearly parallel.
+
+Q: A stamp lies 4 cm from a lens with f = 8 cm. What does one see?
+a) a small inverted image
+b) a large upright image
+c) no image at all
+A: b
+Why: Inside F: a magnifying glass.
+
+Q: How many times as large is this stamp seen?
+A: 2
+Why: 1/v = 1/8 − 1/4 = −1/8; 8 ÷ 4.
+
+Q: Where does the image fall in a short-sighted eye that looks at a far tree?
+a) in front of the retina
+b) behind the retina
+c) exactly on the retina
+A: a
+Why: The eyeball is too long.
+
+Q: Which lens has the shortest focal length?
+a) a thin one of 1 D
+b) a medium one of 5 D
+c) a fat one of 20 D
+A: c
+Why: 1/20 m = 5 cm.
+
+Q: How many converging lenses has a simple microscope?
+A: 2
+Why: Objective and eyepiece.
+[/quiz]
+[assignment]
+Instructions: Draw with a ruler and a sharp pencil, to scale, and with arrows on the rays. Total: 44 marks.
+
+Q: Draw ray diagrams for a converging lens with f = 3 cm a) for an object 9 cm away, b) for one 4.5 cm away, c) for one 2 cm away. Describe each image with four words. [12]
+Paper: grid
+A: a) Right rays (2), image 4.5 cm behind the lens: real, inverted, smaller (2). b) Right rays (2), image 9 cm behind: real, inverted, larger (2). c) Right rays with dashed lines back (2), image 6 cm on the same side: virtual, upright, larger (2).
+
+Q: An object of 2 cm stands 25 cm in front of a converging lens with f = 20 cm. a) Calculate the place of the image. b) Calculate its size. c) Describe it. d) In which machine is this used? [8]
+A: a) 1/20 − 1/25 = 1/100 (2), v = 100 cm (1). b) m = 4 (1), 8 cm (1). c) Real, inverted, larger (2). d) Projector (1).
+
+Q: a) Compare the eye and the camera: three things that are alike, two that differ. b) Explain how the eye sees first a far bird and then a book clearly. [9]
+A: a) Converging lens, controlled light, real inverted image on a light-sensitive layer (3); focusing by shape against moving, retina against film or sensor, or eyelid against shutter (2). b) Far: the lens is thin (1), near: the ciliary muscles (1) make it fatter (1), so the image stays sharp on the retina (1).
+
+Q: a) Draw a short-sighted eye with the rays from a far object, and then the help by spectacles. b) Somebody can see clearly only up to 50 cm. Which power do the spectacles need so that far things become clear? (f = −0.5 m) c) Why do many people from 45 on need reading spectacles? [9]
+Paper: blank
+A: a) Rays meet in front of the retina (2), diverging lens (1), now they meet on it (1). b) P = 1 ÷ (−0.5) (1) = −2 D (1). c) The lens becomes stiff (1) and cannot get fat enough any more (1), so the near image falls behind the retina (1).
+
+Q: Talk to two older people **in your family or neighbourhood** about their eyes (ask politely first). a) What can they see well, what badly? b) What do you suspect, and which lens would help? c) Where is the nearest place for an eye test, and what would you tell somebody who is ashamed of spectacles? [6]
+A: a) True answers (1). b) A fitting guess such as old sight with a converging lens, or cataract, which needs a doctor (2). c) A real place such as a district hospital or an eye clinic (1), and a kind, sensible answer: spectacles are a tool, seeing well means safety and learning (2).
+[/assignment]
+[practical questions]
+Instructions: Answer as in the practical paper. Total: 35 marks.
+
+Q: In an experiment with a converging lens: u = 20, 25, 30, 40, 60 cm; v = 59, 38, 30, 24, 20 cm. a) Make a table with 1/u and 1/v. b) Plot 1/v (up) against 1/u (along). c) Read off 1/f on both axes and find f. d) At which u is the image as large as the object? [16]
+Paper: grid
+A: a) 1/u: 0.050, 0.040, 0.033, 0.025, 0.017; 1/v: 0.017, 0.026, 0.033, 0.042, 0.050 (4). b) Axes with units (2), scale (1), points (3), straight falling line (1). c) About 0.067 on both axes (2), f = 15 cm (1). d) At 30 cm (1), as there u = v (1).
+
+Q: You have a lens, a metre rule, a white card and a window with a view of a far tree. a) Describe how you find the focal length roughly. b) Why must the tree be far away? c) The lens of a pair of reading spectacles carries "+3". What value of f do you expect? [9]
+A: a) Hold the lens between window and card (1), move it until the tree is sharp on the card (1), measure the distance from lens to card (1), repeat and take the mean (1). b) Only then do its rays arrive nearly parallel (1) and meet in the focus (1). c) 1 ÷ 3 (1) = 0.33 m (1) = 33 cm (1).
+
+Q: A learner finds no sharp image on the screen. a) Name three possible reasons and what you would change each time. b) How do you find the sharpest place as exactly as possible? c) How would you find out without touching it whether a lens is converging or diverging? [10]
+A: a) Object inside F: move it further away (2); not on one line or at one height: line up candle, lens and screen (2); room too bright: darken it (2). b) Move the screen past the sharp place from both sides (1) and take the middle of both readings (1). c) Look through it at print: larger means converging, smaller means diverging (2).
+[/practical questions]

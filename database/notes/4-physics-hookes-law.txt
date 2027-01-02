@@ -262,6 +262,41 @@ c) at the point zero
 A: a
 Why: A triangle: half of base times height.
 [/exercise]
+# Practical: Measure the spring constant
+One of the most frequent practicals in the whole examination. It needs a spring, some loads and a ruler, and it gives you a table, a graph and a gradient: all that an examiner likes.
+## What you want to find out
+Does the spring obey Hooke's law, and what is its spring constant k?
+## Keep safe
+- A spring that jumps off can hit the eye. Keep your face away from it, and load it gently.
+- Put a folded sack or a box of sand below, so that falling loads do not hit toes.
+- Clamp the stand to the table, or lay a heavy stone on its foot.
+## What you need
+- a spring, a stand with a clamp, a hanger with equal loads of 100 g (1 N each)
+- a ruler with millimetres, a pin as a pointer, a little clay
+
+**No laboratory?** Take the spring from an old bed or a ball pen, or a strip of bicycle tube (it follows the law only roughly: say so in your report). Hang it on a nail in a doorpost. For loads fill small plastic bags with 100 ml of water each: that is 100 g, so 1 N. Measure the water with a syringe or a marked bottle.
+## What you do
+1. Hang up the spring. Fix the pin at its lower end with clay, so that it points to the ruler.
+2. Read the pointer without a load. Your eye must be **level** with the pin.
+3. Hang on 1 N. Wait until nothing swings any more. Read.
+4. Go on in steps of 1 N, up to 6 or 7 N.
+5. Take the loads off again one by one, and read each time **on the way back**. If the two readings agree, the elastic limit was not passed.
+6. Work out each extension: reading minus the **first** reading.
+## What you write down
+| load in N | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
+| pointer in cm | 12.0 | 14.1 | 16.0 | 18.0 | 20.1 | 22.0 | 24.9 |
+| extension in cm | 0 | 2.1 | 4.0 | 6.0 | 8.1 | 10.0 | 12.9 |
+
+(Example numbers.) Draw the graph: load up, extension along.
+## What it tells you
+- Up to 5 N the points lie on a straight line through the origin: Hooke's law holds.
+- k is the gradient of the straight part: 5 N ÷ 10 cm = **0.5 N/cm = 50 N/m**.
+- At 6 N the point lies off the line: the elastic limit has been passed, or nearly so.
+## What can go wrong
+- **Extension from the last reading** instead of from the first one. Always subtract the *first*.
+- **Parallax:** who looks from above or from below reads wrongly.
+- **Swinging:** hold it still gently, and wait.
+- **Overloaded:** the spring stays long, and is spoilt for the next group.
 # Mistakes to watch for
 | ✗ Wrong | ✓ Right | Why |
 | extension = new length | new length **− natural length** | how much has it grown? |
@@ -343,3 +378,99 @@ c) The air is heavy
 A: a
 Why: The elastic limit was passed, and it did not come back.
 [/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Look at the units before you calculate.
+
+Q: A spring grows from 9 cm to 15 cm. What is its extension, in cm?
+A: 6
+Why: 15 − 9.
+
+Q: 8 N stretch a spring by 4 cm. How far do 6 N stretch it, in cm?
+A: 3
+Why: 2 N for each centimetre.
+
+Q: A spring has k = 300 N/m. What force stretches it by 0.05 m, in N?
+A: 15 N
+Why: 300 × 0.05.
+
+Q: 400 g stretch a spring by 8 cm. What is k, in N/cm?
+A: 0.5
+Why: 400 g are 4 N, and 4 ÷ 8 = 0.5.
+
+Q: How many N/m are 2.5 N/cm?
+A: 250
+Why: One metre has 100 cm.
+
+Q: A spring is overloaded and the load is taken off. What does one see?
+a) It is shorter than before
+b) It stays longer than before
+c) It is exactly as long as before
+A: b
+Why: The elastic limit was passed.
+
+Q: Two equal springs with k = 6 N/cm hang one below the other. What is k of the pair, in N/cm?
+A: 3
+Why: In series it is half.
+
+Q: The same springs hang side by side. What is k of the pair now, in N/cm?
+A: 12
+Why: In parallel it is double.
+
+Q: A catapult is pulled back 0.3 m, with 60 N at the end. What energy is stored, in J?
+A: 9 J
+Why: ½ × 60 × 0.3.
+
+Q: What does the gradient of a graph with the load up and the extension along show?
+a) the spring constant
+b) the mass of the spring
+c) its natural length
+A: a
+Why: Force divided by extension.
+
+Q: Which of these behaves in a plastic way?
+a) a ruler bent slightly
+b) the string of a guitar
+c) wet clay
+A: c
+Why: It keeps its new shape.
+
+Q: Why does one read the pointer with the eye level with it?
+a) to keep the spring quiet
+b) so that the reading is not shifted (parallax)
+c) to see the colour
+A: b
+Why: From above or below one reads a wrong mark.
+[/quiz]
+[assignment]
+Instructions: Show each step and give units. Take g = 10 N/kg. Total: 42 marks.
+
+Q: a) State Hooke's law in full. b) A spring of 14 cm carries 6 N and is then 18 cm long. Find k in N/cm and in N/m. c) How long is it with 9 N? d) Which load makes it 21 cm long? [9]
+A: a) The extension is proportional to the load (1) as long as the elastic limit is not passed (1). b) Extension 4 cm (1), 1.5 N/cm (1) = 150 N/m (1). c) 9 ÷ 1.5 = 6 cm (1), 20 cm long (1). d) 7 cm × 1.5 (1) = 10.5 N (1).
+
+Q: Loads and lengths of a spring: 0 N: 10.0 cm; 2 N: 11.5; 4 N: 13.0; 6 N: 14.5; 8 N: 16.0; 10 N: 18.5 cm. a) Make a table of the extensions. b) Draw the graph with the load up. c) Find k. d) Mark where the elastic limit lies, and explain. [12]
+Paper: grid
+A: a) 0, 1.5, 3.0, 4.5, 6.0, 8.5 cm (2). b) Axes with units (2), scale (1), points (2), straight line that bends at the end (1). c) 8 ÷ 6 (1) = 1.33 N/cm (1). d) Between 8 N and 10 N (1), as the last point lies off the line (1).
+
+Q: Two springs with k = 5 N/cm each carry 20 N. Find how far the load sinks a) with one spring alone, b) with both in series, c) with both in parallel. d) Which arrangement would you take under an oxcart? Why? [8]
+A: a) 20 ÷ 5 (1) = 4 cm (1). b) Each 4 cm (1), together 8 cm (1). c) Each carries 10 N (1), 2 cm (1). d) Parallel (1), as they share the load and are stiffer (1).
+
+Q: A spring has k = 400 N/m. a) Calculate the energy that is stored when it is stretched by 5 cm. b) It throws up a stone of 20 g with all this energy. How high does it fly? c) Why is the true height smaller? [7]
+A: a) 0.05 m (1), ½ × 400 × 0.0025 (1) = 0.5 J (1). b) 0.5 = 0.02 × 10 × h (1), h = 2.5 m (1). c) Air resistance (1), and a part heats the spring or moves the spring itself (1).
+
+Q: Search for elastic things **in your home and on your way to school**. a) Name five of them, and say what each does. b) Choose one and describe what would happen if its elastic limit were passed. [6]
+A: a) Five true examples with their task, such as mattress, clothes peg, bicycle saddle, rubber band, door spring (4). b) It stays stretched or bent (1) and no longer does its work, or breaks (1).
+[/assignment]
+[practical questions]
+Instructions: Answer as in the practical paper. Total: 32 marks.
+
+Q: A learner reads the pointer on a spring: load 0, 1, 2, 3, 4, 5 N; pointer 8.0, 10.4, 13.1, 15.5, 18.0, 20.5 cm. a) Make a table of the extensions. b) Plot the load (up) against the extension (along). c) Find the spring constant from the gradient, in N/m. d) An unknown stone brings the pointer to 14.0 cm. Find its weight and its mass. [15]
+Paper: grid
+A: a) 0, 2.4, 5.1, 7.5, 10.0, 12.5 cm (3). b) Axes with units (2), scale (1), points (2), best straight line (1). c) Two far points used (1), 0.4 N/cm (1) = 40 N/m (1). d) Extension 6.0 cm (1), 2.4 N (1), 240 g (1).
+
+Q: You are given a spring, a stand, a ruler, a hanger and six loads of 100 g. a) Draw the set-up. b) Write the steps, so that another learner could do it. c) How do you find out whether the elastic limit was passed? [10]
+Paper: blank
+A: a) Stand, spring, loads, ruler beside it, pointer (3). b) Read without a load (1), add the loads one by one (1), wait and read at eye level (1), subtract the first reading (1), plot load against extension (1). c) Take the loads off again (1): the pointer must return to the first reading (1).
+
+Q: A learner has hung a strip of bicycle tube in place of a spring: 1 N: 2 cm; 2 N: 5 cm; 3 N: 9 cm; 4 N: 12 cm; 5 N: 14 cm. a) Does the rubber obey Hooke's law? Prove it with numbers. b) On the way back it is longer with each load than before. What does this show? c) Name two things that make such a measurement more exact. [7]
+A: a) No (1): 1 ÷ 2 = 0.5, but 3 ÷ 9 = 0.33 N/cm (1), so the extension is not proportional to the load (1). b) It does not return fully (1), a part of the energy has become heat or it was stretched for good (1). c) Pointer and eye level, wait until it rests, repeat and take the mean: any two (2).
+[/practical questions]

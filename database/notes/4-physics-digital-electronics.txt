@@ -1,0 +1,518 @@
+Title: Yes or no, 1 or 0: introduction to digital electronics
+Topic: Introduction to digital electronics
+Summary: Your phone can only do one thing: tell 1 from 0. But it does it billions of times a second. We meet the small parts that switch, build gates that decide (AND, OR, NOT, NAND), and design an alarm for the house.
+Objectives:
+- Tell digital signals from analogue ones
+- Explain what diode, LED, LDR, thermistor and transistor do
+- Write the truth tables of AND, OR, NOT, NAND and NOR
+- Find the output of several gates together
+- Choose the right gates for a problem in everyday life
+===
+# Why this matters to you
+At dusk the street lamp goes on, and nobody pressed a switch. The solar lamp in front of the clinic does the same. The phone locks itself when you put it to your ear. The cash machine lets out money only if the card **and** the number are right.
+
+Who decides this? No person. Small parts made of sand (silicon!) decide, and they know only two answers: **yes** or **no**, **1** or **0**.
+
+- **At work:** whoever can repair solar lamps, phones and chargers never lacks customers.
+- **At home:** an alarm that rings when the door opens at night costs little, if you build it yourself.
+- **In the exam:** truth tables are the surest marks in the whole paper. One only has to work slowly.
+[picture: digi-lamp | Day: off. Night: on. Nobody presses a switch. | A solar street lamp by day with the lamp off, and by night with the lamp on]
+# Before we start
+## What is this topic about?
+> Imagine: a strict guard at a gate. There are only two states for him: the gate is open, or it is shut. Nothing in between. He has a rule: "I open only if you have a ticket AND your name is on the list." He does not think. He only checks the rule, each time in exactly the same way. Such a guard is a **gate** in electronics. It is even called that.
+
+## What you need from before
+- Current flows only in a closed circuit.
+- Resistance: large resistance, small current.
+- Voltage is shared in a series circuit: the larger resistance gets more.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| analogue | can have any value, like the height of water |
+| digital | only two values: 0 or 1 |
+| input, output | what goes in, what comes out |
+| logic gate | a circuit that decides by a rule |
+| truth table | a list of all cases with their result |
+| diode | a one-way street for current |
+| transistor | a switch without moving parts |
+| LDR, thermistor | resistors that feel light, or heat |
+# 1. Ramp or stairs: analogue and digital
+A **ramp**: you can stand at any height. This is **analogue**. Examples: the needle of a speedometer, the height of mercury in a thermometer, your voice.
+
+**Stairs**: you stand on the first step or on the second one, never in between. With only two steps we have **digital**: **0** (low, off, no, about 0 V) or **1** (high, on, yes, for example 5 V).
+[picture: digi-signals | Analogue: any value. Digital: only 0 or 1. | Left a smooth wave, right a signal that jumps between 0 and 1]
+**Why does one want only two values?** Because then one can hardly go wrong. On a long wire noise comes in: 5 V become 4.3 V. For an analogue signal this is a mistake. The digital one says: "4.3 is clearly more *high* than *low*, so 1." And it is as good as new.
+
+**How can one write a number with 0 and 1?** Each place counts twice as much as the one to its right: 8, 4, 2, 1.
+= 1011 = 8 + 0 + 2 + 1 = 11
+This is the **binary** system. One place is called a **bit**, eight are a **byte**. Every picture, every song, every message in your phone is a long row of such bits.
+
+> Think of: a game of questions: "I think of a number from 0 to 15." You may only ask for yes or no. Is it 8 or more? … With four questions you always get it. Four bits!
+
+> Stop and think: a dim lamp can be made brighter with a turning knob. Is the knob analogue or digital? And a light switch?
+Answer: The knob is **analogue** (every value is possible), the light switch **digital** (on or off).
+[exercise]
+Q: Which one is digital?
+a) the level of water in a well
+b) a door that is either locked or open
+c) the temperature outside
+A: b
+Why: Only two states.
+
+Q: Which number is 101 in the binary system?
+A: 5
+Why: 4 + 0 + 1.
+
+Q: Why is a digital signal less disturbed by noise?
+a) A small change still reads as 0 or 1
+b) It is louder
+c) It needs no wire
+A: a
+Why: 4.3 V still counts as 1.
+[/exercise]
+# 2. The diode: a one-way street
+A **diode** lets current through in **one** direction only: with the arrow of its symbol. The other way round it blocks.
+[picture: digi-diode | With the arrow: the lamp is on. Against it: off. | Two circuits with cell, diode and lamp: forward and lit, reversed and dark]
+**What for?**
+- **Rectifying:** turning a.c. into d.c. One diode lets through only the upper halves of the wave (half-wave). Four diodes in a *bridge* turn the lower halves up (full-wave). A capacitor then smooths the humps. Exactly this is in your phone charger.
+- **Protection:** if somebody puts the battery in the wrong way round, a diode keeps the harm away.
+- **LED** (light-emitting diode): it shines when the current flows with the arrow. It needs hardly any energy. But it must always have a **resistor in series**, or it burns out at once.
+
+> Example: An LED needs 2 V and 0.02 A, and the battery has 6 V. Which resistor?
+1. Voltage left over: 6 − 2 = 4 V
+2. R = 4 ÷ 0.02 = **200 Ω**
+
+> Imagine: the valves in your heart, or the one in a bicycle tyre. Air in: yes. Air out: no. Nobody has to stand there and watch. Nature and technology had the same idea.
+
+> Stop and think: an LED does not light up, although the battery is full. What do you try first?
+Answer: Turn it **round**. The longer leg belongs to +.
+[exercise]
+Q: What does a diode do?
+a) It makes current larger
+b) It lets current through in one direction only
+c) It stores charge
+A: b
+Why: A one-way street.
+
+Q: An LED needs 2 V and 0.01 A from a 5 V supply. What resistor does it need, in Ω?
+A: 300
+Why: 3 ÷ 0.01.
+
+Q: How many diodes are in a bridge rectifier?
+A: 4
+Why: Two lead at a time.
+[/exercise]
+# 3. Eyes, skin, and a switch that touches nothing
+**LDR** (light-dependent resistor): the eye. In **bright** light its resistance is small (some hundred Ω), in the **dark** very large (a million Ω).
+**Thermistor:** the skin. **Hot**: small resistance. **Cold**: large.
+
+**The transistor** has three legs: **base** (b), **collector** (c), **emitter** (e). A **tiny** current into the base switches on a **large** one from collector to emitter. No spring, no contact, nothing wears out. And it switches millions of times a second.
+- No base current → off (0).
+- Base current (about 0.6 V at the base) → on (1).
+It is also an **amplifier**: a small change at the base makes a large one at the collector. So the weak voice at the microphone becomes loud in the loudspeaker.
+
+**The street lamp, step by step:** a resistor R and an LDR in series share the 6 V of the battery. The base is joined to the middle.
+[picture: digi-night | Dark: the LDR gets most of the voltage, the transistor switches on. | A circuit with a resistor above an LDR, a transistor and a lamp]
+1. **Day:** the LDR has little resistance, so it gets only little voltage. The base stays below 0.6 V. Off.
+2. **Night:** its resistance is huge. It gets nearly the whole voltage. Base current flows. **On.**
+
+Put the LDR *above* and the resistor below: now it rings in the light (an alarm in a drawer). Put a thermistor there: a fire alarm.
+
+> Think of: the small lever at the great gate of a dam. One finger on the lever, and tons of water move. The water does not come from the finger. The finger only says: now. So the base speaks to the transistor.
+
+> Stop and think: why must the LDR of a street lamp not sit where the light of the lamp falls on it?
+Answer: The lamp would go on, light up the LDR, think it is day, go off, think it is night … It would **flicker** all night long.
+[exercise]
+Q: What does the resistance of an LDR do in the dark?
+a) It becomes zero
+b) It stays the same
+c) It becomes very large
+A: c
+Why: In light it is small.
+
+Q: Which leg of the transistor switches it on?
+a) the base
+b) the collector
+c) the emitter
+A: a
+Why: A tiny current there is enough.
+
+Q: Which part belongs into a fire alarm?
+a) an LDR
+b) a thermistor
+c) a loudspeaker alone
+A: b
+Why: It feels heat.
+[/exercise]
+# 4. Three gates that decide
+A **logic gate** has one or two inputs (A, B) and one output (Q). It follows one rule. The rule is written as a **truth table**: all cases, without leaving one out. With two inputs there are always **four**: 00, 01, 10, 11.
+
+**AND:** 1 only if A **and** B are 1. (Two switches in **series**.)
+**OR:** 1 if at least **one** is 1. (Two switches in **parallel**.)
+**NOT:** turns it round: 1 becomes 0, 0 becomes 1.
+[picture: digi-gates | AND: flat back. OR: curved back. NOT: triangle with a small ring. | The symbols of AND, OR and NOT with inputs A and B and output Q]
+| A | B | A AND B | A OR B |
+| 0 | 0 | 0 | 0 |
+| 0 | 1 | 0 | 1 |
+| 1 | 0 | 0 | 1 |
+| 1 | 1 | 1 | 1 |
+
+| A | NOT A |
+| 0 | 1 |
+| 1 | 0 |
+
+[picture: digi-switches | In series: both must be closed. In parallel: one is enough. | Two circuits with two switches and a lamp, in series and in parallel]
+**From life:**
+- AND: money from the machine: card *and* number. Maize grows: rain *and* seed.
+- OR: a bus with two bell buttons. The bell rings if the one or the other is pressed.
+- NOT: the light in the fridge: door *not* shut, lamp on.
+
+> Careful: in everyday speech "or" often means "one of the two, but not both". In logic OR is also 1 if **both** are 1.
+
+> Imagine: a mother with two rules. "You may go if you have washed up AND done your homework." And: "You get sugar if you help your father OR your grandmother." Who helps both gets it too, of course.
+
+> Stop and think: how many lines does the truth table of a gate with **three** inputs have?
+Answer: **8**: each input doubles it: 2 × 2 × 2.
+[exercise]
+Q: The inputs of an AND gate are 0 and 1. What is the output?
+A: 0
+Why: Both must be 1.
+
+Q: The inputs of an OR gate are 1 and 1. What is the output?
+A: 1
+Why: At least one is 1.
+
+Q: Two switches in series work like …
+a) an OR gate
+b) a NOT gate
+c) an AND gate
+A: c
+Why: Both must be closed.
+[/exercise]
+# 5. NAND and NOR, and gates in a chain
+Put a NOT behind an AND: you get **NAND** (NOT-AND). Behind an OR: **NOR**. In the symbol a small **ring** at the output says: turned round.
+| A | B | NAND | NOR |
+| 0 | 0 | 1 | 1 |
+| 0 | 1 | 1 | 0 |
+| 1 | 0 | 1 | 0 |
+| 1 | 1 | 0 | 0 |
+
+In words: NAND is 0 only if **both** are 1. NOR is 1 only if **both** are 0.
+
+**Why is NAND so famous?** From NANDs alone one can build *all* the others. Join both inputs: NOT. NAND and behind it such a NOT: AND. So a factory needs to make one kind only.
+
+**Several gates:** never in your head. Make a column for each place in between.
+> Example: Q = (NOT A) AND B.
+| A | B | NOT A | Q |
+| 0 | 0 | 1 | 0 |
+| 0 | 1 | 1 | 1 |
+| 1 | 0 | 0 | 0 |
+| 1 | 1 | 0 | 0 |
+So Q is 1 in a single case: A = 0 and B = 1.
+[picture: digi-chain | Write down each place in between. | Input A goes through a NOT gate, then with input B into an AND gate; the place between is marked C]
+> Think of: a bucket chain at a fire. Each one only takes from the left and gives to the right, by a simple rule. Nobody sees the whole. But together they put out a house. In a phone chip billions of gates stand in such chains.
+
+> Try it: A = 1, B = 0. First A OR B, and then a NOT. What comes out?
+Answer: 1 OR 0 = 1. NOT 1 = **0**. (Together this is a NOR.)
+[exercise]
+Q: The inputs of a NAND gate are 1 and 1. What is the output?
+A: 0
+Why: AND gives 1, turned round 0.
+
+Q: Which gate is 1 only if both inputs are 0?
+a) AND
+b) NOR
+c) NAND
+A: b
+Why: NOT-OR.
+
+Q: Both inputs of a NAND gate are joined together. Which gate is this?
+a) a NOT gate
+b) an OR gate
+c) an AND gate
+A: a
+Why: 0 gives 1, and 1 gives 0.
+[/exercise]
+# 6. Design something yourself
+**Three parts in every system:** input (sensor) → process (gates, transistor) → output (lamp, bell, motor).
+**Four steps from a wish to a circuit:**
+1. Write the wish as one sentence with *and, or, not*.
+2. Say what 1 means for each input.
+3. Write the truth table.
+4. Draw the gates.
+[picture: digi-system | Every clever machine has these three parts. | Three boxes joined by arrows: sensor, gates, lamp or bell]
+## Slowly, once more: an exam question
+**A shopkeeper in Lilongwe wants an alarm. It shall ring when the main switch is on, and when the door is opened or the window is opened. Design it.**
+
+Sentence first, and I underline the small words in my mind: switch **AND** (door **OR** window).
+
+What is 1? S = 1: main switch on. D = 1: door open. W = 1: window open. Output R = 1: it rings. (Write this down! Without it nobody knows what your table means.)
+
+Three inputs, so 8 lines. I count up in binary: 000, 001, 010, 011, 100, 101, 110, 111. So I cannot forget any.
+
+| S | D | W | D OR W | R |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 1 | 1 | 0 |
+| 0 | 1 | 0 | 1 | 0 |
+| 0 | 1 | 1 | 1 | 0 |
+| 1 | 0 | 0 | 0 | 0 |
+| 1 | 0 | 1 | 1 | 1 |
+| 1 | 1 | 0 | 1 | 1 |
+| 1 | 1 | 1 | 1 | 1 |
+
+Does it fit what I want? During the day (S = 0) the customers go in and out, and it is silent ✓. At night (S = 1) all is shut: silent ✓. A thief opens anything: it rings ✓.
+
+Drawing: D and W into an **OR**. Its output together with S into an **AND**. Its output to the bell.
+
+Look at what has happened: a wish in everyday language has become a machine. All computers were made in this way, one sentence after the other.
+[picture: digi-alarm | Door OR window, AND the switch: the bell rings. | D and W go into an OR gate, its output and S into an AND gate, and then to a bell]
+> Real life: A minibus warns with a buzzer when the engine runs AND the driver's belt is NOT fastened. In some fields along the Shire, pumps switch themselves on when the soil is dry AND the tank is NOT empty. Both are two gates, together cheaper than a bottle of cooking oil.
+
+> Imagine: you are to explain to a machine how your mother cooks nsima. "When it boils AND the flour is ready …" You will soon notice how many *ands, ors and nots* she does in her head without thinking about it.
+
+> Stop and think: a lamp shall go on when it is dark AND somebody walks past. The LDR circuit gives 1 in the **light**. Which extra gate do you need?
+Answer: A **NOT** behind the LDR circuit, so that dark becomes 1. Then AND with the movement sensor.
+[exercise]
+Q: A machine may run only if the cover is shut AND the button is pressed. Cover shut = 1, button pressed = 1. Which gate?
+a) OR
+b) AND
+c) NOT
+A: b
+Why: Both must be true.
+
+Q: In the alarm above, S = 1, D = 0 and W = 0. What is R?
+A: 0
+Why: Nothing has been opened.
+
+Q: Which part of a street lamp system is the input?
+a) the LDR
+b) the lamp
+c) the battery
+A: a
+Why: It is the sensor.
+[/exercise]
+# Practical: Build gates from switches, and a lamp that fears the dark
+You need no expensive chips. Two home-made switches and a bulb show AND and OR. And with five parts you build a night light.
+## What you want to find out
+Do switches in series and in parallel follow the truth tables of AND and OR, and how does an LDR switch a lamp?
+## Keep safe
+- Only cells (up to 6 V or 9 V), **never** the mains.
+- An LED always with its resistor.
+- Transistors become hot if they are joined wrongly. If something smells: take off the battery.
+## What you need
+- a battery of 6 V, a bulb or an LED with 330 Ω, two switches, leads
+- for the night light: a transistor (such as BC548), an LDR, a resistor of 10 kΩ, one of 1 kΩ
+
+**No laboratory?** Switches: two drawing pins in a piece of wood and a paper clip. Bulb and cells from a torch. An LDR and a transistor sit in broken solar lamps: ask at the phone repair stall for dead boards.
+## What you do
+1. Battery, switch A, switch B and lamp all in **one** ring (series).
+2. Try all **four** cases: 00, 01, 10, 11. Write down lamp on = 1, off = 0.
+3. Now A and B **side by side** (parallel). Again four cases.
+4. Night light: 10 kΩ from + to the base point, the LDR from there to −. Base over 1 kΩ. Lamp between + and the collector, emitter to −.
+5. Cover the LDR with your hand. Then take the hand away. Write down what happens.
+## What you write down
+| A | B | series | parallel |
+| 0 | 0 | 0 | 0 |
+| 0 | 1 | 0 | 1 |
+| 1 | 0 | 0 | 1 |
+| 1 | 1 | 1 | 1 |
+
+LDR covered: lamp on. LDR in the light: lamp off.
+## What it tells you
+- Series = **AND**. Parallel = **OR**.
+- In the dark the LDR has a large resistance and gets a large share of the voltage. This switches the transistor on.
+- The sensor needs only a tiny current; the transistor switches the larger one of the lamp.
+## What can go wrong
+- **LED the wrong way round:** it stays dark. Turn it.
+- **Legs of the transistor mixed up:** look them up on the drawing of this type.
+- **Lamp never goes off:** take a smaller resistor for the LDR branch, or make it brighter.
+- **Loose contacts:** the most frequent fault. Press each joint while you watch the lamp.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| OR is 0 if both are 1 | **1** | at least one |
+| LDR: large resistance in light | in the **dark** | light sets charges free |
+| LED without a resistor | always with one | otherwise it burns out |
+| leaving out a line of the table | 2 inputs: 4, 3 inputs: 8 | count in binary |
+| NAND = both 0 gives 0 | 0 **only** at 1, 1 | turned-round AND |
+| not saying what 1 means | write it down first | otherwise nobody can read it |
+# Where you will meet it
+- **On the road:** street lamps, traffic lights.
+- **At home:** charger, solar lamp, remote control.
+- **In your pocket:** billions of gates.
+- **In the clinic:** thermometer with numbers, alarm of the vaccine fridge.
+- **At the cash machine:** card AND number.
+# In short
+- Digital: only 0 and 1.
+- Diode: one way. LED: shines, needs a resistor.
+- LDR: dark = large resistance. Thermistor: hot = small.
+- Transistor: a tiny base current switches a large one.
+- AND: both. OR: at least one. NOT: turned round. NAND, NOR: with NOT behind.
+- Wish → sentence → what is 1? → table → gates.
+
+Now find three rules in your home with *and*, *or*, *not*, and tell them to somebody as truth tables.
+[end exercise]
+Q: Which two values does a digital signal have?
+a) 0 and 1
+b) 1 and 10
+c) all between 0 and 1
+A: a
+Why: Low and high.
+
+Q: Which number is 1100 in the binary system?
+A: 12
+Why: 8 + 4.
+
+Q: The input of a NOT gate is 0. What is its output?
+A: 1
+Why: Turned round.
+
+Q: Which part turns a.c. into d.c.?
+a) a transistor
+b) an LDR
+c) a diode
+A: c
+Why: It lets through one direction only.
+
+Q: What is the output of a NAND gate with 0 and 1?
+A: 1
+Why: It is 0 only at 1 and 1.
+
+Q: What can a tiny current at the base of a transistor do?
+a) make light
+b) switch on a larger current
+c) charge the battery
+A: b
+Why: From collector to emitter.
+
+Q: Two switches in parallel work like …
+a) an OR gate
+b) an AND gate
+c) a NAND gate
+A: a
+Why: One is enough.
+
+Q: How many lines has a truth table for three inputs?
+A: 8
+Why: 2 × 2 × 2.
+
+Q: What happens in the night light when the LDR gets light?
+a) Its resistance grows and the lamp goes on
+b) Nothing
+c) Its resistance falls and the lamp goes off
+A: c
+Why: The base gets too little voltage.
+
+Q: Why does an LED need a resistor in series?
+a) for its colour
+b) to keep the current small
+c) to turn the current round
+A: b
+Why: Otherwise it burns out.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Write down a truth table whenever you are not quite sure.
+
+Q: Which one is analogue?
+a) a light switch
+b) the needle of a speedometer
+c) a coin showing heads or tails
+A: b
+Why: It can stand at any value.
+
+Q: Write 9 in the binary system. Type it without spaces.
+A: 1001
+Why: 8 + 1.
+
+Q: How many bits has a byte?
+A: 8
+Why: Eight places.
+
+Q: The inputs of an OR gate are 0 and 1. What is the output?
+A: 1
+Why: One is enough.
+
+Q: The inputs of a NOR gate are 0 and 1. What is the output?
+A: 0
+Why: OR gives 1, turned round 0.
+
+Q: A = 1 goes through a NOT, and then with B = 1 into an OR. What comes out?
+A: 1
+Why: NOT 1 = 0; 0 OR 1 = 1.
+
+Q: Which part feels the temperature?
+a) the thermistor
+b) the LDR
+c) the diode
+A: a
+Why: Hot: small resistance.
+
+Q: An LED (2 V, 0.02 A) is joined to 12 V. What resistor is needed, in Ω?
+A: 500
+Why: 10 ÷ 0.02.
+
+Q: What shows a small ring at the output of a gate symbol?
+a) The gate is broken
+b) The output is always 1
+c) The output is turned round
+A: c
+Why: NAND, NOR, NOT.
+
+Q: A machine shall stop if it is too hot or if the red button is pressed. Which gate?
+a) AND
+b) OR
+c) NOT
+A: b
+Why: One of them is enough.
+
+Q: Which three parts does every electronic system have?
+a) base, collector, emitter
+b) diode, lamp, coil
+c) input, process, output
+A: c
+Why: Sensor, decision, action.
+
+Q: The voltage of a digital 1 falls from 5 V to 4.2 V on a long wire. How is it read?
+a) as 1
+b) as 0
+c) as 4.2
+A: a
+Why: It is still clearly high.
+[/quiz]
+[assignment]
+Instructions: For each design, say first what 1 means. Total: 42 marks.
+
+Q: Draw the symbols of AND, OR, NOT and NAND, and write the truth table of each one. [10]
+Paper: blank
+A: Four right symbols (4). AND: 0, 0, 0, 1; OR: 0, 1, 1, 1; NAND: 1, 1, 1, 0 (2 each, together 5 with one mark off for an error). NOT: 0 gives 1, 1 gives 0 (1).
+
+Q: Write the complete truth table of Q = (A OR B) AND (NOT B). To which single input is Q equal to 1? [8]
+A: Column A OR B: 0, 1, 1, 1 (2). Column NOT B: 1, 0, 1, 0 (2). Q: 0, 0, 1, 0 (2). Q is 1 only for A = 1 and B = 0 (2).
+
+Q: a) Draw the circuit of a lamp that goes on in the dark, with battery, resistor, LDR, transistor and lamp. b) Explain step by step why it goes on at dusk. c) What do you change so that it goes on in the light? [10]
+Paper: blank
+A: a) Resistor and LDR in series across the battery (1), base joined between them (1), lamp at the collector (1), emitter to minus (1). b) In the dark the resistance of the LDR grows (1), it gets a larger share of the voltage (1), base current flows (1), the transistor switches the lamp on (1). c) Change over the LDR and the resistor (2).
+
+Q: The pump of a garden shall run when the soil is dry and when the well is not empty. The soil sensor gives 1 when the soil is wet. The well sensor gives 1 when there is water. a) Write the rule as a sentence with logic words. b) Write the truth table. c) Draw the gates. [8]
+Paper: blank
+A: a) Pump = (NOT wet) AND water (2). b) wet, water: 0, 0 gives 0; 0, 1 gives 1; 1, 0 gives 0; 1, 1 gives 0 (4). c) A NOT at the soil sensor, then an AND with the well sensor (2).
+
+Q: Think of something **in your home, school or village** that could switch itself on or off. a) Describe what it should do and why this would help. b) Which sensors does it need? c) Write the rule with and, or, not. [6]
+A: a) A sensible idea with its use (2). b) Fitting sensors, such as LDR, thermistor or a switch at the door (2). c) A right rule with logic words (2).
+[/assignment]
+[practical questions]
+Instructions: Answer as in the practical paper. Total: 30 marks.
+
+Q: A learner measures the resistance of an LDR at different distances from a lamp: 10 cm: 0.4 kΩ; 20 cm: 1.0; 30 cm: 1.9; 40 cm: 3.0; 50 cm: 4.3 kΩ. a) Draw the graph of the resistance against the distance. b) Read off the resistance at 35 cm. c) What does the graph say about light and resistance? d) Name two things that would falsify the readings. [12]
+Paper: grid
+A: a) Axes with units (2), scale (1), points (2), smooth curve (1). b) About 2.4 kΩ (1). c) Further away it is darker (1) and the resistance is larger (1). d) Daylight from the window, a shadow of the hand, a lamp that gets weaker, a wrong angle: any two (3).
+
+Q: You have a battery, a bulb, two switches and leads. a) Draw a circuit for AND and one for OR. b) Describe how you test them, and show the table of results. [10]
+Paper: blank
+A: a) Switches in series with bulb and battery (2), switches in parallel (2). b) Try all four positions 00, 01, 10, 11 (2), note bulb on as 1 and off as 0 (1). AND: 0, 0, 0, 1 (1). OR: 0, 1, 1, 1 (1). Repeat to check loose contacts (1).
+
+Q: A learner has built a night light, but the lamp never goes on. a) Name three possible faults and how to test each one. b) After the repair it goes on already in the afternoon. What can be changed? [8]
+A: a) LED or transistor joined the wrong way round: compare with the drawing and turn it (2); battery empty or loose contact: test with a bulb, press the joints (2); LDR not really dark: cover it with the hand (2). b) Take a larger resistor in the branch with the LDR (1), so that the base reaches its voltage only when it is darker (1).
+[/practical questions]

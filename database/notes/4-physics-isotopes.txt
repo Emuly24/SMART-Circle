@@ -1,0 +1,499 @@
+Title: Brothers with the same name: isotopes
+Topic: Isotopes
+Summary: Two carbon atoms, as like as twins, and yet one is heavier and will one day fall apart. We count protons and neutrons, calculate relative atomic masses, and see how these uneven brothers heal people, test fields and tell the age of old bones.
+Objectives:
+- Say what protons, neutrons and electrons are, and where they sit
+- Use the mass number and the atomic number
+- Explain what isotopes are, and why they react in the same way
+- Calculate a relative atomic mass from the share of each isotope
+- Explain radioisotopes and their uses in hospital, field and factory
+- Explain how carbon-14 tells the age of old things
+===
+# Why this matters to you
+Near Karonga, in the north of Malawi, people who dig have found bones of animals that nobody has ever seen alive, and the jaw of an early human. How old? No one was there to write down the date. And yet researchers can say it. They ask the **atoms**.
+
+Another picture: a woman with a swelling at her neck gets a glass of water with a trace of **iodine-131**. An hour later a counter outside her neck shows the doctor how her thyroid works. Without a knife, without pain.
+
+Both work because atoms of the same element are **not all equally heavy**. There are heavier and lighter brothers. Some of them are restless, and give themselves away.
+
+In the exam this topic gives quiet, sure marks: a subtraction, a percentage, and two or three uses.
+[picture: isot-bone | How old? The atoms know it. | A dig with a bone and a question mark, beside it a counter and an atom]
+# Before we start
+## What is this topic about?
+> Imagine: twin brothers, the same face, the same voice, the same jokes. Only one carries two stones in his pocket, which nobody sees. In a talk you cannot tell them apart. Only when both stand on the **scales** do you notice it. Isotopes are such twins. The stones are called *neutrons*.
+
+## What you need from before
+- Matter is made of atoms; an element has atoms of one kind.
+- The periodic table with its numbers.
+- Per cent: 25% of 37 = 0.25 × 37.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| nucleus | the tiny heavy centre of an atom |
+| proton | heavy, positive (+) |
+| neutron | as heavy, without charge |
+| electron | very light, negative (−), outside |
+| atomic number Z | number of protons |
+| mass number A | protons + neutrons |
+| isotopes | atoms with the same Z but a different A |
+| radioisotope | an isotope that decays and sends out radiation |
+# 1. Counting in the atom
+| particle | place | charge | mass |
+| proton | nucleus | +1 | 1 |
+| neutron | nucleus | 0 | 1 |
+| electron | in shells | −1 | about 1/1840 |
+In an atom there are as many electrons as protons: outside it is neutral.
+
+**How empty an atom is!** If the nucleus were a maize grain in the middle of Kamuzu Stadium, the electrons would fly round outside the walls. In between: nothing.
+
+**The notation:** above the mass number A, below the atomic number Z, for instance ^{14}_{6}C. Or simply *carbon-14*.
+= neutrons = A − Z
+[picture: isot-count | Above minus below: the neutrons. | The symbol C with 14 above and 6 below, and a nucleus with 6 red protons and 8 grey neutrons]
+> Example: Chlorine-37, Z = 17. Protons 17, electrons 17, neutrons 37 − 17 = **20**.
+
+> Careful: the **larger** number is always the mass number. In some periodic tables it stands above, in others below. Do not learn the place, look for the larger one.
+
+> Think of: a family. The atomic number is the surname: it alone decides who you are. Six protons: *always* carbon. Seven: *always* nitrogen. Whoever gains a proton gets another name.
+
+> Stop and think: an atom has 11 protons, 12 neutrons and 10 electrons. What is it?
+Answer: 11 protons: **sodium**. Mass number 23. One electron is missing: an **ion**, Na^+.
+[exercise]
+Q: An atom has Z = 26 and A = 56. How many neutrons has it?
+A: 30
+Why: 56 − 26.
+
+Q: What decides which element an atom is?
+a) the number of neutrons
+b) the number of protons
+c) its temperature
+A: b
+Why: The atomic number.
+
+Q: An atom has 8 protons and 10 neutrons. What is its mass number?
+A: 18
+Why: 8 + 10.
+[/exercise]
+# 2. What isotopes are
+> Key idea: **Isotopes are atoms of the same element with the same number of protons, but a different number of neutrons.**
+*Isos topos* is Greek: "the same place". They all stand in the same box of the periodic table.
+
+**Hydrogen has three**, and each even has its own name:
+- ^{1}H: 1 proton, no neutron: ordinary hydrogen (99.98%)
+- ^{2}H: 1 proton, **1** neutron: *deuterium* ("heavy hydrogen")
+- ^{3}H: 1 proton, **2** neutrons: *tritium*, radioactive
+[picture: isot-hydrogen | One proton each time. Only the neutrons differ. | Three atoms with one electron each: nucleus with 1 proton; with 1 proton and 1 neutron; with 1 proton and 2 neutrons]
+**Other families:**
+| element | isotopes |
+| carbon (6) | C-12 (98.9%), C-13 (1.1%), C-14 (a trace, radioactive) |
+| chlorine (17) | Cl-35 (75%), Cl-37 (25%) |
+| uranium (92) | U-235 (0.7%), U-238 (99.3%) |
+| oxygen (8) | O-16, O-17, O-18 |
+
+> Imagine: a basket of eggs from the same hen. All eggs, the same shell, the same taste. But if you weigh them exactly, one has 52 g, another 55 g. Nobody would say: "This is not an egg." So nobody says of chlorine-37 that it is not chlorine.
+
+> Stop and think: two atoms have 14 nucleons each. One has 6 protons, the other 7. Are they isotopes?
+Answer: **No!** Different Z, so different elements: carbon-14 and nitrogen-14. Isotopes have the same *proton* number, not the same mass.
+[exercise]
+Q: What is different in the isotopes of an element?
+a) the number of neutrons
+b) the number of protons
+c) the number of electrons
+A: a
+Why: So their masses differ.
+
+Q: How many neutrons has uranium-238 (Z = 92)?
+A: 146
+Why: 238 − 92.
+
+Q: Which pair are isotopes?
+a) ^{14}_{6}C and ^{14}_{7}N
+b) ^{40}_{18}Ar and ^{40}_{20}Ca
+c) ^{16}_{8}O and ^{18}_{8}O
+A: c
+Why: The same Z.
+[/exercise]
+# 3. The same and not the same
+**Chemically the same.** In reactions only the **outer electrons** take part. Isotopes have the same number of them. So C-12 and C-14 burn in the same way, C-14 too becomes CO₂, and the leaf takes in both without noticing anything.
+
+**Physically a little different**, as the mass is different:
+- density, melting point and boiling point differ slightly. Heavy water (with deuterium) boils at 101.4 °C, and its ice **sinks** in ordinary water!
+- light molecules move a little faster (used to separate uranium);
+- and: some nuclei are **stable**, others not.
+[picture: isot-same | The electrons are the same, so the chemistry is the same. | Two carbon atoms with the same six electrons, one nucleus with 6 and one with 8 neutrons]
+**Why are some unstable?** In the nucleus the protons repel each other. Neutrons hold them together like glue. Too few or **too many** neutrons, and the nucleus is restless. At some time it throws something out (alpha, beta, gamma) and becomes another one. It is then a **radioisotope**.
+
+> Think of: a pile of oranges on the market. With the right number it stands. Put three more on top: for a while nothing happens, and then, nobody knows when, it rolls apart.
+
+> Stop and think: can one filter radioactive tritium water out of ordinary water with a chemical?
+Answer: **No.** Chemically both are water. This very thing makes it so difficult to clean up after a reactor accident.
+[exercise]
+Q: Why do isotopes react in the same way?
+a) They have the same mass
+b) They have the same number of electrons
+c) They have the same number of neutrons
+A: b
+Why: The outer electrons make the chemistry.
+
+Q: Which property can differ between isotopes?
+a) the density
+b) the atomic number
+c) the number of protons
+A: a
+Why: The mass is different.
+
+Q: What makes a nucleus unstable?
+a) cold
+b) light
+c) too many or too few neutrons
+A: c
+Why: Then the glue does not fit.
+[/exercise]
+# 4. Why chlorine weighs 35.5
+In the periodic table chlorine has 35.5. But there is no half neutron! The number is an **average** of very many atoms: three quarters weigh 35, one quarter weighs 37.
+= relative atomic mass = (share × mass) + (share × mass) + …
+> Example: Chlorine: 75% of 35, 25% of 37.
+1. 0.75 × 35 = 26.25
+2. 0.25 × 37 = 9.25
+3. Together: **35.5**
+[picture: isot-average | Three of 35 and one of 37: on average 35.5. | Four chlorine atoms in a row, three marked 35 and one 37, on a scale that shows 142, and 142 divided by 4]
+**A simple way without per cent:** take 4 atoms: 35 + 35 + 35 + 37 = 142. Divide by 4: 35.5 ✓.
+
+**The other way round** (a harder question):
+> Example: Copper has Cu-63 and Cu-65, average 63.5. What is the share of Cu-65?
+1. Let x be the share of Cu-65. Then 1 − x is that of Cu-63.
+2. 63(1 − x) + 65x = 63.5
+3. 63 + 2x = 63.5, x = 0.25: **25%**
+
+**A quick check:** the average always lies nearer to the **more frequent** one. 35.5 is nearer to 35 ✓.
+
+> Imagine: in a class three learners are 16 years old and one is 20. The average age is 17. Nobody *is* 17! And so no chlorine atom weighs 35.5.
+
+> Try it: an element has 80% of mass 11 and 20% of mass 10. What is the average?
+Answer: 0.8 × 11 + 0.2 × 10 = 8.8 + 2 = **10.8** (boron).
+[exercise]
+Q: 50% of the atoms have mass 79 and 50% mass 81. What is the average?
+A: 80
+Why: Exactly in the middle (bromine).
+
+Q: 90% have mass 20 and 10% mass 22. What is the average?
+A: 20.2
+Why: 18 + 2.2.
+
+Q: The average of two isotopes 6 and 7 is 6.9. Which one is more frequent?
+a) 6
+b) both equally
+c) 7
+A: c
+Why: The average lies nearer to it (lithium).
+[/exercise]
+# 5. Restless brothers at work
+One makes use of two things: the radiation can be **seen from outside** with a counter (tracer), and it can **destroy cells**.
+| isotope | radiation | use |
+| cobalt-60 | gamma | kills cancer; sterilises syringes |
+| iodine-131 | beta, gamma | tests and heals the thyroid |
+| technetium-99m | gamma | pictures of heart, bones, kidneys |
+| phosphorus-32 | beta | shows where fertiliser goes in the plant |
+| carbon-14 | beta | age of wood, bones, cloth |
+| americium-241 | alpha | smoke detector |
+| uranium-235 | – | fuel in reactors |
+[picture: isot-uses | Seen from outside, or used as a weapon against cells. | Four small pictures: a counter at a neck, a maize plant with a counter at the leaf, a pipe with a leak and a counter above, a smoke detector]
+**In the field:** a little P-32 in the fertiliser. After a day one holds a counter to the leaves: how much has the plant taken up? Near the stem or further away? So researchers find out where a bag of fertiliser is best used.
+**In the factory:** a tracer in a pipe shows the **leak** without digging up the whole road. And the thickness of paper or metal sheet: more beta rays come through, so too thin.
+
+**Which one does one choose?** For use *in the body*: **short** half-life (gone soon), gamma rather than alpha (gets out of the body, harms less). For a machine: **long** half-life, so that it need not be changed each week.
+
+> Real life: The National Cancer Centre in Lilongwe was built so that people with cancer no longer have to travel abroad for radiation treatment. Rays are aimed from many sides at the tumour. Each single beam is weak, but where all cross, the sick cells die.
+
+> Think of: a bell on the neck of one goat. You see nothing in the bush, but you hear where the whole herd is. A tracer is this bell on one atom among millions.
+
+> Stop and think: why does one not take an alpha source as a tracer in the body?
+Answer: Alpha rays do not get **out** of the body, so the counter would show nothing. And inside they do the **greatest** harm.
+[exercise]
+Q: Which isotope tests the thyroid?
+a) uranium-235
+b) iodine-131
+c) chlorine-37
+A: b
+Why: The thyroid collects iodine.
+
+Q: Why should a tracer in the body have a short half-life?
+a) so that the radiation is soon gone
+b) so that it is cheaper
+c) so that it tastes better
+A: a
+Why: Less harm to the patient.
+
+Q: How does one find a leak in an underground pipe?
+a) with a magnet
+b) with chlorine-35
+c) with a radioactive tracer and a counter above the ground
+A: c
+Why: Where it leaks, the counter shows more.
+[/exercise]
+# 6. The clock in the bone, and a whole question
+High up in the air cosmic rays make C-14 out of nitrogen all the time. It becomes CO₂, plants take it in, animals eat the plants. So **everything that lives** has the same small share of C-14.
+
+When it **dies**, nothing new comes in. The C-14 that is there decays. After **5,700 years** half is left, after 11,400 a quarter, after 17,100 an eighth.
+[picture: isot-clock | From death on the clock runs: half after each 5,700 years. | A living tree with many dots; then wood with half, a quarter and an eighth of the dots at 5,700, 11,400 and 17,100 years]
+So one measures how much is left, and counts the halvings.
+- Works for: wood, bones, cloth, charcoal: all that once lived.
+- Does **not** work for: stone, metal, and things older than about 50,000 years (too little left).
+For rocks and the very old bones of Karonga one uses *uranium* or *potassium-40* in the layers of rock round them, with half-lives of many millions of years.
+
+## Slowly, once more: an exam question
+**(a) Carbon-14 has the atomic number 6. How many protons, neutrons and electrons are in the atom? (b) It sends out a beta particle. What does it become? (c) Fresh wood gives 16 counts a minute for each gram. A wooden mask gives 2 counts. How old is the wood? (d) Why does this not tell exactly when the mask was carved?**
+
+(a) Protons 6, electrons 6, neutrons 14 − 6 = **8**. Three numbers, three marks, one subtraction.
+
+(b) Beta: a neutron becomes a proton and throws out an electron. So the mass stays **14**, the protons become **7**. Which element has 7? **Nitrogen**. So C-14 goes back to where it came from: a lovely circle.
+
+(c) I do not search for a formula. I halve: 16 → 8 → 4 → 2. Count the **arrows**, not the numbers: **3**. 3 × 5,700 = **17,100 years**.
+
+(d) What does the clock measure? The time since the **tree died**, not since somebody picked up the knife. Old wood may have been carved much later. So: the mask is *at most* as old as this.
+
+The last part is not a calculation at all. It asks: have you understood when the clock *starts*? Such questions tell apart who has learnt by heart and who has thought.
+
+> Imagine: an hourglass that somebody turns over at the moment of death. As long as the tree lived, sand was always filled in from above. Now nobody fills it any more. Whoever finds the glass later looks at how much sand is left, and knows.
+
+> Stop and think: can one find out the age of a clay pot with carbon-14?
+Answer: Not of the clay itself: it never lived. But of the **soot** or remains of food on it: yes!
+[exercise]
+Q: The half-life of C-14 is 5,700 years. A bone has a quarter of its C-14 left. How old is it, in years?
+A: 11400
+Why: Two halvings.
+
+Q: What does carbon-14 become after a beta decay?
+a) nitrogen-14
+b) carbon-12
+c) oxygen-16
+A: a
+Why: One proton more, the same mass.
+
+Q: Which thing can NOT be dated with carbon-14?
+a) charcoal
+b) an iron hoe
+c) a piece of cloth
+A: b
+Why: Iron never lived.
+[/exercise]
+# Practical: Model isotopes with beans and decay with coins
+No radioactive material is needed, and yet you find the two most important ideas with your own hands: the average mass, and the half-life.
+## What you want to find out
+How does the relative atomic mass come about, and why does half decay in equal times, although each single atom decays by chance?
+## Keep safe
+- Do not throw coins or stones about: somebody may slip on them.
+- Count the beans back: no small child should swallow any.
+- Real sources are touched only by trained people, with tongs.
+## What you need
+- two kinds of beans of different mass, 30 and 10 pieces
+- a balance, a bag
+- 100 coins, or flat stones with a mark on one side, a box
+
+**No laboratory?** Instead of a balance use a ruler on a pencil as a beam, and compare. Instead of coins take 100 maize grains with a dot of ink on one side, or bottle tops: open side up = decayed.
+## What you do
+1. Weigh 10 light beans, and work out the mass of one. The same with the heavy ones.
+2. Mix 30 light and 10 heavy ones (75% and 25%). Weigh all 40, and divide by 40.
+3. Compare with the calculation: 0.75 × light + 0.25 × heavy.
+4. Put 100 coins into the box, shake, and tip them out.
+5. All **heads** have decayed: take them away. Count the rest. Shake again.
+6. Go on until fewer than 5 are left. Repeat the whole thing once, or add up with another group.
+[picture: isot-coins | With each throw about half disappears. | A falling graph with bars 100, 52, 27, 12, 7 and 3 and some coins beside it]
+## What you write down
+| throw | 0 | 1 | 2 | 3 | 4 | 5 |
+| coins left | 100 | 52 | 27 | 12 | 7 | 3 |
+
+(Example numbers.) Draw a graph: throws along, coins left up.
+## What it tells you
+- The average mass lies between both, nearer to the more frequent kind, and no single bean has it.
+- With each throw about **half** disappears: one throw = one half-life.
+- No one can say *which* coin is next. But for many it is quite regular. So it is with atoms.
+## What can go wrong
+- **Too few coins:** chance has a great effect. Add up the results of several groups.
+- **Coins that stand or overlap:** throw these again.
+- **Bean masses very different among themselves:** sort out broken ones.
+- **Line drawn from point to point:** draw *one* smooth curve.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| isotopes have different protons | different **neutrons** | otherwise another element |
+| same mass number = isotopes | same **atomic** number | C-14 and N-14 are not |
+| Cl has half a neutron | 35.5 is an average | of many atoms |
+| all isotopes are radioactive | many are stable | C-12, O-16 |
+| 3 halvings for a quarter | **2** | count the arrows |
+| C-14 dates stones | only what once lived | it came in with the food |
+# Where you will meet it
+- **In Chemistry:** the crooked numbers of the periodic table.
+- **In the hospital:** thyroid, heart, cancer.
+- **In the field:** fertiliser research.
+- **In the museum at Karonga:** the age of bones.
+- **On the ceiling:** some smoke detectors.
+# In short
+- Neutrons = A − Z.
+- Isotopes: same protons, different neutrons. Same chemistry, different mass.
+- Relative atomic mass: share × mass, added up.
+- Radioisotopes: tracers, treatment, sterilising, thickness, age.
+- In the body: short half-life, gamma.
+- C-14: half after 5,700 years, for what once lived.
+
+Now tell somebody at home the story of the twins with the stones in the pocket, and let them guess how one finds out which is which.
+[end exercise]
+Q: What do isotopes of an element have in common?
+a) the number of neutrons
+b) the mass number
+c) the number of protons
+A: c
+Why: So they are the same element.
+
+Q: How many neutrons has cobalt-60 (Z = 27)?
+A: 33
+Why: 60 − 27.
+
+Q: How many neutrons has deuterium?
+A: 1
+Why: Mass 2, one proton.
+
+Q: An atom has 17 protons and 18 neutrons. What is its mass number?
+A: 35
+Why: Chlorine-35.
+
+Q: An element has 60% of mass 69 and 40% of mass 71. What is the relative atomic mass?
+A: 69.8
+Why: 41.4 + 28.4.
+
+Q: Why is the relative atomic mass of chlorine not a whole number?
+a) It is an average of two isotopes
+b) Chlorine has half a proton
+c) The scales are not exact
+A: a
+Why: 75% of 35 and 25% of 37.
+
+Q: What is cobalt-60 used for?
+a) for dating wood
+b) for killing cancer cells
+c) for colouring glass
+A: b
+Why: With its gamma rays.
+
+Q: How much of the C-14 is left after 17,100 years? As a fraction like 1/2: ___
+A: 1/8
+Why: Three halvings.
+
+Q: Which property is the same for C-12 and C-14?
+a) mass
+b) stability
+c) the way in which they burn
+A: c
+Why: The same electrons.
+
+Q: What is put into fertiliser to follow its way?
+a) phosphorus-32
+b) uranium-238
+c) carbon-12
+A: a
+Why: It sends out beta rays that one can count.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Look for the larger number first: that is the mass.
+
+Q: How many neutrons has iodine-131 (Z = 53)?
+A: 78
+Why: 131 − 53.
+
+Q: How many electrons has an atom of iodine-131?
+A: 53
+Why: As many as protons.
+
+Q: An atom has 20 protons and 20 neutrons, another one 20 protons and 24 neutrons. What are they?
+a) two different elements
+b) ions
+c) isotopes of calcium
+A: c
+Why: The same Z.
+
+Q: Which particle can be added without changing the element?
+a) a neutron
+b) a proton
+c) neither of them
+A: a
+Why: Z stays the same.
+
+Q: 25% of an element have mass 65 and 75% mass 63. What is the relative atomic mass?
+A: 63.5
+Why: 16.25 + 47.25: copper.
+
+Q: The average of isotopes 24 and 26 is 24.5. What is the share of mass 26, in per cent?
+A: 25
+Why: 24 + 2x = 24.5.
+
+Q: What is a radioisotope?
+a) an isotope in a radio
+b) an isotope whose nucleus decays
+c) an isotope without neutrons
+A: b
+Why: It sends out radiation.
+
+Q: Which isotope is best for a picture of the heart: half-life …
+a) 6 hours, gamma
+b) 30 years, alpha
+c) 5,700 years, beta
+A: a
+Why: Gets out of the body and is soon gone.
+
+Q: Living wood gives 16 counts. Old wood gives 8. How old is it, in years?
+A: 5700
+Why: One halving.
+
+Q: Why does heavy water boil at a slightly higher temperature?
+a) It contains salt
+b) It is dirty
+c) Its molecules have a larger mass
+A: c
+Why: Deuterium in place of ordinary hydrogen.
+
+Q: More beta rays than usual come through a sheet of paper in the factory. What does this mean?
+a) The paper is too thick
+b) The paper is too thin
+c) The paper is wet
+A: b
+Why: Less material stops less.
+
+Q: When does the carbon-14 clock start?
+a) when the plant or animal dies
+b) when it is born
+c) when it is found
+A: a
+Why: From then on nothing new comes in.
+[/quiz]
+[assignment]
+Instructions: Show each calculation. Total: 42 marks.
+
+Q: Make a table with protons, neutrons and electrons for: ^{12}_{6}C, ^{14}_{6}C, ^{35}_{17}Cl, ^{37}_{17}Cl, ^{235}_{92}U, ^{238}_{92}U. Which are isotopes of each other? [9]
+A: C: 6, 6, 6 and 6, 8, 6 (2). Cl: 17, 18, 17 and 17, 20, 17 (2). U: 92, 143, 92 and 92, 146, 92 (2). Isotopes: the two of carbon, of chlorine and of uranium (3).
+
+Q: a) Define isotopes. b) Explain why isotopes have the same chemical properties. c) Name two physical properties that differ. d) Why are C-14 and N-14 not isotopes? [8]
+A: a) Atoms of the same element with the same number of protons (1) and different numbers of neutrons (1). b) The same number of electrons (1), which take part in reactions (1). c) Mass, density, boiling point or stability: any two (2). d) They have different numbers of protons, 6 and 7 (1), so they are different elements (1).
+
+Q: a) Magnesium has 79% of mass 24, 10% of mass 25 and 11% of mass 26. Calculate its relative atomic mass. b) Gallium has the isotopes 69 and 71, and an average of 69.8. Find the share of each one. [9]
+A: a) 18.96 + 2.5 + 2.86 (3) = 24.32 (1). b) 69(1 − x) + 71x = 69.8 (2), 2x = 0.8 (1), x = 0.4: 40% of mass 71 (1) and 60% of mass 69 (1).
+
+Q: a) Explain in your own words how the age of old wood is found with carbon-14. b) Charcoal from an old fireplace has an eighth of the C-14 of fresh wood. How old is it? c) Why can one not date a bone of two million years in this way? [9]
+A: a) Living things take in C-14 all the time (1), after death nothing new comes (1), it decays with a half-life of 5,700 years (1), the share that is left shows the time (1). b) Three halvings (1), 17,100 years (2). c) After so many halvings practically nothing is left to be measured (2).
+
+Q: A neighbour **in your village** has heard that radioactive substances are given to sick people, and is horrified. a) Write a short talk in which you explain it with the thyroid as the example. b) Name two rules by which doctors keep the harm small. c) Say honestly what the danger is. [7]
+A: a) The thyroid collects iodine (1), a trace of iodine-131 shows from outside how it works (1), no operation is needed (1). b) Very small amounts, short half-life, only when it is needed: any two (2). c) Radiation can harm cells and in rare cases lead to cancer (1), so the use must be greater than the risk (1).
+[/assignment]
+[practical questions]
+Instructions: Answer as in the practical paper. Total: 32 marks.
+
+Q: A group throws 200 coins and takes away the heads each time. Left: throw 0: 200; 1: 104; 2: 49; 3: 26; 4: 12; 5: 7. a) Draw the graph. b) After how many throws are 50 left? c) What does one throw stand for? d) Why are the numbers not exactly 100, 50, 25? [13]
+Paper: grid
+A: a) Axes with names (2), scale (1), points (3), smooth curve (1). b) About 2 throws (1), shown with lines on the graph (1). c) One half-life (1). d) Each coin falls by chance (1), only for very many the share is exactly a half (1), and 200 are few compared with atoms (1).
+
+Q: 10 light beans weigh 4.0 g, 10 heavy ones 6.0 g. A learner mixes 32 light and 8 heavy ones. a) What is the mass of one bean of each kind? b) Calculate the average mass in the mixture. c) The learner weighs 17.9 g for all 40. Does it fit? d) What does the experiment show about the periodic table? [10]
+A: a) 0.40 g and 0.60 g (2). b) 80% and 20% (1): 0.32 + 0.12 (1) = 0.44 g (1). c) 40 × 0.44 = 17.6 g (1), the difference of 0.3 g is small: beans are not all alike (1). d) The relative atomic mass is an average of the isotopes by their share (2), no single atom has to have it (1).
+
+Q: A technician is to find the leak in a water pipe under a road with a radioisotope. a) Describe how it is done. b) Which half-life and which kind of radiation would you choose? Give reasons. c) Name two rules of safety. [9]
+A: a) Put a small amount into the water (1), walk along the pipe with a counter (1), where much more is counted, water has gathered in the soil (1). b) Some hours to a few days: long enough to measure, soon gone (2); gamma or strong beta, as it must get through the soil (2). c) Keep away and work quickly, gloves and tongs, tell the people and do not let them drink it: any two (2).
+[/practical questions]
