@@ -1,0 +1,503 @@
+Title: The force that holds on: friction
+Topic: Frictional force
+Summary: Without friction you could not walk, write or tie a knot. With too much of it engines burn out and backs hurt. We learn where it comes from, how to calculate it with one small number, and how to make it larger or smaller as we need it.
+Objectives:
+- Explain where friction comes from and in which direction it acts
+- Tell static and kinetic friction apart
+- Use F = μR to find friction and the coefficient of friction
+- Combine friction with F = ma
+- Say how friction is made larger or smaller, with examples
+- Measure the coefficient of friction
+===
+# Why this matters to you
+In the rainy season the path to the borehole is red mud. With a full bucket on your head every step is an adventure. One foot slips, and the water, the bucket and you lie on the ground. What was missing? Only one thing: **friction**.
+
+In the same week Mr. Phiri pushes his bicycle with a bag of maize, and the back wheel squeaks and grinds. He sweats, and hardly gets on. What does he have too much of? **Friction**! Three drops of oil on the axle, and it runs.
+
+Friction is neither good nor bad. Whoever understands it can
+- **hold on:** shoes, tyres, brakes, belts;
+- **let go:** oil, wheels, ball bearings;
+- **calculate:** how hard must I push so that the cupboard moves?
+[picture: fric-two | Too little: you slip. Too much: you sweat. | Left a person slipping in mud with a bucket; right a wheel with an oil can]
+# Before we start
+## What is this topic about?
+> Imagine: push two hairbrushes into each other with their bristles, and then try to pull the one along the other. They catch. Every surface looks like this under a strong microscope, even glass: hills and valleys, which hook into each other. This hooking is friction.
+
+## What you need from before
+- Force in N; weight = mass × 10.
+- Resultant force and F = ma.
+- Balanced forces: steady speed or rest.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| friction | the force that acts against sliding |
+| normal reaction R | how strongly the two surfaces are pressed together |
+| static friction | holds a thing that is not yet moving |
+| limiting friction | the largest value of static friction |
+| kinetic (sliding) friction | acts while it is sliding |
+| coefficient of friction μ | a number for "how rough" the pair is |
+| lubricant | oil, grease, soap: something slippery between |
+# 1. Where does it come from, and where to?
+**Two causes:**
+1. **Roughness:** the small hills hook into each other.
+2. **Sticking:** where the tops touch, the particles of both surfaces attract each other.
+
+**Direction: always against the sliding.** Push a box to the right, and friction acts to the left. Pull it to the left, and it acts to the right.
+[picture: fric-zoom | Under the magnifying glass: hills and valleys. | A box on a table with a push to the right and friction to the left; a magnifying glass shows two rough surfaces hooked into each other]
+> Careful: friction is *against the sliding of the surfaces*, not always against the way you go! When you walk, your foot wants to slide **backwards**. Friction stops that, and so pushes you **forwards**. Without friction no step.
+
+**Friction makes heat.** Rub your hands: warm. Energy of motion becomes heat. So machines get hot, brakes too, and a match lights up. And friction **wears things out**: soles, tyres, axles.
+
+> Think of: two rows of people walking past each other in a narrow corridor, both with rucksacks. All the time something catches. Everybody gets slower, everybody gets hot, and here and there a strap tears. That is friction: slower, hotter, worn out.
+
+> Stop and think: you write with chalk on the board. Which role does friction play?
+Answer: It holds the chalk back, and **rubs off** small bits that stay on the board. On smooth glass you could write nothing.
+[exercise]
+Q: A box slides to the left. In which direction does friction act on it?
+a) to the left
+b) to the right
+c) upwards
+A: b
+Why: Always against the sliding.
+
+Q: What does friction turn energy of motion into?
+a) heat
+b) mass
+c) electricity
+A: a
+Why: Rub your hands.
+
+Q: Which force pushes you forwards when you walk?
+a) your weight
+b) air resistance
+c) friction from the ground
+A: c
+Why: It stops the foot from sliding backwards.
+[/exercise]
+# 2. First it holds, then it slides
+Push a heavy cupboard gently: nothing. Push harder: still nothing. Harder still: *suddenly* it goes, and then it is easier than before!
+
+What happened?
+1. Push 50 N: friction holds with **50 N**. It is just as large as needed.
+2. Push 120 N: friction holds with **120 N**.
+3. Push 200 N: this is the largest that it can do: **limiting friction**.
+4. It slides. Now only about 160 N are needed: **kinetic friction** is a little smaller.
+[picture: fric-graph | It grows with the push, up to a top; then it slides, and friction falls a little. | A graph of friction against the push: a slanting line up to a peak, then a lower level line]
+**Why is sliding easier than starting?** At rest the hills have time to sink into the valleys. While sliding they only jump over the tops.
+
+> Real life: A driver who stamps on the brake until the wheels lock slides: the tyre has only kinetic friction, and one cannot steer. If the wheels just still turn, static friction works, and that is larger. Modern cars do this by themselves (ABS). Everybody else brakes firmly, but not until it screams.
+
+> Imagine: a goat that does not want to go. You pull a little: it pulls back a little. You pull more: it pulls back more. At some moment it gives up, and then it trots along, and you need to pull only lightly. Static friction is a stubborn goat.
+
+> Stop and think: you push a box with 30 N, and it stands still. The limiting friction is 80 N. How large is friction now?
+Answer: **30 N**, not 80. At rest it is just as large as the push. 80 N is only what it *could* do.
+[exercise]
+Q: A cupboard is pushed with 90 N and does not move. How large is friction, in N?
+A: 90 N
+Why: Balanced: as large as the push.
+
+Q: What is larger for the same box?
+a) limiting static friction
+b) kinetic friction
+c) Both are always equal
+A: a
+Why: Starting is harder than keeping going.
+
+Q: A box slides with a steady speed when it is pushed with 45 N. How large is kinetic friction, in N?
+A: 45 N
+Why: Steady speed: the forces are balanced.
+[/exercise]
+# 3. How large is it? F = μR
+Two things decide how large friction is:
+1. **How strongly are the surfaces pressed together?** This is the *normal reaction* **R**. On level ground it is simply the **weight**.
+2. **Which two surfaces are they?** This is told by the *coefficient of friction* **μ** ("mew").
+= F = μ × R
+μ has **no unit**: newtons divided by newtons.
+| pair of surfaces | μ about |
+| rubber on dry road | 0.8 |
+| rubber on wet road | 0.5 |
+| wood on wood | 0.4 |
+| metal on metal, dry | 0.6 |
+| metal on metal, with oil | 0.06 |
+| a joint in your knee | 0.01 |
+
+> Example: A box of 200 N needs a push of 60 N to keep moving steadily. μ?
+1. Steady: F = 60 N. Level ground: R = 200 N.
+2. μ = F ÷ R = 60 ÷ 200 = **0.3**
+[picture: fric-forces | Four forces: weight and R, push and friction. | A box with weight 200 N down, R 200 N up, push 60 N to the right and friction 60 N to the left]
+> Example: A wooden chest of 25 kg stands on a wooden floor, μ = 0.4. What push is needed to keep it sliding?
+1. Weight = 25 × 10 = 250 N, so R = 250 N
+2. F = 0.4 × 250 = **100 N**
+
+**What does not matter:** the **size** of the surface! A brick slides equally hard on its broad side and on its narrow side. On the narrow side fewer hills touch, but they are pressed together more. Both cancel. And (nearly) the speed does not matter either.
+
+> Careful: R is **not always** the weight. If you pull a box slanting *upwards* with a rope, you carry a part of it: R is smaller, and so is friction. If you push slanting *downwards*, R is larger. So: **pull, rather than push!**
+
+> Think of: a book on the table. Drag it with one finger: easy. Now lay four more books on top. The surface between is the same, and still it is five times as hard. It is the pressing together that counts.
+
+> Try it: two boxes of 80 N each stand on top of each other. μ = 0.25. What force keeps them sliding?
+Answer: R = 160 N; F = 0.25 × 160 = **40 N**.
+[exercise]
+Q: μ = 0.5 and R = 120 N. How large is friction, in N?
+A: 60 N
+Why: 0.5 × 120.
+
+Q: A sack of 40 kg is pulled over level ground at a steady speed with 240 N. What is μ?
+A: 0.6
+Why: R = 400 N; 240 ÷ 400.
+
+Q: A brick is turned from its broad to its narrow side. What does friction do?
+a) It gets much smaller
+b) It stays the same
+c) It gets larger
+A: b
+Why: Only μ and R count.
+
+Q: What is the unit of μ?
+a) N
+b) N/m
+c) It has none
+A: c
+Why: Newton divided by newton.
+[/exercise]
+# 4. Friction and F = ma
+Now both topics come together. The plan is always the same:
+1. Weight → **R**
+2. **F = μR**
+3. **Resultant** = push − friction
+4. **a** = resultant ÷ mass
+
+> Example: A box of 10 kg is pushed with 70 N. μ = 0.4. What is its acceleration?
+1. R = 100 N
+2. Friction = 0.4 × 100 = 40 N
+3. Resultant = 70 − 40 = 30 N
+4. a = 30 ÷ 10 = **3 m/s²**
+
+> Example: A car of 1,000 kg brakes with locked wheels from 20 m/s. μ = 0.8. How long is the braking distance?
+1. Friction = 0.8 × 10,000 = 8,000 N
+2. a = 8,000 ÷ 1,000 = 8 m/s² (against the motion)
+3. v^2 = u^2 − 2as: 0 = 400 − 16s, s = **25 m**
+
+On a **wet** road with μ = 0.4 it is 50 m: twice as far! And at 40 m/s instead of 20 it is **four** times as far. Nobody can change this, whoever sits at the wheel.
+[picture: fric-brake | Dry, wet, and twice as fast: how far until you stand? | Three bars behind a car: dry 25 m, wet 50 m, twice as fast 100 m, with a child at the end]
+> Imagine: a child stands 30 metres ahead on the road. At 20 m/s on the dry road the car stops 5 metres before. On the wet road it is still driving when it gets there. The driver did the same both times. Only the number μ was different.
+
+> Stop and think: why does the mass of the car fall out of the braking distance?
+Answer: Twice the mass gives twice the friction (μmg), but also needs twice the force to stop (ma). Both cancel: a = μg.
+[exercise]
+Q: A sledge of 20 kg is pulled with 90 N, μ = 0.2. What is its acceleration, in m/s²?
+A: 2.5
+Why: Friction 40 N; 50 ÷ 20.
+
+Q: A ball slides on a floor with μ = 0.3. With what deceleration does it slow down, in m/s²?
+A: 3
+Why: a = μ × g.
+
+Q: The speed of a car is doubled. What does its braking distance do?
+a) It doubles
+b) It stays the same
+c) It becomes four times as long
+A: c
+Why: v² counts.
+[/exercise]
+# 5. Less friction, please
+- **Lubricate:** oil and grease fill the valleys, so that the hills do not touch.
+- **Roll instead of slide:** wheels, **ball bearings**. Rolling friction is far smaller.
+- **Make it smooth:** plane, polish.
+- **Press less:** carry a smaller load, pull upwards.
+- **Streamline:** a pointed front lets air and water flow past.
+- **Air cushion:** some machines float on air.
+[picture: fric-less | Oil, balls, a smooth shape: three ways to let go. | Three pictures: two surfaces with oil between them, a ball bearing with balls, a fish shape with water flowing past]
+**Graphite** (pencil lead) is a dry lubricant. Rub a soft pencil on a key that sticks: it turns again. Oil in a lock would collect dust.
+
+> Think of: a heavy drum of water. Nobody would *drag* it home. One lays it on its side and **rolls** it. This is perhaps the oldest invention of all: turning sliding into rolling.
+
+> Real life: Most of the fuel of an old car does not go into moving it, but into heat: in the engine, in the gears, in the tyres. Mechanics say: "Oil is cheaper than an engine." They are right: an engine without oil is ruined after a few minutes.
+
+**What one cannot do:** get rid of it altogether. So there is no machine with 100% efficiency.
+
+> Stop and think: why are the joints of your knees and hips so smooth, and wet too?
+Answer: Smooth cartilage and a slippery liquid make μ very small (about 0.01). Without them the bones would rub each other down, as happens in some illnesses of old people.
+[exercise]
+Q: What does oil do between two metal surfaces?
+a) It makes them rough
+b) It keeps the small hills apart
+c) It makes them heavier
+A: b
+Why: Then they hook less.
+
+Q: Why does a loaded ox-cart move more easily than a sledge with the same load?
+a) The cart is lighter
+b) Wheels look nicer
+c) Rolling friction is smaller than sliding friction
+A: c
+Why: The wheel rolls over the ground.
+
+Q: Which is a dry lubricant?
+a) graphite
+b) sand
+c) chalk
+A: a
+Why: Its layers slide on each other.
+[/exercise]
+# 6. More friction, please, and a whole question
+- **Rough or soft soles** with a pattern; football boots with studs.
+- **Tyres with grooves:** on a dry road a smooth tyre would even hold better. But in the **rain** the grooves let the water escape. Otherwise the car swims on a film of water.
+- **Brakes:** rough pads press strongly on the disc or the rim.
+- **Sand or maize bran** on wet mud; chains on lorry wheels.
+- **Press more strongly:** the bag of cement on the plough; two people on the back of the pickup in mud.
+- **Resin or ash** on the hands before climbing a rope.
+[picture: fric-more | Grooves for the rain, pads for the brake, sand on the mud. | Three pictures: a tyre with grooves throwing water aside, a bicycle brake on the rim, a hand strewing sand on mud]
+> Imagine: one day without friction. The blanket slides off you. You cannot stand up. The cup slips from your hand, the nail from the wall, the knot comes undone, the roof sheets glide down. At the end everything would lie in the deepest valley. Friction is the quiet helper that holds the world together.
+
+## Slowly, once more: an exam question
+**A block of 5 kg lies on a level table. A horizontal force of 12 N makes it slide at a steady speed. (a) Find the coefficient of friction. (b) With which force must one pull so that it accelerates at 2 m/s²? (c) A second block of 3 kg is laid on top. Which force now keeps it moving steadily?**
+
+(a) *Steady speed*. These two words are a present: friction = 12 N. On a level table R = weight = 5 × 10 = 50 N. μ = 12 ÷ 50 = **0.24**.
+
+(b) Now it is to speed up. For this it needs a **resultant** of F = ma = 5 × 2 = 10 N. But friction still takes its 12 N. So I must pull with both: 10 + 12 = **22 N**. (Writing only 10 N is the classic mistake.)
+
+(c) The pair of surfaces stays the same, so μ = 0.24 stays. But the pressing grows: 8 kg, so R = 80 N. F = 0.24 × 80 = **19.2 N**.
+
+Three parts, one thread: *How strongly is it pressed? Which μ? What is left over?*
+
+> Stop and think: why does a driver in mud let some air out of the tyres, or put people on the back?
+Answer: Softer tyres take hold of the ground better, and more weight on the driven wheels makes R larger. Both make friction **larger**, so that the wheel no longer spins.
+[exercise]
+Q: What are the grooves in a tyre for?
+a) to make it lighter
+b) to let water escape
+c) to make it look new
+A: b
+Why: Otherwise it swims on a film of water.
+
+Q: A block of 30 N is pulled steadily with 9 N. A weight of 20 N is laid on top. Which force keeps it moving now, in N?
+A: 15 N
+Why: μ = 0.3; R = 50 N.
+
+Q: A box of 4 kg with friction 6 N is to accelerate at 1.5 m/s². With which force must one pull, in N?
+A: 12 N
+Why: 4 × 1.5 + 6.
+[/exercise]
+# Practical: Measure the coefficient of friction
+One of the simplest and most frequent practicals. All you need is a block, a few weights, and something to measure force.
+## What you want to find out
+How does friction depend on the force that presses the surfaces together, and how large is μ for wood on wood?
+## Keep safe
+- Weights can fall on toes: put a box with cloth under the edge of the table.
+- Do not load the string or the spring balance beyond its limit.
+- Keep the floor clear of things on which somebody may slip.
+## What you need
+- a wooden block with a hook, a clean wooden board or table
+- a spring balance (0–10 N)
+- several equal weights, such as 2 N each
+- a balance to weigh the block
+
+[picture: fric-measure | Pull level, steadily, and read while it slides. | A block with a weight on a board, pulled level by a spring balance that shows 3.1 N]
+**No laboratory?** Cut a block from a plank and hammer in a nail as a hook. As a force meter, tie a plastic bag to a string that runs over the smooth edge of the table, and pour sand into it until the block just slides steadily after a light tap. Weigh the sand in the shop. As weights use full packets of sugar (1 kg = 10 N).
+## What you do
+1. Weigh the block. Its weight is the first value of R.
+2. Lay it on the board, and hook on the spring balance. Hold the balance **level**.
+3. Pull slowly and evenly. Read the force while the block slides at a **steady** speed. This is kinetic friction F.
+4. Do it three times, and take the mean.
+5. Lay a weight of 2 N on the block, and repeat. Go on up to five different loads.
+6. As an extra: read also the largest force just **before** it starts. This is limiting friction.
+## What you write down
+| R in N | 4 | 6 | 8 | 10 | 12 |
+| F in N (mean) | 1.5 | 2.4 | 3.1 | 4.0 | 4.7 |
+
+(Example numbers.) Draw a graph: R along, F up. Draw the best straight line through the crosses.
+## What it tells you
+- The points lie near a **straight line through the origin**: F is proportional to R.
+- The **gradient** is μ. In the example: from (0, 0) to (10, 4.0): 4.0 ÷ 10 = **0.4**.
+- Turn the block on its narrow side and measure again: nearly the same F. The size of the surface does not matter.
+## What can go wrong
+- **Jerky pulling:** the pointer jumps. Pull slowly, and let a second person read.
+- **Pulling slanting upwards:** then R is smaller than the weight. Keep the balance level.
+- **Reading at the start:** then you have the (larger) static friction.
+- **Dirt or wet spots on the board:** wipe it, and always use the same track.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| friction is always μR | at rest it is as large as the **push** | μR is the largest value |
+| μ = R ÷ F | μ = **F ÷ R** | mostly smaller than 1 |
+| mass instead of weight for R | × 10 first | R is a force |
+| larger surface, more friction | no difference | only μ and R |
+| a = push ÷ mass | (push − friction) ÷ mass | resultant |
+| friction is always bad | it lets us walk and brake | both |
+# Where you will meet it
+- **On the road:** tyres, brakes, rain.
+- **In the workshop:** oil, grease, bearings, sandpaper.
+- **On the farm:** the plough in the soil, the axle of the ox-cart.
+- **In the body:** smooth joints, rough finger tips.
+- **In the kitchen:** a wet plate slips from the hand; a grindstone works by friction.
+# In short
+- Friction acts against sliding; it comes from roughness and sticking.
+- At rest as large as the push, up to limiting friction. Sliding: a little smaller.
+- F = μR; level ground: R = weight; μ has no unit; the area does not matter.
+- a = (push − friction) ÷ mass.
+- Less: oil, rolling, smoothing. More: grooves, rough surfaces, pressing.
+
+Now push a heavy thing at home with one hand, slowly harder and harder. Feel the moment when it gives way, and explain to somebody why it then becomes easier.
+[end exercise]
+Q: What are the two causes of friction?
+a) weight and colour
+b) roughness and sticking of particles
+c) air and light
+A: b
+Why: Small hills hook, and particles attract.
+
+Q: A chest of 300 N is pushed steadily with 90 N. What is μ?
+A: 0.3
+Why: 90 ÷ 300.
+
+Q: μ = 0.45, and the box has 20 kg. Which force keeps it sliding, in N?
+A: 90 N
+Why: R = 200 N.
+
+Q: A box is pushed with 25 N, limiting friction is 60 N. How large is friction now, in N?
+A: 25 N
+Why: It does not move: as large as the push.
+
+Q: A box of 15 kg is pushed with 100 N, friction is 40 N. What is its acceleration, in m/s²?
+A: 4
+Why: 60 ÷ 15.
+
+Q: Which is hardest?
+a) starting a heavy box
+b) keeping it sliding
+c) rolling it on round logs
+A: a
+Why: Limiting static friction is the largest.
+
+Q: Why should one pull a heavy box with a rope slanting upwards?
+a) Friction acts upwards then
+b) The box becomes wider
+c) It is pressed less on the ground
+A: c
+Why: R becomes smaller.
+
+Q: What makes friction larger?
+a) soap on the floor
+b) rough soles
+c) ball bearings
+A: b
+Why: More hooking.
+
+Q: The load on a sliding block is doubled (R twice as large). What does friction do?
+a) It halves
+b) It does not change
+c) It doubles
+A: c
+Why: F = μR.
+
+Q: On a wet road μ is half as large as on a dry one. The braking distance is …
+a) twice as long
+b) half as long
+c) the same
+A: a
+Why: Half the braking force.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Take g = 10 N/kg.
+
+Q: A table of 180 N is pushed across the floor at a steady speed with 72 N. What is μ?
+A: 0.4
+Why: 72 ÷ 180.
+
+Q: What is R for a crate of 35 kg on level ground, in N?
+A: 350 N
+Why: R equals the weight.
+
+Q: A learner pushes a desk with 40 N; it stays. Then with 65 N; it stays. How large was friction the second time, in N?
+A: 65 N
+Why: At rest it equals the push.
+
+Q: Which graph shows F against R for one pair of surfaces?
+a) a level line
+b) a straight line through the origin
+c) a curve that falls
+A: b
+Why: F is proportional to R.
+
+Q: And what is the gradient of this graph?
+a) μ
+b) the mass
+c) the acceleration
+A: a
+Why: F ÷ R.
+
+Q: A motorcycle of 200 kg (with rider) brakes with μ = 0.7. What is the largest braking force, in N?
+A: 1400 N
+Why: 0.7 × 2,000.
+
+Q: And what is its deceleration, in m/s²?
+A: 7
+Why: 1,400 ÷ 200.
+
+Q: Why does a nail hold in wood?
+a) because it is heavy
+b) because it is magnetic
+c) because the wood presses on it and friction holds it
+A: c
+Why: Static friction all along the nail.
+
+Q: A box of 12 kg accelerates at 2 m/s² when it is pulled with 60 N. How large is friction, in N?
+A: 36 N
+Why: 60 − 24.
+
+Q: Where is friction wanted?
+a) in the axle of a wheelbarrow
+b) between a brake pad and the rim
+c) between piston and cylinder
+A: b
+Why: There it has to stop the wheel.
+
+Q: Why do machine parts get hot?
+a) Friction turns energy into heat
+b) Oil burns in them
+c) Metal makes its own heat
+A: a
+Why: This energy is lost for the work.
+
+Q: Ball bearings reduce friction because …
+a) they make the axle heavier
+b) they are painted
+c) rolling takes the place of sliding
+A: c
+Why: Rolling friction is far smaller.
+[/quiz]
+[assignment]
+Instructions: Draw the forces. Take g = 10 N/kg. Total: 43 marks.
+
+Q: a) Explain with a drawing of two magnified surfaces how friction comes about. b) Say why pressing the surfaces together more strongly makes it larger. c) Why does oil make it smaller? [8]
+Paper: blank
+A: a) Two rough surfaces hooked into each other (2), with push and friction in opposite directions (2). b) The hills are pressed deeper into the valleys and more places touch (2). c) The oil fills the valleys and keeps the surfaces apart (2).
+
+Q: A cupboard of 80 kg stands on a level floor. The largest static friction coefficient is 0.5, the kinetic one 0.4. a) Which push just starts it? b) Which push keeps it moving steadily? c) Somebody goes on pushing with the force of a). What is the acceleration? [9]
+A: a) R = 800 N (1), 0.5 × 800 (1) = 400 N (1). b) 0.4 × 800 (1) = 320 N (1). c) Resultant 400 − 320 = 80 N (2), ÷ 80 kg = 1 m/s² (2).
+
+Q: A car of 1,200 kg drives at 15 m/s. a) Find the braking distance on a dry road (μ = 0.75) and on a wet one (μ = 0.375). b) The driver needs 1 s before the foot is on the brake. How far does the car go in this second? c) What advice follows for rainy days? [10]
+A: a) a = μg = 7.5 m/s² (1), s = 225 ÷ 15 = 15 m (2); wet: a = 3.75 (1), s = 225 ÷ 7.5 = 30 m (2). b) 15 m (2). c) Drive more slowly (1) and keep a larger distance (1).
+
+Q: Say for each whether friction should be large or small, and how this is done: a) a bicycle chain, b) football boots, c) a drawer that sticks, d) a tyre in the rain. [8]
+A: a) Small (1), oil (1). b) Large (1), studs (1). c) Small (1), candle wax or soap on the runners (1). d) Large (1), deep grooves that let the water escape (1).
+
+Q: Look **round your home** for friction. a) Name three places where it helps your family and two where it costs strength or wears something out. b) Choose one of the two, improve it with something that you have (candle wax, oil, a log as a roller), and describe the difference. [8]
+A: a) Three real helpful places (3) and two real troublesome ones (2). b) A sensible improvement that was really tried (2), with an honest description before and after (1).
+[/assignment]
+[practical questions]
+Instructions: Answer as in the practical paper. Total: 34 marks.
+
+Q: A learner pulls a block over a board at a steady speed and reads: R = 5 N: F = 1.4 N; 10 N: 3.1 N; 15 N: 4.4 N; 20 N: 6.0 N; 25 N: 7.6 N. a) Draw the graph of F against R. b) Find μ from the gradient, and show the two points that you used. c) What does the shape of the graph say? [13]
+Paper: grid
+A: a) Axes with names and units (2), good scale (1), five points (3), best straight line (1). b) Two points on the line, far apart (1), gradient (1) = 0.30 (1), no unit (1). c) Straight line through the origin (1): F is proportional to R (1).
+
+Q: You have a block with a hook, a board, a spring balance and four weights of 2 N. a) Describe how you measure kinetic friction for one load. b) How do you show that the size of the touching surface does not matter? c) Name two causes of error, and how you avoid them. [12]
+A: a) Weigh the block and add the load (1), hook on the balance and hold it level (1), pull slowly at a steady speed (1), read while it slides (1), repeat and take the mean (1). b) Turn the block on its narrow side (1), with the same load and the same kind of surface (1), compare the forces: nearly equal (1). c) Pulling slantingly: hold it level (2). Jerky pulling or dirt: pull slowly, wipe the board (2).
+
+Q: A block lies on a board. One end of the board is lifted slowly until the block just begins to slide. The raised end is then 30 cm high, and the level length below it is 75 cm. For this moment μ = height ÷ level length. a) Calculate μ. b) The block is loaded with a second one. Does it slide at another angle? Give a reason. c) A sheet of sandpaper is laid on the board. What changes? d) Why should one tap the board lightly? [9]
+A: a) 30 ÷ 75 = 0.4 (2). b) No (1): the pull down the slope and the friction both grow with the weight (2). c) μ becomes larger, so the board must be lifted higher (2). d) To overcome the sticking at the start, so that one measures the sliding friction (2).
+[/practical questions]

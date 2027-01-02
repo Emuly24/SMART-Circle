@@ -1,0 +1,431 @@
+Title: Round and round: uniform circular motion
+Topic: Uniform circular motion
+Summary: A stone on a string, a minibus in a bend, the moon round the earth: they all want to fly straight on, and something keeps pulling them in. We find out what, how strongly, and why so many cars leave the road in bends.
+Objectives:
+- Explain why motion in a circle is accelerated even at a steady speed
+- Use period, frequency and speed in a circle
+- Find centripetal acceleration and force
+- Say what provides the centripetal force in different cases
+- Explain why things fly off along the tangent
+- Explain banked roads, the spin dryer and satellites
+===
+# Why this matters to you
+Near Dedza the M1 winds down from the hills in sharp bends. Beside one of them lies an overturned lorry. "The brakes!" says one. "The devil!" says another. The traffic police officer has measured the tracks and says only: "Too fast for this bend."
+
+How can one *know* that? With a formula that fits into one line, you can calculate how strongly a road must hold a car, so that it gets round. And it shows something that every driver should know by heart: **twice as fast needs four times the force.** If the tyres cannot give it, the lorry goes straight on. And straight on is the ditch.
+
+The same formula explains how a washing machine makes clothes dry, how honey is taken from the comb, and why the moon does not fall on our heads.
+[picture: circ-bend | The road turns. If nothing pulls the car in, it goes straight on. | A road bend from above with a car, a dashed straight path into the ditch and an arrow to the inside]
+# Before we start
+## What is this topic about?
+> Imagine: you swing a tin on a string round your head. Your hand feels a pull. You have to pull *inwards* all the time. Stop pulling, and the tin flies off. So the tin is not glad to go round. It **wants to go straight on**, and at every moment you pull it a little bit inwards. Many small corrections make a circle.
+
+## What you need from before
+- Newton's first law: without a force everything goes **straight** on.
+- Newton's second law: F = ma, and a points in the direction of F.
+- Velocity has a **direction**.
+- Circumference of a circle = 2πr.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| uniform | with a steady speed |
+| period T | time for one turn, in s |
+| frequency f | turns in one second, in Hz |
+| tangent | the line that just touches the circle |
+| centripetal | "seeking the centre": inwards |
+| banked | the road is higher on the outside of the bend |
+| satellite | a body that goes round a planet |
+# 1. How fast round the circle?
+**Period T:** the time for one turn. **Frequency f:** turns per second.
+= f = frac{1}{T} and T = frac{1}{f}
+In one turn a body travels the whole circumference: 2πr. So
+= v = frac{2πr}{T} = 2πrf
+> Example: A child on a roundabout sits 2 m from the centre. One turn takes 4 s. How fast is the child?
+1. Way: 2 × 3.14 × 2 = 12.56 m
+2. v = 12.56 ÷ 4 = **3.14 m/s**
+
+> Example: A wheel turns 5 times in 2 s. T = 2 ÷ 5 = **0.4 s**; f = 5 ÷ 2 = **2.5 Hz**.
+[picture: circ-wheel | The same time for one turn, but outside the way is longer. | A roundabout with a child near the centre and one at the edge, with a short and a long arrow]
+**Outside is faster.** Two children on the same roundabout have the same T. But the one further out has the longer way, and therefore the greater speed. Whoever feels sick should move to the middle.
+
+> Think of: a row of dancers who swing round like the hand of a clock. The one in the middle turns almost on the spot. The one at the end has to run. They all need the same time for one round.
+
+> Stop and think: the second hand of a clock is 10 cm long. How fast is its tip?
+Answer: T = 60 s. v = 2 × 3.14 × 10 ÷ 60 = **about 1 cm/s**.
+[exercise]
+Q: A fan turns 20 times in 4 s. What is its frequency, in Hz?
+A: 5 Hz
+Why: 20 ÷ 4.
+
+Q: A wheel has a frequency of 8 Hz. What is its period, in s?
+A: 0.125
+Why: 1 ÷ 8.
+
+Q: A stone goes round a circle of radius 1 m in 2 s. How fast is it, in m/s? Use π = 3.14.
+A: 3.14
+Why: 6.28 ÷ 2.
+[/exercise]
+# 2. Steady speed, and yet accelerated
+This is the hardest thought of the topic. Take your time with it.
+
+The needle of the speedometer stands at 20 m/s, all through the bend. So no acceleration? Wait. **Velocity** is speed *and direction*. At the beginning of the bend you drove north, at the end west. The direction has changed. So the velocity has changed. And a change of velocity is an **acceleration**.
+[picture: circ-velocity | The same length of arrow, each time another direction. | A circle with four points; at each one a blue velocity arrow along the tangent and a red arrow to the centre]
+**Where does it point?** Look at the picture. The blue arrows (velocity) lie along the **tangent**. From one to the next they turn a little **inwards**. So what is added each time points to the **centre**. The name: **centripetal acceleration**.
+= a = frac{v^2}{r}
+> Example: A stone on a circle with r = 2 m at 4 m/s: a = 16 ÷ 2 = **8 m/s²**.
+
+**Read the formula with your eyes:**
+- Faster → much more, as v is squared. Twice as fast: **four** times.
+- Smaller radius (sharper bend) → more. Half the radius: twice.
+
+> Imagine: you walk beside a friend who is looking at the phone and walks straight on. Every few steps you nudge them softly to the left. They do not get faster or slower. But they walk in a circle! The nudges were always across the path, never forwards. So is centripetal acceleration.
+
+> Careful: the force is always at a right angle to the motion. So it changes only the **direction**, not the speed, and does **no work** on the body.
+
+> Stop and think: two cars take the same bend, one at 10 m/s, one at 30 m/s. How do their accelerations compare?
+Answer: Three times as fast: 3² = **nine** times as large.
+[exercise]
+Q: Why is motion in a circle accelerated although the speed is steady?
+a) The mass changes
+b) The direction of the velocity changes
+c) The radius changes
+A: b
+Why: Velocity has a direction.
+
+Q: A car takes a bend with r = 50 m at 10 m/s. What is its centripetal acceleration, in m/s²?
+A: 2
+Why: 100 ÷ 50.
+
+Q: In which direction does this acceleration point?
+a) to the centre
+b) outwards
+c) forwards along the road
+A: a
+Why: Centripetal: seeking the centre.
+[/exercise]
+# 3. The force to the centre
+Where there is an acceleration, there is a force: F = ma. So
+= F = frac{mv^2}{r}
+This is the **centripetal force**. But careful: it is **not a new kind of force!** It is a *job*. Some ordinary force must do it:
+| what goes round | who does the job |
+| stone on a string | the **tension** in the string |
+| car in a bend | **friction** between tyres and road |
+| moon, satellite | **gravity** |
+| clothes in the spin dryer | the **wall** of the drum pushes |
+| electron round the nucleus | electric attraction |
+[picture: circ-who | One job, four workers: string, friction, gravity, wall. | Four small pictures: a stone on a string, a car in a bend, the moon round the earth, clothes in a drum, each with a red arrow to the centre]
+> Example: A mass of 2 kg goes round a circle with r = 4 m at 6 m/s: F = 2 × 36 ÷ 4 = **18 N**.
+
+> Example: A minibus of 2,000 kg drives through a bend with r = 40 m at 12 m/s.
+1. Needed: F = 2,000 × 144 ÷ 40 = **7,200 N**
+2. Friction on a dry road (μ = 0.8) can give up to 0.8 × 20,000 = 16,000 N. ✓ It holds.
+3. At 24 m/s: four times as much: 28,800 N. ✗ More than 16,000. It leaves the road.
+
+**The fastest safe speed:** friction = centripetal force: μmg = mv²/r. The mass falls out: **v² = μgr**. With μ = 0.8, r = 40: v² = 320, v = **17.9 m/s** (about 64 km/h). In the rain with μ = 0.4: 12.6 m/s (45 km/h).
+
+> Think of: a dog on a lead that wants to run straight on. You hold the lead and turn in a circle. The faster the dog, the harder you must pull. If the lead tears, the dog is gone, straight on. The lead is the friction of your tyres.
+
+> Try it: a stone of 0.5 kg goes round on a string of 1 m at 4 m/s. The string tears at 20 N. Does it hold? At what speed does it tear?
+Answer: F = 0.5 × 16 ÷ 1 = **8 N**: it holds. It tears at 20 = 0.5 × v²: v² = 40, v = **6.3 m/s**.
+[exercise]
+Q: A car of 1,000 kg takes a bend of 50 m radius at 10 m/s. What centripetal force is needed, in N?
+A: 2000 N
+Why: 1,000 × 100 ÷ 50.
+
+Q: Who gives the centripetal force when a car takes a level bend?
+a) the engine
+b) the weight
+c) friction of the tyres
+A: c
+Why: On ice the car goes straight on.
+
+Q: The speed is doubled, the bend stays the same. How many times as large must the force be?
+A: 4
+Why: v is squared.
+
+Q: The radius is doubled at the same speed. What does the force do?
+a) It halves
+b) It doubles
+c) It stays the same
+A: a
+Why: r stands below.
+[/exercise]
+# 4. If the force stops
+The string tears. Which way does the stone fly? Most people say: outwards, away from the centre. **Wrong!** At the moment when it tears, no force acts any more (except weight). By the first law the stone keeps the velocity that it has *just now*. And this points along the **tangent**.
+[picture: circ-tangent | It flies off along the tangent, not outwards. | A circle with a stone; the string is torn; a green arrow along the tangent marked yes, a grey dashed arrow outwards marked no]
+- Mud flies off a bicycle wheel along the tangent. This is what the mudguard is for.
+- Sparks fly from the grindstone along the tangent.
+- The hammer thrower lets go exactly when the tangent points to the field.
+
+**And the "force" that pushes me outwards in the bend?** You sit in a minibus that turns left, and feel pressed against the **right** side. But nobody pulls you to the right. Your body wants to go **straight on**. The bus turns in under you. The side of the bus comes *towards you* and pushes you inwards. This pushing is the centripetal force. The "centrifugal force" is only a feeling of somebody who turns with it.
+
+> Imagine: you watch the same scene from a drone above the road. A passenger sits loosely on the seat. The passenger goes straight on, as the first law says. The bus turns to the left, and its wall comes nearer, until it touches the shoulder. From up there you see no force outwards at all.
+
+> Stop and think: water stays in a bucket that is swung in an upright circle over one's head. Why does it not fall out?
+Answer: At the top, weight pulls it down, to the **centre**. If it is fast enough, the whole weight is used up for the circle, and the water has no time to "fall out": it falls just along with the bucket. Too slow, and you are wet.
+[exercise]
+Q: The string of a whirling stone tears. Which way does the stone go?
+a) straight outwards
+b) towards the centre
+c) along the tangent
+A: c
+Why: It keeps the velocity it has at that moment.
+
+Q: A bus turns right. To which side do you seem to be pressed?
+a) to the left
+b) to the right
+c) forwards
+A: a
+Why: Your body wants to go straight on.
+
+Q: What is the mudguard of a bicycle for?
+a) It makes the wheel faster
+b) It stops mud that flies off along the tangent
+c) It holds the axle
+A: b
+Why: The mud no longer has a force to the centre.
+[/exercise]
+# 5. Bends, dryers, satellites
+**Banked roads.** On fast roads the outer side of a bend is **higher**. Now the road pushes the car not only upwards, but also a little **inwards**. This part helps friction, and in rain too the car gets round. Cyclists do it themselves: they **lean** into the bend.
+[picture: circ-banked | The slanting road pushes inwards too. | A car from behind on a slanting road; the push of the road with its upward and inward part; beside it a cyclist leaning into the bend]
+**A spin dryer** (centrifuge). The drum turns very fast. The wall pushes the clothes inwards, in a circle. But where there are **holes**, nothing pushes the water. So it goes straight on: out through the holes. In the same way one gets honey out of combs, cream out of milk, and in the hospital blood cells out of blood.
+
+**Satellites and the moon.** Gravity pulls the moon to the earth. Why does it not fall down? It **does** fall, all the time! But it is also so fast sideways that it always falls *past* the earth.
+> Think of: a stone thrown from a very high mountain. Throw it: it falls in a curve to the ground. Throw it harder: the curve is longer. Throw it so hard that the earth curves away under it just as fast as it falls. Then it never lands. It is a satellite.
+
+[picture: circ-moon | Harder and harder: at last it falls past the earth. | The earth with a mountain and three paths of a stone: short, longer, and all the way round]
+- Near the earth a satellite needs about 7,900 m/s and 90 minutes for one turn.
+- The TV satellite flies at 36,000 km height and needs exactly **24 hours**. So it always stands above the same place, and the dish on the roof need not turn.
+
+> Real life: On the bend before the bridge the sign says 40. Many drivers say: "I can do 80 there, I have often done it." They have often done it *in the dry, with good tyres, without a load*. At 80 the road must hold them four times as strongly as at 40. On the day when rain halves the friction, it cannot.
+
+> Stop and think: why is a tall, loaded lorry in more danger in a bend than a low car at the same speed?
+Answer: The force of friction acts **below** at the tyres, but the mass sits high up and wants to go straight on. So the lorry does not only slide, it **tips over** outwards.
+[exercise]
+Q: Why are bends on fast roads higher on the outside?
+a) so that rain runs off outwards
+b) so that the road pushes the car partly inwards
+c) so that drivers see better
+A: b
+Why: So less friction is needed.
+
+Q: Why does water leave the clothes in a spin dryer?
+a) At the holes nothing pushes it to the centre
+b) It boils away
+c) It is pulled by a magnet
+A: a
+Why: So it goes straight on.
+
+Q: How many hours does a TV satellite need for one turn?
+A: 24
+Why: As long as the earth, so it stands above one place.
+[/exercise]
+# 6. Up, down, and a whole question
+**In an upright circle** weight takes part. Let T be the tension in the string.
+- At the **lowest** point: T acts up (to the centre), weight down. T − mg = mv²/r, so T = mv²/r **+** mg. Here the string tears first!
+- At the **highest** point: both act down, to the centre. T = mv²/r **−** mg.
+> Example: A stone of 0.2 kg, r = 0.5 m, 5 m/s. mv²/r = 0.2 × 25 ÷ 0.5 = 10 N. Weight 2 N. Below: **12 N**. Above: **8 N**.
+[picture: circ-vertical | Below: plus the weight. Above: minus the weight. | An upright circle with a stone at the top and one at the bottom, the arrows for tension and weight, and the values 8 N and 12 N]
+**Driving over a hump:** at the top you feel light, in a dip heavy. It is the same thing.
+
+**Which formula when?** If v is given: a = v²/r. If only the period is given: first v = 2πr/T, then a = v²/r.
+
+## Slowly, once more: an exam question
+**A stone of 0.3 kg is whirled on a level circle with radius 0.8 m. It makes 20 turns in 10 s. Find (a) the period, (b) the speed, (c) the centripetal force. (d) The string can carry 60 N. May one turn twice as fast? π = 3.14**
+
+(a) 20 turns in 10 s: one turn takes 10 ÷ 20 = **0.5 s**. (Check: two turns in one second. Yes.) Not 20 ÷ 10 = 2: that is the frequency!
+
+(b) In one turn: 2 × 3.14 × 0.8 = 5.024 m. In 0.5 s. v = 5.024 ÷ 0.5 = **10.0 m/s**. That is as fast as a sprinter. Possible.
+
+(c) F = mv² ÷ r. First square: 10 × 10 = 100. × 0.3 = 30. ÷ 0.8 = **37.5 N** (rounded: 38 N). It is the pull of almost 4 kg. My hand would feel that.
+
+(d) Twice as fast: I do not have to begin again. v doubled → F × 4 = **150 N**. The string carries 60. **No!** It tears, and the stone flies along the tangent at 20 m/s. Whoever stands there, should better not stand there.
+
+One thing to take along: first the **time for one turn**, then the **speed**, then the **force**. Step by step nobody gets dizzy.
+
+> Imagine: a staircase with three steps: T, v, F. You cannot jump onto the third step. But each single one is low.
+
+> Stop and think: where in an upright circle would you expect the string to tear, and in which direction does the stone fly then?
+Answer: At the **lowest** point (mv²/r + mg). The tangent there is level: it flies off **level**, and then falls in a curve.
+[exercise]
+Q: A bucket with water (3 kg) is swung in an upright circle, r = 1 m, at 4 m/s. How large is mv²/r, in N?
+A: 48 N
+Why: 3 × 16 ÷ 1.
+
+Q: How strongly must the arm pull at the lowest point, in N?
+A: 78 N
+Why: 48 + 30.
+
+Q: And at the highest point, in N?
+A: 18 N
+Why: 48 − 30.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| steady speed, so no acceleration | the **direction** changes | velocity has a direction |
+| the stone flies outwards | along the **tangent** | first law |
+| centripetal is an extra force | a job for string, friction, gravity | do not draw it in addition |
+| twice as fast, twice the force | **four** times | v² |
+| T = turns ÷ time | T = time ÷ turns | T is for one turn |
+| diameter for r | halve it | r from the centre |
+| the moon does not fall | it falls **past** the earth | fast sideways |
+# Where you will meet it
+- **On the road:** speed limits before bends.
+- **At home:** mudguard, bucket, washing machine.
+- **In the clinic:** the centrifuge for blood.
+- **In the sky:** moon, planets, TV and weather satellites.
+- **On the sports field:** hammer throwing, running in the bend: you lean inwards.
+# In short
+- T = time for one turn; f = 1 ÷ T; v = 2πr ÷ T.
+- The direction changes, so there is an acceleration: a = v² ÷ r, to the centre.
+- F = mv² ÷ r: done by string, friction, gravity or a wall.
+- Without this force: straight on, along the tangent.
+- Twice as fast: four times the force. Rain: half the friction.
+- Upright circle: below + weight, above − weight.
+
+Now tie something soft, such as a ball of cloth, to a string, swing it in an open place where nobody stands, and let somebody guess where it flies when you let go. Then explain the sign before the bend.
+[end exercise]
+Q: A wheel makes 30 turns in 15 s. What is its period, in s?
+A: 0.5
+Why: 15 ÷ 30.
+
+Q: A child sits 3 m from the centre of a roundabout that turns once in 6 s. How fast is the child, in m/s? Use π = 3.14.
+A: 3.14
+Why: 18.84 ÷ 6.
+
+Q: A cyclist rides at 6 m/s on a circle with r = 12 m. What is the centripetal acceleration, in m/s²?
+A: 3
+Why: 36 ÷ 12.
+
+Q: The cyclist and the bicycle have 70 kg. What is the centripetal force, in N?
+A: 210 N
+Why: 70 × 3.
+
+Q: What keeps a satellite on its path?
+a) its engine
+b) gravity
+c) the air
+A: b
+Why: It falls round the earth all the time.
+
+Q: A car goes round a bend at a steady speed. Its velocity …
+a) stays the same
+b) is zero
+c) changes all the time
+A: c
+Why: The direction changes.
+
+Q: The needed force for a bend is 3,000 N at 10 m/s. What is it at 20 m/s, in N?
+A: 12000 N
+Why: Four times.
+
+Q: Which bend is the most dangerous at the same speed?
+a) one with a small radius
+b) one with a large radius
+c) Both are the same
+A: a
+Why: v² ÷ r becomes large.
+
+Q: Sparks from a grindstone fly …
+a) to the centre
+b) along the tangent
+c) in a circle
+A: b
+Why: Nothing holds them any more.
+
+Q: Why does a runner lean inwards in a bend?
+a) to see better
+b) to become lighter
+c) so that the ground pushes partly to the centre
+A: c
+Why: As with the banked road.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Take π = 3.14 and g = 10 N/kg.
+
+Q: A record turns 45 times in 60 s. What is its frequency, in Hz?
+A: 0.75 Hz
+Why: 45 ÷ 60.
+
+Q: The tip of a fan blade is 0.25 m from the centre and turns with 4 Hz. How fast is it, in m/s?
+A: 6.28
+Why: 2 × 3.14 × 0.25 × 4.
+
+Q: A train of 200,000 kg takes a bend of 500 m radius at 20 m/s. What centripetal force do the rails give, in N?
+A: 160000 N
+Why: 200,000 × 400 ÷ 500.
+
+Q: Two coins lie on a turning disc, one near the centre, one at the edge. Which one slides off first?
+a) the one near the centre
+b) the one at the edge
+c) both at once
+A: b
+Why: The same T, a larger r: it needs more force.
+
+Q: What does the centripetal force change?
+a) only the direction of motion
+b) only the speed
+c) the mass
+A: a
+Why: It acts across the motion.
+
+Q: A car can just take a level bend at 15 m/s in the dry. In the rain the friction is a quarter. What is the safe speed now, in m/s?
+A: 7.5
+Why: v² becomes a quarter, v a half.
+
+Q: How much work does the tension of the string do on a stone in a level circle, in J?
+A: 0
+Why: The force is at a right angle to the motion.
+
+Q: What gives the centripetal force for clothes in a turning drum?
+a) their own weight
+b) the water in them
+c) the push of the wall
+A: c
+Why: And at the holes it is missing for the water.
+
+Q: A stone of 1 kg needs 32 N on a circle with r = 0.5 m. How fast is it, in m/s?
+A: 4
+Why: v² = 32 × 0.5 = 16.
+
+Q: In an upright circle, where is the tension of the string greatest?
+a) at the lowest point
+b) at the highest point
+c) halfway up
+A: a
+Why: There it must also carry the weight.
+
+Q: Why does a satellite not fall on the earth?
+a) There is no gravity up there
+b) It is so fast sideways that it falls past the earth
+c) The sun holds it
+A: b
+Why: The ground curves away under it.
+
+Q: A lorry takes a bend at 36 km/h. How fast is this in m/s?
+A: 10
+Why: 36 ÷ 3.6.
+[/quiz]
+[assignment]
+Instructions: Write the formula, then the numbers, then the unit. Take π = 3.14 and g = 10 N/kg. Total: 44 marks.
+
+Q: a) Explain why a car in a bend is accelerated although its speedometer does not move. b) Draw a circle with the velocity at three points and the force at the same points. c) The car comes to a patch of oil. Describe and explain its path. [9]
+Paper: blank
+A: a) Velocity has size and direction (1), the direction changes (1), and a change of velocity is an acceleration (1). b) Three arrows along the tangents (2), three to the centre (1). c) Friction is missing (1), so there is no centripetal force (1), and it goes straight on along the tangent (1).
+
+Q: A stone of 0.25 kg is whirled on a level circle of radius 0.5 m with 3 turns in each second. Find a) the period, b) the speed, c) the centripetal acceleration, d) the tension of the string. [8]
+A: a) 1 ÷ 3 = 0.33 s (1). b) 2 × 3.14 × 0.5 × 3 (1) = 9.42 m/s (1). c) 88.7 ÷ 0.5 (1) = 177 m/s² (2). d) 0.25 × 177 (1) = 44 N (1).
+
+Q: A minibus of 2,500 kg wants to take a level bend with r = 50 m. The coefficient of friction is 0.72 in the dry and 0.32 in the rain. a) Find the greatest safe speed for both cases in m/s and in km/h. b) Show that the mass does not matter. c) Write a text for a road sign before this bend. [11]
+A: a) v² = μgr (1): dry 360, v = 19.0 m/s (2) = 68 km/h (1); rain 160, v = 12.6 m/s (2) = 46 km/h (1). b) μmg = mv²/r (1), m stands on both sides and cancels (1). c) A clear sign with a speed below 46 km/h and a word about rain (2).
+
+Q: Explain with the centripetal force, and name what gives it each time: a) a spin dryer, b) a cyclist who leans into a bend, c) the moon. [9]
+A: a) The wall of the drum pushes the clothes inwards (1), at the holes nothing pushes the water (1), so it goes straight out (1). b) Leaning, the ground pushes also inwards (1), by friction (1), and so the rider does not fall outwards (1). c) Gravity of the earth (1) bends the path (1), the moon falls round the earth (1).
+
+Q: Find a bend in a road or path **near your home**. a) Estimate its radius by walking along it, and sketch it. b) Calculate the force for a person with a bicycle (80 kg) at 5 m/s. c) Is there something dangerous about it (sand, a slope, no sign, trees)? What would you tell the village head? [7]
+Paper: blank
+A: a) Sketch with an estimated radius (2). b) 80 × 25 ÷ own radius, right unit (2). c) A real danger, joined to friction or sight (2), and a sensible proposal (1).
+[/assignment]

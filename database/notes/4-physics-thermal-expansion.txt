@@ -1,0 +1,546 @@
+Title: Warm things need more room: thermal expansion
+Topic: Thermal expansion
+Summary: Why does a roof crack in the afternoon, why does a stuck lid turn after hot water, and why is the water at the bottom of a cold lake not ice? We see what heat does to solids, liquids and gases, calculate how much they grow, and learn to use it.
+Objectives:
+- Explain expansion with the movement of particles
+- Compare how solids, liquids and gases expand
+- Calculate the expansion of a solid from its linear expansivity
+- Explain how a bimetallic strip works, and where it is used
+- Describe the strange behaviour of water near 4 °C
+- Name uses and dangers of expansion, and what engineers do
+===
+# Why this matters to you
+It is two o'clock on a hot October afternoon. You are sitting at home, and suddenly: *crack!* from the roof. Nobody is up there. At night, when it gets cold, again: *tick, crack!* Small children are afraid and ask who is walking there.
+
+It is nobody. It is the **iron sheets**. In the sun they become longer, in the night shorter, and they rub against the nails. Each day they "walk" a few millimetres there and back. After years the nail holes are so wide that the rain comes in.
+
+Whoever knows this builds differently:
+- **Roofers** leave room at the nails, and put soft washers under them.
+- **Engineers** leave gaps in bridges and railway lines.
+- **You** open a lid that nobody can open, with a little hot water.
+[picture: texp-roof | In the sun the sheet grows, in the night it shrinks: crack! | Two roofs, one in the sun with arrows outwards, one at night with arrows inwards and the word crack]
+# Before we start
+## What is this topic about?
+> Imagine: forty learners stand close together in a room, quiet, shoulder to shoulder. Now music comes on, and everybody begins to dance on the spot. Nobody has become bigger. But each one needs **more room**, and the whole crowd presses against the walls. Heat is the music. The dancers are the particles.
+
+## What you need from before
+- All matter is made of **particles** that move. Warmer means: they move faster.
+- In solids they shake on the spot; in liquids they slide round each other; in gases they fly about.
+- Temperature in °C; the rise in temperature is *end minus beginning*.
+- Changing m into mm: × 1,000. Changing m into cm: × 100.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| expand | take up more room |
+| contract | take up less room |
+| linear expansion | growing longer |
+| linear expansivity (α) | by which part a thing grows for each °C |
+| bimetallic strip | two metals fixed together |
+| thermostat | a switch that reacts to temperature |
+| anomalous | against the rule: strange |
+# 1. Why do things grow?
+Heat a piece of iron. Its particles shake more strongly. Each one pushes its neighbours a tiny bit further away. All the gaps grow, and so the whole piece grows: in length, in width and in height.
+
+> Careful: the **particles themselves do not grow**. Only the distances between them. And no new particle is added: the mass stays the same.
+
+**What happens to the density?** Same mass, more volume: the density becomes **smaller**. This is why hot air rises and hot water floats on top.
+[picture: texp-particles | The particles stay the same size. They only need more room. | Left cold: sixteen particles close together. Right hot: sixteen equal particles that shake with larger gaps]
+**Solid, liquid, gas: who grows most?**
+| | how much for the same heating | why |
+| solid | very little | the particles hold each other tightly |
+| liquid | more | they hold each other more loosely |
+| gas | very much | they hardly hold each other at all |
+
+For a rise from 0 °C to 100 °C, 1 litre of iron grows by about 4 ml, 1 litre of water by about 43 ml, and 1 litre of air (free to grow) by about **370 ml**!
+
+**The ball and the ring.** An iron ball just fits through a ring. Heat the ball: it sticks. Let it cool: it falls through again. Now heat the **ring** instead: the ball goes through more easily than ever. The hole has grown too!
+
+> Think of: a photo of a ring on your phone. Make it larger with two fingers. Everything grows: the metal *and* the hole. Nobody would expect the hole to get smaller. In heating it is the same.
+
+> Stop and think: a metal lid is stuck on a glass jar. Should you hold the lid into hot water or into cold water, and why?
+Answer: Into **hot** water. Metal expands more than glass. The lid (and the hole inside it) grows more than the glass, and becomes loose.
+[exercise]
+Q: What happens to the particles of a metal bar when it is heated?
+a) They become larger
+b) There are more of them
+c) They shake more and need more room
+A: c
+Why: Only the gaps grow.
+
+Q: Which expands most for the same rise in temperature?
+a) air
+b) water
+c) iron
+A: a
+Why: Its particles hardly hold each other.
+
+Q: A metal ring is heated. What does the hole do?
+a) It gets smaller
+b) It gets larger
+c) It stays as it is
+A: b
+Why: As when one makes a photo larger.
+
+Q: What happens to the density of a thing that expands?
+a) It stays the same
+b) It becomes larger
+c) It becomes smaller
+A: c
+Why: The same mass in more room.
+[/exercise]
+# 2. How much does a bar grow?
+Three things decide. Think about them one at a time:
+1. **How long is it?** Each metre grows by a bit. Ten metres grow by ten bits.
+2. **How much warmer does it get?** Twice the rise, twice the growth.
+3. **What is it made of?** Aluminium grows about twice as much as steel.
+
+So the formula builds itself:
+= expansion = α × length × rise in temperature
+= ΔL = α × L × Δθ
+
+α ("alpha") is the **linear expansivity**: the part by which a thing grows for each °C. Its unit is *per °C* (also written per K or K⁻¹).
+| Material | α in per °C | a bar of 1 m grows with 100 °C by |
+| aluminium | 0.000023 | 2.3 mm |
+| brass | 0.000019 | 1.9 mm |
+| copper | 0.000017 | 1.7 mm |
+| steel, iron, concrete | 0.000012 | 1.2 mm |
+| ordinary glass | 0.000009 | 0.9 mm |
+| heat-proof glass (Pyrex) | 0.000003 | 0.3 mm |
+
+> Example: A steel rail is 25 m long. In the night it has 10 °C, in the afternoon sun 60 °C. By how much does it grow?
+1. Rise: 60 − 10 = **50 °C**
+2. ΔL = 0.000012 × 25 × 50
+3. = 0.015 m = **15 mm**
+[picture: texp-rail | 25 m of steel, 50 °C warmer: 15 mm longer. | A rail on sleepers at 10 degrees and the same one at 60 degrees, longer by 15 mm]
+**The new length** = old length + expansion = 25.015 m.
+
+> Example: Backwards. A metal rod of 2 m grows by 1.9 mm when it gets 50 °C warmer. What could it be?
+1. Same unit: 1.9 mm = 0.0019 m
+2. α = ΔL ÷ (L × Δθ) = 0.0019 ÷ 100 = **0.000019**
+3. Look in the table: **brass**.
+
+> Careful: three traps. (1) Take the **rise**, not the end temperature. (2) ΔL has the same unit as L: metres in, metres out. (3) Count the zeros: 0.000012 has **four** zeros after the point. Or write 1.2 × 10⁻⁵.
+
+> Imagine: a whole row of 25 learners, and each one makes a tiny step of half a millimetre to the side. Nobody notices their own step. But the last one in the row has moved by more than a centimetre. Long things grow much because many small steps add up.
+
+> Try it: an aluminium window frame is 1.5 m wide. It gets 40 °C warmer. By how many millimetres does it grow?
+Answer: 0.000023 × 1.5 × 40 = 0.00138 m = **1.38 mm**. So the builder leaves about 2 mm of room.
+[exercise]
+Q: A copper wire of 10 m gets 30 °C warmer (α = 0.000017 per °C). By how many millimetres does it grow?
+A: 5.1 mm
+Why: 0.000017 × 10 × 30 = 0.0051 m.
+
+Q: A rod goes from 15 °C to 85 °C. What is the rise in temperature, in °C?
+A: 70
+Why: End minus beginning.
+
+Q: A bar grows by 2 mm. How much would a bar of the same metal that is three times as long grow with the same heating, in mm?
+A: 6 mm
+Why: Each part of it grows by 2 mm.
+
+Q: Which of these grows least in hot water?
+a) a brass key
+b) a Pyrex dish
+c) an aluminium pot
+A: b
+Why: Its expansivity is by far the smallest.
+[/exercise]
+# 3. When growing breaks things
+The bar *wants* to grow. If something stands in its way, it pushes with an enormous force: enough to bend rails and crack walls. Therefore the engineers do not fight against it. They **give way**.
+[picture: texp-gaps | A gap, a roller, a bend: give the heat some room. | Three pictures: a gap between two rails, a bridge with one end on rollers, and a steam pipe with a U-shaped bend]
+- **Railway lines:** small gaps, or slanting joints, between the rails.
+- **Bridges:** one end is fixed, the other rests on **rollers**, and in the road there is a toothed gap. Next time you cross a large bridge, feel the *bump-bump*!
+- **Steam and oil pipes:** a large **bend** like a U. It can open and close a little.
+- **Concrete floors and pavements:** laid in squares with soft tar between them.
+- **Power lines:** they hang **loosely**. In cold weather they contract; if they had been stretched tightly, they would snap.
+- **Roof sheets:** wide nail holes and rubber washers.
+
+**Why does concrete hold together with steel inside?** Because both have nearly the **same** expansivity (0.000012). If one put aluminium bars into concrete, they would break it up on the first hot day.
+
+**Why does a cold glass crack when you pour in boiling water?** The inside gets hot and wants to grow at once. The outside is still cold and does not. Glass conducts heat badly, and is brittle: *crack*. Three ways to help: a metal spoon in the glass takes up part of the heat; warm the glass slowly; or use Pyrex, which hardly grows.
+
+> Real life: Old people warm the clay pot slowly beside the fire, before it is put over the flames. They do not know the word expansivity, but they know exactly what happens to a cold pot on a hot fire. Science and grandmother say the same.
+
+> Think of: two people tied together at the ankles. If one suddenly runs and the other one still stands, both fall. So it is with the hot inside and the cold outside of a glass.
+
+> Stop and think: why are telephone wires put up loosely on a hot day, and quite tightly on a cold one?
+Answer: On a hot day the wire is as long as it gets. Later it will **contract**, and needs slack so that it does not snap. On a cold day it is already short, and will only hang lower.
+[exercise]
+Q: Why does one end of a bridge rest on rollers?
+a) so that it can grow and shrink freely
+b) so that lorries drive faster
+c) so that one can push it away
+A: a
+Why: Otherwise it would push against its supports.
+
+Q: Why can steel bars be put into concrete?
+a) Steel does not expand
+b) Concrete is soft
+c) Both expand nearly equally
+A: c
+Why: So they do not pull away from each other.
+
+Q: A thick glass cracks when boiling water is poured in. Why?
+a) The water is too heavy
+b) The inside grows before the outside
+c) The glass melts
+A: b
+Why: Glass conducts badly and is brittle.
+[/exercise]
+# 4. When growing is useful
+**Two metals, one strip.** Rivet a strip of brass and a strip of iron tightly together. That is a **bimetallic strip**. Heat it. Brass grows more than iron. But they cannot slide past each other! So the only way out is to **bend**: the brass takes the longer way round on the **outside** of the curve, the iron the shorter one on the inside.
+[picture: texp-strip | Hot: brass outside. Cold: brass inside. | Three strips: straight at room temperature, bent down with brass outside when hot, bent up with brass inside when cold]
+When it cools below the beginning temperature, it bends the **other** way: brass also contracts more.
+
+> Think of: a running track. The runner on the outer lane has a longer way round the bend than the one on the inner lane. Who grows more must go to the outer lane.
+
+**The thermostat of an iron:** the strip is part of the circuit. Too hot → it bends → the contact opens → the current stops. It cools → it gets straight → the contact closes → the current flows. *Click ... click.* Now you know who is clicking in the iron.
+[picture: texp-thermostat | Too hot: it bends and opens the contact. Cold again: it closes. | Two circuits with a strip: closed and glowing, and bent with the contact open]
+**A fire alarm** works the other way round: the heat bends the strip **towards** the contact, and the bell rings.
+
+**Other uses:**
+- **Thermometer:** the liquid in the glass bulb grows and climbs up the narrow tube.
+- **Rivets:** hammered in red-hot. When they cool, they contract and pull the steel plates together with great force.
+- **Cart wheels:** the iron ring is heated, put round the wooden wheel, and cooled with water. It sits as if it had grown there.
+- **The stuck lid** and the stuck glass in another glass (hot water outside, cold water inside).
+
+> Stop and think: in a fire alarm the contact is *above* the strip. Must the brass be above or below?
+Answer: **Below.** When hot, the brass is on the outside of the curve. If brass lies below, the strip bends **up** to the contact.
+[exercise]
+Q: A strip of brass and iron is heated. Where is the brass?
+a) on the outside of the curve
+b) on the inside of the curve
+c) The strip stays straight
+A: a
+Why: It grows more and needs the longer way.
+
+Q: What does the thermostat in an iron do when it gets too hot?
+a) It adds water
+b) It makes the current stronger
+c) It opens the circuit
+A: c
+Why: The strip bends away from the contact.
+
+Q: Why are rivets hammered in while they are red-hot?
+a) Then they shine more
+b) When cooling they contract and pull the plates together
+c) Hot iron is lighter
+A: b
+Why: Contracting pulls with great force.
+[/exercise]
+# 5. Water, the strange one
+All liquids contract when they get colder. Water too ... but only down to **4 °C**. Below that it begins to **grow** again! At 0 °C it turns to ice, and grows by another 9% at one stroke.
+= from 20 °C down to 4 °C: water contracts
+= from 4 °C down to 0 °C: water expands
+So water at **4 °C** has the smallest volume and the greatest density. This is called the **anomalous expansion of water**.
+[picture: texp-water | The lowest point of the curve lies at 4 °C. | A graph of the volume of water against temperature from 0 to 12 degrees with its lowest point at 4 degrees]
+**Why does it do this?** In ice the water particles hold each other's hands in a wide, open pattern with much empty room. Just before freezing the first small groups already begin to do so.
+
+**What follows from it?** In a cold country in winter the lake cools from above. Water of 4 °C is the heaviest and sinks to the bottom. Colder water is lighter and stays on top. There it freezes, and the ice floats. At the bottom it stays at 4 °C, and **the fish live**. If water behaved like other liquids, lakes would freeze from the bottom up, and in spring there would be no fish.
+[picture: texp-lake | Ice on top, 4 °C at the bottom: the fish live. | A lake with ice on top at 0 degrees, water of 2 degrees below, and fish at the bottom at 4 degrees]
+**And what breaks:** a full bottle of water in the freezer bursts. Water pipes burst in frosty nights. Water in the cracks of rocks freezes and breaks them: this is how soil begins, also on the heights of Nyika, where there is frost in June and July.
+
+> Careful: the exam loves this question: "Water is heated from 0 °C to 10 °C. What happens to the volume?" Not simply "it grows"! First it gets **smaller** (up to 4 °C), then **larger**.
+
+> Imagine: a dance floor where everybody is packed closely. Then a slow dance is announced, for which one holds hands at arm's length. Suddenly the same people need more room, although they move less. So it is with water and ice.
+
+> Stop and think: why would you never fill a bottle to the brim before you put it in the freezer?
+Answer: Water grows by about 9% when it freezes. Without room for this the bottle **bursts**.
+[exercise]
+Q: At which temperature is water the densest, in °C?
+A: 4
+Why: There its volume is smallest.
+
+Q: Water is cooled from 4 °C to 1 °C. What does its volume do?
+a) It shrinks
+b) It grows
+c) It stays the same
+A: b
+Why: The strange part of the curve.
+
+Q: Why does ice float?
+a) It is colder
+b) It contains salt
+c) It is less dense than water
+A: c
+Why: The same mass takes up more room.
+[/exercise]
+# 6. Liquids, gases, and a whole question
+**Liquids in a vessel.** Put a flask full of coloured water with a thin tube into hot water, and watch closely. First the level **falls** a little. Then it rises and rises. Why does it fall first? The **glass** gets warm first and grows, so there is more room inside. Only then the water gets warm, and grows much more than the glass.
+
+**Gases** grow so strongly that the warmth of your **hands** is enough to see it: hold an empty bottle upside down with its mouth in water, and hug it. Bubbles come out. When it cools, water climbs into it.
+[picture: texp-hands | The warm hands drive air out as bubbles. | Two hands hold a flask whose tube ends in water; bubbles come out of it]
+- A full tank of petrol should have a little room left: petrol grows a lot in the sun.
+- A ball pumped up hard and left in the sun may burst; so may a spray can in the fire.
+- Hot air over the fields rises. This is how wind begins.
+
+## Slowly, once more: an exam question
+**A steel bridge is 60 m long at 15 °C. The temperature can fall to 5 °C and rise to 45 °C. α = 0.000012 per °C. (a) How much longer is the bridge on the hottest day than on the coldest? (b) How wide must the gap be when it is built at 15 °C? (c) What would happen without the gap?**
+
+(a) *Hottest* and *coldest*: so the rise is 45 − 5 = 40 °C. (Not 45, and not from 15!) ΔL = 0.000012 × 60 × 40. I calculate in small steps: 60 × 40 = 2,400. 2,400 × 0.000012 = 0.0288 m. In millimetres: **28.8 mm**.
+
+Is that believable? A large bridge, and about as much as two fingers. Yes.
+
+(b) Now it is being built at 15 °C. From then on it can only get *warmer* by 45 − 15 = 30 °C. Only for this it needs room: 0.000012 × 60 × 30 = 0.0216 m = **21.6 mm**. So one takes a gap of at least 22 mm.
+
+(c) Here words are wanted, and for 2 marks two thoughts: The bridge would expand and push against its supports with a great force. It would **bend**, or the supports would **crack**.
+
+Three small questions. In each one only one thing was tricky: *from which temperature to which?*
+
+> Stop and think: why does the liquid in a thermometer climb, although the glass expands too?
+Answer: The liquid expands **much more** than the glass. What one sees is the difference between the two.
+[exercise]
+Q: A flask of water is put into hot water. Why does the level fall a little at first?
+a) Water contracts when heated
+b) The glass gets warm first and grows
+c) Some water boils away
+A: b
+Why: There is more room inside for a moment.
+
+Q: A concrete road of 40 m gets 25 °C warmer (α = 0.000012 per °C). By how many millimetres does it grow?
+A: 12 mm
+Why: 0.000012 × 40 × 25 = 0.012 m.
+
+Q: Why must one not throw a spray can into the fire?
+a) The gas expands and it can burst
+b) The metal shrinks
+c) It puts out the fire
+A: a
+Why: The particles of the gas push harder and harder.
+[/exercise]
+# Practical: How liquids grow
+A favourite of the examiners: you show expansion, take readings, draw a graph, and explain the first "fall".
+## What you want to find out
+How does the height of water in a thin tube change when the flask gets warmer?
+## Keep safe
+- Hot water scalds: pour slowly, and use water of at most **70 °C**, not boiling.
+- Push a glass tube into a stopper only when both are wet, with a cloth round your hand. Better: let the teacher do it.
+- Never heat a flask that is **closed**. The tube must be open at the top.
+## What you need
+- a small flask or glass bottle, a stopper with a hole, a narrow tube
+- water with a little colour (ink, or the juice of red leaves)
+- a bowl of hot water, a thermometer, a ruler, a watch
+
+**No laboratory?** Take a small medicine bottle, an empty clear pen tube, and seal it with chewing gum or candle wax. Instead of a thermometer, add a cup of hot water to the bowl every two minutes, and note the number of cups. You will see everything except exact degrees.
+## What you do
+1. Fill the flask with coloured water up to the **brim**, so that no air bubble is left.
+2. Push in the stopper with the tube. The water should stand a few centimetres up in the tube. Mark the height: this is 0.
+3. Note the temperature of the water at the beginning.
+4. Put the flask into the warm water, and watch the level in the **first ten seconds** very closely.
+5. Add hot water to the bowl bit by bit. Each time, wait until the level stands still. Read the thermometer and the height.
+6. Take at least six pairs of readings.
+7. Let it cool, and see whether the level comes back to the mark.
+## What you write down
+| temperature in °C | 25 | 30 | 35 | 40 | 45 | 50 |
+| height above the mark in mm | 0 | 9 | 20 | 33 | 48 | 65 |
+
+(These are example numbers. Yours will be different.) Draw a graph: temperature along, height up. Mark the points with crosses, and draw a smooth line.
+## What it tells you
+- In the first seconds the level **falls**: the glass grows before the water does.
+- Then it rises: water expands more than glass.
+- The line gets **steeper**: water does not expand evenly. This is one reason why thermometers are not filled with water. (The others: it freezes at 0 °C, and it is colourless.)
+## What can go wrong
+- **Air bubble in the flask:** air expands far more than water and spoils the readings. Fill to the brim.
+- **Reading too early:** the thermometer and the water in the flask do not yet have the same temperature. Wait and stir.
+- **Leak at the stopper:** the level does not come back to the mark. Seal and repeat.
+- **Looking from above:** read with your eye at the height of the level.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| the particles grow | the **gaps** grow | they shake more |
+| the hole in a hot ring gets smaller | it gets **larger** | like an enlarged photo |
+| taking the end temperature | take the **rise** | end minus beginning |
+| ΔL in mm although L is in m | change at the end, × 1,000 | same unit in and out |
+| brass inside the curve when hot | **outside** | the longer way |
+| water always grows when heated | from 0 to 4 °C it **shrinks** | the strange one |
+| the mass grows too | the mass stays | no new particles |
+# Where you will meet it
+- **On the roof:** wide nail holes, soft washers.
+- **On the road:** tar between the concrete slabs, gaps in bridges.
+- **In the kitchen:** lids, cold glasses and clay pots.
+- **In the iron and the fridge:** the click of the thermostat.
+- **In Geography:** rocks crack by heat and frost, and become soil.
+# In short
+- Warm → particles move more → gaps grow → things expand.
+- Gas > liquid > solid.
+- ΔL = α × L × Δθ. Take the rise; the same unit in and out.
+- Give room: gaps, rollers, bends, slack wires.
+- Bimetallic strip: what grows more is on the outside.
+- Water is densest at 4 °C. Ice floats.
+
+Now find a lid that is hard to open, and show somebody at home the trick with hot water. Then let them tell **you** why it works.
+[end exercise]
+Q: What does heat do to most solids?
+a) It makes them heavier
+b) It makes them expand
+c) It makes their particles larger
+A: b
+Why: The gaps between the particles grow.
+
+Q: A brass rod of 3 m gets 20 °C warmer (α = 0.000019 per °C). By how many millimetres does it grow?
+A: 1.14 mm
+Why: 0.000019 × 3 × 20 = 0.00114 m.
+
+Q: A steel rail grows by 9 mm when it is warmed by 30 °C. How long is it, in m? (α = 0.000012 per °C)
+A: 25 m
+Why: 0.009 ÷ (0.000012 × 30).
+
+Q: Why do power lines hang in a slight curve?
+a) They are too heavy for the poles
+b) It looks better
+c) They need slack for contracting in the cold
+A: c
+Why: Tight wires would snap.
+
+Q: Which pair would make the best bimetallic strip?
+a) aluminium and steel
+b) steel and concrete
+c) two strips of brass
+A: a
+Why: Their expansivities differ most.
+
+Q: At the bottom of a frozen lake the water has about …
+a) −10 °C
+b) 4 °C
+c) 0 °C
+A: b
+Why: The densest water sinks.
+
+Q: What does the iron ring of a cart wheel do while it cools?
+a) It contracts and grips the wood
+b) It melts
+c) It gets longer
+A: a
+Why: It was put on while hot and wide.
+
+Q: Water is warmed from 1 °C to 4 °C. Its volume …
+a) grows
+b) stays the same
+c) shrinks
+A: c
+Why: Below 4 °C water does the opposite.
+
+Q: Which liquid is best for the stuck lid of a jam jar?
+a) cold water
+b) hot water
+c) ice
+A: b
+Why: The metal lid grows more than the glass.
+
+Q: A metal bar of 1 m grows by 0.0023 m when it is heated by 100 °C. What is its expansivity, per °C, times one million?
+A: 23
+Why: 0.0023 ÷ 100 = 0.000023: aluminium.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Use 0.000012 per °C for steel.
+
+Q: Which part of matter grows when a thing expands?
+a) the particles
+b) the gaps between the particles
+c) the number of particles
+A: b
+Why: They shake more and push each other away.
+
+Q: A steel pipe of 100 m gets 50 °C warmer. By how many centimetres does it grow?
+A: 6 cm
+Why: 0.000012 × 100 × 50 = 0.06 m.
+
+Q: Which order is right, from little to much expansion?
+a) solid, liquid, gas
+b) gas, liquid, solid
+c) liquid, solid, gas
+A: a
+Why: The looser the particles, the more.
+
+Q: A steel tape measure is used on a very hot day. It has grown a little. What does it show for a true length of 10 m?
+a) a little more than 10 m
+b) exactly 10 m
+c) a little less than 10 m
+A: c
+Why: Its marks are further apart, so fewer of them fit.
+
+Q: An iron ball just passes through a ring. What lets it pass more easily?
+a) heating the ball
+b) heating the ring
+c) cooling the ring
+A: b
+Why: The hole grows with the ring.
+
+Q: A rod of 0.5 m grows by 0.85 mm when it gets 100 °C warmer. Which metal is it?
+a) copper (0.000017)
+b) steel (0.000012)
+c) aluminium (0.000023)
+A: a
+Why: 0.00085 ÷ 50 = 0.000017.
+
+Q: In a fire alarm, what does the bimetallic strip do in a fire?
+a) It melts
+b) It gets shorter
+c) It bends and closes the circuit
+A: c
+Why: Then the bell rings.
+
+Q: Why is a wide bend built into a long steam pipe?
+a) to slow down the steam
+b) so that it can open and close when the pipe grows
+c) to hang clothes on it
+A: b
+Why: It takes up the change in length.
+
+Q: 1 litre of water freezes. Its volume grows by 9%. What is the volume of the ice, in ml?
+A: 1090
+Why: 1,000 + 90.
+
+Q: Why is water not used in thermometers?
+a) It expands unevenly and freezes at 0 °C
+b) It is too expensive
+c) It does not expand
+A: a
+Why: Around 4 °C the same height would even mean two temperatures.
+
+Q: The expansion of a bar is 4 mm for a rise of 25 °C. What is it for 75 °C, in mm?
+A: 12 mm
+Why: Three times the rise.
+
+Q: What does the density of water do from 4 °C to 0 °C?
+a) It rises
+b) It falls
+c) It does not change
+A: b
+Why: The volume grows, the mass stays.
+[/quiz]
+[assignment]
+Instructions: Write the formula first, then the numbers with units. Total: 42 marks.
+
+Q: a) Explain with particles why a metal bar becomes longer when it is heated. b) Say what happens to its mass, its volume and its density. c) Why do gases expand more than solids? [8]
+A: a) The particles get energy (1), shake more strongly (1) and push each other further apart (1). b) Mass the same (1), volume larger (1), density smaller (1). c) The forces between gas particles are very small (1), so they move apart easily (1).
+
+Q: A railway rail of steel is 20 m long at 20 °C. Use 0.000012 per °C. a) Find its expansion at 55 °C in mm. b) Find its length at 5 °C. c) Explain what happens when no gaps are left, and name one other way in which engineers give room. [9]
+A: a) Rise 35 °C (1), 0.000012 × 20 × 35 (1) = 0.0084 m (1) = 8.4 mm (1). b) Fall of 15 °C: 0.0036 m (1), so 19.9964 m (1). c) The rails push against each other and bend (2). Rollers under a bridge, a bend in a pipe or tar between slabs (1).
+
+Q: a) Draw a bimetallic strip of brass and iron, cold and hot, with labels. b) Describe step by step how it keeps an electric iron at the right temperature. [9]
+Paper: blank
+A: a) Straight strip with both metals labelled (2), bent strip with brass on the outside (2). b) Current flows and the iron gets hot (1), the strip bends (1) and opens the contact, so the current stops (1), it cools and straightens (1), the contact closes and heating begins again (1).
+
+Q: a) Sketch the graph of the volume of water from 0 °C to 10 °C. b) Explain with it why fish survive in a lake that is frozen on top. c) Why does a full bottle burst in the freezer? [8]
+Paper: blank
+A: a) Curve falls to 4 °C and then rises (2), axes labelled (1). b) Water of 4 °C is the densest and sinks (1), colder water stays on top and freezes (1), ice floats and keeps the water below liquid (1). c) Water expands by about 9% when it freezes (1), and the glass cannot give way (1).
+
+Q: Walk through **your home or your school**. a) Find four places where things expand by heat, and say for each whether somebody has thought of it (a gap, a washer) or not. b) Describe one piece of damage that could come from expansion, and how you would repair it. [8]
+A: a) Four real places, such as roof sheets, wires, a cement floor, lids or pots (4), with a right remark about the room that was left or is missing (2). b) Real damage explained by expansion (1) and a sensible repair, such as wider holes with washers or joints in the floor (1).
+[/assignment]
+[practical questions]
+Instructions: Answer as in the practical paper. Total: 32 marks.
+
+Q: A learner heats a flask of coloured water with a thin tube and reads: 20 °C: 0 mm; 30 °C: 12 mm; 40 °C: 30 mm; 50 °C: 54 mm; 60 °C: 84 mm. a) Draw the graph of height against temperature. b) Read off the height at 45 °C. c) Does water expand evenly? Give a reason from your graph. [12]
+Paper: grid
+A: a) Axes with names and units (2), good scale (1), five points right (3), smooth curve (1). b) About 41 to 42 mm (2), read with lines on the graph (1). c) No (1), the line gets steeper: each 10 °C gives more than the one before (1).
+
+Q: You are given a metal ball on a handle, a ring through which it just passes, and a burner. a) Describe how you show that solids expand when heated and contract when cooled. b) Name two safety rules. c) What would you see if you heated the ring instead of the ball? Explain. [10]
+A: a) Show that the cold ball passes (1), heat the ball for some minutes (1), it does not pass and sits on the ring (1), let it cool (1), it passes again (1). b) Hold it by the wooden handle and put hot things on a tile (1), tie back hair and clothes or keep a bucket of water ready (1). c) The ball passes easily (1), the ring expands and its hole becomes larger (2).
+
+Q: Two equal bottles are closed with a cork and a thin tube. One is full of water, the other of air with a drop of ink in the tube as a marker. You hold both with your warm hands. a) In which one does the marker move more, and why? b) Why must the bottle with water have no air bubble? c) Why does the water level fall a little at the very beginning? d) Name two things that you must keep the same for a fair comparison. [10]
+A: a) In the one with air (1), gases expand much more than liquids (1), as their particles hardly attract each other (1). b) The bubble would expand more than the water (1) and make the reading too large (1). c) The glass is warmed first and expands (1), so there is more room inside (1). d) The same size of bottle and tube, the same time in the hands, the same temperature at the beginning: any two (2), with a word why it matters (1).
+[/practical questions]

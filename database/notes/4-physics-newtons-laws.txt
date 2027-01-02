@@ -1,0 +1,457 @@
+Title: Push, pull and push back: Newton's laws of motion
+Topic: Newton's laws of motion
+Summary: Why do you fall forward when the minibus brakes, why is a loaded lorry so slow to start, and what does a rocket push against? Three short laws answer it, and with momentum we even understand why a seat belt saves lives.
+Objectives:
+- State Newton's three laws in simple words
+- Explain inertia with examples from the road
+- Use F = ma and find the resultant force
+- Calculate momentum, and use the change of momentum
+- Use the conservation of momentum in collisions
+- Explain how belts, helmets and soft ground protect people
+===
+# Why this matters to you
+Early morning on the M1. A minibus, all seats full, two people standing. A goat runs onto the road. The driver stamps on the brake. The bus stops. But the people in it **do not**. They fly forward, against the seats, against each other, and the one who sat in front without a belt goes through the windscreen.
+
+Nobody pushed them. So what force threw them forward? The answer surprises nearly everybody: **none at all**. They simply went on as before. It was the *bus* that stopped.
+
+Over three hundred years ago Isaac Newton put this and much more into three short sentences. With them one can
+- **save lives:** belts, helmets, loads that are tied down;
+- **build:** engines, brakes, rockets;
+- **gain marks:** hardly any physics paper without F = ma.
+[picture: newt-bus | The bus stops. The people go on. | A minibus with brakes on and red arrows back at the wheels; inside, people lean forward with a blue arrow]
+# Before we start
+## What is this topic about?
+> Imagine: a bottle of water lies on the empty floor of a moving bus. The bus brakes: the bottle rolls forward. The bus starts: it rolls back. The bus turns left: it goes right. The bottle seems to have a will of its own! In truth it is the only thing in the bus that is **doing nothing**. It just keeps its motion, while the bus changes underneath it.
+
+## What you need from before
+- **Force** in newtons (N): a push or a pull. **Mass** in kilograms (kg).
+- **Velocity** in m/s: speed with direction.
+- **Acceleration** in m/s²: by how much the velocity changes each second: a = (v − u) ÷ t.
+- Weight = mass × g, with g = 10 N/kg.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| resultant force | what is left when all forces are put together |
+| balanced forces | the resultant is zero |
+| inertia | laziness: everything wants to go on as it is |
+| momentum | mass × velocity: how hard it is to stop |
+| impulse | force × time: what changes momentum |
+| collision | two things hit each other |
+| conserved | stays the same in total |
+# 1. First add up the forces
+Hardly ever does only one force act. What counts is the **resultant**.
+- Same direction: **add**. Two children push a cart with 40 N and 30 N: 70 N.
+- Opposite directions: **subtract**. The engine pulls with 900 N, friction and air hold back with 400 N: 500 N forwards.
+- Equal and opposite: **balanced**: 0 N.
+[picture: newt-resultant | 900 N forwards, 400 N back: 500 N are left. | A car with a long arrow forwards 900 N, a short one backwards 400 N, and below the resultant of 500 N]
+> Careful: "No resultant force" does not mean "no force". A book on the table: the earth pulls it down with 5 N, the table pushes it up with 5 N. Two forces, resultant zero.
+
+> Think of: tug-of-war. Both teams pull with all their strength, and the rope does not move at all. Large forces, resultant zero. Only when one team pulls a little more does something happen. And it is this *little more* that decides, not the whole.
+
+> Stop and think: a parachutist falls with a steady speed. Weight 800 N. How large is the air resistance?
+Answer: Steady speed means: balanced. So also **800 N**, upwards.
+[exercise]
+Q: A car is driven with 1,200 N, and 700 N hold it back. What is the resultant force, in N?
+A: 500 N
+Why: Opposite directions: subtract.
+
+Q: Two people pull a boat in the same direction with 250 N and 180 N. What is the resultant, in N?
+A: 430 N
+Why: Same direction: add.
+
+Q: A lamp hangs still from a wire and weighs 12 N. With what force does the wire pull up, in N?
+A: 12 N
+Why: The forces are balanced.
+[/exercise]
+# 2. The first law: everything is lazy
+> Key idea: **A body stays at rest, or goes on moving in a straight line at the same speed, unless a resultant force acts on it.**
+
+The first half everybody believes: a stone does not start by itself. The second half is hard: things that move do **not** stop by themselves! But surely a ball on the football field stops? Yes, because a force acts on it: **friction** with the grass. On smooth cement it rolls further. On ice further still. In space, with nothing that holds it, it would roll for ever.
+
+This laziness is called **inertia**. The more **mass**, the more inertia. An empty wheelbarrow starts easily. A full one does not want to start, and then does not want to stop.
+
+**Inertia on the road:**
+- The bus **brakes**: you go on: you fall *forward*.
+- The bus **starts**: your feet go with it, your body stays: you fall *backwards*.
+- The bus turns **left**: you go straight on: it feels as if you were pushed to the *right*.
+[picture: newt-inertia | Your feet go with the bus. Your body does what it did before. | Three standing people: starting, they lean back; braking, they lean forward; steady, they stand straight]
+**Two things that save lives:**
+1. **Seat belt:** it gives the force that stops you *together with* the bus. Without it the windscreen does so.
+2. **Load on a lorry:** it must be tied down. When the lorry stops, the iron sheets do not. They come through the driver's cabin.
+
+> Imagine: you carry a full basin of water on your head and have to stop suddenly. The water does not stop: it flows over the front edge, right into your face. Everybody who has carried water knows Newton's first law.
+
+> Try it: lay a stiff card on a glass, and a coin on top. Flick the card away quickly. What does the coin do, and why?
+Answer: It falls straight **down into the glass**. Because of its inertia it stays where it was; the friction of the quick card was too short to take it along.
+[exercise]
+Q: The minibus starts suddenly. Which way do standing passengers fall?
+a) forwards
+b) backwards
+c) to the side
+A: b
+Why: Their feet are taken along, their body wants to stay.
+
+Q: What does a body do when no resultant force acts on it while it is moving?
+a) It goes on with the same speed in a straight line
+b) It slowly stops
+c) It gets faster
+A: a
+Why: The first law.
+
+Q: What has the most inertia?
+a) a tennis ball
+b) a bicycle
+c) a loaded lorry
+A: c
+Why: The greatest mass.
+[/exercise]
+# 3. The second law: F = ma
+If there **is** a resultant force, the velocity changes: the body accelerates, in the direction of the force.
+- Twice the force: twice the acceleration.
+- Twice the mass: only half the acceleration.
+= F = m × a
+F in N, m in kg, a in m/s². So **1 newton** is the force that gives 1 kg an acceleration of 1 m/s².
+[picture: newt-fma | More force, more acceleration. More mass, less. | Three carts: one push and one sack a = 2; two pushes and one sack a = 4; one push and two sacks a = 1]
+> Example: A resultant of 30 N acts on 6 kg. a = F ÷ m = 30 ÷ 6 = **5 m/s²**.
+
+> Example: A minibus of 2,000 kg speeds up from 10 m/s to 25 m/s in 5 s. Which force is needed?
+1. a = (25 − 10) ÷ 5 = **3 m/s²**
+2. F = 2,000 × 3 = **6,000 N**
+
+> Example: A cart of 50 kg is pushed with 200 N, and friction is 75 N. What is its acceleration?
+1. **First the resultant!** 200 − 75 = 125 N
+2. a = 125 ÷ 50 = **2.5 m/s²**
+
+**Weight** is the second law too: the earth pulls each kilogram with 10 N, so everything falls with a = 10 m/s². A heavy stone is pulled more strongly, but also has more inertia. Both cancel, and (without air) a stone and a feather fall **equally** fast.
+
+**In a lift.** You (50 kg, weight 500 N) stand on a balance. The lift accelerates upwards with 2 m/s². The floor must carry you **and** speed you up: 500 + 50 × 2 = **600 N**. You feel heavier. If it starts downwards with 2 m/s²: 500 − 100 = **400 N**. You feel lighter.
+
+[picture: newt-lift | Speeding up upwards: the floor must push more. | Three lifts with a person on a balance: still 500 N, upwards 600 N, downwards 400 N]
+> Careful: in F = ma stands the **resultant**, never just "the force of the engine". Forgetting friction is the most frequent mistake in the whole topic.
+
+> Think of: pushing a broken-down car. Alone: it hardly moves. With four people: it goes. If it is a lorry, the four are again like one. Force and mass work against each other, and a is what comes out.
+
+> Stop and think: a car moves with a steady 20 m/s, and its engine pulls with 800 N. How large are friction and air resistance together?
+Answer: Steady: a = 0, so the resultant is 0. They are also **800 N**.
+[exercise]
+Q: What resultant force gives 8 kg an acceleration of 3 m/s², in N?
+A: 24 N
+Why: 8 × 3.
+
+Q: A box of 20 kg is pushed with 100 N, friction is 40 N. What is its acceleration, in m/s²?
+A: 3
+Why: 60 ÷ 20.
+
+Q: The same force acts on twice the mass. What does the acceleration do?
+a) It doubles
+b) It stays the same
+c) It halves
+A: c
+Why: a = F ÷ m.
+
+Q: A cyclist with a bicycle (80 kg together) brakes from 6 m/s to 0 in 2 s. How large is the braking force, in N?
+A: 240 N
+Why: a = 3 m/s² against the motion.
+[/exercise]
+# 4. The third law: whoever pushes is pushed
+> Key idea: **If A pushes B, then B pushes A with an equal force in the opposite direction.**
+
+Push against a wall with 50 N: it pushes back with 50 N. On a smooth floor in socks you even slide backwards. The wall pushed **you**!
+
+**How do you walk?** Your foot pushes the ground backwards. The ground pushes you **forwards**. On wet mud the foot finds nothing to push against, and you slip.
+**How does a canoe move?** The paddle pushes water backwards, the water pushes the canoe forwards.
+**How does a rocket move?** It throws hot gas out at the back; the gas pushes the rocket forwards. It needs **no air** to push against. In empty space it even works better.
+[picture: newt-third | The foot pushes the earth back. The earth pushes you on. | A walking person with an arrow back on the ground and one forwards on the foot; a rocket with gas down and a push up]
+**But if both forces are equal, why do they not cancel?** Because they act on **different** bodies! The force on the wall moves (or does not move) the wall. The force on you moves you. Only forces on the *same* body can cancel.
+
+> Careful: the book on the table again. Weight (down) and the push of the table (up) both act on **the book**. They are equal, but they are *not* a pair of the third law. The partner of the weight is: the book pulls **the earth** upwards with 5 N.
+| force | its partner |
+| foot pushes the ground back | ground pushes the foot forwards |
+| earth pulls the mango down | mango pulls the earth up |
+| hammer hits the nail | nail hits the hammer |
+
+> Imagine: two children on skateboards (or on a wet, smooth floor) face to face. One pushes the other. *Both* roll away! It is not possible to push without being pushed. This is why you hurt your own hand when you hit somebody.
+
+> Stop and think: a mango pulls the earth up with 2 N. Why do we see only the mango move?
+Answer: The same force, but the mass of the earth is enormous: a = F ÷ m is so small that nobody can ever measure it.
+[exercise]
+Q: You press a door with 30 N. With what force does the door press your hand, in N?
+A: 30 N
+Why: Always equal, in the opposite direction.
+
+Q: A swimmer pushes the water backwards. What pushes the swimmer forwards?
+a) the arms
+b) the water
+c) the air
+A: b
+Why: The partner force comes from what was pushed.
+
+Q: Why do action and reaction not cancel?
+a) They act on different bodies
+b) One is always larger
+c) They come one after the other
+A: a
+Why: Only forces on the same body can cancel.
+[/exercise]
+# 5. Momentum: how hard is it to stop?
+A mosquito at 5 m/s: you hardly feel it. A cyclist at 5 m/s: better step aside. A lorry at 5 m/s: run! Same speed, different **momentum**.
+= momentum = mass × velocity
+= p = m × v
+The unit is **kg m/s**. Momentum has a direction: to the right +, to the left −.
+
+**The second law in its full beauty:**
+= force × time = change of momentum
+= F × t = mv − mu
+F × t is called the **impulse** (in N s).
+> Example: A ball of 0.5 kg is kicked from rest to 20 m/s. The foot touches it for 0.1 s. Average force?
+1. Change: 0.5 × 20 − 0 = 10 kg m/s
+2. F = 10 ÷ 0.1 = **100 N**
+
+**Now comes the life-saving part.** The change of momentum when you stop is fixed: from mv to 0. But you can choose the **time**! Longer time → smaller force.
+[picture: newt-egg | The same stop. Hard: short, large force. Soft: long, small force. | An egg falls on cement and breaks with a large arrow; an egg falls on a cloth and stays whole with a small arrow]
+| what | what it does |
+| seat belt, airbag | stretches and gives way: longer time |
+| helmet with foam | the foam is pressed in slowly |
+| bent knees when jumping down | 0.3 s instead of 0.01 s |
+| sand in the long-jump pit | soft landing |
+| straw round eggs and glasses | softer stop |
+| goalkeeper pulls the hands back | the ball stops in a longer time |
+
+> Example: A passenger of 60 kg stops from 20 m/s. Momentum: 1,200 kg m/s. With a belt in 0.2 s: 1,200 ÷ 0.2 = **6,000 N**. On the windscreen in 0.01 s: **120,000 N**: as if twelve tonnes lay on them.
+
+> Real life: On a motorcycle taxi many passengers hang the helmet on their arm "because of the heat". The foam inside is only 3 cm thick. But these 3 cm make the stop of the head ten times as long, and the force ten times as small. On the arm it protects the elbow.
+
+> Stop and think: why do you bend your knees when you jump from a wall?
+Answer: The stop takes **longer**, and as force × time is fixed, the force on your legs becomes **smaller**.
+[exercise]
+Q: What is the momentum of 2,000 kg at 15 m/s, in kg m/s?
+A: 30000
+Why: 2,000 × 15.
+
+Q: A hammer of 1 kg at 8 m/s is stopped by a nail in 0.02 s. What is the average force, in N?
+A: 400 N
+Why: 8 ÷ 0.02.
+
+Q: Why does a seat belt make the force on the body smaller?
+a) It makes the mass smaller
+b) It makes the stop last longer
+c) It makes the car lighter
+A: b
+Why: F × t is fixed: longer t, smaller F.
+[/exercise]
+# 6. Collisions: nothing gets lost
+When two bodies push each other, both feel the same force (third law) for the same time. So what the one loses in momentum, the other gains.
+> Key idea: **If no force acts from outside, the total momentum before is equal to the total momentum after.** (Conservation of momentum)
+= m_1u_1 + m_2u_2 = m_1v_1 + m_2v_2
+
+> Example: A trolley of 2 kg at 3 m/s hits a resting one of 1 kg. They stick together. How fast are they?
+1. Before: 2 × 3 + 1 × 0 = **6**
+2. After: (2 + 1) × v = 3v
+3. 3v = 6, v = **2 m/s**
+[picture: newt-trolleys | Before 6, after 6. | Two trolleys: 2 kg at 3 m/s and 1 kg at rest; after the hit both together 3 kg at 2 m/s]
+**Flying apart** (explosion, gun, rocket): before 0, so afterwards also 0.
+> Example: A gun of 4 kg shoots a bullet of 0.02 kg at 400 m/s. How fast does the gun jump back?
+1. Bullet: 0.02 × 400 = 8 kg m/s forwards
+2. Gun: 4 × v = 8 backwards, v = **2 m/s**
+
+**Elastic and inelastic.** Momentum is *always* conserved. Kinetic energy is not: when things stick together or are bent, part of it becomes heat and sound (*inelastic*). If nothing is lost, one calls the collision *elastic*. In the example: before ½ × 2 × 9 = 9 J, after ½ × 3 × 4 = 6 J. 3 J became heat and noise.
+
+## Slowly, once more: an exam question
+**A car of 1,000 kg moves at 20 m/s and hits a lorry of 4,000 kg that comes towards it at 10 m/s. They stick together. (a) How fast, and in which direction, do they move after the crash? (b) The crash lasts 0.2 s. What force acts on the car?**
+
+I draw two boxes with arrows that point towards each other. And I decide: to the right is **plus**. This is the most important line!
+
+Car: 1,000 × (+20) = +20,000.
+Lorry: 4,000 × (**−10**) = −40,000.
+Together before: **−20,000** kg m/s.
+
+After: 5,000 kg stick together: 5,000 × v = −20,000, so v = **−4 m/s**. What does the minus tell me? They move to the **left**, in the direction of the lorry, at 4 m/s.
+
+(b) Now only the car. Before +20 m/s, after −4 m/s. Change: −4 − 20 = **−24 m/s**. (Here many write 16! But it was first stopped *and then* pushed back.) Change of momentum: 1,000 × (−24) = −24,000. Force: 24,000 ÷ 0.2 = **120,000 N** to the left.
+
+And the force on the lorry? By the third law the same: 120,000 N. But the lorry has four times the mass, so its speed changes only by 6 m/s. This is why people in the small car are hurt worse.
+
+> Imagine: coins that go from hand to hand. One gives, the other receives. The sum in the room remains the same, as long as nobody comes in from outside. Momentum is such a currency.
+
+> Stop and think: a boy jumps from a resting canoe to the shore. Why does he often land in the water?
+Answer: Before: momentum 0. He jumps forwards, so the canoe goes **backwards**, and part of his push is lost on it. He flies less far than from firm ground.
+[exercise]
+Q: A wagon of 3 kg at 4 m/s hits a resting one of 3 kg and they couple. How fast are they together, in m/s?
+A: 2
+Why: 12 ÷ 6.
+
+Q: A skater of 40 kg pushes off from one of 60 kg. Both stood still. The lighter one moves at 3 m/s. How fast does the other one move, in m/s?
+A: 2
+Why: 120 ÷ 60, in the opposite direction.
+
+Q: What is always conserved in a collision when no force acts from outside?
+a) the total momentum
+b) the speed of each body
+c) the kinetic energy
+A: a
+Why: Energy of motion may become heat.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| a force throws you forward when braking | you simply **go on** | inertia |
+| a moving thing needs a force to keep moving | only against friction | first law |
+| F = ma with the engine force | with the **resultant** | friction counts too |
+| a rocket pushes against the air | against its own **gas** | third law |
+| action and reaction cancel | they act on **two** bodies | each feels only one |
+| heavy things fall faster | equally fast (without air) | more pull, more inertia |
+| forgetting the minus in head-on crashes | one direction + , the other − | momentum has a direction |
+# Where you will meet it
+- **On the road:** belts, helmets, tied loads, braking distance.
+- **In sport:** kicking, catching, jumping.
+- **At work:** hammer and nail, pushing a cart.
+- **In space:** rockets and satellites.
+- **In the next topics:** friction and circular motion are built on the second law.
+# In short
+- 1st law: no resultant → no change. Inertia grows with mass.
+- 2nd law: F = ma, with the **resultant**.
+- 3rd law: push and be pushed, equal, opposite, on two bodies.
+- p = mv. F × t = change of momentum. Longer time, smaller force.
+- Collisions: total before = total after. Mind the minus.
+
+Now put a card with a coin on a glass, and show it to somebody. Ask them first what will happen. Then explain to them why everybody in a minibus should wear a belt.
+[end exercise]
+Q: Which law explains why a passenger falls forward when the bus brakes?
+a) the third
+b) the second
+c) the first
+A: c
+Why: The body goes on moving.
+
+Q: A resultant force of 45 N acts on 9 kg. What is the acceleration, in m/s²?
+A: 5
+Why: 45 ÷ 9.
+
+Q: A car of 900 kg speeds up from 0 to 20 m/s in 10 s. What is the resultant force, in N?
+A: 1800 N
+Why: a = 2 m/s².
+
+Q: A trolley of 10 kg is pulled with 35 N. Friction is 15 N. What is its acceleration, in m/s²?
+A: 2
+Why: 20 ÷ 10.
+
+Q: The earth pulls a stone down with 8 N. What is the partner of this force?
+a) The table pushes the stone up
+b) The stone pulls the earth up with 8 N
+c) The air holds the stone
+A: b
+Why: The same two bodies, the other way round.
+
+Q: What is the momentum of a 0.4 kg ball at 30 m/s, in kg m/s?
+A: 12
+Why: 0.4 × 30.
+
+Q: This ball is caught in 0.2 s. What is the average force on the hands, in N?
+A: 60 N
+Why: 12 ÷ 0.2.
+
+Q: Why does a goalkeeper pull the hands back while catching?
+a) It looks better
+b) The ball gets lighter
+c) The stop takes longer, so the force is smaller
+A: c
+Why: Force × time is fixed.
+
+Q: A wagon of 6 kg at 2 m/s hits a resting one of 2 kg and they stick together. How fast are they, in m/s?
+A: 1.5
+Why: 12 ÷ 8.
+
+Q: What pushes a rocket in space?
+a) the gas that it throws out
+b) the air behind it
+c) the heat of the sun
+A: a
+Why: The third law: gas backwards, rocket forwards.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Take g = 10 N/kg.
+
+Q: A book lies still on a table. What can one say about the forces on it?
+a) No force acts on it
+b) They are balanced
+c) The weight is larger
+A: b
+Why: Weight down, table up.
+
+Q: A truck of 5,000 kg accelerates at 0.8 m/s². What is the resultant force, in N?
+A: 4000 N
+Why: 5,000 × 0.8.
+
+Q: An engine pulls with 3,000 N, and a car of 1,000 kg accelerates at 2 m/s². How large is the resistance, in N?
+A: 1000 N
+Why: 3,000 − 2,000.
+
+Q: Why must a load on a lorry be tied down?
+a) When the lorry stops, the load goes on
+b) The load would get heavier
+c) The law of gravity changes while driving
+A: a
+Why: Inertia.
+
+Q: A girl of 45 kg stands in a lift that accelerates upwards at 2 m/s². With what force does the floor push her, in N?
+A: 540 N
+Why: 450 + 90.
+
+Q: Which is an action-reaction pair?
+a) the weight of a lamp and the pull of the wire on the lamp
+b) friction and air resistance on a car
+c) the paddle pushes the water and the water pushes the paddle
+A: c
+Why: The same two bodies, the other way round.
+
+Q: A hen's egg of 0.05 kg hits the floor at 4 m/s and stops in 0.001 s. What is the force, in N?
+A: 200 N
+Why: 0.2 ÷ 0.001.
+
+Q: The same egg falls on a cushion and stops in 0.1 s. What is the force now, in N?
+A: 2 N
+Why: A hundred times the time.
+
+Q: A 1 kg ball at 6 m/s bounces straight back at 4 m/s. By how much does its momentum change, in kg m/s?
+A: 10
+Why: From +6 to −4.
+
+Q: Two children of 30 kg and 50 kg stand still on smooth ground and push each other away. The smaller one moves at 2.5 m/s. How fast is the larger one, in m/s?
+A: 1.5
+Why: 75 ÷ 50.
+
+Q: In which collision is kinetic energy lost?
+a) when the bodies stick together
+b) in an elastic collision
+c) in none
+A: a
+Why: Part of it becomes heat and sound.
+
+Q: What does a body do when its resultant force is zero and it is moving?
+a) It stops at once
+b) It moves in a circle
+c) It keeps its velocity
+A: c
+Why: The first law.
+[/quiz]
+[assignment]
+Instructions: Draw the forces first. Take g = 10 N/kg. Total: 44 marks.
+
+Q: State Newton's three laws in your own words, and give for each one an example from a journey by minibus. [9]
+A: First: without a resultant force nothing changes its motion (2), such as people falling forward when braking (1). Second: a resultant force gives an acceleration, F = ma (2), such as a full bus starting more slowly (1). Third: forces come in equal and opposite pairs on two bodies (2), such as tyres pushing the road back and the road pushing the bus on (1).
+
+Q: A cart of 60 kg is pulled with 180 N. Friction is 60 N. a) Draw the cart with all four forces. b) Find the acceleration. c) How fast is it after 4 s from rest? d) Now 30 kg more are loaded, and friction grows to 90 N. What is the acceleration now? [10]
+Paper: blank
+A: a) Pull, friction, weight 600 N and push of the ground (4). b) 180 − 60 = 120 N (1), 120 ÷ 60 = 2 m/s² (1). c) 2 × 4 = 8 m/s (1). d) Resultant 90 N (1), mass 90 kg (1), 1 m/s² (1).
+
+Q: A passenger of 70 kg sits in a car at 18 m/s. The car hits a wall. a) What is the passenger's momentum before? b) What force acts with a belt (stop in 0.15 s), and without one (0.005 s)? c) Explain with the word *time* how belt, airbag and the soft front of a car protect people. [9]
+A: a) 70 × 18 = 1,260 kg m/s (2). b) 1,260 ÷ 0.15 = 8,400 N (2), 1,260 ÷ 0.005 = 252,000 N (2). c) The change of momentum is the same (1), they make the stop last longer (1), so the force becomes smaller (1).
+
+Q: A car of 800 kg at 15 m/s runs into the back of a car of 1,200 kg that moves at 5 m/s in the same direction. They stick together. a) Find the speed after the crash. b) How much kinetic energy is lost, and where does it go? [8]
+A: a) 800 × 15 + 1,200 × 5 = 18,000 (2), ÷ 2,000 (1) = 9 m/s (1). b) Before 90,000 + 15,000 = 105,000 J (1), after ½ × 2,000 × 81 = 81,000 J (1), lost 24,000 J (1), into heat, sound and bending metal (1).
+
+Q: Sit near a road or a path **where you live**, and watch for ten minutes. a) Write down two dangers that come from inertia (loads, standing passengers, no helmet). b) Explain one of them to your family in four sentences, without the words of a book. Write these sentences down. c) What did they answer? [8]
+A: a) Two real observations (2), each joined to inertia (2). b) Four clear sentences with cause and effect, such as the load going on when the lorry stops (3). c) A true answer of the family (1).
+[/assignment]
