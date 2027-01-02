@@ -1,0 +1,530 @@
+Title: Detective in the field: crop pests and diseases
+Topic: Crop pests and diseases
+Summary: Something has been eating the leaves at night. Who was it? We learn to read the traces, to tell a pest from a disease, and to help the crop with many small means first, and with poison only at the end, and safely.
+Objectives:
+- Tell pests, diseases and weeds apart
+- Find out from the damage who has done it
+- Explain how fungi, bacteria and viruses spread in a field
+- Describe cultural, physical, biological and chemical ways of control
+- Explain what integrated pest management is
+- Handle pesticides safely, and work out the right amount
+===
+# Why this matters to you
+In the evening the cabbages stood there, round and blue-green. In the morning there are holes in them, as if somebody had shot at them with a shotgun. Who was it? A grasshopper? A caterpillar? A goat?
+
+In the world about a **third** of all that farmers plant is eaten, sucked dry, or made ill before it gets to a plate. One bag in three! Whoever can save even half of this harvests more without one metre of new land.
+
+But many do it wrong. They see a hole, run to the shop, and buy "a strong one". They spray at noon, with bare hands, against the wind. The poison kills the ladybirds, gets into the well and onto the tomatoes of the next day, and the real culprit sits under the leaf and laughs.
+
+A good farmer works like a **detective**: first look, then think, and only then act.
+[picture: pest-night | Who was it? Look at the traces before you act. | A cabbage with holes in the morning sun; a person with a magnifying glass looks under the leaf and finds a caterpillar]
+# Before we start
+## What is this topic about?
+> Imagine: you come home and the sugar is gone. Do you punish the first child you see? No. You look: are there ants? Small footprints? A wet spoon? Each thief leaves other traces. It is the same with plants: each pest and each disease signs with its own name.
+
+## What you need from before
+- The parts of a plant and what they do.
+- Insects: three parts, six legs. Many go through egg, larva, pupa, adult.
+- Percent and simple proportion.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| pest | an animal that damages crops |
+| disease | fungi, bacteria or viruses make the plant ill |
+| weed | a plant in the wrong place |
+| symptom | a sign that one can see |
+| vector | an animal that carries a disease on |
+| pesticide | a poison against pests, diseases or weeds |
+| insecticide, fungicide, herbicide | against insects, fungi, weeds |
+| biological control | natural enemies do the work |
+| resistant variety | a kind that the disease hardly harms |
+| IPM | integrated pest management: many ways together |
+# 1. Three kinds of trouble
+| | What it is | Examples |
+| **Pest** | an animal | caterpillar, aphid, weevil, bird, rat, monkey |
+| **Disease** | a tiny living thing **in** the plant: fungus, bacterium or virus | blight, rust, mosaic, wilt |
+| **Weed** | a plant that steals light, water and food | striga, couch grass, blackjack |
+[picture: pest-three | Somebody eats it, something makes it ill, or somebody steals its light. | Three panels: a caterpillar on a leaf, a leaf with round brown spots, a small maize plant among tall weeds]
+And do not forget the fourth: sometimes nobody is guilty at all. Lack of water, hunger, hail or a slip with the fertiliser also leave marks.
+
+How does one tell a pest from a disease? Ask:
+- **Is something missing?** Holes, bitten edges: an **animal** was here.
+- **Is everything still there, but the colour or form is wrong?** Spots, stripes, curls: rather a **disease**.
+- **Is the whole field pale?** Rather **hunger** or water.
+
+> Think of: a shirt. If there is a hole in it, something has torn it. If there is a stain in it, the cloth is still whole. Hole: animal. Stain: disease.
+
+> Stop and think: tomato leaves have brown spots with rings, like a target. Nothing is missing. Pest or disease?
+Answer: A **disease**, a fungus with the name early blight. The leaf is whole, only the colour is wrong.
+[exercise]
+Q: What is a pest?
+a) any plant without flowers
+b) an animal that damages crops
+c) a lack of water
+A: b
+Why: Insects, birds, rats and others.
+
+Q: A leaf is whole, but has yellow stripes. What do you think of first?
+a) a disease
+b) a goat
+c) a caterpillar
+A: a
+Why: Nothing has been eaten.
+
+Q: Which one is a weed in a maize field?
+a) aphid
+b) rust
+c) striga
+A: c
+Why: It is a plant; it even drinks from the roots of the maize.
+[/exercise]
+# 2. Reading the traces
+Insects have different mouths. And from the mouth you can tell the trace.
+
+**Biting and chewing** mouths, like scissors: caterpillars, grasshoppers, beetles.
+Trace: holes, bitten edges, small black droppings.
+
+**Piercing and sucking** mouths, like a drinking straw: aphids, leafhoppers, whiteflies, mites.
+Trace: **no** hole! But the leaf curls up, turns yellow, is sticky. And there are ants, for they love the sweet juice.
+
+**Borers** live **inside**: stalk borers, fruit flies, weevils.
+Trace: a small round hole with flour-like dust; the plant breaks off; the fruit rots from within.
+[picture: pest-mouths | Scissors make holes. A straw makes curls. A drill makes tunnels. | Three panels: a caterpillar with a leaf with holes, aphids on a curled leaf with a straw, a stalk cut open with a tunnel and a borer in it]
+| Crop | Known thief | Trace |
+| maize | fall armyworm | ragged holes, wet "sawdust" in the heart |
+| maize | stalk borer | rows of small holes, dead heart |
+| cabbage | diamondback moth | windows and small holes, the under side eaten first |
+| tomato | red spider mite | fine webs, pale dots |
+| beans | aphids | curled, sticky tips |
+| store | weevil, larger grain borer | holes, flour |
+
+Now the **best time**: early in the morning or in the evening. At noon they hide. And turn the leaf **round**: nine out of ten sit below.
+
+> Imagine: a policeman who only ever looks for thieves at noon in the middle of the road. He will write in his book, "No thieves in this town." Look when and where **they** work.
+
+**How do you look at a large field?** You cannot look at each plant. So walk through it like the letter **W**. Stop at five places. Look at 10 plants at each. That makes 50.
+= attacked plants / 50 x 100 = per cent attacked
+[picture: pest-scout | Five stops on a W, ten plants at each. | A field from above with a path like a W and five numbered stops; beside it: 6 of 50 = 12 %]
+> Try it: you find armyworms in 6 of 50 plants. How many percent are this? For young maize one says: act when it is more than 20%.
+Answer: 6 ÷ 50 × 100 = **12%**. So no spraying yet. Crush by hand, and look again in three days.
+[exercise]
+Q: Leaves are curled and sticky, and ants walk about on them. Who was it?
+a) a grasshopper
+b) a rat
+c) aphids
+A: c
+Why: They suck the sap, and ants like their sweet drops.
+
+Q: Where do most insects sit?
+a) on the under side of the leaves
+b) on the tip of the tassel
+c) on the soil at noon
+A: a
+Why: There it is shady and hidden.
+
+Q: 15 of 50 plants are attacked. What percentage is this?
+A: 30
+Why: 15 ÷ 50 × 100.
+[/exercise]
+# 3. How diseases travel
+| Who | Typical signs | Travels with |
+| **fungus** | spots, powder, mould, rust | wind, splashing water, damp nights |
+| **bacterium** | wet, smelly rot; sudden wilting | water, tools, hands, seed |
+| **virus** | mosaic pattern, curls, tiny plants | insects that suck; cuttings |
+
+Some well-known ones:
+- **Late blight** (potato and tomato): dark wet spots, white down on the under side; in cool wet weather a field can be dead in a week. Fungus-like.
+- **Cassava mosaic:** yellow-green pattern, twisted leaves. Virus; whiteflies and sick cuttings.
+- **Maize streak:** long pale stripes. Virus; leafhoppers.
+- **Bacterial wilt** (tomato): the plant hangs down suddenly while still green. Cut the stem and put it in water: white threads run out.
+- **Banana bunchy top:** small upright leaves, like a broom. Virus; aphids.
+[picture: pest-travel | Wind carries the fungus, hands and hoe the bacterium, and the insect the virus. | Three roads from a sick to a healthy plant: spores on the wind, a dirty hoe and hands, and a flying insect]
+For a disease to break out three things must come together: a **plant** that can get ill, the **germ**, and **weather** that it likes. Take one of them away, and nothing happens.
+[picture: pest-triangle | Three must come together. Take one away, and there is no disease. | A triangle with the corners plant, germ, weather; in the middle the word disease; beside it three doors: resistant variety, clean seed, air between plants]
+> Think of: a fire. It needs wood, heat and air. If you take one of them away, the fire goes out. A good farmer does not run after the fire. They take away the wood.
+
+And a sick plant does **not** get healthy again as a person does. For viruses there is no medicine at all. So: **prevent!**
+
+> Stop and think: why should cuttings of cassava come only from healthy plants?
+Answer: The virus sits **in the stem**. Whoever plants a sick cutting plants the disease along with it.
+[exercise]
+Q: Which one is caused by a virus?
+a) cassava mosaic
+b) late blight
+c) bacterial wilt
+A: a
+Why: Whiteflies and sick cuttings carry it.
+
+Q: How do fungi mostly get to other plants?
+a) They walk there
+b) With light
+c) Their tiny spores fly with wind and water
+A: c
+Why: So wet, closely packed plants get ill most.
+
+Q: Which three together make a disease?
+a) soil, hoe and farmer
+b) a plant that can get ill, the germ, and the right weather
+c) sun, moon and wind
+A: b
+Why: Take one away and nothing happens.
+[/exercise]
+# 4. Many small means: integrated pest management
+Nobody protects a house with a single thing. There is a fence, and a door, and a dog, and a good neighbour. It is the same in the field. **Integrated pest management (IPM)** means: many ways **together**, and poison only when nothing else helps.
+[picture: pest-steps | Begin at the bottom. Most of the work is done before anybody thinks of poison. | A staircase with four steps: good farming, by hand, natural enemies, and at the top, small, pesticide]
+**1. Good farming (cultural).** It costs nearly nothing:
+- **Change the crops.** The thief comes back, and the food is gone.
+- Plant **early** and everybody at the same time.
+- Healthy seed, **resistant varieties**.
+- Right spacing, so that wind dries the leaves.
+- Pull out sick plants, and bury or burn them.
+- Weed: many pests live in the weeds.
+
+**2. By hand (physical):** collect caterpillars, crush eggs, set traps, nets, scarecrows; ash or sand into the heart of the maize; lay seed in the sun.
+
+**3. Natural enemies (biological):** ladybirds eat up to 50 aphids a day. Spiders, wasps, frogs, chameleons and birds work for nothing. Do not kill them!
+
+**4. Chemical:** only when the count says so; the right one, in the right amount.
+
+And from one's own garden: neem leaves crushed in water, or soap water against aphids. Be careful with these, too, and test them on one plant first.
+
+> Real life: Some farmers plant **desmodium** between the maize and **Napier grass** around it. The smell of the one drives the stalk borer moth out, and the other lures it away. It is called push-pull. And desmodium is a legume: it gives nitrogen, holds back striga, and feeds the cow.
+
+> Imagine: you spray against aphids, and along with them all ladybirds die. Two aphids survive. After three weeks there are thousands again, and now no ladybird is there. You have shot the police.
+
+> Try it: name one thing from each of the four steps against aphids on beans.
+Answer: For example: plant **early** and closely; **wash them off** or crush them; protect **ladybirds**; and only if the count is high, an **insecticide** against sucking insects.
+[exercise]
+Q: What comes first in integrated pest management?
+a) good farming that prevents trouble
+b) the strongest poison
+c) waiting for rain
+A: a
+Why: Prevention is cheapest.
+
+Q: Which one is biological control?
+a) burning stalks
+b) ladybirds eat aphids
+c) a scarecrow
+A: b
+Why: A natural enemy does the work.
+
+Q: Why can spraying at once make things worse?
+a) The leaves become greener
+b) The price of maize rises
+c) It also kills the natural enemies
+A: c
+Why: Then the pest comes back without any enemy.
+[/exercise]
+# 5. If there is no other way: using pesticides safely
+A pesticide is a poison for living things. And **you** are a living thing. So:
+
+**Before**
+- Read the **label**: against what, for which crop, how much, how many days to wait.
+- Look at the colour band: **red** very dangerous, yellow, blue, green less so.
+- Only in the original bottle, locked away, never beside food. Never in a soft drink bottle!
+
+**During**
+- Long clothes, gloves, boots, a cloth or mask over mouth and nose, glasses.
+- In the **early morning or evening**, when there is no wind, and bees are not flying.
+- With the wind at your **back**, never against it.
+- Do not eat, drink or smoke. No children near.
+
+**After**
+- Wash yourself with soap, and the clothes apart from others.
+- Rinse the empty bottle three times into the sprayer, make **holes** in it, and bury it. Never use it for water.
+- Wait the **number of days** on the label before you harvest.
+[picture: pest-safe | Covered from head to foot, the wind at the back, and nobody near. | A person with hat, mask, gloves, boots and sprayer walks with the wind; an arrow shows the wind from behind; signs: no eating, no children, label]
+> Careful: If somebody feels ill after spraying (headache, sickness, much spit, small pupils): out into fresh air, take off the clothes, wash the skin, and to the hospital at once, **with the label**.
+
+## Slowly, once more: how much goes into the sprayer?
+> Example: The label says: 20 ml for 10 litres of water. Your sprayer holds 15 litres.
+1. For 1 litre: 20 ÷ 10 = 2 ml
+2. For 15 litres: 2 × 15 = **30 ml** ✓
+
+More does not help more. It burns leaves, costs money, and the few insects that survive have stronger children: they become **resistant**. Less is also bad, for the same reason. So measure, and do not pour by eye.
+
+> Think of: medicine for a child. "One spoon," says the nurse. Nobody gives five because five must surely help better.
+
+> Stop and think: a farmer sprays tomatoes on Friday, and sells them on Saturday. The label says: wait 7 days. Who gets the poison?
+Answer: The **families** who eat them. The days are there so that the poison can break down.
+[exercise]
+Q: The label says 20 ml for 10 litres. How many ml are needed for 5 litres?
+A: 10
+Why: Half the water, half the amount.
+
+Q: When should one spray?
+a) at noon when it is hot
+b) in a strong wind
+c) early in the morning or in the evening without wind
+A: c
+Why: Less drifts away, and bees are at home.
+
+Q: What does one do with an empty pesticide bottle?
+a) rinse it three times, make holes in it and bury it
+b) use it for drinking water
+c) give it to children to play with
+A: a
+Why: Traces of poison always stay in it.
+
+Q: Why must one not use less than the label says either?
+a) The water turns bad
+b) The strongest insects survive and have resistant young
+c) The leaves get too green
+A: b
+Why: Then the remedy soon no longer works.
+[/exercise]
+# Practical: Counting pests on a W-walk
+## What you want to find out
+How strongly is a field attacked, by whom, and is it time to act?
+## Keep safe
+- Do not go into a field that has been sprayed in the last days. Ask first.
+- Do not touch hairy caterpillars, and watch for snakes. Wear shoes.
+- Wash your hands afterwards.
+## What you need
+- A maize, bean or vegetable field, a stick for marking, a notebook, a clear jar with holes in the lid, if possible a hand lens.
+
+**No laboratory?** This is done outside anyway. In place of a lens take a drop of water on clear plastic, or the camera of a phone.
+## What you do
+1. Go in the **early morning**.
+2. Walk the field like the letter **W**. Stop at **5** places, not at the edge only.
+3. At each stop look at **10 plants in a row**: above, below the leaves, in the heart, on the stem.
+4. Count: How many plants are attacked? Make a stroke for each pest and for each **friend** (ladybird, spider).
+5. Put one of each unknown animal into the jar. Draw it. Count its legs.
+6. Work out the percentage.
+7. Do the same again after a week.
+## What you write down
+| Stop | Plants attacked of 10 | Which pest? | Kind of damage | Friends seen |
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+| 4 | | | | |
+| 5 | | | | |
+| Together | of 50 = % | | | |
+## What it tells you
+One single plant says nothing. Fifty from five places give an honest picture. Compare it with the limit: for armyworm in young maize about 20%. **Below:** crush by hand, and watch. **Above:** act. And two counts show more than one: is it going up, or down?
+## What can go wrong
+- **Only at the edge:** there is often more there. So your number is too high.
+- **Only the sick-looking plants:** then you get 100%. Take ten **in a row**, good ones and bad ones.
+- **At noon:** the animals are hidden.
+- **Hunger taken for a disease:** compare with the signs for N, P and K.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| see a hole, spray | look, count, think, then act | often it is not necessary |
+| a fungicide against caterpillars | the right one for the right culprit | it only kills fungi |
+| "more helps more" | as on the **label** | burns, costs, makes resistant |
+| all insects are bad | ladybirds, bees, spiders are **friends** | they work for nothing |
+| cuttings from a sick plant | only from healthy ones | the virus goes with them |
+| poison in a soft drink bottle | original bottle, locked | children drink from it |
+# Where you will meet it
+- **At home:** weevils in the maize, aphids on the rape.
+- **In biology:** life cycles, classification, viruses.
+- **In chemistry:** concentration, mixtures.
+- **As work:** agro-dealer, extension officer, plant doctor: there are "plant clinics" at many markets in Malawi where you can show a sick leaf for nothing.
+# In short
+- Hole: animal. Stain: disease. Whole field pale: hunger or water.
+- Scissors make holes, a straw makes curls, and a drill makes tunnels.
+- Fungus: wind and wet. Bacterium: water, hands, tools. Virus: insects and cuttings.
+- IPM: good farming, by hand, natural enemies, and poison last.
+- W-walk: 50 plants, percent, compare with the limit.
+- Poison: label, covered, wind at the back, wash, wait.
+
+Now be a detective: find one damaged leaf near your home and explain to somebody who did it, and how you know.
+[end exercise]
+Q: Which mouth makes holes in leaves?
+a) a sucking one, like a straw
+b) a biting one, like scissors
+c) none
+A: b
+Why: Caterpillars and grasshoppers bite.
+
+Q: What is a vector?
+a) a kind of fertiliser
+b) a resistant plant
+c) an animal that carries a disease
+A: c
+Why: The leafhopper, for example, carries maize streak.
+
+Q: Against what does a herbicide work?
+a) weeds
+b) fungi
+c) rats
+A: a
+Why: Herba means plant.
+
+Q: 8 of 50 plants are attacked. What percentage is this?
+A: 16
+Why: 8 ÷ 50 × 100.
+
+Q: What is a resistant variety?
+a) one that the disease hardly harms
+b) one that grows without water
+c) one that has no leaves
+A: a
+Why: It is a cheap and clean protection.
+
+Q: Tomatoes wilt suddenly while green, and white threads come out of the cut stem in water. What is it?
+a) hunger
+b) red spider mite
+c) bacterial wilt
+A: c
+Why: The bacteria block the water pipes.
+
+Q: 20 ml go into 10 litres. How many ml go into a sprayer of 16 litres?
+A: 32
+Why: 2 ml for each litre.
+
+Q: Which animal is a friend of the farmer?
+a) weevil
+b) ladybird
+c) stalk borer
+A: b
+Why: It eats aphids.
+
+Q: Why does crop rotation help against pests?
+a) They love changes
+b) It makes the soil wet
+c) They find no food when they come back
+A: c
+Why: Most of them eat only certain plants.
+
+Q: With which wind does one spray?
+a) against the wind
+b) with the wind at one's back
+c) the wind does not matter
+A: b
+Why: So the mist flies away from you.
+
+Q: What does one do after spraying, before the harvest?
+a) wait as many days as the label says
+b) harvest at once
+c) water with salt
+A: a
+Why: The poison must break down.
+[/exercise]
+[quiz]
+Instructions: 13 questions, 1 mark each.
+
+Q: Who eats about a third of what the world plants?
+a) goats alone
+b) people in towns
+c) pests and diseases
+A: c
+Why: So saving is as good as growing more.
+
+Q: A bean leaf has large bites at the edge and black droppings on it. Who is the culprit?
+a) a caterpillar or a grasshopper
+b) a virus
+c) too little water
+A: a
+Why: Something is missing, and there are droppings.
+
+Q: Fine webs and pale dots on tomato leaves point to …
+a) late blight
+b) red spider mites
+c) bacterial wilt
+A: b
+Why: They suck on the under side.
+
+Q: Which weather helps late blight?
+a) dry and hot
+b) windy and dusty
+c) cool and wet
+A: c
+Why: Its spores need water on the leaf.
+
+Q: How does banana bunchy top get into a new garden?
+a) through aphids and sick suckers
+b) through the moon
+c) through too much manure
+A: a
+Why: It is a virus.
+
+Q: In one field 3, 1, 4, 2 and 5 plants of ten are attacked at the five stops. What percentage is this altogether?
+A: 30
+Why: 15 of 50.
+
+Q: Why should one not look only at the edge of a field?
+a) The plants there are too small
+b) There are often more pests there than in the middle
+c) One could fall
+A: b
+Why: The picture would be wrong.
+
+Q: Which is a physical method?
+a) ladybirds
+b) crop rotation
+c) collecting caterpillars by hand
+A: c
+Why: You take them away with your own hands.
+
+Q: What does a fungicide do against aphids?
+a) nothing
+b) it kills them in an hour
+c) it makes them larger
+A: a
+Why: It works only on fungi.
+
+Q: The red band on a bottle means …
+a) for tomatoes only
+b) very poisonous
+c) natural
+A: b
+Why: The colour shows the danger.
+
+Q: A label says 15 ml for 10 litres. How many ml are needed for 20 litres?
+A: 30
+Why: Twice the water, twice the amount.
+
+Q: Somebody gets ill after spraying. What must go along to the hospital?
+a) the sprayer
+b) a sick leaf
+c) the label or the bottle
+A: c
+Why: Then the doctor knows which poison it was.
+
+Q: What can push-pull do against the stalk borer?
+a) One plant drives the moth out and another lures it away
+b) It shakes the maize
+c) It makes the stalks harder
+A: a
+Why: Desmodium pushes and Napier grass pulls.
+[/quiz]
+[assignment]
+Instructions: Write in full sentences, and show your calculations. Total: 45 marks.
+
+Q: Make a table for pest, disease and weed: what it is, two examples, and how one recognises the damage. [9]
+A: Pest: animal, two examples, bites, holes or curls (3). Disease: fungus, bacterium or virus, two examples, spots, patterns, rot (3). Weed: plant, two examples, crop is small and pale because light and food are stolen (3).
+
+Q: A friend writes, "My cabbages have holes. Which poison shall I buy?" Write an answer with questions that you would ask first, and a plan according to IPM. [12]
+A: At least three questions: what do the holes look like, what sits below the leaf, how many plants (3). Plan in the right order with examples: good farming (2), by hand (2), natural enemies (2), chemical only after counting and after the label (2). Friendly and clear (1).
+
+Q: The label says: 25 ml for 10 litres, and 200 litres are needed for 1 hectare. Mr Nkhata has 0.5 hectares and a sprayer of 20 litres. a) How many litres does he need? b) How many times must he fill the sprayer? c) How many ml go into each filling, and how many altogether? [8]
+A: a) 200 × 0.5 = 100 litres (2). b) 100 ÷ 20 = 5 times (2). c) 50 ml in each (2), altogether 5 × 50 = 250 ml (2).
+
+Q: Look round **at home** and in the garden. Find three traces of pests or diseases, in the field, in the store or on a tree. Draw each, and write who probably did it, and how you know. [9]
+Paper: blank
+A: Three drawings that show the damage (3), a sensible culprit for each (3), a reason from the trace for each (3).
+
+Q: Explain with the triangle of plant, germ and weather how a farmer can stop a disease in three different ways. [7]
+A: Triangle explained: all three must come together (1). Plant: resistant variety or rotation (2). Germ: clean seed, remove sick plants, clean tools (2). Weather around the leaf: wider spacing, water the ground and not the leaves (2).
+[/assignment]
+[practical questions]
+Instructions: Answer from your W-walk. Total: 20 marks.
+
+Q: Describe how you find out how many percent of a large field are attacked. Draw the path. [6]
+Paper: blank
+A: Drawing like a W with five stops (2). Ten plants in a row at each stop (1), look also under the leaves and in the heart (1), count the attacked ones (1), divide by 50 and multiply by 100 (1).
+
+Q: In week 1 there were 4 plants of 50, and in week 2 there were 14. Work out both percentages. What do you advise, if the limit is 20 %? [6]
+A: 8 % (1) and 28 % (1). It is rising fast (1) and is above the limit (1), so act now: crush by hand and use a suitable remedy after the label (2).
+
+Q: You have caught a small animal with six legs and wings. Which questions help you to find out whether it is a friend or a pest? Give three. [3]
+A: For example: Was it eating the plant or another insect (1)? Are there bites or curls where it sat (1)? What does it look like in a book or at the plant clinic (1)?
+
+Q: Why is it wrong to look only at plants that look ill, and why is noon a bad time? [5]
+A: Then nearly all of them are attacked, and the percentage is much too high (2). Ten in a row give an honest picture (1). At noon many animals hide from the heat, so one counts too few (2).
+[/practical questions]

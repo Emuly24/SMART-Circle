@@ -1,0 +1,525 @@
+Title: Feeding the soil that feeds us: soil fertility
+Topic: Soil fertility
+Summary: The same seed and the same rain, and yet one field gives thirty bags and the other eight. The difference lies under your feet. We learn what plants eat, how leaves ask for help, and how dung, compost and a fertiliser bag are used without waste.
+Objectives:
+- Explain what makes a soil fertile, and how it loses its fertility
+- Name the main nutrients and recognise when they are missing
+- Compare organic manures with inorganic fertilisers
+- Make good compost
+- Work out how much fertiliser a field needs, and apply it in the right way and at the right time
+- Explain what soil acidity is, and how lime helps
+===
+# Why this matters to you
+An old man walks over his field with his grandchild. "When I was young," he says, "we got twenty bags from this field. Your father got twelve. Last year we got six." The child asks, "Has the rain become less?" "No," says the old man. "The rain is the same. The **soil** is tired."
+
+Every year the family had carried away the cobs, burnt the stalks, and planted maize again. It was as if somebody takes money out of a bank account each year, and never puts anything in. One day the card says: empty.
+
+The good news: soil can be made rich again. It does not always need a lot of money. Sometimes it needs dung that lies about anyway, leaves that others burn, and somebody who knows how. After this topic this somebody can be you.
+[picture: fert-account | Each harvest takes something out. Who puts something in? | A soil like a bank account: three harvests carry bags away and the level sinks from full to nearly empty; beside it an arrow in with manure and compost]
+# Before we start
+## What is this topic about?
+> Imagine: a large pot of soup for a family. Every day somebody takes out a bowl. If nobody ever puts in new water, beans and vegetables, the pot will be empty after some days, no matter how good the cook is. The soil is this pot. The plants eat from it, and we eat the plants. **Soil fertility** is the question of how full the pot is.
+
+A soil is **fertile** when it gives plants everything they need, in the right amount: food, water, air, and a good home for their roots.
+
+## What you need from before
+- Soil has mineral grains, humus, water, air and living things.
+- Roots take up water and dissolved salts.
+- Calculating with percent.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| nutrient | food for the plant out of the soil |
+| macronutrient | one that plants need much of: N, P, K |
+| deficiency | too little of something |
+| organic manure | from plants and animals: dung, compost |
+| inorganic fertiliser | made in a factory, in bags |
+| compost | rotted plant remains |
+| green manure | a young crop that is dug in |
+| leaching | rain washes nutrients down, too deep for roots |
+| pH | how acidic the soil is |
+| liming | adding lime, so that the soil is less acidic |
+# 1. What do plants eat?
+A plant makes its own sugar from air, water and sunlight. But in order to build a body it needs other things as well, and it drinks these with its roots. Three are needed most. They stand as large letters on every fertiliser bag: **N, P, K**.
+
+| Letter | Name | What it does | Think of |
+| **N** | nitrogen | green leaves, fast growth | the leaves |
+| **P** | phosphorus | strong roots, seeds, ripening | the feet |
+| **K** | potassium | firm stems, fruit, strength against diseases | the bones |
+[picture: fert-npk | N for the leaves, P for the roots, K for the stem and the fruit. | A maize plant with three arrows: N to the green leaves, P to the roots, K to the stem and the cob]
+Others are needed in smaller amounts: calcium, magnesium and sulphur; and tiny pinches of iron, zinc and boron. These are called **micronutrients**. A pinch of salt in a pot is also tiny, and yet everybody notices when it is missing!
+
+And here comes the most important rule. If **one** thing is missing, all the others cannot help. Ten bags of nitrogen are of no use to a plant that has no phosphorus.
+[picture: fert-barrel | The water runs out at the shortest board. So the thing that is most lacking decides. | A wooden barrel with boards of different length, N, P, K and water; the water flows out at the shortest board, P]
+> Think of: a barrel made of boards. One board is short. You may make the others as long as you like: the water always runs out at the short one. The smart farmer asks, "Which is my shortest board?"
+
+> Stop and think: a farmer puts much nitrogen on their field of sweet potatoes. They get wonderful green leaves, and hardly any potatoes. Why?
+Answer: Nitrogen makes **leaves**. For storing food in the ground the plant needs potassium and phosphorus as well. So: right thing, right amount.
+[exercise]
+Q: Which nutrient makes leaves green and makes them grow?
+a) nitrogen
+b) phosphorus
+c) potassium
+A: a
+Why: N is for the leaves.
+
+Q: Young maize has weak, short roots. Which nutrient is probably lacking?
+a) nitrogen
+b) phosphorus
+c) iron
+A: b
+Why: P is for the roots.
+
+Q: What does the barrel with the short board teach?
+a) Much nitrogen always helps
+b) Wood is better than plastic
+c) What is most lacking decides about the harvest
+A: c
+Why: The other nutrients cannot take its place.
+[/exercise]
+# 2. The leaf speaks: signs of hunger
+A baby cries when it is hungry. A plant cannot cry, but it shows it in its leaves. You only have to learn the language.
+[picture: maize-hungry | The leaf tells you what is missing. | Three maize leaves: one yellow from the tip along the middle marked N, one purple marked P, and one with brown burnt edges marked K]
+| Missing | What you see |
+| **N** | **older** leaves turn yellow, from the tip along the middle, like a V; thin plants |
+| **P** | leaves turn **purple**; weak roots; it ripens late |
+| **K** | edges of the older leaves look **burnt**; stems fall over |
+
+Why the **older** leaves first? The plant is like a good mother. When there is little nitrogen, it takes it out of its old leaves, and gives it to the young ones. So the bottom ones go yellow, while the top is still green.
+
+But be careful, and do not judge too fast. Yellow leaves can also come from too much water, from drought, or from a disease. So ask three questions:
+1. Which leaves: the old ones or the young ones?
+2. Where on the leaf: middle, edge, spots?
+3. Is the whole field like this, or only a few plants? Hunger shows in whole patches.
+
+> Imagine: a doctor who does not ask anything and gives every patient the same tablet. You would not go there twice. A farmer who sees yellow and at once buys a bag of anything is such a doctor.
+
+> Try it: in a maize field the lowest leaves are yellow in the middle from the tip, and the upper ones are green. What would you advise?
+Answer: **Nitrogen** is missing. A top dressing, or next season more manure and a legume before the maize.
+[exercise]
+Q: The edges of older leaves look as if they had been burnt. What is lacking?
+a) nitrogen
+b) phosphorus
+c) potassium
+A: c
+Why: Burnt edges are the sign of K.
+
+Q: Why do the old leaves show a lack of nitrogen first?
+a) The plant gives its nitrogen to the young leaves
+b) They get more sun
+c) They are closer to the fertiliser
+A: a
+Why: So the growing point stays alive longest.
+
+Q: Young leaves are purple, and the plants grow slowly. What is the likely reason?
+a) too much water
+b) too little phosphorus
+c) too much nitrogen
+A: b
+Why: Purple is the sign of P.
+[/exercise]
+# 3. How a field gets poor, and how it stays rich
+Where do the nutrients go?
+- **Harvest:** they travel to the market with the cobs.
+- **Burning:** the smoke takes the nitrogen along, and the humus is gone.
+- **Erosion:** the best soil on top is washed away.
+- **Leaching:** heavy rain washes them down, deeper than the roots can reach. In sandy soil this happens fastest.
+- **The same crop every year:** it always eats the same dish.
+
+And how do they come back? There are two ways.
+
+**Organic manure** comes from living things.
+| Kind | What it is |
+| farmyard manure | dung with bedding, well rotted |
+| compost | plant remains that have rotted |
+| green manure | a young crop such as beans, dug in while green |
+| chicken manure | very strong: only when rotted, and only little of it |
+
+**Inorganic fertiliser** comes out of a bag.
+
+| | Organic | From the bag |
+| Price | cheap, but much work | dear |
+| Nutrients | little, and slowly | much, and fast |
+| Amount to carry | very much | little |
+| Humus, water, life in the soil | **gets better** | does not get better |
+| Danger | weed seeds if not rotted | burns plants, makes soil acidic if too much |
+[picture: fert-compare | One feeds the soil slowly, and the other the plant quickly. Together they are best. | Two halves: a cart with manure that makes the soil dark and crumbly; a fertiliser bag with a cup that makes the plant green fast; in the middle a plus sign]
+Which is better? **Both together!** The manure makes the soil like a sponge. Then the fertiliser does not run away.
+
+> Think of: a guest who comes to you hungry. The fertiliser is a sweet drink: it helps at once, and is soon gone. The manure is a plate of nsima with beans: it takes longer, but it carries you through the day. And it repairs the kitchen as well!
+
+> Real life: In many villages farmers plant **Faidherbia albida**, the msangu tree, in their maize. It drops its leaves just when the rains begin. So the maize gets light, and food from the leaves for nothing.
+
+> Stop and think: why should fresh dung not be put right beside young plants?
+Answer: It gets **hot** while it rots, and burns the roots. And it still holds weed seeds and germs. Let it rot for some months first.
+[exercise]
+Q: What is leaching?
+a) Animals eat the plants
+b) Rain washes nutrients too deep for the roots
+c) Soil is blown away by wind
+A: b
+Why: It is worst in sandy soil.
+
+Q: What does organic manure do that a fertiliser bag cannot do?
+a) It gives nitrogen at once
+b) It is easy to carry
+c) It makes humus, so the soil holds more water
+A: c
+Why: Humus is a sponge.
+
+Q: Which habit makes a field poor fastest?
+a) burning the crop remains each year
+b) growing beans between the maize
+c) digging in green plants
+A: a
+Why: Nitrogen goes up in smoke and no humus is made.
+
+Q: Which way is best for most farmers?
+a) only fertiliser
+b) manure and fertiliser together
+c) neither of them
+A: b
+Why: The one feeds the soil and the other the plant.
+[/exercise]
+# 4. Reading the bag and calculating
+On the bag it says **23:10:5**. This is not a secret code. It says: out of each 100 kg there are 23 kg N, 10 kg P and 5 kg K. The rest carries it. So they are **percentages**.
+[picture: fert-bag | 23 : 10 : 5 means 23 % N, 10 % P and 5 % K. | A 50 kg bag marked 23:10:5; beside it a bar cut into 11.5 kg N, 5 kg P, 2.5 kg K and the rest]
+> Example: How much nitrogen is in a bag of 50 kg?
+= 23 % of 50 = 0.23 x 50 = 11.5 kg
+
+> Example: A field needs 4 bags for each hectare. It is 2.5 hectares large.
+= 4 x 2.5 = 10 bags
+
+> Example: Urea is marked 46:0:0. A field needs 92 kg of nitrogen. How many bags of 50 kg?
+1. In one bag: 0.46 × 50 = 23 kg
+2. 92 ÷ 23 = **4 bags** ✓
+
+## At the right time
+For maize there are two meals:
+1. **Basal dressing:** at planting, or at the latest one week after. With P for the roots: 23:10:5.
+2. **Top dressing:** three to four weeks later, when the maize is **knee-high**. Nitrogen: urea or CAN.
+
+Why not everything at once? The small plant cannot eat so much, and the rain would wash the rest away. Nobody gives a baby the food for a whole year on its first birthday.
+
+## In the right way
+[picture: maize-fertiliser | Put it beside the plant, not on it, and cover it. | A young maize plant with a small hole 5 to 10 centimetres from the stem; fertiliser lies in the hole and is covered with soil]
+- Beside the plant, 5 to 10 cm away. Never on leaves or stem: it burns.
+- **Cover it**: otherwise the sun carries the nitrogen off into the air, and the rain washes it away.
+- Into moist soil, and not before a storm.
+- Use a measuring cup, such as a bottle top. Each plant gets the same.
+
+> Imagine: a mother who feeds ten children. She does not throw the pot into the middle of the room. Each child gets a spoon, at the right time, into its own mouth. In this way nothing is spilled, and nobody goes short.
+
+> Try it: how many kilograms of potassium are in 100 kg of 23:10:5?
+Answer: 5 % of 100 = **5 kg**.
+[exercise]
+Q: How many kg of phosphorus are in a 50 kg bag of 23:10:5?
+A: 5
+Why: 10% of 50.
+
+Q: A field of 3 hectares needs 2 bags for each hectare. How many bags are needed?
+A: 6
+Why: 2 × 3.
+
+Q: When does maize get its top dressing?
+a) before planting
+b) when it is about knee-high
+c) at harvest
+A: b
+Why: Then it grows fastest and needs nitrogen.
+
+Q: Why is fertiliser covered with soil?
+a) so that birds do not eat it
+b) because it looks tidy
+c) so that it is not lost into the air or washed away
+A: c
+Why: Uncovered nitrogen escapes.
+[/exercise]
+# 5. Sour soil and lime
+Some soils are **acidic**, like vinegar, only much weaker. One measures it with the **pH**: 7 is neutral, below 7 acidic, above 7 alkaline.
+[picture: soil-ph | Most crops like it a little below seven. | A pH line from acidic to alkaline with the best place for most crops marked between 5.5 and 7]
+Most crops like a pH of **5.5 to 7**. If the soil is too acidic, the phosphorus is locked up: it is there, but the plant cannot get at it. So you could buy fertiliser and see no result.
+
+What makes soil acidic? Heavy rain that washes out calcium, and many years with only nitrogen fertiliser.
+
+What helps? **Lime**: ground limestone. Spread it evenly, dig it in, and do this **several weeks before planting**, for it works slowly. Never mix it with manure or fertiliser at the same time: nitrogen would escape. And too much lime is harmful as well. So test first, and then lime.
+
+> Think of: a store full of food, but the door is locked. The hungry family stands in front of it. Buying more food does not help; somebody must open the door. Lime is the key.
+
+> Stop and think: a farmer's soil has a pH of 4.5. They have used fertiliser for years, and the harvest gets smaller. What would you say?
+Answer: The soil is too **acidic**. First lime and manure, and then the fertiliser can work again.
+[exercise]
+Q: What does a pH of 5 mean?
+a) The soil is acidic
+b) The soil is neutral
+c) The soil is alkaline
+A: a
+Why: Below 7 is acidic.
+
+Q: What does one add to soil that is too acidic?
+a) urea
+b) lime
+c) salt
+A: b
+Why: Lime takes the acid away.
+
+Q: When should lime be spread?
+a) on the day of planting
+b) together with the top dressing
+c) some weeks before planting
+A: c
+Why: It needs time to work.
+[/exercise]
+# Practical: Making compost
+## What you want to find out
+How can plant remains be turned into food for the soil, and which conditions make it fast?
+## Keep safe
+- Wear shoes, and take care with forks, pangas and hoes.
+- Snakes and scorpions like the warmth: turn the heap with a long tool, and never with bare hands.
+- Do not breathe in the dust. Wash your hands afterwards.
+- No meat, bones or human waste: they bring rats and diseases.
+## What you need
+- Dry stalks and grass (**brown**), green leaves and weeds without seeds (**green**), animal manure, a little good soil, wood ash, water, a hoe, a long stick.
+
+**No laboratory?** You need none! A corner of 1.5 m by 1.5 m in the shade is enough. For a small test in class take a bucket or sack with holes.
+## What you do
+[picture: fert-heap | Like a cake: brown, green, manure, soil, and again. | A cut through a compost heap with layers named from below: dry stalks, green leaves, manure, a little soil, and again; a stick in the middle and grass on top]
+1. Choose a place in the shade, near the field and near water. Loosen the ground.
+2. Put down thick stalks, about 20 cm high, so that air gets in from below.
+3. Then a layer of **green** leaves, 15 cm.
+4. Then manure, 5 cm, and a thin layer of soil with a little ash.
+5. Water each layer until it is as wet as a squeezed cloth.
+6. Repeat the layers until the heap is about 1.5 m high.
+7. Push the long **stick** slantwise into the middle. Cover it all with grass.
+8. After a few days pull out the stick, and feel it.
+9. **Turn** the heap every two to three weeks, so that the outside comes inside. Water it when it is dry.
+10. After two to three months it is ready.
+## What you write down
+| Week | Stick: cold, warm, hot? | Wet or dry? | Smell | Height of the heap in cm |
+| 1 | hot | moist | like earth | 140 |
+| 3 | | | | |
+| 6 | | | | |
+| 9 | | | | |
+## What it tells you
+A **hot** stick shows that millions of tiny living things are at work. The heat kills weed seeds and germs. If the heap sinks, the remains are turning into humus. It is **ready** when it is dark, crumbly and cool, smells like forest soil, and you can no longer recognise the leaves.
+## What can go wrong
+- **Cold stick:** too dry, or too little green and manure. Water it, and add green.
+- **Smells bad:** too wet, no air. Turn it, and add dry stalks.
+- **Ants live in it:** too dry.
+- **Stalks are still whole:** chop them smaller next time.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| "23:10:5 means 23 kg in the bag" | 23 **percent** | in 50 kg it is 11.5 kg |
+| fertiliser on the leaves | beside the plant, covered | it burns |
+| much helps much | the right amount | the rest is washed into rivers |
+| fresh dung to young plants | well **rotted** | heat and weed seeds |
+| yellow = always nitrogen | look first: which leaves, where? | it can also be water or disease |
+| burning the stalks | leave them or compost them | humus |
+# Where you will meet it
+- **At home:** a small compost heap behind the kitchen garden.
+- **In chemistry:** acids, bases and salts; making ammonia.
+- **Next in this subject:** soil erosion, and how to keep the soil where it is.
+- **As work:** selling compost and seedlings; agricultural extension worker.
+# In short
+- Fertile: enough food, water, air and a good home for roots.
+- N leaves, P roots, K stem and fruit. The shortest board decides.
+- Hunger signs: N yellow in the middle of old leaves, P purple, K burnt edges.
+- Manure feeds the soil, and fertiliser feeds the plant. Best together.
+- Bag numbers are percent. Basal at planting, top when knee-high, beside the plant, covered.
+- Too acidic: lime, weeks before planting.
+
+Now walk round a field or garden near you, look at the oldest leaves, and tell its owner what you think the plants are asking for, and why.
+[end exercise]
+Q: What do the three numbers on a fertiliser bag stand for?
+a) N, P and K in percent
+b) price, mass and year
+c) water, air and soil
+A: a
+Why: Always in this order.
+
+Q: Which nutrient is for strong roots and good seeds?
+a) nitrogen
+b) potassium
+c) phosphorus
+A: c
+Why: P is for the feet.
+
+Q: How many kg of nitrogen are in 2 bags of 50 kg of urea (46% N)?
+A: 46
+Why: 46% of 100 kg.
+
+Q: Which one is an inorganic fertiliser?
+a) compost
+b) CAN
+c) green manure
+A: b
+Why: It is made in a factory.
+
+Q: What is green manure?
+a) a young crop that is dug into the soil
+b) painted dung
+c) fresh grass for cows
+A: a
+Why: Mostly legumes are used.
+
+Q: The heap of compost is cold and dry. What do you do?
+a) leave it
+b) burn it
+c) water it, and add green leaves and manure
+A: c
+Why: The small living things need water and food.
+
+Q: In which soil does leaching happen fastest?
+a) in clay
+b) in sand
+c) in humus
+A: b
+Why: Water runs through quickly.
+
+Q: 5 g of fertiliser for each plant, and 4000 plants. How many kg are needed?
+A: 20
+Why: 20 000 g.
+
+Q: Why is top dressing not given already at planting?
+a) The small plant cannot use so much and the rain washes it away
+b) It is too heavy
+c) The seed does not like the smell
+A: a
+Why: Food at the right time.
+
+Q: What does humus do?
+a) It makes soil acidic
+b) It kills earthworms
+c) It holds water and nutrients
+A: c
+Why: It is like a sponge.
+
+Q: What is the best pH for most crops?
+a) 2 to 3
+b) 5.5 to 7
+c) 9 to 11
+A: b
+Why: A little below neutral.
+[/exercise]
+[quiz]
+Instructions: 13 questions, 1 mark each.
+
+Q: What is a fertile soil?
+a) a soil that is red
+b) a soil that gives plants what they need in the right amount
+c) a soil without stones
+A: b
+Why: Colour and stones alone do not decide.
+
+Q: Maize plants fall over easily and the leaf edges are brown. Which nutrient should the farmer think of?
+a) potassium
+b) nitrogen
+c) sulphur
+A: a
+Why: K makes the stems firm.
+
+Q: Nutrients such as iron and zinc are called micronutrients because …
+a) they are not important
+b) only young plants need them
+c) plants need only tiny amounts
+A: c
+Why: Without them the plant still falls ill.
+
+Q: How many kg of nutrients (N, P and K together) are in 100 kg of 23:10:5?
+A: 38
+Why: 23 + 10 + 5.
+
+Q: A farmer needs 46 kg of nitrogen and has bags of 50 kg with 23% N. How many bags?
+A: 4
+Why: 11.5 kg in each bag.
+
+Q: What happens to nitrogen when crop remains are burnt?
+a) It goes into the air
+b) It doubles
+c) It turns into potassium
+A: a
+Why: So burning makes the field poorer.
+
+Q: Which of these gives plants food most slowly, but for the longest time?
+a) urea
+b) CAN
+c) well-rotted farmyard manure
+A: c
+Why: It must rot further first.
+
+Q: Why is a layer of thick stalks put at the bottom of a compost heap?
+a) for air
+b) for the colour
+c) against the sun
+A: a
+Why: The tiny living things need to breathe.
+
+Q: What does a hot stick from the compost heap show?
+a) The heap will burn
+b) The heap is rotting well
+c) The heap is ready
+A: b
+Why: Life makes heat.
+
+Q: Too much nitrogen fertiliser for many years makes the soil …
+a) more acidic
+b) more sandy
+c) richer in humus
+A: a
+Why: Then lime is needed.
+
+Q: Which farmer uses a top dressing best?
+a) Farmer A throws it over the leaves at noon
+b) Farmer B puts it out just before a storm
+c) Farmer C puts it beside the plants in moist soil and covers it
+A: c
+Why: So the roots get it.
+
+Q: How does a crop of beans help the next maize?
+a) It leaves nitrogen in the soil
+b) It takes away all the water
+c) It makes the soil sour
+A: a
+Why: Bacteria in its roots catch nitrogen from the air.
+
+Q: 200 kg of fertiliser are for 1 hectare. How many kg are for a garden of 0.25 hectares?
+A: 50
+Why: A quarter.
+[/quiz]
+[assignment]
+Instructions: Write in full sentences, and show your calculations. Total: 45 marks.
+
+Q: Explain with the picture of a barrel why much nitrogen does not help when phosphorus is missing. Draw the barrel. [7]
+Paper: blank
+A: Drawing with boards of different length, named (3). The water runs out at the shortest board (1). So the nutrient that is most lacking limits the harvest (2), and phosphorus must be added first (1).
+
+Q: Make a table with N, P and K: the task of each, the sign when it is missing, and one way in which a farmer can add it. [9]
+A: N: leaves; old leaves yellow from the tip along the middle; urea, CAN, legumes or manure (3). P: roots and seeds; purple leaves; 23:10:5 or manure (3). K: stem and fruit; burnt edges; wood ash, compound fertiliser or manure (3).
+
+Q: A farmer has 1.5 hectares of maize. Each hectare needs 2 bags of 23:10:5 and 2 bags of urea (46 % N), each of 50 kg. a) How many bags of each are needed? b) How much nitrogen is this altogether? c) One bag costs K60,000. What does everything cost? [10]
+A: a) 3 bags of each (2). b) 3 × 11.5 = 34.5 kg (2), and 3 × 23 = 69 kg (2), together 103.5 kg (1). c) 6 × 60 000 = K360,000 (3).
+
+Q: Look at everything that is thrown away or burnt **at your home** in one week: leaves, ash, peelings, dung, stalks. Make a list. Which of it could go into compost, and where would you put the heap? What would the family save? [10]
+A: List with at least five things (3), sorted rightly into compost and not compost (3), place with shade, water and near to the garden, with a reason (2), saving such as less fertiliser to buy, calculated or explained (2).
+
+Q: "Only fertiliser can save our fields," says a trader. "Only dung!" says a neighbour. What do you tell both? Use at least four reasons. [9]
+A: Fertiliser works fast and holds many nutrients (2). It is dear and builds no humus, and can make soil acidic (2). Manure improves the structure, water and life (2), but it is slow and much is needed (1). Together they work best (2).
+[/assignment]
+[practical questions]
+Instructions: Answer from your own compost heap or from the notes. Total: 21 marks.
+
+Q: Describe how you build a good compost heap, in the right order. [6]
+A: Loosen the ground in the shade (1), thick stalks for air (1), green leaves (1), manure with a little soil and ash (1), water and repeat the layers (1), stick in and cover with grass (1).
+
+Q: A learner pushes a stick into two heaps. After 5 days stick A is hot, and stick B is cold. Explain the difference, and give two things that the owner of heap B could do. [5]
+A: In A many small living things are at work and make heat (2). In B they lack water, air or green food (1). Water it (1), turn it or add green leaves and manure (1).
+
+Q: Three things are found in a heap: chicken bones, maize stalks, a plastic bag. Say for each whether it belongs there, and why. [6]
+A: Bones do not: they bring rats (2). Stalks do: they rot into humus, best when chopped (2). Plastic does not: it never rots (2).
+
+Q: Give four signs that compost is ready to use. [4]
+A: It is dark (1), crumbly (1), cool and smells like earth (1), and one can no longer recognise the leaves (1).
+[/practical questions]

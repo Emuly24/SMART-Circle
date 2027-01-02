@@ -1,0 +1,509 @@
+Title: The farm that remembers: farm records
+Topic: Farm records
+Summary: Your head forgets, but paper does not. We learn which notebooks a farm needs, how to draw the tables ourselves, how to fill them in within five minutes a day, and how the numbers begin to talk and tell us what to do next.
+Objectives:
+- Explain why farm records are kept
+- Name the kinds of farm records and what belongs in each
+- Draw a table for a record and fill it in rightly
+- Keep a cash book and find the balance
+- Read records: find totals, means and trends, and decide what to do
+- Keep records safe and honest
+===
+# Why this matters to you
+Two sisters got the same number of hens from their grandmother. After a year she came to visit and asked, "Well? Was it worth it?"
+
+The older one said, "I think so... We sold many eggs. But the feed was dear. I don't know any more."
+
+The younger one went inside and brought an old exercise book. "In this year the hens laid 2 140 eggs. We ate 300 and sold the rest. Feed cost this much, medicine this much. And look here: hen number 4 has laid nothing since June, so we cooked her. What is left is K186,000."
+
+The grandmother smiled, and gave the younger sister ten more hens.
+
+The difference was not the hens. It was an exercise book for a few hundred kwacha, and five minutes each evening.
+[picture: rec-sisters | The same hens. One knows, and the other one only thinks. | Two sisters with hens: the one scratches her head below a question mark; the other holds an open exercise book with a table and points at it]
+# Before we start
+## What is this topic about?
+> Imagine: you drive at night without any lights. You may be lucky and reach home. But you see neither the hole nor the cow on the road. **Records** are the headlights of the farm. They do not pull the car. But with them you see where you are going.
+
+A **farm record** is a written note about what happens on a farm: what was done, used, harvested, bought and sold.
+
+## What you need from before
+- Adding, taking away, and the mean.
+- Tables with rows and columns.
+- Income and costs in simple words.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| record | something written down so that it is not forgotten |
+| inventory | a list of everything that the farm owns |
+| production record | what the farm produced |
+| input record | what was used: seed, fertiliser, feed |
+| cash book | money in and money out |
+| balance | what is left over |
+| farm diary | what was done each day |
+| receipt | paper that proves what was paid |
+| depreciation | things lose value as they get older |
+# 1. Why write at all?
+"I have it all in my head," say many. Do a test. What did your family eat on the evening of the third Tuesday before this one? Exactly. And that was only three weeks ago.
+
+Records help in seven ways:
+1. They **remind** you: when was the goat mated? When does she give birth?
+2. They show **profit or loss**.
+3. They help you to **compare**: this year with last year, field A with field B.
+4. They help you to **plan**: how much seed do I need next time?
+5. They help you to **choose**: which hen lays best, and which doe has twins?
+6. They convince the **bank**, when you want a loan, and help with taxes.
+7. They prevent **quarrels and theft**: in the family, with workers, in the cooperative.
+[picture: rec-seven | One exercise book, many helpers. | An open book in the middle; round it: a calendar, coins, two fields compared, a hen with a star, a bank, two hands that shake]
+> Think of: a health passport. The nurse writes down when you got which injection, and how heavy you were. Without it she would have to guess each time. The record book is the health passport of the farm.
+
+> Stop and think: a farmer wants a loan. The banker asks, "How much maize did you harvest in the last three years?" The farmer says, "Enough." Will the farmer get the money?
+Answer: Hardly. The bank wants to **see** that it can be paid back. Three pages of honest figures say more than a hundred words.
+[exercise]
+Q: What is a farm record?
+a) a prize for the largest pumpkin
+b) a written note about what happens on the farm
+c) a song about farming
+A: b
+Why: It helps to remember and to decide.
+
+Q: Which question can a record of each hen answer?
+a) which hen lays best
+b) which hen is the prettiest
+c) which hen will win
+A: a
+Why: So the best ones are kept for breeding.
+
+Q: Why does a bank like to see records?
+a) They look nice
+b) They are heavy
+c) They show whether a loan can be paid back
+A: c
+Why: Numbers convince.
+[/exercise]
+# 2. Which books are there?
+Do not be afraid: a small farm begins with **one** exercise book. Divide it into parts.
+[picture: rec-books | Five questions, five books. | Five small books in a row with names: What do I own? inventory; What did I do? diary; What went in? inputs; What came out? production; What about the money? cash book]
+| Book | The question it answers | Example of an entry |
+| **Inventory** | What do I own? | 3 hoes, 1 sprayer, 6 goats, 12 sacks |
+| **Farm diary** | What happened today? | 12 Dec: planted field A, 4 people, light rain |
+| **Input record** | What did I use? | 2 bags of 23:10:5 on field A |
+| **Production record** | What came out? | Monday: 14 eggs |
+| **Cash book** | Money in, money out? | sold 30 eggs, K7,500 |
+
+For animals there are also:
+- **Breeding record:** mating day, buck, birth, number of young.
+- **Health record:** illness, medicine, amount, vaccination.
+- **Labour record:** who worked how long, and what was paid.
+
+**The inventory** is made once a year, always on the same day. Walk through everything with a pen.
+| Thing | Number | Price of each (K) | Value (K) | Condition |
+| hoe | 3 | 6 000 | 18 000 | good |
+| sprayer | 1 | 35 000 | 35 000 | nozzle blocked |
+| goat | 6 | 45 000 | 270 000 | healthy |
+| **Together** | | | **323 000** | |
+
+Things get older. A sprayer that cost K50,000 last year is perhaps worth K35,000 today. This loss of value is called **depreciation**. Animals, on the other hand, can gain value.
+
+> Imagine: a moving day. Everything is carried out into the yard: each pot, each hoe, each hen. Somebody stands with a list and ticks. Only now do you see what you have, and that you own two shovels that nobody could find. This is an inventory.
+
+> Try it: in which book do you write: "The brown doe was mated by Boer buck no. 2 on 4 June"?
+Answer: In the **breeding record**. Add 150 days, and write the expected day of birth beside it at once.
+[exercise]
+Q: What is an inventory?
+a) a list of everything the farm owns
+b) a list of the weather
+c) a letter to the bank
+A: a
+Why: With numbers and values.
+
+Q: "Today weeded field B with 3 helpers." Where does this belong?
+a) cash book
+b) inventory
+c) farm diary
+A: c
+Why: It tells what was done on this day.
+
+Q: 4 hoes at K6000 each. What value goes into the inventory, in kwacha?
+A: 24000
+Why: 4 × 6000.
+
+Q: What is depreciation?
+a) things lose value as they get older
+b) prices fall at harvest
+c) animals lose weight
+A: a
+Why: So a used sprayer is worth less than a new one.
+[/exercise]
+# 3. Drawing a table that works
+A good table asks **small** questions. So whoever fills it in does not have to think long. Five steps:
+1. Ask: **What do I want to know at the end?**
+2. Make a column for each small question. **Date** always comes first.
+3. Write the **unit** at the top: (kg), (K), (litres).
+4. Leave a column for **remarks**.
+5. Leave the last row for **together**.
+[picture: rec-table | Date first, unit at the top, remarks at the side, together at the bottom. | A table for eggs with arrows: date on the left, unit in the head, remarks on the right, total at the bottom]
+**Example: egg record of a week**
+| Day | Hens | Eggs | Eaten | Sold | Broken | Remarks |
+| Mon | 20 | 15 | 3 | 12 | 0 | |
+| Tue | 20 | 14 | 2 | 11 | 1 | nest box loose |
+| Wed | 20 | 16 | 4 | 12 | 0 | |
+| Thu | 20 | 9 | 2 | 7 | 0 | no water at noon! |
+| Fri | 20 | 13 | 3 | 10 | 0 | |
+| **Together** | | **67** | **14** | **52** | **1** | |
+
+Check whether it is right: 14 + 52 + 1 = **67** ✓. A table that checks itself is a good table.
+
+And look at Thursday. The number fell, and the remark says why. Without the remark column you would wonder for ever.
+
+> Think of: a doctor's sheet at the end of the bed. Every nurse writes at the same place, in the same order, with the time. So the doctor sees in two seconds what is going on. A heap of loose notes would be useless, even if everything were on them.
+
+**Rules for good records:** write on the **same day**; short and clear; only what you have **counted or measured**, not guessed; cross out a mistake with **one line**, so that it can still be read; keep receipts in an envelope; keep the book dry and away from goats!
+
+> Stop and think: somebody writes on Saturday the eggs of the whole week "from memory". What is wrong?
+Answer: These are **guesses**, not records. A guess looks just like a number, and so it is more dangerous than an empty field.
+[exercise]
+Q: Which column always comes first?
+a) remarks
+b) the date
+c) the price
+A: b
+Why: Without a date an entry tells us little.
+
+Q: How does one correct a wrong number?
+a) tear out the page
+b) paint over it so that nobody sees it
+c) cross it out with one line and write the right one beside it
+A: c
+Why: So everybody can see what happened.
+
+Q: 67 eggs were laid, 14 eaten and 1 broken. How many were left for sale?
+A: 52
+Why: 67 − 14 − 1.
+[/exercise]
+# 4. The cash book: where does the money go?
+It has four columns that matter: what, **in**, **out**, **balance**. The balance is what is in the tin now.
+| Date | What | In (K) | Out (K) | Balance (K) |
+| 1 May | in the tin | | | 20 000 |
+| 3 May | 40 eggs sold | 10 000 | | 30 000 |
+| 5 May | 1 bag of layers mash | | 18 000 | 12 000 |
+| 9 May | 2 hens sold | 16 000 | | 28 000 |
+| 12 May | medicine | | 3 500 | 24 500 |
+
+The rule is simple:
+= new balance = old balance + in - out
+
+So: 20 000 + 10 000 = 30 000. Then 30 000 − 18 000 = 12 000. And so on, line by line.
+[picture: rec-cash | Money in makes the level rise, and money out makes it sink. | A tin with coins; a green arrow in with eggs and hens, a red arrow out with feed and medicine; beside it the line old + in − out = new]
+In the evening count the money in the tin. Is it the same as the balance? Good. If not: what did you forget to write down? Often it is small things: airtime, a soft drink, a loan to a cousin.
+
+> Careful: What the family **eats** of its own harvest also has a value. Whoever does not write it down thinks that the farm brings less than it does. And keep the money of the farm and of the house in **two** tins.
+
+> Imagine: a bucket with a hole as small as a needle. Nobody notices it. But in the evening it is half empty. Small expenses are needle holes. The cash book shows them one after another.
+
+> Try it: old balance K24,500. You sell a goat for K48,000, and pay K12,000 for a new door. New balance?
+Answer: 24 500 + 48 000 − 12 000 = **K60,500**.
+## Slowly, once more: one day in the cash book
+Let us walk through one evening with Grace, step by step. She sits at the table with the tin, the book and a pen.
+
+First she looks at the last line: the balance yesterday was K24,500. Then she asks herself, "What came **in** today?" A neighbour bought a tray of eggs for K7,000. She writes the date, the words "1 tray of eggs, neighbour", and the 7 000 in the column **in**. Now the balance: yesterday's money and today's money together, 31 500.
+
+Then she asks, "What went **out**?" She paid K1,200 for salt. This is a new line, in the column **out**, and the balance gets smaller: 30 300.
+
+Last she opens the tin and counts. There are K30,300. The tin and the book say the same. She closes both, and she sleeps well. All this took her less time than boiling a cup of tea.
+[exercise]
+Q: Balance K15000, then K9000 comes in. What is the new balance, in kwacha?
+A: 24000
+Why: 15 000 + 9000.
+
+Q: Balance K24000, then K17500 goes out. What is the new balance, in kwacha?
+A: 6500
+Why: 24 000 − 17 500.
+
+Q: The tin holds K2000 less than the cash book says. What is most likely?
+a) The book has eaten it
+b) The coins have got lighter
+c) Something was paid and not written down
+A: c
+Why: Look for the small expenses.
+[/exercise]
+# 5. When numbers begin to talk
+Records that nobody reads are like a letter that nobody opens. Sit down at the end of the month, and ask three things:
+1. **How much altogether?** (total)
+2. **How much on average?** (mean)
+3. **Is it going up or down?** (trend)
+
+> Example: A cow gave 8, 9, 7, 10, 9, 8 and 5 litres in one week.
+= 8 + 9 + 7 + 10 + 9 + 8 + 5 = 56 litres
+= 56 / 7 = 8 litres a day
+The mean looks good. But look at the last day: only **5**! Something has happened. Is she ill? No water? Look **today**, and not at the end of the month.
+[picture: rec-graph | The line falls on the last day: go to the cow now. | A line graph of seven days with litres 8, 9, 7, 10, 9, 8, 5; the last point is ringed in red]
+> Example: Which field was better? Field A: 0.5 hectares, 20 bags. Field B: 0.8 hectares, 24 bags.
+= A: 20 / 0.5 = 40 bags for each hectare
+= B: 24 / 0.8 = 30 bags for each hectare
+B gave more bags, but **A** is better. Now look in the diary: what was done differently on A? Planted a week earlier! There is your plan for next year.
+
+[picture: rec-fields | More bags, and yet not the better field. Divide by the area. | Two fields from above: A small with 20 bags and 40 for each hectare, B large with 24 bags and 30 for each hectare]
+
+> Real life: Village savings groups (*banki mkhonde*) live by their records. Each payment is called out aloud, written down, and everybody hears the new balance. So strangers can trust one another with money.
+
+> Think of: footprints in the sand. One alone tells you: somebody was here. Many in a row tell you where they came from, where they are going, and even whether they were limping.
+
+> Stop and think: eggs for each week: 90, 88, 85, 79, 71. What does the row say, and what would you check?
+Answer: It goes **down**, and faster each time. Check: water, feed, illness, mites, the age of the hens, eggs hidden or stolen.
+[exercise]
+Q: Milk on four days: 6, 7, 5 and 6 litres. What is the mean, in litres?
+A: 6
+Why: 24 ÷ 4.
+
+Q: Field C: 18 bags from 0.6 hectares. How many bags is this for each hectare?
+A: 30
+Why: 18 ÷ 0.6.
+
+Q: The number of eggs falls for three weeks. What does a good farmer do?
+a) wait for a year
+b) look for the reason at once in the remarks and at the hens
+c) stop writing, so as not to get annoyed
+A: b
+Why: For this the record was made.
+[/exercise]
+# Practical: A record for two weeks
+## What you want to find out
+What do the numbers of a real farm, garden or kitchen tell us if we write them down each day for two weeks?
+## Keep safe
+- Ask the owner before you write down anything about money, and show nobody else's figures around.
+- When you go to the animals: calm, clean shoes, wash your hands.
+## What you need
+- An exercise book, a ruler, a pen, a scale or a measured tin, a clock.
+
+**No laboratory?** You need none for this. No farm either? Choose something that happens every day at home: eggs, water that is carried, firewood, milk, tomatoes sold, maize flour used.
+## What you do
+[picture: rec-two-weeks | The same time each day, fourteen days, then find total, mean and advice. | A page with fourteen boxes, most filled with a stroke, one left empty, beside it a clock and a basket of eggs, and below total, mean, advice]
+1. Choose **one** thing, and write down the question that you want to answer.
+2. Draw the table: date, number with unit, remarks, and at most two more columns.
+3. Choose a fixed **time** each day. Write at once, and not later.
+4. Do this for **14 days**. If you miss a day, leave the field empty. Do not invent anything.
+5. At the end find the total, the mean, the largest and the smallest.
+6. Draw a line graph: days across, number up.
+7. Write **two sentences of advice** for the owner.
+## What you write down
+| Date | Number (with unit) | … | Remarks |
+| | | | |
+| | | | |
+| **Together** | | | |
+| **Mean** | | | |
+## What it tells you
+High and low points nearly always have a reason, and mostly it stands in your **remarks**: a rainy day, a market day, no water. This is the moment when numbers turn into advice. Advice without numbers is an opinion.
+## What can go wrong
+- **Too many columns:** after three days nobody feels like it any more. Less is more.
+- **No unit:** "5" what? Tins, kilograms, litres?
+- **The tin changes:** always measure with the same one.
+- **Empty days counted as 0:** the mean gets too small. Divide only by the days that you have measured.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| "I'll remember it" | write on the **same day** | the head forgets |
+| guess the numbers | count and measure | a guess looks like a fact |
+| without date and unit | both, always | otherwise nobody can use it |
+| farm and house money in one tin | two tins | you never see the profit |
+| write, and never read | look at it each month | decide with it |
+| write only good things | bad days, too | they teach most |
+# Where you will meet it
+- **At home:** water bill, airtime, savings group.
+- **In mathematics:** mean, tables, graphs: statistics.
+- **Next in this subject:** farm business: from records to profit.
+- **As work:** shopkeeper, nurse, store keeper, accountant. Everybody who can keep a clean record is trusted.
+# In short
+- Records remind, compare, plan, prove, and prevent quarrels.
+- Inventory: what I own. Diary: what I did. Inputs in, production out. Cash book: money.
+- Table: date first, unit at the top, remarks, together.
+- New balance = old + in − out.
+- Ask each month: total, mean, trend, and then **do** something.
+
+Now show somebody at home how a cash book works, with the money of this week, and find one needle hole together.
+[end exercise]
+Q: Which book shows money that comes in and goes out?
+a) cash book
+b) diary
+c) breeding record
+A: a
+Why: With the balance after each line.
+
+Q: How many eggs the hens lay each day belongs in the …
+a) inventory
+b) labour record
+c) production record
+A: c
+Why: It shows what the farm produces.
+
+Q: Which record helps to choose the best goats for breeding?
+a) the cash book
+b) the breeding record
+c) the weather
+A: b
+Why: It shows who had healthy twins.
+
+Q: Balance K8000, in K12500, out K4500. What is the new balance, in kwacha?
+A: 16000
+Why: 8000 + 12 500 − 4500.
+
+Q: Income K90000 and K60000, costs K45000 and K25000. What is left, in kwacha?
+A: 80000
+Why: 150 000 − 70 000.
+
+Q: Why is there a column for remarks?
+a) It explains why a number is high or low
+b) for drawings
+c) to fill the page
+A: a
+Why: "No water at noon" explains the few eggs.
+
+Q: When should one write down the milk?
+a) at the end of the month
+b) at once after milking
+c) when the cow has been sold
+A: b
+Why: Later it is only a guess.
+
+Q: Mean of 12, 15, 9, 14 and 10 eggs?
+A: 12
+Why: 60 ÷ 5.
+
+Q: A sprayer cost K50000 and is worth K35000 after a year. How much value has it lost, in kwacha?
+A: 15000
+Why: This is called depreciation.
+
+Q: Who besides the farmer may ask to see the records?
+a) the hens
+b) nobody at all
+c) the bank, or the tax office
+A: c
+Why: So keep them clean and honest.
+
+Q: What is a receipt?
+a) a paper that proves what was paid
+b) a way to cook maize
+c) a kind of fertiliser
+A: a
+Why: Keep it in an envelope.
+[/exercise]
+[quiz]
+Instructions: 13 questions, 1 mark each.
+
+Q: What are records compared with in this lesson?
+a) the headlights of a car
+b) a heavy sack
+c) a locked door
+A: a
+Why: They show where you are going.
+
+Q: "2 bags of 23:10:5 on field A" is an entry in the …
+a) breeding record
+b) input record
+c) inventory of animals
+A: b
+Why: Something was used.
+
+Q: How often is an inventory usually made?
+a) every hour
+b) never
+c) once a year, on the same day
+A: c
+Why: So years can be compared.
+
+Q: What is the first step in making a table?
+a) colour the lines
+b) ask what one wants to know at the end
+c) write the total
+A: b
+Why: The question decides about the columns.
+
+Q: 20 hens laid 560 eggs in 28 days. How many eggs is this a day?
+A: 20
+Why: 560 ÷ 28. That is one for each hen, which is very good.
+
+Q: On Monday the balance is K31000. On Tuesday K6500 is paid for salt and medicine. What is the balance, in kwacha?
+A: 24500
+Why: 31 000 − 6500.
+
+Q: A worker and the farmer quarrel about the wages for last month. Which record helps?
+a) the labour record
+b) the egg record
+c) the rain record
+A: a
+Why: It shows who worked on which days.
+
+Q: Why should the family's own maize that is eaten also be written down?
+a) The mill wants it
+b) It makes the book thicker
+c) It has a value and belongs to what the farm brings
+A: c
+Why: Otherwise the farm looks poorer than it is.
+
+Q: One day was forgotten in the record. What is right?
+a) invent a fitting number
+b) leave the field empty
+c) write 0
+A: b
+Why: Zero would mean that nothing was laid.
+
+Q: Field D gives 27 bags from 0.9 hectares. How many bags for each hectare?
+A: 30
+Why: 27 ÷ 0.9.
+
+Q: Litres of milk: 9, 9, 8, 6, 4. What does the trend tell?
+a) everything is fine
+b) the cow is growing
+c) something is wrong; look for the reason
+A: c
+Why: It falls faster and faster.
+
+Q: Which entry is the best one?
+a) 14 March: 12 kg tomatoes sold, K9,600, to the school
+b) tomatoes, many
+c) sold something last week
+A: a
+Why: Date, amount with unit, money, and to whom.
+
+Q: 3 goats at K45000, 2 hoes at K6000. What is the value of all, in kwacha?
+A: 147000
+Why: 135 000 + 12 000.
+[/quiz]
+[assignment]
+Instructions: Draw your tables with a ruler. Total: 45 marks.
+
+Q: Name five kinds of farm record. Say for each what is written in it, and which question it answers. [10]
+A: Five kinds, such as inventory, diary, input, production, cash book, breeding, health, labour (5). For each the right content and question (5).
+
+Q: Draw a cash book and enter: 1 June balance K35,000. 2 June seed K12,000. 5 June sold 2 goats at K46,000 each. 8 June fertiliser K58,000. 11 June sold vegetables K14,500. Find the balance after each line. [10]
+Paper: lines
+A: Table with date, what, in, out, balance (3). Every entry on the right side (3). Balances 23 000; 115 000; 57 000; 71 500 (4).
+
+Q: Make an inventory **of your home or its garden** with at least eight things: number, price of each, value, condition. Find the total. What surprised you? [10]
+A: Table with at least eight things and all columns (4). Values rightly multiplied (3), total right (2), a sensible remark (1).
+
+Q: Eggs in six weeks: 84, 90, 91, 78, 60, 54. a) Find the mean, to the nearest whole number. b) Draw a line graph. c) In week 4 the family changed to cheaper feed. What do you advise? [9]
+Paper: grid
+A: a) 457 ÷ 6 (1) = about 76 (1). b) Axes with names, even scale, six right points joined (4). c) Since the change the number falls, so the cheap feed is dear in truth (2); go back to the old feed and go on counting (1).
+
+Q: "Writing is for people in offices. I am a farmer." Answer in five sentences that could convince this person. [6]
+A: Friendly answer with at least three good reasons and an example from everyday life, such as the two sisters or a loan from the bank (5), clear (1).
+[/assignment]
+[practical questions]
+Instructions: Answer from your record of two weeks. Total: 20 marks.
+
+Q: Show your table head, and explain for each column why you need it. [5]
+Paper: lines
+A: Date first (1), number with unit (2), remarks (1), sensible reasons (1).
+
+Q: Find the total, the mean, the largest and the smallest of your numbers, and show how. If you have none, use: 14, 15, 13, 16, 9, 14, 17. [6]
+A: Own numbers rightly worked out. For the given ones: total 98 (2), mean 98 ÷ 7 = 14 (2), largest 17 and smallest 9 (2).
+
+Q: Draw the line graph of these numbers, and mark the day that needs an explanation. [5]
+Paper: grid
+A: Axes with names and units (2), right points joined (2), the day with the lowest number marked (1).
+
+Q: On three of the 14 days nobody wrote anything. By what do you divide for the mean, and why? [4]
+A: By 11 (2), for only on these days was something measured (1). With 14 the mean would be too small, as if there had been nothing on those days (1).
+[/practical questions]

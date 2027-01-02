@@ -356,6 +356,46 @@ c) both the same
 A: b
 Why: 900 ÷ 0.3 = 3000. That is more than 2000 for each hectare.
 [/exercise]
+# Practical: Is my seed alive, and how deep should it go?
+## What you want to find out
+How many of the seeds in a bag will really sprout? And from which depth do they reach the light best?
+## Keep safe
+- Seed from a shop is often painted red, green or blue: this is **poison** against insects. Never eat it, and never give it to hens. Wash your hands afterwards.
+- Use a knife for the cups with the blade away from your body.
+## What you need
+- 50 maize seeds from one bag, taken from different places in it; a clean cloth; water; a plate; 5 equal cups or tins with holes at the bottom; the same soil for all; a ruler; a marker.
+
+**No laboratory?** You do not need one. A cloth, a plate and cut-off bottles from home are enough.
+## What you do
+**Part A: the cloth**
+1. Lay **20 seeds** in rows on a wet cloth. Roll it up loosely and put it on a plate in a warm place out of the sun.
+2. Keep it **moist**, not swimming. Look at it each day.
+3. After **5 days** count the seeds with a shoot **and** a root.
+
+**Part B: the cups**
+4. Fill five cups with the same soil. Mark them 2, 4, 6, 10 and 15 cm.
+5. Plant **5 seeds** in each cup at the depth that is written on it. Measure with the ruler.
+6. Give all of them the same amount of water, and the same place in the light.
+7. Count each day how many have come up. Stop after **12 days**.
+## What you write down
+| Day | 2 cm | 4 cm | 6 cm | 10 cm | 15 cm |
+| 5 | | | | | |
+| 7 | | | | | |
+| 9 | | | | | |
+| 12 | | | | | |
+
+And for the cloth: seeds laid out ___, seeds sprouted ___.
+## What it tells you
+Part A: germination percentage = sprouted ÷ laid out × 100.
+= 17 seeds of 20 = 17 / 20 x 100 = 85 %
+Above 85 is good. Between 60 and 85 plant some more seeds. Below 60 do not use the seed.
+
+Part B: usually the seeds at **3 to 5 cm** come up best. Those very near the top dry out. Those very deep use up all the food in the seed before they arrive at the light.
+## What can go wrong
+- **Everything is mouldy:** the cloth was too wet, or not clean.
+- **Nothing sprouts:** too dry, too cold, or old seed. Test seed from another bag beside it.
+- **The cups differ for another reason:** one got more water or more sun. Then the test is not fair.
+- Five seeds are few. Put the results of the whole class together, and the answer gets surer.
 # Mistakes to watch for
 | ✗ Wrong | ✓ Right | Why |
 | three seeds in each hole | **one** seed, 25 cm apart | they fight for light and food |
@@ -442,3 +482,123 @@ c) more water
 A: b
 Why: Striga cannot drink from their roots, so its seeds wake up and die.
 [/exercise]
+[quiz]
+Instructions: 13 questions, 1 mark each.
+
+Q: A family has seed from last year's hybrid harvest. What is the best advice?
+a) plant it, it is free
+b) plant it twice as deep
+c) eat it, and buy new seed
+A: c
+Why: The children of a hybrid are weak and uneven.
+
+Q: 18 of 24 seeds sprouted in the cloth. What is the germination percentage?
+A: 75
+Why: 18 ÷ 24 × 100.
+
+Q: When is it time to plant maize?
+a) when the soil is wet about 15 cm deep after good rain
+b) after the first drops
+c) when the neighbours weed
+A: a
+Why: Then the young plants have water for the first weeks.
+
+Q: What does 75 cm by 25 cm mean?
+a) the depth and the width of the hole
+b) 75 cm between the ridges and 25 cm between the plants
+c) the height of the plant after one month
+A: b
+Why: So each plant has its own room.
+
+Q: Each plant has a place of 0.75 m by 0.25 m. How many plants stand on 1500 m²?
+A: 8000
+Why: 0.75 × 0.25 = 0.1875 m². 1500 ÷ 0.1875 = 8000.
+
+Q: Which fertiliser suits the basal dressing?
+a) urea
+b) only lime
+c) 23:10:5 with phosphorus
+A: c
+Why: The young roots want phosphorus.
+
+Q: Why must the first weeding not be late?
+a) Weeds steal light, water and food from the small plants
+b) Weeds bring rain
+c) Weeds make maize sweeter
+A: a
+Why: What is lost in the first weeks does not come back.
+
+Q: A farmer finds young caterpillars in 2 of 100 plants. What is the best first step?
+a) spray the whole field at once
+b) crush them by hand and keep looking twice a week
+c) pull out all the maize
+A: b
+Why: With few plants attacked this is enough, and it is cheap and safe.
+
+Q: How does one see that maize is ripe?
+a) The silk is still green
+b) The leaves are dark green
+c) The husks are dry and there is a black layer at the foot of the grain
+A: c
+Why: Then no more food flows into the grain.
+
+Q: To what water content should maize be dried for the store?
+a) about 13%
+b) about 30%
+c) about 50%
+A: a
+Why: Above this mould grows.
+
+Q: What is the real danger of maize with mould on it?
+a) It is only ugly
+b) It can hold aflatoxin, and cooking does not take it away
+c) It is too salty
+A: b
+Why: The poison harms the liver.
+
+Q: A field of 0.5 hectares gives 32 bags of 50 kg. What is the yield in kg for each hectare?
+A: 3200
+Why: 32 × 50 = 1600 kg, and 1600 ÷ 0.5 = 3200.
+
+Q: Which store is best?
+a) bags on the bare floor against the wall
+b) an open heap in the yard
+c) closed bags on a rack, away from the wall
+A: c
+Why: So they stay dry and rats can be seen.
+[/quiz]
+[assignment]
+Instructions: Write in full sentences, and show your calculations. Total: 45 marks.
+
+Q: Make a work calendar for a maize field from August to June in your area. Name at least eight jobs, and say what would happen if two of them came too late. [12]
+A: Eight jobs in the right order, for example buying and testing seed, clearing, ridging, manure, planting, basal dressing, weeding, top dressing, scouting for pests, harvest, drying, storing (8). Two consequences with reasons, such as late weeding: weeds steal food (4).
+
+Q: Draw two maize plants in a row with the ridges, and write in all distances, the depth of the seed, and the place of the fertiliser. [8]
+Paper: blank
+A: Ridges 75 cm apart (2), plants 25 cm apart (2), seed 3 to 5 cm deep (2), fertiliser 5 to 10 cm beside the plant and covered (2).
+
+Q: Mrs Banda plants 0.8 hectares. Costs: seed K45,000, fertiliser K240,000, work K75,000. She harvests 48 bags of 50 kg and sells each for K17,500. a) Find the yield for one hectare. b) Find the income. c) Find the profit. [9]
+A: a) 48 × 50 = 2400 kg (1), 2400 ÷ 0.8 = 3000 kg for each hectare (2). b) 48 × 17 500 = K840,000 (2). c) Costs K360,000 (2), profit K480,000 (2).
+
+Q: Ask an older person **in your village or at home** how maize was grown when they were young, and what has changed: seed, rain, soil, pests. Write down what they say, and explain two of the changes with what you have learned. [10]
+A: Clear report with at least four points (4). Two changes explained with the right reasons, such as less humus through burning or later rains (4). The person is treated with respect and thanked (2).
+
+Q: "My maize was mouldy, so I made flour from it. Heat kills everything." Answer this friend in four sentences. [6]
+A: The mould can make aflatoxin (2). Heat kills the mould but the poison stays (2). It harms the liver, and animals and hens, too (1). So throw it away, and next time dry well (1).
+[/assignment]
+[practical questions]
+Instructions: Answer from the seed test. Total: 20 marks.
+
+Q: Describe how you would find the germination percentage of a bag of seed at home. [6]
+A: Take seeds from different places in the bag (1), count them (1), lay them in a wet cloth (1), keep it warm and moist (1), count the sprouted ones after about five days (1), divide by all and multiply by 100 (1).
+
+Q: In the cups these numbers came up out of 20 each: 2 cm: 13, 4 cm: 19, 6 cm: 17, 10 cm: 8, 15 cm: 1. Draw a graph with the depth across and the number up. Which depth is best? [7]
+Paper: grid
+A: Axes with names and units (2), even scale (1), five points right (2), smooth line (1). Best is about 4 cm (1).
+
+Q: Explain why so few came up from 15 cm, and why some failed at 2 cm. [4]
+A: At 15 cm the food in the seed was used up before the shoot reached the light (2). At 2 cm the soil dries out quickly or birds find the seed (2).
+
+Q: The bag says 90 % germination, and you find 60 %. Give one possible reason, and say what you would do. [3]
+A: The seed is old or was stored warm and damp (1). Test again with more seeds (1), then take it back to the shop or plant more seeds in each place (1).
+[/practical questions]

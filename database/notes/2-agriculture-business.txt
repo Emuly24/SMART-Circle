@@ -1,0 +1,507 @@
+Title: Does it pay? The farm as a business
+Topic: Farm business
+Summary: Growing much is not the same as earning much. With a small tomato garden we learn what costs, income and profit are, from which bag on we begin to earn, why prices rise and fall, and how somebody with little money can start wisely.
+Objectives:
+- Tell income, fixed costs, variable costs and profit apart
+- Work out profit, loss and the break-even point
+- Explain how supply and demand make prices rise and fall
+- Describe ways to a better price: storing, selling together, adding value, choosing the market
+- Write a simple plan for a small farm business
+- Recognise risks, and protect oneself from them
+===
+# Why this matters to you
+In March the road is red with tomatoes. Everybody has some. Mr Gondwe has worked for four months, got up at five every morning and watered. Now he sells a whole basket for K3,000. In the evening he counts: the seed, the fertiliser, the medicine, the transport... He has worked for four months and has **paid** to be allowed to work.
+
+His neighbour Mrs Moyo also has tomatoes. But hers ripen in **December**, when nobody else has any. She gets K18,000 for the same basket. And the ones that are too soft she dries in the sun and sells in small bags to a shop.
+
+She is not stronger than he is, and she has no better soil. But before she took the hoe in her hand she took a **pencil**.
+
+This topic is about this pencil.
+[picture: biz-baskets | The same basket, another month. | Left March: many red baskets at the road and a low price K3 000; right December: one basket and a high price K18 000]
+# Before we start
+## What is this topic about?
+> Imagine: a football match where nobody counts the goals. Everybody runs, sweats, falls down and gets up again. At the end one asks, "Who has won?" Nobody knows! A farm without calculating is such a match. Work alone is not yet winning. One must **count**.
+
+**Farm business** means: to run the farm in such a way that more comes in than goes out, and to know it.
+
+## What you need from before
+- Farm records, above all the cash book.
+- Multiplying, percent.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| income (revenue) | money that comes in |
+| expenditure, costs | money that goes out |
+| fixed costs | the same, however much you produce |
+| variable costs | the more you produce, the more they are |
+| profit | income minus costs |
+| loss | the costs are higher than the income |
+| break even | neither profit nor loss |
+| supply | how much is offered |
+| demand | how much people want to buy |
+| value addition | making a thing worth more |
+| cooperative | farmers who buy and sell together |
+| capital | money and things with which one begins |
+# 1. In, out, and what is left
+The most important line of this whole topic is:
+= profit = income - costs
+
+**Income** = amount × price. 30 bags × K28,000 = K840,000.
+
+**Costs** are of two kinds:
+| | Fixed costs | Variable costs |
+| What | come anyway, much or little | grow with the amount |
+| Examples | rent for land, a hoe, a sprayer, a hutch | seed, fertiliser, feed, sacks, transport, daily workers |
+[picture: biz-in-out | What comes in, minus what goes out, is what you may keep. | A large green bar 840 000 income; below it a red bar 520 000 costs and a blue rest 320 000 profit]
+> Example: A farmer sells 30 bags of maize for K28,000 each. All costs are K520,000.
+1. Income: 30 × 28 000 = 840 000
+2. Profit: 840 000 − 520 000 = **K320,000** ✓
+
+Two costs are nearly always forgotten:
+- **Your own work.** If you had worked for somebody else in this time, what would you have got?
+- **What the family eats.** It is not lost: it is income in the form of food. Write it down with its price.
+
+> Think of: a bucket of water that you carry home from the well. What counts is not how much you have filled in at the well, but how much is still in it at home. Income is the well. Profit is what gets home.
+
+> Stop and think: somebody says proudly, "I have earned K500,000 with tobacco!" Which question do you ask?
+Answer: "And what did it **cost**?" If the costs were K480,000, only K20,000 are left.
+[exercise]
+Q: What is profit?
+a) all the money that comes in
+b) income minus costs
+c) the price of a bag
+A: b
+Why: Only what is left is yours.
+
+Q: Which one is a fixed cost?
+a) the rent for the field
+b) feed for each hen
+c) sacks for the harvest
+A: a
+Why: It stays the same, however much you harvest.
+
+Q: 200 eggs at K250 each, costs K32000. What is the profit, in kwacha?
+A: 18000
+Why: 50 000 − 32 000.
+
+Q: Income K140000, costs K165000. How large is the loss, in kwacha?
+A: 25000
+Why: More went out than came in.
+[/exercise]
+# 2. From which bag on do I earn?
+At the beginning of a season you are **below** zero: you have spent money and got nothing. With each bag that you sell you climb up a step. At some time you stand exactly at zero. This is the **break-even point**. Each further bag is profit.
+= bags needed = costs / price of one bag
+
+> Example: The costs are K120,000, a bag sells for K20,000.
+= 120 000 / 20 000 = 6 bags
+With the 6th bag the costs are paid. From the **7th** on you earn.
+[picture: biz-steps | Six steps up to zero. From the seventh on it is profit. | A staircase with bags: six red steps below the ground line, and at the line the words break even; the 7th, 8th and 9th steps green above it]
+What is this good for? You can ask **before** you begin: "Am I able to get so many?" If your field gives 10 bags in a good year, and you need 9 only to get to zero, then the plan is dangerous. One dry week, and it is a loss.
+
+**When costs grow with the amount:** then first take the variable costs of one piece off its price.
+
+> Example: A hen costs K4,500 as a chick with feed and medicine, and sells for K7,000. The house cost K50,000.
+1. Each hen leaves 7 000 − 4 500 = **K2,500**
+2. 50 000 ÷ 2 500 = **20 hens** pay for the house ✓
+
+> Imagine: you have jumped into a pit, one metre deep for each K20,000 that you spent. Each bag sold is a brick under your feet. How many bricks until you can look over the edge? This is what you want to know **before** you jump.
+
+> Try it: costs K90,000, price of one basket K6,000. From which basket on do you earn?
+Answer: 90 000 ÷ 6 000 = 15. With basket 15 you are at zero. You earn from the **16th** on.
+[exercise]
+Q: What is the break-even point?
+a) the day of the harvest
+b) income and costs are the same
+c) the highest price of the year
+A: b
+Why: Neither profit nor loss.
+
+Q: Costs K240000, and one bag brings K30000. How many bags are needed to break even?
+A: 8
+Why: 240 000 ÷ 30 000.
+
+Q: Each rabbit leaves K2000 after its feed. The hutch cost K46000. How many rabbits pay for it?
+A: 23
+Why: 46 000 ÷ 2000.
+[/exercise]
+# 3. Why does the price dance?
+Nobody decides alone about the price of tomatoes. It is made by two: **supply** (how much there is) and **demand** (how much people want).
+[picture: biz-balance | Much on offer pulls the price down; many buyers push it up. | Two markets: left many baskets and few buyers, price arrow down; right few baskets and many buyers, price arrow up]
+| | Supply | Demand | Price |
+| just after the harvest | everybody sells | as always | **falls** |
+| in the hungry month | hardly anything left | everybody needs it | **rises** |
+| before Christmas | as always | many buy chickens | **rises** |
+| after rain on a bad road | traders cannot come | few buyers | **falls** at the farm |
+
+> Example: Maize brings K20,000 at harvest, and K34,000 in January. Somebody stores 10 bags. The storage bags and the insecticide cost K15,000, and one bag goes bad.
+1. Sell at once: 10 × 20 000 = 200 000
+2. Store: 9 × 34 000 = 306 000, minus 15 000 = 291 000
+3. Gain from waiting: **K91,000** ✓
+
+But waiting is also a risk: weevils, thieves, and the price may be lower than hoped. And who has to pay school fees in May cannot wait. So sell **one part**, and store the other.
+
+> Think of: umbrellas. When the sun shines nobody looks at them. When the first thunder rolls, the seller raises the price, and people still run to them. It is the same umbrella. Only the sky has changed.
+
+> Stop and think: this year tomatoes were very dear. All the neighbours want to plant tomatoes next year. What will probably happen?
+Answer: There will be **too many**, and the price falls. Perhaps this is just the year for onions!
+[exercise]
+Q: What makes the price of tomatoes fall?
+a) Many farmers harvest at the same time
+b) Hardly anybody has tomatoes
+c) Many people want to buy at once
+A: a
+Why: Supply is larger than demand.
+
+Q: When is maize dearest?
+a) right after the harvest
+b) in the hungry months before the next harvest
+c) always the same
+A: b
+Why: Little is left and all need it.
+
+Q: 5 bags are sold at K36000 each instead of K22000. How much more money is this, in kwacha?
+A: 70000
+Why: 5 × 14 000.
+[/exercise]
+# 4. Five ways to a better price
+1. **Another time:** store dry maize; water tomatoes so that they ripen when others have none.
+2. **Another place:** school, hospital, lodge, town. Ask by phone for the price **before** you load the bicycle. But take the transport off!
+3. **Together:** ten farmers fill one lorry, and the trader comes to them. They buy fertiliser more cheaply. This is a **cooperative**. But it lives by honest records!
+4. **Sort:** put the beautiful ones apart. A clean basket of equal size brings more than a mixed one with three rotten ones.
+5. **Add value:** make something out of it.
+[picture: biz-value | The same maize, the same nuts, and each step is worth more. | Three rows with arrows: maize to flour, groundnuts to peanut butter, milk to yoghurt, each with a price below that goes up]
+> Example: 10 kg of groundnuts bring K18,000. Made into peanut butter they give 18 jars at K1,800. Jars, sugar, salt and milling cost K7,000.
+1. Income: 18 × 1 800 = 32 400
+2. Minus costs: 32 400 − 7 000 = 25 400
+3. More than raw: 25 400 − 18 000 = **K7,400** ✓ And this is the reward for your work.
+
+Always do this sum, for **not each** change pays. If the jars are too dear, it is better to sell the nuts.
+
+**Is the far market worth it?**
+| | Village | Town |
+| Price of a basket | 8 000 | 11 000 |
+| Transport for a basket | 0 | 2 200 |
+| What is left | 8 000 | **8 800** |
+
+[picture: biz-town | The higher price is not always more money. Take the transport off first. | A road between village and town: in the village 8 000 stays 8 000; in the town 11 000 minus 2 200 for the bicycle leaves 8 800]
+
+> Real life: Malawi has the Agricultural Commodity Exchange (ACE) and other warehouses. You can store dry, clean maize there, get a receipt, and with this receipt even a loan, until the price is better.
+
+> Imagine: an old shirt on a heap at the market, crumpled, K500. Then somebody washes it, irons it, sews on the missing button and hangs it on a hanger: K3,000. It is the same shirt. The difference is care. This is value addition.
+
+> Try it: in town a bag brings K26,000, in the village K22,000. The transport costs K5,000 for each bag. Where do you sell?
+Answer: Town leaves 26 000 − 5 000 = 21 000. So in the **village**!
+[exercise]
+Q: Which one adds value to milk?
+a) leaving it in the sun
+b) mixing it with water
+c) making yoghurt out of it
+A: c
+Why: People pay more for it, and it keeps longer.
+
+Q: What is a cooperative?
+a) farmers who buy and sell together
+b) a kind of maize
+c) a bank for one person
+A: a
+Why: Together they get better prices.
+
+Q: In town a basket brings K12000, and the transport costs K2500. What is left, in kwacha?
+A: 9500
+Why: Compare this with the village price.
+[/exercise]
+# 5. My first small plan
+You do not need to be rich. You need a question, a page, and honesty. Five questions are enough:
+1. **What** do I want to sell, and **who** buys it? (Ask three people!)
+2. **What do I need**, and what does it cost?
+3. **What will I get**, if it goes normally? (Not: if it goes wonderfully.)
+4. **What can go wrong**, and what do I do then?
+5. **Is the rest worth the work?**
+
+**Example: 10 hens for eggs, one month**
+| Costs in a month | K |
+| feed: 1.2 kg a day × 30 days × K700 | 25 200 |
+| medicine, litter | 3 000 |
+| **Together** | **28 200** |
+
+| Income in a month | K |
+| 7 eggs a day × 30 = 210 eggs × K250 | **52 500** |
+
+Left over in a month: 52 500 − 28 200 = **K24,300**.
+At the beginning: 10 hens × K9,000 = 90 000, house 40 000, together K130,000.
+How long until the beginning is paid? 130 000 ÷ 24 300 = about **5.3 months**, so in the sixth month.
+[picture: biz-plan | Five questions on one page, before the first kwacha is spent. | A sheet with five numbered boxes: who buys? what do I need? what will I get? what can go wrong? is it worth it?; beside it a young person with a pencil]
+**Risks, and how to protect yourself**
+| Risk | Protection |
+| drought, hail | several crops, irrigation, weather insurance |
+| illness | vaccination, clean house |
+| price falls | sell a part early, have a fixed buyer |
+| theft | lock, neighbours, dog |
+| loan cannot be paid | begin **small**, and from your own savings |
+
+> Careful: With a loan always ask: how much do I have to pay back **altogether**, and when? K100,000 with 10% a **month** for 6 months costs K60,000 of interest. Who wants to give you money without any paper, and quickly, is seldom your friend.
+
+And what do you do with the profit? A good rule is the **three pots**: one part to live on, one part for next season, one part for bad days.
+
+[picture: biz-pots | Share the profit before it runs away. | Three pots with names: to live on, next season, bad days; coins fall into each]
+
+> Think of: learning to swim. Nobody jumps into the middle of Lake Malawi the first time. You begin where you can still stand. Five hens are the place where you can stand. Learn there, make your mistakes there; they are cheap there.
+
+> Stop and think: a friend wants to borrow K500,000 for 100 hens, and has never kept one. What do you advise?
+Answer: Begin with **five to ten** out of own savings. Learn, write everything down, and grow out of the **profit**.
+[exercise]
+Q: What should one find out first?
+a) the colour of the sign
+b) how to borrow as much as possible
+c) who will buy the product
+A: c
+Why: Without buyers the best harvest is worthless.
+
+Q: Left over in a month: K20000. The beginning cost K120000. After how many months is it paid?
+A: 6
+Why: 120 000 ÷ 20 000.
+
+Q: How does one protect oneself when prices fall?
+a) plant only one crop
+b) grow several things and have a fixed buyer
+c) borrow more
+A: b
+Why: Not everything falls at the same time.
+[/exercise]
+# Practical: A market survey and a one-page plan
+## What you want to find out
+Which small farm product could really earn something here, where you live?
+## Keep safe
+- Go to the market in pairs, by day, and with permission. Do not carry much money with you.
+- Ask politely, and do not disturb people while they are selling. Nobody has to tell you their figures. Do not write names down.
+## What you need
+- An exercise book, a pen, a ruler, a friend. If possible a calculator.
+
+**No laboratory?** You need none, only people. No market nearby? Ask in three shops, at the school kitchen, or three families what they buy, how often, and for how much.
+## What you do
+1. Choose **three** products: for example eggs, tomatoes, groundnuts.
+2. Ask **three sellers** for each: price today, price at the dearest time, price at the cheapest, where they get it from.
+3. Ask **three buyers**: how often do you buy it? What annoys you about it?
+4. Write everything into the table. Find the **mean** price.
+5. Choose the best of the three, and write the plan on **one page** with the five questions.
+6. Work out costs, income, profit and break-even point.
+7. Show it to somebody who does this work already, and ask, "What have I forgotten?"
+## What you write down
+| Product | Seller 1 (K) | Seller 2 (K) | Seller 3 (K) | Mean (K) | Dearest month | Cheapest month |
+| eggs (each) | | | | | | |
+| tomatoes (basket) | | | | | | |
+| groundnuts (kg) | | | | | | |
+## What it tells you
+A large gap between the dear and the cheap month shows: here **timing** or storing pays. Many complaints of buyers ("always broken", "never any on Sundays") are not bad news: each complaint is an **idea for a business**.
+## What can go wrong
+- **Different measures:** a small basket is not a large one. Turn everything into the price of 1 kg or 1 piece.
+- **Too rosy:** people like to count with the best price and no losses. Count with the mean, and take 10% off for losses.
+- **Forgotten costs:** transport, airtime, sacks, market fee.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| income = profit | profit = income **− costs** | otherwise you spend money that you do not have |
+| plant what was dear last year | ask what will be **missing** | everybody else is planting it, too |
+| forget transport | take it off the price | the far market is not always better |
+| large loan at once | begin small | mistakes are cheaper |
+| count with the best harvest | with a **normal** one | so bad years do not ruin you |
+| spend all the profit | three pots | next season needs seed |
+# Where you will meet it
+- **At home:** selling vegetables, phone units, mandasi: the same sums apply.
+- **In mathematics:** percent, profit and loss, interest.
+- **In Form 3 and 4:** marketing, farm budgets, credit.
+- **As work:** every trade. Whoever can calculate does not have to believe everything that a trader says.
+# In short
+- Profit = income − costs. Fixed costs come anyway, and variable costs grow with the amount.
+- Break even: costs ÷ price of one piece.
+- Much supply: price falls. Much demand: price rises.
+- Better price: other time, other place, together, sorted, with added value.
+- Plan on one page, begin small, know the risks, three pots.
+
+Now take something that somebody near you sells, work out with that person what is really left of one day, and talk about one way to a little more.
+[end exercise]
+Q: How does one work out the income?
+a) costs minus price
+b) amount times price
+c) amount plus price
+A: b
+Why: 30 bags at K28,000 are K840,000.
+
+Q: Which cost grows with the number of hens?
+a) the door of the hen house
+b) the rent
+c) the feed
+A: c
+Why: It is a variable cost.
+
+Q: 12 baskets at K9000, costs K63000. What is the profit, in kwacha?
+A: 45000
+Why: 108 000 − 63 000.
+
+Q: Costs K150000, a bag brings K25000. How many bags to break even?
+A: 6
+Why: 150 000 ÷ 25 000.
+
+Q: Few chickens are on offer and many people want some. What does the price do?
+a) it rises
+b) it falls
+c) it disappears
+A: a
+Why: Demand is larger than supply.
+
+Q: Which one is value addition?
+a) selling maize on the day of harvest
+b) grinding maize into flour and packing it
+c) storing maize in a wet place
+A: b
+Why: People pay more for the flour than for the grain.
+
+Q: Why do farmers join a cooperative?
+a) to get more rain
+b) so that nobody has to work
+c) to buy more cheaply and sell at a better price
+A: c
+Why: Traders like large amounts.
+
+Q: What does one do with the three pots?
+a) share the profit: living, next season, bad days
+b) cook for guests
+c) sell them
+A: a
+Why: So there is seed next year and help in need.
+
+Q: A goat was bought for K30000, cost K6000 in care, and is sold for K52000. What is the profit, in kwacha?
+A: 16000
+Why: 52 000 − 36 000.
+
+Q: Why is it wise to begin small?
+a) Small farms pay more rent
+b) Mistakes cost less while one is learning
+c) Large ones are forbidden
+A: b
+Why: Grow out of the profit.
+
+Q: What is capital?
+a) money and things with which one begins
+b) the last bag of maize
+c) the profit of a neighbour
+A: a
+Why: For example savings, tools, animals.
+[/exercise]
+[quiz]
+Instructions: 13 questions, 1 mark each.
+
+Q: A farmer's income is K400,000, and the costs are K400,000. What has happened?
+a) a profit of K800,000
+b) the farmer breaks even
+c) a loss of K400,000
+A: b
+Why: In and out are equal.
+
+Q: Which list holds only variable costs?
+a) seed, sacks, transport
+b) rent, hoe, sprayer
+c) hen house, land, seed
+A: a
+Why: They grow with the amount.
+
+Q: 45 bags at K24000 each. What is the income, in kwacha?
+A: 1080000
+Why: 45 × 24 000.
+
+Q: Costs K36000 for a pig, which is sold for K95000. What is the profit, in kwacha?
+A: 59000
+Why: 95 000 − 36 000.
+
+Q: Each chicken leaves K3000, and the house cost K75000. How many chickens pay for the house?
+A: 25
+Why: 75 000 ÷ 3000.
+
+Q: The bridge is broken, and no traders come to the village. What happens to the price there?
+a) it rises
+b) it doubles
+c) it falls
+A: c
+Why: There are few buyers.
+
+Q: Why does Mrs Moyo get more for her tomatoes than Mr Gondwe?
+a) Hers are redder
+b) Hers ripen when hardly anybody else has any
+c) She shouts louder
+A: b
+Why: Little supply, high price.
+
+Q: Town: K15,000 for a bag, minus K3,500 transport. Village: K12,000. Where is more left?
+a) in the village
+b) it is the same
+c) in town
+A: a
+Why: Town leaves only K11,500.
+
+Q: A loan of K100000 costs 10% of it each month for 4 months. How much is the interest, in kwacha?
+A: 40000
+Why: 10 000 each month.
+
+Q: Which question belongs at the beginning of every plan?
+a) Who will buy it?
+b) What will I do with the millions?
+c) Who can I blame?
+A: a
+Why: The market comes first.
+
+Q: Why should one sell a part of the maize early and store the rest?
+a) The bags would be lonely
+b) It is the law
+c) Money is there for fees now, and the rest can get a better price
+A: c
+Why: So the risk is shared.
+
+Q: Somebody makes jam out of soft mangoes that nobody would buy. What is it?
+a) a fixed cost
+b) value addition
+c) a loss
+A: b
+Why: Nearly worthless fruit becomes something that keeps and sells.
+
+Q: With which harvest should one calculate in a plan?
+a) with the best of all years
+b) with the worst of all years
+c) with a normal one
+A: c
+Why: So a slightly bad year does not ruin you.
+[/quiz]
+[assignment]
+Instructions: Show all calculations. Total: 45 marks.
+
+Q: Explain with your own example the difference between fixed and variable costs, and why one must know both before one begins. [7]
+A: Fixed explained with an example (2), variable explained with an example (2). With them one can work out how many must be sold to break even (2), and whether the plan is possible (1).
+
+Q: Mrs Kalua grows onions. Rent K40,000, seed K18,000, fertiliser K62,000, workers K50,000, transport K30,000. She harvests 25 bags and sells each for K16,000. a) Find all the costs. b) Find the income. c) Find the profit. d) How many bags are needed to break even? [10]
+A: a) K200,000 (2). b) 25 × 16 000 = K400,000 (2). c) K200,000 (2). d) 200 000 ÷ 16 000 = 12.5 (2), so she must sell 13 bags to be above zero (2).
+
+Q: Maize costs K21,000 a bag in May and K36,000 in January. A family has 14 bags to sell. They need K84,000 at once for fees. Storage costs K1,000 for each bag, and one stored bag goes bad. Work out the best plan, and compare it with selling everything in May. [10]
+A: 84 000 ÷ 21 000 = 4 bags in May (2). 10 stored, 9 are sold: 9 × 36 000 = K324,000 (2), minus 10 000 = 314 000 (1), plus 84 000 = K398,000 (1). All in May: 14 × 21 000 = K294,000 (2). K104,000 more (1). Risk named, such as thieves or weevils (1).
+
+Q: Write a plan on one page for a small business that could be started **at your home** with less than K50,000. Answer the five questions, and calculate one month. [12]
+A: Product and buyers named, with a reason (2). List of costs (2). Income with a normal amount (2). Profit calculated rightly (2). Two risks with protection (2). Honest judgement whether it is worth it (2).
+
+Q: A trader says, "Your groundnuts are wet and mixed. I'll give you half." Which three things could the farmer do better next time, and how does each one bring money? [6]
+A: Dry them well: no mould, nobody can lower the price for it (2). Sort by size and take out broken ones: better grade (2). Sell together or ask for prices beforehand: the trader has less power (2).
+[/assignment]
+[practical questions]
+Instructions: Answer from your market survey. Total: 20 marks.
+
+Q: Three sellers ask K240, K260 and K280 for an egg. Find the mean, and explain why one asks three and not only one. [4]
+A: 780 ÷ 3 = K260 (2). One alone may be very dear or very cheap (1), and the mean is nearer to the usual price (1).
+
+Q: One basket holds 5 kg and costs K4,500. Another holds 8 kg and costs K6,400. Which is cheaper? Show it. [5]
+A: 4500 ÷ 5 = K900 for 1 kg (2). 6400 ÷ 8 = K800 for 1 kg (2). The large basket is cheaper (1).
+
+Q: Write down four questions that you would ask a buyer or a seller at the market, and say what you want to learn from each. [8]
+A: Four sensible, polite questions, such as price at the dearest time, how often do you buy, what annoys you, where does it come from (4). For each what one learns, such as timing, demand, an idea for doing it better, competition (4).
+
+Q: Three buyers complain, "The eggs here are always dirty and broken." Turn this into an idea for a business. [3]
+A: Sell clean eggs, checked and in trays (1), perhaps with the date (1). Buyers will pay a little more for them and come back (1).
+[/practical questions]

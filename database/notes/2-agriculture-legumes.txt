@@ -1,0 +1,509 @@
+Title: The plants that feed the soil and us: legume production
+Topic: Legume production
+Summary: Groundnuts, beans, soya, pigeon peas and cowpeas can do something that no maize plant can: they catch food for the soil out of the air. We grow them from the seed to the dry store, and learn to keep a dangerous poison out of our groundnuts.
+Objectives:
+- Recognise a legume, and name the ones that are important in Malawi
+- Explain what root nodules do, and why maize likes to follow a legume
+- Grow groundnuts and beans from the land to the harvest
+- Recognise the main pests and diseases of legumes, and act against them
+- Dry and store legumes so that no mould and no aflatoxin appears
+- Work out yields and the amount of kernels
+===
+# Why this matters to you
+In the market of Lilongwe two women sit side by side. One sells maize flour. The other sells groundnuts, and for the same basin she gets about three times as much money.
+
+At home it is similar. A child who eats nsima alone gets full, but does not grow well. Give the child a handful of groundnut flour in the porridge, and beans beside the nsima: now it gets **protein**, the building stones of the body. Doctors make the medicine for starving children from groundnuts. It is called chiponde.
+
+And there is a third gift, and nobody sees it, for it happens in the dark. While the groundnut grows, it puts **food into the soil**. The maize that stands there next year grows greener, without a single cup of fertiliser more.
+
+Money, health, and a better field, all from the same small plant. This is worth some baby steps.
+[picture: leg-gifts | One plant, three gifts: food for the body, money, and food for the soil. | A groundnut plant with pods in the ground; three arrows go to a bowl of food, to coins, and to dark soil with a maize plant]
+# Before we start
+## What is this topic about?
+> Imagine: a poor family has a visitor, and the visitor does not only bring their own food, but also fills the family's granary before they go. What a guest! Would you not invite them again each year? A **legume** is this guest for your field.
+
+Legumes are plants whose seeds lie in **pods**, like children in a bed. Beans, groundnuts, soya, cowpeas, pigeon peas, and also the msangu tree belong to this family.
+
+## What you need from before
+- Nitrogen is the food for green leaves.
+- Most of the air is nitrogen, but plants cannot eat it from the air.
+- Spacing, depth, weeding: as with maize.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| legume | a plant with seeds in pods |
+| root nodule | a small knob on the root in which bacteria live |
+| nitrogen fixation | nitrogen from the air becomes plant food |
+| peg | the stalk of the groundnut flower that grows into the soil |
+| kernel | the seed without its shell |
+| shelling | taking the seed out of the shell |
+| intercropping | two crops in the same field at the same time |
+| rosette | a virus disease of groundnuts |
+| aflatoxin | a poison made by mould |
+| inoculant | a powder with the right bacteria, for soya |
+# 1. The family with the pods
+How do you recognise a legume? Three signs:
+1. The seeds sit in a **pod** that opens along two sides.
+2. The flower looks like a little butterfly.
+3. On the roots there are small **knobs**.
+[picture: leg-family | Different to look at, but one family: seeds in pods. | Five plants with names: bean pod, groundnut, soya, cowpea, pigeon pea bush, each with its open pod]
+| Crop | What it is good for |
+| groundnuts (mtedza) | oil, flour, snack, money |
+| beans (nyemba) | relish with much protein; likes cool, higher places |
+| soya | most protein of all; flour, milk, pieces, hen feed |
+| cowpeas (khobwe) | leaves **and** seeds are eaten; can stand drought |
+| pigeon peas (nandolo) | a bush with deep roots; grows on when the rain has stopped |
+
+> Think of: the body as a house. Maize is the firewood: it gives warmth and strength. Legumes are the bricks. With firewood alone nobody can build. That is why nsima **with** beans is such a clever meal.
+
+> Stop and think: a friend says, "Maize also has its seeds in a cover, so it is a legume, too." Is this right?
+Answer: No. Maize has a **cob** with husks, and no pod. Its roots have no nodules. Maize is a **cereal**, a grass.
+[exercise]
+Q: Which one of these is a legume?
+a) sorghum
+b) cassava
+c) cowpea
+A: c
+Why: Its seeds lie in a pod.
+
+Q: What do legumes give our body most of all?
+a) water
+b) protein
+c) salt
+A: b
+Why: The building stones of the body.
+
+Q: Which legume has the most protein?
+a) soya
+b) pigeon pea
+c) cowpea
+A: a
+Why: More than a third of the bean is protein.
+[/exercise]
+# 2. The secret of the small knobs
+Pull a healthy groundnut plant carefully out of the wet soil. On the roots you see small balls, as large as a match head. Cut one open. It is **pink** inside, like a little piece of meat. What is this?
+
+It is a house. In it live **bacteria**, millions of them (their name is *Rhizobium*). They have made a contract with the plant:
+- The plant says: "I give you **sugar** and a house."
+- The bacteria say: "And we catch **nitrogen** out of the air for you."
+
+Both win. This is called **nitrogen fixation**. Maize cannot do this. It stands in the middle of an ocean of nitrogen, for nearly four fifths of the air are nitrogen, and is hungry.
+[picture: leg-nodule | A house on the root: sugar goes in, and nitrogen comes out. | A root with round knobs; one knob large and cut open, pink inside, with small bacteria; an arrow sugar in, an arrow nitrogen out, and air with N2 in the soil]
+After the harvest the roots stay in the ground and rot, and the leaves as well, if you **leave them there**. Then the nitrogen is in the soil. The next maize finds a laid table.
+
+> Imagine: a room full of tins of food, but nobody has an opener. Everybody is hungry, though there is food everywhere. The bacteria are the tin opener. The legume has one, and the maize does not.
+
+What follows from this for the farmer?
+- Legumes need **little or no nitrogen** fertiliser. But they like phosphorus.
+- After a legume plant **maize**, not the other way round for two years.
+- Cut off the plants rather than pull them, so that the roots stay in the soil.
+- Soya needs its own special bacteria. Where it has never been grown, mix the seed with an **inoculant** powder, in the shade, for the sun kills them.
+
+> Try it: you cut open a nodule, and it is white or green, not pink. What does it tell you?
+Answer: It does **not work**. Either it is too young, or old, or the wrong bacteria live in it. **Pink** means: at work.
+[exercise]
+Q: What lives in root nodules?
+a) small worms
+b) bacteria
+c) fungi that eat the root
+A: b
+Why: They are useful guests.
+
+Q: What does the plant give to the bacteria?
+a) nitrogen
+b) light
+c) sugar and a house
+A: c
+Why: And it gets nitrogen back.
+
+Q: Which order is the best for a field?
+a) groundnuts first, then maize
+b) maize, maize, maize
+c) maize, and then leave it bare
+A: a
+Why: The maize uses the nitrogen that was left.
+
+Q: Which colour has a nodule that is at work?
+a) white
+b) black
+c) pink
+A: c
+Why: It has a dye in it that resembles the one in blood.
+[/exercise]
+# 3. Groundnuts: flowers above, nuts below
+No crop is as strange as this. The flower blooms yellow **above** the ground. Then, when it has been pollinated, a small stalk grows out of it, the **peg**. It bends down, bores into the soil, and only there, in the dark, does it become a nut!
+[picture: leg-peg | The flower bows down and hides its children in the soil. | Four steps: yellow flower, peg bending down, peg in the soil, pod with two nuts under the ground]
+> Think of: a hen that lays her eggs not in the nest in front of everybody, but digs a hole for them. If the ground is as hard as stone, what shall she do? So groundnuts need **loose** soil.
+
+**Step by step:**
+1. **Land:** light, sandy loam, loose and without stones. Make ridges 75 cm apart. Not where groundnuts stood last year.
+2. **Seed:** shell by hand shortly before planting. Take whole, large kernels with their skin. A kernel without skin will rot.
+3. **Planting:** with the **first** good rains. One seed every 15 cm, 5 cm deep. A full field at once: it keeps the aphids away.
+4. **Weeding:** early, in the first six weeks. When the pegs go down, **do not hoe** any more near the plants: you would cut the pegs off. Pull weeds by hand, and heap up some soil.
+5. **Ready?** After 90 to 130 days, according to the variety. Leaves turn yellow. Pull out a plant and open some pods. If most of the shells have **dark** marks inside, they are ready.
+6. **Lift** them at the right time. Too early: shrivelled nuts. Too late: they sprout in the soil or stay in it.
+
+| Crop | Between ridges | Between plants | Depth |
+| groundnuts | 75 cm | 15 cm | 5 cm |
+| beans | 75 cm | 10 to 15 cm | 3 to 5 cm |
+| soya | 75 cm, two rows on the ridge | 5 cm | 2 to 3 cm |
+| pigeon peas | 75 cm | 90 cm, 3 seeds in a place | 5 cm |
+
+**Intercropping:** one can also plant pigeon peas between groundnuts or beans under maize. The pigeon pea grows slowly at first and does not disturb. Later its deep roots drink where nobody else gets to.
+[picture: leg-intercrop | Two crops share one field: the one is quick and low, and the other slow and high. | A ridge cut open: low groundnuts with pods in the soil and between them tall pigeon peas with deep roots]
+> Real life: Many farmers in southern Malawi plant maize with pigeon peas. When the maize has been harvested, the pigeon peas stand alone in the field, and in the dry months, when there is nothing else, they give green peas, firewood, and leaves for the soil.
+
+> Stop and think: a neighbour hoes his groundnuts thoroughly in the tenth week. Why will the harvest be poor?
+Answer: He has cut off the **pegs**. Each peg would have become a pod.
+[exercise]
+Q: Where do the pods of the groundnut grow?
+a) on the stem
+b) at the tips of the branches
+c) in the soil, on pegs
+A: c
+Why: The flower bows down and bores in.
+
+Q: Which soil suits groundnuts best?
+a) heavy clay
+b) loose sandy loam
+c) a swamp
+A: b
+Why: The pegs must get in, and the pods must come out.
+
+Q: When should you no longer hoe near groundnuts?
+a) when the pegs go into the soil
+b) in the first week
+c) after the harvest
+A: a
+Why: The hoe would cut them off.
+
+Q: A ridge is 30 m long. A groundnut stands every 15 cm. How many plants have room on it?
+A: 200
+Why: 30 ÷ 0.15.
+[/exercise]
+# 4. Thieves and illnesses
+| Name | How you recognise it | What helps |
+| **aphids** | tiny soft green or black animals, in crowds under young leaves | plant early and closely; ladybirds; soapy water |
+| **rosette** | small, curled, pale leaves; the plant stays as small as a fist | carried by **aphids**; pull out sick plants; resistant kinds |
+| **leaf spot** | brown or black round spots on leaves; they fall off early | change the crops, bury the remains, fungicide if needed |
+| **bean fly (stem maggot)** | young plants turn yellow and break off at the ground | plant early; ridge up soil |
+| **bruchids (weevils)** | round holes in stored beans and peas | dry well; airtight bags; some oil or ash |
+| **termites** | eat roots and pods when it is dry | harvest in time |
+[picture: leg-sick | Look under the leaf, and compare with a healthy plant. | Four drawings: a healthy groundnut plant, a tiny curled plant with rosette and aphids, a leaf with dark spots, beans with round holes and small beetles]
+Look at the chain once more: aphid → virus → rosette. So you do not treat the disease (there is no medicine for it), you keep the **carrier** away. It is just like with mosquitoes and malaria.
+
+> Imagine: a naughty child who runs from house to house with dirty hands and touches everything. This is the aphid. It sucks at the sick plant, and then at the healthy one, and takes the virus along on its mouth.
+
+> Try it: why does a **full** field of closely planted groundnuts keep aphids away better than a field with gaps?
+Answer: Aphids look for plants against **bare soil**. When the leaves cover the ground, they find them less easily.
+[exercise]
+Q: Which animal carries rosette from plant to plant?
+a) termite
+b) weevil
+c) aphid
+A: c
+Why: It sucks the juice and takes the virus along.
+
+Q: Round holes in stored beans come from …
+a) bruchids
+b) rats
+c) aphids
+A: a
+Why: They are small beetles whose young grow up in the bean.
+
+Q: What is the best help against leaf spot next year?
+a) groundnuts again in the same place
+b) another crop in this field
+c) more nitrogen
+A: b
+Why: The fungus waits in the remains.
+[/exercise]
+# 5. The most dangerous day comes after the harvest
+Groundnuts that lie damp get **mould**. And one kind of mould, yellow-green, makes **aflatoxin**. You cannot taste it, and cooking and roasting do not take it away. It damages the liver, and it makes children grow badly. Whole lorries of Malawian groundnuts have been sent back from other countries because of it. So:
+
+1. **Lift** on a dry day. Shake the soil off.
+2. Turn the plants **upside down**, so that the pods lie in the sun and air. Or put them on a rack (Mandela cock): pods inside, in the shade, with wind from all sides.
+3. Dry until they **rattle** when you shake them. This is about 7% water.
+4. Pick out mouldy, broken and shrivelled nuts. Burn or bury them. Do **not** give them to hens, for the poison also gets into eggs and milk.
+5. Do **not wet** them for shelling! Many do so because it is easier. It is exactly what the mould has been waiting for.
+6. Store them **in the shell**, in clean sacks, off the floor, in an airy room.
+[picture: leg-dry | Pods up to the sun, dry till they rattle, sort, and off the floor. | Four steps: plants lie upside down with the pods up, a hand shakes pods that rattle, a mouldy nut is taken out with a red cross, sacks on a rack]
+> Think of: a wet school uniform that you leave crumpled in a bag over the weekend. On Monday it has black spots and smells. Nuts are the same, but their spots are poisonous.
+
+## Slowly, once more: how much is left without the shells?
+> Example: From 1 hectare come 900 kg in the shell. 70 % of this is kernels.
+= 70 % of 900 = 0.7 x 900 = 630 kg
+
+> Example: Beans: 3 tins hold 60 kg. How many kg do 11 tins hold? One tin: 60 ÷ 3 = 20 kg. So 11 × 20 = **220 kg**.
+
+> Stop and think: a trader pours water over the nuts, so that they weigh more. Name the two people whom he harms.
+Answer: The **buyer**, who pays for water. And **everybody who eats** them, for the damp nuts get mould and poison.
+[exercise]
+Q: How do you hear that groundnuts are dry?
+a) They rattle in the shell
+b) They crack in the fire
+c) They make no sound
+A: a
+Why: The kernel has shrunk and is loose.
+
+Q: What is right about aflatoxin?
+a) It goes away when one cooks
+b) One can taste it
+c) It comes from mould, and heat does not take it away
+A: c
+Why: So keep the nuts dry and sort them.
+
+Q: 500 kg of groundnuts in the shell give 70% kernels. How many kg of kernels are there?
+A: 350
+Why: 0.7 × 500.
+[/exercise]
+# Practical: Looking for nodules
+## What you want to find out
+Do our legumes really have working nodules? And which plant has more, one on good soil or one on poor soil?
+## Keep safe
+- Cut nodules with a blade on a board, away from your fingers.
+- Ask the owner before you dig up a plant.
+- Wash your hands after working with soil.
+## What you need
+- Three legume plants in flower (beans, groundnuts or cowpeas) from different places, one maize plant for comparison, a hoe or a stick, a bucket of water, a blade, a ruler, white paper.
+
+**No laboratory?** A field or a garden is the best laboratory for this. In place of the blade your fingernail will do.
+## What you do
+[picture: leg-dig | Dig, do not pull. Wash, count, cut. | Four steps: a hoe digs wide round a plant, roots are washed in a bucket, nodules are counted on white paper, one is cut open and pink]
+1. Dig **wide** round the plant, about 15 cm from the stem and 20 cm deep. Do not pull: the nodules would stay in the soil.
+2. Lift the lump, and put it in the bucket. Let the soil fall off by itself.
+3. Lay the roots on white paper.
+4. Count the nodules. Measure five of them.
+5. Cut five open, and write down the colour inside.
+6. Do the same with the other plants, and with the maize.
+7. Draw one root with its nodules.
+## What you write down
+| Plant | Place and soil | Nodules | Size (mm) | Colour inside | Leaves: pale or green? |
+| bean 1 | | | | | |
+| bean 2 | | | | | |
+| groundnut | | | | | |
+| maize | | | | | |
+## What it tells you
+Many **pink** nodules and dark green leaves belong together: this plant feeds itself. Maize has none. Few or white nodules often mean: too little phosphorus, acidic soil, much nitrogen fertiliser (then the plant is too lazy to feed guests), or the right bacteria are missing.
+## What can go wrong
+- **No nodules found:** the plant was pulled out, or it is too young or already ripe. Best at flowering time.
+- **Knots, but not knobs:** swellings **in** the root that cannot be rubbed off are made by tiny worms (nematodes). That is an illness. Nodules sit **on** the root, and come off easily.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| much nitrogen on beans | little or none, but phosphorus | the nodules do that work |
+| pulling out and burning the remains | leave roots and leaves there | the nitrogen is in them |
+| hoeing when the pegs go down | pull by hand | each peg is a pod |
+| wetting nuts for shelling | shell them dry | mould, aflatoxin |
+| giving mouldy nuts to hens | burn or bury them | the poison gets into the eggs |
+| knobs on roots = always disease | nodules are **friends** | look for pink inside |
+# Where you will meet it
+- **At home:** porridge with groundnut or soya flour for small brothers and sisters.
+- **In biology:** the nitrogen cycle; proteins; living together for the good of both (symbiosis).
+- **In Form 3:** crop rotation.
+- **As work:** seed production, oil presses, peanut butter, hen feed.
+# In short
+- Legumes: seeds in pods, nodules on the roots. Groundnut, bean, soya, cowpea, pigeon pea.
+- Bacteria in the nodules fix nitrogen. Pink means at work. After them plant maize.
+- Groundnuts: loose soil, early, 15 cm apart, no hoeing at pegging.
+- Aphids carry rosette. Leaf spot: change the crop. Bruchids: store airtight.
+- Dry till they rattle, do not wet them, sort out the mouldy ones: aflatoxin.
+
+Now tell your family, next time there are groundnuts, why no damp or mouldy nut should go into the pot.
+[end exercise]
+Q: What is the fruit of a legume called?
+a) a cob
+b) a tuber
+c) a pod
+A: c
+Why: The seeds lie in it in a row.
+
+Q: Where does the nitrogen come from that legumes fix?
+a) from the air
+b) from the rain only
+c) from the sun
+A: a
+Why: Nearly four fifths of the air is nitrogen.
+
+Q: Which fertiliser do legumes need least?
+a) phosphorus
+b) nitrogen
+c) lime
+A: b
+Why: They make it themselves with the bacteria.
+
+Q: What is a peg?
+a) a weed in groundnuts
+b) a tool for lifting
+c) the stalk that grows from the flower into the soil
+A: c
+Why: At its tip the pod grows.
+
+Q: How many groundnut plants are on a ridge of 45 m, with 15 cm between them?
+A: 300
+Why: 45 ÷ 0.15.
+
+Q: What is the sign of rosette?
+a) small curled pale leaves and a tiny plant
+b) holes in the seed
+c) white powder
+A: a
+Why: There is no medicine, only prevention.
+
+Q: How should groundnuts lie while drying?
+a) in a heap under plastic
+b) with the pods up in the sun and wind
+c) in water
+A: b
+Why: The water must be able to get away.
+
+Q: 1200 kg in the shell give 70% kernels. How many kg is this?
+A: 840
+Why: 0.7 × 1200.
+
+Q: Which crop is good after groundnuts?
+a) groundnuts
+b) beans
+c) maize
+A: c
+Why: It needs much nitrogen and finds it there.
+
+Q: What is an inoculant for soya?
+a) a poison against aphids
+b) a powder with the right bacteria
+c) a kind of lime
+A: b
+Why: So that working nodules grow.
+
+Q: Mouldy nuts should be …
+a) burnt or buried
+b) given to hens
+c) roasted for a long time
+A: a
+Why: The poison stays, even after roasting.
+[/exercise]
+[quiz]
+Instructions: 13 questions, 1 mark each.
+
+Q: Which three are all legumes?
+a) soya, pigeon pea, groundnut
+b) bean, maize, cassava
+c) cowpea, millet, tomato
+A: a
+Why: All have seeds in pods.
+
+Q: A plant has nodules that are white inside. What does this mean?
+a) They work very well
+b) They contain milk
+c) They fix no nitrogen
+A: c
+Why: Only pink ones are at work.
+
+Q: The plant and the bacteria both gain from living together. What is this like?
+a) a thief in a house
+b) two partners in a business
+c) a lion and a goat
+A: b
+Why: Sugar against nitrogen.
+
+Q: A farmer leaves the roots and leaves of the beans in the field. What is the reason?
+a) He has no time
+b) The field looks greener
+c) They rot and give their nitrogen to the next crop
+A: c
+Why: Whoever burns them gives the gift away.
+
+Q: Why must seed groundnuts keep their skin?
+a) It protects the seed from rotting
+b) It tastes better
+c) It makes them heavier
+A: a
+Why: Without it fungi get in.
+
+Q: What happens if groundnuts are lifted much too late?
+a) They become sweeter
+b) Many sprout or stay behind in the soil
+c) Nothing at all
+A: b
+Why: The pegs get weak and the pods tear off.
+
+Q: Small brown beetles crawl out of stored cowpeas. What should have been done?
+a) store them damp
+b) leave them in the field
+c) dry them well and store them airtight
+A: c
+Why: Without air the beetles die.
+
+Q: Why do pigeon peas and groundnuts go well together in one field?
+a) One is high and slow, and the other is low and quick
+b) Both ripen on the same day
+c) They have the same roots
+A: a
+Why: So they hardly disturb each other.
+
+Q: A farmer needs 80 kg of seed for 1 hectare. How many kg are for 0.35 hectares?
+A: 28
+Why: 80 × 0.35.
+
+Q: 660 kg of kernels were shelled out of 1000 kg in the shell. What percentage is this?
+A: 66
+Why: 660 ÷ 1000 × 100.
+
+Q: Which water content is right for storing groundnuts in the shell?
+a) about 30%
+b) about 7%
+c) about 20%
+A: b
+Why: They must rattle.
+
+Q: Swellings in the root that cannot be rubbed off come from …
+a) tiny worms, the nematodes
+b) useful bacteria
+c) too much sun
+A: a
+Why: Nodules sit on the root and come off easily.
+
+Q: Why does soya flour help a child who gets mostly nsima?
+a) It fills the stomach with water
+b) It makes the nsima whiter
+c) It brings the protein that maize has little of
+A: c
+Why: Growing bodies need building stones.
+[/quiz]
+[assignment]
+Instructions: Write in full sentences, and draw clearly. Total: 45 marks.
+
+Q: Draw a groundnut plant with flower, peg, pod, root and nodules. Give names, and write beside each part what its task is. [10]
+Paper: blank
+A: Drawing with the soil line, all five parts at the right place (5). Task of each: flower makes seed, peg brings it into the soil, pod protects the seeds, root takes up water, nodules fix nitrogen (5).
+
+Q: A farmer says, "Groundnuts take my land away from maize." Explain with at least four reasons why groundnuts in the rotation will help them. [8]
+A: They leave nitrogen for the maize (2), break the life of maize pests and striga (2), bring more money for each kilogram (2), and give the family protein (2).
+
+Q: Mrs Mwale harvests 750 kg of groundnuts in the shell from half a hectare. a) What is the yield for one hectare? b) 68 % are kernels: how many kg? c) She sells the kernels at K1,800 for each kg. What does she get? [9]
+A: a) 750 ÷ 0.5 = 1500 kg for each hectare (3). b) 0.68 × 750 = 510 kg (3). c) 510 × 1800 = K918,000 (3).
+
+Q: Write a leaflet for your village, "Six steps to groundnuts without poison", from lifting to storing. One step has to show why nuts must not be wetted for shelling. [10]
+A: Six right steps in order: lift in time, dry with pods up, till they rattle, sort, shell dry, store in clean sacks off the floor (6). Reason for not wetting: damp lets mould grow, which makes aflatoxin (2). Clear and friendly (2).
+
+Q: Look **at home** at what your family eats in one week. On how many days are there legumes? Make a table, and suggest a small change that the family could really afford. [8]
+A: Table with seven days and the food (4), number of days with legumes counted rightly (1), a suitable and cheap change, with a reason from nutrition (3).
+[/assignment]
+[practical questions]
+Instructions: Answer from your search for nodules. Total: 20 marks.
+
+Q: Describe how you dig up a bean plant so that you can count its nodules. Why must you not pull it out? [5]
+A: Dig wide round it, about 15 cm away and 20 cm deep (2), put the lump in water and wash the soil off gently (2). When pulled, the nodules tear off and stay in the soil (1).
+
+Q: Plant A has 42 nodules, pink inside, and dark green leaves. Plant B has 5 nodules, white inside, and pale leaves. Explain the difference, and give two possible reasons for B. [6]
+A: In A the bacteria fix much nitrogen, so the leaves are green (2). B gets hardly any nitrogen (2). Possible: the right bacteria are missing, acidic soil, too little phosphorus, much nitrogen fertiliser (2).
+
+Q: Draw a root with nodules, and one nodule cut open. Write names and the scale. [6]
+Paper: blank
+A: Root with side roots (1), nodules sitting on the root (2), cut nodule with the pink part named (2), scale or size written (1).
+
+Q: Why was a maize plant examined as well? [3]
+A: For comparison (1). It shows that only the legume has nodules (1), and that they are not simply part of every root (1).
+[/practical questions]
