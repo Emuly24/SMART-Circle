@@ -1,0 +1,533 @@
+Title: Simple circuits: make a bulb light up
+Topic: Simple electric circuits
+Summary: Why does a bulb need two wires and not only one? We follow the current on its round trip, draw circuits with signs that the whole world knows, put bulbs in a row and side by side, and learn how electricity does not become a killer.
+Objectives:
+- Say what a circuit needs so that a current flows
+- Draw circuits with the right signs
+- Tell conductors from insulators by a test
+- Explain the difference between series and parallel
+- Say what current and voltage mean and how each is measured
+- Use electricity safely at home
+===
+# Why this matters to you
+The torch does not work. You shake it, and it goes on. You shake it again, and it is dark. Most people throw it away. Who understands circuits opens it, finds the dirty spring, cleans it with a piece of sandpaper, and has light again. It costs nothing!
+
+In your village there are now solar lamps, phone chargers, radios. All of them contain circuits. People who can repair them earn good money. And each year people die because they hang wet washing on a wire, or repair a plug with the power on. Both the money and the life hang on the same small piece of knowledge.
+
+And it begins with something very small: one battery, one bulb, and a wire.
+[picture: circuit-life | Inside each of them the current goes round. | A torch with its light on, a radio, a phone that is charging, and a solar panel on a roof]
+# Before we start
+## What is this topic about?
+> Imagine: a path that goes round in a circle, with many children on it, hand in hand. One strong child begins to push. At once **all** of them walk, everywhere on the path. Now somebody digs a hole across the path. What happens? All stop, everywhere, at the same moment. And nobody has disappeared; they only stand still. This is an electric circuit. The strong child is the **battery**, the children are the **electrons** in the wire, and the hole is an open **switch**.
+
+*Circuit* means "round trip". Keep this word in mind, and the topic is half learned.
+
+## What you need from before
+- Metals conduct heat well. They also conduct electricity well, for the same reason.
+- Everything is made of tiny particles. Here we meet even smaller ones, the electrons.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| circuit | a closed round trip for the current |
+| cell | one battery, 1.5 V; several cells make a battery |
+| current | how much electricity flows each second |
+| ampere (A) | the unit of current |
+| voltage | how strongly the cell pushes |
+| volt (V) | the unit of voltage |
+| conductor | lets the current through: copper |
+| insulator | does not let it through: plastic |
+| series | one after the other, on one path |
+| parallel | side by side, each on its own path |
+| fuse | a thin wire that melts when the current is too big |
+# 1. The round trip
+Take a cell, a small bulb, and **one** wire. Join them. Nothing. Why not? Because the electrons can go out but not come back. Take a **second** wire back to the cell, and the bulb lights!
+
+> Key idea: A current flows only when the path is **closed**: out of the cell, through the bulb, and **back** to the cell.
+[picture: circuit-one-wire | One wire: a road that ends. Two wires: a round trip. | Left: a cell and a bulb joined by one wire, dark; right: a cell and a bulb joined by two wires, the bulb shines]
+Three things are needed:
+1. something that **pushes**: a cell,
+2. a closed path of **conductors**: wires,
+3. something that **uses** it: a bulb, a radio, a motor.
+
+A bulb has **two** places to connect: the metal at the side, and the small point at the bottom. The current goes in at one and out at the other, through a very thin wire in the middle. This wire becomes so hot that it shines.
+
+> Think of: water in a channel that goes round and is driven by a pump. The pump does not *make* water. It only pushes the water that is already there. So the cell does not make electrons. They are in the wire all the time. It makes them **walk**.
+
+This is why the light comes on at once, even if the switch is far away. Nobody must travel from the switch to the lamp. All begin to walk at the same moment.
+
+> Careful: The bulb does **not use up** the current! As much comes out as went in. What it takes is the *energy*.
+
+> Stop and think: a torch does not work, although the cells are new and the bulb is good. Where would you look?
+Answer: For a gap in the round trip: a dirty or bent spring, a cell the wrong way round, a loose bulb, a broken switch.
+[exercise]
+Q: What does a current need to flow?
+a) one wire
+b) a closed path
+c) a wet wire
+A: b
+Why: Out and back again.
+
+Q: What does the cell do?
+a) It pushes the electrons that are already in the wire
+b) It makes new electrons
+c) It heats the wire
+A: a
+Why: Like a pump that moves water which is already there.
+
+Q: How many places on a bulb must be connected?
+A: 2
+Why: One where the current goes in, one where it comes out.
+
+Q: The current before the bulb is 0.3 A. How many A is it after the bulb?
+A: 0.3 A
+Why: The bulb takes energy, but not the current.
+[/exercise]
+# 2. Drawing with signs
+It takes long to draw a real cell and a real bulb. So electricians of the whole world use the same small **signs**. A plan from Japan can be read in Zomba.
+[picture: circuit-symbols | Learn these signs. They are the letters of electricity. | Circuit signs with their names: cell, battery, open switch, closed switch, bulb, resistor, ammeter, voltmeter, fuse]
+Remember about the cell: the **long thin** line is **plus** (+), the **short thick** one is **minus** (−).
+
+Three rules for a good drawing:
+1. Draw the wires **straight**, with corners like a box. Use a ruler.
+2. No gaps, except at an open switch.
+3. Signs go in the **middle** of a side, not in a corner.
+
+And where does the current go? We say: from **plus**, through the bulb, to **minus**. (The electrons really walk the other way. But people agreed on this before they knew about electrons, and the whole world has kept it.)
+
+> Imagine: a map. On the map of your village a church is only a small cross, and not a picture with windows. Everybody understands it. A circuit diagram is a map for electrons.
+
+> Stop and think: you draw a circuit with a cell, a bulb and an **open** switch. Does the bulb shine? What must you change in the drawing so that it does?
+Answer: No, the path has a gap. Draw the switch closed, so that its line touches both sides.
+[exercise]
+Q: Which line of the sign for a cell is plus?
+a) the long thin one
+b) the short thick one
+c) both
+A: a
+Why: Long is plus, short is minus.
+
+Q: What does a circle with a cross in it mean?
+a) a switch
+b) a cell
+c) a bulb
+A: c
+Why: This sign is the same all over the world.
+
+Q: What does a circle with an A in it mean?
+a) a motor
+b) an ammeter
+c) an aerial
+A: b
+Why: It measures the current in amperes.
+
+Q: In which direction do we say that the current flows?
+a) from minus to plus
+b) from plus to minus
+c) in both directions
+A: b
+Why: Outside the cell, from plus through the bulb to minus.
+[/exercise]
+# 3. Who lets it through?
+Build a circuit with a cell and a bulb, and leave a **gap**. Put different things into the gap. Does the bulb shine? Then it is a **conductor**. Is it dark? An **insulator**.
+
+| The bulb shines | The bulb stays dark |
+| copper, iron, aluminium, a coin | wood, plastic, rubber |
+| a key, a nail, foil | glass, paper, dry cloth |
+| the grey middle of a pencil (graphite) | air |
+
+[picture: circuit-tester | Put it into the gap. The bulb gives the answer. | A circuit with a cell, a bulb and a gap; a nail in the gap makes the bulb shine; beside it a list with a comb that does not]
+Look at any electric wire: inside **copper**, outside **plastic**. The copper shows the current the way. The plastic keeps it away from you.
+
+And **water**? Clean water conducts badly. But water from the well, sweat and dirty water have salt in them and conduct. And your body is full of salty water! Dry skin protects you a little. Wet skin hardly at all.
+
+> Real life: This is why you never touch a switch with wet hands, never use a radio with a plug near the bath, and never throw washing over a power line. What the cell of a torch cannot do (1.5 V), the wall can (230 V).
+
+> Stop and think: an electrician wears shoes with thick rubber soles. What for?
+Answer: Rubber is an insulator. If they touch a live wire by accident, the current cannot go through the body to the ground so easily. The round trip is not closed.
+[exercise]
+Q: Which thing makes the bulb shine in the gap?
+a) a plastic comb
+b) an iron nail
+c) a dry stick
+A: b
+Why: All metals are conductors.
+
+Q: Which stuff that is not a metal conducts?
+a) graphite, the middle of a pencil
+b) glass
+c) rubber
+A: a
+Why: It is the famous exception.
+
+Q: Why is a wire covered with plastic?
+a) so that it bends easily
+b) so that the current goes faster
+c) so that the current stays inside
+A: c
+Why: Plastic is an insulator.
+
+Q: Why are wet hands dangerous?
+a) Water makes the current bigger in the cell
+b) Water with salt in it conducts
+c) Water is cold
+A: b
+Why: The current finds an easy way through your skin.
+[/exercise]
+# 4. In a row, or side by side
+You have one cell and two bulbs. There are two ways to connect them.
+
+## Series: in a row
+Both bulbs are on the **same** path, one after the other.
+- They shine **weakly**, because they must share the push of the cell.
+- Take one out, and the other goes **out** too. The path has a gap.
+
+## Parallel: side by side
+Each bulb has its **own** path to the cell.
+- Both shine **brightly**, as if each were alone.
+- Take one out, and the other goes **on** shining.
+- But the cell is empty sooner.
+[picture: circuit-series-parallel | Left one path for both. Right each has its own. | Two circuit diagrams: two bulbs in series with one path, two bulbs in parallel with two paths]
+> Think of: the way to the river. *Series*: there is only one narrow path, and on it two gates, one after the other. If one is locked, nobody gets through. *Parallel*: two paths, each with one gate. If one is locked, people take the other.
+
+| | Series | Parallel |
+| Paths | one | several |
+| One bulb breaks | all are dark | the others shine on |
+| Brightness | weaker with each bulb | stays the same |
+| Current | the same everywhere | is shared out: 0.2 A + 0.3 A = 0.5 A |
+| Used for | switch and fuse | the lamps in a house |
+
+Your house is connected in **parallel**. Just imagine it were in series: you switch off the light in the kitchen, and the radio in the bedroom stops!
+
+And where does the **switch** go? In **series**, so that it can stop the whole path.
+
+And several **cells**? Put them in a row, always plus to minus: 1.5 V + 1.5 V = **3 V**. The bulb shines more strongly. Is one the wrong way round, they push against each other, and nothing happens.
+
+> Example: A radio needs 6 V. How many cells of 1.5 V must be put in a row?
+6 ÷ 1.5 = **4 cells**
+
+> Stop and think: three bulbs are connected in parallel. One burns out. How many shine, and how brightly?
+Answer: Two, and just as brightly as before. Each has its own path.
+[exercise]
+Q: Two bulbs are in series. One is taken out. What happens to the other?
+a) It shines on
+b) It goes out
+c) It shines more strongly
+A: b
+Why: There is only one path, and now it has a gap.
+
+Q: How are the lamps in a house connected?
+a) in parallel
+b) in series
+c) not at all
+A: a
+Why: So each can be switched on and off alone.
+
+Q: Three cells of 1.5 V are in a row, plus to minus. How many volts are that together?
+A: 4.5 V
+Why: 3 × 1.5 = 4.5.
+
+Q: In a parallel circuit 0.4 A flow in one path and 0.5 A in the other. How many A come from the cell?
+A: 0.9 A
+Why: The two currents come together again: 0.4 + 0.5.
+[/exercise]
+# 5. Current, voltage, and your safety
+Two words are mixed up all the time:
+| | Current | Voltage |
+| It asks | how **much** flows each second? | how strongly is it **pushed**? |
+| Unit | ampere (A) | volt (V) |
+| Instrument | **ammeter** | **voltmeter** |
+| How connected | in **series**, in the path | in **parallel**, across the bulb |
+
+> Imagine: a water tank on a tower with a pipe. How **high** the tank stands is the voltage: the higher, the stronger the push. How many litres come out each second is the current. A high tank with a closed tap: much push, but no water. So is a socket in the wall with nothing in it.
+[picture: circuit-meters | The ammeter stands in the path. The voltmeter reaches over the bulb. | A circuit with a cell, an ammeter in series and a bulb; a voltmeter is connected on both sides of the bulb]
+## Short circuit: the dangerous shortcut
+If plus and minus touch each other directly, without a bulb between them, a huge current flows. The wire glows, the plastic burns, and so does the house. This is a **short circuit**.
+
+[picture: circuit-danger | The shortcut glows. And a wire on the ground: ten steps away! | Left: a wire that joins plus and minus of a cell glows red; right: a power line lies on the ground and a person stands ten steps away with raised arms]
+Against this we have the **fuse**: a thin wire in the path. Is the current too big, it **melts** and makes a gap. It gives its life for your house. Never put a nail or thick wire in its place! Then the next thing to melt is the wire in your wall.
+
+## The rules
+1. Dry hands. Always.
+2. Pull at the **plug**, not at the cable.
+3. **Switch off** and pull out the plug before you open or repair anything.
+4. Not too many plugs in one socket: the wire becomes hot.
+5. A broken cable with bare copper: do not touch it, and do not use it.
+6. A wire on the ground after a storm: keep **10 steps** away, keep others away, and call ESCOM.
+
+> Stop and think: a fuse has melted for the third time. Your uncle wants to put in a piece of thick wire. What do you tell him?
+Answer: The fuse is not the problem, it gives a warning. Somewhere there is a short circuit, or too many things are on one line. With thick wire the cable in the wall would burn. Find the fault first.
+[exercise]
+Q: What is measured with an ammeter?
+a) current
+b) voltage
+c) heat
+A: a
+Why: In amperes, and it stands in the path itself.
+
+Q: How is a voltmeter connected?
+a) in series with the bulb
+b) in the switch
+c) in parallel, across the bulb
+A: c
+Why: It compares the push before and after the bulb.
+
+Q: What does a fuse do when the current is too big?
+a) It makes it smaller
+b) It melts and opens the circuit
+c) It rings
+A: b
+Why: The path has a gap, and the current stops.
+
+Q: What is a short circuit?
+a) Plus and minus are joined without a bulb between
+b) a circuit with short wires
+c) a circuit with a weak cell
+A: a
+Why: Then a huge current flows and makes the wire hot.
+[/exercise]
+# Practical: Build a circuit and find the conductors
+## What you want to find out
+First how bulbs in series and in parallel behave. Then which things at home conduct.
+
+## Keep safe
+- Only cells of 1.5 V. **Never** the socket in the wall, and not the big battery of a car!
+- Never join plus and minus with a wire alone. It gets so hot that it burns you.
+- Open the switch when you change something.
+
+## What you need
+Two cells with holders, two bulbs of 2.5 V with holders, a switch, five wires with clips, an ammeter (0–1 A), a nail, a coin, a pencil sharpened at both ends, a plastic pen, paper, wood, glass.
+
+**No laboratory?** Cells and bulb from an old torch, strips of foil from a cigarette or biscuit packet as wires, tape, and two drawing pins with a paper clip as a switch. Use the small LED of a broken torch if there is no bulb: it shines only one way round, so turn it if it stays dark (and use two cells).
+
+## What you do
+1. Connect cell, switch and **one** bulb. Close the switch. Remember how bright it is.
+2. **Series:** put the second bulb into the same path. How bright are they now? Unscrew one.
+3. **Parallel:** give the second bulb its own two wires to the cell. How bright? Unscrew one.
+4. With an ammeter: read the current at each step.
+5. **Tester:** go back to one bulb. Open the path at one place and hold the two ends against the nail, then against the coin, the pencil and the rest.
+[picture: circuit-practical | With foil and tape it works just as well. | A home-made circuit: a cell with tape, strips of foil, a paper clip as a switch on two pins, and a small bulb]
+## What you write down
+| Circuit | Brightness | Current (A) | One unscrewed: the other … |
+| one bulb | | | |
+| two in series | | | |
+| two in parallel | | | |
+
+| Thing | Bulb shines? | Conductor or insulator |
+| nail | | |
+| coin | | |
+| pencil | | |
+| pen | | |
+
+## What it tells you
+In series the bulbs are weaker, and one depends on the other. In parallel both are as bright as one alone, and each is free. All metals conduct, and graphite too.
+
+## What can go wrong
+- Nothing shines. Go round the path with your finger, from plus to minus, and check each joint. Clean it with sandpaper.
+- A painted nail does not conduct. The paint is an insulator. *Better:* scratch it off.
+- One cell is the wrong way round.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| one wire is enough | there and **back** | round trip |
+| the bulb uses up the current | it takes **energy** | the same current comes out |
+| plus is the short line | plus is the **long** one | the thick short one is minus |
+| ammeter across the bulb | in the **path** | else the huge current destroys it |
+| lamps in a house in series | in **parallel** | each with its own switch |
+| a nail as a fuse | only the **right** fuse | or the cable in the wall burns |
+# Where you will meet it
+- **Torch and solar lamp:** look first for dirt, a loose spring, a cell the wrong way round.
+- **At home:** parallel lamps, fuses, switches.
+- **On the bicycle:** one wire goes to the lamp, and the metal frame is the way back.
+- **After a storm:** a wire on the ground is deadly, even if it does not spark.
+# In short
+- A current needs a closed path and something that pushes.
+- Signs: cell (long = plus), switch, bulb, ammeter, voltmeter, fuse.
+- Conductors: metals, graphite, salty water. Insulators: plastic, rubber, glass, dry wood, air.
+- Series: one path, weaker, one out = all out. Parallel: own paths, bright, free.
+- Current in A, in series. Voltage in V, in parallel.
+- Dry hands, plug out, the right fuse.
+
+Now take an old torch apart together with somebody, and find the round trip with your finger.
+[end exercise]
+Q: What happens when a switch is opened?
+a) The path has a gap and the current stops
+b) The cell becomes empty
+c) The current goes the other way
+A: a
+Why: There is no round trip any more.
+
+Q: Which things belong to every circuit that works?
+a) a fuse and a motor
+b) an ammeter and a switch
+c) something that pushes, a closed path, something that uses it
+A: c
+Why: For example cell, wires and bulb.
+
+Q: What does an open gap in a line with a slanting stroke mean in a diagram?
+a) a bulb
+b) an open switch
+c) a cell
+A: b
+Why: The stroke does not touch the other side.
+
+Q: Which row has only insulators?
+a) rubber, glass, plastic
+b) copper, glass, wood
+c) graphite, paper, air
+A: a
+Why: Copper and graphite conduct.
+
+Q: Two bulbs in series shine weaker than one alone. Why?
+a) The wires are longer
+b) They share the push of the cell
+c) One uses up the current
+A: b
+Why: The voltage is shared between them.
+
+Q: How many cells of 1.5 V does a lamp of 9 V need?
+A: 6
+Why: 9 ÷ 1.5 = 6.
+
+Q: In a series circuit the ammeter shows 0.25 A before the first bulb. How many A does it show after the second?
+A: 0.25 A
+Why: On one path the current is the same everywhere.
+
+Q: The cell gives 0.8 A. One of two parallel paths takes 0.3 A. How many A flow in the other?
+A: 0.5 A
+Why: 0.8 − 0.3 = 0.5.
+
+Q: What is the unit of voltage?
+a) ampere
+b) newton
+c) volt
+A: c
+Why: V. Named after Alessandro Volta.
+
+Q: A cable lies on the road after a storm. What do you do?
+a) Move it away with your foot
+b) Keep away, keep others away, and call for help
+c) Roll it up
+A: b
+Why: It may still carry thousands of volts.
+
+Q: Complete: Bulbs that are side by side, each on its own path, are connected in ___.
+A: parallel
+Why: Take one out, and the others shine on.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Draw the circuit on paper when you are not sure.
+
+Q: Why does a bulb on only one wire stay dark?
+a) The wire is too thin
+b) The current has no way back
+c) The bulb is broken
+A: b
+Why: A current needs a round trip.
+
+Q: Which part of a wire protects you?
+a) the plastic
+b) the copper
+c) the colour
+A: a
+Why: Plastic is an insulator.
+
+Q: A small thing is put into the gap of a tester and the bulb shines. The thing could be …
+a) an eraser
+b) a glass ball
+c) a key
+A: c
+Why: It is made of metal.
+
+Q: Four cells of 1.5 V are in a row, but **one** is the wrong way round. How many volts are left?
+A: 3 V
+Why: Three push forward: 4.5 V. One pushes back: 4.5 − 1.5 = 3.
+
+Q: Five lamps are in parallel. Two burn out. How many shine?
+A: 3
+Why: Each has its own path.
+
+Q: Five lamps are in series. One burns out. How many shine?
+A: 0
+Why: The only path has a gap.
+
+Q: Where must the switch be, so that it can turn off everything?
+a) in series, before the paths divide
+b) in parallel to the cell
+c) beside one of the bulbs
+A: a
+Why: There the whole current must pass.
+
+Q: Three parallel bulbs take 0.2 A each. How many A come from the cell?
+A: 0.6 A
+Why: 3 × 0.2 = 0.6.
+
+Q: Which instrument do you connect across a bulb?
+a) an ammeter
+b) a voltmeter
+c) a thermometer
+A: b
+Why: It measures the push, on both sides of the bulb.
+
+Q: The short circuit is dangerous because …
+a) the bulb shines too weakly
+b) the voltage becomes zero
+c) the current becomes huge and heats the wire
+A: c
+Why: Nothing in the path holds it back.
+
+Q: A cable gets warm with many plugs in one socket. What is right?
+a) Take some of them out
+b) Cool it with water
+c) Put in a thicker fuse
+A: a
+Why: Less current, less heat.
+
+Q: Complete: A thin wire that melts when the current is too big is called a ___.
+A: fuse
+Why: It opens the circuit and saves the house.
+[/quiz]
+[assignment]
+Instructions: Draw all circuits with a ruler and with the right signs. Total: 30 marks.
+
+Q: Draw the circuit signs for a cell, a bulb, an open switch, an ammeter and a voltmeter. Mark plus and minus at the cell. [6]
+Paper: blank
+A: One mark for each right sign (5). Plus at the long line, minus at the short one (1).
+
+Q: Draw a circuit with one cell, a switch and two bulbs **in parallel**. The switch must turn off both. [5]
+Paper: blank
+A: Right signs (1). Each bulb has its own path (2). The switch stands in the path before it divides (1). No gaps, straight lines (1).
+
+Q: Write down three differences between two bulbs in series and two bulbs in parallel. [6]
+A: For each: what happens in series (1) and in parallel (1). For example: one path / two paths; weak / bright; one out, all out / the other shines on; current the same / current shared out.
+
+Q: Walk through your home, your school or a shop with electricity. Write down **four** things that are dangerous or could become so, and say for each what should be done. [8]
+A: For each: the danger is described (1) and the remedy fits (1). For example bare wire: switch off and have it covered; many plugs in one socket: use fewer; switch near water: move it or keep hands dry; washing on a wire: a line far away from it.
+
+Q: Your friend says: "The first bulb in a row gets more current, because it takes some of it away." Explain what is wrong, and say how you could prove it. [5]
+A: The bulb does not use up the current (1), it takes energy (1). In series the current is the same everywhere (1). Proof: put an ammeter before, between and after the bulbs (1): it shows the same each time (1).
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Total: 23 marks.
+
+Q: You have two cells, one bulb, one switch, an ammeter and a voltmeter. Draw the circuit with which you measure the current **through** the bulb and the voltage **across** it. [6]
+Paper: blank
+A: Two cells in a row, plus to minus (1). Switch and bulb in the path (1). Ammeter in series (2). Voltmeter in parallel to the bulb (2).
+
+Q: A student measured the current with one, two and three equal bulbs **in series**: 0.30 A, 0.20 A, 0.15 A. What do you learn from it? And what will happen to the brightness? [3]
+A: The more bulbs in series, the smaller the current (1). It is not half with two bulbs (or: it goes down more slowly at the end) (1). They become weaker with each bulb (1).
+
+Q: Read the ammeter: the scale goes from 0 to 1 A, with five steps between 0 and 0.5 A. The pointer stands at the third step. How big is the current? [2]
+A: One step is 0.5 ÷ 5 = 0.1 A (1), so 0.3 A (1).
+
+Q: Describe how you test whether a pencil lead, a plastic spoon and a coin conduct. Draw the circuit. [6]
+Paper: blank
+A: Circuit with cell, bulb and a gap (2). Put each thing into the gap (1). Bulb shines: conductor; dark: insulator (1). Pencil lead and coin conduct, plastic does not (2).
+
+Q: Your bulb does not light. Write down **four** things that you check, in a sensible order. [4]
+A: One mark each, for example: is the switch closed; are all joints tight and clean; are the cells the right way round and not empty; is the bulb good (try it with another cell); is a wire broken.
+
+Q: Give two safety rules for this practical with reasons. [2]
+A: For example: never use the socket in the wall, for 230 V can kill (1); never join plus and minus directly, because the wire gets very hot (1).
+[/practical questions]

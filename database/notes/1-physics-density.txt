@@ -285,6 +285,48 @@ Q: 386 g of pure gold (19.3 g/cm^3) are put in water. By how many cm^3 does the 
 A: 20 cm^3
 Why: 386 ÷ 19.3 = 20.
 [/exercise]
+# Practical: The density of a stone, and of something that floats
+## What you want to find out
+The density of a stone that has no simple shape, and the density of a piece of wood that does not want to go under water.
+
+## Keep safe
+- Let the stone slide in gently at a slant. If you drop it, the glass breaks.
+- Wipe up spilt water, or somebody slips.
+
+## What you need
+A balance, a measuring cylinder, water, a thread, a stone, a small piece of wood, a small iron weight (the **sinker**).
+
+**No laboratory?** The market balance or a kitchen balance for the mass. For the volume a straight plastic bottle with a paper strip: pour in 50 ml with a medicine syringe or cup, make a mark, and go on.
+
+## What you do
+**A. The stone**
+1. Wipe it dry. Weigh it: this is **m**.
+2. Pour water into the cylinder, about half full. Read the lowest point of the curve: **V1**.
+3. Tie the stone to the thread and let it slide in until it is fully under water. Read again: **V2**.
+4. V = V2 − V1. Density = m ÷ V.
+5. Do it three times with different amounts of water, and take the mean.
+
+**B. The wood**
+1. Weigh the dry wood.
+2. Hang only the **sinker** into the water. Read: **V1**.
+3. Tie the wood to the sinker, so that both go under. Read: **V2**. The difference is the wood alone.
+[picture: density-practical | Left the stone. Right the wood, pulled under by a sinker. | Two measuring cylinders: one with a stone on a thread, water from 50 to 70; one with a piece of wood tied to an iron sinker]
+## What you write down
+| | Mass m (g) | V1 (cm^3) | V2 (cm^3) | V2 − V1 (cm^3) | Density (g/cm^3) |
+| stone, try 1 | | | | | |
+| stone, try 2 | | | | | |
+| stone, try 3 | | | | | |
+| wood | | | | | |
+
+## What it tells you
+Most stones have about **2.5 to 2.8 g/cm^3**. Wood has less than 1, so it floats. All three tries with one stone must give nearly the same number, for the density belongs to the **stuff**, and not to the amount of water.
+
+## What can go wrong
+- You weigh the stone **after** the water. Now it is wet and too heavy. *Better:* weigh first.
+- Air bubbles sit on the stone: the volume is too big. *Better:* shake the thread a little.
+- Water splashes out. *Better:* start again.
+- The stone looks out of the water. *Better:* more water.
+
 # Mistakes to watch for
 | ✗ Wrong | ✓ Right | Why |
 | heavy things sink | **dense** things sink | think of the log |
@@ -367,3 +409,114 @@ c) weigh it
 A: a
 Why: A key has no simple shape.
 [/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Write numbers with their unit. The density of water is 1 g/cm^3.
+
+Q: What is the density, in g/cm^3, of 90 g of a stuff with a volume of 30 cm^3?
+A: 3 g/cm^3
+Why: 90 ÷ 30 = 3.
+
+Q: What is the mass, in grams, of 40 cm^3 of a stone with 2.5 g/cm^3?
+A: 100 g
+Why: 2.5 × 40 = 100.
+
+Q: 240 g of cooking oil have a density of 0.8 g/cm^3. What is the volume in cm^3?
+A: 300 cm^3
+Why: 240 ÷ 0.8 = 300.
+
+Q: Change 0.92 g/cm^3 to kg/m^3.
+A: 920 kg/m^3
+Why: 0.92 × 1000 = 920.
+
+Q: A candle is broken into two pieces, one large and one small. Which one has the higher density?
+a) the large one
+b) the small one
+c) both have the same
+A: c
+Why: Density belongs to the stuff, not to the size.
+
+Q: Which one sinks in water?
+a) a stuff with 0.99 g/cm^3
+b) a stuff with 1.2 g/cm^3
+c) a stuff with 500 kg/m^3
+A: b
+Why: It is denser than water. 500 kg/m^3 is only 0.5 g/cm^3.
+
+Q: A cube has sides of 2 cm and a mass of 20 g. What is its density in g/cm^3?
+A: 2.5 g/cm^3
+Why: 2 × 2 × 2 = 8 cm^3, and 20 ÷ 8 = 2.5.
+
+Q: A bottle has 35 g when empty and 115 g with 100 cm^3 of paraffin. What is the density of the paraffin in g/cm^3?
+A: 0.8 g/cm^3
+Why: 115 − 35 = 80 g, and 80 ÷ 100 = 0.8.
+
+Q: Water in a cylinder rises from 32 to 47 cm^3 when a nail is put in. What is the volume of the nail in cm^3?
+A: 15 cm^3
+Why: 47 − 32 = 15.
+
+Q: Why does ice swim on water?
+a) Ice is less dense than water
+b) Ice is colder
+c) Ice has no mass
+A: a
+Why: The same mass needs more room as ice.
+
+Q: Three liquids that do not mix stand in a glass. Which one lies at the bottom?
+a) the one with the smallest mass
+b) the one with the highest density
+c) the one that was poured in last
+A: b
+Why: The densest sinks below the others.
+
+Q: Complete: density = mass divided by ___.
+A: volume / the volume
+Why: How many grams are in each cubic centimetre.
+[/quiz]
+[assignment]
+Instructions: Write the formula, put in the numbers, and give the answer with its unit. Total: 28 marks.
+
+Q: Explain to a small child, without a formula, what density means. Use an example from your home. [3]
+A: How much stuff is packed into the same room (1). A fitting example with the **same size** (1), such as a brick and a sponge, and which one is denser (1).
+
+Q: A block of wood is 20 cm long, 5 cm wide and 3 cm high. Its mass is 210 g. Work out (a) the volume, (b) the density, and (c) say whether it floats in water and why. [6]
+A: (a) 20 × 5 × 3 = 300 cm^3 (2). (b) 210 ÷ 300 (1) = 0.7 g/cm^3 (1). (c) It floats (1), because 0.7 is less than 1 (1).
+
+Q: A can holds 5 litres. What is the mass of (a) 5 litres of water, (b) 5 litres of paraffin of 0.8 g/cm^3? Give both in kilograms. [5]
+A: 5 litres = 5000 cm^3 (1). (a) 5000 × 1 = 5000 g (1) = 5 kg (1). (b) 5000 × 0.8 = 4000 g (1) = 4 kg (1).
+
+Q: Somebody sells you a "gold" ring. It has 9.0 g, and the water rises by 1.0 cm^3. Gold has 19.3 g/cm^3, copper 8.9 g/cm^3. Is it gold? Explain. [4]
+A: Density 9.0 ÷ 1.0 = 9.0 g/cm^3 (2). This is far less than gold (1), and near to copper (1).
+
+Q: **At home**, put five small things into a bucket of water, one after the other. Write a table: thing, floats or sinks, what this says about its density. [6]
+A: A table with headings (1). Five things that were really tried (half a mark each, rounded up to 3). Floats: less than 1 g/cm^3, sinks: more than 1 g/cm^3, used rightly for all (2).
+
+Q: A ship of iron floats, a nail of iron sinks. Explain this. [4]
+A: Iron is denser than water, so the nail sinks (1). The ship is hollow and full of air (1). Iron and air together have a big volume for their mass (1), so the density of the whole ship is less than that of water (1).
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Total: 22 marks.
+
+Q: A student measured the mass and the volume of five pieces of the **same** stone. Draw a graph: volume along the bottom, mass upwards.
+
+| Volume (cm^3) | 10 | 20 | 30 | 40 | 50 |
+| Mass (g) | 27 | 53 | 81 | 109 | 135 |
+ [5]
+Paper: grid
+A: Axes named with units (1). Even scales that use more than half of the paper (1). Points right (2). One straight line from 0 with the points close to it (1).
+
+Q: Find the density of the stone from your graph. Show how you did it. [3]
+A: Choose two places on the line that are far apart (1). Divide the difference in mass by the difference in volume, for example 135 ÷ 50 (1) = 2.7 g/cm^3; accept 2.6 to 2.8 (1).
+
+Q: Describe how you find the density of a stone without a simple shape. Say what you measure, and how you work it out. [6]
+A: Weigh the dry stone (1). Water into the cylinder, read V1 (1). Stone fully under water on a thread (1), read V2 (1). Volume = V2 − V1 (1). Density = mass ÷ volume (1).
+
+Q: Why must the stone be weighed **before** it goes into the water? What would happen to the result otherwise? [2]
+A: Water stays on it, and the mass becomes too big (1). The density would be too high (1).
+
+Q: Draw the upper part of a measuring cylinder with the water at 64 cm^3. Show the curved surface and the place of the eye. [3]
+Paper: blank
+A: Numbers and steps that fit (1). The lowest point of the curve stands at 64 (1). The eye is at the same height (1).
+
+Q: A piece of cork floats. Explain how you can still find its volume with water. [3]
+A: Use a sinker (1). Read the water with only the sinker in it (1), then with sinker and cork both under water; the difference is the cork (1).
+[/practical questions]
