@@ -279,6 +279,41 @@ c) It stays the same
 A: a
 Why: More roads, less total resistance, more current. The wire gets hot.
 [/exercise]
+# Practical: The resistance of a wire
+## What you want to find out
+Whether a wire obeys Ohm's law, how large its resistance is, and how it depends on the length.
+## Keep safe
+Only cells, at most 6 V, **never** the socket. Close the switch only while you read: otherwise the wire gets hot, burns your fingers, and its resistance changes.
+## What you need
+- two to four cells, a switch, a rheostat (a resistor that one can change)
+- an ammeter, a voltmeter, connecting wires with clips
+- 1 m of thin nichrome or constantan wire on a board with a ruler
+
+**No laboratory?** The heating wire of a broken iron or hot plate is nichrome. Or take a pencil line as the wire: draw a thick, dark strip on paper, 15 cm long, and touch it with the two tips of a multimeter in the Ω range, at 3, 6, 9, 12 and 15 cm.
+## What you do
+1. Draw the diagram. Build the ring first: cells, switch, rheostat, ammeter, wire.
+2. Put the voltmeter across the wire, as the last thing.
+3. Close the switch, read V and I, open it again.
+4. Move the rheostat and take **at least five** pairs of readings.
+5. Draw a graph: I across, V up. Draw the line of best fit.
+6. The gradient, V ÷ I, is the resistance.
+7. Second part: take only 20, 40, 60, 80 cm of the wire, and find R each time.
+[picture: current-practical | The ring first, the voltmeter last. | A circuit drawing with cells, switch, ammeter in series and resistor, the voltmeter across the resistor]
+## What you write down
+| V (V) | 0.5 | 1.0 | 1.5 | 2.0 | 2.5 |
+| I (A) | 0.10 | 0.20 | 0.30 | 0.40 | 0.50 |
+| V ÷ I (Ω) | 5.0 | 5.0 | 5.0 | 5.0 | 5.0 |
+
+| Length (cm) | 20 | 40 | 60 | 80 | 100 |
+| R (Ω) | 1.0 | 2.0 | 3.0 | 4.0 | 5.0 |
+## What it tells you
+- The points lie on a straight line through 0: the wire obeys **Ohm's law**, and R = 5 Ω.
+- Twice the length, twice the resistance: R is proportional to the length.
+## What can go wrong
+- The wire gets warm: then the line bends. Switch off between the readings.
+- Loose clips add resistance of their own.
+- The ammeter is put across the wire: its fuse blows.
+- The pointer does not stand at 0 before you begin: zero error.
 # Mistakes to watch for
 | ✗ Wrong | ✓ Right | Why |
 | "230 V flow through the wire" | **current** flows, voltage **pushes** | flow and push |
@@ -362,3 +397,103 @@ c) It stores electricity
 A: b
 Why: It is the weakest place, on purpose.
 [/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Write the formula in your rough work.
+
+Q: A current of 4 A flows through 2.5 Ω. What is the voltage, in V?
+A: 10 V
+Why: 4 × 2.5.
+
+Q: A torch lamp has 15 Ω and is joined to 3 V. What is the current, in A?
+A: 0.2 A
+Why: 3 ÷ 15.
+
+Q: An iron takes 5 A from 230 V. What is its resistance, in Ω?
+A: 46 Ω
+Why: 230 ÷ 5.
+
+Q: 50 mA flow through a resistor at 6 V. What is its resistance, in Ω?
+A: 120 Ω
+Why: 6 ÷ 0.05.
+
+Q: A wire of 2 m has 8 Ω. What resistance has 1 m of the same metal with twice the cross-section, in Ω?
+A: 2 Ω
+Why: Half the length gives 4, twice the area gives half of it.
+
+Q: Why does the wire inside a cooker glow and the lead to it does not?
+a) The lead has no current
+b) The heating wire is thin, long and of nichrome
+c) The lead is colder by nature
+A: b
+Why: The same current, but far more resistance.
+
+Q: Which graph of V against I shows an ohmic conductor?
+a) a curve that gets steeper
+b) a flat line
+c) a straight line through 0
+A: c
+Why: V ÷ I is always the same.
+
+Q: 2 Ω, 3 Ω and 7 Ω are in series on 6 V. What is the current, in A?
+A: 0.5 A
+Why: 6 ÷ 12.
+
+Q: 4 Ω and 12 Ω are in parallel. What is the total, in Ω?
+A: 3 Ω
+Why: 48 ÷ 16.
+
+Q: To these two in parallel a third of 5 Ω is added in series. What is the total now, in Ω?
+A: 8 Ω
+Why: 3 + 5.
+
+Q: Somebody mends a fuse with a nail. Why is this dangerous?
+a) The nail does not melt, so the wires in the wall get too hot
+b) The nail has no current
+c) The lamps get darker
+A: a
+Why: The fuse should be the weakest place.
+
+Q: A rheostat is set to more resistance. What does the lamp in series with it do?
+a) It gets brighter
+b) It gets darker
+c) It does not change
+A: b
+Why: Less current flows.
+[/quiz]
+[assignment]
+Instructions: Write the formula, the numbers and the unit. Total: 40 marks.
+
+Q: Draw a circuit with a battery, a switch, an ammeter, a resistor and a voltmeter across it. The ammeter shows 0.6 A and the voltmeter 9 V. Find the resistance. What does the ammeter show if the voltage is raised to 12 V? [9]
+Paper: blank
+A: Diagram with right symbols, ammeter in series, voltmeter across (4). R = 9 ÷ 0.6 = 15 Ω (3). I = 12 ÷ 15 = 0.8 A (2).
+
+Q: 6 Ω and 3 Ω are in parallel. In series with them is a resistor of 4 Ω. The battery has 12 V. a) Find the total resistance. b) Find the current from the battery. c) Find the voltage at the 4 Ω and at the two others. d) Find the current in the 6 Ω. [11]
+A: a) 18 ÷ 9 = 2 Ω; 2 + 4 = 6 Ω (3). b) 12 ÷ 6 = 2 A (2). c) 2 × 4 = 8 V, and 12 − 8 = 4 V (3). d) 4 ÷ 6 = 0.67 A (3).
+
+Q: Name the four things on which the resistance of a wire depends. Say for each in which direction it goes, and give an example from daily life. [8]
+A: Length: longer, more. Thickness: thinner, more. Temperature: hotter, more (metals). Material: nichrome more than copper (4 × 1). An example for each, such as heating wires, thick leads for cookers (4).
+
+Q: Look at the sockets and leads **at home or at a shop**. Draw one place where many things hang on one lead. Add up the currents (phone 1 A, television 0.5 A, iron 5 A, kettle 9 A, cooker 8 A). Is it safe for a lead of 13 A? What do you advise? [7]
+A: A drawing or list (2). The right sum (2). A comparison with 13 A (1). Good advice: spread them over several sockets, one large thing at a time, unroll the lead, right fuse (2).
+
+Q: Explain why birds can sit on a power line and nothing happens, while a person who stands on the ground and touches it can die. [5]
+A: Both feet of the bird are on the same wire, so there is hardly any voltage between them and nearly no current flows through it (2). Between the line and the ground there is a very large voltage (1), and the person closes the way to the ground (1), so a deadly current flows through the heart (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 36 marks.
+
+Q: For a resistor these values were measured:
+
+| V (V) | 1.0 | 2.0 | 3.0 | 4.0 | 5.0 |
+| I (A) | 0.08 | 0.16 | 0.25 | 0.33 | 0.41 |
+
+a) Draw a circuit diagram for this experiment. b) Draw a graph of V against I. c) Find the gradient. d) What is the resistance? e) Does it obey Ohm's law? Give the reason. f) Why is the switch opened between the readings? [20]
+Paper: grid
+A: a) Cells, switch, rheostat, ammeter and resistor in a ring, voltmeter across the resistor (5). b) Axes with units (2), points (2), line of best fit (1). c) For example 5.0 ÷ 0.41 = about 12 with a large triangle (3). d) About 12 Ω (2). e) Yes: a straight line through 0 (3). f) So that it stays cool and its resistance does not change (2).
+
+Q: The resistance of a wire was measured at different lengths: 20 cm 1.6 Ω, 40 cm 3.1 Ω, 60 cm 4.8 Ω, 80 cm 6.4 Ω. a) What do you conclude? b) What would 1 m have? c) Which two things had to be kept the same? [8]
+A: a) R is proportional to the length (2), for 20 cm more always give about 1.6 Ω more (1). b) About 8 Ω (2). c) Thickness, material or temperature, any two (3).
+
+Q: You get three boxes. In one there is a resistor, in one a lamp, and one is empty. Describe how you find out which is which with a battery, an ammeter, a voltmeter and a rheostat, without opening them. [8]
+A: Join each box in series with the ammeter (2). No current at all: the empty one (2). For the two others take several pairs of V and I and draw the graph (2). Straight line: resistor. Curve, resistance grows: lamp (2).
+[/practical questions]

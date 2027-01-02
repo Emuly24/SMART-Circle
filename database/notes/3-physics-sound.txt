@@ -1,0 +1,480 @@
+Title: Shaking air: sound
+Topic: Sound
+Summary: How does a drum become a feeling in your belly, and how far away is that thunderstorm? We follow sound from the thing that shakes to the ear, measure its speed with an echo, learn what makes it high or loud, and meet sounds that no human ear can hear.
+Objectives:
+- Explain how sound is made and how it travels
+- Calculate distance and speed with echoes and thunder
+- Explain pitch, loudness and quality with frequency, amplitude and shape
+- Explain resonance, and give examples
+- Name uses of ultrasound and echoes, and ways to protect the ears
+===
+# Why this matters to you
+It is a hot afternoon in November. Lightning! You count: one, two, three, four, five, six. Then it rumbles. Your little cousin is frightened. You say calmly, "Two kilometres away. But now we go into the house." How do you know that? You have measured the distance of a thunderstorm with nothing but your ears and a count. In five minutes you will be able to do it too.
+
+On the evening of a wedding the drums can be heard three villages away, and one *feels* them in the belly. The bat above you flies between the branches in complete darkness and does not touch one single leaf. A nurse at Kamuzu Central Hospital shows a mother her unborn child, and has measured at the same time that the heart beats 140 times a minute.
+
+Drum, thunder, bat, child: behind all of this stands something very simple: **something shakes, and the air shakes with it**. This is sound.
+[picture: snd-storm | Count from the flash to the thunder. Times 340 is the way in metres. | A house with two people, far away a storm cloud with lightning; a count of 6 s and 6 x 340 = 2040 m]
+# Before we start
+## What is this topic about?
+> Imagine: you stand in a long line of people, close together. Somebody at the back gives a push. It goes through the line from back to back, until the one at the front stumbles forward. Nobody has walked. Only the **push** has come through. The people are the particles of the air, the push is the sound, and the one at the front is your **eardrum**.
+
+## What you need from before
+- Sound is a **longitudinal** wave: it shakes along its way.
+- Frequency in hertz, amplitude, wavelength; v = f × λ.
+- Distance = speed × time.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| vibration | a quick to and fro |
+| pitch | how high or low a note is |
+| loudness | how strong it is |
+| echo | sound that comes back from a wall |
+| resonance | a thing swings along strongly because it is pushed in its own beat |
+| ultrasound | too high for human ears, above 20 000 Hz |
+| infrasound | too low, below 20 Hz |
+| decibel (dB) | the measure of loudness |
+# 1. Something shakes
+Put your fingers on your throat and hum. Do you feel it? Hit a drum and strew a few grains of rice on it: they jump. Each sound begins with something that **shakes**: a string, a skin, a lip, the air in a bottle.
+
+What happens in the air?
+1. The skin of the drum moves **forward** and pushes the particles together: a **compression**.
+2. It moves **back**, and leaves them more room: a **rarefaction**.
+3. The pushed particles push their neighbours, and so on.
+[picture: snd-drum | Close, wide, close, wide: so the sound runs through the air. | A drum on the left; vertical lines that are close together and wide apart in turn; on the right an ear]
+**Sound needs a material.** If one hangs a bell in a glass jar and pumps the air out, one still sees it swinging. But it becomes quieter and quieter, until one hears **nothing**. On the moon there is eternal silence.
+
+| Material | Speed of sound (m/s) |
+| air | **340** |
+| water | 1 500 |
+| wood | about 4 000 |
+| steel | 5 000 |
+It is fastest in **solids**, for there the particles are close together and firmly joined. In hot air it is a little faster than in cold air.
+
+> Think of: news that passes through a line of people by tapping on shoulders. If they stand close together and hold each other, it goes fast. If they stand ten metres apart, each one first has to run over.
+
+> Stop and think: children put an ear on the rail and hear the train long before they can hear it through the air. Why? (And why must one never do it?)
+Answer: In steel sound is about **15 times as fast**, and it gets less weak. And never: because the train also comes, and it cannot stop.
+[exercise]
+Q: How does every sound begin?
+a) with light
+b) with something that shakes
+c) with wind
+A: b
+Why: A string, a skin, a throat.
+
+Q: In which does sound travel fastest?
+a) steel
+b) water
+c) air
+A: a
+Why: The particles are close and firmly joined.
+
+Q: Why is a bell in a jar without air silent?
+a) It does not swing any more
+b) The glass is too thick
+c) There is nothing that could carry the sound
+A: c
+Why: One still sees it swinging.
+[/exercise]
+# 2. Thunder and echo: measuring with the ear
+**Thunder:** light is there at once. Sound needs its time: 340 m in each second, so about **3 seconds for one kilometre**.
+= distance = 340 x seconds
+> Example: 6 s between flash and thunder: 340 × 6 = 2 040 m, **about 2 km**.
+Under 10 seconds (3.4 km) the storm can already hit you: into the house! Not under a tree, and not on an open field.
+
+**Echo:** the sound goes to a wall **and back**. So the way counts **twice**:
+= 2 x distance = speed x time
+> Example: You clap in front of a rock. After 1 s the echo comes back.
+1. The sound went 340 × 1 = 340 m
+2. There **and** back. So the rock is 340 ÷ 2 = **170 m** away.
+[picture: snd-echo | There and back: always halve. | A learner claps 170 m in front of a cliff; one arrow there, one arrow back; together 340 m in 1 s]
+**Sonar:** ships send a sound down into the water. In the lake it runs at 1 500 m/s.
+> Example: The echo comes back after 0.4 s. Way: 1 500 × 0.4 = 600 m. Depth: **300 m**. So one finds the bottom, and shoals of fish as well.
+
+To hear an echo as a separate sound one needs at least **0.1 s**, so a wall at least **17 m** away. Nearer, it melts into the first sound: one hears a *reverberation*, as in an empty church. Curtains, mats and people swallow it.
+
+> Imagine: you throw a ball against a wall and catch it. If you want to know how far away the wall is, you must not count the whole way of the ball. Half of it went there, half came back.
+
+> Try it: a ship over the lake hears the echo from the bottom after 0.6 s. How deep is it?
+Answer: 1 500 × 0.6 = 900 m, and half of it: **450 m**.
+[exercise]
+Q: Lightning and thunder are 4 s apart. How far away is the storm, in m? (340 m/s)
+A: 1360 m
+Why: 340 × 4.
+
+Q: The echo from a wall comes after 2 s. How far away is the wall, in m? (340 m/s)
+A: 340 m
+Why: 680 ÷ 2.
+
+Q: A wall is 85 m away. After how many seconds does the echo come? (340 m/s)
+A: 0.5 s
+Why: 170 ÷ 340.
+
+Q: Why does one hang curtains in a hall?
+a) They make the sound louder
+b) They swallow sound, so that it does not echo so long
+c) They let the air out
+A: b
+Why: Soft things throw little back.
+[/exercise]
+# 3. High and low, loud and quiet
+**Pitch: the frequency.** Many vibrations each second: **high**. Few: **low**.
+| Hz | What |
+| 100 | a man's low voice |
+| 200 | a woman's voice |
+| 440 | the note A, with which orchestras tune |
+| 600 | a mosquito |
+| 3 000 | a cricket |
+**Strings:** a note is higher if the string is **shorter, tighter or thinner**. Look at a guitar: all three!
+**Pipes:** the shorter the column of air, the higher. So a bottle that is being filled sings higher and higher.
+
+**Loudness: the amplitude.** Hit harder: the skin swings wider, and the air is pushed more strongly. The **pitch stays the same**.
+
+**Quality (timbre):** why do a flute and a violin with the same note sound different? Because the **shape** of the wave is different: besides the main note quieter, higher notes (overtones) swing along, and each instrument has its own mixture.
+[picture: snd-waves | More hills: higher. Higher hills: louder. Another shape: another instrument. | Four wave pictures: low and quiet; high and quiet, with more waves; low and loud, with taller waves; same pitch with a different shape]
+> Think of: a swing. How **often** it goes to and fro in a minute is the pitch. How **far** it goes out is the loudness. You can swing far or just a little, and it always takes the same time.
+
+> Careful: *High* does not mean *loud*! A mosquito is high and quiet. A lorry is low and loud.
+
+> Stop and think: you press the string of a banjo in the middle with your finger and pluck it. What happens to the note?
+Answer: The swinging part is only **half as long**. It swings **twice as fast**: the same note, one octave **higher**.
+[exercise]
+Q: What makes a note higher?
+a) a larger amplitude
+b) a slower vibration
+c) a higher frequency
+A: c
+Why: More vibrations each second.
+
+Q: You hit a drum harder. What changes?
+a) the loudness
+b) the pitch
+c) the speed of the sound
+A: a
+Why: The skin swings wider.
+
+Q: Which string gives the highest note?
+a) long and thick
+b) short, thin and tight
+c) long and loose
+A: b
+Why: It swings fastest.
+
+Q: A note has 170 Hz. What is its wavelength in air, in m? (340 m/s)
+A: 2 m
+Why: 340 ÷ 170.
+[/exercise]
+# 4. Resonance: pushed in the right beat
+Each thing that can swing has its **own** frequency, at which it likes to swing. If you push it exactly in this beat, even small pushes make it swing more and more. This is **resonance**.
+- A child on a swing: push at the right moment, and a small finger is enough.
+- The **body** of a guitar or a drum: the air in it swings along, and makes it loud. A string alone is hardly to be heard.
+- You blow over a bottle: the air in it takes its own beat out of the rustling.
+- A radio: one turns the knob until it resonates with **one** station.
+- Dangerous: soldiers do not march in step over a bridge. And in 1940 the wind in America made a large bridge swing more and more, until it broke.
+[picture: snd-swing | Small pushes, but in the right beat: higher and higher. | A child on a swing and a friend who pushes at the right moment; small arcs become large ones; beside it a guitar with its body of air]
+**The tube of air:** a tuning fork is held over a tube in water. One moves the tube up. At one length it suddenly becomes **loud**: here the air swings along. Then the air column is a **quarter** of the wavelength: λ = 4 × length.
+> Example: A fork of 512 Hz is loudest at 16.6 cm. λ = 4 × 0.166 = 0.664 m. v = 512 × 0.664 = **340 m/s**. So one measures the speed of sound in a room!
+
+> Imagine: somebody tries to push a car out of the mud. One single push: nothing. But they rock it: a little push, it rolls back, a push at the right moment, a bit further, and again. After ten pushes it is out. It was not the strength, it was the **beat**.
+
+> Try it: why does a cup on the shelf sometimes rattle when a certain lorry passes, and not with others?
+Answer: This engine shakes with just the **own frequency** of the cup. So it swings along: resonance.
+[exercise]
+Q: What is resonance?
+a) a sound that comes back
+b) a thing swings strongly because it is pushed in its own beat
+c) a very low sound
+A: b
+Why: Small pushes add up.
+
+Q: What does the hollow body of a guitar do?
+a) It makes the note higher
+b) It protects the strings from rain
+c) The air in it swings along and makes the sound loud
+A: c
+Why: Resonance of air and wood.
+
+Q: A tube of air is in resonance at 0.25 m with one end closed. What is the wavelength, in m?
+A: 1 m
+Why: Four times the length.
+[/exercise]
+# 5. Sounds that nobody hears, and ears that need protection
+A healthy young ear hears from **20 Hz to 20 000 Hz**. With age the highest notes get lost.
+
+**Above 20 000 Hz: ultrasound.**
+| Who or what | For what |
+| bats | they squeak, listen to the echo, and "see" in the dark |
+| dolphins | the same under water |
+| a dog whistle | dogs hear up to 45 000 Hz |
+| ultrasound scan | pictures of an unborn child, without harmful rays |
+| cleaning | shakes the dirt off glasses and instruments |
+| testing | finds cracks inside metal |
+**Below 20 Hz: infrasound.** Elephants in Liwonde talk with it over several kilometres.
+[picture: snd-range | We hear only a part of what there is. | A long line of frequencies: below 20 Hz an elephant, 20 to 20000 Hz an ear, above it a bat; the middle part coloured]
+**The bat** sends a squeak. It is a wave of only 5 mm, so it is thrown back even by a mosquito. From the **time** the bat knows how far, and from the **pitch** of the echo whether the mosquito is flying towards it or away.
+
+**Protect your ears!** Loudness is measured in **decibels (dB)**: whispering 30, talking 60, a busy road 80, a maize mill 95, a loud loudspeaker at a wedding 110, a shot 140. Above **85 dB** for hours, or 110 dB for some minutes, tiny hairs in the inner ear break. **They never grow again.**
+- At the mill and with machines: wear ear protection (or at least cotton wool).
+- Do not stand right in front of the loudspeakers.
+- Headphones: not louder than 60 %, not longer than 60 minutes.
+- Never push sticks or cotton buds into your ear.
+
+## Slowly, once more: from the string to your "ah!"
+Somebody plucks a string. **First** it swings to and fro, 200 times in a second. **Second**, each time it pushes the air in front of it together. **Third**, this push runs from particle to particle, 340 m in a second. If you sit 3.4 m away, it reaches you after a hundredth of a second. **Fourth**, your outer ear catches it like a funnel. **Fifth**, at the end of the passage is the **eardrum**, a thin skin: it begins to swing, 200 times in a second, just like the string! **Sixth**, three tiny bones, the smallest in your body, hand the shaking on and make it stronger. **Seventh**, in the inner ear thousands of little hairs in a liquid are bent, and each one stands for its own pitch. **Eighth**, nerves carry it to the brain, and only **there** does it become a note, and you say, "Ah, beautiful!"
+
+[picture: snd-ear | Shaking becomes a feeling: outer ear, eardrum, three bones, inner ear, nerve. | The ear cut open: sound waves come into the outer ear, then the passage, the eardrum, three small bones, the coiled inner ear and the nerve to the brain]
+Seven times the shaking was handed on, and at the end stands a feeling.
+
+> Real life: At Queen Elizabeth Central Hospital in Blantyre midwives use ultrasound to find out early whether a child is lying the wrong way round or whether there are twins. If one knows it beforehand, the mother can come to the hospital in time. An echo saves lives here every day, in just the same way as you have measured the rock.
+
+> Stop and think: a dog whistle has 25 000 Hz. You blow it and hear nothing. Is it broken?
+Answer: **No.** It is above 20 000 Hz, too high for you. The dog comes running.
+[exercise]
+Q: Which sounds do young people hear?
+a) 20 to 20 000 Hz
+b) 1 to 100 Hz
+c) above 50 000 Hz
+A: a
+Why: Above it begins ultrasound.
+
+Q: Why is ultrasound used for unborn children, and not X-rays?
+a) It is cheaper to listen to
+b) It does not harm the child
+c) It is louder
+A: b
+Why: X-rays can damage cells.
+
+Q: What happens when the little hairs in the inner ear break?
+a) They grow again after a week
+b) Nothing
+c) They never grow again, and one hears badly for ever
+A: c
+Why: So protect them in time.
+[/exercise]
+# Practical: How fast is sound?
+## What you want to find out
+The speed of sound in air, with a wall, two pieces of wood and a watch.
+## Keep safe
+Stand where no cars drive. Do not clap the wood close to anybody's ear. Watch your fingers.
+## What you need
+- a large smooth wall (school, church, rock) with at least 50 m of free space in front of it
+- a tape or a string of 10 m, two flat pieces of wood
+- a stop-watch or a phone
+
+**No laboratory?** You need none for this. Without a wall: somebody stands 300 m or more away with a drum, and raises the stick high up before each beat. You start the watch when you **see** the beat, and stop when you **hear** it.
+## What you do
+1. Measure 50 m from the wall. Stand there.
+2. Clap the pieces of wood together, and listen for the echo.
+3. Now clap **in time with the echo**: clap again at just the moment when the echo arrives. Practise until echo and clap melt into one.
+4. In the time from one clap to the next the sound goes once **there and back**: 100 m.
+5. A friend times **20 intervals**. Count: "**zero**, one, two, …"
+6. Repeat three times. Mean.
+7. Do it again from 75 m.
+[picture: snd-practical | Clap exactly when the echo comes. Then time 20 intervals. | A learner with two pieces of wood 50 m from a school wall; arrows there and back; a friend with a watch counts zero, one, two]
+## What you write down
+| Distance (m) | There and back (m) | 20 intervals (s) | One interval (s) | Speed (m/s) |
+| 50 | 100 | 5.8 | 0.29 | 345 |
+| 75 | 150 | 8.9 | 0.445 | 337 |
+Mean: **341 m/s**.
+## What it tells you
+Sound runs about 340 m in a second, and it does not matter how loudly you clap or how far away the wall is. On a hot day it is a little faster (about 350 m/s at 30 °C).
+## What can go wrong
+- Counting "one" at the first clap: then there are only 19 intervals.
+- Forgetting "and back": the result is half as large.
+- Wind, noise, or a wall with many corners.
+- Too close to the wall: the echo cannot be heard separately.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| echo after 1 s: wall at 340 m | at **170 m** | there and back |
+| high = loud | high: frequency; loud: amplitude | the mosquito is high and quiet |
+| sound is fastest in air | in **solids** | particles are close together |
+| sound also travels through empty space | never | nothing can shake there |
+| ultrasound is very fast sound | very **high** sound | its speed is the same |
+| hitting harder makes the note higher | **louder** | the beat stays |
+# Where you will meet it
+- **In music:** tuning, building drums and banjos.
+- **At the hospital:** ultrasound, stethoscope.
+- **On the lake:** sonar for depth and fish.
+- **In Biology:** the ear; bats and mosquitoes.
+# In short
+- Sound: something shakes, and the air shakes along (longitudinal).
+- It needs a material. Air 340 m/s, water 1 500, steel 5 000.
+- Echo: distance = speed × time ÷ 2.
+- Pitch: frequency. Loudness: amplitude. Quality: shape.
+- Resonance: pushed in its own beat.
+- We hear 20 to 20 000 Hz. Protect your ears above 85 dB.
+
+Now blow over a bottle, pour some water in, and blow again. Explain to somebody why the note gets higher.
+[end exercise]
+Q: A flash, and 3 s later thunder. How far away is it, in m? (340 m/s)
+A: 1020 m
+Why: 340 × 3.
+
+Q: The echo of a clap comes back after 1 s. How far away is the rock, in m? (340 m/s)
+A: 170 m
+Why: There and back.
+
+Q: What kind of wave is sound?
+a) longitudinal
+b) transverse
+c) electromagnetic
+A: a
+Why: The air shakes along the way.
+
+Q: What makes a sound louder?
+a) a higher frequency
+b) a larger amplitude
+c) a longer string
+A: b
+Why: The air is pushed harder.
+
+Q: A ship gets the echo from the bottom after 0.2 s. How deep is it, in m? (1 500 m/s)
+A: 150 m
+Why: 300 ÷ 2.
+
+Q: Where can one hear nothing at all?
+a) under water
+b) in the forest
+c) on the moon
+A: c
+Why: There is no air.
+
+Q: A note has 680 Hz. What is its wavelength, in m? (340 m/s)
+A: 0.5 m
+Why: 340 ÷ 680.
+
+Q: A bottle is filled with water while you blow over it. The note gets …
+a) higher
+b) lower
+c) not changed
+A: a
+Why: The column of air gets shorter.
+
+Q: What is sound above 20 000 Hz called?
+a) infrasound
+b) ultrasound
+c) noise
+A: b
+Why: Ultra means beyond.
+
+Q: A guitar and a flute play the same note equally loudly. Why do they sound different?
+a) The speed is different
+b) The pitch is different
+c) The shape of the wave is different
+A: c
+Why: The quality depends on the overtones.
+
+Q: How far does sound travel in air in 0.5 s, in m? (340 m/s)
+A: 170 m
+Why: 340 × 0.5.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Sound: 340 m/s in air, 1 500 m/s in water.
+
+Q: You see the smoke of a starting pistol, and hear the shot 0.5 s later. How far away are you, in m?
+A: 170 m
+Why: Only one way: 340 × 0.5.
+
+Q: A bat hears its echo after 0.02 s. How far away is the mosquito, in m?
+A: 3.4 m
+Why: 6.8 ÷ 2.
+
+Q: A child puts an ear on a long iron fence, and somebody knocks at the other end. The child hears two knocks. Why?
+a) Somebody knocked twice
+b) One comes fast through the iron, one later through the air
+c) The fence is hollow
+A: b
+Why: 5 000 m/s against 340 m/s.
+
+Q: Two notes: A with 300 Hz and a large amplitude, B with 900 Hz and a small one. Which is right?
+a) B is higher and quieter
+b) A is higher and louder
+c) B is lower and louder
+A: a
+Why: Frequency gives the pitch, amplitude the loudness.
+
+Q: How many vibrations does a string of 440 Hz make in 5 s?
+A: 2200
+Why: 440 × 5.
+
+Q: How does one make the string of a banjo sound lower without changing its length?
+a) tighten it
+b) pluck it harder
+c) loosen it
+A: c
+Why: A loose string swings more slowly.
+
+Q: A tuning fork of 425 Hz is in resonance with a closed tube of 0.2 m. What speed of sound does this give, in m/s?
+A: 340 m/s
+Why: λ = 0.8 m, times 425.
+
+Q: Why do soldiers not march in step across a bridge?
+a) It would be too loud
+b) Their beat could fit the bridge's own frequency
+c) The bridge would get hot
+A: b
+Why: Resonance makes it swing more and more.
+
+Q: The echo from a shoal of fish comes after 0.06 s. How deep are the fish, in m?
+A: 45 m
+Why: 1 500 × 0.06 ÷ 2.
+
+Q: Which is the best protection for somebody who works at a maize mill every day?
+a) ear protectors
+b) shouting louder
+c) a clean shirt
+A: a
+Why: 95 dB for hours breaks the little hairs.
+
+Q: How far from a wall must you stand at least to hear the echo separately, in m? (0.1 s)
+A: 17 m
+Why: 34 m there and back.
+
+Q: With what do elephants speak to each other over several kilometres?
+a) with ultrasound
+b) with light
+c) with infrasound
+A: c
+Why: Very low sounds below 20 Hz carry far.
+[/quiz]
+[assignment]
+Instructions: Sound: 340 m/s in air, 1 500 m/s in water. Total: 40 marks.
+
+Q: A learner stands between two rock walls and claps. The first echo comes after 0.4 s, and the second after 1.0 s. a) How far away is each wall? b) How far are the walls from each other? [8]
+A: a) 340 × 0.4 ÷ 2 = 68 m (3). 340 × 1.0 ÷ 2 = 170 m (3). b) 238 m, for the learner stands between them (2).
+
+Q: Draw four waves in the same box size: a low quiet note, a high quiet note, a low loud note, a high loud note. Write beside each what you have changed. [8]
+Paper: grid
+A: Few waves, flat (2). Many waves, flat (2). Few waves, tall (2). Many waves, tall (2). Frequency for the pitch and amplitude for the loudness are named in the text.
+
+Q: Explain how a fishing boat finds a shoal of fish with sound. Calculate the depth for an echo after 0.08 s. [7]
+A: It sends ultrasound down (1). The fish and the bottom throw it back (2). From the time one works out the depth (1). 1 500 × 0.08 = 120 m, half of it: 60 m (3).
+
+Q: Build an instrument **at home**: for example with bottles, strings or a tin. Describe how you make it louder, and how you make the note higher, and explain why. [9]
+A: Description or drawing (3). Louder: larger amplitude, or a hollow body that swings along (3). Higher: shorter, tighter or thinner, or a shorter column of air, so more vibrations (3).
+
+Q: Write eight lines of advice for a friend who works with a loudspeaker at weddings. Use the words decibel, hairs, time and distance. [8]
+A: Above 85 dB for hours, or 110 dB for minutes, is harmful (2). Little hairs in the inner ear break and do not grow again (2). Shorter time, more breaks (1), more distance (1), ear protection, and a smaller volume (2).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 36 marks.
+
+Q: A learner claps in time with the echo from a school wall:
+
+| Distance to the wall (m) | 34 | 51 | 68 | 85 |
+| Time for 20 intervals (s) | 4.0 | 6.0 | 8.0 | 10.0 |
+
+a) Work out the time for one interval. b) Work out the way of the sound in one interval. c) Draw a graph of way against time. d) Find the speed of sound from the gradient. e) Name two sources of error. [18]
+Paper: grid
+A: a) 0.20, 0.30, 0.40, 0.50 s (3). b) 68, 102, 136, 170 m (3). c) Axes with units (2), points (2), straight line through 0 (1). d) 170 ÷ 0.50 = 340 m/s (4). e) For example counting, reaction time, wind, measuring the distance (3).
+
+Q: You have a banjo string, weights and a ruler. Plan an experiment that shows how the pitch depends on the length of the string. Name the variables. [9]
+A: Change the length, for example 60, 50, 40, 30, 20 cm (2). Listen to or measure the pitch, for example with a phone (2). Keep the same: tension by the same weight, the same string (2). Pluck each time at the middle (1). The shorter, the higher (2).
+
+Q: Describe an experiment that shows that sound needs a material. What does one see, what does one hear, and what follows? [9]
+A: Electric bell or phone in a glass jar on a pump (2). Pump the air out slowly (1). One still sees it working (2), but it becomes quieter and quieter (2). Let the air in: loud again (1). So sound needs a material, light does not (1).
+[/practical questions]

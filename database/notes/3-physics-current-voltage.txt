@@ -1,0 +1,464 @@
+Title: Counting charge: current and potential difference
+Topic: Electric Current and Potential Difference (Basic circuit symbols)
+Summary: What exactly does "2 amperes" count, and what do "230 volts" promise? We look at charge, coulombs and joules, learn the language of circuit symbols, and find out how current and voltage are shared in series and in parallel circuits.
+Objectives:
+- Define charge, current and potential difference, with units
+- Use Q = It and V = W ÷ Q
+- Draw and read circuit diagrams with the right symbols
+- Say how current and voltage behave in series and in parallel circuits
+- Tell electromotive force from potential difference
+===
+# Why this matters to you
+At the market in Mchinji there are two power banks. On the one it says *5 000 mAh*, on the other *20 000 mAh*. The second costs twice as much. Is it worth it? What is counted here? Litres? Hours? The seller does not know. After this lesson **you** will.
+
+Or this: the remote control is dead. Somebody takes out the two cells and puts them in again, and one is now the wrong way round. Nothing works. "The new cells are bad!" No. They are fighting against each other.
+
+And this: in your uncle's shop hangs a plan full of strange signs, lines, circles with crosses, a little flag. The electrician from ESCOM looks at it for ten seconds and knows where the fault is. He is not a magician. He can **read**. Circuit diagrams are a language with perhaps fifteen letters, and it is the same language in Malawi, in China and in Brazil. Today you will learn to read and write it.
+[picture: cur3-bank | What is counted here? After this lesson you know it. | Two power banks with 5000 and 20000 mAh, a phone with a question mark between them, and a remote control in which one of two cells is the wrong way round, plus against plus]
+# Before we start
+## What is this topic about?
+> Imagine: a village in which water is fetched from the well by people with **buckets**. Each bucket holds the same. They walk in a ring: at the well the buckets are filled, at the houses they are emptied, and back again. The **buckets** are the charge. How many pass the big tree in each minute? That is the **current**. How full is each bucket? That is the **voltage**. Nobody uses up the buckets! Only the water in them is given away. Keep this ring in your head.
+
+## What you need from before
+- A circuit must be closed.
+- Like charges push each other away. Electrons are negative.
+- Energy is measured in joules, time in seconds.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | Sign | Unit | In the village |
+| charge | Q | coulomb, C | a number of buckets |
+| current | I | ampere, A | buckets in each second |
+| potential difference (voltage) | V | volt, V | water in each bucket |
+| electromotive force (e.m.f.) | E | volt, V | water put in at the well |
+| energy | W | joule, J | all the water together |
+# 1. Current: how many pass in a second?
+One electron carries such a tiny charge that nobody wants to count it. So one counts in parcels: one **coulomb** (C) is about 6 000 000 000 000 000 000 electrons.
+= I = frac{Q}{t}
+Current in **amperes** = charge in **coulombs** ÷ time in **seconds**. So 1 A means: one coulomb passes in each second.
+[picture: cur3-count | Stand by the wire and count: how many parcels pass in a second? | A piece of wire with charges that pass a mark; a person with a watch counts; 3 coulombs in 1 second are 3 amperes]
+> Example: 30 C pass through a lamp in one minute. What is the current?
+1. Seconds! t = 60 s
+2. I = 30 ÷ 60 = **0.5 A**
+
+> Example: A charger gives 2 A for 1 hour. How much charge is that?
+Q = I × t = 2 × 3 600 = **7 200 C**
+
+**And the power bank?** mAh means milliampere × hours. 5 000 mAh = 5 Ah: it can give 1 A for 5 hours. That is simply **charge**: 5 × 3 600 = 18 000 C. The one with 20 000 mAh holds four times as much. For twice the price it is a good buy, if the number is true.
+
+**Which way does it flow?** The electrons go from **−** to **+**. But long ago, before anybody knew electrons, people agreed: we draw the current from **+ to −**. This *conventional current* has stayed until today. Arrows in diagrams always go from + to −.
+
+> Think of: a bus conductor who counts passengers at the door. 120 in 2 minutes: 1 passenger in each second. The conductor is the **ammeter**. And the conductor has to stand **in the door**, where everybody must pass.
+
+> Stop and think: a torch takes 0.3 A for 10 minutes. How much charge flows?
+Answer: 0.3 × 600 = **180 C**.
+[exercise]
+Q: 120 C pass in 40 s. What is the current, in A?
+A: 3 A
+Why: 120 ÷ 40.
+
+Q: A current of 0.5 A flows for 2 minutes. How much charge is that, in C?
+A: 60 C
+Why: 0.5 × 120.
+
+Q: How long does a current of 2 A need for 500 C, in s?
+A: 250 s
+Why: 500 ÷ 2.
+
+Q: In which direction is the current drawn in a diagram?
+a) from − to +
+b) in both directions
+c) from + to −
+A: c
+Why: The conventional current.
+[/exercise]
+# 2. Potential difference: how much energy does each one bring?
+It is not enough to know how many buckets come. Are they full or nearly empty? The **potential difference** (p.d., voltage) between two points says how much energy each **coulomb** gives off on the way between them.
+= V = frac{W}{Q}
+1 volt = 1 joule for each coulomb. So 12 V mean: **each coulomb hands over 12 joules**.
+
+> Example: 4 C pass through a lamp and give it 48 J. V = 48 ÷ 4 = **12 V**.
+
+> Example: How much energy do 100 C bring at 230 V? W = V × Q = 230 × 100 = **23 000 J**. And with a torch cell of 1.5 V? Only 150 J. The same number of buckets, but quite different amounts of water in them. That is why one is deadly and the other is not.
+[picture: cur3-buckets | The same buckets. But how full is each of them? | Two rows with three people carrying buckets: above nearly empty, 1.5 volts; below full to the edge, 230 volts]
+**The e.m.f.** (electromotive force) is what the cell puts into each coulomb altogether. A bit of it is used **inside the cell** itself, for it has a resistance too. So:
+- e.m.f. = voltage of the cell when **no** current flows
+- p.d. at the ends = what is left over when it works. A little **less**.
+
+> Imagine: a bucket is filled with 10 litres at the well. But the path out of the yard is bumpy, and half a litre spills. At the gate there are 9.5 litres. The e.m.f. is 10, the p.d. at the gate 9.5. With an **old** cell the yard has become very bumpy.
+
+This is why an old cell can still show 1.5 V on the voltmeter, and yet the torch stays dark!
+
+> Try it: 20 C get 30 J from a cell. What is its voltage?
+Answer: 30 ÷ 20 = **1.5 V**.
+[exercise]
+Q: 5 C give 60 J to a lamp. What is the p.d., in V?
+A: 12 V
+Why: 60 ÷ 5.
+
+Q: How much energy do 10 C bring at 9 V, in J?
+A: 90 J
+Why: 9 × 10.
+
+Q: When does a voltmeter show the e.m.f. of a cell?
+a) when no current flows through the circuit
+b) when a strong motor runs
+c) when the cell is upside down
+A: a
+Why: Then nothing is lost inside.
+
+Q: What does 1 volt mean?
+a) 1 coulomb in each second
+b) 1 joule for each coulomb
+c) 1 newton for each metre
+A: b
+Why: Energy for each parcel of charge.
+[/exercise]
+# 3. The language of symbols
+Nobody draws a real lamp with glass and wire. It would take too long, and everybody would draw it differently. So there are signs:
+[picture: cur3-symbols | Learn them like letters. Long line: plus. | Twelve circuit symbols with names: cell, battery, open switch, closed switch, lamp, resistor, rheostat, fuse, ammeter, voltmeter, diode, earth]
+| Sign | Remember it so |
+| **cell** | a long thin line (**+**) and a short thick one (−) |
+| **battery** | several cells |
+| **switch** | a door: open or closed |
+| **lamp** | a circle with a cross |
+| **resistor** | a box |
+| **rheostat** | a box with an arrow: one can change it |
+| **fuse** | a box with a line through it |
+| **ammeter, voltmeter** | a circle with A or V |
+
+**Rules for a good diagram:**
+1. Use a ruler. Wires are straight lines with **corners**.
+2. No gaps, except at an open switch.
+3. Wires that are joined get a thick **dot**.
+4. First draw the ring without the voltmeter. Then put the voltmeter **across**, as the last thing.
+
+> Example: *"Two cells, a switch and a lamp, with an ammeter for the current and a voltmeter for the lamp."* Ring: cells – switch – ammeter – lamp – back. Then the voltmeter beside the lamp, joined with two dots.
+[picture: cur3-diagram | First the ring. Then the voltmeter across. | The same circuit twice: left as a picture with real cells, a switch and a lamp; right as a diagram with symbols, ammeter in the ring and voltmeter across the lamp]
+> Think of: a map. On it there is a small cross for a church and a blue line for a river. Nobody draws each fish. And yet you find your way. A circuit diagram is a map for the current.
+
+> Stop and think: in a diagram somebody has drawn the voltmeter in the ring, in line with the lamp. What happens in the real circuit?
+Answer: A voltmeter has a **very large** resistance. Nearly no current flows, and the lamp stays **dark**.
+[exercise]
+Q: What is the sign of a lamp?
+a) a circle with A
+b) a box
+c) a circle with a cross
+A: c
+Why: So one does not confuse it with the meters.
+
+Q: Which pole is the long line of a cell?
+a) plus
+b) minus
+c) neither
+A: a
+Why: Long like the plus sign when you take it apart.
+
+Q: How does one show that two crossing wires are joined?
+a) with an arrow
+b) with a thick dot
+c) with a question mark
+A: b
+Why: Without a dot they only cross.
+[/exercise]
+# 4. In series: one road for all
+Two lamps one after the other. There is only one way.
+- **Current:** the same **everywhere**. Nobody can leave the road.
+= I = I_1 = I_2
+- **Voltage:** is **shared**. Each coulomb gives a part of its energy to the first lamp and the rest to the second.
+= V = V_1 + V_2
+[picture: cur3-series | One road: the same current. The voltage is shared. | A battery of 6 volts with two lamps in series; three ammeters all show 0.2 A; the voltmeters show 2 V and 4 V]
+> Example: 6 V, two lamps in series. At the first one measures 2 V. At the second there must be 6 − 2 = **4 V**.
+
+**Cells in series** add up: 3 cells of 1.5 V = **4.5 V**. But if one is the wrong way round, it pushes **against** the others: 1.5 + 1.5 − 1.5 = only **1.5 V**! Here is the secret of the dead remote control: with two cells it is 1.5 − 1.5 = 0.
+
+> Imagine: a narrow footpath with two small gates. At each gate every walker must pay a part of the money in the pocket. As many walkers come out at the end as went in. But their pockets are empty.
+
+> Try it: three equal lamps in series on 12 V. What is the voltage at each?
+Answer: 12 ÷ 3 = **4 V**.
+[exercise]
+Q: Two lamps are in series. Through the first flow 0.4 A. What flows through the second, in A?
+A: 0.4 A
+Why: One road for all.
+
+Q: A battery has 9 V. At the first of two lamps in series there are 3.5 V. What is there at the second, in V?
+A: 5.5 V
+Why: 9 − 3.5.
+
+Q: Four cells of 1.5 V are in series. One of them is the wrong way round. What is the total voltage, in V?
+A: 3 V
+Why: 1.5 × 3 − 1.5.
+[/exercise]
+# 5. In parallel: each has its own road
+Two lamps side by side. At the junction the current can choose.
+- **Voltage:** the same for **each**.
+= V = V_1 = V_2
+- **Current:** is **shared**, and comes together again.
+= I = I_1 + I_2
+[picture: cur3-parallel | Two roads: the current divides. The voltage is the same. | A battery of 6 volts with two lamps in parallel; ammeters show 0.3 A and 0.5 A in the branches and 0.8 A in the main line]
+> Example: 0.3 A flow through one lamp and 0.5 A through the other. The battery gives 0.3 + 0.5 = **0.8 A**.
+
+**All in one table:**
+| | Series | Parallel |
+| current | the same everywhere | shared: add the branches |
+| voltage | shared: add the parts | the same for each |
+| one lamp breaks | all go out | the others go on |
+| brightness | weaker with each lamp | each as bright as if alone |
+| used in | old strings of lights, a switch with its lamp | **houses** |
+
+**And cells in parallel?** The voltage stays 1.5 V, but together they last longer.
+
+## Slowly, once more: what goes on at a junction?
+Here many learners get lost. So let us stand at the junction and watch. 0.8 A arrive: that is 8 parcels in every 10 seconds (each one a coulomb). At the junction 3 go to the left and 5 to the right. **Why not 4 and 4?** Because the right-hand lamp has the smaller resistance: that road is easier. Can a parcel disappear at the junction? No. Can one wait there? No. So 3 + 5 must be 8. Always.
+
+Now each parcel has 6 joules in its bag (6 V). The ones on the left must give **all 6** to their lamp, for there is no other on this road. The ones on the right also give **all 6** to theirs. So each lamp gets the full voltage. And that is why the lamp on the left does not get darker when somebody switches on the one on the right.
+
+But the battery must send **more** parcels. It gets empty sooner. Nothing is for free, in electricity either.
+
+> Real life: In a house with a small solar system on the roof, lamp, radio and charger are all in parallel. Each works by itself. But if the whole family charges phones in the evening, the currents add up, and at nine o'clock the battery is empty, just when somebody wants to study. Who adds up the amperes beforehand sits in the light.
+
+> Stop and think: through three lamps in parallel flow 0.2 A, 0.2 A and 0.4 A. The last one burns out. What does the battery give now?
+Answer: 0.2 + 0.2 = **0.4 A**. The two others shine on as before.
+[exercise]
+Q: In parallel branches flow 0.25 A and 0.6 A. What does the battery give, in A?
+A: 0.85 A
+Why: The currents add up.
+
+Q: Two lamps are in parallel on 12 V. What is the voltage at each, in V?
+A: 12 V
+Why: Each is joined directly to the battery.
+
+Q: How are the lamps in a house joined?
+a) in series
+b) in parallel
+c) not at all
+A: b
+Why: Each has its own switch and the full voltage.
+
+Q: 1.2 A arrive at a junction. 0.7 A go to the left. What goes to the right, in A?
+A: 0.5 A
+Why: Nothing gets lost.
+[/exercise]
+# Practical: Where does the current go, and where the voltage?
+## What you want to find out
+How current and voltage behave in a series and in a parallel circuit.
+## Keep safe
+Only cells, up to 6 V. **Never** the socket! Switch off after each reading. No wire may join the two poles of the battery directly: it gets hot at once.
+## What you need
+- two or four cells of 1.5 V, a switch, two different small lamps with holders
+- an ammeter (or a multimeter), a voltmeter, wires
+
+**No laboratory?** A cheap multimeter from the market costs about as much as two chickens, and serves a whole class. Without any meter, use your eyes: compare the **brightness** of the lamps in series and in parallel, and take one lamp out each time.
+## What you do
+1. Draw the diagram first, and then build it.
+2. **Series:** cells, switch, lamp 1, lamp 2 in one ring.
+3. Put the ammeter at three places: before lamp 1, between the lamps, after lamp 2. (For this one must open the ring each time.)
+4. Put the voltmeter across lamp 1, across lamp 2, and across both.
+5. **Parallel:** each lamp in its own branch.
+6. Measure the current in branch 1, in branch 2, and in the main line. Measure the voltage at each lamp.
+7. Unscrew one lamp in each circuit. What happens?
+[picture: cur3-practical | In series three places for A. In parallel too. | Two circuit diagrams with marked places A1, A2, A3 for the ammeter, left in series and right in parallel]
+## What you write down
+| | A1 | A2 | A3 | V1 | V2 | V together |
+| series | 0.20 A | 0.20 A | 0.20 A | 1.2 V | 1.7 V | 2.9 V |
+| parallel | 0.25 A | 0.31 A | 0.56 A (main) | 2.9 V | 2.9 V | 2.9 V |
+## What it tells you
+- Series: the current is the same everywhere, and the voltages **add up**.
+- Parallel: the voltage is the same, and the currents **add up**.
+- The battery shows 2.9 V and not 3.0 V: a little is used inside it.
+## What can go wrong
+- The ammeter is put across a lamp: a huge current flows, and its fuse blows.
+- + and − of a meter are mixed up: the pointer goes to the wrong side.
+- Loose contacts: clean them, and twist the wires tightly.
+- The cells get weak on the way: switch off between the readings.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| Q = 2 A × 5 min = 10 C | 2 × **300 s** = 600 C | always seconds |
+| the lamp uses up the current | it takes the **energy** | as many come out as go in |
+| ammeter across the lamp | in **line** | it must count everybody |
+| long line of the cell = minus | long = **plus** | |
+| in parallel the voltage is shared | it is the **same** | each is joined directly |
+| the current divides into equal parts | the easier road gets **more** | |
+# Where you will meet it
+- **With phones and power banks:** mAh and V.
+- **In solar systems:** how many lamps, for how long?
+- **In the practical paper:** draw a diagram, build it, read the meters.
+- **Next:** resistance and Ohm's law, and then the electricity bill.
+# In short
+- I = Q ÷ t: coulombs in each second.
+- V = W ÷ Q: joules for each coulomb.
+- e.m.f.: all that the cell gives. p.d.: what arrives.
+- Symbols: first the ring, the voltmeter last.
+- Series: same I, V is shared. Parallel: same V, I is shared.
+- Cells in series add up, if none is the wrong way round.
+
+Now read to somebody what is printed on a phone charger and a power bank, and explain each number with the people who carry buckets.
+[end exercise]
+Q: 90 C pass through a radio in 3 minutes. What is the current, in A?
+A: 0.5 A
+Why: 90 ÷ 180.
+
+Q: What is the unit of charge?
+a) coulomb
+b) volt
+c) ampere
+A: a
+Why: 1 C = 1 A for 1 s.
+
+Q: How much energy do 50 C give off at 12 V, in J?
+A: 600 J
+Why: 12 × 50.
+
+Q: 24 J are given off by 2 C. What is the p.d., in V?
+A: 12 V
+Why: 24 ÷ 2.
+
+Q: How is an ammeter joined?
+a) across the lamp
+b) in series
+c) only with one wire
+A: b
+Why: All the current must go through it.
+
+Q: Two cells of 1.5 V are in series and point the same way. What is the voltage, in V?
+A: 3 V
+Why: 1.5 + 1.5.
+
+Q: What is the same in all parts of a series circuit?
+a) the voltage
+b) the energy
+c) the current
+A: c
+Why: There is one road only.
+
+Q: In a parallel circuit flow 0.4 A and 0.9 A. What flows in the main line, in A?
+A: 1.3 A
+Why: Add them.
+
+Q: A power bank has 10 000 mAh. For how many hours can it give 2 A?
+A: 5
+Why: 10 Ah ÷ 2 A.
+
+Q: Which sign has a box with an arrow?
+a) a rheostat
+b) a fuse
+c) a lamp
+A: a
+Why: The arrow shows that one can change it.
+
+Q: What does the lamp take from the electrons?
+a) the electrons themselves
+b) energy
+c) nothing
+A: b
+Why: All the electrons come out again.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: A phone is charged with 1.5 A for 2 hours. How much charge flows, in C?
+A: 10800 C
+Why: 1.5 × 7 200.
+
+Q: 15 C flow in 1 minute. What is the current, in A?
+A: 0.25 A
+Why: 15 ÷ 60.
+
+Q: A lamp at 230 V gets 460 J. How much charge has passed, in C?
+A: 2 C
+Why: 460 ÷ 230.
+
+Q: Why is 230 V dangerous and 1.5 V not?
+a) The electrons are larger
+b) Each coulomb brings much more energy and pushes more current through you
+c) The wires are thicker
+A: b
+Why: 230 joules with every coulomb.
+
+Q: An old cell shows 1.5 V on the voltmeter, but the torch stays dark. Why?
+a) The voltmeter is broken
+b) The lamp needs no voltage
+c) Inside the cell much is lost as soon as current flows
+A: c
+Why: The voltmeter alone draws nearly no current.
+
+Q: In the diagram a voltmeter stands in line with a lamp. What does the lamp do?
+a) It stays dark
+b) It shines twice as bright
+c) It bursts
+A: a
+Why: The voltmeter lets nearly nothing through.
+
+Q: Three lamps in series are on 9 V. Two of them have 2 V and 3 V. What has the third, in V?
+A: 4 V
+Why: 9 − 2 − 3.
+
+Q: Five cells of 1.5 V are in series, all the right way round. What do they give, in V?
+A: 7.5 V
+Why: 5 × 1.5.
+
+Q: The main current is 2.0 A. Three equal lamps are in parallel with another that takes 0.8 A. What flows through each of the three, in A?
+A: 0.4 A
+Why: 1.2 ÷ 3.
+
+Q: What is the advantage of two equal cells in parallel?
+a) twice the voltage
+b) They last longer
+c) The lamp goes out later in the morning only
+A: b
+Why: The voltage is the same, but the work is shared.
+
+Q: One lamp is taken out of a series circuit. What do the other lamps do?
+a) They get brighter
+b) They stay the same
+c) They go out
+A: c
+Why: The only road is broken.
+
+Q: What does a thick dot in a diagram mean?
+a) Two wires are joined here
+b) Here is a fault
+c) Here is the switch
+A: a
+Why: Without the dot they cross without touching.
+[/quiz]
+[assignment]
+Instructions: Use a ruler for the diagrams. Total: 40 marks.
+
+Q: Draw a diagram with a battery of three cells, a switch, two lamps in parallel, an ammeter for the whole current, and a voltmeter for one lamp. [9]
+Paper: blank
+A: Three cells with long and short lines in the right order (2). Switch and ammeter in the main line (3). Two branches with one lamp each, joined with dots (2). Voltmeter across one lamp (2).
+
+Q: A lamp takes 0.4 A from a 12 V battery for 5 minutes. a) How much charge flows? b) How much energy does the lamp get? c) How many coulombs pass in one second? [8]
+A: a) 0.4 × 300 = 120 C (3). b) 12 × 120 = 1 440 J (3). c) 0.4 C (2).
+
+Q: Explain the difference between current and voltage to a younger pupil, with a picture from daily life, in about six sentences. [8]
+A: Current: how much flows in each second (2). Voltage: how much energy each part brings, or how hard it is pushed (2). A picture that fits, for example water, buckets, a road (2). What becomes of the charge and of the energy in the lamp (2).
+
+Q: A battery of 6 V is joined to two lamps in series. The ammeter shows 0.25 A, and at the first lamp there are 2.5 V. a) What is the voltage at the second? b) What current flows through it? c) What happens if the first burns out? d) How would you join them so that each gets 6 V? [7]
+A: a) 3.5 V (2). b) 0.25 A (2). c) Both are dark, for the ring is open (2). d) In parallel (1).
+
+Q: Write down the numbers on three electrical things **at home** (charger, battery, power bank, lamp, radio). Explain what each number with V, A, mA or mAh means. [8]
+A: Three things with their numbers copied correctly (3). V explained as energy for each coulomb or push (2). A or mA as charge in each second (2). mAh as an amount of charge (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 36 marks.
+
+Q: You have two cells, a switch, two lamps, an ammeter, a voltmeter and wires. a) Draw the circuit with the lamps in series, the ammeter, and the voltmeter across the first lamp. b) Say in which order you build it. c) The ammeter shows 0.22 A before the first lamp. What does it show after the second? d) V1 = 1.3 V, and the battery shows 2.9 V. What is V2? e) Name two precautions. [15]
+Paper: blank
+A: a) Right symbols (3), ring without a gap (2), ammeter in series (1), voltmeter across (1). b) First the ring with open switch, last the voltmeter (2). c) 0.22 A (1). d) 1.6 V (2). e) For example open the switch between readings, check plus and minus, tight contacts, begin with the largest range (3).
+
+Q: The charge that passes through a lamp was measured:
+
+| Time (s) | 0 | 20 | 40 | 60 | 80 | 100 |
+| Charge (C) | 0 | 6 | 12 | 18 | 24 | 30 |
+
+a) Draw the graph of charge against time. b) Find its gradient, with its unit. c) What does the gradient mean? d) The lamp is at 6 V. How much energy has it got after 100 s? [13]
+Paper: grid
+A: a) Axes with units (2), points (2), straight line through 0 (1). b) 30 ÷ 100 = 0.3 (2) C/s or A (1). c) It is the current (2). d) 6 × 30 = 180 J (3).
+
+Q: A torch with two new cells does not shine. Describe how you look for the fault, step by step, with a voltmeter and a spare lamp. [8]
+A: Look whether both cells point the right way (2). Measure each cell with the voltmeter (2). Try the spare lamp (1). Clean the contacts and the spring (1). Check the switch by bridging it with a wire (2).
+[/practical questions]

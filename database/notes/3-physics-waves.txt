@@ -1,0 +1,469 @@
+Title: To and fro, and onwards: oscillations and waves
+Topic: Oscillations and Waves (Characteristics of waves)
+Summary: A stone falls into the lake, and far away a leaf begins to dance, though no water has come to it. We learn what swings and what travels, measure waves with four small quantities, calculate with v = f × λ, and watch how waves turn back, bend, spread out and meet.
+Objectives:
+- Describe an oscillation with period, frequency and amplitude
+- Tell transverse waves from longitudinal waves, with examples
+- Name the parts of a wave and use v = f × λ
+- Describe reflection, refraction, diffraction and interference of waves
+- Say what a wave carries, and what it does not
+===
+# Why this matters to you
+You are lying in bed and hear your grandmother calling in the kitchen. What has come from her mouth to your ear? Wind? No, the candle beside her has not even flickered.
+
+You turn a knob, and a voice from Blantyre speaks out of a small box in Karonga. Nothing has been thrown there, no wire connects you, and yet it is there, in less time than it takes to blink.
+
+At the health centre the nurse puts a small thing on a mother's belly, and on a screen a child appears that is not yet born. No knife, no pain.
+
+When a cyclone like Freddy is still far out over the Indian Ocean, its long waves already roll onto the beaches of Mozambique. They arrive **before** the storm, and they bring news of it.
+
+Sound, radio, ultrasound, light, earthquakes, the phone in your hand: it is all the **same idea**. Something **shakes** at one place, and the shaking **travels**. Whoever understands one water wave understands them all.
+[picture: wav-leaf | The wave arrives. The water stays. | A stone falls into water, rings spread out; a leaf with a duck beside it only goes up and down at its place]
+# Before we start
+## What is this topic about?
+> Imagine: a full football stadium. At one end people stand up, throw their arms into the air, and sit down again. Then their neighbours, then the next. A **wave** runs round the whole stadium! But has anybody left his or her seat? No one. Each person has only gone up and down. What has run round is the *movement*, and not the people. This is the most important sentence of the lesson.
+
+## What you need from before
+- Speed = distance ÷ time.
+- Energy can travel from place to place.
+- Very small and very large numbers with powers of ten.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | Sign | What it means, simply |
+| oscillation | | one full movement to and fro |
+| period | T | the time for one oscillation, in s |
+| frequency | f | how many in each second, in hertz (Hz) |
+| amplitude | a | the farthest distance from the middle |
+| wavelength | λ | from crest to crest, in m |
+| crest, trough | | the hill and the valley of a wave |
+| transverse | | shakes **across** the way of the wave |
+| longitudinal | | shakes **along** the way of the wave |
+# 1. To and fro: oscillations
+A child on a swing, a stone on a string, a ruler on the edge of the table, the skin of a drum, a mosquito's wing: all go **to and fro** round a middle position. This is called an **oscillation** or vibration.
+
+**One** oscillation is there **and back**: from the left to the right and to the left again.
+[picture: wav-swing | One oscillation is there and back. The amplitude counts from the middle. | A pendulum with positions A, O and B; an arrow from A to B and back; the amplitude marked from O to B]
+- **Period T:** how long does one last?
+- **Frequency f:** how many are there in one second?
+- **Amplitude:** how far does it go out from the **middle**?
+= f = frac{1}{T} and T = frac{1}{f}
+> Example: A pendulum makes 30 oscillations in 60 s.
+1. T = 60 ÷ 30 = **2 s**
+2. f = 30 ÷ 60 = **0.5 Hz**. Check: 1 ÷ 2 = 0.5. Right!
+
+**Hertz** means "each second". A heart: about 1.2 Hz. A drum: 100 Hz. A mosquito: 600 Hz. Your phone: about 1 000 000 000 Hz.
+
+> Think of: a bus that goes between Limbe and Blantyre. The **period** is how long it needs for there and back. The **frequency** is how often it comes in a day. If one tour takes longer, it comes less often: one large, the other small.
+
+> Stop and think: a string swings 200 times in a second. What is its period?
+Answer: 1 ÷ 200 = **0.005 s**.
+[exercise]
+Q: A swing needs 40 s for 10 oscillations. What is its period, in s?
+A: 4 s
+Why: 40 ÷ 10.
+
+Q: What is its frequency, in Hz?
+A: 0.25 Hz
+Why: 1 ÷ 4.
+
+Q: A wing beats 50 times in a second. What is its period, in s?
+A: 0.02 s
+Why: 1 ÷ 50.
+
+Q: From where does one measure the amplitude?
+a) from the middle to the farthest point
+b) from one side to the other side
+c) from the ground
+A: a
+Why: From side to side would be twice as much.
+[/exercise]
+# 2. From swinging to waves: two kinds
+If many things are joined to each other and one begins to swing, it pulls its neighbour with it, a little later. And this one pulls the next. So a **wave** is born. It carries **energy**, and **no matter**.
+
+**Transverse wave:** the particles move **across** the direction of the wave, at right angles.
+- A rope that you shake up and down. Water waves. **Light** and all radio waves.
+- It has **crests** and **troughs**.
+
+**Longitudinal wave:** the particles move **along** the direction of the wave, forward and back.
+- A spring that you push and pull. **Sound**.
+- It has **compressions** (close together) and **rarefactions** (far apart).
+[picture: wav-two | Above: across. Below: along. | Above a rope wave with a small arrow up and down; below a spring with close and wide parts and a small arrow to and fro; both with a large arrow to the right]
+> Imagine: a long line of learners in front of the kitchen. **Longitudinal:** somebody at the back pushes. Each one bumps into the one in front and swings back. The bump runs through to the front. **Transverse:** all hold hands, and the last one makes a knee bend, then the next. The knee bend runs through to the front. In both cases nobody has got to the pot any sooner!
+
+| | needs a material? |
+| water waves, sound, waves on ropes, earthquakes | **yes**: *mechanical* waves |
+| light, radio, X-rays | **no**: *electromagnetic* waves, they also cross empty space |
+
+> Try it: you tie a red thread to the middle of a rope, and send a wave along the rope. Where is the thread afterwards?
+Answer: **At the same place**. It has only gone up and down. The wave is gone, the thread is still here.
+[exercise]
+Q: What does a wave carry?
+a) matter
+b) water
+c) energy
+A: c
+Why: The particles stay near their places.
+
+Q: Which of these is a longitudinal wave?
+a) sound
+b) light
+c) a wave on a rope
+A: a
+Why: Air is pushed together and pulled apart along the way.
+
+Q: In a transverse wave the particles move …
+a) along the wave
+b) at right angles to the wave
+c) in the opposite direction all the time
+A: b
+Why: Like a rope: up and down, while the wave runs sideways.
+[/exercise]
+# 3. Measuring a wave: v = f × λ
+Take a picture of a wave, and you can measure two things:
+- **wavelength λ** (say "lambda"): from crest to the next **crest** (or from trough to trough)
+- **amplitude**: from the **middle line** to the crest
+[picture: wav-parts | Crest to crest: wavelength. Middle to crest: amplitude. | A wave with the middle line, crest, trough, one wavelength from crest to crest and the amplitude from the middle line to the crest]
+How fast does it run? In each second **f** waves are sent out, and each one is **λ** metres long. So after one second the first one has come f × λ metres far:
+= v = f x λ
+> Example: 50 waves pass in each second, and each is 6 m long. v = 50 × 6 = **300 m/s**.
+
+> Example: A radio station sends at 100 MHz = 100 000 000 Hz. Radio waves run at 300 000 000 m/s. λ = v ÷ f = 300 000 000 ÷ 100 000 000 = **3 m**.
+
+> Example: Waves on the lake run at 2 m/s, and from crest to crest it is 4 m. f = 2 ÷ 4 = **0.5 Hz**. So a canoe goes up and down once in 2 seconds.
+
+> Think of: a goods train. Each wagon is 6 m long (λ). In each second 5 of them pass (f). How fast is the train? 5 × 6 = 30 m/s. The formula for waves is only counting wagons.
+
+**What changes what?** The **frequency** is decided by the one who shakes. The **speed** is decided by the material. The **wavelength** then results from both. Twice the frequency in the same material: **half** the wavelength.
+
+> Stop and think: a wave runs at 340 m/s and has 170 Hz. What is its wavelength? And at 340 Hz?
+Answer: 340 ÷ 170 = **2 m**. At 340 Hz: **1 m**, half as long.
+[exercise]
+Q: f = 20 Hz and λ = 5 m. What is v, in m/s?
+A: 100 m/s
+Why: 20 × 5.
+
+Q: Waves run at 12 m/s with 3 Hz. What is their wavelength, in m?
+A: 4 m
+Why: 12 ÷ 3.
+
+Q: The distance from a crest to the next trough is 1.5 m. What is the wavelength, in m?
+A: 3 m
+Why: From crest to trough is only half a wave.
+
+Q: The frequency is doubled in the same material. The wavelength …
+a) is halved
+b) is doubled
+c) stays the same
+A: a
+Why: The speed stays the same.
+[/exercise]
+# 4. What waves do: bounce, bend, spread out
+One can see it well in a flat dish of water with a lamp above it: a **ripple tank**.
+
+**1. Reflection:** a wave meets a wall, and comes back. The angle in is equal to the angle out. *Echo, mirror.*
+
+**2. Refraction:** a wave comes into shallower water. There it is **slower**. The frequency stays, so the **wavelength gets shorter**. If it comes in at a slant, it **changes its direction**. That is why waves on the shore nearly always run straight up to the beach, whatever the wind does.
+
+**3. Diffraction:** a wave goes through a **gap** or round an edge, and **spreads out** behind it. It does so most strongly when the gap is about as wide as **one wavelength**.
+[picture: wav-three | It comes back. It bends. It spreads out. | Three small ripple tanks from above: straight waves that bounce off a wall; waves that get closer together and change direction in shallow water; waves that spread out in half circles behind a gap]
+> Imagine: soldiers who march arm in arm in a row across the field, and come at a slant to a muddy place. Those on the left reach the mud first and get slower, while those on the right still march on quickly. So the whole row **turns**. This is refraction. It happens only because one side is slower earlier than the other.
+
+**Why do you hear round a corner, but cannot see round it?** Sound has wavelengths of about a metre, as wide as a door: it spreads out strongly. Light has waves shorter than a thousandth of a millimetre. For light a door is gigantic: it goes straight on.
+
+> Try it: waves with a wavelength of 2 cm come to a gap of 20 cm, and then to one of 2 cm. Where do they spread out more?
+Answer: At the gap of **2 cm**: as wide as the wavelength.
+[exercise]
+Q: Waves come into shallow water. What stays the same?
+a) the speed
+b) the wavelength
+c) the frequency
+A: c
+Why: The one who shakes has not changed.
+
+Q: What is it called when waves spread out behind a gap?
+a) diffraction
+b) reflection
+c) evaporation
+A: a
+Why: Most strongly when the gap is as wide as a wavelength.
+
+Q: Waves have 4 Hz. In deep water they run at 0.4 m/s, in shallow water at 0.2 m/s. What is the wavelength in the shallow water, in m?
+A: 0.05 m
+Why: 0.2 ÷ 4.
+[/exercise]
+# 5. When two waves meet: interference
+Throw two stones into the lake. The rings run **through** each other, as if the others were not there. But where they cross, they **add up**:
+- **Crest meets crest:** a crest twice as high. *Constructive* interference.
+- **Crest meets trough:** they cancel out: **calm water**! *Destructive* interference.
+[picture: wav-interference | Crest and crest: higher. Crest and trough: nothing. | Left two waves in step and below them their sum, twice as high; right two waves out of step and below them a flat line]
+**Two loudspeakers** play the same note. Walk slowly past them: loud, quiet, loud, quiet. At the quiet places crest meets trough. Sound plus sound makes **silence**! Good headphones use this: they listen to the noise, and send the exact opposite into your ear.
+
+**Waves and the sea of frequencies:** all *electromagnetic* waves run at 300 000 000 m/s in empty space. They differ only in wavelength:
+| | Wavelength about | Use |
+| radio | 1 m to 1 km | radio, phones |
+| microwaves | 1 cm | phones, ovens, radar |
+| infrared | 0.01 mm | warmth, remote control |
+| visible light | 0.0005 mm | seeing |
+| ultraviolet | 0.0001 mm | sunburn, kills germs |
+| X-rays | as small as an atom | pictures of bones |
+| gamma rays | still smaller | treating cancer |
+
+[picture: wav-spectrum | One family, the same speed. Only the wavelength is different. | A wave that gets shorter and shorter from left to right; below it radio, microwaves, infrared, light, ultraviolet, X-rays, gamma rays, each with a use]
+> Think of: two people who push the same swing. If both push at the right moment in the same direction, it flies high. If one pushes forwards and the other backwards, it stands still, although both are working hard.
+
+## Slowly, once more: the leaf on the lake
+A stone falls in. At that place the water is pushed down and jumps up again: an oscillation. It pulls the water beside it, a little later. So a ring runs outwards, say at 1 m/s.
+
+Ten metres away lies a leaf. For ten seconds it knows nothing. Then the crest arrives: the leaf goes **up**. Then the trough: **down**. Up, down, up, down, with the same frequency as the water where the stone went in. And then it is over, and the leaf lies where it lay before.
+
+What did it get? **Energy**: for a moment it was lifted. What did it not get? **Water** from the stone. Not one drop has travelled those ten metres. And now think of your grandmother in the kitchen: not one bit of air from her mouth has come to your bed. Only the shaking has.
+
+> Real life: Fishermen near Likoma look at the lake in the morning. Long, slow waves without wind mean: far away it has been storming, and the energy has travelled through the night. The *mwera*, the strong south-east wind, follows. So a wave also carries **news**.
+
+> Stop and think: why can an astronaut on the moon see a rock fall, but not hear it?
+Answer: **Light** needs no material. **Sound** does, and on the moon there is no air.
+[exercise]
+Q: Two crests of 3 cm meet. How high is the water at this moment, in cm?
+A: 6 cm
+Why: They add up.
+
+Q: A crest of 4 cm meets a trough of 4 cm. What is the height at this moment, in cm?
+A: 0 cm
+Why: They cancel out.
+
+Q: Which wave can cross empty space?
+a) sound
+b) light
+c) a water wave
+A: b
+Why: Electromagnetic waves need no material.
+[/exercise]
+# Practical: A ripple tank from a tray
+## What you want to find out
+How water waves bounce, get slower, and spread out. And how fast they run.
+## Keep safe
+Electricity and water do not go together: use a **torch**, and no lamp from the socket. Wipe up spilled water.
+## What you need
+- a flat light tray or a glass dish, 1 to 2 cm of water
+- a ruler, a piece of wood, two stones or blocks as walls
+- a torch, white paper, a clock, a flat plate of glass or a tile
+
+**No laboratory?** A washing basin or a large, calm puddle is enough. In the morning sun the waves throw shadows on the ground. For the rope: 4 m of string with a red thread in the middle.
+## What you do
+1. Fill in water 1 cm deep. Hold the torch above it at a slant, so that you see the shadows of the waves.
+2. **Straight waves:** dip a ruler in gently, again and again. **Round waves:** dip in a finger.
+3. **Reflection:** put a block in at a slant, and look where the waves go.
+4. **Refraction:** lay the flat tile into the water, so that there are only 2 to 3 mm above it. Watch the waves there.
+5. **Diffraction:** put up two blocks with a gap: first 5 cm wide, and then 1 cm.
+6. **Interference:** dip in two fingers at the same beat.
+7. **Speed:** lift the tray at one end and let it down: one wave runs to and fro. Time 5 ways of it, and measure the length.
+[picture: wav-practical | Dip gently, and watch the shadows. | A tray with water, a ruler that makes straight waves, two blocks with a gap, round waves behind it, a torch above, a tile at the side]
+## What you write down
+| What was done | What was seen | Name |
+| block at a slant | waves come back at the same angle | reflection |
+| tile in the water | waves closer together, slower | refraction |
+| gap 5 cm | nearly straight on | little diffraction |
+| gap 1 cm | half circles | strong diffraction |
+Speed: 5 ways of 0.40 m in 6.4 s: 2.0 ÷ 6.4 = **0.31 m/s**.
+## What it tells you
+All waves do these four things, and light and sound do them too. In deeper water the waves run faster.
+## What can go wrong
+- Too much water or too strong a beat: everything is mixed up.
+- Waves that come back from the edge disturb: put a strip of cloth round the edge.
+- You look at the water and not at the **shadows**.
+- You count "there and back" as one way.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| the wave carries the water along | only the **energy** | the leaf stays |
+| amplitude from trough to crest | from the **middle** to the crest | otherwise it is double |
+| wavelength from crest to trough | from crest to **crest** | otherwise it is half |
+| T = f | T = 1 ÷ f | long period, small frequency |
+| in shallow water the frequency gets smaller | it **stays** | speed and wavelength change |
+| sound is transverse | **longitudinal** | air is pushed along |
+# Where you will meet it
+- **Sound** (the next topic): echo, pitch, ultrasound.
+- **Light:** colours on a soap bubble are interference.
+- **Phones and radio:** each station has its own frequency.
+- **In the earth:** earthquakes in the Rift Valley, as at Karonga in 2009.
+# In short
+- Oscillation: there and back. f = 1 ÷ T.
+- A wave carries energy, and no matter.
+- Transverse: across (light, water, rope). Longitudinal: along (sound).
+- v = f × λ. Frequency comes from the source, speed from the material.
+- Reflection, refraction (slower, shorter), diffraction (gap as wide as λ), interference.
+- Crest and crest: higher. Crest and trough: calm.
+
+Now make a stadium wave with your family or your class, and let somebody explain what has travelled and what has not.
+[end exercise]
+Q: 25 oscillations take 50 s. What is the period, in s?
+A: 2 s
+Why: 50 ÷ 25.
+
+Q: The period is 0.1 s. What is the frequency, in Hz?
+A: 10 Hz
+Why: 1 ÷ 0.1.
+
+Q: f = 400 Hz, λ = 0.85 m. What is v, in m/s?
+A: 340 m/s
+Why: 400 × 0.85.
+
+Q: What is the distance from crest to crest called?
+a) amplitude
+b) period
+c) wavelength
+A: c
+Why: Its sign is λ.
+
+Q: Waves on the lake run at 3 m/s with a wavelength of 6 m. What is the frequency, in Hz?
+A: 0.5 Hz
+Why: 3 ÷ 6.
+
+Q: Which wave is transverse?
+a) sound in air
+b) a wave on a rope
+c) a push through a line of people
+A: b
+Why: The rope shakes across the way of the wave.
+
+Q: A leaf floats on the water when a wave passes. What does it do?
+a) It goes up and down at its place
+b) It travels with the wave
+c) It sinks
+A: a
+Why: The wave carries only energy.
+
+Q: From the trough to the crest it is 10 cm. What is the amplitude, in cm?
+A: 5 cm
+Why: Half of it.
+
+Q: When does a wave spread out most behind a gap?
+a) when the gap is very wide
+b) when the gap is about one wavelength wide
+c) when there is no gap
+A: b
+Why: This is diffraction.
+
+Q: Two waves meet crest on trough, and are equally high. What happens?
+a) a double crest
+b) a loud bang
+c) calm water at this place
+A: c
+Why: Destructive interference.
+
+Q: Which needs a material to travel in?
+a) sound
+b) light
+c) radio waves
+A: a
+Why: It is a mechanical wave.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Light and radio waves: 300 000 000 m/s.
+
+Q: A mosquito beats its wings 600 times a second. How many beats does it make in one minute?
+A: 36000
+Why: 600 × 60.
+
+Q: A pendulum needs 1.6 s from the left side to the right side. What is its period, in s?
+A: 3.2 s
+Why: There and back.
+
+Q: What travels round when a stadium makes a wave?
+a) the people
+b) the movement
+c) the seats
+A: b
+Why: Everybody stays in place.
+
+Q: A spring is pushed and pulled along its length. What kind of wave runs through it?
+a) a longitudinal wave
+b) a transverse wave
+c) no wave
+A: a
+Why: The parts of the spring move along the way.
+
+Q: In 10 s, 5 waves reach the shore. Each is 8 m long. How fast are they, in m/s?
+A: 4 m/s
+Why: 0.5 Hz × 8 m.
+
+Q: A radio station sends with a wavelength of 3 m. What is its frequency, in MHz?
+A: 100 MHz
+Why: 300 000 000 ÷ 3 = 100 000 000 Hz.
+
+Q: Three whole waves are 12 m long together. What is the wavelength, in m?
+A: 4 m
+Why: 12 ÷ 3.
+
+Q: Why does a wave that comes at a slant into shallow water change direction?
+a) The wind turns it
+b) Its one end gets slower earlier than the other
+c) The water is warmer there
+A: b
+Why: Like a row of soldiers in the mud.
+
+Q: Why can you hear somebody behind the corner of a house without seeing them?
+a) Sound is faster than light
+b) Light is too heavy
+c) Sound has long waves that spread out round the corner
+A: c
+Why: Light has waves that are far too short for it.
+
+Q: Two loudspeakers send the same note. At one place it is nearly silent. What is happening there?
+a) Crest and trough meet
+b) The speakers are broken
+c) There is no air
+A: a
+Why: The two waves cancel out.
+
+Q: A wave of 20 Hz has a wavelength of 3 m. It enters another material and has 2 m there. What is its speed there, in m/s?
+A: 40 m/s
+Why: The frequency stays 20 Hz: 20 × 2.
+
+Q: Which kind of wave can take a picture of a broken bone?
+a) infrared
+b) radio waves
+c) X-rays
+A: c
+Why: They go through flesh, but hardly through bone.
+[/quiz]
+[assignment]
+Instructions: Formula, numbers, unit. Total: 40 marks.
+
+Q: Draw a transverse wave with two whole waves, a wavelength of 6 cm and an amplitude of 2 cm. Mark crest, trough, wavelength and amplitude. [9]
+Paper: grid
+A: Two whole waves in 12 cm (2), 2 cm above and below the middle line (2), smooth shape (1). Crest, trough, wavelength and amplitude marked rightly (4).
+
+Q: A fisherman counts 12 waves in one minute that pass the front of his canoe. The distance from crest to crest is 15 m. Find the frequency, the period and the speed. How long do the waves need for 600 m? [8]
+A: f = 12 ÷ 60 = 0.2 Hz (2). T = 5 s (2). v = 0.2 × 15 = 3 m/s (2). 600 ÷ 3 = 200 s (2).
+
+Q: Compare transverse and longitudinal waves in a table: how the particles move, what they look like, two examples, does it need a material? [8]
+A: Across against along (2). Crests and troughs against compressions and rarefactions (2). Two right examples of each (2). Light needs none, sound and water waves do (2).
+
+Q: Draw what happens to straight water waves at a wide gap and at a narrow gap. What is this called, and what does it have to do with hearing round a corner? [8]
+Paper: blank
+A: Wide gap: nearly straight on, only the edges bend (2). Narrow gap: half circles (2). Diffraction (1). Sound has wavelengths of about a metre, like a door, and spreads out; light does not (3).
+
+Q: Look for four waves or oscillations **in your home or village**. Say for each what shakes, whether it is a wave, and of which kind. [7]
+A: Four good examples, for example a drum, water in a bucket, a voice, a swing, light (4). What shakes and right kind for them (3).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 36 marks.
+
+Q: A wave was made on a long rope at different frequencies, and the wavelength was measured:
+
+| f (Hz) | 1 | 2 | 4 | 5 | 8 |
+| λ (m) | 4.0 | 2.0 | 1.0 | 0.8 | 0.5 |
+
+a) Work out f × λ for each pair. b) What do you conclude? c) Draw a graph of λ against f. d) Read off λ for 3 Hz, and check by calculating. e) Name one difficulty in this measurement. [17]
+Paper: grid
+A: a) Always 4.0 (3). b) The speed of the wave on the rope is always 4.0 m/s, and λ is inversely proportional to f (3). c) Axes with units (2), points (2), smooth falling curve (2). d) About 1.3 m (1); 4.0 ÷ 3 = 1.33 m (2). e) For example the rope moves too fast to measure; take a photo or ask several helpers (2).
+
+Q: You have a tray with water, a ruler, blocks and a flat tile. Describe how you show a) reflection, b) refraction, c) diffraction. Say each time what one sees. [12]
+A: a) Block at a slant, waves come back at an equal angle (4). b) Tile under the water, waves get closer together and change direction (4). c) Two blocks with a narrow gap, half circles behind it (4).
+
+Q: A pendulum makes 20 oscillations in 36 s, 35 s and 37 s. Find the mean, the period and the frequency, and say why one times 20. [7]
+A: Mean 36 s (1). T = 1.8 s (2). f = 1 ÷ 1.8 = 0.56 Hz (2). The error of the thumb is shared by 20 (2).
+[/practical questions]

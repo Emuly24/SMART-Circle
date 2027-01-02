@@ -1,0 +1,495 @@
+Title: What does the light cost? Electrical energy and power
+Topic: Electric Circuit, Energy and Power
+Summary: Why do ESCOM units run out so fast, and which thing in the house eats them? We calculate power with P = VI, turn watts and hours into kwacha, choose the right fuse, and learn what the three wires in a plug do for your life.
+Objectives:
+- Calculate electrical power with P = VI, P = I^2R and P = V^2 ÷ R
+- Calculate electrical energy in joules and in kilowatt-hours, and its cost
+- Explain what live, neutral and earth wires do
+- Choose the right fuse, and explain fuse and circuit breaker
+- Give rules for using electricity safely and sparingly
+===
+# Why this matters to you
+On Friday your mother buys units for the meter. On Monday evening it beeps: nearly empty. "Somebody leaves the light on all the time!" she says. Everybody looks at you.
+
+But was it the light? An LED lamp may shine the **whole night**, and needs less than the hot plate needs in **five minutes**. If you can work that out, you can save your family real money. And perhaps you will be found innocent.
+
+There is a second reason, and it is more serious. In many houses in our townships wires are joined with bare hands and plastic bags. A kettle with a broken wire inside looks exactly like a good one. The person who touches it notices the difference only once. Three thin wires, one brown, one blue, one striped green and yellow, decide whether the kettle only stops working, or whether it kills. You should know which one does what.
+
+So this lesson saves two things: **money** and **lives**. And it needs only one multiplication.
+[picture: pow-meter | Who has eaten the units? Not the one whom everybody suspects. | A prepaid meter with a low number; a lamp that is suspected and a hot plate that hides behind a door]
+# Before we start
+## What is this topic about?
+> Imagine: a tap over a bucket. How fast does the water run? That is the **power**. How long is it open? That is the **time**. How much is in the bucket in the end? That is the **energy**, and that is what you pay for. A wide-open tap for a minute may give more than one that drips the whole night. Nobody pays for the tap. You pay for the bucket.
+
+## What you need from before
+- V = I × R: push, flow, narrowness.
+- Power = energy ÷ time, in watts.
+- In a house all is joined in parallel, and everything gets 230 V.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| power | how fast energy is used; watt, W |
+| kilowatt-hour (kWh) | 1 000 W for one hour: one **unit** |
+| live wire | brings the voltage; brown; **dangerous** |
+| neutral wire | the way back; blue |
+| earth wire | the emergency exit into the ground; green and yellow |
+| fuse | a thin wire that melts when too much flows |
+| circuit breaker | a switch that jumps off by itself |
+| short circuit | the current finds a short cut without resistance |
+# 1. Electrical power
+Each coulomb brings V joules. In each second come I coulombs. So in each second come V × I joules:
+= P = V x I
+Power in **watts** = volts × amperes.
+
+> Example: A heater takes 5 A at 230 V. P = 230 × 5 = **1 150 W**.
+
+> Example: How large is the current in a 60 W lamp at 240 V? I = P ÷ V = 60 ÷ 240 = **0.25 A**.
+
+If one puts V = I × R into it, one gets two more forms:
+= P = I^2 x R
+= P = frac{V^2}{R}
+Take the one in which you know both letters.
+[picture: pow-row | The small ones make light and sound. The large ones make heat. | A row of household things with their power: phone charger 10 W, LED lamp 10 W, radio 15 W, television 80 W, fridge 150 W, iron 1000 W, hot plate 1500 W, kettle 2000 W]
+Do you see the secret? Everything that makes **heat** eats much. Everything that makes light, sound and pictures eats little.
+
+> Careful: P = I^2R says: **twice** the current makes **four times** the heat in the wire. This is why overloaded leads get hot so suddenly.
+
+**ESCOM's trick:** over the long lines one sends electricity with 132 000 V or more. For the same power the current is then very small, and so is the lost heat (I^2R). Near the houses a transformer brings it down to 230 V.
+
+> Think of: 1 000 bags of maize are to go to Blantyre. You can send 1 000 bicycles with one bag each: the road is jammed, and much is lost on the way. Or 2 lorries with 500 each. High voltage is a full lorry: few on the road, but each is loaded to the top.
+
+> Stop and think: a phone charger gives 5 V and 2 A. What is its power?
+Answer: 5 × 2 = **10 W**. 200 of them are as much as one kettle.
+[exercise]
+Q: A hair dryer takes 4 A at 230 V. What is its power, in W?
+A: 920 W
+Why: 230 × 4.
+
+Q: What current does a 12 V car lamp of 48 W take, in A?
+A: 4 A
+Why: 48 ÷ 12.
+
+Q: 3 A flow through a wire of 2 Ω. How much power becomes heat, in W?
+A: 18 W
+Why: 9 × 2.
+
+Q: Which of these has the greatest power?
+a) a radio
+b) a kettle
+c) an LED lamp
+A: b
+Why: It makes heat.
+[/exercise]
+# 2. Energy, units, and money
+**Energy = power × time.** In physics one counts in joules:
+= E = P x t
+with t in **seconds**. But a joule is far too small for a bill. A kettle uses a million of them for some cups of tea! So ESCOM counts in **units**:
+= 1 unit = 1 kilowatt-hour (kWh)
+= units = power in kW x time in hours
+= cost = units x price of one unit
+One unit is 1 000 W × 3 600 s = **3 600 000 J**.
+[picture: pow-unit | The same unit: one hour of ironing, or one hundred hours of light. | One unit in the middle; arrows to: iron 1 hour, hot plate 40 minutes, television 12 hours, LED lamp 100 hours]
+> Example: An iron of 1 000 W runs for 3 hours. One unit costs K200.
+1. Into kW: 1 000 ÷ 1 000 = **1 kW**
+2. Units: 1 × 3 = **3**
+3. Cost: 3 × 200 = **K600**
+
+> Example: An LED lamp of 10 W shines for 10 hours each night, for 30 nights.
+1. 10 W = **0.01 kW**
+2. Hours: 10 × 30 = 300
+3. Units: 0.01 × 300 = **3**
+4. Cost: **K600** in the whole month. As much as three hours of ironing!
+
+**Who eats the units?** Make a list for one day:
+| Thing | Power | Hours | Units |
+| 4 LED lamps | 0.04 kW | 5 | 0.2 |
+| television | 0.08 kW | 5 | 0.4 |
+| fridge (runs about a third of the time) | 0.15 kW | 8 | 1.2 |
+| hot plate | 1.5 kW | 2 | **3.0** |
+Together 4.8 units, and more than 60 % of it is the hot plate. The light is innocent!
+
+> Imagine: a family at table. The smallest child asks for a second spoonful ten times a day, and everybody grumbles. The big brother comes once, and eats the whole pot. The LED is the child. The hot plate is the brother.
+
+> Try it: a kettle of 2 000 W needs 6 minutes for a litre of water. How many units is that?
+Answer: 6 minutes = 0.1 hours. 2 × 0.1 = **0.2 units**. So boil only as much water as you need!
+[exercise]
+Q: How many units does a 2 kW cooker use in 3 hours?
+A: 6
+Why: 2 × 3.
+
+Q: A television of 100 W runs for 5 hours. How many units is that?
+A: 0.5
+Why: 0.1 × 5.
+
+Q: 12 units were used. One costs K200. What is the cost, in kwacha?
+A: 2400
+Why: 12 × 200.
+
+Q: How many joules does a 40 W lamp use in 5 minutes?
+A: 12000 J
+Why: 40 × 300.
+[/exercise]
+# 3. Three wires and a plug
+In the wall there are three wires, and each has its own colour all over the world (nearly):
+| Wire | Colour | Job |
+| **live (L)** | brown (old: red) | brings 230 V. Switch and fuse sit **here** |
+| **neutral (N)** | blue (old: black) | the way back, about 0 V |
+| **earth (E)** | green and yellow | normally carries **nothing**; it is for the emergency |
+In the plug, seen from inside with the large pin on top: **earth at the top, live on the right, neutral on the left**. B**r**own: **r**ight. B**l**ue: **l**eft.
+[picture: pow-plug | Brown right. Blue left. Green-yellow on top. | An open three-pin plug: earth on top green-yellow, live on the right brown with the fuse, neutral on the left blue, and the cord grip below]
+**What the earth wire does:** in an iron the live wire comes loose and touches the metal case. Now the case is **live**. You touch it:
+- **Without earth:** the current goes through **you** into the ground. It can kill.
+- **With earth:** the current takes the easy road through the thick earth wire. It is so large that the **fuse melts** at once. The iron is dead, and you are alive.
+[picture: pow-earth | Without earth the current goes through you. With earth it takes the emergency exit. | Two people touch an iron with a broken wire: left without earth, the red arrow goes through the person; right the arrow goes down the earth wire and the fuse has melted]
+Things with a **plastic** case need no earth wire (*double insulation*, sign: a square in a square).
+
+**Why does the switch sit in the live wire?** If it were in the neutral, the lamp would be off, but the holder would still have 230 V. And then somebody changes the bulb ...
+
+> Think of: a flooded house with a strong river at the front door. The earth wire is a wide ditch beside the house. Normally it is dry, and people ask what it is good for. On the day when the dam breaks, the water runs through the ditch and not through the bedroom.
+
+> Stop and think: somebody breaks off the large top pin of a plug so that it fits into an old socket. The iron works. So is everything all right?
+Answer: **No!** It works, but the emergency exit is closed. On the day when a wire comes loose, the current goes through the person.
+[exercise]
+Q: What colour is the live wire?
+a) brown
+b) blue
+c) green and yellow
+A: a
+Why: Brown, on the right.
+
+Q: How much current flows in the earth wire when everything is in order?
+a) 13 A
+b) half of it
+c) none
+A: c
+Why: It is only for the emergency.
+
+Q: Where must the switch of a lamp be?
+a) in the earth wire
+b) in the live wire
+c) in the neutral wire
+A: b
+Why: So that the holder has no voltage when it is off.
+[/exercise]
+# 4. Fuse and circuit breaker: the weakest link
+A **fuse** is a short thin wire in a little tube. It lets the normal current through. If too much flows, it gets hot and **melts**: the circuit is open. It gives its life for the wires in the wall.
+
+**Which fuse?** Only a **little larger** than the normal current.
+> Example: An iron of 1 000 W at 230 V.
+1. I = 1 000 ÷ 230 = **4.3 A**
+2. There are 1 A, 3 A, 5 A, 10 A, 13 A. Take **5 A**.
+- 3 A? It would melt at once, although nothing is wrong.
+- 13 A? It would let three times too much through before it melts. By then the lead is burning.
+[picture: pow-fuse | Too small: always out. Too large: no protection. Just above is right. | Three fuses for a current of 4.3 A: 3 A melted, 13 A with a burning lead, 5 A with a tick]
+**Circuit breaker:** a switch with a small electromagnet. When the current gets too large, it snaps off. One removes the fault and switches it on again. It is faster than a fuse, and need not be replaced.
+
+**What causes too much current?**
+- **Short circuit:** live and neutral touch. Nearly no resistance: hundreds of amperes.
+- **Overload:** too many things on one lead.
+- **Water** where it should not be.
+
+> Careful: Never mend a fuse with a thick wire, silver paper or a nail. And **first** look for the reason why it has melted!
+
+> Imagine: a dam with a small gate that breaks first when the flood comes. It is annoying to repair the gate. But if somebody walls it up with concrete because it "always breaks", then next time the whole dam breaks.
+
+> Try it: a television takes 0.35 A. You have fuses of 1 A, 5 A and 13 A. Which one?
+Answer: **1 A**: a little above the normal current.
+[exercise]
+Q: A kettle of 2 300 W is on 230 V. What current does it take, in A?
+A: 10 A
+Why: 2 300 ÷ 230.
+
+Q: Which fuse fits it best?
+a) 5 A
+b) 10 A exactly
+c) 13 A
+A: c
+Why: A little more than 10 A.
+
+Q: What is the advantage of a circuit breaker?
+a) One can switch it on again
+b) It needs no current
+c) It never switches off
+A: a
+Why: A fuse must be replaced.
+[/exercise]
+# 5. Safe and sparing
+**Ten rules for life:**
+1. Never touch plugs, switches or wires with **wet hands**.
+2. Pull at the **plug**, and never at the lead.
+3. Mend bare wires **at once**, or throw them away. Plastic bags are no insulation.
+4. Not too many things on one socket.
+5. Switch off at the main switch before you change a lamp or a fuse.
+6. No radio or charger near water or in the bathroom.
+7. Nothing into the holes of a socket: no nails, no wires. Cover them if there are small children.
+8. Never touch a **fallen power line**. Stay at least ten steps away, and call ESCOM.
+9. No washing on power lines, no kites, no climbing up poles.
+10. Somebody gets a shock? **Do not touch the person!** First switch off, or push the wire away with a dry stick. Then call for help.
+[picture: pow-shock | First off. Then help. Never touch the person before that. | A person lies beside a wire; a helper switches off the main switch; another one pushes the wire away with a dry stick, standing on a dry board]
+**Ten ways to save** (the best first): a lid on the pot; soak beans overnight; iron once a week and not each day; only as much water in the kettle as needed; LED lamps; fridge not beside the stove; switch off what nobody uses.
+
+**Four lamps, one light:**
+| Lamp | Power for the same light | Units in 1 000 h |
+| old bulb | 60 W | 60 |
+| energy saver | 13 W | 13 |
+| LED | 8 W | 8 |
+An LED saves 52 units in 1 000 hours. At K200 that is K10 400 for one single lamp!
+
+## Slowly, once more: a whole evening's bill
+Let us do it together, as you could do it at home tonight. Take a sheet with four columns: *thing, power, hours, units*.
+
+**First** the kettle. Look underneath: there is a small plate with "2000 W". Divide by 1 000: 2 kW. It ran three times for 6 minutes: 18 minutes. **Careful, now hours are needed:** 18 ÷ 60 = 0.3 hours. So 2 × 0.3 = 0.6 units.
+
+**Then** the three lamps, 10 W each, from six to ten. Together 30 W = 0.03 kW. 4 hours. 0.03 × 4 = 0.12 units.
+
+**The iron:** 1 000 W = 1 kW, half an hour: 0.5 units.
+
+**Add up:** 0.6 + 0.12 + 0.5 = 1.22 units. Times K200: **K244**. And which of them would you shorten first? Certainly not the light for studying.
+
+> Real life: Whoever buys electricity for K2 000 gets a number of 20 figures for the meter. Behind this number are units, and not hours or days. If you know that your house needs 4 units a day, you know on the day of buying when it will beep, and nobody has to sit in the dark before an exam.
+
+> Stop and think: your neighbour lies on the ground and holds a lead in the hand. What do you do first?
+Answer: **Do not touch them!** Main switch off, or plug out. Only then help, and call for help.
+[exercise]
+Q: What do you do first when somebody is hanging on a live wire?
+a) pull the person away by the hand
+b) switch off the electricity
+c) pour water on the wire
+A: b
+Why: Otherwise you hang on it too.
+
+Q: Six bulbs of 60 W are replaced by LEDs of 10 W. How many units are saved in 200 hours?
+A: 60
+Why: 300 W = 0.3 kW, times 200.
+
+Q: What saves most in a kitchen with a hot plate?
+a) a lid on the pot and soaked beans
+b) a darker lamp
+c) a smaller clock
+A: a
+Why: The hot plate eats the most.
+[/exercise]
+# Practical: How much power has a lamp, and how much has the house?
+## What you want to find out
+The power of a small lamp, by measuring V and I. And which thing at home uses the most units.
+## Keep safe
+Measure only on **cells**, at most 12 V. At home you only **read**: the plate under the thing and the meter. Nothing is opened, and no meter is held into a socket.
+## What you need
+- two to four cells, a switch, a small lamp, a rheostat, ammeter, voltmeter
+- pencil and paper; at home the meter of the house or of a shop
+
+**No laboratory?** Do only the second part. If there is no electricity at home, ask at a shop, a maize mill or the school, and copy the plates with V, A and W.
+## What you do
+1. Build the ring: cells, switch, rheostat, ammeter, lamp. Put the voltmeter across the lamp.
+2. Read V and I at five different brightnesses.
+3. Work out P = V × I and R = V ÷ I each time.
+4. **At home:** write down the meter reading. Switch on **only** one large thing (for example the iron) for exactly 15 minutes. Read again.
+5. Times four gives the units in an hour, and that is the power in kW. Compare with the plate.
+6. Make the list for one day, and find the great eater.
+[picture: pow-practical | Measure V and I, and multiply. | A circuit with cells, switch, rheostat, ammeter and lamp with a voltmeter across it; beside it the plate of an iron with 230 V, 1000 W]
+## What you write down
+| V (V) | I (A) | P (W) | R (Ω) | How bright? |
+| 1.0 | 0.12 | 0.12 | 8.3 | glows red |
+| 2.0 | 0.19 | 0.38 | 10.5 | yellow |
+| 3.0 | 0.24 | 0.72 | 12.5 | white |
+| 4.0 | 0.28 | 1.12 | 14.3 | very bright |
+## What it tells you
+- Twice the voltage gives **three** times the power here (from 2 V to 4 V: 0.38 to 1.12 W). Not four times, for the hot wire resists more.
+- At home: the things that make heat use most.
+## What can go wrong
+- The lamp gets more volts than are printed on it: it burns out.
+- At home something else was still running (the fridge!).
+- Minutes are not changed into hours.
+- Ammeter and voltmeter are mixed up.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| 60 W × 5 h = 300 units | **0.06 kW** × 5 h = 0.3 units | first into kW |
+| kW per hour | kW **×** hours | units are a product |
+| 6 minutes = 0.6 h | 6 ÷ 60 = **0.1** h | an hour has 60 minutes |
+| a larger fuse is safer | only a little above the normal current | otherwise it does not protect |
+| the earth wire brings the current | only in an emergency | normally nothing flows |
+| the lamp is off, so the holder is safe | only if the switch is in the **live** wire | main switch off |
+# Where you will meet it
+- **Each month:** the units and the money.
+- **When buying:** read the plate before you pay.
+- **With solar panels:** how many watts, for how many hours?
+- **Next:** magnetism and electromagnets; in Form 4 generators and transformers.
+# In short
+- P = V × I = I^2R = V^2 ÷ R.
+- Units = kW × hours. Cost = units × price.
+- Brown live, right. Blue neutral, left. Green-yellow earth, top.
+- Fuse: a little above the normal current, in the live wire.
+- Heat eats much, light eats little.
+- Shock: first off, then help.
+
+Now look for the plate on one thing at home and tell your family what one hour of it costs.
+[end exercise]
+Q: A cooker takes 8 A at 230 V. What is its power, in W?
+A: 1840 W
+Why: 230 × 8.
+
+Q: An iron of 1 000 W is used for 2 hours. How many units is that?
+A: 2
+Why: 1 kW × 2 h.
+
+Q: One unit costs K150. What do 20 units cost, in kwacha?
+A: 3000
+Why: 20 × 150.
+
+Q: Which wire is green and yellow?
+a) neutral
+b) live
+c) earth
+A: c
+Why: The emergency exit.
+
+Q: A heater has 2 000 W. Which current flows at 250 V, in A?
+A: 8 A
+Why: 2 000 ÷ 250.
+
+Q: Which fuse fits a thing that takes 2.2 A?
+a) 3 A
+b) 1 A
+c) 13 A
+A: a
+Why: A little above the normal current.
+
+Q: What is measured in kilowatt-hours?
+a) power
+b) energy
+c) voltage
+A: b
+Why: Power times time.
+
+Q: How many joules is one unit?
+a) 1 000
+b) 3 600
+c) 3 600 000
+A: c
+Why: 1 000 W × 3 600 s.
+
+Q: 4 A flow through 5 Ω. How much power becomes heat, in W?
+A: 80 W
+Why: 16 × 5.
+
+Q: Why does one not touch a person who is getting a shock?
+a) The current would also go through you
+b) The person is too hot
+c) It is not polite
+A: a
+Why: First switch off.
+
+Q: A lamp of 20 W shines for 50 hours. How many units is that?
+A: 1
+Why: 0.02 × 50.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. One unit costs K200.
+
+Q: A solar panel gives 18 V and 5 A. What is its power, in W?
+A: 90 W
+Why: 18 × 5.
+
+Q: A heating wire has 50 Ω and is on 200 V. What is its power, in W?
+A: 800 W
+Why: 40 000 ÷ 50.
+
+Q: The current in a lead is doubled. The heat in it becomes …
+a) twice as much
+b) four times as much
+c) the same
+A: b
+Why: P = I^2R.
+
+Q: Why are long lines run with a very high voltage?
+a) Then the current and the lost heat are small
+b) Birds stay away
+c) The wires become cooler in the rain
+A: a
+Why: The same power with little current.
+
+Q: A maize mill of 15 kW runs for 4 hours. What does it cost, in kwacha?
+A: 12000
+Why: 60 units × 200.
+
+Q: A microwave oven of 1 200 W runs for 10 minutes. How many units is that?
+A: 0.2
+Why: 1.2 × 1/6.
+
+Q: With one unit, how many hours can a 50 W television run?
+A: 20
+Why: 1 ÷ 0.05.
+
+Q: The live wire in a metal kettle has come loose. What saves the person who touches it?
+a) the colour of the kettle
+b) the neutral wire
+c) the earth wire together with the fuse
+A: c
+Why: A large current flows to earth and melts the fuse.
+
+Q: Somebody puts a 13 A fuse into the plug of a radio that takes 0.1 A. What is wrong?
+a) The radio gets too much voltage
+b) The fuse melts at once
+c) In a fault the lead could burn before the fuse melts
+A: c
+Why: The fuse no longer protects the thin lead.
+
+Q: Which is a short circuit?
+a) Live and neutral touch each other
+b) A very short lamp
+c) The switch is open
+A: a
+Why: Nearly no resistance, a huge current.
+
+Q: A family uses 5 units a day. For how many days do units for K7 000 last?
+A: 7
+Why: 35 units ÷ 5.
+
+Q: Why may a lamp with a plastic case have only two wires?
+a) Plastic conducts better
+b) Plastic cannot become live
+c) It has no current
+A: b
+Why: It is doubly insulated.
+[/quiz]
+[assignment]
+Instructions: One unit costs K200. Show every step. Total: 40 marks.
+
+Q: A house uses each day: 5 lamps of 10 W for 6 hours, a television of 80 W for 5 hours, a hot plate of 1 500 W for 2 hours, an iron of 1 000 W for half an hour. a) How many units for each? b) Altogether? c) Cost in 30 days? d) Where would you save first, and how? [13]
+A: a) 0.3, 0.4, 3.0 and 0.5 units (6). b) 4.2 units (1). c) 4.2 × 30 = 126 units (1), × 200 = K25 200 (2). d) At the hot plate (1), for example lids, soaking beans, a fireless cooker (2).
+
+Q: Draw an open three-pin plug, seen from inside, and label the wires with names and colours, the fuse and the cord grip. Write down what each wire does. [10]
+Paper: blank
+A: Drawing with earth on top, live right, neutral left (3), colours (3), fuse in the live wire (1). Jobs: brings the voltage, way back, emergency exit (3).
+
+Q: A kettle is marked 230 V, 1 840 W. Find its current, its resistance, and the right fuse out of 5 A, 10 A and 13 A. [6]
+A: I = 1 840 ÷ 230 = 8 A (2). R = 230 ÷ 8 = 28.75 Ω (2). 10 A, a little above 8 A (2).
+
+Q: Look **at home, at a shop or at school** for three dangers with electricity. Say what could happen, and how one makes each safe. [6]
+A: Three real dangers, for example bare wires, overloaded leads, plugs near water, broken sockets (3). A right way to make each safe (3).
+
+Q: Explain step by step how the earth wire and the fuse together save a life when the live wire touches the metal case of an iron. [5]
+A: The case becomes live (1). The earth wire has little resistance, so a very large current flows through it into the ground (2). The fuse in the live wire melts (1), and the case has no voltage any more (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 36 marks.
+
+Q: For a lamp marked "6 V" these values were measured:
+
+| V (V) | 1 | 2 | 3 | 4 | 5 | 6 |
+| I (A) | 0.16 | 0.24 | 0.30 | 0.35 | 0.39 | 0.42 |
+
+a) Draw the circuit diagram. b) Work out the power for each pair. c) Draw a graph of power against voltage. d) What is its power at 6 V? e) Work out the resistance at 1 V and at 6 V, and explain the difference. [20]
+Paper: grid
+A: a) Cells, switch, rheostat, ammeter, lamp in a ring, voltmeter across the lamp (4). b) 0.16, 0.48, 0.90, 1.40, 1.95, 2.52 W (5). c) Axes with units (2), points (2), smooth curve (1). d) 2.52 W (1). e) 6.25 Ω and 14.3 Ω (3). The hot wire resists more (2).
+
+Q: Describe how you find the power of an iron with nothing but the meter of the house and a watch. Name two precautions. [8]
+A: Switch everything else off (1). Read the meter (1). Run the iron for a measured time, for example 30 minutes (2). Read again, and take the difference in units (1). Power = units ÷ hours, in kW (2). Precaution, for example never leave the hot iron alone, or dry hands (1).
+
+Q: A learner has joined two lamps of 6 V in series to 6 V, and wonders why they shine so weakly. a) Why is this so? b) Draw how they should be joined. c) How does the total power change? [8]
+Paper: blank
+A: a) Each gets only 3 V, and little current flows through both (3). b) Two branches in parallel (3). c) It becomes larger, since each gets 6 V and its full current (2).
+[/practical questions]
