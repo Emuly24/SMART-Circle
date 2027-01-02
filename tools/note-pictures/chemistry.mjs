@@ -1,4 +1,4 @@
-import { C, pic, t, m, line, dash, arrow, rect, circ, oval, path, curve, box, tag, many } from './kit.mjs';
+import { C, pic, t, m, line, dash, arrow, rect, circ, oval, path, curve, poly, box, tag, many } from './kit.mjs';
 import * as T from './things.mjs';
 
 const ball = (x, y, r, f, s, w, o = {}) => circ(x, y, r, f, s) + m(x, y + (o.s ?? 17) * 0.35, w, { b: 1, ...o });

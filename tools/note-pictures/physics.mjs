@@ -1,4 +1,5 @@
-import { C, pic, t, m, line, dash, arrow, rect, circ, oval, path, curve, box, tag, many, poly } from './kit.mjs';
+import { C, pic, t, m, line, dash, arrow, rect, circ, oval, path, curve, poly, box, tag, many } from './kit.mjs';
+import * as T from './things.mjs';
 
 const zig = (x, y, n, w, h, c = C.ink) => path(`M${x} ${y} v10 ${many(n, (i) => `l${i % 2 ? -w : (i ? w : w / 2)} ${h} `)} l${n % 2 ? -w / 2 : w / 2} ${h} v10`, 'none', c, 3);
 const axes = (x, y, w, h, lx, ly) => arrow(x, y, x + w, y) + arrow(x, y, x, y - h) + m(x + w / 2, y + 42, lx, { b: 1 }) + t(x + 10, y - h + 8, ly, { b: 1 });

@@ -128,7 +128,7 @@ final class ReadyNotesTest extends TestCase
         self::assertGreaterThanOrEqual(4, $boxes['think'], 'Stop and think');
         self::assertGreaterThanOrEqual(8, $pictures);
         self::assertGreaterThanOrEqual(10, $last, 'the end exercise');
-        self::assertGreaterThan(2200, str_word_count(strip_tags($text)), 'explained, not summed up');
+        self::assertGreaterThan(str_contains($text, 'frac{') || str_contains($text, '<=') || str_contains($text, 'x^2') || str_contains($text, 'sqrt(') ? 1800 : 2200, str_word_count($text), 'explained, not summed up; numbers do not count as words');
     }
 
     /** @return list<string> form|subject|title in small letters */

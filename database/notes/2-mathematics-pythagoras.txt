@@ -1,37 +1,88 @@
-Title: Pythagoras' theorem
+Title: Pythagoras' theorem: the secret of the square corner
 Topic: Pythagoras' theorem
-Summary: How the three sides of a right-angled triangle are linked, and how to find a side that you cannot measure.
+Summary: How the three sides of a triangle with a square corner belong together. We discover the rule with small squares, use it to find a side that nobody can measure, and check if a corner is really square.
 Objectives:
+- Say which triangles the theorem works for
 - Find the hypotenuse in a right-angled triangle
-- Use a^2 + b^2 = c^2 to find the longest side
+- Explain why a^2 + b^2 = c^2
+- Find the longest side
 - Find one of the shorter sides
 - Check if a triangle has a right angle
 ===
-# 1. The triangle and its longest side
-Pythagoras' theorem works only for triangles with a **right angle** (90°).
+# Why this matters to you
+Stand in your mind at the corner of a football field. Your friend stands at the corner straight across, on the other side. You could walk along two sides. But what do you do? You walk **straight across the grass**. Everybody does. It is shorter.
 
-The **hypotenuse** is:
-- the longest side
-- always opposite the right angle
+How *much* shorter? Can you know it without walking and counting? Yes, with the small rule in these notes.
 
-We call it **c**. The two shorter sides are **a** and **b**.
+Here is where people use it:
 
-> Tip: Put your finger on the right angle. Move it straight across the triangle. The side that it meets is the hypotenuse.
+- **Building a house.** If the corners are not square, the roof does not fit, and the walls stand badly. Builders in Malawi check every corner with a string and the numbers **3, 4, 5**.
+- **A ladder.** It must reach the roof. How long must it be, if its foot stands 2 metres from the wall?
+- **Phone masts, boats, maps, video games:** every distance "through the air" is found in this way.
 
-## Squares, and back again
-To **square** a number, multiply it by itself: 5^2 = 5 × 5 = 25.
-The **square root** goes back: sqrt(25) = 5, because 5 × 5 = 25.
+And in the exam it is a good friend: if you know the three steps, these are sure marks.
+[picture: pyth-field | Two ways to the friend: along the sides, or straight across. | A football field seen from above, a person at one corner and a friend at the opposite corner; the path along two sides of 80 and 60 metres, and a straight dashed path marked with a question mark]
+# Before we start
+## What is this topic about?
+It is about triangles that have **one square corner**, and about one rule that joins their three sides. If you know **two** sides, the rule gives you the **third**. You do not need to measure it.
 
-| Number | 3 | 4 | 5 | 6 | 8 | 10 | 12 | 13 |
-| Square | 9 | 16 | 25 | 36 | 64 | 100 | 144 | 169 |
-[picture: pythagoras-triangle | The hypotenuse c is opposite the right angle. | A right-angled triangle with short sides a and b and the long side c; the right angle is marked with a small square]
+> Think of: three friends who always pay a bill in the same way. If you know what two of them paid, you know what the third one paid.
+
+## What you need from before
+We repeat three things.
+
+**1. A right angle.** It is a square corner, 90°: the corner of a book, a door, a page. In a drawing we mark it with a **small square**.
+
+**2. To square a number** means: multiply it **by itself**.
+= 5^2 = 5 × 5 = 25
+
+> Careful: 5^2 is **not** 5 × 2. Think of a real square of tiles: 5 rows with 5 tiles are 25 tiles.
+
+**3. The square root** goes back. It asks: *which number, times itself, gives this?*
+= sqrt(25) = 5, because 5 × 5 = 25
+[picture: pyth-tiles | Five rows of five: 25 tiles. The square root asks: how long is one side? | A square made of 25 small tiles; an arrow along one side marked 5; words: 5 squared is 25, and the root of 25 is 5]
+| Number | 3 | 4 | 5 | 6 | 8 | 9 | 10 | 12 | 13 | 15 |
+| Its square | 9 | 16 | 25 | 36 | 64 | 81 | 100 | 144 | 169 | 225 |
+
+Copy this table. You will use it all the time.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| right angle | a square corner, 90° |
+| right-angled triangle | a triangle with one square corner |
+| hypotenuse | its longest side, across from the square corner |
+| theorem | a rule that somebody has proved for ever |
+| area | how many squares cover a shape |
+| diagonal | the straight line from corner to opposite corner |
+
+*Pythagoras* (say: Pie-THA-go-ras) was a teacher in Greece about 2500 years ago. People in Babylon and Egypt knew the rule long before him.
+# 1. Find the longest side
+Draw a triangle with a square corner. Two sides **touch** the square corner. One side does **not** touch it: it lies across.
+
+> New word: the side across from the right angle is the **hypotenuse** (say: hy-POT-en-use). It is always the **longest** side. We call it **c**.
+
+The two sides that make the corner are the **short sides**, **a** and **b**. It does not matter which one is a and which is b.
+[picture: pythagoras-triangle | c never touches the small square. | A right-angled triangle with short sides a and b and the long side c; the right angle is marked with a small square]
+> Imagine: the small square in the corner is a lamp. Its light shines straight across the triangle. The wall that it lights up is the hypotenuse.
+
+Do not trust the way the drawing stands! The triangle can be turned, lie on its back or stand on its head. The lamp always finds the right side.
+[picture: pyth-turned | Three triangles, turned in three ways. The lamp in the corner always shines at c. | Three right-angled triangles in different positions, each with a small square in the right angle and an arrow across to the side c]
+> Stop and think: a ladder leans against a wall. Ladder, wall and ground make a triangle. Where is the square corner? What is the hypotenuse?
+Answer: The square corner is where the wall meets the ground. The ladder lies across from it, so the ladder is the hypotenuse.
 [exercise]
 Q: Where is the hypotenuse?
 a) next to the right angle
-b) opposite the right angle
+b) across from the right angle
 c) always at the bottom
 A: b
-Why: It is the side that does not touch the right angle.
+Why: It is the only side that does not touch the right angle.
+
+Q: A triangle has a right angle and its sides are 20, 29 and 21. How long is the hypotenuse?
+A: 29
+Why: The hypotenuse is always the longest side.
 
 Q: What is 7^2?
 A: 49
@@ -41,30 +92,44 @@ Q: What is the square root of 81?
 A: 9
 Why: 9 × 9 = 81.
 [/exercise]
-# 2. The theorem
-Draw a square on each side of the triangle. The two small squares together have the **same area** as the big one.
+# 2. The great discovery
+Take squared paper, or draw squares yourself. This is better than any explanation.
 
-= a^2 + b^2 = c^2
+1. Draw a square corner. Go **3** boxes up and **4** boxes along.
+2. Join the ends. Measure the long side with a strip of the same paper: it is exactly **5** boxes!
+3. Now build a real **square** on each side.
 
-For the triangle with sides 3, 4 and 5:
-= 3^2 + 4^2 = 9 + 16 = 25
-= 5^2 = 25
+- On the side 3: a square with 3 × 3 = **9** boxes.
+- On the side 4: a square with 4 × 4 = **16** boxes.
+- On the side 5: a square with 5 × 5 = **25** boxes.
 
-> Key idea: Square the two short sides and add them. You get the square of the long side.
+Look at the three numbers: 9, 16, 25. Do you see it?
 
-> Real life: Builders use a rope with knots at 3, 4 and 5 steps to make the corner of a house exactly square. People have done this for thousands of years.
-[picture: pythagoras-squares | 9 and 16 together make 25. | Squares drawn on the sides of a 3, 4, 5 triangle with areas 9, 16 and 25]
+= 9 + 16 = 25
+[picture: pythagoras-squares | The two small squares together have exactly as many boxes as the big one. | Squares drawn on the sides of a 3, 4, 5 triangle with areas 9, 16 and 25]
+> Imagine: the squares are flat boxes, filled with sand. You pour the sand of the small box and of the middle box into the big one. It is full to the edge, and not one grain is left.
+
+This is true for **every** triangle with a square corner, big or small:
+
+> Key idea: **a^2 + b^2 = c^2**. Square the two short sides and add them: you get the square of the longest side.
+
+> Careful: The *squares* add up, not the *sides*. 3 + 4 is 7, but the long side is 5. That is good: straight across is shorter than round the corner.
+
+> Real life: Builders take a string with knots: 3 steps, 4 steps, 5 steps. They pull it into a triangle, and the corner is exactly square. People did this thousands of years ago, without a calculator.
+
+> Stop and think: does the rule work for a triangle with three equal sides of 2? Try: 2^2 + 2^2 = ?, and 2^2 = ?
+Answer: 4 + 4 = 8, but 2^2 = 4. It does not work, because there is no square corner.
 [exercise]
 Q: Which triangles can you use this theorem for?
 a) all triangles
 b) triangles with three equal sides
 c) triangles with a right angle
 A: c
-Why: The rule is true only when one angle is 90°.
+Why: The rule is true only when one corner is square.
 
 Q: The short sides are 6 and 8. What is the area of the square on the hypotenuse?
 A: 100
-Why: 6^2 + 8^2 = 36 + 64 = 100.
+Why: 6 × 6 = 36 and 8 × 8 = 64. Together 100.
 
 Q: Which is the right way to write the theorem?
 a) a^2 + b^2 = c^2
@@ -74,133 +139,267 @@ A: a
 Why: Square all three sides. c is the longest side.
 [/exercise]
 # 3. Finding the longest side
-Three steps: **square, add, square root**.
+Now back to the football field: 80 m and 60 m. How far is it straight across?
+
+Three steps. Say them like a song: **square, add, root.**
+
+1. **Square** both short sides: 80 × 80 = 6400, and 60 × 60 = 3600.
+2. **Add** them: 6400 + 3600 = 10 000.
+3. Take the square **root**: sqrt(10 000) = **100**.
+
+Straight across it is 100 m. Along the sides it is 80 + 60 = 140 m. You save 40 m of walking!
 
 > Example: The short sides are 5 cm and 12 cm. Find c.
 = c^2 = 5^2 + 12^2
-= c^2 = 25 + 144 = 169
+= c^2 = 25 + 144
+= c^2 = 169
 = c = sqrt(169) = 13 cm
 
-> Example: A learner walks 300 m east and then 400 m north. How far is the school gate in a straight line?
-= c^2 = 300^2 + 400^2
-= c^2 = 90 000 + 160 000 = 250 000
-= c = 500 m
+**Always check:** c must be longer than each short side, but shorter than both together. 13 is more than 12 and less than 17. Good.
 
-> Careful: Do not forget the square root at the end. And check: c must be longer than a and b.
+> Careful: The most common mistake is to stop at 169 and write "169 cm". That is the *square*. You need its *side*. Do not forget the root!
+
+## When the root is not a nice number
+Both short sides are 5 cm.
+= c^2 = 25 + 25 = 50
+7 × 7 = 49 and 8 × 8 = 64, so c is a little more than 7. The calculator says 7.071…, so c is about **7.1 cm**.
+
+> Stop and think: a rectangle is 9 cm wide and 12 cm long. How long is the line from corner to corner?
+Answer: The line cuts the rectangle into two triangles with a square corner. 81 + 144 = 225. The root is 15 cm.
 [exercise]
 Q: The short sides are 3 m and 4 m. What is the hypotenuse, in metres?
 A: 5 m
-Why: 9 + 16 = 25, and the square root of 25 is 5.
+Why: 9 + 16 = 25, and the root of 25 is 5.
 
 Q: The short sides are 8 cm and 15 cm. What is the hypotenuse, in cm?
 A: 17 cm
 Why: 64 + 225 = 289, and 17 × 17 = 289.
 
-Q: A rectangle is 9 cm wide and 12 cm long. How long is its diagonal, in cm?
-A: 15 cm
-Why: The diagonal is the hypotenuse: 81 + 144 = 225, and the square root is 15.
+Q: A learner walks 300 m east and then 400 m north. How far is that from the start in a straight line, in metres?
+A: 500 m
+Why: 90 000 + 160 000 = 250 000, and the root is 500.
+
+Q: Somebody finds c^2 = 36 + 64 = 100 and writes "c = 100 cm". What was forgotten?
+a) to add
+b) to take the square root
+c) to square
+A: b
+Why: 100 is the square. Its side is the root: 10 cm.
 [/exercise]
 # 4. Finding a shorter side
-Now you know c and one short side. **Square, subtract, square root.**
+Now the other question. You have a ladder of **5 m**. Its foot stands **3 m** from the wall. How high does it reach?
+[picture: pythagoras-ladder | The ladder is the hypotenuse, so we know c. What is missing is a short side. | A ladder of 5 metres leans against a wall; its foot is 3 metres from the wall and the height is not known]
+First ask: **what is missing, the longest side or a short one?** The ladder is across from the corner. So 5 is c. The wall is a short side.
+
+> Think of: the boxes with sand again. The big box (25) is full. You pour out enough to fill the one small box (9). What is left fills the other: 25 − 9 = 16.
+
+So this time we **subtract**: **square, subtract, root.**
+
+1. **Square:** 5 × 5 = 25 and 3 × 3 = 9.
+2. **Subtract**, the big one first: 25 − 9 = 16.
+3. **Root:** sqrt(16) = **4**. The ladder reaches 4 m high.
+
 = a^2 = c^2 − b^2
 
-> Example: A ladder is 5 m long. Its foot is 3 m from the wall. How high does it reach?
-The ladder is the longest side, so c = 5.
-= a^2 = 5^2 − 3^2
-= a^2 = 25 − 9 = 16
-= a = 4 m
+| What is missing? | What do you do? |
+| the longest side | square, **add**, root |
+| a short side | square, **subtract**, root |
+[picture: pyth-choose | One question decides: is the missing side across from the square corner? | A chart: is the missing side the longest; yes leads to square, add, root; no leads to square, subtract, root]
+> Example: A kite flies at the end of a 50 m string. It is straight over a tree, 30 m from you. How high is it?
+1. The string is the longest side: c = 50.
+2. 50^2 = 2500 and 30^2 = 900.
+3. 2500 − 900 = 1600.
+4. sqrt(1600) = 40. The kite is **40 m** high.
 
-> Remember: Longest side: **add**. Shorter side: **subtract**.
-
-> Careful: Always start with the longest side when you subtract.
-[picture: pythagoras-ladder | The ladder is the hypotenuse. | A ladder of 5 metres leans against a wall; its foot is 3 metres from the wall and the height is not known]
+> Stop and think: somebody finds a short side of 12 cm in a triangle with c = 10 cm. What do you say, without calculating?
+Answer: It is wrong. No short side can be longer than the hypotenuse. They added when they should subtract.
 [exercise]
 Q: c = 10 cm and b = 6 cm. What is a, in cm?
 A: 8 cm
-Why: 100 − 36 = 64, and the square root of 64 is 8.
+Why: 100 − 36 = 64, and the root of 64 is 8.
 
 Q: A 13 m wire goes from the top of a pole to the ground, 5 m from the pole. How high is the pole, in metres?
 A: 12 m
-Why: The wire is the longest side: 169 − 25 = 144, and the square root is 12.
+Why: The wire is the longest side: 169 − 25 = 144, and the root is 12.
 
 Q: You know the hypotenuse and one short side. What do you do after squaring?
 a) add
 b) subtract
 c) multiply
 A: b
-Why: The missing short square is the big square without the other one.
-[/exercise]
-# 5. Is there a right angle?
-You can also use the theorem backwards. Square all three sides. If the two smaller squares add up to the biggest, the triangle has a right angle.
+Why: The missing small square is the big one without the other small one.
 
-> Example: The sides are 7, 24 and 25.
-= 7^2 + 24^2 = 49 + 576 = 625
-= 25^2 = 625
-They are equal, so there **is** a right angle.
+Q: The hypotenuse is 17 m and one side is 8 m. What is the other side, in metres?
+A: 15 m
+Why: 289 − 64 = 225, and the root is 15.
+[/exercise]
+# 5. Is this corner really square?
+A carpenter has made a door frame, 60 cm wide and 80 cm high. It *looks* square. But is it?
+
+We use the rule **backwards**: if the squares fit together, the corner is square.
+
+1. Square the two short sides and add: 60^2 + 80^2 = 3600 + 6400 = **10 000**.
+2. Measure from corner to corner. Say it is 100 cm. Square it: 100^2 = **10 000**.
+3. Equal? Then the corner is **square**. If you measure 103 cm, the frame is crooked.
+[picture: pyth-door | The same width and the same height, but only one frame has square corners. The diagonal tells it. | Two door frames of 60 by 80: the left one is straight with a diagonal of 100, the right one leans with a diagonal of 103]
+> Example: The sides are 7, 24 and 25. Is there a right angle?
+1. Short ones: 7^2 + 24^2 = 49 + 576 = 625.
+2. Long one: 25^2 = 625.
+3. Equal. **Yes.**
 
 > Example: The sides are 4, 5 and 6.
-= 4^2 + 5^2 = 16 + 25 = 41
-= 6^2 = 36
-They are not equal, so there is **no** right angle.
+1. Short ones: 16 + 25 = 41.
+2. Long one: 36.
+3. Not equal. **No.**
 
-## Good to know
-These sets of whole numbers always work: 3, 4, 5 and 5, 12, 13 and 8, 15, 17 and 7, 24, 25. You can also double them: 6, 8, 10.
+## Numbers that always fit
+Some sets of whole numbers fit exactly. Learn the first two:
+- **3, 4, 5** and **5, 12, 13**
+- also 8, 15, 17 and 7, 24, 25
 
-> Real life: A carpenter checks a door frame in this way. If the sides are 60 cm and 80 cm, the diagonal must be exactly 100 cm.
+Make them bigger as you like, all three times the same number: 3, 4, 5 becomes 6, 8, 10, or 30, 40, 50, or 90, 120, 150.
+
+> Tip: When you see 6 and 8 in an exam, you can already guess 10. But still write the steps: the marks are in the steps.
+
+> Try it: take a string and a tape. At home, find a corner of a wall or a table. Mark 30 cm on one side and 40 cm on the other. Measure between the marks.
+Answer: If it is 50 cm, the corner is square. If not, your table is a little crooked!
 [exercise]
 Q: Does a triangle with sides 9, 12 and 15 have a right angle?
 a) yes
 b) no
 c) you cannot know
 A: a
-Why: 81 + 144 = 225 and 15^2 = 225.
+Why: 81 + 144 = 225, and 15 × 15 = 225.
 
 Q: Does a triangle with sides 5, 6 and 8 have a right angle?
 a) yes
 b) you cannot know
 c) no
 A: c
-Why: 25 + 36 = 61, but 8^2 = 64.
+Why: 25 + 36 = 61, but 8 × 8 = 64.
 
 Q: A door frame is 90 cm wide and 120 cm high. How long must the diagonal be, in cm?
 A: 150 cm
-Why: This is 3, 4, 5 times 30: 90, 120, 150.
+Why: It is 3, 4, 5 times 30: 90, 120, 150.
 [/exercise]
+# 6. Problems with words
+Long questions frighten many students. They need not.
+
+> Imagine: you explain the question to a small child who cannot read. What would you do? You would take a stick and **draw** it in the sand. Do the same for yourself.
+ Do always the same four things.
+
+1. **Draw** it. A bad drawing is better than none.
+2. **Find the square corner**, and mark it with a small square.
+3. **Write the numbers** at the sides, and a **?** at the missing one.
+4. Is the **?** across from the corner? **Add.** If not: **subtract.**
+
+> Example: "A boat sails 6 km west and then 8 km south. How far is it from the start?"
+1. Draw: a line to the left, then a line down.
+2. West and south meet in a square corner.
+3. 6 and 8 touch the corner. The ? goes across.
+4. Add: 36 + 64 = 100. Root: **10 km**.
+[picture: pyth-boat | First the drawing, then the numbers. | A boat path: from the start 6 km to the west, then 8 km to the south, a small square in the corner, and a dashed line back to the start with a question mark]
+> Example: "The sides of a triangle are 10 cm, 10 cm and 12 cm. How high is it?"
+1. Draw it, with 12 at the bottom. Draw the height from the top straight down.
+2. The height makes a square corner, and it cuts the 12 into 6 and 6.
+3. Look at one half: the side across from the corner is 10, the bottom is 6, the height is ?.
+4. Subtract: 100 − 36 = 64. Root: **8 cm**.
+
+> Stop and think: a 2.5 m ladder must reach a window 2.4 m high. How far from the wall is its foot?
+Answer: c = 2.5. 6.25 − 5.76 = 0.49. The root is **0.7 m**.
+[exercise]
+Q: A tree 9 m high stands 12 m from a stone. How far is it from the top of the tree to the stone, in metres?
+A: 15 m
+Why: Tree and ground make the corner, so add: 81 + 144 = 225. The root is 15.
+
+Q: A rectangular garden is 24 m long, and its diagonal is 26 m. How wide is it, in metres?
+A: 10 m
+Why: The diagonal is the longest side, so subtract: 676 − 576 = 100. The root is 10.
+
+Q: What is the best first step in a question with a long text?
+a) multiply all the numbers
+b) draw it and mark the square corner
+c) add all the numbers
+A: b
+Why: The drawing shows which side is across from the corner.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| 7^2 = 14 | 7^2 = 49 | times itself, not times two |
+| 3 + 4 = 5? So it is 7. | 9 + 16 = 25, root 5 | the squares add up, not the sides |
+| c = 169 cm | c = 13 cm | do not forget the root |
+| ladder 5, foot 3: 25 + 9 | 25 **−** 9 | the ladder is already the longest side |
+| 9 − 25 | 25 − 9 | the biggest square comes first |
+| used in any triangle | only with a **right angle** | look for the small square |
+# Where you will meet it
+- **Building:** square corners, the length of roof beams, stairs.
+- **On the farm:** the shortest way for a water pipe across a field; setting out a straight garden bed.
+- **On the road:** a short cut across the field instead of round the corner.
+- **In technology:** the size of a phone screen is its diagonal. Games and maps use the rule thousands of times each second.
+- **In work:** builders, carpenters, surveyors, electricians, pilots.
 # In short
-- Only for triangles with a right angle.
-- The hypotenuse c is opposite the right angle.
-- a^2 + b^2 = c^2
-- Longest side: square, add, square root.
-- Shorter side: square, subtract, square root.
-- If the squares fit, there is a right angle.
+- Only for triangles with a square corner.
+- The hypotenuse c is the longest side, across from the corner.
+- **a^2 + b^2 = c^2**
+- Longest side missing: square, **add**, root.
+- Short side missing: square, **subtract**, root.
+- Squares fit: the corner is square.
+
+Now go outside. Pace out 3 steps and 4 steps with a square corner, and count your steps back to the start.
 [end exercise]
+Q: What is the hypotenuse?
+a) the side at the bottom
+b) the shortest side
+c) the side across from the right angle
+A: c
+Why: It does not touch the right angle, and it is the longest.
+
 Q: The short sides are 9 cm and 40 cm. What is the hypotenuse, in cm?
 A: 41 cm
 Why: 81 + 1600 = 1681, and 41 × 41 = 1681.
 
-Q: The hypotenuse is 17 m and one side is 8 m. What is the other side, in metres?
-A: 15 m
-Why: 289 − 64 = 225, and the square root is 15.
-
-Q: A triangle has a right angle and its sides are 20, 29 and 21. Which side is the hypotenuse?
-a) 20
-b) 29
-c) 21
-A: b
-Why: The hypotenuse is always the longest side.
-
-Q: A boat sails 6 km west and 8 km south. How far is it from the start in a straight line, in km?
-A: 10 km
-Why: 36 + 64 = 100, and the square root is 10.
+Q: c = 25 cm and one short side is 20 cm. What is the other one, in cm?
+A: 15 cm
+Why: 625 − 400 = 225, and the root is 15.
 
 Q: Two short sides are both 5 cm. What is c, to 1 decimal place, in cm?
 A: 7.1 cm
-Why: 25 + 25 = 50, and the square root of 50 is 7.07, which rounds to 7.1.
+Why: 25 + 25 = 50. The root is 7.07…, and that is 7.1.
 
 Q: Which sides make a right angle?
 a) 6, 8, 10
 b) 2, 3, 4
 c) 5, 5, 5
 A: a
-Why: 36 + 64 = 100 = 10^2. The others do not fit.
+Why: 36 + 64 = 100 = 10 × 10. The others do not fit.
+
+Q: A piece of land is 90 m wide and 120 m long. How many metres do you save if you walk straight across and not along two sides?
+A: 60 m
+Why: Across: 8100 + 14 400 = 22 500, root 150. Along: 210. 210 − 150 = 60.
+
+Q: A ladder 10 m long reaches 8 m up a wall. How far is its foot from the wall, in metres?
+A: 6 m
+Why: The ladder is the longest side: 100 − 64 = 36, root 6.
+
+Q: Somebody finds that a short side is 14 cm and the hypotenuse 11 cm. What do you know at once?
+a) The answer is right
+b) There is a mistake, because the hypotenuse must be the longest
+c) The triangle is small
+A: b
+Why: No short side can be longer than the hypotenuse.
+
+Q: A square has sides of 10 cm. How long is its diagonal, to 1 decimal place, in cm?
+A: 14.1 cm
+Why: 100 + 100 = 200. The root of 200 is 14.14…, and that is 14.1.
+
+Q: The sides of a triangle are 10 m, 24 m and 26 m. Is there a right angle?
+a) yes
+b) no
+c) only if it is big
+A: a
+Why: 100 + 576 = 676, and 26 × 26 = 676. It is 5, 12, 13 times two.
+
+Q: A triangle has the sides 13 cm, 13 cm and 10 cm. How high is it over the side of 10 cm, in cm?
+A: 12 cm
+Why: The height cuts the 10 into 5 and 5. 169 − 25 = 144, root 12.
 [/exercise]

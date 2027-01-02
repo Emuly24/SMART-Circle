@@ -1,4 +1,4 @@
-import { C, pic, t, m, line, dash, arrow, rect, circ, oval, path, curve, box, tag, many, poly } from './kit.mjs';
+import { C, pic, t, m, line, dash, arrow, rect, circ, oval, path, curve, poly, box, tag, many } from './kit.mjs';
 import * as T from './things.mjs';
 
 const on = (cx, cy, r, deg, q = r) => [cx + r * Math.cos(deg * Math.PI / 180), cy + q * Math.sin(deg * Math.PI / 180)];

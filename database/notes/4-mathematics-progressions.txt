@@ -1,188 +1,371 @@
 Title: Progressions: patterns that grow
 Topic: Progressions
-Summary: Arithmetic progressions that add the same number and geometric progressions that multiply by the same number, with their sums.
+Summary: Patterns that add the same number and patterns that multiply by the same number. We find any term and any sum without counting everything, starting from fence posts, piles of coins and a message that spreads.
 Objectives:
 - Tell an arithmetic from a geometric progression
 - Find any term of each
 - Find the sum of the first n terms
-- Use progressions with savings and growth
+- Find the sum that never ends
+- Use progressions with savings, loans and growth
 ===
+# Why this matters to you
+Your uncle offers you a choice for helping him in the shop for 20 days.
+
+- **Offer A:** K1000 on the first day, and each day K500 **more** than the day before.
+- **Offer B:** K1 on the first day, and each day **double** of the day before.
+
+Which one do you take? Nearly everybody takes A. After a week, B brings only K127 in all. Laughable!
+
+But on day 20 alone, offer B pays **K524 288**. In all it is over one million. Offer A brings K115 000 in all.
+
+Did you see that coming? Most people do not. And that is dangerous, because this is how things grow in real life:
+
+- **A loan** with 20% interest a month doubles your debt in less than four months.
+- **Germs** in warm food double every 20 minutes. One evening, and there are millions.
+- **Savings** in a village bank grow the same way, *for* you.
+
+Who understands progressions sees the future a little earlier than others.
+[picture: prog-offers | Offer A climbs in steps. Offer B sleeps first, and then explodes. | Two rows of bars over the days: offer A grows by the same step each day; offer B is almost flat and then shoots up beyond the picture]
+# Before we start
+## What is this topic about?
+> Imagine: you walk along a row of houses. 3, 5, 7, 9 … You do not need to walk to the end to know the number of the next house. You have seen the **pattern**.
+
+A list of numbers with an order is a **sequence**. Each number in it is a **term**. A **progression** is a sequence with a simple rule: from one term to the next you always do *the same thing*.
+
+There are two kinds in this topic:
+- always **add** the same number,
+- always **multiply** by the same number.
+
+## What you need from before
+- **Powers:** 2^5 = 2 × 2 × 2 × 2 × 2 = 32. And 3^1 = 3, 3^0 = 1.
+- **Minus numbers:** adding −3 is the same as taking away 3.
+- **Small numbers under a letter:** T_5 is only a name: "term number 5". It is not T times 5.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| term | one number in the list |
+| a | the first term |
+| n | which place, or how many terms |
+| d, common difference | what you add each time |
+| r, common ratio | what you multiply by each time |
+| T_n | the term at place n |
+| S_n | the sum of the first n terms |
 # 1. Two kinds of pattern
-A **sequence** is a list of numbers in order. Each number is a **term**.
+**Arithmetic progression (AP): you add.**
+= 3, 5, 7, 9, 11, …
+From each term to the next: + 2. So **d = 2**.
+[picture: ap-steps | An AP grows in equal steps, like a good staircase. | Bars of height 3, 5, 7, 9 and 11; each is 2 higher than the one before]
+**Geometric progression (GP): you multiply.**
+= 2, 6, 18, 54, …
+From each term to the next: × 3. So **r = 3**.
 
-**Arithmetic progression (AP):** you **add** the same number each time.
-= 3, 5, 7, 9, 11, ...
-The number that you add is the **common difference, d**. Here d = 2.
+## How do I find out which one it is?
+> Think of: a child on the stairs and a rumour in a village. The child climbs one step after the other, always the same height: that is **adding**. The rumour jumps from each mouth to two new ears: that is **multiplying**.
 
-**Geometric progression (GP):** you **multiply** by the same number each time.
-= 2, 6, 18, 54, ...
-The number that you multiply by is the **common ratio, r**. Here r = 3.
+Two tests. Always with two pairs of neighbours, not only one!
 
-| | AP | GP |
-| You | add d | multiply by r |
-| To find it | second term − first term | second term ÷ first term |
+1. **Take away:** second − first, third − second. The same? AP.
+2. **Divide:** second ÷ first, third ÷ second. The same? GP.
 
-The first term is called **a** in both.
+> Example: 4, 8, 16, …
+1. 8 − 4 = 4, but 16 − 8 = 8. Not the same: no AP.
+2. 8 ÷ 4 = 2, and 16 ÷ 8 = 2. The same: GP with r = 2.
 
-> Example: 20, 17, 14, 11, ... is an AP with d = 17 − 20 = −3. It goes down.
+Progressions can also go **down**:
+- 20, 17, 14, 11 …: 17 − 20 = **−3**. AP with d = −3.
+- 80, 40, 20, 10 …: 40 ÷ 80 = **frac{1}{2}**. GP with r = frac{1}{2}.
 
-> Example: 80, 40, 20, 10, ... is a GP with r = frac{40}{80} = frac{1}{2}.
-[picture: ap-steps | An AP grows in equal steps. | Bars of height 3, 5, 7, 9 and 11; each is 2 higher than the one before]
+So you can meet a progression that grows, and one that shrinks, of both kinds. Do not decide from a quick look. Do the test.
+
+> Careful: Always *second minus first* and *second divided by first*. Who does it the other way round gets the wrong sign or a ratio upside down.
+
+> Stop and think: 1, 4, 9, 16. Is it an AP, a GP, or neither?
+Answer: 3, 5, 7 are the differences: not the same. 4 ÷ 1 = 4, 9 ÷ 4 = 2.25: not the same. Neither! (They are the square numbers.)
 [exercise]
-Q: What is the common difference of 4, 9, 14, 19, ...?
+Q: What is the common difference of 4, 9, 14, 19, …?
 A: 5
 Why: 9 − 4 = 5, and 14 − 9 = 5.
 
-Q: What kind of progression is 5, 10, 20, 40, ...?
+Q: What kind of progression is 5, 10, 20, 40, …?
 a) arithmetic
 b) geometric
 c) neither
 A: b
-Why: Each term is the one before times 2.
+Why: 10 ÷ 5 = 2, 20 ÷ 10 = 2: always times 2.
 
-Q: What is the common ratio of 3, 12, 48, ...?
+Q: What is the common ratio of 3, 12, 48, …?
 A: 4
 Why: 12 ÷ 3 = 4, and 48 ÷ 12 = 4.
+
+Q: What is d in 50, 47, 44, …?
+A: -3
+Why: Second minus first: 47 − 50 = −3. It goes down.
 [/exercise]
 # 2. Any term of an AP
-Look at 3, 5, 7, 9, 11.
+What is the **100th** term of 3, 5, 7, …? You do not want to write 100 numbers.
 
-| Term | How to get it |
-| first | 3 |
-| second | 3 + 1 × 2 |
-| third | 3 + 2 × 2 |
-| fourth | 3 + 3 × 2 |
+> Imagine: a fence. There are 4 posts in a row. How many **gaps** are between them? Count: three. Always one less than the posts!
+[picture: ap-fence | Four posts, three gaps. From the first to the fourth you take only three steps. | Four fence posts numbered 1 to 4 with arrows between them, each marked plus d]
+Stand on the first post. You have not moved yet, so you have added **nothing**. One step brings you to the second post: you have added d once. One more step: the third post, and d twice. Do you see it? The number of steps is always one behind the number of the post.
 
-For the fourth term you add d only **3** times. So for the nth term you add it n − 1 times.
-= T_{n} = a + (n − 1)d
+The terms are the posts. The steps (+ d) are the gaps. To reach post number 4, you take 3 steps.
 
-> Example: Find the 20th term of 3, 5, 7, ...
-= a = 3, d = 2, n = 20
-= T_{20} = 3 + (20 − 1) × 2
-= T_{20} = 3 + 38 = 41
+| Term | Start | Steps | Result |
+| first | 3 | none | 3 |
+| second | 3 | 1 × 2 | 5 |
+| third | 3 | 2 × 2 | 7 |
+| fourth | 3 | 3 × 2 | 9 |
+| term number n | a | (n − 1) × d | |
 
-> Example: Which term of 5, 8, 11, ... is 50?
-= 5 + (n − 1) × 3 = 50
-= (n − 1) × 3 = 45
-= n − 1 = 15
-= n = 16
+> Key idea: T_{n} = a + (n − 1)d. Start, plus one step less than the place.
 
-> Careful: Use n − 1, not n.
+> Example: Find the 100th term of 3, 5, 7, …
+1. a = 3, d = 2, n = 100.
+2. Steps: 100 − 1 = 99.
+= T_{100} = 3 + 99 × 2
+= T_{100} = 3 + 198 = 201
+
+## Backwards: which place?
+> Example: Which term of 5, 8, 11, … is 50?
+1. From 5 to 50 it is 50 − 5 = **45**.
+2. Each step is 3: 45 ÷ 3 = **15** steps.
+3. 15 gaps, so **16** posts. It is the **16th** term.
+
+With the formula it is the same: 5 + (n − 1) × 3 = 50, n − 1 = 15, n = 16.
+
+> Stop and think: the 3rd term is 11, and the 5th term is 19. What is d, and what is a?
+Answer: From the 3rd to the 5th there are 2 steps: 19 − 11 = 8, so d = 4. Go back 2 steps from 11: a = 11 − 8 = 3.
 [exercise]
-Q: What is the 10th term of 2, 6, 10, ...?
+Q: What is the 10th term of 2, 6, 10, …?
 A: 38
-Why: 2 + 9 × 4 = 2 + 36 = 38.
+Why: 9 steps of 4: 2 + 36 = 38.
 
-Q: What is the 15th term of 50, 47, 44, ...?
+Q: What is the 15th term of 50, 47, 44, …?
 A: 8
-Why: d = −3. 50 + 14 × (−3) = 50 − 42 = 8.
+Why: 14 steps of −3: 50 − 42 = 8.
 
-Q: Which term of 4, 7, 10, ... is 31?
+Q: Which term of 4, 7, 10, … is 31?
 A: 10
-Why: 4 + (n − 1) × 3 = 31, so n − 1 = 9 and n = 10.
+Why: 27 ÷ 3 = 9 steps, so it is the 10th post.
+
+Q: Why is it n − 1 and not n?
+a) because the first term needs no step
+b) because 1 is a small number
+c) because d is negative
+A: a
+Why: You stand on the first post already. There is one gap less than posts.
 [/exercise]
 # 3. The sum of an AP
-How much is 1 + 2 + 3 + ... + 10? Put the numbers in pairs:
-= 1 + 10 = 11, 2 + 9 = 11, 3 + 8 = 11, ...
-There are 5 pairs of 11. So the sum is 55.
+More than 200 years ago a teacher in Germany wanted some quiet. He told the class: "Add all the numbers from 1 to 100!" After a moment a small boy, Carl Gauss, put up his hand: 5050. How?
 
-The same idea gives the formula:
+He did not add in a row. He made **pairs**: the first with the last. Let us do it with 1 to 10.
+[picture: prog-pairs | First with last, second with last but one: every pair makes 11. | The numbers 1 to 10 in a row with arcs that join 1 and 10, 2 and 9, 3 and 8, 4 and 7, 5 and 6; each pair is 11; five pairs make 55]
+- 1 + 10 = **11**
+- 2 + 9 = **11**
+- 3 + 8 = **11** …
+- There are 10 ÷ 2 = **5** pairs.
+= 5 × 11 = 55
+
+> Key idea: Sum = (number of pairs) × (first + last)
 = S_{n} = frac{n}{2}(first + last)
+
+If you do not know the last term, put in a + (n − 1)d for it. That gives the second form:
 = S_{n} = frac{n}{2}[2a + (n − 1)d]
 
-Use the first one if you know the last term. Use the second one if you do not.
+Why does the second one have 2a? Because first + last is a + a + (n − 1)d. The two a's stand together as 2a.
 
-> Example: Find the sum of the first 20 terms of 3, 5, 7, ...
-= S_{20} = frac{20}{2}[2 × 3 + 19 × 2]
-= S_{20} = 10 × [6 + 38]
+You do not learn two formulas. You learn one thought: **pairs**.
+
+> Example: Find the sum of the first 20 terms of 3, 5, 7, …
+1. Last term: T_{20} = 3 + 19 × 2 = 41.
+2. First + last: 3 + 41 = 44.
+3. Pairs: 20 ÷ 2 = 10.
 = S_{20} = 10 × 44 = 440
 
-> Real life: You save K500 in the first week, K600 in the second, K700 in the third and so on. The sum formula tells how much you have after 10 weeks, without adding ten numbers.
+> Careful: What if the number of terms is odd, say 7? Then there are 3 pairs and one in the middle, which is exactly *half* a pair. So 7 ÷ 2 = 3.5 pairs is right. The formula never fails.
+
+> Real life: Alice has a savings tin: K500 in the first week, K600 in the second, K700 in the third, and so on. How much is there after 10 weeks? Last week: 500 + 9 × 100 = K1400. Pairs: 5 × (500 + 1400) = **K9500**.
+[picture: prog-savings | Turn one staircase upside down on the other: a full rectangle. Half of it is the sum. | A staircase of coins that grows each week, and a second, turned staircase in outline that fills it up to a rectangle]
+> Stop and think: now you can check offer A: K1000, K1500, K2000 … for 20 days.
+Answer: Last day: 1000 + 19 × 500 = 10 500. Pairs: 10 × (1000 + 10 500) = K115 000. True!
 [exercise]
-Q: What is 1 + 2 + 3 + ... + 20?
+Q: What is 1 + 2 + 3 + … + 20?
 A: 210
-Why: 20 ÷ 2 × (1 + 20) = 10 × 21 = 210.
+Why: 10 pairs of 21.
 
-Q: What is the sum of the first 10 terms of 2, 5, 8, ...?
+Q: What is the sum of the first 10 terms of 2, 5, 8, …?
 A: 155
-Why: 5 × [4 + 9 × 3] = 5 × 31 = 155.
+Why: Last: 2 + 9 × 3 = 29. 5 pairs of 31 = 155.
 
-Q: You save K500 in week 1, and K100 more each week. How much is saved after 10 weeks, in kwacha?
-A: 9500
-Why: 5 × [1000 + 9 × 100] = 5 × 1900 = 9500.
+Q: You save K500 in week 1, and K200 more each week. How much is saved after 6 weeks, in kwacha?
+A: 6000
+Why: Last week: 500 + 5 × 200 = 1500. 3 pairs of 2000 = 6000.
 [/exercise]
 # 4. Any term of a GP
-Look at 2, 6, 18, 54. Here r = 3.
+> Imagine: on Monday you send a message to 2 friends. On Tuesday each of them sends it to 2 others. On Wednesday each of *those* sends it to 2. In ten days 1024 new people read it in a single day. Nobody worked hard. It only **doubled**.
+[picture: gp-tree | A GP with r = 2 grows very fast. | A tree that starts with 1 dot and doubles at each step: 1, 2, 4, 8]
+Look at 2, 6, 18, 54 (r = 3). Count the steps, just as with the fence:
 
-| Term | How to get it |
+| Term | How we got there |
 | first | 2 |
 | second | 2 × 3 |
-| third | 2 × 3^2 |
-| fourth | 2 × 3^3 |
+| third | 2 × 3 × 3 = 2 × 3^2 |
+| fourth | 2 × 3 × 3 × 3 = 2 × 3^3 |
 
-= T_{n} = a × r^{n − 1}
+For the fourth term we multiply **three** times. One less than the place, again!
 
-> Example: Find the 6th term of 2, 6, 18, ...
-= T_6 = 2 × 3^5
+> Key idea: T_{n} = a × r^{n − 1}
+
+> Example: Find the 6th term of 2, 6, 18, …
+1. a = 2, r = 3, steps: 6 − 1 = 5.
+2. First the power: 3^5 = 3 × 3 × 3 × 3 × 3 = 243.
+3. Then times a.
 = T_6 = 2 × 243 = 486
 
-> Careful: Work out the power first. 2 × 3^5 is **not** 6^5.
+> Careful: First the power, then × a. 2 × 3^5 is **not** 6^5.
 
-> Real life: One message is sent to 2 friends. Each of them sends it to 2 more. After 10 steps it is sent to 2^{10} = 1024 people in one step. Germs in warm food grow in the same way.
-[picture: gp-tree | A GP with r = 2 grows very fast. | A tree that starts with 1 dot and doubles at each step: 1, 2, 4, 8]
+## Percentages hide a GP
+A town has 1000 people and grows by **10%** each year. 10% more means: the old 100% and 10% on top, 110%. That is **× 1.1**.
+= 1000, 1100, 1210, 1331, …
+
+| In words | r |
+| grows by 10% | 1.1 |
+| grows by 25% | 1.25 |
+| loses 20% | 0.8 (80% are left) |
+
+> Stop and think: a phone costs K100 000 and loses 20% of its value each year. What is it worth after 2 years?
+Answer: 100 000 × 0.8 = 80 000. 80 000 × 0.8 = K64 000.
 [exercise]
-Q: What is the 5th term of 1, 2, 4, ...?
+Q: What is the 5th term of 1, 2, 4, …?
 A: 16
-Why: 1 × 2^4 = 16.
+Why: 4 steps: 2^4 = 16.
 
-Q: What is the 4th term of 5, 15, 45, ...?
+Q: What is the 4th term of 5, 15, 45, …?
 A: 135
 Why: 5 × 3^3 = 5 × 27 = 135.
 
-Q: What is the 5th term of 64, 32, 16, ...?
+Q: What is the 5th term of 64, 32, 16, …?
 A: 4
-Why: r is a half: 64, 32, 16, 8, 4.
+Why: Half each time: 64, 32, 16, 8, 4.
+
+Q: A loan grows by 20% each month. What is r?
+a) 20
+b) 1.2
+c) 0.2
+A: b
+Why: 100% + 20% = 120% = 1.2.
 [/exercise]
 # 5. The sum of a GP
-= S_{n} = frac{a(r^n − 1)}{r − 1} (good when r is more than 1)
-= S_{n} = frac{a(1 − r^n)}{1 − r} (good when r is less than 1)
+Back to your uncle and offer B. What is the pay for all 20 days **together**? You could add twenty numbers. Nobody wants to do that.
 
-Both give the same answer. The right choice only keeps the numbers positive.
+Pairs do not help here: first + last is not the same as second + last but one. But there is another trick. Watch it with 2 + 6 + 18 + 54.
 
-> Example: Find the sum of the first 5 terms of 2, 6, 18, ...
-= S_5 = frac{2(3^5 − 1)}{3 − 1}
-= S_5 = frac{2 × 242}{2} = 242
-Check: 2 + 6 + 18 + 54 + 162 = 242. Correct!
+1. Write the sum: S = 2 + 6 + 18 + 54
+2. Multiply it all by r = 3 and write it below:
+= 3S = 6 + 18 + 54 + 162
+3. Look: 6, 18 and 54 stand in **both** rows. Take the first from the second. They all fall away!
+[picture: gp-cancel | The same numbers stand in both rows, so they cancel. Only the two ends stay. | Two rows of boxes: 6, 18, 54, 162 above and 2, 6, 18, 54 below; the equal numbers 6, 18 and 54 are crossed out; 162 minus 2 stays]
+= 3S − S = 162 − 2
+= 2S = 160, so S = 80
 
-## The sum that never ends
-If r is between −1 and 1, the terms get smaller and smaller. Then the sum comes closer and closer to one number:
-= S = frac{a}{1 − r}
+Written once for always:
+= S_{n} = frac{a(r^n − 1)}{r − 1} (good if r is bigger than 1)
+= S_{n} = frac{a(1 − r^n)}{1 − r} (good if r is smaller than 1)
 
-> Example: 8 + 4 + 2 + 1 + ...
-= S = frac{8}{1 − 0.5} = frac{8}{0.5} = 16
+Both give the same answer. The second only saves you the minus signs.
+
+> Careful: Here the power is **n**, not n − 1.
+
+> Example: Find the sum of the first 5 terms of 2, 6, 18, …
+1. 3^5 = 243. Minus 1 is 242.
+2. Times a: 2 × 242 = 484.
+3. Divide by r − 1 = 2.
+= S_5 = 484 ÷ 2 = 242
+Check: 2 + 6 + 18 + 54 + 162 = 242. True!
+
+> Stop and think: check offer B: K1, K2, K4 … for 7 days.
+Answer: 2^7 − 1 = 128 − 1 = 127. Divided by 2 − 1 = 1: K127. And for 20 days: 2^{20} − 1 = K1 048 575!
 [exercise]
-Q: What is the sum of the first 6 terms of 1, 2, 4, ...?
+Q: What is the sum of the first 6 terms of 1, 2, 4, …?
 A: 63
-Why: (2^6 − 1) ÷ (2 − 1) = 64 − 1 = 63.
+Why: (2^6 − 1) ÷ 1 = 64 − 1 = 63.
 
-Q: What is the sum of the first 4 terms of 3, 6, 12, ...?
+Q: What is the sum of the first 4 terms of 3, 6, 12, …?
 A: 45
 Why: 3 × (16 − 1) ÷ 1 = 45. Check: 3 + 6 + 12 + 24 = 45.
 
-Q: The sum 10 + 5 + 2.5 + ... goes on for ever. Which number does it come close to?
+Q: Which power do you use for the sum of the first 8 terms?
+a) r^7
+b) r^9
+c) r^8
+A: c
+Why: In the sum it is n. In the single term it is n − 1.
+[/exercise]
+# 6. The sum that never ends
+Can you add numbers **for ever** and not get something without end?
+
+> Imagine: one loaf. Eat half. Then half of what is left. Then half of *that* rest. And so on, for ever. How much do you eat in all? You come closer and closer to the whole loaf. But never more than one loaf!
+[picture: gp-halves | One half, one quarter, one eighth … together they fill the one square, and never more. | A square cut into one half, one quarter, one eighth, one sixteenth and so on, with a small corner always left]
+= frac{1}{2} + frac{1}{4} + frac{1}{8} + frac{1}{16} + … = 1
+
+If r lies **between −1 and 1**, the terms shrink towards nothing. Then the sum comes as close as you like to one number:
+
+Where does this come from? Look at the formula of section 5: a(1 − r^n) ÷ (1 − r). If r is a half and n is very big, r^n is nearly nothing: after 20 steps it is less than one millionth. So 1 − r^n is nearly 1, and only a ÷ (1 − r) is left.
+
+> Key idea: S = frac{a}{1 − r}, only if r is between −1 and 1.
+
+> Example: 8 + 4 + 2 + 1 + …
+1. a = 8, r = frac{1}{2} = 0.5. It is smaller than 1: good.
+= S = frac{8}{1 − 0.5} = frac{8}{0.5} = 16
+
+> Careful: For 2 + 6 + 18 + … there is no such sum. It grows without end.
+
+> Stop and think: does the loaf formula give 1? a = frac{1}{2}, r = frac{1}{2}.
+Answer: 0.5 ÷ (1 − 0.5) = 0.5 ÷ 0.5 = 1. Yes, one loaf.
+[exercise]
+Q: The sum 10 + 5 + 2.5 + … goes on for ever. Which number does it come close to?
 A: 20
 Why: 10 ÷ (1 − 0.5) = 10 ÷ 0.5 = 20.
+
+Q: Which of these has a sum that does not grow without end?
+a) 3 + 6 + 12 + …
+b) 5 + 5 + 5 + …
+c) 9 + 3 + 1 + …
+A: c
+Why: There r is one third, between −1 and 1.
+
+Q: What is 9 + 3 + 1 + … for ever? Write it as a decimal.
+A: 13.5
+Why: 9 ÷ (1 − one third) = 9 ÷ two thirds = 13.5.
 [/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| T_{10} = a + 10d | a + **9**d | one gap less than posts |
+| 50, 47: d = 3 | d = **−3** | second minus first |
+| 2 × 3^5 = 6^5 | 2 × 243 | first the power |
+| S_n with r^{n − 1} | with r^**n** | single term n − 1, sum n |
+| grows by 10%: r = 0.1 | r = **1.1** | the old 100% stays |
+| 2 + 6 + 18 … for ever = a ÷ (1 − r) | no such sum | r must be between −1 and 1 |
+# Where you will meet it
+- **With money:** savings that grow by the same amount (AP), interest on interest (GP).
+- **At the clinic:** germs and viruses double. That is why washing hands *early* helps so much.
+- **On the farm:** one pair of rabbits, a few weevils in the store: first nothing, then everywhere.
+- **With your phone:** a rumour that each person passes on to two. Think before you forward it.
 # In short
-| | AP | GP |
-| nth term | a + (n − 1)d | a × r^{n − 1} |
-| sum | frac{n}{2}[2a + (n − 1)d] | frac{a(r^n − 1)}{r − 1} |
-- First decide: do I add or multiply?
-- Write a, d or r, and n. Then use the formula.
+| | AP: add | GP: multiply |
+| find the rule | second − first = d | second ÷ first = r |
+| term n | a + (n − 1)d | a × r^{n − 1} |
+| sum of n | frac{n}{2}(first + last) | frac{a(r^n − 1)}{r − 1} |
+| for ever | no | frac{a}{1 − r}, if r is between −1 and 1 |
+
+Now ask somebody at home about your uncle's two offers, and see which one they take. Then show them why.
 [end exercise]
-Q: 7, 11, 15, 19, ... What is the 25th term?
+Q: 7, 11, 15, 19, … What is the 25th term?
 A: 103
-Why: 7 + 24 × 4 = 7 + 96 = 103.
+Why: 24 steps of 4: 7 + 96 = 103.
 
 Q: Which one is a geometric progression?
 a) 1, 4, 9, 16
@@ -191,9 +374,9 @@ c) 100, 10, 1, 0.1
 A: c
 Why: Each term is the one before times 0.1.
 
-Q: What is the sum of the first 12 terms of 5, 7, 9, ...?
+Q: What is the sum of the first 12 terms of 5, 7, 9, …?
 A: 192
-Why: 6 × [10 + 11 × 2] = 6 × 32 = 192.
+Why: Last: 5 + 22 = 27. 6 pairs of 32 = 192.
 
 Q: The first term of a GP is 3 and r = 2. What is the 8th term?
 A: 384
@@ -201,12 +384,32 @@ Why: 3 × 2^7 = 3 × 128 = 384.
 
 Q: The 3rd term of an AP is 11 and the 5th term is 19. What is d?
 A: 4
-Why: From the 3rd to the 5th you add d two times: 19 − 11 = 8, and 8 ÷ 2 = 4.
+Why: Two steps make 8, so one step is 4.
 
-Q: A town has 1000 people. The number grows by 10% every year. Which progression is it?
+Q: A town has 1000 people and grows by 10% every year. Which progression is it?
 a) a GP with r = 1.1
 b) an AP with d = 10
 c) a GP with r = 10
 A: a
-Why: Growing by 10% means multiplying by 1.1 each year.
+Why: 110% of the year before is × 1.1.
+
+Q: How many terms are there in 6, 10, 14, …, 62?
+A: 15
+Why: 56 ÷ 4 = 14 steps, so 15 terms.
+
+Q: What is the sum of the first 5 terms of 4, 12, 36, …?
+A: 484
+Why: 4 × (243 − 1) ÷ 2 = 4 × 121 = 484.
+
+Q: A tank loses half of its water each hour. At first there are 800 litres. How many litres are left after 4 hours?
+A: 50
+Why: 400, 200, 100, 50.
+
+Q: 12 + 6 + 3 + … goes on for ever. Which number does the sum come close to?
+A: 24
+Why: 12 ÷ (1 − 0.5) = 24.
+
+Q: There are 20 seats in the first row, 22 in the second, 24 in the third. How many seats do 15 rows have?
+A: 510
+Why: Last row: 20 + 28 = 48. 7.5 pairs of 68 = 510.
 [/exercise]

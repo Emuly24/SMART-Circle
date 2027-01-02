@@ -1,126 +1,187 @@
 Title: Linear programming: the best plan
 Topic: Linear Programming
-Summary: How to turn a story with limits into inequalities, draw the region that fits, and find the best answer at a corner.
+Summary: How to find the best plan when you do not have enough of everything. We follow Maria and her cakes from the story to the inequalities, from the inequalities to the graph, and from the graph to the corner where the most money is.
 Objectives:
-- Write inequalities from a story
-- Draw an inequality on a graph
-- Find the feasible region
+- Change a story with limits into inequalities
+- Draw an inequality on a graph and find its side
+- Find the feasible region and its corners
 - Find the greatest or the smallest value at the corners
+- Write the best plan in words
 ===
-# 1. What is linear programming?
-Every day people want the **best** result with **limits**. A farmer wants the most money, but has only some land and some fertiliser.
+# Why this matters to you
+Maria bakes cakes and sells them near the bus stop. Small cakes bring K300 each, large cakes K500 each. Large cakes bring more money. So she should bake only large cakes?
 
-**Linear programming** is a way to find the best plan with straight-line graphs.
+Wait. A large cake needs **two** eggs, and she has only 12. And her oven is free for only **8** cakes. What now? All small? All large? A mix? *Which* mix?
 
-| Word | Meaning |
-| Variables | the things you choose, x and y |
-| Constraints | the limits, written as inequalities |
-| Feasible region | all the plans that fit the limits |
-| Objective | what you want to make biggest or smallest |
+She can guess. Or she can **know**.
 
-## The inequality signs
-| Sign | Words in the story |
-| <= | at most, not more than, up to |
-| >= | at least, not less than |
-| < | less than, fewer than |
-| > | more than |
+This is the question of every family, every farm and every business: *I do not have enough of everything. What is the best that I can do with what I have?*
 
-> Example: "At most 20 bags" is x <= 20. "At least 5 goats" is y >= 5.
+- **A farmer:** maize or groundnuts, with only 4 acres and 6 bags of fertiliser?
+- **You before the exam:** 10 hours, and two subjects. How many hours for each?
+- **Airtel, bus companies, hospitals:** they save millions with exactly this method.
 
-> Real life: Bakeries, bus companies and hospitals all use linear programming to save money and time.
+In the MSCE paper this is a long question with many marks. And it is always the same road. Learn the road once, and the marks are yours.
+[picture: lp-maria | More money for a large cake, but it eats two eggs. What is the best mix? | Maria behind a table with small cakes marked K300 and one egg, large cakes marked K500 and two eggs, a box with 12 eggs and an oven sign that says at most 8 cakes]
+# Before we start
+## What is this topic about?
+**Linear** means: with straight lines. **Programming** here only means: making a plan. So linear programming is *finding the best plan with straight lines.*
+
+> Imagine: a goat on a field with fences on all sides. It can go wherever it likes, but not through a fence. Where is the best grass? It walks as far as it can, until a fence stops it. And then along that fence, until another fence stops it: in a **corner**.
+
+Remember this goat. The whole topic is in it: fences are the limits, the field is what is possible, and the best place is in a corner.
+
+## What you need from before
+- **A graph:** x goes to the right, y goes up. The point (3, 5) is 3 to the right and 5 up.
+- **A straight line** needs only **two points**.
+- **Two equations** with x and y: take one away from the other to find both.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| variable | what you can choose: x and y |
+| constraint | a limit, a fence |
+| inequality | a sentence with <, >, <= or >= |
+| feasible region | the field: all plans that are possible |
+| objective | what you want most: the most money, the lowest cost |
+| vertex | a corner of the field |
+# 1. Words that hide a sign
+Stories do not say "less than or equal to". They say "at most". You must hear the sign behind the words.
+
+> Think of: a room. The **ceiling** is the *most* you can go up. The **floor** is the *least*. "At most" is a ceiling: you may be under it or touch it. "At least" is a floor: you may be above it or stand on it.
+[picture: lp-ceiling | At most is a ceiling. At least is a floor. | Left: a person under a ceiling marked at most 30, with arrows down. Right: a person on a floor marked at least 4, with arrows up]
+| The story says | Sign | Example |
+| at most, not more than, up to, only has | <= | at most 30 kg: w <= 30 |
+| at least, not less than, a minimum of | >= | at least 4 teachers: t >= 4 |
+| less than, fewer than | < | fewer than 10: n < 10 |
+| more than | > | more than 10: n > 10 |
+
+> Careful: "At **least**" sounds small, but it means **or more**. Test it with a number: "You must be at least 18 to vote." May a person of 25 vote? Yes! So age >= 18.
+
+> Stop and think: a minibus may carry up to 15 people. Write it with p.
+Answer: p <= 15. Fifteen is allowed, and so is less.
 [exercise]
 Q: "You can carry at most 30 kg." Which sign do you use?
 a) >=
 b) <=
 c) >
 A: b
-Why: At most means 30 or less.
+Why: 30 is the ceiling: 30 or less.
 
 Q: "There must be at least 4 teachers." How do you write it?
 a) t >= 4
 b) t < 4
 c) t <= 4
 A: a
-Why: At least 4 means 4 or more.
+Why: 4 is the floor: 4 or more.
 
-Q: What is a constraint?
-a) the answer
-b) the graph paper
-c) a limit
+Q: "Not more than 50 learners." Which one is right?
+a) n >= 50
+b) n > 50
+c) n <= 50
 A: c
-Why: Constraints are the limits that the plan must fit.
+Why: Not more than 50 means 50 or less.
 [/exercise]
-# 2. From a story to inequalities
-Here is a story. We use it until the end.
+# 2. From the story to inequalities
+Here is Maria's whole story. We use it until the end.
 
-> Example: Maria bakes small cakes and large cakes.
-- She has time for at most **8 cakes** in all.
-- A small cake needs 1 egg. A large cake needs 2 eggs. She has **12 eggs**.
-- A small cake earns K300. A large cake earns K500.
+> Example: Maria bakes small and large cakes.
+- There is time for at most **8 cakes** in all.
+- A small cake needs **1** egg, a large cake needs **2**. She has **12 eggs**.
+- A small cake brings **K300**, a large one **K500**.
 How many of each should she bake to earn the most?
 
-**Step 1. Choose the variables.**
-Let x = number of small cakes and y = number of large cakes.
+**Step 1. Name what she can choose.** Always write it in full words:
+- Let x = the number of small cakes.
+- Let y = the number of large cakes.
 
-**Step 2. Write the limits.**
-| In words | Inequality |
-| at most 8 cakes | x + y <= 8 |
-| at most 12 eggs | x + 2y <= 12 |
-| no negative cakes | x >= 0 and y >= 0 |
+> Careful: Do not write "x = small cakes". x is a **number**.
 
-**Step 3. Write the objective.**
+**Step 2. Put the story into a table.** One column for each thing, one for the limit.
+
+| | small (x) | large (y) | limit |
+| cakes | 1 | 1 | at most 8 |
+| eggs | 1 | 2 | at most 12 |
+| money (K) | 300 | 500 | as much as possible |
+
+**Step 3. Read each row as a sentence.**
+- Cakes: 1 for each small one and 1 for each large one, together at most 8.
+= x + y <= 8
+- Eggs: 1 for each small one, 2 for each large one, together at most 12.
+= x + 2y <= 12
+
+**Step 4. The two fences that everybody forgets.** Can she bake −3 cakes? No.
+= x >= 0 and y >= 0
+
+**Step 5. What does she want?** The money row has no limit. It is the **objective**.
 = P = 300x + 500y
 
-> Tip: A table helps. Make one column for each thing (x and y) and one for the limit.
-
-> Careful: Never forget x >= 0 and y >= 0. Nobody can bake −3 cakes.
+> Stop and think: she bakes 2 small and 4 large cakes. Does the plan fit? What does it bring?
+Answer: Cakes: 2 + 4 = 6, at most 8: fits. Eggs: 2 + 8 = 10, at most 12: fits. Money: 600 + 2000 = K2600.
 [exercise]
-Q: A table needs 4 planks and a chair needs 2 planks. There are 40 planks. Let x = tables and y = chairs. Which one is right?
+Q: A table needs 4 planks and a chair needs 2. There are 40 planks. x = number of tables, y = number of chairs. Which one is right?
 a) 4x + 2y <= 40
 b) x + y <= 40
 c) 4x + 2y >= 40
 A: a
-Why: Planks for the tables and planks for the chairs together are at most 40.
+Why: 4 for each table and 2 for each chair, together at most 40.
 
 Q: A goat sells for K50 000 and a hen for K8000. x = goats, y = hens. What is the objective?
 a) P = x + y
 b) P = 58 000xy
 c) P = 50 000x + 8000y
 A: c
-Why: Money from the goats and money from the hens are added.
+Why: Money from the goats plus money from the hens.
 
-Q: Maria bakes 2 small cakes and 4 large cakes. How many eggs does she use?
-A: 10
-Why: 2 × 1 + 4 × 2 = 2 + 8 = 10. This fits the limit of 12.
+Q: Maria bakes 3 small and 5 large cakes. How many eggs does she need?
+A: 13
+Why: 3 × 1 + 5 × 2 = 13. That is more than 12, so this plan does not fit.
+
+Q: Why do we write x >= 0 and y >= 0?
+a) because the exam wants long answers
+b) because nobody can make fewer than zero things
+c) because x and y must be equal
+A: b
+Why: A number of cakes cannot be negative.
 [/exercise]
-# 3. Drawing one inequality
-> Example: Draw x + y <= 5.
+# 3. One fence on the graph
+We draw each inequality as a fence. First a simple one: x + y <= 5.
 
-**Step 1.** Draw the line x + y = 5. Find two points:
-- When x = 0, y = 5. Point (0, 5).
-- When y = 0, x = 5. Point (5, 0).
+**Step 1. Make it a line.** Put = in place of <=: x + y = 5.
 
-**Step 2.** Choose the line.
-- <= or >= : a **solid** line (points on it count)
-- < or > : a **broken** line (points on it do not count)
+**Step 2. Find two points.** The easiest way: make one letter **0**.
+- x = 0: then y = 5. Point (0, 5), on the y axis.
+- y = 0: then x = 5. Point (5, 0), on the x axis.
+Join them with a ruler.
+[picture: lp-two-points | Make x zero, then make y zero. Two points, one ruler, one fence. | A graph in two steps: first the points (0, 5) on the y axis and (5, 0) on the x axis, then a ruler joins them to a line]
 
-**Step 3.** Find the right side. Test the point (0, 0):
-= 0 + 0 = 0, and 0 <= 5 is true
-So the side with (0, 0) is the one that we want.
+**Step 3. A full or a broken line?**
+- <= and >= : a **full** line. You may stand on the fence.
+- < and > : a **broken** line. You may not.
 
-> Careful: In many exams you **shade the side that you do not want**, so the region that fits stays clean. Read the question to see which way it asks.
+**Step 4. Which side of the fence?** Ask one point that is easy: **(0, 0)**.
+= 0 + 0 <= 5. True!
+So the side with (0, 0) is our side. If it were false, we would take the other side.
 [picture: lp-half-plane | The coloured side fits x + y ≤ 5. | A graph with a solid line from 5 on the y axis to 5 on the x axis; the side towards zero is coloured; the point (6, 4) is outside]
+> Think of: a shout over a fence: "Is it you we are looking for?" The point (0, 0) answers for everybody on its side.
+
+> Careful: Some exam questions tell you to **shade the side that you do not want**. Then the good region stays clean. Read the sentence twice.
+
+> Stop and think: where does 3x + 2y = 12 cross the two axes?
+Answer: x = 0: 2y = 12, so y = 6: (0, 6). y = 0: 3x = 12, so x = 4: (4, 0).
 [exercise]
 Q: Where does the line x + 2y = 12 cross the y axis? Give y.
 A: 6
-Why: On the y axis x = 0, so 2y = 12 and y = 6.
+Why: On the y axis x is 0: 2y = 12.
 
 Q: Which line do you draw for x + y < 7?
-a) solid
+a) full
 b) broken
 c) curved
 A: b
-Why: The sign < means that points on the line do not count.
+Why: The sign < says that points on the line do not count.
 
 Q: Does the point (3, 1) fit 2x + y <= 8?
 a) yes
@@ -128,118 +189,216 @@ b) no
 c) only if the line is broken
 A: a
 Why: 2 × 3 + 1 = 7, and 7 is less than 8.
+
+Q: You test (0, 0) in x + y >= 6 and get 0 >= 6. What now?
+a) Take the side with (0, 0)
+b) The line is wrong
+c) Take the other side
+A: c
+Why: It is false, so the good points are on the other side.
 [/exercise]
-# 4. The feasible region
-Draw **all** the limits on the same graph. The part that fits **every** limit is the **feasible region**.
+# 4. All fences together: the field
+Now draw **all** of Maria's fences on **one** graph.
 
-For Maria's cakes:
-- x + y = 8 goes through (0, 8) and (8, 0).
-- x + 2y = 12 goes through (0, 6) and (12, 0).
+- x + y = 8: points (0, 8) and (8, 0).
+- x + 2y = 12: points (0, 6) and (12, 0).
+- x >= 0: to the right of the y axis.
+- y >= 0: above the x axis.
 
+For both lines (0, 0) says "true". So we want the side towards (0, 0), of both.
+
+> Imagine: two lamps with coloured light, blue and yellow, shine on one floor. Where both fall, the floor is green. Only the green part has *both*. The **feasible region** is the part that has *every* light.
+[picture: lp-lights | Blue fits the first limit, yellow fits the second. Only where both lie, the plan is possible. | Two overlapping circles of light: one marked enough time, one marked enough eggs, and the part in the middle marked possible]
+Each point in this region is a small story. The point (2, 3) says: "Maria bakes 2 small cakes and 3 large ones." The point (8, 0) says: "She bakes 8 small cakes and no large one."
+
+Everything inside this region is a plan that Maria *can* do. Outside, she has not enough eggs or not enough time.
+[picture: lp-region | The feasible region for Maria's cakes, with its four corners. | A graph with the lines x + y = 8 and x + 2y = 12; the region that fits both has corners (0,0), (8,0), (4,4) and (0,6)]
 ## Find the corners
-Read them from the graph, or solve the two equations.
-
-> Example: Where do the lines cross?
+Three of them you can read: **(0, 0)**, **(8, 0)**, **(0, 6)**. The fourth is where the two lines cross. Do not guess it. Calculate it:
 = x + 2y = 12
 = x + y = 8
-Subtract the second from the first:
+Take the second from the first. The x goes away:
 = y = 4
-= x = 8 − 4 = 4
-They cross at (4, 4).
+Put 4 back: x + 4 = 8, so x = 4. The corner is **(4, 4)**.
 
-The corners are **(0, 0)**, **(8, 0)**, **(4, 4)** and **(0, 6)**.
-[picture: lp-region | The feasible region for Maria's cakes, with its four corners. | A graph with the lines x + y = 8 and x + 2y = 12; the region that fits both has corners (0,0), (8,0), (4,4) and (0,6)]
+> Careful: Not every crossing is a corner of the region. (0, 8) lies on a line, but there she would need 16 eggs. It is outside.
+
+> Stop and think: is the plan (2, 6) possible?
+Answer: Cakes: 8, fits. Eggs: 2 + 12 = 14, too many. One broken fence is enough: not possible.
 [exercise]
 Q: What is the feasible region?
 a) all points that fit every limit
 b) the longest line
 c) the area above all lines
 A: a
-Why: A plan is possible only if it fits all the limits at the same time.
+Why: A plan is possible only if it breaks no limit.
 
-Q: The lines x + y = 10 and x = 6 cross. What is y at that point?
+Q: The lines x + y = 10 and x = 6 cross. What is y there?
 A: 4
-Why: 6 + y = 10, so y = 4.
+Why: 6 + y = 10.
 
-Q: Is the plan (2, 6) possible for Maria? (x + y <= 8 and x + 2y <= 12)
-a) yes, it fits both
-b) yes, it fits one of them
-c) no, it needs 14 eggs
-A: c
-Why: 2 + 2 × 6 = 14, which is more than 12 eggs.
+Q: The lines 3x + y = 24 and x + y = 12 cross. What is x?
+A: 6
+Why: Take away: 2x = 12, so x = 6 (and y = 6).
 [/exercise]
 # 5. The best corner
-> Key idea: The greatest and the smallest values are always at a **corner** of the feasible region.
+In the field there are many plans. (1, 1), (2, 3), (4, 4) … Must we try them all? No! Think of the goat.
 
-So you only need to test the corners. Use P = 300x + 500y.
+> Imagine: a long straight stick lies on the field. All points under the stick earn the **same** money. Now push the stick outwards, away from (0, 0): the money grows. Push, push … until the stick is just about to leave the field. Where does it touch last? At a **corner**.
+[picture: lp-stick | Push the line of equal money outwards. The last point it touches is a corner. | The region of Maria's cakes with three parallel dashed lines marked K1500, K2400 and K3200; the last one only touches the corner (4, 4)]
+> Key idea: The greatest and the smallest values are always at a **corner**. So test only the corners.
 
-| Corner | 300x + 500y | P |
-| (0, 0) | 0 + 0 | K0 |
-| (8, 0) | 2400 + 0 | K2400 |
-| (4, 4) | 1200 + 2000 | **K3200** |
-| (0, 6) | 0 + 3000 | K3000 |
+Maria's money is P = 300x + 500y.
 
-The greatest value is K3200. So Maria should bake **4 small cakes and 4 large cakes**.
+| Corner | 300x | 500y | P |
+| (0, 0) | 0 | 0 | K0 |
+| (8, 0) | 2400 | 0 | K2400 |
+| (4, 4) | 1200 | 2000 | **K3200** |
+| (0, 6) | 0 | 3000 | K3000 |
 
-> Example: If you want the **smallest** cost, test the corners in the same way and take the smallest number.
+Look: only large cakes (0, 6) is *not* the best, though each one brings more money!
 
-> Careful: If x and y are things like cakes or goats, the answer must be **whole numbers**. If a corner has a fraction, test the whole-number points near it, inside the region.
+**Write the answer in words.** Maria should bake **4 small and 4 large cakes**. She earns **K3200**.
 
-> Remember: Variables, limits, graph, corners, test, answer in words.
+> Careful: You cannot bake half a cake. If the best corner were (3.5, 4.2), you would test the whole-number points near it, **inside** the region.
+
+**The lowest cost** works the same way: test the corners, and take the *smallest* number.
+
+> Stop and think: the price of a small cake rises to K450. Is (4, 4) still the best?
+Answer: P = 450x + 500y. (8, 0): 3600. (4, 4): 1800 + 2000 = 3800. (0, 6): 3000. Yes, still (4, 4), now with K3800.
 [exercise]
 Q: Where do you find the greatest value?
 a) in the middle of the region
 b) at a corner of the region
 c) outside the region
 A: b
-Why: The value keeps growing until you cannot move any further. That is at a corner.
+Why: The stick leaves the field at a corner.
 
 Q: P = 4x + 3y. What is P at the corner (5, 2)?
 A: 26
-Why: 4 × 5 + 3 × 2 = 20 + 6 = 26.
+Why: 4 × 5 + 3 × 2 = 20 + 6.
 
 Q: The corners are (0, 0), (6, 0), (3, 5) and (0, 7). What is the greatest value of P = 2x + y?
 A: 12
-Why: The values are 0, 12, 11 and 7. The greatest is 12, at (6, 0).
+Why: The values are 0, 12, 11 and 7. The greatest is at (6, 0).
 [/exercise]
-# In short
-1. Choose x and y.
-2. Write the limits as inequalities, with x >= 0 and y >= 0.
-3. Write the objective.
-4. Draw each line. Test (0, 0) to find the right side.
-5. Mark the feasible region and find its corners.
-6. Test every corner. Write the answer in words.
-[end exercise]
-Q: "Not more than 50 learners." Let n be the number of learners. Which one is right?
-a) n >= 50
-b) n <= 50
-c) n > 50
-A: b
-Why: Not more than 50 means 50 or less.
+# 6. The whole road once more: Aaron repairs things
+Now walk the road alone. Cover the right side with your hand, do each step on paper, then look.
 
-Q: A radio needs 3 hours and a lamp needs 1 hour. There are 24 hours. Let x = radios and y = lamps. Which one is right?
-a) 3x + y <= 24
-b) x + 3y <= 24
-c) 3x + y >= 24
-A: a
-Why: 3 hours for each radio and 1 hour for each lamp, at most 24 in all.
+> Example: Aaron repairs radios and lamps in the holidays.
+- A radio takes **3** hours, a lamp **1** hour. He has at most **24** hours.
+- He has space for at most **12** things in all.
+- A radio brings **K500**, a lamp **K200**.
 
-Q: Where does 3x + y = 24 cross the x axis? Give x.
+1. **Names.** x = number of radios, y = number of lamps.
+2. **Limits.** 3x + y <= 24. x + y <= 12. x >= 0, y >= 0.
+3. **Objective.** P = 500x + 200y.
+4. **Lines.** 3x + y = 24: (0, 24) and (8, 0). x + y = 12: (0, 12) and (12, 0).
+5. **Side.** (0, 0) is true for both.
+6. **Corners.** (0, 0), (8, 0), (0, 12), and where the lines cross: 2x = 12, x = 6, y = 6: (6, 6).
+7. **Test.** 0; 4000; 2400; 3000 + 1200 = **4200**.
+8. **Words.** Aaron should repair 6 radios and 6 lamps. He earns K4200.
+[picture: lp-road | Seven steps, always the same. | A winding road with signs: names, limits, objective, lines, side, corners and test, and a flag at the end: answer in words]
+> Stop and think: can Aaron repair 7 radios and 4 lamps?
+Answer: Time: 21 + 4 = 25 hours. That is more than 24. No.
+[exercise]
+Q: In Aaron's story, where does the line 3x + y = 24 cross the x axis? Give x.
 A: 8
-Why: On the x axis y = 0, so 3x = 24 and x = 8.
+Why: On the x axis y is 0: 3x = 24.
 
-Q: The lines 3x + y = 24 and x + y = 12 cross. What is x?
-A: 6
-Why: Subtract: 2x = 12, so x = 6 and y = 6.
-
-Q: The corners are (0, 0), (8, 0), (6, 6) and (0, 12). What is the greatest value of P = 500x + 200y?
-A: 4200
-Why: The values are 0, 4000, 4200 and 2400. The greatest is at (6, 6).
-
-Q: The best corner is (6, 6), with x = radios and y = lamps. What is the plan?
-a) repair 12 radios
-b) repair 6 lamps only
-c) repair 6 radios and 6 lamps
+Q: What is the first step?
+a) draw the graph
+b) test the corners
+c) write what x and y stand for
 A: c
-Why: Always end with the answer in words.
+Why: Without names, no inequality makes sense.
+
+Q: What does Aaron earn with 5 radios and 7 lamps, in kwacha?
+A: 3900
+Why: 2500 + 1400 = 3900. It fits (22 hours, 12 things), but (6, 6) is better.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| at least 5: x <= 5 | x **>=** 5 | 5 is the floor |
+| x = radios | x = the **number** of radios | x is a number |
+| no x >= 0, y >= 0 | always write them | nobody makes −3 cakes |
+| broken line for <= | **full** line | you may stand on the fence |
+| every crossing is a corner | only if it fits **all** limits | test it |
+| the answer is "(4, 4)" | "4 small and 4 large cakes" | answer in words |
+# Where you will meet it
+- **On the farm:** how many acres of maize, how many of soya, with the seed, land and hands that you have.
+- **At home:** the cheapest food that still gives the family enough protein and energy.
+- **At school:** how to divide your hours before the exams.
+- **In the clinic and in business:** how many nurses in each shift, how many buses on each road.
+
+> Real life: Airlines decide with this method which plane flies where, so that no seat and no litre of fuel is wasted. They have thousands of fences, and a computer draws them. But the thought is the same as with Maria's cakes.
+
+# In short
+1. Write what x and y stand for.
+2. Write the limits, with x >= 0 and y >= 0.
+3. Write the objective.
+4. Draw each line with two points.
+5. Ask (0, 0) for the side.
+6. Find the corners of the region.
+7. Test every corner. Answer in words.
+
+Now make a story from your own home with two things and two limits, and find the best plan.
+[end exercise]
+Q: "She needs at least 20 bags." Which one is right?
+a) b <= 20
+b) b < 20
+c) b >= 20
+A: c
+Why: 20 is the floor: 20 or more.
+
+Q: A cow eats 8 kg and a goat 2 kg a day. There are 48 kg. x = cows, y = goats. Which one is right?
+a) 8x + 2y <= 48
+b) 2x + 8y <= 48
+c) 8x + 2y >= 48
+A: a
+Why: 8 for each cow, 2 for each goat, together at most 48.
+
+Q: Where does 8x + 2y = 48 cross the y axis? Give y.
+A: 24
+Why: x = 0, so 2y = 48.
+
+Q: Does the plan "5 cows and 5 goats" fit 8x + 2y <= 48?
+a) yes, it needs 40 kg
+b) no, it needs 50 kg
+c) yes, it needs 48 kg
+A: b
+Why: 40 + 10 = 50, more than 48.
+
+Q: The lines x + y = 9 and 2x + y = 14 cross. What is x?
+A: 5
+Why: Take the first from the second: x = 5 (and y = 4).
+
+Q: Which line is drawn broken?
+a) x + y <= 4
+b) x + y >= 4
+c) x + y > 4
+A: c
+Why: With > the points on the line do not count.
+
+Q: The corners are (0, 0), (7, 0), (5, 4) and (0, 9). What is the greatest value of P = 30x + 20y?
+A: 230
+Why: 0, 210, 150 + 80 = 230, and 180.
+
+Q: The corners are (2, 8), (4, 4) and (10, 2). What is the lowest cost with C = 5x + 3y?
+A: 32
+Why: 10 + 24 = 34, 20 + 12 = 32, and 50 + 6 = 56. The smallest is 32.
+
+Q: Why is the best plan not always "only the thing that brings the most money"?
+a) because it may use up too much of a limit
+b) because people like to mix
+c) because the graph has two axes
+A: a
+Why: Large cakes brought more, but they ate two eggs each.
+
+Q: The best corner is (6, 6), with x = number of radios and y = number of lamps. How do you finish?
+a) P = 6
+b) Repair 6 radios and 6 lamps
+c) x = y
+A: b
+Why: Always end with the plan in words.
 [/exercise]

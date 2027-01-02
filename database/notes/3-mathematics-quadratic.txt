@@ -1,29 +1,83 @@
-Title: Quadratic equations
+Title: Quadratic equations: when x meets itself
 Topic: Quadratic Equations
-Summary: Three ways to solve a quadratic equation: factorising, completing the square and the formula, with word problems.
+Summary: What it means when x is multiplied by itself, why such an equation has two answers, and three ways to find them: factorising, completing the square and the formula. Every step is shown with a picture or an example.
 Objectives:
 - Recognise a quadratic equation
+- Explain why it usually has two answers
 - Solve by factorising
 - Solve by completing the square
 - Use the quadratic formula
 - Turn a word problem into a quadratic equation
 ===
+# Why this matters to you
+Throw a ball to a friend. It goes up, it slows down, it turns, it comes back. **When** will it reach the ground? Your hands know the answer, because you have caught a thousand balls. But can you *calculate* it?
+
+Or think of your family. You want to make a vegetable garden of 40 square metres for your mother. There is space for a garden that is 3 metres longer than it is wide. How many metres of fence do you buy?
+
+Try it with what you know from Form 2: you call the width x, the length is x + 3, and you get x **times** x. Suddenly the old way of solving does not work any more. You need something new, and here it is.
+
+- **In life:** areas of fields and rooms, how far a ball or a stone flies, how a price changes the profit of a shop.
+- **In the exam:** quadratic equations come nearly every year, often with many marks. And they come back inside other topics.
+[picture: quad-ball | Up, slower, turn, down. The path of a ball is a quadratic curve. | A girl throws a ball; its path rises, turns at the top and comes down to a second person, with question marks at the top and where it lands]
+# Before we start
+## What is this topic about?
+You know equations like 2x + 3 = 11. There x stands alone. You take away 3, divide by 2, finished: x = 4.
+
+Now x meets **itself**: x × x. We write it x^2 and say "x squared".
+
+> Think of: a square floor. One side is x tiles long. The other side is also x tiles long. How many tiles? x × x = x^2. That is why we say "squared".
+
+An equation with an x^2 is called **quadratic**. (*Quadratus* is the old Latin word for square.)
+
+## What you need from before
+- **Signs:** minus times minus is **plus**: (−3) × (−3) = 9. Minus times plus is minus: (−3) × 5 = −15.
+- **Brackets:** x(x + 3) = x^2 + 3x. What stands outside is multiplied by *everything* inside.
+- **Square root:** sqrt(49) = 7, because 7 × 7 = 49.
+
+> Stop and think: what is (x + 3)(x + 4)?
+Answer: Each part of the first bracket times each part of the second: x^2 + 4x + 3x + 12 = x^2 + 7x + 12. If this was hard, do three more of them before you go on.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| quadratic | with x^2 as the highest power |
+| root | an answer: a number that makes the equation true |
+| factorise | write as brackets multiplied together |
+| perfect square | something times itself, such as (x + 3)^2 |
+| formula | a ready recipe that always works |
+
+## The road
+First we look at the equation itself. Then we learn **three keys** for the same door: factorising (quick, but it does not fit every lock), completing the square (always fits, slow), the formula (always fits). At the end we solve the garden.
 # 1. What is a quadratic equation?
-A **quadratic equation** has an x^2 in it, and no higher power. It can be written like this:
+Every quadratic equation can be written in one order:
 = ax^2 + bx + c = 0
 
-Here a, b and c are numbers, and a is not 0.
+**a**, **b** and **c** are only numbers. x^2 first, then x, then the lonely number, and **0** on the right.
 
-> Example: In 2x^2 − 5x + 3 = 0, a = 2, b = −5 and c = 3.
+> Example: 2x^2 − 5x + 3 = 0. Here a = 2, b = −5, c = 3.
 
-> Careful: Take the sign with the number. Here b is **−5**, not 5.
+> Careful: The sign belongs to the number behind it. b is **−5**, not 5. Most lost marks in this topic are lost signs.
 
-A quadratic equation usually has **two** answers. We call them **roots**.
+What if something is missing?
+- x^2 − 9 = 0: there is no x. So b = **0**.
+- x^2 + 4x = 0: there is no lonely number. So c = **0**.
+- x^2 + x = 6: put it in order first: x^2 + x **− 6** = 0. Now a = 1, b = 1, c = −6.
 
-> Example: x^2 = 9 has two answers, x = 3 and x = −3, because (−3) × (−3) is also 9.
+## Why two answers?
+Which number gives 9 when it is multiplied by itself?
 
-> Real life: A garden is 3 m longer than it is wide, and its area is 40 m^2. How wide is it? This question becomes a quadratic equation. You will solve it in section 5.
-[picture: quadratic-area | A garden with width x and length x + 3. | A rectangle made of a square x by x and a strip 3 by x; its area is x squared plus 3x]
+You say: 3. Yes. Is there another one? Think of the minus numbers.
+
+(−3) × (−3) = **9** too!
+[picture: quad-two-roots | 3 steps to the right, 3 steps to the left: both give 9. | A number line from minus 4 to 4 with arrows from zero to 3 and to minus 3, and above both the words times itself is 9]
+> Key idea: A quadratic equation usually has **two** answers. We call them **roots**.
+
+> Imagine: the ball again. At which moment is it 2 metres high? There are two moments: once on the way **up**, and once on the way **down**. Two answers, and both are true.
+
+> Stop and think: put x^2 = 5x + 14 in order. What are a, b and c?
+Answer: Take 5x and 14 to the left: x^2 − 5x − 14 = 0. So a = 1, b = −5, c = −14.
 [exercise]
 Q: Which of these is a quadratic equation?
 a) 2x + 3 = 0
@@ -34,155 +88,258 @@ Why: Its highest power is x^2.
 
 Q: In 3x^2 − 7x + 2 = 0, what is b?
 A: -7
-Why: b is the number in front of x. Take its sign with it.
+Why: b is the number in front of x, with its sign.
 
 Q: How many answers does x^2 = 16 have?
 A: 2
-Why: x = 4 and x = −4. Both squares are 16.
+Why: 4 × 4 = 16 and (−4) × (−4) = 16.
+
+Q: In x^2 − 25 = 0, what is b?
+A: 0
+Why: There is no x term, so b is 0.
 [/exercise]
-# 2. Solving by factorising
-This way uses one simple fact:
+# 2. The trick with zero
+Before the first key, one small thought. Everything in the next section stands on it.
 
-> Key idea: If two numbers multiply to give 0, then one of them must be 0.
+I think of two numbers. I multiply them. The result is **12**. Do you know my numbers? No. 3 and 4? 2 and 6? 1 and 12? Nobody can know.
 
-> Example: Solve x^2 + 7x + 12 = 0.
-1. Find two numbers that **multiply** to 12 and **add** to 7. They are 3 and 4.
-2. Write the brackets.
+Now I think of two other numbers. I multiply them, and the result is **0**. Do you know something now? Yes! **One of them must be 0.** There is no other way to get nothing.
+
+> Imagine: a road with two bridges, one after the other. Nobody arrives on the other side. What do you know? At least one bridge is broken.
+[picture: quad-zero | If nothing arrives, one of the two bridges is broken. | A road with two bridges, marked first bracket and second bracket, and the number 0 at the end of the road]
+> Key idea: If **first × second = 0**, then first = 0 **or** second = 0.
+
+> Example: Solve (x − 5)(x + 2) = 0.
+1. Two things are multiplied, and the result is 0. So one of them is 0.
+2. Is it the first? x − 5 = 0, so x = **5**.
+3. Is it the second? x + 2 = 0, so x = **−2**.
+
+Look: the sign in the answer is the **opposite** of the sign in the bracket.
+
+> Careful: This works only with **0**. From (x − 5)(x + 2) = 8 you learn nothing. First make the right side 0.
+
+> Stop and think: solve x(x − 8) = 0.
+Answer: The first thing is x itself. So x = 0, or x − 8 = 0 and x = 8. Never forget the 0!
+[exercise]
+Q: Two numbers multiplied give 0. What do you know?
+a) both are 0
+b) at least one of them is 0
+c) one is the minus of the other
+A: b
+Why: Without a zero, the result cannot be zero.
+
+Q: Solve (x − 3)(x − 7) = 0.
+a) x = 3 or x = 7
+b) x = −3 or x = −7
+c) x = 21
+A: a
+Why: x − 3 = 0 gives 3, and x − 7 = 0 gives 7.
+
+Q: Solve x(x + 6) = 0. One root is 0. What is the other one?
+A: -6
+Why: x + 6 = 0 gives x = −6.
+[/exercise]
+# 3. First key: factorising
+Our equation is x^2 + 7x + 12 = 0. The trick with zero needs two **brackets**. How do we find them?
+
+Look at this rectangle. It is cut into four pieces.
+[picture: quad-box | The pieces 3x and 4x together are 7x. The corner 3 × 4 is 12. | A rectangle with sides x plus 3 and x plus 4, cut into four pieces: x squared, 4x, 3x and 12]
+- The big square is x^2.
+- The two strips are 3x and 4x. **Together** they are 7x.
+- The small corner is 3 **times** 4 = 12.
+
+So we look for two numbers that
+
+1. **multiply** to the last number, 12, and
+2. **add** to the middle number, 7.
+
+Write the pairs that multiply to 12 and try them:
+- 1 and 12: add to 13. No.
+- 2 and 6: add to 8. No.
+- **3 and 4**: add to **7**. Yes!
+
 = (x + 3)(x + 4) = 0
-3. Make each bracket 0.
-= x + 3 = 0, so x = −3
-= x + 4 = 0, so x = −4
+= x = −3 or x = −4
+[picture: quadratic-signs | Find two numbers: multiply to 12, add to 7. | The equation x squared plus 7x plus 12 equals 0; the numbers 3 and 4 multiply to 12 and add to 7, so the brackets are x plus 3 and x plus 4]
+**Check it.** Put −3 back: (−3)^2 + 7 × (−3) + 12 = 9 − 21 + 12 = **0**. True!
+
+## With minus signs
+Ask the last number first. It tells you about the signs.
+
+| Last number | The two numbers | Example |
+| plus | same sign, like the middle one | x^2 − 9x + 20: −4 and −5 |
+| minus | one plus, one minus | x^2 − 2x − 15: −5 and 3 |
 
 > Example: Solve x^2 − 2x − 15 = 0.
-Two numbers that multiply to −15 and add to −2: they are −5 and 3.
+1. Multiply to −15, add to −2.
+2. 3 and 5 make 15. One must be minus. 5 − 3 is 2; we need −2, so **−5** and **3**.
 = (x − 5)(x + 3) = 0
 = x = 5 or x = −3
+3. Check with 5: 25 − 10 − 15 = 0. True!
 
-> Tip: Check by putting your answer back. For x = 5: 25 − 10 − 15 = 0. Correct!
-
-## When a is not 1
+## When a number stands before x^2
 > Example: Solve 2x^2 + 7x + 3 = 0.
-1. Multiply a and c: 2 × 3 = 6. Find numbers that multiply to 6 and add to 7: 6 and 1.
-2. Split the middle term.
-= 2x^2 + 6x + x + 3 = 0
-3. Factorise in pairs.
+1. Multiply the first and the last: 2 × 3 = **6**.
+2. Find two numbers that multiply to 6 and add to 7: **6 and 1**.
+3. Cut the middle into these two.
+= 2x^2 + 6x + 1x + 3 = 0
+4. Take out what each pair has in common.
 = 2x(x + 3) + 1(x + 3) = 0
+5. The same bracket stands twice: take it out.
 = (2x + 1)(x + 3) = 0
 = x = −frac{1}{2} or x = −3
-[picture: quadratic-signs | Find two numbers: multiply to 12, add to 7. | The equation x squared plus 7x plus 12 equals 0; the numbers 3 and 4 multiply to 12 and add to 7, so the brackets are x plus 3 and x plus 4]
+
+> Stop and think: solve x^2 − 9 = 0 with brackets.
+Answer: b is 0: two numbers that multiply to −9 and add to 0 are 3 and −3. (x + 3)(x − 3) = 0, so x = −3 or x = 3.
 [exercise]
 Q: Solve x^2 + 5x + 6 = 0.
 a) x = 2 or x = 3
 b) x = 1 or x = 6
 c) x = −2 or x = −3
 A: c
-Why: 2 and 3 multiply to 6 and add to 5. So (x + 2)(x + 3) = 0, and the signs change.
+Why: 2 and 3 multiply to 6 and add to 5: (x + 2)(x + 3) = 0. The signs turn round.
 
 Q: One root of x^2 − 9x + 20 = 0 is 4. What is the other root?
 A: 5
-Why: 4 and 5 multiply to 20 and add to 9: (x − 4)(x − 5) = 0.
+Why: 4 × 5 = 20 and 4 + 5 = 9: (x − 4)(x − 5) = 0.
 
-Q: Solve x(x − 8) = 0.
-a) x = 0 or x = 8
-b) x = 8 only
-c) x = 1 or x = 8
-A: a
-Why: Either x is 0 or x − 8 is 0. Do not forget the 0.
+Q: Solve x^2 − x − 12 = 0. What is the positive root?
+A: 4
+Why: −4 and 3 multiply to −12 and add to −1: (x − 4)(x + 3) = 0.
+
+Q: For 2x^2 + 5x + 3 = 0, which two numbers do you need?
+a) multiply to 3, add to 5
+b) multiply to 6, add to 5
+c) multiply to 5, add to 6
+A: b
+Why: First times last is 2 × 3 = 6. The numbers are 2 and 3.
 [/exercise]
-# 3. Completing the square
-Some quadratics do not factorise. Then make a **perfect square**.
+# 4. Second key: completing the square
+Try x^2 + 6x + 2 = 0. Which whole numbers multiply to 2 and add to 6? None. The first key does not fit.
+
+> Imagine: you have a square tile, x by x, and a strip, 6 wide and x long. You want to lay **one big square**. What do you do with the strip? You cut it into **two halves**, each 3 wide. One goes on the right, one at the bottom. Look: nearly a big square! Only one small corner is missing. How big is it? 3 by 3, that is **9**.
+[picture: quad-complete | Half of 6 on each side. The missing corner is 3 × 3 = 9. | Left: a square x by x and a strip 6 wide. Right: the strip cut into two halves of 3, laid on two sides of the square, with a dashed corner of 9 missing]
+This is the whole secret: **half it, square it, add it.**
 
 > Example: Solve x^2 + 6x + 2 = 0.
-1. Move the number to the other side.
+1. Send the lonely number to the other side.
 = x^2 + 6x = −2
-2. Take **half** of 6, which is 3. Square it: 9. Add it to both sides.
+2. Half of 6 is 3. 3 squared is **9**. Add 9 to **both** sides (a scale must stay level).
 = x^2 + 6x + 9 = −2 + 9
-3. The left side is now a square.
+3. The left side is now a full square.
 = (x + 3)^2 = 7
-4. Take the square root. Write + and −.
-= x + 3 = +-sqrt(7)
-= x = −3 +- 2.65
-= x = −0.35 or x = −5.65
+4. Take the root. Remember: there are **two** roots, plus and minus.
+= x + 3 = +-sqrt(7) = +-2.65
+5. Take 3 away.
+= x = −3 + 2.65 = −0.35
+= x = −3 − 2.65 = −5.65
 
-> Remember: Half it, square it, add it to both sides.
+> Careful: If a number stands before x^2, divide **everything** by it first.
 
-> Careful: If a is not 1, first divide everything by a.
+> Stop and think: what is missing in x^2 + 10x + ? to make a full square?
+Answer: Half of 10 is 5, and 5 squared is 25. Then it is (x + 5)^2.
 [exercise]
-Q: What must you add to x^2 + 10x to make a perfect square?
-A: 25
-Why: Half of 10 is 5, and 5^2 = 25. Then it is (x + 5)^2.
+Q: What must you add to x^2 + 8x to make a perfect square?
+A: 16
+Why: Half of 8 is 4, and 4 × 4 = 16.
 
 Q: What must you add to x^2 − 4x to make a perfect square?
 A: 4
-Why: Half of −4 is −2, and (−2)^2 = 4.
+Why: Half of −4 is −2, and (−2) × (−2) = 4.
 
 Q: Solve (x − 1)^2 = 16.
 a) x = 5 only
 b) x = 5 or x = −3
 c) x = 17
 A: b
-Why: x − 1 = 4 or x − 1 = −4. So x = 5 or x = −3.
+Why: x − 1 = 4 gives 5, and x − 1 = −4 gives −3.
+
+Q: Why do we add 9 on both sides?
+a) because 9 is a lucky number
+b) to keep the equation true, like a level scale
+c) to make x bigger
+A: b
+Why: What you do to one side, you must do to the other.
 [/exercise]
-# 4. The quadratic formula
-This formula always works:
+# 5. Third key: the formula
+Somebody completed the square once with the letters a, b and c, for ever. The result is a recipe that opens **every** quadratic equation:
 = x = frac{−b +- sqrt(b^2 − 4ac)}{2a}
 
-Steps:
-1. Write a, b and c with their signs.
-2. Work out b^2 − 4ac first.
-3. Put everything in the formula. Use + for one root and − for the other.
+> Think of: a form at the post office. It has three empty boxes: a, b and c. You write your numbers in the boxes, and the form does the rest.
+
+The formula looks frightening, but you only *fill it in*.
 
 > Example: Solve 2x^2 + 3x − 4 = 0, to 2 decimal places.
-= a = 2, b = 3, c = −4
-= b^2 − 4ac = 9 − 4 × 2 × (−4) = 9 + 32 = 41
+1. **Write the three numbers, with signs.** a = 2, b = 3, c = −4.
+2. **First only the part under the root.**
+= b^2 − 4ac = 3^2 − 4 × 2 × (−4)
+= 9 + 32 = 41
+3. **Its root:** sqrt(41) = 6.403.
+4. **Fill in the form.**
 = x = frac{−3 +- 6.403}{4}
-= x = frac{3.403}{4} = 0.85
-= x = frac{−9.403}{4} = −2.35
+5. **Once with plus, once with minus.**
+= x = frac{−3 + 6.403}{4} = frac{3.403}{4} = 0.85
+= x = frac{−3 − 6.403}{4} = frac{−9.403}{4} = −2.35
 
-## What b^2 − 4ac tells you
-| b^2 − 4ac | Roots |
-| more than 0 | two different roots |
-| equal to 0 | one root (two equal ones) |
-| less than 0 | no real roots |
+> Careful: Three holes where many fall in.
+- If b is −5, then −b is **+5**.
+- b^2 is never negative: (−5)^2 = 25.
+- The line of the fraction goes under **everything**, also under −b.
 
-> Careful: The line of the fraction goes under **everything**, also under −b.
+## What the part under the root tells you
+Look at b^2 − 4ac before you go on. It knows how many answers there are.
+[picture: quad-three | The curve crosses the ground twice, touches it once, or never reaches it. | Three curves like bowls over a line: the first crosses it at two points, the second touches it at one point, the third floats above it]
+| b^2 − 4ac | Roots | Like a ball that … |
+| more than 0 | two | passes a height, up and down |
+| exactly 0 | one | just touches a height at the top |
+| less than 0 | none (no real ones) | never gets so high |
+
+> Stop and think: how many roots does x^2 + 2x + 5 = 0 have?
+Answer: b^2 − 4ac = 4 − 20 = −16. That is less than 0, so there are no real roots.
 [exercise]
 Q: For x^2 + 3x − 10 = 0, what is b^2 − 4ac?
 A: 49
 Why: 9 − 4 × 1 × (−10) = 9 + 40 = 49.
 
+Q: b = −7. What is −b?
+A: 7
+Why: The minus of a minus number is plus.
+
 Q: b^2 − 4ac = −8. How many real roots are there?
 A: 0
-Why: You cannot take the square root of a negative number here, so there are no real roots.
+Why: No real number times itself gives −8.
 
 Q: Use the formula on x^2 − 4x + 1 = 0. What is the bigger root, to 2 decimal places?
 A: 3.73
-Why: b^2 − 4ac = 16 − 4 = 12. x = (4 + 3.464) ÷ 2 = 3.73.
+Why: 16 − 4 = 12, and its root is 3.464. (4 + 3.464) ÷ 2 = 3.73.
 [/exercise]
-# 5. Word problems
-Follow the same steps:
-1. Choose x. Write what it stands for.
-2. Write an equation from the story.
-3. Make one side 0 and solve.
-4. Look at the story again. **Throw away answers that make no sense.**
-
-> Example: A garden is 3 m longer than it is wide. Its area is 40 m^2. Find its width.
-Let the width be x. The length is x + 3.
+# 6. Stories: now we build the garden
+The garden is 3 m longer than it is wide. Its area is 40 m^2.
+[picture: quadratic-area | A garden with width x and length x + 3. | A rectangle made of a square x by x and a strip 3 by x; its area is x squared plus 3x]
+1. **Name it.** Let the width be x metres. Then the length is x + 3.
+2. **Write the story as an equation.** Width times length is the area.
 = x(x + 3) = 40
+3. **Open the bracket and make one side 0.**
 = x^2 + 3x − 40 = 0
+4. **Choose a key.** Multiply to −40, add to 3: 8 and −5. It fits!
 = (x + 8)(x − 5) = 0
 = x = −8 or x = 5
-A width cannot be negative. So the garden is **5 m** wide and 8 m long.
+5. **Look at the story again.** Can a garden be −8 metres wide? No. Throw it away.
+6. **Answer in words.** The garden is **5 m** wide and **8 m** long. Check: 5 × 8 = 40. 
 
-> Tip: Check: 5 × 8 = 40. Correct!
+And the fence? 5 + 8 + 5 + 8 = **26 m**.
+
+## Which key shall I take?
+1. Is there a bracket already, or c = 0? Use the trick with zero.
+2. Are the numbers small and whole? Try to factorise for one minute.
+3. Does the question say "to 2 decimal places"? Take the **formula**. It tells you that the numbers are not nice.
+
+> Stop and think: two whole numbers that follow each other multiply to 72. Find them.
+Answer: x(x + 1) = 72, so x^2 + x − 72 = 0, (x + 9)(x − 8) = 0. They are 8 and 9 (or −9 and −8).
 [exercise]
 Q: A room is 2 m longer than it is wide. Its area is 24 m^2. What is its width, in metres?
 A: 4 m
-Why: x(x + 2) = 24 gives (x + 6)(x − 4) = 0. The width is 4 m.
-
-Q: Two numbers that follow each other multiply to 72. Both are positive. What is the smaller one?
-A: 8
-Why: x(x + 1) = 72 gives (x + 9)(x − 8) = 0. So 8 × 9 = 72.
+Why: x^2 + 2x − 24 = 0 gives (x + 6)(x − 4) = 0. A width is not −6.
 
 Q: Why do we throw away x = −8 in the garden problem?
 a) It is not a root of the equation
@@ -190,39 +347,87 @@ b) It is too small to draw
 c) A width cannot be negative
 A: c
 Why: It solves the equation, but it does not fit the story.
-[/exercise]
-# In short
-- Shape: ax^2 + bx + c = 0
-- Factorise: multiply to c, add to b (when a = 1).
-- Complete the square: half it, square it, add it to both sides.
-- The formula always works.
-- b^2 − 4ac tells how many roots there are.
-- In a story, keep only the answer that makes sense.
-[end exercise]
-Q: Solve x^2 − x − 12 = 0. What is the positive root?
-A: 4
-Why: −4 and 3 multiply to −12 and add to −1: (x − 4)(x + 3) = 0.
 
+Q: The question says: "Give your answers to 2 decimal places." Which key is best?
+a) factorising
+b) the formula
+c) guessing
+A: b
+Why: The roots are not whole numbers, so factorising will not help.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| x^2 = 9, so x = 3 | x = 3 **or** x = −3 | minus times minus is plus |
+| (x + 3)(x + 4) = 0, so x = 3, 4 | x = **−3, −4** | x + 3 must be 0 |
+| x^2 = 5x, so x = 5 | x = 0 **or** 5 | never divide by x; take out x |
+| b = −5: −b = −5 | −b = **5** | minus of minus |
+| (x − 2)(x + 1) = 4, so x = 2 | first make one side **0** | the trick needs zero |
+| x = −8 m wide | throw it away | read the story again |
+# Where you will meet it
+- **On the farm:** the size of a field or a fish pond with a given area.
+- **In sport:** how high and how far a ball goes.
+- **In a shop:** if you raise the price, fewer people buy. Somewhere in between lies the best price.
+- **In work:** builders, engineers, pilots, people who make games.
+
+> Real life: A car with double speed needs **four** times the distance to stop, because the speed is *squared*. Remember it when you cross the M1.
+
+# In short
+- Order: ax^2 + bx + c = 0. Signs belong to the numbers.
+- Product is 0: one of the two is 0.
+- Factorise: **multiply** to c, **add** to b.
+- Complete the square: half it, square it, add it on both sides.
+- Formula: a, b, c; the part under the root; plus and minus.
+- In a story, keep only the answer that makes sense.
+
+Now take one equation, x^2 + 4x − 5 = 0, and open it with all three keys. You must get the same roots each time.
+[end exercise]
 Q: Solve 3x^2 − 12 = 0.
 a) x = 4
 b) x = 2 or x = −2
 c) x = 2 only
 A: b
-Why: 3x^2 = 12, so x^2 = 4 and x = 2 or −2.
+Why: 3x^2 = 12, so x^2 = 4. Both 2 and −2 fit.
 
-Q: What must you add to x^2 + 8x to make a perfect square?
-A: 16
-Why: Half of 8 is 4, and 4^2 = 16.
+Q: Solve x^2 + 4x − 5 = 0. What is the positive root?
+A: 1
+Why: 5 and −1 multiply to −5 and add to 4: (x + 5)(x − 1) = 0.
+
+Q: Solve x^2 = 7x. One root is 0. What is the other?
+A: 7
+Why: x^2 − 7x = 0, so x(x − 7) = 0.
+
+Q: What must you add to x^2 + 12x to make a perfect square?
+A: 36
+Why: Half of 12 is 6, and 6 × 6 = 36.
 
 Q: How many different real roots does x^2 − 6x + 9 = 0 have?
 A: 1
-Why: b^2 − 4ac = 36 − 36 = 0. The equation is (x − 3)^2 = 0, so x = 3.
+Why: 36 − 36 = 0 under the root. It is (x − 3)^2 = 0, so only x = 3.
 
 Q: Solve 2x^2 − 5x + 2 = 0. What is the bigger root?
 A: 2
 Why: (2x − 1)(x − 2) = 0, so x is a half or 2.
 
+Q: For 3x^2 + 2x − 1 = 0, what is b^2 − 4ac?
+A: 16
+Why: 4 − 4 × 3 × (−1) = 4 + 12 = 16.
+
+Q: Which equation has the roots 2 and −5?
+a) (x − 2)(x + 5) = 0
+b) (x + 2)(x − 5) = 0
+c) (x + 2)(x + 5) = 0
+A: a
+Why: x − 2 = 0 gives 2, and x + 5 = 0 gives −5.
+
+Q: Solve x^2 + 5x + 1 = 0. What is the bigger root, to 2 decimal places?
+A: -0.21
+Why: 25 − 4 = 21, and its root is 4.583. (−5 + 4.583) ÷ 2 = −0.21.
+
 Q: A rectangle has a length of x + 5 and a width of x. Its area is 36 cm^2. What is x?
 A: 4
-Why: x^2 + 5x − 36 = 0 gives (x + 9)(x − 4) = 0. A length cannot be −9.
+Why: x^2 + 5x − 36 = 0 gives (x + 9)(x − 4) = 0. A length is not −9.
+
+Q: The sides of a right-angled triangle are x, x + 1 and 5, where 5 is the longest. What is x?
+A: 3
+Why: x^2 + (x + 1)^2 = 25 gives x^2 + x − 12 = 0, so (x + 4)(x − 3) = 0. It is the 3, 4, 5 triangle.
 [/exercise]

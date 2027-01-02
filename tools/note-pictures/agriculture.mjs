@@ -1,4 +1,5 @@
-import { C, pic, t, m, line, dash, arrow, rect, circ, oval, path, curve, box, tag, many, poly } from './kit.mjs';
+import { C, pic, t, m, line, dash, arrow, rect, circ, oval, path, curve, poly, box, tag, many } from './kit.mjs';
+import * as T from './things.mjs';
 
 const LEAF = '#8ED1B2', TOP = '#8B6B4A', SUB = '#C98F62', ROCK = '#B9BEC8';
 const sun = (x, y, r = 22) => many(12, (i) => { const a = i * Math.PI / 6; return line(x + (r + 6) * Math.cos(a), y + (r + 6) * Math.sin(a), x + (r + 15) * Math.cos(a), y + (r + 15) * Math.sin(a), C.amber, 3); }) + circ(x, y, r, '#FCD978', C.amber, 2.5);

@@ -1,4 +1,4 @@
-import { C, pic, t, m, line, dash, arrow, rect, circ, oval, path, curve, box, tag, many, poly } from './kit.mjs';
+import { C, pic, t, m, line, dash, arrow, rect, circ, oval, path, curve, poly, box, tag, many } from './kit.mjs';
 import * as T from './things.mjs';
 
 const person = (x, y, f = C.blueT, s = C.blue) => path(`M${x - 34} ${y + 78} Q${x - 32} ${y + 28} ${x} ${y + 28} Q${x + 32} ${y + 28} ${x + 34} ${y + 78}Z`, f, s, 2.5) + circ(x, y, 24, '#B9845C', C.ink, 2.5) + path(`M${x - 24} ${y - 4} Q${x - 20} ${y - 30} ${x} ${y - 28} Q${x + 20} ${y - 30} ${x + 24} ${y - 4} Q${x} ${y - 18} ${x - 24} ${y - 4}Z`, C.ink, C.ink, 1) + circ(x - 8, y + 2, 2.4, C.ink, C.ink, 0) + circ(x + 8, y + 2, 2.4, C.ink, C.ink, 0) + path(`M${x - 7} ${y + 11} q7 6 14 0`, 'none', C.ink, 2.2);
