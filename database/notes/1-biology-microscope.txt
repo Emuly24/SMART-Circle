@@ -1,0 +1,541 @@
+Title: The microscope: a window into a hidden world
+Topic: Using a microscope
+Summary: In one drop of pond water there is more life than people in Lilongwe. To see it we need a microscope. We learn its parts, how to carry and set it, how to prepare an onion skin, how to count its magnification, and how to work out the real size of a cell.
+Objectives:
+- Name the parts of a light microscope and their jobs
+- Carry, use and store a microscope properly
+- Prepare a slide of onion skin and stain it
+- Find and focus a specimen step by step
+- Work out the total magnification
+- Work out the real size of what you see, in micrometres
+===
+# Why this matters to you
+A mother comes to the clinic with a feverish child. The nurse pricks its finger, one small drop on a piece of glass, a little dye, and then a look through the microscope. There they are: tiny purple rings in the blood cells. **Malaria.** Five minutes later the child has the right medicine. Without this instrument one could only guess.
+
+For thousands of years people did not know where illness comes from. They blamed bad air, curses, neighbours. Then, about 350 years ago, a cloth seller in Holland, Antonie van Leeuwenhoek, looked at a drop of water through a tiny lens that he had made himself. He called out: "Little animals! They swim!" He was the first human being who ever saw germs.
+
+Today you can see what no king before that time ever saw.
+[picture: micro-clinic | One drop of blood, and the microscope gives the answer. | A drop of blood on a glass slide, a microscope, and a round picture of blood cells, some of them with small purple rings inside]
+# Before we start
+## What is this topic about?
+> Imagine: you fly over Malawi in an aeroplane. Zomba is a grey spot. Now the plane goes down: you see streets, then roofs, then people, then the buttons on a shirt. The buttons were there all the time. You only came **nearer**. A microscope is an aeroplane that flies down, into a leaf, into a drop, into your own skin.
+
+But flying has to be learned. Who pulls the wrong lever crashes: here it is the lens that breaks, and it costs more than a bicycle. So we first learn the parts, then the rules, and then we fly.
+
+## What you need from before
+- A **lens** bends light and can make things look bigger.
+- The **hand lens** makes things about 10 times bigger.
+- Magnification = drawing ÷ real size.
+- 1 cm = 10 mm.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| eyepiece | the lens on top that you look through |
+| objective | the lens near the specimen |
+| stage | the table on which the slide lies |
+| slide | the flat piece of glass |
+| cover slip | the very thin glass on top |
+| to focus | to make the picture sharp |
+| coarse focus | the big wheel: quick and rough |
+| fine focus | the small wheel: slow and exact |
+| stain | a dye that shows what is colourless |
+| micrometre | a thousandth of a millimetre, µm |
+# 1. The parts and their jobs
+[picture: micro-parts | Learn them from top to bottom. | A light microscope with labels: eyepiece, tube, arm, revolving nosepiece, objectives, stage, clips, diaphragm, mirror, coarse focus, fine focus, base]
+We walk from the top to the bottom, just as your eye looks:
+| Part | Its job |
+| **eyepiece** | you look in here; it makes things 5 or 10 times bigger |
+| **tube** | keeps the two lenses in line |
+| **nosepiece** | turns, so that you can change the objective |
+| **objectives** | mostly three: ×4, ×10, ×40 |
+| **stage** | carries the slide |
+| **clips** | hold it firmly |
+| **diaphragm** | a hole that gives more or less light |
+| **mirror** or lamp | sends light **up** through the specimen |
+| **coarse focus** | big wheel: moves the tube (or the stage) much |
+| **fine focus** | small wheel: moves it very little |
+| **arm** | here you hold it |
+| **base** | the heavy foot, so that it does not fall over |
+
+The light goes the other way, from below to above: mirror, diaphragm, **through** the specimen, objective, tube, eyepiece, eye.
+
+> Key idea: The light must go **through** the specimen. So it has to be very **thin**. Through a whole leaf or a fly you see only a dark shadow.
+
+> Think of: a shadow play with a sheet. Behind it there is a lamp, in front of it sits the audience. If somebody holds up a thin leaf, you see its veins. If somebody holds up a brick, you see only a black square.
+
+> Stop and think: why do we have two focus wheels and not one?
+Answer: The big one finds the picture quickly, and the small one makes it quite sharp. It is like a bicycle that is pushed to the shop (coarse), and then set against the wall with care (fine).
+[exercise]
+Q: Which part do you look through?
+a) the objective
+b) the eyepiece
+c) the stage
+A: b
+Why: It is at the top, at your eye.
+
+Q: What is the mirror for?
+a) It sends light up through the specimen
+b) It shows your face
+c) It makes things bigger
+A: a
+Why: Without light you see nothing.
+
+Q: Where does the slide lie?
+a) on the base
+b) on the nosepiece
+c) on the stage
+A: c
+Why: Held by two clips.
+
+Q: Why must the specimen be thin?
+a) So that it does not smell
+b) So that light can go through
+c) So that it is cheaper
+A: b
+Why: Otherwise you see only a dark shadow.
+[/exercise]
+# 2. How many times bigger?
+There are two lenses, one after the other. The first makes the thing bigger, and the second makes the **picture** of it bigger once again. So we **multiply**:
+= total magnification = eyepiece × objective
+
+> Example: Eyepiece ×10, objective ×40.
+10 × 40 = **×400**
+
+| Eyepiece | Objective | Total |
+| ×10 | ×4 | ×40 |
+| ×10 | ×10 | ×100 |
+| ×10 | ×40 | ×400 |
+| ×5 | ×40 | ×200 |
+[picture: micro-magnify | The stronger the lens, the less you see of the whole. | Three round fields of view: with times 40 many small cells, with times 100 fewer and larger, with times 400 only two big cells with their nucleus]
+Look at the picture: the stronger the lens, the **bigger** each cell, but the **fewer** of them fit into the circle, and the **darker** it gets.
+
+> Imagine: a window in the wall. From the other side of the room you see the whole mountain through it, but small. Now take binoculars: you see one goat on the mountain, big and clear. But only this one goat. Where is the path? Out of the picture. So always begin with the **weakest** lens, and look for the right place first!
+
+> Careful: Do not add! ×10 and ×40 is not ×50, but ×400.
+
+> Stop and think: you would like a magnification of ×100, and your eyepiece is ×10. Which objective do you take?
+Answer: 100 ÷ 10 = 10, so the ×10 objective.
+[exercise]
+Q: Eyepiece ×10 and objective ×4. What is the total magnification?
+A: 40
+Why: 10 × 4 = 40.
+
+Q: Eyepiece ×5 and objective ×40. What is the total magnification?
+A: 200
+Why: 5 × 40 = 200.
+
+Q: The total is ×600 and the eyepiece is ×15. Which objective is it?
+A: 40
+Why: 600 ÷ 15 = 40.
+
+Q: With a stronger lens you see …
+a) a smaller part, but bigger
+b) more cells at once
+c) a brighter picture
+A: a
+Why: Fewer cells, each one bigger, and it is darker.
+[/exercise]
+# 3. Setting it, step by step
+## Carrying and putting down
+- **Both hands**: one at the arm, the other **under** the base. Upright!
+- On a firm table, not at the edge, arm towards you.
+- Never let the mirror look at the **sun**: it would burn your eye.
+
+## Finding the picture
+1. Turn the **weakest** objective (×4) down, until it clicks.
+2. Look in, and move the mirror until the circle is bright all over.
+3. Lay the slide on the stage and fix it with the clips. The specimen lies over the hole.
+4. **Look from the side.** Turn the coarse focus until the objective is *close* to the slide, but does not touch it.
+5. **Now look in**, and turn the coarse focus the **other way**: lens and slide move **apart**, until the picture comes.
+6. Make it sharp with the **fine** focus.
+7. Move what you want to see to the **middle**.
+8. Turn to the next objective. Now use **only** the fine focus.
+[picture: micro-steps | From the side: near. Through the eyepiece: only apart. | Left: an eye looks from the side while the lens goes down close to the slide; right: an eye looks into the eyepiece and the lens goes up, with an arrow up]
+> Careful: Never turn the lens towards the slide while you look in. You do not see when it hits the glass. *Crack!* This is the most expensive mistake in the whole laboratory.
+
+> Think of: parking a car near a wall. A helper stands beside it and says, "Stop!" when you are close. Only then do you look ahead and drive slowly **away** from the wall. Nobody drives towards the wall with their eyes on the radio.
+
+## Everything moves the wrong way?
+The picture is **upside down** and the wrong way round. If you push the slide to the left, the picture goes to the right. You are not doing anything wrong; two lenses do this. After ten minutes your hands have learned it.
+
+[picture: micro-turned | Push left, and it goes right. Your hands will learn it. | Left the letter F on a slide as it lies; right the same letter upside down and turned round in the field of view, with arrows in opposite directions]
+> Real life: Keep **both eyes open** while you look in. At first it feels odd, but then your eyes do not get tired. People who test blood for malaria do it like this for eight hours a day.
+
+> Stop and think: you see nothing but a dark circle. What are three possible reasons?
+Answer: The mirror does not catch the light. The objective has not clicked in. The diaphragm is closed. Or the specimen is too thick. Check them one after the other.
+[exercise]
+Q: Which objective do you begin with?
+a) the strongest
+b) the weakest
+c) any one
+A: b
+Why: You see more and find the place more easily.
+
+Q: How do you carry a microscope?
+a) at the eyepiece with one hand
+b) under your arm
+c) one hand at the arm, the other under the base
+A: c
+Why: Upright, with both hands.
+
+Q: Which wheel do you use with the ×40 objective?
+a) only the fine focus
+b) only the coarse focus
+c) none
+A: a
+Why: The lens is so close that the coarse wheel would break the slide.
+
+Q: You push the slide to the left. Where does the picture go?
+a) to the left
+b) to the right
+c) it stays
+A: b
+Why: The picture is turned round.
+[/exercise]
+# 4. Making a slide
+What we look at must be thin, **wet** and often **stained**.
+
+Why wet? Water keeps the cells alive and lets light through evenly. Why stain? Most cells are as clear as glass.
+| Stain | For | Colour |
+| **iodine** | plant cells | yellow-brown; starch blue-black |
+| **methylene blue** | animal cells | nucleus dark blue |
+
+And the **cover slip**: it keeps the specimen flat, keeps it from drying out, and **protects the lens**.
+
+## Without bubbles!
+Lay the cover slip down at a **slant**: first one edge into the drop, and then let it sink slowly with a needle. So the air can get out. If you let it fall flat, air is caught. Bubbles look like thick black rings, and many beginners draw them proudly as "cells".
+[picture: micro-slide | At a slant! So the air gets out at the side. | Three steps: a drop on a slide with the onion skin; a cover slip lowered at a slant with a needle; a flat finished slide; below a bubble with a thick black ring marked not a cell]
+> Imagine: you lay a wet cloth on a table. If you let it fall flat, there are bubbles below it. If you lay one edge down first and let it roll on, it lies smooth. Just like this.
+
+> Stop and think: a student sees a perfect round circle with a thick black edge and nothing inside. What is it?
+Answer: An air bubble. Cells have a thin edge, and something inside them.
+[exercise]
+Q: What does the cover slip do?
+a) It makes the specimen bigger
+b) It gives light
+c) It keeps the specimen flat and protects the lens
+A: c
+Why: And it stops it from drying out.
+
+Q: Why is iodine put on onion skin?
+a) The colourless cells can be seen better
+b) It cleans the slide
+c) It kills germs on your hands
+A: a
+Why: The nucleus turns yellow-brown.
+
+Q: Why is the cover slip let down at a slant?
+a) It looks nicer
+b) So that air can get out
+c) So that the water runs away
+A: b
+Why: Otherwise there are bubbles.
+
+Q: What does an air bubble look like?
+a) a green square
+b) like a cell with a nucleus
+c) a round ring with a thick black edge
+A: c
+Why: Empty inside and quite round.
+[/exercise]
+# 5. How big is it really? The micrometre
+Cells are so small that millimetres are no use. So we cut one millimetre into **a thousand** pieces. One piece is a **micrometre**, µm.
+= 1 mm = 1000 µm
+= mm -> µm: **× 1000**
+= µm -> mm: **÷ 1000**
+| Thing | Size |
+| thickness of a hair | about 80 µm |
+| cell of onion skin | about 250 µm long |
+| cell of your cheek | about 60 µm |
+| red blood cell | 7 µm |
+| a germ | 1 to 2 µm |
+
+[picture: micro-sizes | A hair is a tree trunk beside a germ. | On a scale of 100 micrometres: a part of a hair 80 wide, a cheek cell 60, a red blood cell 7, a germ 2, drawn to the same scale]
+## The magic triangle
+= magnification = frac{size of the picture}{real size}
+= real size = frac{size of the picture}{magnification}
+
+> Example: In a drawing a cell is 50 mm long. The magnification is ×400. How long is the real cell?
+1. 50 ÷ 400 = 0.125 mm
+2. 0.125 × 1000 = **125 µm**
+
+> Example: A cell is 0.05 mm wide. In the drawing it is 20 mm wide. What is the magnification?
+20 ÷ 0.05 = **×400**
+
+## Measuring with a ruler
+Lay a clear **ruler** on the stage and look with the weakest lens. You see, for example, 4 mm in the circle: the field of view is 4 mm = 4000 µm wide. Then count how many cells lie in one row across it: 16. So one cell is:
+= 4000 ÷ 16 = 250 µm
+[picture: micro-ruler | The circle is 4 mm wide, and 16 cells fit into it. | Left a round field with a ruler showing 4 mm; right the same field with a row of 16 cells; below 4000 divided by 16 is 250 micrometres]
+> Think of: you want to know how thick one sheet of paper is, and have only a ruler. Measure a pile of 500 sheets: 50 mm. So one sheet is 50 ÷ 500 = 0.1 mm. With cells we do the same: measure many, and divide.
+
+> Stop and think: how many red blood cells (7 µm) would fit side by side on 1 mm?
+Answer: 1 mm = 1000 µm, and 1000 ÷ 7 is about 143.
+[exercise]
+Q: How many micrometres are 0.03 mm?
+A: 30
+Why: 0.03 × 1000 = 30.
+
+Q: How many millimetres are 250 µm?
+A: 0.25 mm
+Why: 250 ÷ 1000 = 0.25.
+
+Q: A cell in a drawing is 40 mm long. The magnification is ×200. How many µm is the real cell?
+A: 200
+Why: 40 ÷ 200 = 0.2 mm, and 0.2 × 1000 = 200.
+
+Q: The field of view is 2 mm wide, and 10 cells lie across it. How many µm wide is one cell?
+A: 200
+Why: 2 mm = 2000 µm, and 2000 ÷ 10 = 200.
+[/exercise]
+# Practical: Cells of an onion
+## What you want to find out
+What a plant is made of, if you look very closely, and how big one cell is.
+
+## Keep safe
+- The blade is sharp: cut away from you, on a board.
+- Iodine stains skin and clothes. Not into the eyes.
+- Slides and cover slips break easily. Never pick up pieces with your fingers.
+
+## What you need
+Onion, blade, forceps, slide, cover slip, dropper, water, iodine, needle, filter paper, microscope, clear ruler.
+
+**No laboratory?** A phone can help: put a **drop of water** on the lens of its camera (phone lying on its back), and hold a thin piece of onion skin just above it. You will see the "bricks". A cheap clip-on lens does it still better. Or look at the picture in these notes and answer the questions.
+
+## What you do
+1. Cut the onion into quarters. Take out one thick scale.
+2. Break it. On its inside there is a skin as thin as tissue. Pull off a small piece with the forceps.
+3. Put it at once into a drop of water on the slide, **flat**, without folds.
+4. Add a drop of iodine. Wait for 2 minutes.
+5. Lay the cover slip down at a slant. Suck up what runs out with the filter paper.
+6. Look at it with ×4, then ×10, then ×40.
+7. Draw **two or three** cells that lie side by side. Label the cell wall, cytoplasm, nucleus.
+[picture: micro-onion | Like the bricks of a wall, and in each brick a nucleus. | Left an onion and the thin skin being pulled off a scale with forceps; right a round field of long cells like bricks with a yellow-brown nucleus in each, labels cell wall, cytoplasm, nucleus]
+## What you write down
+| Objective | Total magnification | What I see |
+| ×4 | | |
+| ×10 | | |
+| ×40 | | |
+| Cells in a row across the field at ×4 | | real length of a cell: |
+
+## What it tells you
+The skin is made of many cells that lie close together like bricks. In each one the nucleus is stained yellow-brown. There is **no green**: an onion grows underground and needs no chloroplasts. So not every plant cell is green.
+
+## What can go wrong
+- All is dark brown: too much iodine, or several layers. *Better:* a fresh, thinner piece.
+- Big black rings: air bubbles. Press gently with the needle, or begin again.
+- The picture swims away: too much water under the cover slip.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| ×10 and ×40 make ×50 | **×400** | multiply, do not add |
+| begin with ×40 | begin with **×4** | you find the place more easily |
+| lens down while looking in | look from the **side** | glass breaks |
+| coarse focus with ×40 | only **fine** | the lens is very close |
+| black rings are cells | they are **bubbles** | empty and quite round |
+| 1 mm = 100 µm | **1000** µm | milli, micro: a thousand each |
+# Where you will meet it
+- **At the clinic:** malaria, tuberculosis, worms, blood counts.
+- **On the farm:** the vet looks for ticks and germs; the seed adviser for mould.
+- **With water:** the Water Board counts germs.
+- **In the examination:** parts of the microscope, magnification, real size: all three come nearly every year.
+# In short
+- Eyepiece, objective, stage, mirror, two focus wheels.
+- Total = eyepiece × objective.
+- Start with the weakest. Look from the side, then move apart.
+- Specimen thin, wet, stained. Cover slip at a slant.
+- 1 mm = 1000 µm. Real size = picture ÷ magnification.
+- Carry with both hands. Afterwards turn back to ×4, wipe it, cover it.
+
+Now close your eyes and set a microscope in your mind: each grip, in the right order. Tell it aloud to somebody who stops you when a step is missing.
+[end exercise]
+Q: Which part holds the objectives and can be turned?
+a) the nosepiece
+b) the diaphragm
+c) the base
+A: a
+Why: So you can change the lens.
+
+Q: What does the diaphragm do?
+a) It holds the slide
+b) It sets how much light comes through
+c) It makes the picture bigger
+A: b
+Why: Too much light makes the picture pale.
+
+Q: Eyepiece ×15 and objective ×10. What is the total magnification?
+A: 150
+Why: 15 × 10 = 150.
+
+Q: Which way does the light go?
+a) eyepiece, objective, specimen, mirror
+b) specimen, mirror, eyepiece
+c) mirror, specimen, objective, eyepiece
+A: c
+Why: From below to above, and into your eye.
+
+Q: How many µm are 0.4 mm?
+A: 400
+Why: 0.4 × 1000 = 400.
+
+Q: A cell is 30 mm long in a drawing with ×300. How many µm is it in reality?
+A: 100
+Why: 30 ÷ 300 = 0.1 mm = 100 µm.
+
+Q: What must you never do?
+a) turn the lens towards the slide while you look in
+b) begin with the weakest lens
+c) keep both eyes open
+A: a
+Why: The slide and the lens can break.
+
+Q: Which stain shows starch blue-black?
+a) methylene blue
+b) iodine
+c) red ink
+A: b
+Why: It also makes the nucleus of plant cells visible.
+
+Q: What did van Leeuwenhoek see first?
+a) the moon
+b) atoms
+c) tiny living things in water
+A: c
+Why: With a lens that he had made himself.
+
+Q: The field of view is 3 mm wide and 12 cells lie in a row across it. How many µm long is one cell?
+A: 250
+Why: 3000 ÷ 12 = 250.
+
+Q: Complete: The thin glass on top of the specimen is called the cover ___.
+A: slip
+Why: It protects the lens and keeps the specimen flat.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Write down your sums on paper.
+
+Q: Which part is nearest to the specimen?
+a) the eyepiece
+b) the objective
+c) the arm
+A: b
+Why: It is just above the slide.
+
+Q: What is the arm for?
+a) for holding and carrying it
+b) for changing the light
+c) for fixing the slide
+A: a
+Why: The other hand is under the base.
+
+Q: Eyepiece ×10 and objective ×40. What is the total magnification?
+A: 400
+Why: 10 × 40 = 400.
+
+Q: The total is ×50 and the objective ×10. Which eyepiece is it?
+A: 5
+Why: 50 ÷ 10 = 5.
+
+Q: With ×40 a student saw 20 cells. Now they turn to ×400. What will they see?
+a) 200 cells
+b) 20 cells, but brighter
+c) only a few cells, but bigger
+A: c
+Why: The stronger the lens, the smaller the part.
+
+Q: The picture is not quite sharp at ×40 (objective). What do you turn?
+a) the nosepiece
+b) the fine focus
+c) the coarse focus
+A: b
+Why: The coarse one could break the slide.
+
+Q: Why may the mirror never point at the sun?
+a) It would burn your eye
+b) It would melt
+c) The picture would get too small
+A: a
+Why: The lenses collect the light.
+
+Q: How many µm are 1.5 mm?
+A: 1500
+Why: 1.5 × 1000 = 1500.
+
+Q: A germ is 2 µm long. How many germs in a row are as long as 1 mm?
+A: 500
+Why: 1000 ÷ 2 = 500.
+
+Q: A hair is 0.08 mm thick. In a picture it is 32 mm thick. What is the magnification?
+A: 400
+Why: 32 ÷ 0.08 = 400.
+
+Q: Why does onion skin not look green?
+a) The iodine washed the green out
+b) It is dead
+c) It has no chloroplasts, for it grows underground
+A: c
+Why: Without light they would be useless.
+
+Q: For which cells is methylene blue used?
+a) cheek cells
+b) leaf cells
+c) stones
+A: a
+Why: It stains the nucleus of animal cells.
+
+Q: What is the right order for putting away?
+a) leave the slide on it, cover it
+b) turn to the weakest lens, take off the slide, wipe, cover
+c) turn to the strongest lens, wash it with water
+A: b
+Why: So nothing is scratched, and no dust gets in.
+
+Q: Complete: A thousandth of a millimetre is called a ___.
+A: micrometre
+Why: Written µm.
+[/quiz]
+[assignment]
+Instructions: Show the working in all sums. Total: 32 marks.
+
+Q: Copy the table and write the job of each part: eyepiece, objective, stage, diaphragm, mirror, fine focus. [6]
+A: Eyepiece: look in, makes bigger. Objective: makes the specimen bigger. Stage: carries the slide. Diaphragm: sets the light. Mirror: sends light up. Fine focus: makes it sharp (1 each).
+
+Q: Work out: (a) eyepiece ×10, objective ×20, (b) the objective if the total is ×1000 and the eyepiece ×10, (c) 0.07 mm in µm, (d) 45 µm in mm. [4]
+A: (a) ×200. (b) ×100. (c) 70 µm. (d) 0.045 mm (1 each).
+
+Q: A cell of a leaf is 60 mm long in a drawing with ×1200. Work out its real length in mm and in µm. [3]
+A: 60 ÷ 1200 (1) = 0.05 mm (1) = 50 µm (1).
+
+Q: Your friend has broken a slide with the lens. Write them a friendly instruction of at least six steps, so that it never happens again. [7]
+A: Six right steps in the right order: weakest lens, set the light, slide on the stage, look from the side and bring them close, look in and move them apart, fine focus, then the next lens with the fine focus only (6). Friendly and clear (1).
+
+Q: Draw an air bubble and an onion cell side by side, and name two differences. [5]
+Paper: blank
+A: Bubble: round with a thick dark edge (1). Cell: long with a thin wall (1) and a nucleus (1). Two differences: shape, edge, or what is inside (2).
+
+Q: Ask at a **health centre or pharmacy near your home**, or ask an adult, how malaria is tested. Write down the steps. Say which way needs a microscope, and one advantage of each way. [7]
+A: Steps: prick the finger, drop of blood, stain and look, or quick test with a strip (3). The blood slide needs the microscope (1). Advantage of the slide: shows how many parasites there are and which kind (1). Advantage of the quick test: fast, no current, no microscope needed (1). Written clearly (1).
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Total: 27 marks.
+
+Q: You have an onion, a blade, forceps, a slide, a cover slip, iodine, a dropper and a needle. Describe how you make a slide of onion skin. [6]
+A: Peel off thin skin from the inside of a scale (1). Lay it flat in a drop of water (1). Add iodine (1) and wait for a short time (1). Lower the cover slip at a slant with the needle (1). Take away what is too much with filter paper (1).
+
+Q: Draw two cells of onion skin that lie side by side, as you see them at ×400. Label the cell wall, cytoplasm, nucleus and vacuole. [8]
+Paper: blank
+A: Two cells share a wall (1). Long shape, large drawing (1). Clear lines without shading (1). Nucleus at the side (1). Four right labels (4).
+
+Q: Why was iodine added? Which part of the cell took up most of the colour? [2]
+A: The cells are colourless and can be seen better (1). The nucleus (1).
+
+Q: With the ×4 objective and a ×10 eyepiece a ruler shows a field of 4.5 mm. Across it lie 15 cells in a row. Work out (a) the total magnification and (b) the length of one cell in µm. [4]
+A: (a) 4 × 10 = ×40 (1). (b) 4.5 mm = 4500 µm (1). 4500 ÷ 15 (1) = 300 µm (1).
+
+Q: You now turn to the ×10 objective. What happens to (a) the size of the cells, (b) the number of cells in the field, (c) the brightness? [3]
+A: (a) They look bigger (1). (b) Fewer (1). (c) Darker (1).
+
+Q: Your drawing of a cell is 9 cm long. The real cell is 300 µm long. Work out the magnification of the drawing. [4]
+A: 300 µm = 0.3 mm (1). 9 cm = 90 mm (1). 90 ÷ 0.3 (1) = ×300 (1).
+[/practical questions]

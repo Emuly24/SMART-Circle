@@ -1,0 +1,552 @@
+Title: What is biology? Learning to look at life
+Topic: Introduction to biology
+Summary: A seed that seems dead wakes up, an ant carries fifty times its own weight, a mosquito decides over life and death. We find out what biology asks, which branches and jobs it has, and how to look, ask, test and draw like a real biologist, with nothing but your eyes and a notebook.
+Objectives:
+- Say what biology is and name its branches
+- Give reasons why biology is useful in everyday life
+- Name jobs and careers that need biology
+- Use the steps of a scientific investigation
+- Collect and treat living things with care
+- Make a good biological drawing with its magnification
+===
+# Why this matters to you
+It is the rainy season. Your small brother has a fever. Is it malaria? Who bit him, when, and where did that mosquito grow up? Perhaps in the old tyre behind your house! Whoever knows its **life** can stop it, without any money: pour the water out of the tyre.
+
+Your father's maize has holes in its leaves. Something is eating it, and always at night. A neighbour says "witchcraft", a seller says "buy my powder". A biologist takes a lamp, goes out, and **looks**. There it sits: a small brown caterpillar, the armyworm. And now one can do something.
+
+Biology is not a list of hard words. It is the art of **looking closely at living things and asking clever questions**. And for the best laboratory in the world you do not even have to travel. It begins at your door: fields, chickens, weeds, the lake, and your own body.
+[picture: bio-life | The same yard, seen with the eyes of a biologist. | A yard with an old tyre full of water, a mosquito over it, a maize plant with a caterpillar, a hen, and a person with a notebook looking closely]
+# Before we start
+## What is this topic about?
+> Imagine: two people walk along the same path. One says at the end, "I saw nothing." The other saw a line of ants, a flower that closes when it is touched, two kinds of grasshoppers, and the track of a snake. Both had the same eyes. The second one has only learned to **look**. This is what we do now: we put on the glasses of a biologist.
+
+First we ask what biology is and who needs it. Then we learn how a biologist works: looking, asking, guessing, testing. And at the end you make your first real drawing.
+
+## What you need from before
+Nothing at all. But bring a pencil, a ruler, and a lot of curiosity.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| biology | the study of living things |
+| organism | one living thing: a cow, a mango tree, a germ |
+| botany | the study of plants |
+| zoology | the study of animals |
+| microbiology | the study of very small living things |
+| observation | what you notice with your senses |
+| hypothesis | a clever guess that can be tested |
+| experiment | a test that you plan |
+| control | the part that is left as usual, for comparing |
+| specimen | the thing that you study |
+# 1. What is biology?
+The word comes from Greek: *bios* = life, *logos* = study.
+
+> Key idea: **Biology** is the study of living things: how they are built, how they live, how they are related, and how they live together.
+
+Each single living thing is called an **organism**. A goat is one. A blade of grass is one. So is the germ that makes you cough. So are you.
+
+Biology is so big that nobody can know it all. So it has **branches**:
+| Branch | It studies |
+| **botany** | plants |
+| **zoology** | animals |
+| **microbiology** | germs and other tiny ones |
+| **anatomy** | how a body is built |
+| **physiology** | how a body works |
+| **genetics** | why children look like their parents |
+| **ecology** | how living things live together and with their surroundings |
+| **entomology** | insects |
+[picture: bio-branches | One tree of knowledge with many branches. | A big tree; on its branches signs: botany with a flower, zoology with a goat, microbiology with germs, ecology with a pond, genetics with parent and child, anatomy with a bone]
+> Think of: a hospital. There is one door for teeth, one for eyes, one for babies. It is *one* house, and everybody in it wants to heal. But nobody can do everything. The branches of biology are such doors.
+
+> Stop and think: somebody studies why there are fewer and fewer chambo in Lake Malawi, and what this has to do with nets and dirty water. Which branch is this?
+Answer: Ecology, because it is about how living things live together with their surroundings. Zoology is not wrong either, for the chambo is an animal.
+[exercise]
+Q: What does biology study?
+a) living things
+b) stars
+c) old coins
+A: a
+Why: Bios means life.
+
+Q: What is the study of plants called?
+a) zoology
+b) botany
+c) anatomy
+A: b
+Why: Zoology is about animals, anatomy about how bodies are built.
+
+Q: Which of these is an organism?
+a) a stone
+b) a river
+c) a mushroom
+A: c
+Why: It is one living thing.
+
+Q: Why do children look like their parents? Which branch asks this?
+a) ecology
+b) genetics
+c) entomology
+A: b
+Why: Genetics studies what is handed on from parents to children.
+[/exercise]
+# 2. What is it good for?
+**For your health.** How do germs travel? What does a vaccine do? Which food builds blood?
+
+**For the field.** Why do we plant groundnuts after maize? Which insect helps, and which one harms?
+
+**For the country.** How many fish may we catch, so that there are some next year as well? What happens when the forest goes?
+
+**Against wrong beliefs.** AIDS comes from a virus, and not from a curse. Epilepsy is an illness of the brain, and nobody gets it by touching.
+
+## Jobs with biology
+| If you like … | then perhaps … |
+| helping people | nurse, clinical officer, doctor, pharmacist |
+| animals | vet, fisheries officer, ranger in Liwonde |
+| plants | farmer, agricultural adviser, forester |
+| laboratories | laboratory technician, medical imaging |
+| talking and explaining | teacher, journalist, tour guide |
+| business | bee keeper, seed seller, mushroom grower |
+[picture: bio-jobs | Which one could be you? | Four people at work: a nurse with a syringe, a farmer looking at maize, a ranger with an elephant behind, and a laboratory worker at a microscope]
+> Real life: In a village two bee keepers started in the same year. One took the honey, and with fire chased away all bees each time. The other learned how a bee colony lives: one queen, thousands of workers, and that one must leave them enough honey for the dry months. After three years one had 2 hives, and the other 24. It was not luck. It was biology.
+
+> Stop and think: give two reasons why biology helps a farmer.
+Answer: For example: the farmer understands what plants need, and knows the pests and their weak points. Also: which animals give good young, how to keep the soil alive, how to store seeds dry and safe from weevils.
+[exercise]
+Q: Which job needs biology most?
+a) bus driver
+b) nurse
+c) tailor
+A: b
+Why: A nurse must know the body and illnesses.
+
+Q: What is the best help against malaria, if you know the life of the mosquito?
+a) pour out standing water
+b) burn old shoes
+c) do not eat mangoes
+A: a
+Why: The young mosquitoes live in standing water.
+
+Q: What causes AIDS?
+a) a curse
+b) cold weather
+c) a virus
+A: c
+Why: Biology replaces fear with knowledge.
+
+Q: Who studies how many fish may be caught?
+a) a banker
+b) a fisheries officer
+c) a carpenter
+A: b
+Why: If too many young fish are caught, there are none next year.
+[/exercise]
+# 3. How does a biologist find something out?
+Not by believing. Not by shouting. By **testing**. This is the way, in six steps:
+1. **Observe**: "The beans near the wall are smaller."
+2. **Ask**: "Why?"
+3. **Guess** (hypothesis): "Perhaps because they get less light."
+4. **Test** (experiment): ten beans in the light, ten in the shade. Everything else the same!
+5. **Write down** the results: measure every second day.
+6. **Conclude**: was the guess right? If not, make a new one.
+[picture: bio-method | Six steps, and then from the beginning again. | A circle of six boxes with arrows: observe, ask, guess, test, write down, conclude]
+> Imagine: your bicycle lamp does not work. You *see* it (observe). You *ask* why. You think: "The bulb!" (guess). You put in another bulb (test). Still dark! So it was not the bulb (conclude). New guess: the wire. You see, you have been a scientist for a long time already.
+
+## The fair test
+In the test **only one** thing may be different, here the light. Same soil, same water, same seeds, same pots. Otherwise nobody knows what it was.
+
+The plants that get everything as usual (the light ones) are the **control**. We compare with them.
+
+And why **ten** plants and not one? One single bean may be sick by chance. Ten cannot all be sick by chance.
+
+[picture: bio-fair | Only the light is different. All the rest is the same. | Two trays with the same pots of beans, the same watering can beside each; one tray in the sun with strong plants, one under a roof with thin pale plants]
+> Careful: Observation and guess are two different things! "The leaf has brown spots" is an **observation**. "It has too little water" is a **guess**. In your notebook keep them apart.
+
+> Stop and think: Chisomo wants to find out whether goat manure makes cabbage grow better. She puts manure on the cabbage by the river, and none on the cabbage on the hill. What is wrong?
+Answer: Two things are different: the manure and the place. By the river there is more water. Both beds must be side by side.
+[exercise]
+Q: What comes first?
+a) observing
+b) concluding
+c) testing
+A: a
+Why: First you must notice something.
+
+Q: What is a hypothesis?
+a) a proven fact
+b) a clever guess that can be tested
+c) a tool
+A: b
+Why: The test then shows whether it holds.
+
+Q: Which sentence is an observation?
+a) The plant is thirsty.
+b) The plant needs manure.
+c) Three leaves are yellow.
+A: c
+Why: You can see it and count it. The others are guesses.
+
+Q: In a test for the effect of light, what must be different between the two groups?
+a) only the light
+b) light and water
+c) everything
+A: a
+Why: Otherwise you do not know which thing did it.
+
+Q: Why are ten plants used and not one?
+a) It looks better
+b) One plant alone may be odd by chance
+c) So that there is more to eat
+A: b
+Why: More plants give a more certain answer.
+[/exercise]
+# 4. Out into the field: looking and collecting
+What does a biologist pack?
+| Tool | For |
+| **hand lens** | making small things bigger |
+| **notebook and pencil** | pencil does not run in the rain |
+| **ruler or tape** | measuring |
+| **sweep net** | catching insects in the grass |
+| **jar with holes in its lid** | keeping an insect for a while |
+| **forceps** | taking hold of something that stings |
+| **plant press** | drying plants flat between newspaper |
+| **gloves** | against thorns and poison |
+[picture: bio-tools | Small bag, big discoveries. | Drawn tools with names: hand lens, notebook with pencil, net, jar with holes, forceps, plant press]
+## How to hold a lens
+Lens close to your **eye**, and keep it there. Now bring the **thing** nearer, until it is sharp. Most beginners do it the other way round, and then see little.
+
+## Manners in the field
+- Look, and do not destroy. Put the stone back as it was; it is somebody's roof.
+- Take only what you need, and let insects go again at the place where you found them.
+- Never touch: snakes, scorpions, hairy caterpillars, unknown mushrooms, milky plants.
+- Wash your hands afterwards. Never taste anything.
+- Ask whose field it is.
+
+## The notebook
+For each thing write: **what, where, when, how many, how big**, and what it was doing.
+
+> Example: *14 December, 7 o'clock, behind the kitchen, under a wet brick: 6 woodlice, grey, about 1 cm. They ran off when the light came in.* From this line anybody can learn something. "I saw some insects" helps nobody.
+
+> Think of: a policeman at an accident. "There was a car" is useless. Colour, number, time, place: with this one can work. Your notebook is the notebook of the policeman of nature.
+
+> Stop and think: why is it good to write with a pencil and not with a pen outdoors?
+Answer: Rain and dew make ink run. A pencil stays.
+[exercise]
+Q: How do you use a hand lens?
+a) lens near the thing, eye far away
+b) lens near the eye, bring the thing closer
+c) hold it against the sun
+A: b
+Why: Never look at the sun with a lens!
+
+Q: What should you do with insects after studying them?
+a) let them go where you found them
+b) leave them in the jar
+c) burn them
+A: a
+Why: Living things are treated with care.
+
+Q: Which note is the best one?
+a) "Many ants."
+b) "I saw something in the grass."
+c) "3 March, 6 o'clock, under the mango tree: about 40 black ants carrying a dead fly."
+A: c
+Why: When, where, how many, what they did.
+
+Q: With which tool do you take hold of an insect that stings?
+a) fingers
+b) forceps
+c) ruler
+A: b
+Why: They keep the fingers away from the sting.
+[/exercise]
+# 5. Drawing like a biologist
+A good drawing shows what **is there**, and not what looks nice. The rules:
+1. Sharp **pencil**, white paper, no colours.
+2. **Large**: at least half of the page.
+3. Clear, single **lines**. Not hairy, not double.
+4. **No shading**.
+5. The **proportions** are right: if the leaf is twice as long as wide, then so is the drawing.
+6. **Labels** at the side, with ruled lines without arrowheads, which touch the part and do not cross.
+7. A **title**, and the **magnification**.
+[picture: bio-drawing | The left one loses marks. The right one gets them all. | Left a small hairy shaded leaf with crossing arrows marked with a cross; right a large clear leaf drawing with ruled labels tip, vein, edge, stalk, a title and times 2, marked with a tick]
+## Magnification: how many times bigger?
+= magnification = frac{length of the drawing}{real length}
+
+> Example: A bean seed is 15 mm long. Your drawing is 90 mm long.
+1. 90 ÷ 15 = 6
+2. Write under it: **× 6** ("six times as big")
+
+> Example: A leaf of 200 mm is drawn 50 mm long.
+50 ÷ 200 = 0.25, so **× 0.25**. Smaller than 1: the drawing is smaller than the leaf.
+
+[picture: bio-magnify | The bean is 15 mm, the drawing 90 mm: six times as big. | A small bean with a ruler mark of 15 mm, an arrow times 6, and a large drawing of the bean with a mark of 90 mm]
+> Careful: Both lengths must have the **same unit**. 9 cm and 15 mm? First 9 cm = 90 mm. And the magnification itself has **no** unit.
+
+> Imagine: you have to send your neighbour to the market for a fruit that they have never seen. You may only give them a drawing. Would you draw shadows and pretty flowers round it? No: the shape, the stalk, the spots, and "as long as a hand". This is a biological drawing.
+
+> Stop and think: an ant is drawn 60 mm long and the drawing says × 12. How long is the real ant?
+Answer: 60 ÷ 12 = 5 mm.
+[exercise]
+Q: With what do you make a biological drawing?
+a) a sharp pencil
+b) a red pen
+c) a brush
+A: a
+Why: Clear lines, easily put right.
+
+Q: A seed is 8 mm long, and the drawing 56 mm. What is the magnification?
+A: 7
+Why: 56 ÷ 8 = 7.
+
+Q: What do you do with shadows?
+a) draw them with lines
+b) paint them grey
+c) leave them out
+A: c
+Why: A shadow is not part of the living thing.
+
+Q: A drawing is 12 cm long and the real thing 30 mm. What is the magnification?
+A: 4
+Why: 12 cm = 120 mm, and 120 ÷ 30 = 4.
+[/exercise]
+# Practical: Looking, measuring and drawing a leaf
+## What you want to find out
+How a leaf is built from outside, and whether the leaves of one plant are all the same size.
+
+## Keep safe
+- No plants with milky juice, thorns or hairs that sting.
+- Cut with a blade away from your body. Wash your hands afterwards.
+
+## What you need
+Ten leaves from **one** plant (bean, mango, hibiscus), hand lens, ruler, sharp pencil, white paper.
+
+**No laboratory?** Nothing is missing. In place of a lens, a clear round bottle full of water makes things bigger, or a drop of water on a piece of clear plastic.
+
+## What you do
+1. Look at one leaf with the lens, from above and from below. What is different?
+2. Measure its length (without the stalk) and its greatest width.
+3. Draw it large, with the rules. Label the **tip**, the **edge**, the **main vein**, a **side vein** and the **stalk**.
+4. Measure your drawing, and work out the magnification.
+5. Measure the length of all ten leaves. Write them in a table, and work out the mean.
+[picture: bio-leaf | Ten leaves from one plant: alike, and yet none is the same. | Ten leaves of slightly different length side by side over a ruler line; one is measured with an arrow from base to tip without the stalk]
+## What you write down
+| Leaf | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| Length (mm) | | | | | | | | | | |
+= mean = all lengths together ÷ 10
+
+## What it tells you
+All ten have the same shape and the same pattern of veins, for they come from the same plant. But hardly two are equally long. Living things of one kind are alike, but never the same. This is called **variation**. The mean tells what is usual.
+
+## What can go wrong
+- The drawing is too small to be labelled. *Better:* begin with the longest line over half the page.
+- One measured with the stalk and the next without it. *Better:* decide before you begin.
+- You drew what you *think* a leaf looks like. *Better:* look at the leaf more often than at the paper.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| biology = learning names by heart | looking, asking, testing | the names only help you to talk |
+| "the plant is thirsty" as an observation | "the leaves hang" | thirst is a guess |
+| changing two things in a test | only **one** | or nobody knows the cause |
+| one plant for each group | at least five to ten | chance |
+| label lines with arrowheads | simple ruled lines | this is the rule |
+| magnification "× 6 mm" | **× 6** | it has no unit |
+# Where you will meet it
+- **Against malaria:** count the places with standing water around your home. Fewer places, fewer mosquitoes.
+- **In the field:** go through the maize each morning with open eyes. Who finds the first caterpillar early saves the field.
+- **In the clinic:** every diagnosis is observing, guessing and testing.
+- **In the examination:** drawing with magnification is asked every year.
+# In short
+- Biology: the study of living things. One living thing = organism.
+- Branches: botany, zoology, microbiology, genetics, ecology and more.
+- Method: observe, ask, guess, test, write down, conclude.
+- Fair test: only one thing different; the control for comparing.
+- Drawing: pencil, large, no shading, ruled labels.
+- Magnification = drawing ÷ real length. No unit.
+
+Now go out for ten minutes, lift one stone, and write down all that you see, like a policeman of nature. Then tell somebody what lives there.
+[end exercise]
+Q: What does the word "biology" mean?
+a) the study of stones
+b) the study of life
+c) the study of weather
+A: b
+Why: Bios is life, logos is study.
+
+Q: Which branch studies insects?
+a) entomology
+b) botany
+c) genetics
+A: a
+Why: A part of zoology.
+
+Q: Which branch studies how organisms live together with their surroundings?
+a) anatomy
+b) microbiology
+c) ecology
+A: c
+Why: For example fish, water plants and people at a lake.
+
+Q: In which order do we work?
+a) guess, observe, test
+b) observe, guess, test
+c) test, observe, guess
+A: b
+Why: First you must notice something.
+
+Q: What is the control in an experiment?
+a) the part that is left as usual, for comparing
+b) the person who watches
+c) the last step
+A: a
+Why: Without it one cannot say what changed.
+
+Q: Which one is a guess and not an observation?
+a) The goat does not eat.
+b) The goat breathes quickly.
+c) The goat has worms.
+A: c
+Why: Worms must first be proven.
+
+Q: A beetle is 12 mm long, and the drawing 60 mm. What is the magnification?
+A: 5
+Why: 60 ÷ 12 = 5.
+
+Q: A flower is drawn with × 3, and the drawing is 75 mm wide. How many mm wide is the real flower?
+A: 25 mm
+Why: 75 ÷ 3 = 25.
+
+Q: What is good behaviour in the field?
+a) put the stone back as it was
+b) collect as much as possible
+c) taste unknown berries
+A: a
+Why: Animals live under it.
+
+Q: Five leaves are 60, 62, 58, 65 and 55 mm long. What is their mean length in mm?
+A: 60
+Why: 60 + 62 + 58 + 65 + 55 = 300, and 300 ÷ 5 = 60.
+
+Q: Complete: One living thing is called an ___.
+A: organism
+Why: A cow, a tree, a germ.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. Work alone.
+
+Q: Which question does biology **not** answer?
+a) How do chicks grow in the egg?
+b) How far away is the moon?
+c) Why do wounds heal?
+A: b
+Why: The moon is not alive.
+
+Q: What is zoology?
+a) the study of animals
+b) the study of zoos only
+c) the study of plants
+A: a
+Why: Plants belong to botany.
+
+Q: Somebody studies the germs in milk. Which branch is this?
+a) genetics
+b) ecology
+c) microbiology
+A: c
+Why: Germs are very small organisms.
+
+Q: Which is an observation?
+a) The hen is sad.
+b) The hen laid 4 eggs this week.
+c) The hen will die.
+A: b
+Why: It can be counted.
+
+Q: You test whether warmth helps seeds to sprout. What is different between the two dishes?
+a) only the temperature
+b) the water
+c) the kind of seed
+A: a
+Why: Everything else must be the same.
+
+Q: A test shows that a guess was wrong. What does a scientist do?
+a) hides the result
+b) changes the numbers
+c) makes a new guess and tests again
+A: c
+Why: A wrong guess also teaches us something.
+
+Q: Why is a pencil used in the field?
+a) It does not run in the rain
+b) It is heavier
+c) It writes blue
+A: a
+Why: Ink becomes a stain.
+
+Q: What is a plant press for?
+a) making juice
+b) drying plants flat
+c) watering
+A: b
+Why: So that they can be kept for years.
+
+Q: A seed of 4 mm is drawn 48 mm long. What is the magnification?
+A: 12
+Why: 48 ÷ 4 = 12.
+
+Q: A drawing is 9 cm long and has × 6. How many mm long is the real thing?
+A: 15 mm
+Why: 9 cm = 90 mm, and 90 ÷ 6 = 15.
+
+Q: What is missing in a drawing with title, labels and clear lines?
+a) nice colours
+b) a frame of flowers
+c) the magnification
+A: c
+Why: Otherwise nobody knows how big the thing is.
+
+Q: Complete: A clever guess that can be tested is called a ___.
+A: hypothesis
+Why: Then comes the experiment.
+[/quiz]
+[assignment]
+Instructions: Some of this must be done outdoors. Total: 34 marks.
+
+Q: Write what biology is, name four of its branches, and say what each one studies. [5]
+A: The study of living things (1). Four branches, each with what it studies (1 each).
+
+Q: Choose a place **near your home** of about one big step by one big step (grass, edge of a field, under a tree). Watch it for 15 minutes. Write down the date, time, place, and at least five living things with number, size and what they did. [10]
+A: Date, time and place (2). Five organisms (5). Number or size (2). What they did (1).
+
+Q: From your list choose one thing that surprised you. Write a question about it, a guess, and a fair test for it. [6]
+A: A question that can be tested (1). A guess that fits (1). A test with one thing changed (1), at least two things kept the same (1), several organisms or repeats (1), and what will be measured (1).
+
+Q: Draw **one** small living thing or a part of it (seed, flower, insect). Follow all the rules. [8]
+Paper: blank
+A: Large (1), clear lines (1), no shading (1), right proportions (1), three right labels (2), title (1), right magnification with its working (1).
+
+Q: Ask an older person about a belief on an illness or an animal. Write it down politely, and say what biology tells us about it. [5]
+A: The belief is described with respect (2). What biology says is right (2). A clear last sentence (1).
+[/assignment]
+[practical questions]
+Instructions: These are like the questions of a practical examination. Total: 25 marks.
+
+Q: You are given a leaf (specimen A). Draw it, and label five parts. Write the magnification with your working. [9]
+Paper: blank
+A: Large, more than half of the space (1). Clear lines without shading (2). Right proportions (1). Labels tip, edge, main vein, side vein, stalk (3; 2 for four, 1 for two). Drawing ÷ real length with the same unit (1), right answer with × (1).
+
+Q: The lengths of ten leaves in mm: 71, 68, 74, 70, 66, 73, 69, 72, 67, 70. Work out the mean. What is the difference between the longest and the shortest? [3]
+A: Sum 700 (1), mean 70 mm (1). 74 − 66 = 8 mm (1).
+
+Q: Write two things in which the upper side of the leaf differs from the lower side. [2]
+A: For example: the upper side is darker; it shines more; on the lower side the veins stand out; it is hairier (1 each).
+
+Q: A group wants to know whether beans sprout faster in warm water. Here is what they did: dish 1: 10 bean seeds, warm water, cotton wool, in the kitchen. Dish 2: 4 bean seeds, cold water, soil, outdoors. Name three mistakes, and say how to do it better. [6]
+A: Different number of seeds, take the same number. Cotton wool and soil, take the same. Different places, put both in the same place. (For each: mistake 1, better 1.)
+
+Q: With a lens an insect was drawn 84 mm long. Its real length is 1.2 cm. Work out the magnification. [3]
+A: 1.2 cm = 12 mm (1). 84 ÷ 12 (1) = × 7 (1).
+
+Q: Describe how you hold the lens to see the insect as sharply as possible. [2]
+A: Hold the lens close to the eye (1). Bring the insect nearer until it is sharp (1).
+[/practical questions]
