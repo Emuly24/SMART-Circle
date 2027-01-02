@@ -1,0 +1,512 @@
+Title: Know your enemy: common diseases in Malawi
+Topic: Common diseases in Malawi
+Summary: Malaria, cholera, TB, HIV, bilharzia, worms: each of these has a road on which it travels, and every road can be blocked. We learn what makes us ill, how it gets from one to the other, what the signs are, and what you can do in your own house.
+Objectives:
+- Name the kinds of germs that cause diseases
+- Explain the ways in which diseases spread
+- Describe malaria and the life of the mosquito, and how to prevent it
+- Explain cholera and the use of oral rehydration solution
+- Explain how HIV and TB are passed on, prevented and treated
+- Describe the life cycle of the bilharzia worm and how to break it
+===
+# Why this matters to you
+A small child lies on the mat. Its forehead burns. It shivers although it is hot. Grandmother says, "It is only the change of the weather." The neighbour brings two tablets that were left over from last year. In the evening the child cannot be woken up properly any more.
+
+In Malawi malaria takes more small children than nearly any other illness. And yet each of them could be saved if somebody in the house knew: **Fever in a small child means: to the clinic today.**
+
+This somebody can be you. You do not have to be a doctor for it. You only have to know four things about each disease: **who** causes it, **how** it travels, **what** one sees, and **how** one blocks its road.
+[picture: dis-child | Fever in a small child: to the clinic, today. | A child lies on a mat with a hot forehead; a sister points to a clinic with a cross; a clock between them]
+# Before we start
+## What is this topic about?
+> Imagine: a thief wants to get into your house. He needs three things: a hiding place to come from, a road on which he comes, and a door that stands open. Take away **one** of the three, and he does not get in. A germ is such a thief. The hiding place is a sick person, dirty water or an animal. The road is a mosquito, a fly, a hand, a cough. The door is your mouth, your nose, your skin. For every disease we look for the place where we can best close it off.
+
+First we get to know the germs, and the roads. Then we go through the most important diseases, one by one.
+
+## What you need from before
+- Bacteria are tiny living things; viruses are smaller still and need a cell.
+- White blood cells fight germs.
+- Insects have a life in stages: egg, larva, pupa, adult.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| pathogen | a germ that makes you ill |
+| infectious | can be passed on |
+| vector | an animal that carries germs |
+| host | the living thing in which the germ lives |
+| symptom | what one sees or feels |
+| dehydration | the body has lost too much water |
+| ORS | water with sugar and salt |
+| immunity | the body can defend itself |
+| ARVs | medicines that hold HIV in check |
+# 1. Who makes us ill, and how do they come?
+Not every illness can be caught. Anaemia, asthma, sickle cell disease and high blood pressure come from food, from the surroundings or from birth. But **infectious** diseases come from a living enemy, a **pathogen**.
+[picture: dis-germs | Five kinds of enemies, from the smallest to the largest. | Five drawings with names: virus HIV measles; bacterium cholera TB; protozoan malaria; fungus ringworm; worm bilharzia hookworm]
+| Kind | Examples |
+| **viruses** | HIV, measles, flu, COVID-19, polio |
+| **bacteria** | cholera, TB, typhoid, tetanus |
+| **protozoa** (one cell) | malaria, sleeping sickness |
+| **fungi** | ringworm, athlete's foot |
+| **worms** | bilharzia, hookworm, roundworm |
+
+And on which roads do they come?
+| Road | Examples | How to block it |
+| **air** | TB, measles, flu | cover the mouth, open windows |
+| **water and food** | cholera, typhoid, roundworm | clean water, toilet, soap |
+| **insects** (vectors) | malaria, sleeping sickness | nets, remove breeding places |
+| **body fluids** | HIV, hepatitis B | condom, no shared blades |
+| **skin** | bilharzia, hookworm, ringworm | shoes, keep out of water with snails |
+
+**Antibiotics** kill only **bacteria**. They do nothing at all against viruses such as flu. And whoever stops taking them after two days breeds the strongest bacteria.
+
+> Think of: letters. The pathogen is the letter, and the vector is the postman. The mosquito is not ill itself and means nobody any harm; it only carries the letter from house to house. You cannot catch every letter. But you can keep the postman away from the door.
+
+> Stop and think: a friend has a cold (a virus), and wants to buy antibiotics at the market. What do you tell them?
+Answer: Do not! Antibiotics have no effect on viruses. It costs money, harms the good bacteria in the gut, and helps to make dangerous bacteria resistant. Drink, rest, and go to the clinic if it is still bad after some days.
+[exercise]
+Q: What kind of pathogen causes malaria?
+a) a virus
+b) a protozoan
+c) a worm
+A: b
+Why: A living thing of only one cell, in the red blood cells.
+
+Q: What is a vector?
+a) an animal that carries a disease from one to another
+b) a medicine
+c) a sick person
+A: a
+Why: For example the mosquito.
+
+Q: Against which illness do antibiotics help?
+a) flu
+b) measles
+c) cholera
+A: c
+Why: It is caused by bacteria.
+[/exercise]
+# 2. Malaria
+**Who?** Plasmodium, a protozoan. **How?** With the bite of a **female Anopheles** mosquito, mostly at night.
+
+She needs blood for her eggs. If she sucks it from a sick person, the parasites get into her. After about ten days they are ready in her spit, and with the next bite they go into the next person. First they hide in the **liver**, then in the **red blood cells**. There they multiply until the cells burst. Each time many burst at once, the fever comes.
+[picture: dis-mosquito | The road of malaria, and the life of the mosquito in water. | Left a circle: sick person, mosquito, healthy person, with liver and red blood cells; right eggs, larva, pupa in water and the adult mosquito above]
+**Signs:** high fever, shivering, sweating, headache, pains in the limbs, vomiting. In small children also: drowsy, cramps, does not drink. These are **danger signs: go at once, even at night.**
+
+**What to do:** have it **tested** (one drop of blood), take the **whole** medicine for three days, even if you feel well on the second. Never keep the rest for the next time.
+
+Break the chain:
+| Where | How |
+| at the mosquito's breeding place | tip out standing water, fill in puddles, cover containers, fish in ponds |
+| at the adult mosquito | spray inside walls, net on windows |
+| between mosquito and person | **treated net, every night**, long clothes in the evening |
+| in the person | test and treat quickly; tablets in pregnancy; vaccine for small children |
+
+[picture: dis-net | Tucked in all round, and no hole. | A net over a sleeping person, tucked in under the mat, with mosquitoes outside; beside it a net with a hole and a mosquito coming in]
+> Imagine: a mosquito net with a single hole as large as a thumb. All night long the mosquito flies along the net and looks. She has nothing else to do. At three o'clock she finds it. So look at your net in the evening like a goalkeeper looks at his goal: mend holes, tuck it in under the mat all the way round.
+
+> Stop and think: why does it help the whole village if everybody sleeps under a net, even those who do not have one themselves?
+Answer: Mosquitoes that find no blood cannot lay eggs, and the treated nets kill them. And where fewer people are ill, the mosquitoes pick up fewer parasites. So fewer of them are dangerous for everybody.
+[exercise]
+Q: Who passes on malaria?
+a) the housefly
+b) the male Culex mosquito
+c) the female Anopheles mosquito
+A: c
+Why: Only females suck blood, for their eggs.
+
+Q: Where do the larvae of mosquitoes live?
+a) in standing water
+b) in dry sand
+c) in the hair of animals
+A: a
+Why: So tip out old tins and tyres.
+
+Q: A family has 5 people, and two share one net. How many nets do they need at least?
+A: 3
+Why: 5 ÷ 2 = 2.5, so 3.
+
+Q: The fever is gone on the second day. What about the medicine?
+a) stop it and save the rest
+b) take it to the end
+c) give the rest to a sister
+A: b
+Why: Otherwise some parasites survive, and it comes back.
+[/exercise]
+# 3. Cholera and diarrhoea
+**Who?** Bacteria (*Vibrio cholerae*). **How?** From the dung of a sick person through **water, hands, flies, food** into the mouth of a healthy one. In the rainy season latrines overflow, and it goes very fast.
+
+**Signs:** sudden diarrhoea like **rice water**, vomiting, cramps in the calves. One can lose ten litres in a day. Cholera does not kill with poison, but by **drying one out**: sunken eyes, dry mouth, skin that stays up when you pinch it, no urine. It can go within hours.
+
+**First help, at once, at home:**
+> Example: Making oral rehydration solution (ORS).
+1. Wash your hands. Boil **1 litre** of water and let it cool.
+2. Add **6 level teaspoons of sugar** and **half a level teaspoon of salt**. Stir.
+3. Taste it: it must not be saltier than tears.
+4. Give it in small sips, after each time on the toilet, even if the person vomits. And go on breastfeeding.
+5. And **on the way** to the clinic go on giving it.
+[picture: dis-ors | One litre, six sugar, half a salt. | A litre of boiled water, six level teaspoons of sugar, half a teaspoon of salt, and a child that drinks from a cup]
+Sachets from the clinic are better still. But do not wait until you have one.
+
+Blocking the road:
+- **toilet**, with a lid, at least 30 m from the well and lower than it
+- **soap** after the toilet and before eating
+- **water** boiled, or with chlorine, and covered
+- food hot, covered from flies; fruit washed or peeled
+[picture: dis-f | From the toilet to the mouth, and four barriers. | On the left dung; roads: fingers, flies, fields, water; on the right food and mouth; barriers: toilet, soap, cover, boiling]
+> Think of: a bucket with a hole. A person with cholera is such a bucket: it runs out below. The medicine is there to close the hole. But until it is closed, you must pour in at the top, and as fast as it runs out. Whoever first goes to look for somebody to mend the hole, and does not pour in, has an empty bucket.
+
+> Stop and think: some people give a child with diarrhoea nothing to drink "so that it stops". What is wrong with this?
+Answer: It is deadly. The child does not die of the diarrhoea, but of the **lack of water**. It must drink more than usual.
+[exercise]
+Q: What does cholera mostly kill by?
+a) high fever
+b) loss of water and salts
+c) lack of blood
+A: b
+Why: So ORS saves lives.
+
+Q: How many level teaspoons of sugar belong into 3 litres of ORS?
+A: 18
+Why: 6 for each litre.
+
+Q: How does cholera get from one person to another?
+a) through a mosquito bite
+b) through looking at each other
+c) through water and food with germs from dung
+A: c
+Why: Toilet, soap and clean water block the road.
+
+Q: Which place for a latrine is right?
+a) at least 30 m from the well, and lower than it
+b) right beside the well
+c) above the well on the hill
+A: a
+Why: So nothing seeps into the drinking water.
+[/exercise]
+# 4. HIV and tuberculosis
+**HIV** is a virus that attacks a certain kind of **white blood cells**, those that give the alarm. Without treatment the body can hardly defend itself after some years: this is called **AIDS**. Then illnesses come that a healthy person easily beats.
+
+**It is passed on** only through certain fluids: blood, sexual fluids, breast milk.
+| This passes it on | This does **not** |
+| sex without a condom | shaking hands, hugging |
+| shared razor blades and needles | eating from the same plate |
+| from mother to child, without treatment | mosquitoes |
+| blood that has not been tested | toilets, coughs, sweat |
+[picture: dis-hiv | What passes it on, and what does not. | Left in a red box: blade, needle, unprotected; right in a green box: shaking hands, sharing a plate, mosquito, hugging]
+**Protecting yourself:** wait, or be faithful to one partner who has been tested; condoms; your own blades; the **test**. Whoever fears they have met the virus gets medicine at the clinic that can stop it, but only within **72 hours**. This also holds after rape: go at once, and nobody may blame you.
+
+**Treatment:** **ARVs**, one tablet a day, for life. They do not kill the virus, but they stop it from multiplying. Whoever takes them each day can live as long as everybody else, work, and have healthy children. And when the virus can no longer be found in the blood, it is not passed on by sex.
+
+So an HIV test is not a verdict. It is a key.
+
+**Tuberculosis (TB)** is caused by **bacteria**, mostly in the lungs. It travels through the **air** when somebody coughs. **Signs:** cough for more than **two weeks**, blood in the spit, sweating at night, losing weight, tired. It is **curable**: tablets for six months, free. Nobody may stop earlier. After a few weeks of treatment one no longer passes it on.
+
+Both often come together, for HIV opens the door to TB. So whoever has one should be tested for the other.
+
+> Real life: The HIV test at a health centre is free, takes about twenty minutes, and nobody is told the result but you.
+
+> Imagine: a village with a watchman who blows a horn when thieves come. All the others then run out with sticks. HIV does not attack the men with the sticks. It makes the **watchman** dumb. The thieves walk in, and nobody wakes up. ARVs protect the watchman.
+
+> Stop and think: a classmate has HIV, and some no longer want to sit beside them. What do you know, and what do you do?
+Answer: One does not catch it by sitting together, playing, or eating together. You sit down beside them. And what somebody has told you about their health, you do not tell others.
+[exercise]
+Q: Which cells does HIV attack?
+a) red blood cells
+b) white blood cells
+c) platelets
+A: b
+Why: So the defence of the body breaks down.
+
+Q: How is HIV **not** passed on?
+a) by sharing a plate
+b) by sharing a razor blade
+c) from mother to child without treatment
+A: a
+Why: Spit does not pass it on.
+
+Q: For how long are TB tablets usually taken, in months?
+A: 6
+Why: Otherwise it comes back, and stronger.
+
+Q: How does TB travel?
+a) through dirty water
+b) through mosquitoes
+c) through the air when somebody coughs
+A: c
+Why: So cover the mouth, and open the windows.
+[/exercise]
+# 5. Worms, and why you should not bathe at the reeds
+**Bilharzia** is caused by a flat worm. Its life is a journey with two hosts, a **person** and a **snail**:
+1. A sick person passes water or stool into the lake. In it there are **eggs**.
+2. In the water small larvae hatch and swim to a **water snail**.
+3. In the snail they multiply a thousand times.
+4. New larvae leave the snail, and swim about in search of a person.
+5. They bore through the **skin**, within minutes; one hardly feels it.
+6. In the blood they grow into worms, and lay eggs. Back to step 1.
+[picture: dis-bilharzia | Two hosts, one circle. Cut it wherever you can. | A circle: person in the water, eggs, larva, snail, many larvae, skin; scissors at three places: toilet, snails, no bathing]
+**Signs:** **blood in the urine**, pains in the belly, tiredness; later harm to the bladder and the liver. **Treatment:** tablets (praziquantel), according to weight.
+
+**Cut the circle:** use a **toilet**; no bathing where reeds and snails are; keep drawn water standing for a day, or boil it; rubber boots in the rice field; remove water plants from the bank.
+
+**Other worms:**
+| Worm | How it gets in | Protection |
+| hookworm | through **bare feet**; it sucks blood in the gut | shoes, toilet |
+| roundworm | eggs on dirty hands and raw vegetables | soap, washing vegetables |
+| tapeworm | in meat that is not done | cook it well |
+
+At school deworming tablets are given once or twice a year. Take them, even if you feel well!
+
+**Sleeping sickness** comes from a protozoan, and the **tsetse fly** near the game parks carries it: long, light clothes, and go to the clinic if you get fever after a visit.
+
+**Vaccinations** teach your white cells to know an enemy before it comes: measles, polio, tetanus, TB (BCG), and for girls against cancer of the cervix (HPV).
+
+> Think of: a train with three stations, person, water, snail. It can only go round if all the stations are open. It is enough to close one. The cheapest is the first: a toilet by the beach.
+
+> Try it: fishermen have to go into the water each day. What can they do all the same?
+Answer: Use the toilet on land and never the lake; get in where there are no reeds; dry themselves quickly and firmly after coming out; be tested and treated once a year.
+[exercise]
+Q: Which animal does the bilharzia worm need besides the person?
+a) a water snail
+b) a fish
+c) a mosquito
+A: a
+Why: In it the larvae multiply.
+
+Q: How does the bilharzia larva get into the body?
+a) through drinking only
+b) through a cough
+c) through the skin in the water
+A: c
+Why: It bores in within minutes.
+
+Q: What is a typical sign of bilharzia?
+a) a cough for two weeks
+b) blood in the urine
+c) spots on the skin
+A: b
+Why: The eggs hurt the bladder.
+
+Q: Which worm gets in through bare feet?
+a) the tapeworm
+b) the roundworm
+c) the hookworm
+A: c
+Why: Shoes and toilets protect.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| Malaria comes from eating too many mangoes or from rain | from the bite of the **Anopheles** mosquito | rain only makes puddles for the larvae |
+| The mosquito is the pathogen | it is the **vector**; the pathogen is **Plasmodium** | postman and letter |
+| With diarrhoea drink nothing | drink **more**: ORS | lack of water kills |
+| HIV = AIDS | HIV is the **virus**; AIDS comes without treatment | with ARVs one can stay healthy |
+| One can see whether somebody has HIV | only a **test** shows it | no one can tell by looking |
+| Stop the medicine when you feel better | to the **end** | resistance |
+| TB cannot be cured | it **can**, in six months | go to the test |
+# Where you will meet it
+- **At home:** net, soap, ORS, cooking well.
+- **In the village:** cleaning campaigns, water committees.
+- **In your own life:** the test, and your own decisions.
+- **In Form 3 and 4:** the immune system in detail.
+# In short
+- Pathogens: viruses, bacteria, protozoa, fungi, worms.
+- Malaria: Plasmodium, female Anopheles. Net, no standing water, test, all the tablets.
+- Cholera: bacteria, dung → mouth. ORS: 1 l, 6 sugar, ½ salt.
+- HIV: virus, white cells, blood and sex. Test, condom, ARVs. TB: bacteria, air, six months.
+- Bilharzia: person ↔ snail. Toilet, stay out of reedy water.
+
+Now walk round your house and look for three places where mosquitoes could lay eggs. Tip them out today, and show somebody at home how to make ORS.
+[end exercise]
+Q: Which pair is right?
+a) measles: worm
+b) cholera: bacterium
+c) ringworm: virus
+A: b
+Why: Measles is a virus, and ringworm a fungus.
+
+Q: At which time does the malaria mosquito mostly bite?
+a) at night
+b) at noon
+c) in the early afternoon
+A: a
+Why: So the net helps best.
+
+Q: Where do the malaria parasites go first after the bite?
+a) into the lungs
+b) into the bones
+c) into the liver
+A: c
+Why: Then into the red blood cells.
+
+Q: How many half teaspoons of salt belong into 4 litres of ORS?
+A: 4
+Why: Half a teaspoon for each litre.
+
+Q: What do sunken eyes and a dry mouth show in a child with diarrhoea?
+a) that it is tired
+b) that it has lost too much water
+c) that it has worms
+A: b
+Why: A danger sign: ORS, and to the clinic.
+
+Q: Within how many hours must one get the medicine that can stop HIV after a contact?
+A: 72
+Why: Three days, and the sooner the better.
+
+Q: What do ARVs do?
+a) They kill all the viruses for ever
+b) They prevent colds
+c) They stop the virus from multiplying
+A: c
+Why: So one takes them each day, for life.
+
+Q: Who should have a TB test?
+a) someone who has coughed for more than two weeks
+b) someone who has sneezed twice
+c) someone who has a headache after running
+A: a
+Why: It can be cured, and the test is free.
+
+Q: Which step breaks the circle of bilharzia?
+a) sleeping under a net
+b) using a toilet and not the lake
+c) covering the mouth when coughing
+A: b
+Why: Then no eggs get into the water.
+
+Q: Of 400 children in a village 30% had malaria in the rainy season. How many children was this?
+A: 120
+Why: 30% of 400.
+
+Q: How does a vaccination work?
+a) It kills all the germs in the village
+b) It is a medicine for sick people
+c) It teaches the body to know a germ before it comes
+A: c
+Why: White blood cells make antibodies and remember.
+[/exercise]
+[quiz]
+Instructions: 15 questions, 1 mark each.
+
+Q: Which of these illnesses can one **not** catch from another person?
+a) flu
+b) high blood pressure
+c) TB
+A: b
+Why: It has no pathogen.
+
+Q: What is the pathogen of malaria called?
+a) Plasmodium
+b) Anopheles
+c) Vibrio
+A: a
+Why: Anopheles is the mosquito.
+
+Q: Why do only female mosquitoes bite?
+a) Males have no wings
+b) Males live in water
+c) They need blood for their eggs
+A: c
+Why: Males drink the juice of plants.
+
+Q: In which cells does the malaria parasite multiply when the fever comes?
+a) in white blood cells
+b) in red blood cells
+c) in skin cells
+A: b
+Why: They burst, so one also gets anaemia.
+
+Q: Which measure hits the larvae of the mosquito?
+a) tipping out water in old tyres
+b) sleeping under a net
+c) taking tablets
+A: a
+Why: They live in standing water.
+
+Q: What do the stools look like in cholera?
+a) black and hard
+b) yellow and dry
+c) like rice water
+A: c
+Why: Nearly only water and salts.
+
+Q: A child of a neighbour has severe diarrhoea. What is the first thing to do?
+a) give nothing to drink
+b) give ORS at once, in small sips
+c) wait for the next market day
+A: b
+Why: And then go to the clinic, and on the way give more.
+
+Q: Somebody makes ORS with 2 litres of water. How many level teaspoons of sugar do they need?
+A: 12
+Why: 6 for each litre.
+
+Q: Why should you wash your hands with soap after using the toilet?
+a) so that germs do not get from the hands to food and mouth
+b) so that the hands smell nice
+c) so that one does not get malaria
+A: a
+Why: Hands are one of the roads from dung to the mouth.
+
+Q: How can a mother with HIV protect her child?
+a) She cannot
+b) by not hugging it
+c) by taking ARVs in pregnancy and afterwards
+A: c
+Why: Then nearly all the children are born without the virus.
+
+Q: Which statement about HIV is right?
+a) One can see it from the outside
+b) Only a test shows it
+c) Mosquitoes carry it
+A: b
+Why: Many people feel well for years.
+
+Q: What opens the door to TB in many people?
+a) HIV that is not treated
+b) eating mangoes
+c) cold water
+A: a
+Why: It weakens the defence.
+
+Q: What should you do to draw safe water for washing from a lake with snails?
+a) draw it among the reeds
+b) use it at once
+c) let it stand for a day, or boil it
+A: c
+Why: By then the larvae have died.
+
+Q: What does a hookworm do in the gut?
+a) It digests vegetables
+b) It sucks blood
+c) It makes vitamins
+A: b
+Why: So one gets pale and tired.
+
+Q: Why must one take antibiotics to the end?
+a) The surviving bacteria would be the strongest ones
+b) They taste better at the end
+c) The box cannot be given back
+A: a
+Why: So they become resistant.
+[/quiz]
+[assignment]
+Instructions: Write in full sentences. You need not write about your own illnesses or those of your family. Total: 48 marks.
+
+Q: Make a table for malaria, cholera, TB, HIV and bilharzia: pathogen, how it is passed on, two signs, two ways of preventing it. [20]
+A: For each of the five diseases: kind of pathogen (1), way (1), two signs (1), two ways of preventing it (1).
+
+Q: Draw the life cycle of the bilharzia worm, and mark three places where one can cut it. Explain each of them. [10]
+Paper: blank
+A: Person, eggs, water, larva, snail, larvae, skin in the right order (5), arrows (1). Three places (2) with an explanation (2), such as toilet, snails removed, not bathing among reeds.
+
+Q: Walk round **your home and yard**. Make a list of everything that helps germs or mosquitoes, and say what can be changed this week without money. [8]
+A: At least four true observations (4), and for each something that can be done (4), such as tipping out tins, a lid for the latrine, covering water, a stand for hand washing.
+
+Q: Write a short talk for your village (about 100 words): "Your child has diarrhoea. This is what you do." [6]
+A: ORS at once (1) with the right recipe (2), small sips and go on breastfeeding (1), danger signs (1), to the clinic (1).
+
+Q: Explain why people with HIV need not be avoided, and why the test is a good thing. [4]
+A: It is not passed on in everyday life (2). Whoever knows early gets ARVs, stays healthy and protects others (2).
+[/assignment]

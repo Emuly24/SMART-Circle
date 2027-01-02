@@ -1,0 +1,535 @@
+Title: The body takes out the rubbish: excretion
+Topic: Excretion
+Summary: Two organs as large as a fist clean all your blood forty times a day. We learn what waste the body makes and who gets rid of it, look into the kidney and into one of its million filters, see how sweat cools you, and why you should drink before you are thirsty.
+Objectives:
+- Explain what excretion is, and how it differs from egestion
+- Name the organs of excretion and what they get rid of
+- Draw the urinary system and name its parts
+- Describe how a nephron filters the blood and takes back what is useful
+- Explain the work of the skin in keeping the body cool
+- Say how to keep the kidneys healthy, and what helps when they fail
+===
+# Why this matters to you
+Imagine that nobody in your house takes out the rubbish. After a day it smells. After a week the flies come. After a month you can no longer live there. Exactly this would happen in your body, only much faster. Every cell makes waste, every second. If your kidneys stopped this evening, you would feel sick in two days, and without help you would be dead within about two weeks.
+
+But they do not stop. While you read this, a litre of blood a minute is running through them. They fish out the poison, and give you back the water, the sugar and the salts, neatly sorted.
+
+What do they want for it? Only water. And you can see how they are from the colour in the toilet.
+[picture: excr-rubbish | No one takes out the rubbish: in the house, and in the body. | Left a tidy house with a person who carries a bag out; right a house with heaps of rubbish and flies; below each a pair of kidneys, one healthy, one dark]
+# Before we start
+## What is this topic about?
+> Imagine: a large kitchen in which a hundred pots are cooking. Out of it come good things, but also smoke, peelings, dirty water. So every kitchen has a chimney, a rubbish bin and a drain. Your body has all three. The chimney is the **lungs**: carbon dioxide goes out. The drain is the **kidneys**: dirty water goes out. And then there is a wall that sweats, the **skin**.
+
+First we clear up which waste there is. Then we go into the kidney. Then to the skin. And at the end we ask how one looks after them.
+
+## What you need from before
+- Respiration makes carbon dioxide and water.
+- Digested protein gets into the blood as amino acids.
+- Arteries lead away from the heart, and veins lead back.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| excretion | getting rid of waste that the **cells** have made |
+| egestion | getting rid of food that was never digested |
+| urea | waste made from too much protein |
+| ureter | the tube from the kidney to the bladder |
+| urethra | the tube from the bladder to the outside |
+| nephron | one tiny filter in the kidney |
+| filtrate | what goes through the filter |
+| reabsorption | taking back what is useful |
+| dialysis | a machine that cleans the blood |
+# 1. Waste, and who takes it out
+| Waste | Where does it come from? | Who takes it out? |
+| **carbon dioxide** | from respiration in all the cells | **lungs** |
+| **urea** | from too much protein, made in the **liver** | **kidneys** (a little through the skin) |
+| too much **water and salt** | from food and drink | **kidneys**, skin |
+| water vapour | from respiration | lungs |
+
+**Where does urea come from?** You eat beans. What your body needs of the protein it builds in. It cannot store the rest. So the **liver** takes it apart: one part gives energy, and the other, with the nitrogen, would be poisonous ammonia. The liver quickly makes the milder **urea** out of it. With the blood it gets to the kidneys.
+[picture: excretion-organs | Lungs, kidneys, skin: three ways out. The liver makes the urea. | A body with lungs, liver, two kidneys and skin, and what each gets rid of]
+> Key idea: **Excretion** is getting rid of waste that was made **in the cells**. **Egestion** is pushing out food that was never digested: faeces. They were never inside a cell, only in the tube from the mouth to the end.
+
+> Think of: a bus that drives through a town. What gets off in the town, lives there, and later moves away as rubbish from a house: this is excretion. What stays sitting in the bus and gets out again at the far end was never in the town: this is egestion.
+
+> Stop and think: a goat breathes, sweats, passes urine and drops dung. Which of these four is **not** excretion?
+Answer: The **dung**. It is undigested grass. In the other three there is waste from cells.
+[exercise]
+Q: What is excretion?
+a) getting rid of waste made in the cells
+b) getting rid of undigested food
+c) taking in water
+A: a
+Why: Faeces are egestion.
+
+Q: Where is urea made?
+a) in the kidneys
+b) in the bladder
+c) in the liver
+A: c
+Why: Out of too much protein. The kidneys only filter it out.
+
+Q: Which waste leaves through the lungs?
+a) urea
+b) carbon dioxide
+c) salt
+A: b
+Why: And some water vapour.
+[/exercise]
+# 2. The urinary system
+Lay your hands on your back, just under the last ribs. Here they lie, left and right of the spine, each as large as your fist, and shaped like a **bean**.
+[picture: urinary-system | From the blood to the outside: kidney, ureter, bladder, urethra. | Left two kidneys with artery and vein, two ureters, bladder and urethra; right a kidney cut open with cortex, medulla and pelvis]
+Follow the road:
+1. The **renal artery** brings dirty blood into the kidney.
+2. The **kidney** filters it. Clean blood leaves through the **renal vein**.
+3. The urine drips through the **ureter** downwards. There are two, one from each kidney.
+4. In the **bladder** it is stored: it stretches like a balloon, up to half a litre.
+5. A ring of muscle, the **sphincter**, keeps it shut, until you say "now".
+6. Then the urine flows through the **urethra** to the outside.
+
+In many exams ureter and urethra are mixed up. A help: **ureteR** comes first (in the alphabet and on the way), and there are two of them. Ur**ETHRA** is the **exit**.
+
+In women the urethra is only 4 cm long, in men 20. So germs reach the bladder more easily in women: it burns when passing urine. Then drink much, and go to the clinic. And always wipe from the front to the back.
+
+> Think of: the roof of a school in the rain. The water runs off the roof into gutters, through two pipes down into one large tank, and there is a tap on it. The roof is the kidney, the pipes are the ureters, the tank is the bladder, the tap is the sphincter. And the hose at the tap is the urethra.
+
+> Stop and think: a stone is stuck in the left ureter. Where does the urine pile up, and why is the person not yet poisoned?
+Answer: It piles up above the stone, in the left kidney: terrible pain. But the **right** kidney goes on working, and one healthy kidney is enough to live.
+[exercise]
+Q: How many ureters does a person have?
+A: 2
+Why: One from each kidney.
+
+Q: Where is the urine stored?
+a) in the kidney
+b) in the bladder
+c) in the liver
+A: b
+Why: It stretches like a balloon.
+
+Q: Which vessel brings the blood into the kidney?
+a) the renal artery
+b) the renal vein
+c) the ureter
+A: a
+Why: It branches off from the aorta.
+[/exercise]
+# 3. Inside the kidney: a million tiny filters
+Cut a goat's kidney from the market in two. Outside there is a dark rim, the **cortex**; inside it is lighter, in stripes, the **medulla**; and in the middle a hollow, the **pelvis**, where the urine gathers.
+[picture: excr-kidney | Dark rim, striped inside, hollow in the middle. | A kidney cut lengthwise: cortex, medulla, pelvis, renal artery, renal vein, ureter]
+In each kidney there are a million **nephrons**: thin tubes, all together 80 km long. Each does two things, one after the other:
+
+**Step 1: filtering (ultrafiltration).** The blood comes into a tiny ball of capillaries under **high pressure**. The ball sits in a cup. Everything that is **small** is pressed through the walls: water, salts, glucose, urea. Everything that is **large** stays in the blood: blood cells and proteins.
+
+**Step 2: taking back (reabsorption).** What is now in the tube is nearly all still good! So on its way through the tube the blood takes back:
+- **all** the glucose
+- as much **water** and **salt** as the body needs
+- **not** the urea
+
+What is left over is **urine**: water, urea, salts.
+[picture: excr-nephron | First press everything small out, then take back what is good. | A nephron: capillary ball in a cup; arrows out: water, glucose, salt, urea; along the tube arrows back into the blood: glucose, water, salt; at the end urine with urea; blood cells and proteins stay in the blood]
+> Example: How much is taken back? 180 litres of filtrate are made in a day, and 1.5 litres of it become urine.
+1. Taken back: 180 − 1.5 = 178.5 litres
+= frac{178.5}{180} x 100% = 99%
+
+If the body did not do this, you would have to drink 180 litres a day!
+
+| In blood plasma | In the filtrate | In urine |
+| water | water | water |
+| glucose | glucose | **none** |
+| proteins | none | none |
+| salts | salts | salts |
+| little urea | little urea | **much** urea |
+
+> Imagine: you tidy up a drawer full of stuff. One way: you look for the rubbish among a hundred things, one by one. The other: you tip **everything** that is small on the floor, and quickly put back what you want to keep. What is then still lying there is rubbish, even the kind that you did not know about. This is how the kidney does it. So it also gets rid of poisons and medicines that it has never met before.
+
+> Stop and think: the doctor finds **glucose** in the urine. What does this show?
+Answer: There is so much glucose in the blood that the tube cannot take it all back. This is a sign of **diabetes**. And **protein** in the urine shows that the filter has holes.
+[exercise]
+Q: What stays in the blood when it is filtered?
+a) glucose and water
+b) urea and salt
+c) blood cells and proteins
+A: c
+Why: They are too large for the filter.
+
+Q: What does a healthy kidney take back completely?
+a) urea
+b) glucose
+c) water
+A: b
+Why: It is far too valuable.
+
+Q: 180 litres are filtered and 2 litres become urine. How many litres are taken back?
+A: 178
+Why: 180 − 2.
+
+Q: What is the outer, dark layer of the kidney called?
+a) cortex
+b) medulla
+c) pelvis
+A: a
+Why: There sit the capillary balls.
+[/exercise]
+# 4. The body watches its water
+You drink three cups of tea: soon you have to go, and the urine is light. You work in the field all day and drink nothing: it is little and dark yellow. Who decides this?
+
+A hormone from the brain, **ADH**:
+- **Too little water in the blood** (hot, sweating): **much** ADH. The kidney takes back more water. Little, dark urine.
+- **Too much water**: **little** ADH. Much, light urine.
+[picture: excr-colour | Look at the colour: pale is good, dark means drink. | Five glasses from pale yellow to dark brown; below them: good, good, drink, drink now, to the clinic]
+So you have a measuring instrument for nothing: **pale as straw** is right. **Dark like tea** means: drink! **Red or brown** without having eaten beetroot: to the clinic (blood, bilharzia).
+
+| On a cool day (ml) | Takes in | Gives off |
+| drinks | 1 400 | |
+| in food | 800 | |
+| from respiration | 300 | |
+| urine | | 1 500 |
+| sweat and breath | | 900 |
+| faeces | | 100 |
+| **Sum** | **2 500** | **2 500** |
+
+Both sides are equal: the body keeps its **balance**. On a hot day with work you can lose five litres by sweating. Then you must drink five litres more.
+
+> Real life: Before a long day in the field drink two cups, take a bottle with you, and drink a cup each hour, even if you are not thirsty. Thirst comes late: by then your head already aches and your hands work more slowly.
+
+> Think of: a dam with a watchman. If the water is low, he lets nearly nothing through. If after the rains it stands up to the brim, he opens the gate wide. ADH is the watchman's hand on the gate.
+
+> Stop and think: Aaron plays football for two hours at noon. What happens to their sweat, their ADH and their urine?
+Answer: Much sweat, so the blood has less water. More ADH, and the kidneys take back more water. So: little, dark urine, and thirst.
+[exercise]
+Q: What is your urine like after a hot day with little to drink?
+a) much and light
+b) little and dark
+c) much and dark
+A: b
+Why: The kidney saves water.
+
+Q: Somebody takes in 2800 ml a day and loses 1000 ml through sweat, breath and faeces. How many ml of urine is that in balance?
+A: 1800
+Why: 2800 − 1000.
+
+Q: What does much ADH do?
+a) The kidney takes back more water
+b) One has to go more often
+c) One sweats more
+A: a
+Why: So the body saves water.
+[/exercise]
+# 5. The skin: coat, air conditioner, and a small kidney
+Your skin is your largest organ: two square metres. What does it do? It keeps germs out and water in, it feels, it makes vitamin D in the sun. And it **sweats**.
+[picture: skin-section | A look into the skin: sweat gland, blood vessel, hair. | A cut through the skin with a pore, outer layer, blood vessel, sweat gland, hair, nerve ending and a layer of fat]
+In the **sweat glands** water with salt and a little urea is pressed out of the blood. This is excretion. But what is more important: when sweat **evaporates**, it takes heat with it. This cools you.
+
+| When it is hot | When it is cold |
+| much **sweat** evaporates | no sweat |
+| vessels in the skin get **wide**: warm blood comes to the outside | vessels get **narrow**: warmth stays inside |
+| hairs lie flat | hairs stand up (goose pimples) |
+| | muscles **shiver** and make heat |
+
+This is called keeping the temperature at 37 °C.
+
+Two things to remember: sweat only cools if it can **evaporate**. In damp heat it drips down and is of little use. And with sweat you lose **salt**: after hard work drink, and eat something salty.
+
+## Keeping the kidneys healthy
+- **Drink**: 6 to 8 cups a day, more in the heat.
+- Little salt, and have your blood pressure measured: high pressure bursts the filters.
+- Do not take painkillers for weeks.
+- Treat diabetes, bilharzia and malaria early.
+- Go to the toilet when you have to.
+
+If both kidneys fail, there are two ways: **dialysis**, a machine that filters the blood three times a week for four hours, or a **transplant**: somebody gives one of their two healthy kidneys.
+
+> Imagine: a clay pot with water in the wind. The water on its outside is always a little damp, evaporates, and takes the heat away from inside. So the water in it is cool, even at noon. Your skin is this clay pot, and you are sitting in it.
+
+> Try it: wet the back of one hand, and blow over both hands. What do you feel, and why?
+Answer: The wet hand gets cold. The water evaporates and takes heat from your skin: this is how sweat works.
+[exercise]
+Q: How does sweat cool the body?
+a) It is cold
+b) It takes heat with it when it evaporates
+c) It keeps the sun away
+A: b
+Why: So it works badly in damp air.
+
+Q: What do the blood vessels in the skin do when it is hot?
+a) They get wide
+b) They close completely
+c) They turn blue
+A: a
+Why: So more heat gets to the outside.
+
+Q: What does a dialysis machine do?
+a) It pumps the heart
+b) It makes new blood
+c) It filters the waste out of the blood
+A: c
+Why: It does the work of the kidneys.
+[/exercise]
+# Practical: Evaporation cools
+## What you want to find out
+Whether a wet body cools down faster than a dry one, and what wind does to it.
+## Keep safe
+The water is hot (60 °C): pour slowly, hold the bottle with a cloth, and stand on the ground, not on a wobbly table. Wipe up at once what you spill.
+## What you need
+- three equal bottles or tins with a lid
+- hot water, two pieces of thin cloth (wet)
+- three thermometers (or one that you rinse in between)
+- a piece of cardboard as a fan, a watch
+
+**No laboratory?** Without a thermometer feel with the back of your hand, and put the bottles in order from warm to cool every five minutes. Somebody who does not know which is which should do the feeling.
+## What you do
+1. Fill all three bottles with the **same** amount of hot water.
+2. **A:** leave it dry. **B:** wrap it in wet cloth. **C:** wrap it in wet cloth, and fan it the whole time.
+3. Stand them in the shade, apart from each other.
+4. Read the temperature every 2 minutes, for 10 minutes.
+5. Draw a graph with three lines.
+[picture: excr-practical | Dry, wet, and wet with wind. | Three bottles with thermometers: dry 51 degrees; in a wet cloth 44; in a wet cloth with a fan 37]
+## What you write down
+| Time (min) | A dry (°C) | B wet (°C) | C wet and wind (°C) |
+| 0 | 60 | 60 | 60 |
+| 2 | 58 | 56 | 54 |
+| 4 | 56 | 53 | 49 |
+| 6 | 54 | 50 | 45 |
+| 8 | 52 | 47 | 41 |
+| 10 | 51 | 44 | 37 |
+## What it tells you
+- The wet bottle cools faster than the dry one: **evaporating water takes heat with it**. So sweat cools.
+- With wind it goes even faster, for the damp air is blown away.
+- So: change wet clothes quickly in cold wind, or you will freeze!
+## What can go wrong
+- Different amounts of water, or bottles of different size.
+- The cloth dries out: wet it again.
+- The thermometer touches the wall of the bottle.
+- The bottles stand in the sun.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| Faeces are excretion | they are **egestion** | never been in a cell |
+| The kidney makes urea | the **liver** does; the kidney filters it out | |
+| ureter = urethra | ureter: kidney → bladder; urethra: → outside | two and one |
+| There is glucose in urine | not in a healthy person | all is taken back |
+| Sweat is only for cleaning | mostly for **cooling** | by evaporating |
+| The less I drink, the less work the kidneys have | they need **water** | otherwise stones and infections |
+# Where you will meet it
+- **In the clinic:** urine tests show diabetes, bilharzia, pregnancy, infections.
+- **In sport and in the field:** drinking and salt.
+- **In the fields:** animal urine is a good fertiliser, for it is full of nitrogen.
+- **In Form 3 and 4:** hormones and homeostasis.
+# In short
+- Excretion: waste from cells. Lungs: CO_2. Kidneys: urea, water, salt. Skin: sweat.
+- Liver makes urea from too much protein.
+- Kidney → ureter → bladder → urethra.
+- Nephron: 1. filter (small things out), 2. take back (all glucose, much water). Rest: urine.
+- Little water → much ADH → little, dark urine.
+- Sweat evaporates and cools. Drink 6–8 cups.
+
+Now drink a cup of water, and tell somebody at home what its journey through your body will be.
+[end exercise]
+Q: Which one is an organ of excretion?
+a) the stomach
+b) the heart
+c) the lungs
+A: c
+Why: They get rid of carbon dioxide.
+
+Q: Out of what is urea made?
+a) out of too much protein
+b) out of sugar
+c) out of fat
+A: a
+Why: In the liver.
+
+Q: Which order is right for the urine?
+a) bladder, kidney, ureter, urethra
+b) kidney, ureter, bladder, urethra
+c) kidney, urethra, bladder, ureter
+A: b
+Why: The ureter comes first and the urethra is the exit.
+
+Q: Which vessel carries the cleaned blood away?
+a) the renal vein
+b) the renal artery
+c) the aorta
+A: a
+Why: Veins lead back to the heart.
+
+Q: Which one should **not** be found in healthy urine?
+a) urea
+b) salt
+c) protein
+A: c
+Why: It is too large for a healthy filter.
+
+Q: Fill in the gap. One tiny filter in the kidney is called a ___.
+A: nephron
+Why: There are about a million in each kidney.
+
+Q: Both kidneys filter 125 ml in a minute. How many ml is this in an hour?
+A: 7500
+Why: 125 × 60, seven and a half litres.
+
+Q: What colour shows that you drink enough?
+a) pale as straw
+b) brown like tea
+c) red
+A: a
+Why: Then the kidney need not save water.
+
+Q: Why does one shiver in the cold?
+a) to get rid of sweat
+b) The muscles make heat by moving
+c) to call for help
+A: b
+Why: Respiration in the muscles gives off heat.
+
+Q: Why should you eat something salty after sweating a lot?
+a) Salt cools
+b) Salt makes you thirsty
+c) With the sweat the body has lost salt
+A: c
+Why: Muscles and nerves need it.
+
+Q: Why can a person live with one kidney?
+a) The other one grows again
+b) One healthy kidney can do the work alone
+c) The bladder takes over
+A: b
+Why: So one can give one away.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each.
+
+Q: Which sentence is an example of egestion?
+a) A dog breathes out carbon dioxide
+b) A dog passes urine
+c) A dog drops faeces
+A: c
+Why: Undigested food has never been in a cell.
+
+Q: What would happen if the liver made no urea?
+a) Poisonous ammonia would build up in the blood
+b) One would get fat
+c) The urine would be red
+A: a
+Why: Urea is much milder.
+
+Q: Which part closes the exit of the bladder?
+a) the ureter
+b) the sphincter
+c) the pelvis
+A: b
+Why: A ring of muscle.
+
+Q: Why do women get infections of the bladder more often than men?
+a) They drink less
+b) They have larger bladders
+c) Their urethra is much shorter
+A: c
+Why: So germs have only a short way.
+
+Q: Why is the blood in the capillary ball under high pressure?
+a) so that small things are pressed through the walls
+b) so that the blood gets warm
+c) so that it flows backwards
+A: a
+Why: Without pressure there is no filtering.
+
+Q: Which of these goes through the filter and is taken back completely?
+a) red blood cells
+b) glucose
+c) urea
+A: b
+Why: Cells never go through, and urea stays in the urine.
+
+Q: A person makes 1400 ml of urine in a day. How many ml is this in a week?
+A: 9800
+Why: 1400 × 7.
+
+Q: What does sugar in the urine point to?
+a) bilharzia
+b) too little water
+c) diabetes
+A: c
+Why: The blood has more glucose than the tube can take back.
+
+Q: After drinking a litre of water, what happens?
+a) Little ADH, much light urine
+b) Much ADH, little dark urine
+c) The person sweats only
+A: a
+Why: The body gets rid of what is too much.
+
+Q: How does wind help a person who sweats?
+a) It brings new sweat
+b) It makes the sweat evaporate faster
+c) It closes the pores
+A: b
+Why: And evaporating takes heat away.
+
+Q: What do blood vessels in the skin do in the cold?
+a) They get wide
+b) They burst
+c) They get narrow
+A: c
+Why: So the warmth stays inside.
+
+Q: What is the most important thing that the kidneys need from you?
+a) much salt
+b) enough water
+c) tablets each day
+A: b
+Why: With it they can wash out the waste.
+
+Q: Which illness of the lake can harm the bladder and the kidneys?
+a) bilharzia
+b) malaria
+c) ringworm
+A: a
+Why: Its eggs hurt the walls: blood in the urine.
+
+Q: A dialysis takes 4 hours, three times a week. How many hours is this in 4 weeks?
+A: 48
+Why: 4 × 3 × 4.
+[/quiz]
+[assignment]
+Instructions: Draw with a pencil and label with a ruler. Total: 46 marks.
+
+Q: Draw the urinary system and name at least seven parts. Say for each what it does. [14]
+Paper: blank
+A: Seven parts rightly named (7): kidney, renal artery, renal vein, ureter, bladder, sphincter, urethra. The right job for each (7).
+
+Q: Explain with a drawing how a nephron works. Use the words filter, pressure, glucose, urea, take back. [10]
+Paper: blank
+A: Drawing with ball of capillaries, cup and tube (3). Under pressure (1) small things are filtered out: water, salts, glucose, urea (2). Cells and proteins stay (1). Glucose and much water are taken back (2), urea goes into the urine (1).
+
+Q: Write a table with what you drink and what you do on one day **at home**, and the colour of your urine in the morning, at noon and in the evening. What do you notice? [8]
+A: Table with drinks and activities (3), colour at three times (2). Right connection: little drinking or much work, dark urine (2), and a good resolution (1).
+
+Q: Describe four things that happen in the skin when it is hot and when it is cold, and explain why. [8]
+A: Hot: sweat evaporates and cools (2), vessels get wide and give off heat (2). Cold: vessels get narrow and keep heat in (2), shivering makes heat (2).
+
+Q: Your uncle has pains in his back and hardly drinks when he works in the field. Give him three pieces of advice with reasons. [6]
+A: Drink six to eight cups and more (1), so that waste is washed out and no stones form (1). Little salt and have the pressure measured (1), for it harms the filters (1). Go to the clinic (1), for it could be an infection or a stone (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 26 marks.
+
+Q: Three samples of urine are tested:
+
+| Sample | Glucose | Protein | Colour |
+| A | no | no | pale |
+| B | yes | no | pale |
+| C | no | yes | reddish |
+
+a) Which sample comes from a healthy person? b) Which illness does B point to? Why is there sugar in it? c) What does the protein in C show? d) The person with C swims in the lake a lot. What do you suspect? e) Which reagent would you use to show the glucose, and what would you see? [12]
+A: a) A (1). b) Diabetes (1): more glucose in the blood than can be taken back (2). c) The filter in the kidney is damaged, or there is blood in it (2). d) Bilharzia (1), for the eggs hurt the bladder (1). e) Benedict's solution (1), heat it (1), blue turns to orange-red (2).
+
+Q: You are given a fresh kidney of a goat, a knife and a tray. Describe how you examine it, draw what you see in the cut, and name five parts. [9]
+Paper: blank
+A: Wash, lay it on the tray, cut lengthwise away from the fingers (2). Drawing: bean shape, dark rim, lighter inside, hollow (2). Names: cortex, medulla, pelvis, ureter, artery or vein (5). Afterwards wash hands and knife.
+
+Q: In the experiment with three bottles somebody takes a large bottle for A and small ones for B and C. Explain why the result is then worth nothing, and name two more things that must be the same. [5]
+A: A large bottle cools more slowly anyway (2), so one cannot tell whether the cloth did it (1). Starting temperature, amount of water, same place, same material (2).
+[/practical questions]

@@ -1,0 +1,540 @@
+Title: From flower to fruit: reproduction in plants
+Topic: Reproduction in plants
+Summary: Without bees no beans, without wind no maize. We take a flower to pieces, travel with a grain of pollen, watch how an ovary becomes a mango, see how seeds go on journeys, and learn what a seed needs before it wakes up.
+Objectives:
+- Name the parts of a flower and say what each does
+- Explain pollination by insects and by wind
+- Tell pollination and fertilisation apart
+- Explain how fruits and seeds are formed and spread
+- Name the conditions for germination
+- Compare sexual and asexual reproduction, and use both on the farm
+===
+# Why this matters to you
+A farmer near Mzimba sprayed his pumpkins with poison against insects, each morning, when they were in flower. The plants were beautiful, full of yellow flowers. But hardly one pumpkin came. He said, "The seed was bad." But it was not the seed. He had killed the **bees**.
+
+Nearly everything that you eat is a seed or a fruit: maize, rice, beans, groundnuts, tomatoes, mangoes, bananas. Each of them began in a flower. Whoever knows what happens there, harvests more: they know when one may spray, why maize is planted in blocks and not in a single row, which seed one keeps, and why cassava is not sown at all.
+[picture: plantrep-bee | No bee, no pumpkin. | Left a pumpkin flower with a bee and below it a large pumpkin; right a flower with a spray can, a dead bee and only a tiny withered fruit]
+# Before we start
+## What is this topic about?
+> Imagine: you want to get married, but your feet are rooted in the ground. You cannot go anywhere, and the other one lives three fields away. What do you do? You send somebody! You put up a bright sign, hand out something sweet, and give each visitor a small parcel to take along. Exactly this is what a flower does. The sign is its petals, the sweet thing is its nectar, the messenger is the bee, and the parcel is the pollen.
+
+We go in the order of a life: flower, pollination, fertilisation, fruit, journey, germination. And at the end comes the other way, quite without a flower.
+
+## What you need from before
+- Cells have a nucleus. Sex cells are a male and a female one.
+- Seeds have a store of food (starch).
+- Living things respire.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| stamen | male part: filament and anther |
+| carpel (pistil) | female part: stigma, style, ovary |
+| pollen | yellow dust with the male cells |
+| ovule | becomes the seed |
+| pollination | pollen gets to the stigma |
+| fertilisation | male and female nucleus join |
+| dispersal | seeds travel away from the mother plant |
+| germination | a seed begins to grow |
+| vegetative | from a piece of the plant, without seed |
+# 1. What is in a flower?
+Take a hibiscus or a bean flower in your hand, and take it apart from the outside to the inside.
+[picture: plantrep-flower | From the outside to the inside: sepals, petals, stamens, carpel. | A flower cut in half with labels: sepal, petal, anther, filament, stigma, style, ovary, ovule, nectar]
+| Part | What it does |
+| **sepals** (green) | protect the bud |
+| **petals** (coloured) | call the insects |
+| **stamens**: filament + **anther** | male: the anther makes **pollen** |
+| **carpel**: **stigma**, style, **ovary** | female: the stigma catches pollen, the ovary holds the **ovules** |
+| nectaries | make the sweet nectar |
+
+To keep it in mind: sta**men** are the male ones. And the **stigma** is **sticky**.
+
+Many flowers have both, male and female parts. Others are separate: in maize the **tassel** at the top is male, and the **cob with its silks** is female. And the pawpaw has male and female **trees**: the male one never bears fruit.
+
+> Think of: a small hotel by the road. The sepals are the fence. The petals are the coloured sign. The nectar is the free drink. The stamens stand at the door and dust every guest with powder. And in the middle sits the landlady, the carpel, and waits for powder from another hotel.
+
+> Stop and think: your neighbour has a pawpaw tree that flowers every year but has never borne a fruit. They want to fell it. What do you say?
+Answer: It is probably a **male** tree. It gives no fruit, but pollen. If there are female trees near by, they need it! One male tree for about ten female ones is enough.
+[exercise]
+Q: Where is pollen made?
+a) in the stigma
+b) in the anther
+c) in the ovary
+A: b
+Why: The anther is the male part at the top of the stamen.
+
+Q: What is the job of bright petals?
+a) to attract insects
+b) to make seeds
+c) to take in water
+A: a
+Why: They are the sign by the road.
+
+Q: Which part of the maize plant is female?
+a) the tassel
+b) the leaf
+c) the cob with its silks
+A: c
+Why: Each silk leads to one ovule.
+[/exercise]
+# 2. Pollination: the pollen goes on a journey
+> Key idea: **Pollination** is when pollen gets from an **anther** to a **stigma**.
+
+- **Self-pollination:** within the same plant (beans, groundnuts). Safe, but the children are all very much alike.
+- **Cross-pollination:** from one plant to another of the same kind. The children are mixed, and often stronger.
+
+Who carries the pollen?
+[picture: plantrep-wind-insect | Dressed up for the bee, or simple and long for the wind. | Left a flower for insects: large coloured petals, bee, sticky pollen; right maize for the wind: tassel high up, much light pollen in the air, long silks]
+| | Flower for **insects** | Flower for the **wind** |
+| Petals | large, bright | small, green or none |
+| Smell and nectar | yes | no |
+| Pollen | little, **sticky**, heavy | very **much**, light, dry |
+| Anthers | firm, inside | hang out, swing |
+| Stigma | small, sticky, inside | long, **feathery**, outside |
+| Examples | pumpkin, bean, sunflower, mango | maize, rice, sorghum, grass |
+
+> Example: Why does one plant maize in a **block** of several rows, and not in a single long row?
+1. Maize is pollinated by the wind.
+2. Each silk needs a grain of pollen of its own, or its seed is missing.
+3. In a block there is pollen in the air on all sides. In a single row the wind carries it all away.
+4. So cobs with gaps are often badly pollinated ones.
+
+> Real life: Spray only if you must, and then in the **evening**, when the bees have gone home and the flowers are closed. Hang up a beehive beside the field: more pumpkins, more sunflowers, and honey on top of it.
+
+> Imagine: two ways of sending letters. The pumpkin gives its letter to a bee: one letter, and it arrives. The maize stands on a hill and throws ten million letters into the wind, and hopes that one will fall into the right letter box. So the maize needs so much pollen, and the pumpkin so little.
+
+> Stop and think: you see a flower that is tiny, green and without any smell. Is it ugly? Who pollinates it?
+Answer: The **wind**. The wind has neither eyes nor a nose. So the plant saves itself the trouble with colour, smell and nectar.
+[exercise]
+Q: What is pollination?
+a) The seed begins to grow
+b) Pollen gets from an anther to a stigma
+c) The fruit falls from the tree
+A: b
+Why: Nothing has been fertilised yet.
+
+Q: Which plant is pollinated by the wind?
+a) pumpkin
+b) sunflower
+c) maize
+A: c
+Why: Much light pollen, long silks.
+
+Q: When is the best time to spray a field in flower?
+a) in the evening
+b) at ten in the morning
+c) at noon
+A: a
+Why: Then no bees are flying.
+
+Q: How does cross-pollination help a plant?
+a) The seeds are heavier
+b) Its children are mixed, and often stronger
+c) It needs no insects
+A: b
+Why: They have properties from two parents.
+[/exercise]
+# 3. Fertilisation: two become one
+The pollen sits on the sticky stigma. Now the grain puts out a tiny **tube**. It grows down through the style, right into the ovary, and through it travels the male nucleus. In the **ovule** it meets the female one, and both **join**.
+[picture: plantrep-tube | The pollen grain grows a tube down to the ovule. | A carpel cut open: pollen on the stigma, a pollen tube through the style down to an ovule in the ovary; the male nucleus in the tube]
+| Pollination | Fertilisation |
+| pollen **lands** on the stigma | nuclei **join** in the ovule |
+| outside | inside |
+| comes first | comes after |
+
+And now the flower changes completely:
+| This | becomes this |
+| **ovule** | **seed** |
+| **ovary** | **fruit** |
+| wall of the ovary | flesh or shell of the fruit |
+| petals, stamens, stigma | wither and fall off |
+[picture: plantrep-become | Ovary becomes fruit, ovule becomes seed. | Three pictures: a bean flower; the withered flower with a small green pod; a long pod opened with beans in it; arrows from ovule to seed and ovary to fruit]
+Count the beans in a pod: so many ovules have been fertilised. If there is a gap, one of them went without pollen.
+
+> Key idea: In biology a **fruit** is everything that grows out of an ovary and has seeds in it. So tomatoes, pumpkins, bean pods and okra are fruits! A carrot is not one: it is a root.
+
+> Think of: a letter and a wedding. Pollination is only the moment when the letter falls into the letter box. Somebody still has to open it, read it, and go there. Only when both stand hand in hand is it fertilisation.
+
+> Stop and think: is a green pepper a fruit or a vegetable?
+Answer: In the kitchen a vegetable, in biology a **fruit**: it has grown out of an ovary, and has seeds in it.
+[exercise]
+Q: What becomes of the ovary?
+a) the root
+b) the seed
+c) the fruit
+A: c
+Why: The ovules inside it become the seeds.
+
+Q: Which comes first?
+a) pollination
+b) fertilisation
+c) the fruit
+A: a
+Why: Only then can the pollen tube grow.
+
+Q: A pod has 7 beans and 2 empty places. How many ovules did the ovary have?
+A: 9
+Why: 7 were fertilised and 2 were not.
+[/exercise]
+# 4. Seeds go travelling
+What happens if all the seeds fall straight down under the mother tree? They stand close together in the shade and take away each other's light, water and food. So they must go **away**: **dispersal**.
+[picture: plantrep-dispersal | Five ways of travelling. | Five small pictures: wind: seed with a parachute or wing; animals outside: black jack on trousers; animals inside: bird eats a berry; water: floating coconut; bursting: pod springs open]
+| Way | How the seed is built | Example |
+| **wind** | light, with a wing or hairs | jacaranda, cotton, tridax |
+| **animals, outside** | hooks and barbs | black jack (chisoso) |
+| **animals, inside** | sweet flesh, hard seed | mango, guava, tomato |
+| **water** | floats, with air in it | coconut, water lily |
+| **bursting** | the pod dries and springs open | beans, castor oil |
+
+Why is a mango sweet? Not for your sake, but so that you **carry it away**, eat it and throw the stone somewhere else. And why is it green, sour and hard before? Because the seed is not ready yet: "Please do not eat me now!"
+
+> Imagine: a mother with forty children and one small field. If all of them stay at home, nobody gets enough to eat. So she gives one a parachute, one a boat, one a catapult, and one a bag full of sweets so that somebody takes them along. In this way each finds a field of their own.
+
+> Stop and think: a seed has small hooks. How does it travel, and what will you do if you find it on your trousers?
+Answer: On the fur of animals and on clothes. You pick it off and throw it away, and with this you have done just what the plant wanted!
+[exercise]
+Q: How are the seeds of the black jack spread?
+a) by the wind
+b) by hooking on to fur and clothes
+c) by water
+A: b
+Why: They have barbs.
+
+Q: Why should seeds get away from the mother plant?
+a) so that they do not compete for light, water and food
+b) so that the mother plant dies
+c) so that they get colder
+A: a
+Why: In her shade they would hardly grow.
+
+Q: Which seed is probably carried by the wind?
+a) a heavy one with sweet flesh
+b) a round one with hooks
+c) a light one with a thin wing
+A: c
+Why: It flies.
+[/exercise]
+# 5. Waking up: germination, and the way without seeds
+A seed sleeps, often for years. Three things wake it:
+1. **Water:** it swells, the coat bursts, and the enzymes begin.
+2. **Oxygen:** it needs energy, so it respires.
+3. **Warmth:** enzymes do not work in the cold.
+
+**Light is not needed**, for the seed lives on its own store. And it is dark in the ground.
+[picture: plantrep-germination | First the root, then the shoot, then the leaves. | Four stages of a bean: swollen seed, root coming out, shoot lifting the seed leaves, young plant with leaves]
+First the **root** comes, and it holds the plant and drinks. Then the **shoot** breaks through the soil. As soon as it has green leaves, it makes its own food. By then the store must last. So do not sow small seeds deeply! Rule: about three times as deep as the seed is thick.
+
+> Example: Testing seed before you sow. Of 50 seeds 46 germinate on a damp cloth.
+= frac{46}{50} x 100% = 92%
+
+Above 85% it is good. Under 70% buy new seed, or put more into each hole.
+
+## The way without seeds
+Many plants can also multiply from a **piece**: **asexual** or **vegetative** reproduction.
+| From | Plant |
+| pieces of **stem** | cassava, sugar cane, sweet potato vines |
+| **suckers** | banana |
+| **tubers** | Irish potato |
+| **bulbs** | onion, garlic |
+| **grafting** | mango, orange: a good shoot on a strong root |
+
+| | From seeds (sexual) | From pieces (asexual) |
+| Parents | two (mostly) | **one** |
+| Children | mixed, new properties | **exactly the same** |
+| Speed | slow | fast |
+| Advantage | some survive a new disease | a good kind stays good |
+| Danger | one does not know what comes | **one** disease takes all |
+
+> Think of: photocopies and children. If you lay a cassava stem into the ground, you make a photocopy: the same plant once more. Seeds are like real children: a bit of the mother, a bit of the father, and always a surprise. Copies are practical. But if there is a mistake in the original, it is in every copy. So cassava mosaic disease spreads with the cuttings.
+
+> Try it: you have a mango tree with wonderful fruit. Do you plant a stone, or do you graft? Why?
+Answer: **Graft!** From the stone comes a mixed child: perhaps good, perhaps full of fibres, and it bears only after six to eight years. A grafted shoot is exactly the same as the mother tree, and bears after three.
+[exercise]
+Q: Which three things does a seed need to germinate?
+a) water, light and soil
+b) water, oxygen and warmth
+c) fertiliser, light and wind
+A: b
+Why: Light and soil are needed only later.
+
+Q: Of 40 seeds 30 germinate. What is the germination percentage?
+A: 75
+Why: 30 ÷ 40 × 100.
+
+Q: How is cassava grown?
+a) from seeds
+b) from leaves
+c) from pieces of the stem
+A: c
+Why: This is asexual reproduction.
+
+Q: What is a danger of asexual reproduction?
+a) All plants are the same, so one disease can take them all
+b) It takes too long
+c) The fruit gets smaller each year
+A: a
+Why: No plant has a new property that could save it.
+[/exercise]
+# Practical: What does a seed need?
+## What you want to find out
+Which of these are needed for germination: water, warmth, oxygen, light.
+## Keep safe
+Do not use seed that is coloured pink or green: it has been treated with poison. Wash your hands. Put glasses where nobody knocks them over.
+## What you need
+- 50 beans of the same kind, five small glasses or lids
+- cotton wool or a piece of cloth
+- water, boiled and cooled water, cooking oil
+- a cool place (clay pot fridge or refrigerator), a dark box
+
+**No laboratory?** Bottle tops, old cloth and beans from the kitchen are enough. For the cold place take a clay pot that stands in wet sand in the shade.
+## What you do
+1. Put cotton wool and 10 beans into each glass.
+2. **A:** damp, warm, light. **B:** **dry**, warm, light. **C:** damp, **cold**. **D:** covered with **boiled** water and a layer of oil (no oxygen). **E:** damp, warm, in the **dark** box.
+3. Write the letter and the date on each.
+4. Keep the cotton wool in A, C and E damp each day.
+5. After five days count how many have germinated.
+[picture: plantrep-practical | Each time only one thing is changed. | Five glasses: A damp and warm with sprouts; B dry, nothing; C cold, nothing; D under water with oil, nothing; E dark, sprouts pale]
+## What you write down
+| Glass | What is missing | Germinated of 10 | Percent |
+| A | nothing | 9 | 90 |
+| B | water | 0 | 0 |
+| C | warmth | 1 | 10 |
+| D | oxygen | 0 | 0 |
+| E | light | 9 | 90 |
+## What it tells you
+- Seeds need **water, warmth and oxygen**.
+- **Light is not needed**: E germinates just as well. But its shoots are pale and long, for they look for the light.
+- A is the **control**: there everything is present, and only with it can one compare.
+## What can go wrong
+- Too much water in A: the seeds suffocate and rot.
+- Old seeds that are all dead.
+- In D air gets in through gaps in the oil.
+- In one glass two things are changed at the same time: then one does not know which it was.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| Pollination = fertilisation | first pollen **lands**, then nuclei **join** | two steps |
+| The ovary becomes the seed | the **ovule** does; the ovary becomes the fruit | pod and bean |
+| Seeds need light | water, oxygen, warmth | it is dark in the ground |
+| A tomato is no fruit | it is one in biology | it has seeds |
+| Insects eat the flowers, so kill them | bees **pollinate** them | no bee, no pumpkin |
+| dispersal = pollination | seeds travel, pollen travels | two different journeys |
+# Where you will meet it
+- **On the field:** sowing, spraying, testing seed, cuttings.
+- **With beekeepers:** honey and a better harvest.
+- **In agriculture:** hybrids are made by planned cross-pollination.
+- **In Form 4:** genetics: why children are like their parents, but never quite.
+# In short
+- Stamen: male (anther, pollen). Carpel: female (stigma, style, ovary).
+- Pollination: anther → stigma, by insects or wind. Then fertilisation in the ovule.
+- Ovule → seed. Ovary → fruit.
+- Dispersal: wind, animals, water, bursting.
+- Germination: water, oxygen, warmth. Not light.
+- Without seeds: cuttings, suckers, tubers, grafting. All children are the same.
+
+Now pick a flower, take it to pieces on a sheet of paper, and show somebody every part with its name.
+[end exercise]
+Q: Which part catches the pollen?
+a) the stigma
+b) the sepal
+c) the filament
+A: a
+Why: It is sticky.
+
+Q: What do sepals do?
+a) They make nectar
+b) They hold the ovules
+c) They protect the bud
+A: c
+Why: They are green and lie on the outside.
+
+Q: Which flower is built for the wind?
+a) large, red, with a strong smell
+b) small, green, with hanging anthers
+c) yellow, with much nectar
+A: b
+Why: The wind needs no sign.
+
+Q: What grows from the pollen grain down to the ovule?
+a) a root
+b) a petal
+c) a tube
+A: c
+Why: Through it the male nucleus travels.
+
+Q: Where does fertilisation take place?
+a) in the ovule
+b) on the stigma
+c) in the anther
+A: a
+Why: There both nuclei join.
+
+Q: How many ovules have been fertilised in a maize cob with 420 grains?
+A: 420
+Why: Each grain comes from one ovule and one pollen grain.
+
+Q: What makes a mango sweet, from the point of view of the tree?
+a) It keeps the seed warm
+b) Animals and people then carry the seed away
+c) It keeps bees away
+A: b
+Why: Dispersal by eating.
+
+Q: Which part of the young plant comes out of the seed first?
+a) the leaf
+b) the flower
+c) the root
+A: c
+Why: It holds the plant and takes up water.
+
+Q: Of 80 seeds 68 germinate. What is the percentage?
+A: 85
+Why: 68 ÷ 80 × 100.
+
+Q: Which plant is multiplied with suckers?
+a) banana
+b) maize
+c) pumpkin
+A: a
+Why: Small plants come up beside the mother.
+
+Q: Why does a farmer graft orange trees?
+a) to get new kinds
+b) to get trees with the same good fruit, and sooner
+c) to keep bees away
+A: b
+Why: The shoot is an exact copy of the good tree.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each.
+
+Q: Which two parts make up a stamen?
+a) stigma and style
+b) ovary and ovule
+c) anther and filament
+A: c
+Why: The male part.
+
+Q: A pawpaw tree has flowers but never fruit. What is the most likely reason?
+a) It is a male tree
+b) It is too sweet
+c) It has too much light
+A: a
+Why: Only female trees bear fruit.
+
+Q: Beans mostly pollinate themselves. What follows for the young plants?
+a) They are all quite different
+b) They are much alike
+c) They have no roots
+A: b
+Why: Both halves come from the same plant.
+
+Q: Why does maize make so much more pollen than a pumpkin?
+a) Maize is taller
+b) Its pollen is eaten
+c) Most of it is lost in the wind
+A: c
+Why: Only very few grains hit a silk.
+
+Q: A cob has many gaps between its grains. What has gone wrong?
+a) Not all silks got pollen
+b) It got too much light
+c) The cob was turned round
+A: a
+Why: Without pollen no fertilisation and no grain.
+
+Q: Which sentence is right about fertilisation?
+a) It takes place on the petals
+b) A male and a female nucleus join
+c) Pollen sticks to a bee
+A: b
+Why: The third one belongs to pollination.
+
+Q: Which one is a fruit in biology?
+a) a carrot
+b) an onion
+c) a cucumber
+A: c
+Why: It has grown from an ovary and has seeds.
+
+Q: How many pollen grains are needed at least for a pod with 6 beans?
+A: 6
+Why: One for each ovule.
+
+Q: A seed is light and has a tuft of hairs. How is it spread?
+a) by the wind
+b) by bursting
+c) by fish
+A: a
+Why: The hairs are its parachute.
+
+Q: Why is an unripe guava hard and sour?
+a) It has too much water
+b) Its seeds are not ready to be carried away yet
+c) It wants to attract birds
+A: b
+Why: So nobody eats it too early.
+
+Q: Seeds lie under water for two weeks and do not germinate. What is missing?
+a) water
+b) light
+c) oxygen
+A: c
+Why: They cannot respire.
+
+Q: How deep should a seed that is 1 cm thick be sown, by the rule, in cm?
+A: 3
+Why: Three times as deep as it is thick.
+
+Q: Which one is asexual reproduction?
+a) planting sweet potato vines
+b) sowing groundnuts
+c) a bee on a sunflower
+A: a
+Why: From a piece of one plant.
+
+Q: What is the advantage of reproduction by seeds?
+a) All the children are the same
+b) Among the mixed children some may survive a new disease
+c) It is always faster
+A: b
+Why: Variety is an insurance.
+[/quiz]
+[assignment]
+Instructions: Draw with a sharp pencil and label with a ruler. Total: 46 marks.
+
+Q: Pick a large flower (hibiscus, bean, pumpkin). Draw it cut in half, name at least eight parts, and say for each what it does. [16]
+Paper: blank
+A: Eight parts rightly named in the drawing (8), such as sepal, petal, anther, filament, stigma, style, ovary, ovule. The right job for each (8).
+
+Q: Compare flowers for insects and for the wind in five points, and give two examples of each. [9]
+A: Five right pairs (5): petals, smell or nectar, amount of pollen, kind of pollen, stigma. Two examples each (4).
+
+Q: Tell the story of a pollen grain from the anther until a bean is ripe, in eight sentences. [8]
+A: One mark each: leaves the anther, sticks to a bee, lands on a stigma, grows a tube, the nucleus travels down the style, joins with the nucleus in the ovule, the ovule becomes a seed, the ovary becomes the pod.
+
+Q: Look round **your home** and the fields for seeds and fruits. Collect or draw six, and write beside each how it is spread, and from what you see this. [9]
+A: Six seeds or fruits (3), right way of spreading (3), feature that shows it (3), such as hooks, wing, sweet flesh, dry pod.
+
+Q: Your aunt wants to plant new cassava. Tell her how, and what she should look for when she chooses the cuttings. [4]
+A: Pieces of stem with several buds, as long as a hand (2). Only from healthy plants (1), for otherwise the disease is passed on with them (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 27 marks.
+
+Q: A group lays 20 maize seeds on damp cotton wool at each of five temperatures. After six days they count:
+
+| Temperature (°C) | 5 | 15 | 25 | 35 | 50 |
+| Germinated seeds | 0 | 7 | 18 | 16 | 0 |
+
+a) Calculate the percentage for each. b) Draw a graph. c) At which temperature did most germinate? d) Explain the results at 5 °C and at 50 °C. e) Name two things that had to be the same in all. [15]
+Paper: grid
+A: a) 0, 35, 90, 80, 0 (3). b) Axes with units (2), scales (1), points (2), smooth curve (1). c) 25 °C (1). d) 5 °C: enzymes work too slowly (1), 50 °C: enzymes are destroyed (2). e) Water, kind and age of seeds, oxygen (2).
+
+Q: You are given flower X and flower Y. X is large, yellow and smells sweet. Y is small and green with long hanging anthers. Say for each how it is pollinated, give two reasons each, and say what you would see if you touched the pollen with your finger. [8]
+A: X by insects (1): colour, smell (2). Y by the wind (1): no colour, anthers hang out (2). Pollen of X sticks in clumps (1), and that of Y flies off as fine dust (1).
+
+Q: Describe how you test whether seed you have kept from last year is still good. [4]
+A: Count out a number, such as 50 (1). Lay them on a damp cloth in a warm place (1). Count after about a week how many have germinated (1). Calculate the percentage and judge it (1).
+[/practical questions]

@@ -1,0 +1,554 @@
+Title: The road network of the body: transport in humans
+Topic: Transport in humans
+Summary: A pump as large as your fist, 100 000 km of roads and five litres of lorries: this is how food and oxygen get to every cell. We open up the heart, follow the blood in its double round, and learn what to do when somebody bleeds.
+Objectives:
+- Name the parts of the blood and say what each does
+- Draw the heart and explain how it works
+- Follow the blood through the double circulation
+- Compare arteries, veins and capillaries
+- Measure the pulse and explain how it changes
+- Explain blood groups, heart disease and first aid for bleeding
+===
+# Why this matters to you
+A boda rider falls on the gravel. Blood spurts from the thigh, bright red, in beats. Ten people stand round and shout. One girl takes off her cloth, folds it, presses with her whole weight on the wound, and does not let go until they are at the hospital. He lives. The doctor says, "Three minutes more, and he would have been dead."
+
+She knew two things: that bright, spurting blood comes from an **artery**, and that one has to **press**.
+
+In your body there are about five litres of blood. It flows round and round, past every single cell, once a minute, your whole life long. It brings what you eat and breathe, takes the rubbish away, fights germs, keeps you warm. This topic shows you the pump, the roads and the lorries.
+[picture: trans-press | Press hard, hold it up, and do not let go. | A person presses with a folded cloth on the leg of a lying person; the leg is raised on a bag; a red arrow shows the pressure]
+# Before we start
+## What is this topic about?
+> Imagine: a country with a single large depot in the middle. Out of it lorries drive on broad roads that divide into smaller ones, down to footpaths that lead past every house. There they hand over food and fuel at the door, and take the rubbish along. Then they come back on other roads, go to the filling station, and set off again. The depot is the **heart**, the roads are the **vessels**, the lorries are the **blood**, and the houses are your cells. The filling station with oxygen is the lungs.
+
+First we look at the load (blood), then at the pump (heart), then at the roads. Then we see what happens when something breaks.
+
+## What you need from before
+- Oxygen gets into the blood in the alveoli, by diffusion.
+- Digested food gets into the blood in the small intestine.
+- Every cell needs glucose and oxygen for respiration.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| plasma | the liquid part of the blood |
+| haemoglobin | the red dye that holds oxygen |
+| platelets | bits that close wounds |
+| atrium | upper room of the heart |
+| ventricle | lower room, the real pump |
+| valve | a door that opens one way only |
+| artery | leads blood **away** from the heart |
+| vein | leads blood back |
+| capillary | the thinnest vessel |
+| pulse | the beat of the heart, felt in an artery |
+# 1. The blood: a river full of helpers
+Let blood stand in a tube. It separates: at the top a yellow liquid, at the bottom a dark red layer.
+[picture: blood-parts | Four helpers in one drop. | A drop of blood seen large: many red blood cells, one white blood cell with a nucleus, small platelets, and the liquid plasma between them]
+| Part | Looks like | What it does |
+| **Plasma** (55%) | yellow liquid, mostly water | carries food, carbon dioxide, urea, heat, hormones |
+| **Red blood cells** | discs with a dent, **no nucleus** | carry **oxygen** |
+| **White blood cells** | larger, **with** a nucleus | fight germs |
+| **Platelets** | tiny bits | close wounds: **clotting** |
+
+**Red cells:** in one drop swim five million! They are full of **haemoglobin**, and this contains **iron**. In the lungs it takes up oxygen and becomes bright red. In the cells it gives it off and becomes dark.
+
+Their shape is clever: because of the dent they have much surface, and without a nucleus there is more room for the load. They are so soft that they squeeze through the narrowest vessel.
+
+**Too little iron:** pale, tired, out of breath: **anaemia**. What helps: dark green leaves, beans, meat, fish, and nets against malaria, for the malaria parasite destroys red cells.
+
+**White cells:** some **eat** germs. Others make **antibodies**: small tags that fit exactly one germ and make it harmless. They remember it. So a vaccination protects you for years.
+
+> Think of: a street. The red cells are the lorries, which all carry the same thing. The white ones are the police, who look into every corner. The platelets are the road workers, who close a hole at once. And the plasma is the street itself, with a hundred other things on it.
+
+> Stop and think: why does a person who loses much blood feel cold, weak and out of breath?
+Answer: There are not enough red cells to bring oxygen. So the cells can hardly respire: little energy, little warmth. And the body breathes faster in order to make up for it.
+[exercise]
+Q: Which part of the blood carries oxygen?
+a) plasma
+b) red blood cells
+c) platelets
+A: b
+Why: With their haemoglobin.
+
+Q: Which mineral does the body need for haemoglobin?
+a) iodine
+b) calcium
+c) iron
+A: c
+Why: Without it one gets anaemia.
+
+Q: What do platelets do?
+a) They help the blood to clot
+b) They fight germs
+c) They carry sugar
+A: a
+Why: So a wound closes.
+
+Q: What is special about red blood cells?
+a) They have two nuclei
+b) They have no nucleus
+c) They are green
+A: b
+Why: There is more room for haemoglobin.
+[/exercise]
+# 2. The heart: two pumps in one
+Make a fist: this is how large your heart is. It lies in the middle of the chest, a little to the left, and is nothing but a hollow muscle with **four rooms**.
+
+> Careful: In drawings you look at a person who stands **opposite** you. So **their** left side is on the right of the picture!
+[picture: heart-section | Right side: dark blood to the lungs. Left side: bright blood to the body. | A heart cut open with four rooms, valves, the septum between left and right, the thick wall of the left ventricle, and the four large vessels]
+- At the top two **atria**: they take blood in.
+- At the bottom two **ventricles**: they push it out.
+- Between left and right a **wall**: bright and dark blood must not mix.
+- Between above and below, and at the exits: **valves**. They let the blood through in one direction only. Their closing is what one hears: "lub-dub".
+
+**Why is the left ventricle so thick?** The right one only pushes the blood next door, into the lungs. The left one must push it up to the head and down to the toes.
+
+One beat:
+1. The atria fill up, and press the blood down into the ventricles.
+2. The ventricles pull together. The valves to the atria slam shut: **lub**.
+3. The blood shoots out. Then the exit valves close: **dub**.
+4. A short rest. And again, 100 000 times a day, without a holiday.
+
+> Imagine: a house with two flats, and a thick wall between them. Each flat has a waiting room upstairs and a pump room downstairs. The doors open only downwards and outwards; nobody can go back. In the right flat live the blues, who are tired and want to go to the lungs. In the left one live the reds, who are fresh and set off into the whole body. They never meet inside the house, only on the journey.
+
+> Stop and think: a baby has a hole in the wall between the two ventricles. Its lips are bluish. Why?
+Answer: Dark blood with little oxygen mixes with the bright blood and goes into the body. So the cells get too little oxygen. (Many such holes can be closed in an operation.)
+[exercise]
+Q: How many rooms does the human heart have?
+A: 4
+Why: Two atria and two ventricles.
+
+Q: Which room has the thickest wall?
+a) the right atrium
+b) the left ventricle
+c) the right ventricle
+A: b
+Why: It pumps the blood through the whole body.
+
+Q: What are the valves for?
+a) They warm the blood
+b) They clean the blood
+c) They stop the blood from flowing back
+A: c
+Why: Doors that open one way.
+
+Q: What makes the sound "lub-dub"?
+a) the closing of the valves
+b) the rushing of the air
+c) the ribs
+A: a
+Why: First the large ones, then those at the exits.
+[/exercise]
+# 3. Twice through the heart: the double circulation
+Follow one red blood cell. Start at the right ventricle:
+1. **Right ventricle** → through the lung artery → **lungs**. Here it gives off CO_2 and takes up O_2: it becomes bright.
+2. → through the lung vein → **left atrium** → **left ventricle**.
+3. → through the **aorta**, the thickest vessel → **body**: brain, muscles, gut, kidneys.
+4. In the capillaries it gives off its oxygen and becomes dark.
+5. → through the **vena cava** → **right atrium** → right ventricle. And all over again!
+[picture: double-circulation | Two rounds: a small one to the lungs, a large one to the body. | Lungs at the top, heart with four rooms in the middle, body at the bottom; pulmonary artery, pulmonary vein, aorta and vena cava join them; blue for little oxygen, red for much]
+> Key idea: In one round the blood goes **twice** through the heart: once through the lungs, once through the body. So it gets a fresh push after the lungs.
+
+Two large exceptions, often asked in exams! Arteries mostly carry bright blood, and veins dark blood. But:
+- the **lung artery** (pulmonary artery) carries **dark** blood
+- the **lung vein** (pulmonary vein) carries **bright** blood
+
+For the name does not come from the colour, but from the **direction**: **A**rtery = **A**way.
+
+> Think of: a minibus that goes from Lilongwe to Blantyre, but first drives to the filling station and then comes back once more to the depot. Only then does it go on its long journey, full up. Fish do it without this stop: their blood flows through the heart only once, and it crawls through the body. But they are never as warm as we are.
+
+> Stop and think: a red cell is just leaving the left ventricle. Through how many rooms of the heart must it go before it gets to the lungs?
+Answer: Out into the body, then **right atrium** and **right ventricle**: two rooms. Then come the lungs.
+[exercise]
+Q: To where does the right ventricle pump the blood?
+a) to the brain
+b) to the legs
+c) to the lungs
+A: c
+Why: There it gets oxygen.
+
+Q: What is the thickest artery in the body called?
+a) aorta
+b) vena cava
+c) lung vein
+A: a
+Why: It starts at the left ventricle.
+
+Q: Which vessel carries bright blood **to** the heart?
+a) the vena cava
+b) the lung vein
+c) the lung artery
+A: b
+Why: It comes from the lungs, full of oxygen.
+[/exercise]
+# 4. Three kinds of road
+[picture: blood-vessels | Thick wall, valves, or thin as a breath. | Three vessels cut across: artery with a thick wall and narrow space, vein with a thin wall, wide space and a valve, and a very small capillary]
+| | Artery | Vein | Capillary |
+| Leads | **away** from the heart | **back** to the heart | between the two |
+| Wall | thick, elastic, muscular | thin | **one** cell thin |
+| Hole | narrow | wide | a red cell just fits |
+| Pressure | high, in beats | low | very low |
+| Valves | no | **yes** | no |
+| If it is cut | bright, **spurts** in beats | dark, flows steadily | oozes |
+
+**Why do veins have valves?** The blood from your feet has to climb 1.3 m up to the heart, against the pull of the earth, and hardly any pressure is left. Each step you take squeezes the veins in your calf, and the valves make sure that it goes only upwards. So after hours of standing your feet swell up, and moving helps.
+
+**In the capillaries the real work is done.** All the rest is only the road there. Through their thin walls oxygen and glucose go out to the cells, and carbon dioxide and urea come in. No cell lies further from a capillary than a few hairs' breadths.
+
+> Example: How can one tell where somebody is bleeding from, and what does one do?
+1. Bright and spurting: **artery**. Danger of death! Press hard directly on the wound, lay the part higher, tie a firm bandage round it, and go to hospital at once.
+2. Dark and steady: **vein**. Press, bandage, lay it higher.
+3. Only oozing: **capillaries**. Wash, cover with something clean.
+
+Put on gloves or a plastic bag if there is blood: so you protect yourself and the other person from HIV and hepatitis.
+
+[picture: trans-aid | Spurting or flowing: look first, then press. | Left an arm with bright blood spurting in beats, labelled artery; right an arm with dark blood flowing steadily, labelled vein; below both a hand that presses with a cloth]
+> Imagine: an artery as a garden hose when the tap is turned right on, and somebody keeps stepping on it: it jumps. A vein is the gutter beside the road: wide, lazy, without pressure. And the capillary is the last little furrow in the vegetable bed, where the water seeps into the soil at last. Only there do the plants drink.
+
+> Stop and think: why does the nurse take blood from a vein and not from an artery?
+Answer: Veins lie near the surface, have thin walls and little pressure. An artery would spurt, and is hard to stop.
+[exercise]
+Q: Which vessels have valves?
+a) arteries
+b) veins
+c) capillaries
+A: b
+Why: Because the blood there has little pressure.
+
+Q: Bright blood spurts out of a wound in beats. What is cut?
+a) an artery
+b) a vein
+c) a capillary
+A: a
+Why: There the pressure of the heart is felt.
+
+Q: Why must the walls of capillaries be so thin?
+a) so that they are light
+b) so that one can see the blood
+c) so that oxygen and food can pass out to the cells
+A: c
+Why: Here the exchange takes place.
+[/exercise]
+# 5. Pulse, blood groups and a healthy heart
+**The pulse:** each beat sends a wave through the arteries. Lay two fingers (not the thumb, for it has a pulse of its own!) on the inner side of your wrist, below the thumb.
+
+> Example: You count 18 beats in 15 seconds. How many are there in a minute?
+1. 60 ÷ 15 = 4
+2. 18 × 4 = **72 beats in a minute** ✓
+
+When resting 60–80 (babies 120). When running up to 180: the muscles need more oxygen and glucose.
+
+## Blood groups
+Not everybody can get every blood. The red cells carry marks:
+| Group | Can get blood from | Can give blood to |
+| **A** | A, O | A, AB |
+| **B** | B, O | B, AB |
+| **AB** | **everybody** | only AB |
+| **O** | only O | **everybody** |
+[picture: trans-groups | O can give to all. AB can take from all. | Four bags of blood O, A, B, AB with arrows showing who can give to whom]
+If the wrong blood is given, it clumps, and the person can die. So it is tested each time. Blood cannot be bought from any factory. Many children with severe malaria in Malawi live because a stranger has given half a litre. From 16 years on and above 45 kg healthy people can give blood: it does not hurt much, and the body replaces it.
+
+## What harms the heart
+The heart itself is fed by small arteries of its own. If fat blocks one of them, a part of the muscle dies: a **heart attack**. And if the pressure in the arteries is too high (**hypertension**), one does not feel it for years, until a vessel bursts in the brain: a **stroke**.
+
+Good for it: less salt and oil, vegetables, much moving, no smoking, little alcohol, having your blood pressure measured once a year.
+
+> Real life: In some families there is **sickle cell disease**: the red cells bend like a sickle and get stuck in the capillaries. This hurts badly. Nobody is to blame, and it cannot be caught. Such a person needs much to drink, warmth, and the clinic at once when there is fever.
+
+[picture: sickle-cells | Round cells slip through. Sickle cells get stuck. | Left round red blood cells flowing easily; right bent sickle cells that block a narrow vessel]
+> Think of: a water pipe that has been in use for thirty years with very hard water. On the inside a crust grows, year after year, and nobody sees it. The water still runs, only thinner. One day a crumb comes loose, and it is blocked. Fat does this in the arteries, and it begins already when we are young.
+
+> Try it: a patient has group B. In the blood bank there are bags of A, O and AB. Which can they get?
+Answer: Only **O**. (Group B itself would do, too, but is not there.) The red cells of A and AB carry the mark A, and their body would attack it.
+[exercise]
+Q: You count 20 beats in 15 seconds. How many is this in a minute?
+A: 80
+Why: 20 × 4.
+
+Q: Which group can give blood to everybody?
+a) AB
+b) O
+c) A
+A: b
+Why: Its red cells carry no mark.
+
+Q: What raises the blood pressure?
+a) much salt and little movement
+b) much walking
+c) eating vegetables
+A: a
+Why: So eat with less salt and move much.
+[/exercise]
+# Practical: Your pulse at rest and after running
+## What you want to find out
+How work changes the heartbeat, and how long the heart needs to calm down again.
+## Keep safe
+Whoever is ill, has asthma or a heart problem does not run, but takes the time. Run on level ground, not in the midday heat. Stop at once if you feel dizzy.
+## What you need
+- a watch with seconds (or a phone)
+- paper, a ruler
+- a partner
+
+**No laboratory?** Your body is the laboratory. Without a watch somebody can count aloud, "twenty-one, twenty-two …": this takes about one second each.
+## What you do
+1. Sit quietly for five minutes.
+2. Find the pulse with two fingers. Count for 15 seconds, and multiply by 4. Do this three times, and take the average: your **resting pulse**.
+3. Run on the spot for two minutes, or jump.
+4. Sit down, and at once count for 15 seconds.
+5. Count again after 1, 2, 3, 4 and 5 minutes, 15 seconds each time.
+6. Change places with your partner.
+7. Draw a graph.
+[picture: trans-practical | Two fingers below the thumb. Count for 15 seconds, times 4. | Left a hand with two fingers on the wrist and a watch; right a graph of pulse against time: 72 at rest, up to 140, falling back to 76]
+## What you write down
+| | Beats in 15 s | Beats in a minute |
+| resting | 18 | 72 |
+| straight after running | 35 | 140 |
+| after 1 min | 28 | 112 |
+| after 2 min | 23 | 92 |
+| after 3 min | 20 | 80 |
+| after 5 min | 18 | 72 |
+## What it tells you
+- After running the heart beats nearly twice as fast: the muscles need more oxygen and glucose, and must get rid of more carbon dioxide and heat.
+- It does not fall back at once: first the **oxygen debt** is paid back.
+- The **fitter** somebody is, the lower is the resting pulse, and the sooner it is calm again.
+## What can go wrong
+- Measuring with the thumb.
+- Counting too late: after only half a minute the pulse has already fallen a lot.
+- Forgetting to multiply by 4.
+- Talking and laughing while counting.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| Arteries always have bright blood | the **lung artery** has dark blood | A = away |
+| The left side of the heart is on the left of the drawing | on the **right** | the person faces you |
+| Blood goes through the heart once in a round | **twice** | lungs and body |
+| White cells carry oxygen | **red** ones do | haemoglobin |
+| Veins have thick walls | **thin** ones, with valves | low pressure |
+| Group O can get any blood | O can **give** to all, get only O | AB can get all |
+# Where you will meet it
+- **First aid:** now you know where to press.
+- **In the clinic:** blood tests, pressure, blood donors.
+- **In sport:** the pulse tells you how fit you are.
+- **In Form 3 and 4:** immunity, hormones, and transport in plants again.
+# In short
+- Plasma carries food and waste, red cells oxygen, white cells fight, platelets close wounds.
+- Heart: right → lungs, left → body. Left ventricle thickest. Valves: one way only.
+- Artery away, thick, spurts. Vein back, thin, valves. Capillary: exchange.
+- Pulse: beats in 15 s × 4.
+- O gives to all, AB takes from all.
+- Artery bleeding: press hard, lay it high, hospital.
+
+Now show somebody at home how to find the pulse, and how to press if somebody bleeds badly.
+[end exercise]
+Q: Which part of the blood fights germs?
+a) white blood cells
+b) red blood cells
+c) platelets
+A: a
+Why: They eat them or make antibodies.
+
+Q: What carries digested food to the cells?
+a) platelets
+b) red blood cells
+c) plasma
+A: c
+Why: Glucose is dissolved in it.
+
+Q: Into which room of the heart does the blood from the body come first?
+a) the left atrium
+b) the right atrium
+c) the left ventricle
+A: b
+Why: Through the vena cava.
+
+Q: What separates the left half of the heart from the right half?
+a) a valve
+b) a vein
+c) a muscular wall
+A: c
+Why: So that bright and dark blood do not mix.
+
+Q: Which vessel carries dark blood **away** from the heart?
+a) the aorta
+b) the lung artery
+c) the lung vein
+A: b
+Why: The exception: it goes to the lungs.
+
+Q: Where does oxygen leave the blood and go to the cells?
+a) in the capillaries
+b) in the aorta
+c) in the heart
+A: a
+Why: Only their walls are thin enough.
+
+Q: A heart beats 75 times in a minute. How many beats is this in an hour?
+A: 4500
+Why: 75 × 60.
+
+Q: With each beat the heart pumps 70 ml. How many ml are this in a minute with 70 beats?
+A: 4900
+Why: 70 × 70, nearly five litres: all your blood.
+
+Q: Which blood can a person of group A get?
+a) B or AB
+b) only AB
+c) A or O
+A: c
+Why: Their body attacks the mark B.
+
+Q: Why do feet swell up after hours of standing?
+a) The heart stops
+b) The calf muscles do not help to push the blood up
+c) The arteries close
+A: b
+Why: Each step squeezes the veins.
+
+Q: What is the first thing to do with a wound that spurts bright blood?
+a) press hard on it with a clean cloth
+b) wash it for a long time
+c) put ash on it
+A: a
+Why: Every second counts.
+[/exercise]
+[quiz]
+Instructions: 15 questions, 1 mark each.
+
+Q: What makes up the largest part of the blood?
+a) white cells
+b) plasma
+c) platelets
+A: b
+Why: About 55%.
+
+Q: Why are red blood cells dented like a cushion?
+a) They have been squashed
+b) They can roll faster
+c) They have more surface for taking up oxygen
+A: c
+Why: And they can squeeze through narrow vessels.
+
+Q: Which illness is a lack of haemoglobin?
+a) anaemia
+b) hypertension
+c) asthma
+A: a
+Why: One is pale, tired and short of breath.
+
+Q: How does a vaccination protect you?
+a) It makes the blood thicker
+b) White cells learn to make the right antibodies
+c) It kills all germs in the body for ever
+A: b
+Why: And they remember it.
+
+Q: Which order is right for the blood after it has come from the lungs?
+a) right atrium, right ventricle, aorta
+b) left ventricle, left atrium, aorta
+c) left atrium, left ventricle, aorta
+A: c
+Why: From the lung vein into the left side.
+
+Q: Through how many rooms of the heart does the blood pass in one whole round?
+A: 4
+Why: Two on the right and two on the left.
+
+Q: Which statement about the lung artery is right?
+a) It carries dark blood to the lungs
+b) It carries bright blood to the body
+c) It carries bright blood to the heart
+A: a
+Why: Artery means away from the heart.
+
+Q: In which vessels is the pressure highest?
+a) in the veins
+b) in the arteries
+c) in the capillaries
+A: b
+Why: They come straight from the ventricles.
+
+Q: Through which vessel wall do glucose and oxygen leave the blood?
+a) through that of arteries
+b) through that of veins
+c) through that of capillaries
+A: c
+Why: It is only one cell thick.
+
+Q: A runner has 42 beats in 15 seconds. What is the pulse in a minute?
+A: 168
+Why: 42 × 4.
+
+Q: After the same run Alice's pulse is normal again after 2 minutes, and that of a friend after 6. Who is fitter?
+a) the friend
+b) Alice
+c) one cannot tell
+A: b
+Why: A fit heart calms down sooner.
+
+Q: A patient of group O needs blood. Who can give it?
+a) only somebody of group O
+b) everybody
+c) somebody of group AB
+A: a
+Why: Their body attacks A and B.
+
+Q: Which habit protects the heart?
+a) much salt on the food
+b) sitting all day
+c) walking or working on the field each day
+A: c
+Why: The heart is a muscle and needs training.
+
+Q: What happens in a heart attack?
+a) The blood boils
+b) An artery that feeds the heart muscle is blocked
+c) The lungs fill with air
+A: b
+Why: Part of the muscle gets no oxygen and dies.
+
+Q: Why should you wear gloves when you help somebody who bleeds?
+a) to protect both of you from germs in the blood
+b) because blood is hot
+c) so that the wound gets dry
+A: a
+Why: HIV and hepatitis pass on through blood.
+[/quiz]
+[assignment]
+Instructions: Use red for blood with much oxygen, and blue for blood with little. Total: 48 marks.
+
+Q: Draw the heart with its four rooms, the valves and the four large vessels. Name everything and show with arrows where the blood flows. [14]
+Paper: blank
+A: Four rooms named (4), left ventricle with the thicker wall (1), wall between (1), valves (2), aorta, vena cava, lung artery, lung vein (4), arrows in the right direction (1), colours right (1).
+
+Q: Describe the whole journey of a red blood cell from the vena cava until it is back there again. [10]
+A: Right atrium (1), right ventricle (1), lung artery (1), lungs: takes up oxygen (2), lung vein (1), left atrium (1), left ventricle (1), aorta (1), capillaries of the body: gives off oxygen (1).
+
+Q: Compare arteries and veins in four points, and explain two of the differences. [8]
+A: Four differences (4), such as wall, hole, pressure, valves. Thick walls because of the high pressure (2), valves because the blood could otherwise flow back (2).
+
+Q: Measure the resting pulse of four people of different ages **in your family**. Make a table with the age and the pulse. What do you notice? Who in the family should have their blood pressure measured, and why? [10]
+A: Table with four people (4), right calculation × 4 (2). Children mostly have a faster pulse (2). Older people, or those who are heavy or smoke (1), because one does not feel high pressure (1).
+
+Q: Write instructions in six short sentences: "What to do when somebody bleeds badly". [6]
+A: One mark each: stay calm and call for help; protect your hands; press hard on the wound with a clean cloth; lay the part higher; bandage it firmly; bring them to hospital at once.
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 25 marks.
+
+Q: Two learners run for three minutes. Their pulse is measured:
+
+| Time after running (min) | before | 0 | 1 | 2 | 3 | 4 | 5 |
+| Learner X | 64 | 132 | 100 | 80 | 68 | 64 | 64 |
+| Learner Y | 80 | 164 | 148 | 130 | 114 | 100 | 92 |
+
+a) Draw both graphs on one pair of axes. b) By how much did the pulse of each rise? c) Who is fitter? Give two reasons from the table. d) Why does the pulse rise? [15]
+Paper: grid
+A: a) Axes with names and units (2), scales (1), points (3), two lines with names (1). b) X 68, Y 84 (2). c) X (1): lower resting pulse (1), back to normal sooner (1). d) Muscles need more oxygen and glucose (2) and more carbon dioxide must be taken away (1).
+
+Q: You look at a slide of blood under the microscope. Draw a red and a white blood cell, name two differences, and say which you see more of. [6]
+Paper: blank
+A: Red cell round with a pale middle (1), white cell larger with a nucleus (1). Two differences: nucleus, size, colour, shape (2). Many more red cells (2).
+
+Q: How would you find out whether drinking coffee makes the heart beat faster? Name what you measure and two things that you keep the same. [4]
+A: Measure the resting pulse before and some time after (1), compare with people who drink only warm water (1). The same: amount of liquid, sitting still, time of day, age (2).
+[/practical questions]

@@ -329,6 +329,42 @@ c) to make acid
 A: b
 Why: Like a towel: more surface takes in more.
 [/exercise]
+# Practical: Food tests
+## What you want to find out
+Which of these foods contain starch, sugar, protein and fat: maize flour, beans, egg white, ripe banana, groundnuts.
+## Keep safe
+Iodine stains skin and clothes. Copper sulphate and sodium hydroxide are poisonous and corrosive: goggles on, and rinse with much water. Heat the Benedict's test in a **water bath**, never over the open flame. Point the test tube away from people. Nobody eats anything in the laboratory.
+## What you need
+- small samples of the five foods, crushed with a little water
+- iodine solution, Benedict's solution
+- biuret solution (or sodium hydroxide and copper sulphate)
+- test tubes, a beaker with hot water, a dropper, brown paper
+
+**No laboratory?** Two tests work at home. **Starch:** iodine from the pharmacy (for wounds), thinned with water. **Fat:** rub the food on brown paper, let it dry, and hold it against the light: a clear spot that stays is fat.
+## What you do
+1. **Starch:** put 2 drops of iodine on the food.
+2. **Sugar:** add 2 ml of Benedict's solution to 2 ml of the food in water. Stand it in hot water for 5 minutes.
+3. **Protein:** add 2 ml of biuret solution, and shake gently. Do **not** heat.
+4. **Fat:** rub the food on brown paper, and wait until the water has dried.
+5. Do each test also with **plain water**: this is the control.
+6. Write the colours down at once.
+[picture: nutrition-practical | Two tests that work at home. | Left iodine from a dropper on a slice of cassava that turns blue-black; right brown paper held against the sun with a clear spot where groundnut was rubbed]
+## What you write down
+| Food | Iodine | Benedict's | Biuret | Paper |
+| maize flour | blue-black | blue | pale violet | no spot |
+| beans | blue-black | blue | violet | no spot |
+| egg white | brown | blue | violet | no spot |
+| ripe banana | brown, a few dark dots | orange-red | blue | no spot |
+| groundnuts | brown | blue | violet | clear spot |
+## What it tells you
+- Maize flour has much **starch**. Ripe banana has **sugar**: its starch has been turned into sugar while it ripened.
+- Egg white, beans and groundnuts have **protein**. Groundnuts have much **fat** as well.
+- No single food has everything. So mix them: nsima, beans, greens and a little fat.
+## What can go wrong
+- The Benedict's test was not warm enough or not long enough: it stays blue.
+- The paper was held up to the light too early: water makes a spot, too, but it dries.
+- The same dropper or spoon was used for several foods without rinsing.
+- Too much copper sulphate: everything looks blue.
 # Mistakes to watch for
 | ✗ Wrong | ✓ Right | Why |
 | full = well fed | it needs **all** groups | nsima alone is only firewood |
@@ -423,3 +459,139 @@ c) Amylase cuts starch into sugar
 A: c
 Why: Digestion of starch begins in the mouth.
 [/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each.
+
+Q: Which food group gives energy quickly and makes up most of a plate of nsima?
+a) proteins
+b) carbohydrates
+c) vitamins
+A: b
+Why: Nsima is mostly starch.
+
+Q: Which three belong to the foods that build the body?
+a) beans, eggs, fish
+b) sugar, oil, rice
+c) oranges, salt, water
+A: a
+Why: They are rich in protein.
+
+Q: Which vitamin helps against bleeding gums?
+a) vitamin A
+b) vitamin D
+c) vitamin C
+A: c
+Why: It is in oranges, guavas and tomatoes.
+
+Q: Which mineral do bones and teeth need most?
+a) iodine
+b) calcium
+c) iron
+A: b
+Why: It is in milk and in small fish that are eaten whole.
+
+Q: What is the cause of kwashiorkor?
+a) too little protein
+b) too little water
+c) too much fruit
+A: a
+Why: The belly swells though the child gets enough porridge.
+
+Q: Cassava turns dark blue with a brown liquid. Which liquid was it, and what does it show?
+a) Benedict's solution, sugar
+b) biuret solution, protein
+c) iodine, starch
+A: c
+Why: Starch makes iodine blue-black.
+
+Q: What must be done in Benedict's test, but not in the others?
+a) It must be heated
+b) It must be frozen
+c) It must be done in the dark
+A: a
+Why: The colour only appears in the heat.
+
+Q: 100 g of beans contain 22 g of protein. How many grams are there in 250 g?
+A: 55
+Why: 22 × 2.5.
+
+Q: What is the job of the acid in the stomach?
+a) It makes bile
+b) It kills germs and helps to digest protein
+c) It takes up water
+A: b
+Why: It is strong hydrochloric acid.
+
+Q: Where is bile made, and what does it do?
+a) in the liver; it breaks fat into tiny drops
+b) in the stomach; it cuts starch
+c) in the mouth; it makes food wet
+A: a
+Why: So lipase can get at the fat better.
+
+Q: Which enzyme works on fats?
+a) amylase
+b) protease
+c) lipase
+A: c
+Why: It makes fatty acids and glycerol out of them.
+
+Q: Into what is starch cut in the end?
+a) amino acids
+b) glucose
+c) fatty acids
+A: b
+Why: Only it is small enough for the blood.
+
+Q: What moves food through the gut even when you stand on your head?
+a) gravity
+b) the blood
+c) waves of muscle
+A: c
+Why: This is called peristalsis.
+
+Q: Which part of the gut has the millions of villi?
+a) the small intestine
+b) the large intestine
+c) the oesophagus
+A: a
+Why: Here the food is taken into the blood.
+[/quiz]
+[assignment]
+Instructions: Write in full sentences. Total: 45 marks.
+
+Q: Draw the human gut and name at least eight parts. Write beside each what happens to the food there. [16]
+Paper: blank
+A: Eight parts rightly placed and named (8): mouth, oesophagus, stomach, liver, pancreas, small intestine, large intestine, rectum or anus. The right job for each (8).
+
+Q: Write down everything that you ate **at home** yesterday. Sort it into energy, building and protecting foods. Judge whether it was balanced, and suggest one cheap change. [12]
+A: Complete list (3), sorted rightly (4), fair judgement with a reason (3), a cheap and sensible change such as beans, greens or fruit from the garden (2).
+
+Q: Explain three features that make the small intestine good at taking up food. [6]
+A: Very long, so much time (2). Villi, so a large area (2). Thin walls with many blood vessels, so a short way and quick carrying off (2).
+
+Q: Explain what an enzyme is, and why chewing bread for a long time makes it sweet. [5]
+A: A protein that makes a reaction faster (1) and is not used up (1). Amylase in the saliva (1) cuts starch (1) into sugar (1).
+
+Q: A neighbour feeds their two-year-old only on plain porridge. What would you tell them? [6]
+A: The child lacks protein and vitamins (2). Mix in groundnut flour, beans, egg or fish (2), add greens and fruit (1), go to the clinic if the belly swells or the hair gets light (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 25 marks.
+
+Q: Three unknown foods are tested:
+
+| Food | Iodine | Benedict's (hot) | Biuret | Paper |
+| P | blue-black | blue | blue | no spot |
+| Q | brown | blue | violet | clear spot |
+| R | brown | orange-red | blue | no spot |
+
+a) What does each food contain? b) Which could be honey, which cassava, and which roasted soya? c) Which would you give to a child with kwashiorkor? Why? d) Why does one test plain water as well? [13]
+A: a) P starch (1), Q protein and fat (2), R sugar (1). b) R honey, P cassava, Q soya (3). c) Q (1), for it lacks protein (2). d) It is the control (1): it shows the colour when nothing is in it (2).
+
+Q: Describe how you show that saliva turns starch into sugar. Say what you need, what you do, and what you see. [8]
+A: Two tubes with starch solution (1), saliva in one, water in the other (1). Keep both at 37 °C for 10 minutes (1). Test with iodine: with saliva it stays brown, with water blue-black (2). Test with Benedict's: with saliva orange-red, with water blue (2). So saliva has made sugar out of starch (1).
+
+Q: In an experiment with saliva at 0 °C, 37 °C and 80 °C the starch vanishes only at 37 °C. Explain why. [4]
+A: Enzymes work best at the temperature of the body (1). In the cold they are too slow (1). In great heat they are destroyed (2).
+[/practical questions]

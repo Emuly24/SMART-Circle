@@ -1,0 +1,537 @@
+Title: Who eats whom: ecology
+Topic: Ecology
+Summary: Grass, grasshopper, frog, snake: everything that lives hangs on everything else. We draw chains and webs, find out where the energy gets lost, follow carbon and nitrogen in their circles, count weeds with a square of sticks, and look after Lake Malawi.
+Objectives:
+- Explain the words habitat, population, community and ecosystem
+- Draw food chains and food webs, and say what happens when one link is missing
+- Explain pyramids of numbers and why energy is lost at each step
+- Describe the carbon cycle and the nitrogen cycle in simple steps
+- Estimate the size of a population with a quadrat
+- Explain how people harm nature in Malawi, and how they can protect it
+===
+# Why this matters to you
+In a village by the forest the people killed all snakes that they saw. "Snakes are bad," they said. Two years later the maize stores were full of rats. They ate a third of the harvest. Then somebody bought rat poison. The rats died; the cats and owls that ate the dead rats died as well. And in the third year there were more rats than ever.
+
+Nobody had meant any harm. They only did not know that a snake, a rat, an owl and a bag of maize hang on the same thread. Pull at one, and the others move.
+
+Ecology is the knowledge of these threads. It tells you why there is less chambo in the lake than in your grandparents' time, why the river floods since the hill has been bare, and what you can do about it.
+[picture: eco-snake | No snakes, more rats, less maize. | Left a snake, one rat and a full maize store; right a crossed-out snake, many rats and a nearly empty store]
+# Before we start
+## What is this topic about?
+> Imagine: a spider's web between two branches in the morning. Touch one single thread with the tip of a grass stalk. The whole web trembles, even on the other side. Cut a thread: the web still holds, but it hangs crooked. Cut five, and it collapses. Nature is such a web. The threads are "eats" and "is eaten by".
+
+First we learn who lives where. Then we draw who eats whom. Then we ask how much is left at each step. And at the end we ask about us people.
+
+## What you need from before
+- Green plants make their own food with sunlight.
+- All living things respire and give off heat and carbon dioxide.
+- You can calculate an average and a percentage.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| habitat | the place where something lives |
+| population | all the living things of **one** kind in a place |
+| community | all populations together |
+| ecosystem | the community and its surroundings |
+| producer | makes its own food: a green plant |
+| consumer | eats others |
+| decomposer | breaks down what is dead |
+| predator and prey | the hunter and the hunted |
+| biomass | the mass of everything that lives |
+| quadrat | a square frame for counting |
+# 1. Where do they live, and with whom?
+Go to a pond. You see reeds, frogs, small fish, mosquito larvae, a kingfisher.
+- The pond is their **habitat**.
+- All the frogs of one kind in it are a **population**.
+- Frogs, fish, reeds, larvae, bacteria, all of them together: the **community**.
+- The community **with** water, mud, light, air, warmth: the **ecosystem**.
+[picture: eco-levels | One frog, all the frogs, all that lives, all that lives with its surroundings. | Four boxes that get larger: one frog; population of five frogs; community of frogs, fish, reeds, bird; ecosystem with sun, water and mud as well]
+Two kinds of things decide who can live in a place:
+| Living (biotic) | Not living (abiotic) |
+| food, enemies, diseases, others who want the same | light, water, warmth, soil, wind, salt |
+
+**Competition:** if two want the same and there is not enough of it, they compete. Maize and weeds compete for light, water and food in the soil. So you weed.
+
+**Adaptation:** whoever fits the habitat survives. The cactus has spines in place of leaves. The fish has gills. The chameleon has the colour of its branch.
+
+> Think of: your school. One learner is one frog. All Form 2 learners are a population. Learners, teachers, the cook, the watchman, the goats on the lawn: the community. And all this with buildings, borehole, sun, dust: the ecosystem. Take the borehole away, and see what becomes of the rest.
+
+> Stop and think: two bean plants grow in one hole, and each of them stays smaller than a single one. Why?
+Answer: They **compete** for light, water and food in the soil. Each gets only half.
+[exercise]
+Q: What is a population?
+a) all living things in a pond
+b) all the living things of one kind in a place
+c) the place where something lives
+A: b
+Why: For example all the chambo in Lake Malawi.
+
+Q: Which of these is a non-living factor?
+a) temperature
+b) a predator
+c) grass
+A: a
+Why: Warmth is not alive, but it decides who can live there.
+
+Q: Why does a farmer weed?
+a) The maize likes it clean
+b) Weeds are poisonous
+c) Weeds compete with the maize for light, water and food
+A: c
+Why: They want the same things.
+[/exercise]
+# 2. Chains and webs
+Where does the energy in your muscles come from? From the chicken. And hers? From the grasshopper. And its? From the grass. And that of the grass? From the **sun**. Write it down:
+= grass -> grasshopper -> chicken -> person
+[picture: eco-chain | The arrow means: is eaten by. The energy goes with it. | Sun, grass, grasshopper, frog, snake, hawk in a row joined by arrows; below them producer, first, second, third, fourth consumer]
+> Key idea: The arrow means "**is eaten by**". It points in the direction in which the **energy** goes: into the mouth of the one that eats.
+
+The names of the places in the chain:
+| Place | Name | Here |
+| 1 | **producer** | grass |
+| 2 | **primary** consumer (eats plants: herbivore) | grasshopper |
+| 3 | **secondary** consumer (eats meat: carnivore) | chicken, frog |
+| 4 | **tertiary** consumer | snake, hawk |
+
+Who eats both plants and meat, like us, is an **omnivore**.
+
+And all that dies goes to the **decomposers**: bacteria and fungi. They turn it into food for plants again. Without them we would be up to our necks in dead leaves, and the soil would be empty.
+
+## Nobody eats only one thing
+Draw all the chains of one place together, and it becomes a **food web**.
+[picture: eco-web | Many chains woven together. | A food web: maize eaten by rat, grasshopper, chicken, person; grasshopper by frog and chicken; rat by snake and hawk; frog by snake; snake by hawk; chicken by person and hawk]
+Now ask, as in the exam: "**What happens if all the frogs die?**" Go in two directions:
+1. **Downwards:** what they ate becomes **more**. So: more grasshoppers, and therefore less grass and maize.
+2. **Upwards:** what ate them becomes **less**, or has to find something else. So: snakes eat more rats, or there are fewer of them.
+
+> Imagine: a market with many stalls. A food chain is a market with a single seller: if they fall ill, everybody goes hungry. A food web is a large market. If one stall is missing, one buys from the next. So a forest with many kinds of living things can bear a lot, and a field with only maize falls over at the first armyworm.
+
+> Stop and think: in the web above somebody poisons all the rats. Who loses food? Who perhaps gains?
+Answer: Snakes and hawks lose food, and will hunt more frogs and chickens. Chickens and grasshoppers gain maize that the rats otherwise ate, but are themselves eaten more often. And the poison can kill hawks that eat dead rats.
+[exercise]
+Q: What does the arrow in a food chain mean?
+a) is eaten by
+b) is larger than
+c) runs away from
+A: a
+Why: It shows where the energy goes.
+
+Q: Maize → rat → snake → hawk. Which one is the secondary consumer?
+a) the rat
+b) the snake
+c) the hawk
+A: b
+Why: The rat is the first consumer, the snake the second.
+
+Q: In this chain all the snakes are killed. What happens first?
+a) The hawks get more
+b) The maize gets more
+c) The rats get more
+A: c
+Why: Nobody hunts them any more.
+
+Q: What do decomposers do?
+a) They hunt small animals
+b) They make dead things into food for plants again
+c) They make sugar with light
+A: b
+Why: These are bacteria and fungi.
+[/exercise]
+# 3. Pyramids: why are there so few lions?
+Count in a field: 5 000 grass plants, 500 grasshoppers, 50 frogs, 5 snakes, 1 hawk. Draw a bar for each, with the producers at the bottom: a **pyramid of numbers**.
+[picture: eco-pyramid | At each step nine tenths are lost. | A pyramid of five bars: grass, grasshoppers, frogs, snakes, hawk, getting narrower; beside each step an arrow "90% lost: heat, movement, dung"; energy 10 000, 1 000, 100, 10, 1 kJ]
+Why does it get so narrow? Because each animal uses up **most** of its food itself: for moving, for warmth, and a part leaves it as dung. Only about a **tenth** is built into its body, and only this can be eaten by the next one.
+
+> Example: In the grass there is 20 000 kJ of energy. How much is there in the snake in the chain grass → grasshopper → frog → snake?
+1. grasshopper: 20 000 ÷ 10 = 2 000 kJ
+2. frog: 2 000 ÷ 10 = 200 kJ
+3. snake: 200 ÷ 10 = **20 kJ** ✓
+
+Two things follow from this:
+- Chains are **short**: hardly ever more than five links. After this nothing is left.
+- A field of maize feeds **ten times** as many people if they eat the maize themselves as if they feed it to cattle first and eat the meat.
+
+Sometimes the pyramid of numbers stands on its head: **one** mango tree, a thousand caterpillars, thirty birds. So one takes the **mass** of them instead: a **pyramid of biomass**. One tree weighs more than all its caterpillars.
+
+> Think of: a bucket of water that is carried from the borehole to the house by five children in turn. The bucket is full of holes. At each change only a tenth is still in it. What gets to the last one is a drop. So nobody puts twenty children in a row.
+
+> Try it: a chain is algae → small fish → large fish → person. In the algae there are 50 000 kJ. How much of it gets to the person?
+Answer: 50 000 → 5 000 → 500 → **50 kJ**. Divided by ten three times.
+[exercise]
+Q: Which living things stand at the bottom of a pyramid of numbers?
+a) the producers
+b) the decomposers
+c) the predators
+A: a
+Why: All others live from them in the end.
+
+Q: In grass there is 8000 kJ of energy. How many kJ get into the goats that eat it, at 10%?
+A: 800
+Why: 8 000 ÷ 10.
+
+Q: Where does most of the energy go that an animal eats?
+a) into its teeth
+b) it is used for moving and lost as heat
+c) back to the sun
+A: b
+Why: So only little is left for the next one.
+
+Q: Why are food chains short?
+a) Animals do not like one another
+b) Large animals sleep a lot
+c) After four or five steps hardly any energy is left
+A: c
+Why: Nine tenths are lost each time.
+[/exercise]
+# 4. Nothing gets lost: the two great circles
+Energy runs **through** and is gone as heat in the end. But the **matter** goes round and round. The carbon in your nose was perhaps in a dinosaur once.
+
+## The carbon cycle
+1. Plants take **CO_2** out of the air: photosynthesis.
+2. Animals eat the plants: now the carbon is in them.
+3. All of them breathe out CO_2: respiration.
+4. What dies is broken down: CO_2 again.
+5. Burning wood, charcoal and petrol: very much CO_2 at once.
+
+Step 1 takes out, and steps 3, 4 and 5 give back. If forests are felled and oil is burnt, more comes in than goes out. So the earth gets warmer.
+
+## The nitrogen cycle
+Air is 78% nitrogen, and plants need it for protein. But they **cannot take it out of the air**! They need it as **nitrate** in the soil. Who changes it?
+[picture: eco-nitrogen | Bacteria do the work that no plant can do. | Nitrogen in the air; lightning and bacteria in bean root nodules lead to nitrate in the soil; plant; animal; dung and dead leaves to decomposers and back to nitrate; some back to the air]
+1. **Bacteria in the little knobs (nodules) on the roots of beans, groundnuts and soya** make nitrogen compounds out of air. So these plants feed the soil!
+2. **Lightning** does it as well, a little.
+3. Plants take up nitrate, and make **protein**. Animals eat the plants.
+4. Dung and dead things: **decomposers** make nitrate out of them again.
+5. Other bacteria, in wet ground without air, turn nitrate back into nitrogen gas. So fields that stand under water get yellow maize.
+
+> Real life: Plant groundnuts this year and maize next year on the same field: the maize gets part of its fertiliser for nothing. Dig in the bean roots, and do not pull them out!
+
+> Imagine: bricks. From the bricks of an old house one builds a kitchen, from these later a wall, and after this a well. The bricks are always the same ones; only the building is different. Carbon and nitrogen are such bricks. The decomposers are the workers who take the old house down. If nobody takes anything down, one day there are no bricks for anything new.
+
+> Stop and think: a farmer burns all the maize stalks every year after the harvest. What does the soil lose?
+Answer: The nitrogen in them goes off into the air with the smoke, and there is no food for the decomposers. So the soil gets poorer from year to year. It is better to dig them in or to lay them out as mulch.
+[exercise]
+Q: Which process takes carbon dioxide out of the air?
+a) burning
+b) photosynthesis
+c) rotting
+A: b
+Why: All the others give it back.
+
+Q: In which form do plants take up nitrogen?
+a) as gas through the leaves
+b) as protein
+c) as nitrate through the roots
+A: c
+Why: It is dissolved in the water of the soil.
+
+Q: Why does maize grow well after groundnuts?
+a) Bacteria in their root nodules have brought nitrogen into the soil
+b) The shells keep birds away
+c) Groundnuts make the soil cold
+A: a
+Why: A natural fertiliser.
+[/exercise]
+# 5. We people
+There are more than twenty million of us in Malawi, and we are part of the web. What do we do to it, and what can we do better?
+
+| What we do | What comes of it | What helps |
+| fell trees for charcoal | soil washes away, floods, less rain | plant trees, good stoves, let stumps grow again |
+| plough up and down the slope | gullies | ridges **across** the slope, vetiver grass |
+| fish with mosquito nets | young fish are caught before they have young | right mesh size, closed season |
+| let sewage and fertiliser into the lake | algae grow, rot, use up oxygen, fish die | toilets away from water, strips of plants by the river |
+| throw plastic away | cows swallow it, drains are blocked | use less, collect it |
+| kill animals in the parks | kinds vanish for ever | protect them; tourists bring work |
+[picture: eco-lake | Too much fertiliser in the lake: algae, no oxygen, dead fish. | Four steps in a row: fertiliser runs into the lake; green algae on top; they die and rot, bacteria use up oxygen; fish float belly up]
+**Conservation** does not mean "touch nothing". It means: use it in such a way that your grandchildren can use it as well. In the lake there are about a thousand kinds of fish, and most live **nowhere else on earth**.
+
+> Example: How many blackjack plants grow in a garden of 200 m²? Nobody counts them all. Throw a **quadrat** (a square frame of 1 m²) ten times at random, and count.
+1. Counted: 3, 5, 2, 6, 4, 4, 3, 7, 2, 4. Sum: 40.
+2. Average: 40 ÷ 10 = 4 in 1 m².
+3. In the whole garden: 4 × 200 = **800 plants** ✓
+
+> Think of: a goat and a granary. Whoever milks the goat has milk each day, for years. Whoever slaughters it has meat for three days, and after this nothing. The lake, the forest and the soil are goats that give milk. We may drink, but not slaughter.
+
+> Stop and think: fishermen say, "If I let the small fish go, my neighbour catches them." What do you answer?
+Answer: They are right that one alone can do little. So rules are needed that **all** in the village agree on and keep, such as a closed season. Where the village keeps watch together, the fish come back within a few years.
+[exercise]
+Q: In 5 quadrats of 1 m² there are 30 weeds. How many are there in a field of 100 m²?
+A: 600
+Why: 30 ÷ 5 = 6 in 1 m², times 100.
+
+Q: Why does much fertiliser in the lake harm the fish?
+a) They eat it and get too fat
+b) Algae grow, die, and when they rot the oxygen is used up
+c) The water gets too cold
+A: b
+Why: In the end the fish suffocate.
+
+Q: Why is fishing with mosquito nets harmful?
+a) Young fish are caught before they could have young
+b) The nets scare the birds
+c) The water gets dirty
+A: a
+Why: So there are fewer fish each year.
+[/exercise]
+# Practical: Counting with a quadrat
+## What you want to find out
+Whether more weeds grow in the shade of a tree or in the open.
+## Keep safe
+Look before you reach into long grass: snakes and thorns. Wear shoes. Do not throw the frame at anybody. Wash your hands, and do not touch plants that you do not know with bare hands.
+## What you need
+- four sticks of 1 m and string: this is your quadrat (or 50 cm: then it is 0.25 m²)
+- paper, pencil
+- a tree with grass round it
+
+**No laboratory?** This practical has its place outside. Four maize stalks, tied together at the corners, are a good quadrat.
+## What you do
+1. Tie the sticks together into a square.
+2. Choose **one** kind of weed that you know well.
+3. Stand under the tree, shut your eyes, turn round, and throw the frame gently over your shoulder. This is **random**: you do not choose the place.
+4. Count all the plants of this kind in it. If one stands on the edge, count it only on two of the four sides.
+5. Do this 10 times in the shade, and 10 times in the open.
+6. Calculate the average for both.
+[picture: eco-practical | Throw at random, count, and take the average. | A square frame on grass with weeds inside it and a learner counting; beside it a small plan with ten squares in the shade and ten in the open]
+## What you write down
+| Throw | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | Average |
+| shade | 2 | 0 | 1 | 3 | 1 | 0 | 2 | 1 | 0 | 2 | 1.2 |
+| open | 6 | 4 | 7 | 5 | 8 | 6 | 5 | 4 | 7 | 6 | 5.8 |
+## What it tells you
+- In the open there are nearly five times as many. So this weed needs **light**.
+- It is only an **estimate**. The more throws, the better it is.
+- Estimate for the whole: average × area.
+## What can go wrong
+- You throw to where many stand: then it is not random.
+- Too few throws.
+- Confusing two kinds of plants.
+- Forgetting that the frame is not 1 m². With 0.25 m² you must multiply by 4.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| The arrow points to the food | it points to the **eater** | the energy goes there |
+| A food chain begins with an animal | it begins with a **green plant** | only it catches light |
+| Energy goes round in a circle | **matter** does; energy is lost as heat | so the sun is always needed |
+| Decomposers are harmful | without them no new plant | they give the food back |
+| Plants take nitrogen from the air | only as **nitrate** from the soil | bacteria help |
+| Population = community | **one** kind / **all** kinds | look at the words again |
+# Where you will meet it
+- **On the field:** crop rotation, pests and their enemies, mulch.
+- **By the lake:** closed seasons and mesh sizes.
+- **In geography and agriculture:** erosion, climate.
+- **In Form 4:** ecology again, with more figures.
+# In short
+- Habitat, population (one kind), community (all kinds), ecosystem (with surroundings).
+- Producer → primary → secondary → tertiary consumer. Arrow = is eaten by.
+- Only about 10% of the energy gets to the next step.
+- Carbon: photosynthesis takes out; respiration, rotting, burning give back.
+- Nitrogen: bacteria in bean roots, lightning, decomposers → nitrate.
+- Estimate: average per m² × area.
+
+Now go outside, find a food chain with at least three links in five minutes, and tell it to somebody.
+[end exercise]
+Q: What is a habitat?
+a) what an animal likes to eat
+b) the place where a living thing lives
+c) a group of animals
+A: b
+Why: A pond, a tree, a stone.
+
+Q: Which one is a producer?
+a) algae in the lake
+b) a cow
+c) a mushroom
+A: a
+Why: Algae make their own food with light.
+
+Q: What does a food web show that a chain does not?
+a) how old the animals are
+b) where the animals sleep
+c) that most animals eat several things and are eaten by several
+A: c
+Why: Many chains are joined in it.
+
+Q: Grass → zebra → lion. What is the lion called?
+a) producer
+b) secondary consumer
+c) primary consumer
+A: b
+Why: It eats the first consumer.
+
+Q: There is 60000 kJ in the grass. How many kJ are left for the lion, two steps on, at 10% each?
+A: 600
+Why: 60 000 → 6 000 → 600.
+
+Q: Which one gives carbon dioxide back to the air?
+a) burning charcoal
+b) photosynthesis
+c) planting trees
+A: a
+Why: So do respiration and rotting.
+
+Q: Where do the bacteria live that bring nitrogen into the soil for beans?
+a) on the leaves
+b) in the pods
+c) in nodules on the roots
+A: c
+Why: Dig up a bean plant and look.
+
+Q: In 10 quadrats of 1 m² a class counts 70 plants. How many are there in 300 m²?
+A: 2100
+Why: 7 × 300.
+
+Q: Which one is an example of competition?
+a) A snake eats a frog
+b) Two trees grow towards the same light
+c) Fungi grow on a dead tree
+A: b
+Why: Both want the same thing.
+
+Q: What protects the soil on a hill best?
+a) ridges across the slope, and trees
+b) ridges down the slope
+c) burning the grass
+A: a
+Why: They hold up the water.
+
+Q: What is right about eating maize directly instead of feeding it to cattle first?
+a) It is unhealthy
+b) It makes no difference
+c) The same field feeds many more people
+A: c
+Why: At each step nine tenths are lost.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each.
+
+Q: What belongs to an ecosystem, but not to a community?
+a) the fungi
+b) water, light and soil
+c) the insects
+A: b
+Why: A community is only what lives.
+
+Q: All the termites in one termite hill are …
+a) a population
+b) a community
+c) a habitat
+A: a
+Why: One kind in one place.
+
+Q: Where does nearly all the energy in living things come from in the end?
+a) from the soil
+b) from water
+c) from the sun
+A: c
+Why: Green plants catch it.
+
+Q: Which food chain is written correctly?
+a) hawk → snake → rat → maize
+b) maize → rat → snake → hawk
+c) rat → maize → hawk → snake
+A: b
+Why: It begins with the plant, and the arrow points to the eater.
+
+Q: Which one is an omnivore?
+a) a goat
+b) a lion
+c) a person
+A: c
+Why: We eat plants and meat.
+
+Q: In a pond chain of algae → mosquito larvae → small fish → kingfisher all the small fish die. What happens to the mosquitoes?
+a) They become more
+b) They become fewer
+c) Nothing changes
+A: a
+Why: Nobody eats the larvae any more. So fish in ponds help against malaria.
+
+Q: Of 30000 kJ in plants about how many kJ get into the first consumer?
+A: 3000
+Why: A tenth.
+
+Q: When does a pyramid of numbers stand on its head?
+a) when there are many lions
+b) when one tree feeds a thousand caterpillars
+c) at night
+A: b
+Why: One large producer, many small consumers.
+
+Q: Which one takes part in the nitrogen cycle, but not in the carbon cycle?
+a) respiration
+b) burning
+c) lightning
+A: c
+Why: It joins nitrogen and oxygen from the air.
+
+Q: Why does a field that stands under water for weeks turn yellow?
+a) The water is too warm
+b) Bacteria without air turn nitrate into nitrogen gas
+c) The maize drinks too much
+A: b
+Why: So the plants lack nitrogen.
+
+Q: A quadrat is 0.5 m by 0.5 m. How many of them make 1 m²?
+A: 4
+Why: 0.5 × 0.5 = 0.25 m².
+
+Q: Why must a quadrat be thrown at random?
+a) so that the result is not chosen by the person who counts
+b) so that it goes faster
+c) so that the plants are not harmed
+A: a
+Why: Otherwise one looks for the full places.
+
+Q: What is conservation?
+a) never using anything from nature
+b) selling trees while they are dear
+c) using nature so that it is still there for those who come after us
+A: c
+Why: Use the milk, and do not slaughter the goat.
+
+Q: What is the first consequence when the trees on a hill are felled?
+a) More fish come
+b) Rain washes the soil away
+c) The hill gets higher
+A: b
+Why: No roots hold it, and no leaves break the drops.
+[/quiz]
+[assignment]
+Instructions: Go out and look. Draw with a pencil. Total: 46 marks.
+
+Q: Draw a food web with at least eight living things that you have seen **round your home**. Mark the producers, and name one primary, one secondary and one tertiary consumer. [14]
+Paper: blank
+A: Eight living things (4), arrows in the right direction (4), at least two producers marked (2), the three consumers rightly named (3). Woven together, not only one chain (1).
+
+Q: In your web one animal dies out. Choose one, and explain what becomes of at least three others. [6]
+A: For each of three others the right change, more or fewer (3), each with a reason (3): what it ate becomes more, and what ate it becomes less.
+
+Q: Draw the nitrogen cycle and explain in your own words why farmers plant beans and maize in turns. [10]
+Paper: blank
+A: Nitrogen in the air, bacteria in nodules, nitrate, plant, animal, decomposers (6), arrows right (1). Beans bring nitrogen into the soil (1), maize uses much of it (1), so less fertiliser has to be bought (1).
+
+Q: In grass there is 45 000 kJ. Draw a pyramid of energy for grass → goat → person. How much energy gets to the person? Why would more people be fed if they ate plants themselves? [8]
+A: 45 000, 4 500, 450 kJ (3). Pyramid with the bars in the right order (2). One step less (1), so ten times as much energy arrives (2).
+
+Q: Find one place in your area where nature is being harmed. Describe what happens, why people do it, and a solution that the people could really live with. [8]
+A: Place and harm described (2), cause understood without only blaming (2), a solution that can really be done (2) with a reason or first step (2).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 25 marks.
+
+Q: A class throws a quadrat of 0.25 m² on a football field of 5 000 m²:
+
+| Throw | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| Plants of clover | 3 | 0 | 2 | 4 | 1 | 3 | 2 | 1 |
+
+a) Calculate the average in one quadrat. b) How many is this in 1 m²? c) Estimate the number on the whole field. d) How could the estimate be made better? e) Why does one not simply count all of them? [10]
+A: a) 16 ÷ 8 = 2 (2). b) 2 × 4 = 8 (2). c) 8 × 5 000 = 40 000 (2). d) More throws (1), spread at random over the whole field (1). e) It would take far too long (1), and plants would be missed (1).
+
+Q: You are to find out which small animals live in leaf litter under a tree and which live in bare soil. Describe how you go about it, and how you make the comparison fair. [8]
+A: Take the same area or volume of both (2), at the same time of day (1). Spread it on a white cloth or sieve it (1). Count and name or draw the animals (2), repeat in several places (1). Table, comparison (1). Put the animals back afterwards.
+
+Q: Somebody digs up a bean plant and a maize plant, and washes the roots. Draw both roots, name the difference, and explain what it is good for. [7]
+Paper: blank
+A: Bean: main root with small round nodules (2). Maize: many thin roots of the same length, no nodules (2). In the nodules live bacteria (1) which turn nitrogen from the air into compounds that the plant can use (2).
+[/practical questions]

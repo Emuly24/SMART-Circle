@@ -1,0 +1,555 @@
+Title: The quiet fire in every cell: respiration
+Topic: Respiration
+Summary: Food alone gives no strength. In each of your cells a quiet fire burns that sets the energy in it free, with oxygen or, in a hurry, without. We follow the air into the lungs, see why muscles burn after a sprint, and why bread rises.
+Objectives:
+- Tell breathing and respiration apart
+- Describe the path of the air, and how we breathe in and out
+- Explain how gases are exchanged in the alveoli
+- Write the equations for aerobic and anaerobic respiration
+- Explain oxygen debt and name uses of fermentation
+- Explain how smoke and disease harm the lungs
+===
+# Why this matters to you
+You have eaten a large plate of nsima. But how does a lump of maize porridge turn into a goal, into a thought, into 37 °C of warmth under your skin? Something has to set the energy free that is locked up in the food. This happens in this very second in each of your cells, by day and by night, even in your sleep. If it stops for a few minutes, one is dead.
+
+And it is not only you. The maize seed in the store, the yeast in the dough, the fish in the lake, the tree by the road: all of them do it. And because the seeds do it, too, badly dried maize gets warm in its bag and goes mouldy.
+
+Whoever understands respiration, understands why one pants after running, why smoke from the kitchen fire makes ill, and why bread is full of holes.
+[picture: resp-plate | Food and air go in. Strength and warmth come out. | A plate of nsima and a cloud of air with arrows into a person who kicks a ball; out come energy, warmth, carbon dioxide and water]
+# Before we start
+## What is this topic about?
+> Imagine: a charcoal burner in the yard. Charcoal lies in it, and it is full of energy. But by itself it does nothing. Only when **air** gets to it does it give off heat. And what goes off is a gas, carbon dioxide. In each of your cells there stand hundreds of such tiny stoves. The charcoal is sugar from your food. The air comes from your lungs. Only that here nothing is in flames: it burns quietly, in many small steps, at 37 °C.
+
+First we go with the air down into the lungs. Then we look into the cell at the stove. Then we ask what happens when there is not enough air.
+
+## What you need from before
+- Cells have mitochondria.
+- Food is broken down to glucose, which gets into the blood.
+- Things go by themselves from where there is much to where there is little: diffusion.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| breathing | moving air in and out |
+| respiration | setting energy free from food, in the cells |
+| alveoli | tiny air sacs in the lungs |
+| diaphragm | flat muscle under the lungs |
+| aerobic | with oxygen |
+| anaerobic | without oxygen |
+| lactic acid | makes tired muscles burn |
+| fermentation | what yeast does without oxygen |
+# 1. Breathing is not respiration
+Two words that are mixed up all the time.
+
+| | Breathing | Respiration |
+| What? | air goes in and out | energy is set free from glucose |
+| Where? | nose, windpipe, lungs | in **every** cell |
+| Who? | animals with lungs, gills … | **all** living things, plants too |
+| Seen from outside? | yes, the chest moves | no |
+
+> Key idea: **Respiration** is the chemical process in every living cell that sets **energy** free from food.
+
+What do you need this energy for?
+- **moving**: muscles, heart
+- **keeping warm**
+- **growing** and repairing
+- **sending messages** along the nerves
+- **bringing things** into the cell against the slope
+[picture: resp-two-words | Breathing fetches the air. Respiration uses it in the cell. | Left a chest with arrows in and out, breathing; right a cell with a mitochondrion, glucose and oxygen in, energy out, respiration]
+> Think of: a shop. A lorry brings the goods to the door, and takes the empty boxes away. This is **breathing**. But the selling goes on inside at the counter. This is **respiration**. Without the lorry the shop would soon be empty. But the lorry is not the shop.
+
+> Stop and think: does a potato in a sack respire?
+Answer: Yes! It is alive. It slowly uses up its starch, takes in oxygen and gets a little warm. So after months it is shrivelled. It only does not **breathe**, for it has no lungs.
+[exercise]
+Q: Where does respiration take place?
+a) only in the lungs
+b) in every living cell
+c) only in the muscles
+A: b
+Why: Every cell needs energy.
+
+Q: What is respiration for?
+a) to set energy free
+b) to make food
+c) to cool the blood
+A: a
+Why: The energy is locked up in glucose.
+
+Q: Which of these respires?
+a) a stone
+b) a dead leaf
+c) a maize seed that is alive
+A: c
+Why: All living things do.
+[/exercise]
+# 2. The path of the air
+Breathe in through your nose, and go with it:
+1. **Nose:** hairs and slime catch dust; the air is warmed and made damp.
+2. **Windpipe (trachea):** a tube with rings of cartilage that keep it open. Tiny hairs (cilia) sweep dust upwards.
+3. **Two bronchi:** one into each lung.
+4. **Bronchioles:** they divide again and again, thinner and thinner, like the branches of a tree.
+5. **Alveoli:** at the ends hang 300 million tiny sacs, like grapes. Here the exchange takes place.
+[picture: resp-path | From the nose down to the smallest air sac. | A head and chest: nose, trachea, two bronchi, lungs, diaphragm; beside it an enlarged bunch of alveoli with blood vessels round it]
+## How does the air get in?
+The lungs have **no** muscles! Two helpers do the work: the **diaphragm** and the muscles between the **ribs**.
+
+| | Breathing in | Breathing out |
+| Diaphragm | pulls flat, **downwards** | goes up like a dome |
+| Ribs | up and out | down and in |
+| Room in the chest | larger | smaller |
+| Pressure inside | falls: air streams **in** | rises: air streams **out** |
+[picture: resp-breathing | Large room: air comes in. Small room: air goes out. | Left ribs up and out, diaphragm flat, arrow of air inwards; right ribs down, diaphragm like a dome, arrow of air outwards]
+Lay your hands on your ribs, and breathe deeply. Do you feel them?
+
+> Imagine: the bellows of a blacksmith. If you pull the handles apart, there is more room inside, and air streams in by itself. If you push them together, it blows out. Nobody has to stuff air in. Your chest is the bellows.
+
+> Stop and think: why is it better to breathe through the nose than through the mouth?
+Answer: The nose warms the air, makes it damp, and catches dust and germs. Through the mouth cold, dry and dirty air gets straight into the lungs.
+[exercise]
+Q: What does the diaphragm do when you breathe in?
+a) It gets flat and moves down
+b) It moves up like a dome
+c) It does not move
+A: a
+Why: So there is more room in the chest.
+
+Q: Which order is right?
+a) trachea, nose, alveoli, bronchi
+b) nose, bronchi, trachea, alveoli
+c) nose, trachea, bronchi, alveoli
+A: c
+Why: From the large pipe to the smallest sacs.
+
+Q: What are the rings of cartilage in the windpipe for?
+a) They make the voice
+b) They keep it open
+c) They warm the air
+A: b
+Why: Otherwise it would collapse when you breathe in.
+[/exercise]
+# 3. The exchange in the alveoli
+Round each sac there lies a net of hair-thin blood vessels. Between air and blood there is only a wall that is a thousand times thinner than a sheet of paper.
+
+- **Oxygen:** much in the air, little in the blood → it goes **into** the blood.
+- **Carbon dioxide:** much in the blood, little in the air → it goes **out**.
+
+Nobody pushes them. This is **diffusion**.
+[picture: resp-exchange | Oxygen goes in, carbon dioxide comes out. Each goes from much to little. | An alveolus with a thin wall and a blood vessel; oxygen arrows from the air into the blood, carbon dioxide arrows from the blood into the air; the blood is dark before and bright after]
+Why are the alveoli so good at this?
+| They are … | This helps because … |
+| very many | together they have the area of half a tennis court |
+| very **thin** | the way is short |
+| **moist** | gases dissolve, and go through more easily |
+| full of blood vessels | the blood takes the oxygen away at once |
+
+What goes in, and what comes out?
+| Gas | Breathed in | Breathed out |
+| oxygen | 21% | 16% |
+| carbon dioxide | 0.04% | 4% |
+| nitrogen | 78% | 78% |
+| water vapour | little | much |
+
+> Careful: We do **not** breathe out pure carbon dioxide. There is still 16% of oxygen in it. So one can save a person by breathing for them!
+
+> Think of: a bus station with 300 million doors. At each one stand passengers who want to get in, and others who want to get out. Because there are so many doors and every door is so thin and narrow, in one second everybody has changed places.
+
+## What makes the lungs ill
+- **Smoke from the kitchen fire** and **cigarettes:** tar sticks the cilia together, and the sacs burst. Cook outside, or with a chimney, and not with the baby on your back beside the fire.
+- **Tuberculosis:** bacteria eat holes. Whoever coughs for more than two weeks must be tested. It can be cured.
+- **Pneumonia:** the sacs fill with liquid. A small child that breathes fast must go to the clinic the same day.
+- **Asthma:** the bronchioles get narrow.
+
+> Stop and think: smoke makes many small sacs burst into a few large ones. Why does the person then get out of breath so quickly?
+Answer: The area has become much smaller. So less oxygen gets into the blood with each breath.
+[exercise]
+Q: By which process does oxygen get from the alveoli into the blood?
+a) pumping
+b) diffusion
+c) digestion
+A: b
+Why: From much to little.
+
+Q: How much oxygen is there in the air that we breathe out, in percent?
+A: 16
+Why: We use only about 5 of the 21.
+
+Q: Which gas do we breathe out as much of as we breathe in?
+a) oxygen
+b) carbon dioxide
+c) nitrogen
+A: c
+Why: The body does not use it: 78% both times.
+
+Q: What is good about alveoli having very thin walls?
+a) The gases have only a short way
+b) They are lighter
+c) They keep the dust away
+A: a
+Why: So the exchange is fast.
+[/exercise]
+# 4. The stove in the cell: with oxygen
+The blood brings glucose and oxygen to each cell. In the **mitochondria** they meet:
+= glucose + oxygen -> carbon dioxide + water + energy
+
+= C_6H_{12}O_6 + 6O_2 -> 6CO_2 + 6H_2O + energy
+
+This is **aerobic respiration**: with oxygen. It gives very much energy: one spoon of sugar is enough for half an hour of walking.
+
+Do you know this equation from somewhere? Turn it round: it is **photosynthesis**!
+[picture: resp-cycle | What the one gives off, the other needs. | A plant with sun: carbon dioxide and water become glucose and oxygen; a person: glucose and oxygen become carbon dioxide and water; arrows in a circle]
+| | Photosynthesis | Respiration |
+| Where | chloroplasts, only in green plants | mitochondria, in all living things |
+| When | only in light | **always** |
+| Energy | is stored | is set free |
+| Takes | CO_2 and water | glucose and oxygen |
+| Gives | glucose and oxygen | CO_2 and water |
+
+Cells that work much have many mitochondria: a muscle cell has thousands, and a skin cell only few.
+
+> Real life: Seeds breathe out water and warmth as well. If maize is put into the bag damp, it respires strongly, and gets warm and wetter. Mould loves this, and some mould makes the poison **aflatoxin**. So: dry it well until the grains click between your teeth, and store it airtight.
+
+> Imagine: a hundred banknotes in a safe. With the whole note you can buy nothing at the market; nobody can change it. Respiration is the changing booth: it turns the large note, glucose, into a lot of small change that every part of the cell can spend at once.
+
+> Stop and think: do plants respire only at night?
+Answer: No, **day and night**. By day one only does not notice it, for photosynthesis makes more oxygen than the plant uses.
+[exercise]
+Q: What are the products of respiration with oxygen?
+a) glucose and oxygen
+b) carbon dioxide, water and energy
+c) lactic acid and alcohol
+A: b
+Why: The reverse of photosynthesis.
+
+Q: In which part of the cell does it happen?
+a) in the nucleus
+b) in the cell wall
+c) in the mitochondria
+A: c
+Why: They are the power stations.
+
+Q: How many molecules of oxygen does one molecule of glucose need?
+A: 6
+Why: C_6H_{12}O_6 + 6O_2.
+
+Q: When do plants respire?
+a) day and night
+b) only by day
+c) never
+A: a
+Why: Every living cell always needs energy.
+[/exercise]
+# 5. Without oxygen: muscles and yeast
+You sprint for the minibus. Your legs need more energy than the lungs can bring oxygen for. So the muscle does it **without**:
+= glucose -> lactic acid + a little energy
+
+This is **anaerobic respiration**. It is fast, but it gives only about a **twentieth** of the energy. And the lactic acid makes the muscles burn and tire.
+
+Why do you go on panting when you have long been sitting in the bus? Now the lactic acid has to be cleared away, and this needs oxygen. You are paying back your **oxygen debt**.
+[picture: resp-run | Borrowed while running, paid back while panting. | A graph of oxygen needed against time: rest, run with a part marked "debt", then a slow fall marked "paying back"]
+## Yeast does it differently
+Yeast is a tiny fungus. Without oxygen it makes:
+= glucose -> alcohol (ethanol) + carbon dioxide + a little energy
+
+This is called **fermentation**. People have used it for thousands of years:
+- **Bread and mandasi:** the **carbon dioxide** makes bubbles, and the dough rises. In the heat the alcohol evaporates.
+- **Beer, thobwa left too long, wine:** here it is the **alcohol**.
+- **Fuel** from sugar cane, at Dwangwa.
+
+And bacteria make lactic acid out of milk sugar: chambiko!
+
+| | Aerobic | Anaerobic (muscle) | Anaerobic (yeast) |
+| Oxygen | yes | no | no |
+| Products | CO_2, water | lactic acid | ethanol, CO_2 |
+| Energy | very much | little | little |
+| How long | for hours | 1–2 minutes | as long as there is sugar |
+
+> Imagine: a shop that suddenly has to pay for goods, and the money is not there. The owner borrows quickly from a neighbour. Now it goes on at once. But afterwards it has to be paid back, and with interest. The neighbour is anaerobic respiration, and the panting after the race is the paying back.
+
+> Try it: why is the long-distance runner able to run for two hours, but the sprinter cannot keep up their speed for even two minutes?
+Answer: The long-distance runner runs so slowly that the lungs bring enough oxygen: **aerobic**. The sprinter runs on borrowed energy, **anaerobic**, and the lactic acid stops them.
+[exercise]
+Q: What makes muscles burn in a sprint?
+a) lactic acid
+b) alcohol
+c) oxygen
+A: a
+Why: It comes from respiration without oxygen.
+
+Q: What makes the dough rise?
+a) the alcohol
+b) the lactic acid
+c) the carbon dioxide from the yeast
+A: c
+Why: It makes bubbles that are caught in the dough.
+
+Q: What is the oxygen debt?
+a) money for the clinic
+b) the extra oxygen that is needed after hard work
+c) air that is left in the lungs
+A: b
+Why: With it the lactic acid is cleared away.
+[/exercise]
+# Practical: Yeast makes gas
+## What you want to find out
+How sugar and warmth change the speed at which yeast respires.
+## Keep safe
+Warm water, not boiling (40 °C: warm like a bath). Do **not** screw a top on the bottle: the gas must have room, so take a balloon. Nobody drinks the mixture.
+## What you need
+- three equal small bottles, three balloons
+- dry yeast (3 teaspoons), sugar
+- warm and cold water, a thread, a ruler
+
+**No laboratory?** All of it comes from the shop and the kitchen. In place of a balloon you can take a thin plastic bag and a rubber band.
+## What you do
+1. Put one teaspoon of yeast into each bottle.
+2. **Bottle A:** warm water and two spoons of sugar. **Bottle B:** warm water **without** sugar. **Bottle C:** **cold** water and two spoons of sugar. The same amount of water each time.
+3. Pull a balloon over each neck.
+4. Stand A and B in a bowl of warm water, and C in cold water.
+5. Every 10 minutes lay the thread once round the balloon, and measure its length.
+6. Do this for an hour.
+[picture: resp-practical | Sugar and warmth: only then does the balloon grow fast. | Three bottles with balloons: A large, B flat, C small; labels warm with sugar, warm without sugar, cold with sugar]
+## What you write down
+| Time (min) | A (cm) | B (cm) | C (cm) |
+| 0 | 0 | 0 | 0 |
+| 20 | 14 | 0 | 2 |
+| 40 | 24 | 1 | 4 |
+| 60 | 30 | 1 | 6 |
+## What it tells you
+- Yeast needs **sugar**: without it there is hardly any gas (A and B).
+- It works faster in **warmth** (A and C): enzymes do the work.
+- The gas is carbon dioxide. Lead it into limewater: it gets milky.
+## What can go wrong
+- Water too hot: the yeast dies, and nothing happens.
+- Old yeast.
+- The balloon leaks. Tie it with a thread.
+- Different amounts of water or yeast: then it is no fair comparison.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| Respiration = breathing | in every **cell**, sets energy free | two different things |
+| Plants do not respire | they do, **day and night** | they live |
+| We breathe out only CO_2 | only 4%; 16% is oxygen | look at the table |
+| The lungs pull air in | the **diaphragm and ribs** do | lungs have no muscles |
+| Respiration makes energy | it **sets it free** | energy is not made |
+| Yeast makes lactic acid | **alcohol and CO_2** | muscles make lactic acid |
+# Where you will meet it
+- **In sport:** training, panting, sore muscles.
+- **In the kitchen:** bread, beer, chambiko; smoke and chimneys.
+- **On the farm:** storing maize dry.
+- **Next:** the blood that carries the oxygen to the cells.
+# In short
+- Breathing brings air. Respiration sets energy free in every cell.
+- Nose → trachea → bronchi → bronchioles → alveoli.
+- In: diaphragm down, ribs up. Exchange by diffusion.
+- Aerobic: glucose + oxygen → carbon dioxide + water + much energy.
+- Anaerobic: muscle → lactic acid; yeast → alcohol + CO_2.
+- Oxygen debt: panting after the run.
+
+Now run on the spot for one minute, and explain to somebody while you pant what is happening in your legs.
+[end exercise]
+Q: Which living things respire?
+a) all of them
+b) only animals
+c) only people
+A: a
+Why: Every living cell needs energy.
+
+Q: Which muscle lies under the lungs?
+a) the heart
+b) the biceps
+c) the diaphragm
+A: c
+Why: It makes the chest larger and smaller.
+
+Q: What catches dust in the nose?
+a) alveoli
+b) hairs and slime
+c) cartilage
+A: b
+Why: So the air gets clean.
+
+Q: Where does oxygen pass into the blood?
+a) in the alveoli
+b) in the windpipe
+c) in the nose
+A: a
+Why: Their walls are very thin.
+
+Q: Which gas is there a hundred times more of in breathed-out air?
+a) oxygen
+b) nitrogen
+c) carbon dioxide
+A: c
+Why: 4% instead of 0.04%.
+
+Q: What is missing? Glucose + ___ → carbon dioxide + water + energy.
+A: oxygen
+Why: Aerobic means with oxygen.
+
+Q: Which cell has most mitochondria?
+a) a skin cell
+b) a muscle cell of the heart
+c) a hair
+A: b
+Why: The heart works day and night.
+
+Q: A learner breathes 16 times in a minute with half a litre each time. How many litres is this in a minute?
+A: 8
+Why: 16 × 0.5.
+
+Q: What does yeast make without oxygen?
+a) lactic acid and water
+b) oxygen and sugar
+c) alcohol and carbon dioxide
+A: c
+Why: This is fermentation.
+
+Q: Why does damp maize get warm in the bag?
+a) The seeds respire and give off heat
+b) The sun shines into it
+c) Maize is hot by nature
+A: a
+Why: Mould then finds it warm and damp.
+
+Q: Who should go to the clinic the same day?
+a) somebody who pants after a race
+b) a small child that breathes very fast and coughs
+c) somebody who yawns
+A: b
+Why: It could be pneumonia.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each.
+
+Q: Which sentence describes respiration?
+a) Air goes in and out of the chest
+b) Oxygen is made in the lungs
+c) Energy is set free from glucose in the cells
+A: c
+Why: The first one is breathing.
+
+Q: What sweeps dust up out of the windpipe?
+a) tiny hairs (cilia)
+b) red blood cells
+c) the diaphragm
+A: a
+Why: Tar from smoke sticks them together.
+
+Q: What happens to the ribs when you breathe out?
+a) They move up and outwards
+b) They move down and inwards
+c) They stand still
+A: b
+Why: The room gets smaller, and the air is pushed out.
+
+Q: Why does air stream into the lungs?
+a) The lungs suck with their muscles
+b) The heart pumps it in
+c) The chest gets larger and the pressure in it falls
+A: c
+Why: So the air from outside presses in.
+
+Q: About how many alveoli do two lungs have?
+a) 300 million
+b) 300
+c) 3 000
+A: a
+Why: So they have a huge area.
+
+Q: Breathed-in air has 21% oxygen and breathed-out air 16%. How many percent stay in the body?
+A: 5
+Why: 21 − 16.
+
+Q: A person takes 14 breaths in a minute. How many is this in an hour?
+A: 840
+Why: 14 × 60.
+
+Q: Which process is the reverse of aerobic respiration?
+a) photosynthesis
+b) digestion
+c) fermentation
+A: a
+Why: There energy is stored, here it is set free.
+
+Q: What is the same in the anaerobic respiration of muscles and of yeast?
+a) Both make alcohol
+b) Both need no oxygen and give little energy
+c) Both make lactic acid
+A: b
+Why: Their products are different.
+
+Q: Why do you go on breathing hard after a race?
+a) to cool the lungs
+b) because the lungs are empty
+c) to pay back the oxygen debt
+A: c
+Why: Lactic acid has to be cleared away.
+
+Q: What happens to yeast in boiling water?
+a) It dies
+b) It works faster
+c) It turns into sugar
+A: a
+Why: Its enzymes are destroyed.
+
+Q: Where does the alcohol go when bread is baked?
+a) It turns into sugar
+b) It evaporates in the heat
+c) It makes the crust hard
+A: b
+Why: So nobody gets drunk from bread.
+
+Q: How can a family protect their lungs when they cook?
+a) cook in the closed bedroom
+b) use damp wood
+c) cook outside or with a chimney
+A: c
+Why: Smoke destroys the cilia and the alveoli.
+
+Q: How does one prevent maize from getting mouldy in the store?
+a) store it damp
+b) dry it well and keep it airtight
+c) mix it with sugar
+A: b
+Why: Dry seeds hardly respire, and mould needs water.
+[/quiz]
+[assignment]
+Instructions: Write in full sentences, and draw with a pencil. Total: 45 marks.
+
+Q: Draw the path of the air from the nose to the alveoli and name at least six parts. [9]
+Paper: blank
+A: Nose, trachea, cartilage ring, bronchi, bronchioles, alveoli, lung, diaphragm, ribs: six rightly named (6). Clear drawing with the right connections (3).
+
+Q: Explain in steps what happens when you breathe in. Use these words: diaphragm, ribs, room, pressure, air. [6]
+A: The diaphragm pulls flat and moves down (1), ribs move up and out (1), there is more room in the chest (1), the pressure falls (1) below that outside (1), so air streams in (1).
+
+Q: Write the word equations for a) aerobic respiration, b) anaerobic respiration in muscles, c) fermentation by yeast. Compare how much energy they give. [10]
+A: a) Glucose + oxygen → carbon dioxide + water + energy (3). b) Glucose → lactic acid + energy (2). c) Glucose → ethanol + carbon dioxide + energy (3). Aerobic much more (1), about twenty times (1).
+
+Q: Count your breaths for one minute sitting and for one minute directly after running on the spot for two minutes. Then count each minute until it is as before. Do this **at home** with one other person. Make a table, draw a graph and explain it. [14]
+Paper: grid
+A: Table for two people (3). Graph with axes, units and points (4). Faster after running (1), for muscles need more oxygen (2). It falls slowly (1), for the oxygen debt is being paid back (2). Comparison of the two people (1).
+
+Q: Give three pieces of advice for a family so that their lungs stay healthy, with reasons. [6]
+A: Three right pieces of advice (3) with reasons (3), such as: cook outside, for smoke harms the alveoli; do not smoke; go to the test if somebody coughs for more than two weeks, for tuberculosis can be cured.
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 27 marks.
+
+Q: Germinating beans and boiled beans are put into two flasks wrapped in cloth, each with a thermometer:
+
+| Day | 0 | 1 | 2 | 3 |
+| Germinating beans (°C) | 22 | 24 | 28 | 31 |
+| Boiled beans (°C) | 22 | 22 | 22 | 23 |
+
+a) Which process makes the temperature rise? b) Why are boiled beans used in the second flask? c) Why is there a cloth round the flasks? d) On day 5 the boiled beans got warm as well. What could be the reason? e) Which gas is there much of in the first flask, and how do you test for it? [11]
+A: a) Respiration (1). b) Control (1): boiled beans are dead and do not respire (1), so they show that it is the living beans (1). c) It keeps the heat in (2). d) Bacteria or mould have settled on them and respire (2). e) Carbon dioxide (1), limewater (1) turns milky (1).
+
+Q: You are to find out whether breathed-out air has more carbon dioxide than ordinary air. Describe your experiment with limewater, and say how you make it fair. [8]
+A: Two equal glasses with the same amount of clear limewater (2). Blow through a straw into one (1), pump ordinary air through the other (1). Same time and the same speed (2). The breathed-out air makes it milky much sooner (1), so it has more carbon dioxide (1).
+
+Q: Describe how you measure how much air somebody can breathe out in one breath, with a large bottle, a bowl of water and a tube. [8]
+Paper: blank
+A: Fill the bottle with water (1), turn it over in the bowl (1) without air getting in (1). Push the tube into its neck (1). Breathe in deeply and blow through the tube (1). Mark the water level (1). Measure with a cup or cylinder how much water fits up to the mark (1). Repeat three times (1).
+[/practical questions]
