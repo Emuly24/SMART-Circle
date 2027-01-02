@@ -1,0 +1,553 @@
+Title: One bird sings, two birds sing: subject and verb agree
+Topic: Concord: subject-verb agreement
+Summary: The subject and its verb must fit together like a key and a lock. We learn to find the true subject, even when other words stand in between, and to be sure with everybody, each, both, either, news, trousers and the team.
+Objectives:
+- Find the subject of a sentence
+- Match verbs with one person and with several
+- Use is, are, was, were, has, have, do and does rightly
+- Not be deceived by words that stand in between
+- Use the right verb after everybody, each, both, either … or
+- Use the right verb with news, money, trousers and team
+===
+# Why this matters to you
+On the wall of a shop stands: *"Our goods **is** the best."* The customers smile. On a minibus: *"God **love** you."* A kind message, but a letter is missing. On a form to an office: *"My parents **has** died."* The sad message arrives, but the official also thinks, "The applicant is not careful."
+
+Nobody says anything to you about it. This is just what is unpleasant: people notice it, and keep quiet.
+
+Agreement is the mistake that examiners in Malawi find most often, in every form, year after year. And there is a comforting side to it: there is **one** rule, and about eight traps. Once you have seen the traps, you walk round them.
+[picture: conc-shop | One small word, and the customers smile. | A shop with the sign Our goods is the best, a person laughing with a hand before the mouth, and the word is crossed out with are above it]
+# Before we start
+## What is this topic about?
+> Imagine: two people who carry a long ladder together. One walks in front, the other behind. If the first one goes to the left, the other one must go to the left as well. If each walks as he likes, the ladder falls. In the sentence the **subject** walks in front and the **verb** behind. If the subject is *one*, the verb must be *one*. If the subject is *many*, the verb must be *many*.
+
+[picture: conc-ladder | Subject and verb carry one ladder. If one turns, the other must turn as well. | Two people carrying a ladder; the one in front is called subject, the one behind is called verb; below, the same two pulling in different directions and the ladder falls]
+*Concord* comes from a word that means "hearts together". First we make sure that we always find the subject. Then we go past the traps, one after the other.
+
+## What you need from before
+- Nouns: one or many, countable or uncountable.
+- The simple present: he, she, it + s.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| subject | who or what the sentence is about |
+| singular | one |
+| plural | more than one |
+| agree | fit together |
+| concord | another word for agreement |
+| phrase | a few words that belong together |
+| collective noun | a name for a group: team |
+# 1. The basic rule, and the strange -s
+**One** subject, **one** verb. **Many**, many.
+
+| One | Many |
+| The bird sing**s**. | The bird**s** sing. |
+| The girl **is** here. | The girls **are** here. |
+| He **was** ill. | They **were** ill. |
+| She **has** a pen. | They **have** a pen. |
+| It **does** not work. | They **do** not work. |
+
+Look at the first line. Do you see something strange? With the **noun** the -s means *many*. With the **verb** the -s means *one*! So in a simple sentence there is mostly just **one s**: either on the noun or on the verb.
+[picture: conc-one-s | There is one s to give away: to the verb or to the noun. | Left one bird with the sentence the bird sings, the s in red at the verb; right two birds with the birds sing, the s in red at the noun]
+> Imagine: the two share one blanket, the letter **s**. If the noun has it, the verb lies there without it: *birds sing*. If the verb has it, the noun has none: *bird sings*. Both with a blanket, "birds sings", or both without, "bird sing", is wrong.
+
+Let us go through it slowly with one sentence: *"The goat ___ (eat) the cabbages."*
+1. Who eats? *The goat.*
+2. One or many? One. There is no *s* on *goat*.
+3. So the *s* is still free, and the verb takes it: *eats*.
+4. *"The goat **eats** the cabbages."*
+
+Now more goats come: *"The goats ___ the cabbages."* Who eats? *The goats.* The *s* is on the noun already. So the verb goes without: *"The goats **eat** the cabbages."* (And soon there are no cabbages left.)
+
+This is only so in the **present**. In the past all verbs are the same for one and for many: *the goat ate, the goats ate*. Only *be* makes a difference there as well: *the goat **was**, the goats **were***. So in the past you have to be careful with one single verb. That is good news!
+
+(The old families have no s, and yet are many: *the children sing, the men work, people say.*)
+
+And *I* and *you*? They act like many: *I have, you have, I do, you do; you are, you were.* Only *be* has a form of its own for I: *I **am**, I **was***.
+
+> Stop and think: "My brothers works in Mzuzu." What is wrong?
+Answer: Two blankets. Brothers has the s already, so the verb is without: My brothers **work** in Mzuzu.
+[exercise]
+Q: Choose the right word: "The dogs ___ every night."
+a) barks
+b) bark
+c) barking
+A: b
+Why: The s is on dogs already.
+
+Q: Choose the right word: "The children ___ hungry."
+a) are
+b) is
+c) was
+A: a
+Why: Children are many, though there is no s.
+
+Q: Choose the right word: "You ___ very kind to us last year."
+a) was
+b) is
+c) were
+A: c
+Why: You always takes were.
+
+Q: Fill in the gap with the right form of "need": This plant ___ water.
+A: needs
+Why: One plant: the s goes to the verb.
+[/exercise]
+# 2. The trap in the middle
+This is the most frequent trap in the whole examination. Look:
+
+*"The box of mangoes ___ heavy."* Is or are?
+
+Your ear hears *mangoes*, right before the gap, and calls "are!" But what is heavy? **The box.** One box. *"The **box** of mangoes **is** heavy."*
+
+> Key idea: Ask, "**Who** or **what** …?" Put the words in between into brackets. Then read the sentence without them.
+
+- The **boys** (in the front row) **are** noisy.
+- The **colour** (of these dresses) **is** lovely.
+- My **mother**, (together with her sisters,) **is** coming.
+- One (of my friends) **has** a boat.
+- The **man** (who sells bananas) **lives** here.
+[picture: conc-brackets | Put the words in between into brackets, and the trap closes without you. | The sentence the box of mangoes is heavy, with of mangoes faded in brackets, and an arrow from box to is]
+> Think of: a mother at the market with five children round her. Somebody asks, "Who is buying?" The **mother**. The children are standing between you and her, and they are noisy, but they do not buy. Look over their heads to the mother!
+
+How do you recognise the words in between? They mostly begin with a small word: *of, in, from, with, on, at, who, which*. When you see one of these after the first noun, draw the first bracket before it. The second bracket goes directly before the verb. What is left is the skeleton of the sentence, and a skeleton does not lie.
+
+- The **women** (from the village near the lake) **are** singing.
+- The **price** (of the tickets for the buses) **has** gone up.
+- The **girl** (with the long plaits and the two small brothers) **comes** from Dedza.
+
+Phrases such as *together with, as well as, along with, like* **do not** add anybody. Only *and* does this:
+- My father **and** my uncle **are** farmers. (two)
+- My father, **as well as** my uncle, **is** a farmer. (the sentence is about my father)
+
+> Example: "The quality of the tools in the shops ___ (be) poor."
+1. What is poor? The **quality**.
+2. Brackets: The quality (of the tools in the shops) …
+3. One quality: "The quality of the tools in the shops **is** poor." ✓
+
+> Stop and think: "One of the windows (is / are) broken."
+Answer: How many windows are broken? **One**. One (of the windows) **is** broken.
+[exercise]
+Q: Choose the right word: "The keys to the office ___ lost."
+a) was
+b) is
+c) are
+A: c
+Why: What is lost? The keys: many.
+
+Q: Choose the right word: "A bunch of bananas ___ on the table."
+a) is
+b) are
+c) were
+A: a
+Why: One bunch (of bananas).
+
+Q: Choose the right word: "One of my teachers ___ in our village."
+a) live
+b) lives
+c) living
+A: b
+Why: One: the s goes to the verb.
+
+Q: Choose the right word: "The chief, together with his sons, ___ the visitors."
+a) greet
+b) greeting
+c) greets
+A: c
+Why: The sentence is about the chief. Together with adds nobody.
+
+Q: Choose the right word: "Fish and rice ___ my favourite foods."
+a) are
+b) is
+c) was
+A: a
+Why: And makes two of them: foods.
+[/exercise]
+# 3. Everybody, each, both: the counting words
+| Always **one** | Always **many** | It depends |
+| everybody, everyone, everything | both | some |
+| somebody, anybody, nobody | many | all |
+| each, every | few, a few | most |
+| one of … | several | a lot of, half of |
+| much, little | two, three … | none |
+
+- **Everybody is** happy. **Each** of the girls **has** a book. **Every** boy and every girl **needs** food.
+- **Both** boys **are** ill. **Several** goats **have** died.
+
+You may ask: "But when everybody is here, the room is full! How can this be one?" It is a good question. Grammar does not count heads. It looks at the **word**.
+
+*Everybody* sounds like a large crowd. But look at the word: every **body**: one body, and one more, and one more. Each is looked at **singly**.
+[picture: conc-every | Everybody: each one by itself. Both: two together. | Left a row of five people, each in a frame of its own, with everybody is; right two people in one frame with both are]
+**It depends:** look at the noun behind *of*. Can it be counted?
+- All of the **water is** gone. – All of the **cups are** gone.
+- Most of the **money was** lost. – Most of the **coins were** lost.
+- A lot of **people live** here. – A lot of **time is** lost.
+
+> Imagine: a class photo. If the photographer says *all the pupils*, he takes one picture with everybody on it: **many**. If he says *each pupil*, he takes a small photo of everyone for the identity card: **one** face each time.
+
+> Careful: *a number of* and *the number of* are not the same. "**A number of** pupils **are** absent" means several pupils. "**The number of** pupils **is** 400" speaks of one number.
+
+> Stop and think: "Everyone in the three villages (know / knows) the story."
+Answer: Brackets round *in the three villages*. Everyone = each one: **knows**.
+[exercise]
+Q: Choose the right word: "Nobody ___ to be ill."
+a) want
+b) wants
+c) are wanting
+A: b
+Why: Nobody counts as one.
+
+Q: Choose the right word: "Each of the answers ___ two marks."
+a) has
+b) have
+c) are having
+A: a
+Why: Each single answer.
+
+Q: Choose the right word: "Both my grandparents ___ still alive."
+a) is
+b) was
+c) are
+A: c
+Why: Both means two together.
+
+Q: Choose the right word: "Most of the sugar ___ already sold."
+a) is
+b) are
+c) were
+A: a
+Why: Sugar cannot be counted.
+
+Q: Choose the right word: "A lot of houses ___ damaged by the storm."
+a) was
+b) were
+c) is
+A: b
+Why: Houses can be counted: many.
+[/exercise]
+# 4. Either … or, neither … nor, there is
+**Either … or** and **neither … nor** give a choice. Not both, but one of them. So look at the **nearest** one:
+- Either Peter or **Joy is** going.
+- Either the teacher or the **pupils are** wrong.
+- Neither the boys nor the **girl has** eaten.
+[picture: conc-nearest | With or and nor the nearest one decides. | Two sentences with arrows: either the teacher or the pupils are; either the pupils or the teacher is; the arrow goes from the nearest noun to the verb]
+> Think of: two people who ring at a door. Who talks with the one who opens? The one who stands **nearest** to the door. The verb is the door.
+
+Why the nearest one? With *and* all of them carry the ladder together. With *or* only one of them does it in the end, and nobody knows yet which one. So the verb simply takes the hand of the one who stands beside it. If you are not happy with the sound, put the many at the end: "Neither the girl nor the **boys have** eaten" sounds softer than the other way round.
+
+**There is, there are.** Here the subject stands **behind** the verb! *There* is only an empty chair at the front. Look over your shoulder:
+- There **is** a **snake** in the kitchen.
+- There **are** two **snakes** in the kitchen.
+- There **is** no **water**.
+
+With questions, too, the subject stands later: *Where **are** my **shoes**? Where **is** my **shoe**?*
+
+In a list, *there is* mostly looks at the first thing: "There **is** a table and two chairs in the room."
+
+[picture: conc-there | There is an empty chair. The true subject sits behind the verb. | An empty chair with the word there, then the words are, then two snakes with an arrow from are to snakes]
+> Real life: A nurse phones: "There **is** two patients here." On the other side they understand, "one patient", and send one bed. On a bad line small words are all that is left. So they must be right.
+
+> Stop and think: "Here (come / comes) the buses!"
+Answer: Who comes? The **buses**: many. "Here **come** the buses!" And for one: "Here **comes** the bus!"
+[exercise]
+Q: Choose the right word: "There ___ many people at the funeral."
+a) was
+b) were
+c) is
+A: b
+Why: The subject behind it is many people.
+
+Q: Choose the right word: "Either my sisters or my mother ___ the key."
+a) have
+b) has
+c) are having
+A: b
+Why: The nearest one is my mother: one.
+
+Q: Choose the right word: "Neither the cook nor the waiters ___ paid."
+a) was
+b) is
+c) were
+A: c
+Why: The nearest ones are the waiters.
+
+Q: Choose the right word: "Where ___ the scissors?"
+a) are
+b) is
+c) was
+A: a
+Why: Scissors have two blades: many.
+[/exercise]
+# 5. Words that deceive you
+Some nouns look like many, and are one. Some look like one, and are many.
+
+| Look like many, but are **one** | Look like one, or a pair, but are **many** |
+| **news**: The news **is** good. | **people**: People **are** waiting. |
+| **mathematics, physics**: Physics **is** fun. | **police**: The police **are** coming. |
+| **measles, mumps**: Measles **is** dangerous. | **cattle**: The cattle **are** in the maize. |
+| **the United States, the Netherlands** | **trousers, scissors, glasses** |
+[picture: conc-disguise | They wear a mask. Look behind it. | Two figures with masks: the word news with a mask with s, behind it the number one; the word police without s, behind it three police officers]
+How can you remember which is which? Ask with *a* or with a number. Can you say "one news, two news"? No. Then there is no many, and it takes *is*. Can you say "three police"? Not quite, but you can say "three police **officers**", and you see them before you, running. So *are*. With *cattle* you see a whole herd with many legs: *are*.
+
+Write these words into your notebook in two columns, and add one more whenever you meet it. Soon the list is longer than mine.
+
+**Amounts** of money, time and distance count as **one** heap:
+- Five thousand kwacha **is** enough. Ten kilometres **is** far. Two weeks **is** a long time.
+
+**Team, family, class, government:** one group, so mostly one: *The team **is** winning. My family **lives** in Dowa.* If you think of the single people in it, you may also hear *are*. In the examination take *one*, and then stay with it.
+
+> Think of: a mask dance. Under the large mask with four legs there are two small dancers. Under the one with many faces there is only one. Do not believe the mask. Look at the feet!
+
+[picture: conc-steps | Five safe steps, every time. | Five steps of a staircase: find the verb, who or what, brackets, one or many, read aloud]
+## The safe way in the examination
+1. Find the verb or the gap.
+2. Ask: **who or what?**
+3. Put everything in between into brackets.
+4. One or many? (Think of the traps!)
+5. Read the short sentence aloud: subject and verb only.
+
+> Try it: "The news from my parents (is / are) that the cattle (has / have) been sold."
+Answer: The news (from my parents) **is** that the cattle **have** been sold. One mask of each kind.
+[exercise]
+Q: Choose the right word: "Mathematics ___ my best subject."
+a) are
+b) is
+c) were
+A: b
+Why: It has an s, but it is one subject.
+
+Q: Choose the right word: "The police ___ looking for a white lorry."
+a) is
+b) was
+c) are
+A: c
+Why: Police are always many.
+
+Q: Choose the right word: "Twenty kilometres ___ a long way to walk."
+a) is
+b) are
+c) were
+A: a
+Why: One distance.
+
+Q: Choose the right word: "My trousers ___ too short."
+a) is
+b) was
+c) are
+A: c
+Why: They have two legs.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| The bird sing | The bird **sings** | one: the s goes to the verb |
+| The box of mangoes are | The **box** … **is** | brackets! |
+| Everybody are | Everybody **is** | each one by itself |
+| One of my friends live | One … **lives** | how many? one |
+| The news are bad | The news **is** bad | a mask |
+| The police is here | The police **are** here | a mask |
+| There is two goats | There **are** two goats | look behind the verb |
+# Where you will meet it
+- **On signs, on buses and in newspapers:** go hunting for mistakes!
+- **In every composition:** this one thing often decides between two grades.
+- **In multiple choice papers:** nearly always with a trap in the middle.
+- **Later:** relative clauses ("the man who sell**s**") and the passive ("the goats **were** sold").
+# In short
+- One s for two: birds sing, a bird sings.
+- Ask: who or what? Brackets round the words in between.
+- Everybody, each, one of: one. Both, several, few: many.
+- All, most, a lot of: look at the noun behind it.
+- Or, nor: the nearest one. There is, there are: look behind.
+- News, maths, measles: one. People, police, cattle, trousers: many.
+
+Now look for three signs in your town or village, read them, and tell somebody whether subject and verb agree.
+[end exercise]
+Q: Choose the right word: "The women ___ water from the borehole."
+a) fetches
+b) fetch
+c) fetching
+A: b
+Why: Women are many.
+
+Q: Choose the right word: "Every pupil ___ a desk."
+a) has
+b) have
+c) are having
+A: a
+Why: Every: one by one.
+
+Q: Choose the right word: "The leaves of the tree ___ yellow."
+a) is
+b) was
+c) are
+A: c
+Why: What is yellow? The leaves.
+
+Q: Choose the right word: "Mary and her brother ___ English well."
+a) speaks
+b) speak
+c) speaking
+A: b
+Why: And makes two.
+
+Q: Choose the right word: "Mary, as well as her brother, ___ English well."
+a) speaks
+b) speak
+c) speaking
+A: a
+Why: The sentence is about Mary.
+
+Q: Choose the right word: "There ___ some milk in the cup."
+a) are
+b) were
+c) is
+A: c
+Why: Milk is uncountable.
+
+Q: Choose the right word: "The cattle ___ sold last month."
+a) was
+b) were
+c) is
+A: b
+Why: Cattle are always many.
+
+Q: Choose the right word: "A number of houses ___ no toilets."
+a) have
+b) has
+c) is having
+A: a
+Why: A number of means several.
+
+Q: Choose the right word: "The number of houses ___ 120."
+a) are
+b) were
+c) is
+A: c
+Why: The number is one number.
+
+Q: Fill in the gap with "do" or "does": ___ your parents live here?
+A: Do
+Why: Parents are many.
+
+Q: Fill in the gap with "was" or "were": Neither the twins nor their cousin ___ at school.
+A: was
+Why: The nearest one is the cousin.
+[/exercise]
+[quiz]
+Instructions: 15 questions, 1 mark each. Use the five safe steps.
+
+Q: Which sentence is right?
+a) The goats eats the maize
+b) The goat eat the maize
+c) The goat eats the maize
+A: c
+Why: One goat, and the s is on the verb.
+
+Q: Choose the right word: "The price of eggs ___ gone up."
+a) has
+b) have
+c) are
+A: a
+Why: What has gone up? The price.
+
+Q: Choose the right word: "My friends from Kasungu ___ tobacco."
+a) grows
+b) grow
+c) growing
+A: b
+Why: Brackets round from Kasungu. Friends are many.
+
+Q: Choose the right word: "Somebody ___ my pen."
+a) have taken
+b) were taking
+c) has taken
+A: c
+Why: Somebody is one.
+
+Q: Choose the right word: "Several windows ___ broken."
+a) were
+b) was
+c) is
+A: a
+Why: Several is always many.
+
+Q: Choose the right word: "All the work ___ finished."
+a) are
+b) is
+c) were
+A: b
+Why: Work is uncountable.
+
+Q: Choose the right word: "All the exercises ___ finished."
+a) are
+b) is
+c) was
+A: a
+Why: Exercises can be counted.
+
+Q: Choose the right word: "Either the twins or Ben ___ lying."
+a) are
+b) were
+c) is
+A: c
+Why: Ben stands nearest to the verb.
+
+Q: Choose the right word: "Measles ___ a dangerous disease."
+a) are
+b) is
+c) have
+A: b
+Why: One disease, in spite of its s.
+
+Q: Choose the right word: "My glasses ___ on the shelf."
+a) are
+b) is
+c) was
+A: a
+Why: Two lenses: many.
+
+Q: Choose the right word: "Two hundred kwacha ___ not enough for the bus."
+a) are
+b) is
+c) have
+A: b
+Why: One amount.
+
+Q: Fill in the gap with "is" or "are": There ___ a letter and two parcels for you.
+A: is
+Why: The first thing in the list is one letter.
+
+Q: Fill in the gap with "has" or "have": One of the tyres ___ burst.
+A: has
+Why: Only one of them.
+
+Q: Fill in the gap with "don't" or "doesn't": The machine ___ work.
+A: doesn't
+Why: One machine.
+
+Q: What is the subject in "The smell of the burning beans filled the house"?
+a) the beans
+b) the house
+c) the smell
+A: c
+Why: What filled the house? The smell.
+[/quiz]
+[assignment]
+Instructions: Underline the subject of each sentence you write. Total: 40 marks.
+
+Q: Copy the sentences, put brackets round the words in between, and choose the right verb: a) The teacher of the small children (is / are) ill. b) The roads in our district (has / have) many holes. c) The woman who sells tomatoes (know / knows) everybody. d) A bag of onions (cost / costs) much. [8]
+A: a) (of the small children) is. b) (in our district) have. c) (who sells tomatoes) knows. d) (of onions) costs. One mark for the brackets and one for the verb each time.
+
+Q: Write in the plural: a) The boy has a goat. b) This child is clever. c) The man was tired. d) She does not know the answer. [4]
+A: a) The boys have goats. b) These children are clever. c) The men were tired. d) They do not know the answers. One mark for each.
+
+Q: Explain in your own words, with an example each, why one says: a) everybody is, b) the news is, c) the police are. [6]
+A: a) Each one is counted by itself (1), example (1). b) News is uncountable and one in spite of the s (1), example (1). c) Police means several officers (1), example (1).
+
+Q: Correct at least ten mistakes: "My family live in Ntcheu. There is six of us. My father and my mother works on the farm. Everybody help. One of my brothers are a tailor. His trousers is famous! The news about him have reached Lilongwe. Each of us have a dream. Neither my sister nor I are lazy. People says we is lucky." [10]
+A: lives, are six, work, helps, is a tailor, are famous, has reached, has a dream, am lazy, say / are lucky. One mark for each, up to 10.
+
+Q: Describe a busy day **at home** or at the market of your village in about ten sentences in the present. Use there is, there are, everybody, each, both and people. [12]
+A: At least ten full sentences that belong together (4). The six expressions, each with the right verb (6). All other verbs agree (2).
+[/assignment]

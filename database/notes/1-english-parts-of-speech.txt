@@ -289,6 +289,8 @@ Many words have brothers and sisters. They look alike, but each has its own job:
 | care | care | careful | carefully |
 | strength | strengthen | strong | strongly |
 
+> Imagine: a family in which every child has learnt another trade. You see at once that they belong together, because they all have the same nose. But one is a builder, one a nurse, one a driver. *Care, careful, carefully* have the same nose too. When you need something built, call the builder, and not their sister.
+
 Look at the **tails** of the words. They often tell the job:
 - *-ness, -tion, -ment, -ity*: mostly nouns (*kindness, education, payment, ability*)
 - *-ful, -ous, -less, -able*: mostly adjectives (*helpful, famous, careless, washable*)
@@ -433,3 +435,110 @@ c) yesterday
 A: a
 Why: It joins two parts of a sentence.
 [/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Always ask the word what it is doing in this sentence.
+
+Q: Which word is the noun in "Honesty pays"?
+a) honesty
+b) pays
+c) both words
+A: a
+Why: It is the name of an idea. Pays is the verb: yesterday it paid.
+
+Q: What part of speech is "them" in "I called them"?
+a) a noun
+b) a verb
+c) a pronoun
+A: c
+Why: It stands for the names of people.
+
+Q: Which word is the verb in "My uncle seems tired today"?
+a) tired
+b) seems
+c) today
+A: b
+Why: A being verb. Yesterday he seemed tired.
+
+Q: Choose the right word: "The choir sang ___."
+a) beautiful
+b) beautifully
+c) beauty
+A: b
+Why: How did they sing? An adverb.
+
+Q: Choose the right word: "This mango smells ___."
+a) sweet
+b) sweetly
+c) sweetness
+A: a
+Why: After smell we use the adjective. It paints the mango.
+
+Q: Fill in the gap. My birthday is ___ 6 July.
+A: on
+Why: On for days and dates.
+
+Q: Fill in the gap. My birthday is ___ July.
+A: in
+Why: In for months.
+
+Q: Which word is the conjunction in "Wait here until I return"?
+a) here
+b) until
+c) return
+A: b
+Why: It hooks the two parts together.
+
+Q: In "Hand me the hammer", what is "hand"?
+a) a noun
+b) an adjective
+c) a verb
+A: c
+Why: It tells somebody what to do.
+
+Q: In "a stone bridge", what job does "stone" do?
+a) It paints the noun bridge, like an adjective
+b) It is the verb
+c) It joins two words
+A: a
+Why: What kind of bridge? One of stone.
+
+Q: Which word belongs to the same family as "strong" and is a noun?
+a) strongly
+b) strengthen
+c) strength
+A: c
+Why: You can say "the strength of an ox".
+
+Q: Which sentence uses only one hook, as it should?
+a) Although he was ill, he came
+b) Although he was ill, but he came
+c) Because he was ill, so he stayed
+A: a
+Why: One conjunction is enough for two parts.
+
+Q: How many adjectives are there in "The tired old man carried three heavy bags home"?
+A: 4
+Why: Tired, old, three, heavy.
+
+Q: Write the adverb of "easy": She solved the puzzle ___.
+A: easily
+Why: The y becomes i, and then -ly.
+[/quiz]
+[assignment]
+Instructions: Write neatly, and check every sentence once more. Total: 40 marks.
+
+Q: Copy this sentence and write the part of speech above every word: "Wow! She quickly climbed the tall tree and waved happily." [10]
+A: Wow: interjection (1). She: pronoun (1). Quickly: adverb (1). Climbed: verb (1). The: goes with a noun (article or adjective) (1). Tall: adjective (1). Tree: noun (1). And: conjunction (1). Waved: verb (1). Happily: adverb (1).
+
+Q: Write two sentences for each of these words, with a different job each time: light, play, water. Name the job. [6]
+A: One mark for each right sentence with the right job, for example: Switch on the light (noun). Light the lamp (verb).
+
+Q: Make a table with the word families of danger, help and quick. Find at least four words in each of two families, and name the part of speech of each word. [6]
+A: For example danger (noun), endanger (verb), dangerous (adjective), dangerously (adverb); help (noun and verb), helpful (adjective), helpfully (adverb), helpless (adjective); quick, quickly, quicken, quickness. Half a mark for each right word and half for its right job, up to 6.
+
+Q: Correct this message, and explain two of your corrections: "Dear sir, i am a hardly worker and i can speak english good. I can start in monday." [6]
+A: Dear Sir, I am a hard worker and I can speak English well. I can start on Monday. Capitals (1), hard (1), well (1), on (1). Two right explanations (2).
+
+Q: Look around **your home** in the evening, and write a description of six to eight sentences. Use at least four adjectives, three adverbs and three prepositions, and underline them with the words Adj, Adv, Prep. [12]
+A: Clear description with full sentences (4). Four adjectives painting nouns (4). Three adverbs, rightly used (2). Three prepositions (2). Take off marks for missing capitals and full stops.
+[/assignment]

@@ -1,0 +1,546 @@
+Title: Telling, asking, ordering, shouting: the types of sentence
+Topic: Sentence types
+Summary: With four kinds of sentence you can do everything: tell, ask, ask for something, and cry out. We build them from the same bricks, turn one into another, learn to be polite, and join short sentences to longer ones.
+Objectives:
+- Say what makes a complete sentence
+- Recognise statements, questions, commands and exclamations
+- Turn statements into questions and into negatives
+- Ask with question words, and use question tags
+- Make polite requests out of commands
+- Join simple sentences to compound and complex ones
+===
+# Why this matters to you
+Say these four aloud:
+- *You are leaving.*
+- *Are you leaving?*
+- *Leave!*
+- *What a pity that you are leaving!*
+
+It is four times about the same thing, but how different they feel! The first tells. The second wants to know. The third throws somebody out. The fourth nearly weeps.
+
+Who knows only one kind of sentence is like a carpenter who has only a hammer. With a hammer you can do a lot, but you cannot saw with it. In an interview you have to answer and **ask**. In a shop you have to ask for something, and not command. "Give me water!" and "Could I have some water, please?" bring the same water. But only the second one brings a smile with it.
+[picture: sent-four | The same thing, said in four ways. | Four faces with speech bubbles: you are leaving; are you leaving?; leave!; what a pity!]
+# Before we start
+## What is this topic about?
+> Imagine: a box of building bricks. In it there are a few kinds: a *who* brick, a *does* brick, a *what* brick, a *where* brick. If you put them in the usual order, you have a statement. If you change the places of two bricks, it is a question. If you leave out the first brick, it is a command. You need no new bricks. You only need to know **how they are put together**.
+
+First we make sure that a sentence is complete at all. Then we build the four kinds. Then we learn to say no, and to say please. At the end we build bigger houses from small ones.
+
+## What you need from before
+- Subject and verb: who does what?
+- Do, does, did with a bare verb.
+- The signs . ? !
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| statement | tells something |
+| question | asks something |
+| command | tells somebody to do something |
+| exclamation | shows strong feeling |
+| negative | says that something is not so |
+| request | a polite command |
+| clause | a part with its own subject and verb |
+| question tag | the little question at the end: isn't it? |
+# 1. When is a sentence complete?
+*"The old man under the tree"* – what about him? You wait for more. It is no sentence, only a piece. *"The old man under the tree **is sleeping**."* Ah! Now you can breathe.
+
+> Key idea: A complete sentence needs a **subject** (who or what?) and a **verb** (does or is what?), and it must be able to **stand alone**.
+
+The bricks stand in a fixed order:
+| Who? | does | what? | where? | when? |
+| My aunt | sells | fish | at the market | on Saturdays. |
+| We | saw | a hippo | in the river | yesterday. |
+| Birds | sing. | | | |
+
+Only the first two are always needed. The others come if you want to tell more. **Place before time**: *at the market on Saturdays*.
+[picture: sent-bricks | Who, does, what, where, when: the bricks in their order. | Five coloured bricks in a row: My aunt, sells, fish, at the market, on Saturdays; the first two are marked as always needed]
+Let us test one slowly: *"My little sister in the blue dress with the white flowers."* It is long, and it has many words. But length is not what counts. First wheel: who? *My little sister*. Good. Second wheel: what does she do, or what is she? We look, and find nothing. So it is only a piece. We give it a verb: *"My little sister in the blue dress with the white flowers **is dancing**."* And now look at this one: *"Run!"* One single word, and it is complete. You will see in a moment why.
+
+> Careful: Pieces that begin with *when, because, if, although* cannot stand alone: ✗ *"Because it was raining."* Well, what happened then? ✓ *"Because it was raining, we stayed at home."*
+
+> Think of: a bicycle. Two wheels it must have: subject and verb. Lamp, bell and carrier are fine to have, but it also travels without them. And with one wheel it falls over.
+
+> Stop and think: which are complete? a) The teacher of our class. b) She laughed. c) When I came home.
+Answer: Only b). In a) there is no verb. c) has a subject and a verb, but it is waiting for more.
+[exercise]
+Q: Which one is a complete sentence?
+a) In the early morning
+b) The dog barked
+c) Because of the rain
+A: b
+Why: It has a subject and a verb and can stand alone.
+
+Q: What is missing in "My new bicycle from Lilongwe"?
+a) a verb
+b) a noun
+c) an adjective
+A: a
+Why: What about the bicycle?
+
+Q: Which order is right?
+a) We yesterday at the river swam
+b) Swam we at the river yesterday
+c) We swam at the river yesterday
+A: c
+Why: Who, does, where, when.
+[/exercise]
+# 2. Four kinds, four jobs
+| Kind | Job | How it is built | Sign | Example |
+| **statement** | tells | who + does | . | The shop is open. |
+| **question** | asks | helper + who + does | ? | Is the shop open? |
+| **command** | orders, asks for | does (without who) | . or ! | Open the shop. |
+| **exclamation** | shows feeling | What …! How …! | ! | What a large shop! |
+[picture: sent-jobs | Four workers, four jobs. | Four people: one with an open book who tells, one with a question mark, one who points, one with raised arms who cries out]
+**Commands.** Where is the subject? It is hidden! When I say *"Close the door"*, I mean **you**. Everybody knows it, so one leaves it out. For *not* take *don't*: *Don't touch that wire!* And for *all of us* take *let's*: *Let's go!*
+
+**Exclamations.** Two patterns:
+- ***What*** + noun: *What **a fish**! What **a day**! What beautiful **flowers**!*
+- ***How*** + adjective or adverb: *How **tall** you are! How **quickly** he runs!*
+
+> Careful: "How old are you**?**" asks. "How old you are**!**" is astonished. Look at the places of *are* and *you*: they have changed over.
+
+> Example: What kind of sentence is this? "Put the pot on the fire."
+1. Does it tell something? No.
+2. Does it ask? No.
+3. Does it tell somebody to do something? Yes, and the subject *you* is hidden.
+4. So it is a **command**, though it ends quietly with a full stop.
+
+> Imagine: a family at breakfast. Father tells: "The bus leaves at seven." Mother asks: "Have you packed your books?" Big sister orders: "Tie your shoes!" The baby, if it could speak, would cry: "What lovely porridge!" In three minutes you hear all four. Listen tomorrow!
+
+> Stop and think: which kind? a) How hot it is today! b) How hot is it today?
+Answer: a) an exclamation: somebody is sweating and groaning. b) a question: somebody wants to know the temperature.
+[exercise]
+Q: What kind of sentence is "Wash your hands before you eat"?
+a) a question
+b) a statement
+c) a command
+A: c
+Why: It tells somebody what to do, and you is hidden.
+
+Q: What kind of sentence is "What a loud noise that was"?
+a) an exclamation
+b) a question
+c) a command
+A: a
+Why: What + noun, and strong feeling.
+
+Q: What is the hidden subject of "Sit down"?
+a) I
+b) you
+c) they
+A: b
+Why: The person one speaks to.
+
+Q: Complete with "What" or "How": ___ brave she is!
+A: How
+Why: Before an adjective stands how.
+[/exercise]
+# 3. From telling to asking
+## Questions for yes or no
+**With a helper** (*am, is, are, was, were, can, will, have, must*): let the first two change places.
+- **She is** ill. → **Is she** ill?
+- **They can** swim. → **Can they** swim?
+
+**Without a helper:** call *do, does* or *did*.
+- You **like** tea. → **Do** you **like** tea?
+- He **sells** eggs. → **Does** he **sell** eggs?
+- They **went**. → **Did** they **go**?
+[picture: sent-swap | With a helper two change places. Without one, do comes to help. | Two rows: She is ill turns to Is she ill? with crossing arrows; He sells eggs turns to Does he sell eggs? with a new brick Does in front]
+## Questions with a question word
+Put the question word at the front, and the rest as before:
+| Word | Asks for | Example |
+| **who** | a person | Who is that? |
+| **what** | a thing | What did you buy? |
+| **where** | a place | Where do you live? |
+| **when** | a time | When does it start? |
+| **why** | a reason | Why are they laughing? |
+| **how** | the way | How did you do it? |
+| **how many, how much** | a number, an amount | How many goats have you got? |
+| **whose, which** | the owner, a choice | Whose shoes are these? |
+
+[picture: sent-keys | Small keys open the door a crack. Large keys open it wide. | A small key with the words Did you? Yes, and a door a little open; a large key with What? How? Why? and a door wide open]
+> Example: The answer is "They went **to Salima**." What is the question?
+1. What do I want to know? A place: **Where**.
+2. *went* has no helper, and it is the past: **did**.
+3. Then who: **they**. Then the bare verb: **go**.
+4. "**Where did they go?**" ✓
+
+If *who* or *what* is itself the subject, you need no *do*: *Who **broke** the cup? What **happened**?*
+
+> Think of: a good question as a key. *Did you have a good day?* opens the door a crack: "Yes." *What did you do today?* opens it wide. When you want to get to know somebody, take the large keys: *what, how, why*.
+
+> Stop and think: ask for the words in bold: "The bus leaves **at six**."
+Answer: **When does** the bus **leave**? (Or: What time …) The *s* has jumped to *does*.
+[exercise]
+Q: What is the question for "He can cook"?
+a) Does he can cook?
+b) Can he cook?
+c) Can he cooks?
+A: b
+Why: Can is a helper. The two change places.
+
+Q: What is the question for "She reads the newspaper"?
+a) Reads she the newspaper?
+b) Does she reads the newspaper?
+c) Does she read the newspaper?
+A: c
+Why: Does takes the s.
+
+Q: Complete with one question word: ___ did you come so late? Because the bus broke down.
+A: Why
+Why: The answer gives a reason.
+
+Q: Which question is right?
+a) Who did break the window?
+b) Who broke the window?
+c) Who did broke the window?
+A: b
+Why: Who is the subject. No did is needed.
+[/exercise]
+# 4. Saying no, and saying please
+## Negative
+Put **not** behind the helper. If there is none, call *do, does, did*.
+- She **is not** (isn't) at home. – I **cannot** (can't) hear you.
+- He smokes. → He **does not smoke**. – We saw it. → We **did not see** it.
+
+**One no is enough.** Not "I don't know nothing", but "I **don't** know **anything**" or "I know **nothing**."
+
+## Polite requests
+Every command can be wrapped up nicely:
+| Sharp | Polite | Very polite |
+| Give me the pen! | Please give me the pen. | **Could you** give me the pen, **please**? |
+| Help me! | Please help me. | **Would you mind** helping me? |
+| Be quiet! | Please be quiet. | **May I ask** you to be quiet? |
+[picture: sent-polite | The same wish, three kinds of wrapping. | Three boxes: a bare stone with Give me the pen!, a parcel with Please, and a parcel with a ribbon Could you, please?]
+> Imagine: a present. You can throw it at somebody, or you can wrap it up and hand it over with both hands. What is in it is the same. But nobody thanks you for a present that hits them on the head.
+
+When is the sharp one right? In danger: *"Stop! Get out! Run!"* If a snake lies on the path, nobody says, "Would you mind standing still?"
+
+## Question tags: a small hook at the end
+We often hang a little question on a statement to hear *yes*:
+- You **are** tired, **aren't you**? – She **can't** swim, **can she**?
+
+The rule is a seesaw: **plus** in front, **minus** behind. Minus in front, plus behind. The helper is the same, and the person becomes a pronoun.
+- Mary **lives** here, **doesn't she**? (no helper, so *does* comes)
+- They **didn't** call, **did they**?
+[picture: sent-seesaw | Plus in front, minus behind. Minus in front, plus behind. | A seesaw with you are tired and a plus on one side and aren't you? and a minus on the other]
+Let us make one in four small steps: *"Your brother can drive."*
+1. Where is the helper? *can*.
+2. Plus or minus in front? There is no *not*: plus. So the tag is minus: *can't*.
+3. Who? *Your brother*, so *he*.
+4. Together: *"Your brother can drive, **can't he**?"*
+
+If your voice goes **down** at the end, you are nearly sure and only want to hear *yes*. If it goes **up**, you really want to know.
+
+> Careful: In Malawi one often hears "isn't it?" behind everything: "You are going, isn't it?" In standard English the tag goes with the sentence: "You are going, **aren't you**?"
+
+> Stop and think: hang the hook on: "Peter has finished, ___?" "You don't eat pork, ___?"
+Answer: Peter has finished, **hasn't he**? You don't eat pork, **do you**?
+[exercise]
+Q: What is the negative of "He plays the drum"?
+a) He doesn't play the drum
+b) He doesn't plays the drum
+c) He not plays the drum
+A: a
+Why: Does takes the s.
+
+Q: Which one is the most polite?
+a) Move your bag
+b) Please move your bag
+c) Could you move your bag, please?
+A: c
+Why: It asks, and leaves the other person a choice.
+
+Q: Choose the right tag: "She is your sister, ___"
+a) isn't it?
+b) isn't she?
+c) is she?
+A: b
+Why: Plus in front, minus behind, and she for the sister.
+
+Q: Choose the right tag: "You didn't see him, ___"
+a) didn't you?
+b) do you?
+c) did you?
+A: c
+Why: Minus in front, plus behind, with the same helper.
+[/exercise]
+# 5. Building bigger: simple, compound, complex
+**Simple:** one subject and verb group. *The rain stopped.*
+
+**Compound:** two equal sentences with a hook between them. The hooks are *and, but, or, so*.
+*The rain stopped**, and** we went outside.* Each half could stand alone. They are like **two friends** hand in hand.
+
+**Complex:** one main part and one that cannot stand alone. The hooks are *because, when, if, although, after, before, who, which*.
+*We went outside **when** the rain stopped.* They are like a **mother with a baby on her back**. The mother can walk alone. The baby cannot.
+[picture: sent-build | One alone, two friends, a mother with a baby. | Three pictures: one person walking; two people hand in hand with and between them; a mother with a baby on her back with the word when]
+> Example: Join: "He was ill. He went to school."
+1. How do they fit together? The second one is a surprise.
+2. Hook for a surprise: *but* or *although*.
+3. "He was ill, **but** he went to school." (compound) Or: "**Although** he was ill, he went to school." (complex)
+4. Only **one** hook! Not "Although … but".
+
+[picture: sent-hooks | Choose the hook by what you want to show. | Five hooks with the words and: more; but: contrast; so: result; because: reason; when: time]
+| You want to show | Hook |
+| something more | and |
+| a contrast | but, although |
+| a choice | or |
+| a reason | because, as |
+| a result | so |
+| a time | when, before, after, while, until |
+| a condition | if, unless |
+
+Why is this worth it? Listen: *"I got up. I washed. I ate. I went to school."* It hammers like rain on iron sheets. And now: *"**After** I had washed, I ate **and** went to school."* It flows. But not all of them long, either! A good text **mixes**: long, long, short. The short one hits.
+
+> Real life: A reporter writes: "For three days the people on the roof had waited, while the water rose and nobody knew whether help would come. Then they heard the boat." First the long sentence, and you wait with them. Then the short one, and you jump up with them.
+
+> Try it: join these two with a hook of reason, and then with a hook of result: "The road was flooded. The bus did not come."
+Answer: The bus did not come **because** the road was flooded. – The road was flooded, **so** the bus did not come. The same thing, seen from two sides.
+[exercise]
+Q: "I called, but nobody answered." What kind of sentence is this?
+a) simple
+b) compound
+c) complex
+A: b
+Why: Two equal halves with the hook but.
+
+Q: "We will eat when father comes." Which part cannot stand alone?
+a) we will eat
+b) when father comes
+c) both can
+A: b
+Why: The baby on the back.
+
+Q: Choose the right hook: "Take an umbrella, ___ you will get wet."
+a) or
+b) because
+c) although
+A: a
+Why: A choice: the one or the other.
+
+Q: Which sentence is right?
+a) Although she was tired, but she sang
+b) Although she was tired she, sang
+c) Although she was tired, she sang
+A: c
+Why: One hook is enough, and the comma stands after the opening part.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| Because I was late. | Because I was late, **I ran**. | it cannot stand alone |
+| You are coming? | **Are you** coming? | change places |
+| Where you live? | Where **do** you live? | the helper is missing |
+| He doesn't goes | He doesn't **go** | does has the s |
+| I don't know nothing | I don't know **anything** | one no is enough |
+| You are ill, isn't it? | You are ill, **aren't you**? | same helper, same person |
+| Although … but … | **one** hook | two hooks are too many |
+# Where you will meet it
+- **In talks:** good questions are the beginning of every friendship, and of every interview.
+- **On signs:** *Keep out. Do not touch. Push.* Nearly all of them are commands.
+- **In recipes and experiments:** *Heat the water. Add the salt.*
+- **Later:** conditionals, relative clauses, reported speech: all of them are complex sentences.
+# In short
+- Complete: subject + verb, and it can stand alone.
+- Statement . – question ? – command . or ! – exclamation !
+- Question: change places, or call do, does, did.
+- Not goes behind the helper. One no is enough.
+- Wrap it up: please, could you, would you mind.
+- Tag: plus – minus, minus – plus.
+- Compound: two friends. Complex: a mother with a baby.
+
+Now ask somebody at home five questions that cannot be answered with yes or no. You will be surprised by what you hear.
+[end exercise]
+Q: What kind of sentence is "The harvest was good this year"?
+a) a statement
+b) a question
+c) an exclamation
+A: a
+Why: It tells something.
+
+Q: Which one is only a piece and no sentence?
+a) Nobody came
+b) Running down the hill
+c) It hurts
+A: b
+Why: Who is running? And what about them?
+
+Q: Turn round: "They are ready." Which question is right?
+a) They are ready?
+b) Do they are ready?
+c) Are they ready?
+A: c
+Why: The two change places.
+
+Q: Complete with one word: ___ you see the match yesterday?
+A: Did
+Why: The past, and see is bare.
+
+Q: Complete with one question word: ___ shoes are these? They are Ruth's.
+A: Whose
+Why: The answer gives the owner.
+
+Q: Complete with "What" or "How": ___ a clever girl!
+A: What
+Why: Before a noun stands what.
+
+Q: What is the negative of "Run!"?
+a) Not run!
+b) Don't run!
+c) Doesn't run!
+A: b
+Why: Commands take don't.
+
+Q: Choose the right tag: "Your parents live in Dedza, ___"
+a) don't they?
+b) isn't it?
+c) aren't they?
+A: a
+Why: There is no helper in live, so do comes.
+
+Q: Which one is complex?
+a) I sing and you dance
+b) She smiled
+c) She smiled because she had won
+A: c
+Why: Because she had won cannot stand alone.
+
+Q: Choose the right hook: "He studied hard, ___ he passed."
+a) but
+b) so
+c) or
+A: b
+Why: A result.
+
+Q: Which sentence says that you have no money?
+a) I don't have any money
+b) I don't have no money
+c) I have any money
+A: a
+Why: One no is enough.
+[/exercise]
+[quiz]
+Instructions: 15 questions, 1 mark each. Think of the bricks.
+
+Q: Which two bricks does every complete sentence need?
+a) where and when
+b) subject and verb
+c) adjective and noun
+A: b
+Why: The two wheels of the bicycle.
+
+Q: What kind of sentence is "Do not feed the animals"?
+a) a command
+b) a question
+c) an exclamation
+A: a
+Why: It tells people what they must not do.
+
+Q: What kind of sentence is "How kind you are"?
+a) a question
+b) a statement
+c) an exclamation
+A: c
+Why: A question would be: How kind are you?
+
+Q: Which sentence puts place and time in the usual order?
+a) We met last week at the clinic
+b) We met at the clinic last week
+c) We at the clinic met last week
+A: b
+Why: Place before time.
+
+Q: Which question is right for "He wrote a letter"?
+a) Did he wrote a letter?
+b) Did he write a letter?
+c) Wrote he a letter?
+A: b
+Why: Did has the past, and write is bare.
+
+Q: The answer is "On Friday." What was the question?
+a) Where is the meeting?
+b) Who is the meeting?
+c) When is the meeting?
+A: c
+Why: It asks for a time.
+
+Q: The answer is "Because she was ill." What was the question?
+a) How was she?
+b) Why did she stay at home?
+c) When did she stay at home?
+A: b
+Why: Because gives a reason.
+
+Q: Complete with one word: How ___ sisters have you got?
+A: many
+Why: Sisters can be counted.
+
+Q: What is the negative of "She has a phone"?
+a) She doesn't have a phone
+b) She doesn't has a phone
+c) She not have a phone
+A: a
+Why: Does takes the s, and have is bare.
+
+Q: When is a sharp command best?
+a) when you ask a stranger for the way
+b) when you want to borrow a pen
+c) when a car is rushing towards a child
+A: c
+Why: In danger there is no time for wrapping.
+
+Q: Choose the right tag: "We can go now, ___"
+a) can we?
+b) can't we?
+c) isn't it?
+A: b
+Why: Plus in front, minus behind.
+
+Q: Choose the right tag: "He wasn't at church, ___"
+a) was he?
+b) wasn't he?
+c) did he?
+A: a
+Why: Minus in front, plus behind.
+
+Q: Which one is a compound sentence?
+a) When I woke up, it was dark
+b) The dog barked, and the thief ran away
+c) The boy in the red shirt is my cousin
+A: b
+Why: Two halves that can stand alone, with and.
+
+Q: Choose the right hook: "___ you hurry, you will miss the bus."
+a) If
+b) Because
+c) Unless
+A: c
+Why: Unless means if not.
+
+Q: Which line joins rightly?
+a) Because it was cold, so we made a fire
+b) It was cold, so we made a fire
+c) It was cold we made a fire
+A: b
+Why: One hook, not two and not none.
+[/quiz]
+[assignment]
+Instructions: Mind the sign at the end of each sentence. Total: 42 marks.
+
+Q: Write about the same thing, a dog, one statement, one question, one command and one exclamation. Name each. [8]
+A: Each right sentence with its sign (1) and its right name (1), for example: What a brave dog! Exclamation.
+
+Q: Turn each statement into a question and into a negative: a) They are farmers. b) The baby sleeps well. c) You saw the chief. [6]
+A: a) Are they farmers? They are not farmers (2). b) Does the baby sleep well? The baby does not sleep well (2). c) Did you see the chief? You did not see the chief (2).
+
+Q: Ask for the words in capital letters: a) She bought A LAMP. b) He came BY BUS. c) They live IN MANGOCHI. d) AARON repaired it. [8]
+A: a) What did she buy? b) How did he come? c) Where do they live? d) Who repaired it? For each the right question word (1) and the right form (1).
+
+Q: Talk with an older person **at home** about their school days. Write down six questions you asked, with at least four different question words, and the answers in full sentences. [12]
+A: Six right questions (6). Four different question words (2). Answers in full sentences with right tenses (4).
+
+Q: Make this flow. Join the sentences, and leave one of them short: "It was night. We were walking home. We heard a noise. We were afraid. We did not run. It was only a cow." [8]
+A: For example: We were walking home at night when we heard a noise. Although we were afraid, we did not run. It was only a cow. At least three right hooks (3), commas (2), one short sentence kept for effect (1), all of the meaning kept (2).
+[/assignment]

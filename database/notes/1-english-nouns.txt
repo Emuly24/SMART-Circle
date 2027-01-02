@@ -1,0 +1,545 @@
+Title: Two waters or much water? Nouns you can count, and nouns you cannot
+Topic: Nouns: countable and uncountable
+Summary: Why do we say "many cups" but "much tea"? Why is "informations" wrong? We learn one simple test, make plurals, tame the strange ones, and give a shape to things that cannot be counted.
+Objectives:
+- Tell countable from uncountable nouns with one test
+- Form regular and irregular plurals
+- Use a, an, some and any with the right nouns
+- Choose between much and many, few and little
+- Use phrases such as a piece of, a loaf of, a herd of
+- Correct common mistakes such as informations and furnitures
+===
+# Why this matters to you
+A young man writes to an office: *"Please send me some **informations** about the course. I have many **luggages**."* The lady who reads the letter understands him. But she also sees two mistakes in two lines. The next letter has none. Whom does she invite first?
+
+These two small words are among the most frequent mistakes in all of Malawi, in letters, on notice boards, even in newspapers. Whoever knows the rule behind them never makes them again. And the rule is so simple that you can explain it to a child of six: **try to count it.**
+
+You need this every day, without thinking about it: at the market ("How **much** sugar? How **many** eggs?"), in the clinic ("**a few** tablets with **a little** water"), and in every examination.
+[picture: nouns-market | How many eggs? How much sugar? The market asks both questions. | A market stall: on the left eggs with the words how many, on the right a heap of sugar with the words how much]
+# Before we start
+## What is this topic about?
+> Imagine: two baskets stand in front of you. In the left one are seven oranges. In the right one is water. Somebody says, "Count what is in them." With the left one this is easy: one, two, three … seven. But with the right one? One water, two water …? Where does one water end and the next one begin? It cannot be done. English looks at each thing in the world and asks: *orange or water?* And according to the answer it chooses different small words.
+
+First we learn the test. Then we look at how one becomes many. Then come the small words that follow the test. And at the end we give water a cup, so that we can count it after all.
+
+## What you need from before
+- A noun is the name of a person, place, thing or idea. You can put *the* or *my* before it.
+- Vowels are a, e, i, o, u. All other letters are consonants.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| countable noun | you can count it: one egg, two eggs |
+| uncountable noun | you cannot count it: sugar, rice, news |
+| singular | one |
+| plural | more than one |
+| irregular | does not follow the usual rule |
+| article | a, an, the |
+| quantity | how much or how many |
+| collective noun | one name for a whole group: a herd |
+# 1. The test: try to count it
+Take the noun, and say aloud: **"One …, two …s."** Listen. Does it sound right?
+
+- One goat, two goats. ✓ You can count it: **countable**.
+- One sand, two sands. ✗ Nobody says this: **uncountable**.
+
+| Countable | Uncountable |
+| a goat, a mango, a friend | water, milk, oil, tea |
+| a coin, a banknote | money |
+| a chair, a table | furniture |
+| a bag, a suitcase | luggage |
+| a job | work |
+| a song | music |
+| an idea, a tip | advice |
+| a fact | information, news |
+| a grain | rice, sugar, sand, maize flour |
+[picture: nouns-two-baskets | Left you can count. Right you can only measure. | Two baskets: countable with goats, mangoes and chairs, each with a number; uncountable with water, sand and rice without numbers]
+Uncountable things are mostly of three kinds:
+1. **Things that flow or lie in heaps:** *water, oil, smoke, sand, rice.* The pieces are too small, or there are none.
+2. **Things you cannot touch:** *love, hunger, help, advice, information.*
+3. **Names for a whole mixed group:** *furniture, luggage, money, equipment.*
+
+The third kind is the one where everybody stumbles. "But I can count my money!" you say. Look closely: what do you count? You count **notes and coins**, or **kwacha**. "I have five money"? No! "I have five notes." The word *money* is the name for the whole heap.
+
+> Think of: the word *furniture* as a big sack. In the sack are chairs, tables and beds. You can count the chairs, and you can count the beds. But there is only **one sack**, and its name is furniture. So: a lot of furniture, and never *furnitures*.
+
+An uncountable noun has **no plural** and takes a verb for **one**: *The news **is** good. The money **is** on the table. Your advice **was** helpful.*
+
+> Careful: In Chichewa and in some other languages *news* and *advice* can be many. English does not do this. Do not translate the number, take the English test.
+
+> Stop and think: countable or uncountable? bread, tomato, homework, exercise
+Answer: bread: uncountable (one counts slices or loaves). tomato: countable. homework: uncountable. exercise: countable. So: "much homework", but "many exercises".
+[exercise]
+Q: Which noun is uncountable?
+a) spoon
+b) advice
+c) teacher
+A: b
+Why: One advice, two advices? No. We say some advice.
+
+Q: Which noun is countable?
+a) money
+b) sand
+c) coin
+A: c
+Why: One coin, two coins.
+
+Q: Choose the right word: "The news ___ bad this morning."
+a) is
+b) are
+c) were
+A: a
+Why: News ends in s, but it is uncountable and takes a verb for one.
+
+Q: Which sentence is right?
+a) We bought new furnitures
+b) We bought some new furniture
+c) We bought a new furnitures
+A: b
+Why: Furniture is the sack. It has no plural.
+[/exercise]
+# 2. From one to many: plurals
+Only countable nouns can do this. Most take a simple **-s**: *goat, goats; school, schools.* But look at the end of the word:
+
+| The word ends in … | We write … | Examples |
+| most letters | + **s** | book, books |
+| **s, x, z, ch, sh** | + **es** | bus, buses; box, boxes; church, churches; dish, dishes |
+| **consonant + y** | y → **ies** | baby, babies; city, cities |
+| **vowel + y** | + **s** | boy, boys; key, keys |
+| **f** or **fe** (many) | → **ves** | knife, knives; leaf, leaves; wife, wives |
+| **o** (many) | + **es** | tomato, tomatoes; hero, heroes; potato, potatoes |
+[picture: nouns-plural-machine | Look at the tail of the word. It decides which way it goes. | A machine: words enter on the left, goat, box, baby, knife, and come out on the right as goats, boxes, babies, knives]
+Why *-es* after *s, x, ch, sh*? Try to say "churchs" or "boxs". Your tongue gets stuck! The *e* is a small bridge for the tongue.
+
+And why *babies* but *boys*? A **y** after a consonant is weak, and changes into *i*. In *boy* the vowel *o* holds its hand, and so it stays.
+
+> Careful: Some words with f only take s: *roofs, chiefs, beliefs, cliffs*. And some with o too: *photos, radios, pianos, zoos*. Learn them as small groups.
+
+## The stubborn ones
+Some nouns are older than the rule. They change inside, or not at all:
+| One | Many | | One | Many |
+| man | **men** | | child | **children** |
+| woman | **women** | | mouse | **mice** |
+| tooth | **teeth** | | ox | **oxen** |
+| foot | **feet** | | person | **people** |
+| goose | **geese** | | sheep, fish, deer | **sheep, fish, deer** |
+[picture: nouns-stubborn | Some change inside, and some do not change at all. | Pairs of pictures: one tooth and two teeth, one child and three children, one sheep and four sheep]
+> Imagine: a school where everybody must wear a uniform with the letter **s** on it. All the children do so, except a few very old families. They say, "We were here before your uniform." These are *men, feet, children, mice*. One respects old people, and learns their names.
+
+And some nouns are always two: *trousers, shorts, scissors, glasses, pliers*. They have two legs or two sides. So: "My trousers **are** dirty", and "**a pair of** scissors".
+
+> Stop and think: "The womans carried their babys and two knifes." Correct it.
+Answer: The **women** carried their **babies** and two **knives**. Three different rules in one sentence.
+[exercise]
+Q: Complete: one church, many ___.
+A: churches
+Why: After ch we add es.
+
+Q: Complete: one story, many ___.
+A: stories
+Why: Consonant and y: the y becomes ies.
+
+Q: Complete: one key, many ___.
+A: keys
+Why: There is a vowel before the y.
+
+Q: Complete: one ox, many ___.
+A: oxen
+Why: One of the old families, like child, children.
+
+Q: Complete: one tomato, many ___.
+A: tomatoes
+Why: Most of these take es. But: photos, radios.
+
+Q: Which sentence is right?
+a) My trousers is torn
+b) My trouser are torn
+c) My trousers are torn
+A: c
+Why: Trousers have two legs, and are always many.
+[/exercise]
+# 3. A, an, some, any
+Now come the small words that stand before the noun. They obey the test.
+
+**A** and **an** mean *one*. So they can only stand before a countable noun, and only when it is **one**: *a goat, an egg.* Never before uncountable nouns: not "a money", not "an information".
+
+When *a*, and when *an*? Here it is not the letter that counts, but the **sound**:
+- *an* before a vowel sound: **an** egg, **an** orange, **an** hour (the h is silent!)
+- *a* before all others: **a** goat, **a** uniform (it sounds like "you-niform"), **a** university
+
+**Some** and **any** go with both: with many countable things, and with uncountable things.
+| | Countable (many) | Uncountable |
+| ✓ yes-sentence | I have **some** eggs. | I have **some** sugar. |
+| ✗ not-sentence | I do not have **any** eggs. | I do not have **any** sugar. |
+| ? question | Do you have **any** eggs? | Do you have **any** sugar? |
+[picture: nouns-a-some | One thing: a or an. Several, or a heap: some. | Three pictures: one egg with the words an egg; four eggs with the words some eggs; a heap of sugar with the words some sugar]
+When you offer something politely, or ask for it, you also say *some*: "Would you like **some** tea?" "Can I have **some** water, please?"
+
+> Think of: *any* as an empty bowl held out. It asks, "Is there something?", or it says, "There is nothing." *Some* is the bowl with something in it.
+
+[picture: nouns-a-an | Trust your ear and not your eye: an before the sound of a vowel. | Two columns: an with egg, orange and hour; a with goat, uniform and house; an ear between them]
+> Stop and think: why is it "an hour" but "a house"? Both begin with h.
+Answer: Say them aloud. In *hour* you do not hear the h; the word sounds like "our", and begins with a vowel sound. In *house* you hear it.
+[exercise]
+Q: Choose the right word: "She is ___ honest girl."
+a) a
+b) an
+c) some
+A: b
+Why: The h in honest is silent.
+
+Q: Choose the right word: "He wears ___ uniform."
+a) a
+b) an
+c) any
+A: a
+Why: It sounds like you-niform.
+
+Q: Choose the right word: "We do not have ___ salt."
+a) a
+b) some
+c) any
+A: c
+Why: A not-sentence with an uncountable noun.
+
+Q: Which one is right?
+a) I need an information
+b) I need some information
+c) I need some informations
+A: b
+Why: Uncountable: no an, and no plural.
+[/exercise]
+# 4. Much or many? Few or little?
+This is the heart of the topic. Learn one line: **many and few count, much and little measure.**
+
+| | Countable | Uncountable |
+| question | How **many** eggs? | How **much** milk? |
+| a large number or amount | **many** / a lot of eggs | **much** / a lot of milk |
+| a small one, but enough | **a few** eggs | **a little** milk |
+| nearly nothing | **few** eggs | **little** milk |
+| too large | too **many** people | too **much** noise |
+| less than before | **fewer** people | **less** noise |
+[picture: nouns-few-little | Many and few count. Much and little measure. | Four glasses and egg boxes: many eggs, a few eggs, much milk, a little milk]
+*A lot of* is the easy friend. It goes with everything: *a lot of eggs, a lot of milk.* In sentences without *not* and without a question, *a lot of* mostly sounds better than *much*: "We have a lot of rain", and not "We have much rain."
+
+## One small letter, a big difference
+Compare these two:
+- "I have **a little** money." → I have some. We can buy bread. ☺
+- "I have **little** money." → Nearly nothing. We cannot. ☹
+
+- "**A few** people came." → Some. I am content.
+- "**Few** people came." → Hardly anybody. I am sad.
+
+> Imagine: a glass that is half full. One person looks at it and says happily, "There is **a little** water!" Another one looks at the same glass and sighs, "There is **little** water." The glass is the same. The small *a* is a smile.
+
+> Example: Put in the right word: "We have ___ plates, but too ___ visitors."
+1. Plates: one plate, two plates. Countable. So *few* or *many*.
+2. Visitors: one visitor, two visitors. Countable. So *many*.
+3. The word *but* tells us that there are not enough plates: "We have **few** plates, but too **many** visitors." ✓
+
+> Stop and think: "He has less friends than his brother." What is wrong?
+Answer: Friends can be counted. So: "He has **fewer** friends." *Less* is for things like water, time and noise.
+[exercise]
+Q: Choose the right word: "How ___ bags of maize did you sell?"
+a) much
+b) many
+c) little
+A: b
+Why: One bag, two bags.
+
+Q: Choose the right word: "There is too ___ salt in the soup."
+a) much
+b) many
+c) few
+A: a
+Why: Salt is measured, not counted.
+
+Q: "I have few books." What does the speaker mean?
+a) I have enough books
+b) I have hardly any books
+c) I have no books at all
+A: b
+Why: Without the small a it sounds sad: nearly none.
+
+Q: Choose the right word: "Please put ___ sugar into my tea, one spoon is enough."
+a) a few
+b) few
+c) a little
+A: c
+Why: Sugar is uncountable, and there should be some of it.
+
+Q: Choose the right word: "This year we had ___ rain than last year."
+a) less
+b) fewer
+c) many
+A: a
+Why: Rain is uncountable.
+[/exercise]
+# 5. Give water a cup: how to count what cannot be counted
+You cannot count tea. But you can count **cups**. So put it into something!
+
+| We say … | of |
+| a **piece** of | advice, news, information, furniture, paper, cake |
+| a **loaf** / a **slice** of | bread |
+| a **bar** of | soap, chocolate |
+| a **bag** of | maize, cement, fertiliser |
+| a **cup** / a **glass** of | tea / water |
+| a **grain** of | rice, sand, salt |
+| a **drop** of | water, oil, blood |
+| a **tube** of | toothpaste |
+[picture: nouns-containers | Put it into something, and you can count it. | Six small pictures: a loaf of bread, a bar of soap, a bag of maize, a cup of tea, a drop of oil, a piece of paper]
+Now the plural goes to the **container** and not to the thing: *two **loaves** of bread, three **bars** of soap, five **pieces** of advice.* Not "two loaf of breads".
+
+## Names for groups
+For a group of living things there is also a word of its own:
+| Group | of |
+| a **herd** | cattle, goats, elephants |
+| a **flock** | birds, sheep |
+| a **school** | fish |
+| a **swarm** | bees, locusts |
+| a **team** | players, oxen |
+| a **crowd** | people |
+| a **bunch** | bananas, keys, flowers |
+| a **bundle** | firewood |
+| a **choir** | singers |
+[picture: nouns-groups | One word for many. | Six small pictures: a herd of goats, a school of fish, a swarm of bees, a bunch of bananas, a bundle of firewood, a team of players]
+> Think of: a minibus. It is **one** minibus, even if fourteen people sit in it. So also *herd, team, bunch* are one: "The herd **is** in the maize!"
+
+> Real life: On a form for a parcel you read, "Number of pieces of luggage". Now you know why it does not say "number of luggages". And when a clinic writes "one tablet with a glass of water", it gives you two countable things, so that nobody can make a mistake.
+
+> Stop and think: how do you say that you bought soap four times and bread twice?
+Answer: I bought four **bars of soap** and two **loaves of bread**.
+
+## One word, two lives
+Some nouns can be both, with two meanings:
+- *I like **chicken**.* (meat) – *We have ten **chickens**.* (birds)
+- *My mother's **hair** is black.* (all of it) – *There is **a hair** in my soup!* (one single one)
+- *I have no **time**.* – *I told you three **times**.* (occasions)
+- *The gate is made of **iron**.* (metal) – *She has bought **an iron**.* (for clothes)
+- *We drink **water**.* – *Two **waters**, please!* (in a restaurant: two bottles)
+
+So here too the sentence decides, just as with parts of speech. Ask: is it the stuff, or is it single pieces of it?
+[exercise]
+Q: Fill in the gap. Please buy two ___ of bread.
+A: loaves
+Why: One loaf, two loaves. The bread stays as it is.
+
+Q: Which one is right?
+a) three soaps bar
+b) three bars of soap
+c) three bar of soaps
+A: b
+Why: The container takes the plural.
+
+Q: What does one call many bees flying together?
+a) a herd
+b) a team
+c) a swarm
+A: c
+Why: Locusts come in swarms too.
+
+Q: "There is a hair in my soup." What does this mean?
+a) There is one single hair
+b) The soup is full of hair
+c) Somebody has had their hair cut
+A: a
+Why: With a it is countable: one single piece.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| informations, advices | **information**, **advice** | uncountable: no plural |
+| furnitures, luggages, equipments | **furniture, luggage, equipment** | the name of the sack |
+| a news | **a piece of news**, some news | no *a* before it |
+| much people | **many** people | people can be counted |
+| less mistakes | **fewer** mistakes | one mistake, two mistakes |
+| childrens, mens | **children, men** | they are many already |
+| two loaf of breads | two **loaves** of bread | the container gets the plural |
+# Where you will meet it
+- **At the market and in shops:** how much, how many.
+- **On notices:** look for "informations" and "furnitures" when you walk through the town. You will find them!
+- **In science:** a little acid, a few drops, less water.
+- **Next topics:** concord. Whoever knows that *news* is one, knows that *the news is* right.
+# In short
+- Test: "one …, two …s". Yes: countable. No: uncountable.
+- Plural: s, es, ies, ves, and the old families: men, feet, children, sheep.
+- *a / an* for one; *some* in yes-sentences; *any* in questions and not-sentences.
+- *many, few, fewer* count; *much, little, less* measure.
+- *a few, a little*: some, with a smile. *few, little*: nearly nothing.
+- Give it a cup: a piece of advice, two loaves of bread.
+
+Now go into the kitchen, name ten things, and let somebody at home say "count" or "measure" for each.
+[end exercise]
+Q: Which group is completely uncountable?
+a) rice, oil, advice
+b) rice, egg, advice
+c) oil, spoon, help
+A: a
+Why: Eggs and spoons can be counted.
+
+Q: Complete: one wife, many ___.
+A: wives
+Why: fe becomes ves.
+
+Q: Complete: one radio, many ___.
+A: radios
+Why: Radio, photo and piano only take s.
+
+Q: Complete: one foot, many ___.
+A: feet
+Why: It changes inside, like tooth, teeth.
+
+Q: Choose the right word: "It is ___ useful tool."
+a) an
+b) a
+c) any
+A: b
+Why: Useful sounds like you-seful.
+
+Q: Choose the right word: "How ___ time do we have?"
+a) much
+b) many
+c) few
+A: a
+Why: Time in this meaning is measured.
+
+Q: "There were fewer learners today." What could be used instead?
+a) not as much learners
+b) less learners
+c) not as many learners
+A: c
+Why: Learners can be counted.
+
+Q: Fill in the gap. She gave me a good ___ of advice.
+A: piece
+Why: So advice can be counted.
+
+Q: Which sentence is right?
+a) A swarm of bees is in the tree
+b) A bunch of bees is in the tree
+c) A school of bees is in the tree
+A: a
+Why: Bees and locusts form swarms.
+
+Q: Choose the right word: "The money ___ in the drawer."
+a) are
+b) is
+c) were
+A: b
+Why: Money is the name of the whole heap: one.
+
+Q: Which sentence sounds glad?
+a) We have little food left
+b) We have a little food left
+c) We have hardly any food left
+A: b
+Why: The small a is the smile: there is some.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Say "one …, two …" quietly before you answer.
+
+Q: Which noun can be counted?
+a) equipment
+b) hammer
+c) music
+A: b
+Why: One hammer, two hammers.
+
+Q: Which noun has the same form for one and for many?
+a) sheep
+b) goat
+c) mouse
+A: a
+Why: One sheep, ten sheep.
+
+Q: Complete: one bus, many ___.
+A: buses / busses
+Why: After s we add es.
+
+Q: Complete: one city, many ___.
+A: cities
+Why: Consonant and y become ies.
+
+Q: Complete: one leaf, many ___.
+A: leaves
+Why: f becomes ves.
+
+Q: Choose the right word: "I waited for ___ hour."
+a) a
+b) any
+c) an
+A: c
+Why: The h is not heard.
+
+Q: Choose the right word: "Have you got ___ matches?"
+a) any
+b) much
+c) a
+A: a
+Why: A question with a plural.
+
+Q: Choose the right word: "He made too ___ noise."
+a) many
+b) much
+c) few
+A: b
+Why: Noise cannot be counted here.
+
+Q: Choose the right word: "Only ___ pupils passed, and the teacher was sad."
+a) a little
+b) little
+c) few
+A: c
+Why: Pupils are countable, and it sounds sad.
+
+Q: Choose the right word: "Use ___ plastic bags and less water."
+a) fewer
+b) less
+c) much
+A: a
+Why: Bags are counted, water is measured.
+
+Q: Which line is right?
+a) two bag of maizes
+b) two bags of maize
+c) two bags of maizes
+A: b
+Why: Only the bags take the plural.
+
+Q: Fill in the gap. We saw a large ___ of elephants in Liwonde.
+A: herd
+Why: Cattle and goats form herds too.
+
+Q: "I have told you many times." What does "times" mean here?
+a) hours
+b) clocks
+c) occasions
+A: c
+Why: Here time is countable.
+
+Q: Choose the right word: "Your advice ___ very helpful."
+a) were
+b) was
+c) are
+A: b
+Why: Uncountable, so the verb is for one.
+[/quiz]
+[assignment]
+Instructions: Full sentences, please. Read each one aloud before you hand it in. Total: 42 marks.
+
+Q: Sort these nouns into two lists, and write a phrase with a container for each uncountable one: soap, bucket, bread, news, pencil, cement, child, water. [8]
+A: Countable: bucket, pencil, child (3). Uncountable: soap, bread, news, cement, water (1). For example a bar of soap, a loaf of bread, a piece of news, a bag of cement, a glass of water (4 for at least four).
+
+Q: Write the plurals: woman, dish, fly, monkey, roof, thief, photo, goose. [8]
+A: women, dishes, flies, monkeys, roofs, thieves, photos, geese. One mark for each.
+
+Q: Explain the difference between these pairs in your own words, and say for each which speaker is happier: a) "I have a few friends here." and "I have few friends here." b) "There is little hope." and "There is a little hope." [6]
+A: a) With a: some friends, enough not to be alone (1). Without a: hardly any (1). The first speaker is happier (1). b) Without a: nearly no hope (1). With a: some hope is left (1). The second speaker is happier (1).
+
+Q: Correct the letter: "Dear Sir, I need some informations. How much days is the course? I have a luggage and few money, but I am a honest person." Write it again, and give the reason for three corrections. [9]
+A: some information (1), how many days (1), some luggage or a bag (1), little money (1), an honest person (1). Well copied (1). Three right reasons (3).
+
+Q: Write a shopping list of eight things **for your home** for a week, with quantities, and then a short talk in the shop of at least six lines with much, many, a few and a little. [11]
+A: Eight things with fitting quantities, for example 2 bars of soap (4). Six lines that belong together (3). The four small words used rightly (4).
+[/assignment]

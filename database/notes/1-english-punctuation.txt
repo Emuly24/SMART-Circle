@@ -1,0 +1,555 @@
+Title: Traffic signs for the reader: capital letters and punctuation
+Topic: Capital letters and punctuation
+Summary: A full stop stops, a comma slows down, a question mark raises the voice. We learn each sign by its job, give names their capital letters, tame the apostrophe, and write down what people say.
+Objectives:
+- Use capital letters in the right places
+- End sentences with a full stop, question mark or exclamation mark
+- Use commas in lists and between parts of a sentence
+- Use the apostrophe for missing letters and for owners
+- Write direct speech with quotation marks
+- Correct a text that has no signs at all
+===
+# Why this matters to you
+Read this aloud: *lets eat grandmother*
+
+A terrible family! And now: *Let's eat, grandmother!* A friendly grandchild calls to dinner. A small hook and a tiny mark have saved a life.
+
+Without signs writing is like a town without traffic lights. All the cars, that is to say all the words, drive into one another. Nobody knows where one thing stops and the next one begins. The reader has to go back, read again, guess. Many readers do not do this. They put the letter away.
+
+Examiners say it every year: many learners lose more marks through missing full stops and capital letters than through difficult grammar. And these are the cheapest marks of all! There are only about ten signs. In one hour you can know them, and keep them for life.
+[picture: punc-grandmother | One comma saves grandmother. | Left a plate and a frightened grandmother with the words lets eat grandmother; right the family round the table with let's eat, grandmother!]
+# Before we start
+## What is this topic about?
+> Imagine: you are talking with a friend. Your voice goes up and down. You stop, you breathe, you shout, you ask. Your friend hears all this. Now you write the same thing on paper. Where has the voice gone? It is lost. **Punctuation is the voice on paper.** The full stop is breathing in. The comma is a short pause. The question mark is a raised eyebrow. The exclamation mark is a shout.
+
+We begin at the beginning of the sentence, with the capital letter. Then we go to its end. Then we look at what stands between them. At the end we let people talk.
+
+## What you need from before
+- What a sentence is: somebody does or is something.
+- Proper nouns: the names of special people and places.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| capital letter | a large letter: A, B, C |
+| punctuation | all the signs in a text |
+| full stop | . |
+| comma | , |
+| apostrophe | ' |
+| quotation marks | " " |
+| statement | a sentence that tells something |
+| direct speech | the exact words that somebody said |
+# 1. Capital letters: who wears a hat?
+A capital letter is like a hat of honour. Only some may wear it:
+
+1. **The first word** of every sentence: ***T**he bus is late.*
+2. **I**, always, wherever it stands: *My sister and **I** …*
+3. **Names of people**, with their titles: *Grace Phiri, Mr Banda, Dr Mwale*
+4. **Places:** *Zomba, Malawi, Lake Malawi, Shire River, Kamuzu Road*
+5. **Days, months, feasts:** *Monday, July, Easter, Ramadan* (but not the seasons: *winter, the rainy season*)
+6. **Languages and peoples:** *English, Chichewa, Malawian*
+7. **Titles** of books and films, in the important words: *The Old Man and the Medal*
+8. **God**, and the names of religions: *Christianity, Islam*
+[picture: punc-hats | Only these may wear the hat. | Eight small figures with hats: first word, I, people, places, days and months, languages, titles, God]
+The fifth one often makes learners wonder. Why *Monday*, but not *morning*? Because there is a morning every day, it is only a kind of time. But *Monday* is the own name of one day of the week. In the same way *July* is the name of one month, while *month* is only the kind. And *uncle*? If you say "my uncle", you tell what he is to you: no hat. If you say "**U**ncle Peter", it has become a part of his name: hat on.
+
+> Key idea: Is it the **own name** of somebody or something? Then hat on! Is it only the **kind**? Then no hat.
+
+| Own name | Kind |
+| the **S**hire **R**iver | a long river |
+| **Z**omba **M**ountain | a high mountain |
+| **U**ncle Peter | my uncle |
+| **E**nglish, **C**hichewa | mathematics, biology |
+| **C**hancellor **C**ollege | a college |
+
+> Think of: a school with five girls. "Girl" fits them all, no hat. But "Tawina" is only one of them. Her name gets the hat.
+
+[picture: punc-own-kind | The own name wears a hat. The kind does not. | Five girls in a row with the word girl above them, no hat; one of them has a hat and the name Tawina below]
+> Careful: Do not put hats on everything that seems important to you: not "I like Football and Nsima". Football and nsima have no own name.
+
+> Stop and think: where are the hats? "on friday i visited my aunt joyce in nkhata bay."
+Answer: **O**n **F**riday **I** visited my aunt **J**oyce in **N**khata **B**ay. (*Aunt* stands after *my*, so it is only the kind.)
+[exercise]
+Q: Which word always has a capital letter?
+a) teacher
+b) tuesday
+c) mango
+A: b
+Why: Days and months are names: Tuesday.
+
+Q: Which line is right?
+a) we speak chichewa at home
+b) We speak Chichewa at home
+c) We speak chichewa at Home
+A: b
+Why: The first word and the language.
+
+Q: Which line is right?
+a) My brother and I swam in Lake Malawi
+b) My brother and i swam in lake Malawi
+c) My Brother and I swam in Lake malawi
+A: a
+Why: I always, and the whole name of the lake.
+
+Q: How many capital letters are needed in "mr phiri lives in mzuzu"?
+A: 3
+Why: Mr, Phiri, Mzuzu. Mr is the first word and a title, too.
+[/exercise]
+# 2. The end of the road: . ? !
+Every sentence ends with one of these three.
+| Sign | For | Voice |
+| **.** | telling, and quiet requests | goes down, breathe |
+| **?** | asking | goes up |
+| **!** | calling, joy, fright, warning | loud |
+
+- *The river is full**.***
+- *Is the river full**?***
+- *The river is full! Run**!***
+[picture: punc-ends | Three signs at the end of the road. | A road sign with a red stop for the full stop, a person scratching their head for the question mark, a person shouting for the exclamation mark]
+**How do I find the end?** This is the real question. Many learners write on and on, with *and then … and then …*, or they put a comma where a full stop belongs.
+
+> Example: *My uncle is a fisherman he has two boats he goes out at night.*
+1. Ask: who does what? *My uncle is a fisherman.* Finished. That was a whole sentence.
+2. Next: *He has two boats.* Finished.
+3. Next: *He goes out at night.* Finished.
+4. So three full stops, and three capital letters.
+
+Now do you see how simple it is? You do not have to guess. You ask each time, "Who does what?" As soon as you have an answer, and the next *who* begins, the old sentence has ended. Put the full stop, take a breath, and begin again with a large letter. It is like laying bricks: one brick, a little mortar, the next brick.
+
+Beginners are afraid of short sentences. They think, "It looks like a small child's." No! Short and clear is far better than long and muddled. Joining them nicely comes later, and there is a whole topic for it.
+
+Read aloud. Where your voice goes down and you can breathe, there is an end.
+
+[picture: punc-breath | Without an end the reader runs out of breath. | Left a person who runs along a long line of words without signs and is exhausted; right the same line with three full stops and a person who rests]
+> Careful: A comma cannot hold two sentences together: ✗ *"It was late, we went home."* Take a full stop, or a hook: ✓ *"It was late. We went home."* ✓ *"It was late, **so** we went home."*
+
+One *!* is enough. Whoever shouts all the time is no longer heard. And in formal letters there are nearly none.
+
+> Imagine: a runner who never stops to drink. After five kilometres they fall down. A sentence without an end does the same to your reader. Give them water: a full stop.
+
+> Stop and think: how many sentences are these? "the storm began we ran into the church the roof was shaking"
+Answer: Three. The storm began. We ran into the church. The roof was shaking.
+[exercise]
+Q: Which sign ends "Where do you live"?
+a) a full stop
+b) a question mark
+c) a comma
+A: b
+Why: It asks something.
+
+Q: Which one is right?
+a) I was tired, I went to bed
+b) I was tired I went to bed.
+c) I was tired, so I went to bed.
+A: c
+Why: The hook so joins the two parts, and there is a full stop at the end.
+
+Q: Which sentence fits best with an exclamation mark?
+a) Look out, a snake
+b) The meeting is at ten
+c) I bought some bread
+A: a
+Why: One shouts it.
+
+Q: How many full stops does this need? "she opened the letter she smiled it was good news"
+A: 3
+Why: She opened the letter. She smiled. It was good news.
+[/exercise]
+# 3. The comma: a short breath
+The comma does not stop. It only says, "Slow down for a moment." It has four main jobs.
+
+**1. In a list.** Instead of saying *and* each time: *We bought salt**,** sugar**,** soap and oil.* Before the last *and* one mostly needs none.
+
+**2. After an opening part.** If the sentence starts with *when, if, because, although, after*, put a comma where the main part begins:
+- *When the bell rang**,** we ran out.* (But: *We ran out when the bell rang.* Without a comma.)
+- *Yesterday evening**,** …*, *However**,** …*, *First**,** …*
+
+How do you find out where the main part begins? Turn the sentence round. *"When the bell rang we ran out."* Turned round: *"We ran out when the bell rang."* So *we ran out* is the main part, and in the first order the comma stands directly before *we*.
+
+**3. Round extra information.** Two commas, like two handles:
+- *Mr Banda**,** our neighbour**,** is a tailor.* You can lift out the part between them, and the sentence still stands.
+
+**4. When you speak to somebody,** and after *yes, no, please*:
+- *Come here**,** Peter. Yes**,** I will. Thank you**,** madam.*
+[picture: punc-comma | Four jobs for one small hook. | Four boxes: a shopping list with commas; a bridge between when the bell rang and we ran; a part with two handles lifted out; a person calling Come here, Peter]
+> Think of: two handles on a pot. If you take hold of only one, the soup runs out. With extra information both commas are needed, the one before and the one after.
+
+> Stop and think: put in the commas: "If you see my brother please tell him to buy rice beans and salt."
+Answer: If you see my brother**,** please tell him to buy rice**,** beans and salt.
+[exercise]
+Q: Which one is right?
+a) I have a pen, a ruler and a book.
+b) I have, a pen a ruler and, a book.
+c) I have a pen a ruler and a book,
+A: a
+Why: Commas between the things in the list.
+
+Q: Where does the comma go? "When it rains the road becomes muddy."
+a) after when
+b) after rains
+c) after road
+A: b
+Why: There the main part begins.
+
+Q: Which sentence tells somebody called Mary to stop?
+a) Stop Mary.
+b) Stop, Mary.
+c) Stop. mary
+A: b
+Why: The comma separates the name of the person one speaks to. Without it somebody has to hold Mary back!
+
+Q: Why are there two commas in "Lilongwe, the capital, is growing"?
+a) to make the sentence longer
+b) because it is a question
+c) The capital is extra information that can be lifted out
+A: c
+Why: Two handles.
+[/exercise]
+# 4. The apostrophe: the small hanging mark
+It has only **two** jobs. Everything else is wrong.
+
+**Job 1: here letters are missing.**
+| Long | Short | Long | Short |
+| I am | I**'**m | do not | don**'**t |
+| it is | it**'**s | cannot | can**'**t |
+| we will | we**'**ll | will not | won**'**t |
+| they are | they**'**re | let us | let**'**s |
+
+Let us make one together. Take *I am*. Push the two words together: *Iam*. Now one letter falls out, the *a*. In its place hangs the little mark: *I'm*. And *they are*? Together: *theyare*. The *a* falls out: *they're*. You can do it with all of them, and then you never have to guess where the mark goes. (Only *won't* is stubborn: it comes from an old form, *wol not*.)
+
+The mark stands exactly where the letters have fallen out: *do n(o)t → don't*. In formal letters write the long form.
+
+**Job 2: it belongs to somebody.**
+| Owner | Write | Example |
+| **one** | owner + **'s** | the girl**'s** book (one girl) |
+| **many with s** | owner + **'** | the girls**'** books (many girls) |
+| **many without s** | owner + **'s** | the children**'s** books |
+[picture: punc-apostrophe | One owner: mark before the s. Many owners: after it. | Left one girl with two books and the girl's books; right three girls with books and the girls' books]
+> Example: The bags of the boys.
+1. Who is the owner? *The boys.* Write this down first: **the boys**
+2. Does it already end in s? Yes. So only the mark: **the boys'**
+3. Then the thing: **the boys' bags**. ✓
+
+> Key idea: Write down the **owner** first, whole. Then put the mark directly behind it. So it can never land in the wrong place.
+
+> Careful: The simple plural has **no** apostrophe! ✗ *tomato's for sale* ✓ *tomatoes for sale*. And *its, hers, ours, theirs* have none, either.
+
+> Imagine: the apostrophe as a hook on the wall. Either a lost letter hung there once, or the owner hangs up his thing. If there is neither a lost letter nor an owner, what is the hook for? Take it down.
+
+> Stop and think: "The dog's are eating the childrens food." Correct it.
+Answer: The **dogs** are eating (only many, no owner) the **children's** food (the owner is *children*, without an s).
+[exercise]
+Q: Which one is right?
+a) Its raining.
+b) It's raining.
+c) Its' raining.
+A: b
+Why: It is raining.
+
+Q: What is the short form of "do not"?
+a) do'nt
+b) dont'
+c) don't
+A: c
+Why: The mark stands where the o has fallen out.
+
+Q: There is one teacher and one car. Which one is right?
+a) the teacher's car
+b) the teachers' car
+c) the teachers car
+A: a
+Why: One owner: mark, then s.
+
+Q: The women sell baskets. Which one is right?
+a) the womens' baskets
+b) the women's baskets
+c) the womens baskets
+A: b
+Why: Write women first, whole, and then 's.
+
+Q: Which notice is right?
+a) Egg's for sale
+b) Eggs' for sale
+c) Eggs for sale
+A: c
+Why: Only many, and no owner.
+[/exercise]
+# 5. Let people talk: quotation marks
+When you write the **exact words** of somebody, put them between " and ".
+
+*Mphatso asked**, "W**here is my pen**?"***
+
+Go through it slowly:
+1. First who speaks: *Mphatso asked*
+2. a **comma**
+3. **open** the quotation marks
+4. a **capital** letter: here somebody begins a sentence of their own
+5. the words
+6. the end sign, **inside**
+7. **close** the quotation marks
+
+If the words come first: *"Where is my pen?" asked Mphatso.* – *"I have it**,"** said Ruth.* Instead of the full stop stands a comma, inside.
+[picture: punc-speech | Everything that comes out of the mouth goes between the marks. | A person with a speech bubble Where is my pen?; below, the sentence Mphatso asked, "Where is my pen?" with numbers 1 to 7 at its signs]
+Why all this trouble? Because there are two voices on the paper: yours, which tells the story, and the voice of the person in it. Without the marks the reader mixes them up. Look: *Mother said Joseph is late*. Who is late, and who is speaking? *Mother said, "Joseph is late."* Joseph is late. *"Mother," said Joseph, "is late."* Now it is the mother! The same five words, and only the marks have moved.
+
+> Think of: a speech bubble in a comic. What stands **in the bubble** goes between the marks. What stands beside it does not.
+
+**A new person speaks: a new line!** So the reader sees at once who is talking:
+
+"Are you ready?" asked Mother.
+
+"Not yet," said Limbani. "I cannot find my shoes."
+
+And what if you only tell what somebody said, without the exact words? Then no marks: *Limbani said that he could not find his shoes.*
+
+> Real life: A witness is asked, "What did the man say?" The policeman writes the exact words between quotation marks. This means: *exactly so, and not otherwise*. Whoever puts words there that nobody said, lies.
+
+## The four-step check
+When you have finished a text, read it four times quickly. Each time look for one thing only:
+1. **Ends:** does each sentence have . ? or ! ?
+2. **Hats:** first words, I, names.
+3. **Hooks:** each apostrophe: lost letter or owner?
+4. **Breaths:** read aloud. Where do you breathe?
+
+This costs three minutes, and often brings five marks.
+[picture: punc-check | Four quick walks through your text. | Four boxes: full stop, hat, hook, mouth that breathes, each with a tick]
+> Try it: put everything in: "wheres my brother asked chisomo hes at the lake i said"
+Answer: "Where's my brother?" asked Chisomo. – New line: "He's at the lake," I said.
+[exercise]
+Q: Which one is right?
+a) She said, "I am hungry."
+b) She said "I am hungry".
+c) She said, I am "hungry."
+A: a
+Why: Comma, open, capital letter, full stop inside, close.
+
+Q: Which sentence needs no quotation marks?
+a) Stop, he shouted
+b) He said that he was tired
+c) Who is there, asked Ben
+A: b
+Why: These are not his exact words.
+
+Q: What do you do when another person begins to speak?
+a) begin a new line
+b) write in capital letters
+c) leave out the full stop
+A: a
+Why: So the reader sees who is talking.
+
+Q: Where does the question mark go in "Can you swim" asked Joy?
+a) after Joy
+b) before Can
+c) after swim, inside the marks
+A: c
+Why: Only the spoken part is a question.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| i am from malawi | **I** am from **Malawi** | I and names |
+| It was late, we left. | It was late**.** We left. | a comma cannot hold two sentences |
+| banana's | **bananas** | no owner |
+| the dog wagged it's tail | **its** tail | not "it is" |
+| do'nt | **don't** | where the o is missing |
+| He asked where I was? | He asked where I was**.** | he asked, but the sentence tells |
+| Help me!!!! | Help me**!** | one is enough |
+# Where you will meet it
+- **In every text** that you hand in, in every subject.
+- **On shop signs:** tomato's, chip's, hair cut's … You will smile from now on.
+- **In messages:** "No stop" and "No, stop" are not the same.
+- **Later:** reported speech and commas with relative clauses.
+# In short
+- Hat on: first word, I, own names, days, months, languages.
+- End: . for telling, ? for asking, ! for shouting.
+- Comma: lists, after an opening part, round extras, when calling somebody.
+- Apostrophe: a lost letter, or an owner. Write the owner first.
+- Speech: comma, open, capital, words, end sign, close. New person, new line.
+
+Now take a page from your own exercise book, and do the four-step check with somebody. How many signs did you find?
+[end exercise]
+Q: Which month is written rightly?
+a) december
+b) December
+c) DeceMber
+A: b
+Why: Months are names.
+
+Q: Which line is right?
+a) the Shire river
+b) the shire River
+c) the Shire River
+A: c
+Why: The whole name of this one river.
+
+Q: Which sign ends "He asked me what my name was"?
+a) a full stop
+b) a question mark
+c) an exclamation mark
+A: a
+Why: The sentence tells. It does not ask.
+
+Q: How many commas are needed? "We grow maize beans groundnuts and cassava."
+A: 2
+Why: After maize and after beans. Before and there is none.
+
+Q: What does the mark show in "we'll"?
+a) an owner
+b) many
+c) missing letters
+A: c
+Why: We will.
+
+Q: The goats belong to my uncles, and I have three uncles. Which one is right?
+a) my uncle's goats
+b) my uncles' goats
+c) my uncles goat's
+A: b
+Why: Write uncles first, and then only the mark.
+
+Q: Which one means that several cows are standing there?
+a) The cow's are there
+b) The cows are there
+c) The cows' are there
+A: b
+Why: Only many: no mark.
+
+Q: Which line is right?
+a) "Come in", said the nurse.
+b) Come in, "said the nurse."
+c) "Come in," said the nurse.
+A: c
+Why: The comma stands inside.
+
+Q: Choose the line with the right signs.
+a) Yes, I can help you, Ruth.
+b) Yes I can, help you Ruth.
+c) Yes I can help, you Ruth.
+A: a
+Why: After yes, and before the name of the person one speaks to.
+
+Q: What is wrong in "My father is a driver, he works in Salima."?
+a) Salima needs no capital
+b) A comma joins two whole sentences
+c) Driver needs a capital
+A: b
+Why: Full stop, or a hook like and.
+
+Q: Complete with the short form of "cannot": I ___ hear you.
+A: can't
+Why: The mark stands for the missing letters.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. Read each line aloud in your head.
+
+Q: Which word needs **no** capital letter in the middle of a sentence?
+a) Easter
+b) Karonga
+c) river
+A: c
+Why: It is only the kind.
+
+Q: How many capital letters are needed in "in august i will visit dr mwale"?
+A: 5
+Why: In, August, I, Dr, Mwale.
+
+Q: Which school subject has a capital letter inside a sentence?
+a) Biology
+b) English
+c) Mathematics
+A: b
+Why: It is a language. The others are kinds of study.
+
+Q: "what a beautiful morning" – which sign fits at the end?
+a) ?
+b) ,
+c) !
+A: c
+Why: It is a cry of joy.
+
+Q: Which one is a complete sentence with the right end?
+a) When the sun rises.
+b) The sun rises.
+c) The sun rises,
+A: b
+Why: The first one is still waiting for something.
+
+Q: Choose the line with the right commas.
+a) After the storm, we repaired the roof.
+b) After, the storm we repaired the roof.
+c) After the storm we, repaired the roof.
+A: a
+Why: After the opening part.
+
+Q: "My sister, a nurse, lives in Dowa." What can be lifted out?
+a) my sister
+b) a nurse
+c) lives in Dowa
+A: b
+Why: It stands between two handles.
+
+Q: What does "No dogs please" become with a comma for politeness?
+a) No, dogs please
+b) No dogs, please
+c) No dogs please,
+A: b
+Why: Before please. The first one would mean that dogs should please somebody!
+
+Q: Which short form is right for "they are"?
+a) their
+b) theyr'e
+c) they're
+A: c
+Why: The mark stands where the a has fallen out.
+
+Q: One farmer has two hoes. Which one is right?
+a) the farmer's hoes
+b) the farmers' hoes
+c) the farmers hoe's
+A: a
+Why: The owner is one farmer. How many hoes there are does not matter.
+
+Q: Which one is right for the toys of the children?
+a) the childrens' toys
+b) the children's toys
+c) the childrens toys
+A: b
+Why: The owner is children, without an s.
+
+Q: Complete with "its" or "it's": The tree has lost ___ leaves.
+A: its
+Why: "It is leaves" makes no sense.
+
+Q: Which one is written rightly?
+a) Peter shouted, "wait for me!"
+b) Peter shouted, "Wait for me!"
+c) Peter shouted "Wait for me"!
+A: b
+Why: Comma, capital letter, end sign inside.
+
+Q: Which check comes to mind for "i saw mary"?
+a) the hats
+b) the hooks
+c) the breaths
+A: a
+Why: I and Mary need capital letters, and the sentence needs its end.
+[/quiz]
+[assignment]
+Instructions: Write by hand, and make every sign clear. Total: 42 marks.
+
+Q: Write with capital letters and signs: "my friend esnart comes from nkhotakota she speaks english chichewa and yao on sundays she sings in the choir of st anne's church" [10]
+A: My friend Esnart comes from Nkhotakota. She speaks English, Chichewa and Yao. On Sundays she sings in the choir of St Anne's Church. Capitals: My, Esnart, Nkhotakota, She, English, Chichewa, Yao, On, Sundays, St Anne's Church (6, take off half for each missing one). Three full stops (3). One comma (1).
+
+Q: Write in the short way with an apostrophe: a) the bicycle of my brother, b) the shoes of the boys, c) the voices of the women, d) the tail of the cat, e) the house of my parents. [5]
+A: a) my brother's bicycle. b) the boys' shoes. c) the women's voices. d) the cat's tail. e) my parents' house. One mark for each.
+
+Q: Explain the difference in meaning: a) "Stop clubbing, baby seals!" and "Stop clubbing baby seals!" b) "the student's books" and "the students' books". [6]
+A: a) First: the seals are spoken to and should stop (1). Second: people should stop hitting young seals (1). The comma shows who is spoken to (1). b) First: one student (1). Second: several students (1). The mark stands directly behind the owner (1).
+
+Q: Write a talk of at least eight lines between two people **in your home** about work that has to be done. Use direct speech, with a new line for each person. [13]
+A: At least eight lines that belong together (4). Quotation marks right (3). Comma and capital letter at speech (3). New line for a new person (1). Question mark and other end signs inside (2).
+
+Q: Look for two notices or signs in your area with a mistake in punctuation or capital letters. Copy them, and write them rightly with the reason. If you find none, correct these: "WELCOME TO MARYS SHOP" and "fresh fish's sold hear". [8]
+A: For each notice: copied (1), corrected (2), reason (1). For the given ones: Welcome to Mary's Shop (owner); Fresh fish sold here (no owner, and hear is a different word).
+[/assignment]

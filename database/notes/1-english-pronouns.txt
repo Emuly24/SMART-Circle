@@ -1,0 +1,544 @@
+Title: The substitutes: pronouns that stand in for names
+Topic: Pronouns
+Summary: Without pronouns we would say every name ten times. We learn which pronoun does something and which one gets something, what belongs to whom, the difference between its and it's, and how to keep clear who is meant.
+Objectives:
+- Use subject and object pronouns in the right place
+- Tell my from mine, and their from theirs
+- Use reflexive pronouns such as myself
+- Join sentences with who, which, that and whose
+- Use everybody, nobody and somebody rightly
+- Write so that it is always clear who is meant
+===
+# Why this matters to you
+Read this aloud: *"Chikondi took Chikondi's bicycle and Chikondi rode to Chikondi's grandmother, because Chikondi's grandmother had called Chikondi."* Your tongue is tired, and your ear hurts! Now like this: *"Chikondi took **his** bicycle and rode to **his** grandmother, because **she** had called **him**."*
+
+Four small words have cleaned up the whole sentence.
+
+But these small words also cause trouble. "Me and my friend we went": many people say this, and in an interview it costs them points. "Between you and I" is said even by educated people, and it is wrong. And once a boy came home with the message, "The doctor told father that he must rest." Who must rest, the doctor or father? The family laughed. In a hospital, nobody would have laughed.
+
+After this topic you choose the right one without thinking. And you will know a trick that always helps when you are in doubt.
+[picture: pron-names | Say a name once. Then let the substitute play. | Left a speech bubble crowded with the name Chikondi five times; right the same bubble with he, his, she, him]
+# Before we start
+## What is this topic about?
+> Imagine: a football match. Number 9 is tired. The trainer calls a substitute. He comes onto the pitch and plays **in the same place**, with the same work. Nobody has to explain the game again. A pronoun is such a substitute. The noun sits down and rests, and the pronoun plays on for it. But the trainer must choose well: a goalkeeper cannot be replaced by a striker.
+
+Which substitute fits depends on **where** he has to play: before the verb or after it, with a noun behind him or alone. We go through the places one by one.
+
+## What you need from before
+- A noun names somebody or something.
+- The verb is the engine: put it into yesterday.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| pronoun | a word that stands for a noun |
+| subject | the one who does it |
+| object | the one who gets it, or to whom it happens |
+| possessive | shows to whom something belongs |
+| reflexive | comes back to the same person: myself |
+| relative pronoun | joins: who, which, that |
+| apostrophe | the small hanging mark ' |
+# 1. Who does it, and who gets it?
+Every sentence tells a small story. Somebody does something, and very often somebody or something else feels it. Look at the sentence: *"**She** helped **him**."* There are two people. She **does** something. He **gets** the help. English uses two different sets of words for this.
+
+| | Does it (subject) | Gets it (object) |
+| the speaker | **I** | **me** |
+| the one spoken to | **you** | **you** |
+| a boy or man | **he** | **him** |
+| a girl or woman | **she** | **her** |
+| a thing or animal | **it** | **it** |
+| we together | **we** | **us** |
+| several others | **they** | **them** |
+[picture: pron-do-get | Before the verb: the one who does it. After it: the one who gets it. | A girl throws a ball to a boy: below her the word She, below the ball the word threw, below the boy him; an arrow from left to right]
+**Where do they stand?**
+- **Before** the verb stands the one who does it: ***They** called.*
+- **After** the verb stands the one who gets it: *called **them**.*
+- After **to, for, with, from, at, between** and all other prepositions also comes the second set: *for **me**, with **us**, between you and **me**.*
+
+> Think of: a ball game. The left list **throws** the ball: I, he, she, we, they. The right list **catches** it: me, him, her, us, them.
+
+## The trick with two people
+With one person nobody makes mistakes. Nobody says "Me went to town." With two people it gets hard: "Me and John went"? "John and I went"? "He called John and I"?
+
+**Take the other person away**, and listen!
+- "(John and) **me** went." → "Me went"? No! → **John and I went.** ✓
+- "He called (John and) **I**." → "He called I"? No! → **He called John and me.** ✓
+[picture: pron-cover | Cover the other person with your hand, and listen. | A hand covers the words John and in two sentences: John and I went; he called John and me]
+> Careful: It is not "more polite" to say *I* everywhere. "Between you and I" is simply wrong. After *between* comes the second set: between you and **me**.
+
+Politeness is something else: name the other person **first**. "John and I", and not "I and John".
+
+And do not put the noun and its substitute on the pitch at the same time: not "My father **he** is ill", but "My father is ill." If the noun plays, the substitute sits on the bench.
+
+> Stop and think: "Grace and ___ (I / me) cooked for the visitors, and they thanked Grace and ___ (I / me)."
+Answer: Take Grace away. "**I** cooked", and "they thanked **me**". So: Grace and **I** cooked, and they thanked Grace and **me**.
+[exercise]
+Q: Choose the right word: "The dog followed ___ home."
+a) we
+b) us
+c) our
+A: b
+Why: After the verb: the ones to whom it happens.
+
+Q: Choose the right word: "My sister and ___ share a room."
+a) me
+b) I
+c) mine
+A: b
+Why: Take my sister away: I share a room.
+
+Q: Choose the right word: "Please wait for my brother and ___."
+a) I
+b) he
+c) me
+A: c
+Why: Wait for me. After for comes the second set.
+
+Q: Which sentence is right?
+a) My mother is at work
+b) My mother she is at work
+c) Her my mother is at work
+A: a
+Why: The noun is there, so the substitute sits down.
+[/exercise]
+# 2. What belongs to whom?
+Here too there are two sets. The question is: **does the noun still follow?**
+
+| With a noun behind it | Alone |
+| This is **my** book. | This book is **mine**. |
+| This is **your** book. | It is **yours**. |
+| This is **his** book. | It is **his**. |
+| This is **her** book. | It is **hers**. |
+| This is **our** school. | It is **ours**. |
+| This is **their** house. | It is **theirs**. |
+| The dog and **its** tail | – |
+[picture: pron-mine | My needs a friend behind it. Mine can stand alone. | Two small scenes: a child with a book and the words my book; the same child points to the book with the words it is mine]
+*My* is like a small child: it never goes out alone. It needs the noun to hold its hand. *Mine* is grown up, and stands alone. So when you are not sure, look at the word that comes next. Is there a noun, such as *book, house, sister*? Then you need *my, your, her, our, their*. Is there a full stop, or a word like *is* or *and*? Then you need *mine, yours, hers, ours, theirs*.
+
+> Careful: None of these words has an apostrophe. Not "her's", not "your's", not "their's". Write: hers, yours, theirs.
+
+## His or her?
+In Chichewa *wake* is the same for a man and a woman. In English you look at the **owner**, and not at the thing:
+- Peter and **his** sister. (Peter is the owner, so *his*.)
+- Mary and **her** brother. (Mary is the owner, so *her*.)
+
+And *they* or *their* can also stand for **one** person, when you do not know who it is: "Somebody has left **their** umbrella here."
+
+## Its or it's? They're, their or there?
+These words sound the same, but they are not.
+| Word | Means | Test |
+| **its** | belongs to it | the cat hurt **its** foot |
+| **it's** | it is, it has | say "it is": does it fit? **It's** raining. |
+| **their** | belongs to them | **their** house |
+| **they're** | they are | say "they are": **They're** late. |
+| **there** | the place, or "there is" | Look over **there**! |
+| **your** | belongs to you | **your** pen |
+| **you're** | you are | **You're** welcome. |
+[picture: pron-its | The small mark means: a letter has been left out here. | The word it is with the letter i being cut out by scissors, and it's; beside it a cat with its tail]
+> Key idea: The apostrophe shows that a letter has fallen out. So read the long form: *it is, they are, you are*. If the sentence still makes sense, write the mark. If not, leave it out.
+
+> Imagine: the apostrophe is a small flower on a grave. Here lies a letter. In *it's* the *i* of *is* lies buried. In *its* nobody has died, so there is no flower.
+
+> Stop and think: "The school has (its / it's) own garden, and (its / it's) very green."
+Answer: The school has **its** own garden ("it is own garden"? No). And **it's** very green ("it is very green"? Yes).
+[exercise]
+Q: Choose the right word: "That bag is not yours, it is ___."
+a) my
+b) mine
+c) me
+A: b
+Why: No noun follows. It stands alone.
+
+Q: Choose the right word: "Esther lost ___ phone."
+a) her
+b) his
+c) hers
+A: a
+Why: The owner is Esther, and a noun follows.
+
+Q: Choose the right word: "The bird built ___ nest in our roof."
+a) it's
+b) their's
+c) its
+A: c
+Why: "It is nest" makes no sense, so there is no mark.
+
+Q: Choose the right word: "___ waiting for us at the bus stop."
+a) Their
+b) There
+c) They're
+A: c
+Why: They are waiting for us.
+
+Q: Fill in the gap with "your" or "you're": I think ___ right.
+A: you're / you are
+Why: You are right: a letter has fallen out.
+[/exercise]
+# 3. Back to the same person: myself, yourself
+Look: *"He cut him."* Two people! One cuts another one. A case for the police. But: *"He cut **himself**."* One person. His own hand slipped while he was peeling potatoes.
+
+| I | **myself** | | we | **ourselves** |
+| you (one) | **yourself** | | you (several) | **yourselves** |
+| he | **himself** | | they | **themselves** |
+| she | **herself** | | it | **itself** |
+[picture: pron-mirror | In the mirror the arrow comes back to you. | Left a girl looking into a mirror with the words she sees herself; right a girl looking at another girl with the words she sees her]
+One person: **-self**. Several: **-selves**, just as with *knife, knives*.
+
+> Careful: There is no "hisself" and no "theirselves". It is hi**m**self, the**m**selves.
+
+There are two uses:
+1. The action **comes back** to the one who does it: *I washed myself. She bought herself a dress. They hurt themselves.*
+2. **Without help**, or to make it strong: *We built the house **ourselves**. The President **himself** came.* And *by myself* means alone.
+
+> Think of: a ball that you throw against a wall. It comes back to **you**. If you throw it to your friend, it goes to **him**. With *-self* the sentence is a wall.
+
+After *wash, dress, hurry, sit down, feel* one mostly needs no *-self* in English: "I got up, washed and dressed." Not "I feel myself ill", but "I feel ill".
+
+And do not use *myself* only because it sounds fine: not "John and myself went", but "John and **I** went."
+
+> Stop and think: what is the difference? "The girls looked at them." "The girls looked at themselves."
+Answer: In the first sentence they looked at other people. In the second they looked at their own faces, perhaps in a mirror or a photo.
+[exercise]
+Q: Choose the right word: "I made this basket ___."
+a) me
+b) mine
+c) myself
+A: c
+Why: Without help.
+
+Q: Choose the right word: "The children dressed ___ for the play."
+a) theirselves
+b) themselves
+c) themself
+A: b
+Why: Several people, so selves, and the form is them-.
+
+Q: Peter looked in the mirror. What did he see?
+a) himself
+b) him
+c) his
+A: a
+Why: The look comes back to the same person.
+
+Q: Choose the right word: "You two must do it ___."
+a) yourself
+b) yours
+c) yourselves
+A: c
+Why: Two people: selves.
+[/exercise]
+# 4. Joining with who, which, that, whose
+Two short sentences: *"I have a friend. She speaks four languages."* We can put a **hinge** between them, like on a door: *"I have a friend **who** speaks four languages."*
+
+| Word | For | Example |
+| **who** | people | the woman **who** sells fish |
+| **which** | things and animals | the bus **which** goes to Zomba |
+| **that** | both, in everyday English | the man **that** called, the book **that** I read |
+| **whose** | belonging | the boy **whose** father is a pilot |
+| **where** | places | the village **where** I was born |
+[picture: pron-hinge | The small word is the hinge between two sentences. | Two doors, I have a friend, and, she speaks four languages, joined by a hinge with the word who]
+> Careful: The pronoun in the second half now goes! Not "a friend who **she** speaks", but "a friend who speaks". *Who* has taken the place of *she*. Two substitutes for one player are not allowed.
+
+And beware of *whose* and *who's*. *Who's* means *who is*: "**Who's** there?" *Whose* asks for the owner: "**Whose** shoes are these?" The flower on the grave again!
+
+> Imagine: you have two wagons full of maize, and one tractor. If you hook the second wagon onto the first, you travel once in place of twice. *Who* and *which* are the hooks. So you say more in one sentence, and your stories flow.
+
+How do you choose quickly? Ask two questions. First: is it about a person or about a thing? For a person take *who*, for a thing *which*. Second: does something belong to them? Then it is *whose*, for people and things alike: "the tree **whose** leaves have fallen".
+
+> Stop and think: join them: "This is the house. The roof of the house was blown off."
+Answer: This is the house **whose** roof was blown off.
+[exercise]
+Q: Choose the right word: "The teacher ___ taught us physics has retired."
+a) which
+b) who
+c) whose
+A: b
+Why: A person.
+
+Q: Choose the right word: "I know a girl ___ mother drives a lorry."
+a) whose
+b) who's
+c) which
+A: a
+Why: The mother belongs to the girl.
+
+Q: Which sentence is right?
+a) This is the phone which it was stolen
+b) This is the phone who was stolen
+c) This is the phone which was stolen
+A: c
+Why: Which has taken the place of it.
+
+Q: Fill in the gap with "who's" or "whose": ___ coming with me to the lake?
+A: who's / who is
+Why: Who is coming?
+[/exercise]
+# 5. Everybody, nobody, this, that
+## People without a name
+*everybody, everyone, somebody, someone, anybody, nobody, each* look like many. But grammar counts them as **one**: each single one.
+- Everybody **is** here. Nobody **knows**. Each of the boys **has** a pen.
+
+In questions and not-sentences use *anybody, anything*: "Is **anybody** at home?" "I did **not** see **anybody**."
+
+> Careful: One *not* is enough. "I did **not** see **nobody**" would mean that you did see somebody! Two times *no* gives a *yes*, just like minus times minus in mathematics.
+
+## This, that, these, those
+| | near | far |
+| one | **this** | **that** |
+| many | **these** | **those** |
+[picture: pron-this-that | Here: this, these. Over there: that, those. | A person with one mango in the hand, this; three mangoes on the table in front, these; one mango far up in a tree, that; several mangoes in a tree far away, those]
+## Who is meant?
+Now the most important rule, above all for the one who writes: **the reader must know at once who or what the pronoun stands for.**
+
+- ✗ "Mr Phiri told Mr Banda that his car was burning." Whose car? By the time it is clear, it has burnt out.
+- ✓ "Mr Phiri told Mr Banda, 'Your car is burning!'"
+- ✗ "I put the plate on the table and broke it." The plate or the table?
+- ✓ "I put the plate on the table, and the **plate** broke."
+
+[picture: pron-who | His car! But whose? | Two men stand between two cars, one is burning; a speech bubble says, his car is burning; a question mark over both]
+> Real life: In a medical report one does not write "He gave him the tablets and then he slept." One writes "The nurse gave the patient the tablets, and then the patient slept." When something important depends on it, repeat the noun. Clear is better than short.
+
+Do not jump between persons, either: not "If **one** works hard, **you** will pass", but "If **you** work hard, **you** will pass."
+
+> Try it: make it clear: "When Joyce met her sister, she was crying."
+Answer: For example: "Joyce was crying when she met her sister." Or: "Joyce met her sister, who was crying." Now there is only one meaning.
+[exercise]
+Q: Choose the right word: "Everybody ___ ready."
+a) are
+b) is
+c) were
+A: b
+Why: Grammar counts it as one.
+
+Q: Which sentence means that you saw no person?
+a) I did not see nobody
+b) I saw anybody
+c) I did not see anybody
+A: c
+Why: One not is enough.
+
+Q: Choose the right word: "___ mountains over there are in Mozambique."
+a) Those
+b) This
+c) These
+A: a
+Why: Many, and far away.
+
+Q: Why is this not clear: "Tom gave Ben his book back after he had read it"?
+a) There is no verb
+b) He could be Tom or Ben
+c) The book has no name
+A: b
+Why: Two men, and one he.
+[/exercise]
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| Me and Tom went | **Tom and I** went | I went |
+| between you and I | between you and **me** | after a preposition |
+| My father he works here | **My father** works here | one player, not two |
+| It is her's | It is **hers** | no mark in possessives |
+| The dog wagged it's tail | **its** tail | not "it is tail" |
+| hisself, theirselves | **himself, themselves** | him-, them- |
+| a man who he sells fish | a man **who** sells fish | who has replaced he |
+# Where you will meet it
+- **In every letter and every message** that you write.
+- **In stories:** good writers use the name once, and then *he* or *she*, until a new person comes in.
+- **In examinations:** "What does the word *it* in line 7 refer to?" is asked nearly every year in reading passages.
+- **Later:** relative clauses and reported speech: there the pronouns change their clothes.
+# In short
+- Before the verb: I, he, she, we, they. After verbs and prepositions: me, him, her, us, them.
+- Two people? Take one away, and listen.
+- *My* with a noun, *mine* alone. No apostrophe in *hers, its, theirs*.
+- *It's* = it is. *They're* = they are. *Who's* = who is.
+- *-self* for one, *-selves* for several: the arrow comes back.
+- *Who* for people, *which* for things, *whose* for belonging.
+- Is it clear who is meant? If not, repeat the name.
+
+Now tell somebody what you did yesterday with a friend. Say "my friend and I" at least three times, until it sounds right to your ear.
+[end exercise]
+Q: Choose the right word: "___ and her brother sell vegetables."
+a) Her
+b) She
+c) Hers
+A: b
+Why: Before the verb: the one who does it.
+
+Q: Choose the right word: "The prize was shared between Ruth and ___."
+a) me
+b) I
+c) mine
+A: a
+Why: After between comes the second set.
+
+Q: Fill in the gap. This is our ball. The ball is ___.
+A: ours
+Why: It stands alone.
+
+Q: Choose the right word: "The company lost ___ licence."
+a) it's
+b) its
+c) his
+A: b
+Why: The licence of the company. "It is licence" makes no sense.
+
+Q: Fill in the gap. The old man lives by ___, without any family.
+A: himself
+Why: Alone.
+
+Q: Choose the right word: "We enjoyed ___ at the wedding."
+a) ourselves
+b) ourself
+c) us
+A: a
+Why: Several people: selves.
+
+Q: Choose the right word: "The knife ___ I bought is blunt already."
+a) who
+b) whose
+c) which
+A: c
+Why: A thing. That would be right, too.
+
+Q: Choose the right word: "Nobody ___ the answer."
+a) know
+b) knows
+c) are knowing
+A: b
+Why: Nobody counts as one.
+
+Q: Choose the right word: "___ shoes in my hand are too small."
+a) That
+b) This
+c) These
+A: c
+Why: Many, and near.
+
+Q: What is wrong in "My aunt she lives in Dedza"?
+a) The noun and its pronoun are both there
+b) Dedza needs no capital
+c) Lives should be live
+A: a
+Why: One player for one place.
+
+Q: Join with one word: I met the man. He repaired our roof. I met the man ___ repaired our roof.
+A: who / that
+Why: A person, and who takes the place of he.
+[/exercise]
+[quiz]
+Instructions: 14 questions, 1 mark each. In doubt, take the other person away and listen.
+
+Q: Choose the right word: "The headteacher wants to see Mike and ___."
+a) I
+b) me
+c) myself
+A: b
+Why: She wants to see me.
+
+Q: Choose the right word: "___ are going to clean the well tomorrow."
+a) We
+b) Us
+c) Our
+A: a
+Why: Before the verb.
+
+Q: Choose the right word: "Is this pen yours or ___?"
+a) her
+b) hers
+c) her's
+A: b
+Why: It stands alone, and there is no mark.
+
+Q: Which sentence about the cow is right?
+a) Its a pity that the cow lost it's calf
+b) Its a pity that the cow lost its calf
+c) It's a pity that the cow lost its calf
+A: c
+Why: It is a pity, and the calf of the cow.
+
+Q: Choose the right word: "The pupils left ___ bags over there."
+a) their
+b) they're
+c) there
+A: a
+Why: The bags belong to them.
+
+Q: "John hurt him." Who was hurt?
+a) John
+b) another person
+c) nobody
+A: b
+Why: If it was John, it would be himself.
+
+Q: Fill in the gap. Be careful, Mary, do not burn ___!
+A: yourself
+Why: One person, and it comes back to her.
+
+Q: Choose the right word: "The nurse ___ helped us was very kind."
+a) who
+b) which
+c) whose
+A: a
+Why: For people.
+
+Q: Choose the right word: "This is the farmer ___ goats were stolen."
+a) who's
+b) who
+c) whose
+A: c
+Why: The goats belong to him.
+
+Q: Which sentence about the film is right?
+a) The film which we saw it was long
+b) The film which we saw was long
+c) The film who we saw was long
+A: b
+Why: Which has taken the place of it.
+
+Q: Choose the right word: "I have not told ___."
+a) anybody
+b) nobody
+c) everybody not
+A: a
+Why: One not is enough.
+
+Q: Choose the right word: "Each of the girls ___ a bicycle."
+a) have
+b) are having
+c) has
+A: c
+Why: Each single one: one.
+
+Q: Choose the right word: "Look at ___ star up there!"
+a) this
+b) that
+c) those
+A: b
+Why: One, and far away.
+
+Q: "Anna phoned Joy because she was ill." Which sentence makes it clear that Joy was ill?
+a) Because Joy was ill, Anna phoned her
+b) Because she was ill, Anna phoned Joy
+c) She was ill, and Anna phoned
+A: a
+Why: The name stands beside the word ill.
+[/quiz]
+[assignment]
+Instructions: Write clearly, and underline your pronouns. Total: 36 marks.
+
+Q: Write this again with pronouns, so that no name stands more than once: "Mercy and James went to Mercy and James's grandfather. The grandfather gave Mercy and James the grandfather's old radio. James repaired the radio, and Mercy thanked James." [7]
+A: For example: Mercy and James went to their grandfather (2). He gave them his old radio (3). He (James) repaired it, and she thanked him, with one name kept where needed (2).
+
+Q: Explain to a younger learner when to write its and when it's, with one example of each and with a trick. [5]
+A: Its shows belonging, with example (2). It's is it is, with example (2). Trick: read the long form (1).
+
+Q: Correct each sentence: a) Me and him are friends. b) The baby cried because her was hungry. c) That house is their's. d) They built it theirselves. e) The boy which won is my cousin. [5]
+A: a) He and I are friends. b) she was hungry. c) theirs. d) themselves. e) who won. One mark for each.
+
+Q: Join each pair with who, which, whose or where: a) I have an uncle. He keeps bees. b) We visited a village. My mother was born there. c) This is the girl. Her story won. d) He sold the bicycle. It was too small. [8]
+A: a) an uncle who keeps bees. b) the village where my mother was born. c) the girl whose story won. d) the bicycle which was too small. Two marks each: joining word (1), no extra pronoun (1).
+
+Q: Write about ten sentences about something funny that happened **in your family** with two or more people. It must be clear in every sentence who is meant. [11]
+A: At least ten full sentences (3). Subject and object pronouns in the right place (3). At least one possessive and one reflexive pronoun (2). Always clear who is meant (3).
+[/assignment]
