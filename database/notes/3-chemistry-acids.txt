@@ -1,0 +1,498 @@
+Title: Sour on purpose: vinegar and its family
+Topic: Alkanoic Acids
+Summary: Vinegar, ant stings, sour milk and lemon juice belong together. We meet the –COOH group, see why these acids are weak but still real acids, and follow their reactions with metals, bases and carbonates in baby steps.
+Objectives:
+- Recognise the –COOH group, and name and draw the first alkanoic acids
+- Describe how ethanoic acid is made from ethanol
+- Explain what a weak acid is, and compare it with a strong one
+- Write the reactions with metals, bases and carbonates
+- Identify an alkanoic acid with a simple test
+- Name uses at home, in food and in industry
+===
+# Why this matters to you
+You have bitten into a green mango. Your whole face pulls together, and your mouth fills with water. What was that? An **acid**.
+
+A red ant has found your toe. It burns like fire. What did the ant squirt into you? An **acid**, the simplest of this whole family. It even has its name from it: *formica* is Latin for ant.
+
+On the shelf in the shop stands a bottle of vinegar. With it your mother pickles cucumbers and onions. They stay good for months, without a fridge, because germs cannot live in it. And when you put it on a spoon of baking soda, it foams up like a small volcano.
+
+These acids are gentle enough to eat, and strong enough to dissolve an eggshell. How do these two things fit together? The answer lies in one word: **weak**. And "weak" in Chemistry does not mean what you think.
+[picture: ac-life | Sour mango, a biting ant, pickled cucumbers: –COOH everywhere. | A face that is drawn together with a green mango, an ant on a toe, a jar with cucumbers in vinegar]
+# Before we start
+## What is this topic about?
+> Imagine: a mother with a little child on her hand at the market. The child is the H, and the mother is the rest of the acid. In *strong* acids the mother lets go of **every** child at once, and all run about (H^+ everywhere). In *weak* acids nearly all mothers hold their children **tight**. Out of a hundred only one little one gets loose now and then, and soon it is caught again. The market is much calmer, although there are just as many mothers and children.
+
+## What you need from before
+- Acids give H^+ to water; the pH is below 7.
+- acid + metal → salt + hydrogen; acid + base → salt + water; acid + carbonate → salt + water + CO_2.
+- Primary alkanol → alkanal → acid.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| carboxyl group | –COOH: a C=O and an –OH on the same carbon |
+| alkanoic acid | a chain with –COOH at the end |
+| weak acid | only few of its molecules give H^+ |
+| dilute | with much water in it (not the same as weak!) |
+| ethanoate | the salt or ester of ethanoic acid |
+| preserve | keep food from going bad |
+# 1. The group –COOH and the names
+Two old friends on **one** carbon: C=O from the last topic, and –OH from the alkanols. Together they make something new: the *carboxyl group*.
+[picture: ac-structure | C=O and OH on the same carbon. Only the red H can go. | The structure of ethanoic acid with all bonds; the COOH group in a frame; the H on the O in red with an arrow away]
+**Name:** alkane without -e, plus **-oic acid**. The carbon of the –COOH **counts**!
+| Carbons | Name | Formula | Where |
+| 1 | **methanoic acid** | HCOOH | ants, stinging nettles |
+| 2 | **ethanoic acid** | CH_3COOH | vinegar |
+| 3 | **propanoic acid** | C_2H_5COOH | keeps bread from moulding |
+| 4 | **butanoic acid** | C_3H_7COOH | the smell of rancid butter |
+General formula: C_nH_{2n+1}COOH. (Here n counts the carbons **without** the one in the group.)
+
+> Careful: C_3H_7COOH has **four** carbons, not three. 3 + 1. It is butanoic acid.
+
+**In fruit** there are acids with two or three –COOH: citric acid in lemons, tartaric acid in grapes and baobab, lactic acid (with an additional –OH) in sour milk, chambiko.
+
+> Stop and think: what is the formula of pentanoic acid?
+Answer: Five carbons, one of them in the group: **C_4H_9COOH**.
+
+> Example: draw propanoic acid in baby steps.
+1. *Propan-* means three: put three C in a row and join them with single lines.
+2. The **last** C becomes the group. Give it an O with two lines (on top), and an O with one line (on the right).
+3. Put an H on this second O. The group is finished: this C now has 2 + 1 + 1 = 4 hands taken.
+4. Fill the other two C with H: first 3, then 2.
+5. Count: C 3, H 6, O 2. So C_3H_6O_2, or better written C_2H_5COOH, so that everybody sees the group ✓
+[exercise]
+Q: What is the name of HCOOH?
+a) ethanoic acid
+b) methanol
+c) methanoic acid
+A: c
+Why: Just one carbon.
+
+Q: How many carbon atoms does C_2H_5COOH have?
+A: 3
+Why: Two in the chain and one in the group.
+
+Q: Which two groups sit on one carbon in –COOH?
+a) C=O and –OH
+b) C=C and –OH
+c) –CHO and –CH_3
+A: a
+Why: Together they are the carboxyl group.
+[/exercise]
+# 2. How ethanoic acid is made
+**In the laboratory:** ethanol is heated with acidified potassium dichromate **under reflux**:
+= C_2H_5OH + 2[O] -> CH_3COOH + H_2O
+Orange turns green. Then one distils: ethanoic acid boils at 118 °C.
+
+**In nature:** bacteria do the same with **air**:
+= C_2H_5OH + O_2 -> CH_3COOH + H_2O
+So open beer or wine becomes sour. To make vinegar on purpose, one lets the wine trickle slowly over wood shavings, with air coming from below.
+[picture: ac-make | Ethanol goes in at the top, air comes from below, vinegar comes out. | A barrel with wood shavings, wine drops in at the top, arrows of air from below, a bottle of vinegar at the tap]
+**How strong is vinegar?** About **5 g** of ethanoic acid in 100 cm^3. Pure ethanoic acid is a quite different matter: it burns the skin, and becomes solid already at 17 °C, like ice. So it is called *glacial* acid.
+
+> Example: what is the concentration of vinegar in mol/dm^3? (M = 60)
+1. 5 g in 100 cm^3, so 50 g in 1 000 cm^3
+2. 50 ÷ 60 = **0.83 mol/dm^3**
+
+> Think of: a mountain of wood shavings as a block of flats for bacteria. Each shaving is a room with a wet floor and fresh air. In a deep, still barrel only those on the surface could breathe. In the shavings millions have a place at the window. That is why it goes so fast.
+
+> Try it: somebody keeps wine in a full, well-corked bottle, and somebody else in a half-empty, open one. Which one turns sour?
+Answer: The **open** one. There are air and bacteria in it. In the full one there is no oxygen.
+[exercise]
+Q: What is needed so that wine becomes vinegar?
+a) bacteria and sugar without air
+b) bacteria and air
+c) only time
+A: b
+Why: Oxygen has to be added.
+
+Q: Why is the flask heated under reflux for the acid?
+a) So that ethanal stays inside and is oxidised on
+b) So that it gets cold
+c) So that the acid turns into ethanol
+A: a
+Why: Otherwise the ethanal flees.
+
+Q: How many grams of ethanoic acid are about in 200 cm^3 of vinegar (5 g in 100 cm^3)?
+A: 10 g
+Why: Twice 5.
+[/exercise]
+# 3. Weak does not mean thin
+In water only a few molecules give off their H^+:
+= CH_3COOH <=> CH_3COO^- + H^+
+The double arrow says: it goes forwards **and** back. In ordinary vinegar only about **1 out of 200** has let go.
+| | Hydrochloric acid 0.1 mol/dm^3 | Ethanoic acid 0.1 mol/dm^3 |
+| gives off H^+ | **all** | about 1 in 100 |
+| pH | 1 | 3 |
+| with magnesium | wild | calm |
+| lamp in the circuit | bright | weak |
+| needs NaOH for 25 cm^3 | 25 cm^3 | **also 25 cm^3!** |
+[picture: ac-weak | The same number of molecules in both. Left all H are loose, right only one. | Two beakers: in the left all red H separate; in the right nearly all H attached, one loose; above, a bright and a dim lamp]
+**Strong / weak** says how many let go. **Concentrated / dilute** says how much water is in it. These are two different questions!
+- Concentrated and weak: glacial ethanoic acid.
+- Dilute and strong: a drop of hydrochloric acid in a bucket of water.
+
+## Slowly, once more: why does the weak acid need just as much alkali?
+This puzzles nearly everybody. Only 1 in 100 has let go of its H^+. Should it not need a hundred times less NaOH?
+
+**First:** 100 acid molecules are swimming in the water. **One** H^+ is loose, 99 are still held. **Second:** an OH^- comes from the alkali, catches the loose H^+, and they become water. Now **no** H^+ is loose. **Third:** the double arrow does not like that. Between "held" and "loose" there has to be a balance. So at once another molecule lets go. **Fourth:** the next OH^- catches that one too. And another lets go. And so on, until **all 100** have given theirs up.
+
+So for 100 molecules, 100 OH^- are needed in the end. *Just as many as for the strong acid.* The weak one is not poorer. It only pays in **instalments**, while the strong one puts all its money on the table at once.
+
+> Imagine: two people who owe you 1 000 kwacha each. One puts it down in one go. The other has it too, but gives you a single note, and only when you have put it away does he pull out the next. In the evening you have got 1 000 from **both**.
+
+> Stop and think: a beaker holds very dilute hydrochloric acid of pH 4, another one vinegar of pH 3. Which one is the **strong** acid, and which liquid is more **acidic**?
+Answer: The strong acid is **hydrochloric acid** (all let go). But the **vinegar** is more acidic here: its pH is lower, because there is so much more acid in it.
+[picture: ac-pay | One pays at once, the other in instalments. In the evening both have paid all. | Two people at a table: one has put down ten notes at once; the other holds the notes behind and gives one after the other; at the bottom the same sum for both]
+[exercise]
+Q: What does "weak acid" mean?
+a) It has much water in it
+b) Only a few of its molecules give off H^+
+c) It does not react
+A: b
+Why: The rest hold on to it.
+
+Q: 25 cm^3 of ethanoic acid of 0.1 mol/dm^3 are neutralised with NaOH of 0.1 mol/dm^3. How many cm^3 are needed?
+A: 25 cm^3
+Why: In the end each molecule gives its H^+.
+
+Q: How can one tell a strong from a weak acid of the same concentration?
+a) by the colour
+b) by the weight
+c) by the pH and the speed with magnesium
+A: c
+Why: The strong one has more loose H^+.
+[/exercise]
+# 4. Real acids: three reactions
+Only the H on the **O** can go. The H on the carbons stay. So one molecule gives **one** H^+.
+
+**With metals** (magnesium, zinc, iron):
+= 2CH_3COOH + Mg -> (CH_3COO)_2Mg + H_2
+Magnesium ethanoate and **hydrogen**: pop!
+
+**With bases:**
+= CH_3COOH + NaOH -> CH_3COONa + H_2O
+Sodium ethanoate and water.
+
+**With carbonates and hydrogencarbonates:**
+= CH_3COOH + NaHCO_3 -> CH_3COONa + H_2O + CO_2
+It **fizzes**. This is **the test** for alkanoic acids: alkanols, alkanals, alkanones and esters do **not** do it.
+[picture: ac-reactions | With magnesium hydrogen, with alkali water, with baking soda it fizzes. | Three tubes with ethanoic acid: magnesium with few bubbles, indicator from red to green, baking soda with much foam]
+**And a fourth one** for the next topic: with alkanols they make sweet-smelling **esters**.
+
+**How to name the salt:** ethan**oic acid** → ethan**oate**. Methanoic → methanoate. First the metal, then the acid: *calcium ethanoate*.
+
+> Example: How much CO_2 comes from 6 g of ethanoic acid with enough baking soda? (M = 60, 24 dm^3/mol)
+1. 6 ÷ 60 = 0.1 mol of acid
+2. 1 to 1: 0.1 mol of CO_2
+3. 0.1 × 24 = **2.4 dm^3**
+
+> Real life: White crusts in the kettle are calcium carbonate. Pour in vinegar, wait for an hour, and they are gone: a salt that dissolves, water and CO_2. No shop poison is needed. But do **not** leave vinegar standing in pots of aluminium, and never mix it with bleach: poisonous chlorine gas comes.
+
+> Try it: write the equation of methanoic acid with calcium carbonate.
+Answer: **2HCOOH + CaCO_3 → (HCOO)_2Ca + H_2O + CO_2**. Calcium takes two, so 2 in front of the acid.
+
+> Imagine: a street with five doors, and behind each lives one unknown liquid. You knock with a spoonful of baking soda. Behind four doors it stays quiet. Behind the fifth it roars and foams out under the door. You need not see who lives there: only an **acid** answers like that. So this test is always the first when you look for an unknown substance.
+
+**Order in the equation.** Many learners get stuck when they balance with calcium or magnesium. Go like this: 1. Write the metal ion with its charge: Ca^{2+}. 2. Write the acid ion: CH_3COO^-. 3. How many minus are needed for two plus? **Two.** So put a bracket round it and a small 2 behind: (CH_3COO)_2Ca. 4. Now you know that two molecules of acid are needed on the left. 5. Only now count H and O.
+[exercise]
+Q: Which test finds the alkanoic acid among five liquids?
+a) It fizzes with sodium hydrogencarbonate
+b) It makes a silver mirror
+c) It takes the colour from bromine water
+A: a
+Why: Carbon dioxide comes off.
+
+Q: How many H^+ can one molecule of CH_3COOH give?
+A: 1
+Why: Only the H on the oxygen.
+
+Q: What is the salt of propanoic acid and potassium called?
+a) potassium propane
+b) propyl potassium
+c) potassium propanoate
+A: c
+Why: -oic acid becomes -oate.
+
+Q: Which gas comes from ethanoic acid and zinc?
+a) oxygen
+b) hydrogen
+c) carbon dioxide
+A: b
+Why: Like any acid with a metal above hydrogen.
+[/exercise]
+# 5. Helpers at home and in the factory
+- **Preserving food:** in vinegar germs cannot grow. Cucumbers, onions, atchar of green mangoes.
+- **Cleaning:** lime in kettles, smells, windows.
+- **First aid:** bee stings are acidic, so baking soda paste; wasp stings are rather alkaline, so vinegar. (It helps only a little; cooling helps more.)
+- **Factories:** artificial silk, glue, paint, medicines such as aspirin.
+- **Latex:** methanoic acid makes the milk of rubber trees set.
+- **Soap** is made from the salts of very long alkanoic acids (fatty acids, 16–18 carbons).
+[picture: ac-uses | Keep food, clean a kettle, make rubber set, make soap. | Four pictures: a jar with mangoes, a kettle with white crusts and a bottle, a rubber tree with a cup, a bar of soap]
+**Long chains are lazy:** short acids mix with water and smell sharp. From about ten carbons on they are solid, like wax, and no longer dissolve. Stearic acid with 18 carbons is in candles.
+
+> Think of: a tadpole with a small head and a long tail. The head (–COOH) loves water. If the tail is short, the whole animal swims in the water. If it is very long and greasy, it pulls the head out. Keep this tadpole in your mind: in the next topic it becomes **soap**.
+
+> Stop and think: why does nobody keep vinegar in an iron tin?
+Answer: The acid eats the iron: iron ethanoate and hydrogen come. The tin gets a hole, and the vinegar tastes of metal. So: **glass or plastic**.
+[exercise]
+Q: Why do cucumbers last for months in vinegar?
+a) It is cold
+b) Germs cannot grow in the acid
+c) Vinegar contains much sugar
+A: b
+Why: The pH is too low for them.
+
+Q: What takes white crusts off a kettle?
+a) soap
+b) salt
+c) vinegar
+A: c
+Why: It dissolves calcium carbonate.
+
+Q: Which acid does not dissolve in water?
+a) stearic acid with 18 carbons
+b) ethanoic acid
+c) methanoic acid
+A: a
+Why: Its greasy tail is too long.
+[/exercise]
+# Practical: How much acid is in which vinegar?
+## What you want to find out
+Whether vinegar behaves like an acid, and which of two brands contains more of it.
+## Keep safe
+Goggles for the sodium hydroxide. Do not close any bottle in which something fizzes. Never use pure ethanoic acid without a teacher.
+## What you need
+- two kinds of vinegar, lemon juice, water
+- baking soda, magnesium or steel wool, litmus or hibiscus juice
+- sodium hydroxide solution 0.1 mol/dm^3, phenolphthalein, burette, pipette
+
+**No laboratory?** Baking soda from the shop is a base too. Dissolve 2 level teaspoons in a glass of water, and count how many **drops or syringes** of it the vinegar needs until hibiscus juice changes from red to violet-green. Crushed eggshell shows the reaction with a carbonate.
+## What you do
+**Part A, is it an acid?**
+1. A drop on litmus. 2. A spoon of baking soda into 20 cm^3. 3. Steel wool into 20 cm^3, wait one hour.
+
+**Part B, how much?**
+4. Dilute the vinegar: 10 cm^3, and fill up with water to 100 cm^3. (Undiluted one would need far too much alkali.)
+5. Put 25.0 cm^3 of it into a flask, and two drops of phenolphthalein.
+6. Fill NaOH into the burette. Let it run in until a **pale pink** stays for 30 seconds.
+7. Repeat until two results agree. Then the second brand.
+[picture: ac-practical | First test, then measure. Pale pink has to stay. | Left three glasses: red litmus, foam, steel wool with bubbles; right a burette over a flask with pale pink]
+## What you write down
+| Brand | 1st | 2nd | 3rd | Mean (cm^3) |
+| A | 20.8 | 20.7 | 20.8 | **20.8** |
+| B | 16.5 | 16.6 | 16.5 | **16.5** |
+## What it tells you
+1. Moles of NaOH: 0.1 × 0.0208 = 0.00208 mol.
+2. 1 to 1: just as many moles of acid in 25 cm^3.
+3. Diluted: 0.00208 ÷ 0.025 = 0.083 mol/dm^3. In the bottle **ten times** as much: **0.83 mol/dm^3**.
+4. In grams: 0.83 × 60 = 50 g in 1 litre, so 5 %. Brand B has only 4 %.
+## What can go wrong
+- The dilution is forgotten in the calculation.
+- Brown vinegar hides the colour: dilute it more, white tile below.
+- Dark pink: one has gone past the end.
+- With methyl orange the colour changes too early. For weak acids take **phenolphthalein**.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| weak = dilute | weak = few let go of H^+ | two different questions |
+| C_3H_7COOH is propanoic acid | **butanoic** acid | the C in the group counts |
+| CH_3COOH can give four H^+ | only **one** | only the one on O |
+| vinegar needs less NaOH because it is weak | **just as much** | it pays in instalments |
+| Mg(CH_3COO) | (CH_3COO)_2Mg | magnesium is 2+ |
+| all sour things contain ethanoic acid | lemons: citric acid | the family is large |
+# Where you will meet it
+- **In food:** sour milk, lemons, baobab, vinegar.
+- **In your muscles:** lactic acid after a long run.
+- **In the body:** amino acids in proteins carry a –COOH.
+- **Next:** acid + alkanol = ester, and then soap.
+# In short
+- –COOH: C=O and –OH on one carbon. Name: **-oic acid**.
+- Made by oxidising primary alkanols (reflux), or by bacteria with air.
+- Weak: only few molecules give H^+, but in the end all pay.
+- With metals H_2, with bases water, with carbonates CO_2.
+- Test: it fizzes with sodium hydrogencarbonate.
+- Salts: -oate.
+
+Now put a drop of lemon juice on a little baking soda, and explain to your neighbour which gas comes out and where it was before.
+[end exercise]
+Q: Which group do alkanoic acids have?
+a) –CHO
+b) –COOH
+c) –OH alone
+A: b
+Why: The carboxyl group.
+
+Q: What is the formula of ethanoic acid?
+a) CH_3COOH
+b) C_2H_5COOH
+c) HCOOH
+A: a
+Why: Two carbons together.
+
+Q: What is the molar mass of ethanoic acid, in g/mol? (C 12, H 1, O 16)
+A: 60
+Why: 24 + 4 + 32.
+
+Q: What does the double arrow mean in CH_3COOH ⇌ CH_3COO^- + H^+?
+a) It explodes
+b) Nothing happens
+c) It goes forwards and back
+A: c
+Why: Only few are apart at any moment.
+
+Q: Which acid does an ant squirt?
+a) methanoic acid
+b) citric acid
+c) lactic acid
+A: a
+Why: Its old name is formic acid, from ant.
+
+Q: Ethanoic acid and sodium hydrogencarbonate are mixed. Which gas comes?
+a) hydrogen
+b) carbon dioxide
+c) oxygen
+A: b
+Why: It makes limewater milky.
+
+Q: What is made from ethanoic acid and sodium hydroxide besides water?
+a) ethanol
+b) sodium chloride
+c) sodium ethanoate
+A: c
+Why: A salt.
+
+Q: How many moles of ethanoic acid react with 1 mol of magnesium?
+A: 2 mol
+Why: Magnesium is 2+.
+
+Q: Why does wine turn sour in an open bottle?
+a) Bacteria oxidise ethanol with air
+b) Sugar falls out
+c) The water evaporates
+A: a
+Why: It becomes ethanoic acid.
+
+Q: Two acids have the same concentration. One has pH 1, the other pH 3. Which is the weak one?
+a) the one with pH 1
+b) the one with pH 3
+c) both
+A: b
+Why: It has fewer loose H^+.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. C 12, H 1, O 16.
+
+Q: What is the name of C_3H_7COOH?
+a) propanoic acid
+b) pentanoic acid
+c) butanoic acid
+A: c
+Why: 3 + 1 carbons.
+
+Q: Which substance has to be oxidised to get propanoic acid?
+a) propan-1-ol
+b) propan-2-ol
+c) propane
+A: a
+Why: A primary alkanol with three carbons.
+
+Q: How many grams of ethanoic acid are in 0.25 mol?
+A: 15 g
+Why: 0.25 × 60.
+
+Q: A bottle says "0.001 mol/dm^3 hydrochloric acid". What is it?
+a) a concentrated weak acid
+b) a dilute strong acid
+c) a dilute weak acid
+A: b
+Why: Much water, but all molecules let go.
+
+Q: Which ion do all acids give to water?
+a) OH^-
+b) Na^+
+c) H^+
+A: c
+Why: That is what makes them acids.
+
+Q: 30 cm^3 of ethanoic acid of 0.2 mol/dm^3 are neutralised by NaOH of 0.1 mol/dm^3. How many cm^3 are needed?
+A: 60 cm^3
+Why: 0.006 mol ÷ 0.1 = 0.06 dm^3.
+
+Q: How does one tell ethanol from ethanoic acid?
+a) Only the acid fizzes with a carbonate
+b) Only ethanol reacts with sodium
+c) Only ethanol is a liquid
+A: a
+Why: Both react with sodium and both are liquids.
+
+Q: What is the salt (CH_3COO)_2Ca called?
+a) calcium ethane
+b) calcium ethanoate
+c) calcium methanoate
+A: b
+Why: Two carbons: ethanoate.
+
+Q: How many dm^3 of CO_2 (24 dm^3/mol) come from 12 g of ethanoic acid with enough baking soda?
+A: 4.8 dm^3
+Why: 12 ÷ 60 = 0.2 mol.
+
+Q: Which indicator is right when a weak acid is titrated with a strong alkali?
+a) litmus paper
+b) methyl orange
+c) phenolphthalein
+A: c
+Why: The end lies a little above pH 7.
+
+Q: Why does stearic acid, C_{17}H_{35}COOH, not dissolve in water?
+a) Its greasy chain is very long
+b) It has no –COOH
+c) It is a strong acid
+A: a
+Why: The tail wins over the head.
+
+Q: Which gas makes the foam when vinegar cleans a kettle?
+a) water vapour
+b) carbon dioxide
+c) hydrogen
+A: b
+Why: The crust is calcium carbonate.
+[/quiz]
+[assignment]
+Instructions: Show each step of a calculation. C 12, H 1, O 16. Total: 40 marks.
+
+Q: Draw methanoic, ethanoic and propanoic acid with all bonds. Circle the carboxyl group, and mark the one H that can go away as H^+. [9]
+Paper: blank
+A: Three right structures with four bonds at each carbon (6). Circles round COOH (1). H on the O marked in each (2).
+
+Q: Write balanced equations of ethanoic acid with a) zinc, b) potassium hydroxide, c) copper carbonate, and name the salts. What does one see in a) and in c)? [10]
+A: a) 2CH_3COOH + Zn → (CH_3COO)_2Zn + H_2 (2), zinc ethanoate. b) CH_3COOH + KOH → CH_3COOK + H_2O (2), potassium ethanoate. c) 2CH_3COOH + CuCO_3 → (CH_3COO)_2Cu + H_2O + CO_2 (2), copper ethanoate. Names (2). Bubbles in a), fizzing and a blue-green solution in c) (2).
+
+Q: Hydrochloric and ethanoic acid both have 0.1 mol/dm^3. Compare pH, conducting, speed with magnesium, and the amount of NaOH needed. Explain the last one. [9]
+A: HCl pH 1, ethanoic about 3 (2). HCl conducts better (1) and reacts faster (1), as more ions are loose (1). Both need the same NaOH (1): when H^+ is taken away, new molecules let go until all have done so (3).
+
+Q: 25.0 cm^3 of a diluted vinegar (1 part to 10) needed 18.0 cm^3 of NaOH with 0.10 mol/dm^3. Find the concentration of the vinegar in the bottle in mol/dm^3 and in g/dm^3. [7]
+A: 0.10 × 0.018 = 0.0018 mol (2). ÷ 0.025 = 0.072 mol/dm^3 (2). × 10 = 0.72 mol/dm^3 (1). × 60 = 43.2 g/dm^3 (2).
+
+Q: Go through **your own kitchen and garden**, and name five sour things. Guess which acid is in each, and describe how you show with things from home that one of them is an acid. [5]
+A: Five such as lemon (citric), chambiko (lactic), vinegar (ethanoic), baobab, green mango, tamarind (3). Baking soda fizzes, or hibiscus or red cabbage juice turns red (2).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 32 marks.
+
+Q: Three unlabelled bottles hold ethanoic acid, ethanol and dilute hydrochloric acid, both acids with 0.1 mol/dm^3. You have litmus, magnesium ribbon, universal indicator and sodium hydrogencarbonate. Plan how to find out which is which, and give the expected results in a table. [12]
+A: Litmus: two turn it red, ethanol does not (3). Or hydrogencarbonate: two fizz (2). Magnesium or pH of the two acids: hydrochloric faster, pH 1 (2), ethanoic slower, pH about 3 (2). Clear table (2). Same amounts and size of ribbon (1).
+
+Q: 2 g of crushed eggshell were put into 50 cm^3 of vinegar. The gas was collected:
+
+| Time (min) | 0 | 1 | 2 | 4 | 6 | 8 | 10 |
+| Gas (cm^3) | 0 | 90 | 160 | 250 | 290 | 300 | 300 |
+
+a) Draw the graph. b) After what time was it over? c) When was it fastest, and how does the graph show that? d) How would the curve look with hydrochloric acid of the same concentration? Draw it in. e) Write the equation. [12]
+Paper: grid
+A: a) Axes, points, curve (4). b) About 8 min (1). c) At the start, where it is steepest (2). d) Steeper at the start, but the same height (3). e) 2CH_3COOH + CaCO_3 → (CH_3COO)_2Ca + H_2O + CO_2 (2).
+
+Q: Describe how you make a little vinegar from sugar cane juice at home. Name the two steps, which living things work in them, and for each step whether air should be let in. [8]
+A: First step: yeast turns sugar into ethanol (2) without air (1), closed with a pipe into water (1). Second step: bacteria turn ethanol into ethanoic acid (2) with air (1), a cloth over the jar against flies (1).
+[/practical questions]

@@ -1,0 +1,521 @@
+Title: The –OH family: what sugar, yeast and petrol have in common
+Topic: Alkanols
+Summary: One small group of two atoms, –OH, turns a greasy gas into a liquid that mixes with water, burns with a clean flame and kills germs. We name the alkanols, make ethanol from sugar, and follow its four great reactions step by step.
+Objectives:
+- Recognise, name and draw the first alkanols
+- Tell primary from secondary alkanols
+- Explain how the –OH group changes boiling point and solubility
+- Describe how ethanol is made by fermentation and from ethene
+- Write the equations for burning, oxidation, dehydration and the reaction with sodium
+- Name uses of ethanol, and the harm that drinking does
+===
+# Why this matters to you
+Sugar cane grows at Nchalo and at Dwangwa. What is left after the sugar has been taken out is a thick black syrup, molasses. It looks like waste. But yeast is put into it, and some days later there is a clear liquid that is mixed into the **petrol** of minibuses. Malawi has been doing this since the 1980s, and every litre of it is a litre that need not be bought from abroad.
+
+The same liquid stands as hand gel at the door of the clinic and kills germs. It is in perfume, in the thermometer, in medicine for coughs.
+
+And the same liquid is in beer and in kachasu. It breaks families, causes crashes on the M1, and destroys livers. Sometimes there is a close relative in it, *methanol*, of which a few mouthfuls make a person blind for ever, or kill.
+
+One liquid: fuel, medicine and poison. You should know it well.
+[picture: ol-life | Fuel, medicine, poison: the same small group is behind all three. | A minibus at a fuel pump, a bottle of hand gel, and a bottle with a skull]
+# Before we start
+## What is this topic about?
+> Imagine: a family in which all look alike: long chains of carbon, with hydrogen all round. They are the *alkanes*. They are greasy and lazy, they do not mix with water, and do not react with much. Now one of them gets a **hat** put on: the two letters –OH. Suddenly this one can mix with water, chat with sodium, and turn into quite new substances. The chain has hardly changed. It is the **hat** that decides.
+
+Such a hat is called a *functional group*. All of organic chemistry in Form 3 is about different hats.
+
+## What you need from before
+- Carbon has **four** hands, hydrogen one, oxygen two.
+- Names of chains: meth- 1, eth- 2, prop- 3, but- 4, pent- 5.
+- Alkanes: only single bonds. Alkenes: one double bond, C=C.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| functional group | the part of a molecule that decides how it reacts |
+| hydroxyl group | the group –OH |
+| alkanol (alcohol) | a carbon chain with –OH |
+| fermentation | yeast turns sugar into ethanol and carbon dioxide |
+| dehydration | water is taken out of a molecule |
+| reflux | boiling without loss: the vapour runs back |
+| denatured | made undrinkable on purpose |
+# 1. Names and drawings
+**The recipe:** take the alkane, cut off the **-e**, and put on **-ol**.
+| Carbons | Alkane | Alkanol | Formula |
+| 1 | methane | **methanol** | CH_3OH |
+| 2 | ethane | **ethanol** | C_2H_5OH |
+| 3 | propane | **propanol** | C_3H_7OH |
+| 4 | butane | **butanol** | C_4H_9OH |
+The general formula is C_nH_{2n+1}OH. Test it with n = 3: 2 × 3 + 1 = 7, so C_3H_7OH ✓
+[picture: ol-structure | The chain in brown, the hat in red. Count four hands at each carbon. | The structures of methanol and ethanol with all bonds, the OH group marked red]
+**Drawing in baby steps (ethanol):**
+1. Two C side by side, joined with one line.
+2. Put –O–H at the right-hand end.
+3. Each C needs **four** lines. Fill up with H.
+4. Count: 2 C, 5 + 1 H, 1 O. ✓
+
+**Where does the hat sit?** With three carbons there are two places. At the end: **propan-1-ol**. In the middle: **propan-2-ol**. Same formula, different structure: they are *isomers*.
+- **Primary** alkanol: the carbon with the –OH is joined to only **one** other carbon.
+- **Secondary** alkanol: it is joined to **two** other carbons.
+[picture: ol-isomers | At the end: primary. In the middle: secondary. | Left propan-1-ol with OH at the end carbon, right propan-2-ol with OH at the middle carbon]
+> Careful: always count from the end that is **nearer** to the –OH. "Butan-4-ol" does not exist. Turn the molecule round: it is butan-**1**-ol.
+
+> Stop and think: why is there no "methan-2-ol"?
+Answer: Methanol has only **one** carbon. There is no number 2.
+[exercise]
+Q: What is the name of C_4H_9OH?
+a) propanol
+b) pentanol
+c) butanol
+A: c
+Why: Four carbons: but-.
+
+Q: How many hydrogen atoms in all are in one molecule of ethanol, C_2H_5OH?
+A: 6
+Why: Five on the carbons, and one on the oxygen.
+
+Q: The –OH sits on the middle carbon of three. What is the name?
+a) propan-2-ol
+b) propan-1-ol
+c) propan-3-ol
+A: a
+Why: Count the carbons: number 2.
+
+Q: Propan-2-ol is …
+a) a primary alkanol
+b) a secondary alkanol
+c) an alkane
+A: b
+Why: Its carbon with –OH is joined to two other carbons.
+[/exercise]
+# 2. What the hat changes
+| | Ethane C_2H_6 | Ethanol C_2H_5OH |
+| at room temperature | gas | **liquid** |
+| boiling point | −89 °C | **78 °C** |
+| in water | does not mix | **mixes** in every amount |
+Two atoms more, and a difference of 167 °C! Why?
+
+Oxygen pulls the shared electrons towards itself. So it is a little **negative**, and the hydrogen of the –OH a little **positive**. The plus of one molecule is drawn to the minus of the next one. These little bridges are called *hydrogen bonds*. Water has them too. So ethanol and water recognise each other, and mix.
+[picture: ol-mix | The OH heads hold on to water. The tail does not want to. | Left ethanol molecules between water molecules with dotted bridges; right a long chain on top of water, in two layers]
+**And with long chains?** In *pentanol* there is one friendly head and a long greasy tail. The tail wins: it hardly dissolves. So: the **longer** the chain, the **higher** the boiling point, and the **worse** it mixes with water.
+
+> Think of: children at a dance, each with one sticky hand. They hang together in pairs and rows, and it is hard to pull one out. That is why ethanol boils so late. A child without a sticky hand (ethane) simply runs away.
+
+**Neutral!** Alkanols have –OH, just like NaOH. But here the OH does **not** go away as an ion. It is fastened to the carbon. So litmus does **not change**.
+
+> Try it: put these in order of boiling point, lowest first: butan-1-ol, methanol, ethane, ethanol.
+Answer: **Ethane, methanol (65 °C), ethanol (78 °C), butan-1-ol (117 °C).**
+[exercise]
+Q: Why does ethanol mix with water?
+a) Because it is light
+b) Because it is a gas
+c) Because its –OH makes hydrogen bonds with water
+A: c
+Why: Both have the same kind of head.
+
+Q: What does damp blue litmus do in ethanol?
+a) nothing
+b) It turns red
+c) It turns green
+A: a
+Why: Alkanols are neutral.
+
+Q: Which one dissolves worst in water?
+a) methanol
+b) pentanol
+c) ethanol
+A: b
+Why: Its greasy tail is the longest.
+[/exercise]
+# 3. How ethanol is made
+**Way 1: fermentation.** Yeast is a living fungus. Without air it lives on sugar, and its waste is ethanol.
+= C_6H_{12}O_6 -> 2C_2H_5OH + 2CO_2
+Needed: **sugar, water, yeast, 25–37 °C, no air.** Too cold: the yeast sleeps. Above about 45 °C: its enzymes are destroyed. And at about **15 %** ethanol it dies of its own waste. Who wants stronger ethanol has to **distil** it (fractional distillation, 78 °C).
+[picture: ol-ferment | The gas goes out through the water, but no air comes in. | A flask with brown liquid and yeast, a bent pipe into a glass with limewater, bubbles; a thermometer 30 degrees]
+**Way 2: from ethene and steam.** In large factories, where there is crude oil:
+= C_2H_4 + H_2O -> C_2H_5OH
+with phosphoric acid as a catalyst, 300 °C and high pressure.
+| | Fermentation | From ethene |
+| raw material | sugar cane, maize: **grows again** | crude oil: runs out |
+| speed | days | **minutes** |
+| purity | must be distilled | **almost pure** |
+| heat and pressure | low: cheap | high: costly |
+
+> Example: How many grams of ethanol come from 90 g of glucose? (M = 180 and 46)
+1. Moles: 90 ÷ 180 = 0.5 mol of glucose
+2. Recipe: 1 glucose gives **2** ethanol: 1 mol
+3. 1 × 46 = **46 g**
+
+> Real life: Kachasu is distilled at home in tins and pipes. Nobody measures the temperature there, and some sellers stretch it with *methanol* or with fuel. Methanol smells and tastes like ethanol, but the body makes **methanoic acid** out of it, and this attacks the nerve of the eye. Headache, blurred sight, blind, dead. Nobody can taste it beforehand. If somebody sees blurred after drinking: **to hospital at once**, every hour counts.
+
+> Stop and think: why does the flask for fermentation get a pipe into water, and not simply a tight cork?
+Answer: The yeast makes much **carbon dioxide**. A tight cork would fly off or the flask would burst. Through the water the gas gets out, but no air (and no vinegar bacteria) gets in.
+
+> Imagine: millions of tiny cooks in a closed kitchen. They eat sugar, and after each meal they throw two little bottles of ethanol and two balloons of carbon dioxide out of the door. At first there is plenty of room. But nobody cleans up. The bottles pile up higher and higher, until the cooks suffocate in their own rubbish. That is the moment when fermentation stops, although there may still be sugar.
+[exercise]
+Q: Which gas comes off in fermentation?
+a) oxygen
+b) hydrogen
+c) carbon dioxide
+A: c
+Why: It makes limewater milky.
+
+Q: Why is fermentation not done at 80 °C?
+a) The enzymes of the yeast are destroyed
+b) The sugar would freeze
+c) It would be too fast
+A: a
+Why: They are proteins, like the white of an egg.
+
+Q: What do ethene and steam make?
+a) ethane
+b) ethanol
+c) vinegar
+A: b
+Why: Water is added to the double bond.
+[/exercise]
+# 4. Four reactions of ethanol
+Always the same start, four different partners.
+[picture: ol-reactions | One in the middle, four ways out. | In the middle ethanol; arrows to carbon dioxide and water with a flame, to ethanoic acid with dichromate orange to green, to ethene with concentrated acid 170 degrees, to hydrogen with sodium]
+**1. It burns**, with a pale blue, clean flame:
+= C_2H_5OH + 3O_2 -> 2CO_2 + 3H_2O
+Much heat: a fuel.
+
+**2. It is oxidised.** Warm with *acidified potassium dichromate*. Oxygen from it is written [O]:
+= C_2H_5OH + [O] -> CH_3CHO + H_2O
+= CH_3CHO + [O] -> CH_3COOH
+First ethanal, and then **ethanoic acid**, vinegar. You see: **orange → green**. In this way the police tested drivers' breath in former times.
+- **Primary** alkanol → alkanal → alkanoic acid.
+- **Secondary** alkanol → **alkanone**, and there it stops.
+
+**3. It loses water** (dehydration). With concentrated sulphuric acid at **170 °C**:
+= C_2H_5OH -> C_2H_4 + H_2O
+An **alkene** comes: ethene. Bromine water loses its brown colour.
+
+**4. With sodium:**
+= 2C_2H_5OH + 2Na -> 2C_2H_5ONa + H_2
+It bubbles quietly: **hydrogen**. With water sodium races about wildly, here it sinks and bubbles calmly.
+
+## Slowly, once more: why does wine turn into vinegar?
+A bottle of wine stands open. After two weeks it tastes sour. What happened? Look at the ethanol molecule from close by.
+
+**First:** the last carbon carries the –OH and **two** H. **Second:** bacteria from the air sit on the liquid. They need energy, and take it from ethanol with the help of **oxygen**. **Third:** two hydrogens are taken away, one from the O and one from the C. They go off with oxygen as water. What is left? C=O, with one H still on it: **ethanal**. **Fourth:** there is still one H at this carbon. Another oxygen pushes itself in between. Now there is –COOH: **ethanoic acid**. *Sour.*
+
+And why does this stop with a secondary alkanol? There the carbon with the –OH has only **one** H. It is taken away, and then there is no H left on it. The oxygen has nothing to push in front of: the alkanone stays.
+
+In your **liver** exactly the same thing happens. The middle step, ethanal, is poisonous. It makes the headache on the next morning, and after many years a hard, sick liver.
+[picture: ol-oxidise | Two steps: first a C=O, then a COOH. The colour goes from orange to green. | Three structures in a row: ethanol, ethanal, ethanoic acid; underneath an orange tube, an arrow, and a green tube]
+> Imagine: a boat with two oars. First one oar is taken out (an H), and then the other. Without oars it is quite a different boat. A secondary alkanol had only one oar in the first place.
+
+> Try it: a colourless liquid turns bromine water from brown to colourless only **after** it has been heated with concentrated sulphuric acid. What was it before?
+Answer: An **alkanol**. By losing water it became an **alkene**, and only this takes up bromine.
+[exercise]
+Q: What does acidified potassium dichromate look like after it has oxidised ethanol?
+a) colourless
+b) orange
+c) green
+A: c
+Why: From orange to green.
+
+Q: Which substance is left when ethanol loses water at 170 °C?
+a) ethene
+b) ethane
+c) methanol
+A: a
+Why: A double bond is made.
+
+Q: C_2H_5OH + ? O_2 → 2CO_2 + 3H_2O. Which number belongs there?
+A: 3
+Why: Seven O on the right, and one is already in ethanol.
+
+Q: What becomes of propan-2-ol when it is oxidised?
+a) an alkanoic acid
+b) an alkanone
+c) an alkene
+A: b
+Why: It is secondary.
+[/exercise]
+# 5. Good servant, bad master
+**Uses:**
+- **Fuel:** mixed with petrol, in burners.
+- **Solvent:** perfume, medicine, varnish, ink.
+- **Killing germs:** hand gel with 60–80 %. Pure ethanol works *worse*: a little water helps it into the cell.
+- **Raw material** for acids and esters.
+- **Thermometers** for great cold: it freezes only at −114 °C.
+
+*Methylated spirit* is ethanol with methanol, a bitter substance and a purple dye. This is done on purpose, so that nobody drinks it.
+
+**Harm from drinking:**
+| At once | After years |
+| slow reactions, accidents | liver hardened (cirrhosis) |
+| quarrels and violence | addiction |
+| vomiting, suffocation | cancer, damage to the heart and the brain |
+| money for food is gone | the child in the womb is harmed |
+[picture: ol-uses | The same bottle can help or destroy. | Left with a tick: fuel, hand gel, perfume, thermometer; right with a cross: a crashed car, a sick liver, an empty plate]
+> Think of: a fire. In the stove it cooks the nsima. On the grass roof it takes the house. Nobody says that fire is "good" or "bad". One asks: **where** is it, and who controls it? Ethanol in a tank moves buses. In the driver it overturns them.
+
+**How could you answer somebody who urges you?** "I have a test tomorrow", "My body does not want it", or simply "No." You do not owe anybody a reason.
+
+> Stop and think: a driver has drunk three bottles of beer and now drinks strong coffee. Is it safe to drive now?
+Answer: **No.** Coffee only makes one awake. The liver breaks ethanol down slowly, about one small bottle per **hour or two**, and nothing makes it faster: only time.
+[exercise]
+Q: Why is methanol mixed into methylated spirit?
+a) So that it burns better
+b) So that nobody drinks it
+c) So that it smells good
+A: b
+Why: And it is coloured purple as a warning.
+
+Q: Which organ has to break down ethanol?
+a) the stomach
+b) the lungs
+c) the liver
+A: c
+Why: So it suffers most.
+
+Q: What can make a drunk person sober?
+a) only time
+b) coffee
+c) a cold shower
+A: a
+Why: The liver works at its own speed.
+[/exercise]
+# Practical: Making ethanol from sugar
+## What you want to find out
+Whether yeast makes carbon dioxide and ethanol out of sugar, and which temperature suits it.
+## Keep safe
+The liquid is **not for drinking**: it contains wild germs. Distil only with the teacher: ethanol vapour catches fire. Heat in a **water bath**, never over an open flame.
+## What you need
+- four equal bottles, four balloons, sugar, dry yeast, water
+- warm water, cold water, hot water
+- limewater, a thermometer, string and ruler
+
+**No laboratory?** Everything can be bought in a grocery. Instead of balloons take thin plastic bags tied on tightly. For limewater, stir a spoon of builder's lime into water, let it stand overnight and pour off the clear part.
+## What you do
+1. Into each bottle: 100 cm^3 of water, 2 teaspoons of sugar, 1 teaspoon of yeast. Into bottle D **no sugar**.
+2. Put a balloon over each neck.
+3. Stand A in cold water (10 °C), B in warm water (35 °C), C in very hot water (70 °C), and D in warm water like B.
+4. Measure round the balloon every 10 minutes, for 60 minutes.
+5. Lead the gas from B through limewater.
+6. Leave B for three days. Smell carefully by waving the vapour towards you.
+[picture: ol-practical | Which balloon grows? And why not the others? | Four bottles with balloons: A cold, small; B warm, large; C hot, empty; D warm without sugar, empty]
+## What you write down
+| Bottle | Temperature | Sugar | Round the balloon after 60 min |
+| A | 10 °C | yes | 12 cm |
+| B | 35 °C | yes | **38 cm** |
+| C | 70 °C | yes | 0 cm |
+| D | 35 °C | no | 0 cm |
+## What it tells you
+- B: the yeast works best when warm. Limewater turns **milky**: carbon dioxide.
+- A: it works, but slowly. C: the enzymes are destroyed.
+- D: without sugar no gas. So the gas comes from the **sugar**. This is the *control*.
+## What can go wrong
+- Old yeast: nothing happens at all. Try it in warm sugar water first.
+- The balloon does not close tightly.
+- B stood in the sun and became too hot.
+- The bottles had different amounts: then one cannot compare.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| ethanol is a base, for it has OH | it is **neutral** | the OH does not go off as an ion |
+| C_2H_5OH is balanced with 3.5 O_2 | **3** O_2 | one O is already in ethanol |
+| fermentation needs air | **no** air | with air yeast makes CO_2 and water, and bacteria make vinegar |
+| all alkanols are oxidised to acids | only **primary** ones | secondary ones stop at the alkanone |
+| dichromate goes from green to orange | from **orange to green** | |
+| dehydration = drying a wet liquid | water is taken out **of the molecule** | an alkene comes |
+# Where you will meet it
+- **On the road:** ethanol in petrol.
+- **In the clinic:** before an injection, and on your hands.
+- **In the kitchen:** bread rises with the same yeast. The ethanol escapes in the oven.
+- **Next:** alkanals, acids and esters are all made from alkanols.
+# In short
+- –OH is the hat of the alkanols; name: alkane without e + **ol**.
+- Boils late and mixes with water because of hydrogen bonds.
+- Made by fermentation (no air, 25–37 °C) or from ethene and steam.
+- Burns; is oxidised (orange → green); loses water (ethene); gives hydrogen with sodium.
+- Primary → acid. Secondary → alkanone.
+- Methanol makes blind. Nobody can taste it.
+
+Now explain to a friend why bread dough rises, and use the word *yeast* and the name of the gas.
+[end exercise]
+Q: What is the functional group of the alkanols?
+a) –COOH
+b) –OH
+c) C=C
+A: b
+Why: The hydroxyl group.
+
+Q: What is the formula of propanol?
+a) C_3H_7OH
+b) C_3H_8OH
+c) C_2H_7OH
+A: a
+Why: 2 × 3 + 1 = 7.
+
+Q: Which alkanol makes blind even in small amounts?
+a) ethanol
+b) propanol
+c) methanol
+A: c
+Why: The body turns it into methanoic acid.
+
+Q: At which temperature does ethanol boil, in °C?
+A: 78 °C
+Why: So it can be separated from water.
+
+Q: Why does yeast die in the end?
+a) Its own ethanol poisons it
+b) There is too much air
+c) It freezes
+A: a
+Why: At about 15 %.
+
+Q: Which gas comes when sodium is put into ethanol?
+a) oxygen
+b) hydrogen
+c) ethene
+A: b
+Why: It burns with a pop.
+
+Q: How many moles of ethanol come from 2 mol of glucose?
+A: 4 mol
+Why: One glucose gives two ethanol.
+
+Q: What kind of alkanol is butan-1-ol?
+a) secondary
+b) it is not an alkanol
+c) primary
+A: c
+Why: The –OH sits at the end.
+
+Q: How is an alkene made out of an alkanol?
+a) by adding water
+b) by taking out water
+c) by adding sodium
+A: b
+Why: Concentrated sulphuric acid, 170 °C.
+
+Q: Ethanol is oxidised completely by dichromate. What comes in the end?
+a) ethene
+b) ethane
+c) ethanoic acid
+A: c
+Why: Through ethanal.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. C 12, H 1, O 16.
+
+Q: What is the molar mass of propanol, C_3H_7OH, in g/mol?
+A: 60
+Why: 36 + 8 + 16.
+
+Q: Which name is right?
+a) butan-3-ol
+b) butan-2-ol
+c) butan-4-ol
+A: b
+Why: One counts from the nearer end.
+
+Q: Two alkanols have the formula C_3H_7OH but a different structure. What are they called?
+a) isomers
+b) isotopes
+c) allotropes
+A: a
+Why: The same atoms, joined differently.
+
+Q: Why does ethane boil at −89 °C and ethanol at 78 °C?
+a) Ethanol has a double bond
+b) Ethane is heavier
+c) Ethanol molecules hold on to each other with hydrogen bonds
+A: c
+Why: Of the –OH groups.
+
+Q: How many grams of ethanol (M = 46) come at most from 360 g of glucose (M = 180)?
+A: 184 g
+Why: 2 mol × 2 × 46.
+
+Q: What do you do to get 95 % ethanol out of the brown liquid with 12 %?
+a) filter it
+b) fractional distillation
+c) let it stand longer
+A: b
+Why: Ethanol boils before water.
+
+Q: An advantage of fermentation over the way from ethene is that …
+a) sugar cane grows again
+b) it is faster
+c) the ethanol is pure at once
+A: a
+Why: Crude oil runs out.
+
+Q: An alkanol does not become an acid with dichromate, but an alkanone. Which one could it be?
+a) methanol
+b) ethanol
+c) propan-2-ol
+A: c
+Why: It is secondary.
+
+Q: How many moles of hydrogen gas come from 2 mol of ethanol with enough sodium?
+A: 1 mol
+Why: 2C_2H_5OH + 2Na → 2C_2H_5ONa + H_2.
+
+Q: How does one show that ethene has been made from ethanol?
+a) Limewater turns milky
+b) Bromine water turns from brown to colourless
+c) Litmus turns blue
+A: b
+Why: The double bond takes up bromine.
+
+Q: Which liquid is best for a thermometer at −40 °C?
+a) water
+b) cooking oil
+c) ethanol
+A: c
+Why: It freezes only at −114 °C.
+
+Q: What is the danger when wine stands open?
+a) It becomes sour
+b) It becomes stronger
+c) It explodes
+A: a
+Why: Bacteria oxidise ethanol to ethanoic acid.
+[/quiz]
+[assignment]
+Instructions: Draw all bonds as lines. Total: 40 marks.
+
+Q: Draw the structures of ethanol, propan-1-ol, propan-2-ol and butan-2-ol with all atoms. Mark the functional group, and say which are primary and which secondary. [10]
+Paper: blank
+A: Four right structures with four bonds at each carbon, 2 marks each (8). Primary: ethanol, propan-1-ol (1). Secondary: propan-2-ol, butan-2-ol (1).
+
+Q: Describe how you would make ethanol from sugar: what you need, the conditions, the equation, the test for the gas, and how the ethanol is separated. [10]
+A: Sugar, water, yeast (1). 25 to 37 °C (1), without air (1). C_6H_{12}O_6 → 2C_2H_5OH + 2CO_2 (2). Limewater turns milky (2). Filter (1), fractional distillation, collect at 78 °C (2).
+
+Q: Write the balanced equations of ethanol with a) plenty of oxygen, b) sodium, c) concentrated sulphuric acid at 170 °C, d) acidified dichromate (use [O]). Say what one sees in b) and d). [10]
+A: a) C_2H_5OH + 3O_2 → 2CO_2 + 3H_2O (2). b) 2C_2H_5OH + 2Na → 2C_2H_5ONa + H_2 (2), bubbles (1). c) C_2H_5OH → C_2H_4 + H_2O (2). d) C_2H_5OH + 2[O] → CH_3COOH + H_2O (2), orange to green (1).
+
+Q: Explain why methanol mixes well with water, but hexanol hardly. [4]
+A: Both have an –OH that makes hydrogen bonds with water (2). In hexanol the long greasy chain of six carbons is stronger and does not mix (2).
+
+Q: Plan a talk of two minutes for the young people **in your own village** about alcohol. Name two good uses, three kinds of harm with the reason from chemistry or biology, and say what to do if somebody sees blurred after drinking. [6]
+A: Two uses such as hand gel and fuel (2). Three harms such as liver because it breaks ethanol down, accidents because the brain is slowed, addiction, poverty (3). To hospital at once: methanol (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 34 marks.
+
+Q: Yeast and sugar were kept at different temperatures. The gas in 30 minutes was measured:
+
+| Temperature (°C) | 10 | 20 | 30 | 35 | 40 | 50 | 60 |
+| Gas (cm^3) | 4 | 14 | 30 | 38 | 34 | 8 | 0 |
+
+a) Draw the graph. b) Which temperature is best? c) How much gas would you expect at 25 °C? d) Explain the curve below and above the best temperature. e) Name three things that were kept the same. f) How is the gas tested? [18]
+Paper: grid
+A: a) Axes with units (2), points (3), smooth curve (1). b) About 35 to 37 °C (1). c) About 22 cm^3 (1). d) Below: the enzymes work slowly in the cold, faster when warmer (2). Above: they are destroyed (2). e) Amount of sugar, yeast, water, time (3). f) Limewater (1) turns milky (2).
+
+Q: You are given three colourless liquids: water, ethanol and hexene. Plan how you find out which is which. Name what you would see. [8]
+A: Bromine water to a little of each: with hexene it turns colourless (3). To the other two: put a drop on a tile and try to light it with the teacher (2): ethanol burns blue, water does not (2). Small amounts, no flame near the bottles (1).
+
+Q: Draw the apparatus to distil ethanol from the fermented liquid. Explain why a water bath is used and not a flame, and why the thermometer has to show 78 °C. [8]
+Paper: blank
+A: Flask, column, thermometer at the side arm, condenser with water in below and out above, receiver (4). Ethanol vapour catches fire from a flame (2). At 78 °C only ethanol boils off, at 100 °C water comes too (2).
+[/practical questions]

@@ -1,0 +1,510 @@
+Title: One C=O, two families: alkanals and alkanones
+Topic: Alkanals and Alkanones
+Summary: A carbon with a double bond to oxygen. At the end of the chain it makes an alkanal, in the middle an alkanone. One small hydrogen decides which of them can lay a silver mirror on glass.
+Objectives:
+- Recognise the carbonyl group and say where it sits in alkanals and alkanones
+- Name and draw the first members of both families
+- Describe how they are made from primary and secondary alkanols
+- Tell them apart with Tollens' reagent and Fehling's solution
+- Explain why alkanals are oxidised easily and alkanones are not
+- Name uses in everyday life, and the dangers
+===
+# Why this matters to you
+Look into a mirror. You see yourself because there is a wafer-thin layer of **silver** on the back of the glass. And how does silver get on to glass so smoothly? For a long time it was done with a liquid, and with **sugar**: a sugar with the same small group that you learn about today.
+
+In the health centre a nurse dips a strip into urine, and it changes its colour. Or in earlier times she boiled it with a **blue** liquid, and it turned **brick-red**. "You have sugar in your urine. It may be diabetes." That was a test for the same group.
+
+And a woman who takes off her nail varnish does it with a liquid that smells sweet and sharp and is dry in seconds: *propanone*. A close brother, but he never makes a silver mirror.
+
+Two brothers, almost twins. How can one tell them apart? This is detective work.
+[picture: al-life | A mirror, a test for sugar, a bottle of nail varnish remover: C=O is in all of them. | A mirror with a face, a tube that goes from blue to brick red, a small bottle with a hand with painted nails]
+# Before we start
+## What is this topic about?
+> Imagine: a row of children holding hands. One of them has an umbrella open: that is the oxygen with its **two** arms, C=O. If the child with the umbrella stands at the **end** of the row, it has one hand free, and somebody can come and take hold of it. If it stands in the **middle**, both hands are taken by neighbours, and nobody can get at it. The end: *alkanal*. The middle: *alkanone*. The free hand is a hydrogen, H.
+
+## What you need from before
+- Alkanols: –OH. Primary: at the end. Secondary: in the middle.
+- Oxidation here: oxygen is added, or hydrogen is taken away.
+- Carbon always has four bonds. A double bond counts as two.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| carbonyl group | C=O |
+| alkanal (aldehyde) | C=O at the **end**: –CHO |
+| alkanone (ketone) | C=O in the **middle**: –CO– |
+| Tollens' reagent | silver nitrate in ammonia solution |
+| Fehling's solution | a deep blue solution with copper ions |
+| solvent | a liquid that dissolves other things |
+| isomers | same formula, different structure |
+# 1. Structure and names
+| Family | Group | Ending | Example | Formula |
+| alkanal | –CHO, at the **end** | **-al** | ethanal | CH_3CHO |
+| alkanone | –CO–, in the **middle** | **-one** | propanone | CH_3COCH_3 |
+[picture: al-structure | At the end there is still an H on the carbon. In the middle there is none. | Left propanal with C=O at the end and the H marked; right propanone with C=O between two carbons]
+**Naming in baby steps:**
+1. Count the longest chain **with** the carbon of the C=O. 3 carbons: prop-.
+2. Where is the C=O? At the end: **-al**. In the middle: **-one**.
+3. From five carbons on, say where: pentan-**2**-one, pentan-**3**-one. With -al you need no number: it is always number 1.
+| Carbons | Alkanal | Alkanone |
+| 1 | methanal HCHO | – |
+| 2 | ethanal CH_3CHO | – |
+| 3 | propanal CH_3CH_2CHO | propanone CH_3COCH_3 |
+| 4 | butanal | butanone |
+**Why does the smallest alkanone have three carbons?** It needs a neighbour on the left, one on the right, and itself in the middle.
+
+Propanal and propanone have the same formula, C_3H_6O. They are **isomers**.
+
+> Careful: –CHO is an alkanal, and –COH does not exist. In –CHO the H sits on the **carbon**, not on the oxygen.
+
+> Stop and think: what is the name of CH_3CH_2CH_2CHO?
+Answer: Four carbons, and the CHO at the end: **butanal**.
+
+> Example: draw butanone, CH_3COCH_2CH_3, in baby steps.
+1. *But-* means four: put four C in a row, and join them with single lines.
+2. *-one* means C=O in the middle: take the **second** C and give it an O with **two** lines.
+3. Count the hands of this C: two for O, one left, one right. Four. Finished, **no H** here!
+4. Give the other three C their hydrogens until each has four hands: 3, 2 and 3.
+5. Check the formula: C 4, H 8, O 1. C_4H_8O ✓
+If you had taken the first C instead, there would still be a hand free for an H, and it would be butan**al**. Also C_4H_8O. Isomers again!
+[exercise]
+Q: What is the name of HCHO?
+a) methanol
+b) methanal
+c) methane
+A: b
+Why: One carbon, and –CHO.
+
+Q: How many carbon atoms does the smallest alkanone have?
+A: 3
+Why: One in the middle, and a neighbour on both sides.
+
+Q: Propanal and propanone are …
+a) the same substance
+b) isotopes
+c) isomers
+A: c
+Why: Both C_3H_6O, but built differently.
+[/exercise]
+# 2. How they are made
+From alkanols, by taking away hydrogen with acidified potassium dichromate (orange → green).
+- **Primary** alkanol → **alkanal**:
+= CH_3CH_2OH + [O] -> CH_3CHO + H_2O
+- **Secondary** alkanol → **alkanone**:
+= CH_3CH(OH)CH_3 + [O] -> CH_3COCH_3 + H_2O
+[picture: al-make | At the end becomes an alkanal and runs on to an acid. In the middle becomes an alkanone, and stops. | Two rows: primary alkanol, arrow, alkanal, arrow, acid; secondary alkanol, arrow, alkanone, then a stop sign]
+**The trick with the alkanal.** It is oxidised on, to the acid, if one lets it. How does one stop halfway? Ethanal boils already at **21 °C**, ethanol at 78 °C. So one **distils** it off at once: it flees from the flask before the dichromate can catch it a second time.
+
+Who wants the **acid** does the opposite: a condenser is put **upright** on the flask. All that evaporates runs back: *heating under reflux*.
+
+> Think of: fried groundnuts. If you take them out at once, they are golden (alkanal). If you leave them in the pan, they become black (acid). With an alkanone the pan can stay on the fire as long as you like: it goes no further.
+
+> Try it: which alkanol do you need for butanone?
+Answer: The C=O has to be in the middle, so a **secondary** one: **butan-2-ol**.
+[exercise]
+Q: What does propan-1-ol become first when it is oxidised?
+a) propanal
+b) propanone
+c) propene
+A: a
+Why: It is primary.
+
+Q: How is ethanal saved from being oxidised further?
+a) by heating under reflux
+b) by adding more dichromate
+c) by distilling it off at once
+A: c
+Why: It boils at 21 °C.
+
+Q: What is heating under reflux?
+a) heating without a flask
+b) boiling while the vapour runs back into the flask
+c) cooling with ice
+A: b
+Why: So nothing gets lost.
+[/exercise]
+# 3. What they are like
+- **Boiling point:** lower than that of alkanols (no –OH, so no hydrogen bonds among themselves), higher than that of alkanes.
+| | Propane | Propanone | Propan-1-ol |
+| boils at | −42 °C | 56 °C | 97 °C |
+- **In water:** the small ones mix well. Water can build a bridge to the O of the C=O.
+- **Smell:** strong. Methanal stings, ethanal smells of green apples, propanone sweet and sharp. Many scents are alkanals: vanilla, cinnamon, almonds.
+- **They burn** easily. Propanone vapour creeps along the ground to the next flame.
+[picture: al-boil | No hat, a C=O, an OH: the more they hold together, the later they boil. | Three bars like thermometers: propane minus 42, propanone 56, propanol 97]
+> Imagine: three groups of people waiting for a bus. The first do not know each other (propane): each runs off at once. The second nod to each other (propanone). The third hold hands (propanol). Which group is most difficult to scatter?
+
+> Real life: Drops of nail varnish remover on your hand feel **cold**. Propanone boils at 56 °C and evaporates fast, and takes the heat from your skin. Use it only at an open window, never near a candle or a cooking fire: every year girls are burnt by the vapour.
+
+> Stop and think: a drop of propanone is gone from the table in 20 seconds, a drop of water in 20 minutes. Why?
+Answer: Propanone molecules hold on to each other more **weakly** than water molecules. So it takes little energy to break free, and at 25 °C many can do it.
+[exercise]
+Q: Which one boils at the highest temperature?
+a) propane
+b) propanone
+c) propan-1-ol
+A: c
+Why: It has hydrogen bonds.
+
+Q: Why may one not use propanone near a fire?
+a) Its vapour catches fire easily
+b) It turns into water
+c) It gets too cold
+A: a
+Why: The vapour travels along the ground.
+
+Q: How many °C are between the boiling points of propane (−42 °C) and propanone (56 °C)?
+A: 98 °C
+Why: 42 + 56.
+[/exercise]
+# 4. The detective's tests
+**An alkanal lets itself be oxidised.** So it is a *reducing agent*: it gives electrons to others. An alkanone does **not**.
+
+**Test 1: Tollens' reagent (silver mirror).** Silver nitrate in ammonia solution, colourless. Add some drops, and warm in a **water bath**.
+= Ag^+ + e^- -> Ag
+- Alkanal: a shining **silver mirror** on the glass.
+- Alkanone: **nothing**.
+
+**Test 2: Fehling's solution.** Deep blue from Cu^{2+}. Warm it with the substance.
+- Alkanal: a **brick-red** solid, copper(I) oxide Cu_2O.
+- Alkanone: stays **blue**.
+[picture: al-tests | Two tests, two families: only the alkanal reacts. | Four tubes: Tollens with alkanal like a mirror, with alkanone clear; Fehling with alkanal brick red, with alkanone blue]
+**Glucose** has a –CHO at its end. So it gives both tests. Ordinary sugar (sucrose) does not. With Fehling's (or Benedict's) solution you find glucose in urine and in fruit.
+
+| | Alkanal | Alkanone |
+| place of C=O | end | middle |
+| H on that carbon | yes | no |
+| Tollens | silver mirror | nothing |
+| Fehling | brick-red | blue |
+| dichromate | orange → green, acid | stays orange |
+
+## Slowly, once more: why does one make a mirror and the other not?
+Put your finger on the carbon with the C=O, and look at its **neighbours**.
+
+**First, the alkanal.** This carbon has: a double bond to O (two hands), one hand to the chain, and **one H**. This H is the free hand from the beginning. **Second:** an oxygen wants to come. It can push itself between C and H, and there is –COOH, an acid. For this only the weak, outer bond C–H has to open. That is easy. **Third:** while this happens, two electrons are left over. Somebody takes them gladly: **silver ions**, Ag^+. Each takes one and becomes silver metal. **Fourth:** if the glass is clean and the warmth gentle, the silver atoms settle side by side on the wall. *A mirror.*
+
+**Now the alkanone.** Its carbon has: two hands for O, one for the left chain, one for the right. **No H at all.** To get another oxygen in, a **C–C bond** would have to be torn apart, in the middle of the chain. Tollens is far too gentle for that. So no electrons are left over. The silver ions wait in vain.
+
+*One single hydrogen atom* decides.
+[picture: al-why | The H at the end is the door. In the middle there is no door. | Left an alkanal with a door at the H through which an O comes in and electrons go out to silver; right an alkanone with walls on both sides]
+> Imagine: two houses. One stands at the end of the row and has a side door. A guest (O) can walk in. The other one stands in the middle of the row, wall to wall with its neighbours, without a side door. To get in there, one would have to break down a wall.
+
+> Try it: three bottles without labels: propanal, propanone, propan-1-ol. You have Tollens' reagent and sodium. How do you find out?
+Answer: **Tollens**: the one with the mirror is **propanal**. To the other two a small piece of **sodium** (teacher!): the one that bubbles is the **alkanol**. The one that is left is **propanone**.
+[exercise]
+Q: What does one see when ethanal is warmed with Fehling's solution?
+a) a brick-red solid
+b) a blue solid
+c) a silver mirror
+A: a
+Why: Copper(I) oxide.
+
+Q: What is the mirror in Tollens' test made of?
+a) glass
+b) copper
+c) silver
+A: c
+Why: Ag^+ takes up an electron.
+
+Q: Why does propanone not react with Tollens' reagent?
+a) It is a gas
+b) Its C=O carbon has no H
+c) It is too acidic
+A: b
+Why: There is no door.
+
+Q: Which sugar gives a brick-red colour with Fehling's solution?
+a) glucose
+b) sucrose, table sugar
+c) none
+A: a
+Why: Glucose has a –CHO.
+[/exercise]
+# 5. Where they are used
+| Substance | Use | Careful |
+| **methanal** in water (formalin) | keeps animals in school collections, hardens plastic and glue | poisonous, may cause cancer |
+| **ethanal** | to make ethanoic acid | makes the headache after alcohol |
+| **propanone** | nail varnish remover, solvent for paint and glue, cleans glassware | catches fire easily |
+| **alkanals of plants** | vanilla, cinnamon, lemon grass | – |
+[picture: al-uses | Formalin, varnish remover, glue, cinnamon. | Four pictures: a snake in a jar, a bottle with a painted nail, a tube of glue, cinnamon sticks]
+**Lemon grass** in your grandmother's garden smells so strongly because of an alkanal called *citral*. It drives away mosquitoes a little, and makes good tea.
+
+> Think of: paint on your shirt. With water you can rub as long as you like. With propanone it goes off at once. Why? "Like dissolves like": paint is greasy, and so is a part of propanone. But with its C=O it also likes water. It has a friend on both sides, and so it is such a good solvent. (Careful with shirts of nylon or acetate: it can make holes in them!)
+
+> Stop and think: somebody wants to keep fish fresh for the market by spraying them with formalin. What do you say?
+Answer: **Never!** Methanal is poisonous and may cause cancer. It hardens the proteins, also those of the one who eats the fish. Ice, smoke, salt and sun are the right way.
+**And in your own body?** After a glass of beer the liver first makes ethanal out of ethanol, and this is more poisonous than the ethanol itself: a red face, a racing heart, a headache. Only then does a second enzyme turn it into harmless ethanoic acid. Some people have little of this second enzyme. They feel sick after the very first glass. Their body is telling them something sensible.
+[exercise]
+Q: Which one is used to keep dead animals in jars?
+a) a solution of methanal
+b) propanone
+c) ethanal
+A: a
+Why: It is called formalin.
+
+Q: Why is propanone a good solvent for paint?
+a) It is a strong acid
+b) It is heavy
+c) It mixes with greasy substances and with water
+A: c
+Why: And it evaporates quickly.
+
+Q: Which plant smells of an alkanal?
+a) cassava
+b) lemon grass
+c) maize
+A: b
+Why: The substance is citral.
+[/exercise]
+# Practical: Which one is the alkanal?
+## What you want to find out
+Which of several unknown liquids and foods contain an alkanal group.
+## Keep safe
+Goggles. Warm in a **water bath**, not in a flame: these liquids catch fire. Make Tollens' reagent fresh and wash it away with much water afterwards; old reagent can **explode**. Fehling's solution B burns the skin.
+## What you need
+- test tubes, droppers, a beaker with hot water (60–70 °C)
+- silver nitrate solution, dilute ammonia; Fehling's solutions A and B
+- ethanal or glucose, propanone, table sugar, ripe banana, onion, honey
+
+**No laboratory?** Benedict's solution or urine test strips from the health centre show glucose in the same way. Use glucose powder from the grocery, honey, a ripe and an unripe banana, and table sugar, and warm the tubes in a pot of hot water.
+## What you do
+**Fehling:**
+1. Mix 1 cm^3 of A and 1 cm^3 of B: deep blue.
+2. Add 1 cm^3 of the liquid, or of juice from the food.
+3. Put it into hot water for 3 to 5 minutes. Do not boil.
+
+**Tollens:**
+4. Take a **very clean** tube. Put in 2 cm^3 of silver nitrate. Add ammonia drop by drop until the brown cloud **just** disappears.
+5. Add 5 drops of the substance. Shake once. Then let it **stand still** in warm water for 5 minutes.
+6. Do the same with water as a control.
+[picture: al-practical | Warm in water, never in the flame, and do not shake. | A beaker of hot water on a tripod without flame beneath, three tubes in it: one with silver, one clear, one brick red; a flame crossed out]
+## What you write down
+| Substance | Fehling | Tollens | Alkanal group? |
+| glucose | brick-red | mirror | yes |
+| propanone | blue | nothing | no |
+| table sugar | blue | nothing | no |
+| ripe banana | brick-red | – | yes |
+| water | blue | nothing | control |
+## What it tells you
+- Glucose, honey and ripe fruit contain a –CHO that can be oxidised.
+- Propanone has a C=O too, but it does not react.
+- A ripe banana gives more colour than an unripe one: starch has become sugar.
+## What can go wrong
+- A dirty tube: instead of a mirror there is grey-black powder.
+- Shaken: no mirror.
+- Too much ammonia: nothing happens.
+- Table sugar boiled for a long time with acid breaks up into glucose: then it turns red after all.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| ethan**o**l and ethan**a**l are the same | –OH and –CHO | one letter, another family |
+| –COH | **–CHO** | the H sits on the carbon |
+| alkanones give a silver mirror | only **alkanals** | no H on the C=O |
+| "ethanone" | does not exist | an alkanone needs three carbons |
+| Fehling turns from red to blue | from **blue** to **brick-red** | copper ions are reduced |
+| alkanal is reduced in Tollens' test | it is **oxidised** | silver is reduced |
+# Where you will meet it
+- **In the health centre:** tests for glucose.
+- **In your body:** ethanal after alcohol; propanone in the breath of people with badly treated diabetes. It smells of sweet fruit.
+- **In the garden:** lemon grass, vanilla, cinnamon.
+- **Next:** alkanoic acids, into which alkanals turn.
+# In short
+- C=O at the end: alkanal, **-al**, –CHO. In the middle: alkanone, **-one**.
+- Primary alkanol → alkanal → acid. Secondary → alkanone, stop.
+- Tollens: silver mirror. Fehling: blue → brick-red. Only with alkanals.
+- The reason is one H on the carbon with the C=O.
+- Propanone: solvent, burns easily. Methanal: poisonous.
+
+Now stand between two friends and hold their hands. Ask a third: "Am I an alkanal or an alkanone?" Then go to the end of the row, and ask again.
+[end exercise]
+Q: Which group do alkanals and alkanones have in common?
+a) –OH
+b) C=O
+c) C=C
+A: b
+Why: The carbonyl group.
+
+Q: What is the name of CH_3COCH_3?
+a) propanone
+b) propanal
+c) propanol
+A: a
+Why: C=O in the middle of three.
+
+Q: How many hydrogen atoms does a molecule of ethanal, CH_3CHO, have?
+A: 4
+Why: Three and one.
+
+Q: What is made when a secondary alkanol is oxidised?
+a) an alkanal
+b) an alkanoic acid
+c) an alkanone
+A: c
+Why: The C=O comes into the middle.
+
+Q: Which colour does Fehling's solution have at the start?
+a) red
+b) blue
+c) green
+A: b
+Why: From the copper ions.
+
+Q: Ethanal is oxidised. What is made?
+a) ethanoic acid
+b) ethanol
+c) ethene
+A: a
+Why: An O pushes in between C and H.
+
+Q: Why is a water bath used in Tollens' test?
+a) The silver has to dissolve in it
+b) It looks better
+c) The liquids catch fire easily, and gentle warmth gives a better mirror
+A: c
+Why: Safe and even.
+
+Q: Which liquid takes off nail varnish?
+a) methanal
+b) propanone
+c) water
+A: b
+Why: It dissolves paint.
+
+Q: At 21 °C ethanal boils, ethanol at 78 °C. How many degrees are between them?
+A: 57
+Why: 78 − 21.
+
+Q: Which one has no isomer that is an alkanone?
+a) ethanal
+b) propanal
+c) butanal
+A: a
+Why: With two carbons there is no middle.
+
+Q: What is oxidised in the silver mirror test?
+a) the silver ions
+b) the water
+c) the alkanal
+A: c
+Why: It gives electrons away.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. C 12, H 1, O 16.
+
+Q: Which formula belongs to an alkanal?
+a) CH_3CH_2CHO
+b) CH_3COCH_3
+c) CH_3CH_2CH_2OH
+A: a
+Why: –CHO at the end.
+
+Q: What is the molar mass of propanone, in g/mol?
+A: 58
+Why: 36 + 6 + 16.
+
+Q: What is the name of CH_3CH_2COCH_3?
+a) butanal
+b) butan-2-ol
+c) butanone
+A: c
+Why: Four carbons, C=O in the middle.
+
+Q: A liquid gives a silver mirror and becomes propanoic acid. What was it?
+a) propanone
+b) propanal
+c) propan-2-ol
+A: b
+Why: An alkanal becomes the acid with the same number of carbons.
+
+Q: From which alkanol is pentan-3-one made?
+a) pentan-3-ol
+b) pentan-1-ol
+c) propan-1-ol
+A: a
+Why: The C=O stays where the –OH was.
+
+Q: What is the brick-red solid in Fehling's test?
+a) iron oxide
+b) copper sulphate
+c) copper(I) oxide
+A: c
+Why: Cu^{2+} has become Cu^+.
+
+Q: Why is there no number in the name "butanal"?
+a) One forgot it
+b) The –CHO is always at the end, number 1
+c) Butanal has only one carbon
+A: b
+Why: It cannot stand anywhere else.
+
+Q: 0.5 mol of ethanal (M = 44) are needed. How many grams is that?
+A: 22 g
+Why: 0.5 × 44.
+
+Q: In Tollens' test the silver ions are …
+a) reduced
+b) oxidised
+c) evaporated
+A: a
+Why: They gain electrons.
+
+Q: Why does propanone feel cold on the skin?
+a) It comes from the fridge
+b) It is an acid
+c) It evaporates quickly and takes heat from the skin
+A: c
+Why: It boils already at 56 °C.
+
+Q: Both liquids have the formula C_3H_6O, but only one turns Fehling's solution red. What are they?
+a) both propanal
+b) propanal and propanone
+c) propanone and propane
+A: b
+Why: Isomers from two families.
+
+Q: The breath of a sick person smells of sweet fruit, of propanone. What may be the reason?
+a) badly treated diabetes
+b) malaria
+c) a cold
+A: a
+Why: The body burns fat instead of sugar.
+[/quiz]
+[assignment]
+Instructions: Draw all bonds as lines. Total: 40 marks.
+
+Q: Draw propanal and propanone with all atoms. Circle the carbonyl group. Say what is the same and name three differences. [10]
+Paper: blank
+A: Right structures (4), circles round C=O (1). Same: formula C_3H_6O, C=O (2). Differences: place of C=O, H on it, mirror or Fehling test, can be oxidised to an acid (3).
+
+Q: Write the equations with [O]: a) ethanol to ethanal, b) ethanal to ethanoic acid, c) butan-2-ol to butanone. Explain why b) has no partner for butanone. [9]
+A: a) CH_3CH_2OH + [O] → CH_3CHO + H_2O (2). b) CH_3CHO + [O] → CH_3COOH (2). c) CH_3CH(OH)CH_2CH_3 + [O] → CH_3COCH_2CH_3 + H_2O (2). Butanone has no H on the carbon of the C=O (2), so a C–C bond would have to break (1).
+
+Q: Describe how you would test two bottles, one with ethanal and one with propanone: what you add, what you do, what you see, and what it means. Name two precautions. [9]
+A: Fresh Tollens' reagent or Fehling's solution (2), some drops, warm in a water bath (2). Ethanal: silver mirror or brick-red (2), propanone: no change (1). Goggles, no flame, clean tube, pour away afterwards (2).
+
+Q: Put propane, propanone, propan-1-ol and propanal in a table: functional group, does it mix with water, does it give a silver mirror, which has the highest boiling point and why? [7]
+A: None, C=O, –OH, –CHO (2). No, yes, yes, yes (2). Only propanal (1). Propan-1-ol, because of hydrogen bonds between the –OH groups (2).
+
+Q: Look **at home, in a shop or in a salon** for a product with propanone ("acetone") or methanal ("formaldehyde"). Write what it is for, what the label warns of, and two rules that you would give to your family. [5]
+A: A product with its use (1). A warning such as flammable, keep from children (2). Two rules such as open window, no fire near, close the bottle, not on the skin for long (2).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 32 marks.
+
+Q: Four liquids P, Q, R and S were tested:
+
+| | Tollens | Dichromate, warm | Sodium |
+| P | mirror | green | no bubbles |
+| Q | nothing | stays orange | no bubbles |
+| R | nothing | green, then an acid | bubbles |
+| S | nothing | green, then mirror test negative | bubbles |
+
+a) To which family does each one belong? Give a reason. b) Each has three carbon atoms. Name them. c) What is made from S with dichromate? [14]
+A: a) P alkanal: mirror (2). Q alkanone: nothing reacts (2). R primary alkanol: bubbles, becomes an acid (2). S secondary alkanol: bubbles, oxidised product gives no mirror (2). b) P propanal, Q propanone, R propan-1-ol, S propan-2-ol (4). c) Propanone (2).
+
+Q: Describe step by step how you make a good silver mirror in a test tube. For three steps say what goes wrong if one does it badly. [10]
+A: Clean the tube well (1), silver nitrate (1), ammonia until the brown cloud just disappears (2), drops of glucose or alkanal (1), warm water, stand still (2). Dirty: grey powder; too much ammonia: nothing; shaken: no smooth layer (3).
+
+Q: Someone wants to know which of three bananas (green, yellow, brown) contains the most glucose. Plan a fair experiment with Fehling's or Benedict's solution. [8]
+A: The same mass of each banana crushed in the same volume of water (2), same volume of solution (1), same time and temperature in the water bath (2). Compare the colour: blue, green, orange, brick-red (2). The browner, the more glucose is expected (1).
+[/practical questions]

@@ -1,0 +1,499 @@
+Title: Fruit, fat and soap: the esters
+Topic: Alkanoates (Esters)
+Summary: An acid and an alkanol shake hands, a drop of water falls out, and it smells of fruit. We name esters, make one, take it apart again, and find out why soap, made from cooking oil and ash, can wash off oil.
+Objectives:
+- Recognise the ester group, and name and draw simple esters
+- Write the equation of esterification, and explain what the sulphuric acid does
+- Describe hydrolysis with water, with acid and with alkali
+- Explain that fats and oils are esters of glycerol
+- Describe how soap is made, and explain how it cleans
+- Compare soap with detergents in hard water
+===
+# Why this matters to you
+Close your eyes and smell a ripe banana. A pineapple. An orange sweet. This smell is hardly ever one thing alone, but the main voice in it is nearly always an **ester**. And the "banana" yoghurt from the shop has perhaps never seen a banana: its ester was made in a factory.
+
+Now smell the frying pan. The oil in it is an **ester** too, but one with three long tails.
+
+And then the plate is full of fat. You rub and rub with water: it only smears. A little **soap**, and it slides off as if by magic. Soap was made out of oil! Fat that removes fat. Is that not strange?
+
+In many villages women make soap themselves from groundnut or jatropha oil and earn money with it. Who understands this topic can start tomorrow. (With goggles. You will soon see why.)
+[picture: est-life | Fruit, oil and soap: one family. | A banana and a pineapple with scent waves, a bottle of oil, a bar of soap with bubbles]
+# Before we start
+## What is this topic about?
+> Imagine: two people who want to shake hands, but each of them is carrying something. The acid carries an –OH, and the alkanol an H. They have to put these down first. And what they put down on the ground together is H–O–H: a drop of **water**! Now the hands are free, and they hold on to each other. This grip is the *ester bond*.
+
+## What you need from before
+- Alkanol: –OH. Alkanoic acid: –COOH.
+- Names: methan-, ethan-, propan-, butan-.
+- ⇌ means: forwards and back.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| ester (alkanoate) | acid and alkanol joined, –COO– |
+| esterification | making an ester; water falls out |
+| hydrolysis | taking apart with water |
+| glycerol | an alkanol with three –OH |
+| fatty acid | an alkanoic acid with a very long chain |
+| saponification | making soap: fat and strong alkali |
+| lather | the foam of soap |
+| scum | grey flakes of soap in hard water |
+# 1. Making an ester
+Ethanoic acid and ethanol, warmed with a few drops of **concentrated sulphuric acid**:
+= CH_3COOH + C_2H_5OH <=> CH_3COOC_2H_5 + H_2O
+It smells of fruit and of glue: **ethyl ethanoate**.
+[picture: est-make | OH from the acid, H from the alkanol: together they are water. | Left ethanoic acid with its OH in blue, and ethanol with its H in blue; an arrow; right ethyl ethanoate and a drop of water]
+**What does the sulphuric acid do?** Two jobs:
+1. It is a **catalyst**: it makes it faster.
+2. It **soaks up water**. So the way back is blocked, and more ester comes.
+
+**The sign ⇌:** the reaction never goes to the end. At some point just as much ester falls apart as is newly made. Who wants more takes away the water, or the ester.
+
+> Think of: a dance floor with two doors, "in" and "out". In the beginning all stream in. Soon some go out again. After a while just as many go out as come in, and the floor is half full and stays like that, although people are moving all the time. If someone locks the "out" door (sulphuric acid holds on to the water), the floor becomes full.
+
+**What you notice:** the ester does not mix well with water. It **floats** on top, and it smells. Pour the mixture into a beaker with soda solution: the acid that is left over fizzes away, and the smell of fruit becomes clear.
+
+> Stop and think: who loses the –OH, and who loses only the H?
+Answer: The **acid** loses –OH, and the **alkanol** loses H. Together H_2O.
+[exercise]
+Q: What falls out when an ester is made?
+a) hydrogen
+b) oxygen
+c) water
+A: c
+Why: OH and H.
+
+Q: Which catalyst is used?
+a) concentrated sulphuric acid
+b) iron
+c) yeast
+A: a
+Why: It also takes up the water.
+
+Q: What does ⇌ say here?
+a) The reaction is very fast
+b) The reaction goes forwards and back
+c) It is endothermic
+A: b
+Why: So never all of it turns into ester.
+[/exercise]
+# 2. Names: the alkanol first
+The trap is the order.
+- **First word:** from the **alkanol**, with **-yl**: methanol → methyl, ethanol → ethyl, propanol → propyl.
+- **Second word:** from the **acid**, with **-oate**: ethanoic acid → ethanoate.
+| Alkanol | Acid | Ester | Formula | Smell |
+| ethanol | ethanoic | ethyl ethanoate | CH_3COOC_2H_5 | glue, pears |
+| methanol | butanoic | methyl butanoate | C_3H_7COOCH_3 | apple |
+| ethanol | butanoic | ethyl butanoate | C_3H_7COOC_2H_5 | pineapple |
+| pentanol | ethanoic | pentyl ethanoate | CH_3COOC_5H_{11} | banana |
+[picture: est-names | In the formula the acid stands first, in the name the alkanol. | The formula C2H5COOCH3 cut in two: left part blue propanoate from the acid, right part green methyl from the alkanol; below, the name crosswise]
+**From the formula to the name in baby steps:** C_2H_5COOCH_3
+1. Cut **after** the COO: C_2H_5COO | CH_3
+2. Left the acid, count the carbons **with** the one in COO: 2 + 1 = 3: **propanoate**
+3. Right the alkanol: 1: **methyl**
+4. Alkanol first: **methyl propanoate** ✓
+
+> Careful: HCOOCH_3 is methyl **meth**anoate. The left part has one single carbon: the one in the group.
+
+**Isomers again:** ethyl ethanoate, methyl propanoate and butanoic acid all are C_4H_8O_2.
+
+> Imagine: a married couple. On the photograph (formula) the acid stands on the left. But when you introduce them, you say the name of the alkanol first. Photo: acid first. Name: alkanol first.
+
+> Try it: propan-1-ol and methanoic acid. Name and formula?
+Answer: **Propyl methanoate, HCOOC_3H_7**.
+[exercise]
+Q: What is the name of CH_3COOCH_3?
+a) methyl methanoate
+b) methyl ethanoate
+c) ethyl methanoate
+A: b
+Why: Left two carbons: ethanoate; right one: methyl.
+
+Q: From which alkanol does ethyl propanoate come?
+a) ethanol
+b) propanol
+c) methanol
+A: a
+Why: The first word names the alkanol.
+
+Q: How many carbon atoms does ethyl butanoate have?
+A: 6
+Why: 2 + 4.
+[/exercise]
+# 3. Taking it apart again: hydrolysis
+*Hydro* = water, *lysis* = loosening. Water goes in again, and the two let go.
+
+**With acid** (slow, and does not go to the end):
+= CH_3COOC_2H_5 + H_2O <=> CH_3COOH + C_2H_5OH
+
+**With alkali** (goes all the way):
+= CH_3COOC_2H_5 + NaOH -> CH_3COONa + C_2H_5OH
+Here comes the **salt** of the acid. It can no longer react back, so the arrow points in one direction only.
+[picture: est-hydro | Water cuts the grip. With alkali there is no way back. | An ester molecule with scissors at the COO; above two arrows with water, below one arrow with NaOH to the salt and ethanol]
+**In your belly** it happens all day long: the enzyme *lipase* cuts fats into fatty acids and glycerol.
+
+**In old butter** too: water and germs cut off butanoic acid. That is the rancid smell. So keep oil cool, dark and closed.
+
+> Stop and think: which two substances do you get from methyl propanoate and sodium hydroxide?
+Answer: **Sodium propanoate and methanol.**
+
+> Imagine: the two people from the beginning, still hand in hand. Now somebody throws the drop of water back between them. One takes the –OH and the other the H, and for that each needs a free hand. So they let go of each other. With a little water and acid, some find each other again at once: back and forth. But if sodium is there, it hooks itself on to the acid at once and leads it away. The alkanol looks round, and nobody is there any more to hold hands with.
+
+> Example: 8.8 g of ethyl ethanoate (M = 88) are boiled with enough sodium hydroxide. How many grams of ethanol (M = 46) come?
+1. To moles: 8.8 ÷ 88 = 0.1 mol of ester
+2. Recipe: 1 ester gives 1 ethanol: 0.1 mol
+3. Back to grams: 0.1 × 46 = **4.6 g**
+[exercise]
+Q: What does hydrolysis of an ester with dilute acid give?
+a) two alkanols
+b) an alkanoic acid and an alkanol
+c) an alkene and water
+A: b
+Why: The way back.
+
+Q: Why does hydrolysis with alkali go to the end?
+a) The acid becomes a salt and cannot react back
+b) It is colder
+c) Alkali is a gas
+A: a
+Why: So there is only one direction.
+
+Q: Which enzyme cuts fats in your gut?
+a) amylase
+b) pepsin
+c) lipase
+A: c
+Why: Lipids are fats.
+[/exercise]
+# 4. Fats, oils and soap
+**Glycerol** is an alkanol with **three** –OH. Each of them can hold a fatty acid: three long tails on one comb. That is a fat.
+| | Fat | Oil |
+| at room temperature | solid (beef fat) | liquid (groundnut oil) |
+| tails | straight, lie close together | with double bonds: kinked |
+Oils can be made solid: **hydrogen** is added to the double bonds (nickel, 200 °C). That is how margarine is made.
+
+**Making soap (saponification):** boil fat with sodium hydroxide:
+= fat + 3NaOH -> glycerol + 3 soap
+Then put in **salt**: the soap rises to the top, and can be skimmed off. This is called *salting out*. With potassium hydroxide (in old times from **wood ash**) the soap becomes soft.
+[picture: est-soap | Three tails on a comb. Alkali cuts them off: three times soap. | Left glycerol as a comb with three zigzag tails; middle 3 NaOH arrow; right glycerol alone and three single tails with a minus head]
+## Slowly, once more: why does soap wash?
+A soap particle is a tadpole. Its **head** –COO^-Na^+ loves water. Its **tail** with 17 carbons loves grease and hates water.
+
+**First:** your plate with a greasy spot comes into the water. Water particles roll off it, because they hold on only to each other. **Second:** soap comes. The tails flee from the water. Where to? Into the **grease**! There they stick like pins in a cushion. The heads stay outside in the water. **Third:** you rub. The grease loosens and becomes a small ball. All round it, heads look outwards. **Fourth:** all these heads are **negative**. Two such balls push each other away. They cannot flow together again into one layer. **Fifth:** to the water the ball now looks like something that likes water: everywhere heads! So it carries the ball away, down the drain.
+
+*The soap is the interpreter* between two who do not speak the same language.
+[picture: est-clean | Tails into the grease, heads into the water, and off it goes. | Three steps: a grease spot on a plate with soap tadpoles stuck into it; the spot becomes round; a ball with heads all round floats in the water]
+> Real life: Soap also kills the coronavirus and many other germs, because their coat is made of **fat**. The tails push themselves in and tear it open. For this they need time: **20 seconds** of rubbing. Water alone only rinses.
+
+> Try it: why does one put salt into the pot at the end when making soap?
+Answer: Soap dissolves badly in **salt water**. So it separates, floats on top, and can be skimmed off. The glycerol stays below.
+[exercise]
+Q: What are fats made of?
+a) glycerol and three fatty acids
+b) sugar and water
+c) ethanol and vinegar
+A: a
+Why: Three tails on a comb.
+
+Q: How many molecules of soap come from one molecule of fat?
+A: 3
+Why: One for each tail.
+
+Q: Which part of the soap goes into the grease?
+a) the head
+b) the sodium
+c) the tail
+A: c
+Why: It is a long chain of carbon.
+
+Q: Why is an oil liquid and a fat solid?
+a) Oil has water in it
+b) The tails of oils are kinked by double bonds
+c) Fats are heavier
+A: b
+Why: Kinked tails cannot lie close together.
+[/exercise]
+# 5. Hard water and detergents
+In some boreholes the water is **hard**: it contains Ca^{2+} and Mg^{2+}. They catch two soap heads each:
+= 2 soap^- + Ca^{2+} -> calcium soap (grey flakes)
+This is **scum**. It does not wash, and it makes white shirts grey. You need much more soap.
+
+**Detergents** (washing powder) have another head, –SO_3^-. Their calcium salts **dissolve**. No scum.
+| | Soap | Detergent |
+| made from | fats, oils | mostly crude oil |
+| in hard water | scum, little foam | foams well |
+| in rivers | germs break it down easily | some sorts stay for long; phosphates make algae grow |
+| skin | mild | may dry it out |
+[picture: est-hard | The same soap. In hard water it becomes flakes. | Three tubes shaken: soft water and soap with much foam; hard water and soap with grey flakes; hard water and detergent with much foam]
+> Think of: a bus conductor (soap) who takes passengers (grease) across the town. In hard water two policemen (Ca^{2+}) stand at every corner, and take the conductors out of the bus. Only when every policeman has somebody to hold on to do the remaining conductors get on with their work. So you need far more conductors than usual.
+
+**Softening water:** boil it (if the hardness is temporary), add washing soda, or catch rain water. It is soft for free.
+
+> Stop and think: your soap does not foam at the borehole, but in rain water it foams at once. What does that tell you?
+Answer: The borehole water is **hard**. It contains calcium or magnesium ions.
+**Where does the hardness come from?** Rain water takes up a little carbon dioxide on its way down, and becomes very slightly acidic. It runs through limestone, slowly, for years, and dissolves a tiny bit of it: calcium hydrogencarbonate. When you boil this water, calcium carbonate falls out again. This is the white crust in your kettle. So this kind of hardness is called *temporary*. If calcium **sulphate** is in the water, boiling does not help: *permanent* hardness. Then only washing soda helps, or an ion exchanger. By the way: hard water is **not** unhealthy. Calcium is good for bones and teeth. It is only a nuisance for washing.
+[exercise]
+Q: Which ions make water hard?
+a) Na^+ and K^+
+b) Ca^{2+} and Mg^{2+}
+c) Cl^- and H^+
+A: b
+Why: They fall out together with soap.
+
+Q: Why do detergents foam in hard water too?
+a) Their calcium salts dissolve
+b) They contain no carbon
+c) They are acids
+A: a
+Why: So there is no scum.
+
+Q: Which water is soft by nature?
+a) water from limestone hills
+b) sea water
+c) rain water
+A: c
+Why: It has run through no rock.
+[/exercise]
+# Practical: Making soap, and a sweet smell
+## What you want to find out
+How oil becomes soap, whether it washes, and how an ester smells.
+## Keep safe
+**Sodium hydroxide eats the skin and makes eyes blind.** Goggles, gloves, long sleeves, and a bucket of water beside you. Always put the **hydroxide into the water**, never the other way round. Concentrated sulphuric acid: only the teacher. No open flame: ester and ethanol burn.
+## What you need
+- 10 cm^3 of cooking oil, 10 cm^3 of sodium hydroxide solution (5 mol/dm^3), 5 cm^3 of ethanol
+- salt, water, a beaker, a glass rod, a water bath
+- for the ester: 2 cm^3 each of ethanol and ethanoic acid, 5 drops of concentrated sulphuric acid, soda solution
+
+**No laboratory?** *Caustic soda* is sold in hardware shops for blocked drains. Soap makers in your district will gladly show you how they do it. Only watch the first time, and use only pots of steel, clay or plastic: caustic soda eats **aluminium** and makes hydrogen. Wood ash water works too, but more slowly, and gives soft soap.
+## What you do
+**Soap:**
+1. Oil, sodium hydroxide and ethanol into the beaker. (Ethanol helps the two to mix.)
+2. Warm in the water bath for 20 to 30 minutes, **stir all the time**, until it becomes thick like porridge.
+3. Add 50 cm^3 of strong salt water. Stir, and let it cool.
+4. Skim off what floats, and rinse it with a little cold salt water.
+5. Shake a pea-sized piece with water, and then with water and a drop of oil. (**Not for your skin**: there may be hydroxide left in it.)
+
+**Ester:**
+6. Ethanol, ethanoic acid and 5 drops of sulphuric acid: 5 minutes in warm water.
+7. Pour it into soda solution. Wave the vapour towards your nose.
+[picture: est-practical | Stir, salt, skim. And the scent of the ester floats on top. | Left a beaker in a water bath with a rod, next to it a beaker with soap floating on salt water; right a tube poured into a beaker with a thin layer on top and scent waves]
+## What you write down
+| Test | Observation |
+| oil after 25 min | thick, pale |
+| after salt | white lumps float on top |
+| shaken with water | foam |
+| shaken with water and oil | milky, the oil does not separate |
+| ester in soda solution | fizzes, a layer on top, smells of fruit |
+## What it tells you
+- Oil and alkali have become something new: it foams and holds oil in water.
+- Salt drives the soap out.
+- The fizzing comes from acid that was left over. The ester is lighter than water.
+## What can go wrong
+- Stirred too little: oil on top, alkali below, no soap.
+- Too much hydroxide: the soap burns the skin. Test with litmus or phenolphthalein. Let soap ripen for **4 weeks** before use.
+- Smelled before the soda: only the sting of vinegar.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| CH_3COOC_2H_5 is "ethanoyl ethane" | **ethyl ethanoate** | alkanol first, then the acid |
+| esters are made with dilute acid | with **concentrated** H_2SO_4 | it takes up the water |
+| → in esterification | **⇌** | it goes back too |
+| soap is an ester | it is the **salt** of a fatty acid | the fat is the ester |
+| hard water = dirty water | water with Ca^{2+}, Mg^{2+} | it can be clear as glass |
+| soap tails go into the water | **into the grease** | the head likes water |
+# Where you will meet it
+- **In the kitchen:** oil, margarine, scents in sweets.
+- **On your body:** soap, creams, perfume.
+- **In clothes:** *polyester* is a chain of very many esters.
+- **In the tank:** bio-diesel from jatropha is a methyl ester.
+- **Next:** flow diagrams, where all families come together.
+# In short
+- Acid + alkanol ⇌ ester + water, concentrated H_2SO_4.
+- Name: alkanol (-yl) first, then the acid (-oate).
+- Hydrolysis is the way back. With alkali: salt and alkanol.
+- Fats: glycerol and three fatty acids. + NaOH → soap + glycerol.
+- Soap: head in the water, tail in the grease.
+- Hard water makes scum with soap, but not with detergents.
+
+Now wash a greasy plate first without soap and then with it, and tell somebody the story of the tadpole.
+[end exercise]
+Q: Which group is the mark of an ester?
+a) –COO– between two chains
+b) –OH
+c) –CHO
+A: a
+Why: Acid and alkanol joined.
+
+Q: What is the name of HCOOC_2H_5?
+a) methyl ethanoate
+b) ethyl ethanoate
+c) ethyl methanoate
+A: c
+Why: Left one carbon, right two.
+
+Q: Which two substances give methyl propanoate?
+a) methanoic acid and propanol
+b) methanol and propanoic acid
+c) methane and propane
+A: b
+Why: The first word is the alkanol.
+
+Q: What is the reaction of fat with sodium hydroxide called?
+a) saponification
+b) fermentation
+c) combustion
+A: a
+Why: Making soap.
+
+Q: How many –OH groups does glycerol have?
+A: 3
+Why: One for each tail.
+
+Q: What does the soap do with the grease?
+a) It burns it
+b) It freezes it
+c) It wraps it in balls that float in water
+A: c
+Why: Tails inside, heads outside.
+
+Q: What is scum?
+a) the foam of detergent
+b) the salt of calcium and soap
+c) old oil
+A: b
+Why: It falls out in hard water.
+
+Q: How are oils made into margarine?
+a) with hydrogen and nickel
+b) with water and salt
+c) with oxygen
+A: a
+Why: The double bonds become single ones.
+
+Q: How many carbon atoms does pentyl ethanoate have?
+A: 7
+Why: 5 + 2.
+
+Q: Why must one rub for 20 seconds with soap?
+a) So that the water gets warm
+b) So that it smells
+c) So that the tails have time to tear open the coat of the germs
+A: c
+Why: It is made of fat.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each. C 12, H 1, O 16.
+
+Q: Ethanoic acid and propanol are warmed with concentrated sulphuric acid. What comes?
+a) ethyl propanoate
+b) propyl ethanoate
+c) propane
+A: b
+Why: Alkanol first.
+
+Q: What is the molar mass of ethyl ethanoate, in g/mol?
+A: 88
+Why: 48 + 8 + 32.
+
+Q: Why is the sulphuric acid concentrated and not dilute?
+a) It takes up the water, and more ester comes
+b) It is cheaper
+c) It gives the smell
+A: a
+Why: Dilute acid brings water with it.
+
+Q: Which one is an isomer of ethyl ethanoate?
+a) ethanol
+b) propanoic acid
+c) methyl propanoate
+A: c
+Why: Both are C_4H_8O_2.
+
+Q: What comes from ethyl propanoate and sodium hydroxide?
+a) sodium ethanoate and propanol
+b) sodium propanoate and ethanol
+c) propanoic acid and ethane
+A: b
+Why: The acid part becomes the salt.
+
+Q: How many grams of ester (M = 88) come at most from 30 g of ethanoic acid (M = 60)?
+A: 44 g
+Why: 0.5 mol × 88.
+
+Q: Why does the soap rise when salt is put in?
+a) It hardly dissolves in salt water
+b) Salt is a gas
+c) It gets hot
+A: a
+Why: Salting out.
+
+Q: What did people take for making soap before there was caustic soda?
+a) lemon juice
+b) sugar
+c) wood ash
+A: c
+Why: It contains potassium carbonate, an alkali.
+
+Q: Two balls of grease with soap around them do not flow together. Why?
+a) They are too heavy
+b) Their heads are all negative and push each other away
+c) They are frozen
+A: b
+Why: Like charges repel.
+
+Q: A housewife needs much soap at the borehole. What helps her most cheaply?
+a) to wash with rain water
+b) to add lime
+c) to use salt water
+A: a
+Why: Rain water is soft.
+
+Q: Which gas may come when caustic soda is stirred in an aluminium pot?
+a) carbon dioxide
+b) oxygen
+c) hydrogen
+A: c
+Why: The pot is eaten, and the gas can explode.
+
+Q: How many moles of NaOH does 0.2 mol of fat need to become soap?
+A: 0.6 mol
+Why: Three for each molecule.
+[/quiz]
+[assignment]
+Instructions: Total: 40 marks.
+
+Q: Complete the table in your book: a) methanol + ethanoic acid, b) ethanol + butanoic acid, c) ? + ? → propyl propanoate, d) ? + ? → C_2H_5COOCH_3. Write names and formulas of all the esters, acids and alkanols. [10]
+A: a) Methyl ethanoate, CH_3COOCH_3 (2). b) Ethyl butanoate, C_3H_7COOC_2H_5 (2). c) Propan-1-ol and propanoic acid, C_2H_5COOC_3H_7 (3). d) Methanol and propanoic acid, methyl propanoate (3).
+
+Q: Write the equation for making ethyl ethanoate. Name the conditions, two jobs of the sulphuric acid, and explain the sign ⇌. How would you get more ester? [9]
+A: CH_3COOH + C_2H_5OH ⇌ CH_3COOC_2H_5 + H_2O (2). Warm, concentrated H_2SO_4 (1). Catalyst and takes up water (2). Forwards and back, until both are equally fast (2). Distil off the ester or use more of one reactant (2).
+
+Q: Draw in four steps how soap takes a greasy spot off a plate. Write one sentence to each. [9]
+Paper: blank
+A: Tadpole with head and tail named (2). Tails go into the grease (2). Rubbing makes a ball with heads outside (2). The balls push each other away (1) and are carried off by the water (2).
+
+Q: Compare soap and detergent: two things in common and three differences. Which would you use at a borehole with hard water, and why? [6]
+A: Both have a head and a greasy tail, both loosen grease (2). Raw material, scum in hard water, how they break down (3). Detergent, because it makes no scum (1).
+
+Q: Three women **in your own area** want to earn money with soap. Write them a plan: what they need, three safety rules with reasons, and how they test whether the soap is mild. [6]
+A: Oil, caustic soda, water, steel or plastic pots, moulds (2). Three rules such as goggles, hydroxide into water, no aluminium, keep children away (3). Litmus or phenolphthalein, let it ripen for four weeks (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 32 marks.
+
+Q: Soap solution was added to 50 cm^3 of water from four places, until the foam stayed for one minute:
+
+| Water | Rain | Borehole | Borehole, boiled | Lake |
+| Soap (cm^3) | 1.0 | 14.0 | 5.0 | 4.0 |
+
+a) Draw a bar chart. b) Which water is hardest? c) What does boiling do, and what does the number 5.0 show? d) What was kept the same? e) Write what you would see in the borehole water besides little foam. [14]
+Paper: grid
+A: a) Axes named (2), four right bars (4). b) Borehole (1). c) It takes out the temporary hardness (2), but part remains: permanent hardness (2). d) Amount of water, soap solution, shaking, time (2). e) Grey-white flakes, scum (1).
+
+Q: Describe how you prepare a small amount of ethyl ethanoate in a test tube and how you recognise it. Name three precautions. [10]
+A: Equal amounts of ethanol and ethanoic acid (1), some drops of concentrated sulphuric acid (1), warm in a water bath for 5 minutes (2), pour into soda solution (1). Smell of fruit, layer on top (2). Goggles, no flame, wave the vapour, teacher adds the acid (3).
+
+Q: A learner boils oil with caustic soda for 5 minutes without stirring, and gets an oily layer on a clear liquid. a) What went wrong? b) How can it be saved? c) What happens when salt is added at the end? [8]
+A: a) Oil and alkali do not mix by themselves, so they hardly touched (2), and the time was too short (1). b) Add a little ethanol, stir all the time for 20 to 30 minutes, keep warm (3). c) The soap separates and floats on top (2).
+[/practical questions]

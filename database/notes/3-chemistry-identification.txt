@@ -1,0 +1,508 @@
+Title: The detective of the unlabelled bottles: flow diagrams
+Topic: Identification of unknown organic compounds (Flow diagrams)
+Summary: Six clear liquids, no labels. With five tests in the right order you find out each one. And with a map of the families you walk from ethene to an ester without getting lost.
+Objectives:
+- Recognise each family by its functional group
+- Choose the right test for each functional group, and name what one sees
+- Plan a sequence of tests as a flow diagram
+- Read and complete flow diagrams with unknown substances A, B, C
+- Write reagents and conditions on the arrows
+- Write down observations and conclusions as in an examination
+===
+# Why this matters to you
+At the filling station somebody sells petrol in bottles at the roadside, cheaper than the pump. Is it pure, or has paraffin been mixed into it? The engine of your uncle's minibus will find out, and it will be expensive.
+
+In the health centre stand three bottles. The labels have been washed off by the rain. All three are as clear as water. One is for disinfecting, one would burn the skin. Who dares to open one and try?
+
+A body is found near a bottle. The police send the remains to the laboratory. Was it kachasu with methanol? Somebody there tests, step by step, writes everything down, and at the end signs: *This is it.* And a court believes it.
+
+They all do what you learn now: **ask the liquid questions**, in a clever order, until only one answer is left.
+[picture: id-life | Clear as water, all of them. But which is which? | Three bottles without labels with question marks, a person who thinks, a magnifying glass]
+# Before we start
+## What is this topic about?
+> Imagine: the game "Who am I?". You may ask only questions with yes or no. "Is it a person?" "Is it a woman?" "Is she alive?" A good player needs six questions, and a bad one sixty. What is the difference? The good one asks first what divides the whole group into **two halves**. A flow diagram is exactly this game with test tubes.
+
+## What you need from before
+- Alkene C=C, alkanol –OH, alkanal –CHO, alkanone C=O in the middle, acid –COOH, ester –COO–.
+- Litmus, limewater, the pop of hydrogen.
+- From the last four topics: what becomes what.
+
+## What you will be able to do
+[objectives]
+
+## Words you will meet
+| Word | What it means, simply |
+| reagent | the substance with which one tests |
+| observation | what you **see**, hear or smell |
+| inference (conclusion) | what you **think** it means |
+| flow diagram | a plan with boxes and arrows |
+| positive test | the test shows something |
+| conditions | heat, catalyst, pressure on the arrow |
+# 1. The ID card of each family
+| Family | Group | Ending | Test | You see |
+| alkane | only C–C | -ane | bromine water | stays **brown** |
+| alkene | C=C | -ene | bromine water | brown → **colourless** |
+| alkanol | –OH | -ol | sodium | calm bubbles, H_2 |
+| alkanal | –CHO | -al | Tollens | **silver mirror** |
+| alkanone | C=O in the middle | -one | Tollens | nothing |
+| alkanoic acid | –COOH | -oic acid | NaHCO_3 | **fizzes**, CO_2 |
+| ester | –COO– | -yl -oate | smell | **fruit** |
+[picture: id-cards | Seven cards, seven questions. | Seven small cards, each with the group and a small picture of its test: brown tube, colourless tube, bubbles, mirror, nothing, foam, fruit]
+**Bromine water in baby steps:** 1. Put a little of the substance into a tube. 2. Add some drops of brown bromine water. 3. **Shake**. 4. Brown gone? Then a C=C was there, and bromine has sat down on it:
+= C_2H_4 + Br_2 -> C_2H_4Br_2
+
+> Careful: "colourless", not "clear"! Brown bromine water is *clear* too: you can look through it. **Clear** = not cloudy. **Colourless** = without colour. In the examination a mark hangs on it.
+
+> Think of: a doorman with a list of questions. To the alkene he says: "Show me your double bond!" To the acid: "Do you fizz?" Each family has **one** thing it cannot hide. You only have to ask the right question.
+
+> Stop and think: both alkanols and alkanoic acids bubble with sodium. Which test separates them?
+Answer: **Sodium hydrogencarbonate**: only the acid fizzes.
+**Why does each test work?** If you know this, you need not learn the table by heart.
+- *Hydrogencarbonate:* only an acid can give H^+ to it, and then H_2O and CO_2 come. An alkanol holds on to its H.
+- *Bromine water:* a double bond is like two people who hold each other with **both** hands. Each can let go with one hand without losing the other, and take hold of a bromine with it. In alkanes no hand is free.
+- *Tollens:* the H on the C=O is the open door (you know it from the topic on alkanals).
+- *Sodium:* it tears an H off the oxygen of –OH.
+[exercise]
+Q: Which test shows a C=C?
+a) litmus
+b) bromine water
+c) limewater
+A: b
+Why: The brown colour disappears.
+
+Q: Which family gives a silver mirror?
+a) alkanals
+b) esters
+c) alkanones
+A: a
+Why: –CHO is oxidised easily.
+
+Q: Which word describes bromine water after the test with ethene?
+a) clear
+b) cloudy
+c) colourless
+A: c
+Why: It was clear before too, but brown.
+[/exercise]
+# 2. The right order
+One does not just test wildly. Each test costs time and liquid. Put them in such an order that each one **divides** the group.
+
+**The standard plan:**
+1. **Hydrogencarbonate:** fizzes → **acid**. Finished with this one.
+2. **Bromine water**, shake: colourless → **alkene**.
+3. **Tollens or Fehling**, warm: mirror → **alkanal**.
+4. **Sodium** (the liquid must be **dry**): bubbles → **alkanol**.
+5. Smell and hydrolysis: fruit → **ester**. Left over: **alkanone** or **alkane**. Mix with water: alkanone mixes, alkane floats.
+[picture: id-plan | Ask, and follow the arrow. Each question takes one family out. | A flow diagram from top to bottom: unknown liquid; fizzes with hydrogencarbonate? yes acid; bromine water colourless? yes alkene; silver mirror? yes alkanal; bubbles with sodium? yes alkanol; smells of fruit? yes ester; no: alkanone or alkane]
+**Why sodium so late?** Because water and acids bubble with sodium too. If you have already taken out the acid, and the liquid is dry, then bubbles can mean only one thing: –OH of an alkanol.
+
+**Rules for clean work:** a fresh portion for each test. A fresh dropper for each bottle. Small amounts. And always a **control** with a substance that you know.
+
+> Example: three bottles: hexene, ethanol, ethanoic acid.
+1. Hydrogencarbonate to all three. Bottle 2 fizzes: **ethanoic acid**.
+2. Bromine water to bottles 1 and 3. Bottle 3 loses its colour: **hexene**.
+3. Left is bottle 1: **ethanol**. Check with sodium: calm bubbles ✓
+
+Two tests for three bottles, and one to be sure.
+
+> Try it: two bottles: propanal and propanone. Which **one** test is enough?
+Answer: **Tollens** or **Fehling**. Propanal gives a mirror or brick-red, propanone nothing.
+[exercise]
+Q: With which test does the standard plan begin?
+a) sodium
+b) sodium hydrogencarbonate
+c) Tollens
+A: b
+Why: It takes out the acids, which would disturb the others.
+
+Q: Why must a liquid be dry for the test with sodium?
+a) Water also gives hydrogen with sodium
+b) Sodium floats
+c) The liquid would freeze
+A: a
+Why: Then one would think it is an alkanol.
+
+Q: How many different liquids can be told apart with one test that has only yes or no?
+A: 2
+Why: With two such tests, up to four.
+[/exercise]
+# 3. The map: who becomes whom
+All families are connected by roads. Learn the map **once**, and you can solve every flow diagram.
+[picture: id-map | The main road from alkene to ester. Write the reagent on every arrow. | A map with boxes: ethane, ethene, ethanol, ethanal, ethanoic acid, ethyl ethanoate, sodium ethanoate, with arrows and reagents on them]
+| From | To | On the arrow |
+| alkane | alkene | cracking, heat, catalyst |
+| alkene | alkane | H_2, nickel, 200 °C |
+| alkene | alkanol | steam, phosphoric acid, 300 °C |
+| alkanol | alkene | conc. H_2SO_4, 170 °C |
+| glucose | ethanol | yeast, no air, 30 °C |
+| primary alkanol | alkanal | K_2Cr_2O_7/H^+, distil off |
+| alkanal | acid | K_2Cr_2O_7/H^+, reflux |
+| secondary alkanol | alkanone | K_2Cr_2O_7/H^+ |
+| acid + alkanol | ester | conc. H_2SO_4, warm |
+| ester | salt + alkanol | NaOH, warm |
+| acid | salt | NaOH or Na_2CO_3 |
+
+> Imagine: a map of Malawi. Karonga, Mzuzu, Lilongwe, Zomba, Blantyre on one road. Whoever wants to go from Karonga to Blantyre need not know a special road. They go from town to town. Ethene is Karonga, the ester is Blantyre, and ethanol and ethanoic acid are the towns on the way. You need not learn "ethene to ester". You only need the **next** town.
+
+> Careful: concentrated sulphuric acid does **two** things. With ethanol **alone** at 170 °C: *ethene*. With ethanol **and an acid**, warm: *ester*. Always look who else is in the pot!
+
+> Stop and think: how do you get from ethanol to ethane? There is no direct road.
+Answer: Ethanol → **ethene** (conc. H_2SO_4, 170 °C) → **ethane** (H_2, nickel).
+[exercise]
+Q: What stands on the arrow from ethene to ethanol?
+a) sodium
+b) bromine water
+c) steam and phosphoric acid
+A: c
+Why: Water is added to the double bond.
+
+Q: What comes from ethanol with concentrated sulphuric acid at 170 °C?
+a) ethanoic acid
+b) ethene
+c) ethanal
+A: b
+Why: It loses water.
+
+Q: Into which substance does ethanol go before it becomes ethanoic acid?
+a) ethanal
+b) ethane
+c) methanol
+A: a
+Why: The stop halfway.
+[/exercise]
+# 4. Solving flow diagrams with A, B and C
+**How to proceed:**
+1. Write down what is **known**. Number of carbons!
+2. Look for the **strongest clue**: fizzes, mirror, bromine, fruit.
+3. Go from there **forwards and backwards**, always only one step.
+4. Write name **and** formula in every box.
+5. **Check** each clue once more.
+
+> Example: A (C_2H_6O) is warmed with conc. H_2SO_4 at 170 °C and gives a gas B, which takes the colour out of bromine water. With acidified dichromate A becomes C, which fizzes with soda. A and C together with a little conc. H_2SO_4 give D, which smells of fruit.
+1. Strongest clue: C fizzes → **acid**. Two carbons → **ethanoic acid**.
+2. C comes from A by oxidation → A is a primary alkanol: **ethanol**, C_2H_6O ✓
+3. B with a C=C and two carbons: **ethene** ✓
+4. Acid + alkanol: D = **ethyl ethanoate** ✓
+[picture: id-abc | Start at the strongest clue, and go one step at a time. | A in the middle, B on top with bromine water sign, C on the right with foam, D below with a fruit; the solved names underneath in green]
+## Slowly, once more: thinking like a detective
+Take this one: *"X is a neutral liquid with three carbons. It gives hydrogen with sodium. With acidified dichromate it becomes Y. Y gives **no** silver mirror and does **not** fizz with soda."*
+
+**First question: what has X?** Neutral, and bubbles with sodium. Not an acid. So –OH: an alkanol. Three carbons: propan-1-ol **or** propan-2-ol. Do not decide yet! Write down both. **Second: what would each of them become?** Propan-1-ol → propanal (mirror) → propanoic acid (fizzes). Propan-2-ol → propanone (neither). **Third: what does the text say?** No mirror, no fizzing. So the first one is **out**. **Fourth:** X = **propan-2-ol**, Y = **propanone**. **Fifth, check:** read each sentence again with the names put in. Everything fits? Then, and only then, pen down.
+
+Did you notice something? The most important clue was something that did **not** happen. Beginners read over it. Detectives underline it twice.
+
+> Imagine: a dog that guards a house, and on the night of the theft it did **not** bark. "Nothing happened," say the others. But the detective says: "That is just it. It knew the thief." A test without a result is a result too.
+
+> Try it: E is a hydrocarbon with two carbons and takes the colour from bromine water. With steam it becomes F. F becomes G with acidified dichromate under reflux. Name E, F and G.
+Answer: E **ethene**, F **ethanol**, G **ethanoic acid**.
+[picture: id-dog | No mirror, no fizzing: what does not happen is a clue too. | A house at night with a sleeping dog and a question mark; beside it two roads from X, one crossed out with mirror and foam, one with a tick to propanone]
+[exercise]
+Q: P fizzes with soda and has one carbon. What is it?
+a) methanol
+b) methanoic acid
+c) methanal
+A: b
+Why: HCOOH is the smallest acid.
+
+Q: Q comes from ethanoic acid and methanol and smells of fruit. What is its name?
+a) ethyl methanoate
+b) methyl ethanoate
+c) sodium ethanoate
+A: b
+Why: Alkanol first.
+
+Q: R becomes propanone with dichromate. What is R?
+a) propan-2-ol
+b) propan-1-ol
+c) propanal
+A: a
+Why: Only a secondary alkanol gives an alkanone.
+[/exercise]
+# 5. Writing it down for full marks
+In the practical paper there are three columns, and they must **not** be mixed up:
+| Test | Observation | Inference |
+| what you did | what you **saw** | what it **means** |
+| NaHCO_3 added | bubbles; limewater milky | CO_2, so –COOH is present |
+| bromine water, shaken | brown → colourless | C=C is present |
+| burnt on a lid | yellow, sooty flame | much carbon, unsaturated |
+| litmus | no change | neutral: not an acid |
+[picture: id-write | What you see belongs in the middle. What you think belongs on the right. | A sheet with three columns, an eye over the middle one and a head with a light bulb over the right one; a cross through the sentence "carbon dioxide was seen"]
+> Real life: In the forensic laboratory nobody may write "It was methanol" in the observation column. There it says: "Colourless liquid, burns with a blue flame, boils at 65 °C." Only under it, separately: "Inference: methanol." So another person can check the thinking. In court this has saved innocent people from prison.
+
+**Typical marks lost:** "CO_2 was seen" (nobody can see CO_2; write "bubbles, limewater turns milky"). "Nothing" (write "**no visible change**"). "It goes clear" (write "**turns colourless**").
+
+> Stop and think: what is wrong? "Observation: an alkene is present."
+Answer: This is an **inference**. The observation is: **bromine water turns from brown to colourless**.
+
+> Think of: two people in court. The witness says only what he **saw**: "A man in a red shirt ran out of the door at nine." The judge says what it **means**: "So he was in the house." If the witness begins to judge, nobody believes him any more. In the middle column you are the witness. In the right column you are the judge.
+
+> Example: a full answer for three marks. "A spatula of sodium hydrogencarbonate was added to 2 cm^3 of liquid P. | Bubbles of a colourless gas came at once; the gas turned limewater milky. | The gas is carbon dioxide, so P is an acid and contains –COOH." Test, observation, inference: one mark each. Who writes only "P is an acid" gets one of the three.
+[exercise]
+Q: Which one is an observation?
+a) Carbon dioxide is given off
+b) It is an acid
+c) Bubbles come, and limewater turns milky
+A: c
+Why: That is what the eye sees.
+
+Q: What does one write if nothing happens?
+a) no visible change
+b) nothing at all, one leaves it blank
+c) failed
+A: a
+Why: That counts as a result.
+
+Q: A liquid burns with a very sooty flame. What does that point to?
+a) much oxygen in it
+b) much carbon, unsaturated
+c) water
+A: b
+Why: Not all the carbon burns.
+[/exercise]
+# Practical: Find the four liquids
+## What you want to find out
+Which of four unlabelled liquids W, X, Y, Z is ethanol, ethanoic acid, hexene (or cooking oil) and glucose solution.
+## Keep safe
+**Never taste!** Goggles. No open flame: test tubes in a water bath. Bromine water is poisonous and burns: under a window, only drops. Sodium only from the teacher, as large as a grain of rice.
+## What you need
+- four bottles W, X, Y, Z; 12 clean test tubes; four droppers
+- bromine water, sodium hydrogencarbonate, limewater, Fehling's or Benedict's solution, litmus
+- hot water
+
+**No laboratory?** Use surgical spirit (ethanol), vinegar, cooking oil and glucose water. Instead of bromine water take a little **iodine tincture** from the pharmacy: shaken with oil it slowly loses colour. Baking soda replaces the hydrogencarbonate. A friend pours them into equal bottles, and notes secretly which is which.
+## What you do
+1. Look and smell (wave!). Write everything down.
+2. Litmus into each.
+3. Hydrogencarbonate to a **fresh** 1 cm^3 of each. Lead the gas into limewater.
+4. Bromine water to fresh portions of those that are left, and shake.
+5. Fehling's solution to the last ones, and warm for 4 minutes.
+6. Draw your **flow diagram**, and name all four.
+7. Only now ask your friend.
+[picture: id-practical | Fresh portions, a table, and only then the names. | Four small bottles W X Y Z, under each a tube: foam, colourless with layer, brick red, no change; at the side a table sheet]
+## What you write down
+| | W | X | Y | Z |
+| Smell | sour | sweet, sharp | oily | none |
+| Litmus | red | no change | no change | no change |
+| NaHCO_3 | fizzes, limewater milky | no change | no change | no change |
+| Bromine water | – | stays brown | **colourless** | stays brown |
+| Fehling, warm | – | blue | – | **brick-red** |
+## What it tells you
+- W: –COOH, **ethanoic acid**. Y: C=C, **hexene or oil**. Z: –CHO, **glucose**. X is left: **ethanol**.
+- Check X: it burns with a blue flame (teacher), and bubbles with sodium.
+## What can go wrong
+- The same dropper for all: everything fizzes a little.
+- Too much bromine water: the colour stays although an alkene is there.
+- Not shaken: oil and bromine water lie on top of each other and do not meet.
+- You looked for what you **expected**. Write first, think afterwards.
+# Mistakes to watch for
+| ✗ Wrong | ✓ Right | Why |
+| bromine water turns clear | turns **colourless** | clear = not cloudy |
+| sodium as the first test | as the **last** | water and acids bubble too |
+| alkanol + conc. H_2SO_4 always gives ethene | with an **acid** it gives an ester | see who is in the pot |
+| propan-2-ol → propanoic acid | → **propanone** | secondary |
+| "CO_2 was seen" | **bubbles**, limewater milky | observation, not inference |
+| the number of carbons changes on the way | it **stays** (except for esters and cracking) | count them in every box |
+# Where you will meet it
+- **Medicine:** blood and urine tests are flow diagrams.
+- **Repairs:** a mechanic asks "Is there fuel? Is there a spark?" in the same way.
+- **Environment:** what has been tipped into the river?
+- **In the examination:** there is a flow diagram nearly every year.
+# In short
+- Acid: fizzes. Alkene: bromine colourless. Alkanal: mirror. Alkanol: sodium. Ester: fruit.
+- Order: hydrogencarbonate, bromine, Tollens, sodium.
+- Map: alkene ⇌ alkanol → alkanal → acid → ester.
+- With A, B, C: strongest clue first, one step at a time, check.
+- Observation = seen. Inference = thought.
+- "No change" is a result too.
+
+Now play "Who am I?" with a friend, but with the seven families, and only yes-or-no questions about tests.
+[end exercise]
+Q: Which reagent tells an acid from an alkanol?
+a) sodium hydrogencarbonate
+b) sodium
+c) water
+A: a
+Why: Both bubble with sodium, only the acid with this.
+
+Q: A liquid turns bromine water colourless. What is it?
+a) an alkane
+b) an alkanone
+c) an alkene
+A: c
+Why: It has a C=C.
+
+Q: Which liquid mixes with water and passes all tests without a change?
+a) hexane
+b) propanone
+c) ethanoic acid
+A: b
+Why: Hexane would float.
+
+Q: What is on the arrow from ethanol to ethanoic acid?
+a) hydrogen and nickel
+b) acidified potassium dichromate, reflux
+c) yeast
+A: b
+Why: Oxidation, all the way.
+
+Q: Ethene is turned into ethane. What is added?
+a) hydrogen
+b) water
+c) oxygen
+A: a
+Why: With nickel, at 200 °C.
+
+Q: How many steps lead on the map from ethene to ethanoic acid (through ethanol and ethanal)?
+A: 3
+Why: Ethanol, ethanal, acid.
+
+Q: "Brick-red solid" is …
+a) an inference
+b) a reagent
+c) an observation
+A: c
+Why: One can see it.
+
+Q: Which two substances are needed for methyl ethanoate?
+a) methanol and ethanoic acid
+b) ethanol and methanoic acid
+c) methane and ethane
+A: a
+Why: The first word comes from the alkanol.
+
+Q: Why is a fresh portion taken for each test?
+a) It looks tidier
+b) The reagent of the first test would disturb the second
+c) The liquid becomes too warm
+A: b
+Why: Otherwise one tests a mixture.
+
+Q: An unknown liquid smells of pineapple and does not react with sodium. What is it probably?
+a) an alkanol
+b) an acid
+c) an ester
+A: c
+Why: It has no free –OH.
+[/exercise]
+[quiz]
+Instructions: 12 questions, 1 mark each.
+
+Q: K is a neutral liquid, gives a silver mirror, and has two carbons. What is K?
+a) ethanol
+b) ethanal
+c) ethanoic acid
+A: b
+Why: –CHO.
+
+Q: L becomes ethene with concentrated sulphuric acid at 170 °C. What is L?
+a) ethanol
+b) ethane
+c) ethyl ethanoate
+A: a
+Why: It loses water.
+
+Q: M gives sodium propanoate and methanol with sodium hydroxide. What is M?
+a) propyl methanoate
+b) propanoic acid
+c) methyl propanoate
+A: c
+Why: An ester is taken apart.
+
+Q: Glucose → N + CO_2, and N → O with dichromate under reflux. What is O?
+a) ethanoic acid
+b) ethene
+c) ethanal
+A: a
+Why: N is ethanol.
+
+Q: Four bottles: hexane, hexene, ethanol, ethanoic acid. After hydrogencarbonate and bromine water two are left. What separates these?
+a) limewater
+b) They are shaken with water: one floats
+c) Litmus
+A: b
+Why: Hexane floats, ethanol mixes.
+
+Q: How many carbon atoms does the ester from propan-1-ol and butanoic acid have?
+A: 7
+Why: 3 + 4.
+
+Q: Which liquid would give bubbles with sodium by mistake in a test for alkanols?
+a) dry hexane
+b) pure propanone
+c) a wet ester
+A: c
+Why: The water reacts.
+
+Q: What is the name of the step from an alkene to an alkanol?
+a) adding water (hydration)
+b) hydrolysis
+c) fermentation
+A: a
+Why: H and OH sit down on the double bond.
+
+Q: The tests with bromine water, soda and Tollens all show no change, but sodium gives bubbles. Which family is it?
+a) alkanoic acid
+b) alkanol
+c) alkene
+A: b
+Why: Only the alkanol is left.
+
+Q: Which sentence belongs under "inference"?
+a) A group –COOH is present
+b) Litmus turns red
+c) It smells sour
+A: a
+Why: That is a conclusion.
+
+Q: R is oxidised to S. S gives no mirror and does not fizz. Which kind of alkanol was R?
+a) primary
+b) it was no alkanol
+c) secondary
+A: c
+Why: S is an alkanone.
+
+Q: How many yes-or-no tests does one need at least for 8 different liquids?
+A: 3
+Why: 2 × 2 × 2 = 8.
+[/quiz]
+[assignment]
+Instructions: Write the name and the formula in every box. Total: 40 marks.
+
+Q: Draw a flow diagram from ethene to ethyl ethanoate. Every box gets name and formula, every arrow reagent and conditions. Mark with two colours where oxidation happens and where water falls out. [11]
+Paper: blank
+A: Ethene C_2H_4 → steam, H_3PO_4, 300 °C → ethanol C_2H_5OH (3) → K_2Cr_2O_7/H^+, reflux → ethanoic acid CH_3COOH (3) → ethanol, conc. H_2SO_4, warm → ethyl ethanoate CH_3COOC_2H_5 (3). Oxidation at the second, water falls out at the third arrow (2).
+
+Q: A has the formula C_3H_8O. It gives hydrogen with sodium. With dichromate under reflux it becomes B, which fizzes with soda. A and B together give C with concentrated sulphuric acid. A alone at 170 °C gives D. Name A to D with formulas, and give the reason for each. [10]
+A: B is an acid with three carbons: propanoic acid, C_2H_5COOH (3). A is the primary alkanol propan-1-ol, C_3H_7OH (3). C propyl propanoate, C_2H_5COOC_3H_7 (2). D propene, C_3H_6 (2).
+
+Q: Six bottles without labels: hexane, hexene, propan-1-ol, propanal, propanone, propanoic acid. Draw a flow diagram with which each one is found. [10]
+Paper: blank
+A: Hydrogencarbonate: propanoic acid (2). Bromine water: hexene (2). Tollens: propanal (2). Sodium: propan-1-ol (2). Shake with water: propanone mixes, hexane floats (2).
+
+Q: Correct these sentences and say why they are wrong: a) "Observation: CO_2 is given off." b) "The bromine water becomes clear." c) "Propan-2-ol is oxidised to propanoic acid." d) "Nothing happened, so the test was useless." [5]
+A: a) Bubbles, limewater milky: that is seen (1). b) Colourless, it was clear before (1). c) Propanone, for it is secondary (1). d) No visible change shows that the group is absent (2).
+
+Q: Make a flow diagram for something **from your own daily life**: a phone that does not switch on, a sick goat or a bicycle that squeaks. At least four yes-or-no questions in a clever order, and say why you begin with the first one. [4]
+A: Four sensible questions with yes and no arrows that lead to an answer (3). The first one is quick or divides the cases well (1).
+[/assignment]
+[practical questions]
+Instructions: These are questions as they come in a practical paper. Total: 34 marks.
+
+Q: You are given a colourless liquid M. Carry out these tests (or write what you would see if M is ethanoic acid), and fill in the columns *Observation* and *Inference*: a) smell, b) litmus, c) sodium hydrogencarbonate, gas into limewater, d) bromine water, e) magnesium ribbon, burning splint. f) To which family does M belong? [16]
+Paper: blank
+A: a) Sharp, like vinegar; perhaps an acid (2). b) Blue turns red; acidic (2). c) Bubbles, limewater milky; CO_2, so –COOH (4). d) Stays brown; no C=C (2). e) Bubbles, gas pops; hydrogen, acid with metal (4). f) Alkanoic acids (2).
+
+Q: The table shows tests with four liquids:
+
+| | NaHCO_3 | Bromine water | Fehling, warm | Sodium |
+| 1 | no change | colourless | blue | no change |
+| 2 | no change | brown | brick-red | no change |
+| 3 | fizzes | brown | – | bubbles |
+| 4 | no change | brown | blue | bubbles |
+
+Name the family of each, with the reason. Which result would you check with a second test, and how? [12]
+A: 1 alkene: bromine colourless (2). 2 alkanal: brick-red (2). 3 alkanoic acid: fizzes (2). 4 alkanol: only sodium reacts (2). For example 4: warm with dichromate, orange to green (2), and dry the liquid first, as water also bubbles with sodium (2).
+
+Q: Name three mistakes that one can make when testing with bromine water. For each say what false result comes of it. [6]
+A: Too much bromine water: the colour stays, one overlooks an alkene (2). Not shaken: the same (2). A dirty tube or dropper: another substance takes the colour away (2).
+[/practical questions]
